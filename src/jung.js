@@ -271,4 +271,4 @@ window.AUTORES_OBRAS = [
   ['Erich Neumann', 'A criança', 'Das Kind, 1963', 'crianca mae', 'A relação primal mãe-bebê como base do eu e da confiança no mundo.'],
   ['Erich Neumann', 'Psicologia profunda e nova ética', 'Tiefenpsychologie und neue Ethik, 1949', 'sombra culpa etica', 'A velha ética reprime a sombra; a nova pede reconhecê-la e responder por ela.']
 ];
-window.AUTORES = ['C. G. Jung', 'Marie-Louise von Franz', 'Verena Kast', 'Sylvia Brinton Perera', 'Murray Stein', 'James Hillman', 'Erich Neumann'];
+window.AUTORES = ['C. G. Jung', 'Marie-Louise von Franz', 'Verena Kast', 'Sylvia Brinton Perera', 'Murray Stein', 'James Hillman', 'Erich Neumann', 'Emma Jung'];

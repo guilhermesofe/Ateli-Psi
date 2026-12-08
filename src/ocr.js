@@ -71,6 +71,13 @@ const CLITICOS = /^(se|me|te|nos|vos|lhe|lhes|o|a|os|as|lo|la|los|las|no|na|no-l
 function limpaOCR(t) {
   t = t.replace(/€e|e€/g, 'e').replace(/(\D)€(?=\D)/g, '$1e').replace(/(^|\s)\$ ?(?=\d)/g, '$1§ ').replace(/\$(?=[a-zà-ú])/g, 's').replace(/ [|=](?= )/g, '').replace(/([.,;:!?])\|/g, '$1').replace(/\n\| ?/g, '\n').replace(/\bPor?t isso\b/g, 'Por isso').replace(/\bpor?t isso\b/g, 'por isso').replace(/ﬁ/g, 'fi').replace(/ﬂ/g, 'fl').replace(/[‘’]/g, "'").replace(/\u00ad/g, '').replace(/[ \t]+/g, ' ');
   let linhas = t.split('\n').map(s => s.trim());
+  /* gravuras e ornamentos lidos como texto ("ATARI e Fé Q A SRA NEAS"): sai a linha em que poucas palavras são plausíveis.
+     Plausível = está no dicionário ou parece palavra de outra língua (latim, alemão): minúscula, 3+ letras, com vogal */
+  const plaus = w => { const l = w.toLowerCase(); if (PALAVRAS && PALAVRAS.has(l)) return w.length > 3 || w === l || /^[A-ZÀ-Ú][a-zà-ú]+$/.test(w);
+    return /^[A-ZÀ-Ú]?[a-zà-ü]{2,}$/.test(w) && /[aeiouáéíóúâêôãõày]/.test(l) && !/[^aeiouáéíóúâêôãõàyw]{5}/.test(l); };
+  linhas = linhas.filter(l => { const ws = l.match(/[A-Za-zÀ-ú]+/g) || []; if (!ws.length) return !/[^\s\d.,;:()\[\]§—–-]/.test(l);
+    const ws3 = ws.filter(w => w.length >= 3); if (!ws3.length) return ws.every(w => CURTAS.test(w.toLowerCase()));
+    return ws3.filter(plaus).length / ws3.length >= .5; });
   while (linhas.length && !linhas[0]) linhas.shift(); while (linhas.length && !linhas.at(-1)) linhas.pop();
   let impressa = null;
   const cab = s => { let m = s.match(/^(\d{1,4})\s+[^a-z]{4,}$/) || s.match(/^[^a-z]{4,}?\s+(\d{1,4})$/) || s.match(/^[-—–\s]*(\d{1,4})[-—–\s]*$/); return m ? +m[1] : null; };
@@ -231,6 +238,9 @@ async function ocrLivro({ nome, chave, total, pegaCanvas, pags }) {
   return { pags: tiraCabecalhos(tiraRodapes(final)), ocr: { media: media(), baixas: conf.map((c, i) => [c, i]).filter(([c]) => c != null && c < 75).map(([, i]) => i), conf, data: new Date().toISOString().slice(0, 10) }, offset: votos >= 3 ? offset : 0 };
 }
 
+/* nome do arquivo legível para o cartão de progresso ("12_Carl_G__Jung_-_Psicologia_e_alquimia_--_…" → "Psicologia e alquimia") */
+const nomeLegivel = n => { if (!n) return ''; const p = n.replace(/\.[^.]+$/, '').replace(/^[0-9a-f]{8}-(?=\S)/, '').split(/\s*--\s*/)[0];
+  try { return limpaTitulo(reparaAcentos(p).replace(/_+/g, ' ')).slice(0, 80); } catch (e) { return p.replace(/_+/g, ' ').slice(0, 80); } };
 /* PDF: lê o texto normal; as páginas sem texto (escaneadas) vão para o OCR */
 const _lerPDFbase = lerPDF;
 lerPDF = async function (buf, prog, f) {
@@ -272,10 +282,17 @@ lerPDF = async function (buf, prog, f) {
   doc0?.destroy(); prog(refazer ? 'Relendo o livro com OCR…' : `${fracas} páginas escaneadas: lendo com OCR…`);
   const pdfjs = await import('./vendor/pdf.min.mjs'); pdfjs.GlobalWorkerOptions.workerSrc = urlAbs('vendor/pdf.worker.min.mjs');
   const doc = await pdfjs.getDocument({ data: buf.slice(0) }).promise;
-  const nome = f?.name?.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ').slice(0, 80) || 'Livro';
+  const nome = nomeLegivel(f?.name) || meta?.titulo || 'Livro';
   const r = await ocrLivro({ nome, chave: (f?.name || 'pdf') + ':' + (f?.size || buf.byteLength), total: pags.length, pegaCanvas: i => canvasPaginaPDF(doc, i), pags: refazer ? null : pags });
   doc.destroy();
   if (r.pausado) { const e = new Error(`OCR pausado em ${r.feitas} de ${r.total} páginas — importe o mesmo arquivo de novo para continuar de onde parou.`); e.ocrPausa = true; throw e; }
+  if (refazer) { /* releitura: em cada página fica a melhor versão — o OCR novo ou o texto que já vinha (gravuras, legendas) */
+    const velhas = tiraCabecalhos(tiraRodapes(pags.map(t => t.trim())));
+    r.pags.forEach((t, i) => { const a = taxaRuim(velhas[i]), b = taxaRuim(t), cv = r.ocr.conf[i];
+      if (velhas[i] && (b == null ? (a != null || cv == null || cv < 60) : a != null && a < b)) { r.pags[i] = velhas[i]; r.ocr.conf[i] = null; } });
+    const cs = r.ocr.conf.filter(c => c != null); r.ocr.media = cs.length ? Math.round(cs.reduce((x, y) => x + y, 0) / cs.length) : r.ocr.media;
+    r.ocr.baixas = r.ocr.conf.map((c, i) => [c, i]).filter(([c]) => c != null && c < 75).map(([, i]) => i);
+  }
   const out = r.pags; out.meta = meta; out.ocr = r.ocr; out.offset = r.offset; return out;
 };
 /* imagens (fotos ou scans de páginas): todas as selecionadas juntas viram um livro, na ordem do nome */
