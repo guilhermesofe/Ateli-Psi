@@ -228,3 +228,57 @@ mark{background:rgba(200,164,93,.35);color:inherit;border-radius:3px;padding:0 2
 .ocrbaixa{color:#a3361f}
 .chip.ocrbaixa{background:#f6e2d8}
 textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding:14px;margin:8px 0}
+
+/* ===== Editor de arte (estilo Instagram) ===== */
+.ed{position:fixed;inset:0;z-index:80;background:#0f0e0d;color:#f2ede4;display:grid;grid-template-rows:56px 1fr 74px;font-family:Inter,system-ui,sans-serif}
+.edtopo{display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #26231f}
+.edmeio{display:flex;align-items:center;gap:6px}.edtit{font-weight:600;margin:0 10px;font-size:15px}
+.edlink{background:none;border:0;color:#d9d2c5;font-size:15px;cursor:pointer;padding:8px}
+.edok{background:linear-gradient(135deg,#d9a441,#b8452f);color:#fff;border:0;border-radius:999px;padding:9px 22px;font-weight:600;font-size:15px;cursor:pointer}
+.edic{background:#1d1b18;border:1px solid #2e2a25;color:#f2ede4;width:36px;height:36px;border-radius:50%;font-size:17px;cursor:pointer}
+.edic:hover,.edlink:hover{color:#fff;background:#2a2622}
+.edcorpo{display:grid;grid-template-columns:1fr 360px;min-height:0}
+.edpalco{position:relative;display:flex;align-items:center;justify-content:center;min-height:0;background:radial-gradient(circle at 50% 40%,#1e1c19,#0c0b0a)}
+.edpalco canvas{position:absolute;border-radius:4px}#edCv{box-shadow:0 20px 60px rgba(0,0,0,.6)}#edSobre{touch-action:none}
+.edaviso{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:rgba(20,18,16,.92);border:1px solid #3a352e;border-radius:14px;padding:12px 18px;text-align:center;font-size:13px;line-height:1.5;z-index:2}
+.edaviso span{color:#b9b0a2}
+.edpainel{background:#161412;border-left:1px solid #26231f;padding:18px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.edpainel h3{font-family:Inter,sans-serif;font-size:17px;font-weight:600;color:#fff}.edpainel h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#b9b0a2;margin:8px 0 0}
+.edsub{font-size:12.5px;color:#a59c8e;margin:0;line-height:1.45}.edvazio{color:#a59c8e;font-size:14px;line-height:1.5;background:#1d1b18;border-radius:12px;padding:14px}
+.edsl{display:grid;gap:4px;font-size:13px;color:#d9d2c5;margin:0}.edsl span{display:flex;justify-content:space-between}.edsl b{color:#fff;font-weight:600}
+.edsl input[type=range]{width:100%;accent-color:#d9a441}.edsl select,.edpainel input:not([type]),.edpainel textarea,.edpainel input[type=text]{background:#1d1b18;color:#f2ede4;border:1px solid #2e2a25;border-radius:10px;padding:9px 10px;font:inherit;width:100%}
+.edpainel textarea{font-size:15px;line-height:1.45;resize:vertical}
+.edlinha{display:flex;flex-wrap:wrap;gap:6px}.edlinha button,.edseg button,.edfontes button,.edzerar,.edacoes button{background:#1f1d1a;color:#f2ede4;border:1px solid #302b25;border-radius:10px;padding:8px 11px;font-size:13px;cursor:pointer}
+.edlinha button:hover,.edseg button:hover,.edfontes button:hover,.edacoes button:hover{border-color:#d9a441}
+.edlinha button.on,.edseg button.on,.edfontes button.on{background:#f2ede4;color:#15120f;border-color:#f2ede4}
+.edlinha button:disabled{opacity:.4;cursor:default}
+.edseg{display:flex;background:#1d1b18;border-radius:12px;padding:3px;gap:3px}.edseg button{flex:1;border:0;background:none}
+.edseg.grande button{padding:11px;font-size:15px;font-weight:600}.edseg.grande .on.mais{background:#2fa86a;color:#fff}.edseg.grande .on.menos{background:#c8463b;color:#fff}
+.edpri{background:linear-gradient(135deg,#d9a441,#b8452f)!important;color:#fff!important;border:0!important;border-radius:12px;padding:11px 14px;font-weight:600;font-size:14px;cursor:pointer}
+.edzerar{align-self:flex-start}
+.edfontes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.edfontes button{font-size:16px;padding:10px 4px}
+.edcores{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.edcores button{width:28px;height:28px;border-radius:50%;border:2px solid #3a352e;cursor:pointer;padding:0}.edcores button.on{outline:2px solid #fff;outline-offset:2px}
+.edcores input[type=color]{width:34px;height:30px;padding:0;border:0;background:none}
+.edfiltros{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.edfiltros button{background:none;border:0;color:#d9d2c5;cursor:pointer;display:grid;gap:5px;justify-items:center;font-size:12px}
+.edfiltros canvas{width:84px;height:84px;border-radius:10px;border:2px solid transparent}.edfiltros button:hover canvas{border-color:#d9a441}
+.edferr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.edferr button{background:#1d1b18;border:1px solid #2e2a25;border-radius:14px;color:#f2ede4;padding:12px 10px;text-align:left;display:grid;gap:3px;cursor:pointer}
+.edferr button i{font-style:normal;font-size:20px;color:#d9a441}.edferr button b{font-size:14px}.edferr button span{font-size:11.5px;color:#a59c8e;line-height:1.35}
+.edferr button.on{border-color:#d9a441;background:#2a241b}
+.edacoes{display:grid;gap:7px}.edacoes.off{opacity:.45;pointer-events:none}.edacoes button{text-align:left;padding:11px 13px;font-size:14px}
+.edobras{display:grid;grid-template-columns:1fr 1fr;gap:10px}.edobras button{background:#1d1b18;border:1px solid #2e2a25;border-radius:12px;color:#f2ede4;padding:6px;cursor:pointer;display:grid;gap:3px;text-align:left}
+.edobras img,.edobras .semimg{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:#26231f;display:grid;place-items:center;color:#6b6358}
+.edobras b{font-size:12px;line-height:1.25;font-weight:600}.edobras span{font-size:11px;color:#a59c8e}.edobras button:hover{border-color:#d9a441}
+.edcamadas{display:grid;gap:6px}.edcam{display:flex;align-items:center;gap:4px;background:#1d1b18;border:1px solid #2e2a25;border-radius:10px;padding:4px}.edcam.on{border-color:#d9a441;background:#2a241b}
+.edcam button{background:none;border:0;color:#d9d2c5;cursor:pointer;padding:6px;font-size:14px;border-radius:7px}.edcam button:hover{background:#2e2a25}.edcamnome{flex:1;text-align:left;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.edbarra{display:flex;justify-content:center;gap:4px;border-top:1px solid #26231f;background:#121110}
+.edbarra button{background:none;border:0;color:#a59c8e;display:grid;justify-items:center;gap:3px;padding:10px 16px;font-size:12px;cursor:pointer;border-radius:12px;min-width:76px}
+.edbarra button i{font-style:normal;font-size:21px;line-height:1}.edbarra button.on{color:#fff}.edbarra button.on i{color:#d9a441}.edbarra button:hover{color:#fff;background:#1d1b18}
+.edentrada{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px;margin-bottom:12px;border-radius:12px;background:linear-gradient(135deg,rgba(217,164,65,.14),rgba(184,69,47,.1));border:1px solid rgba(184,69,47,.25)}
+@media (max-width:1000px){.edcorpo{grid-template-columns:1fr 300px}.edbarra button{min-width:60px;padding:8px}}
+.edpainel>*{flex-shrink:0}.edpainel textarea{min-height:96px}
+.eddica{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:rgba(20,18,16,.88);border:1px solid #3a352e;border-radius:999px;padding:8px 16px;font-size:13px;color:#e8e1d5;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis;z-index:2;pointer-events:none}
+.eddica b{color:#fff}.edflut{position:absolute;transform:translateX(-50%);display:flex;gap:4px;background:rgba(20,18,16,.94);border:1px solid #3a352e;border-radius:12px;padding:4px;z-index:3}
+.edflut button{background:none;border:0;color:#f2ede4;font-size:12.5px;padding:7px 9px;border-radius:8px;cursor:pointer}.edflut button:hover{background:#2e2a25}
+.edpassos{background:#1d1b18;border:1px solid #2e2a25;border-radius:14px;padding:12px 14px;font-size:13.5px}.edpassos ol{margin:8px 0 0;padding-left:20px;display:grid;gap:7px;color:#d9d2c5}
+.edpassos button{background:#2a241b;border:1px solid #d9a441;color:#fff;border-radius:9px;padding:6px 10px;cursor:pointer;font-size:13px}
+.edfiltros.linha1{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px}.edfiltros.linha1 button{flex:0 0 72px}.edfiltros.linha1 canvas{width:68px;height:68px}.edfiltros button.on canvas{border-color:#d9a441}

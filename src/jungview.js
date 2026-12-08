@@ -113,10 +113,10 @@ async function importarLivros(files) {
       const nome = titMeta || partes[0].replace(/[_]+/g, ' ').replace(/^\s*Livro\s*-\s*/i, '').replace(/\s*-\s*C\.?\s*G\.?\s*Jung\s*$/i, '').replace(/\s*-\s*Carl Gustav Jung\s*$/i, '').trim();
       const vol = (nome.match(/\b(?:OC|vol(?:ume)?\.?)\s*(\d{1,2}(?:\/\d)?)/i) || [])[1];
       const quem = (meta.autor || '') + ' ' + bruto;
-      const autor = /hillman/i.test(quem) ? 'James Hillman' : /kast/i.test(quem) ? 'Verena Kast' : /franz/i.test(quem) ? 'Marie-Louise von Franz' : /perera/i.test(quem) ? 'Sylvia Brinton Perera' : /stein/i.test(quem) ? 'Murray Stein' : 'C. G. Jung';
+      const autor = /neumann/i.test(quem) ? 'Erich Neumann' : /hillman/i.test(quem) ? 'James Hillman' : /kast/i.test(quem) ? 'Verena Kast' : /franz/i.test(quem) ? 'Marie-Louise von Franz' : /perera/i.test(quem) ? 'Sylvia Brinton Perera' : /stein/i.test(quem) ? 'Murray Stein' : 'C. G. Jung';
       const vozes = /obras completas/i.test(meta.titulo || '') || /\bOC\b/.test(bruto);
       IDX = null;
-      LIVROS.push({ id, arquivo: f.name, tamanho: f.size, daPasta: !!f.daPasta, autor, titulo: nome, vol: vol ? 'OC ' + vol : (VOL_OC[norm(nome)] || ''), edicao: editora ? 'Ed. ' + editora.replace(/^Ed(itora)?\.?\s+/i, '') : vozes ? 'Ed. Vozes (Obras Completas)' : '', ano, offset: pags.offset || 0, tipo, paginas: pags.length, ...(pags.ocr ? { ocr: pags.ocr } : {}) });
+      LIVROS.push({ id, arquivo: f.name, tamanho: f.size, daPasta: !!f.daPasta, autor, titulo: nome, vol: vol ? 'OC ' + vol : (VOL_OC[norm(nome)] || ''), edicao: vozes && (!editora || /vozes/i.test(editora)) ? 'Ed. Vozes (Obras Completas)' : editora ? 'Ed. ' + editora.replace(/^Ed(itora)?\.?\s+/i, '') : vozes ? 'Ed. Vozes (Obras Completas)' : '', ano, offset: pags.offset || 0, tipo, paginas: pags.length, ...(pags.ocr ? { ocr: pags.ocr } : {}) });
       await kvSet('jung:livros', LIVROS);
       toast(`${nome}: ${pags.length} ${tipo === 'epub' ? 'partes' : 'páginas'} indexadas${pags.ocr ? ` com OCR (confiança média ${pags.ocr.media}%${pags.ocr.baixas.length ? `; ${pags.ocr.baixas.length} para revisar` : ''})` : ''} e ligadas aos temas, emoções e obras`);
     } catch (er) { toast(er?.ocrPausa ? er.message : `Não consegui ler ${f.name}${er?.message && /DRM|Calibre|OCR/.test(er.message) ? ': ' + er.message : ''}`); }

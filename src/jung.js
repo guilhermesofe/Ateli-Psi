@@ -254,5 +254,21 @@ window.AUTORES_OBRAS = [
   ['Murray Stein', 'O princípio de individuação', 'The Principle of Individuation, 2006', 'individuacao', 'Individuação como princípio que atravessa a vida inteira e a relação com o outro.'],
   ['Murray Stein', 'Minding the Self', '2014', 'self autoconhecimento', 'Ensaios sobre o self, a consciência e a prática analítica.'],
   ['Murray Stein', 'Os quatro pilares da psicanálise junguiana', 'Four Pillars of Jungian Psychoanalysis, 2022', 'cura', 'Relação analítica, sonhos, imaginação ativa e individuação como fundamentos da clínica.']
+,
+  ['James Hillman', 'O código do ser', "The Soul's Code, 1996", 'self vocacao destino crianca', 'A "teoria do fruto do carvalho": cada pessoa traz uma imagem própria, um daimon, que a chama à sua vocação.'],
+  ['James Hillman', 'Re-vendo a psicologia', 'Re-Visioning Psychology, 1975', 'alma arquetipo', 'Fundamento da psicologia arquetípica: personificar, patologizar, psicologizar e "fazer alma".'],
+  ['James Hillman', 'O sonho e o mundo das trevas', 'The Dream and the Underworld, 1979', 'sonho morte', 'O sonho como descida ao mundo subterrâneo: ficar com a imagem, sem traduzi-la de volta para o dia.'],
+  ['James Hillman', 'Suicídio e alma', 'Suicide and the Soul, 1964', 'morte alma', 'O impulso de morte como pedido de transformação da alma (tema delicado: use com cuidado e com contatos de ajuda).'],
+  ['James Hillman', 'A força do caráter', 'The Force of Character, 1999', 'tempo envelhecer', 'O envelhecer como revelação do caráter: a velhice que mostra quem se é.'],
+  ['James Hillman', 'O mito da análise', 'The Myth of Analysis, 1972', 'eros alma criatividade', 'Eros e Psique, a criatividade e o feminino na psicologia.'],
+  ['James Hillman', 'Uma busca interior em psicologia e religião', 'Insearch, 1967', 'alma', 'A alma no encontro terapêutico e na vida religiosa.'],
+  ['James Hillman', 'Ficções que curam', 'Healing Fiction, 1983', 'cura', 'As histórias que contamos sobre nós mesmos como ficções que podem curar.'],
+  ['James Hillman', 'Cidade e alma', 'City and Soul, 2006', 'alma cotidiano', 'A alma do mundo (anima mundi): beleza, cidade e vida em comum.'],
+  ['Erich Neumann', 'O medo do feminino e outros ensaios sobre a psicologia feminina', 'Fear of the Feminine, 1994 (ensaios de 1950–1959)', 'anima mae feminino', 'A unilateralidade da cultura patriarcal, a "terapia cultural", o desenvolvimento psicológico da mulher e a consciência matriarcal (a Lua).'],
+  ['Erich Neumann', 'A Grande Mãe', 'Die Große Mutter, 1956', 'mae arquetipo feminino', 'Estudo do arquétipo materno nas imagens de todas as culturas: o feminino que nutre, devora e transforma.'],
+  ['Erich Neumann', 'História da origem da consciência', 'Ursprungsgeschichte des Bewusstseins, 1949', 'consciencia heroi individuacao', 'Do uróboro ao herói: a consciência nasce separando-se dos pais primordiais, como nos mitos.'],
+  ['Erich Neumann', 'Amor e Psiquê', 'Amor und Psyche, 1952', 'amor anima transformacao', 'O conto de Apuleio como caminho do desenvolvimento psíquico feminino.'],
+  ['Erich Neumann', 'A criança', 'Das Kind, 1963', 'crianca mae', 'A relação primal mãe-bebê como base do eu e da confiança no mundo.'],
+  ['Erich Neumann', 'Psicologia profunda e nova ética', 'Tiefenpsychologie und neue Ethik, 1949', 'sombra culpa etica', 'A velha ética reprime a sombra; a nova pede reconhecê-la e responder por ela.']
 ];
-window.AUTORES = ['C. G. Jung', 'Marie-Louise von Franz', 'Verena Kast', 'Sylvia Brinton Perera', 'Murray Stein'];
+window.AUTORES = ['C. G. Jung', 'Marie-Louise von Franz', 'Verena Kast', 'Sylvia Brinton Perera', 'Murray Stein', 'James Hillman', 'Erich Neumann'];

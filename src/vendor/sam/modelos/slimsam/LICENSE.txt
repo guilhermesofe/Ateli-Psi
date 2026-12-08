@@ -1,0 +1,1 @@
+SlimSAM-77 (Xenova/slimsam-77-uniform, derivado do Segment Anything da Meta) — Apache License 2.0

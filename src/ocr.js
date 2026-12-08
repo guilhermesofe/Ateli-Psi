@@ -69,7 +69,7 @@ function sauvola(y, w, h) {
 /* ---------- limpeza do texto lido ---------- */
 const CLITICOS = /^(se|me|te|nos|vos|lhe|lhes|o|a|os|as|lo|la|los|las|no|na|no-lo|ia|ás|á|emos|ei|ão|ia|iam)\b/;
 function limpaOCR(t) {
-  t = t.replace(/ € /g, ' e ').replace(/\bPor?t isso\b/g, 'Por isso').replace(/\bpor?t isso\b/g, 'por isso').replace(/ﬁ/g, 'fi').replace(/ﬂ/g, 'fl').replace(/[‘’]/g, "'").replace(/\u00ad/g, '').replace(/[ \t]+/g, ' ');
+  t = t.replace(/€e|e€/g, 'e').replace(/(\D)€(?=\D)/g, '$1e').replace(/(^|\s)\$ ?(?=\d)/g, '$1§ ').replace(/\$(?=[a-zà-ú])/g, 's').replace(/ [|=](?= )/g, '').replace(/([.,;:!?])\|/g, '$1').replace(/\n\| ?/g, '\n').replace(/\bPor?t isso\b/g, 'Por isso').replace(/\bpor?t isso\b/g, 'por isso').replace(/ﬁ/g, 'fi').replace(/ﬂ/g, 'fl').replace(/[‘’]/g, "'").replace(/\u00ad/g, '').replace(/[ \t]+/g, ' ');
   let linhas = t.split('\n').map(s => s.trim());
   while (linhas.length && !linhas[0]) linhas.shift(); while (linhas.length && !linhas.at(-1)) linhas.pop();
   let impressa = null;
@@ -86,6 +86,14 @@ function limpaOCR(t) {
     }
     return s.replace(/ ([,.;:])(?= |$)/g, '$1');
   });
+  /* nº de parágrafo (§) da margem, lido no meio da linha como "— 38%" ou "*%36": vira [38] no início do parágrafo */
+  for (let k = 0; k < paras.length; k++) {
+    let p = paras[k], num = null;
+    p = p.replace(/([a-zà-ú])- ?(?:—\s*)?\*?%?(\d{1,4})%? ([a-zà-ú])/g, (m, a, n, b) => { num = num ?? n; return a + b; })
+      .replace(/(\s)(?:— ?\*?%?(\d{1,4})%?|\*?%(\d{1,4})|\*?(\d{1,4})%)(?=\s)(?! ?(?:de|da|do|dos|das|em|a|ao)\b)/g, (m, sp, a, b, c) => { num = num ?? (a || b || c); return ''; });
+    if (num && !/^\[\d+\]/.test(p)) p = `[${num}] ` + p;
+    paras[k] = p;
+  }
   /* rodapé: notas no fim da página (começam com número, * ou sobrescrito) ficam separadas do texto corrido */
   const ps = paras.filter(Boolean); let k = ps.length;
   while (k > 1 && /^(\(?\*?\d{1,3}[).:]?|\*+[&8]?|[¹²³⁴⁵⁶⁷⁸⁹⁰]+)\s+[A-ZÀ-Úa-zà-ú«"“(]/.test(ps[k - 1]) && ps[k - 1].length < 900) k--;
@@ -106,8 +114,45 @@ function tiraRodapes(pags) {
   const rep = new Set([...conta].filter(([, n]) => n >= Math.max(4, pags.length * .08)).map(([k]) => k));
   return rep.size ? pags.map(p => rep.has(chave(p)) ? p.split('\n').slice(0, -1).join('\n').trim() : p) : pags;
 }
+/* proporção de palavras desconhecidas (indicador de OCR ruim) */
+let PALAVRAS = null;
+fetch('vendor/ocr/palavras-pt.txt').then(r => r.ok ? r.text() : '').then(t => { PALAVRAS = new Set(t.split('\n')); }).catch(() => {});
+/* palavras partidas por espaço no texto do PDF ("produ zidos", "sonh o"): junta quando a junção é uma palavra e as partes não são */
+const CURTAS = /^(a|o|e|é|à|os|as|um|uma|de|da|do|das|dos|em|no|na|nos|nas|se|me|te|ao|aos|ou|já|só|lá|eu|tu|ele|ela|há|mas|que|por|com|sem|sua|seu)$/;
+function juntaPartidas(t) {
+  if (!PALAVRAS || !t) return t;
+  const ehPal = x => PALAVRAS.has(x) || CURTAS.test(x);
+  return t.replace(/([A-Za-zÀ-ú]+) ([a-zà-ú]{1,12})(?![A-Za-zÀ-ú])/g, (m, a, b) => {
+    const al = a.toLowerCase(), j = al + b;
+    return PALAVRAS.has(j) && !(ehPal(al) && ehPal(b)) ? a + b : m;
+  });
+}
+function taxaRuim(t) {
+  if (!PALAVRAS || !t) return null;
+  const ws = (t.replace(/-\n/g, '').match(/[A-Za-zÀ-ú^~]+/g) || []).filter(w => (w.length >= 4 && w === w.toLowerCase()) || /[\^~]/.test(w));
+  return ws.length < 30 ? null : ws.filter(w => !PALAVRAS.has(w)).length / ws.length;
+}
 /* ---------- ler uma imagem (canvas) com até três tentativas ---------- */
-async function ocrCanvas(cv, cuidadoso = false) {
+function girado(cv, ang) {
+  if (!ang) return cv; const c = document.createElement('canvas'), q = ang % 180 !== 0; c.width = q ? cv.height : cv.width; c.height = q ? cv.width : cv.height;
+  const g = c.getContext('2d', { willReadFrequently: true }); g.translate(c.width / 2, c.height / 2); g.rotate(ang * Math.PI / 180); g.drawImage(cv, -cv.width / 2, -cv.height / 2); return c;
+}
+/* página escaneada de lado ou de cabeça para baixo: descobre a orientação pela confiança da leitura */
+async function orientacao(cv) {
+  const sc = await ocrMotor(), k = Math.min(1, 1400 / Math.max(cv.width, cv.height)), p = document.createElement('canvas');
+  p.width = Math.round(cv.width * k); p.height = Math.round(cv.height * k); p.getContext('2d').drawImage(cv, 0, 0, p.width, p.height);
+  const ordem = [0, 90, 270, 180].filter((x, i, a) => a.indexOf(x) === i); let melhor = [0, -1];
+  for (const ang of ordem) { const r = await sc.addJob('recognize', girado(p, ang)); const c = (r.data.confidence || 0) * Math.min(1, (r.data.text || '').replace(/\s/g, '').length / 300); if (c > melhor[1]) melhor = [ang, c]; if (c > 70) break; }
+  return melhor[0];
+}
+async function ocrCanvas(cv0, cuidadoso = false, jaGirou = false) {
+  const usado = OCR.angulo || 0, r = await ocrCanvasDireto(girado(cv0, usado), cuidadoso);
+  if (jaGirou || r.branco || r.conf >= 62) return r;
+  const ang = await orientacao(cv0); if (ang === usado) return r;
+  const r2 = await ocrCanvasDireto(girado(cv0, ang), cuidadoso);
+  if (r2.conf > r.conf + 8) { OCR.angulo = ang; return r2; } return r;
+}
+async function ocrCanvasDireto(cv, cuidadoso = false) {
   const sc = await ocrMotor(), w = cv.width, h = cv.height; let y = cinzaDe(cv);
   /* scan de 1 bit ampliado fica "em degraus": um desfoque leve devolve a forma das letras ao OCR */
   let bin = 0; for (let i = 0; i < y.length; i += 11) if (y[i] < 8 || y[i] > 247) bin++;
@@ -157,7 +202,7 @@ async function ocrLivro({ nome, chave, total, pegaCanvas, pags }) {
   const alvo = []; for (let i = 0; i < total; i++) if (pend.pags[i] === undefined && (!pags || pags[i].replace(/\s/g, '').length < 40)) alvo.push(i);
   const media = () => { const c = pend.conf.filter(x => x != null); return c.length ? Math.round(c.reduce((a, b) => a + b, 0) / c.length) : 0; };
   const st = { nome, total, feitas: total - alvo.length, ini: total - alvo.length, conf: media(), t0: Date.now() };
-  OCR.parar = false; ocrPainel(st);
+  OCR.parar = false; OCR.angulo = 0; ocrPainel(st);
   try { await ocrMotor(); } catch (er) { ocrPainel(null); throw er; }
   st.t0 = Date.now();
   let k = 0, salvas = 0;
@@ -185,23 +230,45 @@ async function ocrLivro({ nome, chave, total, pegaCanvas, pags }) {
 /* PDF: lê o texto normal; as páginas sem texto (escaneadas) vão para o OCR */
 const _lerPDFbase = lerPDF;
 lerPDF = async function (buf, prog, f) {
-  const pags = await _lerPDFbase(buf, prog), meta = pags.meta;
+  const pags0 = await _lerPDFbase(buf, prog), meta = pags0.meta;
+  /* marcas d'água de sites de download (Studocu etc.) e dados pessoais de quem baixou saem do texto */
+  const MARCA = /Downloaded by .*|Scan to open on Studocu|Studocu is not sponsored.*|lOMoAR[A-Za-z]*\|\d+|^\s*Studocu\s*$|\(?[\w.+-]+@[\w-]+\.[\w.]+\)?/gm;
+  const pags = pags0.map(t => juntaPartidas(t.replace(MARCA, '').replace(/\n{3,}/g, '\n\n')));
+  if (/Studocu/.test(pags0[0] || '') && pags0.length > 2) { pags[0] = ''; }
   const fracas = pags.filter(t => t.replace(/\s/g, '').length < 40).length;
-  if (fracas < Math.max(3, pags.length * .1)) {
+  /* texto que já vem no PDF pode ser um OCR antigo e ruim: compara 3 páginas com o OCR do programa */
+  let refazer = false, doc0 = null;
+  if (fracas < Math.max(3, pags.length * .1) && pags.length >= 8) {
+    try {
+      const pdfjs = await import('./vendor/pdf.min.mjs'); pdfjs.GlobalWorkerOptions.workerSrc = urlAbs('vendor/pdf.worker.min.mjs');
+      const ruim = pags.map(taxaRuim), med = ruim.filter(x => x != null).sort((a, b) => a - b);
+      if (med.length && med[Math.floor(med.length / 2)] > .1) {
+        prog('Conferindo a qualidade do texto do PDF…');
+        doc0 = await pdfjs.getDocument({ data: buf.slice(0) }).promise;
+        const amostra = [.3, .5, .7].map(x => Math.floor(pags.length * x)); let a = 0, b = 0;
+        for (const i of amostra) { const r = await ocrCanvas(await canvasPaginaPDF(doc0, i)); a += taxaRuim(pags[i]) ?? 0; b += taxaRuim(r.texto) ?? 0; }
+        refazer = b < a - .09; /* 3 páginas: diferença média de 3 pontos */
+        if (refazer) toast('O texto deste PDF veio de um OCR antigo com muitos erros: vou ler o livro de novo com o OCR do programa.');
+      }
+    } catch (er) { console.warn(er); }
+  }
+  if (!refazer && fracas < Math.max(3, pags.length * .1)) {
+    doc0?.destroy();
     /* PDF com texto: tira número de página e cabeçalho/rodapé repetidos, e acha o deslocamento da numeração */
-    const imp = [], limpas = pags.map((t, i) => { let ls = t.split('\n'); const num = x => (x || '').trim().match(/^[-—–\s]*(\d{1,4})[-—–\s]*$/);
-      let m = num(ls[0]); if (m) { imp[i] = +m[1]; ls.shift(); } m = num(ls.at(-1)) || num(ls.at(-2)); if (m) { imp[i] = imp[i] ?? +m[1]; ls = ls.filter(x => x !== m.input); }
-      return ls.join('\n').trim(); });
-    const out = tiraCabecalhos(tiraRodapes(limpas)); out.meta = meta;
-    const desl = new Map(); imp.forEach((n, i) => { if (n) { const d = n - (i + 1); desl.set(d, (desl.get(d) || 0) + 1); } });
-    const [off, v] = [...desl].sort((a, b) => b[1] - a[1])[0] || [0, 0]; out.offset = v >= 5 ? off : 0;
+    const num = x => { const m = (x || '').trim().match(/^[-—–\s]*(\d{1,4})[-—–\s]*$/); return m ? +m[1] : null; };
+    const cand = pags.map(t => { const ls = t.split('\n').filter(x => x.trim()); return [[0, num(ls[0])], [ls.length - 1, num(ls.at(-1))]].filter(([, n]) => n != null); });
+    /* só é número de página o que segue a sequência das páginas (evita apagar o nº de parágrafo § das Obras Completas) */
+    const desl = new Map(); cand.forEach((c, i) => c.forEach(([, n]) => { const d = n - (i + 1); desl.set(d, (desl.get(d) || 0) + 1); }));
+    const [off, v] = [...desl].sort((a, b) => b[1] - a[1])[0] || [0, 0], ok = v >= Math.max(5, pags.length * .25);
+    const limpas = pags.map((t, i) => { if (!ok) return t.trim(); const ls = t.split('\n').filter(x => x.trim()); cand[i].forEach(([k, n]) => { if (n - (i + 1) === off) ls[k] = ''; }); return ls.filter(Boolean).join('\n').trim(); });
+    const out = tiraCabecalhos(tiraRodapes(limpas)); out.meta = meta; out.offset = ok ? off : 0;
     return out;
   }
-  prog(`${fracas} páginas escaneadas: lendo com OCR…`);
+  doc0?.destroy(); prog(refazer ? 'Relendo o livro com OCR…' : `${fracas} páginas escaneadas: lendo com OCR…`);
   const pdfjs = await import('./vendor/pdf.min.mjs'); pdfjs.GlobalWorkerOptions.workerSrc = urlAbs('vendor/pdf.worker.min.mjs');
   const doc = await pdfjs.getDocument({ data: buf.slice(0) }).promise;
   const nome = f?.name?.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ').slice(0, 80) || 'Livro';
-  const r = await ocrLivro({ nome, chave: (f?.name || 'pdf') + ':' + (f?.size || buf.byteLength), total: pags.length, pegaCanvas: i => canvasPaginaPDF(doc, i), pags });
+  const r = await ocrLivro({ nome, chave: (f?.name || 'pdf') + ':' + (f?.size || buf.byteLength), total: pags.length, pegaCanvas: i => canvasPaginaPDF(doc, i), pags: refazer ? null : pags });
   doc.destroy();
   if (r.pausado) { const e = new Error(`OCR pausado em ${r.feitas} de ${r.total} páginas — importe o mesmo arquivo de novo para continuar de onde parou.`); e.ocrPausa = true; throw e; }
   const out = r.pags; out.meta = meta; out.ocr = r.ocr; out.offset = r.offset; return out;
