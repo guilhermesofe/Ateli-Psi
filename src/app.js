@@ -47,7 +47,7 @@ const T = window.__TAURI__;
 const inv = (c, a) => T.core.invoke(c, a);
 const URLS = { gemini: ['gemini', 'https://gemini.google.com/app', 'Gemini'], insta: ['instagram', 'https://www.instagram.com/', 'Instagram'], arts: ['arts', 'https://artsandculture.google.com/?hl=pt-BR', 'Google Arts & Culture'] };
 async function abrir(rotulo, url, titulo) {
-  if (T) { try { await inv('abrir_janela', { rotulo, url, titulo }); return; } catch (e) { toast('Erro ao abrir janela: ' + e); } }
+  if (T) { try { await inv('abrir_janela', { rotulo, url, titulo, ladoALado: S.perfil.ladoALado !== false }); return; } catch (e) { toast('Erro ao abrir janela: ' + e); } }
   window.open(url, '_blank');
 }
 const artsBusca = q => `https://artsandculture.google.com/search?q=${encodeURIComponent(q)}&hl=pt-BR`;
@@ -101,7 +101,7 @@ function analisar(txt) {
   const ms = {}; for (const m in MOVS) ms[m] = 0;
   top.forEach((t, i) => { const w = t.sc * (1 - i * .15); for (const [m, v] of Object.entries(TEMAS[t.k].mov)) ms[m] += v * w; });
   ms.ren += .8; ms.bar += .6; // preferência declarada: base renascentista / Caravaggio
-  const movs = Object.keys(ms).filter(m => m !== 'man').sort((a, b) => ms[b] - ms[a]);
+  const movs = Object.keys(ms).filter(m => m !== 'man' && m !== 'col').sort((a, b) => ms[b] - ms[a]);
   const bA = movs.find(m => CLASS.includes(m));
   const tA = movs.find(m => m !== bA);
   const bB = movs.find(m => CLASS.includes(m) && m !== bA);
@@ -111,6 +111,7 @@ function analisar(txt) {
     { base: bA, toque: tA, por: 'Maior afinidade com os temas do texto' },
     { base: bB, toque: tB, por: 'Alternativa clássica, outro clima' },
     { base: bC, toque: bA, por: 'Mais ousada: o moderno lidera' },
+    { base: 'col', toque: bA, por: 'Contemporânea: cor sólida e recortes de obras' },
     { base: 'man', toque: bA, por: ms.man >= 3 ? 'Recomendada: o texto fala de totalidade e centro' : 'Mandala, para variar o feed ou compor uma série' }
   ];
   return { temas: top, ms, dirs };
@@ -185,7 +186,7 @@ function promptSlide(post, i) {
   const area = { topo: 'Leave the upper third calm, dark and uncluttered for overlaid typography.', centro: 'Keep a calm, softly lit band across the middle, free of detail, for overlaid typography.', base: 'Leave the lower third calm and uncluttered for overlaid typography.' }[sl.layout.pos];
   return [
     `${B.en}${post.toque && post.toque !== post.base ? `, with subtle touches of ${Tq.t}` : ''}.`,
-    post.base === 'man' ? `Mandala design: ${(MANDALAS.find(m => m[0] === post.mandala) || MANDALAS[0])[2]}. Symbolic content woven into the mandala: ${sl.cena}${sy ? '; ' + sy[4] : ''}. The circle is centred and fills about 75% of the width.` : `Scene: ${sl.cena}.`,
+    post.base === 'col' ? `Background: one flat solid colour ${post.corFundo || post.pal[0]}. Collage content: ${sl.cena}${sy ? '; include ' + sy[4] : ''}.${post.obras.length || post.obrasExt?.length ? ' Fragments taken from details of: ' + [...post.obras.map(j => OBRAS[j][5]), ...(post.obrasExt || []).map(e => e.titulo + ' by ' + e.artista)].slice(0, 3).join('; ') + '.' : ''}` : post.base === 'man' ? `Mandala design: ${(MANDALAS.find(m => m[0] === post.mandala) || MANDALAS[0])[2]}. Symbolic content woven into the mandala: ${sl.cena}${sy ? '; ' + sy[4] : ''}. The circle is centred and fills about 75% of the width.` : `Scene: ${sl.cena}.`,
     sy && post.base !== 'man' ? `Symbolic element: ${sy[4]}.` : '',
     post.serie ? `This image belongs to the ongoing series "${post.serie}": keep it recognisably consistent with the other images of this series (same framing, ground, technique and gold details).` : '',
     `Mood: ${post.temas.slice(0, 2).map(k => MOOD[k]).join('; ')}.`,
@@ -245,6 +246,19 @@ function dicas(post) {
 }
 
 /* ============ desenho da arte final ============ */
+function recortesDe(post, slot) {
+  const si = slotInfo(post, slot); const pos = si?.layout?.pos || 'base';
+  if (si?.recortes?.length) return si.recortes;
+  return [{ k: '', forma: post.recorte || 'arco', x: .5, y: pos === 'base' ? .42 : pos === 'topo' ? .58 : .5, w: .68, rot: 0 }];
+}
+function garanteRecortes(post, slot) { const si = slotInfo(post, slot); if (!si.recortes?.length) si.recortes = recortesDe(post, slot).map(r => ({ ...r })); return si.recortes; }
+function arranjo(post, slot) {
+  const rs = garanteRecortes(post, slot); const pos = slotInfo(post, slot).layout.pos; let sd = seedOf(post.id + slot + Date.now()); const r = () => (sd = sd * 16807 % 2147483647) / 2147483647;
+  const zona = pos === 'base' ? [.08, .62] : pos === 'topo' ? [.38, .92] : [.1, .9];
+  const n = rs.length;
+  rs.forEach((x, i) => { x.w = n === 1 ? .68 : n === 2 ? .48 - i * .06 : .42 - i * .05; x.x = n === 1 ? .5 : .22 + (i % 2) * .56 + (r() - .5) * .08; x.y = zona[0] + (zona[1] - zona[0]) * (n === 1 ? .5 : (i + .5) / n) + (r() - .5) * .05; x.rot = n === 1 ? 0 : Math.round((r() - .5) * 14); });
+}
+let rAt = 0;
 const FMT = { slide: [1080, 1350], story: [1080, 1920], reels: [1080, 1920] };
 const slotInfo = (post, slot) => slot === 'story' ? post.story : slot === 'reels' ? post.reels : post.slides[slot];
 function quebrar(ctx, txt, max) {
@@ -261,9 +275,27 @@ async function desenhar(cv, post, slot, escala = 1, guia = false) {
   cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
   let img = await getImg(`img:${post.id}:${slot}`);
   if (!img && typeof slot !== 'number') img = await getImg(`img:${post.id}:0`);
-  if (img) { const k = Math.max(W / img.width, H / img.height); ctx.drawImage(img, (W - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k); }
+  const si = slotInfo(post, slot);
+  if (post.base === 'col' && (post.recorte || 'arco') !== 'livre') {
+    ctx.fillStyle = post.corFundo || post.pal[0]; ctx.fillRect(0, 0, W, H);
+    for (const [n, r] of recortesDe(post, slot).entries()) {
+      const im = r.k ? await getImg(`img:${post.id}:${slot}:${r.k}`) : img;
+      const fw = r.w * W, fh = r.forma === 'circulo' ? fw : fw * 1.28;
+      ctx.save(); ctx.translate(r.x * W, r.y * H); ctx.rotate((r.rot || 0) * Math.PI / 180);
+      ctx.beginPath();
+      if (r.forma === 'arco') { ctx.moveTo(-fw / 2, -fh / 2 + fw / 2); ctx.arc(0, -fh / 2 + fw / 2, fw / 2, Math.PI, 0); ctx.lineTo(fw / 2, fh / 2); ctx.lineTo(-fw / 2, fh / 2); ctx.closePath(); }
+      else if (r.forma === 'circulo') ctx.arc(0, 0, fw / 2, 0, 7);
+      else if (r.forma === 'rasgado') { let sd = seedOf(post.id + slot + n); const rr = () => (sd = sd * 16807 % 2147483647) / 2147483647; ctx.moveTo(-fw / 2, -fh / 2); for (let x = -fw / 2; x <= fw / 2; x += fw / 14) ctx.lineTo(x, -fh / 2 + rr() * fh * .03); for (let y = -fh / 2; y <= fh / 2; y += fh / 16) ctx.lineTo(fw / 2 - rr() * fw * .03, y); for (let x = fw / 2; x >= -fw / 2; x -= fw / 14) ctx.lineTo(x, fh / 2 - rr() * fh * .03); for (let y = fh / 2; y >= -fh / 2; y -= fh / 16) ctx.lineTo(-fw / 2 + rr() * fw * .03, y); ctx.closePath(); }
+      else ctx.rect(-fw / 2, -fh / 2, fw, fh);
+      ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 30 * escala; ctx.shadowOffsetY = 12 * escala; ctx.fillStyle = '#000'; ctx.fill(); ctx.shadowColor = 'transparent';
+      ctx.clip();
+      if (im) { const k = Math.max(fw / im.width, fh / im.height); ctx.drawImage(im, -im.width * k / 2 + (r.dx || 0) * fw, -im.height * k / 2 + (r.dy || 0) * fh, im.width * k, im.height * k); }
+      else { ctx.translate(-fw / 2, -fh / 2); pintar(ctx, fw, fh, MOVS[post.toque]?.pal || post.pal, seedOf(post.id + slot + n)); }
+      ctx.restore();
+    }
+  } else if (img) { const k = Math.max(W / img.width, H / img.height); ctx.drawImage(img, (W - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k); }
   else pintar(ctx, W, H, post.pal, seedOf(post.id + slot));
-  const si = slotInfo(post, slot); if (!si) return;
+  if (!si) return;
   const txt = slot === 'story' ? (si.texto || post.slides[0]?.texto || '') : si.texto;
   const L = si.layout; if (!txt) return guiaReels();
   const fs = L.tam * W / 1080; const fonte = S.perfil.fonte;
@@ -321,6 +353,27 @@ const chipsTemas = post => post.temas.map(k => `<span class="chip">${esc(TEMAS[k
 const sw = pal => `<div class="sw">${pal.map(c => `<span style="background:${c}"></span>`).join('')}</div>`;
 const optPosts = () => S.posts.map(p => `<option value="${p.id}" ${p.id === P()?.id ? 'selected' : ''}>${esc((p.data ? fmtD(p.data) + ' · ' : '') + (p.slides[0]?.texto || p.texto || 'Post sem texto').slice(0, 60))}</option>`).join('');
 
+V.inicio = () => {
+  const hj = ymd(new Date());
+  const prox = S.posts.filter(p => p.data && p.data >= hj && p.status !== 'publicado').sort((a, b) => a.data.localeCompare(b.data));
+  const p = prox[0];
+  const sl = slots(1).concat(slots(2)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4);
+  const pend = S.posts.filter(x => x.status === 'rascunho' && x.texto).length;
+  const nomes = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+  return `<div class="topo"><div><h1>Bom trabalho, ${esc((S.perfil.nome || '').split(' ')[0] || 'Arthur')}</h1><p>Arte e psicologia mais perto das pessoas. Aqui está o que vem pela frente.</p></div>
+    <div class="linha"><button class="pri" data-act="novoIr">Novo post</button></div></div>
+  <div class="inicio">
+    <section class="pan destaque">${p ? `<canvas data-capa="${p.id}" class="capaG"></canvas><div><span class="chip"><b>Próximo post</b> ${esc(fmtD(p.data))} · ${esc(S.perfil.hora)}</span>
+      <h2 style="margin:12px 0 6px">${esc(p.slides[0]?.texto || p.texto)}</h2><p class="mut peq">${esc(MOVS[p.base].n)}${p.serie ? ' · série ' + esc(p.serie) : ''} · ${p.slides.length} ${p.slides.length > 1 ? 'imagens' : 'imagem'}</p>
+      <ul class="check" id="chk" data-id="${p.id}"><li class="ok">Texto escrito</li><li data-k="img">Imagens</li><li class="${p.legenda ? 'ok' : ''}">Legenda</li><li class="${alertas(p).some(x => x[0] === 'al') ? '' : 'ok'}">Checagem ética</li><li class="${p.status === 'pronto' ? 'ok' : ''}">Marcado como pronto</li></ul>
+      <div class="linha" style="margin-top:14px"><button class="pri" data-act="abrePost" data-id="${p.id}">Continuar na montagem</button><button data-act="abreAtelie" data-id="${p.id}">Editar texto</button></div></div>`
+      : `<div><h2>Nenhum post agendado</h2><p class="mut" style="margin-top:6px">Crie um post no Ateliê e encaixe-o na Agenda.</p></div>`}</section>
+    <section class="pan"><h3>Próximos horários</h3>${sl.map(d => { const x = S.posts.find(y => y.data === d); return `<div class="slot ${x ? '' : 'vazio'}" style="margin-top:8px">${x ? `<canvas data-capa="${x.id}"></canvas>` : ''}<span class="dt">${esc(nomes[parseD(d).getDay()])}, ${esc(parseD(d).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }))}</span><span class="peq mut" style="flex:1">${x ? esc((x.slides[0]?.texto || x.texto).slice(0, 50)) : 'livre'}</span></div>`; }).join('')}
+      <div class="linha" style="margin-top:12px"><button class="mini" data-act="irPara" data-v="agenda">Abrir agenda</button></div></section>
+    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${S.posts.filter(x => x.status === 'pronto').length}</b><span>prontos</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${OBRAS.length}</b><span>obras no acervo</span></div></div>
+      <p class="peq mut" style="margin-top:12px">Ritmo: ${S.perfil.dias.map(d => nomes[d]).join(' e ')}, às ${esc(S.perfil.hora)}.</p></section>
+  </div>`;
+};
 V.atelie = () => {
   const p = P();
   const sug = p.texto ? sugerirObras(p.temas, p.base, p.toque, 8) : [];
@@ -364,8 +417,9 @@ V.atelie = () => {
         <div class="obras">${obrasSel.map(i => { const o = OBRAS[i]; return `<div class="obra ${p.obras.includes(i) ? 'on' : ''}"><b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]}</span><div class="linha">${o[4].split(' ').slice(0, 3).map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Usando' : 'Usar'}</button><button class="mini sec" data-act="ficha" data-i="${i}">Ficha</button><button class="mini sec" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button></div></div>`; }).join('')}</div>
       </section>
       <section class="pan"><div class="passo"><i>iv.</i><h2>Roteiro para o Gemini</h2></div>
-        <div class="linha" style="margin-bottom:12px"><button class="pri" data-act="copSerie">1. Copiar prompt de abertura da série</button><button data-act="gemini">Abrir Gemini</button></div>
-        ${p.slides.map((s, i) => `<div class="slide"><header><b>${i + 1}. ${esc(s.tipo)}</b><button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></header>
+        <div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}. ${esc(s.tipo)}</figcaption></figure>`).join('')}</div>
+        <div class="linha" style="margin-bottom:12px">${T ? '<button class="pri" data-act="envSerie">1. Enviar abertura da série ao Gemini</button><button data-act="copSerie">Copiar abertura</button>' : '<button class="pri" data-act="copSerie">1. Copiar prompt de abertura da série</button>'}<button data-act="gemini">Abrir Gemini</button></div>
+        ${p.slides.map((s, i) => `<div class="slide"><header><b>${i + 1}. ${esc(s.tipo)}</b><span class="linha">${T ? `<button class="mini pri" data-act="envSl" data-i="${i}">Enviar ao Gemini</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></span></header>
           <label style="margin-top:0">Texto na arte</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
           <label>Cena (em inglês, vai para o prompt)</label><input data-sl="${i}" data-f="cena" value="${esc(s.cena)}">
           <label>Símbolo</label><select data-sl="${i}" data-f="simb"><option value="">nenhum</option>${SIMBOLOS.map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select>
@@ -391,7 +445,14 @@ V.montagem = () => {
     <div class="pan">
       <div class="abas">${abas.map(([k, n]) => `<button class="mini ${k === mSlot ? 'on' : ''}" data-act="slot" data-k="${k}">${n}</button>`).join('')}</div>
       <div class="solta" id="solta" tabindex="0">Solte aqui a imagem do Gemini<br><span class="peq">ou clique para escolher</span><input type="file" id="arq" accept="image/*" hidden></div>
-      <div class="linha" style="margin-top:8px">${S.perfil.geminiKey ? '<button class="mini pri" data-act="gerarImg">Gerar aqui com Gemini</button>' : ''}<button class="mini" data-act="copAtual">Copiar prompt</button><button class="mini" data-act="gemini">Abrir Gemini</button><button class="mini sec" data-act="tiraImg">Remover imagem</button></div>
+      <div class="linha" style="margin-top:8px">${S.perfil.geminiKey ? '<button class="mini pri" data-act="gerarImg">Gerar aqui com Gemini</button>' : ''}${T ? '<button class="mini pri" data-act="trazerImg">Trazer imagem do Gemini</button>' : ''}${T ? '<button class="mini" data-act="envAtual">Enviar prompt ao Gemini</button>' : ''}<button class="mini" data-act="copAtual">Copiar prompt</button><button class="mini" data-act="gemini">Abrir Gemini</button><button class="mini sec" data-act="tiraImg">Remover imagem</button></div>
+      ${p.base === 'col' ? `<label>Cor do fundo</label><div class="linha">${[...new Set([...CORES_SOLIDAS, ...p.pal])].map(c => `<button class="corb ${p.corFundo === c ? 'on' : ''}" data-act="corFundo" data-v="${c}" style="background:${c}" aria-label="Cor ${c}"></button>`).join('')}<input type="color" id="corLivre" value="${esc(p.corFundo || '#b8452f')}" style="width:44px;height:36px;padding:2px"></div>
+      ${(p.recorte || 'arco') === 'livre' ? `<div class="linha" style="margin-top:10px"><button class="mini" data-act="recorte" data-v="arco">Voltar à colagem</button></div>` : (() => { const rs = recortesDe(p, mSlot); if (rAt >= rs.length) rAt = 0; const r = rs[rAt]; return `
+      <label>Recortes da colagem</label><div class="linha">${rs.map((x, i) => `<button class="mini ${i === rAt ? 'pri' : ''}" data-act="rSel" data-i="${i}">${i === 0 && !x.k ? 'Principal' : 'Recorte ' + (i + 1)}</button>`).join('')}<button class="mini sec" data-act="rAdd">+ Arquivo</button><input type="file" id="arqRec" accept="image/*" hidden></div>
+      ${[...p.obras.map(j => ['c', j, OBRAS[j][0]]), ...(p.obrasExt || []).map((e, j) => ['e', j, e.titulo])].length ? `<div class="linha" style="margin-top:6px"><span class="peq mut">+ obra real:</span>${p.obras.map(j => `<button class="mini sec" data-act="rObra" data-i="${j}">${esc(OBRAS[j][0].slice(0, 26))}</button>`).join('')}</div>` : ''}
+      <label>Forma</label><div class="seg">${[['arco', 'Arco'], ['retangulo', 'Retângulo'], ['circulo', 'Círculo'], ['rasgado', 'Rasgado']].map(([v, n]) => `<button data-act="rForma" data-v="${v}" class="${r.forma === v ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <div class="sl4">${[['x', 'Horizontal', 0, 100], ['y', 'Vertical', 0, 100], ['w', 'Tamanho', 15, 100], ['rot', 'Rotação', -30, 30], ['dx', 'Enquadrar ↔', -40, 40], ['dy', 'Enquadrar ↕', -40, 40]].map(([k, n, a, b]) => `<label>${n}<input type="range" data-rec="${k}" min="${a}" max="${b}" value="${k === 'rot' ? (r.rot || 0) : Math.round((r[k] || 0) * 100)}"></label>`).join('')}</div>
+      <div class="linha" style="margin-top:8px"><button class="mini" data-act="rArranjo">Arranjo automático</button>${rs.length > 1 ? '<button class="mini sec" data-act="rDel">Remover este recorte</button>' : ''}<button class="mini sec" data-act="recorte" data-v="livre">Tela cheia</button></div>`; })()}` : ''}
       <label for="mtxt">Texto</label><textarea id="mtxt" rows="4">${esc(si.texto)}</textarea>
       <label>Posição</label><div class="seg">${[['topo', 'Topo'], ['centro', 'Centro'], ['base', 'Base']].map(([v, n]) => `<button data-act="lay" data-f="pos" data-v="${v}" class="${L.pos === v ? 'on' : ''}">${n}</button>`).join('')}</div>
       <label>Alinhamento</label><div class="seg">${[['center', 'Centro'], ['left', 'Esquerda']].map(([v, n]) => `<button data-act="lay" data-f="alin" data-v="${v}" class="${L.alin === v ? 'on' : ''}">${n}</button>`).join('')}</div>
@@ -409,9 +470,11 @@ V.montagem = () => {
 let fSerie = '';
 V.feed = () => {
   const pf = S.perfil;
-  const lista = [...S.posts].filter(p => !fSerie || p.serie === fSerie).sort((a, b) => (b.data || '9999').localeCompare(a.data || '9999') || b.criado - a.criado);
+  const chave = p => p.data || (p.status === 'publicado' ? '0000' : '9999');
+  const lista = [...S.posts].filter(p => !fSerie || p.serie === fSerie).sort((a, b) => chave(b).localeCompare(chave(a)) || b.criado - a.criado);
   return `<div class="topo"><div><h1>Feed</h1><p>Simulação do perfil: veja como cada novo post conversa com os outros antes de publicar. Clique numa imagem para editar.</p></div>
-    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="insta">Abrir Instagram real</button></div></div>
+    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar posts já publicados</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
+  <p class="mut peq" style="margin:-8px 0 16px">Importe as imagens dos posts que já estão no Instagram (do mais antigo ao mais recente): o simulador mostra os novos por cima, como ficará de verdade.</p>
   <div class="perfilIG">
     <div class="igtopo"><div class="av"><div>${esc((pf.nome || 'Ψ').trim()[0])}</div></div>
       <div><h3>${esc(pf.usuario || 'seu.usuario')}</h3><div class="nums"><span><b>${S.posts.length}</b> posts</span><span><b>—</b> seguidores</span><span><b>—</b> seguindo</span></div></div></div>
@@ -478,6 +541,8 @@ V.perfil = () => {
   <section class="pan"><h2>Séries</h2><p class="peq mut">Séries dão unidade a posts que conversam entre si (ex.: uma sequência de mandalas).</p>
     <div class="linha" style="margin-top:8px">${pf.series.map((x, i) => `<span class="chip">${esc(x)} <button class="mini sec" style="min-height:24px;padding:0 6px" data-act="rmSerie" data-i="${i}" aria-label="Remover">×</button></span>`).join('')}</div>
     <div class="linha" style="margin-top:8px"><input id="novaSerie" placeholder="Nova série..." style="flex:1;width:auto"><button data-act="addSerie">Adicionar</button></div></section>
+  <section class="pan"><h2>Sites integrados</h2><p class="peq mut">Gemini, Instagram e Arts &amp; Culture abrem em janelas internas, lado a lado com o app. Faça login uma vez em cada um pelo próprio programa: o login fica salvo para as próximas vezes.</p>
+    <div class="linha" style="margin-top:10px"><button data-abrir="gemini">Entrar no Gemini</button><button data-abrir="insta">Entrar no Instagram</button><button data-abrir="arts">Abrir Arts &amp; Culture</button></div></section>
   <section class="pan"><h2>Integração com o Gemini</h2><p class="peq mut">Opcional. Com uma chave de API (grátis no Google AI Studio), o app gera as imagens e ideias aqui dentro. Sem chave, use o botão "Abrir Gemini" e cole os prompts.</p>
     <label for="pf_geminiKey">Chave de API do Gemini</label><input id="pf_geminiKey" data-pf="geminiKey" type="password" value="${esc(pf.geminiKey)}" placeholder="AIza...">
     <label for="pf_modeloImg">Modelo de imagem</label><input id="pf_modeloImg" data-pf="modeloImg" value="${esc(pf.modeloImg)}">
@@ -489,6 +554,10 @@ V.perfil = () => {
     <div class="linha" style="margin-top:10px"><button class="sec" data-act="limparEx">Apagar posts de exemplo</button></div></section></div></div>`;
 };
 
+async function enviarGemini(texto) {
+  try { await inv('enviar_ao_gemini', { texto, enviar: true }); toast('Prompt enviado ao Gemini'); }
+  catch (e) { copiar(texto); toast('Não consegui colar automaticamente: o prompt foi copiado, cole com Ctrl+V'); }
+}
 /* ============ Gemini (API opcional) ============ */
 async function gemini(modelo, corpo) {
   const k = S.perfil.geminiKey; if (!k) throw new Error('chave não configurada em Perfil');
@@ -649,9 +718,11 @@ async function render() {
     const w = off.height * .75; c.width = w; c.height = off.height; c.getContext('2d').drawImage(off, (off.width - w) / 2, 0, w, off.height, 0, 0, w, off.height);
   }
   if (view === 'montagem' && $('#cv')) desenhar($('#cv'), P(), mSlot, .5, true);
+  const ck = $('#chk'); if (ck) { const p = S.posts.find(x => x.id === ck.dataset.id); let n = 0; for (let i = 0; i < p.slides.length; i++) if (await getImg(`img:${p.id}:${i}`)) n++; const li = $('[data-k=img]', ck); li.textContent = `Imagens do Gemini (${n}/${p.slides.length})`; if (n === p.slides.length) li.classList.add('ok'); }
+  for (const c of $$('canvas[data-tira]', el)) await desenhar(c, P(), +c.dataset.tira, .32);
 }
 const redesenhar = () => { if ($('#cv')) desenhar($('#cv'), P(), mSlot, .5, true); };
-function ir(v) { if (!V[v]) v = 'atelie'; view = v; if (location.hash !== '#' + v) history.replaceState(null, '', '#' + v); render(); $('#view').scrollTop = 0; }
+function ir(v) { if (!V[v]) v = 'inicio'; view = v; if (location.hash !== '#' + v) history.replaceState(null, '', '#' + v); render(); $('#view').scrollTop = 0; }
 
 async function corrigir() {
   const p = P(); const box = $('#corr'); if (!p.texto.trim()) return;
@@ -702,11 +773,28 @@ document.addEventListener('click', async e => {
     return;
   }
   if (a === 'wCarregar') return carregarArtistasMundo();
+  if (a === 'importar') return $('#arqPub').click();
+  if (a === 'perfilReal') return abrir('instagram', 'https://www.instagram.com/' + encodeURIComponent((S.perfil.usuario || '').replace(/^@/, '')) + '/', 'Instagram');
+  if (a === 'irPara') return ir(b.dataset.v);
+  if (a === 'novoIr') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
+  if (a === 'abreAtelie') { S.atual = b.dataset.id; save(); return ir('atelie'); }
+  if (a === 'envSerie') return enviarGemini(promptSerie(p));
+  if (a === 'envSl') return enviarGemini(promptSlide(p, +b.dataset.i));
+  if (a === 'envAtual') return enviarGemini(typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot));
+  if (a === 'trazerImg') { try { const b64 = await inv('ultima_imagem_baixada'); await setImg(`img:${p.id}:${mSlot}`, b64blob(b64, 'image/png')); render(); toast('Imagem do Gemini aplicada'); } catch (er) { toast(String(er)); } return; }
+  if (a === 'corFundo') { p.corFundo = b.dataset.v; save(); return render(); }
+  if (a === 'recorte') { p.recorte = b.dataset.v; save(); return render(); }
+  if (a === 'rSel') { rAt = +b.dataset.i; return render(); }
+  if (a === 'rAdd') return $('#arqRec').click();
+  if (a === 'rForma') { garanteRecortes(p, mSlot)[rAt].forma = b.dataset.v; save(); return render(); }
+  if (a === 'rArranjo') { arranjo(p, mSlot); save(); return render(); }
+  if (a === 'rDel') { const rs = garanteRecortes(p, mSlot); rs.splice(rAt, 1); rAt = 0; save(); return render(); }
+  if (a === 'rObra') { const i = +b.dataset.i; try { toast('Baixando a obra…'); const bl = await baixarBlob(await imagemObra(OBRAS[i])); const rs = garanteRecortes(p, mSlot); const k = 'c' + uid(); await setImg(`img:${p.id}:${mSlot}:${k}`, bl); rs.push({ k, forma: 'retangulo', x: .5, y: .5, w: .4, rot: 0 }); rAt = rs.length - 1; arranjo(p, mSlot); save(); render(); } catch (er) { toast('Não consegui baixar a obra'); } return; }
   if (a === 'formato') { p.formato = b.dataset.v; if (p.texto) { p.slides = gerarSlides(p); p.legenda = gerarLegenda(p); } save(); return render(); }
   if (a === 'analisar') { p.texto = $('#texto').value; if (!p.texto.trim()) return toast('Escreva o texto primeiro'); montar(p); save(); render(); return toast('Direção, obras e roteiro criados'); }
   if (a === 'corrigir') { p.texto = $('#texto').value; return corrigir(); }
   if (a === 'aplica') { const o = +b.dataset.o, l = +b.dataset.l; p.texto = p.texto.slice(0, o) + b.dataset.r + p.texto.slice(o + l); $('#texto').value = p.texto; save(); return corrigir(); }
-  if (a === 'dir') { const d = p.dirs[+b.dataset.i]; p.dirSel = +b.dataset.i; p.base = d.base; p.toque = d.toque; if (d.base === 'man') p.mandala ||= 'flor'; p.slides = gerarSlides(p); p.pal = palDe(p.base, p.toque); p.obras = sugerirObras(p.temas, p.base, p.toque, 1); p.legenda = gerarLegenda(p); save(); return render(); }
+  if (a === 'dir') { const d = p.dirs[+b.dataset.i]; p.dirSel = +b.dataset.i; p.base = d.base; p.toque = d.toque; if (d.base === 'man') p.mandala ||= 'flor'; p.slides = gerarSlides(p); if (d.base === 'col') { p.corFundo ||= MOVS.col.pal[0]; p.recorte ||= 'arco'; p.slides.forEach(x => x.layout.veu = false); } p.pal = palDe(p.base, p.toque); p.obras = sugerirObras(p.temas, p.base, p.toque, 1); p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'obra') { const i = +b.dataset.i; p.obras = p.obras.includes(i) ? p.obras.filter(x => x !== i) : [...p.obras, i]; p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'arts') return abrir('arts', artsBusca(b.dataset.q), 'Google Arts & Culture');
   if (a === 'gemini') return abrir(...URLS.gemini);
@@ -721,7 +809,7 @@ document.addEventListener('click', async e => {
   if (a === 'copLeg') return copiar(p.legenda);
   if (a === 'refLeg') { p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'irMont') { mSlot = 0; return ir('montagem'); }
-  if (a === 'slot') { mSlot = isNaN(+b.dataset.k) ? b.dataset.k : +b.dataset.k; return render(); }
+  if (a === 'slot') { mSlot = isNaN(+b.dataset.k) ? b.dataset.k : +b.dataset.k; rAt = 0; return render(); }
   if (a === 'lay') { slotInfo(p, mSlot).layout[b.dataset.f] = b.dataset.v; save(); $$(`[data-act=lay][data-f=${b.dataset.f}]`).forEach(x => x.classList.toggle('on', x === b)); return redesenhar(); }
   if (a === 'tiraImg') { await kvSet(`img:${p.id}:${mSlot}`, undefined); IMG.delete(`img:${p.id}:${mSlot}`); return render(); }
   if (a === 'expUm') return exportar(p, [mSlot]);
@@ -748,6 +836,7 @@ document.addEventListener('input', e => {
   if (t.id === 'tags') { p.hashtags = t.value; return save(); }
   if (t.dataset.sl) { p.slides[+t.dataset.sl][t.dataset.f] = t.value; atualizaPrompt(+t.dataset.sl); return save(); }
   if (t.id === 'mtxt') { slotInfo(p, mSlot).texto = t.value; save(); return redesenhar(); }
+  if (t.dataset.rec) { const r = garanteRecortes(p, mSlot)[rAt]; r[t.dataset.rec] = t.dataset.rec === 'rot' ? +t.value : +t.value / 100; save(); return redesenhar(); }
   if (t.id === 'tam') { slotInfo(p, mSlot).layout.tam = +t.value; $('#tamv').textContent = t.value; save(); return redesenhar(); }
   if (t.dataset.pf) { S.perfil[t.dataset.pf] = t.value; return save(); }
   if (t.id === 'fq') { fA.q = t.value; const pos = t.selectionStart; render().then(() => { const n = $('#fq'); n.focus(); n.setSelectionRange(pos, pos); }); }
@@ -757,6 +846,7 @@ document.addEventListener('input', e => {
 document.addEventListener('change', async e => {
   const t = e.target; const p = P();
   if (t.id === 'serie') { p.serie = t.value; if (/mandala/i.test(t.value) && p.texto) { p.base = 'man'; p.mandala ||= 'flor'; p.pal = palDe('man', p.toque); } save(); return render(); }
+  if (t.id === 'corLivre') { p.corFundo = t.value; save(); return render(); }
   if (t.id === 'mfonte') { mundoFonte = t.value; return; }
   if (t.id === 'fSerie') { fSerie = t.value; return render(); }
   if (t.id === 'wmov') { wMov = t.value; wArtistas = null; return carregarArtistasMundo(); }
@@ -770,7 +860,13 @@ document.addEventListener('change', async e => {
   if (t.id === 'dataMan') { p.data = t.value; save(); return render(); }
   if (t.dataset.simbslide && t.value !== '') { p.slides[+t.value].simb = t.dataset.simbslide; save(); return toast(`Símbolo aplicado ao slide ${+t.value + 1}`); }
   if (t.dataset.pf) { S.perfil[t.dataset.pf] = t.value; save(); if (t.dataset.pf === 'fonte') render(); return; }
+  if (t.id === 'arqRec' && t.files[0]) { const rs = garanteRecortes(p, mSlot); const k = 'c' + uid(); await setImg(`img:${p.id}:${mSlot}:${k}`, t.files[0]); rs.push({ k, forma: 'retangulo', x: .5, y: .5, w: .4, rot: 0 }); rAt = rs.length - 1; arranjo(p, mSlot); save(); return render(); }
   if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${mSlot}`, t.files[0]); render(); return toast('Imagem aplicada'); }
+  if (t.id === 'arqPub' && t.files.length) {
+    let base = Date.now() - 1e9; const fs = [...t.files];
+    for (const f of fs) { const n = novoPost(); n.status = 'publicado'; n.criado = base++; n.texto = ''; n.slides = [{ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }]; await setImg(`img:${n.id}:0`, f); S.posts.push(n); }
+    save(); render(); return toast(`${fs.length} posts importados`);
+  }
   if (t.id === 'arqBk' && t.files[0]) {
     try { const d = JSON.parse(await t.files[0].text()); for (const [k, v] of Object.entries(d.imgs || {})) await kvSet(k, v); IMG.clear(); S = d.S; S.perfil = { ...PERFIL0, ...S.perfil }; save(); render(); toast('Cópia restaurada'); } catch (er) { toast('Arquivo inválido'); }
   }
@@ -802,6 +898,6 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
     ex.forEach(t => { const p = novoPost(t, true); p.data = proximoLivre() || ''; S.posts.push(p); });
     S.atual = S.posts[0].id; save();
   }
-  ir(location.hash.slice(1) || 'atelie');
+  ir(location.hash.slice(1) || 'inicio');
 })();
 }

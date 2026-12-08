@@ -1,6 +1,7 @@
 use base64::{engine::general_purpose::STANDARD, Engine};
 use std::io::Read;
 use std::path::PathBuf;
+use std::time::SystemTime;
 use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
 
 /// Remove caracteres proibidos em nomes de arquivo do Windows.
@@ -39,7 +40,7 @@ fn abrir_pasta(app: AppHandle) -> Result<(), String> {
 
 /// Abre (ou reaproveita) uma janela interna com um site: Gemini, Instagram, Arts & Culture...
 #[tauri::command]
-async fn abrir_janela(app: AppHandle, rotulo: String, url: String, titulo: String) -> Result<(), String> {
+async fn abrir_janela(app: AppHandle, rotulo: String, url: String, titulo: String, lado_a_lado: Option<bool>) -> Result<(), String> {
     if !url.starts_with("https://") {
         return Err("endereço inválido".into());
     }
@@ -51,11 +52,25 @@ async fn abrir_janela(app: AppHandle, rotulo: String, url: String, titulo: Strin
         let _ = janela.set_focus();
         return Ok(());
     }
-    WebviewWindowBuilder::new(&app, &rotulo, WebviewUrl::External(destino))
+    let nova = WebviewWindowBuilder::new(&app, &rotulo, WebviewUrl::External(destino))
         .title(titulo)
         .inner_size(1240.0, 880.0)
         .build()
         .map_err(|e| e.to_string())?;
+    // Lado a lado: o app à esquerda, o site à direita, para copiar e colar sem trocar de janela.
+    if lado_a_lado.unwrap_or(true) {
+        if let (Some(main), Ok(Some(mon))) = (app.get_webview_window("main"), nova.current_monitor()) {
+            let tam = mon.size();
+            let pos = mon.position();
+            let metade = tam.width / 2;
+            let altura = tam.height.saturating_sub(48 * mon.scale_factor() as u32);
+            let _ = main.unmaximize();
+            let _ = main.set_position(tauri::PhysicalPosition::new(pos.x, pos.y));
+            let _ = main.set_size(tauri::PhysicalSize::new(metade, altura));
+            let _ = nova.set_position(tauri::PhysicalPosition::new(pos.x + metade as i32, pos.y));
+            let _ = nova.set_size(tauri::PhysicalSize::new(metade, altura));
+        }
+    }
     Ok(())
 }
 
@@ -81,10 +96,60 @@ async fn baixar_url(url: String) -> Result<String, String> {
     .map_err(|e| e.to_string())?
 }
 
+/// Cola um prompt na caixa de mensagem do Gemini (janela interna) e, se pedido, envia.
+#[tauri::command]
+async fn enviar_ao_gemini(app: AppHandle, texto: String, enviar: bool) -> Result<(), String> {
+    let nova = app.get_webview_window("gemini").is_none();
+    if nova {
+        abrir_janela(app.clone(), "gemini".into(), "https://gemini.google.com/app".into(), "Gemini".into(), Some(true)).await?;
+        tauri::async_runtime::spawn_blocking(|| std::thread::sleep(std::time::Duration::from_secs(5)))
+            .await
+            .map_err(|e| e.to_string())?;
+    }
+    let janela = app.get_webview_window("gemini").ok_or("janela do Gemini não encontrada")?;
+    let _ = janela.set_focus();
+    let texto_js = serde_json::to_string(&texto).map_err(|e| e.to_string())?;
+    let clique = if enviar {
+        "setTimeout(function(){var b=document.querySelector('button.send-button, button[aria-label*=\"Enviar\"], button[aria-label*=\"Send\"]');if(b&&!b.disabled)b.click();},900);"
+    } else {
+        ""
+    };
+    let js = String::from("(function(){var t=")
+        + &texto_js
+        + ";var n=0;function go(){var e=document.querySelector('rich-textarea .ql-editor, div.ql-editor[contenteditable=\"true\"], [contenteditable=\"true\"][role=\"textbox\"], textarea');if(!e){if(n++<60)return setTimeout(go,500);return;}e.focus();if(e.tagName==='TEXTAREA'){e.value=t;e.dispatchEvent(new Event('input',{bubbles:true}));}else{document.execCommand('selectAll',false);document.execCommand('insertText',false,t);}"
+        + clique
+        + "}go();})();";
+    janela.eval(&js).map_err(|e| e.to_string())
+}
+
+/// Lê a imagem mais recente da pasta Downloads (ex.: a que acabou de ser baixada do Gemini).
+#[tauri::command]
+fn ultima_imagem_baixada(app: AppHandle) -> Result<String, String> {
+    let dir = app.path().download_dir().map_err(|e| e.to_string())?;
+    let mut melhor: Option<(SystemTime, PathBuf)> = None;
+    for item in std::fs::read_dir(&dir).map_err(|e| e.to_string())? {
+        let item = item.map_err(|e| e.to_string())?;
+        let caminho = item.path();
+        let ext = caminho.extension().and_then(|x| x.to_str()).unwrap_or("").to_lowercase();
+        if !["png", "jpg", "jpeg", "webp"].contains(&ext.as_str()) {
+            continue;
+        }
+        let quando = item.metadata().and_then(|m| m.modified()).map_err(|e| e.to_string())?;
+        if melhor.as_ref().map_or(true, |(t, _)| quando > *t) {
+            melhor = Some((quando, caminho));
+        }
+    }
+    let (quando, caminho) = melhor.ok_or("Nenhuma imagem na pasta Downloads")?;
+    if quando.elapsed().map(|d| d.as_secs() > 7200).unwrap_or(false) {
+        return Err("A imagem mais recente em Downloads tem mais de 2 horas".into());
+    }
+    Ok(STANDARD.encode(std::fs::read(caminho).map_err(|e| e.to_string())?))
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url])
+        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Ateliê Psi");
 }

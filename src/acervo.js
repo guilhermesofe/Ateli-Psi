@@ -438,3 +438,10 @@ window.MANDALAS = [
 
 /* Séries sugeridas */
 window.SERIES0 = ['Mandalas da psique', 'Arquétipos', 'Emoções no dia a dia', 'Obras que falam de nós', 'Sonhos e símbolos'];
+
+/* ---------- direção "Colagem em cor sólida" ---------- */
+MOVS.col = { n: 'Colagem · cor sólida', d: 'Fundo de cor chapada com recortes de obras clássicas', artistas: 'colagem editorial contemporânea com fragmentos de obras em domínio público',
+  pal: ['#b8452f', '#1f3a5f', '#e9dfcc', '#2e2a26', '#c9a440'],
+  en: 'Contemporary editorial art collage on a single flat solid-colour background: carefully cut-out fragments of classical oil paintings (Renaissance and Baroque details such as a hand, a face, drapery, a patch of sky, a flower) arranged in a bold asymmetric composition with generous empty space, clean paper-cut edges with a soft drop shadow, a few torn-paper accents, museum-quality detail inside each fragment, the background colour completely flat and uniform',
+  t: 'a few cut-out classical fragments placed on a flat colour field' };
+window.CORES_SOLIDAS = ['#b8452f', '#1f3a5f', '#2f5a3f', '#e9dfcc', '#d9b44a', '#6b2e3b', '#121114', '#7fa6c2'];
