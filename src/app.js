@@ -518,7 +518,7 @@ V.acervo = () => {
   const q = norm(fA.q), xq = q ? expandeBusca(fA.q) : null;
   const l = OBRAS.map((o, i) => [o, i]).filter(([o]) => (!fA.m || o[3] === fA.m) && (!fA.t || o[4].split(' ').includes(fA.t)) && (!q || norm(o[0] + ' ' + o[1] + ' ' + o[4] + ' ' + (FICHAS[o[0]] || []).join(' ')).includes(q) || o[4].split(' ').some(k => xq.temas.includes(k))));
   const p = P();
-  return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras em domínio público, classificadas por movimento e tema junguiano. Abra no Google Arts &amp; Culture para ver em alta resolução.</p></div></div>
+  return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras em domínio público, classificadas por movimento e tema junguiano. Na ficha, baixe a imagem em alta resolução ou leve direto para o editor e para colagens.</p></div></div>
   <div class="filtros"><input id="fq" placeholder="Buscar obra, artista ou tema..." value="${esc(fA.q)}">
   <select id="fm"><option value="">Todos os movimentos</option>${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${fA.m === k ? 'selected' : ''}>${esc(m.n)}</option>`).join('')}</select>
   <select id="ft"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${fA.t === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>

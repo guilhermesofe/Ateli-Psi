@@ -173,11 +173,18 @@ async function montaIndice() {
     TXT.get(l.id).forEach((t, i) => { for (const [a, b] of blocosPagina(t)) {
       const tk = toks(pn[i].slice(a, b)); if (tk.length < 12) continue;
       const tf = new Map(); tk.forEach(w => tf.set(w, (tf.get(w) || 0) + 1)); tf.forEach((_, w) => df.set(w, (df.get(w) || 0) + 1));
-      docs.push({ l, i, a, b, tf, n: tk.length });
+      docs.push({ l, i, a, b, tf, n: tk.length, ind: pareceIndice(t.slice(a, b)) });
     } });
   }
   const med = docs.reduce((s, d) => s + d.n, 0) / (docs.length || 1);
   return (IDX = { docs, df, med });
+}
+/* índice remissivo, sumário, bibliografia: listas de linhas curtas, sem frases; contam pouco na busca */
+function pareceIndice(t) {
+  const ls = t.split('\n').map(x => x.trim()).filter(Boolean); if (ls.length < 6) return false;
+  const curtas = ls.filter(x => x.length < 50 || /^[-–—•]/.test(x) || /\d+\s*$/.test(x)).length / ls.length;
+  const frases = (t.match(/[a-zà-ú]{3,}[.!?](\s|$)/g) || []).length, pal = t.split(/\s+/).length;
+  return curtas > .6 && frases * 40 < pal;
 }
 function pontuaDocs(I, pesos, filtro) {
   const N = I.docs.length, k1 = 1.4, bb = .75, res = [];
@@ -185,7 +192,7 @@ function pontuaDocs(I, pesos, filtro) {
     if (filtro && !filtro(d)) continue;
     let sc = 0, cob = 0;
     for (const [w, pw] of pesos) { const f = d.tf.get(w); if (!f) continue; const idf = Math.log(1 + (N - I.df.get(w) + .5) / (I.df.get(w) + .5)); sc += pw * idf * f * (k1 + 1) / (f + k1 * (1 - bb + bb * d.n / I.med)); if (pw === 1) cob++; }
-    if (sc > 0) res.push({ d, sc: sc * (1 + .25 * cob) });
+    if (sc > 0) res.push({ d, sc: sc * (1 + .25 * cob) * (d.ind ? .12 : 1) });
   }
   return res.sort((a, b) => b.sc - a.sc);
 }
@@ -351,7 +358,7 @@ V.jung = () => {
   } else {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Frases que circulam como de Jung, mas não aparecem assim na obra. Evite usar sem fonte: um psicólogo citando errado perde credibilidade.</p><div class="simbs">${NAO_DISSE.map(x => `<div class="obra"><b>${esc(x[0])}</b><p class="peq">${esc(x[1])}</p></div>`).join('')}</div>`;
   }
-  return `<div class="topo"><div><h1>Jung e junguianos</h1><p>Jung, von Franz, Verena Kast, Sylvia B. Perera e Murray Stein: obras, conceitos, emoções e citações com fonte. Digite uma frase e veja em que livro, página e edição ela aparece, com o trecho completo.</p></div></div>
+  return `<div class="topo"><div><h1>Jung e junguianos</h1><p>Jung, von Franz, Verena Kast, Sylvia B. Perera, Murray Stein, James Hillman e Erich Neumann: obras, conceitos, emoções e citações com fonte. Digite uma frase e veja em que livro, página e edição ela aparece, com o trecho completo.</p></div></div>
   <div class="abas" style="margin-bottom:16px">${abas.map(([k, n]) => `<button class="${jAba === k ? 'on' : ''}" data-act="jAba" data-v="${k}">${esc(n)}</button>`).join('')}</div>
   ${jAba !== 'buscar' && jAba !== 'naodisse' ? `<div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="jf" placeholder="Filtrar (entende sinônimos: medo, saudade, casamento, envelhecer...)" value="${esc(jFiltro)}"></div>` : ''}${corpo}`;
 };
