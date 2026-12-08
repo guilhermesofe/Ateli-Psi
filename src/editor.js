@@ -407,7 +407,7 @@ function painelEd() {
   } else if (A === 'obra') {
     const p = ED.post, lista = [...p.obras.map(i => ({ n: OBRAS[i][0], a: OBRAS[i][1], k: 'c' + i })), ...(typeof AMP !== 'undefined' ? AMP.filter(o => ED.qObra ? o.busca.includes(norm(ED.qObra)) : (p.temas || []).some(t => o.temas.includes(t))).slice(0, 40).map(o => ({ n: o.t, a: o.artista, k: 'a' + o.q, mini: `miniaturas/${o.q}.webp` })) : [])];
     h = `<h3>Obra do acervo</h3><input id="edQObra" placeholder="Buscar obra, artista ou tema…" value="${esc(ED.qObra || '')}"><p class="edsub">Toque para pôr na arte. Depois use Seleção para recortar um objeto da obra.</p>
-      <div class="edobras">${lista.map(o => `<button data-ed="addObra" data-k="${esc(o.k)}" title="${esc(o.n + ' — ' + o.a)}">${o.mini ? `<img src="${o.mini}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'semimg',textContent:'▣'}))">` : '<span class="semimg">▣</span>'}<b>${esc(o.n.slice(0, 40))}</b><span>${esc(o.a)}</span></button>`).join('') || '<p class="edvazio">Nada encontrado.</p>'}</div>`;
+      <div class="edobras">${lista.map(o => `<button data-ed="addObra" data-k="${esc(o.k)}" class="${infoObra(o.k).livre ? '' : 'protegida'}" title="${esc(o.n + ' — ' + o.a)}${infoObra(o.k).livre ? '' : ' (protegida: só inspiração)'}">${o.mini ? `<img src="${o.mini}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'semimg',textContent:'▣'}))">` : '<span class="semimg">▣</span>'}<b>${esc(o.n.slice(0, 40))}</b><span>${esc(o.a)}</span></button>`).join('') || '<p class="edvazio">Nada encontrado.</p>'}</div>`;
   } else if (A === 'imagem') {
     h = `<h3>Imagem</h3><button class="edpri" data-ed="addArq">Escolher imagem do computador</button><p class="edsub">Também dá para arrastar uma imagem para cima da arte. Fotos, ilustrações do Gemini e PNG sem fundo viram camadas.</p><h4>Formas</h4><div class="edlinha">${[['retangulo', '▭ Retângulo'], ['circulo', '◯ Círculo'], ['linha', '— Linha'], ['moldura', '▢ Moldura']].map(([k, n]) => `<button data-ed="addForma" data-v="${k}">${n}</button>`).join('')}</div>` + (c?.t === 'forma' ? `<div class="edcores">${ED_CORES.map(x => `<button data-ed="corForma" data-v="${x}" style="background:${x}" class="${c.cor === x ? 'on' : ''}"></button>`).join('')}<input type="color" data-edv="c:cor" value="${c.cor}"></div>${sl('w', 'Largura', 10, 1080, Math.round(c.w), 'c')}${sl('h', 'Altura', 4, 1920, Math.round(c.h), 'c')}${c.forma === 'retangulo' ? sl('raio', 'Cantos arredondados', 0, 200, c.raio || 0, 'c') : ''}` : '');
     if (c?.t !== 'forma') h = h.replace(/<div class="edcores">[\s\S]*$/, '');
@@ -429,7 +429,7 @@ async function miniFiltros(c) {
 /* ---------- ações ---------- */
 async function addImagemSrc(src, nome) {
   const im = new Image(); im.src = src; await im.decode();
-  const k = Math.min(1, 2400 / Math.max(im.width, im.height)); let s2 = src;
+  const k = Math.min(1, 4000 / Math.max(im.width, im.height)); let s2 = src;
   if (k < 1) { const c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); s2 = c.toDataURL(/png/.test(src.slice(0, 30)) ? 'image/png' : 'image/jpeg', .93); }
   const im2 = await imgDe({ src: s2 }), { W, H } = ED.doc, s = Math.min(W * .8 / im2.width, H * .8 / im2.height);
   ED.doc.camadas.push({ id: edId(), t: 'img', nome, src: s2, x: W / 2, y: H / 2, s, rot: 0, aj: {}, vis: true }); ED.sel = ED.doc.camadas.length - 1; edHist(); painelEd(); desenhaEd();
@@ -469,14 +469,7 @@ document.addEventListener('click', async e => {
   if (a === 'brilhoTxt') { c.brilho = !c.brilho; return edMudou(true); }
   if (a === 'addArq') return $('#edArq').click();
   if (a === 'addForma') { ED.aba = 'imagem'; const { W, H } = ED.doc, v = b.dataset.v; ED.doc.camadas.push({ id: edId(), t: 'forma', nome: 'Forma', forma: v === 'moldura' ? 'retangulo' : v, vazado: v === 'moldura', borda: v === 'moldura' ? 10 : 0, cor: v === 'moldura' ? '#e6c47c' : '#15120f', w: v === 'linha' ? 600 : v === 'moldura' ? W * .86 : 400, h: v === 'linha' ? 4 : v === 'moldura' ? H * .86 : 400, raio: 0, x: W / 2, y: H / 2, s: 1, rot: 0, vis: true, aj: {} }); ED.sel = ED.doc.camadas.length - 1; return edMudou(true); }
-  if (a === 'addObra') {
-    const k = b.dataset.k; toast('Trazendo a obra…');
-    try { let url, nome; if (k[0] === 'c') { const o = OBRAS[+k.slice(1)]; url = await imagemObra(o); nome = o[0]; } else { const o = AMP.find(x => x.q === k.slice(1)); url = urlCommons(o, 1280); nome = o.t; }
-      const bl = await baixarBlob(url); await addImagemSrc(await lerArquivo(bl), nome);
-      ED.doc.camadas[ED.sel].daObra = true; ED.aba = 'selecao'; ED.ferr = 'ia'; ED.modo = '+'; ED.raio ||= 28; ED.tol ||= 28; $$('.edbarra button').forEach(x => x.classList.toggle('on', x.dataset.k === 'selecao')); painelEd();
-      toast('Obra na arte. Toque no objeto que quer usar na colagem — ou toque em Camadas para usar a obra inteira.'); } catch (er) { toast('Não consegui baixar a obra (verifique a internet)'); }
-    return;
-  }
+  if (a === 'addObra') return obraParaEditor(b.dataset.k);
   if (a === 'selCam') { ED.sel = +b.dataset.i; ED.selc = null; return painelEd(); }
   if (a === 'visCam') { const x = ED.doc.camadas[+b.dataset.i]; x.vis = !x.vis; return edMudou(true); }
   if (a === 'travCam') { const x = ED.doc.camadas[+b.dataset.i]; x.trav = !x.trav; return edMudou(true); }
@@ -541,4 +534,57 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   if (b.dataset.act === 'abrirEditor') return abrirEditor(P(), mSlot);
   if (b.dataset.act === 'descartarArte') { const p = P(); if (!confirm('Descartar a edição manual desta arte?')) return; p.editadas = (p.editadas || []).filter(x => x !== String(mSlot)); await kvSet(`arte:${p.id}:${mSlot}`, undefined); save(); render(); }
+});
+
+/* ============================================================
+   OBRAS EM ALTA RESOLUÇÃO (para o post e para colagens)
+   Busca a maior versão disponível no Wikimedia Commons
+   (3840 → 1920 → 1280 px). Só obras em domínio público entram
+   no post; as demais servem de inspiração.
+   ============================================================ */
+const obraCuradaLivre = o => { const m = anoMorte(o[1]); return !!m && m <= ANO_PD; };
+async function blobAlta(urls) {
+  for (const u of urls.filter(Boolean)) {
+    try { const b = await baixarBlob(u); if (!b || b.size < 15000) continue; const bm = await createImageBitmap(b); const ok = bm.width >= 300; bm.close?.(); if (ok) return b; } catch (e) {}
+  }
+  throw new Error('sem imagem');
+}
+async function urlsObra(ref) {
+  if (ref[0] === 'c') { const o = OBRAS[+ref.slice(1)], u = await imagemObra(o); return [3840, 1920, 1280].map(w => u.replace(/\/\d+px-/, `/${w}px-`)).concat(u); }
+  const o = AMP.find(x => x.q === ref.slice(1)); return [3840, 1920, 1280].map(w => urlCommons(o, w));
+}
+const infoObra = ref => { if (ref[0] === 'c') { const o = OBRAS[+ref.slice(1)]; return { nome: o[0], artista: o[1], livre: obraCuradaLivre(o) }; } const o = AMP.find(x => x.q === ref.slice(1)); return { nome: o.t, artista: o.artista, livre: o.livre }; };
+/* a obra baixada fica guardada no computador: na próxima vez abre na hora, mesmo sem internet */
+async function blobObra(ref) {
+  const g = await kvGet('alta:' + ref); if (g instanceof Blob) return g;
+  const b = await blobAlta(await urlsObra(ref)); kvSet('alta:' + ref, b); return b;
+}
+async function obraParaEditor(ref) {
+  const inf = infoObra(ref);
+  if (!inf.livre) return toast(`${inf.artista}: obra ainda protegida por direito autoral. Use como inspiração, não no post.`);
+  toast('Baixando a obra em alta resolução…');
+  try {
+    const b = await blobObra(ref);
+    if (!ED) { fecharFicha?.(); await abrirEditor(P(), typeof mSlot === 'number' || mSlot === 'story' || mSlot === 'reels' ? mSlot : 0); }
+    await addImagemSrc(await lerArquivo(b), inf.nome);
+    const c = ED.doc.camadas[ED.sel]; c.daObra = true; c.credito = `${inf.nome} — ${inf.artista}`;
+    ED.aba = 'selecao'; ED.ferr = 'ia'; ED.modo = '+'; ED.raio ||= 28; ED.tol ||= 28; $$('.edbarra button').forEach(x => x.classList.toggle('on', x.dataset.k === 'selecao')); painelEd();
+    const bm = await createImageBitmap(b); toast(`Obra na arte (${bm.width}×${bm.height} px). Toque no objeto para recortar, ou em Mover para usar inteira.`); bm.close?.();
+  } catch (er) { toast('Não consegui baixar a obra (verifique a internet)'); }
+}
+async function obraBaixar(ref) {
+  const inf = infoObra(ref); toast('Baixando em alta resolução…');
+  try { const b = await blobObra(ref), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `${inf.artista} - ${inf.nome}.jpg`.replace(/[\\/:*?"<>|]/g, ''); a.click(); toast(inf.livre ? 'Imagem baixada' : 'Imagem baixada só para estudo: a obra ainda tem direitos autorais'); } catch (e) { toast('Não consegui baixar a imagem'); }
+}
+/* botões na ficha da obra (ao clicar na miniatura) */
+function botoesAlta(ref) {
+  const inf = infoObra(ref), alvo = $('#ficha .ftxt'); if (!alvo || $('#ficha .altares')) return;
+  alvo.insertAdjacentHTML('beforeend', `<div class="altares"><b>Usar esta obra</b>${inf.livre ? `<span class="peq mut">Domínio público: pode usar no post, inteira ou recortada.</span><div class="linha"><button class="mini pri" data-act="obraEditor" data-ref="${esc(ref)}">✎ Usar no post (alta resolução)</button><button class="mini" data-act="obraBaixar" data-ref="${esc(ref)}">⤓ Baixar em alta resolução</button></div>` : `<span class="peq mut">Ainda protegida por direito autoral (${esc(inf.artista)}). Serve de inspiração; não use a imagem no post.</span>`}</div>`);
+}
+const _fichaAlta = abrirFicha; abrirFicha = function (i) { _fichaAlta(i); botoesAlta('c' + i); };
+const _ampAlta = abrirAmp; abrirAmp = function (i) { _ampAlta(i); botoesAlta('a' + AMP[i].q); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act="obraEditor"],[data-act="obraBaixar"]'); if (!b) return;
+  if (!P()?.slides?.length && b.dataset.act === 'obraEditor') return toast('Crie ou abra um post no Ateliê primeiro');
+  b.dataset.act === 'obraEditor' ? obraParaEditor(b.dataset.ref) : obraBaixar(b.dataset.ref);
 });

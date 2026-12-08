@@ -282,3 +282,5 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .edpassos{background:#1d1b18;border:1px solid #2e2a25;border-radius:14px;padding:12px 14px;font-size:13.5px}.edpassos ol{margin:8px 0 0;padding-left:20px;display:grid;gap:7px;color:#d9d2c5}
 .edpassos button{background:#2a241b;border:1px solid #d9a441;color:#fff;border-radius:9px;padding:6px 10px;cursor:pointer;font-size:13px}
 .edfiltros.linha1{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px}.edfiltros.linha1 button{flex:0 0 72px}.edfiltros.linha1 canvas{width:68px;height:68px}.edfiltros button.on canvas{border-color:#d9a441}
+.altares{margin-top:14px;padding:12px;border-radius:12px;background:var(--papel2,#f6efe2);border:1px solid rgba(184,69,47,.2);display:grid;gap:6px}
+.edobras button.protegida{opacity:.45}
