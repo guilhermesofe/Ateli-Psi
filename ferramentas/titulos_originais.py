@@ -5,7 +5,7 @@ sys.path.insert(0, 'ferramentas')
 from titulos_pt import sparql  # noqa: reaproveita a consulta (o módulo só roda o resto quando executado)
 
 P = 'src/acervo-ampliado.json'
-d = json.load(open(P))
+d = json.load(open(P, encoding='utf-8'))
 obras = [o for a in d['artistas'].values() for o in a['obras']]
 ids = sorted({o['q'] for o in obras}); orig = {}
 for k in range(0, len(ids), 300):
@@ -19,7 +19,7 @@ for o in obras:
         t, lg = orig[o['q']]
         if t and t not in (o.get('t'), ) and lg != 'pt':
             o['orig'] = t; o['lg'] = lg; n += 1
-json.dump(d, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
+json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('títulos originais:', len(orig), '| guardados (diferentes do título exibido):', n)
 from collections import Counter
 print(Counter(o.get('lg') for o in obras if o.get('orig')).most_common(10))

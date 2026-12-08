@@ -105,7 +105,7 @@ def _traduz(t):
 
 
 def main():
-    d = json.load(open(P))
+    d = json.load(open(P, encoding='utf-8'))
     tot = rem = trad = 0
     for nome, a in d['artistas'].items():
         vistos, nova = set(), []
@@ -127,7 +127,7 @@ def main():
                 o['est'] = 1
             nova.append(o)
         a['obras'] = nova
-    json.dump(d, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'{tot} obras lidas, {rem} removidas, {trad} títulos traduzidos, {tot - rem} no acervo')
 
 

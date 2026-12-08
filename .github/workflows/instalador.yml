@@ -36,15 +36,19 @@ jobs:
         shell: bash
         env:
           PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"
         run: |
           pip install pillow
-          python ferramentas/baixar_miniaturas.py 0.4 60 || true
-          echo "Miniaturas: $(ls src/miniaturas | wc -l)"
+          python ferramentas/baixar_miniaturas.py 0.4 60 || echo "::warning::baixar_miniaturas.py falhou"
+          n=$(ls src/miniaturas 2>/dev/null | wc -l); echo "Miniaturas: $n"; [ "$n" -gt 0 ] || echo "::warning::Nenhuma miniatura baixada"
       - name: Buscar a crítica das obras que falta (Wikipédia)
         shell: bash
         env:
           PYTHONIOENCODING: utf-8
-        run: python ferramentas/criticas.py 35 || true
+          PYTHONUTF8: "1"
+        run: |
+          python ferramentas/criticas.py 35 || echo "::warning::criticas.py falhou"
+          python -c "import json;print('Criticas:',len(json.load(open('src/criticas.json',encoding='utf-8'))))" || echo "::warning::Sem criticas.json"
       - name: Instalar dependências
         run: npm install
       - name: Compilar o instalador

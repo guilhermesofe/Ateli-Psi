@@ -30,8 +30,8 @@ def cores(im):
 
 def main():
     os.makedirs(DIR, exist_ok=True); t0 = time.time()
-    d = json.load(open(P)); obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('f')]
-    try: cor = json.load(open(CORES))
+    d = json.load(open(P, encoding='utf-8')); obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('f')]
+    try: cor = json.load(open(CORES, encoding='utf-8'))
     except Exception: cor = {}
     feitas = erros = 0; espera = PAUSA
     for k, o in enumerate(obras):
@@ -54,9 +54,9 @@ def main():
                 erros += 1; print('erro', o['q'], s[:60], flush=True); break
         time.sleep(espera)
         if k % 100 == 0:
-            json.dump(cor, open(CORES, 'w'), separators=(',', ':'))
+            json.dump(cor, open(CORES, 'w', encoding='utf-8'), separators=(',', ':'))
             print(k, '/', len(obras), 'feitas', feitas, 'erros', erros, 'pausa', round(espera, 1), flush=True)
-    json.dump(cor, open(CORES, 'w'), separators=(',', ':'))
+    json.dump(cor, open(CORES, 'w', encoding='utf-8'), separators=(',', ':'))
     print('FIM', feitas, 'miniaturas;', erros, 'erros')
 
 

@@ -128,10 +128,10 @@ def busca_curada(termo):
 
 
 def main():
-    base = json.load(open(sys.argv[1]))
+    base = json.load(open(sys.argv[1], encoding='utf-8'))
     saida = 'src/acervo-ampliado.json'
     try:
-        res = json.load(open(saida))
+        res = json.load(open(saida, encoding='utf-8'))
     except Exception:
         res = {'artistas': {}, 'curadas': {}}
     for nome in base['artistas']:
@@ -144,7 +144,7 @@ def main():
             print('ERRO', nome, e); continue
         res['artistas'][nome] = {'q': qid, 'obras': obras}
         print(nome, qid, len(obras), flush=True)
-        json.dump(res, open(saida, 'w'), ensure_ascii=False, separators=(',', ':'))
+        json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     # obras curadas -> item do Wikidata
     for t, art, ano, termo in base['obras']:
         if t in res['curadas']:
@@ -163,7 +163,7 @@ def main():
                     o = {'q': q, 'f': urllib.parse.unquote(v(r[0], 'i').rsplit('/', 1)[1]).replace(' ', '_')}
         res['curadas'][t] = {'q': o['q'], 'f': o['f'], 'h': hashlib.md5(o['f'].encode()).hexdigest()[:2]} if o else {}
         print('curada', t, bool(o), flush=True)
-    json.dump(res, open(saida, 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     # cores
     todas = [o for a in res['artistas'].values() for o in a['obras'] if 'bg' not in o]
     todas += [o for o in res['curadas'].values() if o.get('f') and 'bg' not in o]
@@ -178,8 +178,8 @@ def main():
         for k, _ in enumerate(ex.map(faz, todas)):
             if k % 200 == 0:
                 print('cores', k, flush=True)
-                json.dump(res, open(saida, 'w'), ensure_ascii=False, separators=(',', ':'))
-    json.dump(res, open(saida, 'w'), ensure_ascii=False, separators=(',', ':'))
+                json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     n = sum(len(a['obras']) for a in res['artistas'].values())
     print('FIM', n, 'obras;', sum(1 for c in res['curadas'].values() if c.get('bg')), 'curadas com fundo')
 

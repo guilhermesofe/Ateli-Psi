@@ -42,10 +42,10 @@ def corta(t, n):
 
 def main():
     t0 = time.time(); limite = float(sys.argv[1]) * 60 if len(sys.argv) > 1 else 1e9
-    d = json.load(open(P))
+    d = json.load(open(P, encoding='utf-8'))
     obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('q')]
     ids = sorted({o['q'] for o in obras})
-    try: res = json.load(open(OUT))
+    try: res = json.load(open(OUT, encoding='utf-8'))
     except Exception: res = {}
     links = {}
     for k in range(0, len(ids), 300):
@@ -75,8 +75,8 @@ def main():
             break
         n += 1; time.sleep(1.0)
         if n % 100 == 0:
-            json.dump(res, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':')); print(n, '/', len(links), flush=True)
-    json.dump(res, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
+            json.dump(res, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); print(n, '/', len(links), flush=True)
+    json.dump(res, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('FIM', len(res), 'obras com texto;', sum('c' in v for v in res.values()), 'com contexto;', sum('i' in v for v in res.values()), 'com interpretação')
 
 

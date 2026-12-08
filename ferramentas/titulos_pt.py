@@ -21,7 +21,7 @@ def sparql(q):
 
 
 def main():
-    d = json.load(open(P))
+    d = json.load(open(P, encoding='utf-8'))
     obras = [o for a in d['artistas'].values() for o in a['obras']]
     ids = sorted({o['q'] for o in obras})
     achados = {}
@@ -49,7 +49,7 @@ def main():
         else:
             t = traduz(en) if en else o.get('t', '')
             o['t'] = t; fonte['formula' if t != en else 'original'] += 1
-    json.dump(d, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(fonte)
 
 
