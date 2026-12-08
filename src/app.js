@@ -84,6 +84,25 @@ function pintar(ctx, w, h, pal, seed) {
   const v = ctx.createRadialGradient(w / 2, h / 2, w * .3, w / 2, h / 2, w * .95); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.6)');
   ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
 }
+function miniDir(ctx, b, t, seed) {
+  const W = 240, H = 300;
+  if (b === 'col') {
+    ctx.fillStyle = MOVS.col.pal[0]; ctx.fillRect(0, 0, W, H);
+    const pcs = [[70, 40, 110, 150, -6, 'arco'], [150, 120, 80, 100, 8, 'ret'], [40, 170, 90, 90, 3, 'ret']];
+    pcs.forEach(([x, y, w, h, r, f], n) => { ctx.save(); ctx.translate(x + w / 2, y + h / 2); ctx.rotate(r * Math.PI / 180); ctx.beginPath(); if (f === 'arco') { ctx.moveTo(-w / 2, -h / 2 + w / 2); ctx.arc(0, -h / 2 + w / 2, w / 2, Math.PI, 0); ctx.lineTo(w / 2, h / 2); ctx.lineTo(-w / 2, h / 2); ctx.closePath(); } else ctx.rect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'rgba(0,0,0,.4)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 5; ctx.fill(); ctx.shadowColor = 'transparent'; ctx.clip(); ctx.translate(-w / 2, -h / 2); pintar(ctx, w, h, MOVS[t]?.pal || MOVS.bar.pal, seed + n); ctx.restore(); });
+    return;
+  }
+  if (b === 'man') {
+    ctx.fillStyle = '#121119'; ctx.fillRect(0, 0, W, H);
+    const cx = W / 2, cy = H / 2, R = 100, ouro = '#c9a440';
+    ctx.strokeStyle = ouro; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.stroke();
+    for (let k = 0; k < 8; k++) { ctx.save(); ctx.translate(cx, cy); ctx.rotate(k * Math.PI / 4); ctx.beginPath(); ctx.ellipse(0, -52, 20, 40, 0, 0, 7); ctx.fillStyle = k % 2 ? '#2b4f8f' : '#a8322a'; ctx.fill(); ctx.stroke(); ctx.restore(); }
+    ctx.beginPath(); ctx.arc(cx, cy, 24, 0, 7); ctx.fillStyle = '#2f5a3f'; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = ouro; ctx.beginPath(); for (let k = 0; k < 16; k++) { const rr = k % 2 ? 7 : 18, an = k * Math.PI / 8 - Math.PI / 2; ctx.lineTo(cx + rr * Math.cos(an), cy + rr * Math.sin(an)); } ctx.fill();
+    return;
+  }
+  pintar(ctx, W, H, palDe(b, t), seed);
+}
 const palDe = (b, t) => [...MOVS[b].pal.slice(0, 3), ...MOVS[t || b].pal.slice(2, 4)];
 
 /* ============ motor de análise (offline) ============ */
@@ -711,7 +730,7 @@ let view = 'atelie';
 async function render() {
   const el = $('#view'); el.innerHTML = V[view]();
   $$('#menu a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
-  for (const c of $$('canvas[data-pint]', el)) { const [b, t, i] = c.dataset.pint.split('|'); c.width = 240; c.height = 300; pintar(c.getContext('2d'), 240, 300, palDe(b, t), seedOf(P().id + i)); }
+  for (const c of $$('canvas[data-pint]', el)) { const [b, t, i] = c.dataset.pint.split('|'); c.width = 240; c.height = 300; miniDir(c.getContext('2d'), b, t, seedOf(P().id + i)); }
   for (const c of $$('canvas[data-capa]', el)) {
     const p = S.posts.find(x => x.id === c.dataset.capa); if (!p || !p.slides.length) continue;
     const off = document.createElement('canvas'); await desenhar(off, p, 0, .5);
