@@ -1,0 +1,215 @@
+/* Ateliê Psi · séries com identidade + acervo ampliado (Wikidata) + fundo da obra */
+
+/* ============ séries: de qualquer coisa, não só mandalas ============ */
+window.SERIE_TIPOS = {
+  livre: ['Livre', 'Só o nome e a unidade visual.'],
+  tema: ['Tema', 'Um assunto psicológico atravessa a série (ex.: sombra, luto, vínculos).'],
+  artista: ['Artista', 'Cada post dialoga com a obra de um mesmo pintor.'],
+  movimento: ['Movimento', 'A série inteira num mesmo estilo (ex.: só Barroco).'],
+  simbolo: ['Símbolo', 'Um símbolo recorrente em todas as imagens (ex.: a serpente, a escada).'],
+  mandala: ['Mandala', 'Mandalas junguianas no estilo do Livro Vermelho.'],
+  colagem: ['Colagem em cor', 'Recortes de obras sobre uma mesma cor sólida.'],
+  fundo: ['Fundo de obra', 'Todas as imagens com o mesmo fundo de uma obra real.'],
+  formato: ['Formato fixo', 'Um quadro recorrente (ex.: “Pergunta da semana”, “Obra comentada”).']
+};
+window.SERIES_CFG0 = {
+  'Mandalas da psique': { tipo: 'mandala', valor: 'flor' },
+  'Arquétipos': { tipo: 'tema', valor: 'arquetipo' },
+  'Emoções no dia a dia': { tipo: 'formato', valor: 'Uma emoção comum, uma obra e um exemplo do cotidiano' },
+  'Obras que falam de nós': { tipo: 'formato', valor: 'Obra comentada: o que a pintura revela sobre a vida de hoje' },
+  'Sonhos e símbolos': { tipo: 'simbolo', valor: '' },
+  'A sombra em Goya': { tipo: 'artista', valor: 'Francisco de Goya' },
+  'Luz e trevas (Barroco)': { tipo: 'movimento', valor: 'bar' },
+  'Vínculos: casal e família': { tipo: 'tema', valor: 'amor' },
+  'Fragmentos em cor': { tipo: 'colagem', valor: '#1f3a5f' },
+  'Envelhecer com sentido': { tipo: 'tema', valor: 'tempo' }
+};
+const cfgSerie = n => (S.perfil.seriesCfg || {})[n] || SERIES_CFG0[n] || { tipo: 'livre', valor: '' };
+function valoresTipo(tipo) {
+  if (tipo === 'tema') return Object.entries(TEMAS).map(([k, t]) => [k, t.n]);
+  if (tipo === 'artista') return Object.keys(ARTISTAS).sort().map(n => [n, n]);
+  if (tipo === 'movimento') return Object.entries(MOVS).filter(([k]) => !['man', 'col'].includes(k)).map(([k, m]) => [k, m.n]);
+  if (tipo === 'simbolo') return [['', 'Escolher símbolo...'], ...SIMBOLOS.map(s => [s[0], s[1]])];
+  if (tipo === 'mandala') return MANDALAS.map(m => [m[0], m[1]]);
+  return null;
+}
+function nomeValor(c) {
+  const v = valoresTipo(c.tipo); if (!v) return c.valor || '';
+  return (v.find(x => x[0] === c.valor) || [])[1] || c.valor || '';
+}
+/* aplica a identidade da série ao post */
+function aplicarSerie(p) {
+  if (!p.serie || !p.texto) return;
+  const c = cfgSerie(p.serie);
+  if (c.trava) { Object.assign(p, JSON.parse(JSON.stringify(c.trava))); return; }
+  if (c.tipo === 'mandala') { p.base = 'man'; p.mandala = c.valor || p.mandala || 'flor'; }
+  else if (c.tipo === 'colagem') { p.base = 'col'; p.corFundo = c.valor || p.corFundo || MOVS.col.pal[0]; p.recorte ||= 'arco'; }
+  else if (c.tipo === 'movimento' && MOVS[c.valor]) { p.base = c.valor; }
+  else if (c.tipo === 'artista' && ARTISTAS[c.valor]) { p.base = ARTISTAS[c.valor][2]; }
+  else if (c.tipo === 'fundo' && c.fundo) { p.corFundo = c.fundo.bg; p.fundoObra = c.fundo; }
+  else if (c.tipo === 'tema' && TEMAS[c.valor] && !p.temas.includes(c.valor)) { p.temas.unshift(c.valor); }
+  p.dirSel = -1; p.pal = palDe(p.base, p.toque);
+  if (p.fundoObra?.pal) p.pal = paletaFundo(p.fundoObra);
+}
+/* linha da série no prompt de cada imagem */
+function serieLinha(post) {
+  if (!post.serie) return '';
+  const c = cfgSerie(post.serie);
+  const extra = {
+    tema: TEMAS[c.valor] ? ` The series explores one psychological theme: ${c.valor} (${TEMAS[c.valor].n}).` : '',
+    artista: c.valor ? ` Every image of this series pays homage to the visual language of ${c.valor}: its typical light, brushwork and colour.` : '',
+    movimento: MOVS[c.valor] ? ` The whole series stays in one style: ${MOVS[c.valor].en.split(',')[0]}.` : '',
+    simbolo: (() => { const s = SIMBOLOS.find(x => x[0] === c.valor); return s ? ` Recurring symbol across the whole series: ${s[4]}.` : ''; })(),
+    mandala: ' Every image of the series is one Jungian mandala in the same hand-painted manner.',
+    colagem: ` Every image of the series is a collage on the same flat colour ${c.valor || ''}.`,
+    fundo: c.fundo ? ` Every image of the series uses the same background as "${c.fundo.titulo}" by ${c.fundo.artista} (${c.fundo.bg}).` : '',
+    formato: c.valor ? ` Recurring format of the series: ${c.valor}.` : ''
+  }[c.tipo] || '';
+  return `This image belongs to the ongoing series "${post.serie}": keep it recognisably consistent with the other images of this series (same framing, ground, technique and details).${extra}`;
+}
+function painelSeries() {
+  const pf = S.perfil;
+  return `<section class="pan"><h2>Séries</h2><p class="peq mut">Séries dão unidade a posts que conversam entre si. Podem ser de qualquer coisa: um tema, um artista, um movimento, um símbolo, um fundo, um formato fixo ou mandalas. Ao escolher a série no Ateliê, a identidade dela é aplicada.</p>
+    <div class="serieslist">${pf.series.map((x, i) => { const c = cfgSerie(x); const vs = valoresTipo(c.tipo); const n = S.posts.filter(p => p.serie === x).length;
+      return `<div class="serieitem"><b>${esc(x)}</b><span class="peq mut">${n} post${n === 1 ? '' : 's'}${c.trava ? ' · estilo fixado' : ''}</span>
+        <select data-serie-tipo="${i}" style="width:auto">${Object.entries(SERIE_TIPOS).map(([k, t]) => `<option value="${k}" ${c.tipo === k ? 'selected' : ''}>${esc(t[0])}</option>`).join('')}</select>
+        ${vs ? `<select data-serie-valor="${i}" style="width:auto;max-width:220px">${vs.map(([k, n]) => `<option value="${esc(k)}" ${c.valor === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>`
+          : c.tipo === 'colagem' ? `<input type="color" data-serie-valor="${i}" value="${esc(c.valor || '#1f3a5f')}" style="width:44px;height:34px;padding:2px">`
+          : c.tipo === 'fundo' ? `<span class="peq">${c.fundo ? `<span class="bolinha" style="background:${esc(c.fundo.bg)}"></span> ${esc(c.fundo.titulo)}` : 'Escolha uma obra no Acervo ampliado e toque em “Fundo para a série”.'}</span>`
+          : c.tipo === 'formato' ? `<input data-serie-valor="${i}" value="${esc(c.valor || '')}" placeholder="Descreva o formato fixo" style="flex:1;width:auto">` : ''}
+        ${c.trava ? `<button class="mini sec" data-act="destravaSerie" data-i="${i}">Soltar estilo</button>` : ''}
+        <button class="mini sec" data-act="rmSerie" data-i="${i}" aria-label="Remover">×</button></div>`; }).join('')}</div>
+    <div class="linha" style="margin-top:10px"><input id="novaSerie" placeholder="Nova série (ex.: Os quatro elementos, Mitos gregos, Cartas a quem cuida...)" style="flex:1;width:auto"><select id="novaSerieTipo" style="width:auto">${Object.entries(SERIE_TIPOS).map(([k, t]) => `<option value="${k}">${esc(t[0])}</option>`).join('')}</select><button data-act="addSerie2">Adicionar</button></div></section>`;
+}
+
+/* ============ acervo ampliado (gerado por ferramentas/gerar_acervo.py) ============ */
+let AMP = [], CUR = {}, ampEstado = 'carregando', ampQ = '', ampArt = '', ampTema = '', ampPag = 1;
+const anoMorte = n => { const m = String((ARTISTAS[n] || [])[0] || '').match(/(\d{4})\D*$/); return m ? +m[1] : 0; };
+fetch('acervo-ampliado.json').then(r => r.json()).then(d => {
+  for (const [nome, a] of Object.entries(d.artistas || {})) {
+    const livre = anoMorte(nome) && anoMorte(nome) <= ANO_PD;
+    for (const o of a.obras || []) {
+      const n = normT([o.t, o.en, o.d, o.g, o.r].join(' '));
+      const temas = Object.keys(TEMAS).map(k => [k, pontuaTema(n, k)]).filter(x => x[1] > 0).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => x[0]);
+      AMP.push({ ...o, artista: nome, mov: (ARTISTAS[nome] || [])[2] || 'ren', livre, temas, busca: norm([o.t, o.en, nome, o.d, o.g, o.r, o.m, o.tec].join(' ')) });
+    }
+  }
+  CUR = d.curadas || {}; ampEstado = 'ok';
+  if (['acervo', 'artistas'].includes(view)) render();
+}).catch(() => { ampEstado = 'erro'; });
+
+function urlCommons(o, w) {
+  if (!o?.f || !o.h) return '';
+  const e = encodeURIComponent(o.f);
+  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${o.h[0]}/${o.h}/${e}/${w}px-${e}${/\.tiff?$/i.test(o.f) ? '.jpg' : ''}`;
+}
+function paletaFundo(fo) { return [...new Set([fo.bg, ...(fo.pal || [])])].slice(0, 5); }
+function usarFundo(p, fo) {
+  p.corFundo = fo.bg; p.fundoObra = { titulo: fo.titulo, artista: fo.artista, bg: fo.bg, pal: fo.pal || [] };
+  p.pal = paletaFundo(p.fundoObra); save();
+}
+const fundoDe = o => ({ titulo: o.t, artista: o.artista, bg: o.bg, pal: o.pal });
+const blocoFundo = (fo, attrs) => fo?.bg ? `<dt>Fundo da obra</dt><dd><div class="linha"><span class="bolinha g" style="background:${esc(fo.bg)}" title="${esc(fo.bg)}"></span>${sw(fo.pal || [])}<span class="peq mut">${esc(fo.bg)}</span></div>
+  ${P()?.texto ? `<div class="linha" style="margin-top:6px"><button class="mini pri" data-act="usarFundo" ${attrs}>Usar o fundo da obra</button><button class="mini sec" data-act="fundoSerie" ${attrs}>Fundo para a série</button></div>` : ''}</dd>` : '';
+
+function abrirAmp(i) {
+  const o = AMP[i], p = P(), ar = ARTISTAS[o.artista] || [];
+  modal(`<div class="fimg"><div class="mut peq" id="fload">Carregando imagem…</div></div>
+    <div class="ftxt"><h2>${esc(o.t)}</h2><p class="mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''} · ${esc(MOVS[o.mov]?.n || '')}</p>
+      <dl>${o.en && o.en !== o.t ? `<dt>Título original/inglês</dt><dd>${esc(o.en)}</dd>` : ''}${o.d ? `<dt>Descrição</dt><dd>${esc(o.d)}</dd>` : ''}
+      ${o.m ? `<dt>Onde está</dt><dd>${esc(o.m)}</dd>` : ''}${o.tec ? `<dt>Técnica e suporte</dt><dd>${esc(o.tec)}</dd>` : ''}${o.dim ? `<dt>Dimensões</dt><dd>${esc(o.dim)}</dd>` : ''}
+      ${o.g ? `<dt>Gênero</dt><dd>${esc(o.g)}</dd>` : ''}${o.r ? `<dt>O que retrata</dt><dd>${esc(o.r)}</dd>` : ''}
+      ${blocoFundo({ ...fundoDe(o) }, `data-amp="${i}"`)}
+      ${o.temas.length ? `<dt>Temas junguianos</dt><dd>${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</dd>` : ''}
+      <dt>O artista</dt><dd>${esc(o.artista)}${ar[0] ? ` (${esc(ar[0])})` : ''}. ${esc(ar[3] || '')}</dd>
+      <dt>Direitos</dt><dd>${o.livre ? 'Domínio público: pode ser usada como imagem do post.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>Wikidata (${esc(o.q)}) / Wikimedia Commons</dd></dl>
+      <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc((o.en || o.t) + ' ' + o.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(o.t + ' ' + o.artista)}">Wikipédia</button>
+      ${p?.texto ? `<button class="mini" data-act="ampInsp" data-i="${i}">Inspirar o post</button>${o.livre ? `<button class="mini pri" data-act="ampUsar" data-i="${i}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
+  mostraImg(urlCommons(o, 1280), o.t);
+}
+
+function filtraAmp() {
+  const q = norm(ampQ), xq = q ? expandeBusca(ampQ) : null;
+  const casa = o => o.busca.includes(q) || o.temas.some(k => xq.temas.includes(k)) || xq.termos.some(w => w.length > 3 && (' ' + o.busca).includes(' ' + w));
+  return AMP.map((o, i) => [o, i]).filter(([o]) => (!ampArt || o.artista === ampArt) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
+}
+function vistaAmp() {
+  if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
+  const l = filtraAmp(), n = 60 * ampPag, p = P();
+  const arts = [...new Set(AMP.map(o => o.artista))].sort();
+  return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam, dimensões, cor de fundo e paleta medidas na imagem real.</p></div></div>
+  <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
+  <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
+  <div class="obras">${l.slice(0, n).map(([o, i]) => `<div class="obra"><img src="${esc(urlCommons(o, 330))}" alt="${esc(o.t)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:${esc(o.bg || '#0a090b')}">
+    <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<div class="linha">${o.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`).join('')}</div>` : ''}
+    ${o.bg ? `<div class="linha"><span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}</div>` : ''}
+    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ficha</button>${p?.texto && o.bg ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`).join('')}</div>
+  ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`;
+}
+
+/* abas do acervo: curado · ampliado · mundial */
+const _acervoAntigo = V.acervo;
+V.acervo = () => {
+  if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Acervo ampliado (${AMP.length ? AMP.length.toLocaleString('pt-BR') + ' obras' : '…'})</button>`);
+  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Acervo ampliado (${AMP.length.toLocaleString('pt-BR')} obras)</button><button data-act="abaAcervo" data-v="curado">Acervo curado (${OBRAS.length} obras com ficha)</button><button data-act="abaAcervo" data-v="mundo">Acervo mundial (centenas de milhares de obras)</button></div>` + vistaAmp();
+};
+/* artistas: atalho para as obras de cada um no acervo ampliado */
+const _artistasAntigo = V.artistas;
+V.artistas = () => _artistasAntigo().replace(/<button class="mini" data-act="arts" data-q="([^"]*)">Arts &amp; Culture<\/button><button class="mini sec" data-act="wiki"/g, (m, n) => {
+  const k = AMP.filter(o => esc(o.artista) === n).length;
+  return (k ? `<button class="mini pri" data-act="ampArtista" data-n="${n}">${k} obras no acervo</button>` : '') + m;
+});
+/* ficha curada: fundo medido na obra real */
+const _abrirFichaAntigo = abrirFicha;
+abrirFicha = function (i) {
+  _abrirFichaAntigo(i);
+  const o = OBRAS[i], c = CUR[o[0]];
+  if (c?.bg) { const dl = $('#ficha dl'); if (dl) dl.insertAdjacentHTML('beforeend', blocoFundo({ titulo: o[0], artista: o[1], bg: c.bg, pal: c.pal }, `data-cur="${i}"`)); }
+};
+/* o fundo da obra vai para o prompt */
+const _promptSlideAntigo = promptSlide;
+promptSlide = function (post, i) {
+  let s = _promptSlideAntigo(post, i);
+  s = s.replace(/This image belongs to the ongoing series "[^"]*": keep it recognisably consistent with the other images of this series \(same framing, ground, technique and gold details\)\./, serieLinha(post));
+  if (post.fundoObra?.bg && post.base !== 'col') s = s.replace(/Palette: /, `Background: the same background as in "${post.fundoObra.titulo}" by ${post.fundoObra.artista}, dominant background colour ${post.fundoObra.bg}.\nPalette: `);
+  return s;
+};
+
+function fundoDoBotao(b) {
+  if (b.dataset.amp != null) return fundoDe(AMP[+b.dataset.amp]);
+  const o = OBRAS[+b.dataset.cur], c = CUR[o[0]]; return { titulo: o[0], artista: o[1], bg: c.bg, pal: c.pal };
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const a = b.dataset.act, p = P();
+  if (a === 'abaAcervo' && b.dataset.v === 'ampliado') { abaAc = 'ampliado'; return render(); }
+  if (a === 'ampVer') return abrirAmp(+b.dataset.i);
+  if (a === 'ampMais') { ampPag++; return render(); }
+  if (a === 'ampArtista') { ampArt = b.dataset.n.replace(/&amp;/g, '&'); ampQ = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
+  if (a === 'ampInsp') { inspirarExt(p, { titulo: AMP[+b.dataset.i].t, artista: AMP[+b.dataset.i].artista, ano: AMP[+b.dataset.i].a }); return toast('Obra adicionada como inspiração do post'); }
+  if (a === 'ampUsar') { const o = AMP[+b.dataset.i]; try { await setImg(`img:${p.id}:0`, await baixarBlob(urlCommons(o, 1280))); inspirarExt(p, { titulo: o.t, artista: o.artista, ano: o.a }); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
+  if (a === 'usarFundo') { const fo = fundoDoBotao(b); usarFundo(p, fo); toast(`Fundo de "${fo.titulo}" aplicado ao post (${fo.bg})`); if (!$('#ficha')) render(); return; }
+  if (a === 'fundoSerie') {
+    if (!p.serie) return toast('Escolha primeiro uma série para o post no Ateliê');
+    const fo = fundoDoBotao(b); S.perfil.seriesCfg ||= {}; S.perfil.seriesCfg[p.serie] = { tipo: 'fundo', valor: '', fundo: fo }; usarFundo(p, fo);
+    return toast(`A série "${p.serie}" agora usa o fundo de "${fo.titulo}"`);
+  }
+  if (a === 'addSerie2') { const v = $('#novaSerie').value.trim(); if (v && !S.perfil.series.includes(v)) { S.perfil.series.push(v); S.perfil.seriesCfg ||= {}; const t = $('#novaSerieTipo').value; S.perfil.seriesCfg[v] = { tipo: t, valor: (valoresTipo(t) || [['']])[0][0] }; } save(); return render(); }
+  if (a === 'fixaSerie') {
+    if (!p.serie) return; S.perfil.seriesCfg ||= {}; const c = { ...cfgSerie(p.serie) };
+    c.trava = { base: p.base, toque: p.toque, pal: [...p.pal], corFundo: p.corFundo || '', mandala: p.mandala || '', recorte: p.recorte || '', fundoObra: p.fundoObra || null };
+    S.perfil.seriesCfg[p.serie] = c; save(); render(); return toast(`Estilo fixado: os próximos posts de "${p.serie}" nascem com esta identidade`);
+  }
+  if (a === 'destravaSerie') { const n = S.perfil.series[+b.dataset.i]; const c = { ...cfgSerie(n) }; delete c.trava; S.perfil.seriesCfg[n] = c; save(); return render(); }
+});
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.id === 'ampq') { ampQ = t.value; ampPag = 1; const pos = t.selectionStart; render().then(() => { const n = $('#ampq'); n.focus(); n.setSelectionRange(pos, pos); }); }
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.id === 'ampart') { ampArt = t.value; ampPag = 1; return render(); }
+  if (t.id === 'amptema') { ampTema = t.value; ampPag = 1; return render(); }
+  if (t.dataset.serieTipo != null) { const n = S.perfil.series[+t.dataset.serieTipo]; S.perfil.seriesCfg ||= {}; S.perfil.seriesCfg[n] = { tipo: t.value, valor: (valoresTipo(t.value) || [['']])[0][0] }; save(); return render(); }
+  if (t.dataset.serieValor != null) { const n = S.perfil.series[+t.dataset.serieValor]; S.perfil.seriesCfg ||= {}; S.perfil.seriesCfg[n] = { ...cfgSerie(n), valor: t.value }; save(); return render(); }
+});

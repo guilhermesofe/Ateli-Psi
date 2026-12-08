@@ -169,3 +169,23 @@ h1{font-size:44px;font-weight:500}
 .inicio .destaque{grid-row:auto;align-self:start}
 .inicio>section:nth-child(3){grid-column:1}
 @media(min-width:1101px){.inicio{grid-template-areas:"a b" "a c"}.inicio .destaque{grid-area:a}.inicio>section:nth-child(2){grid-area:b}.inicio>section:nth-child(3){grid-area:c}}
+
+/* séries e fundos de obra */
+.bolinha{display:inline-block;width:18px;height:18px;border-radius:50%;border:1px solid rgba(237,231,218,.35);vertical-align:middle;flex:none}
+.bolinha.g{width:30px;height:30px}
+.serieslist{display:grid;gap:8px;margin-top:10px}
+.serieitem{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border:1px solid rgba(237,231,218,.08);border-radius:10px;background:rgba(255,255,255,.02)}
+.serieitem b{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;min-width:180px}
+
+/* Jung */
+.trecho{border:1px solid rgba(237,231,218,.1);border-radius:10px;padding:12px 14px;margin:10px 0;background:rgba(255,255,255,.02)}
+.trecho blockquote,.paginaj{font-family:'EB Garamond',serif;font-size:17px;line-height:1.55;margin:8px 0;padding-left:12px;border-left:2px solid var(--ouro);white-space:pre-wrap}
+.paginaj{max-height:62vh;overflow:auto;border:0;padding:0}
+mark{background:rgba(200,164,93,.35);color:inherit;border-radius:3px;padding:0 2px}
+.jungbox{margin-top:12px;border:1px solid rgba(200,164,93,.25);border-radius:10px;padding:10px 14px;background:rgba(200,164,93,.04)}
+.jungbox summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--ouro)}
+.macro{border:1px solid rgba(200,164,93,.25);border-radius:10px;padding:12px 14px;margin:12px 0;background:rgba(200,164,93,.04)}
+.macro h3{margin:0 0 8px}
+.barra{display:grid;grid-template-columns:minmax(160px,40%) 1fr;gap:10px;align-items:center;font-size:13px;margin:4px 0}
+.barra i{display:block;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--ouro),var(--verm))}
+.pp{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:8px 0 4px;padding-top:8px;border-top:1px dashed rgba(237,231,218,.12)}

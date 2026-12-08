@@ -38,6 +38,49 @@ fn abrir_pasta(app: AppHandle) -> Result<(), String> {
     Ok(())
 }
 
+/// Biblioteca: Documentos\Ateliê Psi\Biblioteca (livros em PDF/EPUB/TXT do próprio usuário)
+fn pasta_biblioteca(app: &AppHandle) -> Result<PathBuf, String> {
+    let dir = pasta_base(app)?.join("Biblioteca");
+    std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
+    Ok(dir)
+}
+
+#[derive(serde::Serialize)]
+struct ArquivoLivro { nome: String, tamanho: u64, modificado: u64 }
+
+#[tauri::command]
+fn listar_biblioteca(app: AppHandle) -> Result<Vec<ArquivoLivro>, String> {
+    let dir = pasta_biblioteca(&app)?;
+    let mut v = Vec::new();
+    for e in std::fs::read_dir(&dir).map_err(|e| e.to_string())?.flatten() {
+        let nome = e.file_name().to_string_lossy().to_string();
+        let ext = nome.rsplit('.').next().unwrap_or("").to_lowercase();
+        if !["pdf", "epub", "txt"].contains(&ext.as_str()) { continue; }
+        if let Ok(m) = e.metadata() {
+            if !m.is_file() { continue; }
+            let modificado = m.modified().ok().and_then(|t| t.duration_since(SystemTime::UNIX_EPOCH).ok()).map(|d| d.as_secs()).unwrap_or(0);
+            v.push(ArquivoLivro { nome, tamanho: m.len(), modificado });
+        }
+    }
+    v.sort_by(|a, b| a.nome.cmp(&b.nome));
+    Ok(v)
+}
+
+#[tauri::command]
+fn ler_biblioteca(app: AppHandle, nome: String) -> Result<String, String> {
+    if nome.contains('/') || nome.contains('\\') || nome.contains("..") { return Err("nome inválido".into()); }
+    let bytes = std::fs::read(pasta_biblioteca(&app)?.join(&nome)).map_err(|e| e.to_string())?;
+    Ok(STANDARD.encode(bytes))
+}
+
+#[tauri::command]
+fn abrir_biblioteca(app: AppHandle) -> Result<(), String> {
+    let dir = pasta_biblioteca(&app)?;
+    let programa = if cfg!(target_os = "windows") { "explorer" } else if cfg!(target_os = "macos") { "open" } else { "xdg-open" };
+    std::process::Command::new(programa).arg(&dir).spawn().map_err(|e| e.to_string())?;
+    Ok(())
+}
+
 /// Abre (ou reaproveita) uma janela interna com um site: Gemini, Instagram, Arts & Culture...
 #[tauri::command]
 async fn abrir_janela(app: AppHandle, rotulo: String, url: String, titulo: String, lado_a_lado: Option<bool>) -> Result<(), String> {
@@ -149,7 +192,7 @@ fn ultima_imagem_baixada(app: AppHandle) -> Result<String, String> {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada])
+        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Ateliê Psi");
 }

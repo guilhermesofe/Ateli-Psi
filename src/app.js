@@ -61,7 +61,7 @@ const b64txt = s => { const b = new TextEncoder().encode(s); let r = ''; for (le
 const PERFIL0 = {
   nome: 'Arthur Rinco Fagundes', usuario: '', crp: '04/87503', cidade: 'On-line e presencial em Juiz de Fora (MG)', modalidade: 'On-line e presencial',
   bio: 'Psicologia analítica (Jung)\nIndividual, casal e família\nArte, símbolos e o sentido da vida',
-  fonte: 'Cormorant Garamond', dias: [2, 5], hora: '19:00', cta: CTAS[0], series: [...SERIES0], geminiKey: '', modeloImg: 'gemini-2.5-flash-image', modeloTxt: 'gemini-2.5-flash',
+  fonte: 'Cormorant Garamond', dias: [2, 5], hora: '19:00', cta: CTAS[0], series: [...SERIES0], seriesCfg: {}, geminiKey: '', modeloImg: 'gemini-2.5-flash-image', modeloTxt: 'gemini-2.5-flash',
   ancora: 'Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop with a bold off-center composition, one clear focal subject, cinematic depth.'
 };
 let S = { perfil: { ...PERFIL0 }, posts: [], atual: null };
@@ -110,11 +110,8 @@ const MOOD = { sombra: 'mysterious, confrontational, nocturnal', persona: 'theat
 const CLASS = ['ren', 'bar', 'rom'];
 
 function analisar(txt) {
-  const n = ' ' + norm(txt) + ' ';
-  let temas = Object.entries(TEMAS).map(([k, t]) => {
-    let sc = 0; for (const w of t.kw) { const ww = norm(w); let i = n.indexOf(ww); while (i >= 0) { sc++; i = n.indexOf(ww, i + 1); } }
-    return { k, sc };
-  }).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc);
+  const n = normT(txt);
+  let temas = Object.keys(TEMAS).map(k => ({ k, sc: pontuaTema(n, k) })).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc);
   if (!temas.length) temas = [{ k: 'autoconhecimento', sc: 1 }, { k: 'alma', sc: 1 }];
   const top = temas.slice(0, 4);
   const ms = {}; for (const m in MOVS) ms[m] = 0;
@@ -405,7 +402,8 @@ V.atelie = () => {
       <section class="pan">
         <div class="passo"><i>i.</i><h2>O texto</h2></div>
         <div class="seg" style="margin-bottom:10px">${['carrossel', 'unico'].map(f => `<button data-act="formato" data-v="${f}" class="${p.formato === f ? 'on' : ''}">${f === 'unico' ? 'Post único' : 'Carrossel'}</button>`).join('')}</div>
-        <div class="linha" style="margin-bottom:10px"><label for="serie" style="margin:0">Série</label><select id="serie" style="width:auto;flex:1"><option value="">Post avulso</option>${S.perfil.series.map(x => `<option ${p.serie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
+        <div class="linha" style="margin-bottom:10px"><label for="serie" style="margin:0">Série</label><select id="serie" style="width:auto;flex:1"><option value="">Post avulso</option>${S.perfil.series.map(x => `<option ${p.serie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>${p.serie && p.texto ? `<button class="mini sec" data-act="fixaSerie" title="Os próximos posts desta série nascem com o mesmo estilo, paleta e fundo">Fixar estilo na série</button>` : ''}</div>
+        ${p.serie ? `<p class="peq mut" style="margin:-4px 0 10px">Série de ${esc(SERIE_TIPOS[cfgSerie(p.serie).tipo][0].toLowerCase())}${nomeValor(cfgSerie(p.serie)) ? ': ' + esc(nomeValor(cfgSerie(p.serie))) : ''}${p.fundoObra ? ` · fundo de “${esc(p.fundoObra.titulo)}”` : ''}</p>` : ''}
         <textarea id="texto" rows="9" spellcheck="true" lang="pt-BR" placeholder="Escreva aqui a reflexão, a poesia ou a frase...">${esc(p.texto)}</textarea>
         <div class="linha" style="margin-top:10px"><button class="pri" data-act="analisar">Analisar e criar</button><button data-act="corrigir">Corrigir português</button>${S.perfil.geminiKey ? '<button data-act="ideias">Ideias do Gemini</button>' : ''}<span class="mut peq" id="cont">${p.texto.length} caracteres</span></div>
         <div class="corr" id="corr"></div>
@@ -518,8 +516,8 @@ V.agenda = () => {
 
 let fA = { q: '', m: '', t: '' };
 V.acervo = () => {
-  const q = norm(fA.q);
-  const l = OBRAS.map((o, i) => [o, i]).filter(([o]) => (!fA.m || o[3] === fA.m) && (!fA.t || o[4].split(' ').includes(fA.t)) && (!q || norm(o[0] + ' ' + o[1] + ' ' + o[4] + ' ' + (FICHAS[o[0]] || []).join(' ')).includes(q)));
+  const q = norm(fA.q), xq = q ? expandeBusca(fA.q) : null;
+  const l = OBRAS.map((o, i) => [o, i]).filter(([o]) => (!fA.m || o[3] === fA.m) && (!fA.t || o[4].split(' ').includes(fA.t)) && (!q || norm(o[0] + ' ' + o[1] + ' ' + o[4] + ' ' + (FICHAS[o[0]] || []).join(' ')).includes(q) || o[4].split(' ').some(k => xq.temas.includes(k))));
   const p = P();
   return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras em domínio público, classificadas por movimento e tema junguiano. Abra no Google Arts &amp; Culture para ver em alta resolução.</p></div></div>
   <div class="filtros"><input id="fq" placeholder="Buscar obra, artista ou tema..." value="${esc(fA.q)}">
@@ -532,7 +530,8 @@ V.acervo = () => {
 let fS = '';
 V.simbolos = () => {
   const q = norm(fS); const p = P();
-  const l = SIMBOLOS.filter(s => !q || norm(s.join(' ')).includes(q));
+  const xq = q ? expandeBusca(fS) : null;
+  const l = SIMBOLOS.filter(s => !q || norm(s.join(' ')).includes(q) || s[2].split(' ').some(k => xq.temas.includes(k)));
   return `<div class="topo"><div><h1>Símbolos</h1><p>Dicionário de imagens simbólicas na leitura junguiana. Use para enriquecer a cena de um slide.</p></div></div>
   <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fs" placeholder="Buscar símbolo ou tema..." value="${esc(fS)}"></div>
   <div class="simbs">${l.map(s => `<div class="obra"><b>${esc(s[1])}</b><p class="peq">${esc(s[3])}</p><div class="linha">${s[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><p class="peq mut"><i>${esc(s[4])}</i></p>
@@ -557,9 +556,7 @@ V.perfil = () => {
     <label>Dias</label><div class="linha">${nomes.map((n, i) => `<button class="mini ${pf.dias.includes(i) ? 'pri' : ''}" data-act="dia" data-i="${i}">${n}</button>`).join('')}</div>
     <label for="pf_hora">Horário</label><input type="time" id="pf_hora" data-pf="hora" value="${esc(pf.hora)}" style="width:auto">
   </section>
-  <section class="pan"><h2>Séries</h2><p class="peq mut">Séries dão unidade a posts que conversam entre si (ex.: uma sequência de mandalas).</p>
-    <div class="linha" style="margin-top:8px">${pf.series.map((x, i) => `<span class="chip">${esc(x)} <button class="mini sec" style="min-height:24px;padding:0 6px" data-act="rmSerie" data-i="${i}" aria-label="Remover">×</button></span>`).join('')}</div>
-    <div class="linha" style="margin-top:8px"><input id="novaSerie" placeholder="Nova série..." style="flex:1;width:auto"><button data-act="addSerie">Adicionar</button></div></section>
+  ${painelSeries()}
   <section class="pan"><h2>Sites integrados</h2><p class="peq mut">Gemini, Instagram e Arts &amp; Culture abrem em janelas internas, lado a lado com o app. Faça login uma vez em cada um pelo próprio programa: o login fica salvo para as próximas vezes.</p>
     <div class="linha" style="margin-top:10px"><button data-abrir="gemini">Entrar no Gemini</button><button data-abrir="insta">Entrar no Instagram</button><button data-abrir="arts">Abrir Arts &amp; Culture</button></div></section>
   <section class="pan"><h2>Integração com o Gemini</h2><p class="peq mut">Opcional. Com uma chave de API (grátis no Google AI Studio), o app gera as imagens e ideias aqui dentro. Sem chave, use o botão "Abrir Gemini" e cole os prompts.</p>
@@ -864,7 +861,7 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', async e => {
   const t = e.target; const p = P();
-  if (t.id === 'serie') { p.serie = t.value; if (/mandala/i.test(t.value) && p.texto) { p.base = 'man'; p.mandala ||= 'flor'; p.pal = palDe('man', p.toque); } save(); return render(); }
+  if (t.id === 'serie') { p.serie = t.value; aplicarSerie(p); if (p.texto) { p.slides = gerarSlides(p); p.legenda = gerarLegenda(p); } save(); return render(); }
   if (t.id === 'corLivre') { p.corFundo = t.value; save(); return render(); }
   if (t.id === 'mfonte') { mundoFonte = t.value; return; }
   if (t.id === 'fSerie') { fSerie = t.value; return render(); }

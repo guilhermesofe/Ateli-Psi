@@ -437,7 +437,7 @@ window.MANDALAS = [
 ];
 
 /* Séries sugeridas */
-window.SERIES0 = ['Mandalas da psique', 'Arquétipos', 'Emoções no dia a dia', 'Obras que falam de nós', 'Sonhos e símbolos'];
+window.SERIES0 = ['Mandalas da psique', 'Arquétipos', 'Emoções no dia a dia', 'Obras que falam de nós', 'Sonhos e símbolos', 'A sombra em Goya', 'Luz e trevas (Barroco)', 'Vínculos: casal e família', 'Fragmentos em cor', 'Envelhecer com sentido'];
 
 /* ---------- direção "Colagem em cor sólida" ---------- */
 MOVS.col = { n: 'Colagem · cor sólida', d: 'Fundo de cor chapada com recortes de obras clássicas', artistas: 'colagem editorial contemporânea com fragmentos de obras em domínio público',
