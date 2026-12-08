@@ -1,0 +1,807 @@
+{
+/* ============ utilidades ============ */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const parseD = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const fmtD = s => s ? parseD(s).toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit', month: '2-digit' }) : '';
+const hexA = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+const seedOf = s => { let h = 7; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 2147483647; return h || 1; };
+const slug = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'post';
+let tt;
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2600); };
+const copiar = async txt => { try { await navigator.clipboard.writeText(txt); toast('Copiado'); } catch (e) { toast('Não foi possível copiar'); } };
+const SIMB = Object.fromEntries(SIMBOLOS.map(s => [s[0], s]));
+
+/* ============ armazenamento (IndexedDB, com memória de reserva) ============ */
+let db = null;
+const mem = new Map();
+const idbOpen = () => new Promise(res => { try { const r = indexedDB.open('ateliepsi', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } });
+const kvGet = k => new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } });
+const kvSet = (k, v) => new Promise(res => { mem.set(k, v); if (!db) return res(); try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(); tx.onerror = () => res(); } catch (e) { res(); } });
+const kvKeys = () => new Promise(res => { if (!db) return res([...mem.keys()]); const q = db.transaction('kv').objectStore('kv').getAllKeys(); q.onsuccess = () => res(q.result); q.onerror = () => res([]); });
+const IMG = new Map();
+async function getImg(key) {
+  if (IMG.has(key)) return IMG.get(key);
+  const url = await kvGet(key);
+  if (!url) { IMG.set(key, null); return null; }
+  const im = new Image(); im.src = url;
+  try { await im.decode(); } catch (e) { IMG.set(key, null); return null; }
+  IMG.set(key, im); return im;
+}
+async function setImg(key, file) {
+  const url = await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(file); });
+  const im = new Image(); im.src = url; await im.decode();
+  const k = Math.min(1, 2160 / Math.max(im.width, im.height));
+  const c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+  c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+  const out = c.toDataURL('image/jpeg', .92);
+  await kvSet(key, out); IMG.delete(key);
+}
+
+/* ============ ponte com o Tauri (janelas internas e arquivos) ============ */
+const T = window.__TAURI__;
+const inv = (c, a) => T.core.invoke(c, a);
+const URLS = { gemini: ['gemini', 'https://gemini.google.com/app', 'Gemini'], insta: ['instagram', 'https://www.instagram.com/', 'Instagram'], arts: ['arts', 'https://artsandculture.google.com/?hl=pt-BR', 'Google Arts & Culture'] };
+async function abrir(rotulo, url, titulo) {
+  if (T) { try { await inv('abrir_janela', { rotulo, url, titulo }); return; } catch (e) { toast('Erro ao abrir janela: ' + e); } }
+  window.open(url, '_blank');
+}
+const artsBusca = q => `https://artsandculture.google.com/search?q=${encodeURIComponent(q)}&hl=pt-BR`;
+async function salvar(pasta, nome, base64) {
+  if (T) return inv('salvar_arquivo', { pasta, nome, base64 });
+  const a = document.createElement('a'); a.href = 'data:application/octet-stream;base64,' + base64; a.download = nome; a.click(); return nome;
+}
+const b64txt = s => { const b = new TextEncoder().encode(s); let r = ''; for (let i = 0; i < b.length; i += 8192) r += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(r); };
+
+/* ============ estado ============ */
+const PERFIL0 = {
+  nome: 'Arthur Rinco Fagundes', usuario: '', crp: '04/87503', cidade: 'On-line e presencial em Juiz de Fora (MG)', modalidade: 'On-line e presencial',
+  bio: 'Psicologia analítica (Jung)\nIndividual, casal e família\nArte, símbolos e o sentido da vida',
+  fonte: 'Cormorant Garamond', dias: [2, 5], hora: '19:00', cta: CTAS[0], series: [...SERIES0], geminiKey: '', modeloImg: 'gemini-2.5-flash-image', modeloTxt: 'gemini-2.5-flash',
+  ancora: 'Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop with a bold off-center composition, one clear focal subject, cinematic depth.'
+};
+let S = { perfil: { ...PERFIL0 }, posts: [], atual: null };
+let tSave;
+const save = () => { clearTimeout(tSave); tSave = setTimeout(() => kvSet('state', JSON.stringify(S)), 350); };
+const P = () => S.posts.find(p => p.id === S.atual) || S.posts[0];
+
+/* ============ pintura-gesto (prévia quando ainda não há imagem do Gemini) ============ */
+function pintar(ctx, w, h, pal, seed) {
+  let s = seed % 2147483646 + 1; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  const g = ctx.createLinearGradient(0, 0, w, h); g.addColorStop(0, pal[0]); g.addColorStop(1, pal[1]);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+  for (let i = 0; i < 240; i++) {
+    ctx.globalAlpha = .05 + r() * .22; ctx.fillStyle = pal[1 + Math.floor(r() * (pal.length - 1))];
+    ctx.beginPath(); ctx.ellipse(r() * w, r() * h, w * (.04 + r() * .22), h * (.008 + r() * .05), r() * Math.PI, 0, 7); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  const l = ctx.createRadialGradient(w * .3, h * .25, 0, w * .3, h * .25, w * .8); l.addColorStop(0, hexA(pal[3] || pal[2], .4)); l.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = l; ctx.fillRect(0, 0, w, h);
+  const v = ctx.createRadialGradient(w / 2, h / 2, w * .3, w / 2, h / 2, w * .95); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.6)');
+  ctx.fillStyle = v; ctx.fillRect(0, 0, w, h);
+}
+const palDe = (b, t) => [...MOVS[b].pal.slice(0, 3), ...MOVS[t || b].pal.slice(2, 4)];
+
+/* ============ motor de análise (offline) ============ */
+const MOOD = { sombra: 'mysterious, confrontational, nocturnal', persona: 'theatrical, ambiguous, quietly revealing', anima: 'graceful, luminous, mythic', self: 'sacred, harmonious, centered', individuacao: 'solitary, resolute, expansive', inconsciente: 'deep, liquid, enigmatic', sonho: 'uncanny, dreamlike, nocturnal', arquetipo: 'mythic, monumental', complexo: 'claustrophobic, repetitive, tense', mae: 'ancestral, tender and terrible', crianca: 'tender, luminous, nostalgic', morte: 'elegiac, solemn, still', transformacao: 'alchemical, emergent, glowing', amor: 'warm, intimate, luminous', desejo: 'sensual, lush, secretive', angustia: 'anxious, vertiginous, raw', solidao: 'melancholic, vast, quiet', raiva: 'violent, fiery, charged', verdade: 'revelatory, piercing light, awe', autoconhecimento: 'introspective, contemplative, quiet', narcisismo: 'hypnotic, reflective, still', inercia: 'shimmering, iridescent, on the verge of movement', alma: 'transcendent, numinous, serene', instinto: 'wild, earthy, primal', culpa: 'penitent, heavy, candlelit', hipocrisia: 'tense, two-faced, theatrical', tempo: 'nostalgic, eroding, suspended', liberdade: 'open, windswept, hopeful', conflito: 'fractured, tense, dual', cura: 'gentle, safe, warmly lit', criatividade: 'inspired, vibrant' };
+const CLASS = ['ren', 'bar', 'rom'];
+
+function analisar(txt) {
+  const n = ' ' + norm(txt) + ' ';
+  let temas = Object.entries(TEMAS).map(([k, t]) => {
+    let sc = 0; for (const w of t.kw) { const ww = norm(w); let i = n.indexOf(ww); while (i >= 0) { sc++; i = n.indexOf(ww, i + 1); } }
+    return { k, sc };
+  }).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc);
+  if (!temas.length) temas = [{ k: 'autoconhecimento', sc: 1 }, { k: 'alma', sc: 1 }];
+  const top = temas.slice(0, 4);
+  const ms = {}; for (const m in MOVS) ms[m] = 0;
+  top.forEach((t, i) => { const w = t.sc * (1 - i * .15); for (const [m, v] of Object.entries(TEMAS[t.k].mov)) ms[m] += v * w; });
+  ms.ren += .8; ms.bar += .6; // preferência declarada: base renascentista / Caravaggio
+  const movs = Object.keys(ms).filter(m => m !== 'man').sort((a, b) => ms[b] - ms[a]);
+  const bA = movs.find(m => CLASS.includes(m));
+  const tA = movs.find(m => m !== bA);
+  const bB = movs.find(m => CLASS.includes(m) && m !== bA);
+  const tB = movs.find(m => m !== bB && m !== tA && m !== bA) || tA;
+  const bC = movs.find(m => !CLASS.includes(m) && m !== tA) || 'imp';
+  const dirs = [
+    { base: bA, toque: tA, por: 'Maior afinidade com os temas do texto' },
+    { base: bB, toque: tB, por: 'Alternativa clássica, outro clima' },
+    { base: bC, toque: bA, por: 'Mais ousada: o moderno lidera' },
+    { base: 'man', toque: bA, por: ms.man >= 3 ? 'Recomendada: o texto fala de totalidade e centro' : 'Mandala, para variar o feed ou compor uma série' }
+  ];
+  return { temas: top, ms, dirs };
+}
+function sugerirObras(temas, base, toque, n = 8) {
+  const tk = temas.map(t => t.k || t);
+  return OBRAS.map((o, i) => {
+    const ot = o[4].split(' '); let s = 0;
+    tk.forEach((k, j) => { if (ot.includes(k)) s += 4 - j; });
+    if (o[3] === base) s += 1.5; if (o[3] === toque) s += 1;
+    if (/Caravaggio|Monet|Botticelli|Goya|Bosch|Renoir|Dalí/.test(o[1])) s += .6;
+    return { i, s };
+  }).filter(x => x.s > 1.5).sort((a, b) => b.s - a.s).slice(0, n).map(x => x.i);
+}
+function trechos(txt) {
+  const base = txt.replace(/\s+/g, ' ').trim().split(/(?<=[.!?;])\s+/).filter(Boolean);
+  const out = [];
+  for (const c of base) {
+    if (c.length <= 130) { out.push(c); continue; }
+    const p = c.split(/\s+(?=(?:pois|porque|mas|portanto|assim como|ou todos|enquanto|e sim)\s)/i);
+    for (const q of p) {
+      if (q.length <= 160) { out.push(q); continue; }
+      const m = q.indexOf(',', Math.floor(q.length / 2) - 30);
+      if (m > 0) out.push(q.slice(0, m + 1), q.slice(m + 1).trim()); else out.push(q);
+    }
+  }
+  return out;
+}
+const LAY = (pos = 'base', tam = 64) => ({ pos, tam, alin: 'center', cor: 'auto', veu: true, ital: false });
+function gerarSlides(post) {
+  const t = post.texto.trim(); const tr = trechos(t);
+  const k0 = post.temas[0]; const T0 = TEMAS[k0];
+  const simbs = [...new Set(post.temas.flatMap(k => TEMAS[k].simb))].filter(s => SIMB[s]);
+  const cenas = post.temas.flatMap(k => TEMAS[k].cenas);
+  const curto = t.length <= 170;
+  const impacto = curto ? t : (tr[0].length <= 170 ? tr[0] : tr[0].split(' ').slice(0, 14).join(' ') + '…');
+  const sl = [{ tipo: 'Impacto', texto: impacto, cena: cenas[0], simb: simbs[0] || '', layout: LAY('base', curto ? 62 : 70) }];
+  if (post.formato === 'unico') return sl;
+  (curto ? [] : tr.slice(1)).slice(0, 3).forEach((x, i) => sl.push({ tipo: 'Destaque', texto: x, cena: 'same world, a closer detail: ' + (cenas[i + 1] || cenas[0]), simb: simbs[i + 1] || '', layout: LAY(i % 2 ? 'topo' : 'base', 56) }));
+  const dia = COTIDIANO[k0];
+  if (dia) sl.push({ tipo: 'No dia a dia', texto: dia[0], cena: 'same painterly style and palette, but an ordinary contemporary moment: a person at a kitchen table, on a bus by the window or at a desk at dusk, quietly echoing the theme', simb: '', layout: LAY('topo', 54) });
+  const sy = SIMB[simbs[0]];
+  if (sy && post.base !== 'man') sl.push({ tipo: 'Leitura simbólica', texto: `${sy[1]}: ${sy[3]}`, cena: 'same world, close-up still life: ' + sy[4], simb: sy[0], layout: LAY('centro', 50) });
+  sl.push({ tipo: 'Pergunta', texto: T0.perg[0], cena: 'same world, wider and quieter view, mostly empty space: ' + (cenas[2] || cenas[0]), simb: '', layout: LAY('centro', 64) });
+  sl.push({ tipo: 'Convite', texto: 'Psicoterapia junguiana para adultos.\nInformações no link da bio.', cena: 'same world, a calm closing image: a doorway or window spilling warm light into the dark', simb: 'porta', layout: { ...LAY('base', 46), ital: true } });
+  return sl.slice(0, 8);
+}
+function gerarTags(post) {
+  const t = [...HASHTAGS_BASE.slice(0, 5), ...post.temas.flatMap(k => TEMAS[k].tags)];
+  return [...new Set(t)].slice(0, 9).join(' ');
+}
+function assinatura() { const p = S.perfil; return (p.nome || 'Seu nome') + ' · Psicólogo' + (p.crp ? ' · CRP ' + p.crp : ''); }
+function gerarLegenda(post) {
+  const ob = post.obras.map(i => OBRAS[i]).filter(Boolean);
+  const imp = post.slides[0]?.texto || '';
+  const partes = [];
+  const dia = post.slides.find(x => x.tipo === 'No dia a dia');
+  if (imp && imp !== post.texto.trim()) partes.push(imp);
+  partes.push(post.texto.trim());
+  if (dia) partes.push(dia.texto);
+  partes.push(TEMAS[post.temas[0]].perg[0]);
+  partes.push(S.perfil.cta || CTAS[0]);
+  const cred = [...ob.map(o => `"${o[0]}", de ${o[1]} (${o[2]})`), ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${e.ano ? ' (' + e.ano + ')' : ''}`)];
+  if (cred.length) partes.push('Arte: imagem criada com IA, inspirada em ' + cred.join('; ') + '.');
+  partes.push('— ' + assinatura());
+  partes.push(post.hashtags);
+  return partes.join('\n\n');
+}
+function promptSlide(post, i) {
+  const B = MOVS[post.base], Tq = MOVS[post.toque], sl = post.slides[i], n = post.slides.length, sy = SIMB[sl.simb];
+  const ob = post.obras.map(j => OBRAS[j]).filter(Boolean)[0];
+  const area = { topo: 'Leave the upper third calm, dark and uncluttered for overlaid typography.', centro: 'Keep a calm, softly lit band across the middle, free of detail, for overlaid typography.', base: 'Leave the lower third calm and uncluttered for overlaid typography.' }[sl.layout.pos];
+  return [
+    `${B.en}${post.toque && post.toque !== post.base ? `, with subtle touches of ${Tq.t}` : ''}.`,
+    post.base === 'man' ? `Mandala design: ${(MANDALAS.find(m => m[0] === post.mandala) || MANDALAS[0])[2]}. Symbolic content woven into the mandala: ${sl.cena}${sy ? '; ' + sy[4] : ''}. The circle is centred and fills about 75% of the width.` : `Scene: ${sl.cena}.`,
+    sy && post.base !== 'man' ? `Symbolic element: ${sy[4]}.` : '',
+    post.serie ? `This image belongs to the ongoing series "${post.serie}": keep it recognisably consistent with the other images of this series (same framing, ground, technique and gold details).` : '',
+    `Mood: ${post.temas.slice(0, 2).map(k => MOOD[k]).join('; ')}.`,
+    !ob && i === 0 && post.obrasExt?.length ? `Compositional homage to "${post.obrasExt[0].titulo}" by ${post.obrasExt[0].artista}: reinterpret its spirit freely, do not copy it.` : '',
+    ob && i === 0 ? `Compositional homage to "${OBRAS[post.obras[0]][5]}" by ${ob[1]} (${ob[2]}): reinterpret its spirit freely, do not copy it.` : '',
+    `Palette: ${post.pal.join(', ')}.`,
+    S.perfil.ancora,
+    n > 1 ? `This is image ${i + 1} of a ${n}-image Instagram carousel series: keep exactly the same palette, lighting, brushwork and visual world as the other images.` : '',
+    area,
+    'Vertical format, aspect ratio 4:5 (1080x1350 px).',
+    'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'
+  ].filter(Boolean).join('\n');
+}
+function promptSerie(post) {
+  return `${post.serie ? `Series: "${post.serie}". ` : ''}I am creating a cohesive Instagram carousel of ${post.slides.length} paintings for a Jungian psychologist. Style: ${MOVS[post.base].en}${post.toque !== post.base ? `, with subtle touches of ${MOVS[post.toque].t}` : ''}. Palette: ${post.pal.join(', ')}. ${S.perfil.ancora}\nI will send one prompt per image. Keep the same visual world, palette, lighting and brushwork in all of them. Never add text, letters or signatures. Format 4:5 vertical. Reply only with the image each time.`;
+}
+function promptFormato(post, f) {
+  const s0 = post.slides[0];
+  const base = `${MOVS[post.base].en}${post.toque !== post.base ? `, with subtle touches of ${MOVS[post.toque].t}` : ''}.\nScene: ${s0.cena}.\nPalette: ${post.pal.join(', ')}.\n${S.perfil.ancora}`;
+  return f === 'story'
+    ? `${base}\nSame visual world as the carousel, recomposed for an Instagram Story. Leave the central area dark and calm, where a post sticker will be placed, and the top fifth calm for a short title.\nVertical format, aspect ratio 9:16 (1080x1920 px).\nAbsolutely no text, letters, words, signatures or watermarks.`
+    : `${base}\nReels cover: keep the main subject and all important detail inside the central 3:4 area, because the profile grid crops the sides and top. Strong single focal point.\nVertical format, aspect ratio 9:16 (1080x1920 px).\nAbsolutely no text, letters, words, signatures or watermarks.`;
+}
+function montar(post) {
+  const a = analisar(post.texto);
+  post.temas = a.temas.map(t => t.k); post.dirs = a.dirs; post.dirSel = 0;
+  post.base = a.dirs[0].base; post.toque = a.dirs[0].toque; post.pal = palDe(post.base, post.toque);
+  post.obras = sugerirObras(post.temas, post.base, post.toque, 1);
+  post.slides = gerarSlides(post);
+  post.story = { texto: '', layout: { ...LAY('topo', 66), ital: true } };
+  post.reels = { texto: post.slides[0].texto, layout: LAY('centro', 72) };
+  post.hashtags = gerarTags(post); post.legenda = gerarLegenda(post);
+}
+function novoPost(texto = '', exemplo = false) {
+  const p = { id: uid(), criado: Date.now(), texto, formato: 'carrossel', data: '', status: 'rascunho', notas: '', exemplo };
+  if (texto) montar(p); else Object.assign(p, { temas: [], dirs: [], slides: [], obras: [], pal: MOVS.ren.pal, base: 'ren', toque: 'bar', legenda: '', hashtags: '', story: { texto: '', layout: LAY('topo') }, reels: { texto: '', layout: LAY('centro') } });
+  return p;
+}
+function alertas(post) {
+  const out = []; const tudo = norm([post.texto, post.legenda, ...post.slides.map(s => s.texto)].join(' '));
+  for (const [w, m] of ALERTAS_CFP) if (tudo.includes(norm(w))) out.push(['al', m]);
+  if (!S.perfil.crp) out.push(['al', 'Preencha seu CRP em Perfil: a publicidade do psicólogo deve trazer nome e número de registro.']);
+  if (!out.length) out.push(['ok', 'Nada de sensível encontrado. Confira sempre: sem promessa de resultado, sem preço, sem expor pacientes (Código de Ética, art. 20).']);
+  return [...new Map(out.map(x => [x[1], x])).values()];
+}
+function dicas(post) {
+  const d = [];
+  if (post.legenda.length > 2200) d.push(['al', `Legenda com ${post.legenda.length} caracteres: o limite do Instagram é 2.200.`]);
+  post.slides.forEach((s, i) => { if (s.texto.length > 220) d.push(['al', `O slide ${i + 1} tem ${s.texto.length} caracteres. Na arte, tente ficar abaixo de 200.`]); });
+  if (post.formato === 'unico' && post.texto.length > 170) d.push(['', 'O texto é longo para post único: o carrossel valoriza mais a leitura.']);
+  if (post.formato === 'carrossel' && post.slides.length < 3) d.push(['', 'Carrosséis de 3 a 7 imagens costumam reter mais a atenção.']);
+  const nt = post.hashtags.split(/\s+/).filter(Boolean).length;
+  if (nt > 5) d.push(['', `Você tem ${nt} hashtags. Hoje o Instagram valoriza de 3 a 5, bem específicas.`]);
+  d.push(['', 'No Gemini, envie primeiro o "prompt de abertura da série" e gere todas as imagens na mesma conversa: isso mantém a coerência visual.']);
+  if (!post.data) d.push(['', 'Este post ainda não tem data. Na Agenda, encaixe-o no próximo horário livre.']);
+  return d;
+}
+
+/* ============ desenho da arte final ============ */
+const FMT = { slide: [1080, 1350], story: [1080, 1920], reels: [1080, 1920] };
+const slotInfo = (post, slot) => slot === 'story' ? post.story : slot === 'reels' ? post.reels : post.slides[slot];
+function quebrar(ctx, txt, max) {
+  const out = [];
+  for (const par of String(txt).split('\n')) {
+    let l = '';
+    for (const w of par.split(' ')) { const t = l ? l + ' ' + w : w; if (ctx.measureText(t).width > max && l) { out.push(l); l = w; } else l = t; }
+    out.push(l);
+  }
+  return out;
+}
+async function desenhar(cv, post, slot, escala = 1, guia = false) {
+  const [W0, H0] = FMT[typeof slot === 'number' ? 'slide' : slot]; const W = Math.round(W0 * escala), H = Math.round(H0 * escala);
+  cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
+  let img = await getImg(`img:${post.id}:${slot}`);
+  if (!img && typeof slot !== 'number') img = await getImg(`img:${post.id}:0`);
+  if (img) { const k = Math.max(W / img.width, H / img.height); ctx.drawImage(img, (W - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k); }
+  else pintar(ctx, W, H, post.pal, seedOf(post.id + slot));
+  const si = slotInfo(post, slot); if (!si) return;
+  const txt = slot === 'story' ? (si.texto || post.slides[0]?.texto || '') : si.texto;
+  const L = si.layout; if (!txt) return guiaReels();
+  const fs = L.tam * W / 1080; const fonte = S.perfil.fonte;
+  try { await document.fonts.load(`${L.ital ? 'italic ' : ''}500 ${Math.round(fs)}px "${fonte}"`); } catch (e) {}
+  ctx.font = `${L.ital ? 'italic ' : ''}500 ${fs}px "${fonte}", Georgia, serif`;
+  const mx = W * .1, lines = quebrar(ctx, txt, W - mx * 2), lh = fs * 1.16, bh = lines.length * lh;
+  const y0 = L.pos === 'topo' ? H * (slot === 'story' ? .1 : .08) : L.pos === 'centro' ? (H - bh) / 2 : H * .92 - bh;
+  if (L.veu) {
+    let g;
+    if (L.pos === 'base') { g = ctx.createLinearGradient(0, y0 - H * .22, 0, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.72)'); ctx.fillStyle = g; ctx.fillRect(0, y0 - H * .22, W, H); }
+    else if (L.pos === 'topo') { g = ctx.createLinearGradient(0, 0, 0, y0 + bh + H * .18); g.addColorStop(0, 'rgba(0,0,0,.72)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, y0 + bh + H * .18); }
+    else { g = ctx.createLinearGradient(0, y0 - H * .15, 0, y0 + bh + H * .15); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.5, 'rgba(0,0,0,.6)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, y0 - H * .15, W, bh + H * .3); }
+  }
+  let cor = { claro: '#f4eee2', escuro: '#15120f', ouro: '#e6c47c' }[L.cor];
+  if (!cor) {
+    if (L.veu) cor = '#f4eee2';
+    else { const d = ctx.getImageData(mx, Math.max(0, y0), W - mx * 2, Math.max(1, Math.min(bh, H - y0))).data; let s = 0, n = 0; for (let i = 0; i < d.length; i += 64) { s += .2126 * d[i] + .7152 * d[i + 1] + .0722 * d[i + 2]; n++; } cor = s / n / 255 > .58 ? '#15120f' : '#f4eee2'; }
+  }
+  ctx.fillStyle = cor; ctx.textBaseline = 'top'; ctx.textAlign = L.alin === 'left' ? 'left' : 'center';
+  if (cor !== '#15120f') { ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = fs * .25; }
+  const x = L.alin === 'left' ? mx : W / 2;
+  lines.forEach((l, i) => ctx.fillText(l, x, y0 + i * lh));
+  ctx.shadowBlur = 0;
+  guiaReels();
+  function guiaReels() {
+    if (!guia || slot !== 'reels') return;
+    const gh = W * 4 / 3; ctx.setLineDash([12 * escala, 10 * escala]); ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 3 * escala;
+    ctx.strokeRect(4, (H - gh) / 2, W - 8, gh); ctx.setLineDash([]);
+  }
+}
+async function exportar(post, slots) {
+  const pasta = `${post.data || 'sem-data'} ${slug(post.slides[0]?.texto || post.texto)}`;
+  const cv = document.createElement('canvas'); let ult = '';
+  for (const s of slots) {
+    await desenhar(cv, post, s, 1);
+    const nome = typeof s === 'number' ? `${String(s + 1).padStart(2, '0')}-carrossel.png` : `${s}.png`;
+    try { ult = await salvar(pasta, nome, cv.toDataURL('image/png').split(',')[1]); } catch (e) { toast('Erro ao salvar: ' + e); return; }
+  }
+  try { await salvar(pasta, 'legenda.txt', b64txt(post.legenda)); } catch (e) {}
+  toast(T ? 'Salvo em Documentos › Ateliê Psi › ' + pasta : 'Arquivos baixados');
+  return ult;
+}
+
+/* ============ agenda ============ */
+function slots(semanas = 8) {
+  const out = []; const d = new Date(); d.setHours(0, 0, 0, 0);
+  for (let i = 0; i < semanas * 7; i++) { const x = new Date(d); x.setDate(d.getDate() + i); if (S.perfil.dias.includes(x.getDay())) out.push(ymd(x)); }
+  return out;
+}
+const proximoLivre = () => slots(26).find(s => !S.posts.some(p => p.data === s));
+
+/* ============ views ============ */
+const V = {};
+const chipsTemas = post => post.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`).join('');
+const sw = pal => `<div class="sw">${pal.map(c => `<span style="background:${c}"></span>`).join('')}</div>`;
+const optPosts = () => S.posts.map(p => `<option value="${p.id}" ${p.id === P()?.id ? 'selected' : ''}>${esc((p.data ? fmtD(p.data) + ' · ' : '') + (p.slides[0]?.texto || p.texto || 'Post sem texto').slice(0, 60))}</option>`).join('');
+
+V.atelie = () => {
+  const p = P();
+  const sug = p.texto ? sugerirObras(p.temas, p.base, p.toque, 8) : [];
+  const obrasSel = [...new Set([...p.obras, ...sug])];
+  return `
+  <div class="topo"><div><h1>Ateliê</h1><p>Escreva o texto. O programa lê os temas, sugere a direção artística, as obras e os símbolos, e monta os prompts para o Gemini.</p></div>
+    <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select><button data-act="novo">Novo post</button></div></div>
+  <div class="grid2">
+    <div>
+      <section class="pan">
+        <div class="passo"><i>i.</i><h2>O texto</h2></div>
+        <div class="seg" style="margin-bottom:10px">${['carrossel', 'unico'].map(f => `<button data-act="formato" data-v="${f}" class="${p.formato === f ? 'on' : ''}">${f === 'unico' ? 'Post único' : 'Carrossel'}</button>`).join('')}</div>
+        <div class="linha" style="margin-bottom:10px"><label for="serie" style="margin:0">Série</label><select id="serie" style="width:auto;flex:1"><option value="">Post avulso</option>${S.perfil.series.map(x => `<option ${p.serie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
+        <textarea id="texto" rows="9" spellcheck="true" lang="pt-BR" placeholder="Escreva aqui a reflexão, a poesia ou a frase...">${esc(p.texto)}</textarea>
+        <div class="linha" style="margin-top:10px"><button class="pri" data-act="analisar">Analisar e criar</button><button data-act="corrigir">Corrigir português</button>${S.perfil.geminiKey ? '<button data-act="ideias">Ideias do Gemini</button>' : ''}<span class="mut peq" id="cont">${p.texto.length} caracteres</span></div>
+        <div class="corr" id="corr"></div>
+        ${p.temas.length ? `<label>Temas encontrados</label><div class="linha">${chipsTemas(p)}</div>` : ''}
+        <label for="notas">Anotações deste post</label>
+        <textarea id="notas" rows="3" placeholder="Ideias, referências, lembretes...">${esc(p.notas)}</textarea>
+      </section>
+      ${p.texto ? `<section class="pan"><div class="passo"><i>v.</i><h2>Legenda</h2></div>
+        <textarea id="legenda" rows="12">${esc(p.legenda)}</textarea>
+        <div class="linha" style="margin-top:8px"><button data-act="copLeg">Copiar legenda</button><button class="sec" data-act="refLeg">Refazer com os dados atuais</button><span class="mut peq">${p.legenda.length}/2200</span></div>
+        <label for="tags">Hashtags</label><input id="tags" value="${esc(p.hashtags)}">
+      </section>
+      <section class="pan"><div class="passo"><i>vi.</i><h2>Dicas e ética</h2></div>
+        ${[...alertas(p), ...dicas(p)].map(([c, m]) => `<div class="dica ${c}">${esc(m)}</div>`).join('')}
+      </section>` : ''}
+    </div>
+    <div>${p.texto ? `
+      <section class="pan"><div class="passo"><i>ii.</i><h2>Direção artística</h2></div>
+        <div class="dirs">${p.dirs.map((d, i) => `<button class="dir ${p.dirSel === i ? 'on' : ''}" data-act="dir" data-i="${i}"><canvas data-pint="${d.base}|${d.toque}|${i}"></canvas><div><b>${esc(MOVS[d.base].n)}</b><span class="peq mut">com toque ${esc(MOVS[d.toque].n.toLowerCase())}</span><p class="peq mut" style="margin-top:4px">${esc(d.por)}</p></div></button>`).join('')}</div>
+        <div class="linha" style="margin-top:12px"><label style="margin:0">Ajuste livre:</label>
+          <select id="base" style="width:auto">${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${p.base === k ? 'selected' : ''}>Base: ${esc(m.n)}</option>`).join('')}</select>
+          <select id="toque" style="width:auto">${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${p.toque === k ? 'selected' : ''}>Toque: ${esc(m.n)}</option>`).join('')}</select></div>
+        <p class="peq mut" style="margin-top:8px">${esc(MOVS[p.base].d)}. Referências: ${esc(MOVS[p.base].artistas)}.</p>
+        ${p.base === 'man' ? `<label>Tipo de mandala</label><div class="linha">${MANDALAS.map(m => `<button class="mini ${(p.mandala || 'flor') === m[0] ? 'pri' : ''}" data-act="mandala" data-v="${m[0]}">${esc(m[1])}</button>`).join('')}</div>` : ''}
+      </section>
+      <section class="pan"><div class="passo"><i>iii.</i><h2>Obras de referência</h2></div>
+        <p class="peq mut" style="margin-bottom:10px">Marque as que inspiram este post: entram no prompt (como homenagem, sem cópia) e nos créditos da legenda. Abra no Arts &amp; Culture para ver em alta resolução.</p>
+        <div class="obras">${obrasSel.map(i => { const o = OBRAS[i]; return `<div class="obra ${p.obras.includes(i) ? 'on' : ''}"><b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]}</span><div class="linha">${o[4].split(' ').slice(0, 3).map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Usando' : 'Usar'}</button><button class="mini sec" data-act="ficha" data-i="${i}">Ficha</button><button class="mini sec" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button></div></div>`; }).join('')}</div>
+      </section>
+      <section class="pan"><div class="passo"><i>iv.</i><h2>Roteiro para o Gemini</h2></div>
+        <div class="linha" style="margin-bottom:12px"><button class="pri" data-act="copSerie">1. Copiar prompt de abertura da série</button><button data-act="gemini">Abrir Gemini</button></div>
+        ${p.slides.map((s, i) => `<div class="slide"><header><b>${i + 1}. ${esc(s.tipo)}</b><button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></header>
+          <label style="margin-top:0">Texto na arte</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
+          <label>Cena (em inglês, vai para o prompt)</label><input data-sl="${i}" data-f="cena" value="${esc(s.cena)}">
+          <label>Símbolo</label><select data-sl="${i}" data-f="simb"><option value="">nenhum</option>${SIMBOLOS.map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select>
+          <details><summary>Ver prompt</summary><div class="prompt" id="pr${i}">${esc(promptSlide(p, i))}</div></details></div>`).join('')}
+        <div class="linha" style="margin-top:12px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button><button data-act="addSl">Adicionar slide</button>${p.slides.length > 1 ? '<button class="sec" data-act="rmSl">Remover último</button>' : ''}</div>
+        <div class="linha" style="margin-top:16px"><button class="pri" data-act="irMont">Ir para a montagem</button></div>
+      </section>` : `<section class="pan vazio-st"><h2>Comece pelo texto</h2><p style="margin-top:8px">Cole uma reflexão, uma poesia ou uma frase e clique em <b>Analisar e criar</b>.</p></section>`}
+    </div>
+  </div>`;
+};
+
+let mSlot = 0;
+V.montagem = () => {
+  const p = P(); if (!p.slides.length) return `<div class="vazio-st"><h2>Nenhum slide ainda</h2><p>Crie o post no Ateliê primeiro.</p></div>`;
+  if (typeof mSlot === 'number' && mSlot >= p.slides.length) mSlot = 0;
+  const si = slotInfo(p, mSlot), L = si.layout;
+  const abas = [...p.slides.map((s, i) => [i, `${i + 1}`]), ['story', 'Story'], ['reels', 'Capa Reels']];
+  return `<div class="topo"><div><h1>Montagem</h1><p>Traga a imagem gerada no Gemini. O texto é composto aqui, sempre com a mesma tipografia da identidade.</p></div>
+    <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select>
+    <select id="status" style="width:auto">${['rascunho', 'pronto', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
+  <div class="mont">
+    <div class="palco"><canvas id="cv"></canvas></div>
+    <div class="pan">
+      <div class="abas">${abas.map(([k, n]) => `<button class="mini ${k === mSlot ? 'on' : ''}" data-act="slot" data-k="${k}">${n}</button>`).join('')}</div>
+      <div class="solta" id="solta" tabindex="0">Solte aqui a imagem do Gemini<br><span class="peq">ou clique para escolher</span><input type="file" id="arq" accept="image/*" hidden></div>
+      <div class="linha" style="margin-top:8px">${S.perfil.geminiKey ? '<button class="mini pri" data-act="gerarImg">Gerar aqui com Gemini</button>' : ''}<button class="mini" data-act="copAtual">Copiar prompt</button><button class="mini" data-act="gemini">Abrir Gemini</button><button class="mini sec" data-act="tiraImg">Remover imagem</button></div>
+      <label for="mtxt">Texto</label><textarea id="mtxt" rows="4">${esc(si.texto)}</textarea>
+      <label>Posição</label><div class="seg">${[['topo', 'Topo'], ['centro', 'Centro'], ['base', 'Base']].map(([v, n]) => `<button data-act="lay" data-f="pos" data-v="${v}" class="${L.pos === v ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <label>Alinhamento</label><div class="seg">${[['center', 'Centro'], ['left', 'Esquerda']].map(([v, n]) => `<button data-act="lay" data-f="alin" data-v="${v}" class="${L.alin === v ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <label>Cor do texto</label><div class="seg">${[['auto', 'Automática'], ['claro', 'Marfim'], ['escuro', 'Escura'], ['ouro', 'Ouro']].map(([v, n]) => `<button data-act="lay" data-f="cor" data-v="${v}" class="${L.cor === v ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <label for="tam">Tamanho da letra: <span id="tamv">${L.tam}</span></label><input type="range" id="tam" min="30" max="120" value="${L.tam}">
+      <div class="linha" style="margin-top:12px"><label class="linha" style="margin:0;color:var(--ink)"><input type="checkbox" id="veu" style="width:auto" ${L.veu ? 'checked' : ''}> Véu escuro atrás do texto</label>
+      <label class="linha" style="margin:0;color:var(--ink)"><input type="checkbox" id="ital" style="width:auto" ${L.ital ? 'checked' : ''}> Itálico</label></div>
+      <div class="linha" style="margin-top:18px"><button class="pri" data-act="expUm">Salvar esta arte</button><button data-act="expTodos">Salvar o post inteiro</button></div>
+      <div class="linha" style="margin-top:8px"><button data-act="copLeg">Copiar legenda</button><button data-act="insta">Abrir Instagram</button>${T ? '<button class="sec" data-act="pasta">Abrir pasta</button>' : ''}</div>
+      <p class="peq mut" style="margin-top:10px">${mSlot === 'reels' ? 'A linha tracejada mostra o recorte 3:4 que aparece no grid do perfil.' : mSlot === 'story' ? 'Sem imagem própria, o Story usa a imagem do slide 1. Ao compartilhar o post no Story, o Instagram coloca o adesivo no centro.' : 'Formato 4:5 (1080 × 1350), o maior espaço no feed.'}</p>
+    </div>
+  </div>`;
+};
+
+let fSerie = '';
+V.feed = () => {
+  const pf = S.perfil;
+  const lista = [...S.posts].filter(p => !fSerie || p.serie === fSerie).sort((a, b) => (b.data || '9999').localeCompare(a.data || '9999') || b.criado - a.criado);
+  return `<div class="topo"><div><h1>Feed</h1><p>Simulação do perfil: veja como cada novo post conversa com os outros antes de publicar. Clique numa imagem para editar.</p></div>
+    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="insta">Abrir Instagram real</button></div></div>
+  <div class="perfilIG">
+    <div class="igtopo"><div class="av"><div>${esc((pf.nome || 'Ψ').trim()[0])}</div></div>
+      <div><h3>${esc(pf.usuario || 'seu.usuario')}</h3><div class="nums"><span><b>${S.posts.length}</b> posts</span><span><b>—</b> seguidores</span><span><b>—</b> seguindo</span></div></div></div>
+    <div class="bio"><b>${esc(pf.nome || 'Seu nome')}</b>Psicólogo${pf.crp ? ' · CRP ' + esc(pf.crp) : ''}
+${esc(pf.bio)}${pf.cidade ? '\n' + esc(pf.cidade) : ''}</div>
+    <div class="grade">${lista.map(p => `<div class="cel" data-act="abrePost" data-id="${p.id}"><canvas data-capa="${p.id}"></canvas>${p.status !== 'publicado' ? `<span class="tag">${p.data ? esc(fmtD(p.data)) : 'sem data'}${p.exemplo ? ' · exemplo' : ''}</span>` : ''}${p.slides.length > 1 ? '<span class="car">❐</span>' : ''}${p.serie ? `<span class="tag" style="top:auto;bottom:6px">${esc(p.serie)}</span>` : ''}</div>`).join('')}</div>
+  </div>`;
+};
+
+V.agenda = () => {
+  const sl = slots(8); const semanas = {};
+  sl.forEach(d => { const x = parseD(d); const ini = new Date(x); ini.setDate(x.getDate() - x.getDay()); (semanas[ymd(ini)] ||= []).push(d); });
+  const livres = S.posts.filter(p => !p.data || !sl.includes(p.data)).filter(p => p.status !== 'publicado');
+  const nomes = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+  return `<div class="topo"><div><h1>Agenda</h1><p>Postagens em ${S.perfil.dias.map(d => nomes[d]).join(' e ')}, às ${esc(S.perfil.hora)}. Mude os dias em Perfil.</p></div>
+    <div class="linha"><button class="pri" data-act="distribuir" ${livres.length ? '' : 'disabled'}>Distribuir rascunhos nos horários livres</button></div></div>
+  <div class="grid2"><section class="pan">${Object.entries(semanas).map(([ini, ds]) => `<div class="sem"><h3>Semana de ${parseD(ini).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short' })}</h3><div>${ds.map(d => { const p = S.posts.find(x => x.data === d); return p ? `<div class="slot"><canvas data-capa="${p.id}"></canvas><span class="dt">${esc(fmtD(d))} · ${esc(S.perfil.hora)}</span><span style="flex:1">${esc((p.slides[0]?.texto || p.texto).slice(0, 70))}</span><span class="chip">${esc(p.status)}</span><button class="mini" data-act="abrePost" data-id="${p.id}">Abrir</button><button class="mini sec" data-act="desagendar" data-id="${p.id}">Tirar</button></div>` : `<div class="slot vazio"><span class="dt">${esc(fmtD(d))} · ${esc(S.perfil.hora)}</span><select data-agendar="${d}" style="width:auto;flex:1"><option value="">Horário livre: escolher post…</option>${livres.map(x => `<option value="${x.id}">${esc((x.slides[0]?.texto || x.texto || 'sem texto').slice(0, 60))}</option>`).join('')}</select></div>`; }).join('')}</div></div>`).join('')}</section>
+  <section class="pan"><h2>Sem data</h2><p class="mut peq" style="margin:6px 0 12px">Posts criados que ainda não entraram na agenda.</p>
+  ${livres.length ? livres.map(p => `<div class="slot"><canvas data-capa="${p.id}"></canvas><span style="flex:1">${esc((p.slides[0]?.texto || p.texto || 'sem texto').slice(0, 80))}</span><button class="mini" data-act="abrePost" data-id="${p.id}">Abrir</button></div>`).join('') : '<p class="mut">Tudo agendado.</p>'}
+  <label for="dataMan">Ou escolha uma data específica para o post atual</label><input type="date" id="dataMan" value="${esc(P()?.data || '')}"></section></div>`;
+};
+
+let fA = { q: '', m: '', t: '' };
+V.acervo = () => {
+  const q = norm(fA.q);
+  const l = OBRAS.map((o, i) => [o, i]).filter(([o]) => (!fA.m || o[3] === fA.m) && (!fA.t || o[4].split(' ').includes(fA.t)) && (!q || norm(o[0] + ' ' + o[1] + ' ' + o[4] + ' ' + (FICHAS[o[0]] || []).join(' ')).includes(q)));
+  const p = P();
+  return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras em domínio público, classificadas por movimento e tema junguiano. Abra no Google Arts &amp; Culture para ver em alta resolução.</p></div></div>
+  <div class="filtros"><input id="fq" placeholder="Buscar obra, artista ou tema..." value="${esc(fA.q)}">
+  <select id="fm"><option value="">Todos os movimentos</option>${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${fA.m === k ? 'selected' : ''}>${esc(m.n)}</option>`).join('')}</select>
+  <select id="ft"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${fA.t === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
+  <p class="mut peq" style="margin-bottom:10px">${l.length} obras</p>
+  <div class="obras">${l.map(([o, i]) => `<div class="obra ${p?.obras.includes(i) ? 'on' : ''}">${sw(MOVS[o[3]].pal)}<b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</span><div class="linha">${o[4].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini pri" data-act="ficha" data-i="${i}">Ficha completa</button><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button>${p?.texto ? `<button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'No post' : 'Usar no post'}</button>` : ''}</div></div>`).join('')}</div>`;
+};
+
+let fS = '';
+V.simbolos = () => {
+  const q = norm(fS); const p = P();
+  const l = SIMBOLOS.filter(s => !q || norm(s.join(' ')).includes(q));
+  return `<div class="topo"><div><h1>Símbolos</h1><p>Dicionário de imagens simbólicas na leitura junguiana. Use para enriquecer a cena de um slide.</p></div></div>
+  <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fs" placeholder="Buscar símbolo ou tema..." value="${esc(fS)}"></div>
+  <div class="simbs">${l.map(s => `<div class="obra"><b>${esc(s[1])}</b><p class="peq">${esc(s[3])}</p><div class="linha">${s[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><p class="peq mut"><i>${esc(s[4])}</i></p>
+  <div class="linha">${p?.slides.length ? `<select class="mini" data-simbslide="${s[0]}" style="width:auto;min-height:32px;padding:4px 8px"><option value="">Usar no slide…</option>${p.slides.map((x, i) => `<option value="${i}">Slide ${i + 1}</option>`).join('')}</select>` : ''}</div></div>`).join('')}</div>`;
+};
+
+V.perfil = () => {
+  const pf = S.perfil; const nomes = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+  const f = (id, n, ph = '') => `<label for="pf_${id}">${n}</label><input id="pf_${id}" data-pf="${id}" value="${esc(pf[id])}" placeholder="${esc(ph)}">`;
+  return `<div class="topo"><div><h1>Perfil</h1><p>Dados do perfil, identidade visual fixa e cópias de segurança.</p></div></div>
+  <div class="grid2"><section class="pan"><h2>Quem assina</h2>
+    ${f('nome', 'Nome profissional', 'Ex.: Nome Sobrenome')}${f('usuario', 'Usuário do Instagram', 'ex.: psi.nome')}${f('crp', 'CRP (obrigatório na publicidade)', '00/000000')}${f('cidade', 'Cidade / atendimento', 'Ex.: Juiz de Fora · online')}
+    <label for="pf_bio">Bio (até 150 caracteres)</label><textarea id="pf_bio" data-pf="bio" rows="4" maxlength="150">${esc(pf.bio)}</textarea>
+    <label for="pf_cta">Frase-convite padrão da legenda</label><select id="pf_cta" data-pf="cta">${CTAS.map(c => `<option ${pf.cta === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select>
+  </section>
+  <div><section class="pan"><h2>Identidade fixa</h2>
+    <label for="pf_fonte">Fonte das artes (igual em todos os posts)</label><select id="pf_fonte" data-pf="fonte">${['Cormorant Garamond', 'EB Garamond', 'Playfair Display', 'Cinzel'].map(x => `<option ${pf.fonte === x ? 'selected' : ''} style="font-family:'${x}'">${x}</option>`).join('')}</select>
+    <p style="font-family:'${esc(pf.fonte)}',serif;font-size:30px;margin-top:10px;font-style:italic">Assim como o raio, a verdade…</p>
+    <label for="pf_ancora">Âncora visual (vai em todos os prompts, em inglês)</label><textarea id="pf_ancora" data-pf="ancora" rows="5">${esc(pf.ancora)}</textarea>
+  </section>
+  <section class="pan"><h2>Rotina de postagem</h2>
+    <label>Dias</label><div class="linha">${nomes.map((n, i) => `<button class="mini ${pf.dias.includes(i) ? 'pri' : ''}" data-act="dia" data-i="${i}">${n}</button>`).join('')}</div>
+    <label for="pf_hora">Horário</label><input type="time" id="pf_hora" data-pf="hora" value="${esc(pf.hora)}" style="width:auto">
+  </section>
+  <section class="pan"><h2>Séries</h2><p class="peq mut">Séries dão unidade a posts que conversam entre si (ex.: uma sequência de mandalas).</p>
+    <div class="linha" style="margin-top:8px">${pf.series.map((x, i) => `<span class="chip">${esc(x)} <button class="mini sec" style="min-height:24px;padding:0 6px" data-act="rmSerie" data-i="${i}" aria-label="Remover">×</button></span>`).join('')}</div>
+    <div class="linha" style="margin-top:8px"><input id="novaSerie" placeholder="Nova série..." style="flex:1;width:auto"><button data-act="addSerie">Adicionar</button></div></section>
+  <section class="pan"><h2>Integração com o Gemini</h2><p class="peq mut">Opcional. Com uma chave de API (grátis no Google AI Studio), o app gera as imagens e ideias aqui dentro. Sem chave, use o botão "Abrir Gemini" e cole os prompts.</p>
+    <label for="pf_geminiKey">Chave de API do Gemini</label><input id="pf_geminiKey" data-pf="geminiKey" type="password" value="${esc(pf.geminiKey)}" placeholder="AIza...">
+    <label for="pf_modeloImg">Modelo de imagem</label><input id="pf_modeloImg" data-pf="modeloImg" value="${esc(pf.modeloImg)}">
+    <label for="pf_modeloTxt">Modelo de texto</label><input id="pf_modeloTxt" data-pf="modeloTxt" value="${esc(pf.modeloTxt)}">
+    <div class="linha" style="margin-top:10px"><button data-act="abreAiStudio">Obter chave no AI Studio</button></div>
+    <p class="peq mut" style="margin-top:8px">A chave fica só neste computador e não entra nas cópias de segurança.</p></section>
+  <section class="pan"><h2>Cópia de segurança</h2><p class="peq mut">Os dados ficam neste computador. Salve uma cópia de vez em quando (inclui as imagens).</p>
+    <div class="linha" style="margin-top:10px"><button data-act="backup">Salvar cópia</button><button data-act="restaurar">Restaurar cópia</button><input type="file" id="arqBk" accept=".json" hidden></div>
+    <div class="linha" style="margin-top:10px"><button class="sec" data-act="limparEx">Apagar posts de exemplo</button></div></section></div></div>`;
+};
+
+/* ============ Gemini (API opcional) ============ */
+async function gemini(modelo, corpo) {
+  const k = S.perfil.geminiKey; if (!k) throw new Error('chave não configurada em Perfil');
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': k }, body: JSON.stringify(corpo) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error?.message || 'erro ' + r.status);
+  return j.candidates?.[0]?.content?.parts || [];
+}
+async function geminiTexto(prompt) { const ps = await gemini(S.perfil.modeloTxt, { contents: [{ parts: [{ text: prompt }] }] }); return ps.map(x => x.text || '').join('').trim() || '(sem resposta)'; }
+async function geminiImagem(prompt, ratio) {
+  const ps = await gemini(S.perfil.modeloImg, { contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: ratio } } });
+  const im = ps.find(x => x.inlineData || x.inline_data); if (!im) throw new Error('o modelo não devolveu imagem (confira o modelo em Perfil)');
+  const d = im.inlineData || im.inline_data;
+  return b64blob(d.data, d.mimeType || d.mime_type || 'image/png');
+}
+function b64blob(b64, tipo) { const bin = atob(b64); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new Blob([u], { type: tipo }); }
+/* baixa imagens de museus sem esbarrar em CORS: no app usa o Rust; no navegador, fetch */
+async function baixarBlob(url) {
+  if (T) { const r = await inv('baixar_url', { url }); return b64blob(r, 'image/jpeg'); }
+  return (await fetch(url)).blob();
+}
+const semHtml = h => { try { return new DOMParser().parseFromString(String(h || ''), 'text/html').body.textContent.trim(); } catch (e) { return ''; } };
+const ANO_PD = new Date().getFullYear() - 71;
+
+/* ============ imagens reais das obras do acervo curado (Wikimedia Commons) ============ */
+async function imagemObra(o) {
+  const ck = 'wm:' + o[0]; const c = await kvGet(ck); if (c) return c;
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=1&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url&iiurlwidth=1200`;
+  const j = await (await fetch(u)).json();
+  const pg = Object.values(j.query?.pages || {})[0]; const url = pg?.imageinfo?.[0]?.thumburl || pg?.imageinfo?.[0]?.url;
+  if (!url || !/^https:\/\//.test(url)) throw new Error('sem imagem');
+  await kvSet(ck, url); return url;
+}
+function modal(html) {
+  fecharFicha();
+  const m = document.createElement('div'); m.id = 'ficha'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+  m.innerHTML = `<div class="fcaixa"><button class="fx" data-act="fechaFicha" aria-label="Fechar">×</button>${html}</div>`;
+  document.body.appendChild(m); m.addEventListener('click', e => { if (e.target === m) fecharFicha(); });
+  return m;
+}
+function mostraImg(url, alt) {
+  if (!url || !/^https:\/\//.test(url)) { const l = $('#fload'); if (l) l.textContent = 'Imagem indisponível'; return; }
+  const im = new Image(); im.alt = alt; im.src = url;
+  im.onload = () => { const b = $('#ficha .fimg'); if (b) { b.innerHTML = ''; b.appendChild(im); } };
+  im.onerror = () => { const l = $('#fload'); if (l) l.textContent = 'Imagem indisponível'; };
+}
+function abrirFicha(i) {
+  const o = OBRAS[i], f = FICHAS[o[0]] || [], ar = ARTISTAS[o[1]] || [], p = P();
+  modal(`<div class="fimg"><div class="mut peq" id="fload">Buscando a imagem no Wikimedia Commons…</div></div>
+    <div class="ftxt"><h2>${esc(o[0])}</h2><p class="mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</p>${sw(MOVS[o[3]].pal)}
+      <dl><dt>Onde está</dt><dd>${esc(f[0] || '—')}</dd><dt>Técnica</dt><dd>${esc(f[1] || '—')}</dd>
+      <dt>História</dt><dd>${esc(f[2] || '—')}</dd><dt>Tons e paleta</dt><dd>${esc(f[3] || '—')}</dd>
+      <dt>Crítica e recepção</dt><dd>${esc(f[4] || '—')}</dd><dt>Leitura junguiana</dt><dd>${esc(f[5] || '—')}</dd>
+      <dt>Temas</dt><dd>${o[4].split(' ').map(k => TEMAS[k] ? esc(TEMAS[k].n) : '').filter(Boolean).join(' · ')}</dd>
+      <dt>O artista</dt><dd>${esc(o[1])} (${esc(ar[0] || '')}, ${esc(ar[1] || '')}). ${esc(ar[3] || '')} <button class="mini sec" data-act="artista" data-n="${esc(o[1])}">Ver artista</button></dd></dl>
+      <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(o[0] + ' ' + o[1])}">Wikipédia</button>
+      ${p?.texto ? `<button class="mini" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Tirar do post' : 'Inspirar o post'}</button><button class="mini pri" data-act="usarObraImg" data-i="${i}">Usar a obra real no slide 1</button>` : ''}</div>
+      <p class="peq mut" style="margin-top:10px">Resumo de referência. Antes de citar um dado histórico, confira no museu ou no Arts &amp; Culture.</p></div>`);
+  imagemObra(o).then(u => mostraImg(u, o[0])).catch(() => { const l = $('#fload'); if (l) l.textContent = 'Sem conexão para a imagem. Use o Arts & Culture.'; });
+}
+function fecharFicha() { $('#ficha')?.remove(); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharFicha(); });
+
+/* ============ acervo mundial ao vivo ============ */
+let EXT = [], abaAc = 'curado', mundoQ = '', mundoFonte = 'artic', mundoEstado = '';
+function inspirarExt(p, e) {
+  p.obrasExt ||= [];
+  if (!p.obrasExt.some(x => x.titulo === e.titulo && x.artista === e.artista)) p.obrasExt.push({ titulo: e.titulo, artista: e.artista, ano: e.ano });
+  p.legenda = gerarLegenda(p); save();
+}
+function abrirExt(e) {
+  const p = P();
+  modal(`<div class="fimg"><div class="mut peq" id="fload">Carregando imagem…</div></div>
+    <div class="ftxt"><h2>${esc(e.titulo)}</h2><p class="mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</p>
+      <dl>${e.local ? `<dt>Acervo</dt><dd>${esc(e.local)}</dd>` : ''}${e.tecnica ? `<dt>Técnica</dt><dd>${esc(e.tecnica)}</dd>` : ''}${e.origem ? `<dt>Origem</dt><dd>${esc(e.origem)}</dd>` : ''}
+      ${e.desc ? `<dt>Sobre a obra</dt><dd>${esc(e.desc)}</dd>` : ''}<dt>Direitos</dt><dd>${e.livre ? 'Domínio público: pode ser usada como imagem do post.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>${esc(e.fonte)}</dd></dl>
+      <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc(e.titulo + ' ' + e.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(e.titulo + ' ' + e.artista)}">Wikipédia</button>
+      ${p?.texto ? `<button class="mini" data-act="extInsp" data-i="${EXT.indexOf(e)}">Inspirar o post</button>${e.livre ? `<button class="mini pri" data-act="extUsar" data-i="${EXT.indexOf(e)}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
+  mostraImg(e.img, e.titulo);
+}
+async function buscarMundo() {
+  if (!mundoQ) return;
+  mundoEstado = 'Buscando…'; EXT = []; render();
+  try {
+    if (mundoFonte === 'artic') {
+      const u = `https://api.artic.edu/api/v1/artworks/search?q=${encodeURIComponent(mundoQ)}&limit=60&fields=id,title,artist_title,date_display,image_id,medium_display,place_of_origin,style_title,description,is_public_domain&query[term][is_public_domain]=true`;
+      const j = await (await fetch(u)).json(); const iiif = j.config?.iiif_url || 'https://www.artic.edu/iiif/2';
+      EXT = (j.data || []).filter(x => x.image_id).map(x => ({ titulo: x.title || 'Sem título', artista: x.artist_title || 'Autor desconhecido', ano: x.date_display || '', img: `${iiif}/${x.image_id}/full/843,/0/default.jpg`, mini: `${iiif}/${x.image_id}/full/400,/0/default.jpg`, tecnica: x.medium_display, origem: [x.place_of_origin, x.style_title].filter(Boolean).join(' · '), desc: semHtml(x.description).slice(0, 900), local: 'Art Institute of Chicago', livre: !!x.is_public_domain, fonte: 'Art Institute of Chicago (acesso aberto)' }));
+    } else {
+      const u = `https://openaccess-api.clevelandart.org/api/artworks/?q=${encodeURIComponent(mundoQ)}&has_image=1&cc0=1&limit=60`;
+      const j = await (await fetch(u)).json();
+      EXT = (j.data || []).filter(x => x.images?.web?.url).map(x => ({ titulo: x.title || 'Sem título', artista: (x.creators || []).map(c => c.description).join('; ') || 'Autor desconhecido', ano: x.creation_date || '', img: x.images.web.url, mini: x.images.web.url, tecnica: x.technique, origem: [x.culture?.[0], x.type].filter(Boolean).join(' · '), desc: semHtml(x.wall_description || x.description || x.fun_fact).slice(0, 900), local: 'Cleveland Museum of Art', livre: true, fonte: 'Cleveland Museum of Art (Open Access, CC0)' }));
+    }
+    mundoEstado = EXT.length ? `${EXT.length} obras encontradas` : 'Nada encontrado. Tente em inglês (ex.: "melancholy", "mother and child", "storm").';
+  } catch (er) { mundoEstado = 'Sem conexão com o acervo mundial.'; }
+  render();
+}
+const gradeExt = () => `<div class="obras">${EXT.map((e, i) => `<div class="obra"><img src="${esc(/^https:\/\//.test(e.mini) ? e.mini : '')}" alt="${esc(e.titulo)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#0a090b"><b>${esc(e.titulo)}</b><span class="peq mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</span><div class="linha"><button class="mini pri" data-act="extVer" data-i="${i}">Ver</button>${P()?.texto ? `<button class="mini sec" data-act="extInsp" data-i="${i}">Inspirar</button>` : ''}</div></div>`).join('')}</div>`;
+const acervoCurado = V.acervo;
+V.acervo = () => `<div class="abas" style="margin-bottom:16px"><button class="${abaAc === 'curado' ? 'on' : ''}" data-act="abaAcervo" data-v="curado">Acervo curado (${OBRAS.length} obras com ficha)</button><button class="${abaAc === 'mundo' ? 'on' : ''}" data-act="abaAcervo" data-v="mundo">Acervo mundial (centenas de milhares de obras)</button></div>` +
+  (abaAc === 'curado' ? acervoCurado() : `<div class="topo"><div><h1>Acervo mundial</h1><p>Busca ao vivo em coleções de acesso aberto. Somente obras em domínio público. Busque por artista, tema ou palavra, de preferência em inglês.</p></div></div>
+  <div class="filtros"><input id="mq" placeholder="Ex.: Caravaggio, mandala, melancholy, mother and child..." value="${esc(mundoQ)}"><select id="mfonte"><option value="artic" ${mundoFonte === 'artic' ? 'selected' : ''}>Art Institute of Chicago</option><option value="cma" ${mundoFonte === 'cma' ? 'selected' : ''}>Cleveland Museum of Art</option></select><button class="pri" data-act="mundoBusca">Buscar</button></div>
+  <p class="mut peq" style="margin-bottom:10px">${esc(mundoEstado)}</p>${gradeExt()}`);
+
+/* ============ artistas: curados + milhares do Wikidata ============ */
+const MOV_WD = [['Q4692', 'Renascimento'], ['Q131808', 'Maneirismo'], ['Q37853', 'Barroco'], ['Q37068', 'Romantismo'], ['Q164800', 'Simbolismo'], ['Q207103', 'Pré-rafaelitas'], ['Q34636', 'Art Nouveau'], ['Q40415', 'Impressionismo'], ['Q166713', 'Pós-impressionismo'], ['Q80113', 'Expressionismo'], ['Q186030', 'Fauvismo'], ['Q42934', 'Cubismo'], ['Q39427', 'Surrealismo']];
+let fArt = '', fArtQ = '', wMov = 'Q37853', wArtistas = null, wSel = null, wEstado = '';
+const sparql = async q => (await (await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q), { headers: { Accept: 'application/sparql-results+json' } })).json()).results.bindings;
+async function carregarArtistasMundo() {
+  wEstado = 'Consultando o Wikidata…'; wSel = null; render();
+  try {
+    const ck = 'wd:art:' + wMov; let l = await kvGet(ck);
+    if (!l) {
+      const r = await sparql(`SELECT ?a ?aLabel ?n ?m ?pLabel WHERE { ?a wdt:P135 wd:${wMov}. OPTIONAL{?a wdt:P569 ?n} OPTIONAL{?a wdt:P570 ?m} OPTIONAL{?a wdt:P27 ?p} SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". } } LIMIT 4000`);
+      const mp = new Map();
+      for (const x of r) { const id = x.a.value.split('/').pop(); if (!mp.has(id) && !/^Q\d+$/.test(x.aLabel?.value || '')) mp.set(id, { id, nome: x.aLabel?.value || id, n: (x.n?.value || '').slice(0, 4), m: (x.m?.value || '').slice(0, 4), pais: x.pLabel?.value || '' }); }
+      l = [...mp.values()].sort((a, b) => a.nome.localeCompare(b.nome)); await kvSet(ck, l);
+    }
+    wArtistas = l; wEstado = `${l.length} artistas`;
+  } catch (er) { wArtistas = []; wEstado = 'Sem conexão com o Wikidata.'; }
+  render();
+}
+async function carregarObrasArtista() {
+  wEstado = `Buscando obras de ${wSel.nome}…`; EXT = []; render();
+  try {
+    const r = await sparql(`SELECT ?w ?wLabel ?img ?d ?colLabel ?ds WHERE { ?w wdt:P170 wd:${wSel.id}; wdt:P18 ?img. OPTIONAL{?w wdt:P571 ?d} OPTIONAL{?w wdt:P195 ?col} OPTIONAL{?w schema:description ?ds FILTER(lang(?ds)="pt")} SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". } } LIMIT 400`);
+    const mp = new Map(); const livre = wSel.m && +wSel.m <= ANO_PD;
+    for (const x of r) { const id = x.w.value; if (mp.has(id)) continue; const img = x.img.value.replace(/^http:/, 'https:'); mp.set(id, { titulo: x.wLabel?.value || 'Sem título', artista: wSel.nome, ano: (x.d?.value || '').slice(0, 4), img: img + '?width=1400', mini: img + '?width=420', local: x.colLabel?.value || '', desc: x.ds?.value || '', livre, fonte: 'Wikidata / Wikimedia Commons' }); }
+    EXT = [...mp.values()]; wEstado = `${EXT.length} obras de ${wSel.nome}${livre ? ' (domínio público)' : ' (verifique direitos: use como inspiração)'}`;
+  } catch (er) { wEstado = 'Sem conexão com o Wikidata.'; }
+  render();
+}
+V.artistas = () => {
+  const q = norm(fArtQ);
+  const nomes = Object.keys(ARTISTAS).filter(n => !q || norm(n + ' ' + ARTISTAS[n].join(' ')).includes(q)).sort((a, b) => (a === fArt ? -1 : b === fArt ? 1 : a.localeCompare(b)));
+  const wl = (wArtistas || []).filter(a => !q || norm(a.nome + ' ' + a.pais).includes(q)).slice(0, 400);
+  return `<div class="topo"><div><h1>Artistas</h1><p>${Object.keys(ARTISTAS).length} artistas com perfil detalhado e milhares de outros, por movimento, direto do Wikidata.</p></div></div>
+  <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fart" placeholder="Buscar artista, país, estilo..." value="${esc(fArtQ)}"></div>
+  <section class="pan" style="margin-bottom:18px"><div class="linha"><h2 style="flex:1">Artistas do mundo</h2><select id="wmov" style="width:auto">${MOV_WD.map(([k, n]) => `<option value="${k}" ${wMov === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>${wArtistas ? '' : '<button class="pri" data-act="wCarregar">Carregar</button>'}</div>
+    <p class="mut peq" style="margin:8px 0">${esc(wEstado || 'Escolha um movimento e carregue a lista.')}</p>
+    ${wArtistas ? `<div class="linha" style="max-height:220px;overflow:auto">${wl.map(a => `<button class="mini ${wSel?.id === a.id ? 'pri' : 'sec'}" data-act="wMundoArt" data-id="${esc(a.id)}">${esc(a.nome)}${a.n ? ` (${esc(a.n)}–${esc(a.m)})` : ''}</button>`).join('')}</div>` : ''}
+    ${wSel ? `<div style="margin-top:14px">${gradeExt()}</div>` : ''}</section>
+  <div class="simbs">${nomes.map(n => { const a = ARTISTAS[n]; const obs = OBRAS.map((o, i) => [o, i]).filter(([o]) => o[1] === n);
+    return `<div class="obra ${n === fArt ? 'on' : ''}">${sw(MOVS[a[2]].pal)}<b>${esc(n)}</b><span class="peq mut">${esc(a[0])} · ${esc(a[1])} · ${esc(MOVS[a[2]].n)}</span><p class="peq">${esc(a[3])}</p><p class="peq"><span class="mut">Estilo:</span> ${esc(a[4])}</p><p class="peq"><span class="mut">Tons:</span> ${esc(a[5])}</p>
+    <div class="linha">${obs.map(([o, i]) => `<button class="mini sec" data-act="ficha" data-i="${i}">${esc(o[0])}</button>`).join('')}</div>
+    <div class="linha"><button class="mini" data-act="arts" data-q="${esc(n)}">Arts &amp; Culture</button><button class="mini sec" data-act="wiki" data-q="${esc(n)}">Wikipédia</button></div></div>`; }).join('')}</div>`;
+};
+
+/* ============ render e eventos ============ */
+let view = 'atelie';
+async function render() {
+  const el = $('#view'); el.innerHTML = V[view]();
+  $$('#menu a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
+  for (const c of $$('canvas[data-pint]', el)) { const [b, t, i] = c.dataset.pint.split('|'); c.width = 240; c.height = 300; pintar(c.getContext('2d'), 240, 300, palDe(b, t), seedOf(P().id + i)); }
+  for (const c of $$('canvas[data-capa]', el)) {
+    const p = S.posts.find(x => x.id === c.dataset.capa); if (!p || !p.slides.length) continue;
+    const off = document.createElement('canvas'); await desenhar(off, p, 0, .5);
+    const w = off.height * .75; c.width = w; c.height = off.height; c.getContext('2d').drawImage(off, (off.width - w) / 2, 0, w, off.height, 0, 0, w, off.height);
+  }
+  if (view === 'montagem' && $('#cv')) desenhar($('#cv'), P(), mSlot, .5, true);
+}
+const redesenhar = () => { if ($('#cv')) desenhar($('#cv'), P(), mSlot, .5, true); };
+function ir(v) { if (!V[v]) v = 'atelie'; view = v; if (location.hash !== '#' + v) history.replaceState(null, '', '#' + v); render(); $('#view').scrollTop = 0; }
+
+async function corrigir() {
+  const p = P(); const box = $('#corr'); if (!p.texto.trim()) return;
+  box.innerHTML = '<p class="mut peq">Verificando…</p>';
+  try {
+    const r = await fetch('https://api.languagetool.org/v2/check', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ text: p.texto, language: 'pt-BR' }) });
+    if (!r.ok) throw new Error(r.status);
+    const ms = (await r.json()).matches;
+    if (!ms.length) { box.innerHTML = '<div class="dica ok">Nenhum erro encontrado.</div>'; return; }
+    box.innerHTML = ms.map((m, i) => { const errado = p.texto.substr(m.offset, m.length); return `<div><s>${esc(errado)}</s> · ${esc(m.message)}<br>${m.replacements.slice(0, 4).map(r => `<button class="mini" data-act="aplica" data-o="${m.offset}" data-l="${m.length}" data-r="${esc(r.value)}">${esc(r.value || '(apagar)')}</button>`).join('')}</div>`; }).join('');
+  } catch (e) { box.innerHTML = '<div class="dica al">Sem conexão com o corretor (LanguageTool). O sublinhado vermelho do próprio campo continua funcionando.</div>'; }
+}
+function atualizaPrompt(i) { const el = $('#pr' + i); if (el) el.textContent = promptSlide(P(), i); }
+
+document.addEventListener('click', async e => {
+  const ab = e.target.closest('[data-abrir]'); if (ab) { const [r, u, t] = URLS[ab.dataset.abrir]; return abrir(r, u, t); }
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const p = P(); const a = b.dataset.act;
+  if (a === 'novo') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
+  if (a === 'mandala') { p.mandala = b.dataset.v; save(); return render(); }
+  if (a === 'ficha') return abrirFicha(+b.dataset.i);
+  if (a === 'fechaFicha') return fecharFicha();
+  if (a === 'usarObraImg') { const i = +b.dataset.i; try { const u = await imagemObra(OBRAS[i]); await setImg(`img:${p.id}:0`, await baixarBlob(u)); if (!p.obras.includes(i)) p.obras.push(i); p.legenda = gerarLegenda(p); save(); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
+  if (a === 'artista') { fArt = b.dataset.n; fecharFicha(); return ir('artistas'); }
+  if (a === 'wiki') return abrir('wiki', 'https://pt.wikipedia.org/w/index.php?search=' + encodeURIComponent(b.dataset.q), 'Wikipédia');
+  if (a === 'abreAiStudio') return abrir('aistudio', 'https://aistudio.google.com/apikey', 'Google AI Studio');
+  if (a === 'addSerie') { const v = $('#novaSerie').value.trim(); if (v && !S.perfil.series.includes(v)) S.perfil.series.push(v); save(); return render(); }
+  if (a === 'rmSerie') { S.perfil.series.splice(+b.dataset.i, 1); save(); return render(); }
+  if (a === 'abaAcervo') { abaAc = b.dataset.v; return render(); }
+  if (a === 'mundoBusca') { mundoQ = $('#mq').value.trim(); return buscarMundo(); }
+  if (a === 'wMundoArt') { wSel = wArtistas.find(x => x.id === b.dataset.id); return carregarObrasArtista(); }
+  if (a === 'extVer') return abrirExt(EXT[+b.dataset.i]);
+  if (a === 'extUsar') { const e = EXT[+b.dataset.i]; try { await setImg(`img:${p.id}:0`, await baixarBlob(e.img)); inspirarExt(p, e); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
+  if (a === 'extInsp') { inspirarExt(p, EXT[+b.dataset.i]); return toast('Obra adicionada como inspiração do post'); }
+  if (a === 'gerarImg') {
+    const pr = typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot);
+    b.disabled = true; b.textContent = 'Gerando…';
+    try { const bl = await geminiImagem(pr, typeof mSlot === 'number' ? '4:5' : '9:16'); await setImg(`img:${p.id}:${mSlot}`, bl); render(); toast('Imagem gerada pelo Gemini'); }
+    catch (er) { toast('Gemini: ' + er.message); b.disabled = false; b.textContent = 'Gerar aqui com Gemini'; }
+    return;
+  }
+  if (a === 'ideias') {
+    const box = $('#corr'); box.innerHTML = '<p class="mut peq">Pedindo ideias ao Gemini…</p>';
+    try {
+      const t = await geminiTexto(`Você ajuda um psicólogo clínico de abordagem junguiana (psicologia analítica) a criar posts de Instagram que aproximam a arte e a psicologia do dia a dia das pessoas, levando o consultório para mais perto delas: linguagem simples, sem jargão, sem promessas de resultado e respeitando o Código de Ética do psicólogo.\nTexto do post: «${p.texto}»\nTemas: ${p.temas.map(k => TEMAS[k].n).join(', ')}. Estilo visual: ${MOVS[p.base].n}.\nResponda em português, em tópicos curtos:\n1) três frases de impacto alternativas (até 12 palavras);\n2) dois exemplos do cotidiano que ilustrem o tema;\n3) três cenas para pintura, em inglês, uma linha cada, sem texto na imagem;\n4) uma obra de arte em domínio público que dialogue com o texto, com artista e ano;\n5) uma pergunta de reflexão para a legenda;\n6) correções de português, se houver.`);
+      box.innerHTML = `<div class="dica" style="white-space:pre-wrap">${esc(t)}</div>`;
+    } catch (er) { box.innerHTML = `<div class="dica al">Gemini: ${esc(er.message)}</div>`; }
+    return;
+  }
+  if (a === 'wCarregar') return carregarArtistasMundo();
+  if (a === 'formato') { p.formato = b.dataset.v; if (p.texto) { p.slides = gerarSlides(p); p.legenda = gerarLegenda(p); } save(); return render(); }
+  if (a === 'analisar') { p.texto = $('#texto').value; if (!p.texto.trim()) return toast('Escreva o texto primeiro'); montar(p); save(); render(); return toast('Direção, obras e roteiro criados'); }
+  if (a === 'corrigir') { p.texto = $('#texto').value; return corrigir(); }
+  if (a === 'aplica') { const o = +b.dataset.o, l = +b.dataset.l; p.texto = p.texto.slice(0, o) + b.dataset.r + p.texto.slice(o + l); $('#texto').value = p.texto; save(); return corrigir(); }
+  if (a === 'dir') { const d = p.dirs[+b.dataset.i]; p.dirSel = +b.dataset.i; p.base = d.base; p.toque = d.toque; if (d.base === 'man') p.mandala ||= 'flor'; p.slides = gerarSlides(p); p.pal = palDe(p.base, p.toque); p.obras = sugerirObras(p.temas, p.base, p.toque, 1); p.legenda = gerarLegenda(p); save(); return render(); }
+  if (a === 'obra') { const i = +b.dataset.i; p.obras = p.obras.includes(i) ? p.obras.filter(x => x !== i) : [...p.obras, i]; p.legenda = gerarLegenda(p); save(); return render(); }
+  if (a === 'arts') return abrir('arts', artsBusca(b.dataset.q), 'Google Arts & Culture');
+  if (a === 'gemini') return abrir(...URLS.gemini);
+  if (a === 'insta') return abrir(...URLS.insta);
+  if (a === 'copSerie') return copiar(promptSerie(p));
+  if (a === 'copSl') return copiar(promptSlide(p, +b.dataset.i));
+  if (a === 'copStory') return copiar(promptFormato(p, 'story'));
+  if (a === 'copReels') return copiar(promptFormato(p, 'reels'));
+  if (a === 'copAtual') return copiar(typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot));
+  if (a === 'addSl') { p.slides.splice(p.slides.length - 1, 0, { tipo: 'Destaque', texto: '', cena: 'same world, a closer detail', simb: '', layout: LAY('base', 56) }); save(); return render(); }
+  if (a === 'rmSl') { p.slides.pop(); save(); return render(); }
+  if (a === 'copLeg') return copiar(p.legenda);
+  if (a === 'refLeg') { p.legenda = gerarLegenda(p); save(); return render(); }
+  if (a === 'irMont') { mSlot = 0; return ir('montagem'); }
+  if (a === 'slot') { mSlot = isNaN(+b.dataset.k) ? b.dataset.k : +b.dataset.k; return render(); }
+  if (a === 'lay') { slotInfo(p, mSlot).layout[b.dataset.f] = b.dataset.v; save(); $$(`[data-act=lay][data-f=${b.dataset.f}]`).forEach(x => x.classList.toggle('on', x === b)); return redesenhar(); }
+  if (a === 'tiraImg') { await kvSet(`img:${p.id}:${mSlot}`, undefined); IMG.delete(`img:${p.id}:${mSlot}`); return render(); }
+  if (a === 'expUm') return exportar(p, [mSlot]);
+  if (a === 'expTodos') return exportar(p, [...p.slides.map((_, i) => i), 'story', 'reels']);
+  if (a === 'pasta') { try { await inv('abrir_pasta'); } catch (er) { toast(String(er)); } return; }
+  if (a === 'abrePost') { S.atual = b.dataset.id; mSlot = 0; save(); return ir('montagem'); }
+  if (a === 'desagendar') { const x = S.posts.find(y => y.id === b.dataset.id); x.data = ''; save(); return render(); }
+  if (a === 'distribuir') { for (const x of S.posts.filter(y => !y.data && y.status !== 'publicado')) x.data = proximoLivre() || ''; save(); render(); return toast('Rascunhos distribuídos'); }
+  if (a === 'dia') { const i = +b.dataset.i; const d = S.perfil.dias; S.perfil.dias = d.includes(i) ? d.filter(x => x !== i) : [...d, i].sort(); save(); return render(); }
+  if (a === 'limparEx') { S.posts = S.posts.filter(x => !x.exemplo); if (!S.posts.length) S.posts.push(novoPost()); S.atual = S.posts[0].id; save(); render(); return toast('Exemplos apagados'); }
+  if (a === 'backup') {
+    const imgs = {}; for (const k of await kvKeys()) if (String(k).startsWith('img:')) imgs[k] = await kvGet(k);
+    try { await salvar('Backups', `backup-${ymd(new Date())}.json`, b64txt(JSON.stringify({ S: { ...S, perfil: { ...S.perfil, geminiKey: '' } }, imgs }))); toast('Cópia salva em Documentos › Ateliê Psi › Backups'); } catch (er) { toast('Erro: ' + er); }
+    return;
+  }
+  if (a === 'restaurar') return $('#arqBk').click();
+});
+
+document.addEventListener('input', e => {
+  const t = e.target; const p = P();
+  if (t.id === 'texto') { p.texto = t.value; $('#cont').textContent = t.value.length + ' caracteres'; return save(); }
+  if (t.id === 'notas') { p.notas = t.value; return save(); }
+  if (t.id === 'legenda') { p.legenda = t.value; return save(); }
+  if (t.id === 'tags') { p.hashtags = t.value; return save(); }
+  if (t.dataset.sl) { p.slides[+t.dataset.sl][t.dataset.f] = t.value; atualizaPrompt(+t.dataset.sl); return save(); }
+  if (t.id === 'mtxt') { slotInfo(p, mSlot).texto = t.value; save(); return redesenhar(); }
+  if (t.id === 'tam') { slotInfo(p, mSlot).layout.tam = +t.value; $('#tamv').textContent = t.value; save(); return redesenhar(); }
+  if (t.dataset.pf) { S.perfil[t.dataset.pf] = t.value; return save(); }
+  if (t.id === 'fq') { fA.q = t.value; const pos = t.selectionStart; render().then(() => { const n = $('#fq'); n.focus(); n.setSelectionRange(pos, pos); }); }
+  if (t.id === 'fart') { fArtQ = t.value; const pos = t.selectionStart; render().then(() => { const n = $('#fart'); n.focus(); n.setSelectionRange(pos, pos); }); }
+  if (t.id === 'fs') { fS = t.value; const pos = t.selectionStart; render().then(() => { const n = $('#fs'); n.focus(); n.setSelectionRange(pos, pos); }); }
+});
+document.addEventListener('change', async e => {
+  const t = e.target; const p = P();
+  if (t.id === 'serie') { p.serie = t.value; if (/mandala/i.test(t.value) && p.texto) { p.base = 'man'; p.mandala ||= 'flor'; p.pal = palDe('man', p.toque); } save(); return render(); }
+  if (t.id === 'mfonte') { mundoFonte = t.value; return; }
+  if (t.id === 'fSerie') { fSerie = t.value; return render(); }
+  if (t.id === 'wmov') { wMov = t.value; wArtistas = null; return carregarArtistasMundo(); }
+  if (t.id === 'selPost') { S.atual = t.value; mSlot = 0; save(); return render(); }
+  if (t.id === 'base' || t.id === 'toque') { p[t.id] = t.value; if (p.base === 'man') p.mandala ||= 'flor'; p.dirSel = -1; p.pal = palDe(p.base, p.toque); save(); return render(); }
+  if (t.id === 'status') { p.status = t.value; return save(); }
+  if (t.id === 'veu' || t.id === 'ital') { slotInfo(p, mSlot).layout[t.id] = t.checked; save(); return redesenhar(); }
+  if (t.id === 'fm') { fA.m = t.value; return render(); }
+  if (t.id === 'ft') { fA.t = t.value; return render(); }
+  if (t.dataset.agendar !== undefined && t.value) { S.posts.find(x => x.id === t.value).data = t.dataset.agendar; save(); return render(); }
+  if (t.id === 'dataMan') { p.data = t.value; save(); return render(); }
+  if (t.dataset.simbslide && t.value !== '') { p.slides[+t.value].simb = t.dataset.simbslide; save(); return toast(`Símbolo aplicado ao slide ${+t.value + 1}`); }
+  if (t.dataset.pf) { S.perfil[t.dataset.pf] = t.value; save(); if (t.dataset.pf === 'fonte') render(); return; }
+  if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${mSlot}`, t.files[0]); render(); return toast('Imagem aplicada'); }
+  if (t.id === 'arqBk' && t.files[0]) {
+    try { const d = JSON.parse(await t.files[0].text()); for (const [k, v] of Object.entries(d.imgs || {})) await kvSet(k, v); IMG.clear(); S = d.S; S.perfil = { ...PERFIL0, ...S.perfil }; save(); render(); toast('Cópia restaurada'); } catch (er) { toast('Arquivo inválido'); }
+  }
+});
+document.addEventListener('click', e => { if (e.target.closest('#solta')) $('#arq')?.click(); });
+document.addEventListener('dragover', e => { const z = e.target.closest?.('#solta, .palco'); if (z) { e.preventDefault(); $('#solta')?.classList.add('on'); } });
+document.addEventListener('dragleave', e => { if (e.target.closest?.('#solta')) $('#solta').classList.remove('on'); });
+document.addEventListener('drop', async e => {
+  const z = e.target.closest?.('#solta, .palco'); if (!z) return; e.preventDefault();
+  const f = [...e.dataTransfer.files].find(x => x.type.startsWith('image/')); if (!f) return;
+  await setImg(`img:${P().id}:${mSlot}`, f); render(); toast('Imagem aplicada');
+});
+document.addEventListener('paste', async e => {
+  if (view !== 'montagem') return; const f = [...(e.clipboardData?.files || [])].find(x => x.type.startsWith('image/')); if (!f) return;
+  e.preventDefault(); await setImg(`img:${P().id}:${mSlot}`, f); render(); toast('Imagem colada');
+});
+window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
+
+/* ============ início ============ */
+(async () => {
+  db = await idbOpen();
+  try { const raw = await kvGet('state'); if (raw) { S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...S.perfil }; } } catch (e) {}
+  if (!S.posts.length) {
+    const ex = [
+      'Assim como o raio, a verdade deve ofuscar gradualmente ou todos serão cegados.',
+      'Se não fosse a mobilidade e iridescência da alma o homem estagnaria na sua maior paixão: a inércia.',
+      'Uma diminuição da hipocrisia e um aumento do autoconhecimento só podem resultar numa maior consideração para com o próximo pois somos facilmente levados a transferir para nossos semelhantes a falta de respeito e a violência que praticamos contra nossa própria natureza.'
+    ];
+    ex.forEach(t => { const p = novoPost(t, true); p.data = proximoLivre() || ''; S.posts.push(p); });
+    S.atual = S.posts[0].id; save();
+  }
+  ir(location.hash.slice(1) || 'atelie');
+})();
+}

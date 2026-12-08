@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Atelie Psi",
+  "version": "1.0.0",
+  "identifier": "br.ateliepsi.desktop",
+  "build": { "frontendDist": "../src" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "Ateliê Psi", "width": 1400, "height": 900, "minWidth": 1024, "minHeight": 680, "center": true }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "publisher": "Ateliê Psi",
+    "shortDescription": "Arte, psicologia e Instagram",
+    "longDescription": "Ateliê para criar posts de Instagram que unem arte clássica e psicologia analítica.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "windows": {
+      "nsis": { "languages": ["PortugueseBR"], "installMode": "currentUser" },
+      "wix": { "language": "pt-BR" }
+    }
+  }
+}
