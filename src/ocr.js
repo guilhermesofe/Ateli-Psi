@@ -116,16 +116,20 @@ function tiraRodapes(pags) {
 }
 /* proporção de palavras desconhecidas (indicador de OCR ruim) */
 let PALAVRAS = null;
-fetch('vendor/ocr/palavras-pt.txt').then(r => r.ok ? r.text() : '').then(t => { PALAVRAS = new Set(t.split('\n')); }).catch(() => {});
+/* lista em ordem de frequência: as primeiras ~96 mil são palavras comuns (decidem se um pedaço solto já é palavra);
+   o resto, raras ou técnicas, só confirma que a junção existe */
+let FORTES = null;
+fetch('vendor/ocr/palavras-pt.txt').then(r => r.ok ? r.text() : '').then(t => { const ws = t.split('\n'); PALAVRAS = new Set(ws); FORTES = new Set(ws.slice(0, 96453)); }).catch(() => {});
 /* palavras partidas por espaço no texto do PDF ("produ zidos", "sonh o"): junta quando a junção é uma palavra e as partes não são */
-const CURTAS = /^(a|o|e|é|à|os|as|um|uma|de|da|do|das|dos|em|no|na|nos|nas|se|me|te|ao|aos|ou|já|só|lá|eu|tu|ele|ela|há|mas|que|por|com|sem|sua|seu)$/;
+const CURTAS = /^(a|o|e|é|à|os|as|um|uma|de|da|do|das|dos|em|no|na|nos|nas|se|me|te|ao|aos|ou|já|só|lá|eu|tu|ele|ela|há|mas|que|por|com|sem|sua|seu|lo|la|lhe|vê|dá|pé|fé|nó|si|ti|mim|nós|vós|ir|ri|ar|mar|sol|lua|céu|mal|bem|até|não|sim|são|ser|ver|dar|ter|vez|fim|dia|mãe|pai|deus|eis|sob|tal|qual|cada|tão|mais|nem|quem|meu|teu|mês|três|dez|cem|mil|lei|rei|luz|paz|voz|cor|dor|amor|ódio|eu|ego|já)$/;
 function juntaPartidas(t) {
   if (!PALAVRAS || !t) return t;
-  const ehPal = x => PALAVRAS.has(x) || CURTAS.test(x);
+  /* palavras de 1–2 letras só valem se forem palavras de verdade ("e", "em", "no"); "m", "n", "co" não */
+  const ehPal = x => CURTAS.test(x) || (x.length > 2 && (FORTES || PALAVRAS).has(x)), existe = j => CURTAS.test(j) || (j.length > 2 && PALAVRAS.has(j));
   return t.replace(/([A-Za-zÀ-ú]+) ([a-zà-ú]{1,12})(?![A-Za-zÀ-ú])/g, (m, a, b) => {
     const al = a.toLowerCase(), j = al + b;
-    return PALAVRAS.has(j) && !(ehPal(al) && ehPal(b)) ? a + b : m;
-  });
+    return existe(j) && !(ehPal(al) && ehPal(b)) ? a + b : m;
+  }).replace(/\( (?=\S)/g, '(').replace(/(\S) \)/g, '$1)').replace(/([A-Za-zÀ-ú\)]) ([:;,!?])(?=\s)/g, '$1$2');
 }
 function taxaRuim(t) {
   if (!PALAVRAS || !t) return null;
@@ -242,12 +246,12 @@ lerPDF = async function (buf, prog, f) {
     try {
       const pdfjs = await import('./vendor/pdf.min.mjs'); pdfjs.GlobalWorkerOptions.workerSrc = urlAbs('vendor/pdf.worker.min.mjs');
       const ruim = pags.map(taxaRuim), med = ruim.filter(x => x != null).sort((a, b) => a - b);
-      if (med.length && med[Math.floor(med.length / 2)] > .1) {
+      if (med.length && med[Math.floor(med.length / 2)] > .04) {
         prog('Conferindo a qualidade do texto do PDF…');
         doc0 = await pdfjs.getDocument({ data: buf.slice(0) }).promise;
         const amostra = [.3, .5, .7].map(x => Math.floor(pags.length * x)); let a = 0, b = 0;
         for (const i of amostra) { const r = await ocrCanvas(await canvasPaginaPDF(doc0, i)); a += taxaRuim(pags[i]) ?? 0; b += taxaRuim(r.texto) ?? 0; }
-        refazer = b < a - .09; /* 3 páginas: diferença média de 3 pontos */
+        refazer = b < a - .045; /* 3 páginas: diferença média de 3 pontos */
         if (refazer) toast('O texto deste PDF veio de um OCR antigo com muitos erros: vou ler o livro de novo com o OCR do programa.');
       }
     } catch (er) { console.warn(er); }
@@ -256,7 +260,8 @@ lerPDF = async function (buf, prog, f) {
     doc0?.destroy();
     /* PDF com texto: tira número de página e cabeçalho/rodapé repetidos, e acha o deslocamento da numeração */
     const num = x => { const m = (x || '').trim().match(/^[-—–\s]*(\d{1,4})[-—–\s]*$/); return m ? +m[1] : null; };
-    const cand = pags.map(t => { const ls = t.split('\n').filter(x => x.trim()); return [[0, num(ls[0])], [ls.length - 1, num(ls.at(-1))]].filter(([, n]) => n != null); });
+    const cand = pags.map(t => { const ls = t.split('\n').filter(x => x.trim()), L = ls.length; /* 1ª/2ª e penúltima/última linha: o número pode vir abaixo do cabeçalho */
+      return [...new Set([0, 1, L - 2, L - 1])].filter(k => k >= 0 && k < L).map(k => [k, num(ls[k])]).filter(([, n]) => n != null); });
     /* só é número de página o que segue a sequência das páginas (evita apagar o nº de parágrafo § das Obras Completas) */
     const desl = new Map(); cand.forEach((c, i) => c.forEach(([, n]) => { const d = n - (i + 1); desl.set(d, (desl.get(d) || 0) + 1); }));
     const [off, v] = [...desl].sort((a, b) => b[1] - a[1])[0] || [0, 0], ok = v >= Math.max(5, pags.length * .25);

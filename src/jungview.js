@@ -88,6 +88,55 @@ async function lerEPUB(buf) {
   }
   out.meta = meta; return out;
 }
+/* ---------- dados do livro: ficha catalográfica (CIP), catálogo de obras e nome do arquivo ---------- */
+function dadosCIP(t) {
+  const i = t.search(/Cataloga[çc][ãa]o\s*na\s*Publica|Dados\s+Internacionais\s+de\s+Cataloga/i); if (i < 0) return {};
+  const z = t.slice(i, i + 1200).replace(/\s+/g, ' '), b = z.indexOf(' / '); if (b < 0) return {};
+  const antes = z.slice(0, b), autor = (z.slice(b + 3).match(/^([A-ZÀ-Ú][^;(\[—]{2,60}?)\s*(?:[;(\[—]|\.\s+(?=[a-zà-ú(])|$)/) || [])[1];
+  /* o título vem depois do código de Cutter (S213m) ou das datas do autor (1875-1961.) */
+  const cortes = [...antes.matchAll(/\b[A-Z]\d{2,3}[a-z]{0,3}\b|\b1[89]\d\d\s*-\s*(?:(?:19|20)\d\d)?\.?/g)];
+  if (autor) { /* "Sharp, Daryl Tipos de…": o título começa depois de "Sobrenome, Nome" do autor */
+    const ps = autor.trim().split(/\s+/), sob = ps.at(-1).replace(/[.,]$/, ''), dados = ps.slice(0, -1).join('\\s+').replace(/\./g, '\\.');
+    const m = dados && antes.match(new RegExp(sob.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ',\\s+' + dados + '\\.?\\s*'));
+    if (m) cortes.push({ index: m.index, 0: m[0] });
+    cortes.sort((a, b) => a.index - b.index);
+  }
+  const titulo = cortes.length ? antes.slice(cortes.at(-1).index + cortes.at(-1)[0].length).trim().replace(/[\s:;,.]+$/, '') : '';
+  const ed = z.slice(b).match(/[—–-]+\s*[A-ZÀ-Ú][A-Za-zÀ-ú .,]{1,30}:\s*(?:Ed(?:itora)?\.?\s*)?([A-ZÀ-Ú][^,:]{1,40}),\s*(?:c\s*)?((?:19|20)\d\d)/);
+  return { autor: autor?.trim().replace(/\.$/, ''), titulo: titulo.length > 3 && titulo.length < 150 ? titulo : '', editora: ed?.[1].trim(), ano: ed?.[2] };
+}
+const PARADAS_T = new Set('a o e as os de da do das dos em no na nos nas um uma para com sobre ao aos ou'.split(' '));
+const tokT = s => norm(s).replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w.length > 1 && !PARADAS_T.has(w));
+const quase = (a, b) => { /* iguais ou com uma letra de diferença (palavras longas) */
+  if (a === b) return true; if (Math.abs(a.length - b.length) > 1 || Math.min(a.length, b.length) < 5) return false;
+  let i = 0, j = 0, e = 0; while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; } }
+  return e + (a.length - i) + (b.length - j) <= 1;
+};
+let CATALOGO = null;
+function noCatalogo(...nomes) {
+  CATALOGO ||= [...JUNG_OBRAS.map(o => ({ titulo: o[1], vol: /^OC/.test(o[0]) ? o[0] : '', autor: 'C. G. Jung' })), ...AUTORES_OBRAS.map(o => ({ titulo: o[1], vol: '', autor: o[0] })),
+    { titulo: 'O segredo da flor de ouro', vol: '', autor: 'C. G. Jung' }].map(o => ({ ...o, tk: tokT(o.titulo) })).filter(o => o.tk.length);
+  let melhor = null;
+  for (const n of nomes.filter(Boolean)) { const tn = tokT(n); if (!tn.length) continue;
+    for (const o of CATALOGO) if ((o.tk.length >= 2 || tn.length === 1) && tn.length - o.tk.length <= 4 && o.tk.every(w => tn.some(x => quase(x, w))) && (!melhor || o.tk.length > melhor.tk.length)) melhor = o; }
+  return melhor;
+}
+/* nomes de arquivo trocam letras acentuadas por "_": "Pr_tica" → "Prática", "Civiliza__o" → "Civilização" */
+let ACENTUADAS = null;
+function reparaAcentos(s) {
+  if (typeof PALAVRAS === 'undefined' || !PALAVRAS || !/[A-Za-z]_+[a-z]/.test(s)) return s;
+  ACENTUADAS ||= [...PALAVRAS].filter(w => /[^a-z]/.test(w));
+  return s.replace(/(?<![A-Za-z])([A-Za-z]{2,})(_{1,2})(?=([a-z]+))/g, (m, a, u, b) => {
+    const al = a.toLowerCase(), n = al.length + u.length + b.length;
+    const w = ACENTUADAS.find(w => w.length === n && w.startsWith(al) && w.endsWith(b) && /^[^a-z]+$/.test(w.slice(al.length, al.length + u.length)));
+    return w ? a + w.slice(al.length, al.length + u.length) : m;
+  });
+}
+const limpaTitulo = s => s.replace(/^\s*(?:[A-ZÀ-Ú][a-zà-ú]+\.?\s+){1,3}[A-ZÀ-Ú][a-zà-ú]+\s+-\s+(?=\S)/, m => autorConhecido(m) ? '' : m).replace(/[\s_-]+compress(ed)?\s*$/i, '').replace(/\s*[-_]?\s*\(?(z-?library|z-lib|libgen|pdfdrive|lelivros|le livros)\)?\s*$/i, '').replace(/\s+-?\s*(C(arl)?\.?\s*)?(G(ustav)?\.?\s*)?Jung\s*$/i, '').replace(/\s+vol(?:ume)?\.?\s*\d{1,2}(?:\/\d)?\s*$/i, '').replace(/\s*\[incompleto\]/i, '').replace(/^\s*\d{1,3}\s+(?=\D)/, '')
+  .replace(/^\s*(Carl\s+)?(G(ustav)?\.?\s*)?Jung\s*-\s*/i, '').replace(/\s*\(?Obras completas de Carl Gustav( Jung)?\)?\s*$/i, '')
+  .replace(/^[A-Za-zÀ-ú]+(?:-[A-Za-zÀ-ú]+){2,}$/, x => x.replace(/-/g, ' ')).replace(/\s+/g, ' ').trim().replace(/^./, c => c.toUpperCase());
+const autorConhecido = q => /neumann/i.test(q) ? 'Erich Neumann' : /hillman/i.test(q) ? 'James Hillman' : /kast\b/i.test(q) ? 'Verena Kast' : /von franz|franz, marie|marie-louise/i.test(q) ? 'Marie-Louise von Franz'
+  : /perera/i.test(q) ? 'Sylvia Brinton Perera' : /murray stein|stein, murray/i.test(q) ? 'Murray Stein' : /\bjung\b/i.test(q) ? 'C. G. Jung' : '';
 async function importarLivros(files) {
   await carregaLivros(); files = agrupaImagens(files);
   for (const f of files) {
@@ -109,16 +158,23 @@ async function importarLivros(files) {
       const extra = partes.slice(2).map(x => x.replace(/_/g, ' ').trim()).filter(x => x && !/^[0-9a-f]{20,}$|isbn|anna.?s archive|^[\d\s]+$|bookwire/i.test(x));
       const editora = meta.editora || (bruto.match(/Editora[ _]+([^-_][^-]*?)(?:\s*--|$)/i) || [])[1]?.replace(/_/g, ' ').trim() || (partes.length > 3 ? (extra[0] || '').replace(/^Editora\s+/i, '') : '');
       const ano = meta.ano || (partes.find(x => /^\s*(1[89]|20)\d\d\s*$/.test(x)) || (bruto.match(/\b(19[5-9]\d|20[0-4]\d)\b/) || [])[1] || '').trim();
-      const titMeta = meta.titulo && !/^untitled|^microsoft|\.docx?$/i.test(meta.titulo) ? meta.titulo.replace(/\s*\(Obras completas[^)]*\)/i, '') : '';
-      const nome = titMeta || partes[0].replace(/[_]+/g, ' ').replace(/^\s*Livro\s*-\s*/i, '').replace(/\s*-\s*C\.?\s*G\.?\s*Jung\s*$/i, '').replace(/\s*-\s*Carl Gustav Jung\s*$/i, '').trim();
-      const vol = (nome.match(/\b(?:OC|vol(?:ume)?\.?)\s*(\d{1,2}(?:\/\d)?)/i) || [])[1];
-      const quem = (meta.autor || '') + ' ' + bruto;
-      const autor = /neumann/i.test(quem) ? 'Erich Neumann' : /hillman/i.test(quem) ? 'James Hillman' : /kast/i.test(quem) ? 'Verena Kast' : /franz/i.test(quem) ? 'Marie-Louise von Franz' : /perera/i.test(quem) ? 'Sylvia Brinton Perera' : /stein/i.test(quem) ? 'Murray Stein' : 'C. G. Jung';
-      const vozes = /obras completas/i.test(meta.titulo || '') || /\bOC\b/.test(bruto);
+      const titMeta = meta.titulo && !/^untitled|^microsoft|\.docx?$|^\s*$/i.test(meta.titulo) ? meta.titulo.replace(/\s*\(Obras completas[^)]*\)/i, '') : '';
+      const cip = dadosCIP(pags.slice(0, 8).join('\n'));
+      const nomeArq = limpaTitulo(reparaAcentos(partes[0]).replace(/[_]+/g, ' ').replace(/^\s*Livro\s*-\s*/i, '').replace(/\s*-\s*C\.?\s*G\.?\s*Jung\s*$/i, '').replace(/\s*-\s*Carl Gustav Jung\s*$/i, ''));
+      const cat = noCatalogo(titMeta, cip.titulo, nomeArq), base = titMeta || cip.titulo || nomeArq;
+      /* título do catálogo quando o do arquivo vem truncado ou com erro; mantém o subtítulo quando o título certo está contido nele */
+      const nome = cat && !norm(base).includes(norm(cat.titulo)) ? cat.titulo.replace(/^./, c => c.toUpperCase()) : limpaTitulo(base);
+      const vol = ((base + ' ' + nomeArq).match(/\b(?:OC|vol(?:ume)?\.?)\s*(\d{1,2}(?:\/\d)?)/i) || [])[1];
+      const metaAutor = /^[A-ZÀ-Ú][\w.]*\.?\s+[A-ZÀ-Ú]/.test(meta.autor || '') ? meta.autor : '';
+      /* autor: catálogo › metadados › ficha catalográfica › nome do arquivo (o arquivo pode citar Jung num livro sobre Jung) */
+      const autor = cat?.autor || autorConhecido(meta.autor || '') || autorConhecido(cip.autor || '') || cip.autor || metaAutor || autorConhecido(bruto) || 'C. G. Jung';
+      const editoraF = editora || cip.editora || '', anoF = ano || cip.ano || '';
+      const vozes = /obras completas/i.test(meta.titulo || '') || /\bOC\b/.test(bruto) || (!!cat?.vol && /vozes/i.test(editoraF + bruto));
+      const semDados = !cat && !cip.autor && !metaAutor && !autorConhecido((meta.autor || '') + ' ' + bruto);
       IDX = null;
-      LIVROS.push({ id, arquivo: f.name, tamanho: f.size, daPasta: !!f.daPasta, autor, titulo: nome, vol: vol ? 'OC ' + vol : (VOL_OC[norm(nome)] || ''), edicao: vozes && (!editora || /vozes/i.test(editora)) ? 'Ed. Vozes (Obras Completas)' : editora ? 'Ed. ' + editora.replace(/^Ed(itora)?\.?\s+/i, '') : vozes ? 'Ed. Vozes (Obras Completas)' : '', ano, offset: pags.offset || 0, tipo, paginas: pags.length, ...(pags.ocr ? { ocr: pags.ocr } : {}) });
+      LIVROS.push({ id, arquivo: f.name, tamanho: f.size, daPasta: !!f.daPasta, autor, titulo: nome, vol: vol ? 'OC ' + vol : (cat?.vol || VOL_OC[norm(nome)] || ''), edicao: vozes && (!editoraF || /vozes/i.test(editoraF)) ? 'Ed. Vozes (Obras Completas)' : editoraF ? 'Ed. ' + editoraF.replace(/^Ed(itora)?\.?\s+/i, '') : vozes ? 'Ed. Vozes (Obras Completas)' : '', ano: anoF, offset: pags.offset || 0, tipo, paginas: pags.length, ...(pags.ocr ? { ocr: pags.ocr } : {}) });
       await kvSet('jung:livros', LIVROS);
-      toast(`${nome}: ${pags.length} ${tipo === 'epub' ? 'partes' : 'páginas'} indexadas${pags.ocr ? ` com OCR (confiança média ${pags.ocr.media}%${pags.ocr.baixas.length ? `; ${pags.ocr.baixas.length} para revisar` : ''})` : ''} e ligadas aos temas, emoções e obras`);
+      toast(`${nome}: ${pags.length} ${tipo === 'epub' ? 'partes' : 'páginas'} indexadas${pags.ocr ? ` com OCR (confiança média ${pags.ocr.media}%${pags.ocr.baixas.length ? `; ${pags.ocr.baixas.length} para revisar` : ''})` : ''} e ligadas aos temas, emoções e obras${semDados ? '. Não achei o autor no livro: confira na Minha biblioteca' : ` · ${autor}${cat?.vol ? ' · ' + cat.vol : ''}`}`);
     } catch (er) { toast(er?.ocrPausa ? er.message : `Não consegui ler ${f.name}${er?.message && /DRM|Calibre|OCR/.test(er.message) ? ': ' + er.message : ''}`); }
   }
   jEstado = ''; render();
@@ -330,7 +386,7 @@ V.jung = () => {
       <section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2>${T?.core ? '<button data-act="jPasta">Abrir a pasta Biblioteca</button><button data-act="jSync">Atualizar</button>' : ''}<button data-act="jImport" title="PDF (com texto ou escaneado — o OCR lê sozinho), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livros</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
       <p class="peq mut" style="margin:6px 0 10px">${T?.core ? 'Coloque todos os livros em Documentos › Ateliê Psi › Biblioteca: o programa indexa sozinho ao abrir — PDFs escaneados são lidos com OCR. ' : ''}Os livros ficam só neste computador. Use os seus exemplares digitais (Obras Completas, Memórias, O Livro Vermelho…). Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
       ${L.length ? `<div class="serieslist">${L.map((l, i) => `<div class="serieitem"><b>${esc(l.titulo)}</b><span class="peq mut">${l.paginas} ${l.tipo === 'epub' ? 'partes' : 'páginas'}</span>${l.ocr ? `<span class="chip ${l.ocr.baixas.length ? 'ocrbaixa' : ''}" title="Lido com OCR; ${l.ocr.baixas.length} páginas com confiança abaixo de 75% — use Ler › Próxima a revisar">OCR ${l.ocr.media}%</span>` : ''}
-        <select data-liv="${i}" data-campo="autor" style="width:auto">${[...new Set([...AUTORES, l.autor || 'C. G. Jung'])].map(a => `<option ${(l.autor || 'C. G. Jung') === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select>
+        <select data-liv="${i}" data-campo="autor" style="width:auto">${[...new Set([...AUTORES, l.autor || 'C. G. Jung'])].map(a => `<option ${(l.autor || 'C. G. Jung') === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}<option value="__outro">Outro autor…</option></select>
         <input data-liv="${i}" data-campo="titulo" value="${esc(l.titulo)}" placeholder="Título" style="width:auto;flex:1">
         <input data-liv="${i}" data-campo="vol" value="${esc(l.vol)}" placeholder="Volume (ex.: OC 9/1)" style="width:130px">
         <input data-liv="${i}" data-campo="edicao" value="${esc(l.edicao)}" placeholder="Edição (ex.: Vozes, 11ª ed.)" style="width:190px">
@@ -455,6 +511,7 @@ document.addEventListener('click', async e => {
 document.addEventListener('change', async e => {
   const t = e.target;
   if (t.id === 'jArq' && t.files.length) return importarLivros([...t.files]);
+  if (t.dataset.liv != null && t.value === '__outro') { const nv = (prompt('Nome do autor:') || '').trim(); if (!nv) return render(); t.value = nv; const o = document.createElement('option'); o.textContent = nv; t.appendChild(o); t.value = nv; }
   if (t.dataset.liv != null) { const l = LIVROS[+t.dataset.liv]; l[t.dataset.campo] = t.dataset.campo === 'offset' ? +t.value || 0 : t.value; await kvSet('jung:livros', LIVROS); }
 });
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'jq') { e.preventDefault(); $('[data-act="jBusca"]')?.click(); } });
