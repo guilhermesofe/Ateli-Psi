@@ -103,6 +103,41 @@ function urlCommons(o, w) {
   const e = encodeURIComponent(o.f);
   return `https://upload.wikimedia.org/wikipedia/commons/thumb/${o.h[0]}/${o.h}/${e}/${w}px-${e}${/\.tiff?$/i.test(o.f) ? '.jpg' : ''}`;
 }
+/* cor de fundo (mediana das bordas) e paleta medidas na imagem real, no próprio PC; ficam salvas */
+let CORES = {};
+/* cores medidas no build (miniaturas/cores.json) + as medidas neste PC (kv "cores") */
+Promise.all([fetch('miniaturas/cores.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), kvGet('cores')]).then(([emb, loc]) => {
+  for (const [q, v] of Object.entries(emb || {})) CORES[q] = { bg: v[0], pal: v[1] };
+  Object.assign(CORES, loc || {});
+  const aplica = () => { AMP.forEach(o => Object.assign(o, CORES[o.q] || {})); Object.values(CUR).forEach(c => c.q && Object.assign(c, CORES[c.q] || {})); };
+  if (ampEstado === 'ok') aplica(); else { const t = setInterval(() => { if (ampEstado !== 'carregando') { clearInterval(t); aplica(); } }, 300); }
+});
+let tCores; const salvaCores = () => { clearTimeout(tCores); tCores = setTimeout(() => kvSet('cores', CORES), 1500); };
+function medeCores(img) {
+  const W = 64, H = Math.max(8, Math.round(64 * img.naturalHeight / img.naturalWidth)), c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, W, H); const px = x.getImageData(0, 0, W, H).data;
+  const borda = [[], [], []], b = 4, todos = [];
+  for (let y = 0; y < H; y++) for (let i = 0; i < W; i++) { const k = (y * W + i) * 4, rgb = [px[k], px[k + 1], px[k + 2]]; todos.push(rgb); if (y < b || y >= H - b || i < b || i >= W - b) rgb.forEach((v, j) => borda[j].push(v)); }
+  const med = a => a.sort((p, q) => p - q)[a.length >> 1], hex = c => '#' + c.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+  /* paleta: agrupa por cubos de cor e escolhe as 5 mais presentes e distintas */
+  const g = new Map(); todos.forEach(([r, gg, bb]) => { const k = (r >> 5) * 64 + (gg >> 5) * 8 + (bb >> 5); const e = g.get(k) || [0, 0, 0, 0]; e[0] += r; e[1] += gg; e[2] += bb; e[3]++; g.set(k, e); });
+  const cand = [...g.values()].sort((p, q) => q[3] - p[3]).map(e => [e[0] / e[3], e[1] / e[3], e[2] / e[3]]), pal = [];
+  for (const c of cand) { if (pal.every(p => (p[0] - c[0]) ** 2 + (p[1] - c[1]) ** 2 + (p[2] - c[2]) ** 2 > 1600)) pal.push(c); if (pal.length === 5) break; }
+  return { bg: hex(borda.map(med)), pal: pal.map(hex) };
+}
+function coresDe(o, url) {
+  if (o.bg) return Promise.resolve(o);
+  return new Promise((res, rej) => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => { try { Object.assign(o, medeCores(im)); if (o.q) { CORES[o.q] = { bg: o.bg, pal: o.pal }; salvaCores(); } res(o); } catch (e) { rej(e); } }; im.onerror = rej; im.src = url; });
+}
+document.addEventListener('error', e => {
+  const im = e.target; if (im.tagName !== 'IMG' || im.dataset.amp == null || im.dataset.falhou) return;
+  if (im.dataset.remoto && !im.dataset.tentouRemoto) { im.dataset.tentouRemoto = 1; im.src = im.dataset.remoto; return; }
+  im.dataset.falhou = 1;
+  const o = AMP[+im.dataset.amp], pal = MOVS[o?.mov]?.pal || MOVS.ren.pal;
+  const d = document.createElement('div'); d.className = 'semimg'; d.style.background = `linear-gradient(160deg, ${pal[0]}, ${pal[1]} 55%, ${pal[2]})`;
+  d.innerHTML = `<span>${esc(o?.t || '')}</span><small>imagem indisponível no momento · abra a ficha</small>`; im.replaceWith(d);
+}, true);
+document.addEventListener('load', e => { const im = e.target; if (im.tagName !== 'IMG' || im.dataset.amp == null) return; const o = AMP[+im.dataset.amp]; if (o && !o.bg) { try { Object.assign(o, medeCores(im)); CORES[o.q] = { bg: o.bg, pal: o.pal }; salvaCores(); const sl = im.closest('.obra')?.querySelector('.slotcor'); if (sl) sl.innerHTML = `<span class="bolinha" style="background:${o.bg}" title="Fundo ${o.bg}"></span>${sw(o.pal)}`; } catch (er) {} } }, true);
 function paletaFundo(fo) { return [...new Set([fo.bg, ...(fo.pal || [])])].slice(0, 5); }
 function usarFundo(p, fo) {
   p.corFundo = fo.bg; p.fundoObra = { titulo: fo.titulo, artista: fo.artista, bg: fo.bg, pal: fo.pal || [] };
@@ -126,6 +161,7 @@ function abrirAmp(i) {
       <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc((o.en || o.t) + ' ' + o.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(o.t + ' ' + o.artista)}">Wikipédia</button>
       ${p?.texto ? `<button class="mini" data-act="ampInsp" data-i="${i}">Inspirar o post</button>${o.livre ? `<button class="mini pri" data-act="ampUsar" data-i="${i}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
   mostraImg(urlCommons(o, 1280), o.t);
+  if (!o.bg) coresDe(o, urlCommons(o, 330)).then(() => { const dl = $('#ficha dl'); if (dl && !$('#ficha .bolinha.g')) dl.insertAdjacentHTML('beforeend', blocoFundo(fundoDe(o), `data-amp="${i}"`)); }).catch(() => {});
 }
 
 function filtraAmp() {
@@ -137,13 +173,13 @@ function vistaAmp() {
   if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
   const l = filtraAmp(), n = 60 * ampPag, p = P();
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
-  return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam, dimensões, cor de fundo e paleta medidas na imagem real.</p></div></div>
+  return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
   <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
-  <div class="obras">${l.slice(0, n).map(([o, i]) => `<div class="obra"><img src="${esc(urlCommons(o, 330))}" alt="${esc(o.t)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:${esc(o.bg || '#0a090b')}">
-    <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<div class="linha">${o.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`).join('')}</div>` : ''}
-    ${o.bg ? `<div class="linha"><span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}</div>` : ''}
-    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ficha</button>${p?.texto && o.bg ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`).join('')}</div>
+  <div class="obras">${l.slice(0, n).map(([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:${esc(o.bg || '#0a090b')}">
+    <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
+    <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
+    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ficha</button>${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`).join('')}</div>
   ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`;
 }
 
@@ -163,8 +199,9 @@ V.artistas = () => _artistasAntigo().replace(/<button class="mini" data-act="art
 const _abrirFichaAntigo = abrirFicha;
 abrirFicha = function (i) {
   _abrirFichaAntigo(i);
-  const o = OBRAS[i], c = CUR[o[0]];
-  if (c?.bg) { const dl = $('#ficha dl'); if (dl) dl.insertAdjacentHTML('beforeend', blocoFundo({ titulo: o[0], artista: o[1], bg: c.bg, pal: c.pal }, `data-cur="${i}"`)); }
+  const o = OBRAS[i], c = CUR[o[0]]; if (!c?.f) return;
+  if (!c.bg && CORES[c.q]) Object.assign(c, CORES[c.q]);
+  coresDe(c, urlCommons(c, 330)).then(() => { const dl = $('#ficha dl'); if (dl) dl.insertAdjacentHTML('beforeend', blocoFundo({ titulo: o[0], artista: o[1], bg: c.bg, pal: c.pal }, `data-cur="${i}"`)); }).catch(() => {});
 };
 /* o fundo da obra vai para o prompt */
 const _promptSlideAntigo = promptSlide;
@@ -188,6 +225,7 @@ document.addEventListener('click', async e => {
   if (a === 'ampArtista') { ampArt = b.dataset.n.replace(/&amp;/g, '&'); ampQ = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
   if (a === 'ampInsp') { inspirarExt(p, { titulo: AMP[+b.dataset.i].t, artista: AMP[+b.dataset.i].artista, ano: AMP[+b.dataset.i].a }); return toast('Obra adicionada como inspiração do post'); }
   if (a === 'ampUsar') { const o = AMP[+b.dataset.i]; try { await setImg(`img:${p.id}:0`, await baixarBlob(urlCommons(o, 1280))); inspirarExt(p, { titulo: o.t, artista: o.artista, ano: o.a }); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
+  if (a === 'usarFundo' && b.dataset.amp != null && !AMP[+b.dataset.amp].bg) { try { await coresDe(AMP[+b.dataset.amp], urlCommons(AMP[+b.dataset.amp], 330)); } catch (er) { return toast('Não consegui ler a imagem desta obra'); } }
   if (a === 'usarFundo') { const fo = fundoDoBotao(b); usarFundo(p, fo); toast(`Fundo de "${fo.titulo}" aplicado ao post (${fo.bg})`); if (!$('#ficha')) render(); return; }
   if (a === 'fundoSerie') {
     if (!p.serie) return toast('Escolha primeiro uma série para o post no Ateliê');

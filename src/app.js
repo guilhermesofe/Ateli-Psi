@@ -1,4 +1,3 @@
-{
 /* ============ utilidades ============ */
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -916,4 +915,3 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
   }
   ir(location.hash.slice(1) || 'inicio');
 })();
-}

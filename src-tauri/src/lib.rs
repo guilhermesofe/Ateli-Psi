@@ -55,7 +55,7 @@ fn listar_biblioteca(app: AppHandle) -> Result<Vec<ArquivoLivro>, String> {
     for e in std::fs::read_dir(&dir).map_err(|e| e.to_string())?.flatten() {
         let nome = e.file_name().to_string_lossy().to_string();
         let ext = nome.rsplit('.').next().unwrap_or("").to_lowercase();
-        if !["pdf", "epub", "txt"].contains(&ext.as_str()) { continue; }
+        if !["pdf", "epub", "mobi", "azw3", "azw", "prc", "txt"].contains(&ext.as_str()) { continue; }
         if let Ok(m) = e.metadata() {
             if !m.is_file() { continue; }
             let modificado = m.modified().ok().and_then(|t| t.duration_since(SystemTime::UNIX_EPOCH).ok()).map(|d| d.as_secs()).unwrap_or(0);

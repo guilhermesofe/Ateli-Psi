@@ -1,0 +1,130 @@
+/* Ateliê Psi · núcleo de relações: tudo conversa com tudo, do mesmo jeito em todas as telas.
+   Texto ↔ temas ↔ emoções e sentimentos ↔ cores ↔ obras (curadas e ampliadas) ↔ símbolos ↔ conceitos ↔ livros ↔ séries ↔ formatos */
+
+/* sentimentos (mais duradouros que as emoções), no mesmo formato de EMOCOES */
+EMOCOES.push(
+  ['Pertencimento', 'sentimento', 'amor mae', ['pertenc', 'fazer parte', 'acolhid', 'em casa', 'minha gente', 'comunidade', 'tribo'], 'ombros soltos, calor', ['#c8a45d', '#6b4a2f', '#e9dfcc'], 'a family around a lit table'],
+  ['Rejeição', 'sentimento', 'solidao culpa', ['rejeit', 'rejeic', 'excluid', 'deixad de lado', 'nao me querem', 'recusad', 'ignorad'], 'peito fechado, garganta apertada', ['#4a5a6a', '#6b2e3b'], 'a figure outside a closed door'],
+  ['Confiança', 'sentimento', 'amor cura', ['confi', 'seguranc', 'seguro', 'segura', 'entreg', 'contar com'], 'respiração tranquila', ['#1f3a5f', '#c8a45d', '#e9dfcc'], 'a hand guiding another across a stream'],
+  ['Desconfiança', 'sentimento', 'sombra angustia', ['desconfi', 'suspeit', 'pe atras', 'nao acredito', 'traic', 'trai'], 'alerta, músculos tensos', ['#2f5a3f', '#121114'], 'eyes watching from behind a curtain'],
+  ['Impotência', 'sentimento', 'angustia inercia', ['impoten', 'nao consigo', 'sem saida', 'nada a fazer', 'de maos atadas', 'incapaz'], 'peso, braços caídos', ['#8a8780', '#1f3a5f'], 'a figure tied with ropes looking at the sea'],
+  ['Alívio', 'sentimento', 'cura liberdade', ['alivi', 'respirar fundo', 'peso saiu', 'finalmente', 'desafog'], 'expiração longa', ['#7fa6c2', '#e9dfcc'], 'sunlight breaking through clouds'],
+  ['Ternura', 'sentimento', 'amor crianca', ['ternura', 'terno', 'delicad', 'doçura', 'docura', 'aconcheg', 'colo'], 'calor suave', ['#d9a3a0', '#e9dfcc', '#c8a45d'], 'a mother holding a sleeping child'],
+  ['Plenitude', 'sentimento', 'self alma', ['plenitud', 'pleno', 'completo', 'inteiro', 'realizad', 'em paz comigo'], 'expansão no peito', ['#c8a45d', '#1f3a5f', '#2f5a3f'], 'a golden mandala in a quiet chapel'],
+  ['Ambivalência', 'sentimento', 'conflito', ['ambival', 'dividid', 'ao mesmo tempo', 'quero e nao quero', 'amo e odeio', 'dois lados'], 'puxado para dois lados', ['#5a3d6b', '#b8452f', '#1f3a5f'], 'a figure at a crossroads at dusk'],
+  ['Arrependimento', 'sentimento', 'culpa tempo', ['arrepend', 'se eu tivesse', 'devia ter', 'voltar atras', 'remors'], 'peso no estômago', ['#6b2e3b', '#8a8780'], 'a figure looking back at a burning bridge'],
+  ['Frustração', 'sentimento', 'raiva desejo', ['frustr', 'nao deu certo', 'decepc', 'expectativ', 'esperava mais'], 'tensão contida', ['#b8452f', '#8a8780'], 'a broken vase on a table'],
+  ['Nostalgia', 'sentimento', 'tempo crianca', ['nostalg', 'bons tempos', 'antigamente', 'quando eu era', 'infancia'], 'saudade doce', ['#d9b44a', '#6b4a2f', '#e9dfcc'], 'an old photograph in warm light']
+);
+for (const e of EMOCOES.slice(-12)) for (const k of e[2].split(' ')) if (SINONIMOS[k]) SINONIMOS[k].push(...e[3]);
+
+/* símbolos presentes em cada obra do acervo ampliado (pelo que ela retrata e pelo título) */
+const SIMB_N = SIMBOLOS.map(s => [s, normT(s[1]).trim().split(' ')[0].slice(0, 6)]);
+function simbolosDaObra(o) {
+  if (o.simb) return o.simb;
+  const n = normT([o.t, o.r, o.en].join(' '));
+  return (o.simb = SIMB_N.filter(([s, r]) => r.length > 2 && n.includes(' ' + r)).map(([s]) => s[0]));
+}
+
+/* crítica de cada obra (Wikipédia), carregada só quando precisa */
+let CRIT = null;
+const criticas = () => CRIT ? Promise.resolve(CRIT) : fetch('criticas.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => (CRIT = j));
+
+/* o coração: dado um conjunto de temas e emoções, tudo o que se liga a eles */
+function relacionar({ temas = [], emocoes = [], excluir } = {}) {
+  const t3 = temas.slice(0, 3), temT = s => String(s || '').split(' ').some(k => t3.includes(k));
+  const em = emocoes.length ? emocoes : EMOCOES.filter(e => temT(e[2])).slice(0, 3);
+  const pal = [...new Set(em.flatMap(e => e[5]))].slice(0, 5);
+  return {
+    temas: t3, emocoes: em,
+    conceitos: JUNG_CONCEITOS.filter(c => temT(c[1])).slice(0, 5),
+    obrasJung: JUNG_OBRAS.filter(o => temT(o[3])).slice(0, 3),
+    autores: AUTORES_OBRAS.filter(o => temT(o[3])).slice(0, 3),
+    simbolos: SIMBOLOS.filter(s => temT(s[2])).slice(0, 6),
+    obras: OBRAS.map((o, i) => [o, i]).filter(([o]) => temT(o[4]) && o[0] !== excluir).slice(0, 6),
+    amp: (typeof AMP !== 'undefined' ? AMP.map((o, i) => [o, i]).filter(([o]) => o.temas?.some(k => t3.includes(k)) && o.t !== excluir) : []).slice(0, 8),
+    citacoes: todasCitacoes().filter(c => temT(c[6])).slice(0, 3),
+    acordes: ACORDES.filter(a => temT(a[1])).slice(0, 2),
+    cores: porQueCores(pal), paleta: pal,
+    series: S.perfil.series.filter(s => { const c = cfgSerie(s); return (c.tipo === 'tema' && t3.includes(c.valor)) || (c.tipo === 'simbolo' && SIMBOLOS.find(x => x[0] === c.valor && temT(x[2]))); })
+  };
+}
+
+/* bloco visual padrão de "ligações", usado nas fichas, no Ateliê e nas telas de consulta */
+function blocoLigacoes(R, opt = {}) {
+  const chips = l => `<div class="linha">${l.join('')}</div>`;
+  return `<div class="ligacoes">
+    ${R.temas.length ? `<div><span class="rot">Temas</span>${chips(R.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`))}</div>` : ''}
+    ${R.emocoes.length ? `<div><span class="rot">Emoções e sentimentos</span>${chips(R.emocoes.map(e => `<span class="chip" title="No corpo: ${esc(e[4])}">${esc(e[0])}</span>`))}</div>` : ''}
+    ${R.cores.length ? `<div><span class="rot">O que as cores exprimem</span>${R.cores.slice(0, 3).map(c => `<p class="peq"><span class="bolinha" style="background:${c[1]}"></span> <b>${esc(c[0])}:</b> ${esc(c[2])}</p>`).join('')}${P()?.texto && !opt.semPaleta ? `<button class="mini sec" data-act="relPaleta" data-pal="${esc(R.paleta.join(','))}">Usar esta paleta no post</button>` : ''}</div>` : ''}
+    ${R.simbolos.length ? `<div><span class="rot">Símbolos</span>${chips(R.simbolos.map(s => `<button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="${esc(s[3])}">${esc(s[1])}</button>`))}</div>` : ''}
+    ${R.conceitos.length ? `<div><span class="rot">Conceitos</span>${chips(R.conceitos.map(c => `<button class="mini sec" data-act="jProcuraTema" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}" title="${esc(c[2])}">${esc(c[0])}</button>`))}</div>` : ''}
+    ${R.obras.length && !opt.semObras ? `<div><span class="rot">Obras do acervo</span>${chips(R.obras.map(([o, i]) => `<button class="mini sec" data-act="ficha" data-i="${i}">${esc(o[0])}</button>`))}</div>` : ''}
+    ${R.amp.length && !opt.semObras ? `<div><span class="rot">Mais obras</span>${chips(R.amp.slice(0, 6).map(([o, i]) => `<button class="mini sec" data-act="ampVer" data-i="${i}">${esc(o.t.slice(0, 34))}</button>`))}</div>` : ''}
+    ${R.obrasJung.length || R.autores.length ? `<div><span class="rot">Para ler</span><p class="peq">${[...R.obrasJung.map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`), ...R.autores.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`)].join(' · ')}</p></div>` : ''}
+    ${R.series.length ? `<div><span class="rot">Combina com a série</span>${chips(R.series.map(s => `<span class="chip">${esc(s)}</span>`))}</div>` : ''}
+    <div class="linha"><button class="mini" data-act="relTrechos" data-q="${esc(R.temas.map(k => TEMAS[k].n).join(' '))}">Trechos dos livros sobre isso</button></div></div>`;
+}
+
+/* ---------- fichas de obra: crítica + o que o artista quis exprimir + ligações ---------- */
+async function enriquecerFicha(q, temas, pal, titulo) {
+  const C = (await criticas())[q] || null; const dl = $('#ficha .ftxt'); if (!dl) return;
+  const emo = porQueCores(pal || []).length ? [] : [];
+  const R = relacionar({ temas, excluir: titulo }); if (pal?.length) { R.cores = porQueCores(pal); R.paleta = pal; }
+  const fonte = C ? `<p class="peq mut">Fonte: <a href="#" data-act="abreLink" data-u="${esc(C.u)}">Wikipédia (${C.l === 'pt' ? 'português' : 'inglês'})</a>, texto sob licença CC BY-SA 4.0.</p>` : '';
+  const html = `${C ? `<div class="critica">${C.c ? `<h3>O que o artista viveu e quis exprimir</h3><p>${esc(C.c).replace(/\n/g, '<br>')}</p>` : ''}${C.i ? `<h3>Interpretação e crítica</h3><p>${esc(C.i).replace(/\n/g, '<br>')}</p>` : ''}${!C.c && !C.i && C.r ? `<h3>Sobre a obra</h3><p>${esc(C.r)}</p>` : ''}${fonte}</div>` : ''}
+    <h3 style="margin-top:14px">Ligações</h3>${blocoLigacoes(R)}`;
+  dl.insertAdjacentHTML('beforeend', html);
+}
+const _fichaRel = abrirFicha;
+abrirFicha = function (i) { _fichaRel(i); const o = OBRAS[i], c = CUR[o[0]] || {}; enriquecerFicha(c.q, o[4].split(' '), c.pal || CORES[c.q]?.pal, o[0]); };
+const _ampRel = abrirAmp;
+abrirAmp = function (i) { _ampRel(i); const o = AMP[i]; enriquecerFicha(o.q, o.temas || [], o.pal, o.t); };
+/* ficha ampliada: título original e idioma */
+const _ampOrig = abrirAmp;
+abrirAmp = function (i) { _ampOrig(i); const o = AMP[i]; if (o.orig) $('#ficha .ftxt dl')?.insertAdjacentHTML('afterbegin', `<dt>Título original</dt><dd>${esc(o.orig)}${o.lg ? ` <span class="mut">(${esc(o.lg)})</span>` : ''}</dd>`); };
+
+/* ---------- Ateliê: "tudo ligado a este texto" ---------- */
+const _atelieRel = V.atelie;
+V.atelie = () => {
+  const h = _atelieRel(), p = P(); if (!p?.texto || !p.temas?.length) return h;
+  const R = relacionar({ temas: p.temas, emocoes: emocoesDoTexto(p.texto).slice(0, 3) });
+  return h.replace('<details class="jungbox"', `<details class="relbox"><summary>Tudo o que se liga a este texto</summary>${blocoLigacoes(R)}</details><details class="jungbox"`);
+};
+
+/* ---------- Símbolos: obras do acervo em que o símbolo aparece ---------- */
+const _simbRel = V.simbolos;
+V.simbolos = () => _simbRel().replace(/<option value="">Usar no slide…<\/option>/g, m => m).replace(/<div class="obra"><b>([^<]+)<\/b>/g, (m, nome) => {
+  const s = SIMBOLOS.find(x => esc(x[1]) === nome); if (!s || typeof AMP === 'undefined') return m;
+  const n = AMP.filter(o => simbolosDaObra(o).includes(s[0])).length;
+  return m + (n ? ` <button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}">${n} obras com este símbolo</button>` : '');
+});
+
+/* ---------- Jung › Cores e emoções ---------- */
+const _jungRel = V.jung;
+V.jung = () => {
+  let h = _jungRel();
+  h = h.replace(`<button class="${jAba === 'naodisse' ? 'on' : ''}" data-act="jAba" data-v="naodisse">`, `<button class="${jAba === 'cores' ? 'on' : ''}" data-act="jAba" data-v="cores">Cores e emoções (${CORES_PSI.length})</button><button class="${jAba === 'naodisse' ? 'on' : ''}" data-act="jAba" data-v="naodisse">`);
+  if (jAba !== 'cores') return h;
+  const corpo = `<p class="peq mut" style="margin-bottom:12px">Síntese de Goethe (Doutrina das cores), Kandinsky (Do espiritual na arte), Itten (A arte da cor), Albers (A interação da cor), Eva Heller (A psicologia das cores), Elliot e Maier (Annual Review of Psychology, 2014) e da simbologia alquímica em Jung. O sentido de uma cor depende do contexto e da cor vizinha: use como orientação.</p>
+    <div class="simbs">${CORES_PSI.map(c => `<div class="obra"><div class="amostra" style="background:${c[1]}"></div><b>${esc(c[0])}</b><p class="peq"><span class="mut">Tende a exprimir:</span> ${esc(c[2])}</p><p class="peq"><span class="mut">Pesquisa (Heller):</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Goethe e Kandinsky:</span> ${esc(c[4])}</p><p class="peq"><span class="mut">Jung e alquimia:</span> ${esc(c[5])}</p><p class="peq"><span class="mut">No post:</span> ${esc(c[6])}</p><p class="peq" style="color:var(--verm)">${esc(c[7])}</p></div>`).join('')}</div>
+    <h2 style="margin:22px 0 10px">Acordes de cor por emoção</h2><div class="simbs">${ACORDES.map(a => `<div class="obra">${sw(a[2])}<b>${esc(a[0])}</b><p class="peq">${esc(a[3])}</p><div class="linha">${a[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>${P()?.texto ? `<button class="mini" data-act="relPaleta" data-pal="${esc(a[2].join(','))}">Usar no post</button>` : ''}</div>`).join('')}</div>`;
+  return h.replace(/<div class="filtros"[\s\S]*$/, '') + corpo;
+};
+
+/* ---------- assistente: paleta da emoção escolhida ---------- */
+const _saidaRel = saidaAssistente;
+saidaAssistente = function (p) {
+  const h = _saidaRel(p); if (!AL?.emo) return h;
+  const cs = porQueCores(AL.emo[5]);
+  return h.replace('<div class="albloco">', `<div class="dica peq">Cores que exprimem ${esc(AL.emo[0].toLowerCase())}: ${cs.map(c => `<span class="bolinha" style="background:${c[1]}"></span> ${esc(c[0].toLowerCase())} (${esc(c[2].split(',')[0])})`).join(' · ')} <button class="mini sec" data-act="relPaleta" data-pal="${esc(AL.emo[5].join(','))}">Usar esta paleta</button></div><div class="albloco">`);
+};
+
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act, p = P();
+  if (a === 'relPaleta') { const pal = b.dataset.pal.split(','); p.pal = [...new Set([...pal, ...p.pal])].slice(0, 5); save(); toast('Paleta aplicada ao post e aos prompts'); return; }
+  if (a === 'relSimb') { const s = SIMBOLOS.find(x => x[0] === b.dataset.k); fecharFicha(); ampQ = s ? s[1].split(' ')[0] : ''; ampArt = ''; ampTema = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
+  if (a === 'relTrechos') { fecharFicha(); jQ = b.dataset.q; jAba = 'buscar'; ir('jung'); jEstado = 'Procurando…'; render(); jRes = await buscarTema(jQ); jUltimos = jRes.trechos; jEstado = ''; return render(); }
+  if (a === 'abreLink') { e.preventDefault(); return abrir('wiki', b.dataset.u, 'Wikipédia'); }
+});
+if (V[location.hash.slice(1)]) ir(location.hash.slice(1));

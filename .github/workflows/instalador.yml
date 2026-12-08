@@ -21,6 +21,30 @@ jobs:
       - uses: swatinem/rust-cache@v2
         with:
           workspaces: './src-tauri -> target'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Miniaturas e crítica das obras (cache entre builds)
+        uses: actions/cache@v4
+        with:
+          path: |
+            src/miniaturas
+            src/criticas.json
+          key: dados-obras-${{ github.run_id }}
+          restore-keys: dados-obras-
+      - name: Baixar miniaturas que faltam
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          pip install pillow
+          python ferramentas/baixar_miniaturas.py 0.4 60 || true
+          echo "Miniaturas: $(ls src/miniaturas | wc -l)"
+      - name: Buscar a crítica das obras que falta (Wikipédia)
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python ferramentas/criticas.py 35 || true
       - name: Instalar dependências
         run: npm install
       - name: Compilar o instalador

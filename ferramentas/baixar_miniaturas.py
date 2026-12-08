@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Baixa a miniatura de cada obra do acervo ampliado (Wikimedia Commons, 250 px),
+grava em src/miniaturas/<QID>.webp (largura 220 px) e mede a cor de fundo e a paleta
+(src/miniaturas/cores.json). Roda no GitHub Actions antes de compilar o instalador, com cache
+entre os builds: argumentos = pausa em segundos e minutos de trabalho por rodada.
+Ritmo educado: uma requisição por vez, com pausa; respeita 429 esperando mais."""
+import io, json, os, sys, time, statistics, hashlib, urllib.parse, urllib.request
+from PIL import Image
+sys.path.insert(0, 'ferramentas')
+from gerar_acervo import thumb, hexc
+
+UA = {'User-Agent': 'AtelierPsi/1.0 (thumbnail cache for a desktop catalog; https://github.com/guilhermesofe/ateli-psi)'}
+P, DIR = 'src/acervo-ampliado.json', 'src/miniaturas'
+PAUSA = float(sys.argv[1]) if len(sys.argv) > 1 else 1.0
+LIMITE = float(sys.argv[2]) * 60 if len(sys.argv) > 2 else 1e9   # minutos de trabalho por rodada (no CI)
+CORES = os.path.join(DIR, 'cores.json')
+
+
+def cores(im):
+    W, H = im.size; px = im.load(); b = max(2, min(W, H) // 12)
+    borda = [px[x, y] for x in range(W) for y in list(range(b)) + list(range(H - b, H))] + [px[x, y] for y in range(H) for x in list(range(b)) + list(range(W - b, W))]
+    fundo = [statistics.median(c[i] for c in borda) for i in range(3)]
+    q = im.resize((80, max(1, int(80 * H / W)))).quantize(colors=12, method=Image.Quantize.MEDIANCUT); pal = q.getpalette(); out, esc = [], []
+    for _, i in sorted(q.getcolors(), reverse=True):
+        c = pal[i * 3:i * 3 + 3]
+        if all(sum((a - b) ** 2 for a, b in zip(c, e)) > 1600 for e in esc): esc.append(c); out.append(hexc(c))
+        if len(out) == 5: break
+    return hexc(fundo), out
+
+
+def main():
+    os.makedirs(DIR, exist_ok=True); t0 = time.time()
+    d = json.load(open(P)); obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('f')]
+    try: cor = json.load(open(CORES))
+    except Exception: cor = {}
+    feitas = erros = 0; espera = PAUSA
+    for k, o in enumerate(obras):
+        arq = os.path.join(DIR, o['q'] + '.webp')
+        if os.path.exists(arq) and o['q'] in cor:
+            continue
+        if time.time() - t0 > LIMITE:
+            print('tempo da rodada esgotado; continua no próximo build', flush=True); break
+        for tent in range(6):
+            try:
+                raw = urllib.request.urlopen(urllib.request.Request(thumb(o['f'], 250), headers=UA), timeout=40).read()
+                im = Image.open(io.BytesIO(raw)).convert('RGB')
+                bg, pal = cores(im); cor[o['q']] = [bg, pal]
+                im.thumbnail((220, 330)); im.save(arq, 'WEBP', quality=72, method=6)
+                feitas += 1; espera = max(PAUSA, espera * .9); break
+            except Exception as e:
+                s = str(e)
+                if '429' in s or 'timed out' in s:
+                    espera = min(60, espera * 2 + 5); time.sleep(espera); continue
+                erros += 1; print('erro', o['q'], s[:60], flush=True); break
+        time.sleep(espera)
+        if k % 100 == 0:
+            json.dump(cor, open(CORES, 'w'), separators=(',', ':'))
+            print(k, '/', len(obras), 'feitas', feitas, 'erros', erros, 'pausa', round(espera, 1), flush=True)
+    json.dump(cor, open(CORES, 'w'), separators=(',', ':'))
+    print('FIM', feitas, 'miniaturas;', erros, 'erros')
+
+
+if __name__ == '__main__':
+    main()

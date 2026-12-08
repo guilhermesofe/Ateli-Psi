@@ -17,7 +17,7 @@ async function sincronizarPasta(avisar) {
     const novos = arqs.filter(a => !LIVROS.some(l => l.arquivo === a.nome && l.tamanho === a.tamanho));
     if (novos.length) {
       toast(`Biblioteca: indexando ${novos.length} livro(s)…`);
-      await importarLivros(novos.map(a => ({ name: a.nome, size: a.tamanho, arrayBuffer: async () => { const b = atob(await T.core.invoke('ler_biblioteca', { nome: a.nome })); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u.buffer; } })));
+      await importarLivros(novos.map(a => ({ name: a.nome, size: a.tamanho, daPasta: true, arrayBuffer: async () => { const b = atob(await T.core.invoke('ler_biblioteca', { nome: a.nome })); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u.buffer; } })));
     } else if (avisar) toast('Biblioteca em dia: nenhum livro novo na pasta');
   } catch (er) { if (avisar) toast('Não consegui ler a pasta Biblioteca'); }
   sincronizando = false;
@@ -29,7 +29,8 @@ async function textoLivro(id) {
 async function lerPDF(buf, prog) {
   const pdfjs = await import('./vendor/pdf.min.mjs');
   pdfjs.GlobalWorkerOptions.workerSrc = new URL('vendor/pdf.worker.min.mjs', location.href).href;
-  const doc = await pdfjs.getDocument({ data: buf }).promise; const out = [];
+  const doc = await pdfjs.getDocument({ data: buf.slice(0) }).promise; const out = [];
+  try { const m = await doc.getMetadata(); out.meta = { titulo: m.info?.Title || '', autor: m.info?.Author || '' }; } catch (e) {}
   for (let i = 1; i <= doc.numPages; i++) {
     const c = await (await doc.getPage(i)).getTextContent();
     out.push(c.items.map(it => it.str + (it.hasEOL ? '\n' : ' ')).join('').replace(/[ \t]+/g, ' ').replace(/-\n(?=[a-zà-ú])/g, ''));
@@ -37,42 +38,88 @@ async function lerPDF(buf, prog) {
   }
   return out;
 }
+/* MOBI / AZW3 (Kindle, sem DRM): contêiner PalmDB com compressão PalmDOC */
+function textoMOBI(buf) {
+  const b = new Uint8Array(buf), dv = new DataView(buf);
+  const n = dv.getUint16(76), off = i => dv.getUint32(78 + i * 8);
+  const r0 = off(0), comp = dv.getUint16(r0), nrec = dv.getUint16(r0 + 8), cripto = dv.getUint16(r0 + 12);
+  if (cripto) throw new Error('Este arquivo tem DRM (proteção da Amazon) e não pode ser lido.');
+  if (comp !== 1 && comp !== 2) throw new Error('Compressão HUFF/CDIC: converta para EPUB no Calibre.');
+  const hlen = dv.getUint32(r0 + 20), cod = dv.getUint32(r0 + 28), extra = hlen >= 0xE4 ? dv.getUint16(r0 + 0xF2) : 0;
+  const partes = [];
+  for (let i = 1; i <= nrec && i < n; i++) {
+    let a = off(i), z = i + 1 < n ? off(i + 1) : b.length, rec = b.subarray(a, z);
+    /* tira os bytes extras do fim de cada registro */
+    for (let bit = 15; bit > 0; bit--) if (extra & (1 << bit)) { let t = 0, k = rec.length - 1, sh = 0; for (let j = 0; j < 4 && k >= 0; j++, k--) { const c = rec[k]; t |= (c & 0x7f) << sh; sh += 7; if (c & 0x80) break; } rec = rec.subarray(0, rec.length - t); }
+    if (extra & 1) rec = rec.subarray(0, rec.length - ((rec[rec.length - 1] & 3) + 1));
+    if (comp === 1) { partes.push(rec); continue; }
+    const out = []; let k = 0;
+    while (k < rec.length) {
+      const c = rec[k++];
+      if (c === 0 || (c >= 9 && c <= 0x7f)) out.push(c);
+      else if (c <= 8) { for (let j = 0; j < c; j++) out.push(rec[k++]); }
+      else if (c >= 0xc0) { out.push(32, c ^ 0x80); }
+      else { const w = ((c << 8) | rec[k++]) & 0x3fff, dist = w >> 3, len = (w & 7) + 3; for (let j = 0; j < len; j++) out.push(out[out.length - dist]); }
+    }
+    partes.push(Uint8Array.from(out));
+  }
+  const tot = new Uint8Array(partes.reduce((s, x) => s + x.length, 0)); let p = 0; partes.forEach(x => { tot.set(x, p); p += x.length; });
+  return new TextDecoder(cod === 65001 ? 'utf-8' : 'windows-1252').decode(tot);
+}
+function lerMOBI(buf) {
+  const html = textoMOBI(buf);
+  return html.split(/<mbp:pagebreak[^>]*>/i).map(h => { const d = new DOMParser().parseFromString(h, 'text/html'); d.querySelectorAll('p,div,h1,h2,h3,h4,li,br,blockquote').forEach(e => e.append('\n')); return (d.body?.textContent || '').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n\n').trim(); })
+    .filter(Boolean).flatMap(t => t.length > 6000 ? t.match(/[\s\S]{1,4000}(?:\n|$)/g) : [t]);
+}
 async function lerEPUB(buf) {
   const z = await JSZip.loadAsync(buf);
   const cont = await z.file('META-INF/container.xml').async('text');
   const opfPath = cont.match(/full-path="([^"]+)"/)[1]; const base = opfPath.replace(/[^/]*$/, '');
   const opf = new DOMParser().parseFromString(await z.file(opfPath).async('text'), 'application/xml');
+  const dc = n => (opf.getElementsByTagName('dc:' + n)[0] || opf.getElementsByTagNameNS('*', n)[0])?.textContent?.trim() || '';
+  const meta = { titulo: dc('title'), autor: [...opf.getElementsByTagName('dc:creator')].map(e => e.textContent.trim()).join(', ') || dc('creator'), editora: dc('publisher'), ano: (dc('date').match(/\d{4}/) || [''])[0] };
   const man = {}; opf.querySelectorAll('manifest item').forEach(it => man[it.getAttribute('id')] = it.getAttribute('href'));
   const out = [];
   for (const r of opf.querySelectorAll('spine itemref')) {
     const f = z.file(decodeURIComponent(base + man[r.getAttribute('idref')])); if (!f) continue;
     const d = new DOMParser().parseFromString(await f.async('text'), 'text/html');
     d.querySelectorAll('p,div,h1,h2,h3,h4,li,br').forEach(e => e.append('\n'));
-    const t = d.body?.textContent.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n\n').trim(); if (t) out.push(t);
+    const t = d.body?.textContent.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n\n').trim(); if (t) out.push(...(t.length > 9000 ? t.match(/[\s\S]{1,6000}(?:\n|$)/g) : [t]));
   }
-  return out;
+  out.meta = meta; return out;
 }
 async function importarLivros(files) {
-  await carregaLivros();
+  await carregaLivros(); files = agrupaImagens(files);
   for (const f of files) {
     const prog = m => { jEstado = `${f.name}: ${m}`; const el = $('#jEst'); if (el) el.textContent = jEstado; };
     try {
       prog('lendo…'); const buf = await f.arrayBuffer(); let pags, tipo;
-      if (/\.pdf$/i.test(f.name)) { pags = await lerPDF(buf, prog); tipo = 'pdf'; }
-      else if (/\.epub$/i.test(f.name)) { pags = await lerEPUB(buf); tipo = 'epub'; }
+      let meta = {};
+      if (f.imagens) { pags = await lerImagens(f.imagens, f); tipo = 'img'; }
+      else if (/\.pdf$/i.test(f.name)) { pags = await lerPDF(buf, prog, f); meta = pags.meta || {}; tipo = 'pdf'; }
+      else if (/\.epub$/i.test(f.name)) { pags = await lerEPUB(buf); meta = pags.meta || {}; tipo = 'epub'; }
+      else if (/\.(mobi|azw3?|prc)$/i.test(f.name)) { pags = lerMOBI(buf); tipo = 'epub'; }
       else { const t = new TextDecoder().decode(buf); pags = t.includes('\f') ? t.split('\f') : t.match(/[\s\S]{1,3500}(\n|$)/g) || [t]; tipo = 'txt'; }
       const letras = pags.join('').replace(/\s/g, '').length;
-      if (letras < 200) { toast(`${f.name}: sem texto (PDF escaneado como imagem). Use um PDF com texto ou passe OCR antes.`); continue; }
+      if (letras < 200) { toast(`${f.name}: não encontrei texto legível, nem com OCR. Confira se as páginas estão nítidas.`); continue; }
       const id = 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
       await kvSet('jung:txt:' + id, pags); TXT.set(id, pags); TXTN.set(id, pags.map(normUm));
-      const nome = f.name.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ');
+      if (!f.daPasta) await kvSet('jung:arq:' + id, pags.bufs || buf);
+      const bruto = f.name.replace(/\.[^.]+$/, '').replace(/^[0-9a-f]{8}-(?=\S)/, ''), partes = bruto.split(/\s*--\s*/);
+      const extra = partes.slice(2).map(x => x.replace(/_/g, ' ').trim()).filter(x => x && !/^[0-9a-f]{20,}$|isbn|anna.?s archive|^[\d\s]+$|bookwire/i.test(x));
+      const editora = meta.editora || (bruto.match(/Editora[ _]+([^-_][^-]*?)(?:\s*--|$)/i) || [])[1]?.replace(/_/g, ' ').trim() || (partes.length > 3 ? (extra[0] || '').replace(/^Editora\s+/i, '') : '');
+      const ano = meta.ano || (partes.find(x => /^\s*(1[89]|20)\d\d\s*$/.test(x)) || (bruto.match(/\b(19[5-9]\d|20[0-4]\d)\b/) || [])[1] || '').trim();
+      const titMeta = meta.titulo && !/^untitled|^microsoft|\.docx?$/i.test(meta.titulo) ? meta.titulo.replace(/\s*\(Obras completas[^)]*\)/i, '') : '';
+      const nome = titMeta || partes[0].replace(/[_]+/g, ' ').replace(/^\s*Livro\s*-\s*/i, '').replace(/\s*-\s*C\.?\s*G\.?\s*Jung\s*$/i, '').replace(/\s*-\s*Carl Gustav Jung\s*$/i, '').trim();
       const vol = (nome.match(/\b(?:OC|vol(?:ume)?\.?)\s*(\d{1,2}(?:\/\d)?)/i) || [])[1];
-      const autor = /hillman/i.test(nome) ? 'James Hillman' : /kast/i.test(nome) ? 'Verena Kast' : /franz/i.test(nome) ? 'Marie-Louise von Franz' : /perera/i.test(nome) ? 'Sylvia Brinton Perera' : /stein/i.test(nome) ? 'Murray Stein' : 'C. G. Jung';
+      const quem = (meta.autor || '') + ' ' + bruto;
+      const autor = /hillman/i.test(quem) ? 'James Hillman' : /kast/i.test(quem) ? 'Verena Kast' : /franz/i.test(quem) ? 'Marie-Louise von Franz' : /perera/i.test(quem) ? 'Sylvia Brinton Perera' : /stein/i.test(quem) ? 'Murray Stein' : 'C. G. Jung';
+      const vozes = /obras completas/i.test(meta.titulo || '') || /\bOC\b/.test(bruto);
       IDX = null;
-      LIVROS.push({ id, arquivo: f.name, tamanho: f.size, autor, titulo: nome, vol: vol ? 'OC ' + vol : '', edicao: '', ano: '', offset: 0, tipo, paginas: pags.length });
+      LIVROS.push({ id, arquivo: f.name, tamanho: f.size, daPasta: !!f.daPasta, autor, titulo: nome, vol: vol ? 'OC ' + vol : (VOL_OC[norm(nome)] || ''), edicao: editora ? 'Ed. ' + editora.replace(/^Ed(itora)?\.?\s+/i, '') : vozes ? 'Ed. Vozes (Obras Completas)' : '', ano, offset: pags.offset || 0, tipo, paginas: pags.length, ...(pags.ocr ? { ocr: pags.ocr } : {}) });
       await kvSet('jung:livros', LIVROS);
-      toast(`${nome}: ${pags.length} ${tipo === 'epub' ? 'capítulos' : 'páginas'} indexados`);
-    } catch (er) { toast(`Não consegui ler ${f.name}`); }
+      toast(`${nome}: ${pags.length} ${tipo === 'epub' ? 'partes' : 'páginas'} indexadas${pags.ocr ? ` com OCR (confiança média ${pags.ocr.media}%${pags.ocr.baixas.length ? `; ${pags.ocr.baixas.length} para revisar` : ''})` : ''} e ligadas aos temas, emoções e obras`);
+    } catch (er) { toast(er?.ocrPausa ? er.message : `Não consegui ler ${f.name}${er?.message && /DRM|Calibre|OCR/.test(er.message) ? ': ' + er.message : ''}`); }
   }
   jEstado = ''; render();
 }
@@ -197,6 +244,7 @@ function resultadosTema(R) {
       return `<div class="trecho"><div class="linha"><b style="flex:1">${esc(d.l.autor || 'C. G. Jung')} · ${esc(d.l.titulo)}${d.l.vol ? ' · ' + esc(d.l.vol) : ''}</b><span class="chip">${esc(ref.pag)}</span>${ref.par ? `<span class="chip">${esc(ref.par)}</span>` : ''}<span class="chip">relevância ${r.rel}%</span></div>
         <p class="peq mut">${esc(d.l.edicao || 'Edição não informada: preencha na biblioteca')}</p>
         ${fr.map((f, j) => `<div class="dica"><b>“${esc(f)}”</b>${blocoParaPost(f, `data-k="${k}" data-j="${j}"`)}<div class="linha"><button class="mini" data-act="jTemaFrase" data-k="${k}" data-j="${j}">Usar na legenda do post atual</button><button class="mini sec" data-act="jTemaCopia" data-k="${k}" data-j="${j}">Copiar com referência</button></div></div>`).join('')}
+        <div class="linha"><button class="mini pri" data-act="jAbreNoLivro" data-k="${k}">Abrir no livro, nesta página</button></div>
         <details><summary class="peq">Trecho completo</summary><blockquote>${html}</blockquote><button class="mini sec" data-act="jTemaTrecho" data-k="${k}">${P()?.texto ? 'Usar o trecho inteiro na legenda' : 'Copiar o trecho com referência'}</button></details></div>`; }).join('');
 }
 /* macro: mapa de um livro inteiro (temas, frases-chave por tema, série sugerida) */
@@ -212,7 +260,7 @@ function verMapa(M) {
   const l = M.l; let n = 0; MAPA = M; MAPA.lista = [];
   modal(`<div class="ftxt" style="grid-column:1/-1"><h2>${esc(l.titulo)}</h2><p class="mut">${esc(l.autor || 'C. G. Jung')}${l.vol ? ' · ' + esc(l.vol) : ''}${l.edicao ? ' · ' + esc(l.edicao) : ''} · ${M.blocos} trechos analisados</p>
     <h3 style="margin:12px 0 6px">Temas do livro</h3>${M.temas.map(t => `<div class="barra"><span>${esc(TEMAS[t.k].n)}</span><i style="width:${t.pct}%"></i></div>`).join('')}
-    <h3 style="margin:16px 0 6px">Frases-chave por tema</h3>${M.temas.map(t => t.fr.map(([f, d]) => { MAPA.lista.push([f, d]); const ref = refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 }); return `<div class="dica"><span class="chip">${esc(TEMAS[t.k].n)}</span> <b>“${esc(f)}”</b><br><span class="peq mut">${esc(ref.pag)}${ref.par ? ', ' + esc(ref.par) : ''}</span>${blocoParaPost(f, `data-m="${n++}"`)}</div>`; }).join('')).join('')}
+    <h3 style="margin:16px 0 6px">Frases-chave por tema</h3>${M.temas.map(t => t.fr.map(([f, d]) => { MAPA.lista.push([f, d]); const ref = refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 }); return `<div class="dica"><span class="chip">${esc(TEMAS[t.k].n)}</span> <b>“${esc(f)}”</b><br><span class="peq mut">${esc(ref.pag)}${ref.par ? ', ' + esc(ref.par) : ''}</span> <button class="mini sec" data-act="jAbreMapa" data-m="${n}">Abrir no livro</button>${blocoParaPost(f, `data-m="${n++}"`)}</div>`; }).join('')).join('')}
     <div class="linha" style="margin-top:14px"><button class="pri" data-act="jSerieLivro">Criar a série "${esc(l.titulo.slice(0, 40))}" com estas frases</button></div></div>`);
 }
 function criaPostFrase(frase, ref, serie) {
@@ -241,12 +289,12 @@ function trecho(r) {
 }
 /* parágrafo (§) provável: número isolado no início de linha antes da frase (padrão das Obras Completas) */
 function paragrafo(r) {
-  const pg = TXT.get(r.l.id); let txt = pg[r.i].slice(0, r.ini);
+  const pg = TXT.get(r.l.id), semNotas = t => t.split('\n[Notas de rodapé]\n')[0]; let txt = semNotas(pg[r.i].slice(0, r.ini));
   for (let k = r.i; k >= Math.max(0, r.i - 2); k--) {
     let ms = [...txt.matchAll(/(?:^|\n)\s*\[(\d{1,4})\]\s/g)].map(m => +m[1]);
-    if (!ms.length) ms = [...txt.matchAll(/(?:^|\n)\s*(\d{1,4})\s+(?=[A-ZÀ-Úa-zà-ú«"“])/g)].map(m => +m[1]).filter(n => n > 0 && n < 3000);
+    if (!ms.length && !r.l.ocr) ms = [...txt.matchAll(/(?:^|\n)\s*(\d{1,4})\s+(?=[A-ZÀ-Úa-zà-ú«"“])/g)].map(m => +m[1]).filter(n => n > 0 && n < 3000);
     if (ms.length) return ms[ms.length - 1];
-    if (k > 0) txt = pg[k - 1];
+    if (k > 0) txt = semNotas(pg[k - 1]);
   }
   return null;
 }
@@ -254,6 +302,8 @@ const refLivro = (l, r) => {
   const pag = l.tipo === 'epub' ? `cap. ${r.i + 1}` : `p. ${r.i + 1 + (+l.offset || 0)}`; const ps = paragrafo(r);
   return { pag, par: ps ? '§ ' + ps : '', txt: `${l.autor || 'C. G. Jung'}, ${l.titulo}${l.vol ? ' (' + l.vol + ')' : ''}${l.edicao ? ', ' + l.edicao : ''}${l.ano ? ', ' + l.ano : ''}, ${pag}${ps ? ', § ' + ps : ''}` };
 };
+/* volume das Obras Completas a partir do título */
+const VOL_OC = Object.fromEntries(JUNG_OBRAS.filter(o => o[0].startsWith('OC')).map(o => [norm(o[1]), o[0]]));
 const todasCitacoes = () => [...CITACOES0, ...(S.perfil.citacoes || [])];
 const refCit = c => `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''}, ${c[3]}${c[4] ? '. ' + c[4] : ''}`;
 
@@ -270,16 +320,16 @@ V.jung = () => {
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Trechos sobre este tema</button><button data-act="jBusca">Onde está esta frase</button></div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section>
-      <section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2>${T?.core ? '<button data-act="jPasta">Abrir a pasta Biblioteca</button><button data-act="jSync">Atualizar</button>' : ''}<button data-act="jImport">Importar livros (PDF, EPUB, TXT)</button><input type="file" id="jArq" accept=".pdf,.epub,.txt" multiple hidden></div>
-      <p class="peq mut" style="margin:6px 0 10px">${T?.core ? 'Coloque todos os PDFs em Documentos › Ateliê Psi › Biblioteca: o programa indexa sozinho ao abrir. ' : ''}Os livros ficam só neste computador. Use os seus exemplares digitais (Obras Completas, Memórias, O Livro Vermelho…). Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
-      ${L.length ? `<div class="serieslist">${L.map((l, i) => `<div class="serieitem"><b>${esc(l.titulo)}</b><span class="peq mut">${l.paginas} ${l.tipo === 'epub' ? 'capítulos' : 'páginas'}</span>
+      <section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2>${T?.core ? '<button data-act="jPasta">Abrir a pasta Biblioteca</button><button data-act="jSync">Atualizar</button>' : ''}<button data-act="jImport" title="PDF (com texto ou escaneado — o OCR lê sozinho), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livros</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
+      <p class="peq mut" style="margin:6px 0 10px">${T?.core ? 'Coloque todos os livros em Documentos › Ateliê Psi › Biblioteca: o programa indexa sozinho ao abrir — PDFs escaneados são lidos com OCR. ' : ''}Os livros ficam só neste computador. Use os seus exemplares digitais (Obras Completas, Memórias, O Livro Vermelho…). Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
+      ${L.length ? `<div class="serieslist">${L.map((l, i) => `<div class="serieitem"><b>${esc(l.titulo)}</b><span class="peq mut">${l.paginas} ${l.tipo === 'epub' ? 'partes' : 'páginas'}</span>${l.ocr ? `<span class="chip ${l.ocr.baixas.length ? 'ocrbaixa' : ''}" title="Lido com OCR; ${l.ocr.baixas.length} páginas com confiança abaixo de 75% — use Ler › Próxima a revisar">OCR ${l.ocr.media}%</span>` : ''}
         <select data-liv="${i}" data-campo="autor" style="width:auto">${[...new Set([...AUTORES, l.autor || 'C. G. Jung'])].map(a => `<option ${(l.autor || 'C. G. Jung') === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select>
         <input data-liv="${i}" data-campo="titulo" value="${esc(l.titulo)}" placeholder="Título" style="width:auto;flex:1">
         <input data-liv="${i}" data-campo="vol" value="${esc(l.vol)}" placeholder="Volume (ex.: OC 9/1)" style="width:130px">
         <input data-liv="${i}" data-campo="edicao" value="${esc(l.edicao)}" placeholder="Edição (ex.: Vozes, 11ª ed.)" style="width:190px">
         <input data-liv="${i}" data-campo="ano" value="${esc(l.ano)}" placeholder="Ano" style="width:70px">
-        ${l.tipo === 'pdf' ? `<label class="peq" style="margin:0">pág. impressa = pág. do PDF + <input type="number" data-liv="${i}" data-campo="offset" value="${+l.offset || 0}" style="width:70px"></label>` : ''}
- <button class="mini" data-act="jMapa" data-i="${i}">Mapa do livro</button>
+        ${l.tipo === 'pdf' || l.tipo === 'img' ? `<label class="peq" style="margin:0">pág. impressa = pág. do arquivo + <input type="number" data-liv="${i}" data-campo="offset" value="${+l.offset || 0}" style="width:70px"></label>` : ''}
+ <button class="mini pri" data-act="jLer" data-i="${i}">Ler</button><button class="mini" data-act="jMapa" data-i="${i}">Mapa do livro</button>
         <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro ainda. Sem livros, a busca usa só as citações com fonte que já vêm no programa.</p>'}</section>`;
   } else if (jAba === 'conceitos') {
     corpo = `<div class="simbs">${JUNG_CONCEITOS.filter(c => ok(c.join(' '), c[1])).map(c => `<div class="obra"><b>${esc(c[0])}</b><p class="peq">${esc(c[2])}</p><p class="peq"><span class="mut">Onde ler:</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Pergunta para post:</span> ${esc(c[4])}</p><div class="linha">${c[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
@@ -312,7 +362,7 @@ function resultadosJung(R) {
   if (R.livros.length) h += `<h3 style="margin:14px 0 8px">Nos seus livros (${R.livros.length})</h3>` + R.livros.map((r, k) => { const t = trecho(r), ref = refLivro(r.l, r);
     return `<div class="trecho"><div class="linha"><b style="flex:1">${esc(r.l.autor || 'C. G. Jung')} · ${esc(r.l.titulo)}${r.l.vol ? ' · ' + esc(r.l.vol) : ''}</b><span class="chip">${esc(ref.pag)}</span>${ref.par ? `<span class="chip" title="Parágrafo provável, confira no livro">${esc(ref.par)}</span>` : ''}<span class="chip">${r.aprox ? 'parecida ' + r.sc + '%' : 'frase exata'}</span></div>
       <p class="peq mut">${esc(r.l.edicao || 'Edição não informada: preencha na biblioteca')}</p><blockquote>${t.html}</blockquote>
-      <div class="linha"><button class="mini sec" data-act="jPagina" data-k="${k}">Ver a página inteira</button>${p?.texto ? `<button class="mini pri" data-act="jUsarTrecho" data-k="${k}">Usar na legenda</button>` : ''}<button class="mini sec" data-act="jCopiar" data-k="${k}">Copiar com referência</button></div></div>`; }).join('');
+      <div class="linha"><button class="mini pri" data-act="jAbreNoLivro" data-k="${k}">Abrir no livro</button><button class="mini sec" data-act="jPagina" data-k="${k}">Ver a página inteira</button>${p?.texto ? `<button class="mini pri" data-act="jUsarTrecho" data-k="${k}">Usar na legenda</button>` : ''}<button class="mini sec" data-act="jCopiar" data-k="${k}">Copiar com referência</button></div></div>`; }).join('');
   if (!h) h = `<p class="peq" style="margin-top:12px">${(LIVROS || []).length ? 'Não encontrei essa frase nos seus livros nem nas citações. Tente menos palavras ou outra tradução.' : 'Nada nas citações embutidas. Importe seus livros de Jung para buscar no texto completo.'}</p>`;
   return h;
 }
@@ -380,7 +430,7 @@ document.addEventListener('click', async e => {
 
   if (a === 'jProcura' || a === 'jMeuTexto') { jQ = a === 'jMeuTexto' ? (p.texto.split(/(?<=[.!?])\s/)[0] || p.texto).slice(0, 160) : b.dataset.q; jAba = 'buscar'; ir('jung'); return fazBusca(); }
   if (a === 'jImport') return $('#jArq').click();
-  if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); return render(); }
+  if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); return render(); }
   if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; p.citacao = { texto: c[0], ref: refCit(c) }; p.legenda = gerarLegenda(p); save(); toast('Citação e referência adicionadas à legenda'); return render(); }
   if (a === 'jTiraCit') { delete p.citacao; p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'jUsarTrecho' || a === 'jCopiar') {
@@ -407,3 +457,80 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('toggle', e => { if (e.target.classList?.contains('jungbox')) { S.jungAberto = e.target.open; save(); } }, true);
 carregaLivros().then(() => sincronizarPasta(false));
+
+/* ============ leitor: o livro inteiro dentro do programa ============ */
+const PDFDOC = new Map();
+async function bytesLivro(l) {
+  let buf = await kvGet('jung:arq:' + l.id);
+  if (!buf && l.daPasta && T?.core) { const b = atob(await T.core.invoke('ler_biblioteca', { nome: l.arquivo })); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); buf = u.buffer; }
+  return buf;
+}
+let LEITOR = null;
+async function abrirLeitor(l, pag = 0, marca = '') {
+  LEITOR = { l, pag, marca, zoom: 1 };
+  modal(`<div class="leitor"><div class="ltopo"><b>${esc(l.autor || 'C. G. Jung')} · ${esc(l.titulo)}</b><span class="mut peq">${esc(l.edicao || '')}</span>
+    <div class="linha"><button class="mini" data-act="lAnt" aria-label="Página anterior">‹</button><input id="lPag" type="number" min="1" max="${l.paginas}" style="width:80px"><span class="peq mut">de ${l.paginas}</span><button class="mini" data-act="lProx" aria-label="Próxima página">›</button>
+    ${l.tipo === 'pdf' || l.tipo === 'img' ? '<button class="mini sec" data-act="lZoom" data-v="-1">A−</button><button class="mini sec" data-act="lZoom" data-v="1">A+</button><button class="mini sec" data-act="lModo">Ver como texto</button>' : ''}
+    ${l.ocr ? '<button class="mini sec" data-act="lCorrige" title="Corrigir à mão o texto lido pelo OCR nesta página">Corrigir texto</button><button class="mini sec" data-act="lRele" title="Ler esta página de novo com mais cuidado (três tentativas)">Reler com OCR</button><button class="mini sec" data-act="lRevisar" title="Ir para a próxima página com confiança baixa">Próxima a revisar</button>' : ''}</div></div>
+    ${l.ocr ? `<div class="peq mut" id="lOcr"></div>` : ''}
+    ${marca ? `<div class="dica ok peq">Trecho procurado: “${esc(marca.slice(0, 220))}${marca.length > 220 ? '…' : ''}”</div>` : ''}
+    <div class="lcorpo" id="lCorpo"><p class="mut peq">Abrindo…</p></div></div>`);
+  $('#ficha .fcaixa').classList.add('larga');
+  desenhaPagina();
+}
+async function desenhaPagina() {
+  const L = LEITOR, el = $('#lCorpo'); if (!L || !el) return;
+  L.pag = Math.max(0, Math.min(L.l.paginas - 1, L.pag)); const inp = $('#lPag'); if (inp) inp.value = L.pag + 1;
+  const oc = $('#lOcr'); if (oc && L.l.ocr) { const c = L.l.ocr.conf?.[L.pag]; oc.innerHTML = `Lido com OCR · confiança desta página: <b class="${c != null && c < 75 ? 'ocrbaixa' : ''}">${c == null ? 'página em branco' : c + '%'}</b> · média do livro ${L.l.ocr.media}% · ${L.l.ocr.baixas.length} páginas para revisar`; }
+  const comoTexto = (L.l.tipo !== 'pdf' && L.l.tipo !== 'img') || L.texto;
+  if (!comoTexto && L.l.tipo === 'img') {
+    const arq = await kvGet('jung:arq:' + L.l.id);
+    if (arq?.[L.pag]) { const u = URL.createObjectURL(new Blob([arq[L.pag]])); el.innerHTML = `<img src="${u}" style="width:${Math.round(100 * L.zoom)}%;max-width:none;display:block;margin:0 auto">`; el.scrollTop = 0; return; }
+    L.texto = true;
+  }
+  if (!comoTexto && L.l.tipo === 'pdf') {
+    try {
+      let doc = PDFDOC.get(L.l.id);
+      if (!doc) { const buf = await bytesLivro(L.l); if (!buf) throw new Error('sem arquivo'); const pdfjs = await import('./vendor/pdf.min.mjs'); pdfjs.GlobalWorkerOptions.workerSrc = new URL('vendor/pdf.worker.min.mjs', location.href).href; doc = await pdfjs.getDocument({ data: buf.slice(0) }).promise; PDFDOC.set(L.l.id, doc); }
+      const pg = await doc.getPage(L.pag + 1), v0 = pg.getViewport({ scale: 1 });
+      const w = Math.min(el.clientWidth || 860, 980) * L.zoom, vp = pg.getViewport({ scale: (w / v0.width) * (window.devicePixelRatio || 1) });
+      const c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height; c.style.width = w + 'px';
+      await pg.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+      el.innerHTML = ''; el.appendChild(c); el.scrollTop = 0; return;
+    } catch (er) { L.texto = true; }
+  }
+  await textoLivro(L.l.id); const t = TXT.get(L.l.id)[L.pag] || '';
+  let h = esc(t);
+  if (L.marca) { const m = esc(L.marca.slice(0, 120)); h = h.includes(m) ? h.replace(m, '<mark>' + m + '</mark>') : h; }
+  el.innerHTML = `<div class="paginaj">${h}</div>`; $('#lCorpo mark')?.scrollIntoView({ block: 'center' });
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act;
+  if (a === 'lAnt') { LEITOR.pag--; return desenhaPagina(); }
+  if (a === 'lProx') { LEITOR.pag++; return desenhaPagina(); }
+  if (a === 'lZoom') { LEITOR.zoom = Math.max(.6, Math.min(2.2, LEITOR.zoom + .2 * +b.dataset.v)); return desenhaPagina(); }
+  if (a === 'lModo') { LEITOR.texto = !LEITOR.texto; b.textContent = LEITOR.texto ? 'Ver a página original' : 'Ver como texto'; return desenhaPagina(); }
+  if (a === 'lCorrige') {
+    const el = $('#lCorpo'), t = (await textoLivro(LEITOR.l.id))[LEITOR.pag] || '';
+    el.innerHTML = `<div class="dica peq">Corrija o texto desta página. Ao salvar, a busca e as ligações passam a usar a versão corrigida.</div><textarea id="lTxt" class="corrige" spellcheck="true" lang="pt-BR">${esc(t)}</textarea><div class="linha"><button data-act="lSalvaTxt">Salvar correção</button><button class="sec" data-act="lCancela">Cancelar</button></div>`; return;
+  }
+  if (a === 'lCancela') return desenhaPagina();
+  if (a === 'lSalvaTxt') { await salvaPaginaTexto(LEITOR.l, LEITOR.pag, $('#lTxt').value, null); toast('Correção salva'); LEITOR.texto = true; return desenhaPagina(); }
+  if (a === 'lRele') {
+    b.disabled = true; b.textContent = 'Relendo…';
+    try { const r = await relerPagina(LEITOR.l, LEITOR.pag); const ant = LEITOR.l.ocr?.conf?.[LEITOR.pag];
+      if (ant == null || r.conf >= ant) { await salvaPaginaTexto(LEITOR.l, LEITOR.pag, r.texto, r.branco ? null : r.conf); toast(`Página relida: confiança ${r.conf}%`); } else toast(`A nova leitura (${r.conf}%) não superou a anterior (${ant}%); mantive a anterior`);
+    } catch (er) { toast('Não consegui reler: ' + (er?.message || 'erro')); }
+    b.disabled = false; b.textContent = 'Reler com OCR'; LEITOR.texto = true; return desenhaPagina();
+  }
+  if (a === 'lRevisar') { const bx = LEITOR.l.ocr?.baixas || []; const prox = bx.find(i => i > LEITOR.pag) ?? bx[0]; if (prox == null) return toast('Nenhuma página com confiança baixa'); LEITOR.pag = prox; LEITOR.texto = false; return desenhaPagina(); }
+  if (a === 'jLer') { const l = LIVROS[+b.dataset.i]; return abrirLeitor(l, 0); }
+  if (a === 'jAbreNoLivro') {
+    const r = jUltimos[+b.dataset.k], l = r.l || r.d.l, i = r.l ? r.i : r.d.i;
+    const marca = r.l ? TXT.get(l.id)[i].slice(r.ini, r.fim) : (frasesDoTrecho(r.d, jRes.pesos, 1)[0] || '');
+    return abrirLeitor(l, i, marca);
+  }
+  if (a === 'jAbreMapa') { const [f, d] = MAPA.lista[+b.dataset.m]; return abrirLeitor(d.l, d.i, f); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'lPag' && LEITOR) { LEITOR.pag = (+e.target.value || 1) - 1; desenhaPagina(); } });
+document.addEventListener('keydown', e => { if (!LEITOR || !$('#lCorpo') || /INPUT|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') { LEITOR.pag++; desenhaPagina(); } if (e.key === 'ArrowLeft') { LEITOR.pag--; desenhaPagina(); } });

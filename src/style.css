@@ -27,7 +27,7 @@ input,select,textarea{background:#0e0d10;border:1px solid var(--lin);border-radi
 textarea{resize:vertical;line-height:1.55}
 label{display:block;font-size:13px;color:var(--mut);margin:12px 0 5px}
 .nav{background:#0c0b0e;border-right:1px solid var(--lin);display:flex;flex-direction:column;padding:20px 14px;gap:20px;overflow:auto}
-.marca{display:flex;gap:10px;align-items:center;color:var(--ouro)}
+.marca{display:flex;gap:10px;align-items:center;color:var(--ink)}
 .marca svg{width:42px;height:42px;flex:none}
 .marca b{font-family:"Cormorant Garamond",serif;font-size:25px;color:var(--ink);display:block;line-height:1}
 .marca small{color:var(--mut);font-size:12px}
@@ -189,3 +189,42 @@ mark{background:rgba(200,164,93,.35);color:inherit;border-radius:3px;padding:0 2
 .barra{display:grid;grid-template-columns:minmax(160px,40%) 1fr;gap:10px;align-items:center;font-size:13px;margin:4px 0}
 .barra i{display:block;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--ouro),var(--verm))}
 .pp{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:8px 0 4px;padding-top:8px;border-top:1px dashed rgba(237,231,218,.12)}
+.fcaixa.larga{max-width:1100px;width:96vw;display:block}
+.leitor .ltopo{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px;padding-right:40px}
+.lcorpo{max-height:74vh;overflow:auto;background:#0d0c0f;border-radius:8px;padding:12px;text-align:center}
+.lcorpo canvas{background:#fff;border-radius:2px;box-shadow:0 6px 30px rgba(0,0,0,.5)}
+.lcorpo .paginaj{text-align:left;max-height:none;max-width:760px;margin:0 auto}
+.intencao{margin-bottom:12px;border:1px solid rgba(91,116,224,.3);border-radius:10px;padding:10px 14px;background:rgba(91,116,224,.05)}
+.intencao summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:20px;color:#9fb0f0}
+.albloco{margin:12px 0;padding:10px 12px;border-left:2px solid var(--ouro);background:rgba(255,255,255,.02);border-radius:0 8px 8px 0}
+.albloco>b{font-family:'Cormorant Garamond',serif;font-size:18px;margin-right:8px}
+.alop{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:6px 0;border-bottom:1px dashed rgba(237,231,218,.08);font-size:14px}
+.alop:last-child{border:0}
+.semideia .duas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.cartao{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px;border-radius:12px;border:1px solid rgba(200,164,93,.3);background:rgba(200,164,93,.05);cursor:pointer;color:inherit;font:inherit}
+.cartao:hover{border-color:var(--ouro);background:rgba(200,164,93,.1)}
+.cartao b{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600}
+.ideias{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
+.ingrid{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}
+.ingrid label{margin-top:10px}
+.intencao summary .peq{font-family:Inter,sans-serif;font-size:12px;margin-left:6px}
+.semimg{width:100%;aspect-ratio:4/5;border-radius:6px;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;gap:4px;box-shadow:inset 0 0 0 1px rgba(237,231,218,.08)}
+.semimg span{font-family:'Cormorant Garamond',serif;font-size:19px;color:#f3ecdf;text-shadow:0 1px 6px rgba(0,0,0,.6);line-height:1.15}
+.semimg small{font-size:11px;color:rgba(243,236,223,.75)}
+.temasl{color:var(--ouro);opacity:.85;display:block;margin:2px 0}
+.ligacoes{display:grid;gap:10px;margin-top:6px}
+.ligacoes .rot{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ouro);margin-bottom:4px}
+.ligacoes p{margin:2px 0}
+.relbox{margin-top:12px;border:1px solid rgba(237,231,218,.12);border-radius:10px;padding:10px 14px}
+.relbox summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:19px}
+.critica h3{font-family:'Cormorant Garamond',serif;font-size:19px;margin:14px 0 4px;color:var(--ouro)}
+.critica p{font-size:14px;line-height:1.55}
+.amostra{height:54px;border-radius:8px;margin-bottom:8px;box-shadow:inset 0 0 0 1px rgba(237,231,218,.1)}
+
+/* OCR */
+.ocrcard{position:fixed;right:18px;bottom:18px;z-index:60;width:330px;background:var(--card,#fff);border:1px solid var(--linha,#e5ddd0);border-radius:14px;box-shadow:0 12px 32px rgba(40,30,20,.18);padding:12px 14px;display:grid;gap:6px}
+.ocrcard .barra{display:block;height:6px;background:rgba(0,0,0,.07);border-radius:4px;overflow:hidden}
+.ocrcard .barra i{display:block;height:100%;background:linear-gradient(90deg,#b8902f,#8c2f24);transition:width .4s}
+.ocrbaixa{color:#a3361f}
+.chip.ocrbaixa{background:#f6e2d8}
+textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding:14px;margin:8px 0}

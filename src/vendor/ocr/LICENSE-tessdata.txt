@@ -1,0 +1,2 @@
+por.traineddata (tessdata_best_int, Tesseract OCR) — Apache License 2.0
+https://github.com/tesseract-ocr/tessdata_best
