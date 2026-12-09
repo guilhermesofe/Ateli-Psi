@@ -2,7 +2,7 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -74,6 +74,29 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     if (si.rotulo) { ctx.save(); ctx.font = `500 ${tam * .38}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .1}px`; } catch (e) {} ctx.fillStyle = '#8a8178'; ctx.fillText(si.rotulo.toUpperCase(), x0, y0 - tam * 1.1); ctx.restore(); }
     ctx.fillStyle = '#2b2724'; ls.forEach((l, i) => ctx.fillText(l, x0, y0 + i * lh));
     if (si.autor) { ctx.save(); ctx.font = `700 ${tam * .5}px ${ff}`; try { ctx.letterSpacing = `${tam * .06}px`; } catch (e) {} ctx.fillStyle = '#b23a2e'; ctx.textAlign = 'right'; ctx.fillText('—' + si.autor.toUpperCase(), x0 + bw, y0 + ls.length * lh + tam * .5); ctx.restore(); }
+    return;
+  }
+  if (modelo === 'titulo' && img) {
+    capa(ctx, img, 0, 0, W, H); if (!txt) return;
+    const g = ctx.createLinearGradient(0, H * .25, 0, H * .75); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.5, 'rgba(0,0,0,.28)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const ff = `"Cormorant Garamond", "EB Garamond", Georgia, serif`; let tam = fs * 1.9; ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.font = `italic 600 ${tam}px ${ff}`;
+    let ls = quebrar(ctx, txt, W * .8); while (ls.length * tam * 1.05 > H * .5 && tam > fs) { tam *= .9; ctx.font = `italic 600 ${tam}px ${ff}`; ls = quebrar(ctx, txt, W * .8); }
+    const lh = tam * 1.05, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .35;
+    ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0;
+    if (si.rotulo || si.autor) { ctx.save(); ctx.font = `500 ${tam * .2}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 8; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, y0 + ls.length * lh + tam * .25); ctx.restore(); }
+    return;
+  }
+  if (modelo === 'moldura' && img) {
+    const parede = si.corCasa || post.corCasa || '#2c3440'; ctx.fillStyle = parede; ctx.fillRect(0, 0, W, H);
+    const lw = ctx.createRadialGradient(W / 2, H * .3, 0, W / 2, H * .3, H * .8); lw.addColorStop(0, 'rgba(255,240,210,.18)'); lw.addColorStop(1, 'rgba(0,0,0,.25)'); ctx.fillStyle = lw; ctx.fillRect(0, 0, W, H);
+    const ar = img.width / img.height, maxW = W * .7, maxH = H * (txt ? .52 : .66); let iw = maxW, ih = iw / ar; if (ih > maxH) { ih = maxH; iw = ih * ar; }
+    const fx = W * .04, ix = (W - iw) / 2, iy = txt ? H * .12 : (H - ih) / 2;
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 40 * escala; ctx.shadowOffsetY = 18 * escala;
+    const ouro = ctx.createLinearGradient(ix - fx, iy - fx, ix + iw + fx, iy + ih + fx); ['#6b4e1e', '#d8b25a', '#8a6420', '#f0d488', '#7a5a22'].forEach((c, k) => ouro.addColorStop(k / 4, c));
+    ctx.fillStyle = ouro; ctx.fillRect(ix - fx, iy - fx, iw + fx * 2, ih + fx * 2); ctx.restore();
+    ctx.strokeStyle = 'rgba(60,40,10,.7)'; ctx.lineWidth = fx * .25; ctx.strokeRect(ix - fx * .35, iy - fx * .35, iw + fx * .7, ih + fx * .7);
+    ctx.drawImage(img, ix, iy, iw, ih);
+    if (txt) blocoTexto(ctx, { ...t, x: W * .12, y: iy + ih + fx * 1.6, w: W * .76, h: H - (iy + ih + fx * 1.6) - H * .04, cor: escuraOuClara(parede) });
     return;
   }
   if (modelo === 'recortes' && img && txt) {
