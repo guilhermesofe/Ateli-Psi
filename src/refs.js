@@ -117,9 +117,11 @@ let refT; document.addEventListener('input', e => { if (e.target.id !== 'refBusc
 
 /* ---------- lâminas sempre à vista: destaca a que está sendo editada e redesenha ao digitar ---------- */
 function ligaTira() {
+  if (focoI >= 0) focoTira(focoI);
   document.querySelectorAll('.tira figure').forEach((f, i) => { f.style.cursor = 'pointer'; f.onclick = () => { const t = document.querySelector(`.slide textarea[data-sl="${i}"]`); t?.closest('.slide')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); t?.focus(); }; });
 }
-const focoTira = i => document.querySelectorAll('.tira figure').forEach((f, j) => f.classList.toggle('foco', j === i));
+let focoI = -1;
+const focoTira = i => (focoI = i, document.querySelectorAll('.tira figure').forEach((f, j) => f.classList.toggle('foco', j === i)));
 document.addEventListener('focusin', e => { const s = e.target.closest?.('.slide'); const t = s?.querySelector('[data-sl]'); if (t) focoTira(+t.dataset.sl); });
 let tiraT; document.addEventListener('input', e => { const t = e.target; if (!t.matches?.('[data-sl]')) return; const i = +t.dataset.sl; clearTimeout(tiraT);
   tiraT = setTimeout(() => { const c = document.querySelector(`canvas[data-tira="${i}"]`); if (c) desenhar(c, P(), i, .32); }, 350); });

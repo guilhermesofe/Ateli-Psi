@@ -475,7 +475,7 @@ render = function (...a) {
     const cena = t.parentElement.querySelector(`input[data-sl="${i}"][data-f=cena]`), f = P().slides[i]?.fonte; if (cena) { const esc_ = ['obra', 'detalhe', 'cor', 'propria'].includes(f); cena.style.display = esc_ ? 'none' : ''; if (cena.previousElementSibling?.tagName === 'LABEL') cena.previousElementSibling.style.display = esc_ ? 'none' : ''; } });
   return r;
 };
-const refazTira = () => { save(); try { document.querySelectorAll('canvas[data-tira]').forEach(cv => desenhar(cv, P(), +cv.dataset.tira, .18)); } catch (e) {} };
+const refazTira = () => { save(); try { document.querySelectorAll('canvas[data-tira]').forEach(cv => desenhar(cv, P(), +cv.dataset.tira, .32)); } catch (e) {} };
 document.addEventListener('change', e => { const t = e.target; if (!t.matches?.('[data-fonte]')) return; const p = P(), s = p.slides[+t.dataset.fonte]; s.fonte = t.value || undefined; if (t.value === 'detalhe') s.quadro = { z: 2, x: .5, y: .5, ...(s.quadro || {}) }; save(); render(); });
 document.addEventListener('change', e => { const t = e.target; if (!t.matches?.('[data-outra]')) return; const s = P().slides[+t.dataset.outra]; s.obraI = t.value === '' ? undefined : +t.value; save(); render(); });
 document.addEventListener('input', e => { const t = e.target; if (!t.matches?.('[data-fq]')) return; const s = P().slides[+t.dataset.fq]; (s.quadro ||= {})[t.dataset.f] = +t.value; refazTira(); });
