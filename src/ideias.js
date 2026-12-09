@@ -33,13 +33,6 @@ const sorteia = l => l[Math.floor(Math.random() * l.length)];
 
 async function gerarIdeias() {
   const ideias = [];
-  /* 1. datas e campanhas */
-  for (const { d, dias } of datasProximas().slice(0, 2)) ideias.push({ fonte: dias <= 0 ? 'Agora' : `Em ${dias} dia${dias === 1 ? '' : 's'}`, titulo: d[2], desc: d[5], int: d[4], temas: d[3], cuidado: d[6] || '' });
-  /* 2. temas pouco usados no feed */
-  const uso = {}; Object.keys(TEMAS).forEach(k => uso[k] = 0); S.posts.forEach(p => (p.temas || []).slice(0, 2).forEach(k => uso[k] = (uso[k] || 0) + 1));
-  const poucos = Object.keys(TEMAS).sort((a, b) => uso[a] - uso[b] || Math.random() - .5).slice(0, 6);
-  const k1 = sorteia(poucos), c1 = JUNG_CONCEITOS.find(c => c[1].split(' ').includes(k1));
-  ideias.push({ fonte: 'Equilíbrio do feed', titulo: TEMAS[k1].n, desc: `Falar de ${TEMAS[k1].n.toLowerCase()}${c1 ? ' a partir do conceito de ' + c1[0].toLowerCase() : ''}. ${(COTIDIANO[k1] || [])[0] || ''}`, int: 'explicar', temas: k1, pens: c1?.[4] || '' });
   /* 3. próxima peça de uma série */
   const series = S.perfil.series.filter(s => cfgSerie(s).tipo !== 'livre');
   if (series.length) { const s = sorteia(series), c = cfgSerie(s), n = S.posts.filter(p => p.serie === s).length;

@@ -39,7 +39,8 @@ jobs:
           PYTHONUTF8: "1"
         run: |
           pip install pillow
-          python ferramentas/baixar_miniaturas.py 0.4 60 || echo "::warning::baixar_miniaturas.py falhou"
+          python ferramentas/resolver_curadas.py || echo "::warning::resolver_curadas falhou"
+          python ferramentas/baixar_miniaturas.py 0.4 240 || echo "::warning::baixar_miniaturas.py falhou"
           n=$(ls src/miniaturas 2>/dev/null | wc -l); echo "Miniaturas: $n"; [ "$n" -gt 0 ] || echo "::warning::Nenhuma miniatura baixada"
       - name: Buscar a crítica das obras que falta (Wikipédia)
         shell: bash
