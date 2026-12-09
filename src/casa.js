@@ -1,0 +1,108 @@
+/* ============ Estilo da casa (referência: The School of Life) ============
+   Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
+   Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
+   rótulo pequeno em versalete e citação com autor embaixo. */
+const CASA_MODELOS = [['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['', 'Livre (antigo)']];
+const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
+const CASA_FONTE = 'Figtree';
+const casaModelo = (p, slot) => { const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? 'faixa'; };
+
+function corDaObra(img) {
+  if (!img) return null;
+  const c = document.createElement('canvas'); c.width = c.height = 24; const x = c.getContext('2d');
+  x.drawImage(img, 0, 0, 24, 24); const d = x.getImageData(0, 0, 24, 24).data;
+  /* cor mais saturada entre as médias de 4 faixas: evita o cinza e dá a "cara" da obra */
+  let best = null, bs = -1;
+  for (let f = 0; f < 4; f++) { let r = 0, g = 0, b = 0, n = 0; for (let y = f * 6; y < f * 6 + 6; y++) for (let k = 0; k < 24; k++) { const i = (y * 24 + k) * 4; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
+    r /= n; g /= n; b /= n; const s = Math.max(r, g, b) - Math.min(r, g, b); if (s > bs) { bs = s; best = [r, g, b]; } }
+  const m = .55, cr = [239, 230, 220]; /* mistura com creme = pastel */
+  return '#' + best.map((v, i) => Math.round(v * (1 - m) + cr[i] * m).toString(16).padStart(2, '0')).join('');
+}
+const escuraOuClara = hex => { const n = parseInt(hex.slice(1), 16); const l = (.2126 * (n >> 16) + .7152 * (n >> 8 & 255) + .0722 * (n & 255)) / 255; return l > .55 ? '#2e2a27' : '#f7f2ea'; };
+
+function capa(ctx, img, x, y, w, h) {
+  if (!img) return;
+  const k = Math.max(w / img.width, h / img.height);
+  ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+  ctx.drawImage(img, x + (w - img.width * k) / 2, y + (h - img.height * k) / 2, img.width * k, img.height * k); ctx.restore();
+}
+function blocoTexto(ctx, { txt, rotulo, autor, x, y, w, h, fs, cor }) {
+  ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = cor;
+  ctx.font = `300 ${fs}px "${CASA_FONTE}", "Segoe UI", sans-serif`;
+  let tam = fs, lines = quebrar(ctx, txt, w);
+  while (lines.length * tam * 1.32 > h * .8 && tam > fs * .55) { tam *= .92; ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`; lines = quebrar(ctx, txt, w); }
+  const lh = tam * 1.32, rs = tam * .36, gap = tam * .9;
+  const tot = (rotulo ? rs + gap : 0) + lines.length * lh + (autor ? gap * .8 + rs : 0);
+  let yy = y + (h - tot) / 2; const cx = x + w / 2;
+  const versalete = (s, yv) => { ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${rs * .28}px`; } catch (e) {} ctx.globalAlpha = .8; ctx.fillText(s.toUpperCase(), cx, yv); ctx.restore(); };
+  if (rotulo) { versalete(rotulo, yy); yy += rs + gap; }
+  ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`;
+  lines.forEach((l, i) => ctx.fillText(l, cx, yy + i * lh)); yy += lines.length * lh;
+  if (autor) versalete(autor, yy + gap * .8);
+}
+
+const _desenharAntigo = desenhar;
+desenhar = async function (cv, post, slot, escala = 1, guia = false) {
+  const modelo = casaModelo(post, slot);
+  if (!modelo || post.base === 'col') return _desenharAntigo(cv, post, slot, escala, guia);
+  const [W0, H0] = FMT[typeof slot === 'number' ? 'slide' : slot]; const W = Math.round(W0 * escala), H = Math.round(H0 * escala);
+  cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
+  let img = await imagemDaLamina(post, slot); if (!img && typeof slot !== 'number') img = await getImg(`img:${post.id}:0`);
+  const si = slotInfo(post, slot) || {};
+  const txt = slot === 'story' ? (si.texto || post.slides[0]?.texto || '') : (si.texto || '');
+  const fundo = si.corCasa || post.corCasa || corDaObra(img) || CASA_PASTEIS[seedOf(post.id) % CASA_PASTEIS.length];
+  try { await document.fonts.load(`300 40px "${CASA_FONTE}"`); await document.fonts.load(`500 20px "${CASA_FONTE}"`); } catch (e) {}
+  const fs = (si.layout?.tam || 56) * W / 1080 * .86;
+  const t = { txt, rotulo: si.rotulo ?? '', autor: si.autor ?? '', fs };
+  if (modelo === 'cor' || !img) {
+    ctx.fillStyle = fundo; ctx.fillRect(0, 0, W, H);
+    if (!img && modelo !== 'cor') pintar(ctx, W, H, post.pal, seedOf(post.id + slot));
+    return blocoTexto(ctx, { ...t, x: W * .14, y: H * .12, w: W * .72, h: H * .76, cor: escuraOuClara(fundo) });
+  }
+  if (modelo === 'faixa') {
+    const hi = txt ? Math.round(H * .62) : H;
+    capa(ctx, img, 0, 0, W, hi);
+    if (!txt) return;
+    ctx.fillStyle = fundo; ctx.fillRect(0, hi, W, H - hi);
+    return blocoTexto(ctx, { ...t, x: W * .1, y: hi, w: W * .8, h: H - hi, cor: escuraOuClara(fundo) });
+  }
+  /* cartão: obra inteira ao fundo, cartão claro centralizado */
+  capa(ctx, img, 0, 0, W, H);
+  if (!txt) return;
+  const cw = W * .62, ch = H * .58, cx = (W - cw) / 2, cy = (H - ch) / 2;
+  const card = si.corCasa || post.corCasa || '#efe6dc';
+  ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.18)'; ctx.shadowBlur = 24 * escala; ctx.fillStyle = card; ctx.fillRect(cx, cy, cw, ch); ctx.restore();
+  blocoTexto(ctx, { ...t, x: cx + cw * .1, y: cy + ch * .08, w: cw * .8, h: ch * .84, cor: escuraOuClara(card), fs: fs * .9 });
+};
+
+/* painel na Montagem */
+function painelCasa(p) {
+  const si = slotInfo(p, mSlot) || {}, m = casaModelo(p, mSlot);
+  return `<div class="casa-pan"><label>Estilo da casa</label>
+    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${m === v ? 'on' : ''}">${n}</button>`).join('')}</div>
+    ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span><button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
+    <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" placeholder="Rótulo (ex.: UMA IDEIA, SÍMBOLO, DO LIVRO)" value="${esc(si.rotulo || '')}" style="flex:1"><input data-casa-in="autor" placeholder="Autor da citação (ex.: C. G. JUNG)" value="${esc(si.autor || '')}" style="flex:1"></div>
+    <div class="linha" style="margin-top:4px">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA'].map(r => `<button class="mini sec" data-casa="rot" data-v="${r}">${r}</button>`).join('')}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
+}
+const _renderCasa = render;
+render = function (...a) {
+  const r = _renderCasa.apply(this, a);
+  if (view === 'montagem') { const ab = document.querySelector('.mont .abas'); if (ab && !document.querySelector('.casa-pan') && P()?.slides.length) ab.insertAdjacentHTML('afterend', painelCasa(P())); }
+  return r;
+};
+const casaRefaz = () => { const el = document.querySelector('.casa-pan'); if (el) el.outerHTML = painelCasa(P()); save(); redesenhar(); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-casa]'); if (!b) return; const p = P(), si = slotInfo(p, mSlot); const v = b.dataset.v;
+  if (b.dataset.casa === 'modelo') { si.casa = v; if (typeof mSlot === 'number' && mSlot === 0) p.casa = v; }
+  if (b.dataset.casa === 'cor') si.corCasa = v;
+  if (b.dataset.casa === 'rot') si.rotulo = si.rotulo === v ? '' : v;
+  if (b.dataset.casa === 'todas') { p.casa = si.casa ?? p.casa; p.corCasa = si.corCasa || ''; for (const s of p.slides) { delete s.casa; delete s.corCasa; } toast('Estilo aplicado a todo o carrossel'); }
+  casaRefaz();
+});
+document.addEventListener('input', e => { const t = e.target.closest('[data-casa-in]'); if (!t) return; slotInfo(P(), mSlot)[t.dataset.casaIn] = t.value; save(); redesenhar(); });
+
+/* o Gemini passa a buscar o mesmo espírito: pintura de verdade, sem cara de IA */
+if (typeof promptSlide === 'function') {
+  const _ps = promptSlide;
+  promptSlide = function (...a) { const s = _ps.apply(this, a); return s + '\nHouse style: it must look like a genuine museum painting (Impressionist, Post-Impressionist, Symbolist or Renaissance), with real brushwork, soft natural light and a calm, muted palette. No text, no letters, no digital or AI look, no glossy fantasy.'; };
+}
