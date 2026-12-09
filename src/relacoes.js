@@ -131,3 +131,47 @@ document.addEventListener('click', async e => {
   if (a === 'abreLink') { e.preventDefault(); return abrir('wiki', b.dataset.u, 'Wikipédia'); }
 });
 if (V[location.hash.slice(1)]) ir(location.hash.slice(1));
+
+/* ============ simbologia: o texto escolhe as obras pelo que elas RETRATAM (símbolos) e pelas CORES ============ */
+function leituraTexto(p) {
+  const tx = textoDoPost(p), pals = palavrasDoTexto(tx), temas = p.temas || [];
+  const simbT = {};
+  for (const s of SIMBOLOS) { const a = afinidade(s, 's' + s[0], s[1], s[3] + ' ' + s[4], pals); if (a >= 3) simbT[s[0]] = 3; }
+  temas.slice(0, 3).forEach((k, j) => (TEMAS[k]?.simb || []).forEach(s => { simbT[s] = Math.max(simbT[s] || 0, 1.5 - j * .3); }));
+  /* cores: as que exprimem o que o texto diz (pelas emoções do texto e pelos significados das cores) */
+  const cores = {};
+  for (const e of emocoesDoTexto(tx).slice(0, 3)) for (const h of e[5] || []) { const c = corMaisProxima(h); if (c) cores[c[0]] = (cores[c[0]] || 0) + 1; }
+  const pc = [...pals, ...temas.slice(0, 2).flatMap(k => palavrasDoTexto(TEMAS[k]?.n || ''))].filter(w => w.length >= 5);
+  for (const c of CORES_PSI) { const n = ' ' + normT(c[2] + ' ' + c[3] + ' ' + (c[5] || '')) + ' '; const h = pc.filter(w => n.includes(' ' + w.slice(0, Math.min(6, w.length - 1)))).length; if (h) cores[c[0]] = (cores[c[0]] || 0) + Math.min(3, h); }
+  return { tx, pals, simbT, cores };
+}
+function ligaObra(chave, nome, retrata, pal, L) {
+  const n = ' ' + normT([nome, retrata].join(' ')) + ' ', simb = [], cor = [], pal_ = [];
+  let s = 0;
+  for (const [sy, r] of SIMB_N) if (L.simbT[sy[0]] && r.length > 2 && n.includes(' ' + r + (r.length <= 4 ? ' ' : ''))) { s += L.simbT[sy[0]] * 2; simb.push(sy[1]); }
+  for (const w of L.pals) { const r = w.length <= 5 ? ' ' + w + ' ' : ' ' + w.slice(0, Math.min(6, w.length - 1)); if (n.includes(r) && !simb.some(x => normT(x).trim().startsWith(w.slice(0, 5)))) { s += 2; pal_.push(w); } }
+  for (const c of porQueCores(pal || [])) if (L.cores[c[0]]) { s += Math.min(2, L.cores[c[0]]); cor.push(c[0].toLowerCase()); }
+  return { s, simb, cor, pal: pal_ };
+}
+function porQueObra(l) { const p = []; if (l.simb.length) p.push('símbolos: ' + l.simb.join(', ').toLowerCase()); if (l.pal.length) p.push('retrata: ' + l.pal.join(', ')); if (l.cor.length) p.push('cores: ' + l.cor.join(', ')); return p.join(' · '); }
+/* obras curadas: símbolos + cores + temas */
+sugerirObras = function (temas, base, toque, n = 8, texto) {
+  const p = P() || {}, L = leituraTexto(texto ? { ...p, texto, intencao: {} } : p), tk = temas.map(t => t.k || t);
+  return OBRAS.map((o, i) => { const c = CUR[o[0]] || {}; const l = ligaObra('o' + i, o[0] + ' ' + o[5], [c.r, c.g, c.d].join(' '), c.pal, L);
+    let s = l.s * 2; o[4].split(' ').forEach(k => { const j = tk.indexOf(k); if (j >= 0) s += 2 - j * .4; }); if (o[3] === base) s += .8; if (o[3] === toque) s += .5;
+    return { i, s, l }; }).filter(x => x.s > 2).sort((a, b) => b.s - a.s).slice(0, n).map(x => x.i);
+};
+function obrasAmpDoTexto(p, n = 6) {
+  if (typeof AMP === 'undefined' || !AMP.length) return [];
+  const L = leituraTexto(p); return AMP.map((o, i) => (!o.livre ? { i, l: { s: 0 } } : { i, l: ligaObra('a' + i, o.t + ' ' + (o.en || ''), [o.r, o.g].join(' '), o.pal, L) })).filter(x => x.l.s >= 4).sort((a, b) => b.l.s - a.l.s).slice(0, n);
+}
+/* Ateliê, passo 3: "por que esta obra" em cada cartão + obras do acervo ampliado que conversam com o texto */
+const _atelieSimb = V.atelie;
+V.atelie = () => {
+  let h = _atelieSimb(); const p = P(); if (!p?.texto) return h;
+  const L = leituraTexto(p);
+  h = h.replace(/<div class="obra ?( on|on)?"><b>([^<]*)<\/b>/g, (m, on, t) => { const i = OBRAS.findIndex(o => esc(o[0]) === t); if (i < 0) return m; const c = CUR[OBRAS[i][0]] || {}; const l = ligaObra('o' + i, OBRAS[i][0] + ' ' + OBRAS[i][5], [c.r, c.g, c.d].join(' '), c.pal, L); const q = porQueObra(l); return m + (q ? `<span class="peq" style="color:var(--ouro)">${esc(q)}</span>` : ''); });
+  const amp = obrasAmpDoTexto(p);
+  if (amp.length) h = h.replace('<section class="pan"><div class="passo"><i>4.</i>', `<section class="pan"><h3 style="margin-bottom:8px">Do acervo ampliado: obras cujos símbolos e cores falam do seu texto</h3><div class="obras">${amp.map(({ i, l }) => { const o = AMP[i]; return `<div class="obra"><b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}</span><span class="peq" style="color:var(--ouro)">${esc(porQueObra(l))}</span><div class="linha"><button class="mini" data-act="ampInsp" data-i="${i}">Inspirar o post</button><button class="mini sec" data-act="ampVer" data-i="${i}">Ficha</button></div></div>`; }).join('')}</div></section><section class="pan"><div class="passo"><i>4.</i>`);
+  return h;
+};
