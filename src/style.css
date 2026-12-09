@@ -316,3 +316,6 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .feed-mini canvas.eu{outline:2px solid #e6c47c;outline-offset:-2px}
 .harm-dicas{margin:0 0 8px;padding-left:18px;font-size:12.5px;line-height:1.45}
 .harm-dicas li.al{color:#e8a87c}.harm-dicas li.ok{color:#9fc79a}
+
+/* fora do programa só quando não há chave; com a chave, tudo acontece aqui dentro */
+body.tem-chave [data-act=gemini],body.tem-chave [data-act=copSerie],body.tem-chave [data-act=envSerie],body.tem-chave [data-act=copAtual],body.tem-chave [data-act=envAtual],body.tem-chave [data-act=trazerImg],body.tem-chave [data-versao-cp],body.tem-chave [data-abrir=gemini]{display:none!important}

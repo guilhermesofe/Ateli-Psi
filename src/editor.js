@@ -414,7 +414,7 @@ function painelEd() {
   } else if (A === 'camadas') {
     h = `<h3>Camadas</h3><p class="edsub">A de cima aparece na frente. Arraste para reordenar.</p><div class="edcamadas">${ED.doc.camadas.map((x, i) => [x, i]).reverse().map(([x, i]) => `<div class="edcam ${i === ED.sel ? 'on' : ''}" draggable="true" data-edcam="${i}"><button data-ed="selCam" data-i="${i}" class="edcamnome">${x.t === 'txt' ? 'Aa' : x.t === 'forma' ? '◯' : '▣'} ${esc(x.t === 'txt' ? (x.texto || '').slice(0, 24) : x.nome || 'Imagem')}</button>
       <button data-ed="visCam" data-i="${i}" title="Mostrar/ocultar" aria-label="Mostrar ou ocultar">${x.vis ? '👁' : '◌'}</button><button data-ed="travCam" data-i="${i}" title="Travar" aria-label="Travar">${x.trav ? '🔒' : '🔓'}</button><button data-ed="dupCam" data-i="${i}" title="Duplicar" aria-label="Duplicar">⧉</button><button data-ed="rmCam" data-i="${i}" title="Apagar" aria-label="Apagar">🗑</button></div>`).join('')}</div>
-      <div class="edlinha"><button data-ed="frente">Trazer para frente</button><button data-ed="tras">Mandar para trás</button></div>`;
+      <div class="edlinha"><button data-ed="frente">Uma para frente</button><button data-ed="tras">Uma para trás</button></div><div class="edlinha"><button data-ed="frenteTudo">Na frente de tudo</button><button data-ed="trasTudo">Atrás de tudo</button></div>`;
   }
   el.innerHTML = h;
   if ((A === 'filtros' || A === 'ajustar') && c?.t === 'img') miniFiltros(c);
@@ -475,7 +475,17 @@ document.addEventListener('click', async e => {
   if (a === 'travCam') { const x = ED.doc.camadas[+b.dataset.i]; x.trav = !x.trav; return edMudou(true); }
   if (a === 'dupCam') { const i = +b.dataset.i, x = JSON.parse(JSON.stringify(ED.doc.camadas[i])); x.id = edId(); x.x += 30; x.y += 30; ED.doc.camadas.splice(i + 1, 0, x); ED.sel = i + 1; return edMudou(true); }
   if (a === 'rmCam') { ED.doc.camadas.splice(+b.dataset.i, 1); ED.sel = Math.min(ED.sel, ED.doc.camadas.length - 1); return edMudou(true); }
-  if (a === 'frente' || a === 'tras') { const i = ED.sel, j = a === 'frente' ? i + 1 : i - 1; if (j < 0 || j >= ED.doc.camadas.length) return; const L = ED.doc.camadas; [L[i], L[j]] = [L[j], L[i]]; ED.sel = j; return edMudou(true); }
+  if (a === 'frente' || a === 'tras' || a === 'frenteTudo' || a === 'trasTudo') {
+    /* frente/trás pula direto a próxima camada que de fato cobre (ou é coberta por) esta; assim o clique sempre tem efeito visível */
+    const L = ED.doc.camadas, i = ED.sel; if (i == null || i < 0 || !L[i]) return;
+    const g = document.createElement('canvas').getContext('2d'), caixa = c => { const [w, h] = medidas(c, g), s = c.s || 1; return [c.x - w * s / 2, c.y - h * s / 2, c.x + w * s / 2, c.y + h * s / 2]; };
+    const a0 = caixa(L[i]), cruza = c => { const b = caixa(c); return c.vis !== false && a0[0] < b[2] && b[0] < a0[2] && a0[1] < b[3] && b[1] < a0[3]; };
+    let j;
+    if (a === 'frenteTudo') j = L.length - 1; else if (a === 'trasTudo') j = 0;
+    else if (a === 'frente') { j = L.findIndex((c, k) => k > i && cruza(c)); if (j < 0) j = L.length - 1; }
+    else { j = -1; for (let k = i - 1; k >= 0; k--) if (cruza(L[k])) { j = k; break; } if (j < 0) j = 0; }
+    if (j === i) { toast(a.startsWith('frente') ? 'Já está na frente de tudo' : 'Já está atrás de tudo'); return; }
+    const [c] = L.splice(i, 1); L.splice(j, 0, c); ED.sel = j; return edMudou(true); }
 });
 document.addEventListener('input', e => {
   if (!ED) return; const v = e.target.dataset.edv; if (!v) return; const [onde, k] = v.split(':'), c = ED.doc.camadas[ED.sel], val = e.target.type === 'range' ? +e.target.value : e.target.value;

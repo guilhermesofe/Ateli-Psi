@@ -257,7 +257,7 @@ function miniDaObra(p) {
 }
 pintar = function (ctx, w, h, pal) { const c = (pal && pal[0]) || '#2b2724', d = (pal && pal[1]) || c; const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, d); g.addColorStop(1, c); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h); };
 const _getImgCasa = imagemDaLamina;
-imagemDaLamina = async function (post, slot) { return (await _getImgCasa(post, slot)) || await miniDaObra(post); };
+imagemDaLamina = async function (post, slot) { return (await _getImgCasa(post, slot)) || (await getImg(`img:${post.id}:obra`)) || await miniDaObra(post); };
 
 /* ============ imagem de CADA lâmina: ele decide ============
    auto (segue o modo do carrossel) · obra inteira · ângulo/detalhe da obra · só cor · nova versão sobre a obra · imagem própria */
@@ -358,3 +358,48 @@ render = function (...a) {
   return r;
 };
 document.addEventListener('toggle', e => { if (e.target.classList?.contains('harmonia')) { (S.ui ||= {}).harmFechado = !e.target.open; save(); } }, true);
+
+/* ============ editor em camadas: cada elemento do estilo da casa vira uma camada solta ============
+   fundo, obra, cartão/faixa, rótulo, texto e autor — ele move, troca, apaga ou acrescenta (inclusive
+   um objeto recortado da obra, pela aba Obra/Recortar do editor). */
+function cobre(img, w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; capa(c.getContext('2d'), img, 0, 0, w, h); return c.toDataURL('image/jpeg', .93); }
+async function docCasa(post, slot) {
+  const m = casaModelo(post, slot); if (!m || m === 'solido' || m === 'recortes') return null;
+  const [W, H] = FMT[typeof slot === 'number' ? 'slide' : slot], si = slotInfo(post, slot) || {};
+  const img = await imagemDaLamina(post, slot) || (typeof slot !== 'number' ? await getImg(`img:${post.id}:0`) : null);
+  const txt = slot === 'story' ? (si.texto || post.slides[0]?.texto || '') : (si.texto || '');
+  const fundo = si.corCasa || post.corCasa || corDaObra(img, casaMistura(post)) || CASA_PASTEIS[0];
+  const fs = (si.layout?.tam || 56) * .86, id = edId, cam = [], forma = (nome, x, y, w, h, cor) => cam.push({ id: id(), t: 'forma', nome, forma: 'retangulo', cor, w, h, x, y, s: 1, rot: 0, aj: {}, vis: true });
+  const texto = (nome, t, x, y, larg, cor, extra = {}) => t && cam.push({ id: id(), t: 'txt', nome, texto: t, fonte: CASA_FONTE, peso: 300, ital: false, tam: fs, cor, alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: false, esp: 0, lh: 1.32, larg, x, y, s: 1, rot: 0, vis: true, aj: {}, ...extra });
+  const quadro = (nome, w, h, x, y) => img && cam.push({ id: id(), t: 'img', nome, src: cobre(img, w, h), x, y, s: 1, rot: 0, aj: {}, vis: true });
+  let tx = W / 2, ty = H / 2, larg = W * .72, cor = escuraOuClara(fundo);
+  if (m === 'faixa') { const hi = Math.round(H * .62); forma('Fundo (faixa)', W / 2, H / 2, W, H, fundo); quadro('Obra', W, hi, W / 2, hi / 2); ty = hi + (H - hi) / 2; larg = W * .8; }
+  else if (m === 'cartao' && img) { quadro('Obra', W, H, W / 2, H / 2); const card = si.corCasa || post.corCasa || '#efe6dc'; forma('Cartão', W / 2, H / 2, W * .62, H * .58, card); larg = W * .5; cor = escuraOuClara(card); }
+  else if (m === 'citacao') { forma('Fundo', W / 2, H / 2, W, H, '#fbf9f4'); forma('Faixa', W / 2, H - H * .03 - H * .0175, W * .92, H * .035, si.corCasa || post.corCasa || '#e9c46a'); cor = '#2b2724'; larg = W * .66; }
+  else { forma('Fundo', W / 2, H / 2, W, H, fundo); }
+  const mc = document.createElement('canvas').getContext('2d'); mc.font = `300 ${fs}px "${CASA_FONTE}", sans-serif`; const meia = quebrar(mc, txt, larg).length * fs * 1.32 / 2;
+  const serif = m === 'citacao' ? { fonte: 'EB Garamond', peso: 400, alin: 'left', lh: 1.3, tam: fs * 1.05 } : {};
+  texto('Rótulo', (si.rotulo || '').toUpperCase(), tx, ty - meia * 1.3 - fs * .9, larg, cor, { tam: fs * .36, peso: 500, esp: 8 });
+  texto('Texto', txt, tx, ty, larg, cor, serif);
+  texto('Autor', si.autor ? (m === 'citacao' ? '—' : '') + si.autor.toUpperCase() : '', tx, ty + meia * 1.3 + fs * .9, larg, m === 'citacao' ? '#b23a2e' : cor, { tam: fs * .4, peso: m === 'citacao' ? 700 : 500, esp: 6, ...(m === 'citacao' ? { fonte: 'EB Garamond', alin: 'right' } : {}) });
+  return { W, H, camadas: cam };
+}
+const _abrirEditorCasa = abrirEditor;
+abrirEditor = async function (post, slot) {
+  if (!(await kvGet(`arte:${post.id}:${slot}`))) { const d = await docCasa(post, slot); if (d) await kvSet(`arte:${post.id}:${slot}`, d); }
+  return _abrirEditorCasa(post, slot);
+};
+
+/* ============ tudo dentro do programa, a partir das obras de referência ============
+   A obra escolhida já vira a imagem do post (em alta, guardada); o Gemini só entra se ele quiser
+   uma imagem NOVA, e mesmo assim dentro do programa (com a chave em Perfil). */
+const OBRA_BAIXANDO = new Set();
+async function garanteObra(p) {
+  const i = p?.obras?.[0]; if (i == null || OBRA_BAIXANDO.has(p.id + ':' + i)) return;
+  if (p.obraImg === i && await getImg(`img:${p.id}:obra`)) return;
+  OBRA_BAIXANDO.add(p.id + ':' + i);
+  try { const bl = await baixarBlob(await imagemObra(OBRAS[i])); await setImg(`img:${p.id}:obra`, bl); p.obraImg = i; save(); if (['atelie', 'montagem'].includes(view)) render(); }
+  catch (e) {} finally { OBRA_BAIXANDO.delete(p.id + ':' + i); }
+}
+const _renderObra = render;
+render = function (...a) { const r = _renderObra.apply(this, a); document.body.classList.toggle('tem-chave', !!S.perfil.geminiKey); if (['atelie', 'montagem'].includes(view)) garanteObra(P()); return r; };
