@@ -106,3 +106,79 @@ if (typeof promptSlide === 'function') {
   const _ps = promptSlide;
   promptSlide = function (...a) { const s = _ps.apply(this, a); return s + '\nHouse style: it must look like a genuine museum painting (Impressionist, Post-Impressionist, Symbolist or Renaissance), with real brushwork, soft natural light and a calm, muted palette. No text, no letters, no digital or AI look, no glossy fantasy.'; };
 }
+
+/* ============ Diretor de arte editorial (inspirado no roteiro do Gemini) ============
+   Arthur dita a lógica; o diretor só lapida, cura a obra e escreve a legenda-ensaio. */
+const MOV_TEMA = [
+  [/narcis|culpa|desej|arquet|escolha|moral|instint|persona|self|mito|heroi|deus/, 'Renascimento/Barroco (Caravaggio, Michelangelo, Botticelli, Artemisia Gentileschi, Rembrandt)'],
+  [/angust|ansied|luto|exaust|solid|trauma|dor|medo|depress|grito|sombra/, 'Expressionismo/Pós-Impressionismo (Munch, Schiele, Van Gogh, Käthe Kollwitz)'],
+  [/presen|contempl|tempo|memor|relac|calma|regula|silenc|pausa|cotidian/, 'Impressionismo (Monet, Berthe Morisot, Degas, Renoir)']
+];
+const movDoTema = t => (MOV_TEMA.find(([r]) => r.test(norm(t))) || [0, 'o movimento que melhor sirva de metáfora (Renascimento, Barroco, Simbolismo, Impressionismo ou Expressionismo)'])[1];
+
+function promptDiretor(p) {
+  const tx = textoDoPost(p);
+  const obra = p.obras?.length ? OBRAS[p.obras[0]] : null;
+  const lams = p.slides.map((s, i) => `Lâmina ${i + 1}: ${s.texto}`).join('\n');
+  return `Você é o diretor de arte editorial de um psicólogo junguiano brasileiro (${S.perfil.nome || 'Arthur Rinco Fagundes'}${S.perfil.crp ? ', CRP ' + S.perfil.crp : ''}). Une psicologia analítica, filosofia e história da arte.
+TOM: como The School of Life e The Marginalian (Maria Popova): culto, acolhedor, sóbrio, preciso. Zero autoajuda, zero positividade tóxica, zero marketing.
+ÉTICA (Código de Ética do Psicólogo, CFP): nada de promessa de cura, resultado garantido ou diagnóstico. Psicoeducação e reflexão.
+REGRA PRINCIPAL: o psicólogo já ditou a lógica de cada lâmina. NÃO invente nova estrutura nem novos temas: mantenha a ordem e a ideia de cada lâmina; apenas lapide a frase (25 a 40 palavras no máximo por lâmina; capa mais curta).
+
+TEXTO DO POST:
+${tx}
+
+LÂMINAS DITADAS:
+${lams}
+
+OBRA: ${obra ? `use "${obra[0]}" (${obra[1] || ''}) — domínio público.` : `escolha 1 obra real, em domínio público (artista morto há mais de 70 anos), de ${movDoTema(tx)}.`}
+
+Responda SOMENTE em JSON válido, sem markdown:
+{"obra":{"titulo":"","artista":"","ano":"","movimento":""},
+ "porque":"conexão simbólica com o tema, em 2 frases, com leitura junguiana",
+ "capa":"recorte/zoom sugerido para a capa",
+ "cores":{"fundo":"#hex pastel tirado da tela","texto":"#hex"},
+ "rotulos":["rótulo curto em versalete para cada lâmina, ex.: UMA IDEIA, SÍMBOLO"],
+ "laminas":["texto lapidado de cada lâmina, na mesma ordem e quantidade"],
+ "legenda":"micro-ensaio de 150 a 250 palavras que complementa sem repetir as lâminas; termina com ficha técnica da obra e uma pergunta aberta e genuína",
+ "revisao":["problemas encontrados: emojis, clichês, 'arrasta pro lado', 'me siga', promessas"]}`;
+}
+
+/* revisão editorial automática, somada aos alertas do CFP */
+const CLICHES = ['arrasta pro lado', 'arrasta para o lado', 'me siga', 'siga para mais', 'você sofre com isso', 'link na bio', 'gratiluz', 'vibe', 'good vibes', 'saia da zona de conforto', 'seja a sua melhor versão', 'melhor versao de si', 'pensamento positivo', 'tudo acontece por um motivo'];
+const _alertasCasa = alertas;
+alertas = function (post) {
+  const out = _alertasCasa(post).filter(x => x[0] === 'al');
+  const tudo = norm([post.legenda, ...post.slides.map(s => s.texto)].join(' '));
+  for (const c of CLICHES) if (tudo.includes(norm(c))) out.push(['al', `Evite "${c}": soa como marketing/autoajuda, foge do tom da casa.`]);
+  const emo = ([post.legenda, ...post.slides.map(s => s.texto)].join(' ').match(/\p{Extended_Pictographic}/gu) || []).length;
+  if (emo > 1) out.push(['al', `${emo} emojis: no estilo da casa, no máximo 1 (de preferência nenhum).`]);
+  post.slides.forEach((s, i) => { const n = (s.texto || '').split(/\s+/).filter(Boolean).length; if (n > 40) out.push(['al', `Lâmina ${i + 1} tem ${n} palavras: o ideal é até 40, para respirar.`]); });
+  return out.length ? out : _alertasCasa(post);
+};
+
+async function diretorRodar() {
+  const p = P(), pr = promptDiretor(p);
+  if (!S.perfil.geminiKey) { await navigator.clipboard.writeText(pr).catch(() => {}); return toast('Prompt do diretor copiado: cole no Gemini.'); }
+  toast('O diretor de arte está lendo o post…');
+  let j; try { const r = await geminiTexto(pr); j = JSON.parse(r.replace(/^```(json)?|```$/gm, '').trim()); } catch (e) { return toast('Não consegui ler a resposta: ' + e.message); }
+  const m = document.createElement('div'); m.className = 'ftmodal';
+  m.innerHTML = `<div class="ftcaixa" style="max-width:760px"><h2>Diretor de arte</h2>
+    <p><b>${esc(j.obra?.titulo || '')}</b> — ${esc(j.obra?.artista || '')}, ${esc(j.obra?.ano || '')} · ${esc(j.obra?.movimento || '')}</p>
+    <p class="mut">${esc(j.porque || '')}</p><p class="peq"><b>Capa:</b> ${esc(j.capa || '')} · <b>Cor:</b> <span style="background:${esc(j.cores?.fundo || '')};padding:0 10px">&nbsp;</span> ${esc(j.cores?.fundo || '')}</p>
+    <ol>${(j.laminas || []).map((t, i) => `<li><span class="peq mut">${esc(j.rotulos?.[i] || '')}</span><br>${esc(t)}</li>`).join('')}</ol>
+    <details><summary>Legenda (micro-ensaio)</summary><p style="white-space:pre-wrap">${esc(j.legenda || '')}</p></details>
+    ${(j.revisao || []).length ? `<p class="peq mut">Revisão: ${esc(j.revisao.join(' · '))}</p>` : ''}
+    <div class="linha" style="margin-top:10px"><button class="pri" data-dir="tudo">Usar tudo</button><button data-dir="lam">Só as lâminas</button><button data-dir="leg">Só a legenda</button><button class="sec" data-dir="x">Fechar</button></div></div>`;
+  document.body.appendChild(m);
+  m.addEventListener('click', e => {
+    const a = e.target.dataset?.dir; if (!a && e.target !== m) return;
+    if (a === 'tudo' || a === 'lam') (j.laminas || []).forEach((t, i) => { const s = p.slides[i]; if (s) { s.texto = t; if (j.rotulos?.[i]) s.rotulo = j.rotulos[i]; } });
+    if (a === 'tudo' || a === 'leg') p.legenda = j.legenda || p.legenda;
+    if (a === 'tudo' && /^#[0-9a-f]{6}$/i.test(j.cores?.fundo || '')) p.corCasa = j.cores.fundo;
+    save(); m.remove(); render();
+  });
+}
+document.addEventListener('click', e => { if (e.target.closest('[data-casa=diretor]')) diretorRodar(); });
+const _painelCasa0 = painelCasa;
+painelCasa = p => _painelCasa0(p).replace(/<\/div>$/, `<div class="linha" style="margin-top:8px"><button class="mini pri" data-casa="diretor" title="Lapida suas lâminas (sem mudar a lógica), escolhe/explica a obra, sugere cor e escreve a legenda-ensaio">✦ Diretor de arte</button></div></div>`);
