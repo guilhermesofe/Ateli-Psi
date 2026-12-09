@@ -2,7 +2,7 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['galeria', 'Galeria (fundo branco)'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -84,6 +84,24 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     const lh = tam * 1.05, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .35;
     ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0;
     if (si.rotulo || si.autor) { ctx.save(); ctx.font = `500 ${tam * .2}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 8; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, y0 + ls.length * lh + tam * .25); ctx.restore(); }
+    return;
+  }
+  if (modelo === 'mosaico' && img) {
+    const hb = txt ? H * .2 : 0, n = 3, gap = Math.max(2, W * .004), cw = (W - gap * (n - 1)) / n, chh = (H - hb - gap * (n - 1)) / n;
+    ctx.fillStyle = '#111'; ctx.fillRect(0, 0, W, H);
+    const pos = [[.2, .2], [.5, .15], [.8, .25], [.15, .5], [.5, .5], [.85, .55], [.25, .8], [.55, .85], [.8, .8]];
+    pos.forEach(([px, py], k) => { const r = Math.floor(k / n), cl = k % n, z = 3.2, sw = img.width / z, sh = sw * chh / cw;
+      const sx = Math.max(0, Math.min(img.width - sw, px * img.width - sw / 2)), sy = Math.max(0, Math.min(img.height - sh, py * img.height - sh / 2));
+      ctx.drawImage(img, sx, sy, sw, sh, cl * (cw + gap), r * (chh + gap), cw, chh); });
+    if (txt) { const f = si.corCasa || post.corCasa || '#efe6dc'; ctx.fillStyle = f; ctx.fillRect(0, H - hb, W, hb); blocoTexto(ctx, { ...t, x: W * .08, y: H - hb, w: W * .84, h: hb, cor: escuraOuClara(f), fs: fs * .8 }); }
+    return;
+  }
+  if (modelo === 'galeria' && img) {
+    const parede = si.corCasa || post.corCasa || '#f3f1ec'; ctx.fillStyle = parede; ctx.fillRect(0, 0, W, H);
+    const ar = img.width / img.height, maxW = W * .62, maxH = H * (txt ? .5 : .6); let iw = maxW, ih = iw / ar; if (ih > maxH) { ih = maxH; iw = ih * ar; }
+    const ix = (W - iw) / 2, iy = txt ? H * .14 : (H - ih) / 2;
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.22)'; ctx.shadowBlur = 26 * escala; ctx.shadowOffsetY = 10 * escala; ctx.drawImage(img, ix, iy, iw, ih); ctx.restore();
+    if (txt) blocoTexto(ctx, { ...t, x: W * .16, y: iy + ih + H * .04, w: W * .68, h: H - (iy + ih) - H * .08, cor: escuraOuClara(parede), fs: fs * .8 });
     return;
   }
   if (modelo === 'moldura' && img) {
