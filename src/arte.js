@@ -64,6 +64,7 @@ document.addEventListener('focusin', e => { const t = e.target.closest?.('.slide
 const _desenharSig = desenhar;
 desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   const ed = (post.editadas || []).includes(String(slot)), velha = ed && post.sigArte?.[slot] && post.sigArte[slot] !== sigLam(post, slot);
+  if (ed && !velha) { const im = await getImg(`img:${post.id}:${slot}:arte`); if (im) { const [W0, H0] = FMT[typeof slot === 'number' ? 'slide' : slot]; cv.width = Math.round(W0 * escala); cv.height = Math.round(H0 * escala); cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height); return; } }
   if (!velha) return _desenharSig(cv, post, slot, escala, guia);
   const p2 = { ...post, editadas: post.editadas.filter(x => x !== String(slot)) }; return _desenharSig(cv, p2, slot, escala, guia);
 };
