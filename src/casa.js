@@ -238,3 +238,23 @@ async function diretorRodar() {
 document.addEventListener('click', e => { if (e.target.closest('[data-casa=diretor]')) diretorRodar(); });
 const _painelCasa0 = painelCasa;
 painelCasa = p => _painelCasa0(p).replace(/<\/div>$/, `<div class="linha" style="margin-top:8px"><button class="mini pri" data-casa="diretor" title="Lapida suas lâminas (sem mudar a lógica), escolhe/explica a obra, sugere cor e escreve a legenda-ensaio">✦ Diretor de arte</button></div></div>`);
+
+/* temas editáveis: o que ele escolher prevalece sobre a leitura automática */
+const _montarCasa = montar;
+montar = function (p, ...r) { const fix = p.temasFix ? [...p.temas] : null; const x = _montarCasa.call(this, p, ...r); if (fix) { p.temas = fix; reTemas(p); } return x; };
+function reTemas(p) { try { p.obras = sugerirObras(p.temas, p.base, p.toque, 6); p.legenda = gerarLegenda(p); } catch (e) {} }
+document.addEventListener('click', e => { const b = e.target.closest('[data-act=temaTira],[data-act=temaAuto]'); if (!b) return; const p = P();
+  if (b.dataset.act === 'temaTira') { p.temas = p.temas.filter(k => k !== b.dataset.k); p.temasFix = true; reTemas(p); }
+  else { p.temasFix = false; montar(p); }
+  save(); render(); });
+document.addEventListener('change', e => { if (e.target.id !== 'temaAdd' || !e.target.value) return; const p = P(); p.temas = [...p.temas, e.target.value]; p.temasFix = true; reTemas(p); save(); render(); });
+
+/* sem imagem ainda: nada de textura "pintada"; usa a miniatura da obra de referência ou cor lisa */
+const MINI_IMG = {};
+function miniDaObra(p) {
+  const o = OBRAS[p.obras?.[0]]; const q = o && CUR[o[0]]?.q; if (!q) return Promise.resolve(null);
+  return MINI_IMG[q] ??= new Promise(r => { const im = new Image(); im.onload = () => r(im); im.onerror = () => r(null); im.src = `miniaturas/${q}.webp`; });
+}
+pintar = function (ctx, w, h, pal) { const c = (pal && pal[0]) || '#2b2724', d = (pal && pal[1]) || c; const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, d); g.addColorStop(1, c); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h); };
+const _getImgCasa = imagemDaLamina;
+imagemDaLamina = async function (post, slot) { return (await _getImgCasa(post, slot)) || await miniDaObra(post); };

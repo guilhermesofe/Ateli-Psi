@@ -434,7 +434,7 @@ V.atelie = () => {
         <textarea id="texto" rows="9" spellcheck="true" lang="pt-BR" placeholder="Escreva aqui a reflexão, a poesia ou a frase...">${esc(p.texto)}</textarea>
         <div class="linha" style="margin-top:10px"><button class="pri" data-act="analisar">Analisar e criar</button><button data-act="corrigir">Corrigir português</button>${S.perfil.geminiKey ? '<button data-act="ideias">Ideias do Gemini</button>' : ''}<span class="mut peq" id="cont">${p.texto.length} caracteres</span></div>
         <div class="corr" id="corr"></div>
-        ${p.temas.length ? `<label>Temas encontrados no que você escreveu</label><div class="linha">${chipsTemas(p)}</div>` : ''}
+        ${p.texto ? `<label>Temas do post <span class="peq mut">(${p.temasFix ? 'escolhidos por você' : 'encontrados no texto'}; edite à vontade)</span></label><div class="linha">${p.temas.map(k => TEMAS[k] ? `<button class="mini sec" data-act="temaTira" data-k="${k}">${esc(TEMAS[k].n)} ✕</button>` : '').join('')}<select id="temaAdd" style="width:auto"><option value="">+ tema</option>${Object.entries(TEMAS).filter(([k]) => !p.temas.includes(k)).sort((x, y) => x[1].n.localeCompare(y[1].n, 'pt')).map(([k, t]) => `<option value="${k}">${esc(t.n)}</option>`).join('')}</select>${p.temasFix ? `<button class="mini sec" data-act="temaAuto">↻ do texto</button>` : ''}</div>` : ''}
         <label for="notas">Anotações deste post</label>
         <textarea id="notas" rows="3" placeholder="Ideias, referências, lembretes...">${esc(p.notas)}</textarea>
       </section>
