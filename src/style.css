@@ -319,3 +319,24 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 
 /* fora do programa só quando não há chave; com a chave, tudo acontece aqui dentro */
 body.tem-chave [data-act=gemini],body.tem-chave [data-act=copSerie],body.tem-chave [data-act=envSerie],body.tem-chave [data-act=copAtual],body.tem-chave [data-act=envAtual],body.tem-chave [data-act=trazerImg],body.tem-chave [data-versao-cp],body.tem-chave [data-abrir=gemini]{display:none!important}
+/* lâminas sempre à vista enquanto edita */
+.tira{position:sticky;top:-28px;z-index:6;background:var(--pan);padding:10px 4px 10px;margin:0 -4px 12px;border-bottom:1px solid var(--lin)}
+.tira figure{width:168px}.tira canvas{width:168px;height:210px}
+.tira figure.foco canvas{outline:2px solid var(--ouro);outline-offset:2px}
+.tira figure.foco figcaption{color:var(--ouro)}
+.slide{padding:10px 12px!important;font-size:13.5px}
+.slide+.slide{margin-top:8px!important}
+.slide header{margin-bottom:4px!important}
+.slide label{margin-top:6px!important;font-size:12px}
+.slide textarea,.slide input,.slide select{padding:6px 9px;font-size:13.5px}
+.slide button.mini{min-height:30px;padding:4px 9px;font-size:12.5px}
+.slide .fonte-lam,.slide .sl4{font-size:12.5px}
+/* ficha: um bloco só, claro */
+.fneste{border:1px solid var(--lin);border-radius:10px;padding:12px;margin:0 0 14px;background:var(--pan2)}
+.fneste .linha{gap:6px;margin-top:8px}
+.fneste .ok{color:var(--ouro);font-weight:600}
+.refadd{margin-top:14px;border-top:1px solid var(--lin);padding-top:12px}
+.refres{display:flex;flex-direction:column;gap:4px;margin-top:8px;max-height:260px;overflow:auto}
+.refres div{display:flex;align-items:center;gap:8px;padding:4px 6px;border-radius:6px;background:var(--pan2)}
+.refres img{width:34px;height:42px;object-fit:cover;border-radius:3px}
+.refres span{flex:1;font-size:13px}
