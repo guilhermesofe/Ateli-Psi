@@ -422,7 +422,7 @@ V.atelie = () => {
   const sug = p.texto ? sugerirObras(p.temas, p.base, p.toque, 8) : [];
   const obrasSel = [...new Set([...p.obras, ...sug])];
   return `
-  <div class="topo"><div><h1>Ateliê</h1><p>Escreva o texto. O programa lê os temas, sugere a direção artística, as obras e os símbolos, e monta os prompts para o Gemini.</p></div>
+  <div class="topo"><div><h1>Ateliê</h1><p>Do texto à arte, em três passos.</p></div>
     <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select><button data-act="novo">Novo post</button></div></div>
   <div class="grid2">
     <div>
@@ -458,7 +458,7 @@ V.atelie = () => {
       </section>
       <section class="pan"><div class="passo"><i>3.</i><h2>Obras de referência</h2></div>
         <p class="peq mut" style="margin-bottom:10px">Marque as que inspiram este post: entram no prompt (como homenagem, sem cópia) e nos créditos da legenda. Abra no Arts &amp; Culture para ver em alta resolução.</p>
-        <div class="obras">${obrasSel.map(i => { const o = OBRAS[i]; return `<div class="obra ${p.obras.includes(i) ? 'on' : ''}"><b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]}</span><div class="linha">${o[4].split(' ').slice(0, 3).map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Usando' : 'Usar'}</button><button class="mini sec" data-act="ficha" data-i="${i}">Ficha</button><button class="mini sec" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button></div></div>`; }).join('')}</div>
+        <div class="obras">${obrasSel.map(i => { const o = OBRAS[i]; return `<div class="obra ${p.obras.includes(i) ? 'on' : ''}"><b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]}</span><div class="linha"><button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Usando' : 'Usar'}</button><button class="mini sec" data-act="ficha" data-i="${i}">Ficha</button><button class="mini sec" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button></div></div>`; }).join('')}</div>
       </section>
       <section class="pan"><div class="passo"><i>4.</i><h2>Roteiro para o Gemini</h2></div>
         <div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}. ${esc(s.tipo)}</figcaption></figure>`).join('')}</div>
@@ -481,7 +481,7 @@ V.montagem = () => {
   if (typeof mSlot === 'number' && mSlot >= p.slides.length) mSlot = 0;
   const si = slotInfo(p, mSlot), L = si.layout;
   const abas = [...p.slides.map((s, i) => [i, `${i + 1}`]), ['story', 'Story'], ['reels', 'Capa Reels']];
-  return `<div class="topo"><div><h1>Montagem</h1><p>Traga a imagem gerada no Gemini. O texto é composto aqui, sempre com a mesma tipografia da identidade.</p></div>
+  return `<div class="topo"><div><h1>Montagem</h1><p>A arte final de cada lâmina.</p></div>
     <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select>
     <select id="status" style="width:auto">${['rascunho', 'pronto', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
   <div class="mont">

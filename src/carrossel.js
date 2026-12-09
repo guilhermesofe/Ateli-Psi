@@ -34,18 +34,34 @@ function promptCarrossel(p) {
   ].filter(Boolean).join('\n');
 }
 /* sequência: cada lâmina é gerada a partir da capa (imagem anexada) */
+/* sequência lógica: um "mundo" fixo (editável) + o roteiro inteiro + onde estamos nele.
+   Cada imagem nova recebe a capa E a imagem anterior, e só muda o que este momento exige. */
+function mundoPadrao(p) {
+  const ob = p.obras.map(j => OBRAS[j]).filter(Boolean)[0];
+  return [`Painting style: ${MOVS[p.base].en}`, ob ? `visual world inspired by "${ob[5]}" by ${ob[1]}` : '', `palette: ${p.pal.join(', ')}`, 'same main figure(s), same setting, same light direction and time of day unless the story says otherwise'].filter(Boolean).join('; ');
+}
 function promptSequencia(p, i) {
-  if (i === 0) return promptCarrossel({ ...p, carModo: 'detalhes', slides: [p.slides[0]] }).replace(/ONE single painting[^\n]*\n/, 'The cover of an Instagram carousel that tells a story in ' + p.slides.length + ' images. Create a strong, clear visual world (setting, characters, light) that the next images will continue.\n');
-  const s = p.slides[i], ant = p.slides[i - 1], sy = SIMB[s.simb];
-  return [`Use the attached cover image as the visual reference. Create image ${i + 1} of ${p.slides.length} of the same carousel: keep EXACTLY the same painting style, palette, lighting, brushwork, characters and setting, as if it were the next frame of the same story.`,
-    `Previous moment: "${ant.texto.replace(/\s+/g, ' ').slice(0, 140)}".`,
-    `This moment: ${s.cena?.trim() || `a visual moment that expresses: "${s.texto.replace(/\s+/g, ' ').slice(0, 160)}"`}${sy ? '; with ' + sy[4] : ''}.`,
-    'Keep a calm, uncluttered area for a short line of overlaid text.', 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].join('\n');
+  const n = p.slides.length, mundo = (p.mundo || '').trim() || mundoPadrao(p);
+  const momento = (s, k) => `${k + 1}. ${s.cena?.trim() || s.texto.replace(/\s+/g, ' ').slice(0, 140)}`;
+  const roteiro = p.slides.map((s, k) => (k === i ? '>> ' : '   ') + momento(s, k)).join('\n');
+  const regras = ['RULES FOR A LOGICAL SEQUENCE:', '- This is ONE story told in ' + n + ' consecutive frames; the viewer must never feel lost.',
+    '- Keep FIXED in every frame: ' + mundo + '.', '- Change ONLY what this moment requires (gesture, distance, a detail, the light advancing); everything else stays recognisably the same place and the same character(s).',
+    '- Each frame must follow from the previous one and lead to the next, as cause and consequence.', '- Do not introduce new characters, places or symbols that are not in the script.'];
+  if (i === 0) return [`The COVER (frame 1 of ${n}) of an Instagram carousel that tells a story in ${n} images. Establish clearly the world that the next frames will continue.`, ...regras, 'THE SCRIPT (in order; >> marks this frame):', roteiro, S.perfil.ancora, 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].filter(Boolean).join('\n');
+  const sy = SIMB[p.slides[i].simb];
+  return [`Attached: the COVER (first image) and the PREVIOUS frame. Create frame ${i + 1} of ${n} of the same carousel, as the next frame of the same story: exactly the same painting style, palette, lighting, brushwork, characters and setting.`,
+    ...regras, 'THE SCRIPT (in order; >> marks this frame):', roteiro,
+    `Previous frame showed: "${(p.slides[i - 1].cena?.trim() || p.slides[i - 1].texto).replace(/\s+/g, ' ').slice(0, 140)}".`,
+    `This frame shows: ${p.slides[i].cena?.trim() || `a visual moment that expresses: "${p.slides[i].texto.replace(/\s+/g, ' ').slice(0, 160)}"`}${sy ? '; with ' + sy[4] : ''}.`,
+    i === n - 1 ? 'This is the LAST frame: it must close the story, echoing the cover.' : '',
+    'Keep a calm, uncluttered area for a short line of overlaid text.', 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].filter(Boolean).join('\n');
 }
 async function geminiComCapa(p, i) {
   const capa = await getImg(`img:${p.id}:0`); if (!capa) throw new Error('gere ou escolha primeiro a capa (lâmina 1)');
   const c = trEscala(capa, 1400), b64 = (c.toDataURL ? c : (() => { const x = document.createElement('canvas'); x.width = c.width; x.height = c.height; x.getContext('2d').drawImage(c, 0, 0); return x; })()).toDataURL('image/jpeg', .9).split(',')[1];
-  const ps = await gemini(S.perfil.modeloImg, { contents: [{ parts: [{ text: promptSequencia(p, i) }, { inline_data: { mime_type: 'image/jpeg', data: b64 } }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: '4:5' } } });
+  const ant = i > 1 ? await getImg(`img:${p.id}:${i - 1}`) : null;
+  const b64Ant = ant ? (() => { const c2 = trEscala(ant, 1000), x = document.createElement('canvas'); x.width = c2.width; x.height = c2.height; x.getContext('2d').drawImage(c2, 0, 0); return x.toDataURL('image/jpeg', .85).split(',')[1]; })() : null;
+  const ps = await gemini(S.perfil.modeloImg, { contents: [{ parts: [{ text: promptSequencia(p, i) }, { inline_data: { mime_type: 'image/jpeg', data: b64 } }, ...(b64Ant ? [{ inline_data: { mime_type: 'image/jpeg', data: b64Ant } }] : [])] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: '4:5' } } });
   const im = ps.find(x => x.inlineData || x.inline_data); if (!im) throw new Error('o modelo não devolveu imagem'); const d = im.inlineData || im.inline_data;
   return b64blob(d.data, d.mimeType || d.mime_type || 'image/png');
 }
@@ -61,6 +77,7 @@ function roteiroCarrossel(p) {
     <p class="peq mut" style="margin-bottom:8px">Você dita cada lâmina, na ordem da história. Uma única imagem atravessa todo o carrossel, para que nada perca o contexto.</p>
     <div class="seg" style="margin-bottom:6px">${Object.entries(CAR_MODOS).map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div>
     <p class="peq mut" style="margin-bottom:10px">${esc(CAR_MODOS[modo][1])}</p>
+    ${modo === 'sequencia' ? `<label>O mundo da história <span class="peq mut">(fica igual em todas as imagens, para a sequência não se perder; edite à vontade)</span></label><textarea rows="2" data-mundo>${esc(p.mundo || mundoPadrao(p))}</textarea>` : ''}
     <div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>
     ${p.slides.map((s, i) => { const q = s.quadro || {}, det = modo === 'detalhes' && i > 0 && q.modo !== 'inteira';
       return `<div class="slide"><header><b>Lâmina ${i + 1}${i === 0 ? ' · capa' : ''}</b><span class="linha">${i > 0 ? `<button class="mini sec" data-act="carMove" data-i="${i}" data-d="-1" title="Subir">↑</button>` : ''}${i < n - 1 ? `<button class="mini sec" data-act="carMove" data-i="${i}" data-d="1" title="Descer">↓</button>` : ''}${n > 1 ? `<button class="mini sec" data-act="carTira" data-i="${i}" title="Remover esta lâmina">✕</button>` : ''}</span></header>
@@ -104,3 +121,5 @@ document.addEventListener('input', async e => {
   if (t.dataset.f === 'modo') return render();
   const c = document.querySelector(`canvas[data-tira="${t.dataset.carQ}"]`); if (c) desenhar(c, p, +t.dataset.carQ, .32);
 });
+
+document.addEventListener('input', e => { if (e.target.matches?.('[data-mundo]')) { P().mundo = e.target.value; save(); } });
