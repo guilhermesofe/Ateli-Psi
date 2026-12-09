@@ -167,24 +167,13 @@ function trechos(txt) {
 }
 const LAY = (pos = 'base', tam = 64) => ({ pos, tam, alin: 'center', cor: 'auto', veu: true, ital: false });
 function gerarSlides(post) {
-  const t = post.texto.trim(); const tr = trechos(t);
-  const k0 = post.temas[0]; const T0 = TEMAS[k0];
-  const pals = palavrasDoTexto(textoDoPost(post));
-  const diretos = SIMBOLOS.map(s => [s[0], afinidade(s, 's' + s[0], s[1], s[3] + ' ' + s[4], pals)]).filter(x => x[1] >= 3).sort((a, b) => b[1] - a[1]).map(x => x[0]);
-  const simbs = [...new Set([...diretos, ...post.temas.flatMap(k => TEMAS[k].simb)])].filter(s => SIMB[s]);
-  const cenas = post.temas.flatMap(k => TEMAS[k].cenas);
-  const curto = t.length <= 170;
-  const impacto = curto ? t : (tr[0].length <= 170 ? tr[0] : tr[0].split(' ').slice(0, 14).join(' ') + '…');
-  const sl = [{ tipo: 'Impacto', texto: impacto, cena: cenas[0], simb: simbs[0] || '', layout: LAY('base', curto ? 62 : 70) }];
-  if (post.formato === 'unico') return sl;
-  (curto ? [] : tr.slice(1)).slice(0, 3).forEach((x, i) => sl.push({ tipo: 'Destaque', texto: x, cena: 'same world, a closer detail: ' + (cenas[i + 1] || cenas[0]), simb: simbs[i + 1] || '', layout: LAY(i % 2 ? 'topo' : 'base', 56) }));
-  const dia = COTIDIANO[k0];
-  if (dia) sl.push({ tipo: 'No dia a dia', texto: dia[0], cena: 'same painterly style and palette, but an ordinary contemporary moment: a person at a kitchen table, on a bus by the window or at a desk at dusk, quietly echoing the theme', simb: '', layout: LAY('topo', 54) });
-  const sy = SIMB[simbs[0]];
-  if (sy && post.base !== 'man') sl.push({ tipo: 'Leitura simbólica', texto: `${sy[1]}: ${sy[3]}`, cena: 'same world, close-up still life: ' + sy[4], simb: sy[0], layout: LAY('centro', 50) });
-  sl.push({ tipo: 'Pergunta', texto: T0.perg[0], cena: 'same world, wider and quieter view, mostly empty space: ' + (cenas[2] || cenas[0]), simb: '', layout: LAY('centro', 64) });
-  sl.push({ tipo: 'Convite', texto: 'Psicoterapia junguiana para adultos.\nInformações no link da bio.', cena: 'same world, a calm closing image: a doorway or window spilling warm light into the dark', simb: 'porta', layout: { ...LAY('base', 46), ital: true } });
-  return sl.slice(0, 8);
+  /* cada parágrafo que ele escreveu vira uma lâmina, na ordem dele; nada é inventado */
+  const t = post.texto.trim(), k0 = post.temas[0];
+  const simbs = [...new Set(post.temas.flatMap(k => TEMAS[k].simb))].filter(s => SIMB[s]);
+  let partes = t.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+  if (post.formato === 'unico') partes = [partes.length === 1 && partes[0].length > 170 ? trechos(partes[0])[0] : partes[0]];
+  else if (partes.length === 1 && partes[0].length > 220) partes = trechos(partes[0]);
+  return partes.slice(0, 10).map((x, i) => ({ tipo: 'Lâmina ' + (i + 1), texto: x, cena: '', simb: i === 0 ? simbs[0] || '' : '', layout: LAY(i === 0 ? 'base' : i % 2 ? 'topo' : 'base', i === 0 && x.length <= 170 ? 62 : 54) }));
 }
 function gerarTags(post) {
   const t = [...HASHTAGS_BASE.slice(0, 5), ...post.temas.flatMap(k => TEMAS[k].tags)];
@@ -297,10 +286,28 @@ function quebrar(ctx, txt, max) {
   }
   return out;
 }
+/* carrossel de imagem única: todas as lâminas saem da mesma imagem (a da capa, guardada no slot 0) */
+const unica = p => p.formato !== 'unico' && p.unica !== false;
+const seq = p => p.formato !== 'unico' && p.carModo === 'sequencia';
+const slotImg = (p, slot) => typeof slot === 'number' && unica(p) && !seq(p) ? 0 : slot;
+const RATIO_CAR = n => n <= 1 ? '4:5' : n === 2 ? '16:9' : '21:9';
+async function imagemDaLamina(post, slot) {
+  if (typeof slot !== 'number' || !unica(post)) return getImg(`img:${post.id}:${slot}`);
+  if (seq(post)) { const o = await getImg(`img:${post.id}:${slot}`); if (o || slot === 0) return o; }
+  const m = await getImg(`img:${post.id}:0`); if (!m) return null;
+  const n = post.slides.length, s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama';
+  const W = m.width, H = m.height, ar = 1080 / 1350; let sx, sy, sw, sh;
+  if (modo === 'panorama' && !q.modo) { sw = W / n; sh = Math.min(H, sw / ar); sx = slot * sw; sy = (H - sh) / 2; if (sw / sh > ar) { const w2 = sh * ar; sx += (sw - w2) / 2; sw = w2; } }
+  else { const inteira = (q.modo || (slot === 0 ? 'inteira' : 'detalhe')) === 'inteira', z = inteira ? 1 : (q.z || 2);
+    sh = Math.min(H, W / ar) / z; sw = sh * ar; const cx = (q.x ?? DET_POS[slot % DET_POS.length][0]) * W, cy = (q.y ?? DET_POS[slot % DET_POS.length][1]) * H;
+    sx = Math.max(0, Math.min(W - sw, cx - sw / 2)); sy = Math.max(0, Math.min(H - sh, cy - sh / 2)); }
+  const c = document.createElement('canvas'); c.width = Math.round(sw); c.height = Math.round(sh); c.getContext('2d').drawImage(m, sx, sy, sw, sh, 0, 0, c.width, c.height); return c;
+}
+const DET_POS = [[.5, .5], [.3, .35], [.7, .4], [.35, .7], [.65, .7], [.5, .3], [.5, .65], [.2, .5]];
 async function desenhar(cv, post, slot, escala = 1, guia = false) {
   const [W0, H0] = FMT[typeof slot === 'number' ? 'slide' : slot]; const W = Math.round(W0 * escala), H = Math.round(H0 * escala);
   cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
-  let img = await getImg(`img:${post.id}:${slot}`);
+  let img = await imagemDaLamina(post, slot);
   if (!img && typeof slot !== 'number') img = await getImg(`img:${post.id}:0`);
   const si = slotInfo(post, slot);
   if (post.base === 'col' && (post.recorte || 'arco') !== 'livre') {
@@ -787,7 +794,7 @@ document.addEventListener('click', async e => {
   if (a === 'gerarImg') {
     const pr = typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot);
     b.disabled = true; b.textContent = 'Gerando…';
-    try { const bl = await geminiImagem(pr, typeof mSlot === 'number' ? '4:5' : '9:16'); await setImg(`img:${p.id}:${mSlot}`, bl); render(); toast('Imagem gerada pelo Gemini'); }
+    try { const bl = typeof mSlot === 'number' && seq(p) && mSlot > 0 ? await geminiComCapa(p, mSlot) : await geminiImagem(pr, typeof mSlot === 'number' ? (unica(p) && (p.carModo || 'panorama') === 'panorama' ? RATIO_CAR(p.slides.length) : '4:5') : '9:16'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, bl); render(); toast('Imagem gerada pelo Gemini'); }
     catch (er) { toast('Gemini: ' + er.message); b.disabled = false; b.textContent = 'Gerar aqui com Gemini'; }
     return;
   }
@@ -808,7 +815,7 @@ document.addEventListener('click', async e => {
   if (a === 'envSerie') return enviarGemini(promptSerie(p));
   if (a === 'envSl') return enviarGemini(promptSlide(p, +b.dataset.i));
   if (a === 'envAtual') return enviarGemini(typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot));
-  if (a === 'trazerImg') { try { const b64 = await inv('ultima_imagem_baixada'); await setImg(`img:${p.id}:${mSlot}`, b64blob(b64, 'image/png')); render(); toast('Imagem do Gemini aplicada'); } catch (er) { toast(String(er)); } return; }
+  if (a === 'trazerImg') { try { const b64 = await inv('ultima_imagem_baixada'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, b64blob(b64, 'image/png')); render(); toast('Imagem do Gemini aplicada'); } catch (er) { toast(String(er)); } return; }
   if (a === 'corFundo') { p.corFundo = b.dataset.v; save(); return render(); }
   if (a === 'recorte') { p.recorte = b.dataset.v; save(); return render(); }
   if (a === 'rSel') { rAt = +b.dataset.i; return render(); }
@@ -838,7 +845,7 @@ document.addEventListener('click', async e => {
   if (a === 'irMont') { mSlot = 0; return ir('montagem'); }
   if (a === 'slot') { mSlot = isNaN(+b.dataset.k) ? b.dataset.k : +b.dataset.k; rAt = 0; return render(); }
   if (a === 'lay') { slotInfo(p, mSlot).layout[b.dataset.f] = b.dataset.v; save(); $$(`[data-act=lay][data-f=${b.dataset.f}]`).forEach(x => x.classList.toggle('on', x === b)); return redesenhar(); }
-  if (a === 'tiraImg') { await kvSet(`img:${p.id}:${mSlot}`, undefined); IMG.delete(`img:${p.id}:${mSlot}`); return render(); }
+  if (a === 'tiraImg') { const kk = `img:${p.id}:${slotImg(p, mSlot)}`; await kvSet(kk, undefined); IMG.delete(kk); return render(); }
   if (a === 'expUm') return exportar(p, [mSlot]);
   if (a === 'expTodos') return exportar(p, [...p.slides.map((_, i) => i), 'story', 'reels']);
   if (a === 'pasta') { try { await inv('abrir_pasta'); } catch (er) { toast(String(er)); } return; }
@@ -888,7 +895,7 @@ document.addEventListener('change', async e => {
   if (t.dataset.simbslide && t.value !== '') { p.slides[+t.value].simb = t.dataset.simbslide; save(); return toast(`Símbolo aplicado ao slide ${+t.value + 1}`); }
   if (t.dataset.pf) { S.perfil[t.dataset.pf] = t.value; save(); if (t.dataset.pf === 'fonte') render(); return; }
   if (t.id === 'arqRec' && t.files[0]) { const rs = garanteRecortes(p, mSlot); const k = 'c' + uid(); await setImg(`img:${p.id}:${mSlot}:${k}`, t.files[0]); rs.push({ k, forma: 'retangulo', x: .5, y: .5, w: .4, rot: 0 }); rAt = rs.length - 1; arranjo(p, mSlot); save(); return render(); }
-  if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${mSlot}`, t.files[0]); render(); return toast('Imagem aplicada'); }
+  if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, t.files[0]); render(); return toast('Imagem aplicada'); }
   if (t.id === 'arqPub' && t.files.length) {
     let base = Date.now() - 1e9; const fs = [...t.files];
     for (const f of fs) { const n = novoPost(); n.status = 'publicado'; n.criado = base++; n.texto = ''; n.slides = [{ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }]; await setImg(`img:${n.id}:0`, f); S.posts.push(n); }
@@ -904,11 +911,11 @@ document.addEventListener('dragleave', e => { if (e.target.closest?.('#solta')) 
 document.addEventListener('drop', async e => {
   const z = e.target.closest?.('#solta, .palco'); if (!z) return; e.preventDefault();
   const f = [...e.dataTransfer.files].find(x => x.type.startsWith('image/')); if (!f) return;
-  await setImg(`img:${P().id}:${mSlot}`, f); render(); toast('Imagem aplicada');
+  await setImg(`img:${P().id}:${slotImg(P(), mSlot)}`, f); render(); toast('Imagem aplicada');
 });
 document.addEventListener('paste', async e => {
   if (view !== 'montagem') return; const f = [...(e.clipboardData?.files || [])].find(x => x.type.startsWith('image/')); if (!f) return;
-  e.preventDefault(); await setImg(`img:${P().id}:${mSlot}`, f); render(); toast('Imagem colada');
+  e.preventDefault(); await setImg(`img:${P().id}:${slotImg(P(), mSlot)}`, f); render(); toast('Imagem colada');
 });
 window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
 
