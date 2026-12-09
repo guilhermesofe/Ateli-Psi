@@ -357,9 +357,27 @@ async function usarSelecao(acao) {
   else if (acao === 'recortar') { const n = novaDe(corta(true), 'Objeto recortado'); c.src = corta(false).toDataURL('image/png'); ED.doc.camadas.splice(i + 1, 0, n); ED.sel = i + 1; }
   else if (acao === 'fundo') { const n = novaDe(corta(true), c.daObra ? (c.nome || 'Objeto') : 'Objeto'); ED.doc.camadas.splice(i, 1, n); ED.sel = i; }
   else if (acao === 'apagar') { c.src = corta(false).toDataURL('image/png'); }
+  else if (acao === 'circulo') {
+    /* adesivo: a figura sai de um círculo da cor do fundo da obra, com contorno branco */
+    const ob = corta(true), { cv: tr, ox, oy } = apara(ob), bw = tr.width, bh = tr.height;
+    const fu = corta(false).getContext('2d').getImageData(0, 0, W, H).data; let r = 0, g2 = 0, b = 0, n = 0; for (let k = 0; k < fu.length; k += 4 * 37) if (fu[k + 3] > 200) { r += fu[k]; g2 += fu[k + 1]; b += fu[k + 2]; n++; }
+    const cor = n ? `rgb(${r / n | 0},${g2 / n | 0},${b / n | 0})` : '#2f6fb0';
+    const L0 = ox + W / 2 - bw / 2, T0 = oy + H / 2 - bh / 2, R = Math.min(bw * .56, bh * .42), cx = L0 + bw / 2, cy = T0 + bh - R, pad = Math.ceil(Math.max(W, H) * .03);
+    const F = document.createElement('canvas'); F.width = W + pad * 2; F.height = H + pad * 2; const gf = F.getContext('2d'); gf.translate(pad, pad);
+    gf.fillStyle = cor; gf.beginPath(); gf.arc(cx, cy, R, 0, 7); gf.fill();
+    gf.save(); gf.beginPath(); gf.arc(cx, cy, R, 0, 7); gf.rect(-pad, -pad, W + pad * 2, cy - R * .55 + pad); gf.clip(); gf.drawImage(ob, 0, 0); gf.restore();
+    const sil = document.createElement('canvas'); sil.width = F.width; sil.height = F.height; const gs = sil.getContext('2d'); gs.drawImage(F, 0, 0); gs.globalCompositeOperation = 'source-in'; gs.fillStyle = '#fff'; gs.fillRect(0, 0, F.width, F.height);
+    const O = document.createElement('canvas'); O.width = F.width; O.height = F.height; const go = O.getContext('2d'), e = Math.max(3, Math.max(W, H) * .012);
+    for (let k = 0; k < 24; k++) { const a = k / 24 * Math.PI * 2; go.drawImage(sil, Math.cos(a) * e, Math.sin(a) * e); }
+    go.drawImage(F, 0, 0);
+    const big = document.createElement('canvas'); big.width = W; big.height = H; /* novaDe espera as medidas da imagem: compensamos a margem */
+    const { cv: o2, ox: ox2, oy: oy2 } = apara(O), a = (c.rot || 0) * Math.PI / 180, dx = ox2 * c.s * (c.flip ? -1 : 1), dy = oy2 * c.s;
+    const nv = { id: edId(), t: 'img', nome: 'Figura no círculo', src: o2.toDataURL('image/png'), x: c.x + dx * Math.cos(a) - dy * Math.sin(a), y: c.y + dx * Math.sin(a) + dy * Math.cos(a), s: c.s, rot: c.rot || 0, flip: c.flip, aj: {}, vis: true, sombra: true };
+    ED.doc.camadas.splice(i + 1, 0, nv); ED.sel = i + 1;
+  }
   ED.cache.delete(c.id); ED.selc = null; ED.aba = acao === 'ajustar' ? 'ajustar' : 'mover'; edHist();
   $$('.edbarra button').forEach(b => b.classList.toggle('on', b.dataset.k === ED.aba)); painelEd(); desenhaEd();
-  toast({ copiar: 'Objeto copiado para uma nova camada: mova, aumente ou ajuste à vontade', ajustar: 'Agora os ajustes valem só para o objeto', recortar: 'Objeto recortado para uma nova camada', fundo: 'Pronto! Arraste o objeto, mude o tamanho nos cantos e gire na bolinha de cima', apagar: 'Seleção apagada' }[acao]);
+  toast({ copiar: 'Objeto copiado para uma nova camada: mova, aumente ou ajuste à vontade', ajustar: 'Agora os ajustes valem só para o objeto', recortar: 'Objeto recortado para uma nova camada', fundo: 'Pronto! Arraste o objeto, mude o tamanho nos cantos e gire na bolinha de cima', apagar: 'Seleção apagada', circulo: 'Figura no círculo criada: arraste, aumente ou esconda a obra de trás em Camadas' }[acao]);
 }
 
 /* ---------- painel lateral ---------- */
@@ -403,7 +421,7 @@ function painelEd() {
       ${S0 ? `${sl('suave', 'Suavizar a borda', 0, 12, S0.suave || 0, 'sel')}${sl('borda', 'Encolher ↔ crescer', -10, 10, S0.borda || 0, 'sel')}
       <div class="edlinha"><button data-ed="passoAtras" ${S0.passos?.length ? '' : 'disabled'}>↶ Desfazer passo</button><button data-ed="inverter" class="${S0.inv ? 'on' : ''}">Inverter</button><button data-ed="limparSel">Limpar</button></div>` : ''}
       <h4>Usar a seleção</h4>
-      <div class="edacoes ${S0?.temAlgo ? '' : 'off'}">${c.daObra ? '<button data-ed="usaSel" data-v="fundo" class="edpri">✂ Usar só este objeto (colagem)</button><button data-ed="usaSel" data-v="copiar">⧉ Copiar o objeto e manter a obra</button>' : '<button data-ed="usaSel" data-v="copiar" class="edpri">⧉ Copiar o objeto para nova camada</button><button data-ed="usaSel" data-v="fundo">✂ Usar só este objeto (tirar o fundo)</button>'}<button data-ed="usaSel" data-v="recortar">Recortar o objeto da imagem</button><button data-ed="usaSel" data-v="ajustar">🎨 Mudar cor e luz só do objeto</button><button data-ed="usaSel" data-v="apagar">Apagar o objeto da imagem</button></div>`);
+      <div class="edacoes ${S0?.temAlgo ? '' : 'off'}">${c.daObra ? '<button data-ed="usaSel" data-v="fundo" class="edpri">✂ Usar só este objeto (colagem)</button><button data-ed="usaSel" data-v="copiar">⧉ Copiar o objeto e manter a obra</button>' : '<button data-ed="usaSel" data-v="copiar" class="edpri">⧉ Copiar o objeto para nova camada</button><button data-ed="usaSel" data-v="fundo">✂ Usar só este objeto (tirar o fundo)</button>'}<button data-ed="usaSel" data-v="circulo">◯ Figura saindo do círculo</button><button data-ed="usaSel" data-v="recortar">Recortar o objeto da imagem</button><button data-ed="usaSel" data-v="ajustar">🎨 Mudar cor e luz só do objeto</button><button data-ed="usaSel" data-v="apagar">Apagar o objeto da imagem</button></div>`);
   } else if (A === 'obra') {
     const p = ED.post, lista = [...p.obras.map(i => ({ n: OBRAS[i][0], a: OBRAS[i][1], k: 'c' + i })), ...(typeof AMP !== 'undefined' ? AMP.filter(o => ED.qObra ? o.busca.includes(norm(ED.qObra)) : (p.temas || []).some(t => o.temas.includes(t))).slice(0, 40).map(o => ({ n: o.t, a: o.artista, k: 'a' + o.q, mini: `miniaturas/${o.q}.webp` })) : [])];
     h = `<h3>Obra do acervo</h3><input id="edQObra" placeholder="Buscar obra, artista ou tema…" value="${esc(ED.qObra || '')}"><p class="edsub">Toque para pôr na arte. Depois use Seleção para recortar um objeto da obra.</p>
