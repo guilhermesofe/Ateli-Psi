@@ -44,13 +44,14 @@ function blocoTexto(ctx, { txt, rotulo, autor, x, y, w, h, fs, cor }) {
   let tam = fs, lines = quebrar(ctx, txt, w);
   while (lines.length * tam * 1.32 > h * .8 && tam > fs * .55) { tam *= .92; ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`; lines = quebrar(ctx, txt, w); }
   const lh = tam * 1.32, rs = tam * .36, gap = tam * .9;
-  const tot = (rotulo ? rs + gap : 0) + lines.length * lh + (autor ? gap * .8 + rs : 0);
+  ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${rs * .28}px`; } catch (e) {} const al = autor ? String(autor).split('\n').flatMap(l => quebrar(ctx, l.toUpperCase(), w)) : []; ctx.restore();
+  const tot = (rotulo ? rs + gap : 0) + lines.length * lh + (al.length ? gap * .8 + al.length * rs * 1.5 : 0);
   let yy = y + (h - tot) / 2; const cx = x + w / 2;
   const versalete = (s, yv) => { ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${rs * .28}px`; } catch (e) {} ctx.globalAlpha = .8; ctx.fillText(s.toUpperCase(), cx, yv); ctx.restore(); };
   if (rotulo) { versalete(rotulo, yy); yy += rs + gap; }
   ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`;
   lines.forEach((l, i) => ctx.fillText(l, cx, yy + i * lh)); yy += lines.length * lh;
-  if (autor) versalete(autor, yy + gap * .8);
+  al.forEach((l, i) => versalete(l, yy + gap * .8 + i * rs * 1.5));
 }
 
 const _desenharAntigo = desenhar;
@@ -75,7 +76,7 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     const lh = tam * 1.3, bw = Math.max(...ls.map(l => ctx.measureText(l).width)), x0 = (W - bw) / 2, y0 = (H - ls.length * lh) / 2 - H * .02;
     if (si.rotulo) { ctx.save(); ctx.font = `500 ${tam * .38}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .1}px`; } catch (e) {} ctx.fillStyle = '#8a8178'; ctx.fillText(si.rotulo.toUpperCase(), x0, y0 - tam * 1.1); ctx.restore(); }
     ctx.fillStyle = '#2b2724'; ls.forEach((l, i) => ctx.fillText(l, x0, y0 + i * lh));
-    if (si.autor) { ctx.save(); ctx.font = `700 ${tam * .5}px ${ff}`; try { ctx.letterSpacing = `${tam * .06}px`; } catch (e) {} ctx.fillStyle = '#b23a2e'; ctx.textAlign = 'right'; ctx.fillText('—' + si.autor.toUpperCase(), x0 + bw, y0 + ls.length * lh + tam * .5); ctx.restore(); }
+    if (si.autor) { ctx.save(); ctx.font = `700 ${tam * .5}px ${ff}`; try { ctx.letterSpacing = `${tam * .06}px`; } catch (e) {} ctx.fillStyle = '#b23a2e'; ctx.textAlign = 'right'; si.autor.split('\n').flatMap((l, k) => quebrar(ctx, (k ? '' : '—') + l.toUpperCase(), W * .84)).forEach((l, k) => ctx.fillText(l, Math.min(W * .92, Math.max(x0 + bw, W * .5)), y0 + ls.length * lh + tam * .5 + k * tam * .62)); ctx.restore(); }
     return;
   }
 
@@ -288,9 +289,9 @@ async function coresDaObra(p) {
 function painelCasa(p) {
   const si = slotInfo(p, mSlot) || {}, m = casaModelo(p, mSlot);
   return `<div class="casa-pan"><label>Estilo da casa</label>
-    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' : v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}">${n}</button>`).join('')}</div>${p.base !== 'col' && (si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
+    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' : v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}" title="${esc(n)}">${esc(n.replace(/\s*\(.*\)/, '').replace('Automático', 'Automático ✦'))}</button>`).join('')}</div>${p.base !== 'col' && (si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
     ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
-    <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><input data-casa-in="autor" placeholder="Autor da citação (ex.: C. G. JUNG)" value="${esc(si.autor || '')}" style="flex:1"></div>
+    <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><textarea data-casa-in="autor" rows="2" placeholder="Autor da citação (ex.: C. G. JUNG) · Enter quebra a linha" style="flex:1 1 100%;min-height:56px;resize:vertical">${esc(si.autor || '')}</textarea></div>
     <div class="linha" style="margin-top:4px">${m === 'fita' ? `<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
 }
 const _renderCasa = render;

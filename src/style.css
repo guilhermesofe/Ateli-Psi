@@ -340,3 +340,4 @@ body.tem-chave [data-act=gemini],body.tem-chave [data-act=copSerie],body.tem-cha
 .refres div{display:flex;align-items:center;gap:8px;padding:4px 6px;border-radius:6px;background:var(--pan2)}
 .refres img{width:34px;height:42px;object-fit:cover;border-radius:3px}
 .refres span{flex:1;font-size:13px}
+.casa-pan .seg button{flex:1 1 22%;min-height:34px;padding:5px 6px;font-size:12px}

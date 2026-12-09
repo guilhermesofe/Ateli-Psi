@@ -555,7 +555,7 @@ const _vMont = V.montagem;
 V.montagem = () => {
   let h = _vMont(); const p = P(); if (!p?.slides?.length) return h;
   const ed = (p.editadas || []).includes(String(mSlot));
-  const bloco = `<div class="edentrada"><button class="pri" data-act="abrirEditor">✎ ${ed ? 'Continuar editando esta arte' : 'Editar como no Instagram'}</button><span class="peq mut">${ed ? 'Esta arte foi editada à mão: o que você fez no editor é o que vai para o post.' : 'Camadas, texto, filtros, ajustes e seleção de objetos.'}</span>${ed ? '<button class="mini sec" data-act="descartarArte">Voltar à arte automática</button>' : ''}</div>`;
+  const bloco = `<div class="edentrada"><button class="pri" data-act="abrirEditor">✎ ${ed ? 'Continuar editando a lâmina' : 'Editar a lâmina'}</button><span class="peq mut">${ed ? 'Editada à mão. Se mudar o texto ou o estilo, os objetos que você acrescentou continuam.' : 'Mover, recortar, acrescentar obras e objetos.'}</span>${ed ? '<button class="mini sec" data-act="descartarArte">Desfazer edição manual</button>' : ''}</div>`;
   return h.replace('<div class="pan">', '<div class="pan">' + bloco);
 };
 document.addEventListener('click', async e => {
