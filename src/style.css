@@ -302,3 +302,9 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .janelas-peq button{padding:6px 10px;font-size:13px}
 .mini-obra{width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;display:block;margin-bottom:8px}
 .casa-pan{margin:10px 0;padding:10px;border:1px solid #3a3842;border-radius:10px}
+
+/* menos botões: atalhos externos e duplicados escondidos */
+[data-act=arts],[data-act=jMeuTexto],[data-act=obraBaixar],#view [data-act=relTrechos]{display:none!important}
+#ficha:has([data-act=obraEditor]) [data-act=usarObraImg]{display:none!important}
+.casa-pan .seg{display:flex;flex-wrap:wrap;gap:6px;background:none;border:0;padding:0}
+.casa-pan .seg button{flex:1 1 30%;border:1px solid #3a3842;border-radius:8px;padding:7px 6px;font-size:12.5px;line-height:1.2}

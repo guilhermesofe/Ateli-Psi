@@ -653,11 +653,10 @@ function abrirFicha(i) {
     <div class="ftxt"><h2>${esc(o[0])}</h2><p class="mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</p>${sw(MOVS[o[3]].pal)}
       <dl><dt>Onde está</dt><dd>${esc(f[0] || '—')}</dd><dt>Técnica</dt><dd>${esc(f[1] || '—')}</dd>
       <dt>História</dt><dd>${esc(f[2] || '—')}</dd><dt>Tons e paleta</dt><dd>${esc(f[3] || '—')}</dd>
-      <dt>Crítica e recepção</dt><dd>${esc(f[4] || '—')}</dd><dt>Leitura junguiana</dt><dd>${esc(f[5] || '—')}</dd>
+      <dt>Sobre a obra: recepção</dt><dd>${esc(f[4] || '—')}</dd><dt>Leitura junguiana</dt><dd>${esc(f[5] || '—')}</dd>
       <dt>Temas</dt><dd>${o[4].split(' ').map(k => TEMAS[k] ? esc(TEMAS[k].n) : '').filter(Boolean).join(' · ')}</dd>
       <dt>O artista</dt><dd>${esc(o[1])} (${esc(ar[0] || '')}, ${esc(ar[1] || '')}). ${esc(ar[3] || '')} <button class="mini sec" data-act="artista" data-n="${esc(o[1])}">Ver artista</button></dd></dl>
-      <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(o[0] + ' ' + o[1])}">Wikipédia</button>
-      ${p?.texto ? `<button class="mini" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Tirar do post' : 'Inspirar o post'}</button><button class="mini pri" data-act="usarObraImg" data-i="${i}">Usar a obra real no slide 1</button>` : ''}</div>
+      <div class="linha" style="margin-top:14px">${p?.texto ? `<button class="mini pri" data-act="usarObraImg" data-i="${i}">Usar esta obra no post</button>${p.obras.includes(i) ? `<button class="mini sec" data-act="obra" data-i="${i}">Tirar do post</button>` : ''}` : ''}<button class="mini ${p?.texto ? 'sec' : 'pri'}" data-act="postDaObra" data-i="${i}">Criar post a partir desta obra</button></div>
       <p class="peq mut" style="margin-top:10px">Resumo de referência. Antes de citar um dado histórico, confira no museu ou no Arts &amp; Culture.</p></div>`);
   imagemObra(o).then(u => mostraImg(u, o[0])).catch(() => { const l = $('#fload'); if (l) l.textContent = 'Sem conexão para a imagem. Use o Arts & Culture.'; });
 }
@@ -788,6 +787,9 @@ document.addEventListener('click', async e => {
   if (a === 'mandala') { p.mandala = b.dataset.v; save(); return render(); }
   if (a === 'ficha') return abrirFicha(+b.dataset.i);
   if (a === 'fechaFicha') return fecharFicha();
+  if (a === 'postDaObra') { const i = +b.dataset.i, o = OBRAS[i], n = novoPost(); n.obras = [i]; n.texto = ''; S.posts.unshift(n); S.atual = n.id;
+    try { await setImg(`img:${n.id}:0`, await baixarBlob(await imagemObra(o))); } catch (er) {}
+    n.intencao = { ...(n.intencao || {}), desc: `Partir da obra "${o[0]}", de ${o[1]}: ${(FICHAS[o[0]] || [])[5] || ''}` }; save(); fecharFicha(); ir('atelie'); toast('Post criado com a obra. Escreva o texto: as sugestões já partem dela.'); return; }
   if (a === 'usarObraImg') { const i = +b.dataset.i; try { const u = await imagemObra(OBRAS[i]); await setImg(`img:${p.id}:0`, await baixarBlob(u)); if (!p.obras.includes(i)) p.obras.push(i); p.legenda = gerarLegenda(p); save(); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
   if (a === 'artista') { fArt = b.dataset.n; fecharFicha(); return ir('artistas'); }
   if (a === 'wiki') return abrir('wiki', 'https://pt.wikipedia.org/w/index.php?search=' + encodeURIComponent(b.dataset.q), 'Wikipédia');

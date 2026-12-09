@@ -2,7 +2,7 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -13,7 +13,7 @@ function casaAuto(p, slot) {
   if (typeof slot === 'number' && slot > 0 && n && n <= 12) return 'cor'; /* aforismo curto no meio do carrossel */
   return 'faixa';
 }
-const casaModelo = (p, slot) => { const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? casaAuto(p, slot); };
+const casaModelo = (p, slot) => { if (p.base === 'col') return 'solido'; const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? casaAuto(p, slot); };
 /* intensidade da cor conforme o tema: contemplação = pastel; angústia/barroco = mais densa */
 const casaMistura = p => { const t = norm(textoDoPost(p) || ''); return /angust|luto|trauma|sombra|culpa|desej|morte|grito/.test(t) ? .28 : /presen|calma|contempl|silenc|pausa|tempo/.test(t) ? .62 : .5; };
 
@@ -108,24 +108,45 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   blocoTexto(ctx, { ...t, x: cx + cw * .1, y: cy + ch * .08, w: cw * .8, h: ch * .84, cor: escuraOuClara(card), fs: fs * .9 });
 };
 
+/* cores reais da obra (fundo, roupas, céu...), para usar como fundo sólido do post */
+const CORES_OBRA = {};
+async function coresDaObra(p) {
+  if (CORES_OBRA[p.id]) return CORES_OBRA[p.id];
+  const img = await getImg(`img:${p.id}:0`); if (!img) return [];
+  const c = document.createElement('canvas'); c.width = c.height = 48; const x = c.getContext('2d'); x.drawImage(img, 0, 0, 48, 48);
+  const d = x.getImageData(0, 0, 48, 48).data, cx = {};
+  for (let i = 0; i < d.length; i += 4) { const k = [d[i], d[i + 1], d[i + 2]].map(v => v >> 5).join(); (cx[k] ||= [0, 0, 0, 0]); cx[k][0] += d[i]; cx[k][1] += d[i + 1]; cx[k][2] += d[i + 2]; cx[k][3]++; }
+  const borda = []; for (let k = 0; k < 48; k++) for (const [a, b] of [[k, 0], [k, 47], [0, k], [47, k]]) { const i = (b * 48 + a) * 4; borda.push([d[i], d[i + 1], d[i + 2]]); }
+  const fundo = borda.reduce((s, v) => s.map((t, j) => t + v[j]), [0, 0, 0]).map(v => v / borda.length);
+  const hex = v => '#' + v.map(t => Math.round(t).toString(16).padStart(2, '0')).join('');
+  const top = Object.values(cx).sort((a, b) => b[3] - a[3]).slice(0, 6).map(v => hex(v.slice(0, 3).map(t => t / v[3])));
+  return (CORES_OBRA[p.id] = [hex(fundo), ...top]);
+}
+
 /* painel na Montagem */
 function painelCasa(p) {
   const si = slotInfo(p, mSlot) || {}, m = casaModelo(p, mSlot);
   return `<div class="casa-pan"><label>Estilo da casa</label>
-    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}">${n}</button>`).join('')}</div>${(si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
-    ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span><button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
-    <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" placeholder="Rótulo (ex.: UMA IDEIA, SÍMBOLO, DO LIVRO)" value="${esc(si.rotulo || '')}" style="flex:1"><input data-casa-in="autor" placeholder="Autor da citação (ex.: C. G. JUNG)" value="${esc(si.autor || '')}" style="flex:1"></div>
-    <div class="linha" style="margin-top:4px">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA'].map(r => `<button class="mini sec" data-casa="rot" data-v="${r}">${r}</button>`).join('')}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
+    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' : v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}">${n}</button>`).join('')}</div>${p.base !== 'col' && (si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
+    ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
+    <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><input data-casa-in="autor" placeholder="Autor da citação (ex.: C. G. JUNG)" value="${esc(si.autor || '')}" style="flex:1"></div>
+    <div class="linha" style="margin-top:4px"><button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
 }
 const _renderCasa = render;
 render = function (...a) {
   const r = _renderCasa.apply(this, a);
-  if (view === 'montagem') { const ab = document.querySelector('.mont .abas'); if (ab && !document.querySelector('.casa-pan') && P()?.slides.length) ab.insertAdjacentHTML('afterend', painelCasa(P())); }
+  if (view === 'montagem' && P() && !CORES_OBRA[P().id]) coresDaObra(P()).then(v => v.length && view === 'montagem' && render());
+  if (view === 'montagem') { const ab = document.querySelector('.mont .abas'); if (ab && !document.querySelector('.casa-pan') && P()?.slides.length) ab.insertAdjacentHTML('afterend', painelCasa(P()));
+    /* controles de posição/alinhamento/cor só valem no modelo livre */
+    const livre = !casaModelo(P(), mSlot); document.querySelectorAll('.mont [data-act=lay]').forEach(b => { const seg = b.closest('.seg'); if (seg) { seg.style.display = livre ? '' : 'none'; const lb = seg.previousElementSibling; if (lb?.tagName === 'LABEL') lb.style.display = livre ? '' : 'none'; } }); }
   return r;
 };
-const casaRefaz = () => { const el = document.querySelector('.casa-pan'); if (el) el.outerHTML = painelCasa(P()); save(); redesenhar(); };
+const casaRefaz = () => { save(); render(); };
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-casa]'); if (!b) return; const p = P(), si = slotInfo(p, mSlot); const v = b.dataset.v;
+  if (b.dataset.casa === 'modelo' && v === 'solido') { if (p.base !== 'col') p.baseAntes = p.base; p.base = 'col'; p.recorte = p.recorte && p.recorte !== 'livre' ? p.recorte : 'retangulo'; p.corFundo = (CORES_OBRA[p.id] || [])[0] || p.corFundo || '#efe6dc'; p.slides.forEach(x => x.layout.veu = false); return casaRefaz(); }
+  if (b.dataset.casa === 'modelo' && p.base === 'col') p.base = p.baseAntes || 'ren';
+  if (b.dataset.casa === 'cor' && p.base === 'col') { if (v) p.corFundo = v; return casaRefaz(); }
   if (b.dataset.casa === 'modelo') { if (v === 'auto') { delete si.casa; delete p.casa; p.slides.forEach(x => delete x.casa); } else { si.casa = v; if (mSlot === 0) p.casa = v; } }
   if (b.dataset.casa === 'cor') si.corCasa = v;
   if (b.dataset.casa === 'rot') si.rotulo = si.rotulo === v ? '' : v;
@@ -152,6 +173,8 @@ const movDoTema = t => (MOV_TEMA.find(([r]) => r.test(norm(t))) || [0, 'o movime
 function promptDiretor(p) {
   const tx = textoDoPost(p);
   const obra = p.obras?.length ? OBRAS[p.obras[0]] : null;
+  const fic = obra ? (FICHAS[obra[0]] || []) : [], q = obra ? (CUR[obra[0]] || {}).q : '';
+  const sobre = obra ? [fic[2], fic[5], typeof CRIT !== 'undefined' && CRIT?.[q] ? [CRIT[q].c, CRIT[q].i].filter(Boolean).join(' ').slice(0, 1500) : ''].filter(Boolean).join('\n') : '';
   const lams = p.slides.map((s, i) => `Lâmina ${i + 1}: ${s.texto}`).join('\n');
   return `Você é o diretor de arte editorial de um psicólogo junguiano brasileiro (${S.perfil.nome || 'Arthur Rinco Fagundes'}${S.perfil.crp ? ', CRP ' + S.perfil.crp : ''}). Une psicologia analítica, filosofia e história da arte.
 TOM: como The School of Life e The Marginalian (Maria Popova): culto, acolhedor, sóbrio, preciso. Zero autoajuda, zero positividade tóxica, zero marketing.
@@ -164,7 +187,7 @@ ${tx}
 LÂMINAS DITADAS:
 ${lams}
 
-OBRA: ${obra ? `use "${obra[0]}" (${obra[1] || ''}) — domínio público.` : `escolha 1 obra real, em domínio público (artista morto há mais de 70 anos), de ${movDoTema(tx)}.`}
+OBRA: ${obra ? `use "${obra[0]}" (${obra[1] || ''}) — domínio público.${sobre ? '\nSOBRE A OBRA (use para a leitura simbólica; não invente fatos):\n' + sobre : ''}` : `escolha 1 obra real, em domínio público (artista morto há mais de 70 anos), de ${movDoTema(tx)}.`}
 
 Responda SOMENTE em JSON válido, sem markdown:
 {"obra":{"titulo":"","artista":"","ano":"","movimento":""},

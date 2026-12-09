@@ -29,6 +29,13 @@ function simbolosDaObra(o) {
 /* crítica de cada obra (Wikipédia), carregada só quando precisa */
 let CRIT = null;
 const criticas = () => CRIT ? Promise.resolve(CRIT) : fetch('criticas.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => (CRIT = j));
+/* "Sobre a obra" também alimenta a simbologia: o que a obra É e SIGNIFICA, não só o título */
+const CRIT_N = {};
+/* muitos textos vêm da Wikipédia em inglês: raízes inglesas de cada símbolo */
+const SIMB_EN = Object.fromEntries('serpente:serpent snake|espelho:mirror|mascara:mask|lua:moon|sol: sun |agua:water|mar: sea ocean|poco: well |caverna:cave grotto|labirinto:labyrinth maze|escada:ladder stair|ponte:bridge|chave: key |porta:door gate|arvore:tree|raiz:root|ovo: egg|mandala:mandala circle|ouroboros:ouroboros|fenix:phoenix|lanterna:lantern lamp|vela:candle|rosa: rose|concha:shell|barco:boat ship|ilha:island|torre:tower|jardim:garden|floresta:forest wood|lobo:wolf|cavalo:horse|bode:goat|passaro:bird|asas:wing|borboleta:butterfly|cranio:skull|ampulheta:hourglass|relogio:clock|ruina:ruin|fio:thread|veu:veil|sombra:shadow|crianca:child infant|velho:old man elder|heroi:hero|esfinge:sphinx|coroa:crown|balanca:scales balance|olho: eye|raio:lightning|estrela:star|fogo:fire flame|pedra:stone rock|prisma:prism|gaiola:cage|espada:sword|tempestade:storm tempest|saturno:saturn|narciso:narcissus|peixe:fish|janela:window|xadrez:chess|montanha:mountain|caminho:path road journey|ninho:nest|cadeira:chair|pena:feather|musa:muse'.split('|').map(x => { const [k, v] = x.split(':'); return [k, v.trim().split(' ').filter(Boolean)]; }));
+const achaEmCrit = (crit, sy, re) => crit.includes(re) || (SIMB_EN[sy[0]] || []).some(w => crit.includes(' ' + w));
+const critTxt = q => { if (!q || !CRIT || !CRIT[q]) return ''; return CRIT_N[q] ??= ' ' + normT([CRIT[q].c, CRIT[q].i, CRIT[q].r].filter(Boolean).join(' ')) + ' '; };
+criticas().then(() => { try { if (typeof render === 'function' && ['atelie', 'acervo'].includes(view)) render(); } catch (e) {} });
 
 /* o coração: dado um conjunto de temas e emoções, tudo o que se liga a eles */
 function relacionar({ temas = [], emocoes = [], excluir, texto = '' } = {}) {
@@ -75,7 +82,8 @@ async function enriquecerFicha(q, temas, pal, titulo) {
   const emo = porQueCores(pal || []).length ? [] : [];
   const R = relacionar({ temas, excluir: titulo }); if (pal?.length) { R.cores = porQueCores(pal); R.paleta = pal; }
   const fonte = C ? `<p class="peq mut">Fonte: <a href="#" data-act="abreLink" data-u="${esc(C.u)}">Wikipédia (${C.l === 'pt' ? 'português' : 'inglês'})</a>, texto sob licença CC BY-SA 4.0.</p>` : '';
-  const html = `${C ? `<div class="critica">${C.c ? `<h3>O que o artista viveu e quis exprimir</h3><p>${esc(C.c).replace(/\n/g, '<br>')}</p>` : ''}${C.i ? `<h3>Interpretação e crítica</h3><p>${esc(C.i).replace(/\n/g, '<br>')}</p>` : ''}${!C.c && !C.i && C.r ? `<h3>Sobre a obra</h3><p>${esc(C.r)}</p>` : ''}${fonte}</div>` : ''}
+  const html = `${C ? `<div class="critica">${C.c ? `<h3>O que o artista viveu e quis exprimir</h3><p>${esc(C.c).replace(/\n/g, '<br>')}</p>` : ''}${C.i ? `<h3>Sobre a obra: interpretação</h3><p>${esc(C.i).replace(/\n/g, '<br>')}</p>` : ''}${!C.c && !C.i && C.r ? `<h3>Sobre a obra</h3><p>${esc(C.r)}</p>` : ''}${fonte}</div>` : ''}
+    ${(() => { const t = ' ' + normT(titulo || '') + ' ' + critTxt(q); const ss = [...new Set(SIMB_N.filter(([sy, r]) => r.length > 2 && achaEmCrit(t, sy, ' ' + r + (r.length <= 4 ? ' ' : ''))).map(([sy]) => sy[1]))].sort((a, b) => a.localeCompare(b, 'pt')); return ss.length ? `<h3 style="margin-top:14px">Símbolos nesta obra</h3><div class="linha">${ss.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : ''; })()}
     <h3 style="margin-top:14px">Ligações</h3>${blocoLigacoes(R)}`;
   dl.insertAdjacentHTML('beforeend', html);
 }
@@ -144,25 +152,29 @@ function leituraTexto(p) {
   for (const c of CORES_PSI) { const n = ' ' + normT(c[2] + ' ' + c[3] + ' ' + (c[5] || '')) + ' '; const h = pc.filter(w => n.includes(' ' + w.slice(0, Math.min(6, w.length - 1)))).length; if (h) cores[c[0]] = (cores[c[0]] || 0) + Math.min(3, h); }
   return { tx, pals, simbT, cores };
 }
-function ligaObra(chave, nome, retrata, pal, L) {
-  const n = ' ' + normT([nome, retrata].join(' ')) + ' ', simb = [], cor = [], pal_ = [];
+function ligaObra(chave, nome, retrata, pal, L, crit = '') {
+  const n = ' ' + normT([nome, retrata].join(' ')) + ' ', simb = [], cor = [], pal_ = [], leit = [];
   let s = 0;
-  for (const [sy, r] of SIMB_N) if (L.simbT[sy[0]] && r.length > 2 && n.includes(' ' + r + (r.length <= 4 ? ' ' : ''))) { s += L.simbT[sy[0]] * 2; simb.push(sy[1]); }
+  for (const [sy, r] of SIMB_N) if (L.simbT[sy[0]] && r.length > 2) {
+    const re = ' ' + r + (r.length <= 4 ? ' ' : '');
+    if (n.includes(re)) { s += L.simbT[sy[0]] * 2; simb.push(sy[1]); }
+    else if (crit && achaEmCrit(crit, sy, re)) { s += L.simbT[sy[0]] * 1.2; leit.push(sy[1]); } }
+  if (crit) { let k = 0; for (const w of L.pals) { if (k >= 4) break; const r = w.length <= 5 ? ' ' + w + ' ' : ' ' + w.slice(0, Math.min(6, w.length - 1)); if (w.length > 3 && crit.includes(r)) { s += .8; k++; } } }
   for (const w of L.pals) { const r = w.length <= 5 ? ' ' + w + ' ' : ' ' + w.slice(0, Math.min(6, w.length - 1)); if (n.includes(r) && !simb.some(x => normT(x).trim().startsWith(w.slice(0, 5)))) { s += 2; pal_.push(w); } }
   for (const c of porQueCores(pal || [])) if (L.cores[c[0]]) { s += Math.min(2, L.cores[c[0]]); cor.push(c[0].toLowerCase()); }
-  return { s, simb, cor, pal: pal_ };
+  return { s, simb, cor, pal: pal_, leit };
 }
-function porQueObra(l) { const p = []; if (l.simb.length) p.push('símbolos: ' + l.simb.join(', ').toLowerCase()); if (l.pal.length) p.push('retrata: ' + l.pal.join(', ')); if (l.cor.length) p.push('cores: ' + l.cor.join(', ')); return p.join(' · '); }
+function porQueObra(l) { const p = []; if (l.simb.length) p.push('símbolos: ' + l.simb.join(', ').toLowerCase()); if (l.leit?.length) p.push('na leitura da obra: ' + l.leit.slice(0, 4).join(', ').toLowerCase()); if (l.pal.length) p.push('retrata: ' + l.pal.join(', ')); if (l.cor.length) p.push('cores: ' + l.cor.join(', ')); return p.join(' · '); }
 /* obras curadas: símbolos + cores + temas */
 sugerirObras = function (temas, base, toque, n = 8, texto) {
   const p = P() || {}, L = leituraTexto(texto ? { ...p, texto, intencao: {} } : p), tk = temas.map(t => t.k || t);
-  return OBRAS.map((o, i) => { const c = CUR[o[0]] || {}; const l = ligaObra('o' + i, o[0] + ' ' + o[5], [c.r, c.g, c.d].join(' '), c.pal, L);
+  return OBRAS.map((o, i) => { const c = CUR[o[0]] || {}; const l = ligaObra('o' + i, o[0] + ' ' + o[5], [c.r, c.g, c.d].join(' '), c.pal, L, critTxt(c.q));
     let s = l.s * 2; o[4].split(' ').forEach(k => { const j = tk.indexOf(k); if (j >= 0) s += 2 - j * .4; }); if (o[3] === base) s += .8; if (o[3] === toque) s += .5;
     return { i, s, l }; }).filter(x => x.s > 2).sort((a, b) => b.s - a.s).slice(0, n).map(x => x.i);
 };
 function obrasAmpDoTexto(p, n = 6) {
   if (typeof AMP === 'undefined' || !AMP.length) return [];
-  const L = leituraTexto(p); return AMP.map((o, i) => (!o.livre ? { i, l: { s: 0 } } : { i, l: ligaObra('a' + i, o.t + ' ' + (o.en || ''), [o.r, o.g].join(' '), o.pal, L) })).filter(x => x.l.s >= 4).sort((a, b) => b.l.s - a.l.s).slice(0, n);
+  const L = leituraTexto(p); return AMP.map((o, i) => (!o.livre ? { i, l: { s: 0 } } : { i, l: ligaObra('a' + i, o.t + ' ' + (o.en || ''), [o.r, o.g].join(' '), o.pal, L, critTxt(o.q)) })).filter(x => x.l.s >= 4).sort((a, b) => b.l.s - a.l.s).slice(0, n);
 }
 /* Ateliê, passo 3: "por que esta obra" em cada cartão + obras do acervo ampliado que conversam com o texto */
 const _atelieSimb = V.atelie;
