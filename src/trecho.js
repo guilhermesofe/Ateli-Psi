@@ -104,9 +104,16 @@ async function lerTrecho(cv0, opc = {}) {
   linhas = linhas.filter(l => l.words.some(w => w.c > 40));
   const conf = Math.round(linhas.flatMap(l => l.words).reduce((s, w, _, a) => s + w.c / a.length, 0));
   const texto = corrigeTexto(trTexto(linhas));
-  return { texto, conf, modo, ang, achado: opc.semBusca ? null : await achaNoLivro(texto, opc.paragrafo) };
+  return { texto, conf, modo, ang, achado: opc.semBusca ? null : await achaVarios(texto, opc.paragrafo) };
 }
 
+/* vários trechos marcados na mesma página: procura cada um e junta com […] */
+async function achaVarios(texto, paragrafo) {
+  const ps = texto.split(/\s*\[…\]\s*/).filter(x => x.split(/\s+/).length >= 5); if (ps.length < 2) return achaNoLivro(texto, paragrafo);
+  const rs = []; for (const t of ps) { const r = await achaNoLivro(t, paragrafo); if (r) rs.push(r); }
+  if (!rs.length) return null; if (rs.length === 1) return rs[0];
+  const r0 = rs[0]; return { ...r0, texto: rs.map(r => r.texto).join(' […] '), ref: rs.every(r => r.livro === r0.livro) ? r0.ref + (rs[rs.length - 1].pag !== r0.pag ? '–' + rs[rs.length - 1].ref.replace(/^.*?(p\.\s*)/, '') : '') : r0.ref };
+}
 /* 4. procura o trecho na biblioteca: pega as palavras mais confiáveis e cruza com os livros */
 async function achaNoLivro(texto, paragrafo) {
   if (typeof buscarFrase !== 'function') return null;
@@ -127,6 +134,9 @@ async function achaNoLivro(texto, paragrafo) {
   if (paragrafo) { /* estende até o começo e o fim do parágrafo no livro */
     const ia = orig.lastIndexOf('\n\n', a), ib = orig.indexOf('\n\n', b); a = ia < 0 ? Math.max(0, a - 400) : ia + 2; b = ib < 0 ? Math.min(orig.length, b + 400) : ib;
     if (a > 0 && !/[.!?:»”"]\s*$/.test(orig.slice(0, a).trim())) { const p = orig.slice(0, a).search(/[.!?]\s[^.!?]*$/); if (p > a - 500) a = p + 2; } }
+  if (!paragrafo) { /* começa e termina em frase inteira */
+    const antes = orig.slice(Math.max(0, a - 300), a), m = antes.match(/[.!?…»”"]\s+(?=[^.!?…]*$)/); if (m && !/^\s*$/.test(antes)) a = a - antes.length + m.index + m[0].length;
+    const depois = orig.slice(b, b + 300), f = depois.search(/[.!?…](?=\s|$)/); if (f >= 0) b += f + 1; }
   const limpo = orig.slice(a, b).replace(/-\n(?=\p{Ll})/gu, '').replace(/\s+/g, ' ').trim();
   return { livro: melhor.l, pag: melhor.i, sc: melhor.sc, texto: limpo, ref: refLivro(melhor.l, { l: melhor.l, i: melhor.i, ini: a + 1 }).txt };
 }
@@ -199,7 +209,7 @@ document.addEventListener('click', async e => {
     try {
       if (a === 'gem') {
         let cv = girado(FT.img, FT.ang); if (FT.rect) cv = trCorta(cv, FT.rect.x * cv.width, FT.rect.y * cv.height, FT.rect.w * cv.width, FT.rect.h * cv.height);
-        const g = await trGemini(cv, FT.paragrafo), ach = await achaNoLivro(g.texto, FT.paragrafo);
+        const g = await trGemini(cv, FT.paragrafo), ach = await achaVarios(g.texto, FT.paragrafo);
         FT.res = { gem: true, foto: g.texto, achado: ach, final: ach ? ach.texto : g.texto };
         if (!ach && g.pag && !FT.ref.pag) FT.ref.pag = g.pag;
         if (!ach && g.cab && livrosParecidos(g.cab)) FT.ref.livro = livrosParecidos(g.cab);

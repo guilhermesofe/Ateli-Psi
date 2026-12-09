@@ -295,3 +295,8 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .umacol{max-width:860px}
 .slide:not(:last-of-type) [data-act="carAdd"]{display:none}
 .pan>h2{margin-bottom:12px}
+.subabas{display:flex;gap:4px;margin:0 0 14px;border-bottom:1px solid var(--lin)}
+.subabas a{padding:8px 16px;color:var(--mut);text-decoration:none;border-bottom:2px solid transparent}
+.subabas a.on{color:var(--ink);border-color:var(--verm)}
+#menu a.engr{margin-top:14px;font-size:13px;color:var(--mut)}
+.janelas-peq button{padding:6px 10px;font-size:13px}

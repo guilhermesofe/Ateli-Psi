@@ -48,3 +48,27 @@ document.addEventListener('click', e => {
   const t = document.getElementById('texto'); if (t) p.texto = t.value;
   p.passo = b.dataset.v; save(); render(); document.getElementById('view')?.scrollTo?.(0, 0);
 });
+
+/* ============ menu enxuto: 5 entradas; as telas irmãs viram abas no topo ============ */
+const GRUPOS = [
+  ['inicio', 'Início', 'semana e agenda', [['inicio', 'Semana'], ['agenda', 'Agenda']]],
+  ['criar', 'Criar', 'texto, arte e montagem', [['atelie', 'Ateliê'], ['montagem', 'Montagem']]],
+  ['feed', 'Feed', 'como fica o perfil', [['feed', 'Feed']]],
+  ['biblioteca', 'Biblioteca', 'livros, Jung e citações', [['jung', 'Biblioteca']]],
+  ['acervo', 'Acervo', 'obras, artistas e símbolos', [['acervo', 'Obras'], ['artistas', 'Artistas'], ['simbolos', 'Símbolos']]]
+];
+const grupoDe = v => GRUPOS.find(g => g[3].some(([x]) => x === v)) || (v === 'perfil' ? ['perfil'] : GRUPOS[0]);
+(function () {
+  const nav = document.getElementById('menu'); if (!nav) return;
+  nav.innerHTML = GRUPOS.map(([k, n, d, vs]) => `<a href="#${vs[0][0]}" data-g="${k}" data-v="${vs[0][0]}">${n}<small>${d}</small></a>`).join('') + `<a href="#perfil" data-v="perfil" data-g="perfil" class="engr" title="Perfil e ajustes">⚙ Perfil e ajustes</a>`;
+  const j = document.querySelector('.janelas'); if (j) { j.querySelector('span').textContent = 'Abrir'; j.classList.add('janelas-peq'); }
+})();
+const _renderSimp = render;
+render = function (...a) {
+  const r = _renderSimp.apply(this, a);
+  const g = grupoDe(view);
+  document.querySelectorAll('#menu a').forEach(x => x.classList.toggle('on', x.dataset.g === g[0]));
+  const el = document.getElementById('view');
+  if (el && g[3]?.length > 1 && !el.querySelector('.subabas')) el.insertAdjacentHTML('afterbegin', `<div class="subabas">${g[3].map(([v, n]) => `<a href="#${v}" class="${v === view ? 'on' : ''}">${n}</a>`).join('')}</div>`);
+  return r;
+};

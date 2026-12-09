@@ -100,6 +100,22 @@ async fn abrir_janela(app: AppHandle, rotulo: String, url: String, titulo: Strin
         .inner_size(1240.0, 880.0)
         .build()
         .map_err(|e| e.to_string())?;
+    // Deixa o navegador interno oferecer "salvar usuário e senha" e preencher sozinho no próximo login.
+    #[cfg(windows)]
+    {
+        let _ = nova.with_webview(|w| unsafe {
+            use webview2_com::Microsoft::Web::WebView2::Win32::ICoreWebView2Settings4;
+            use windows::core::Interface;
+            if let Ok(cw) = w.controller().CoreWebView2() {
+                if let Ok(s) = cw.Settings() {
+                    if let Ok(s4) = s.cast::<ICoreWebView2Settings4>() {
+                        let _ = s4.SetIsPasswordAutosaveEnabled(true);
+                        let _ = s4.SetIsGeneralAutofillEnabled(true);
+                    }
+                }
+            }
+        });
+    }
     // Lado a lado: o app à esquerda, o site à direita, para copiar e colar sem trocar de janela.
     if lado_a_lado.unwrap_or(true) {
         if let (Some(main), Ok(Some(mon))) = (app.get_webview_window("main"), nova.current_monitor()) {
