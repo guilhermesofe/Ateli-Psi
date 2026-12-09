@@ -2,7 +2,7 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['galeria', 'Galeria (fundo branco)'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['galeria', 'Galeria (fundo branco)'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -84,6 +84,17 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     const lh = tam * 1.05, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .35;
     ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0;
     if (si.rotulo || si.autor) { ctx.save(); ctx.font = `500 ${tam * .2}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 8; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, y0 + ls.length * lh + tam * .25); ctx.restore(); }
+    return;
+  }
+  if (modelo === 'manchete' && img) {
+    /* serifa de alto contraste, apertada, em creme-amarelo no centro; @perfil pequeno embaixo */
+    capa(ctx, img, 0, 0, W, H); ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.fillRect(0, 0, W, H); if (!txt) return;
+    const ff = `"Playfair Display", "EB Garamond", Georgia, serif`; try { await document.fonts.load(`500 60px "Playfair Display"`); } catch (e) {} let tam = fs * 2.3; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    const fonteM = () => { ctx.font = `500 ${tam}px ${ff}`; try { ctx.letterSpacing = `${-tam * .035}px`; } catch (e) {} };
+    fonteM(); let ls = quebrar(ctx, txt, W * .66); while (ls.length * tam * .98 > H * .45 && tam > fs * .8) { tam *= .92; fonteM(); ls = quebrar(ctx, txt, W * .66); }
+    const lh = tam * .98, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = si.corCasa || post.corCasa || '#f4e3a1'; ctx.shadowColor = 'rgba(0,0,0,.4)'; ctx.shadowBlur = tam * .25;
+    ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0; try { ctx.letterSpacing = '0px'; } catch (e) {}
+    const ass = si.autor || (S.perfil.usuario ? '@' + String(S.perfil.usuario).replace(/^@/, '') : ''); if (ass) { ctx.font = `400 ${tam * .26}px ${ff}`; ctx.fillText(ass, W / 2, y0 + ls.length * lh + tam * .6); }
     return;
   }
   if (modelo === 'mosaico' && img) {
