@@ -2,7 +2,7 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -124,6 +124,19 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     if (si.autor || si.rotulo) { const t2 = tam * .36; ctx.font = `500 ${t2}px ${ff}`; try { ctx.letterSpacing = `${t2 * .08}px`; } catch (e) {} const st = (si.autor || si.rotulo).toUpperCase(), w2 = ctx.measureText(st).width + t2 * 1.6, h2 = t2 * 1.7, x2 = dir ? x0 - (txt ? 0 : w2) + (txt ? Math.min(pad, bw - w2) * 0 : 0) : x0 + (txt ? bw - w2 : 0);
       const xx = txt ? Math.min(x0 + pad * .5, W - w2) : (dir ? W - w2 : 0); ctx.fillStyle = 'rgba(38,40,48,.9)'; ctx.fillRect(xx, txt ? y0 + bh : y0 + bh - h2, w2, h2); ctx.fillStyle = '#f1ede6'; ctx.fillText(st, xx + t2 * .8, (txt ? y0 + bh : y0 + bh - h2) + h2 / 2); }
     try { ctx.letterSpacing = '0px'; } catch (e) {}
+    return;
+  }
+
+  if (modelo === 'cena' && img) {
+    /* obra como cena de cinema; nome da série no canto com filete; título curto em versal no pé */
+    capa(ctx, img, 0, 0, W, H);
+    const g = ctx.createLinearGradient(0, H * .55, 0, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const ff = `"${CASA_FONTE}", "Segoe UI", sans-serif`, serie = si.rotulo || post.serie || '';
+    if (serie) { const t = fs * .5, x = W * .06, y = W * .06; ctx.font = `600 ${t}px ${ff}`; ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 6;
+      const ls = quebrar(ctx, serie, W * .4); ls.forEach((l, i) => ctx.fillText(l, x + t * .55, y + i * t * 1.1)); ctx.fillRect(x, y, Math.max(2, t * .09), ls.length * t * 1.1); ctx.shadowBlur = 0; }
+    if (txt) { let tam = fs * .82; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; const fz = () => { ctx.font = `700 ${tam}px ${ff}`; try { ctx.letterSpacing = `${tam * .02}px`; } catch (e) {} };
+      fz(); let ls = quebrar(ctx, txt.toUpperCase(), W * .78); while (ls.length > 3 && tam > fs * .5) { tam *= .9; fz(); ls = quebrar(ctx, txt.toUpperCase(), W * .78); }
+      ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .3; const lh = tam * 1.12, yb = H * .9; ls.forEach((l, i) => ctx.fillText(l, W / 2, yb - (ls.length - 1 - i) * lh)); ctx.shadowBlur = 0; try { ctx.letterSpacing = '0px'; } catch (e) {} }
     return;
   }
   if (modelo === 'titulo' && img) {
