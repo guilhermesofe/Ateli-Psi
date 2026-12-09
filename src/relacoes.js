@@ -211,3 +211,39 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-act^
   if (b.dataset.act === 'relEmoAuto') delete p.emocoesSel;
   if (!p.emocoesSel?.length) delete p.emocoesSel; p.intencao && (p.intencao.emo = p.emocoesSel?.[0] || p.intencao.emo); save(); render(); });
 document.addEventListener('change', e => { if (e.target.id !== 'relEmoAdd' || !e.target.value) return; const p = P(); p.emocoesSel = [...emocoesDoPost(p).map(x => x[0]), e.target.value].slice(-4); save(); render(); });
+
+/* ============ símbolo ↔ tema ↔ obra: leitura mais inteligente ============
+   1) o símbolo é achado no texto também por sinônimos (cobra → serpente, lágrima → água…);
+   2) os temas do post puxam os símbolos que pertencem a eles, e vice-versa;
+   3) na obra, o símbolo conta pelo título, pelo que ela retrata (pt e en) e pela leitura crítica;
+   4) obra onde vários símbolos do texto aparecem juntos sobe mais (constelação simbólica);
+   5) o "porquê" mostra a cadeia: palavra do texto → símbolo (e o que ele significa) → obra. */
+const SIMB_PT = Object.fromEntries('serpente:cobra|espelho:reflexo refletir|mascara:disfarce fachada aparenc|lua:noite lunar|sol:luz amanhec solar|agua:rio lago chuva lagrim chorar|mar:oceano onda mares|poco:fundo profund|caverna:gruta|labirinto:perdid confus|escada:subir descer degrau|ponte:travessi atravess|chave:abrir segredo|porta:limiar entrada passagem|arvore:tronco galho folha|raiz:raizes origem ancestr|ovo:gestac nascer|mandala:circulo centro inteir|fenix:renasc cinzas recomec|lanterna:escurid ilumin|vela:chama luzinha|rosa:flor florir|barco:navegar naufrag travessia|ilha:isolad isolamento sozinh|torre:alto vigia|jardim:cultivar plantar|floresta:mata bosque selva|lobo:instinto selvagem fera|passaro:ave pomba corvo voar voo|asas:voar voo liberd|borboleta:casulo metamorf|cranio:caveira morte morrer finitude|ampulheta:tempo passar|relogio:hora horas pressa|ruina:escombro desmoron destru|fio:tecer linha costur|veu:cortina oculto escondid|crianca:menino menina bebe infanc filho|velho:idoso ancia sabio velhic|heroi:coragem jornada|coroa:rei rainha poder|balanca:justic equilib|olho:olhar visao enxergar|raio:subito revelac|estrela:destino guia|fogo:chama incend queim paixao|pedra:rocha dureza|gaiola:prisao preso aprision|espada:luta corte cortar|tempestade:trovao temporal turbul|janela:paisagem horizonte|caminho:estrada jornada trilha|ninho:lar casa acolh|montanha:cume escalar|musa:inspirac|peixe:pescar profundez'.split('|').map(x => { const [k, v] = x.split(':'); return [k, v.split(' ').filter(Boolean)]; }));
+const SIMB_ROT = s => { const sy = SIMBOLOS.find(x => x[0] === s); return sy ? sy[3].split(/[.,:]/)[0].trim().toLowerCase() : ''; };
+const _leituraSimb = leituraTexto;
+leituraTexto = function (p) {
+  const L = _leituraSimb(p), nt = ' ' + normT(L.tx || '') + ' ', temas = p.temas || [];
+  L.simbPor = {};
+  for (const s of SIMBOLOS) {
+    const raiz = normT(s[1]).trim().split(' ')[0].slice(0, 6);
+    let w = raiz.length > 2 && nt.includes(' ' + raiz) ? s[1].toLowerCase() : (SIMB_PT[s[0]] || []).find(x => nt.includes(' ' + x));
+    if (w) { const m = nt.match(new RegExp(' (' + normT(w).trim().split(' ')[0] + '[a-z]*)')); L.simbT[s[0]] = Math.max(L.simbT[s[0]] || 0, 3); L.simbPor[s[0]] = 'no texto: “' + (m ? m[1] : w) + '”'; continue; }
+    const tj = s[2].split(' ').map(k => temas.indexOf(k)).filter(j => j >= 0 && j < 4);
+    if (tj.length) { const v = 1.4 - Math.min(...tj) * .25 + (tj.length - 1) * .4; if (v > (L.simbT[s[0]] || 0)) L.simbT[s[0]] = v; L.simbPor[s[0]] ||= 'tema: ' + (TEMAS[temas[Math.min(...tj)]]?.n || temas[Math.min(...tj)]).toLowerCase(); }
+    else if (L.simbT[s[0]]) L.simbPor[s[0]] ||= 'pelo sentido do texto';
+  }
+  return L;
+};
+const _ligaSimb = ligaObra;
+ligaObra = function (chave, nome, retrata, pal, L, crit = '') {
+  const l = _ligaSimb(chave, nome, retrata, pal, L, crit), n = ' ' + normT([nome, retrata].join(' ')) + ' ';
+  /* símbolo que a obra retrata em inglês ou por sinônimo */
+  for (const sy of SIMBOLOS) if (L.simbT[sy[0]] && !l.simb.includes(sy[1]) && !l.leit.includes(sy[1])) {
+    if ((SIMB_EN[sy[0]] || []).some(w => n.includes(' ' + w)) || (SIMB_PT[sy[0]] || []).some(w => w.length > 4 && n.includes(' ' + w))) { l.s += L.simbT[sy[0]] * 1.8; l.simb.push(sy[1]); }
+  }
+  const k = l.simb.length + l.leit.length * .6;
+  if (k >= 2) l.s *= 1 + Math.min(.6, (k - 1) * .2);
+  l.cadeia = [...l.simb, ...l.leit].slice(0, 3).map(nm => { const sy = SIMBOLOS.find(x => x[1] === nm); if (!sy) return nm; const por = L.simbPor?.[sy[0]], sig = SIMB_ROT(sy[0]); return nm + (sig ? ' (' + sig + ')' : '') + (por ? ' ← ' + por : ''); });
+  return l;
+};
+porQueObra = function (l) { const p = []; if (l.cadeia?.length) p.push(l.cadeia.join(' · ')); if (l.pal.length) p.push('retrata: ' + l.pal.join(', ')); if (l.cor.length) p.push('cores: ' + l.cor.join(', ')); return p.join(' · '); };
