@@ -66,7 +66,7 @@ const PERFIL0 = {
 let S = { perfil: { ...PERFIL0 }, posts: [], atual: null };
 let tSave;
 const save = () => { clearTimeout(tSave); tSave = setTimeout(() => kvSet('state', JSON.stringify(S)), 350); };
-const P = () => S.posts.find(p => p.id === S.atual) || S.posts[0];
+const P = () => S.posts.find(p => p.id === S.atual) || S.posts[0] || (() => { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return n; })();
 
 /* ============ pintura-gesto (prévia quando ainda não há imagem do Gemini) ============ */
 function pintar(ctx, w, h, pal, seed) {
