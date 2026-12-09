@@ -289,7 +289,7 @@ function quebrar(ctx, txt, max) {
 /* carrossel de imagem única: todas as lâminas saem da mesma imagem (a da capa, guardada no slot 0) */
 const unica = p => p.formato !== 'unico' && p.unica !== false;
 const seq = p => p.formato !== 'unico' && p.carModo === 'sequencia';
-const slotImg = (p, slot) => typeof slot === 'number' && unica(p) && !seq(p) ? 0 : slot;
+const slotImg = (p, slot) => typeof slot === 'number' && unica(p) && !seq(p) && !['versao', 'propria'].includes(p.slides[slot]?.fonte) ? 0 : slot;
 const RATIO_CAR = n => n <= 1 ? '4:5' : n === 2 ? '16:9' : '21:9';
 async function imagemDaLamina(post, slot) {
   if (typeof slot !== 'number' || !unica(post)) return getImg(`img:${post.id}:${slot}`);
@@ -790,7 +790,7 @@ document.addEventListener('click', async e => {
   if (a === 'postDaObra') { const i = +b.dataset.i, o = OBRAS[i], n = novoPost(); n.obras = [i]; n.texto = ''; S.posts.unshift(n); S.atual = n.id;
     try { await setImg(`img:${n.id}:0`, await baixarBlob(await imagemObra(o))); } catch (er) {}
     n.intencao = { ...(n.intencao || {}), desc: `Partir da obra "${o[0]}", de ${o[1]}: ${(FICHAS[o[0]] || [])[5] || ''}` }; save(); fecharFicha(); ir('atelie'); toast('Post criado com a obra. Escreva o texto: as sugestões já partem dela.'); return; }
-  if (a === 'usarObraImg') { const i = +b.dataset.i; try { const u = await imagemObra(OBRAS[i]); await setImg(`img:${p.id}:0`, await baixarBlob(u)); if (!p.obras.includes(i)) p.obras.push(i); p.legenda = gerarLegenda(p); save(); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
+  if (a === 'usarObraImg') { const i = +b.dataset.i; try { const u = await imagemObra(OBRAS[i]); const bl = await baixarBlob(u); await setImg(`img:${p.id}:0`, bl); await setImg(`img:${p.id}:obra`, bl); if (!p.obras.includes(i)) p.obras.push(i); p.legenda = gerarLegenda(p); save(); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
   if (a === 'artista') { fArt = b.dataset.n; fecharFicha(); return ir('artistas'); }
   if (a === 'wiki') return abrir('wiki', 'https://pt.wikipedia.org/w/index.php?search=' + encodeURIComponent(b.dataset.q), 'Wikipédia');
   if (a === 'abreAiStudio') return abrir('aistudio', 'https://aistudio.google.com/apikey', 'Google AI Studio');

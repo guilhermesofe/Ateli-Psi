@@ -13,7 +13,7 @@ function casaAuto(p, slot) {
   if (typeof slot === 'number' && slot > 0 && n && n <= 12) return 'cor'; /* aforismo curto no meio do carrossel */
   return 'faixa';
 }
-const casaModelo = (p, slot) => { if (p.base === 'col') return 'solido'; const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? casaAuto(p, slot); };
+let casaModelo = (p, slot) => { if (p.base === 'col') return 'solido'; const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? casaAuto(p, slot); };
 /* intensidade da cor conforme o tema: contemplação = pastel; angústia/barroco = mais densa */
 const casaMistura = p => { const t = norm(textoDoPost(p) || ''); return /angust|luto|trauma|sombra|culpa|desej|morte|grito/.test(t) ? .28 : /presen|calma|contempl|silenc|pausa|tempo/.test(t) ? .62 : .5; };
 
@@ -258,3 +258,61 @@ function miniDaObra(p) {
 pintar = function (ctx, w, h, pal) { const c = (pal && pal[0]) || '#2b2724', d = (pal && pal[1]) || c; const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, d); g.addColorStop(1, c); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h); };
 const _getImgCasa = imagemDaLamina;
 imagemDaLamina = async function (post, slot) { return (await _getImgCasa(post, slot)) || await miniDaObra(post); };
+
+/* ============ imagem de CADA lâmina: ele decide ============
+   auto (segue o modo do carrossel) · obra inteira · ângulo/detalhe da obra · só cor · nova versão sobre a obra · imagem própria */
+const FONTES = [['', 'Automática (modo do carrossel)'], ['obra', 'A obra inteira'], ['detalhe', 'Um ângulo / detalhe da obra'], ['cor', 'Só cor sólida'], ['versao', 'Nova versão sobre a obra (Gemini)'], ['propria', 'Imagem própria (solte na Montagem)']];
+const obraBase = async p => (await getImg(`img:${p.id}:obra`)) || (await getImg(`img:${p.id}:0`)) || (await miniDaObra(p));
+function recortaQ(m, q) {
+  const W = m.width, H = m.height, ar = 1080 / 1350, z = q.z || 2;
+  const sh = Math.min(H, W / ar) / z, sw = sh * ar, cx = (q.x ?? .5) * W, cy = (q.y ?? .5) * H;
+  const sx = Math.max(0, Math.min(W - sw, cx - sw / 2)), sy = Math.max(0, Math.min(H - sh, cy - sh / 2));
+  const c = document.createElement('canvas'); c.width = Math.round(sw); c.height = Math.round(sh); c.getContext('2d').drawImage(m, sx, sy, sw, sh, 0, 0, c.width, c.height); return c;
+}
+const _imgLamFonte = imagemDaLamina;
+imagemDaLamina = async function (post, slot) {
+  const s = typeof slot === 'number' ? post.slides[slot] : null, f = s?.fonte;
+  if (!f) return _imgLamFonte(post, slot);
+  if (f === 'cor') return null;
+  if (f === 'obra') return obraBase(post);
+  if (f === 'detalhe') { const m = await obraBase(post); return m ? recortaQ(m, s.quadro || {}) : null; }
+  return (await getImg(`img:${post.id}:${slot}`)) || null; /* versao / propria */
+};
+const _casaModeloFonte = casaModelo;
+casaModelo = (p, slot) => typeof slot === 'number' && p.slides[slot]?.fonte === 'cor' && p.base !== 'col' ? 'cor' : _casaModeloFonte(p, slot);
+
+function promptVersao(p, i) {
+  const s = p.slides[i], ob = OBRAS[p.obras?.[0]];
+  return [`Attached: an artwork${ob ? ` ("${ob[5]}" by ${ob[1]})` : ''}. Paint a NEW, different version of it for image ${i + 1} of an Instagram carousel: keep its painting style, palette, light and the recognisable world of the artwork, but show ${s.cena?.trim() || `a moment that expresses: "${s.texto.replace(/\s+/g, ' ').slice(0, 160)}"`}.`,
+    (p.mundo || '').trim() ? 'Keep fixed: ' + p.mundo.trim() + '.' : '', 'Do not copy the original; reinterpret it.', 'Keep a calm area for a short line of overlaid text.', 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].filter(Boolean).join('\n');
+}
+async function gerarVersao(p, i) {
+  const m = await obraBase(p); if (!m) throw new Error('escolha antes uma obra para o post');
+  const c = document.createElement('canvas'), k = Math.min(1, 1400 / Math.max(m.width, m.height)); c.width = m.width * k; c.height = m.height * k; c.getContext('2d').drawImage(m, 0, 0, c.width, c.height);
+  const ps = await gemini(S.perfil.modeloImg, { contents: [{ parts: [{ text: promptVersao(p, i) }, { inline_data: { mime_type: 'image/jpeg', data: c.toDataURL('image/jpeg', .9).split(',')[1] } }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: '4:5' } } });
+  const im = ps.find(x => x.inlineData || x.inline_data); if (!im) throw new Error('o modelo não devolveu imagem'); const d = im.inlineData || im.inline_data;
+  await setImg(`img:${p.id}:${i}`, b64blob(d.data, d.mimeType || d.mime_type || 'image/png'));
+}
+function controleFonte(p, i) {
+  const s = p.slides[i], f = s.fonte || '', q = s.quadro || {};
+  return `<div class="fonte-lam"><label>Imagem desta lâmina</label><select data-fonte="${i}">${FONTES.map(([v, n]) => `<option value="${v}" ${f === v ? 'selected' : ''}>${n}</option>`).join('')}</select>
+    ${f === 'detalhe' ? `<div class="sl4"><label>Aproximação<input type="range" min="1.1" max="5" step=".1" value="${q.z || 2}" data-fq="${i}" data-f="z"></label><label>Horizontal<input type="range" min="0" max="1" step=".01" value="${q.x ?? .5}" data-fq="${i}" data-f="x"></label><label>Vertical<input type="range" min="0" max="1" step=".01" value="${q.y ?? .5}" data-fq="${i}" data-f="y"></label></div>` : ''}
+    ${f === 'versao' ? `<div class="linha" style="margin-top:6px">${S.perfil.geminiKey ? `<button class="mini pri" data-versao="${i}">Gerar a versão</button>` : ''}<button class="mini" data-versao-cp="${i}">Copiar prompt</button><span class="peq mut">${S.perfil.geminiKey ? '' : 'Cole no Gemini junto com a imagem da obra; depois traga a imagem na Montagem.'}</span></div>` : ''}
+    ${f === 'propria' ? `<p class="peq mut">Na Montagem, abra a lâmina ${i + 1} e solte a imagem.</p>` : ''}</div>`;
+}
+const _renderFonte = render;
+render = function (...a) {
+  const r = _renderFonte.apply(this, a);
+  if (view === 'atelie' && P()?.formato !== 'unico') document.querySelectorAll('textarea[data-sl][data-f=texto]').forEach(t => { const i = +t.dataset.sl; if (!t.parentElement.querySelector('.fonte-lam')) t.insertAdjacentHTML('afterend', controleFonte(P(), i));
+    /* "o que aparece" só faz sentido quando a imagem será criada */
+    const cena = t.parentElement.querySelector(`input[data-sl="${i}"][data-f=cena]`), f = P().slides[i]?.fonte; if (cena) { const esc_ = ['obra', 'detalhe', 'cor', 'propria'].includes(f); cena.style.display = esc_ ? 'none' : ''; if (cena.previousElementSibling?.tagName === 'LABEL') cena.previousElementSibling.style.display = esc_ ? 'none' : ''; } });
+  return r;
+};
+const refazTira = () => { save(); try { document.querySelectorAll('canvas[data-tira]').forEach(cv => desenhar(cv, P(), +cv.dataset.tira, .18)); } catch (e) {} };
+document.addEventListener('change', e => { const t = e.target; if (!t.matches?.('[data-fonte]')) return; const p = P(), s = p.slides[+t.dataset.fonte]; s.fonte = t.value || undefined; if (t.value === 'detalhe') s.quadro = { z: 2, x: .5, y: .5, ...(s.quadro || {}) }; save(); render(); });
+document.addEventListener('input', e => { const t = e.target; if (!t.matches?.('[data-fq]')) return; const s = P().slides[+t.dataset.fq]; (s.quadro ||= {})[t.dataset.f] = +t.value; refazTira(); });
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-versao],[data-versao-cp]'); if (!b) return; const p = P();
+  if (b.dataset.versaoCp != null) { await navigator.clipboard.writeText(promptVersao(p, +b.dataset.versaoCp)).catch(() => {}); return toast('Prompt copiado'); }
+  b.disabled = true; b.textContent = 'Gerando…'; try { await gerarVersao(p, +b.dataset.versao); toast('Versão gerada'); } catch (er) { toast('Gemini: ' + er.message); } render();
+});
