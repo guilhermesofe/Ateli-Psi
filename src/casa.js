@@ -2,13 +2,15 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['galeria', 'Galeria (fundo branco)'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
 function casaAuto(p, slot) {
   const s = slotInfo(p, slot) || {}, t = norm(textoDoPost(p) || ''), n = (s.texto || '').split(/\s+/).filter(Boolean).length;
-  if (s.autor) return 'citacao';                                   /* citação: cartão sobre a obra */
+  if (s.autor) return 'citacao';
+  /* carrossel em lista: capa com título grande; lâminas com "subtítulo ⏎ texto" no formato lista */
+  if (typeof slot === 'number' && p.formato !== 'unico' && p.slides.length > 2) { if (slot === 0 && n && n <= 10) return 'titulo'; if (slot > 0 && /\S\s*\n\s*\S/.test(s.texto || '')) return 'lista'; }                                   /* citação: cartão sobre a obra */
   if (/angust|ansied|luto|exaust|solid|trauma|medo|depress|sombra|grito/.test(t)) return 'cartao';
   if (typeof slot === 'number' && slot > 0 && n && n <= 12) return 'cor'; /* aforismo curto no meio do carrossel */
   return 'faixa';
@@ -84,6 +86,24 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     const lh = tam * 1.05, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .35;
     ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0;
     if (si.rotulo || si.autor) { ctx.save(); ctx.font = `500 ${tam * .2}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 8; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, y0 + ls.length * lh + tam * .25); ctx.restore(); }
+    return;
+  }
+  if (modelo === 'lista' && img) {
+    /* 1ª linha = subtítulo em negrito; o resto = parágrafo. Vai para a faixa mais calma da obra. */
+    capa(ctx, img, 0, 0, W, H); if (!txt) return;
+    const [tit, ...resto] = txt.split('\n').map(s => s.trim()).filter(Boolean), corpo = resto.join(' ');
+    const ff = `"${CASA_FONTE}", "Segoe UI", sans-serif`, t1 = fs * .78, t2 = fs * .72, lar = W * .74;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.font = `600 ${t1}px ${ff}`; const l1 = corpo ? quebrar(ctx, tit, lar) : []; ctx.font = `500 ${t2}px ${ff}`; const l2 = quebrar(ctx, corpo || tit, lar);
+    const alt = l1.length * t1 * 1.2 + (l1.length ? t1 * .9 : 0) + l2.length * t2 * 1.3;
+    /* escolhe topo, meio ou base: onde a imagem tem menos detalhe */
+    const pos = (() => { if (si.layout?.pos && si.posFixa) return si.layout.pos; const c2 = document.createElement('canvas'); c2.width = 30; c2.height = 36; const k = c2.getContext('2d'); k.drawImage(ctx.canvas, 0, 0, 30, 36); const d = k.getImageData(0, 0, 30, 36).data;
+      const varz = (y0, y1) => { let s = 0, s2 = 0, n = 0; for (let y = y0; y < y1; y++) for (let x = 0; x < 30; x++) { const i = (y * 30 + x) * 4, l = d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11; s += l; s2 += l * l; n++; } return s2 / n - (s / n) ** 2; };
+      return [['topo', varz(2, 14)], ['centro', varz(12, 24)], ['base', varz(22, 34)]].sort((a, b) => a[1] - b[1])[0][0]; })();
+    let y = pos === 'topo' ? H * .1 : pos === 'base' ? H * .9 - alt : (H - alt) / 2;
+    ctx.fillStyle = '#ffffff'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = fs * .35; ctx.shadowOffsetY = 2;
+    ctx.font = `600 ${t1}px ${ff}`; l1.forEach(l => { ctx.fillText(l, W / 2, y); y += t1 * 1.2; }); if (l1.length) y += t1 * .9;
+    ctx.font = `500 ${t2}px ${ff}`; l2.forEach(l => { ctx.fillText(l, W / 2, y); y += t2 * 1.3; }); ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
     return;
   }
   if (modelo === 'manchete' && img) {
@@ -313,8 +333,11 @@ imagemDaLamina = async function (post, slot) { return (await _getImgCasa(post, s
 
 /* ============ imagem de CADA lâmina: ele decide ============
    auto (segue o modo do carrossel) · obra inteira · ângulo/detalhe da obra · só cor · nova versão sobre a obra · imagem própria */
-const FONTES = [['', 'Automática (modo do carrossel)'], ['obra', 'A obra inteira'], ['detalhe', 'Um ângulo / detalhe da obra'], ['cor', 'Só cor sólida'], ['versao', 'Nova versão sobre a obra (Gemini)'], ['propria', 'Imagem própria (solte na Montagem)']];
+const FONTES = [['', 'Automática (modo do carrossel)'], ['obra', 'A obra inteira'], ['detalhe', 'Um ângulo / detalhe da obra'], ['outra', 'Outra obra de referência'], ['cor', 'Só cor sólida'], ['versao', 'Nova versão sobre a obra (Gemini)'], ['propria', 'Imagem própria (solte na Montagem)']];
 const obraBase = async p => (await getImg(`img:${p.id}:obra`)) || (await getImg(`img:${p.id}:0`)) || (await miniDaObra(p));
+const OBRA_N = {};
+async function obraN(p, i) { const k = `img:${p.id}:obra${i}`; const ja = await getImg(k); if (ja) return ja; if (OBRA_N[k]) return null;
+  OBRA_N[k] = 1; try { await setImg(k, await baixarBlob(await imagemObra(OBRAS[i]))); render(); } catch (e) {} return null; }
 function recortaQ(m, q) {
   const W = m.width, H = m.height, ar = 1080 / 1350, z = q.z || 2;
   const sh = Math.min(H, W / ar) / z, sw = sh * ar, cx = (q.x ?? .5) * W, cy = (q.y ?? .5) * H;
@@ -328,6 +351,7 @@ imagemDaLamina = async function (post, slot) {
   if (f === 'cor') return null;
   if (f === 'obra') return obraBase(post);
   if (f === 'detalhe') { const m = await obraBase(post); return m ? recortaQ(m, s.quadro || {}) : null; }
+  if (f === 'outra') { const m = s.obraI != null ? await obraN(post, s.obraI) : null; return m ? (s.quadro?.z > 1.05 ? recortaQ(m, s.quadro) : m) : null; }
   return (await getImg(`img:${post.id}:${slot}`)) || null; /* versao / propria */
 };
 const _casaModeloFonte = casaModelo;
@@ -348,6 +372,7 @@ async function gerarVersao(p, i) {
 function controleFonte(p, i) {
   const s = p.slides[i], f = s.fonte || '', q = s.quadro || {};
   return `<div class="fonte-lam"><label>Imagem desta lâmina</label><select data-fonte="${i}">${FONTES.map(([v, n]) => `<option value="${v}" ${f === v ? 'selected' : ''}>${n}</option>`).join('')}</select>
+    ${f === 'outra' ? (() => { const lista = [...new Set([...(p.obras || []), ...(typeof sugerirObras === 'function' ? sugerirObras(p.temas, p.base, p.toque, 12) : [])])]; return `<select data-outra="${i}"><option value="">Escolha a obra…</option>${lista.map(j => `<option value="${j}" ${s.obraI === j ? 'selected' : ''}>${esc(OBRAS[j][0])} — ${esc(OBRAS[j][1])}</option>`).join('')}</select><div class="sl4"><label>Aproximação<input type="range" min="1" max="5" step=".1" value="${q.z || 1}" data-fq="${i}" data-f="z"></label><label>Horizontal<input type="range" min="0" max="1" step=".01" value="${q.x ?? .5}" data-fq="${i}" data-f="x"></label><label>Vertical<input type="range" min="0" max="1" step=".01" value="${q.y ?? .5}" data-fq="${i}" data-f="y"></label></div>`; })() : ''}
     ${f === 'detalhe' ? `<div class="sl4"><label>Aproximação<input type="range" min="1.1" max="5" step=".1" value="${q.z || 2}" data-fq="${i}" data-f="z"></label><label>Horizontal<input type="range" min="0" max="1" step=".01" value="${q.x ?? .5}" data-fq="${i}" data-f="x"></label><label>Vertical<input type="range" min="0" max="1" step=".01" value="${q.y ?? .5}" data-fq="${i}" data-f="y"></label></div>` : ''}
     ${f === 'versao' ? `<div class="linha" style="margin-top:6px">${S.perfil.geminiKey ? `<button class="mini pri" data-versao="${i}">Gerar a versão</button>` : ''}<button class="mini" data-versao-cp="${i}">Copiar prompt</button><span class="peq mut">${S.perfil.geminiKey ? '' : 'Cole no Gemini junto com a imagem da obra; depois traga a imagem na Montagem.'}</span></div>` : ''}
     ${f === 'propria' ? `<p class="peq mut">Na Montagem, abra a lâmina ${i + 1} e solte a imagem.</p>` : ''}</div>`;
@@ -362,6 +387,7 @@ render = function (...a) {
 };
 const refazTira = () => { save(); try { document.querySelectorAll('canvas[data-tira]').forEach(cv => desenhar(cv, P(), +cv.dataset.tira, .18)); } catch (e) {} };
 document.addEventListener('change', e => { const t = e.target; if (!t.matches?.('[data-fonte]')) return; const p = P(), s = p.slides[+t.dataset.fonte]; s.fonte = t.value || undefined; if (t.value === 'detalhe') s.quadro = { z: 2, x: .5, y: .5, ...(s.quadro || {}) }; save(); render(); });
+document.addEventListener('change', e => { const t = e.target; if (!t.matches?.('[data-outra]')) return; const s = P().slides[+t.dataset.outra]; s.obraI = t.value === '' ? undefined : +t.value; save(); render(); });
 document.addEventListener('input', e => { const t = e.target; if (!t.matches?.('[data-fq]')) return; const s = P().slides[+t.dataset.fq]; (s.quadro ||= {})[t.dataset.f] = +t.value; refazTira(); });
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-versao],[data-versao-cp]'); if (!b) return; const p = P();
