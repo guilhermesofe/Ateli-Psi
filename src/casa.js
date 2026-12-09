@@ -2,7 +2,7 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -108,6 +108,22 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     if (temImg) { const aw = W * .5, top = Math.max(y + H * .07, H * .4), ah = H * .9 - top - m, ax = (W - aw) / 2;
       ctx.save(); ctx.beginPath(); ctx.moveTo(ax, top + aw / 2); ctx.arc(ax + aw / 2, top + aw / 2, aw / 2, Math.PI, 0); ctx.lineTo(ax + aw, top + ah); ctx.lineTo(ax, top + ah); ctx.closePath(); ctx.clip(); capa(ctx, img, ax, top, aw, ah); ctx.restore();
       ctx.strokeStyle = tinta; ctx.globalAlpha = .5; ctx.lineWidth = W * .0015; ctx.beginPath(); const o = W * .012; ctx.moveTo(ax - o, top + ah + o); ctx.lineTo(ax - o, top + aw / 2); ctx.arc(ax + aw / 2, top + aw / 2, aw / 2 + o, Math.PI, 0); ctx.lineTo(ax + aw + o, top + ah + o); ctx.closePath(); ctx.stroke(); ctx.globalAlpha = 1; }
+    return;
+  }
+
+  if (modelo === 'plaqueta' && img) {
+    /* obra inteira; etiqueta branca no pé (nome em versal fina, bordô) e tarja escura pequena com data/autor, como parede de museu */
+    capa(ctx, img, 0, 0, W, H); if (!txt && !si.autor) return;
+    const ff = `"${CASA_FONTE}", "Segoe UI", sans-serif`, bord = si.corCasa || post.corCasa || '#8e2b25';
+    let tam = fs * 1.1; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+    const fonte = () => { ctx.font = `300 ${tam}px ${ff}`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} };
+    fonte(); let ls = quebrar(ctx, txt.toUpperCase(), W * .7); while (ls.length > 2 && tam > fs * .5) { tam *= .9; fonte(); ls = quebrar(ctx, txt.toUpperCase(), W * .7); }
+    const pad = tam * .45, lh = tam * 1.15, bw = Math.max(0, ...ls.map(l => ctx.measureText(l).width)) + pad * 2, bh = ls.length * lh + pad * .9;
+    const dir = (si.layout?.alinh || 'dir') !== 'esq', x0 = dir ? W - bw - W * .0 : 0, y0 = H * .8 - bh;
+    if (txt) { ctx.fillStyle = 'rgba(255,255,255,.94)'; ctx.fillRect(x0, y0, bw, bh); ctx.fillStyle = bord; ls.forEach((l, i) => ctx.fillText(l, x0 + pad, y0 + pad * .45 + lh * (i + .5))); }
+    if (si.autor || si.rotulo) { const t2 = tam * .36; ctx.font = `500 ${t2}px ${ff}`; try { ctx.letterSpacing = `${t2 * .08}px`; } catch (e) {} const st = (si.autor || si.rotulo).toUpperCase(), w2 = ctx.measureText(st).width + t2 * 1.6, h2 = t2 * 1.7, x2 = dir ? x0 - (txt ? 0 : w2) + (txt ? Math.min(pad, bw - w2) * 0 : 0) : x0 + (txt ? bw - w2 : 0);
+      const xx = txt ? Math.min(x0 + pad * .5, W - w2) : (dir ? W - w2 : 0); ctx.fillStyle = 'rgba(38,40,48,.9)'; ctx.fillRect(xx, txt ? y0 + bh : y0 + bh - h2, w2, h2); ctx.fillStyle = '#f1ede6'; ctx.fillText(st, xx + t2 * .8, (txt ? y0 + bh : y0 + bh - h2) + h2 / 2); }
+    try { ctx.letterSpacing = '0px'; } catch (e) {}
     return;
   }
   if (modelo === 'titulo' && img) {
