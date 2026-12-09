@@ -105,6 +105,16 @@ function miniDir(ctx, b, t, seed) {
 const palDe = (b, t) => [...MOVS[b].pal.slice(0, 3), ...MOVS[t || b].pal.slice(2, 4)];
 
 /* ============ motor de análise (offline) ============ */
+/* o texto manda: tudo o que ele escreveu (texto do post + o que quer dizer + pensamento central) */
+const PARE_TX = new Set('para pela pelo pelos pelas como mais menos muito muita quando onde porque porem pois entao assim isso isto esse essa este esta aquele aquela seus suas meus minhas nossa nosso voce voces ainda sempre nunca tambem depois antes entre sobre sendo seria pode podem deve devem quero queria fazer falar dizer coisa coisas cada todo toda todos todas outro outra mesmo mesma apenas qual quais tudo nada algo alguem dele dela deles delas'.split(' '));
+function textoDoPost(p) { const I = p.intencao || {}, d = String(I.desc || '').replace(/\b(eu )?(quero|queria|gostaria de|vou|preciso)( falar| mostrar| dizer| trazer| abordar| escrever)?( (sobre|de|da|do|que))?\b/gi, ' '); return [p.texto, d, I.pens].filter(Boolean).join('. '); }
+function palavrasDoTexto(t) { return [...new Set(normT(t).split(/\s+/).filter(w => w.length >= 4 && !PARE_TX.has(w)))]; }
+/* afinidade de um item com o texto: palavras do texto no nome (vale 3) ou na descrição (vale 1), pelo radical */
+const _IDX_TX = new Map();
+function afinidade(item, chave, nome, resto, pals) {
+  let ix = _IDX_TX.get(chave); if (!ix) { ix = [' ' + normT(nome).trim() + ' ', ' ' + normT(resto).trim() + ' ']; _IDX_TX.set(chave, ix); }
+  let s = 0; for (const w of pals) { const r = w.length <= 5 ? ' ' + w + ' ' : ' ' + w.slice(0, Math.min(6, w.length - 1)); if (ix[0].includes(r)) s += 3; else if (ix[1].includes(r)) s += 1; } return s;
+}
 const MOOD = { sombra: 'mysterious, confrontational, nocturnal', persona: 'theatrical, ambiguous, quietly revealing', anima: 'graceful, luminous, mythic', self: 'sacred, harmonious, centered', individuacao: 'solitary, resolute, expansive', inconsciente: 'deep, liquid, enigmatic', sonho: 'uncanny, dreamlike, nocturnal', arquetipo: 'mythic, monumental', complexo: 'claustrophobic, repetitive, tense', mae: 'ancestral, tender and terrible', crianca: 'tender, luminous, nostalgic', morte: 'elegiac, solemn, still', transformacao: 'alchemical, emergent, glowing', amor: 'warm, intimate, luminous', desejo: 'sensual, lush, secretive', angustia: 'anxious, vertiginous, raw', solidao: 'melancholic, vast, quiet', raiva: 'violent, fiery, charged', verdade: 'revelatory, piercing light, awe', autoconhecimento: 'introspective, contemplative, quiet', narcisismo: 'hypnotic, reflective, still', inercia: 'shimmering, iridescent, on the verge of movement', alma: 'transcendent, numinous, serene', instinto: 'wild, earthy, primal', culpa: 'penitent, heavy, candlelit', hipocrisia: 'tense, two-faced, theatrical', tempo: 'nostalgic, eroding, suspended', liberdade: 'open, windswept, hopeful', conflito: 'fractured, tense, dual', cura: 'gentle, safe, warmly lit', criatividade: 'inspired, vibrant' };
 const CLASS = ['ren', 'bar', 'rom'];
 
@@ -131,10 +141,10 @@ function analisar(txt) {
   ];
   return { temas: top, ms, dirs };
 }
-function sugerirObras(temas, base, toque, n = 8) {
-  const tk = temas.map(t => t.k || t);
+function sugerirObras(temas, base, toque, n = 8, texto) {
+  const tk = temas.map(t => t.k || t), pals = palavrasDoTexto(texto || P()?.texto && textoDoPost(P()) || '');
   return OBRAS.map((o, i) => {
-    const ot = o[4].split(' '); let s = 0;
+    const ot = o[4].split(' '); let s = pals.length ? afinidade(o, 'o' + i, o[0], [o[5], (CUR[o[0]] || {}).d, (CUR[o[0]] || {}).en].join(' '), pals) * 2.5 : 0;
     tk.forEach((k, j) => { if (ot.includes(k)) s += 4 - j; });
     if (o[3] === base) s += 1.5; if (o[3] === toque) s += 1;
     if (/Caravaggio|Monet|Botticelli|Goya|Bosch|Renoir|Dalí/.test(o[1])) s += .6;
@@ -159,7 +169,9 @@ const LAY = (pos = 'base', tam = 64) => ({ pos, tam, alin: 'center', cor: 'auto'
 function gerarSlides(post) {
   const t = post.texto.trim(); const tr = trechos(t);
   const k0 = post.temas[0]; const T0 = TEMAS[k0];
-  const simbs = [...new Set(post.temas.flatMap(k => TEMAS[k].simb))].filter(s => SIMB[s]);
+  const pals = palavrasDoTexto(textoDoPost(post));
+  const diretos = SIMBOLOS.map(s => [s[0], afinidade(s, 's' + s[0], s[1], s[3] + ' ' + s[4], pals)]).filter(x => x[1] >= 3).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  const simbs = [...new Set([...diretos, ...post.temas.flatMap(k => TEMAS[k].simb)])].filter(s => SIMB[s]);
   const cenas = post.temas.flatMap(k => TEMAS[k].cenas);
   const curto = t.length <= 170;
   const impacto = curto ? t : (tr[0].length <= 170 ? tr[0] : tr[0].split(' ').slice(0, 14).join(' ') + '…');
@@ -226,10 +238,10 @@ function promptFormato(post, f) {
     : `${base}\nReels cover: keep the main subject and all important detail inside the central 3:4 area, because the profile grid crops the sides and top. Strong single focal point.\nVertical format, aspect ratio 9:16 (1080x1920 px).\nAbsolutely no text, letters, words, signatures or watermarks.`;
 }
 function montar(post) {
-  const a = analisar(post.texto);
+  const a = analisar(textoDoPost(post));
   post.temas = a.temas.map(t => t.k); post.dirs = a.dirs; post.dirSel = 0;
   post.base = a.dirs[0].base; post.toque = a.dirs[0].toque; post.pal = palDe(post.base, post.toque);
-  post.obras = sugerirObras(post.temas, post.base, post.toque, 1);
+  post.obras = sugerirObras(post.temas, post.base, post.toque, 1, textoDoPost(post));
   post.slides = gerarSlides(post);
   post.story = { texto: '', layout: { ...LAY('topo', 66), ital: true } };
   post.reels = { texto: post.slides[0].texto, layout: LAY('centro', 72) };
@@ -399,28 +411,28 @@ V.atelie = () => {
   <div class="grid2">
     <div>
       <section class="pan">
-        <div class="passo"><i>i.</i><h2>O texto</h2></div>
+        <div class="passo"><i>1.</i><h2>O texto</h2></div>
         <div class="seg" style="margin-bottom:10px">${['carrossel', 'unico'].map(f => `<button data-act="formato" data-v="${f}" class="${p.formato === f ? 'on' : ''}">${f === 'unico' ? 'Post único' : 'Carrossel'}</button>`).join('')}</div>
         <div class="linha" style="margin-bottom:10px"><label for="serie" style="margin:0">Série</label><select id="serie" style="width:auto;flex:1"><option value="">Post avulso</option>${S.perfil.series.map(x => `<option ${p.serie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>${p.serie && p.texto ? `<button class="mini sec" data-act="fixaSerie" title="Os próximos posts desta série nascem com o mesmo estilo, paleta e fundo">Fixar estilo na série</button>` : ''}</div>
         ${p.serie ? `<p class="peq mut" style="margin:-4px 0 10px">Série de ${esc(SERIE_TIPOS[cfgSerie(p.serie).tipo][0].toLowerCase())}${nomeValor(cfgSerie(p.serie)) ? ': ' + esc(nomeValor(cfgSerie(p.serie))) : ''}${p.fundoObra ? ` · fundo de “${esc(p.fundoObra.titulo)}”` : ''}</p>` : ''}
         <textarea id="texto" rows="9" spellcheck="true" lang="pt-BR" placeholder="Escreva aqui a reflexão, a poesia ou a frase...">${esc(p.texto)}</textarea>
         <div class="linha" style="margin-top:10px"><button class="pri" data-act="analisar">Analisar e criar</button><button data-act="corrigir">Corrigir português</button>${S.perfil.geminiKey ? '<button data-act="ideias">Ideias do Gemini</button>' : ''}<span class="mut peq" id="cont">${p.texto.length} caracteres</span></div>
         <div class="corr" id="corr"></div>
-        ${p.temas.length ? `<label>Temas encontrados</label><div class="linha">${chipsTemas(p)}</div>` : ''}
+        ${p.temas.length ? `<label>Temas encontrados no que você escreveu</label><div class="linha">${chipsTemas(p)}</div>` : ''}
         <label for="notas">Anotações deste post</label>
         <textarea id="notas" rows="3" placeholder="Ideias, referências, lembretes...">${esc(p.notas)}</textarea>
       </section>
-      ${p.texto ? `<section class="pan"><div class="passo"><i>v.</i><h2>Legenda</h2></div>
+      ${p.texto ? `<section class="pan"><div class="passo"><i>5.</i><h2>Legenda</h2></div>
         <textarea id="legenda" rows="12">${esc(p.legenda)}</textarea>
         <div class="linha" style="margin-top:8px"><button data-act="copLeg">Copiar legenda</button><button class="sec" data-act="refLeg">Refazer com os dados atuais</button><span class="mut peq">${p.legenda.length}/2200</span></div>
         <label for="tags">Hashtags</label><input id="tags" value="${esc(p.hashtags)}">
       </section>
-      <section class="pan"><div class="passo"><i>vi.</i><h2>Dicas e ética</h2></div>
+      <section class="pan"><div class="passo"><i>6.</i><h2>Dicas e ética</h2></div>
         ${[...alertas(p), ...dicas(p)].map(([c, m]) => `<div class="dica ${c}">${esc(m)}</div>`).join('')}
       </section>` : ''}
     </div>
     <div>${p.texto ? `
-      <section class="pan"><div class="passo"><i>ii.</i><h2>Direção artística</h2></div>
+      <section class="pan"><div class="passo"><i>2.</i><h2>Direção artística</h2></div>
         <div class="dirs">${p.dirs.map((d, i) => `<button class="dir ${p.dirSel === i ? 'on' : ''}" data-act="dir" data-i="${i}"><canvas data-pint="${d.base}|${d.toque}|${i}"></canvas><div><b>${esc(MOVS[d.base].n)}</b><span class="peq mut">com toque ${esc(MOVS[d.toque].n.toLowerCase())}</span><p class="peq mut" style="margin-top:4px">${esc(d.por)}</p></div></button>`).join('')}</div>
         <div class="linha" style="margin-top:12px"><label style="margin:0">Ajuste livre:</label>
           <select id="base" style="width:auto">${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${p.base === k ? 'selected' : ''}>Base: ${esc(m.n)}</option>`).join('')}</select>
@@ -428,17 +440,17 @@ V.atelie = () => {
         <p class="peq mut" style="margin-top:8px">${esc(MOVS[p.base].d)}. Referências: ${esc(MOVS[p.base].artistas)}.</p>
         ${p.base === 'man' ? `<label>Tipo de mandala</label><div class="linha">${MANDALAS.map(m => `<button class="mini ${(p.mandala || 'flor') === m[0] ? 'pri' : ''}" data-act="mandala" data-v="${m[0]}">${esc(m[1])}</button>`).join('')}</div>` : ''}
       </section>
-      <section class="pan"><div class="passo"><i>iii.</i><h2>Obras de referência</h2></div>
+      <section class="pan"><div class="passo"><i>3.</i><h2>Obras de referência</h2></div>
         <p class="peq mut" style="margin-bottom:10px">Marque as que inspiram este post: entram no prompt (como homenagem, sem cópia) e nos créditos da legenda. Abra no Arts &amp; Culture para ver em alta resolução.</p>
         <div class="obras">${obrasSel.map(i => { const o = OBRAS[i]; return `<div class="obra ${p.obras.includes(i) ? 'on' : ''}"><b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]}</span><div class="linha">${o[4].split(' ').slice(0, 3).map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'Usando' : 'Usar'}</button><button class="mini sec" data-act="ficha" data-i="${i}">Ficha</button><button class="mini sec" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button></div></div>`; }).join('')}</div>
       </section>
-      <section class="pan"><div class="passo"><i>iv.</i><h2>Roteiro para o Gemini</h2></div>
+      <section class="pan"><div class="passo"><i>4.</i><h2>Roteiro para o Gemini</h2></div>
         <div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}. ${esc(s.tipo)}</figcaption></figure>`).join('')}</div>
         <div class="linha" style="margin-bottom:12px">${T ? '<button class="pri" data-act="envSerie">1. Enviar abertura da série ao Gemini</button><button data-act="copSerie">Copiar abertura</button>' : '<button class="pri" data-act="copSerie">1. Copiar prompt de abertura da série</button>'}<button data-act="gemini">Abrir Gemini</button></div>
         ${p.slides.map((s, i) => `<div class="slide"><header><b>${i + 1}. ${esc(s.tipo)}</b><span class="linha">${T ? `<button class="mini pri" data-act="envSl" data-i="${i}">Enviar ao Gemini</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></span></header>
           <label style="margin-top:0">Texto na arte</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
           <label>Cena (em inglês, vai para o prompt)</label><input data-sl="${i}" data-f="cena" value="${esc(s.cena)}">
-          <label>Símbolo</label><select data-sl="${i}" data-f="simb"><option value="">nenhum</option>${SIMBOLOS.map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select>
+          <label>Símbolo</label><select data-sl="${i}" data-f="simb"><option value="">nenhum</option>${[...SIMBOLOS].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select>
           <details><summary>Ver prompt</summary><div class="prompt" id="pr${i}">${esc(promptSlide(p, i))}</div></details></div>`).join('')}
         <div class="linha" style="margin-top:12px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button><button data-act="addSl">Adicionar slide</button>${p.slides.length > 1 ? '<button class="sec" data-act="rmSl">Remover último</button>' : ''}</div>
         <div class="linha" style="margin-top:16px"><button class="pri" data-act="irMont">Ir para a montagem</button></div>

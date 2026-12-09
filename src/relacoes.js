@@ -31,18 +31,20 @@ let CRIT = null;
 const criticas = () => CRIT ? Promise.resolve(CRIT) : fetch('criticas.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => (CRIT = j));
 
 /* o coração: dado um conjunto de temas e emoções, tudo o que se liga a eles */
-function relacionar({ temas = [], emocoes = [], excluir } = {}) {
-  const t3 = temas.slice(0, 3), temT = s => String(s || '').split(' ').some(k => t3.includes(k));
+function relacionar({ temas = [], emocoes = [], excluir, texto = '' } = {}) {
+  const t3 = temas.slice(0, 3), temT = s => String(s || '').split(' ').some(k => t3.includes(k)), pals = palavrasDoTexto(texto);
+  /* ordena pelo texto primeiro (o que ele escreveu), depois pelo tema; sem nada em comum, fica de fora */
+  const rank = (l, chave, nome, resto, tem, n) => l.map((x, j) => ({ x, s: (pals.length ? afinidade(x, chave(x, j), nome(x), resto(x), pals) * 2 : 0) + (temT(tem(x)) ? 1 : 0) })).filter(o => o.s > 0).sort((a, b) => b.s - a.s).slice(0, n).map(o => o.x);
   const em = emocoes.length ? emocoes : EMOCOES.filter(e => temT(e[2])).slice(0, 3);
   const pal = [...new Set(em.flatMap(e => e[5]))].slice(0, 5);
   return {
     temas: t3, emocoes: em,
-    conceitos: JUNG_CONCEITOS.filter(c => temT(c[1])).slice(0, 5),
+    conceitos: rank(JUNG_CONCEITOS, c => 'c' + c[0], c => c[0], c => c[2] + ' ' + (c[4] || ''), c => c[1], 5),
     obrasJung: JUNG_OBRAS.filter(o => temT(o[3])).slice(0, 3),
     autores: AUTORES_OBRAS.filter(o => temT(o[3])).slice(0, 3),
-    simbolos: SIMBOLOS.filter(s => temT(s[2])).slice(0, 6),
-    obras: OBRAS.map((o, i) => [o, i]).filter(([o]) => temT(o[4]) && o[0] !== excluir).slice(0, 6),
-    amp: (typeof AMP !== 'undefined' ? AMP.map((o, i) => [o, i]).filter(([o]) => o.temas?.some(k => t3.includes(k)) && o.t !== excluir) : []).slice(0, 8),
+    simbolos: rank(SIMBOLOS, s => 's' + s[0], s => s[1], s => s[3] + ' ' + s[4], s => s[2], 6).sort((a, b) => a[1].localeCompare(b[1], 'pt')),
+    obras: rank(OBRAS.map((o, i) => [o, i]).filter(([o]) => o[0] !== excluir), ([o, i]) => 'o' + i, ([o]) => o[0], ([o]) => [o[5], (CUR[o[0]] || {}).d, (CUR[o[0]] || {}).en].join(' '), ([o]) => o[4], 6),
+    amp: typeof AMP !== 'undefined' ? rank(AMP.map((o, i) => [o, i]).filter(([o]) => o.t !== excluir), ([o, i]) => 'a' + i, ([o]) => o.t, ([o]) => [o.r, o.en, o.orig].join(' '), ([o]) => (o.temas || []).join(' '), 8) : [],
     citacoes: todasCitacoes().filter(c => temT(c[6])).slice(0, 3),
     acordes: ACORDES.filter(a => temT(a[1])).slice(0, 2),
     cores: porQueCores(pal), paleta: pal,
@@ -54,6 +56,7 @@ function relacionar({ temas = [], emocoes = [], excluir } = {}) {
 function blocoLigacoes(R, opt = {}) {
   const chips = l => `<div class="linha">${l.join('')}</div>`;
   return `<div class="ligacoes">
+    ${opt.pals?.length ? `<div><span class="rot">Palavras do seu texto</span><div class="linha">${opt.pals.map(w => `<span class="chip">${esc(w)}</span>`).join('')}</div></div>` : ''}
     ${R.temas.length ? `<div><span class="rot">Temas</span>${chips(R.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`))}</div>` : ''}
     ${R.emocoes.length ? `<div><span class="rot">Emoções e sentimentos</span>${chips(R.emocoes.map(e => `<span class="chip" title="No corpo: ${esc(e[4])}">${esc(e[0])}</span>`))}</div>` : ''}
     ${R.cores.length ? `<div><span class="rot">O que as cores exprimem</span>${R.cores.slice(0, 3).map(c => `<p class="peq"><span class="bolinha" style="background:${c[1]}"></span> <b>${esc(c[0])}:</b> ${esc(c[2])}</p>`).join('')}${P()?.texto && !opt.semPaleta ? `<button class="mini sec" data-act="relPaleta" data-pal="${esc(R.paleta.join(','))}">Usar esta paleta no post</button>` : ''}</div>` : ''}
@@ -88,8 +91,8 @@ abrirAmp = function (i) { _ampOrig(i); const o = AMP[i]; if (o.orig) $('#ficha .
 const _atelieRel = V.atelie;
 V.atelie = () => {
   const h = _atelieRel(), p = P(); if (!p?.texto || !p.temas?.length) return h;
-  const R = relacionar({ temas: p.temas, emocoes: emocoesDoTexto(p.texto).slice(0, 3) });
-  return h.replace('<details class="jungbox"', `<details class="relbox"><summary>Tudo o que se liga a este texto</summary>${blocoLigacoes(R)}</details><details class="jungbox"`);
+  const tx = textoDoPost(p), R = relacionar({ temas: p.temas, emocoes: emocoesDoTexto(tx).slice(0, 3), texto: tx });
+  return h.replace('<details class="jungbox"', `<details class="relbox"><summary>Tudo o que se liga a este texto</summary>${blocoLigacoes(R, { pals: palavrasDoTexto(tx).slice(0, 10) })}</details><details class="jungbox"`);
 };
 
 /* ---------- Símbolos: obras do acervo em que o símbolo aparece ---------- */
