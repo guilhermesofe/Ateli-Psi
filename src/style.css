@@ -284,3 +284,6 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .edfiltros.linha1{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px}.edfiltros.linha1 button{flex:0 0 72px}.edfiltros.linha1 canvas{width:68px;height:68px}.edfiltros button.on canvas{border-color:#d9a441}
 .altares{margin-top:14px;padding:12px;border-radius:12px;background:var(--papel2,#f6efe2);border:1px solid rgba(184,69,47,.2);display:grid;gap:6px}
 .edobras button.protegida{opacity:.45}
+.ftmodal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:50}
+.ftcaixa{background:var(--pan,#1c1c22);border-radius:12px;padding:18px;width:min(1150px,96vw);max-height:94vh;overflow:auto}
+.ftgrade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:12px}
