@@ -2,13 +2,13 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
 function casaAuto(p, slot) {
   const s = slotInfo(p, slot) || {}, t = norm(textoDoPost(p) || ''), n = (s.texto || '').split(/\s+/).filter(Boolean).length;
-  if (s.autor) return 'cartao';                                   /* citação: cartão sobre a obra */
+  if (s.autor) return 'citacao';                                   /* citação: cartão sobre a obra */
   if (/angust|ansied|luto|exaust|solid|trauma|medo|depress|sombra|grito/.test(t)) return 'cartao';
   if (typeof slot === 'number' && slot > 0 && n && n <= 12) return 'cor'; /* aforismo curto no meio do carrossel */
   return 'faixa';
@@ -64,6 +64,29 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   try { await document.fonts.load(`300 40px "${CASA_FONTE}"`); await document.fonts.load(`500 20px "${CASA_FONTE}"`); } catch (e) {}
   const fs = (si.layout?.tam || 56) * W / 1080 * .86;
   const t = { txt, rotulo: si.rotulo ?? '', autor: si.autor ?? '', fs };
+  if (modelo === 'citacao') {
+    ctx.fillStyle = '#fbf9f4'; ctx.fillRect(0, 0, W, H);
+    const fx = H * .035; ctx.fillStyle = si.corCasa || post.corCasa || '#e9c46a'; ctx.fillRect(W * .04, H - fx - H * .03, W * .92, fx);
+    const ff = `"EB Garamond", Georgia, serif`; let tam = fs * 1.05; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.font = `400 ${tam}px ${ff}`; let ls = quebrar(ctx, txt, W * .66);
+    while (ls.length * tam * 1.3 > H * .55 && tam > fs * .5) { tam *= .92; ctx.font = `400 ${tam}px ${ff}`; ls = quebrar(ctx, txt, W * .66); }
+    const lh = tam * 1.3, bw = Math.max(...ls.map(l => ctx.measureText(l).width)), x0 = (W - bw) / 2, y0 = (H - ls.length * lh) / 2 - H * .02;
+    if (si.rotulo) { ctx.save(); ctx.font = `500 ${tam * .38}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .1}px`; } catch (e) {} ctx.fillStyle = '#8a8178'; ctx.fillText(si.rotulo.toUpperCase(), x0, y0 - tam * 1.1); ctx.restore(); }
+    ctx.fillStyle = '#2b2724'; ls.forEach((l, i) => ctx.fillText(l, x0, y0 + i * lh));
+    if (si.autor) { ctx.save(); ctx.font = `700 ${tam * .5}px ${ff}`; try { ctx.letterSpacing = `${tam * .06}px`; } catch (e) {} ctx.fillStyle = '#b23a2e'; ctx.textAlign = 'right'; ctx.fillText('—' + si.autor.toUpperCase(), x0 + bw, y0 + ls.length * lh + tam * .5); ctx.restore(); }
+    return;
+  }
+  if (modelo === 'recortes' && img && txt) {
+    capa(ctx, img, 0, 0, W, H);
+    const ff = `"EB Garamond", Georgia, serif`, tam = fs * .62; ctx.font = `400 ${tam}px ${ff}`; ctx.textBaseline = 'middle';
+    const ls = quebrar(ctx, txt, W * .32), lh = tam * 1.55, y0 = (H - ls.length * lh) / 2, px = tam * .22;
+    const lw = Math.max(...ls.map(l => ctx.measureText(l).width)); const x0 = (W - lw) / 2;
+    ls.forEach((l, i) => { let x = x0; const y = y0 + i * lh + lh / 2;
+      for (const w of l.split(' ')) { const ww = ctx.measureText(w).width; ctx.fillStyle = '#f6efdf'; ctx.fillRect(x - px, y - tam * .62, ww + px * 2, tam * 1.24);
+        ctx.strokeStyle = 'rgba(40,30,20,.55)'; ctx.lineWidth = Math.max(1, escala); ctx.strokeRect(x - px, y - tam * .62, ww + px * 2, tam * 1.24);
+        ctx.fillStyle = '#1f1b17'; ctx.textAlign = 'left'; ctx.fillText(w, x, y + tam * .04); x += ww + ctx.measureText(' ').width + px * 1.2; } });
+    return;
+  }
   if (modelo === 'cor' || !img) {
     ctx.fillStyle = fundo; ctx.fillRect(0, 0, W, H);
     if (!img && modelo !== 'cor') pintar(ctx, W, H, post.pal, seedOf(post.id + slot));
