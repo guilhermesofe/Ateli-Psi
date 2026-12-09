@@ -384,6 +384,15 @@ const proximoLivre = () => slots(26).find(s => !S.posts.some(p => p.data === s))
 /* ============ views ============ */
 const V = {};
 const chipsTemas = post => post.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`).join('');
+/* miniatura da obra INTEIRA (sem cortar); usada em todo lugar onde uma obra aparece */
+function miniObra(titulo, amp) {
+  const c = amp || (typeof CUR !== 'undefined' && CUR[titulo]) || null;
+  if (!c?.q) { const i = OBRAS.findIndex(o => o[0] === titulo); return i < 0 ? '' : `<img class="mini-obra" data-busca-obra="${i}" alt="${esc(titulo)}" style="background:#0a090b">`; }
+  return `<img class="mini-obra" src="miniaturas/${esc(c.q)}.webp" data-remoto2="${esc(typeof urlCommons === 'function' ? urlCommons(c, 330) : '')}" alt="${esc(titulo)}" loading="lazy" style="background:${esc(c.bg || '#0a090b')}">`;
+}
+/* obras curadas sem miniatura embutida: busca a imagem no Wikimedia (fica guardada) */
+new MutationObserver(() => { for (const im of document.querySelectorAll('img[data-busca-obra]:not([data-buscando])')) { im.dataset.buscando = 1; imagemObra(OBRAS[+im.dataset.buscaObra]).then(u => im.src = u).catch(() => im.remove()); } }).observe(document.body, { childList: true, subtree: true });
+document.addEventListener('error', e => { const im = e.target; if (!im.classList?.contains('mini-obra')) return; if (im.dataset.remoto2 && !im.dataset.t2) { im.dataset.t2 = 1; im.src = im.dataset.remoto2; } else im.remove(); }, true);
 const sw = pal => `<div class="sw">${pal.map(c => `<span style="background:${c}"></span>`).join('')}</div>`;
 const optPosts = () => S.posts.map(p => `<option value="${p.id}" ${p.id === P()?.id ? 'selected' : ''}>${esc((p.data ? fmtD(p.data) + ' · ' : '') + (p.slides[0]?.texto || p.texto || 'Post sem texto').slice(0, 60))}</option>`).join('');
 
@@ -542,7 +551,7 @@ V.acervo = () => {
   <select id="fm"><option value="">Todos os movimentos</option>${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${fA.m === k ? 'selected' : ''}>${esc(m.n)}</option>`).join('')}</select>
   <select id="ft"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${fA.t === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length} obras</p>
-  <div class="obras">${l.map(([o, i]) => `<div class="obra ${p?.obras.includes(i) ? 'on' : ''}">${sw(MOVS[o[3]].pal)}<b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</span><div class="linha">${o[4].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini pri" data-act="ficha" data-i="${i}">Ficha completa</button><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button>${p?.texto ? `<button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'No post' : 'Usar no post'}</button>` : ''}</div></div>`).join('')}</div>`;
+  <div class="obras">${l.map(([o, i]) => `<div class="obra ${p?.obras.includes(i) ? 'on' : ''}">${miniObra(o[0])}<b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</span><div class="linha">${o[4].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini pri" data-act="ficha" data-i="${i}">Ficha completa</button><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button>${p?.texto ? `<button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'No post' : 'Usar no post'}</button>` : ''}</div></div>`).join('')}</div>`;
 };
 
 let fS = '';
