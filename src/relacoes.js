@@ -91,7 +91,7 @@ abrirAmp = function (i) { _ampOrig(i); const o = AMP[i]; if (o.orig) $('#ficha .
 const _atelieRel = V.atelie;
 V.atelie = () => {
   const h = _atelieRel(), p = P(); if (!p?.texto || !p.temas?.length) return h;
-  const tx = textoDoPost(p), R = relacionar({ temas: p.temas, emocoes: emocoesDoTexto(tx).slice(0, 3), texto: tx });
+  const tx = textoDoPost(p), R = relacionar({ temas: p.temas, emocoes: emocoesDoPost(p), texto: tx });
   return h.replace('<details class="jungbox"', `<details class="relbox"><summary>Tudo o que se liga a este texto</summary>${blocoLigacoes(R, { pals: palavrasDoTexto(tx).slice(0, 10) })}</details><details class="jungbox"`);
 };
 
@@ -140,7 +140,6 @@ function leituraTexto(p) {
   temas.slice(0, 3).forEach((k, j) => (TEMAS[k]?.simb || []).forEach(s => { simbT[s] = Math.max(simbT[s] || 0, 1.5 - j * .3); }));
   /* cores: as que exprimem o que o texto diz (pelas emoções do texto e pelos significados das cores) */
   const cores = {};
-  for (const e of emocoesDoTexto(tx).slice(0, 3)) for (const h of e[5] || []) { const c = corMaisProxima(h); if (c) cores[c[0]] = (cores[c[0]] || 0) + 1; }
   const pc = [...pals, ...temas.slice(0, 2).flatMap(k => palavrasDoTexto(TEMAS[k]?.n || ''))].filter(w => w.length >= 5);
   for (const c of CORES_PSI) { const n = ' ' + normT(c[2] + ' ' + c[3] + ' ' + (c[5] || '')) + ' '; const h = pc.filter(w => n.includes(' ' + w.slice(0, Math.min(6, w.length - 1)))).length; if (h) cores[c[0]] = (cores[c[0]] || 0) + Math.min(3, h); }
   return { tx, pals, simbT, cores };
@@ -175,3 +174,28 @@ V.atelie = () => {
   if (amp.length) h = h.replace('<section class="pan"><div class="passo"><i>4.</i>', `<section class="pan"><h3 style="margin-bottom:8px">Do acervo ampliado: obras cujos símbolos e cores falam do seu texto</h3><div class="obras">${amp.map(({ i, l }) => { const o = AMP[i]; return `<div class="obra"><b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}</span><span class="peq" style="color:var(--ouro)">${esc(porQueObra(l))}</span><div class="linha"><button class="mini" data-act="ampInsp" data-i="${i}">Inspirar o post</button><button class="mini sec" data-act="ampVer" data-i="${i}">Ficha</button></div></div>`; }).join('')}</div></section><section class="pan"><div class="passo"><i>4.</i>`);
   return h;
 };
+
+/* ============ emoções do post: automáticas (texto + temas + intenção) ou escolhidas por ele ============ */
+function emocoesDoPost(p, n = 3) {
+  if (p.emocoesSel?.length) return p.emocoesSel.map(x => EMOCOES.find(e => e[0] === x)).filter(Boolean);
+  const tx = textoDoPost(p), nt = normT(tx), tm = p.temas || [], quer = p.intencao?.emo;
+  return EMOCOES.map(e => { let s = 0;
+    for (const w of e[3]) { const ww = normT(w).trim(); if (ww.length > 2 && nt.includes(' ' + ww)) s += 2; }
+    e[2].split(' ').forEach(k => { const j = tm.indexOf(k); if (j >= 0) s += 1.2 - j * .3; });
+    if (quer === e[0]) s += 10; return [e, s]; }).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
+}
+const _leituraEmo = leituraTexto;
+leituraTexto = function (p) { const L = _leituraEmo({ ...p, texto: p.texto }); const em = emocoesDoPost(p); if (em.length) { for (const k in L.cores) L.cores[k] *= .6; for (const e of em) for (const h of e[5] || []) { const c = corMaisProxima(h); if (c) L.cores[c[0]] = (L.cores[c[0]] || 0) + 1.5; } } return L; };
+const _atelieEmo = V.atelie;
+V.atelie = () => {
+  let h = _atelieEmo(); const p = P(); if (!p?.texto) return h;
+  const em = emocoesDoPost(p), auto = !p.emocoesSel?.length;
+  const ctl = `<div><span class="rot">Emoções e sentimentos <span class="peq mut" style="text-transform:none;letter-spacing:0">${auto ? '(sugeridas pelo texto: clique para tirar, ou escolha outras)' : '(escolhidas por você)'}</span></span><div class="linha">${em.map(e => `<button class="mini pri" data-act="relEmoTira" data-k="${esc(e[0])}" title="No corpo: ${esc(e[4])}. Clique para tirar">${esc(e[0])} ✕</button>`).join('')}
+    <select id="relEmoAdd" style="width:auto"><option value="">+ escolher emoção</option>${[...EMOCOES].sort((a, b) => a[0].localeCompare(b[0], 'pt')).filter(e => !em.includes(e)).map(e => `<option>${esc(e[0])}</option>`).join('')}</select>${auto ? '' : '<button class="mini sec" data-act="relEmoAuto">Voltar ao automático</button>'}</div></div>`;
+  return h.replace(/<div><span class="rot">Emoções e sentimentos<\/span><div class="linha">[\s\S]*?<\/div><\/div>/, ctl);
+};
+document.addEventListener('click', e => { const b = e.target.closest('[data-act^="relEmo"]'); if (!b) return; const p = P(); if (!p) return;
+  if (b.dataset.act === 'relEmoTira') p.emocoesSel = emocoesDoPost(p).map(x => x[0]).filter(x => x !== b.dataset.k);
+  if (b.dataset.act === 'relEmoAuto') delete p.emocoesSel;
+  if (!p.emocoesSel?.length) delete p.emocoesSel; p.intencao && (p.intencao.emo = p.emocoesSel?.[0] || p.intencao.emo); save(); render(); });
+document.addEventListener('change', e => { if (e.target.id !== 'relEmoAdd' || !e.target.value) return; const p = P(); p.emocoesSel = [...emocoesDoPost(p).map(x => x[0]), e.target.value].slice(-4); save(); render(); });
