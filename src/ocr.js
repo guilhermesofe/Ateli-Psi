@@ -222,6 +222,12 @@ async function ocrCanvas(cv0, cuidadoso = false, jaGirou = false) {
   const r2 = await ocrCanvasDireto(girado(cv0, ang), cuidadoso);
   if (r2.conf > r.conf + 8) { OCR.angulo = ang; return r2; } return r;
 }
+/* coluna mais clara perto do meio = vão entre as duas páginas */
+function vaoCentral(cv) {
+  const y = cinzaDe(cv), w = cv.width, h = cv.height, x0 = Math.floor(w * .4), x1 = Math.ceil(w * .6); let melhor = Math.round(w / 2), mx = -1;
+  for (let x = x0; x < x1; x++) { let s = 0; for (let r = 0; r < h; r += 3) s += y[r * w + x]; if (s > mx) { mx = s; melhor = x; } }
+  return melhor;
+}
 /* inclinação (graus) pelo perfil horizontal: as linhas de texto ficam "afiadas" no ângulo certo */
 function inclinacao(y, w, h) {
   const k = Math.max(1, Math.round(w / 700)), W = Math.floor(w / k), H = Math.floor(h / k), pts = [];
@@ -237,6 +243,13 @@ function giraFino(cv, graus) {
   g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.translate(c.width / 2, c.height / 2); g.rotate(graus * Math.PI / 180); g.drawImage(cv, -cv.width / 2, -cv.height / 2); return c;
 }
 async function ocrCanvasDireto(cv, cuidadoso = false) {
+  /* página dupla (scan de livro aberto): separa no vão do meio e lê cada página sozinha, senão as linhas se misturam */
+  if (cv.width > cv.height * 1.15 && !OCR_SEM.dupla) {
+    const meio = vaoCentral(cv), mk = (x0, x1) => { const c = document.createElement('canvas'); c.width = x1 - x0; c.height = cv.height; c.getContext('2d').drawImage(cv, x0, 0, c.width, c.height, 0, 0, c.width, c.height); return c; };
+    const a = await ocrCanvasDireto(mk(0, meio), cuidadoso), b = await ocrCanvasDireto(mk(meio, cv.width), cuidadoso);
+    if (a.branco && b.branco) return a; const ps = [a, b].filter(x => !x.branco);
+    return { texto: ps.map(x => x.texto).join('\n\n'), impressa: a.impressa ?? b.impressa, conf: Math.round(ps.reduce((s, x) => s + x.conf, 0) / ps.length) };
+  }
   const sc = await ocrMotor(), w = cv.width, h = cv.height; let y = cinzaDe(cv);
   /* scan de 1 bit ampliado fica "em degraus": um desfoque leve devolve a forma das letras ao OCR */
   let bin = 0; for (let i = 0; i < y.length; i += 11) if (y[i] < 8 || y[i] > 247) bin++;
