@@ -316,3 +316,45 @@ document.addEventListener('click', async e => {
   if (b.dataset.versaoCp != null) { await navigator.clipboard.writeText(promptVersao(p, +b.dataset.versaoCp)).catch(() => {}); return toast('Prompt copiado'); }
   b.disabled = true; b.textContent = 'Gerando…'; try { await gerarVersao(p, +b.dataset.versao); toast('Versão gerada'); } catch (er) { toast('Gemini: ' + er.message); } render();
 });
+
+/* ============ Harmonia do feed: a visão do perfil inteiro, não só do post ============
+   Mede luz, saturação e tom da capa de cada post e compara este com os vizinhos da grade.
+   Só sugere; ele decide. */
+const chaveFeed = p => p.data || (p.status === 'publicado' ? '0000' : '9999');
+async function medeCapa(p) {
+  const cv = document.createElement('canvas'); await desenhar(cv, p, 0, .06); const d = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data;
+  let L = 0, Sa = 0, x = 0, y = 0, n = 0;
+  for (let i = 0; i < d.length; i += 4) { const r = d[i] / 255, g = d[i + 1] / 255, b = d[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b); L += (mx + mn) / 2; Sa += mx - mn;
+    let h = 0; if (mx > mn) { h = mx === r ? ((g - b) / (mx - mn)) % 6 : mx === g ? (b - r) / (mx - mn) + 2 : (r - g) / (mx - mn) + 4; } x += Math.cos(h * Math.PI / 3) * (mx - mn); y += Math.sin(h * Math.PI / 3) * (mx - mn); n++; }
+  const hex = (() => { const c = document.createElement('canvas'); c.width = c.height = 1; const k = c.getContext('2d'); k.drawImage(cv, 0, 0, 1, 1); const v = k.getImageData(0, 0, 1, 1).data; return '#' + [v[0], v[1], v[2]].map(t => t.toString(16).padStart(2, '0')).join(''); })();
+  return { L: L / n, S: Sa / n, quente: x / n, hex, modelo: casaModelo(p, 0) };
+}
+function vizinhosFeed(p) { return [...S.posts].filter(x => x.id !== p.id && (x.texto || x.status === 'publicado')).sort((a, b) => chaveFeed(b).localeCompare(chaveFeed(a)) || b.criado - a.criado).slice(0, 8); }
+async function harmonia(p) {
+  const viz = vizinhosFeed(p); if (!viz.length) return { dicas: [['', 'Primeiro post do perfil: ele define o padrão. Os próximos serão comparados com ele.']], viz, cores: [] };
+  const eu = await medeCapa(p), ms = []; for (const v of viz) ms.push(await medeCapa(v));
+  const med = k => ms.reduce((s, m) => s + m[k], 0) / ms.length, dicas = [];
+  if (eu.L - med('L') > .22) dicas.push(['al', 'Bem mais claro que o resto do feed: na grade vai "saltar". Considere uma cor de fundo mais próxima das do feed.']);
+  if (med('L') - eu.L > .22) dicas.push(['al', 'Bem mais escuro que o resto do feed. Considere um fundo mais claro ou o modelo com faixa.']);
+  if (eu.S - med('S') > .2) dicas.push(['al', 'Cores muito mais vivas que o feed. Um tom mais pastel deixa a grade uniforme.']);
+  if (Math.sign(eu.quente) !== Math.sign(med('quente')) && Math.abs(eu.quente - med('quente')) > .12) dicas.push(['', `Este post é ${eu.quente > 0 ? 'quente' : 'frio'} e o feed tende a ${med('quente') > 0 ? 'quente' : 'frio'}. Pode ser proposital: se não for, use uma das cores do feed abaixo.`]);
+  const ult = viz.slice(0, 2).map(v => casaModelo(v, 0)); if (ult.length === 2 && ult.every(m => m === eu.modelo)) dicas.push(['', 'Três posts seguidos com o mesmo modelo. Alternar (ex.: obra + faixa, depois só cor ou citação) dá ritmo à grade, mantendo o padrão.']);
+  if (!dicas.length) dicas.push(['ok', 'Conversa bem com o feed: luz, cor e ritmo no mesmo padrão.']);
+  return { dicas, viz, cores: [...new Set(ms.map(m => m.hex))].slice(0, 6) };
+}
+async function painelHarmonia(p, alvo) {
+  const h = await harmonia(p); if (!alvo.isConnected) return;
+  const grade = [p, ...h.viz].slice(0, 9);
+  alvo.innerHTML = `<details class="harmonia" ${S.ui?.harmFechado ? '' : 'open'}><summary>Como fica no feed</summary>
+    <div class="feed-mini">${grade.map((x, i) => `<canvas data-hcapa="${x.id}" class="${i === 0 ? 'eu' : ''}"></canvas>`).join('')}</div>
+    <ul class="harm-dicas">${h.dicas.map(([t, m]) => `<li class="${t}">${esc(m)}</li>`).join('')}</ul>
+    ${h.cores.length ? `<div class="linha"><span class="peq mut">Cores do feed:</span>${h.cores.map(c => `<button class="corb" data-casa="cor" data-v="${c}" title="Usar a cor média deste post vizinho" style="background:${c}"></button>`).join('')}</div>` : ''}</details>`;
+  for (const cv of alvo.querySelectorAll('[data-hcapa]')) { const x = S.posts.find(y => y.id === cv.dataset.hcapa); if (x) desenhar(cv, x, 0, .14); }
+}
+const _renderHarm = render;
+render = function (...a) {
+  const r = _renderHarm.apply(this, a);
+  if (view === 'montagem' && P()?.slides.length) { const cp = document.querySelector('.casa-pan'); if (cp && !document.querySelector('.harm-box')) { cp.insertAdjacentHTML('afterend', '<div class="harm-box"></div>'); painelHarmonia(P(), document.querySelector('.harm-box')); } }
+  return r;
+};
+document.addEventListener('toggle', e => { if (e.target.classList?.contains('harmonia')) { (S.ui ||= {}).harmFechado = !e.target.open; save(); } }, true);
