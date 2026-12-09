@@ -2,12 +2,22 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_MODELOS = [['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['', 'Livre (antigo)']];
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
-const casaModelo = (p, slot) => { const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? 'faixa'; };
+/* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
+function casaAuto(p, slot) {
+  const s = slotInfo(p, slot) || {}, t = norm(textoDoPost(p) || ''), n = (s.texto || '').split(/\s+/).filter(Boolean).length;
+  if (s.autor) return 'cartao';                                   /* citação: cartão sobre a obra */
+  if (/angust|ansied|luto|exaust|solid|trauma|medo|depress|sombra|grito/.test(t)) return 'cartao';
+  if (typeof slot === 'number' && slot > 0 && n && n <= 12) return 'cor'; /* aforismo curto no meio do carrossel */
+  return 'faixa';
+}
+const casaModelo = (p, slot) => { const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? casaAuto(p, slot); };
+/* intensidade da cor conforme o tema: contemplação = pastel; angústia/barroco = mais densa */
+const casaMistura = p => { const t = norm(textoDoPost(p) || ''); return /angust|luto|trauma|sombra|culpa|desej|morte|grito/.test(t) ? .28 : /presen|calma|contempl|silenc|pausa|tempo/.test(t) ? .62 : .5; };
 
-function corDaObra(img) {
+function corDaObra(img, m0) {
   if (!img) return null;
   const c = document.createElement('canvas'); c.width = c.height = 24; const x = c.getContext('2d');
   x.drawImage(img, 0, 0, 24, 24); const d = x.getImageData(0, 0, 24, 24).data;
@@ -15,7 +25,7 @@ function corDaObra(img) {
   let best = null, bs = -1;
   for (let f = 0; f < 4; f++) { let r = 0, g = 0, b = 0, n = 0; for (let y = f * 6; y < f * 6 + 6; y++) for (let k = 0; k < 24; k++) { const i = (y * 24 + k) * 4; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
     r /= n; g /= n; b /= n; const s = Math.max(r, g, b) - Math.min(r, g, b); if (s > bs) { bs = s; best = [r, g, b]; } }
-  const m = .55, cr = [239, 230, 220]; /* mistura com creme = pastel */
+  const m = m0 ?? .55, cr = [239, 230, 220]; /* mistura com creme = pastel */
   return '#' + best.map((v, i) => Math.round(v * (1 - m) + cr[i] * m).toString(16).padStart(2, '0')).join('');
 }
 const escuraOuClara = hex => { const n = parseInt(hex.slice(1), 16); const l = (.2126 * (n >> 16) + .7152 * (n >> 8 & 255) + .0722 * (n & 255)) / 255; return l > .55 ? '#2e2a27' : '#f7f2ea'; };
@@ -50,7 +60,7 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   let img = await imagemDaLamina(post, slot); if (!img && typeof slot !== 'number') img = await getImg(`img:${post.id}:0`);
   const si = slotInfo(post, slot) || {};
   const txt = slot === 'story' ? (si.texto || post.slides[0]?.texto || '') : (si.texto || '');
-  const fundo = si.corCasa || post.corCasa || corDaObra(img) || CASA_PASTEIS[seedOf(post.id) % CASA_PASTEIS.length];
+  const fundo = si.corCasa || post.corCasa || corDaObra(img, casaMistura(post)) || CASA_PASTEIS[seedOf(post.id) % CASA_PASTEIS.length];
   try { await document.fonts.load(`300 40px "${CASA_FONTE}"`); await document.fonts.load(`500 20px "${CASA_FONTE}"`); } catch (e) {}
   const fs = (si.layout?.tam || 56) * W / 1080 * .86;
   const t = { txt, rotulo: si.rotulo ?? '', autor: si.autor ?? '', fs };
@@ -79,7 +89,7 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
 function painelCasa(p) {
   const si = slotInfo(p, mSlot) || {}, m = casaModelo(p, mSlot);
   return `<div class="casa-pan"><label>Estilo da casa</label>
-    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${m === v ? 'on' : ''}">${n}</button>`).join('')}</div>
+    <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}">${n}</button>`).join('')}</div>${(si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
     ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span><button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
     <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" placeholder="Rótulo (ex.: UMA IDEIA, SÍMBOLO, DO LIVRO)" value="${esc(si.rotulo || '')}" style="flex:1"><input data-casa-in="autor" placeholder="Autor da citação (ex.: C. G. JUNG)" value="${esc(si.autor || '')}" style="flex:1"></div>
     <div class="linha" style="margin-top:4px">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA'].map(r => `<button class="mini sec" data-casa="rot" data-v="${r}">${r}</button>`).join('')}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
@@ -93,7 +103,7 @@ render = function (...a) {
 const casaRefaz = () => { const el = document.querySelector('.casa-pan'); if (el) el.outerHTML = painelCasa(P()); save(); redesenhar(); };
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-casa]'); if (!b) return; const p = P(), si = slotInfo(p, mSlot); const v = b.dataset.v;
-  if (b.dataset.casa === 'modelo') { si.casa = v; if (typeof mSlot === 'number' && mSlot === 0) p.casa = v; }
+  if (b.dataset.casa === 'modelo') { if (v === 'auto') { delete si.casa; delete p.casa; p.slides.forEach(x => delete x.casa); } else { si.casa = v; if (mSlot === 0) p.casa = v; } }
   if (b.dataset.casa === 'cor') si.corCasa = v;
   if (b.dataset.casa === 'rot') si.rotulo = si.rotulo === v ? '' : v;
   if (b.dataset.casa === 'todas') { p.casa = si.casa ?? p.casa; p.corCasa = si.corCasa || ''; for (const s of p.slides) { delete s.casa; delete s.corCasa; } toast('Estilo aplicado a todo o carrossel'); }
@@ -104,7 +114,7 @@ document.addEventListener('input', e => { const t = e.target.closest('[data-casa
 /* o Gemini passa a buscar o mesmo espírito: pintura de verdade, sem cara de IA */
 if (typeof promptSlide === 'function') {
   const _ps = promptSlide;
-  promptSlide = function (...a) { const s = _ps.apply(this, a); return s + '\nHouse style: it must look like a genuine museum painting (Impressionist, Post-Impressionist, Symbolist or Renaissance), with real brushwork, soft natural light and a calm, muted palette. No text, no letters, no digital or AI look, no glossy fantasy.'; };
+  promptSlide = function (...a) { const s = _ps.apply(this, a); const p = a[0]; const mv = p ? movDoTema(textoDoPost(p)) : ''; return s + '\nHouse style: it must look like a genuine museum painting' + (mv ? ' in the manner of ' + mv : '') + ', chosen to fit the theme and emotion of the text (Impressionist, Post-Impressionist, Symbolist or Renaissance), with real brushwork, soft natural light and a calm, muted palette. No text, no letters, no digital or AI look, no glossy fantasy.'; };
 }
 
 /* ============ Diretor de arte editorial (inspirado no roteiro do Gemini) ============
