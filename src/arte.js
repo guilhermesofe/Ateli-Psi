@@ -66,23 +66,85 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   const ed = (post.editadas || []).includes(String(slot)), velha = ed && post.sigArte?.[slot] && post.sigArte[slot] !== sigLam(post, slot);
   if (ed && !velha) { const im = await getImg(`img:${post.id}:${slot}:arte`); if (im) { const [W0, H0] = FMT[typeof slot === 'number' ? 'slide' : slot]; cv.width = Math.round(W0 * escala); cv.height = Math.round(H0 * escala); cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height); return; } }
   if (!velha) return _desenharSig(cv, post, slot, escala, guia);
+  refazArte(post, slot);
   const p2 = { ...post, editadas: post.editadas.filter(x => x !== String(slot)) }; return _desenharSig(cv, p2, slot, escala, guia);
 };
 /* base do editor = a lâmina como está; objetos acrescentados por ele são preservados */
 const NOMES_BASE = ['Fundo', 'Fundo (faixa)', 'Obra', 'Cartão', 'Faixa', 'Rótulo', 'Texto', 'Autor', 'Arte da lâmina'];
 const ehBase = c => c.base || (!c.extra && NOMES_BASE.includes(c.nome));
+/* Qualquer estilo vira camadas: renderiza a lâmina em variações e separa por diferença de pixels.
+   Fundo · Obra (onde a imagem aparece) · Rótulo · Texto · Autor — cada um move, aumenta, gira, vai para frente/trás. */
+let IMG_FALSA = null, COR_FIXA;
+const _imgLamFalsa = imagemDaLamina;
+imagemDaLamina = async (post, slot) => IMG_FALSA || _imgLamFalsa(post, slot);
+const _corDaObraFixa = corDaObra;
+corDaObra = (img, m) => COR_FIXA !== undefined ? COR_FIXA : _corDaObraFixa(img, m);
+const chapada = cor => { const c = document.createElement('canvas'); c.width = 64; c.height = 80; const g = c.getContext('2d'); g.fillStyle = cor; g.fillRect(0, 0, 64, 80); return c; };
+async function variante(post, slot, mudar) {
+  const p2 = JSON.parse(JSON.stringify({ ...post, editadas: [] })), si = slotInfo(p2, slot) || {}; mudar(si, p2);
+  const cv = document.createElement('canvas'); await desenhar(cv, p2, slot, 1); return cv;
+}
+function mascara(a, b, lim = 24) { const W = a.width, H = a.height, da = a.getContext('2d').getImageData(0, 0, W, H).data, db = b.getContext('2d').getImageData(0, 0, W, H).data, m = new Uint8ClampedArray(W * H);
+  for (let i = 0, j = 0; i < da.length; i += 4, j++) { const d = Math.abs(da[i] - db[i]) + Math.abs(da[i + 1] - db[i + 1]) + Math.abs(da[i + 2] - db[i + 2]); m[j] = d > lim ? Math.min(255, (d - lim) * 4) : 0; } return m; }
+function recortaMasc(src, m, nome) {
+  const W = src.width, H = src.height; let x0 = W, y0 = H, x1 = -1, y1 = -1;
+  for (let y = 0; y < H; y += 2) for (let x = 0; x < W; x += 2) if (m[y * W + x]) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  if (x1 < 0) return null; x0 = Math.max(0, x0 - 4); y0 = Math.max(0, y0 - 4); x1 = Math.min(W - 1, x1 + 4); y1 = Math.min(H - 1, y1 + 4);
+  const w = x1 - x0 + 1, h = y1 - y0 + 1, o = document.createElement('canvas'); o.width = w; o.height = h; const g = o.getContext('2d');
+  const sd = src.getContext('2d').getImageData(x0, y0, w, h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) sd.data[(y * w + x) * 4 + 3] = Math.min(sd.data[(y * w + x) * 4 + 3], m[(y + y0) * W + x + x0] ? Math.max(m[(y + y0) * W + x + x0], 0) : 0);
+  g.putImageData(sd, 0, 0);
+  return { id: edId(), t: 'img', nome, src: o.toDataURL('image/png'), x: x0 + w / 2, y: y0 + h / 2, s: 1, rot: 0, aj: {}, vis: true, base: true };
+}
 async function baseDaLamina(post, slot) {
-  const m = casaModelo(post, slot);
-  let d = ['faixa', 'cartao', 'citacao'].includes(m) ? await docCasa(post, slot) : null;
-  if (!d) { const [W, H] = FMT[typeof slot === 'number' ? 'slide' : slot], cv = document.createElement('canvas'); const p2 = { ...post, editadas: [] };
-    await desenhar(cv, p2, slot, 1); d = { W, H, camadas: [{ id: edId(), t: 'img', nome: 'Arte da lâmina', src: cv.toDataURL('image/jpeg', .95), x: W / 2, y: H / 2, s: 1, rot: 0, aj: {}, vis: true }] }; }
-  d.camadas.forEach(c => (c.base = true)); return d;
+  const [W, H] = FMT[typeof slot === 'number' ? 'slide' : slot], si0 = slotInfo(post, slot) || {};
+  const real = await imagemDaLamina(post, slot); COR_FIXA = undefined;
+  const corReal = _corDaObraFixa(real, casaMistura(post));
+  const semTxt = s => { s.texto = ''; s.rotulo = ''; s.autor = ''; };
+  try {
+    COR_FIXA = corReal;
+    const cheio = await variante(post, slot, () => {}), vazio = await variante(post, slot, semTxt);
+    const so = k => variante(post, slot, s => { const v = s[k]; semTxt(s); s[k] = v; });
+    let fundoCv = vazio, obra = null;
+    if (real) { IMG_FALSA = chapada('#ff00ff'); const f1 = await variante(post, slot, semTxt); IMG_FALSA = chapada('#00ff00'); const f2 = await variante(post, slot, semTxt); IMG_FALSA = null;
+      const mo = mascara(f1, f2, 60); obra = recortaMasc(vazio, mo, 'Obra');
+      /* fundo sem a obra: onde estava a obra, a cor do fundo (ou um tom escuro) */
+      const fc = document.createElement('canvas'); fc.width = W; fc.height = H; const g = fc.getContext('2d'); g.drawImage(vazio, 0, 0); const d = g.getImageData(0, 0, W, H);
+      const bg = (si0.corCasa || post.corCasa || corReal || '#1a1816'), rgb = /^#/.test(bg) ? [1, 3, 5].map(i => parseInt(bg.slice(i, i + 2), 16)) : [26, 24, 22];
+      /* preenche onde estava a obra com a cor do fundo vizinho (linha a linha) */
+      const em = j => mo[j] > 8;
+      for (let y = 0; y < H; y++) { let ult = null; const lin = y * W; let x0 = 0; while (x0 < W && em(lin + x0)) x0++;
+        const dir = x0 < W ? [d.data[(lin + x0) * 4], d.data[(lin + x0) * 4 + 1], d.data[(lin + x0) * 4 + 2]] : rgb;
+        for (let x = 0; x < W; x++) { const j = lin + x; if (em(j)) { const c = ult || dir; d.data[j * 4] = c[0]; d.data[j * 4 + 1] = c[1]; d.data[j * 4 + 2] = c[2]; } else ult = [d.data[j * 4], d.data[j * 4 + 1], d.data[j * 4 + 2]]; } }
+      g.putImageData(d, 0, 0); fundoCv = fc; }
+    const cam = [{ id: edId(), t: 'img', nome: 'Fundo', src: fundoCv.toDataURL('image/jpeg', .95), x: W / 2, y: H / 2, s: 1, rot: 0, aj: {}, vis: true, base: true }];
+    if (obra) cam.push(obra);
+    /* todo o texto de uma vez (posições exatas) e depois separado em blocos pela altura: rótulo · texto · autor */
+    const mt = mascara(cheio, vazio), lin = new Array(H).fill(0);
+    for (let y = 0; y < H; y++) { let n = 0; for (let x = 0; x < W; x += 3) if (mt[y * W + x]) n++; lin[y] = n; }
+    const grupos = []; let ini = -1, fim = -1; const gap = H * .02;
+    for (let y = 0; y < H; y++) if (lin[y]) { if (ini < 0 || y - fim > gap) { if (ini >= 0) grupos.push([ini, fim]); ini = y; } fim = y; }
+    if (ini >= 0) grupos.push([ini, fim]);
+    const pres = [['rotulo', 'Rótulo'], ['texto', 'Texto'], ['autor', 'Autor']].filter(([k]) => (si0[k] || '').trim()).map(x => x[1]);
+    const nomes = grupos.length === pres.length ? pres : grupos.map((g, i) => grupos.length > 1 ? 'Texto ' + (i + 1) : 'Texto');
+    const blocos = {}; grupos.forEach(([a, b], i) => { const n = nomes[i]; (blocos[n] ||= [a, b]); blocos[n][0] = Math.min(blocos[n][0], a); blocos[n][1] = Math.max(blocos[n][1], b); });
+    for (const n of Object.keys(blocos)) { const [a, b] = blocos[n], m = new Uint8ClampedArray(mt.length); for (let y = Math.max(0, a - 2); y <= Math.min(H - 1, b + 2); y++) for (let x = 0; x < W; x++) m[y * W + x] = mt[y * W + x]; const c = recortaMasc(cheio, m, n); if (c) cam.push(c); }
+    /* sobrou algo do texto que não coube nas camadas (sombras, faixas)? fica junto, para não perder nada */
+    return { W, H, camadas: cam, fiel: cheio.toDataURL('image/jpeg', .9) };
+  } finally { IMG_FALSA = null; COR_FIXA = undefined; }
 }
 abrirEditor = (prev => async function (post, slot) {
   const k = `arte:${post.id}:${slot}`, velho = await kvGet(k), ed = (post.editadas || []).includes(String(slot));
   if (!velho || !ed || post.sigArte?.[slot] !== sigLam(post, slot)) {
     const d = await baseDaLamina(post, slot);
-    if (velho && ed) d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true })));
+    if (velho && ed) {
+      /* o que ele moveu, aumentou, girou, escondeu ou ajustou nas camadas da lâmina continua valendo */
+      const ant = Object.fromEntries(velho.camadas.filter(ehBase).map(c => [c.nome, c])), W0 = d.W;
+      for (const c of d.camadas) { const o = ant[c.nome]; if (!o || c.nome === 'Fundo') continue; const nx = c.x, ny = c.y;
+        if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } else if (o.movido) { c.x = o.x; c.y = o.y; }
+        Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny; }
+      d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true })));
+    }
+    d.camadas.forEach(c => { if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
     await kvSet(k, d);
   }
   return prev(post, slot);
@@ -105,3 +167,21 @@ painelEd = function () {
 };
 const _montaEdArte = montaEditor;
 montaEditor = function () { _montaEdArte(); const b = $('#editor [data-ed="concluir"]'); if (b) b.textContent = '✓ Concluir e voltar'; const t = $('#editor .edtit'); if (t && typeof ED.slot === 'number') t.textContent = 'Lâmina ' + (ED.slot + 1); };
+
+/* lâmina mudou depois da edição: refaz a arte sozinho (base nova + o que ele moveu e acrescentou) e atualiza a prévia */
+const REFAZ = new Set();
+async function refazArte(post, slot) {
+  const k = post.id + ':' + slot; if (REFAZ.has(k) || ED) return; REFAZ.add(k);
+  try {
+    const velho = await kvGet(`arte:${post.id}:${slot}`), d = await baseDaLamina(post, slot);
+    if (velho) { const ant = Object.fromEntries(velho.camadas.filter(ehBase).map(c => [c.nome, c]));
+      for (const c of d.camadas) { const o = ant[c.nome]; if (!o || c.nome === 'Fundo') continue; const nx = c.x, ny = c.y; if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny; }
+      d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true }))); }
+    d.camadas.forEach(c => { c.aj ||= {}; if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
+    ED = { post, slot, doc: d, cache: new Map(), imgs: new Map(), hist: [], fut: [], guias: [], sel: -1, zoom: 1 };
+    const cv = await renderDoc(document.createElement('canvas'), 1); ED = null;
+    await kvSet(`arte:${post.id}:${slot}`, d); await kvSet(`img:${post.id}:${slot}:arte`, cv.toDataURL('image/jpeg', .94)); IMG.delete(`img:${post.id}:${slot}:arte`);
+    post.sigArte = { ...(post.sigArte || {}), [slot]: sigLam(post, slot) }; save();
+    if (['montagem', 'atelie'].includes(view)) render();
+  } catch (e) { ED = null; } finally { REFAZ.delete(k); }
+}
