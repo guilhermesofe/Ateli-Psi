@@ -190,8 +190,8 @@ async function refazArte(post, slot) {
 const _vMontTira = V.montagem;
 V.montagem = () => {
   const h = _vMontTira(), p = P(); if (!p?.slides || p.slides.length < 2) return h;
-  const tira = `<div class="tira mtira">${p.slides.map((s, i) => `<figure data-mtira="${i}" class="${i === mSlot ? 'foco' : ''}" title="Editar a lâmina ${i + 1}"><canvas data-tira="${i}"></canvas><figcaption>${i + 1}${i === 0 ? ' · capa' : ''}</figcaption></figure>`).join('')}</div>`;
-  return h.replace('<canvas id="cv"></canvas></div>', '<canvas id="cv"></canvas></div>' + tira);
+  const tira = `<div class="tira mtira">${p.slides.map((s, i) => `<figure data-mtira="${i}" class="${i === mSlot ? 'foco' : ''}" title="Editar a lâmina ${i + 1}"><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>`;
+  return h.replace('<canvas id="cv"></canvas></div>', '<canvas id="cv"></canvas>' + tira + '</div>');
 };
 document.addEventListener('click', e => { const f = e.target.closest('[data-mtira]'); if (!f) return; mSlot = +f.dataset.mtira; render(); });
 let mtT; document.addEventListener('input', () => { if (view !== 'montagem') return; clearTimeout(mtT); mtT = setTimeout(() => { const c = document.querySelector(`.mtira canvas[data-tira="${mSlot}"]`); if (c) desenhar(c, P(), mSlot, .32); }, 400); });
