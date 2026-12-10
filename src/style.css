@@ -352,3 +352,26 @@ body.tem-chave [data-act=gemini],body.tem-chave [data-act=copSerie],body.tem-cha
 h1{font-size:32px}.topo{margin-bottom:14px}
 .casa-pan .seg button{flex:1 1 22%;min-height:28px;padding:4px 6px;font-size:12px;line-height:1.2}
 .palco #cv{max-height:calc(100vh - 300px)}
+/* ===== layout compacto (tela do notebook) ===== */
+body{font-size:14px;line-height:1.5;grid-template-columns:200px minmax(0,1fr)}
+h1{font-size:28px}h2{font-size:22px}h3{font-size:17px}
+button{padding:6px 11px;min-height:34px;border-radius:7px}
+button.mini{min-height:28px;padding:3px 9px;font-size:12px}
+input,select,textarea{padding:6px 9px;border-radius:7px}
+label{font-size:12px;margin:8px 0 4px}
+.nav{padding:14px 10px;gap:14px}
+.marca svg{width:34px;height:34px}.marca b{font-size:21px}
+#menu a{padding:7px 10px}
+main{padding:16px clamp(14px,2vw,28px) 40px}
+.topo{margin-bottom:10px}.topo p{margin-top:2px;font-size:13px}
+.pan{padding:14px;border-radius:12px}.pan+.pan{margin-top:12px}
+.passo{margin-bottom:8px}.passo i{font-size:19px}
+.grid2{gap:16px}
+.mont{grid-template-columns:minmax(0,1fr) 330px;gap:14px}
+.palco{padding:10px}
+.palco #cv{max-height:calc(100vh - 230px)}
+.mtira{margin-top:6px}
+.mtira figure{width:44px}.mtira canvas{width:44px;height:55px}
+.casa-pan .seg button{flex:1 1 18%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:26px;padding:3px 4px;font-size:12px}
+.casa-pan .seg button{flex:1 1 22%}
+.corb{width:26px!important;height:26px!important;min-height:0!important;padding:0!important}
