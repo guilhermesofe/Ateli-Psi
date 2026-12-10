@@ -179,7 +179,7 @@ function vistaAmp() {
   <div class="obras">${l.slice(0, n).map(([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:${esc(o.bg || '#0a090b')}">
     <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
     <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
-    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ficha</button>${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`).join('')}</div>
+    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`).join('')}</div>
   ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`;
 }
 

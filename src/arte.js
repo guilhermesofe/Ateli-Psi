@@ -6,7 +6,7 @@
    - Bordas/molduras em qualquer modelo (ótimo nos fundos sólidos). */
 
 /* ---------- 1. obra e forma de cada lâmina ---------- */
-FONTES.splice(0, FONTES.length, ['', 'Enquadramento automático (pelo estilo)'], ['obra', 'A obra inteira'], ['detalhe', 'Um detalhe da obra'], ['cor', 'Só cor sólida'], ['versao', 'Nova versão da obra (Gemini)'], ['propria', 'Imagem própria']);
+FONTES.splice(0, FONTES.length, ['', 'Automático (pelo modelo)'], ['obra', 'A obra inteira'], ['detalhe', 'Um detalhe da obra'], ['cor', 'Só cor sólida'], ['versao', 'Nova versão da obra (Gemini)'], ['propria', 'Imagem própria']);
 const obraDaLam = s => (s?.obraI ?? '') === '' ? null : s.obraI;
 const _imgLamArte = imagemDaLamina;
 imagemDaLamina = async function (post, slot) {

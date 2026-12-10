@@ -96,12 +96,12 @@ function resultadosRef(p) {
   if (typeof AMP !== 'undefined') for (let i = 0; i < AMP.length && out.length < 30; i++) if (bate(AMP[i].busca || normT(AMP[i].t + ' ' + AMP[i].artista))) out.push('a' + i);
   if (!out.length) return '<p class="peq mut">Nenhuma obra encontrada.</p>';
   return out.map(k => { const f = refInfo(k), tem = temRef(p, k); return `<div>${f.q ? `<img src="miniaturas/${f.q}.webp" loading="lazy" onerror="this.style.visibility='hidden'">` : '<img>'}<span><b>${esc(f.t)}</b> · ${esc(f.ar)}${f.ano ? ', ' + esc(String(f.ano)) : ''}${f.livre ? '' : ' <i class="mut">(protegida)</i>'}</span>
-    <button class="mini sec" data-ref-ficha="${k}">Ficha</button>${tem ? '<span class="peq ok" style="color:var(--ouro)">✓ no post</span>' : `<button class="mini pri" data-ref-add="${k}">+ Adicionar</button>`}</div>`; }).join('');
+    <button class="mini sec" data-ref-ficha="${k}">Ver detalhes</button>${tem ? '<span class="peq ok" style="color:var(--ouro)">✓ no post</span>' : `<button class="mini pri" data-ref-add="${k}">+ Adicionar</button>`}</div>`; }).join('');
 }
 function blocoRefs(p) {
   const amp = (p.ampRefs || []).map(i => 'a' + i), prin = p.obraFixa && refInfo(p.obraFixa);
   return `<div class="refadd">${prin ? `<p class="peq" style="margin-bottom:8px">★ Imagem principal: <b>${esc(prin.t)}</b> — ${esc(prin.ar)}</p>` : ''}
-    ${amp.length ? `<span class="rot">Adicionadas do acervo</span><div class="obras" style="margin-bottom:10px">${amp.map(k => { const f = refInfo(k); return `<div class="obra on"><b>${esc(f.t)}</b><span class="peq mut">${esc(f.ar)}${f.ano ? ', ' + esc(String(f.ano)) : ''}</span><div class="linha"><button class="mini sec" data-ref-ficha="${k}">Ficha</button>${f.livre && p.obraFixa !== k ? `<button class="mini" data-ref-prin="${k}">★ Principal</button>` : ''}<button class="mini sec" data-ref-tira="${k}">Tirar</button></div></div>`; }).join('')}</div>` : ''}
+    ${amp.length ? `<span class="rot">Adicionadas do acervo</span><div class="obras" style="margin-bottom:10px">${amp.map(k => { const f = refInfo(k); return `<div class="obra on"><b>${esc(f.t)}</b><span class="peq mut">${esc(f.ar)}${f.ano ? ', ' + esc(String(f.ano)) : ''}</span><div class="linha"><button class="mini sec" data-ref-ficha="${k}">Ver detalhes</button>${f.livre && p.obraFixa !== k ? `<button class="mini" data-ref-prin="${k}">★ Principal</button>` : ''}<button class="mini sec" data-ref-tira="${k}">Tirar</button></div></div>`; }).join('')}</div>` : ''}
     <span class="rot">Adicionar outra obra de referência</span><input id="refBusca" placeholder="Busque por título ou artista (ex.: Ofélia, Turner, espelho)" value="${esc(refQ)}">
     <div class="refres" id="refRes">${refQ ? resultadosRef(p) : ''}</div></div>`;
 }
