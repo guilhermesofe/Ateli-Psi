@@ -341,3 +341,6 @@ body.tem-chave [data-act=gemini],body.tem-chave [data-act=copSerie],body.tem-cha
 .refres img{width:34px;height:42px;object-fit:cover;border-radius:3px}
 .refres span{flex:1;font-size:13px}
 .casa-pan .seg button{flex:1 1 22%;min-height:34px;padding:5px 6px;font-size:12px}
+.mtira{position:static;margin:14px 0 0;background:none;border:0;padding:4px 2px 8px;justify-content:center;flex-wrap:wrap}
+.mtira figure{width:110px;cursor:pointer;opacity:.75;transition:opacity .15s}.mtira figure:hover,.mtira figure.foco{opacity:1}
+.mtira canvas{width:110px;height:137px}
