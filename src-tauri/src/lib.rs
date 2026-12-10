@@ -126,6 +126,23 @@ fn salvar_ocr_txt(app: AppHandle, nome: String, texto: String, antigo: Option<St
     Ok(p.to_string_lossy().to_string())
 }
 
+/// Transcrições prontas (OCR já feito em outro computador ou recebidas prontas): "raiz\tnome\tsha\torigem" de cada .txt.
+#[tauri::command]
+fn transcricoes_prontas(app: AppHandle) -> Vec<String> {
+    let mut out = Vec::new();
+    for (i, r) in raizes_biblioteca(&app).iter().enumerate() {
+        let Ok(rd) = std::fs::read_dir(r.join("_OCR_Extraido")) else { continue };
+        for e in rd.flatten() {
+            let p = e.path(); if p.extension().map(|x| x.to_string_lossy().to_lowercase()) != Some("txt".into()) { continue; }
+            let Ok(b) = std::fs::read(&p) else { continue }; let cab = String::from_utf8_lossy(&b[..b.len().min(3000)]).to_string();
+            let sha = cab.lines().find(|l| l.starts_with("SHA-256: ")).map(|l| l[9..].trim().to_string()).unwrap_or_default();
+            let origem = cab.lines().find(|l| l.starts_with("Arquivo de origem: ")).map(|l| l[19..].trim().to_string()).unwrap_or_default();
+            out.push(format!("{}\t_OCR_Extraido/{}\t{}\t{}", i, p.file_name().unwrap().to_string_lossy(), sha, origem));
+        }
+    }
+    out
+}
+
 #[tauri::command]
 fn abrir_biblioteca(app: AppHandle) -> Result<(), String> {
     let dir = pasta_biblioteca(&app)?;
@@ -261,7 +278,7 @@ fn ultima_imagem_baixada(app: AppHandle) -> Result<String, String> {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt])
+        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt, transcricoes_prontas])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Ateliê Psi");
 }

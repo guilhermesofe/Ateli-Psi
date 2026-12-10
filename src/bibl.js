@@ -13,7 +13,7 @@ async function exportaTxt(l) {
   const pags = await textoLivro(l.id); if (!pags?.length) return;
   const nome = limpaNomeArq(l.titulo) + (l.vol ? ' (' + limpaNomeArq(l.vol).replace(/\//g, '-') + ')' : '') + '_OCR.txt';
   const cab = ['Título: ' + (l.titulo || ''), 'Autor: ' + (l.autor || ''), 'Volume: ' + (l.vol || ''), 'Edição: ' + (l.edicao || ''), 'Ano: ' + (l.ano || ''),
-    'Deslocamento de página (impressa = arquivo + n): ' + (+l.offset || 0), 'Arquivo de origem: ' + (l.arquivo || ''), 'Páginas: ' + pags.length,
+    'Deslocamento de página (impressa = arquivo + n): ' + (+l.offset || 0), 'Arquivo de origem: ' + (l.arquivo || ''), 'Páginas: ' + pags.length, 'Tipo: ' + (l.tipo || ''), ...(l.sha ? ['SHA-256: ' + l.sha] : []),
     l.ocr ? `Lido com OCR (confiança média ${l.ocr.media ?? '?'}%)` : 'Texto extraído do próprio arquivo', '=' .repeat(60), ''];
   const corpo = pags.map((t, i) => {
     const imp = l.tipo === 'epub' || l.tipo === 'txt' ? `Parte: ${i + 1}` : `[Pág. PDF: ${i + 1} | Pág. Impressa: ${pagImpressa(l, i) > 0 ? pagImpressa(l, i) : 'pré-textual'}]`;
@@ -41,9 +41,10 @@ importarLivros = async function (files, opt = {}) {
     let g = { name: f.name, size: f.size ?? buf.byteLength, daPasta: !!f.daPasta, arrayBuffer: async () => buf };
     /* de fora (Downloads etc.): copia para a pasta Biblioteca, que passa a refletir o acervo */
     if (!f.daPasta && T?.core) { try { const nome = await T.core.invoke('copiar_para_biblioteca', { nome: f.name, base64: b64DeBuf(buf) }); g = { ...g, name: nome, daPasta: true }; } catch (e) {} }
-    const antes = LIVROS.length; await _importarOrig([g]);
+    const pr = await transcricaoPronta(hash, f.name); if (pr) { window.PRE_PAGS = pr.pags; window.LOTE = (window.LOTE || '') + 'transcrição pronta — '; }
+    const antes = LIVROS.length; try { await _importarOrig([g]); } finally { window.PRE_PAGS = null; }
     const novo = LIVROS.length > antes ? LIVROS[LIVROS.length - 1] : null;
-    if (novo) { novo.sha = hash; if (f.raiz != null) novo.raiz = f.raiz; if (opt.manter) Object.assign(novo, opt.manter); await kvSet('jung:livros', LIVROS); await exportaTxt(novo); }
+    if (novo) { novo.sha = hash; if (f.raiz != null) novo.raiz = f.raiz; if (opt.manter) Object.assign(novo, opt.manter); if (pr) { Object.assign(novo, pr.meta); novo.txtNome = pr.arq; } await kvSet('jung:livros', LIVROS); if (!pr) await exportaTxt(novo); }
   }
   window.LOTE = '';
   if (dup.length) toast(dup.length === 1 ? `“${dup[0]}” já está na biblioteca (mesmo conteúdo). Para ler de novo, use ↻ Reindexar no livro.` : `${dup.length} livros já estavam na biblioteca (mesmo conteúdo): não foram indexados de novo.`);
@@ -83,3 +84,35 @@ desenhaPagina = async function (...a) {
   return r;
 };
 pastaAtiva();
+
+/* ---------- transcrições prontas: o OCR feito num computador vale em todos ----------
+   O .txt em Biblioteca\_OCR_Extraido leva o SHA-256 do livro. Quem abre o programa com a mesma
+   pasta (ex.: OneDrive compartilhado) usa a transcrição pronta: nada de OCR de novo. */
+let PRONTAS = null;
+const chaveNome = n => normT(String(n || '').replace(/(_OCR)?\.[a-z0-9]{2,5}$/i, '').replace(/[_\-]+/g, ' ')).trim();
+async function transcricaoPronta(hash, arqNome) {
+  if (!T?.core) return null;
+  try {
+    if (!PRONTAS) { PRONTAS = new Map(); for (const x of await T.core.invoke('transcricoes_prontas')) { const [r, nome, sha, origem] = x.split('\t'); const v = { raiz: +r, nome };
+      if (sha) PRONTAS.set(sha, v); PRONTAS.set('n:' + chaveNome(origem || nome.split('/').pop()), v); } }
+    const t = PRONTAS.get(hash) || (arqNome ? PRONTAS.get('n:' + chaveNome(arqNome)) : null); if (!t) return null;
+    const b = atob(await T.core.invoke('ler_biblioteca', { nome: t.nome, raiz: t.raiz })); const u = new Uint8Array(b.length); for (let k = 0; k < b.length; k++) u[k] = b.charCodeAt(k);
+    return lerTranscricao(new TextDecoder().decode(u), t.nome.split('/').pop());
+  } catch (e) { return null; }
+}
+function lerTranscricao(txt, arq) {
+  const k = txt.indexOf('\n' + '='.repeat(60));
+  if (k < 0) { /* transcrição simples, sem cabeçalho: marcas de página, quebras de página ou blocos */
+    let pg = txt.split(/^\s*(?:\[\s*P[áa]g(?:ina)?\.?[^\]\n]*\]|-{2,}\s*P[áa]gina\s+\d+\s*-{2,}|P[áa]gina\s+\d+)\s*$/im).map(x => x.trim()).filter(Boolean);
+    if (pg.length < 2) pg = txt.includes('\f') ? txt.split('\f') : txt.match(/[\s\S]{1,3500}(\n|$)/g) || [txt];
+    return txt.replace(/\s/g, '').length > 200 ? { pags: pg, meta: {}, arq } : null; }
+  const cab = Object.fromEntries(txt.slice(0, k).split('\n').map(l => { const i = l.indexOf(': '); return i > 0 ? [l.slice(0, i), l.slice(i + 2).trim()] : null; }).filter(Boolean));
+  const corpo = txt.slice(k + 61), partes = corpo.split(/^(?:\[Pág\. PDF: \d+ \|[^\]\n]*\]|Parte: \d+)\n/m).slice(1).map(x => x.replace(/\n+$/, ''));
+  if (!partes.length) return null;
+  const meta = { titulo: cab['Título'] || undefined, autor: cab['Autor'] || undefined, vol: cab['Volume'] || undefined, edicao: cab['Edição'] || undefined, ano: cab['Ano'] || undefined, offset: +(cab['Deslocamento de página (impressa = arquivo + n)'] || 0) };
+  Object.keys(meta).forEach(x => meta[x] === undefined && delete meta[x]);
+  if (/OCR/.test(txt.slice(0, k))) meta.ocr = { media: +((txt.slice(0, k).match(/confiança média (\d+)/) || [])[1]) || null, pronto: true };
+  return { pags: partes, meta, arq };
+}
+for (const nome of ['lerPDF', 'lerEPUB', 'lerMOBI']) { const orig = window[nome]; if (typeof orig !== 'function') continue;
+  window[nome] = function (...a) { if (window.PRE_PAGS) { const p = window.PRE_PAGS; p.meta ||= {}; return nome === 'lerMOBI' ? p : Promise.resolve(p); } return orig.apply(this, a); }; }
