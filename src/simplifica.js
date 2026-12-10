@@ -7,8 +7,9 @@ const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|R
 function enxuga(s) {
   return s
     /* "Tudo o que se liga" e "Jung para este texto" viram uma caixa só: Sugestões */
-    .replace('<summary>Tudo o que se liga a este texto</summary>', '<summary>Sugestões para este texto <span class="peq mut">temas, emoções, símbolos, obras e Jung</span></summary>')
-    .replace(/<\/details>(\s*)<details class="jungbox"[^>]*><summary>[\s\S]*?<\/summary>/, '<h3 style="margin-top:12px">Jung para este texto</h3>')
+    .replace('<summary>Tudo o que se liga a este texto</summary>', '<summary>Curadoria e símbolos do texto <span class="peq mut">emoções, símbolos, obras e referências</span></summary>')
+    .replace(/<div><span class="rot">Temas<\/span><div class="linha">[\s\S]*?<\/div><\/div>/, '')
+    .replace(/<\/details>(\s*)<details class="jungbox"[^>]*><summary>[\s\S]*?<\/summary>/, '<h3 style="margin-top:12px">Leitura simbólica e referências</h3>')
     /* toda obra indicada mostra a miniatura inteira */
     .replace(/(<div class="obra ?(?: on|on)?">)<b>([^<]*)<\/b>/g, (m, d, t) => { const tt = t.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'"); let mi = miniObra(tt); if (!mi && typeof AMP !== 'undefined') { const o = AMP.find(x => x.t === tt); if (o) mi = miniObra(tt, o); } return d + mi + `<b>${t}</b>`; })
     /* números antigos saem: a aba já diz o passo */

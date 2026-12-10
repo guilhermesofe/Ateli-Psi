@@ -63,7 +63,6 @@ function relacionar({ temas = [], emocoes = [], excluir, texto = '' } = {}) {
 function blocoLigacoes(R, opt = {}) {
   const chips = l => `<div class="linha">${l.join('')}</div>`;
   return `<div class="ligacoes">
-    ${opt.pals?.length ? `<div><span class="rot">Palavras do seu texto</span><div class="linha">${opt.pals.map(w => `<span class="chip">${esc(w)}</span>`).join('')}</div></div>` : ''}
     ${R.temas.length ? `<div><span class="rot">Temas</span>${chips(R.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`))}</div>` : ''}
     ${R.emocoes.length ? `<div><span class="rot">Emoções e sentimentos</span>${chips(R.emocoes.map(e => `<span class="chip" title="No corpo: ${esc(e[4])}">${esc(e[0])}</span>`))}</div>` : ''}
     ${R.cores.length ? `<div><span class="rot">O que as cores exprimem</span>${R.cores.slice(0, 3).map(c => `<p class="peq"><span class="bolinha" style="background:${c[1]}"></span> <b>${esc(c[0])}:</b> ${esc(c[2])}</p>`).join('')}${P()?.texto && !opt.semPaleta ? `<button class="mini sec" data-act="relPaleta" data-pal="${esc(R.paleta.join(','))}">Usar esta paleta no post</button>` : ''}</div>` : ''}
