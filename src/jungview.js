@@ -17,7 +17,7 @@ async function sincronizarPasta(avisar) {
     const novos = arqs.filter(a => !LIVROS.some(l => l.arquivo === a.nome && l.tamanho === a.tamanho));
     if (novos.length) {
       toast(`Biblioteca: indexando ${novos.length} livro(s)…`);
-      await importarLivros(novos.map(a => ({ name: a.nome, size: a.tamanho, daPasta: true, arrayBuffer: async () => { const b = atob(await T.core.invoke('ler_biblioteca', { nome: a.nome })); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u.buffer; } })));
+      await importarLivros(novos.map(a => ({ name: a.nome, size: a.tamanho, daPasta: true, raiz: a.raiz, arrayBuffer: async () => { const b = atob(await T.core.invoke('ler_biblioteca', { nome: a.nome, raiz: a.raiz })); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u.buffer; } })));
     } else if (avisar) toast('Biblioteca em dia: nenhum livro novo na pasta');
   } catch (er) { if (avisar) toast('Não consegui ler a pasta Biblioteca'); }
   sincronizando = false;
@@ -155,7 +155,7 @@ const autorConhecido = q => /emma[\s_]+jung|jung,\s*emma/i.test(q) ? 'Emma Jung'
 async function importarLivros(files) {
   await carregaLivros(); files = agrupaImagens(files);
   for (const f of files) {
-    const prog = m => { jEstado = `${(typeof nomeLegivel === 'function' && nomeLegivel(f.name)) || f.name}: ${m}`; const el = $('#jEst'); if (el) el.textContent = jEstado; };
+    const prog = m => { jEstado = `${window.LOTE || ''}${(typeof nomeLegivel === 'function' && nomeLegivel(f.name)) || f.name}: ${m}`; const el = $('#jEst'); if (el) el.textContent = jEstado; };
     try {
       prog('lendo…'); const buf = await f.arrayBuffer(); let pags, tipo;
       let meta = {};
@@ -388,8 +388,12 @@ function paragrafo(r) {
   }
   return null;
 }
+/* paginação: o índice guardado é SEMPRE a página do arquivo (1 = primeira página do PDF);
+   a impressa é calculada (arquivo + deslocamento). Navegação usa a do arquivo; referências usam a impressa. */
+const pagImpressa = (l, i) => i + 1 + (+l.offset || 0);
+const pagRef = (l, i) => l.tipo === 'epub' ? `cap. ${i + 1}` : l.tipo === 'txt' ? `parte ${i + 1}` : pagImpressa(l, i) > 0 ? `p. ${pagImpressa(l, i)}` : `p. pré-textual (PDF p. ${i + 1})`;
 const refLivro = (l, r) => {
-  const pag = l.tipo === 'epub' ? `cap. ${r.i + 1}` : `p. ${r.i + 1 + (+l.offset || 0)}`; const ps = paragrafo(r);
+  const pag = pagRef(l, r.i); const ps = paragrafo(r);
   return { pag, par: ps ? '§ ' + ps : '', txt: `${l.autor || 'C. G. Jung'}, ${l.titulo}${l.vol ? ' (' + l.vol + ')' : ''}${l.edicao ? ', ' + l.edicao : ''}${l.ano ? ', ' + l.ano : ''}, ${pag}${ps ? ', § ' + ps : ''}` };
 };
 /* volume das Obras Completas a partir do título */

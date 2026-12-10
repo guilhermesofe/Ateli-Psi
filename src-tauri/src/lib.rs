@@ -38,39 +38,92 @@ fn abrir_pasta(app: AppHandle) -> Result<(), String> {
     Ok(())
 }
 
-/// Biblioteca: Documentos\Ateliê Psi\Biblioteca (livros em PDF/EPUB/TXT do próprio usuário)
+/// Biblioteca: procura em Documentos e no OneDrive (Documentos/Documents), com subpastas.
+/// A pasta ATIVA (onde se copia, grava o OCR e que o botão abre) é a que tem mais livros; sem livros, a de Documentos.
+const EXT_LIVRO: [&str; 7] = ["pdf", "epub", "mobi", "azw3", "azw", "prc", "txt"];
+fn raizes_biblioteca(app: &AppHandle) -> Vec<PathBuf> {
+    let mut c: Vec<PathBuf> = Vec::new();
+    if let Ok(d) = app.path().document_dir() { c.push(d.join("Ateliê Psi").join("Biblioteca")); }
+    let mut od: Vec<PathBuf> = Vec::new();
+    for v in ["OneDrive", "OneDriveConsumer", "OneDriveCommercial"] { if let Ok(p) = std::env::var(v) { od.push(PathBuf::from(p)); } }
+    if let Ok(h) = app.path().home_dir() { od.push(h.join("OneDrive")); }
+    for o in od { for doc in ["Documentos", "Documents"] { c.push(o.join(doc).join("Ateliê Psi").join("Biblioteca")); } }
+    let mut vistos = std::collections::HashSet::new(); let mut out = Vec::new();
+    for p in c { let k = std::fs::canonicalize(&p).unwrap_or(p.clone()).to_string_lossy().to_lowercase(); if vistos.insert(k) && (out.is_empty() || p.is_dir()) { out.push(p); } }
+    out
+}
+fn conta_livros(dir: &PathBuf) -> usize { let mut v = Vec::new(); varre(dir, dir, &mut v, 0); v.len() }
+fn varre(raiz: &PathBuf, dir: &PathBuf, v: &mut Vec<(String, u64, u64)>, nivel: u32) {
+    if nivel > 6 { return; }
+    let Ok(rd) = std::fs::read_dir(dir) else { return };
+    for e in rd.flatten() {
+        let nome = e.file_name().to_string_lossy().to_string();
+        let Ok(m) = e.metadata() else { continue };
+        if m.is_dir() { if !nome.starts_with('_') && !nome.starts_with('.') { varre(raiz, &e.path(), v, nivel + 1); } continue; }
+        let ext = nome.rsplit('.').next().unwrap_or("").to_lowercase();
+        if !EXT_LIVRO.contains(&ext.as_str()) || !m.is_file() { continue; }
+        let rel = e.path().strip_prefix(raiz).map(|p| p.to_string_lossy().replace('\\', "/")).unwrap_or(nome);
+        let modificado = m.modified().ok().and_then(|t| t.duration_since(SystemTime::UNIX_EPOCH).ok()).map(|d| d.as_secs()).unwrap_or(0);
+        v.push((rel, m.len(), modificado));
+    }
+}
 fn pasta_biblioteca(app: &AppHandle) -> Result<PathBuf, String> {
-    let dir = pasta_base(app)?.join("Biblioteca");
-    std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
-    Ok(dir)
+    let r = raizes_biblioteca(app);
+    let ativa = r.iter().filter(|p| p.is_dir()).max_by_key(|p| conta_livros(p)).filter(|p| conta_livros(p) > 0).cloned()
+        .or_else(|| r.first().cloned()).ok_or("sem pasta Documentos")?;
+    std::fs::create_dir_all(&ativa).map_err(|e| e.to_string())?;
+    Ok(ativa)
+}
+fn caminho_seguro(raiz: &PathBuf, rel: &str) -> Result<PathBuf, String> {
+    if rel.contains("..") || rel.starts_with('/') || rel.starts_with('\\') || rel.contains(':') { return Err("nome inválido".into()); }
+    let mut p = raiz.clone(); for parte in rel.split(['/', '\\']) { if !parte.is_empty() { p.push(parte); } } Ok(p)
 }
 
 #[derive(serde::Serialize)]
-struct ArquivoLivro { nome: String, tamanho: u64, modificado: u64 }
+struct ArquivoLivro { nome: String, tamanho: u64, modificado: u64, raiz: usize, pasta: String }
 
 #[tauri::command]
 fn listar_biblioteca(app: AppHandle) -> Result<Vec<ArquivoLivro>, String> {
-    let dir = pasta_biblioteca(&app)?;
-    let mut v = Vec::new();
-    for e in std::fs::read_dir(&dir).map_err(|e| e.to_string())?.flatten() {
-        let nome = e.file_name().to_string_lossy().to_string();
-        let ext = nome.rsplit('.').next().unwrap_or("").to_lowercase();
-        if !["pdf", "epub", "mobi", "azw3", "azw", "prc", "txt"].contains(&ext.as_str()) { continue; }
-        if let Ok(m) = e.metadata() {
-            if !m.is_file() { continue; }
-            let modificado = m.modified().ok().and_then(|t| t.duration_since(SystemTime::UNIX_EPOCH).ok()).map(|d| d.as_secs()).unwrap_or(0);
-            v.push(ArquivoLivro { nome, tamanho: m.len(), modificado });
-        }
+    let _ = pasta_biblioteca(&app)?;
+    let mut out = Vec::new();
+    for (i, r) in raizes_biblioteca(&app).iter().enumerate() {
+        if !r.is_dir() { continue; }
+        let mut v = Vec::new(); varre(r, r, &mut v, 0);
+        for (nome, tamanho, modificado) in v { out.push(ArquivoLivro { nome, tamanho, modificado, raiz: i, pasta: r.to_string_lossy().to_string() }); }
     }
-    v.sort_by(|a, b| a.nome.cmp(&b.nome));
-    Ok(v)
+    out.sort_by(|a, b| a.nome.cmp(&b.nome));
+    Ok(out)
 }
 
 #[tauri::command]
-fn ler_biblioteca(app: AppHandle, nome: String) -> Result<String, String> {
-    if nome.contains('/') || nome.contains('\\') || nome.contains("..") { return Err("nome inválido".into()); }
-    let bytes = std::fs::read(pasta_biblioteca(&app)?.join(&nome)).map_err(|e| e.to_string())?;
-    Ok(STANDARD.encode(bytes))
+fn ler_biblioteca(app: AppHandle, nome: String, raiz: Option<usize>) -> Result<String, String> {
+    let rs = raizes_biblioteca(&app);
+    let ordem: Vec<&PathBuf> = match raiz { Some(i) if i < rs.len() => vec![&rs[i]], _ => rs.iter().collect() };
+    for r in ordem { let p = caminho_seguro(r, &nome)?; if p.is_file() { return Ok(STANDARD.encode(std::fs::read(p).map_err(|e| e.to_string())?)); } }
+    Err("arquivo não encontrado na Biblioteca".into())
+}
+
+#[tauri::command]
+fn pasta_biblioteca_ativa(app: AppHandle) -> Result<String, String> { Ok(pasta_biblioteca(&app)?.to_string_lossy().to_string()) }
+
+/// Livro importado de fora (ex.: Downloads) vai para a pasta Biblioteca ativa; devolve o nome usado.
+#[tauri::command]
+fn copiar_para_biblioteca(app: AppHandle, nome: String, base64: String) -> Result<String, String> {
+    let dir = pasta_biblioteca(&app)?; let bytes = STANDARD.decode(base64.as_bytes()).map_err(|e| e.to_string())?;
+    let limpo = limpa(&nome); let mut alvo = dir.join(&limpo);
+    if alvo.is_file() && std::fs::metadata(&alvo).map(|m| m.len()).unwrap_or(0) == bytes.len() as u64 { return Ok(limpo); }
+    let mut n = 2; while alvo.exists() { alvo = dir.join(format!("{} ({}){}", limpo.rsplit_once('.').map(|x| x.0).unwrap_or(&limpo), n, limpo.rsplit_once('.').map(|x| format!(".{}", x.1)).unwrap_or_default())); n += 1; }
+    std::fs::write(&alvo, bytes).map_err(|e| e.to_string())?;
+    Ok(alvo.file_name().unwrap().to_string_lossy().to_string())
+}
+
+/// Texto do OCR em .txt legível (UTF-8): Biblioteca\_OCR_Extraido\<título>_OCR.txt
+#[tauri::command]
+fn salvar_ocr_txt(app: AppHandle, nome: String, texto: String, antigo: Option<String>) -> Result<String, String> {
+    let dir = pasta_biblioteca(&app)?.join("_OCR_Extraido"); std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
+    if let Some(a) = antigo { let a = limpa(&a); if a != limpa(&nome) { let _ = std::fs::remove_file(dir.join(a)); } }
+    let p = dir.join(limpa(&nome)); std::fs::write(&p, texto.as_bytes()).map_err(|e| e.to_string())?;
+    Ok(p.to_string_lossy().to_string())
 }
 
 #[tauri::command]
@@ -208,7 +261,7 @@ fn ultima_imagem_baixada(app: AppHandle) -> Result<String, String> {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca])
+        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Ateliê Psi");
 }
