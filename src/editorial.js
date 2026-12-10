@@ -1,0 +1,152 @@
+/* Ateliê Psi · Editorial (passo 1 do Criar)
+   Topo: formato, nº de lâminas, tom, fechamento da legenda e a ideia (com pílulas de temas e mitos).
+   Meio: trilhos horizontais que se atualizam sozinhos enquanto ele escreve: frases para as lâminas,
+         trechos dos livros (com fonte) e ideias para a legenda. Clicar em "Inserir no texto" leva o
+         trecho para a caixa onde está o cursor, e ele edita à vontade.
+   Base: uma caixa por lâmina (adicionar, duplicar, excluir) e a legenda numa caixa própria.
+   O texto do post continua sendo a soma das lâminas (um parágrafo por lâmina), então todo o resto
+   do programa (temas, obras, montagem) segue funcionando igual. */
+const FECHOS = { pergunta: 'Pergunta aberta', silencio: 'Silêncio / aforismo', nota: 'Nota de curadoria', livre: 'Livre' };
+const TONS_ED = { auto: 'Automático', reflexivo: 'Contemplativo', acolhedor: 'Acolhedor', clinico: 'Clínico', provocativo: 'Filosófico / afiado', poetico: 'Poético', didatico: 'Didático' };
+let ED_SUG = { chave: '', dados: null, carregando: false }, edFoco = null, edTimer = 0;
+
+const lamsDe = p => { if (!Array.isArray(p.edLams)) p.edLams = (p.texto || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean); if (!p.edLams.length) p.edLams = ['']; if (p.formato === 'unico') p.edLams = [p.edLams.join('\n\n')]; return p.edLams; };
+function edSync(p, refazSlides) {
+  p.texto = lamsDe(p).map(x => x.trim()).filter(Boolean).join('\n\n');
+  const t = document.getElementById('texto'); if (t) t.value = p.texto;
+  if (p.slides?.length && p.formato !== 'unico') {
+    if (refazSlides) {
+      const base = p.slides[p.slides.length - 1] || {};
+      p.slides = p.edLams.map((x, i) => p.slides[i] ? { ...p.slides[i], texto: x } : { ...JSON.parse(JSON.stringify(base)), tipo: 'Lâmina ' + (i + 1), texto: x, cena: '' });
+      p.slides.forEach((s, i) => s.tipo = /^Lâmina \d+$/.test(s.tipo || '') || !s.tipo ? 'Lâmina ' + (i + 1) : s.tipo);
+    } else p.edLams.forEach((x, i) => { if (p.slides[i]) p.slides[i].texto = x; });
+  } else if (p.slides?.length && p.formato === 'unico') p.slides[0].texto = p.edLams[0];
+  save();
+}
+
+/* ===== o motor: lê o todo (ideia + todas as lâminas) e propõe frases, trechos e legenda ===== */
+async function edMotor(p) {
+  const I = intDe(p), base = [I.desc, I.pens, p.texto].filter(Boolean).join('. ').trim();
+  const chave = [base, I.tom, p.fecho, p.formato, (typeof LIVROS !== 'undefined' && LIVROS) ? LIVROS.length : 0].join('|');
+  if (ED_SUG.chave === chave && ED_SUG.dados) return ED_SUG.dados;
+  if (base.length < 8) return (ED_SUG = { chave, dados: null }).dados;
+  const x = typeof expandeBusca === 'function' ? expandeBusca(base) : { temas: [] };
+  const temas = [...new Set([...(x.temas || []), ...analisar(base).temas.map(t => t.k)])].slice(0, 4), t0 = temas[0];
+  const frases = [], trechos = [], leg = [];
+  /* livros do Arthur (com página) */
+  try { await carregaLivros(); if (LIVROS.length) { const R = await buscarTema(base.slice(0, 900));
+    for (const r of R.trechos.slice(0, 14)) {
+      const ref = refLivro(r.d.l, { l: r.d.l, i: r.d.i, ini: r.d.a + 1 }).txt;
+      const f1 = frasesDoTrecho(r.d, R.pesos, 1)[0]; if (f1 && f1.split(/\s+/).length <= 30) frases.push({ f: f1, ref, k: 'livro' });
+      const f3 = frasesDoTrecho(r.d, R.pesos, 3).join(' '); if (f3 && trechos.length < 10) trechos.push({ f: f3, ref, k: 'livro' });
+    } } } catch (e) { }
+  /* citações conferidas */
+  const cits = todasCitacoes().filter(c => c[6].split(' ').some(k => temas.includes(k)));
+  cits.forEach(c => (c[0].split(/\s+/).length <= 30 ? frases : trechos).push({ f: c[0], ref: refCit(c), k: 'cit' }));
+  /* o cotidiano e os conceitos (equivalências clínicas) */
+  temas.forEach(k => (COTIDIANO[k] || []).slice(0, 2).forEach(f => frases.push({ f, ref: 'Do cotidiano · ' + (TEMAS[k]?.n || k), k: 'cot' })));
+  const conc = JUNG_CONCEITOS.filter(c => c[1].split(' ').some(k => temas.includes(k))).slice(0, 4);
+  conc.forEach(c => trechos.push({ f: `${c[0]}: ${c[2]}`, ref: 'Jung · ' + c[3], k: 'conc' }));
+  /* legenda: desenvolvimento + o fechamento escolhido */
+  conc.slice(0, 2).forEach(c => leg.push({ f: `Na psicologia de Jung, isso se aproxima do que ele chamou de ${c[0].toLowerCase().replace(/\s*\(.*\)/, '')}: ${c[2].charAt(0).toLowerCase() + c[2].slice(1)}`, ref: 'Desenvolvimento', k: 'dev' }));
+  temas.slice(0, 2).forEach(k => (COTIDIANO[k] || []).slice(2, 3).forEach(f => leg.push({ f, ref: 'Desenvolvimento', k: 'dev' })));
+  const fecho = p.fecho || 'pergunta';
+  if (fecho === 'pergunta') [...new Set([...temas.flatMap(k => TEMAS[k]?.perg || []), ...conc.map(c => c[4])])].slice(0, 4).forEach(f => leg.push({ f, ref: 'Fechamento · pergunta', k: 'fim' }));
+  if (fecho === 'silencio') frases.filter(o => o.f.split(/\s+/).length <= 18).slice(0, 4).forEach(o => leg.push({ f: o.f, ref: 'Fechamento · aforismo · ' + o.ref, k: 'fim' }));
+  if (fecho === 'nota') { const ob = (p.obras || []).map(i => OBRAS[i]).filter(Boolean)[0]; if (ob) leg.push({ f: `Nota de curadoria: “${ob[0]}”, de ${ob[1]} (${ob[2]}).`, ref: 'Fechamento · nota', k: 'fim' }); const rs = typeof ramosDoTexto === 'function' ? ramosDoTexto(p) : []; if (rs[0]) leg.push({ f: `Nota de curadoria: ${rs[0].r.nome.split(':')[0]}. ${rs[0].r.d}`, ref: 'Fechamento · nota', k: 'fim' }); }
+  if (typeof CTA_INT !== 'undefined') leg.push({ f: CTA_INT[I.int] || CTAS[0], ref: 'Convite', k: 'cta' });
+  const un = a => { const v = new Set(); return a.filter(o => { const n = normT(o.f).slice(0, 60); if (v.has(n) || normT(p.texto || '').includes(n.slice(0, 40))) return false; v.add(n); return true; }); };
+  return (ED_SUG = { chave, dados: { frases: un(frases).slice(0, 14), trechos: un(trechos).slice(0, 12), leg: un(leg).slice(0, 10), temas } }).dados;
+}
+
+const cartaoEd = (o, i, tipo) => `<div class="edcard"><p>${esc(o.f)}</p><span class="peq mut">${esc(o.ref)}</span><button class="mini" data-edins="${tipo}:${i}">Inserir no texto</button></div>`;
+const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b><span class="linha"><button class="mini sec" data-edrola="-1">‹</button><button class="mini sec" data-edrola="1">›</button></span></div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
+async function edPinta() {
+  const box = document.getElementById('edTrilhos'), p = P(); if (!box || !p) return;
+  const temLivros = typeof LIVROS !== 'undefined' && LIVROS?.length;
+  if (!ED_SUG.dados || ED_SUG.chave.split('|')[0] !== [intDe(p).desc, intDe(p).pens, p.texto].filter(Boolean).join('. ').trim()) box.innerHTML = `<p class="peq mut">${(intDe(p).desc || p.texto) ? 'Lendo seus livros…' : 'Escreva a ideia acima ou clique num tema: as sugestões aparecem aqui sozinhas.'}</p>`;
+  const D = await edMotor(p); if (document.getElementById('edTrilhos') !== box) return;
+  if (!D) return;
+  box.innerHTML = trilhoEd('Frases para as lâminas', D.frases, 'frases') + trilhoEd('Trechos dos livros', D.trechos, 'trechos') + trilhoEd('Para a legenda', D.leg, 'leg')
+    + (temLivros ? '' : '<p class="peq mut">Dica: com os livros na Biblioteca, os trechos trazem autor, obra e página.</p>');
+}
+const edAgenda = () => { clearTimeout(edTimer); edTimer = setTimeout(edPinta, 900); };
+
+/* ===== a tela ===== */
+function painelEditorial(p) {
+  const I = intDe(p), lams = lamsDe(p), car = p.formato !== 'unico';
+  const pil = [...new Set([...(p.temas || []), ...Object.keys(TEMAS)])].slice(0, 10);
+  const rs = typeof ramosDoTexto === 'function' && TAX ? ramosDoTexto(p, 3) : [];
+  return `<div class="edtopo">
+      <div class="linha" style="gap:6px">
+        ${car ? `<span class="peq mut">Lâminas</span><button class="mini sec" data-edlam="menos" ${lams.length < 2 ? 'disabled' : ''}>−</button><b>${lams.length}</b><button class="mini sec" data-edlam="mais">+</button>` : ''}
+        <label class="edsel">Tom<select id="edTom">${Object.entries(TONS_ED).map(([k, v]) => `<option value="${k}" ${(I.tom || 'auto') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+        <label class="edsel">Fechamento<select id="edFecho">${Object.entries(FECHOS).map(([k, v]) => `<option value="${k}" ${(p.fecho || 'pergunta') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+        <button class="mini sec" data-act="ftAbrir" title="Fotografe uma página grifada">📷 Trecho de foto</button>
+      </div>
+      <input id="edIdeia" value="${esc(I.desc || '')}" placeholder="A ideia ou a situação (ex.: o cansaço de quem cuida de todo mundo)" style="margin-top:8px">
+      <div class="linha edpil">${pil.map(k => TEMAS[k] ? `<button class="chip x" data-edpil="${esc(TEMAS[k].n)}">${esc(TEMAS[k].n)}</button>` : '').join('')}${rs.map(x => `<button class="chip x" data-edpil="${esc(x.r.nome.split(/[:(]/)[0].trim())}" title="${esc(x.r.d)}">✦ ${esc(x.r.nome.split(/[:(]/)[0].trim())}</button>`).join('')}</div>
+    </div>
+    <div id="edTrilhos" class="edtrilhos"></div>
+    <div class="edlams">${lams.map((t, i) => `<div class="edlam"><div class="edlh"><b>${car ? 'Lâmina ' + (i + 1) + (i === 0 ? ' · capa' : '') : 'Texto da imagem'}</b>${car ? `<span class="linha"><button class="mini sec" data-edlam="dup" data-i="${i}" title="Duplicar">⧉</button>${lams.length > 1 ? `<button class="mini sec" data-edlam="del" data-i="${i}" title="Excluir">✕</button>` : ''}</span>` : ''}</div><textarea rows="${car ? 2 : 5}" data-edtx="${i}" spellcheck="true" lang="pt-BR" placeholder="${i === 0 ? 'A frase da capa…' : 'Continue…'}">${esc(t)}</textarea></div>`).join('')}
+      ${car ? '<button class="mini sec" data-edlam="mais" style="margin-top:6px">+ Adicionar lâmina</button>' : ''}</div>
+    <div class="edlam" style="margin-top:10px"><div class="edlh"><b>Legenda do Instagram</b><span class="linha">${p.legendaManual ? '<button class="mini sec" data-edleg="refaz">Refazer automática</button>' : ''}</span></div><textarea id="edLeg" rows="5" spellcheck="true" lang="pt-BR" placeholder="A legenda aparece aqui; escreva ou insira trechos.">${esc(p.legenda || '')}</textarea></div>`;
+}
+const _atelieEd = V.atelie;
+V.atelie = () => {
+  let h = _atelieEd(); const p = P(); if (!p) return h;
+  /* a antiga "Ajuda com a legenda" vira o topo do Editorial */
+  h = h.replace(/<details class="intencao"[\s\S]*?<\/details>/, '');
+  h = h.replace(/<textarea id="texto"([^>]*)>([\s\S]*?)<\/textarea>/, (m, a, t) => `<textarea id="texto"${a} hidden>${t}</textarea>${painelEditorial(p)}`);
+  return h.replace('data-act="analisar">Extrair temas e obras</button>', 'data-act="analisar">Escolher obra →</button>');
+};
+const _renderEd = render;
+render = async function () { const r = await _renderEd.apply(this, arguments); if (view === 'atelie' && document.getElementById('edTrilhos')) edPinta(); return r; };
+
+/* montar não apaga a legenda que ele escreveu; o fechamento escolhido entra na legenda automática */
+const _montarEd = montar;
+montar = function (p, ...r) { const leg = p.legendaManual ? p.legenda : null; const x = _montarEd.call(this, p, ...r); if (leg != null) p.legenda = leg; if (p.edLams && p.slides?.length && p.formato !== 'unico') p.edLams = p.slides.map(s => s.texto); return x; };
+const _legEd = gerarLegenda;
+gerarLegenda = function (post) {
+  let s = _legEd(post); const f = post.fecho || 'pergunta', perg = TEMAS[post.temas?.[0]]?.perg?.[0];
+  if (f !== 'pergunta' && perg) s = s.replace(perg + '\n\n', f === 'nota' ? (() => { const ob = (post.obras || []).map(i => OBRAS[i]).filter(Boolean)[0]; return ob ? `Nota de curadoria: “${ob[0]}”, de ${ob[1]} (${ob[2]}).\n\n` : ''; })() : '');
+  return s;
+};
+
+/* ===== eventos ===== */
+document.addEventListener('focusin', e => { if (e.target.matches?.('[data-edtx], #edLeg')) edFoco = e.target; });
+document.addEventListener('input', e => {
+  const t = e.target, p = P(); if (!p) return;
+  if (t.dataset?.edtx !== undefined) { lamsDe(p)[+t.dataset.edtx] = t.value; edSync(p); return edAgenda(); }
+  if (t.id === 'edLeg') { p.legenda = t.value; p.legendaManual = true; return save(); }
+  if (t.id === 'edIdeia') { intDe(p).desc = t.value; save(); return edAgenda(); }
+});
+document.addEventListener('change', e => {
+  const t = e.target, p = P(); if (!p) return;
+  if (t.id === 'edTom') { intDe(p).tom = t.value; S.perfil.ultTom = t.value; save(); return edPinta(); }
+  if (t.id === 'edFecho') { p.fecho = t.value; if (!p.legendaManual && p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-edlam],[data-edins],[data-edrola],[data-edpil],[data-edleg]'); if (!b) return; const p = P(); if (!p) return;
+  if (b.dataset.edrola) { const f = b.closest('.edtrilho').querySelector('.edfaixa'); return f.scrollBy({ left: +b.dataset.edrola * f.clientWidth * .85, behavior: 'smooth' }); }
+  if (b.dataset.edpil) { const I = intDe(p); I.desc = (I.desc ? I.desc.replace(/[.\s]+$/, '') + ', ' : '') + b.dataset.edpil.toLowerCase(); save(); const i = $('#edIdeia'); if (i) i.value = I.desc; return edPinta(); }
+  if (b.dataset.edleg === 'refaz') { delete p.legendaManual; if (p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
+  if (b.dataset.edins) {
+    const [tipo, i] = b.dataset.edins.split(':'), o = ED_SUG.dados?.[tipo]?.[+i]; if (!o) return;
+    let alvo = tipo === 'leg' ? $('#edLeg') : (edFoco && document.body.contains(edFoco) ? edFoco : null);
+    if (!alvo) alvo = [...$$('[data-edtx]')].find(x => !x.value.trim()) || [...$$('[data-edtx]')].pop();
+    if (!alvo) return;
+    const ini = alvo.selectionStart ?? alvo.value.length, fim = alvo.selectionEnd ?? ini, antes = alvo.value.slice(0, ini), sep = antes && !/\s$/.test(antes) ? (alvo.id === 'edLeg' ? '\n\n' : ' ') : '';
+    alvo.setRangeText(sep + o.f, ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
+    if (o.k === 'livro' || o.k === 'cit') { p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; save(); }
+    return toast('Inserido. Edite à vontade.');
+  }
+  const L = lamsDe(p), a = b.dataset.edlam, i = +b.dataset.i;
+  if (a === 'mais') L.push(''); if (a === 'menos' && L.length > 1) L.pop();
+  if (a === 'dup') L.splice(i + 1, 0, L[i]);
+  if (a === 'del' && L.length > 1) { if ((L[i] || '').trim() && !confirm(`Excluir a lâmina ${i + 1}?`)) return; L.splice(i, 1); }
+  edSync(p, true); render().then(() => { if (a === 'mais') [...$$('[data-edtx]')].pop()?.focus(); });
+});
+/* ao trocar de formato, as lâminas se juntam (post único) ou se separam (carrossel) */
+document.addEventListener('click', e => { const b = e.target.closest('[data-act="formato"]'); if (!b) return; const p = P(); if (!p) return; const v = b.dataset.v;
+  if (v === 'unico') p.edLams = [lamsDe(p).join('\n\n')]; else p.edLams = (p.texto || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean); }, true);
