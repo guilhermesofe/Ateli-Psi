@@ -40,7 +40,7 @@ amp=json.load(open(src+'/acervo-ampliado.json',encoding='utf8'))
 AMP=[]
 for ar,v in amp['artistas'].items():
     for o in v['obras']: AMP.append((ar,o))
-def toks(s): return set(w for w in re.findall(r'[a-z0-9]+',nt(s)) if len(w)>2 and w not in ('the','and','with','dos','das','com','del','della','une','les','von'))
+def toks(s): return set(w for w in re.findall(r'[a-z0-9]+',nt(s)) if (len(w)>2 or w.isdigit()) and w not in ('the','and','with','dos','das','com','del','della','une','les','von'))
 idx={}
 for i,(ar,o) in enumerate(AMP): idx.setdefault(nt(ar).split()[-1],[]).append(i)
 hit=0
@@ -54,6 +54,7 @@ for ob in obras:
         o=AMP[i][1]; ct=toks(o.get('t',''))|toks(o.get('en',''))|toks(o.get('orig',''))
         if not tt: continue
         sc=len(tt&ct)/len(tt)
+        if nt(ob['t']).strip() in (nt(o.get('t','')).strip(),nt(o.get('en','')).strip()): sc+=1
         if ob['a'] and o.get('a','')[:4]==ob['a']: sc+=.25
         if sc>best[0]: best=(sc,i)
     if best[0]>=.6: ob['i']=best[1]; hit+=1
