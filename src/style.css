@@ -565,3 +565,9 @@ img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/
 /* editor: zoom da visão */
 .edzoom{position:absolute;right:12px;bottom:12px;z-index:5;display:flex;align-items:center;gap:4px;background:rgba(20,18,16,.85);border:1px solid #3a352f;border-radius:20px;padding:4px 8px;color:#eee;font-size:12px}.edzoom button{background:none;border:0;color:#eee;font-size:16px;cursor:pointer;padding:2px 6px}.edzoom span{min-width:42px;text-align:center}
 .edpalco{overflow:hidden}
+/* seleção de objeto: botões compactos (ícone + nome; a explicação aparece ao passar o mouse e na dica do palco) */
+.edferr{grid-template-columns:repeat(3,1fr);gap:6px}
+.edferr button{padding:7px 6px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;min-height:0}
+.edferr button i{font-size:17px;line-height:1}
+.edferr button b{font-size:12px;font-weight:600}
+.edferr button span{display:none}
