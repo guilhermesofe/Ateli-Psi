@@ -83,6 +83,13 @@ render = function (...r) {
         <p class="peq"><b>Sugestão:</b> ${falta.length ? `a série “${esc(falta[0])}” não aparece há ${ult.length} posts.` : 'o feed está equilibrado entre as séries.'}</p></section>`);
     }
   }
+  if (view === 'atelie' && typeof ampEstado !== 'undefined' && ampEstado === 'carregando' && el.querySelector('canvas[data-pint]')) setTimeout(() => view === 'atelie' && render(), 800);
+  if (view === 'atelie') el.querySelectorAll('canvas[data-pint]').forEach(c => {
+    const [k] = c.dataset.pint.split('|'), o = obraDoEstilo(k); if (!o || c.dataset.fxok) return; c.dataset.fxok = 1;
+    const tmp = document.createElement('div'); tmp.innerHTML = miniObra(o.t, o); const im = tmp.firstElementChild; if (!im) return;
+    im.classList.add('fxdirimg'); im.title = `Exemplo do estilo: ${o.t}, ${o.artista}${o.a ? ' (' + o.a + ')' : ''}`; c.style.display = "none"; c.after(im); setTimeout(() => { if (!im.isConnected || !im.naturalWidth) c.style.display = ""; }, 5000);
+    const info = c.parentElement.querySelector('div'); if (info && MOVS[k]?.d && !info.querySelector('.fxdird')) info.insertAdjacentHTML('beforeend', `<p class="peq fxdird">${esc(MOVS[k].d)}</p><p class="peq mut fxdirex">ex.: ${esc(o.artista)}</p>`);
+  });
   const p = S.posts.find(x => x.id === S.atual);
   if (p?.trancado && (view === 'atelie' || view === 'montagem')) el.querySelectorAll('textarea,input,select').forEach(x => x.disabled = true);
   return out;
@@ -97,4 +104,16 @@ function fxVer(q) {
   const m = document.createElement('div'); m.className = 'fxver';
   m.innerHTML = `<div class="fxvbox"><canvas></canvas><div class="linha"><span class="chip">Publicado</span><span class="peq mut">Post importado do Instagram: só para ver.</span><button data-act="fxFechaVer" style="margin-left:auto">Fechar</button></div></div>`;
   m.addEventListener('click', e => { if (e.target === m) fxFecha(); }); document.body.appendChild(m); desenhar(m.querySelector('canvas'), q, 0, .6);
+}
+
+/* Direção artística: uma pintura real do estilo como miniatura (preferindo o 1º artista citado no estilo) */
+const OBRA_ESTILO = {};
+function obraDoEstilo(k) {
+  if (k in OBRA_ESTILO) return OBRA_ESTILO[k];
+  if (typeof AMP === 'undefined' || !AMP.length || !MOVS[k]) return null;
+  const nomes = (MOVS[k].artistas || '').split(/,\s*/).map(x => norm(x).split(' ').pop());
+  const cand = AMP.filter(o => o.f && o.q && (o.mov === k || nomes.some(n => n && norm(o.artista).endsWith(n))));
+  cand.sort((a, b) => { const ia = nomes.findIndex(n => norm(a.artista).endsWith(n)), ib = nomes.findIndex(n => norm(b.artista).endsWith(n));
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (b.desc ? 1 : 0) - (a.desc ? 1 : 0); });
+  if (cand[0] && ampEstado !== "carregando") OBRA_ESTILO[k] = cand[0]; return cand[0] || null;
 }
