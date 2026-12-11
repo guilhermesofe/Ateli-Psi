@@ -187,7 +187,7 @@ function vistaAmp() {
 const _acervoAntigo = V.acervo;
 V.acervo = () => {
   if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Acervo ampliado (${AMP.length ? AMP.length.toLocaleString('pt-BR') + ' obras' : '…'})</button>`);
-  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Acervo ampliado (${AMP.length.toLocaleString('pt-BR')} obras)</button><button data-act="abaAcervo" data-v="curado">Acervo curado (${OBRAS.length} obras com ficha)</button></div>` + vistaAmp();
+  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length.toLocaleString("pt-BR")})</button><button data-act="abaAcervo" data-v="curado">Com ficha completa (${OBRAS.length})</button></div>` + vistaAmp();
 };
 /* artistas: atalho para as obras de cada um no acervo ampliado */
 const _artistasAntigo = V.artistas;

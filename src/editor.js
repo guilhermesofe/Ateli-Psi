@@ -141,7 +141,7 @@ function desenhaSobre() {
   const fl = $('#edFlut'); if (fl) fl.hidden = !c || ED.aba === 'selecao' || ED.arr;
   if (!c || ED.aba === 'selecao' || c.trav) return;
   const { w, h } = caixa(c);
-  if (fl && !fl.hidden) { const r = $('#edCv').getBoundingClientRect(), pr = $('#edPalco').getBoundingClientRect(), topo = Math.min(...[[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sy]) => paraTela(c, sx * w / 2, sy * h / 2)[1])); fl.style.left = (r.left - pr.left + c.x * ED.z) + 'px'; fl.style.top = Math.max(8, r.top - pr.top + topo * ED.z - 58) + 'px'; }
+  if (fl && !fl.hidden) { const r = $('#edCv').getBoundingClientRect(), pr = $('#edPalco').getBoundingClientRect(), topo = Math.min(...[[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sy]) => paraTela(c, sx * w / 2, sy * h / 2)[1])); fl.style.left = (r.left - pr.left + c.x * ED.z) + 'px'; fl.style.top = Math.max(60, r.top - pr.top + topo * ED.z - 66) + 'px'; }
   g.save(); g.translate(c.x, c.y); g.rotate((c.rot || 0) * Math.PI / 180);
   g.strokeStyle = '#fff'; g.lineWidth = 2 / z; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 4 / z; g.strokeRect(-w / 2, -h / 2, w, h);
   const r = 9 / z; g.fillStyle = '#fff';
@@ -387,7 +387,7 @@ function painelEd() {
   const c = ED.doc.camadas[ED.sel], A = ED.aba; let h = '';
   const precisa = t => !c || (t && c.t !== t) ? `<p class="edvazio">${t === 'img' ? 'Toque numa imagem da arte (ou escolha em Camadas) para editar.' : t === 'txt' ? 'Toque num texto da arte, ou crie um novo.' : 'Toque num elemento da arte.'}</p>` : '';
   if (A === 'mover') {
-    h = `<h3>Montar a arte</h3><p class="edsub">Toque em qualquer elemento para escolhê-lo. Arraste para mover; puxe os cantos para aumentar ou diminuir; use a bolinha de cima para girar. As linhas rosa mostram o centro.</p>
+    h = `<h3>Montar a arte</h3><p class="edsub">As linhas rosa mostram o centro.</p>
       <div class="edpassos"><b>Colagem em 3 passos</b><ol><li><button data-ed="aba" data-k="obra">▣ Escolha uma obra</button></li><li>Toque no objeto dentro dela</li><li>Clique em <b>Usar só este objeto</b> e posicione</li></ol></div>
       ${c ? `<p class="edsub">Selecionado: <b>${esc(c.t === 'txt' ? (c.texto || '').slice(0, 30) : c.nome || 'Imagem')}</b></p><div class="edlinha"><button data-ed="aba" data-k="${c.t === 'txt' ? 'texto' : 'ajustar'}">${c.t === 'txt' ? 'Editar texto' : 'Ajustar cores'}</button>${c.t === 'img' ? '<button data-ed="aba" data-k="selecao">Recortar parte</button>' : ''}<button data-ed="centralizar">Centralizar</button></div>` : ''}`;
   } else if (A === 'ajustar') {
