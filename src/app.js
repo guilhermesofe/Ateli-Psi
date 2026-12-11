@@ -908,7 +908,13 @@ document.addEventListener('change', async e => {
   if (t.id === 'arqRec' && t.files[0]) { const rs = garanteRecortes(p, mSlot); const k = 'c' + uid(); await setImg(`img:${p.id}:${mSlot}:${k}`, t.files[0]); rs.push({ k, forma: 'retangulo', x: .5, y: .5, w: .4, rot: 0 }); rAt = rs.length - 1; arranjo(p, mSlot); save(); return render(); }
   if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, t.files[0]); render(); return toast('Imagem aplicada'); }
   if (t.id === 'arqPub' && t.files.length) {
-    let base = Date.now() - 1e9; const fs = [...t.files];
+    let base = Date.now() - 1e9; const fs = [...t.files].sort((a, b) => a.name.localeCompare(b.name, 'pt', { numeric: true }));
+    if (fs.length > 1 && confirm(`Estas ${fs.length} imagens são UM carrossel (um post só, na ordem dos nomes dos arquivos)?\n\nOK = um carrossel · Cancelar = posts separados`)) {
+      const n = novoPost(); n.status = 'publicado'; n.criado = base; n.texto = ''; n.formato = 'carrossel'; n.carModo = 'sequencia';
+      n.slides = fs.map(() => ({ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }));
+      for (let i = 0; i < fs.length; i++) await setImg(`img:${n.id}:${i}`, fs[i]);
+      S.posts.push(n); save(); render(); t.value = ''; return toast(`Carrossel com ${fs.length} imagens importado`);
+    }
     for (const f of fs) { const n = novoPost(); n.status = 'publicado'; n.criado = base++; n.texto = ''; n.slides = [{ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }]; await setImg(`img:${n.id}:0`, f); S.posts.push(n); }
     save(); render(); return toast(`${fs.length} posts importados`);
   }
