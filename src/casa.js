@@ -704,3 +704,7 @@ async function garanteObra(p) {
 }
 const _renderObra = render;
 render = function (...a) { const r = _renderObra.apply(this, a); document.body.classList.toggle('tem-chave', !!S.perfil.geminiKey); if (['atelie', 'montagem'].includes(view)) garanteObra(P()); return r; };
+
+/* panorama contínuo: a imagem atravessa todas as lâminas; nenhum modelo automático pode trocá-la por cor sólida */
+const _casaModeloPan = casaModelo;
+casaModelo = (p, slot) => typeof slot === 'number' && p.formato !== 'unico' && unica(p) && !seq(p) && (p.carModo || 'panorama') === 'panorama' && p.base !== 'col' && p.slides[slot]?.casa == null ? null : _casaModeloPan(p, slot);
