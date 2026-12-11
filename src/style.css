@@ -414,3 +414,18 @@ main{padding:16px clamp(14px,2vw,28px) 40px}
 .fxcam button[data-act=fxCam] span{font-size:12.5px;opacity:.7;white-space:normal}
 .fxcam button.on{border-color:var(--ouro,#d9a441);box-shadow:0 0 0 1px var(--ouro,#d9a441) inset}
 .fxcam .fxab{align-self:center}
+
+.cel .fxset{position:absolute;top:50%;transform:translateY(-50%);width:26px;height:26px;min-height:0;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#222;font-size:17px;line-height:1;opacity:0;transition:opacity .15s;z-index:2}
+.cel .fxset.e{left:6px}.cel .fxset.d{right:6px}.cel:hover .fxset{opacity:1}
+.cel .fxdots{position:absolute;left:0;right:0;bottom:24px;display:flex;justify-content:center;gap:4px;pointer-events:none}
+.cel .fxdots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.5)}.cel .fxdots i.on{background:#fff}
+.fxver{position:fixed;inset:0;background:rgba(0,0,0,.7);display:grid;place-items:center;z-index:50}
+.fxvbox{background:var(--pan,#1e1d22);padding:14px;border-radius:12px;max-width:90vw}.fxvbox canvas{display:block;max-height:75vh;max-width:80vw;margin-bottom:10px}
+.pvobra{position:fixed;z-index:60;width:240px;padding:10px;border-radius:10px;background:#1b1a1f;border:1px solid #3a3842;box-shadow:0 10px 30px rgba(0,0,0,.45);pointer-events:none;display:flex;flex-direction:column;gap:3px}
+.pvobra img{width:100%;max-height:200px;object-fit:contain;border-radius:6px;margin-bottom:4px;background:#111}
+.pvobra b{font-family:"Cormorant Garamond",Georgia,serif;font-size:17px}.pvobra span{font-size:12px;opacity:.75}
+.pvobra .pvs{display:flex;flex-wrap:wrap;gap:4px;opacity:1;margin-top:3px}.pvobra .pvs i{font-style:normal;font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--ouro,#d9a441);color:var(--ouro,#d9a441)}
+.nums2{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.nums2 div{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border-left:3px solid var(--ouro)}
+.nums2 div:nth-child(2){border-left-color:#7fa38a}.nums2 div:nth-child(3){border-left-color:#8a8794}
+.nums2 b{font-size:40px}

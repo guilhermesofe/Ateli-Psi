@@ -43,6 +43,10 @@ document.addEventListener('click', e => {
   if (a === 'fxCam') { para(); p.caminho = b.dataset.v; save(); return render(); }
   if (a === 'fxGemini') { para(); return abrir('gemini', 'https://gemini.google.com/app', 'Gemini'); }
   if (a === 'fxTrocar') { para(); p.passo = 'arte'; p.caminho = 'acervo'; save(); return ir('atelie'); }
+  if (a === 'fxCar') { para(); const cel = b.closest('.cel'), q = S.posts.find(x => x.id === cel.dataset.id), n = q.slides.length, i = ((+cel.dataset.i || 0) + +b.dataset.d + n) % n;
+    cel.dataset.i = i; cel.querySelectorAll('.fxdots i').forEach((d, j) => d.classList.toggle('on', j === i)); desenhar(cel.querySelector('canvas'), q, i, .5); return; }
+  if (a === 'abrePost' && view === 'feed') { const q = S.posts.find(x => x.id === b.dataset.id); if (q && q.status === 'publicado' && !q.texto) { para(); return fxVer(q); } }
+  if (a === 'fxFechaVer') { para(); return fxFecha(); }
   if (a === 'fxInsta') { para(); return abrir('instagram', 'https://www.instagram.com/', 'Instagram'); }
   if (a === 'fxExcluir') {
     para(); if (!confirm('Excluir este post? Isso não pode ser desfeito.')) return;
@@ -62,6 +66,12 @@ render = function (...r) {
     el.querySelectorAll('canvas[data-capa]').forEach(c => {
       const q = S.posts.find(x => x.id === c.dataset.capa); if (q?.status === 'publicado' && !c.parentElement.querySelector('.fxpub')) c.insertAdjacentHTML('afterend', '<span class="fxpub">Publicado</span>');
     });
+    el.querySelectorAll('.cel[data-id]').forEach(cel => {
+      const q = S.posts.find(x => x.id === cel.dataset.id); if (!q || cel.querySelector('.fxset')) return;
+      if (q.slides.length > 1) { const cr = cel.querySelector('.car'); if (cr) cr.hidden = true; cel.dataset.i = 0;
+        cel.insertAdjacentHTML('beforeend', `<button class="fxset e" data-act="fxCar" data-d="-1" title="Anterior">‹</button><button class="fxset d" data-act="fxCar" data-d="1" title="Próxima">›</button><span class="fxdots">${q.slides.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</span>`); }
+      else cel.insertAdjacentHTML('beforeend', '<span class="fxset" hidden></span>');
+    });
     if (!el.querySelector('.fxbus')) {
       const ult = [...S.posts].filter(x => x.texto).sort((a, b) => (b.data || '').localeCompare(a.data || '') || b.criado - a.criado).slice(0, 9);
       const conta = f => Object.entries(ult.reduce((m, x) => { const k = f(x); if (k) m[k] = (m[k] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]).slice(0, 3);
@@ -79,3 +89,12 @@ render = function (...r) {
 };
 /* atalhos globais saem da barra lateral: Gemini fica no passo Arte, Instagram no Publicar */
 document.querySelector('.janelas')?.remove();
+
+/* post importado: só visualização */
+const fxFecha = () => { const v = document.querySelector('.fxver'); if (v) v.parentNode.removeChild(v); };
+function fxVer(q) {
+  fxFecha();
+  const m = document.createElement('div'); m.className = 'fxver';
+  m.innerHTML = `<div class="fxvbox"><canvas></canvas><div class="linha"><span class="chip">Publicado</span><span class="peq mut">Post importado do Instagram: só para ver.</span><button data-act="fxFechaVer" style="margin-left:auto">Fechar</button></div></div>`;
+  m.addEventListener('click', e => { if (e.target === m) fxFecha(); }); document.body.appendChild(m); desenhar(m.querySelector('canvas'), q, 0, .6);
+}
