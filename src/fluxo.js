@@ -52,7 +52,7 @@ document.addEventListener('click', e => {
   if (a === 'fxTrocar') { para(); p.passo = 'arte'; p.caminho = 'acervo'; save(); return ir('atelie'); }
   if (a === 'fxCar') { para(); const cel = b.closest('.cel'), q = S.posts.find(x => x.id === cel.dataset.id), n = q.slides.length, i = ((+cel.dataset.i || 0) + +b.dataset.d + n) % n;
     cel.dataset.i = i; cel.querySelectorAll('.fxdots i').forEach((d, j) => d.classList.toggle('on', j === i)); desenhar(cel.querySelector('canvas'), q, i, .5); return; }
-  if (a === 'abrePost' && view === 'feed') { const q = S.posts.find(x => x.id === b.dataset.id); if (q && q.status === 'publicado' && !q.texto) { para(); return fxVer(q); } }
+  if (a === 'abrePost' && view === 'feed' && typeof igAbre === 'function') { para(); return igAbre(b.dataset.id); }
   if (a === 'fxFechaVer') { para(); return fxFecha(); }
   if (a === 'fxInsta' && (P()?.legenda || '').length > 2200 && !confirm(`A legenda tem ${P().legenda.length} caracteres; o Instagram aceita 2.200 e corta o resto. Continuar mesmo assim?`)) return;
   if (a === 'fxInsta') { para(); /* prepara tudo: salva as imagens, copia a legenda, abre a pasta e o Instagram */

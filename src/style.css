@@ -539,3 +539,25 @@ img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/
 
 /* panorama: arrastar na prévia */
 .tira canvas[data-tira] { cursor: grab; touch-action: none; }
+
+/* Feed como no Instagram: tela "Publicações" */
+.igov{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9000;display:flex;justify-content:center;align-items:center}
+.igfeed{width:430px;max-width:96vw;height:92vh;background:#0c1014;color:#f5f5f5;border:8px solid #1c1c1e;border-radius:34px;display:flex;flex-direction:column;overflow:hidden;font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
+.igbar2{display:grid;grid-template-columns:40px 1fr 40px;align-items:center;padding:12px 10px;border-bottom:1px solid #262626}.igbar2 b{text-align:center;font-size:16px}.igbar2 button{background:none;border:0;color:#f5f5f5;font-size:30px;line-height:1;cursor:pointer;padding:0}
+.igrola{overflow-y:auto;flex:1}
+.igp{border-bottom:1px solid #1f1f1f;padding-bottom:10px}
+.igp header{display:flex;align-items:center;gap:10px;padding:10px 12px}.igp header b{font-size:14px;flex:1}.igdots{font-size:18px}
+.igav{width:32px;height:32px;border-radius:50%;overflow:hidden;background:#333;display:grid;place-items:center;box-shadow:0 0 0 2px #0c1014,0 0 0 3.5px #c13584}.igav img{width:100%;height:100%;object-fit:cover}
+.igcar{position:relative}
+.igtrilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.igtrilho::-webkit-scrollbar{display:none}
+.igtrilho canvas{flex:0 0 100%;width:100%;aspect-ratio:4/5;scroll-snap-align:start;display:block}
+.igcont{position:absolute;top:12px;right:12px;background:rgba(18,18,18,.75);color:#fff;font-size:12px;padding:3px 9px;border-radius:12px}
+.igseta{position:absolute;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#222;font-size:20px;line-height:26px;cursor:pointer;padding:0}.igseta.e{left:10px}.igseta.d{right:10px}.igseta.some{display:none}
+.igacoes{display:grid;grid-template-columns:auto auto auto 1fr auto;gap:14px;align-items:center;padding:10px 12px 4px;font-size:22px}
+.igpts{display:flex;justify-content:center;gap:4px;margin-left:-60px}.igpts i{width:6px;height:6px;border-radius:50%;background:#555}.igpts i.on{background:#0095f6}
+.igtexto{padding:4px 12px;font-size:14px;line-height:1.4}
+.igleg{white-space:pre-line;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.igleg.toda{display:block}
+.igmaisleg{background:none;border:0;color:#a8a8a8;padding:0;cursor:pointer;font-size:14px}
+.ight{color:#e0f1ff}
+.igquando{color:#a8a8a8;font-size:12px;margin-top:6px}.igquando a{color:#0095f6}
+.igacoes span{display:flex;color:#f5f5f5}.igacoes .igpts{display:flex}
