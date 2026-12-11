@@ -170,9 +170,17 @@ function gerarSlides(post) {
   /* cada parágrafo que ele escreveu vira uma lâmina, na ordem dele; nada é inventado */
   const t = post.texto.trim(), k0 = post.temas[0];
   const simbs = [...new Set(post.temas.flatMap(k => TEMAS[k].simb))].filter(s => SIMB[s]);
-  let partes = t.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
-  if (post.formato === 'unico') partes = [partes.length === 1 && partes[0].length > 170 ? trechos(partes[0])[0] : partes[0]];
-  else if (partes.length === 1 && partes[0].length > 220) partes = trechos(partes[0]);
+  /* Enter e linha em branco = parágrafo na MESMA lâmina; nova lâmina só com uma linha "---" */
+  let partes = t.split(/\n\s*-{3,}\s*(?:\n|$)/).map(x => x.trim()).filter(Boolean);
+  if (post.formato === 'unico') partes = [partes[0].length > 170 && !/\n/.test(partes[0]) ? trechos(partes[0])[0] : partes[0]];
+  else if (partes.length === 1 && partes[0].length > 260) { /* sem "---": agrupa parágrafos inteiros em lâminas de até ~260 caracteres */
+    const out = []; let cur = '';
+    for (const par of partes[0].split(/\n\s*\n/).map(x => x.trim()).filter(Boolean)) {
+      if (par.length > 260) { if (cur) out.push(cur), cur = ''; out.push(...trechos(par)); continue; }
+      if (cur && (cur + '\n\n' + par).length > 260) { out.push(cur); cur = par; } else cur = cur ? cur + '\n\n' + par : par;
+    }
+    if (cur) out.push(cur); partes = out;
+  }
   return partes.slice(0, 10).map((x, i) => ({ tipo: 'Lâmina ' + (i + 1), texto: x, cena: '', simb: i === 0 ? simbs[0] || '' : '', layout: LAY(i === 0 ? 'base' : i % 2 ? 'topo' : 'base', i === 0 && x.length <= 170 ? 62 : 54) }));
 }
 function gerarTags(post) {
@@ -186,7 +194,7 @@ function gerarLegenda(post) {
   const partes = [];
   const dia = post.slides.find(x => x.tipo === 'No dia a dia');
   if (imp && !post.texto.trim().startsWith(imp)) partes.push(imp);
-  partes.push(post.texto.trim());
+  partes.push(post.texto.trim().replace(/\n\s*-{3,}\s*(\n|$)/g, '\n\n'));
   if (dia) partes.push(dia.texto);
   partes.push(TEMAS[post.temas[0]].perg[0]);
   partes.push(S.perfil.cta || CTAS[0]);

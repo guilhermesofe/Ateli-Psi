@@ -10,9 +10,10 @@ const FECHOS = { pergunta: 'Pergunta aberta', silencio: 'Silêncio / aforismo', 
 const TONS_ED = { auto: 'Automático', reflexivo: 'Contemplativo', acolhedor: 'Acolhedor', clinico: 'Clínico', provocativo: 'Filosófico / afiado', poetico: 'Poético', didatico: 'Didático' };
 let ED_SUG = { chave: '', dados: null, carregando: false }, edFoco = null, edTimer = 0;
 
-const lamsDe = p => { if (!Array.isArray(p.edLams)) p.edLams = (p.texto || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean); if (!p.edLams.length) p.edLams = ['']; if (p.formato === 'unico') p.edLams = [p.edLams.join('\n\n')]; return p.edLams; };
+const SEP_LAM = '\n---\n', lamsDoTexto = t => (/\n\s*-{3,}\s*(\n|$)/.test(t || '') ? (t || '').split(/\n\s*-{3,}\s*(?:\n|$)/) : (t || '').split(/\n\s*\n/)).map(x => x.trim()).filter(Boolean);
+const lamsDe = p => { if (!Array.isArray(p.edLams)) p.edLams = lamsDoTexto(p.texto); if (!p.edLams.length) p.edLams = ['']; if (p.formato === 'unico') p.edLams = [p.edLams.join('\n\n')]; return p.edLams; };
 function edSync(p, refazSlides) {
-  p.texto = lamsDe(p).map(x => x.trim()).filter(Boolean).join('\n\n');
+  p.texto = lamsDe(p).map(x => x.trim()).filter(Boolean).join(p.formato === 'unico' ? '\n\n' : SEP_LAM);
   const t = document.getElementById('texto'); if (t) t.value = p.texto;
   if (p.slides?.length && p.formato !== 'unico') {
     if (refazSlides) {
@@ -149,4 +150,4 @@ document.addEventListener('click', e => {
 });
 /* ao trocar de formato, as lâminas se juntam (post único) ou se separam (carrossel) */
 document.addEventListener('click', e => { const b = e.target.closest('[data-act="formato"]'); if (!b) return; const p = P(); if (!p) return; const v = b.dataset.v;
-  if (v === 'unico') p.edLams = [lamsDe(p).join('\n\n')]; else p.edLams = (p.texto || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean); }, true);
+  if (v === 'unico') p.edLams = [lamsDe(p).join('\n\n')]; else p.edLams = lamsDoTexto(p.texto); }, true);
