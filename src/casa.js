@@ -2,8 +2,8 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
-const CASA_CURTO = { auto: 'Auto ✦', solido: 'Recorte', faixa: 'Faixa', cartao: 'Cartão', cor: 'Só cor', citacao: 'Citação', recortes: 'Poema', titulo: 'Título', moldura: 'Moldura', mosaico: 'Mosaico', manchete: 'Chamada', lista: 'Lista', galeria: 'Galeria', ornada: 'Ornada', plaqueta: 'Plaqueta', cena: 'Cena', datilo: 'Máquina', fita: 'Fita', '': 'Livre' };
-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['datilo', 'Datilografado (fundo escuro, máquina de escrever)'], ['fita', 'Fita (tira vertical da obra sobre cor)'], ['', 'Livre (antigo)']];
+const CASA_CURTO = { auto: 'Auto ✦', solido: 'Recorte', faixa: 'Faixa', cartao: 'Cartão', cor: 'Só cor', citacao: 'Citação', recortes: 'Poema', titulo: 'Título', moldura: 'Moldura', mosaico: 'Mosaico', manchete: 'Chamada', lista: 'Lista', galeria: 'Galeria', ornada: 'Ornada', plaqueta: 'Plaqueta', cena: 'Cena', datilo: 'Máquina', fita: 'Fita', arco: 'Arco', circulo: 'Círculo', diptico: 'Díptico', polaroide: 'Polaroide', margem: 'Obra + rodapé', '': 'Livre' };
+const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Citação (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['datilo', 'Datilografado (fundo escuro, máquina de escrever)'], ['fita', 'Fita (tira vertical da obra sobre cor)'], ['arco', 'Arco (obra numa janela em arco sobre cor)'], ['circulo', 'Círculo (obra num medalhão sobre cor)'], ['diptico', 'Díptico (dois recortes da obra lado a lado)'], ['polaroide', 'Polaroide (foto com moldura branca inclinada)'], ['margem', 'Obra em cima + rodapé de cor com o texto'], ['', 'Livre (antigo)']];
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
@@ -158,6 +158,37 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
       y += tam * .9; });
     return;
   }
+  if (['arco', 'circulo', 'diptico', 'polaroide', 'margem'].includes(modelo) && img) {
+    const bg = si.corCasa || post.corCasa || corDaObra(img, .5) || '#efe6dc', ink = bg[0] === '#' ? escuraOuClara(bg) : '#1b1b1b';
+    const serif = `"Cormorant Garamond", "EB Garamond", Georgia, serif`;
+    const textoPe = (y0, alt, cor = ink) => { if (!txt && !si.rotulo) return; let tam = fs * 1.05; ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = cor;
+      if (si.rotulo) { ctx.font = `500 ${fs * .34}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.rotulo.toUpperCase(), W / 2, y0); y0 += fs * .7; alt -= fs * .7; }
+      if (!txt) return; ctx.font = `italic 500 ${tam}px ${serif}`; let ls = quebrar(ctx, txt, W * .8);
+      while (ls.length * tam * 1.15 > alt && tam > fs * .45) { tam *= .9; ctx.font = `italic 500 ${tam}px ${serif}`; ls = quebrar(ctx, txt, W * .8); }
+      const y1 = y0 + (alt - ls.length * tam * 1.15) / 2; ls.forEach((l, i) => ctx.fillText(l, W / 2, y1 + i * tam * 1.15));
+      if (si.autor) { ctx.font = `500 ${fs * .3}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.autor.toUpperCase(), W / 2, y1 + ls.length * tam * 1.15 + fs * .3); } };
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    if (modelo === 'arco') { const aw = W * .62, ah = H * .6, ax = (W - aw) / 2, ay = H * .07;
+      ctx.save(); ctx.beginPath(); ctx.moveTo(ax, ay + ah); ctx.lineTo(ax, ay + aw / 2); ctx.arc(W / 2, ay + aw / 2, aw / 2, Math.PI, 0); ctx.lineTo(ax + aw, ay + ah); ctx.closePath(); ctx.clip(); capa(ctx, img, ax, ay, aw, ah); ctx.restore();
+      textoPe(ay + ah + H * .03, H - ay - ah - H * .07); }
+    if (modelo === 'circulo') { const r = W * .3, cy = H * .36;
+      ctx.save(); ctx.beginPath(); ctx.arc(W / 2, cy, r, 0, Math.PI * 2); ctx.clip(); capa(ctx, img, W / 2 - r, cy - r, r * 2, r * 2); ctx.restore();
+      ctx.strokeStyle = ink; ctx.globalAlpha = .35; ctx.lineWidth = Math.max(1, W * .002); ctx.beginPath(); ctx.arc(W / 2, cy, r * 1.06, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1;
+      textoPe(cy + r * 1.2, H - cy - r * 1.2 - H * .05); }
+    if (modelo === 'diptico') { const g = W * .03, pw = (W - g * 3) / 2, ph = H * .66, py = H * .06;
+      const k = Math.max(pw * 2 / img.width, ph / img.height), dw = img.width * k, ox = (pw * 2 + g - dw) / 2;
+      [0, 1].forEach(i => { const x = g + i * (pw + g); ctx.save(); ctx.beginPath(); ctx.rect(x, py, pw, ph); ctx.clip(); ctx.drawImage(img, g + ox, py + (ph - img.height * k) / 2, dw, img.height * k); ctx.restore(); });
+      textoPe(py + ph + H * .03, H - py - ph - H * .06); }
+    if (modelo === 'polaroide') { const pw = W * .7, ph = pw * 1.18, b = pw * .05;
+      ctx.save(); ctx.translate(W / 2, H * .44); ctx.rotate(-.035); ctx.shadowColor = 'rgba(0,0,0,.25)'; ctx.shadowBlur = W * .03; ctx.shadowOffsetY = W * .01;
+      ctx.fillStyle = '#fbf8f2'; ctx.fillRect(-pw / 2, -ph / 2, pw, ph); ctx.shadowColor = 'transparent'; capa(ctx, img, -pw / 2 + b, -ph / 2 + b, pw - b * 2, pw - b * 2);
+      if (txt) { let tam = fs * .7; ctx.fillStyle = '#2e2a27'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `italic 500 ${tam}px ${serif}`; let ls = quebrar(ctx, txt, pw * .86);
+        while (ls.length * tam * 1.1 > ph - pw - b && tam > fs * .3) { tam *= .9; ctx.font = `italic 500 ${tam}px ${serif}`; ls = quebrar(ctx, txt, pw * .86); }
+        const yc = (pw - b) / 2; ls.forEach((l, i) => ctx.fillText(l, 0, yc + (i - (ls.length - 1) / 2) * tam * 1.1)); }
+      ctx.restore(); if (si.autor || si.rotulo) { ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.font = `500 ${fs * .32}px "${CASA_FONTE}", sans-serif`; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, H * .93); } }
+    if (modelo === 'margem') { const oh = H * .64; capa(ctx, img, 0, 0, W, oh); textoPe(oh + H * .03, H - oh - H * .06); }
+    return;
+  }
   if (modelo === 'fita' && img) {
     /* tira vertical estreita da obra (pode ser em preto e branco) sobre cor lisa; legendas pequenas nas laterais */
     const bg = si.corCasa || post.corCasa || corDaObra(img, .5) || '#f2c94c'; ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
@@ -303,10 +334,29 @@ render = function (...a) {
   const r = _renderCasa.apply(this, a);
   if (view === 'montagem' && P() && !CORES_OBRA[P().id]) coresDaObra(P()).then(v => v.length && view === 'montagem' && render());
   if (view === 'montagem') { const ab = document.querySelector('.mont .abas'); if (ab && !document.querySelector('.casa-pan') && P()?.slides.length) ab.insertAdjacentHTML('afterend', painelCasa(P()));
+    casaMiniaturas(P());
     /* controles de posição/alinhamento/cor só valem no modelo livre */
     const livre = !casaModelo(P(), mSlot); document.querySelectorAll('.mont [data-act=lay]').forEach(b => { const seg = b.closest('.seg'); if (seg) { seg.style.display = livre ? '' : 'none'; const lb = seg.previousElementSibling; if (lb?.tagName === 'LABEL') lb.style.display = livre ? '' : 'none'; } }); }
   return r;
 };
+/* cada botão de modelo mostra o próprio efeito, desenhado com a obra e o texto deste post */
+const CASA_MINI = {};
+let casaMiniFila = Promise.resolve();
+function casaMiniaturas(p) {
+  const si = slotInfo(p, mSlot) || {}, base = JSON.stringify([p.id, mSlot, si.texto, si.rotulo, si.autor, si.corCasa || p.corCasa, si.pb, si.fpos || p.fpos, p.slides.length]);
+  document.querySelectorAll('.casa-pan [data-casa="modelo"]').forEach(b => {
+    const v = b.dataset.v; if (b.querySelector('img.cmini')) return;
+    const n = b.textContent; b.innerHTML = `<img class="cmini" alt=""><span>${esc(n)}</span>`; const im = b.querySelector('img'), k = base + v;
+    if (CASA_MINI[k]) { im.src = CASA_MINI[k]; return; }
+    casaMiniFila = casaMiniFila.then(async () => {
+      try { const q = JSON.parse(JSON.stringify(p)), s2 = slotInfo(q, mSlot);
+        if (v === 'solido') { q.base = 'col'; q.recorte = q.recorte && q.recorte !== 'livre' ? q.recorte : 'retangulo'; q.corFundo = (CORES_OBRA[p.id] || [])[0] || q.corFundo || '#efe6dc'; }
+        else { if (q.base === 'col') q.base = q.baseAntes || 'ren'; if (v === 'auto') { delete s2.casa; delete q.casa; } else s2.casa = v; }
+        const cv = document.createElement('canvas'); await desenhar(cv, q, mSlot, .14); CASA_MINI[k] = cv.toDataURL('image/jpeg', .8);
+        if (im.isConnected) im.src = CASA_MINI[k]; } catch (e) {}
+    });
+  });
+}
 const casaRefaz = () => { save(); render(); };
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-casa]'); if (!b) return; const p = P(), si = slotInfo(p, mSlot); const v = b.dataset.v;
