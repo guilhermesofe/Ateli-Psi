@@ -471,7 +471,7 @@ html.claro .av div{border-color:var(--pan)}
 .dir.fxprog canvas{width:88px!important;height:110px!important;border-radius:8px}
 .dir.fxprog b{font-size:18px}.dir.fxprog p{margin-top:4px;line-height:1.4}
 /* miniaturas preenchem o quadro (sem tarjas pretas) */
-#view .obra .mini-obra,.mini-obra{object-fit:cover;object-position:center 30%;background:transparent}
+#view .obra .mini-obra,.mini-obra{object-fit:contain;height:auto;max-height:210px;aspect-ratio:auto;background:transparent!important}
 /* telas usam a largura toda */
 .umacol{max-width:none}
 /* modelos em fileiras deslizantes (estilo Netflix) */
