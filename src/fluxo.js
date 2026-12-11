@@ -48,7 +48,7 @@ document.addEventListener('click', e => {
   }
   if (a === 'fxTrancar') { para(); p.trancado = true; save(); return render(); }
   if (a === 'fxDestrancar') { para(); p.trancado = false; save(); return render(); }
-  if (a === 'fxCam') { para(); p.caminho = b.dataset.v; save(); return render(); }
+  if (a === 'fxCam') { para(); p.caminho = b.dataset.v; if (!p.legendaManual && p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'fxGemini') { para(); return abrir('gemini', 'https://gemini.google.com/app', 'Gemini'); }
   if (a === 'fxTrocar') { para(); p.passo = 'arte'; p.caminho = 'acervo'; save(); return ir('atelie'); }
   if (a === 'fxCar') { para(); const cel = b.closest('.cel'), q = S.posts.find(x => x.id === cel.dataset.id), n = q.slides.length, i = ((+cel.dataset.i || 0) + +b.dataset.d + n) % n;

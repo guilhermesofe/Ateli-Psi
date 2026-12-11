@@ -79,7 +79,7 @@ window.TEMAS = {
   mae: { n: 'Mãe e Pai arquetípicos', kw: ['mae', 'matern', 'pai', 'patern', 'famili', 'origem', 'heranc', 'geraco', 'devor'],
     mov: { ren: 2, rom: 2, imp: 1 },
     cenas: ['a titanic father figure devouring his child in darkness', 'a mother holding a child under a vast tree with deep roots', 'a family portrait where one figure fades into shadow'],
-    perg: ['O que você herdou e o que escolhe carregar?'], simb: ['arvore', 'raiz', 'saturno', 'ninho'], tags: ['#famılia', '#relacoesfamiliares'] },
+    perg: ['O que você herdou e o que escolhe carregar?'], simb: ['arvore', 'raiz', 'saturno', 'ninho'], tags: ['#familia', '#relacoesfamiliares'] },
   crianca: { n: 'Criança interior', kw: ['crianc', 'infanc', 'menino', 'menina', 'brincar', 'inocenc', 'puer'],
     mov: { imp: 3, ren: 2 },
     cenas: ['a child playing alone in a sunlit garden with an old toy boat', 'a divine child sleeping on a golden shell', 'an adult kneeling to hold the hand of their younger self'],

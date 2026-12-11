@@ -199,7 +199,7 @@ function gerarLegenda(post) {
   partes.push(TEMAS[post.temas[0]].perg[0]);
   partes.push(S.perfil.cta || CTAS[0]);
   const cred = [...ob.map(o => `"${o[0]}", de ${o[1]} (${o[2]})`), ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${e.ano ? ' (' + e.ano + ')' : ''}`)];
-  if (cred.length) partes.push('Arte: imagem criada com IA, inspirada em ' + cred.join('; ') + '.');
+  if (cred.length) partes.push(post.caminho === 'gemini' ? 'Arte: imagem criada com IA, inspirada em ' + cred.join('; ') + '.' : 'Arte: ' + cred.join('; ') + '.');
   partes.push('— ' + assinatura());
   partes.push(post.hashtags);
   return partes.join('\n\n');
