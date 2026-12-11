@@ -13,9 +13,14 @@ V.atelie = () => {
     .replace(/<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">↻ Refazer<\/button>/, '<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">Refazer</button>');
   if (at === 'arte') {
     const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo ampliado|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
-    h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => (cam === 'acervo' && ehGem(x)) || (cam === 'gemini' && ehObra(x)) ? '' : x);
-    const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Usar obra do acervo</b><span>pintura real em domínio público: panorama contínuo, capa e detalhes</span></button>
-      <button data-act="fxCam" data-v="gemini" class="${cam === 'gemini' ? 'on' : ''}"><b>Criar imagem no Gemini</b><span>direção artística, visual da série, capa e sequência</span></button>
+    const soDirs = (x, prog) => x.replace(/<button class="dir[^"]*"[^>]*>[\s\S]*?<\/button>/g, bt => { const k = (bt.match(/data-pint="([^|"]*)/) || [])[1]; return (k === 'col' || k === 'man') === prog ? bt : ''; });
+    h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => {
+      if (cam === 'gemini' && ehObra(x)) return '';
+      if (ehGem(x)) return cam === 'gemini' ? soDirs(x, false).replace('<h2>Direção artística</h2>', '<h2>Estilo da imagem no Gemini</h2>')
+        : soDirs(x, true).replace('<h2>Direção artística</h2>', '<h2>Ou crie a arte no próprio programa</h2>');
+      return x; });
+    const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Produzir no programa</b><span>pintura real do acervo (panorama, capa e detalhes), colagem ou mandala. Nada de prompt.</span></button>
+      <button data-act="fxCam" data-v="gemini" class="${cam === 'gemini' ? 'on' : ''}"><b>Produzir no Gemini</b><span>o programa escreve o roteiro (prompts) de cada imagem; você gera no Gemini e traz de volta</span></button>
       ${cam === 'gemini' ? '<button class="fxab" data-act="fxGemini">Abrir no Gemini ↗</button>' : ''}</div>`;
     h = h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + sel);
   }
@@ -90,7 +95,21 @@ render = function (...r) {
     im.classList.add('fxdirimg'); im.title = `Exemplo do estilo: ${o.t}, ${o.artista}${o.a ? ' (' + o.a + ')' : ''}`; c.style.display = "none"; c.after(im); setTimeout(() => { if (!im.isConnected || !im.naturalWidth) c.style.display = ""; }, 5000);
     const info = c.parentElement.querySelector('div'); if (info && MOVS[k]?.d && !info.querySelector('.fxdird')) info.insertAdjacentHTML('beforeend', `<p class="peq fxdird">${esc(MOVS[k].d)}</p><p class="peq mut fxdirex">ex.: ${esc(o.artista)}</p>`);
   });
-  const p = S.posts.find(x => x.id === S.atual);
+  const pc = S.posts.find(x => x.id === S.atual);
+  if (pc && (view === 'atelie' || view === 'montagem')) {
+    const prog = (pc.caminho || 'acervo') !== 'gemini';
+    el.querySelectorAll('[data-act=copSerie],[data-act=envSerie],[data-act=gemini],[data-act=copStory],[data-act=copReels],[data-act=copAtual],[data-act=envAtual],[data-act=trazerImg],[data-act=gerarImg],[data-act=copSl],[data-act=envSl]').forEach(x => { x.style.display = prog ? 'none' : ''; });
+    el.querySelectorAll('label,summary').forEach(x => { const t = x.textContent;
+      if (/^Prompt da imagem|^O que aparece nesta parte|^Cena \(em inglês/.test(t.trim())) { const alvo = x.tagName === 'SUMMARY' ? x.parentElement : x; alvo.style.display = prog ? 'none' : ''; let n = x.nextElementSibling; if (n && /^(DETAILS|INPUT)$/.test(n.tagName)) n.style.display = prog ? 'none' : ''; }
+      if (/^Mais formatos \(Story/.test(t.trim())) x.parentElement.style.display = prog ? 'none' : ''; });
+    /* coisas só do acervo somem no caminho do Gemini, e vice-versa */
+    el.querySelectorAll('label').forEach(x => { if (/^(Obra desta lâmina|Como mostrar)/.test(x.textContent.trim())) x.style.display = prog ? '' : 'none'; });
+    el.querySelectorAll('p.peq').forEach(x => { if (/^Para usar outra obra aqui/.test(x.textContent.trim())) x.style.display = prog ? '' : 'none'; });
+    el.querySelectorAll('[data-act=fxTrocar]').forEach(x => { x.style.display = prog ? '' : 'none'; });
+    el.querySelectorAll('[data-act=carModo]').forEach(x => { const seq = /sequ/i.test(x.textContent); x.style.display = prog && seq ? 'none' : ''; });
+    const so = el.querySelector('.solta'); if (so && prog && !so.dataset.fx) { so.dataset.fx = 1; so.firstChild.textContent = 'Solte aqui uma imagem sua (opcional)'; }
+  }
+  const p = pc;
   if (p?.trancado && (view === 'atelie' || view === 'montagem')) el.querySelectorAll('textarea,input,select').forEach(x => x.disabled = true);
   return out;
 };
