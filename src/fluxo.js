@@ -166,3 +166,20 @@ document.addEventListener('click', e => {
   const cor = getComputedStyle(c).backgroundColor.replace(/rgb\((\d+), (\d+), (\d+)\)/, (_, r, g, b) => '#' + [r, g, b].map(x => (+x).toString(16).padStart(2, '0')).join(''));
   usarFundo(p, { ...fundoDe(o), bg: cor }); toast(`Fundo ${cor} de "${o.t}" aplicado ao post`);
 });
+/* miniaturas: tira a margem branca que não é da obra e arredonda tondos (obras circulares) */
+document.addEventListener('load', e => {
+  const im = e.target; if (im.tagName !== 'IMG' || im.dataset.forma || !im.closest('#view .obra, .pvobra')) return;
+  im.dataset.forma = '1';
+  try {
+    const N = 64, cv = document.createElement('canvas'); cv.width = cv.height = N; const cx = cv.getContext('2d', { willReadFrequently: true });
+    cx.drawImage(im, 0, 0, N, N); const d = cx.getImageData(0, 0, N, N).data, px = (x, y) => { const i = (y * N + x) * 4; return [d[i], d[i + 1], d[i + 2], d[i + 3]]; };
+    const branco = c => c[3] < 30 || (c[0] > 228 && c[1] > 228 && c[2] > 228);
+    const cantos = [px(0, 0), px(N - 1, 0), px(0, N - 1), px(N - 1, N - 1)]; if (!cantos.every(branco)) return;
+    const linhaB = y => { let b = 0; for (let x = 0; x < N; x++) b += branco(px(x, y)); return b / N; }, colB = x => { let b = 0; for (let y = 0; y < N; y++) b += branco(px(x, y)); return b / N; };
+    let t = 0, bo = N - 1, l = 0, r = N - 1; while (t < N / 2 && linhaB(t) > .97) t++; while (bo > N / 2 && linhaB(bo) > .97) bo--; while (l < N / 2 && colB(l) > .97) l++; while (r > N / 2 && colB(r) > .97) r--;
+    const w = r - l + 1, h = bo - t + 1, mx = (l + r) >> 1, my = (t + bo) >> 1;
+    const redondo = branco(px(l + 1, t + 1)) && branco(px(r - 1, bo - 1)) && !branco(px(mx, t + 1)) && !branco(px(l + 1, my)) && !branco(px(mx, my)) && Math.abs(w - h) < N * .12;
+    if (t + (N - 1 - bo) + l + (N - 1 - r) > 2) { const f = v => (v / N * 100).toFixed(1) + '%'; im.style.objectViewBox = `inset(${f(t)} ${f(N - 1 - r)} ${f(N - 1 - bo)} ${f(l)})`; im.style.aspectRatio = `${w * im.naturalWidth} / ${h * im.naturalHeight}`; im.style.height = 'auto'; }
+    if (redondo) { im.style.borderRadius = '50%'; im.style.aspectRatio = '1'; im.style.width = 'auto'; im.style.maxWidth = '100%'; im.style.margin = '0 auto'; im.style.display = 'block'; }
+  } catch (er) { /* imagem sem permissão de leitura: fica como está */ }
+}, true);
