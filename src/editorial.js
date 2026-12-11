@@ -92,7 +92,7 @@ function painelEditorial(p) {
     <div id="edTrilhos" class="edtrilhos"></div>
     <div class="edlams${car ? ' car' : ''}">${lams.map((t, i) => `<div class="edlam"><div class="edlh"><b>${car ? 'Lâmina ' + (i + 1) + (i === 0 ? ' · capa' : '') : 'Texto da imagem'}</b>${car ? `<span class="linha">${i > 0 ? `<button class="mini sec" data-edlam="sobe" data-i="${i}" title="Mover para antes">←</button>` : ''}${i < lams.length - 1 ? `<button class="mini sec" data-edlam="desce" data-i="${i}" title="Mover para depois">→</button>` : ''}<button class="mini sec" data-edlam="dup" data-i="${i}" title="Duplicar">⧉</button>${lams.length > 1 ? `<button class="mini sec" data-edlam="del" data-i="${i}" title="Excluir">✕</button>` : ''}</span>` : ''}</div><canvas class="edprev" data-prev="${i}" width="216" height="270" title="Prévia da lâmina"></canvas><textarea rows="${car ? 4 : 4}" data-edtx="${i}" spellcheck="true" lang="pt-BR" placeholder="${i === 0 ? 'A frase da capa…' : 'Continue…'}">${esc(t)}</textarea><div class="edcont peq mut" data-cont="${i}">${t.length} caracteres</div></div>`).join('')}
       ${car ? '<button class="edmais" data-edlam="mais" title="Adicionar lâmina">＋<span>Adicionar lâmina</span></button>' : ''}</div>
-    ${p.caminho === 'gemini' ? `<div class="edgem"><b>Roteiro da imagem para o Gemini</b><span class="peq mut"> · conceitos e trechos que a imagem deve evocar</span><textarea id="edGem" rows="3" placeholder="Use o botão Gemini nas frases e trechos, ou escreva aqui.">${esc(p.conceitoGem || '')}</textarea></div>` : ''}
+    
     <div class="edlam" style="margin-top:10px"><div class="edlh"><b>Legenda do Instagram</b><span class="linha">${p.legendaManual ? '<button class="mini sec" data-edleg="refaz">Refazer automática</button>' : ''}</span></div><textarea id="edLeg" rows="5" spellcheck="true" lang="pt-BR" placeholder="A legenda aparece aqui; escreva ou insira trechos.">${esc(p.legenda || '')}</textarea></div>`;
 }
 const _atelieEd = V.atelie;
@@ -150,7 +150,7 @@ document.addEventListener('click', async e => {
     const [tipo, i] = b.dataset.edins.split(':'), o = ED_SUG.dados?.[tipo]?.[+i]; if (!o) return;
     const dest = b.dataset.dest || (tipo === 'leg' ? 'leg' : 'lam');
     if (dest === 'gem') { if (p.caminho !== 'gemini') return toast('O roteiro do Gemini é usado só no caminho "Produzir no Gemini" (passo Arte)');
-      const ref = o.ref && (o.k === 'livro' || o.k === 'cit') ? ` (${o.ref})` : ''; p.conceitoGem = ((p.conceitoGem || '').trim() + '\n' + o.f + ref).trim(); save(); render(); return toast('Inserido no roteiro da imagem para o Gemini'); }
+      const ref = o.ref && (o.k === 'livro' || o.k === 'cit') ? ` (${o.ref})` : ''; p.conceitoGem = ((p.conceitoGem || '').trim() + '\n' + o.f + ref).trim(); save(); render(); return toast('Inserido nos conceitos da imagem (passo Arte → ② Roteiro)'); }
     if (dest === 'lam' && !b.dataset.lam) { /* menu: qual lâmina? (atalho: lâmina com o cursor) */
       if (edFoco && document.body.contains(edFoco) && edFoco.dataset.edtx !== undefined && Date.now() - (edFocoT || 0) < 15000) b.dataset.lam = edFoco.dataset.edtx;
       else { document.querySelector('.edmenu')?.remove(); const m = document.createElement('div'); m.className = 'edmenu';

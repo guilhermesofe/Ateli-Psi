@@ -72,25 +72,56 @@ const _promptSerie0 = promptSerie;
 promptSerie = p => seq(p) ? promptSequencia(p, 0) : unica(p) ? promptCarrossel(p) : _promptSerie0(p);
 
 function roteiroCarrossel(p) {
-  const modo = p.carModo || 'panorama', n = p.slides.length;
-  return `<section class="pan"><div class="passo"><i>4.</i><h2>Lâminas e imagem do carrossel</h2></div>
-    <p class="peq mut" style="margin-bottom:8px">Você dita cada lâmina, na ordem da história. Uma única imagem atravessa todo o carrossel, para que nada perca o contexto.</p>
-    <div class="seg" style="margin-bottom:6px">${Object.entries(CAR_MODOS).map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div>
-    <p class="peq mut" style="margin-bottom:10px">${esc(CAR_MODOS[modo][1])}</p>
-    ${modo === 'panorama' ? (() => { const pq = p.panQ || {}; return `<div class="linha panq" style="gap:10px;margin-bottom:10px;flex-wrap:wrap"><label style="margin:0">Aproximação</label><input type="range" min="0.3" max="4" step=".01" value="${pq.z || 1}" data-panq="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".005" value="${pq.x ?? .5}" data-panq="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".005" value="${pq.y ?? .5}" data-panq="y"><button class="mini sec" data-panq-v="inteira">Imagem inteira</button><button class="mini sec" data-panq-v="encher">Preencher</button></div>`; })() : ''}
-    ${modo === 'sequencia' ? `<label>Visual da série <span class="peq mut">(fica igual em todas as imagens, para a sequência não se perder; edite à vontade)</span></label><textarea rows="2" data-mundo>${esc(p.mundo || mundoPadrao(p))}</textarea>` : ''}
-    <div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>
-    ${p.slides.map((s, i) => { const q = s.quadro || {}, det = modo === 'detalhes' && i > 0 && q.modo !== 'inteira';
-      return `<div class="slide"><header><b>Lâmina ${i + 1}${i === 0 ? ' · capa' : ''}</b><span class="linha">${i > 0 ? `<button class="mini sec" data-act="carMove" data-i="${i}" data-d="-1" title="Subir">↑</button>` : ''}${i < n - 1 ? `<button class="mini sec" data-act="carMove" data-i="${i}" data-d="1" title="Descer">↓</button>` : ''}${n > 1 ? `<button class="mini sec" data-act="carTira" data-i="${i}" title="Remover esta lâmina">✕</button>` : ''}</span></header>
-      <label style="margin-top:0">Texto da lâmina</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
+  const modo = p.carModo || 'panorama', n = p.slides.length, gem = p.caminho === 'gemini';
+  const modos = Object.entries(CAR_MODOS).filter(([k]) => gem || k !== 'sequencia');
+  const segModo = `<div class="seg" style="margin-bottom:6px">${modos.map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div><p class="peq mut" style="margin-bottom:10px">${esc(CAR_MODOS[modo][1])}</p>`;
+  const panq = () => { const pq = p.panQ || {}; return `<div class="linha panq" style="gap:10px;margin-bottom:10px;flex-wrap:wrap"><label style="margin:0">Aproximação</label><input type="range" min="0.3" max="4" step=".01" value="${pq.z || 1}" data-panq="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".005" value="${pq.x ?? .5}" data-panq="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".005" value="${pq.y ?? .5}" data-panq="y"><button class="mini sec" data-panq-v="inteira">Imagem inteira</button><button class="mini sec" data-panq-v="encher">Preencher</button></div><p class="peq mut" style="margin:-4px 0 8px">Dica: arraste a imagem na prévia abaixo; a roda do mouse aproxima.</p>`; };
+  const tira = `<div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>`;
+  const detQ = (s, i) => { const q = s.quadro || {}, det = q.modo !== 'inteira'; return modo === 'detalhes' && i > 0 ? `<div class="linha" style="margin-top:6px"><label style="margin:0">Enquadramento</label><select data-car-q="${i}" data-f="modo" style="width:auto"><option value="detalhe" ${det ? 'selected' : ''}>Detalhe</option><option value="inteira" ${!det ? 'selected' : ''}>Imagem inteira</option></select>
+        ${det ? `<label style="margin:0">Aproximação</label><input type="range" min="1.2" max="4" step=".1" value="${q.z || 2}" data-car-q="${i}" data-f="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".01" value="${q.x ?? DET_POS[i % DET_POS.length][0]}" data-car-q="${i}" data-f="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".01" value="${q.y ?? DET_POS[i % DET_POS.length][1]}" data-car-q="${i}" data-f="y">` : ''}</div>` : ''; };
+  const cab = (i) => `<header><b>Lâmina ${i + 1}${i === 0 ? ' · capa' : ''}</b><span class="linha">${i > 0 ? `<button class="mini sec" data-act="carMove" data-i="${i}" data-d="-1" title="Subir">↑</button>` : ''}${i < n - 1 ? `<button class="mini sec" data-act="carMove" data-i="${i}" data-d="1" title="Descer">↓</button>` : ''}${n > 1 ? `<button class="mini sec" data-act="carTira" data-i="${i}" title="Remover esta lâmina">✕</button>` : ''}</span></header>`;
+  const passo = (k, t) => `<div class="passo"><i>${k}</i><h2>${t}</h2></div>`;
+
+  if (!gem) /* ---------- Produzir no programa: obra real do acervo, enquadramento; nada de prompt ---------- */
+    return `<section class="pan">${passo('4.', 'Lâminas e enquadramento')}
+    <p class="peq mut" style="margin-bottom:8px">A obra escolhida acima atravessa o carrossel. Escolha como ela se divide entre as lâminas e ajuste o enquadramento.</p>
+    ${segModo}${modo === 'panorama' ? panq() : ''}${tira}
+    ${p.slides.map((s, i) => `<div class="slide">${cab(i)}<label style="margin-top:0">Texto da lâmina</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>${detQ(s, i)}
+      <div class="linha" style="margin-top:6px"><button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`).join('')}
+    <div class="linha" style="margin-top:12px"><button class="pri" data-act="irMont">Ir para a montagem</button></div></section>`;
+
+  /* ---------- Produzir no Gemini: ① estilo (acima) · ② roteiro · ③ prompt pronto · ④ trazer a imagem · ⑤ enquadrar ---------- */
+  const temImg = !!p.imgGem, seqM = modo === 'sequencia';
+  const s2 = `<section class="pan">${passo('②', 'Roteiro: o que cada imagem deve mostrar')}
+    ${segModo}
+    ${seqM ? `<label>Visual da série <span class="peq mut">(fica igual em todas as imagens, para a sequência não se perder)</span></label><textarea rows="2" data-mundo>${esc(p.mundo || mundoPadrao(p))}</textarea>` : ''}
+    ${p.slides.map((s, i) => `<div class="slide">${cab(i)}<label style="margin-top:0">Texto da lâmina <span class="peq mut">(o programa põe por cima da imagem; o Gemini não escreve)</span></label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
       <label>O que aparece nesta parte da imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="${i}" data-f="cena" value="${esc(s.cena || '')}" placeholder="Ex.: um raio rasgando o céu sobre o mar">
-      ${modo === 'detalhes' && i > 0 ? `<div class="linha" style="margin-top:6px"><label style="margin:0">Enquadramento</label><select data-car-q="${i}" data-f="modo" style="width:auto"><option value="detalhe" ${q.modo !== 'inteira' ? 'selected' : ''}>Detalhe</option><option value="inteira" ${q.modo === 'inteira' ? 'selected' : ''}>Imagem inteira</option></select>
-        ${det ? `<label style="margin:0">Aproximação</label><input type="range" min="1.2" max="4" step=".1" value="${q.z || 2}" data-car-q="${i}" data-f="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".01" value="${q.x ?? DET_POS[i % DET_POS.length][0]}" data-car-q="${i}" data-f="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".01" value="${q.y ?? DET_POS[i % DET_POS.length][1]}" data-car-q="${i}" data-f="y">` : ''}</div>` : ''}
-      <div class="linha" style="margin-top:6px">${modo === 'sequencia' ? `${S.perfil.geminiKey ? `<button class="mini pri" data-act="carSeq" data-i="${i}">${i === 0 ? 'Gerar a capa' : 'Gerar a partir da capa'}</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button>` : ''}<button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`; }).join('')}
-    ${modo === 'sequencia' ? `<p class="peq mut" style="margin-top:12px">${S.perfil.geminiKey ? 'Gere a capa primeiro; depois cada lâmina é gerada com a capa anexada como referência.' : 'No Gemini, na MESMA conversa: envie o prompt da capa; depois cada prompt seguinte, pedindo para manter a imagem anterior como referência.'}</p><div class="linha"><button class="pri" data-act="irMont">Ir para a montagem</button></div>` : `<label style="margin-top:12px">Prompt da imagem única</label>`}${modo === 'sequencia' ? '' : `<details><summary>Ver prompt</summary><div class="prompt">${esc(promptCarrossel(p))}</div></details>
-    <div class="linha" style="margin-top:10px">${S.perfil.geminiKey ? '<button class="pri" data-act="carGerar">Gerar a imagem com Gemini</button>' : ''}${T ? '<button data-act="envSerie">Enviar ao Gemini</button>' : ''}<button data-act="copSerie">Copiar prompt</button><button data-act="gemini">Abrir Gemini</button><button class="pri" data-act="irMont">Ir para a montagem</button></div>`}
-    <div class="linha" style="margin-top:8px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button></div></section>`;
+      <div class="linha" style="margin-top:6px"><button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`).join('')}
+    <label style="margin-top:12px">Conceitos que a imagem deve evocar <span class="peq mut">(as frases que você inseriu com o botão "Gemini" entram aqui; edite à vontade)</span></label>
+    <textarea id="edGem" rows="3" placeholder="Ex.: um baú fechado com luz saindo pelas frestas">${esc(p.conceitoGem || '')}</textarea></section>`;
+  const s3 = `<section class="pan">${passo('③', 'Prompt pronto para o Gemini')}
+    ${seqM ? `<p class="peq mut" style="margin-bottom:8px">${S.perfil.geminiKey ? 'Gere a capa primeiro; depois cada lâmina é gerada com a capa como referência.' : 'No Gemini, na MESMA conversa: envie o prompt da capa; depois cada prompt seguinte, pedindo para manter a imagem anterior como referência.'}</p>
+      ${p.slides.map((s, i) => `<details ${i ? '' : 'open'}><summary>Prompt da lâmina ${i + 1}</summary><div class="prompt">${esc(promptSlide(p, i))}</div></details><div class="linha" style="margin:4px 0 10px">${S.perfil.geminiKey ? `<button class="mini pri" data-act="carSeq" data-i="${i}">${i === 0 ? 'Gerar a capa' : 'Gerar a partir da capa'}</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></div>`).join('')}`
+    : `<div class="prompt promptv">${esc(promptCarrossel(p))}</div>
+      <div class="linha" style="margin-top:10px">${S.perfil.geminiKey ? '<button class="pri" data-act="carGerar">Gerar a imagem com Gemini</button>' : ''}${T ? '<button data-act="envSerie">Enviar ao Gemini</button>' : ''}<button class="pri" data-act="copSerie">Copiar prompt</button><button data-act="gemini">Abrir Gemini ↗</button></div>`}
+    <details style="margin-top:10px"><summary>Prompts extras (Story e capa de Reels)</summary><div class="linha" style="margin-top:8px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button></div></details></section>`;
+  const s4 = `<section class="pan">${passo('④', 'Trazer a imagem gerada')}
+    <p class="peq mut" style="margin-bottom:8px">${seqM ? 'Traga cada imagem para a sua lâmina.' : 'Baixe a imagem no Gemini e escolha o arquivo aqui.'}</p>
+    <div class="linha">${seqM ? p.slides.map((s, i) => `<label class="btn mini ${p.imgGemS?.[i] ? 'pri' : ''}">${p.imgGemS?.[i] ? '✓ ' : ''}Lâmina ${i + 1}<input type="file" accept="image/*" data-arqgem="${i}" hidden></label>`).join('') : `<label class="btn ${temImg ? '' : 'pri'}">${temImg ? '✓ Imagem trazida · trocar' : 'Escolher a imagem gerada'}<input type="file" accept="image/*" data-arqgem="0" hidden></label>`}</div></section>`;
+  const s5 = !seqM && temImg ? `<section class="pan">${passo('⑤', 'Enquadrar nas lâminas')}${modo === 'panorama' ? panq() : ''}${tira}
+    ${modo === 'detalhes' ? p.slides.map((s, i) => detQ(s, i) ? `<div class="slide"><header><b>Lâmina ${i + 1}</b></header>${detQ(s, i)}</div>` : '').join('') : ''}
+    <div class="linha" style="margin-top:12px"><button class="pri" data-act="irMont">Ir para a montagem</button></div></section>`
+    : seqM ? `<div class="linha" style="margin:10px 0"><button class="pri" data-act="irMont">Ir para a montagem</button></div>` : '';
+  return s2 + s3 + s4 + s5;
 }
+/* ④ trazer a imagem do Gemini */
+document.addEventListener('change', async e => {
+  const t = e.target; if (t.dataset?.arqgem === undefined || !t.files?.[0]) return; const p = P(), i = +t.dataset.arqgem;
+  await setImg(`img:${p.id}:${i}`, t.files[0]);
+  if ((p.carModo || 'panorama') === 'sequencia') { p.imgGemS = { ...(p.imgGemS || {}), [i]: true }; } else p.imgGem = true;
+  save(); toast(i || (p.carModo === 'sequencia') ? `Imagem da lâmina ${i + 1} trazida` : 'Imagem trazida: agora ajuste o enquadramento'); render();
+});
 const _atelieCar = V.atelie;
 V.atelie = () => {
   const h = _atelieCar(), p = P(); if (!p?.texto || !unica(p)) return h;
@@ -106,12 +137,12 @@ document.addEventListener('click', async e => {
   if (a === 'carMove') { const j = i + +b.dataset.d; [p.slides[i], p.slides[j]] = [p.slides[j], p.slides[i]]; }
   if (a === 'carSeq') {
     b.disabled = true; b.textContent = 'Gerando…';
-    try { const bl = i === 0 ? await geminiImagem(promptSequencia(p, 0), '4:5') : await geminiComCapa(p, i); await setImg(`img:${p.id}:${i}`, bl); toast(`Lâmina ${i + 1} gerada`); }
+    try { const bl = i === 0 ? await geminiImagem(promptSequencia(p, 0), '4:5') : await geminiComCapa(p, i); await setImg(`img:${p.id}:${i}`, bl); p.imgGemS = { ...(p.imgGemS || {}), [i]: true }; toast(`Lâmina ${i + 1} gerada`); }
     catch (er) { toast('Gemini: ' + er.message); }
   }
   if (a === 'carGerar') {
     b.disabled = true; b.textContent = 'Gerando a imagem…';
-    try { const bl = await geminiImagem(promptCarrossel(p), (p.carModo || 'panorama') === 'panorama' ? RATIO_CAR(p.slides.length) : '4:5'); await setImg(`img:${p.id}:0`, bl); toast('Imagem do carrossel gerada'); }
+    try { const bl = await geminiImagem(promptCarrossel(p), (p.carModo || 'panorama') === 'panorama' ? RATIO_CAR(p.slides.length) : '4:5'); await setImg(`img:${p.id}:0`, bl); p.imgGem = true; toast('Imagem do carrossel gerada'); }
     catch (er) { toast('Gemini: ' + er.message); }
   }
   p.slides.forEach((s, k) => s.tipo = 'Lâmina ' + (k + 1)); save(); render();

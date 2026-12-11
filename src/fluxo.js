@@ -18,12 +18,13 @@ V.atelie = () => {
     const soDirs = (x, prog) => x.replace(/<button class="dir[^"]*"[^>]*>[\s\S]*?<\/button>/g, bt => { const k = (bt.match(/data-pint="([^|"]*)/) || [])[1]; return (k === 'col' || k === 'man') === prog ? bt : ''; });
     h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => {
       if (cam === 'gemini' && ehObra(x)) return '';
-      if (ehGem(x)) return cam === 'gemini' ? soDirs(x, false).replace('<h2>Direção artística</h2>', '<h2>Estilo da imagem no Gemini</h2>')
+      if (cam !== 'gemini' && /<h2>Roteiro para o Gemini/.test(x)) return '';
+      if (ehGem(x)) return cam === 'gemini' ? soDirs(x, false).replace('<h2>Direção artística</h2>', '<h2>① Estilo da imagem no Gemini</h2>')
         : '';
       return x; });
     const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Produzir no programa</b><span>pintura real do acervo (panorama, capa e detalhes), colagem ou mandala. Nada de prompt.</span></button>
       <button data-act="fxCam" data-v="gemini" class="${cam === 'gemini' ? 'on' : ''}"><b>Produzir no Gemini</b><span>o programa escreve o roteiro (prompts) de cada imagem; você gera no Gemini e traz de volta</span></button>
-      ${cam === 'gemini' ? '<button class="fxab" data-act="fxGemini">Abrir no Gemini ↗</button>' : ''}</div>`;
+      </div>`;
     h = h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + sel);
   }
   if (at === 'publicar') h += `<section class="pan fxfim"><h2>Finalizar</h2><div class="linha">

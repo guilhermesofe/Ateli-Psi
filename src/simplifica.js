@@ -2,7 +2,7 @@
    ajustes finos recolhidos e avisos só quando pedem ação. Carregado por último: reorganiza a tela montada pelos outros módulos. */
 
 const PASSOS = [['escrever', 'Escrever'], ['arte', 'Arte'], ['publicar', 'Publicar']];
-const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|Roteiro)/.test(h) || /Do acervo ampliado|Eixo arquetípico do texto/.test(h) ? 'arte' : /<h2>(Legenda|Dicas e ética)/.test(h) ? 'publicar' : 'escrever';
+const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|Roteiro|Prompt pronto|Trazer a imagem|Enquadrar)/.test(h) || /Do acervo ampliado|Eixo arquetípico do texto/.test(h) ? 'arte' : /<h2>(Legenda|Dicas e ética)/.test(h) ? 'publicar' : 'escrever';
 
 function enxuga(s) {
   return s
@@ -41,7 +41,7 @@ V.atelie = () => {
   const abas = `<div class="passos">${PASSOS.map(([k, n], j) => `<button data-act="passo" data-v="${k}" class="${k === at ? 'on' : ''}"><i>${j + 1}</i>${n}</button>`).join('<span class="seta">→</span>')}</div>`;
   const s = secs[at], meio = Math.ceil(s.length / 2);
   const corpo = at === 'escrever' ? `<div class="umacol">${s.join('')}</div>`
-    : at === 'arte' ? `<div class="grid2"><div>${s.filter(x => !/<h2>Lâminas|<h2>Roteiro/.test(x)).join('')}</div><div>${s.filter(x => /<h2>Lâminas|<h2>Roteiro/.test(x)).join('')}</div></div>`
+    : at === 'arte' ? `<div class="grid2"><div>${s.filter(x => !/<h2>(Lâminas|Roteiro|Prompt pronto|Trazer a imagem|Enquadrar)/.test(x)).join('')}</div><div>${s.filter(x => /<h2>(Lâminas|Roteiro|Prompt pronto|Trazer a imagem|Enquadrar)/.test(x)).join('')}</div></div>`
     : `<div class="grid2"><div>${s.slice(0, meio).join('')}</div><div>${s.slice(meio).join('')}</div></div>`;
   const prox = i < 2 ? `<div class="linha" style="justify-content:flex-end;margin-top:14px"><button class="pri" data-act="passo" data-v="${PASSOS[i + 1][0]}">Próximo: ${PASSOS[i + 1][1]} →</button></div>` : '';
   return topo + abas + corpo + prox;
