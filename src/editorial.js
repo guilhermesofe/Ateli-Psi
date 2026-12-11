@@ -113,8 +113,16 @@ const _legEd = gerarLegenda;
 gerarLegenda = function (post) {
   let s = _legEd(post); const f = post.fecho || 'pergunta', perg = TEMAS[post.temas?.[0]]?.perg?.[0];
   if (f !== 'pergunta' && perg) s = s.replace(perg + '\n\n', f === 'nota' ? (() => { const ob = (post.obras || []).map(i => OBRAS[i]).filter(Boolean)[0]; return ob ? `Nota de curadoria: “${ob[0]}”, de ${ob[1]} (${ob[2]}).\n\n` : ''; })() : '');
-  return s;
+  return comRefs(s, post);
 };
+/* referências no fim da legenda, simples (Autor, Obra), antes das hashtags */
+function comRefs(s, post) {
+  s = s.replace(/\n*Referências:\n(?:• .*\n?)*/, '\n\n');
+  const rs = [...new Set((post.fontesEd || []).flatMap(r => String(r).split(/;\s*/)).map(r => r.trim()).filter(r => r && !/^(Do cotidiano|Desenvolvimento)/.test(r)))];
+  if (!rs.length) return s.replace(/\n{3,}/g, '\n\n').trim();
+  const bloco = 'Referências:\n' + rs.map(r => '• ' + r).join('\n'), m = s.search(/\n\s*#/);
+  return (m >= 0 ? s.slice(0, m).trim() + '\n\n' + bloco + '\n\n' + s.slice(m).trim() : s.trim() + '\n\n' + bloco).replace(/\n{3,}/g, '\n\n');
+}
 
 /* ===== eventos ===== */
 let edFocoT = 0;
@@ -155,8 +163,8 @@ document.addEventListener('click', async e => {
     if (!alvo) return;
     if (alvo.id === 'edLeg') { const v = alvo.value, ms = [v.search(/\n\s*—\s/), v.search(/\n\s*Arte:/), v.search(/\n\s*#/)].filter(x => x >= 0), pos = ms.length ? Math.min(...ms) : v.length; alvo.focus(); alvo.setSelectionRange(pos, pos); }
     const ini = alvo.selectionStart ?? alvo.value.length, fim = alvo.selectionEnd ?? ini, antes = alvo.value.slice(0, ini), sep = antes && !/\s$/.test(antes) ? (alvo.id === 'edLeg' ? '\n\n' : ' ') : '';
-    alvo.setRangeText(sep + o.f + (alvo.id === 'edLeg' && o.ref && (o.k === 'livro' || o.k === 'cit') ? ' (' + o.ref + ')' : '') + (alvo.id === 'edLeg' && ini < alvo.value.length ? '\n' : ''), ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
-    if (o.k === 'livro' || o.k === 'cit') { p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; save(); }
+    alvo.setRangeText(sep + o.f + (alvo.id === 'edLeg' && ini < alvo.value.length ? '\n' : ''), ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
+    if (o.k === 'livro' || o.k === 'cit') { p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; const lg = $('#edLeg'); if (lg) { lg.value = comRefs(lg.value, p); lg.dispatchEvent(new Event('input', { bubbles: true })); } else p.legenda = comRefs(p.legenda || '', p); save(); }
     alvo.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' }); const cx = alvo.closest('.edlam') || alvo; cx.classList.remove('edflash'); void cx.offsetWidth; cx.classList.add('edflash');
     return toast(alvo.id === 'edLeg' ? 'Inserido na legenda' : `Inserido na Lâmina ${+alvo.dataset.edtx + 1}. Edite à vontade.`);
   }
