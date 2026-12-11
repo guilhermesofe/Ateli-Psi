@@ -149,7 +149,7 @@ function obraDoEstilo(k) {
 
 /* fileiras estilo Netflix: rodinha do mouse e arrastar deslizam para o lado */
 (() => {
-  const SEL = '.edfaixa,.seg.crow,.obras.nf';
+  const SEL = '.edfaixa,.seg.crow,.obras.nf,.edlams.car';
   document.addEventListener('wheel', e => {
     const f = e.target.closest?.(SEL); if (!f || f.scrollWidth <= f.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
     const fim = e.deltaY > 0 ? f.scrollLeft + f.clientWidth >= f.scrollWidth - 2 : f.scrollLeft <= 0; if (fim) return;
@@ -224,3 +224,5 @@ if (S?.perfil && S.perfil.bioIG == null) { S.perfil.bioIG = 'Psicólogo - CRP 04
     save(); if (typeof view !== 'undefined' && view === 'feed') render();
   } catch (er) { console.warn('perfil embutido', er); }
 })();
+/* contador de caracteres de cada lâmina: âmbar quando passa do que cabe bem na arte */
+document.addEventListener('input', e => { const t = e.target; if (!t.matches?.('textarea[data-edtx]')) return; const c = t.parentElement.querySelector('.edcont'); if (!c) return; const n = t.value.length; c.textContent = n + ' caracteres' + (n > 220 ? ' · longo para uma lâmina' : ''); c.classList.toggle('longo', n > 220); });
