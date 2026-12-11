@@ -214,7 +214,6 @@ if (S?.perfil && S.perfil.bioIG == null) { S.perfil.bioIG = 'Psicólogo - CRP 04
     const blob = async u => (await fetch(u)).blob();
     if (!S.perfil.foto) { const b = await blob('perfil/foto.avif'); const im = await createImageBitmap(b); const n = 320, k = Math.min(im.width, im.height), cv = Object.assign(document.createElement('canvas'), { width: n, height: n });
       cv.getContext('2d').drawImage(im, (im.width - k) / 2, (im.height - k) / 2, k, k, 0, 0, n, n); S.perfil.foto = cv.toDataURL('image/jpeg', .88); }
-    if (S.perfil.seguidores == null) { S.perfil.seguidores = '21'; S.perfil.seguindo = '22'; }
     if (S.perfil.linkIG == null) S.perfil.linkIG = 'wa.me/553299671826 e 1 outra pessoa';
     if (!S.perfil.post1) {
       const n = novoPost(); n.status = 'publicado'; n.criado = Date.now() - 2e9; n.texto = ''; n.formato = 'carrossel'; n.carModo = 'sequencia'; n.publicadoEm = '';

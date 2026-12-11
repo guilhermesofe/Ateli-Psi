@@ -522,7 +522,7 @@ V.feed = () => {
   <div class="perfilIG igm">
     <div class="igbar"><span class="igmais">＋</span><b>${esc(pf.usuario || 'seu.usuario')} <small>⌄</small></b><span class="igic">☰</span></div>
     <div class="igtopo"><div class="av" data-act="fotoPerfil" title="Clique para escolher a foto do perfil" style="cursor:pointer">${pf.foto ? `<img src="${pf.foto}" alt="">` : `<div>${esc((pf.nome || 'Ψ').trim()[0])}</div>`}</div>
-      <div><div class="ignome">${esc(pf.nome || 'Seu nome')}</div><div class="nums"><span><b>${lista.length}</b>posts</span><span data-act="igNum" data-k="seguidores" title="Clique para atualizar"><b>${esc(String(pf.seguidores ?? '—'))}</b>seguidores</span><span data-act="igNum" data-k="seguindo" title="Clique para atualizar"><b>${esc(String(pf.seguindo ?? '—'))}</b>seguindo</span></div></div></div>
+      <div><div class="ignome">${esc(pf.nome || 'Seu nome')}</div><div class="nums"><span><b>${lista.length}</b>posts</span><span><b>👥</b>seguidores</span><span><b>🤝</b>seguindo</span></div></div></div>
     <div class="bio" data-act="igBio" title="Clique para editar a bio como está no Instagram">${esc(pf.bioIG ?? ('Psicólogo - CRP ' + (pf.crp || '')))}${pf.linkIG ? `\n<span class="iglink">🔗 ${esc(pf.linkIG)}</span>` : ''}</div>
     <div class="igbts"><span>Editar perfil</span><span>Compartilhar perfil</span><span class="igq">👤＋</span></div>
     <div class="igabas"><span class="on">▦</span><span>◫</span></div>
