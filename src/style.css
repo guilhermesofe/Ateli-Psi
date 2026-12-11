@@ -470,3 +470,12 @@ html.claro .av div{border-color:var(--pan)}
 .dir.fxprog{display:grid;grid-template-columns:88px 1fr;align-items:center;gap:12px;padding:8px;text-align:left;height:auto}
 .dir.fxprog canvas{width:88px!important;height:110px!important;border-radius:8px}
 .dir.fxprog b{font-size:18px}.dir.fxprog p{margin-top:4px;line-height:1.4}
+/* miniaturas preenchem o quadro (sem tarjas pretas) */
+#view .obra .mini-obra,.mini-obra{object-fit:cover;object-position:center 30%;background:transparent}
+/* telas usam a largura toda */
+.umacol{max-width:none}
+/* modelos em fileiras deslizantes (estilo Netflix) */
+.casalin{margin:8px 0 2px}.casalin>b{display:block;margin:0 0 4px;font-weight:600}
+.casa-pan .seg.crow{display:flex!important;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.casa-pan .seg.crow button{flex:0 0 92px;scroll-snap-align:start}
+.edtrilho .edcards,.edtrilho>div:last-child{scroll-snap-type:x mandatory}
