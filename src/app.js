@@ -58,7 +58,7 @@ const b64txt = s => { const b = new TextEncoder().encode(s); let r = ''; for (le
 
 /* ============ estado ============ */
 const PERFIL0 = {
-  nome: 'Arthur Rinco Fagundes', usuario: '', crp: '04/87503', cidade: 'On-line e presencial em Juiz de Fora (MG)', modalidade: 'On-line e presencial',
+  nome: 'Arthur Rinco Fagundes', usuario: 'psi.arthurrincof', crp: '04/87503', cidade: 'On-line e presencial em Juiz de Fora (MG)', modalidade: 'On-line e presencial',
   bio: 'Psicologia analítica (Jung)\nIndividual, casal e família\nArte, símbolos e o sentido da vida',
   fonte: 'Cormorant Garamond', dias: [2, 5], hora: '19:00', cta: CTAS[0], series: [...SERIES0], seriesCfg: {}, geminiKey: '', modeloImg: 'gemini-2.5-flash-image', modeloTxt: 'gemini-2.5-flash',
   ancora: 'Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop with a bold off-center composition, one clear focal subject, cinematic depth.'

@@ -187,3 +187,5 @@ document.addEventListener('load', e => {
     if (redondo) { im.style.borderRadius = '50%'; im.style.aspectRatio = '1'; im.style.width = 'auto'; im.style.maxWidth = '100%'; im.style.margin = '0 auto'; im.style.display = 'block'; }
   } catch (er) { /* imagem sem permissão de leitura: fica como está */ }
 }, true);
+/* perfil oficial do Instagram */
+if (S?.perfil && !S.perfil.usuario) { S.perfil.usuario = 'psi.arthurrincof'; save(); }
