@@ -497,3 +497,5 @@ img.mold-altar{border:10px solid transparent;border-image:url(molduras/ornada.pn
 img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/dourada_tondo.png) center/100% 100% no-repeat!important;box-shadow:0 3px 7px rgba(0,0,0,.5)}
 #molsel{min-width:0}
 .filtros:has(#molsel){grid-template-columns:2fr 1fr 1fr 1fr}
+
+#ocrCard.min>*:not(:first-child){display:none}#ocrCard.min{padding:8px 10px;width:auto}

@@ -26,7 +26,7 @@ V.atelie = () => {
   }
   if (at === 'publicar') h += `<section class="pan fxfim"><h2>Finalizar</h2><div class="linha">
     ${p.trancado ? '<button data-act="fxDestrancar">Destrancar edição</button>' : '<button class="pri" data-act="fxTrancar">Finalizar e trancar edição</button>'}
-    <button data-act="fxInsta">Abrir Instagram</button><button class="sec" data-act="fxExcluir" style="margin-left:auto">Excluir post</button></div>
+    <button data-act="fxInsta" title="Salva as imagens na pasta, copia a legenda e abre o Instagram">Preparar e abrir o Instagram</button><button class="sec" data-act="fxExcluir" style="margin-left:auto">Excluir post</button></div>
     ${p.trancado ? '<p class="peq mut" style="margin-top:8px">Post trancado: texto, arte e montagem ficam só para leitura.</p>' : ''}</section>`;
   return h;
 };
@@ -52,7 +52,11 @@ document.addEventListener('click', e => {
     cel.dataset.i = i; cel.querySelectorAll('.fxdots i').forEach((d, j) => d.classList.toggle('on', j === i)); desenhar(cel.querySelector('canvas'), q, i, .5); return; }
   if (a === 'abrePost' && view === 'feed') { const q = S.posts.find(x => x.id === b.dataset.id); if (q && q.status === 'publicado' && !q.texto) { para(); return fxVer(q); } }
   if (a === 'fxFechaVer') { para(); return fxFecha(); }
-  if (a === 'fxInsta') { para(); return abrir('instagram', 'https://www.instagram.com/', 'Instagram'); }
+  if (a === 'fxInsta') { para(); /* prepara tudo: salva as imagens, copia a legenda, abre a pasta e o Instagram */
+    (async () => { await exportar(p, p.formato === 'unico' ? [0] : p.slides.map((_, i) => i)); try { await navigator.clipboard.writeText(p.legenda || ''); } catch (er) {}
+      if (typeof T !== 'undefined' && T) { try { await inv('abrir_pasta'); } catch (er) {} }
+      toast('Imagens salvas e legenda copiada. No Instagram: + Criar › arraste as imagens da pasta › cole a legenda (Ctrl+V)');
+      abrir('instagram', 'https://www.instagram.com/', 'Instagram'); })(); return; }
   if (a === 'fxExcluir') {
     para(); if (!confirm('Excluir este post? Isso não pode ser desfeito.')) return;
     S.posts = S.posts.filter(x => x.id !== p.id); S.atual = S.posts[0]?.id; save(); return ir('inicio');

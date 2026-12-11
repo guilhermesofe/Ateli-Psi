@@ -287,13 +287,18 @@ function ocrPainel(st) {
   if (!el) { el = document.createElement('div'); el.id = 'ocrCard'; el.className = 'ocrcard'; document.body.appendChild(el); }
   const pct = st.total ? Math.round(st.feitas / st.total * 100) : 0;
   const feitasAgora = st.feitas - (st.ini || 0), resta = feitasAgora > 1 ? Math.round((Date.now() - st.t0) / feitasAgora * (st.total - st.feitas) / 60000) : null;
-  el.innerHTML = `<div class="linha" style="gap:8px"><b style="flex:1">Lendo com OCR</b><button class="mini sec" data-act="ocrParar" title="Para agora; o que já foi lido fica guardado e continua da próxima vez">Pausar</button></div>
+  el.classList.toggle('min', !!OCR.min);
+  el.innerHTML = `<div class="linha" style="gap:6px"><b style="flex:1">Lendo com OCR${OCR.min ? ` · ${pct}%` : ''}</b><button class="mini sec" data-act="ocrMin" title="${OCR.min ? 'Mostrar detalhes' : 'Minimizar'}">${OCR.min ? '▢' : '—'}</button><button class="mini sec" data-act="ocrParar" title="Para agora; o que já foi lido fica guardado e continua da próxima vez">Pausar</button><button class="mini sec" data-act="ocrCancelar" title="Para e descarta o que foi lido deste arquivo">Cancelar</button></div>
     <div class="peq">${esc(st.nome)}</div>
     <div class="barra"><i style="width:${pct}%"></i></div>
     <div class="peq mut">Página ${st.feitas} de ${st.total} · confiança média ${st.conf || '—'}%${resta !== null ? ` · faltam ~${resta < 1 ? '1' : resta} min` : ''}</div>
     <div class="peq mut">Pode continuar usando o programa enquanto isso.</div>`;
 }
-document.addEventListener('click', e => { if (e.target.closest('[data-act="ocrParar"]')) { OCR.parar = true; toast('Pausando… o que já foi lido fica guardado'); } });
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-act="ocrParar"]')) { OCR.parar = true; toast('Pausando… o que já foi lido fica guardado'); }
+  if (e.target.closest('[data-act="ocrCancelar"]') && confirm('Cancelar a leitura? O que já foi lido deste arquivo será descartado.')) { OCR.parar = true; OCR.cancelar = true; toast('Cancelando…'); }
+  if (e.target.closest('[data-act="ocrMin"]')) { OCR.min = !OCR.min; const el = $('#ocrCard'); if (el) { el.classList.toggle('min', OCR.min); el.querySelector('[data-act="ocrMin"]').textContent = OCR.min ? '▢' : '—'; } }
+});
 
 /* ---------- ler um livro inteiro (PDF escaneado ou conjunto de imagens) ---------- */
 async function ocrLivro({ nome, chave, total, pegaCanvas, pags }) {
@@ -301,7 +306,7 @@ async function ocrLivro({ nome, chave, total, pegaCanvas, pags }) {
   const alvo = []; for (let i = 0; i < total; i++) if (pend.pags[i] === undefined && (!pags || pags[i].replace(/\s/g, '').length < 40)) alvo.push(i);
   const media = () => { const c = pend.conf.filter(x => x != null); return c.length ? Math.round(c.reduce((a, b) => a + b, 0) / c.length) : 0; };
   const st = { nome, total, feitas: total - alvo.length, ini: total - alvo.length, conf: media(), t0: Date.now() };
-  OCR.parar = false; OCR.angulo = 0; ocrPainel(st);
+  OCR.parar = false; OCR.cancelar = false; OCR.angulo = 0; ocrPainel(st);
   try { await ocrMotor(); } catch (er) { ocrPainel(null); throw er; }
   st.t0 = Date.now();
   let k = 0, salvas = 0;
@@ -318,6 +323,7 @@ async function ocrLivro({ nome, chave, total, pegaCanvas, pags }) {
   };
   await Promise.all(Array.from({ length: Math.max(1, OCR.n) }, trabalha));
   ocrPainel(null);
+  if (OCR.cancelar) { OCR.cancelar = false; await kvSet('jung:ocrpend:' + chave, undefined); return { pausado: true, cancelado: true, feitas: 0, total }; }
   if (OCR.parar) { await kvSet('jung:ocrpend:' + chave, pend); return { pausado: true, feitas: st.feitas, total }; }
   await kvSet('jung:ocrpend:' + chave, undefined);
   const final = Array.from({ length: total }, (_, i) => pend.pags[i] !== undefined ? pend.pags[i] : (pags?.[i] || ''));
