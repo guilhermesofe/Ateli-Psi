@@ -536,3 +536,6 @@ img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/
 .edlams.car textarea[data-edtx]{min-height:96px;flex:0 0 auto}
 .edmais{min-height:420px}
 .edgem{margin-top:10px;max-width:680px}.edgem textarea{margin-top:6px}
+
+/* panorama: arrastar na prévia */
+.tira canvas[data-tira] { cursor: grab; touch-action: none; }

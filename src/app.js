@@ -305,7 +305,14 @@ async function imagemDaLamina(post, slot) {
   const m = await getImg(`img:${post.id}:0`); if (!m) return null;
   const n = post.slides.length, s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama';
   const W = m.width, H = m.height, ar = 1080 / 1350; let sx, sy, sw, sh;
-  if (modo === 'panorama' && !q.modo) { sw = W / n; sh = Math.min(H, sw / ar); sx = slot * sw; sy = (H - sh) / 2; if (sw / sh > ar) { const w2 = sh * ar; sx += (sw - w2) / 2; sw = w2; } }
+  if (modo === 'panorama' && !q.modo) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */
+    const pq = post.panQ || {}, R0 = Math.min(W, H * ar * n), z = pq.z || 1, Rw = R0 / z, Rh = Rw / (ar * n);
+    let cx = (pq.x ?? .5) * W, cy = (pq.y ?? .5) * H;
+    cx = Rw <= W ? Math.max(Rw / 2, Math.min(W - Rw / 2, cx)) : W / 2; cy = Rh <= H ? Math.max(Rh / 2, Math.min(H - Rh / 2, cy)) : H / 2;
+    sw = Rw / n; sh = Rh; sx = cx - Rw / 2 + slot * sw; sy = cy - Rh / 2;
+    if (sx < -0.01 || sy < -0.01 || sx + sw > W + 0.01 || sy + sh > H + 0.01) { /* afastado além da obra: completa com a cor de fundo */
+      const k = Math.min(1, 1600 / sh), c = document.createElement('canvas'); c.width = Math.round(sw * k); c.height = Math.round(sh * k); const x = c.getContext('2d');
+      x.fillStyle = post.corFundo || post.pal?.[0] || '#1c1a18'; x.fillRect(0, 0, c.width, c.height); x.drawImage(m, -sx * k, -sy * k, W * k, H * k); return c; } }
   else { const inteira = (q.modo || (slot === 0 ? 'inteira' : 'detalhe')) === 'inteira', z = inteira ? 1 : (q.z || 2);
     sh = Math.min(H, W / ar) / z; sw = sh * ar; const cx = (q.x ?? DET_POS[slot % DET_POS.length][0]) * W, cy = (q.y ?? DET_POS[slot % DET_POS.length][1]) * H;
     sx = Math.max(0, Math.min(W - sw, cx - sw / 2)); sy = Math.max(0, Math.min(H - sh, cy - sh / 2)); }
@@ -337,6 +344,8 @@ async function desenhar(cv, post, slot, escala = 1, guia = false) {
     }
   } else if (img) { const k = Math.max(W / img.width, H / img.height); ctx.drawImage(img, (W - img.width * k) / 2, (H - img.height * k) / 2, img.width * k, img.height * k); }
   else pintar(ctx, W, H, post.pal, seedOf(post.id + slot));
+  const panC = typeof slot === 'number' && post.formato !== 'unico' && unica(post) && !seq(post) && (post.carModo || 'panorama') === 'panorama' && post.base !== 'col' && img;
+  if (panC && post.slides.some(x => x.layout?.veu)) { ctx.fillStyle = 'rgba(0,0,0,.32)'; ctx.fillRect(0, 0, W, H); } /* panorama: véu uniforme em todas as lâminas, para a emenda não aparecer */
   if (!si) return;
   const txt = slot === 'story' ? (si.texto || post.slides[0]?.texto || '') : si.texto;
   const L = si.layout; if (!txt) return guiaReels();
@@ -345,7 +354,7 @@ async function desenhar(cv, post, slot, escala = 1, guia = false) {
   ctx.font = `${L.ital ? 'italic ' : ''}500 ${fs}px "${fonte}", Georgia, serif`;
   const mx = W * .1, lines = quebrar(ctx, txt, W - mx * 2), lh = fs * 1.16, bh = lines.length * lh;
   const y0 = L.pos === 'topo' ? H * (slot === 'story' ? .1 : .08) : L.pos === 'centro' ? (H - bh) / 2 : H * .92 - bh;
-  if (L.veu) {
+  if (L.veu && !panC) {
     let g;
     if (L.pos === 'base') { g = ctx.createLinearGradient(0, y0 - H * .22, 0, H); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.72)'); ctx.fillStyle = g; ctx.fillRect(0, y0 - H * .22, W, H); }
     else if (L.pos === 'topo') { g = ctx.createLinearGradient(0, 0, 0, y0 + bh + H * .18); g.addColorStop(0, 'rgba(0,0,0,.72)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, y0 + bh + H * .18); }

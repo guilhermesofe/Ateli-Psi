@@ -77,6 +77,7 @@ function roteiroCarrossel(p) {
     <p class="peq mut" style="margin-bottom:8px">Você dita cada lâmina, na ordem da história. Uma única imagem atravessa todo o carrossel, para que nada perca o contexto.</p>
     <div class="seg" style="margin-bottom:6px">${Object.entries(CAR_MODOS).map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div>
     <p class="peq mut" style="margin-bottom:10px">${esc(CAR_MODOS[modo][1])}</p>
+    ${modo === 'panorama' ? (() => { const pq = p.panQ || {}; return `<div class="linha panq" style="gap:10px;margin-bottom:10px;flex-wrap:wrap"><label style="margin:0">Aproximação</label><input type="range" min="0.3" max="4" step=".01" value="${pq.z || 1}" data-panq="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".005" value="${pq.x ?? .5}" data-panq="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".005" value="${pq.y ?? .5}" data-panq="y"><button class="mini sec" data-panq-v="inteira">Imagem inteira</button><button class="mini sec" data-panq-v="encher">Preencher</button></div>`; })() : ''}
     ${modo === 'sequencia' ? `<label>Visual da série <span class="peq mut">(fica igual em todas as imagens, para a sequência não se perder; edite à vontade)</span></label><textarea rows="2" data-mundo>${esc(p.mundo || mundoPadrao(p))}</textarea>` : ''}
     <div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>
     ${p.slides.map((s, i) => { const q = s.quadro || {}, det = modo === 'detalhes' && i > 0 && q.modo !== 'inteira';
@@ -123,3 +124,35 @@ document.addEventListener('input', async e => {
 });
 
 document.addEventListener('input', e => { if (e.target.matches?.('[data-mundo]')) { P().mundo = e.target.value; save(); } });
+
+/* enquadramento do panorama: a mesma janela atravessa todas as lâminas, então a continuidade se mantém */
+const panRedesenha = async () => { const p = P(); for (const c of $$('canvas[data-tira]')) await desenhar(c, p, +c.dataset.tira, .32); };
+document.addEventListener('input', e => { const k = e.target.dataset?.panq; if (!k) return; const p = P(); p.panQ = { ...(p.panQ || {}), [k]: +e.target.value }; save(); clearTimeout(window._panT); window._panT = setTimeout(panRedesenha, 60); });
+document.addEventListener('click', async e => { const b = e.target.closest('[data-panq-v]'); if (!b) return; const p = P(), m = await getImg(`img:${p.id}:0`); if (!m) return toast('Aplique primeiro a imagem do carrossel');
+  const n = p.slides.length, ar = 1080 / 1350, R0 = Math.min(m.width, m.height * ar * n);
+  p.panQ = b.dataset.panqV === 'inteira' ? { z: R0 / Math.max(m.width, m.height * ar * n), x: .5, y: .5 } : { z: 1, x: .5, y: .5 }; save(); render(); });
+
+/* arrastar na própria prévia das lâminas move o panorama inteiro; a roda do mouse aproxima/afasta */
+const panAtivo = p => p && p.formato !== 'unico' && unica(p) && !seq(p) && (p.carModo || 'panorama') === 'panorama';
+let panDrag = null;
+document.addEventListener('pointerdown', async e => {
+  const c = e.target.closest?.('.tira canvas[data-tira]'); const p = P(); if (!c || !panAtivo(p)) return;
+  e.preventDefault(); const m = await getImg(`img:${p.id}:0`); if (!m) return;
+  const n = p.slides.length, ar = 1080 / 1350, pq = p.panQ || {}, Rw = Math.min(m.width, m.height * ar * n) / (pq.z || 1);
+  panDrag = { x0: e.clientX, y0: e.clientY, px: pq.x ?? .5, py: pq.y ?? .5, fx: Rw / m.width / (c.clientWidth * n), fy: (Rw / (ar * n)) / m.height / c.clientHeight };
+  document.body.style.cursor = 'grabbing';
+});
+document.addEventListener('pointermove', e => {
+  if (!panDrag) return; const p = P();
+  p.panQ = { ...(p.panQ || {}), x: Math.max(0, Math.min(1, panDrag.px - (e.clientX - panDrag.x0) * panDrag.fx)), y: Math.max(0, Math.min(1, panDrag.py - (e.clientY - panDrag.y0) * panDrag.fy)) };
+  clearTimeout(window._panT); window._panT = setTimeout(panRedesenha, 16);
+});
+document.addEventListener('pointerup', () => {
+  if (!panDrag) return; panDrag = null; document.body.style.cursor = ''; save();
+  const pq = P().panQ || {}; $$('[data-panq]').forEach(i => { i.value = pq[i.dataset.panq] ?? (i.dataset.panq === 'z' ? 1 : .5); });
+});
+document.addEventListener('wheel', e => {
+  const c = e.target.closest?.('.tira canvas[data-tira]'); const p = P(); if (!c || !panAtivo(p)) return; e.preventDefault(); e.stopPropagation();
+  const z = Math.max(.3, Math.min(4, (p.panQ?.z || 1) * (e.deltaY < 0 ? 1.06 : 1 / 1.06))); p.panQ = { ...(p.panQ || {}), z }; save();
+  const i = $('[data-panq="z"]'); if (i) i.value = z; clearTimeout(window._panT); window._panT = setTimeout(panRedesenha, 30);
+}, { passive: false, capture: true });
