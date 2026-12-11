@@ -19,7 +19,7 @@ V.atelie = () => {
     h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => {
       if (cam === 'gemini' && ehObra(x)) return '';
       if (cam !== 'gemini' && /<h2>Roteiro para o Gemini/.test(x)) return '';
-      if (ehGem(x)) return cam === 'gemini' ? soDirs(x, false).replace('<h2>Direção artística</h2>', '<h2>① Estilo da imagem no Gemini</h2>')
+      if (ehGem(x)) return cam === 'gemini' ? estilos8(soDirs(x, false), p).replace('<h2>Direção artística</h2>', '<h2>① Estilo da imagem no Gemini</h2>')
         : '';
       return x; });
     const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Produzir no programa</b><span>pintura real do acervo (panorama, capa e detalhes), colagem ou mandala. Nada de prompt.</span></button>
@@ -153,7 +153,7 @@ function obraDoEstilo(k) {
 
 /* fileiras estilo Netflix: rodinha do mouse e arrastar deslizam para o lado */
 (() => {
-  const SEL = '.edfaixa,.seg.crow,.obras.nf,.edlams.car';
+  const SEL = '.edfaixa,.seg.crow,.obras.nf,.edlams.car,.dirs.est8';
   document.addEventListener('wheel', e => {
     const f = e.target.closest?.(SEL); if (!f || f.scrollWidth <= f.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
     const fim = e.deltaY > 0 ? f.scrollLeft + f.clientWidth >= f.scrollWidth - 2 : f.scrollLeft <= 0; if (fim) return;
@@ -256,3 +256,19 @@ function legConta(t) {
 }
 document.addEventListener('input', e => { if (e.target.matches?.('#edLeg, #legenda')) legConta(e.target); });
 new MutationObserver(() => document.querySelectorAll('#edLeg, #legenda').forEach(legConta)).observe(document.body, { childList: true, subtree: true });
+
+/* ① Estilo no Gemini: as 3 sugestões (★) e, ao lado, os demais estilos numa fileira deslizante */
+function estilos8(x, p) {
+  const sug = (p.dirs || []).map(d => d.base), on = k => (p.dirSel == null || p.dirSel < 0) && p.base === k;
+  x = x.replace(/<div class="dirs">/, '<div class="dirs est8">').replace(/(<button class="dir[^"]*"[^>]*>[\s\S]*?<b>)/g, '$1<span class="etsug">Sugerido</span>');
+  const extra = Object.entries(MOVS).filter(([k]) => !['col', 'man'].includes(k) && !sug.includes(k))
+    .map(([k, m]) => `<button class="dir ${on(k) ? 'on' : ''}" data-act="fxEst" data-v="${k}"><canvas data-pint="${k}|${k}|9"></canvas><div><b>${esc(m.n)}</b><span class="peq mut">outro estilo</span></div></button>`).join('');
+  return x.replace(/(<div class="dirs est8">(?:\s*<button[\s\S]*?<\/button>)*)(\s*<\/div>)/, (_, a, b) => a + extra + b)
+    .replace('<div class="dirs est8">', '<p class="peq mut" style="margin:0 0 8px">Sugeridos pelo texto primeiro · deslize para ver os outros estilos</p><div class="dirs est8">');
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest?.('[data-act=fxEst]'); if (!b) return; e.stopPropagation(); e.preventDefault();
+  const p = P(), k = b.dataset.v; if (!p) return;
+  p.dirSel = -1; p.base = k; p.toque = k; p.slides = gerarSlides(p); p.pal = palDe(k, k);
+  p.obras = sugerirObras(p.temas, k, k, 1); p.legenda = gerarLegenda(p); save(); render();
+}, true);

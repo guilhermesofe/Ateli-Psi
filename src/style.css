@@ -578,3 +578,8 @@ img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/
 /* prompt visível no caminho Gemini */
 .promptv{max-height:220px;overflow:auto;white-space:pre-wrap;font-size:12.5px}
 label.btn{display:inline-flex;align-items:center;cursor:pointer;padding:8px 14px;border-radius:8px;border:1px solid var(--linha,#3a352f)}label.btn.pri{background:var(--ouro,#c9a24a);color:#111;border-color:transparent}label.btn.mini{padding:4px 10px;font-size:12.5px}
+
+.dirs.est8{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+.dirs.est8>.dir{flex:0 0 170px;scroll-snap-align:start}
+.edfiltros.linha1{flex-wrap:wrap!important;overflow:visible}
+.etsug{display:table;font:600 10px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#15120f;background:#d9a441;border-radius:4px;padding:3px 6px;margin-bottom:5px}
