@@ -485,15 +485,15 @@ html.claro .av div{border-color:var(--pan)}
 #view .obras.nf{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin;align-items:stretch}
 #view .obras.nf>.obra{flex:0 0 210px;scroll-snap-align:start}
 .obra .slotcor .bolinha,.obra .slotcor .sw span{cursor:pointer}.obra .slotcor .bolinha:hover,.obra .slotcor .sw span:hover{outline:2px solid var(--ouro,#c9a45c);outline-offset:1px}
-/* molduras de museu (miniaturas) — tons envelhecidos, perfil em chanfro, sombra de parede */
-img[class*="mold-"]{box-sizing:border-box!important;border-radius:1px!important}
-img.mold-dourada{padding:6px;background:linear-gradient(180deg,#a8884f,#7a5f33 40%,#93754260 60%,#6b522b),#7d6236!important;box-shadow:inset 0 0 0 1px #4a3a20,inset 1px 1px 0 2px #c4a66c,inset 0 0 0 5px #6e5530,inset 0 0 3px 6px rgba(0,0,0,.45),0 2px 5px rgba(0,0,0,.45)}
-img.mold-ornada{padding:9px;background:repeating-linear-gradient(90deg,rgba(255,235,180,.10) 0 2px,rgba(0,0,0,.10) 2px 4px),linear-gradient(180deg,#b0915a,#7b6035 45%,#9a7c47 65%,#64492a)!important;box-shadow:inset 0 0 0 1px #3e2f19,inset 0 0 0 3px #b89a60,inset 0 0 0 7px #6d532e,inset 0 0 0 8px #c2a46b,inset 0 0 4px 9px rgba(0,0,0,.5),0 3px 6px rgba(0,0,0,.5)}
-img.mold-madeira{padding:7px;background:linear-gradient(180deg,#4b3424,#33231a 50%,#3f2b1e)!important;box-shadow:inset 0 0 0 1px #1c120c,inset 0 0 0 6px transparent,inset 0 0 0 7px #8f7446,inset 0 0 3px 7px rgba(0,0,0,.5),0 2px 5px rgba(0,0,0,.5)}
-img.mold-passe{padding:11px;background:#e6dfcf!important;box-shadow:inset 0 0 0 10px #e6dfcf,inset 0 0 2px 11px rgba(0,0,0,.25),0 0 0 2px #1d1b19,0 2px 5px rgba(0,0,0,.45);margin:2px}
-img.mold-prata{padding:6px;background:linear-gradient(180deg,#b9b8b2,#85847f 45%,#a3a29c 65%,#6f6e6a)!important;box-shadow:inset 0 0 0 1px #4c4b48,inset 1px 1px 0 2px #d2d1cb,inset 0 0 3px 6px rgba(0,0,0,.4),0 2px 5px rgba(0,0,0,.45)}
-img.mold-moderna{padding:3px;background:#d8d3c8!important;box-shadow:0 0 0 1px #9c968a,0 2px 4px rgba(0,0,0,.35)}
-img.mold-tondo{padding:6px;border-radius:50%!important;background:radial-gradient(circle,#93754260 0,#a8884f 70%,#6b522b 86%,#9c7e48 100%),#7d6236!important;box-shadow:inset 0 0 3px 6px rgba(0,0,0,.45),0 2px 5px rgba(0,0,0,.45)}
-img.mold-altar{padding:7px;border-radius:50% 50% 2px 2px / 26% 26% 2px 2px!important;background:linear-gradient(180deg,#a8884f,#7a5f33 45%,#6b522b)!important;box-shadow:inset 0 0 0 1px #3e2f19,inset 0 0 3px 7px rgba(0,0,0,.45),0 2px 5px rgba(0,0,0,.45)}
+/* molduras de museu (miniaturas): imagens com perfil entalhado e luz real (tools/molduras_png.py) */
+img[class*="mold-"]{box-sizing:border-box!important;border-radius:0!important;background:#15130f!important;box-shadow:0 3px 7px rgba(0,0,0,.55)}
+img.mold-dourada{border:10px solid transparent;border-image:url(molduras/dourada.png) 40 / 10px stretch}
+img.mold-ornada{border:13px solid transparent;border-image:url(molduras/ornada.png) 52 / 13px stretch}
+img.mold-madeira{border:10px solid transparent;border-image:url(molduras/madeira.png) 40 / 10px stretch}
+img.mold-prata{border:9px solid transparent;border-image:url(molduras/prata.png) 36 / 9px stretch}
+img.mold-moderna{border:4px solid transparent;border-image:url(molduras/moderna.png) 16 / 4px stretch}
+img.mold-passe{padding:9px;background:#e6dfcf!important;border:2px solid #1d1b19;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25),0 3px 7px rgba(0,0,0,.5)}
+img.mold-altar{border:10px solid transparent;border-image:url(molduras/ornada.png) 52 / 10px stretch}
+img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/dourada_tondo.png) center/100% 100% no-repeat!important;box-shadow:0 3px 7px rgba(0,0,0,.5)}
 #molsel{min-width:0}
 .filtros:has(#molsel){grid-template-columns:2fr 1fr 1fr 1fr}
