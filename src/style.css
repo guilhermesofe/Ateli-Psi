@@ -465,3 +465,8 @@ html.claro .dica{background:#eaeefb}html.claro .dica.ok{background:#e6f1e8}
 html.claro .fimg,html.claro .lcorpo{background:#e7ddcb}
 html.claro .av div{border-color:var(--pan)}
 .zoomctl{flex-wrap:wrap}.zoomctl .tema{width:auto;min-width:0;padding:3px 8px}
+
+.dirs:has(.fxprog){display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dir.fxprog{display:grid;grid-template-columns:88px 1fr;align-items:center;gap:12px;padding:8px;text-align:left;height:auto}
+.dir.fxprog canvas{width:88px!important;height:110px!important;border-radius:8px}
+.dir.fxprog b{font-size:18px}.dir.fxprog p{margin-top:4px;line-height:1.4}

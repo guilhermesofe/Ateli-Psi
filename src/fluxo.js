@@ -88,6 +88,12 @@ render = function (...r) {
         <p class="peq"><b>Sugestão:</b> ${falta.length ? `a série “${esc(falta[0])}” não aparece há ${ult.length} posts.` : 'o feed está equilibrado entre as séries.'}</p></section>`);
     }
   }
+  if (view === 'atelie') el.querySelectorAll('.dir').forEach(bt => {
+    const c = bt.querySelector('canvas[data-pint]'), k = c?.dataset.pint.split('|')[0]; if (!['col', 'man'].includes(k) || bt.dataset.fxp) return; bt.dataset.fxp = 1;
+    const T = { col: ['Colagem', 'Recortes da obra escolhida sobre uma cor lisa. Você ajusta formas, tamanhos e posição na Montagem.'],
+      man: ['Mandala', 'O programa desenha uma mandala simbólica com as cores do post. Boa para variar o feed ou abrir uma série.'] }[k];
+    bt.classList.add('fxprog'); const info = bt.querySelector('div'); if (info) info.innerHTML = `<b>${T[0]}</b><p class="peq mut">${T[1]}</p>`;
+  });
   if (view === 'atelie' && typeof ampEstado !== 'undefined' && ampEstado === 'carregando' && el.querySelector('canvas[data-pint]')) setTimeout(() => view === 'atelie' && render(), 800);
   if (view === 'atelie') el.querySelectorAll('canvas[data-pint]').forEach(c => {
     const [k] = c.dataset.pint.split('|'), o = obraDoEstilo(k); if (!o || c.dataset.fxok) return; c.dataset.fxok = 1;
