@@ -531,7 +531,7 @@ ${esc(pf.bio)}${pf.cidade ? '\n' + esc(pf.cidade) : ''}</div>
 V.agenda = () => {
   const sl = slots(8); const semanas = {};
   sl.forEach(d => { const x = parseD(d); const ini = new Date(x); ini.setDate(x.getDate() - x.getDay()); (semanas[ymd(ini)] ||= []).push(d); });
-  const livres = S.posts.filter(p => !p.data || !sl.includes(p.data)).filter(p => p.status !== 'publicado');
+  const livres = S.posts.filter(p => !p.data || !sl.includes(p.data)).filter(p => p.status !== 'publicado').sort((a, b) => (a.criado || 0) - (b.criado || 0));
   const nomes = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
   return `<div class="topo"><div><h1>Agenda</h1><p>Postagens em ${S.perfil.dias.map(d => nomes[d]).join(' e ')}, às ${esc(S.perfil.hora)}. Mude os dias em Perfil.</p></div>
     <div class="linha"><button class="pri" data-act="distribuir" ${livres.length ? '' : 'disabled'}>Distribuir rascunhos nos horários livres</button></div></div>
