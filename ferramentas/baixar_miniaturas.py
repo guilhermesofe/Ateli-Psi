@@ -31,7 +31,7 @@ def cores(im):
 def main():
     os.makedirs(DIR, exist_ok=True); t0 = time.time()
     d = json.load(open(P, encoding='utf-8')); obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('f')]
-    obras = [o for o in obras if o.get('f') or o.get('imgm')]
+    obras = sorted((o for o in obras if o.get('f') or o.get('imgm')), key=lambda o: not o.get('imgm'))   # museus (mandalas) primeiro
     try: cor = json.load(open(CORES, encoding='utf-8'))
     except Exception: cor = {}
     feitas = erros = 0; espera = PAUSA
