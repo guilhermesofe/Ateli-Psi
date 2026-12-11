@@ -89,7 +89,7 @@ function painelEditorial(p) {
       <div class="linha edpil">${pil.map(k => TEMAS[k] ? `<button class="chip x" data-edpil="${esc(TEMAS[k].n)}">${esc(TEMAS[k].n)}</button>` : '').join('')}${rs.map(x => `<button class="chip x" data-edpil="${esc(x.r.nome.split(/[:(]/)[0].trim())}" title="${esc(x.r.d)}">✦ ${esc(x.r.nome.split(/[:(]/)[0].trim())}</button>`).join('')}</div>
     </div>
     <div id="edTrilhos" class="edtrilhos"></div>
-    <div class="edlams">${lams.map((t, i) => `<div class="edlam"><div class="edlh"><b>${car ? 'Lâmina ' + (i + 1) + (i === 0 ? ' · capa' : '') : 'Texto da imagem'}</b>${car ? `<span class="linha"><button class="mini sec" data-edlam="dup" data-i="${i}" title="Duplicar">⧉</button>${lams.length > 1 ? `<button class="mini sec" data-edlam="del" data-i="${i}" title="Excluir">✕</button>` : ''}</span>` : ''}</div><textarea rows="${car ? 2 : 5}" data-edtx="${i}" spellcheck="true" lang="pt-BR" placeholder="${i === 0 ? 'A frase da capa…' : 'Continue…'}">${esc(t)}</textarea></div>`).join('')}
+    <div class="edlams">${lams.map((t, i) => `<div class="edlam"><div class="edlh"><b>${car ? 'Lâmina ' + (i + 1) + (i === 0 ? ' · capa' : '') : 'Texto da imagem'}</b>${car ? `<span class="linha">${i > 0 ? `<button class="mini sec" data-edlam="sobe" data-i="${i}" title="Mover para antes">↑</button>` : ''}${i < lams.length - 1 ? `<button class="mini sec" data-edlam="desce" data-i="${i}" title="Mover para depois">↓</button>` : ''}<button class="mini sec" data-edlam="dup" data-i="${i}" title="Duplicar">⧉</button>${lams.length > 1 ? `<button class="mini sec" data-edlam="del" data-i="${i}" title="Excluir">✕</button>` : ''}</span>` : ''}</div><textarea rows="${car ? 2 : 5}" data-edtx="${i}" spellcheck="true" lang="pt-BR" placeholder="${i === 0 ? 'A frase da capa…' : 'Continue…'}">${esc(t)}</textarea></div>`).join('')}
       ${car ? '<button class="mini sec" data-edlam="mais" style="margin-top:6px">+ Adicionar lâmina</button>' : ''}</div>
     <div class="edlam" style="margin-top:10px"><div class="edlh"><b>Legenda do Instagram</b><span class="linha">${p.legendaManual ? '<button class="mini sec" data-edleg="refaz">Refazer automática</button>' : ''}</span></div><textarea id="edLeg" rows="5" spellcheck="true" lang="pt-BR" placeholder="A legenda aparece aqui; escreva ou insira trechos.">${esc(p.legenda || '')}</textarea></div>`;
 }
@@ -127,7 +127,7 @@ document.addEventListener('change', e => {
   if (t.id === 'edTom') { intDe(p).tom = t.value; S.perfil.ultTom = t.value; save(); return edPinta(); }
   if (t.id === 'edFecho') { p.fecho = t.value; if (!p.legendaManual && p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
 });
-document.addEventListener('click', e => {
+document.addEventListener('click', async e => {
   const b = e.target.closest('[data-edlam],[data-edins],[data-edrola],[data-edpil],[data-edleg]'); if (!b) return; const p = P(); if (!p) return;
   if (b.dataset.edrola) { const f = b.closest('.edtrilho').querySelector('.edfaixa'); return f.scrollBy({ left: +b.dataset.edrola * f.clientWidth * .85, behavior: 'smooth' }); }
   if (b.dataset.edpil) { const I = intDe(p); I.desc = (I.desc ? I.desc.replace(/[.\s]+$/, '') + ', ' : '') + b.dataset.edpil.toLowerCase(); save(); const i = $('#edIdeia'); if (i) i.value = I.desc; return edPinta(); }
@@ -145,6 +145,14 @@ document.addEventListener('click', e => {
   const L = lamsDe(p), a = b.dataset.edlam, i = +b.dataset.i;
   if (a === 'mais') L.push(''); if (a === 'menos' && L.length > 1) L.pop();
   if (a === 'dup') L.splice(i + 1, 0, L[i]);
+  if (a === 'sobe' || a === 'desce') { /* troca a ordem: leva junto o texto, o modelo e a imagem própria da lâmina */
+    const j = a === 'sobe' ? i - 1 : i + 1; if (j < 0 || j >= L.length) return;
+    [L[i], L[j]] = [L[j], L[i]];
+    if (p.slides?.[i] && p.slides?.[j]) [p.slides[i], p.slides[j]] = [p.slides[j], p.slides[i]];
+    const ki = `img:${p.id}:${i}`, kj = `img:${p.id}:${j}`, [vi, vj] = await Promise.all([kvGet(ki), kvGet(kj)]);
+    if (vi || vj) { await kvSet(ki, vj); await kvSet(kj, vi); IMG.delete(ki); IMG.delete(kj); }
+    edSync(p, true); return render().then(() => $$('[data-edtx]')[j]?.focus());
+  }
   if (a === 'del' && L.length > 1) { if ((L[i] || '').trim() && !confirm(`Excluir a lâmina ${i + 1}?`)) return; L.splice(i, 1); }
   edSync(p, true); render().then(() => { if (a === 'mais') [...$$('[data-edtx]')].pop()?.focus(); });
 });
