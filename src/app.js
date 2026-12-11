@@ -59,7 +59,7 @@ const b64txt = s => { const b = new TextEncoder().encode(s); let r = ''; for (le
 /* ============ estado ============ */
 const PERFIL0 = {
   nome: 'Arthur Rinco Fagundes', usuario: 'psi.arthurrincof', crp: '04/87503', cidade: 'On-line e presencial em Juiz de Fora (MG)', modalidade: 'On-line e presencial',
-  bio: 'Psicologia analítica (Jung)\nIndividual, casal e família\nArte, símbolos e o sentido da vida',
+  bioIG: 'Psicólogo - CRP 04/87503\n🐚 Abordagem Junguiana', bio: 'Psicologia analítica (Jung)\nIndividual, casal e família\nArte, símbolos e o sentido da vida',
   fonte: 'Cormorant Garamond', dias: [2, 5], hora: '19:00', cta: CTAS[0], series: [...SERIES0], seriesCfg: {}, geminiKey: '', modeloImg: 'gemini-2.5-flash-image', modeloTxt: 'gemini-2.5-flash',
   ancora: 'Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop with a bold off-center composition, one clear focal subject, cinematic depth.'
 };
@@ -519,12 +519,14 @@ V.feed = () => {
   return `<div class="topo"><div><h1>Feed</h1><p>Simulação do perfil: veja como cada novo post conversa com os outros antes de publicar. Clique numa imagem para editar.</p></div>
     <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar posts já publicados</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
   <p class="mut peq" style="margin:-8px 0 16px">Importe as imagens dos posts que já estão no Instagram (do mais antigo ao mais recente): o simulador mostra os novos por cima, como ficará de verdade.</p>
-  <div class="perfilIG">
-    <div class="igtopo"><div class="av" data-act="fotoPerfil" title="Clique para escolher a foto do perfil" style="cursor:pointer">${pf.foto ? `<img src="${pf.foto}" alt="" style="width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--bg,#111)">` : `<div>${esc((pf.nome || 'Ψ').trim()[0])}</div>`}</div>
-      <div><h3>${esc(pf.usuario || 'seu.usuario')}</h3><div class="nums"><span><b>${S.posts.length}</b> posts</span><span><b>—</b> seguidores</span><span><b>—</b> seguindo</span></div></div></div>
-    <div class="bio"><b>${esc(pf.nome || 'Seu nome')}</b>Psicólogo${pf.crp ? ' · CRP ' + esc(pf.crp) : ''}
-${esc(pf.bio)}${pf.cidade ? '\n' + esc(pf.cidade) : ''}</div>
-    <div class="grade">${lista.map(p => `<div class="cel" data-act="abrePost" data-id="${p.id}"><canvas data-capa="${p.id}"></canvas>${p.status !== 'publicado' ? `<span class="tag">${p.data ? esc(fmtD(p.data)) : 'sem data'}${p.exemplo ? ' · exemplo' : ''}</span>` : ''}${p.slides.length > 1 ? '<span class="car">❐</span>' : ''}${p.serie ? `<span class="tag" style="top:auto;bottom:6px">${esc(p.serie)}</span>` : ''}</div>`).join('')}</div>
+  <div class="perfilIG igm">
+    <div class="igbar"><span class="igmais">＋</span><b>${esc(pf.usuario || 'seu.usuario')} <small>⌄</small></b><span class="igic">☰</span></div>
+    <div class="igtopo"><div class="av" data-act="fotoPerfil" title="Clique para escolher a foto do perfil" style="cursor:pointer">${pf.foto ? `<img src="${pf.foto}" alt="">` : `<div>${esc((pf.nome || 'Ψ').trim()[0])}</div>`}</div>
+      <div><div class="ignome">${esc(pf.nome || 'Seu nome')}</div><div class="nums"><span><b>${lista.length}</b>posts</span><span data-act="igNum" data-k="seguidores" title="Clique para atualizar"><b>${esc(String(pf.seguidores ?? '—'))}</b>seguidores</span><span data-act="igNum" data-k="seguindo" title="Clique para atualizar"><b>${esc(String(pf.seguindo ?? '—'))}</b>seguindo</span></div></div></div>
+    <div class="bio" data-act="igBio" title="Clique para editar a bio como está no Instagram">${esc(pf.bioIG ?? ('Psicólogo - CRP ' + (pf.crp || '')))}${pf.linkIG ? `\n<span class="iglink">🔗 ${esc(pf.linkIG)}</span>` : ''}</div>
+    <div class="igbts"><span>Editar perfil</span><span>Compartilhar perfil</span><span class="igq">👤＋</span></div>
+    <div class="igabas"><span class="on">▦</span><span>◫</span></div>
+    <div class="grade">${lista.map(p => `<div class="cel" data-act="abrePost" data-id="${p.id}"><canvas data-capa="${p.id}"></canvas>${p.status !== 'publicado' ? `<span class="tag">${p.data ? esc(fmtD(p.data)) : 'sem data'}${p.exemplo ? ' · exemplo' : ''}</span>` : ''}${p.slides.length > 1 ? '<span class="car"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="7" y="3" width="14" height="14" rx="2.5" fill="#fff"/><path d="M4 7v11.5A2.5 2.5 0 0 0 6.5 21H17" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>' : ''}${p.serie ? `<span class="tag" style="top:auto;bottom:6px">${esc(p.serie)}</span>` : ''}</div>`).join('')}</div>
   </div>`;
 };
 

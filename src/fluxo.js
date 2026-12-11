@@ -200,3 +200,28 @@ document.addEventListener('click', e => {
   }; im.src = URL.createObjectURL(f); };
   inp.click();
 });
+/* simulador do perfil: números e bio iguais aos do Instagram */
+document.addEventListener('click', e => {
+  const n = e.target.closest('[data-act="igNum"]');
+  if (n) { const v = prompt(`Quantos ${n.dataset.k} o perfil tem hoje?`, S.perfil[n.dataset.k] ?? ''); if (v != null) { S.perfil[n.dataset.k] = v.trim(); save(); render(); } return; }
+  if (e.target.closest('[data-act="igBio"]')) { const v = prompt('Bio exatamente como no Instagram (use | para quebrar linha):', (S.perfil.bioIG || '').replace(/\n/g, ' | ')); if (v == null) return;
+    const l = prompt('Link da bio (opcional, ex.: wa.me/55…):', S.perfil.linkIG || ''); S.perfil.bioIG = v.split('|').map(x => x.trim()).join('\n'); if (l != null) S.perfil.linkIG = l.trim(); save(); render(); }
+});
+if (S?.perfil && S.perfil.bioIG == null) { S.perfil.bioIG = 'Psicólogo - CRP 04/87503\n🐚 Abordagem Junguiana'; save(); }
+/* perfil oficial embutido: foto e o 1º post (carrossel de 6 lâminas, na ordem do Instagram) */
+(async () => {
+  try {
+    const blob = async u => (await fetch(u)).blob();
+    if (!S.perfil.foto) { const b = await blob('perfil/foto.avif'); const im = await createImageBitmap(b); const n = 320, k = Math.min(im.width, im.height), cv = Object.assign(document.createElement('canvas'), { width: n, height: n });
+      cv.getContext('2d').drawImage(im, (im.width - k) / 2, (im.height - k) / 2, k, k, 0, 0, n, n); S.perfil.foto = cv.toDataURL('image/jpeg', .88); }
+    if (S.perfil.seguidores == null) { S.perfil.seguidores = '21'; S.perfil.seguindo = '22'; }
+    if (S.perfil.linkIG == null) S.perfil.linkIG = 'wa.me/553299671826 e 1 outra pessoa';
+    if (!S.perfil.post1) {
+      const n = novoPost(); n.status = 'publicado'; n.criado = Date.now() - 2e9; n.texto = ''; n.formato = 'carrossel'; n.carModo = 'sequencia'; n.publicadoEm = '';
+      n.slides = Array.from({ length: 6 }, () => ({ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }));
+      for (let i = 0; i < 6; i++) await setImg(`img:${n.id}:${i}`, await blob(`perfil/0${i + 1}-carrossel.jpg`));
+      S.posts.push(n); S.perfil.post1 = n.id;
+    }
+    save(); if (typeof view !== 'undefined' && view === 'feed') render();
+  } catch (er) { console.warn('perfil embutido', er); }
+})();
