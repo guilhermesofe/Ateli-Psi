@@ -515,7 +515,7 @@ let fSerie = '';
 V.feed = () => {
   const pf = S.perfil;
   const chave = p => p.data || (p.status === 'publicado' ? '0000' : '9999');
-  const lista = [...S.posts].filter(p => !fSerie || p.serie === fSerie).sort((a, b) => chave(b).localeCompare(chave(a)) || b.criado - a.criado);
+  const lista = [...S.posts].filter(p => (!fSerie || p.serie === fSerie) && (p.status === 'publicado' || (p.texto || '').trim() || p.slides.some(s => (s.texto || '').trim()))).sort((a, b) => chave(b).localeCompare(chave(a)) || b.criado - a.criado);
   return `<div class="topo"><div><h1>Feed</h1><p>Simulação do perfil: veja como cada novo post conversa com os outros antes de publicar. Clique numa imagem para editar.</p></div>
     <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar posts já publicados</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
   <p class="mut peq" style="margin:-8px 0 16px">Importe as imagens dos posts que já estão no Instagram (do mais antigo ao mais recente): o simulador mostra os novos por cima, como ficará de verdade.</p>
