@@ -17,7 +17,7 @@ V.atelie = () => {
     h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => {
       if (cam === 'gemini' && ehObra(x)) return '';
       if (ehGem(x)) return cam === 'gemini' ? soDirs(x, false).replace('<h2>Direção artística</h2>', '<h2>Estilo da imagem no Gemini</h2>')
-        : soDirs(x, true).replace('<h2>Direção artística</h2>', '<h2>Ou crie a arte no próprio programa</h2>');
+        : '';
       return x; });
     const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Produzir no programa</b><span>pintura real do acervo (panorama, capa e detalhes), colagem ou mandala. Nada de prompt.</span></button>
       <button data-act="fxCam" data-v="gemini" class="${cam === 'gemini' ? 'on' : ''}"><b>Produzir no Gemini</b><span>o programa escreve o roteiro (prompts) de cada imagem; você gera no Gemini e traz de volta</span></button>
