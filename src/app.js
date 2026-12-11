@@ -520,7 +520,7 @@ V.feed = () => {
     <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar posts já publicados</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
   <p class="mut peq" style="margin:-8px 0 16px">Importe as imagens dos posts que já estão no Instagram (do mais antigo ao mais recente): o simulador mostra os novos por cima, como ficará de verdade.</p>
   <div class="perfilIG">
-    <div class="igtopo"><div class="av"><div>${esc((pf.nome || 'Ψ').trim()[0])}</div></div>
+    <div class="igtopo"><div class="av" data-act="fotoPerfil" title="Clique para escolher a foto do perfil" style="cursor:pointer">${pf.foto ? `<img src="${pf.foto}" alt="" style="width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--bg,#111)">` : `<div>${esc((pf.nome || 'Ψ').trim()[0])}</div>`}</div>
       <div><h3>${esc(pf.usuario || 'seu.usuario')}</h3><div class="nums"><span><b>${S.posts.length}</b> posts</span><span><b>—</b> seguidores</span><span><b>—</b> seguindo</span></div></div></div>
     <div class="bio"><b>${esc(pf.nome || 'Seu nome')}</b>Psicólogo${pf.crp ? ' · CRP ' + esc(pf.crp) : ''}
 ${esc(pf.bio)}${pf.cidade ? '\n' + esc(pf.cidade) : ''}</div>

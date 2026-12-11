@@ -189,3 +189,14 @@ document.addEventListener('load', e => {
 }, true);
 /* perfil oficial do Instagram */
 if (S?.perfil && !S.perfil.usuario) { S.perfil.usuario = 'psi.arthurrincof'; save(); }
+/* foto do perfil (fica só neste computador) */
+document.addEventListener('click', e => {
+  if (!e.target.closest('[data-act="fotoPerfil"]')) return;
+  const inp = Object.assign(document.createElement('input'), { type: 'file', accept: 'image/*' });
+  inp.onchange = () => { const f = inp.files[0]; if (!f) return; const im = new Image(); im.onload = () => {
+    const n = 320, cv = Object.assign(document.createElement('canvas'), { width: n, height: n }), k = Math.min(im.width, im.height);
+    cv.getContext('2d').drawImage(im, (im.width - k) / 2, (im.height - k) / 2, k, k, 0, 0, n, n);
+    S.perfil.foto = cv.toDataURL('image/jpeg', .88); save(); URL.revokeObjectURL(im.src); render(); toast('Foto do perfil atualizada');
+  }; im.src = URL.createObjectURL(f); };
+  inp.click();
+});
