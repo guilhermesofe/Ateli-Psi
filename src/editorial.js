@@ -117,10 +117,11 @@ gerarLegenda = function (post) {
 };
 /* referências no fim da legenda, simples (Autor, Obra), antes das hashtags */
 function comRefs(s, post) {
-  s = s.replace(/\n*Referências:\n(?:• .*\n?)*/, '\n\n');
-  const rs = [...new Set((post.fontesEd || []).flatMap(r => String(r).split(/;\s*/)).map(r => r.trim()).filter(r => r && !/^(Do cotidiano|Desenvolvimento)/.test(r)))];
+  const velhas = ((s.match(/Referências:[ \t]*\n((?:(?!#)[^\n]+\n?)*)/) || [])[1] || '').split('\n').map(r => r.replace(/^[•\-]\s*/, '').replace(/\.$/, '').trim()).filter(Boolean);
+  s = s.replace(/\n*Referências:[ \t]*\n(?:(?!#)[^\n]+\n?)*/, '\n\n');
+  const rs = [...new Set([...velhas, ...(post.fontesEd || []).flatMap(r => String(r).split(/;\s*/)).map(r => r.trim())].filter(r => r && !/^(Do cotidiano|Desenvolvimento)/.test(r)))];
   if (!rs.length) return s.replace(/\n{3,}/g, '\n\n').trim();
-  const bloco = 'Referências:\n' + rs.map(r => '• ' + r).join('\n'), m = s.search(/\n\s*#/);
+  const bloco = 'Referências:\n' + rs.map(r => /[.!?]$/.test(r) ? r : r + '.').join('\n'), m = s.search(/\n\s*#/);
   return (m >= 0 ? s.slice(0, m).trim() + '\n\n' + bloco + '\n\n' + s.slice(m).trim() : s.trim() + '\n\n' + bloco).replace(/\n{3,}/g, '\n\n');
 }
 
