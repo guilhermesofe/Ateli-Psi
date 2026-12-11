@@ -145,7 +145,7 @@ function obraDoEstilo(k) {
 
 /* fileiras estilo Netflix: rodinha do mouse e arrastar deslizam para o lado */
 (() => {
-  const SEL = '.edfaixa,.seg.crow';
+  const SEL = '.edfaixa,.seg.crow,.obras.nf';
   document.addEventListener('wheel', e => {
     const f = e.target.closest?.(SEL); if (!f || f.scrollWidth <= f.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
     const fim = e.deltaY > 0 ? f.scrollLeft + f.clientWidth >= f.scrollWidth - 2 : f.scrollLeft <= 0; if (fim) return;
@@ -156,3 +156,5 @@ function obraDoEstilo(k) {
   document.addEventListener('pointermove', e => { if (!arr) return; const d = e.clientX - arr.x; if (Math.abs(d) > 6) { arr.mov = true; arr.f.style.scrollSnapType = 'none'; arr.f.scrollLeft = arr.s - d; } });
   document.addEventListener('pointerup', () => { if (arr?.mov) { const f = arr.f; f.style.scrollSnapType = ''; const bloq = ev => { ev.stopPropagation(); ev.preventDefault(); }; document.addEventListener('click', bloq, { capture: true, once: true }); setTimeout(() => document.removeEventListener('click', bloq, { capture: true }), 50); } arr = null; });
 })();
+
+document.addEventListener('click', e => { const b = e.target.closest('[data-acmov]'); if (!b) return; fA.m = b.dataset.acmov; render(); });

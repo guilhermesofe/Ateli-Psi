@@ -479,3 +479,8 @@ html.claro .av div{border-color:var(--pan)}
 .casa-pan .seg.crow{display:flex!important;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
 .casa-pan .seg.crow button{flex:0 0 92px;scroll-snap-align:start}
 .edtrilho .edcards,.edtrilho>div:last-child{scroll-snap-type:x mandatory}
+
+/* acervo em fileiras (estilo Netflix) */
+.nfrow{margin:4px 0 18px}.nftit{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}.nftit b{font-family:var(--serif,inherit);font-size:17px}.nftit .mini{margin-left:auto}
+#view .obras.nf{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin;align-items:stretch}
+#view .obras.nf>.obra{flex:0 0 210px;scroll-snap-align:start}

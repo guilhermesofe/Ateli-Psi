@@ -171,17 +171,19 @@ function filtraAmp() {
   return AMP.map((o, i) => [o, i]).filter(([o]) => (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
 }
 function vistaAmp() {
+  const p = P(), cardAmp = ([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:6px">
+    <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
+    <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
+    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`;
   if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
-  const l = filtraAmp(), n = 60 * ampPag, p = P();
+  const l = filtraAmp(), n = 60 * ampPag;
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
   return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
   <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
-  <div class="obras">${l.slice(0, n).map(([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:${esc(o.bg || '#0a090b')}">
-    <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
-    <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
-    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`).join('')}</div>
-  ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`;
+  ${!ampQ && !ampArt && !ampTema ? (() => { const G = new Map(); l.forEach(x => { const k = x[0].artista; if (!G.has(k)) G.set(k, []); G.get(k).push(x); }); const gs = [...G], ng = 12 * ampPag;
+    return gs.slice(0, ng).map(([k, xs]) => `<div class="nfrow"><div class="nftit"><b>${esc(k)}</b><span class="peq mut">${xs.length}</span><button class="mini sec" data-act="ampArtista" data-n="${esc(k)}">Ver todas</button></div><div class="obras nf">${xs.slice(0, 24).map(cardAmp).join('')}</div></div>`).join('') + (gs.length > ng ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais artistas</button></div>` : ''); })() : `<div class="obras">${l.slice(0, n).map(cardAmp).join('')}</div>
+  ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`}`;
 }
 
 /* abas do acervo: curado · ampliado · mundial */

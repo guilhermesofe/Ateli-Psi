@@ -544,13 +544,13 @@ let fA = { q: '', m: '', t: '' };
 V.acervo = () => {
   const q = norm(fA.q), xq = q ? expandeBusca(fA.q) : null;
   const l = OBRAS.map((o, i) => [o, i]).filter(([o]) => (!fA.m || o[3] === fA.m) && (!fA.t || o[4].split(' ').includes(fA.t)) && (!q || norm(o[0] + ' ' + o[1] + ' ' + o[4] + ' ' + (FICHAS[o[0]] || []).join(' ')).includes(q) || o[4].split(' ').some(k => xq.temas.includes(k))));
-  const p = P();
+  const p = P(), cardA = ([o, i]) => `<div class="obra ${p?.obras.includes(i) ? 'on' : ''}">${miniObra(o[0])}<b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</span><div class="linha">${o[4].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini pri" data-act="ficha" data-i="${i}">Ficha completa</button><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button>${p?.texto ? `<button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'No post' : 'Usar no post'}</button>` : ''}</div></div>`;
   return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras em domínio público, classificadas por movimento e tema junguiano. Na ficha, baixe a imagem em alta resolução ou leve direto para o editor e para colagens.</p></div></div>
   <div class="filtros"><input id="fq" placeholder="Buscar obra, artista ou tema..." value="${esc(fA.q)}">
   <select id="fm"><option value="">Todos os movimentos</option>${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${fA.m === k ? 'selected' : ''}>${esc(m.n)}</option>`).join('')}</select>
   <select id="ft"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${fA.t === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length} obras</p>
-  <div class="obras">${l.map(([o, i]) => `<div class="obra ${p?.obras.includes(i) ? 'on' : ''}">${miniObra(o[0])}<b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</span><div class="linha">${o[4].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini pri" data-act="ficha" data-i="${i}">Ficha completa</button><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button>${p?.texto ? `<button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'No post' : 'Usar no post'}</button>` : ''}</div></div>`).join('')}</div>`;
+  ${!q && !fA.m && !fA.t ? Object.entries(MOVS).map(([k, m]) => { const xs = l.filter(([o]) => o[3] === k); return xs.length ? `<div class="nfrow"><div class="nftit"><b>${esc(m.n)}</b><span class="peq mut">${xs.length}</span><button class="mini sec" data-acmov="${k}">Ver todas</button></div><div class="obras nf">${xs.map(cardA).join('')}</div></div>` : ''; }).join('') : `<div class="obras">${l.map(cardA).join('')}</div>`}`;
 };
 
 let fS = '';
