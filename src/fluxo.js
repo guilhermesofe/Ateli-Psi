@@ -220,7 +220,10 @@ if (S?.perfil && S.perfil.bioIG == null) { S.perfil.bioIG = 'Psicólogo - CRP 04
       const n = novoPost(); n.status = 'publicado'; n.criado = Date.now() - 2e9; n.texto = ''; n.formato = 'carrossel'; n.carModo = 'sequencia'; n.publicadoEm = '';
       n.slides = Array.from({ length: 6 }, () => ({ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }));
       for (let i = 0; i < 6; i++) await setImg(`img:${n.id}:${i}`, await blob(`perfil/0${i + 1}-carrossel.jpg`));
-      S.posts.push(n); S.perfil.post1 = n.id;
+      S.posts.push(n); S.perfil.post1 = n.id; S.perfil.post1v = 2;
+    } else if ((S.perfil.post1v || 1) < 2) { /* ordem corrigida do primeiro post: recarrega as imagens embutidas */
+      const id = S.perfil.post1; for (let i = 0; i < 6; i++) { await setImg(`img:${id}:${i}`, await blob(`perfil/0${i + 1}-carrossel.jpg`)); IMG.delete?.(`img:${id}:${i}`); }
+      S.perfil.post1v = 2;
     }
     save(); if (typeof view !== 'undefined' && view === 'feed') render();
   } catch (er) { console.warn('perfil embutido', er); }
