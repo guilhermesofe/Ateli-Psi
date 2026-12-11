@@ -123,10 +123,10 @@ let edPend = false;
 async function desenhaEd() {
   if (!ED || edPend) return; edPend = true; await new Promise(requestAnimationFrame); edPend = false;
   const pal = $('#edPalco'), cv = $('#edCv'); if (!pal || !cv) return;
-  const { W, H } = ED.doc, z = Math.min((pal.clientWidth - 40) / W, (pal.clientHeight - 40) / H); ED.z = z;
+  const { W, H } = ED.doc, z = Math.min((pal.clientWidth - 40) / W, (pal.clientHeight - 40) / H) * (ED.vz || 1); ED.z = z;
   const tmp = document.createElement('canvas'); await renderDoc(tmp, z * (window.devicePixelRatio || 1));
   cv.width = tmp.width; cv.height = tmp.height; cv.style.width = W * z + 'px'; cv.style.height = H * z + 'px'; cv.getContext('2d').drawImage(tmp, 0, 0);
-  desenhaSobre();
+  edVista(); desenhaSobre(); edZoomUI();
 }
 /* moldura de seleção, guias e máscara */
 function caixa(c) { const g = $('#edCv').getContext('2d'); const [w, h] = medidas(c, g); return { w: w * c.s, h: h * c.s }; }
@@ -156,7 +156,7 @@ function atualizaDica(c) {
   if (ED.aba === 'selecao') {
     const S0 = ED.selc;
     if (!c || c.t !== 'img') t = 'Toque numa imagem em <b>Camadas</b> para escolher de onde recortar';
-    else if (!S0?.temAlgo) t = { ia: '<b>Toque no objeto</b> que você quer usar. Ele fica azul.', varinha: '<b>Toque numa área</b>: a varinha pega as cores parecidas', pincel: '<b>Pinte</b> sobre o que quer selecionar', laco: '<b>Contorne</b> o objeto segurando o botão do mouse' }[ED.ferr || 'ia'];
+    else if (!S0?.temAlgo) t = { ia: '<b>Toque no objeto</b> que você quer usar. Ele fica azul.', varinha: '<b>Toque numa área</b>: a varinha pega as cores parecidas', pincel: '<b>Pinte</b> sobre o que quer selecionar', laco: '<b>Contorne</b> o objeto segurando o botão do mouse', ret: '<b>Arraste</b> para desenhar o retângulo', quad: '<b>Arraste</b> para desenhar o quadrado', circ: '<b>Arraste</b> do centro para fora (Shift: oval)', tri: '<b>Arraste</b> para desenhar o triângulo', mao: '<b>Arraste</b> para mover a visão; roda do mouse aproxima' }[ED.ferr || 'ia'];
     else t = ED.modo === '-' ? 'Toque ou pinte o que <b>sobrou</b> para tirar da seleção' : 'Faltou um pedaço? <b>Toque nele</b> para somar. Sobrou? Use <b>－ Remover</b>. Pronto? Escolha abaixo à direita.';
   } else if (c) t = c.t === 'txt' ? 'Arraste para mover · <b>dois cliques</b> para editar o texto · bolinha de cima gira' : 'Arraste para mover · <b>cantos</b> mudam o tamanho · <b>bolinha de cima</b> gira · roda do mouse aproxima';
   else t = 'Toque num elemento da arte para editar, ou use a barra de baixo para acrescentar';
@@ -179,6 +179,8 @@ function ligaPalco() {
   const so = $('#edSobre');
   so.addEventListener('pointerdown', e => {
     if (!ED) return; so.setPointerCapture(e.pointerId); const [x, y] = ptDoc(e);
+    if (e.button === 1 || ED.espaco || (ED.aba === 'selecao' && ED.ferr === 'mao')) { e.preventDefault(); ED.pan = { x: e.clientX, y: e.clientY, vx: ED.vx || 0, vy: ED.vy || 0 }; so.style.cursor = 'grabbing'; return; }
+    if (ED.aba === 'selecao' && FORMAS_SEL[ED.ferr]) return formaDown(e, x, y);
     if (ED.aba === 'selecao') return selPointerDown(e, x, y);
     const c = ED.doc.camadas[ED.sel];
     if (c && !c.trav) {
@@ -193,6 +195,8 @@ function ligaPalco() {
   });
   so.addEventListener('pointermove', e => {
     if (!ED) return; const [x, y] = ptDoc(e);
+    if (ED.pan) { ED.vx = ED.pan.vx + e.clientX - ED.pan.x; ED.vy = ED.pan.vy + e.clientY - ED.pan.y; return edVista(); }
+    if (ED.aba === 'selecao' && FORMAS_SEL[ED.ferr]) { so.style.cursor = 'crosshair'; return formaMove(e, x, y); }
     if (ED.aba === 'selecao') return selPointerMove(e, x, y);
     const A = ED.arr; if (!A) { const c = ED.doc.camadas[ED.sel]; so.style.cursor = acerta(x, y) >= 0 ? 'move' : 'default'; if (c) { const { w, h } = caixa(c), [lx, ly] = local(c, x, y), tol = 16 / ED.z; if (Math.hypot(lx, ly + h / 2 + 34 / ED.z) < tol) so.style.cursor = 'grab'; else if ([[-1, -1], [1, -1], [1, 1], [-1, 1]].some(([sx, sy]) => Math.hypot(lx - sx * w / 2, ly - sy * h / 2) < tol)) so.style.cursor = 'nwse-resize'; } return; }
     const c = A.c, { W, H } = ED.doc; ED.guias = [];
@@ -204,10 +208,10 @@ function ligaPalco() {
     else if (A.m === 'gira') { let a = Math.atan2(y - c.y, x - c.x) * 180 / Math.PI + 90; for (const s of [0, 90, 180, -90, -180, 270]) if (Math.abs(a - s) < 4) a = s; c.rot = Math.round(a * 10) / 10; }
     desenhaEd();
   });
-  const solta = e => { if (!ED) return; if (ED.aba === 'selecao') return selPointerUp(e); if (ED.arr) { ED.arr = null; ED.guias = []; edMudou(); painelEd(); } };
+  const solta = e => { if (!ED) return; if (ED.pan) { ED.pan = null; so.style.cursor = ''; return; } if (ED.aba === 'selecao' && ED.forma) return formaUp(e); if (ED.aba === 'selecao') return selPointerUp(e); if (ED.arr) { ED.arr = null; ED.guias = []; edMudou(); painelEd(); } };
   so.addEventListener('pointerup', solta); so.addEventListener('pointercancel', solta);
   so.addEventListener('dblclick', e => { const c = ED?.doc.camadas[ED.sel]; if (c?.t === 'txt') { ED.aba = 'texto'; painelEd(); setTimeout(() => $('#edTxt')?.focus(), 30); } });
-  so.addEventListener('wheel', e => { if (!ED || ED.aba === 'selecao') return; const c = ED.doc.camadas[ED.sel]; if (!c || c.trav) return; e.preventDefault(); c.s = Math.max(.03, c.s * (e.deltaY < 0 ? 1.05 : .95)); edMudou(); }, { passive: false });
+  so.addEventListener('wheel', e => { if (ED && (ED.aba === 'selecao' || e.ctrlKey)) { e.preventDefault(); return edZoomEm(e.deltaY < 0 ? 1.15 : 1 / 1.15, e); } if (!ED || ED.aba === 'selecao') return; const c = ED.doc.camadas[ED.sel]; if (!c || c.trav) return; e.preventDefault(); c.s = Math.max(.03, c.s * (e.deltaY < 0 ? 1.05 : .95)); edMudou(); }, { passive: false });
   new ResizeObserver(() => desenhaEd()).observe($('#edPalco'));
 }
 
@@ -237,7 +241,7 @@ async function iniciaSelecao() {
   const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, w, h);
   ED.selc = { id: c.id, src: c.src, w, h, k, cv, px: g.getImageData(0, 0, w, h).data, pts: [], ops: [], inv: false, suave: 0, borda: 0, mask: null, ia: null };
   /* o "olhar" da IA sobre a imagem é calculado uma vez e fica guardado */
-  if (ED.ferr !== 'varinha' && ED.ferr !== 'pincel' && ED.ferr !== 'laco') preparaIA();
+  if (ED.ferr === 'ia') preparaIA();
 }
 async function preparaIA() {
   const S0 = ED.selc; if (!S0 || S0.embs) return S0?.embs;
@@ -413,7 +417,7 @@ function painelEd() {
     const S0 = ED.selc, ok = c?.t === 'img';
     h = `<h3>Selecionar objeto</h3>` + (!ok ? '<p class="edvazio">Escolha uma imagem (toque nela em Camadas) para selecionar um objeto dentro dela.</p>' : `
       <p class="edsub">1. Escolha como selecionar · 2. Toque no objeto · 3. Use o resultado</p>
-      <div class="edferr">${[['ia', '✦', 'Clique inteligente', 'Toque no objeto: ele é selecionado inteiro'], ['varinha', '⁂', 'Varinha', 'Seleciona a área de cor parecida'], ['pincel', '●', 'Pincel', 'Pinte para acrescentar ou tirar'], ['laco', '◌', 'Laço', 'Contorne à mão']].map(([k, i, n, d]) => `<button data-ed="ferr" data-k="${k}" class="${ED.ferr === k ? 'on' : ''}" title="${d}"><i>${i}</i><b>${n}</b><span>${d}</span></button>`).join('')}</div>
+      <div class="edferr">${[['ia', '✦', 'Clique inteligente', 'Toque no objeto: ele é selecionado inteiro'], ['varinha', '⁂', 'Varinha', 'Seleciona a área de cor parecida'], ['pincel', '●', 'Pincel', 'Pinte para acrescentar ou tirar'], ['laco', '◌', 'Laço', 'Contorne à mão'], ['ret', '▭', 'Retângulo', 'Arraste para recortar um retângulo'], ['quad', '□', 'Quadrado', 'Arraste para recortar um quadrado'], ['circ', '○', 'Círculo', 'Arraste para recortar um círculo (Shift: oval)'], ['tri', '△', 'Triângulo', 'Arraste para recortar um triângulo'], ['mao', '✋', 'Mão', 'Arraste para mover a visão (ou segure Espaço)']].map(([k, i, n, d]) => `<button data-ed="ferr" data-k="${k}" class="${ED.ferr === k ? 'on' : ''}" title="${d}"><i>${i}</i><b>${n}</b><span>${d}</span></button>`).join('')}</div>
       <div class="edseg grande"><button data-ed="modo" data-v="+" class="${ED.modo !== '-' ? 'on mais' : ''}">＋ Adicionar</button><button data-ed="modo" data-v="-" class="${ED.modo === '-' ? 'on menos' : ''}">－ Remover</button></div>
       <p class="edsub">Dica: segure <b>Alt</b> para remover sem trocar o modo.</p>
       ${ED.ferr === 'pincel' ? sl('raio', 'Tamanho do pincel', 4, 160, ED.raio, 'ed') : ''}${ED.ferr === 'varinha' ? sl('tol', 'Tolerância de cor', 4, 90, ED.tol, 'ed') : ''}
@@ -461,6 +465,7 @@ document.addEventListener('click', async e => {
   if (a === 'desfazer') return edDesfazer(); if (a === 'refazer') return edRefazer();
   if (a === 'aba') { ED.aba = b.dataset.k; $$('.edbarra button').forEach(x => x.classList.toggle('on', x.dataset.k === ED.aba)); if (ED.aba === 'selecao') { ED.ferr ||= 'ia'; ED.modo ||= '+'; ED.raio ||= 28; ED.tol ||= 28; if (c?.t !== 'img') { const i = ED.doc.camadas.map((x, j) => [x, j]).reverse().find(([x]) => x.t === 'img' && x.vis && !x.trav)?.[1]; if (i != null) ED.sel = i; } } return painelEd(); }
   if (a === 'ferr') { ED.ferr = b.dataset.k; if (ED.ferr === 'ia') preparaIA(); return painelEd(); }
+  if (a === 'vz') { if (b.dataset.v === 'fit') { ED.vz = 1; ED.vx = ED.vy = 0; return desenhaEd(); } return edZoomEm(+b.dataset.v); }
   if (a === 'modo') { ED.modo = b.dataset.v; return painelEd(); }
   if (a === 'passoAtras') return desfazPasso();
   if (a === 'dupSel') { const i = ED.sel, x = JSON.parse(JSON.stringify(ED.doc.camadas[i])); x.id = edId(); x.x += 30; x.y += 30; ED.doc.camadas.splice(i + 1, 0, x); ED.sel = i + 1; return edMudou(true); }
@@ -616,3 +621,40 @@ document.addEventListener('click', e => {
   if (!P()?.slides?.length && b.dataset.act === 'obraEditor') return toast('Crie ou abra um post no Ateliê primeiro');
   b.dataset.act === 'obraEditor' ? obraParaEditor(b.dataset.ref) : obraBaixar(b.dataset.ref);
 });
+
+/* ---------- zoom e deslocamento da visão (para selecionar com precisão) ---------- */
+function edVista() { const t = `translate(${ED.vx || 0}px, ${ED.vy || 0}px)`; ['#edCv', '#edSobre'].forEach(k => { const el = $(k); if (el) el.style.transform = t; }); }
+function edZoomEm(f, e) {
+  const z0 = ED.z, vz = Math.max(.5, Math.min(12, (ED.vz || 1) * f)); if (vz === (ED.vz || 1)) return;
+  const z1 = z0 * vz / (ED.vz || 1), { W, H } = ED.doc;
+  const [px, py] = e ? ptDoc(e) : [W / 2 - (ED.vx || 0) / z0, H / 2 - (ED.vy || 0) / z0];
+  ED.vx = (ED.vx || 0) + (px - W / 2) * (z0 - z1); ED.vy = (ED.vy || 0) + (py - H / 2) * (z0 - z1); ED.vz = vz;
+  if (vz <= 1) { ED.vx = ED.vy = 0; } desenhaEd();
+}
+function edZoomUI() {
+  const pal = $('#edPalco'); if (!pal) return; let u = $('#edZoom');
+  if (!u) { u = document.createElement('div'); u.id = 'edZoom'; u.className = 'edzoom'; u.innerHTML = '<button data-ed="vz" data-v="0.8" title="Afastar">−</button><span></span><button data-ed="vz" data-v="1.25" title="Aproximar">＋</button><button data-ed="vz" data-v="fit" title="Ver a arte inteira">⤢</button>'; pal.appendChild(u); }
+  u.querySelector('span').textContent = Math.round((ED.vz || 1) * 100) + '%';
+}
+document.addEventListener('keydown', e => { if (typeof ED !== 'undefined' && ED && e.code === 'Space' && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName) && !document.activeElement?.isContentEditable) { if (!ED.espaco) { ED.espaco = true; const so = $('#edSobre'); if (so) so.style.cursor = 'grab'; } e.preventDefault(); } });
+document.addEventListener('keyup', e => { if (typeof ED !== 'undefined' && ED && e.code === 'Space') { ED.espaco = false; const so = $('#edSobre'); if (so) so.style.cursor = ''; } });
+
+/* ---------- recorte por forma: retângulo, quadrado, círculo e triângulo ---------- */
+const FORMAS_SEL = { ret: 1, quad: 1, circ: 1, tri: 1 };
+function formaPts(t, x0, y0, x1, y1, shift) {
+  if (t === 'circ') { const rx = Math.abs(x1 - x0), ry = shift ? Math.abs(y1 - y0) : rx; return Array.from({ length: 96 }, (_, i) => [x0 + rx * Math.cos(i / 96 * 2 * Math.PI), y0 + ry * Math.sin(i / 96 * 2 * Math.PI)]); }
+  if (t === 'quad') { const l = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)); x1 = x0 + Math.sign(x1 - x0 || 1) * l; y1 = y0 + Math.sign(y1 - y0 || 1) * l; }
+  const a = Math.min(x0, x1), b = Math.max(x0, x1), c = Math.min(y0, y1), d = Math.max(y0, y1);
+  if (t === 'tri') return [[(a + b) / 2, c], [b, d], [a, d]];
+  return [[a, c], [b, c], [b, d], [a, d]];
+}
+async function formaDown(e, x, y) {
+  const c = ED.doc.camadas[ED.sel]; if (!c || c.t !== 'img') return toast('Escolha uma imagem em Camadas para recortar');
+  await iniciaSelecao(); ED.forma = { x0: x, y0: y, modo: (e.altKey || ED.modo === '-') ? '-' : '+' }; ED.laco = null;
+}
+function formaMove(e, x, y) { if (!ED.forma || !(e.buttons & 1)) return; ED.laco = formaPts(ED.ferr, ED.forma.x0, ED.forma.y0, x, y, e.shiftKey); ED.laco.push(ED.laco[0]); desenhaSobre(); }
+function formaUp() {
+  const F = ED.forma; ED.forma = null; const L = ED.laco; ED.laco = null;
+  if (L && L.length > 3) { const c = ED.doc.camadas[ED.sel], pts = L.slice(0, -1).map(([x, y]) => paraCamada(c, x, y)); ED.selc.ops.push({ tipo: 'laco', pts, modo: F.modo }); ED.selc.passos = [...(ED.selc.passos || []), 'o']; }
+  recalcula(); desenhaSobre(); painelEd();
+}
