@@ -2,7 +2,7 @@
    ajustes finos recolhidos e avisos só quando pedem ação. Carregado por último: reorganiza a tela montada pelos outros módulos. */
 
 const PASSOS = [['escrever', 'Escrever'], ['arte', 'Arte'], ['publicar', 'Publicar']];
-const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|Roteiro)/.test(h) || /Do acervo ampliado/.test(h) ? 'arte' : /<h2>(Legenda|Dicas e ética)/.test(h) ? 'publicar' : 'escrever';
+const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|Roteiro)/.test(h) || /Do acervo ampliado|Eixo arquetípico do texto/.test(h) ? 'arte' : /<h2>(Legenda|Dicas e ética)/.test(h) ? 'publicar' : 'escrever';
 
 function enxuga(s) {
   return s

@@ -412,7 +412,7 @@ V.jung = () => {
     const L = LIVROS || [];
     corpo = `<section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nas citações com fonte. Funciona com a frase exata ou parecida.</p>
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
-      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Trechos sobre este tema</button><button data-act="jBusca">Onde está esta frase</button></div>
+      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Trechos sobre este tema</button><button data-act="jBusca">Onde está esta frase</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section>
       <section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2>${T?.core ? '<button data-act="jPasta">Abrir a pasta Biblioteca</button><button data-act="jSync">Atualizar</button>' : ''}<button data-act="jImport" title="PDF (com texto ou escaneado — o OCR lê sozinho), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livros</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
       <p class="peq mut" style="margin:6px 0 10px">${T?.core ? 'Coloque todos os livros em Documentos › Ateliê Psi › Biblioteca: o programa indexa sozinho ao abrir — PDFs escaneados são lidos com OCR. ' : ''}Os livros ficam só neste computador. Use os seus exemplares digitais (Obras Completas, Memórias, O Livro Vermelho…). Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
@@ -499,6 +499,7 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const a = b.dataset.act, p = P();
   if (a === 'jAba') { jAba = b.dataset.v; if (jAba === 'buscar') await carregaLivros(); return render(); }
+  if (a === 'jLimpa') { jQ = ''; jRes = null; jEstado = ''; return render(); }
   if (a === 'jBusca') { jQ = $('#jq').value.trim(); if (jQ) await fazBusca(); return; }
   if (a === 'jBuscaTema' || a === 'jProcuraTema' || a === 'jTextoTema') {
     jQ = a === 'jBuscaTema' ? $('#jq').value.trim() : a === 'jTextoTema' ? p.texto.slice(0, 600) : b.dataset.q; if (!jQ) return;

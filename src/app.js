@@ -422,7 +422,7 @@ V.atelie = () => {
   const sug = p.texto ? sugerirObras(p.temas, p.base, p.toque, 8) : [];
   const obrasSel = [...new Set([...p.obras, ...sug])];
   return `
-  <div class="topo"><div><h1>Ateliê</h1><p>Do texto à arte, em três passos.</p></div>
+  <div class="topo"><div><h1>Ateliê</h1><p>Do texto à arte, em quatro passos.</p></div>
     <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select><button data-act="novo">Novo post</button></div></div>
   <div class="grid2">
     <div>
@@ -698,7 +698,7 @@ async function buscarMundo() {
 }
 const gradeExt = () => `<div class="obras">${EXT.map((e, i) => `<div class="obra"><img src="${esc(/^https:\/\//.test(e.mini) ? e.mini : '')}" alt="${esc(e.titulo)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:#0a090b"><b>${esc(e.titulo)}</b><span class="peq mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</span><div class="linha"><button class="mini pri" data-act="extVer" data-i="${i}">Ver</button>${P()?.texto ? `<button class="mini sec" data-act="extInsp" data-i="${i}">Inspirar</button>` : ''}</div></div>`).join('')}</div>`;
 const acervoCurado = V.acervo;
-V.acervo = () => `<div class="abas" style="margin-bottom:16px"><button class="${abaAc === 'curado' ? 'on' : ''}" data-act="abaAcervo" data-v="curado">Acervo curado (${OBRAS.length} obras com ficha)</button><button class="${abaAc === 'mundo' ? 'on' : ''}" data-act="abaAcervo" data-v="mundo">Acervo mundial (centenas de milhares de obras)</button></div>` +
+V.acervo = () => `<div class="abas" style="margin-bottom:16px"><button class="${abaAc === 'curado' ? 'on' : ''}" data-act="abaAcervo" data-v="curado">Acervo curado (${OBRAS.length} obras com ficha)</button></div>` +
   (abaAc === 'curado' ? acervoCurado() : `<div class="topo"><div><h1>Acervo mundial</h1><p>Busca ao vivo em coleções de acesso aberto. Somente obras em domínio público. Busque por artista, tema ou palavra, de preferência em inglês.</p></div></div>
   <div class="filtros"><input id="mq" placeholder="Ex.: Caravaggio, mandala, melancholy, mother and child..." value="${esc(mundoQ)}"><select id="mfonte"><option value="artic" ${mundoFonte === 'artic' ? 'selected' : ''}>Art Institute of Chicago</option><option value="cma" ${mundoFonte === 'cma' ? 'selected' : ''}>Cleveland Museum of Art</option></select><button class="pri" data-act="mundoBusca">Buscar</button></div>
   <p class="mut peq" style="margin-bottom:10px">${esc(mundoEstado)}</p>${gradeExt()}`);

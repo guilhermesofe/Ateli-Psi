@@ -11,6 +11,14 @@ V.atelie = () => {
   h = h.replace(/<div class="passos">[\s\S]*?<\/div>/, barra4(at))
     .replace(/<button class="pri" data-act="passo" data-v="publicar">Próximo: Publicar →<\/button>/, '<button class="pri" data-act="passo" data-v="montar">Próximo: Montar →</button>')
     .replace(/<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">↻ Refazer<\/button>/, '<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">Refazer</button>');
+  if (at === 'arte') {
+    const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo ampliado|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
+    h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => (cam === 'acervo' && ehGem(x)) || (cam === 'gemini' && ehObra(x)) ? '' : x);
+    const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Usar obra do acervo</b><span>pintura real em domínio público: panorama contínuo, capa e detalhes</span></button>
+      <button data-act="fxCam" data-v="gemini" class="${cam === 'gemini' ? 'on' : ''}"><b>Criar imagem no Gemini</b><span>direção artística, visual da série, capa e sequência</span></button>
+      ${cam === 'gemini' ? '<button class="fxab" data-act="fxGemini">Abrir no Gemini ↗</button>' : ''}</div>`;
+    h = h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + sel);
+  }
   if (at === 'publicar') h += `<section class="pan fxfim"><h2>Finalizar</h2><div class="linha">
     ${p.trancado ? '<button data-act="fxDestrancar">Destrancar edição</button>' : '<button class="pri" data-act="fxTrancar">Finalizar e trancar edição</button>'}
     <button data-act="fxInsta">Abrir Instagram</button><button class="sec" data-act="fxExcluir" style="margin-left:auto">Excluir post</button></div>
@@ -19,7 +27,7 @@ V.atelie = () => {
 };
 /* Montagem: mesma barra, passo 3 */
 const _montFx = V.montagem;
-V.montagem = () => barra4('montar') + _montFx();
+V.montagem = () => barra4('montar') + _montFx().replace(/(<button class="pri" data-act="abrirEditor">[^<]*<\/button>)/, '$1<button data-act="fxTrocar" title="Escolher outra obra no passo Arte">Trocar obra</button>');
 
 /* cliques (fase de captura: decide antes dos tratadores antigos) */
 document.addEventListener('click', e => {
@@ -32,13 +40,16 @@ document.addEventListener('click', e => {
   }
   if (a === 'fxTrancar') { para(); p.trancado = true; save(); return render(); }
   if (a === 'fxDestrancar') { para(); p.trancado = false; save(); return render(); }
+  if (a === 'fxCam') { para(); p.caminho = b.dataset.v; save(); return render(); }
+  if (a === 'fxGemini') { para(); return abrir('gemini', 'https://gemini.google.com/app', 'Gemini'); }
+  if (a === 'fxTrocar') { para(); p.passo = 'arte'; p.caminho = 'acervo'; save(); return ir('atelie'); }
   if (a === 'fxInsta') { para(); return abrir('instagram', 'https://www.instagram.com/', 'Instagram'); }
   if (a === 'fxExcluir') {
     para(); if (!confirm('Excluir este post? Isso não pode ser desfeito.')) return;
     S.posts = S.posts.filter(x => x.id !== p.id); S.atual = S.posts[0]?.id; save(); return ir('inicio');
   }
   if (a === 'desagendar' && !confirm('Tirar este post da agenda?')) return para();
-  if (p?.trancado && (view === 'atelie' || view === 'montagem') && !/^(passo|fx|cop|abrir|ficha|fechar)/.test(a)) { para(); toast('Post trancado. Destranque em Publicar para editar.'); }
+  if (p?.trancado && (view === 'atelie' || view === 'montagem') && !/^(passo|fxDes|fxIns|fxExc|cop|abrir|ficha|fechar)/.test(a)) { para(); toast('Post trancado. Destranque em Publicar para editar.'); }
 }, true);
 
 /* render: sem subabas em Criar/Início, feed enxuto, trava de leitura */
