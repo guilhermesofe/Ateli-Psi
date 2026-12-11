@@ -226,3 +226,14 @@ if (S?.perfil && S.perfil.bioIG == null) { S.perfil.bioIG = 'Psicólogo - CRP 04
 })();
 /* contador de caracteres de cada lâmina: âmbar quando passa do que cabe bem na arte */
 document.addEventListener('input', e => { const t = e.target; if (!t.matches?.('textarea[data-edtx]')) return; const c = t.parentElement.querySelector('.edcont'); if (!c) return; const n = t.value.length; c.textContent = n + ' caracteres' + (n > 220 ? ' · longo para uma lâmina' : ''); c.classList.toggle('longo', n > 220); });
+/* prévia ao vivo: cada lâmina desenhada como vai ficar, atualizada enquanto se digita */
+const edPrevDesenha = async (c) => { const p = P(); if (!p || !c.isConnected) return; const i = +c.dataset.prev; try { if (p.slides?.[i]) await desenhar(c, p, i, .2); } catch (er) {} c.dataset.ok = 1; };
+new MutationObserver(() => document.querySelectorAll('canvas.edprev:not([data-ok])').forEach(edPrevDesenha)).observe(document.body, { childList: true, subtree: true });
+let edPrevT = null;
+document.addEventListener('input', e => { if (!e.target.matches?.('textarea[data-edtx]')) return; const i = e.target.dataset.edtx; clearTimeout(edPrevT);
+  edPrevT = setTimeout(() => { const p = P(); if (p?.slides?.[+i]) p.slides[+i].texto = e.target.value; const c = document.querySelector(`canvas.edprev[data-prev="${i}"]`); if (c) edPrevDesenha(c); }, 350); });
+/* roteiro do Gemini entra nos prompts de imagem */
+for (const nome of ['promptSlide', 'promptCarrossel', 'promptSequencia', 'promptSerie']) {
+  const orig = window[nome]; if (typeof orig !== 'function') continue;
+  window[nome] = function (p, ...r) { const out = orig.call(this, p, ...r); const c = (p?.conceitoGem || '').trim(); return c ? `${out}\nConcepts the image should evoke (the psychologist's notes, in Portuguese; translate the idea into imagery, never write text in the image):\n${c}` : out; };
+}

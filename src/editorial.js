@@ -60,7 +60,8 @@ async function edMotor(p) {
   return (ED_SUG = { chave, dados: { frases: un(frases).slice(0, 14), trechos: un(trechos).slice(0, 12), leg: un(leg).slice(0, 10), temas } }).dados;
 }
 
-const cartaoEd = (o, i, tipo) => `<div class="edcard"><p>${esc(o.f)}</p><span class="peq mut">${esc(o.ref)}</span><button class="mini" data-edins="${tipo}:${i}">Inserir no texto</button></div>`;
+const cartaoEd = (o, i, tipo) => `<div class="edcard"><p>${esc(o.f)}</p><span class="peq mut">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
+const edUsos = o => { const p = P(), u = []; if (!p || !o?.f) return ''; const f = o.f.slice(0, 40); lamsDe(p).forEach((t, i) => t.includes(f) && u.push('Lâmina ' + (i + 1))); if ((p.legenda || '').includes(f)) u.push('Legenda'); if ((p.conceitoGem || '').includes(f)) u.push('Gemini'); return u.length ? `<span class="edusos">✓ ${u.join(' · ')}</span>` : ''; };
 const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b><span class="linha"><button class="mini sec" data-edrola="-1">‹</button><button class="mini sec" data-edrola="1">›</button></span></div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
 async function edPinta() {
   const box = document.getElementById('edTrilhos'), p = P(); if (!box || !p) return;
@@ -89,8 +90,9 @@ function painelEditorial(p) {
       <div class="linha edpil">${pil.map(k => TEMAS[k] ? `<button class="chip x" data-edpil="${esc(TEMAS[k].n)}">${esc(TEMAS[k].n)}</button>` : '').join('')}${rs.map(x => `<button class="chip x" data-edpil="${esc(x.r.nome.split(/[:(]/)[0].trim())}" title="${esc(x.r.d)}">✦ ${esc(x.r.nome.split(/[:(]/)[0].trim())}</button>`).join('')}</div>
     </div>
     <div id="edTrilhos" class="edtrilhos"></div>
-    <div class="edlams${car ? ' car' : ''}">${lams.map((t, i) => `<div class="edlam"><div class="edlh"><b>${car ? 'Lâmina ' + (i + 1) + (i === 0 ? ' · capa' : '') : 'Texto da imagem'}</b>${car ? `<span class="linha">${i > 0 ? `<button class="mini sec" data-edlam="sobe" data-i="${i}" title="Mover para antes">←</button>` : ''}${i < lams.length - 1 ? `<button class="mini sec" data-edlam="desce" data-i="${i}" title="Mover para depois">→</button>` : ''}<button class="mini sec" data-edlam="dup" data-i="${i}" title="Duplicar">⧉</button>${lams.length > 1 ? `<button class="mini sec" data-edlam="del" data-i="${i}" title="Excluir">✕</button>` : ''}</span>` : ''}</div><textarea rows="${car ? 9 : 6}" data-edtx="${i}" spellcheck="true" lang="pt-BR" placeholder="${i === 0 ? 'A frase da capa…' : 'Continue…'}">${esc(t)}</textarea><div class="edcont peq mut" data-cont="${i}">${t.length} caracteres</div></div>`).join('')}
+    <div class="edlams${car ? ' car' : ''}">${lams.map((t, i) => `<div class="edlam"><div class="edlh"><b>${car ? 'Lâmina ' + (i + 1) + (i === 0 ? ' · capa' : '') : 'Texto da imagem'}</b>${car ? `<span class="linha">${i > 0 ? `<button class="mini sec" data-edlam="sobe" data-i="${i}" title="Mover para antes">←</button>` : ''}${i < lams.length - 1 ? `<button class="mini sec" data-edlam="desce" data-i="${i}" title="Mover para depois">→</button>` : ''}<button class="mini sec" data-edlam="dup" data-i="${i}" title="Duplicar">⧉</button>${lams.length > 1 ? `<button class="mini sec" data-edlam="del" data-i="${i}" title="Excluir">✕</button>` : ''}</span>` : ''}</div><canvas class="edprev" data-prev="${i}" width="216" height="270" title="Prévia da lâmina"></canvas><textarea rows="${car ? 4 : 4}" data-edtx="${i}" spellcheck="true" lang="pt-BR" placeholder="${i === 0 ? 'A frase da capa…' : 'Continue…'}">${esc(t)}</textarea><div class="edcont peq mut" data-cont="${i}">${t.length} caracteres</div></div>`).join('')}
       ${car ? '<button class="edmais" data-edlam="mais" title="Adicionar lâmina">＋<span>Adicionar lâmina</span></button>' : ''}</div>
+    ${p.caminho === 'gemini' ? `<div class="edgem"><b>Roteiro da imagem para o Gemini</b><span class="peq mut"> · conceitos e trechos que a imagem deve evocar</span><textarea id="edGem" rows="3" placeholder="Use o botão Gemini nas frases e trechos, ou escreva aqui.">${esc(p.conceitoGem || '')}</textarea></div>` : ''}
     <div class="edlam" style="margin-top:10px"><div class="edlh"><b>Legenda do Instagram</b><span class="linha">${p.legendaManual ? '<button class="mini sec" data-edleg="refaz">Refazer automática</button>' : ''}</span></div><textarea id="edLeg" rows="5" spellcheck="true" lang="pt-BR" placeholder="A legenda aparece aqui; escreva ou insira trechos.">${esc(p.legenda || '')}</textarea></div>`;
 }
 const _atelieEd = V.atelie;
@@ -115,11 +117,14 @@ gerarLegenda = function (post) {
 };
 
 /* ===== eventos ===== */
-document.addEventListener('focusin', e => { if (e.target.matches?.('[data-edtx], #edLeg')) edFoco = e.target; });
+let edFocoT = 0;
+document.addEventListener('focusin', e => { if (e.target.matches?.('[data-edtx], #edLeg')) { edFoco = e.target; edFocoT = Date.now(); } });
+document.addEventListener('click', e => { if (!e.target.closest('.edmenu, [data-dest="lam"]')) document.querySelector('.edmenu')?.remove(); });
 document.addEventListener('input', e => {
   const t = e.target, p = P(); if (!p) return;
   if (t.dataset?.edtx !== undefined) { lamsDe(p)[+t.dataset.edtx] = t.value; edSync(p); return edAgenda(); }
   if (t.id === 'edLeg') { p.legenda = t.value; p.legendaManual = true; return save(); }
+  if (t.id === 'edGem') { p.conceitoGem = t.value; return save(); }
   if (t.id === 'edIdeia') { intDe(p).desc = t.value; save(); return edAgenda(); }
 });
 document.addEventListener('change', e => {
@@ -134,13 +139,26 @@ document.addEventListener('click', async e => {
   if (b.dataset.edleg === 'refaz') { delete p.legendaManual; if (p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
   if (b.dataset.edins) {
     const [tipo, i] = b.dataset.edins.split(':'), o = ED_SUG.dados?.[tipo]?.[+i]; if (!o) return;
-    let alvo = tipo === 'leg' ? $('#edLeg') : (edFoco && document.body.contains(edFoco) ? edFoco : null);
-    if (!alvo) alvo = [...$$('[data-edtx]')].find(x => !x.value.trim()) || [...$$('[data-edtx]')].pop();
+    const dest = b.dataset.dest || (tipo === 'leg' ? 'leg' : 'lam');
+    if (dest === 'gem') { if (p.caminho !== 'gemini') return toast('O roteiro do Gemini é usado só no caminho "Produzir no Gemini" (passo Arte)');
+      const ref = o.ref && (o.k === 'livro' || o.k === 'cit') ? ` (${o.ref})` : ''; p.conceitoGem = ((p.conceitoGem || '').trim() + '\n' + o.f + ref).trim(); save(); render(); return toast('Inserido no roteiro da imagem para o Gemini'); }
+    if (dest === 'lam' && !b.dataset.lam) { /* menu: qual lâmina? (atalho: lâmina com o cursor) */
+      if (edFoco && document.body.contains(edFoco) && edFoco.dataset.edtx !== undefined && Date.now() - (edFocoT || 0) < 15000) b.dataset.lam = edFoco.dataset.edtx;
+      else { document.querySelector('.edmenu')?.remove(); const m = document.createElement('div'); m.className = 'edmenu';
+        m.innerHTML = lamsDe(p).map((t, i) => `<button data-edins="${b.dataset.edins}" data-dest="lam" data-lam="${i}">Lâmina ${i + 1}${i === 0 ? ' · capa' : ''}<small>${esc((t || 'vazia').slice(0, 28))}</small></button>`).join('') + (p.formato !== 'unico' ? `<button data-edins="${b.dataset.edins}" data-dest="lam" data-lam="nova">+ Nova lâmina</button>` : '');
+        const r = b.getBoundingClientRect(); m.style.left = r.left + 'px'; m.style.top = (r.bottom + 4) + 'px'; document.body.appendChild(m); return; }
+    }
+    document.querySelector('.edmenu')?.remove();
+    if (b.dataset.lam === 'nova') { lamsDe(p).push(''); edSync(p, true); await render(); b.dataset.lam = lamsDe(p).length - 1; }
+    let alvo = dest === 'leg' ? $('#edLeg') : $$('[data-edtx]')[+(b.dataset.lam ?? 0)];
+    const lamIdx = b.dataset.lam; delete b.dataset.lam; if (lamIdx != null) alvo = $$('[data-edtx]')[+lamIdx];
     if (!alvo) return;
+    if (alvo.id === 'edLeg') { const v = alvo.value, ms = [v.search(/\n\s*—\s/), v.search(/\n\s*Arte:/), v.search(/\n\s*#/)].filter(x => x >= 0), pos = ms.length ? Math.min(...ms) : v.length; alvo.focus(); alvo.setSelectionRange(pos, pos); }
     const ini = alvo.selectionStart ?? alvo.value.length, fim = alvo.selectionEnd ?? ini, antes = alvo.value.slice(0, ini), sep = antes && !/\s$/.test(antes) ? (alvo.id === 'edLeg' ? '\n\n' : ' ') : '';
-    alvo.setRangeText(sep + o.f, ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
+    alvo.setRangeText(sep + o.f + (alvo.id === 'edLeg' && o.ref && (o.k === 'livro' || o.k === 'cit') ? ' (' + o.ref + ')' : '') + (alvo.id === 'edLeg' && ini < alvo.value.length ? '\n' : ''), ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
     if (o.k === 'livro' || o.k === 'cit') { p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; save(); }
-    return toast('Inserido. Edite à vontade.');
+    alvo.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' }); const cx = alvo.closest('.edlam') || alvo; cx.classList.remove('edflash'); void cx.offsetWidth; cx.classList.add('edflash');
+    return toast(alvo.id === 'edLeg' ? 'Inserido na legenda' : `Inserido na Lâmina ${+alvo.dataset.edtx + 1}. Edite à vontade.`);
   }
   const L = lamsDe(p), a = b.dataset.edlam, i = +b.dataset.i;
   if (a === 'mais') L.push(''); if (a === 'menos' && L.length > 1) L.pop();

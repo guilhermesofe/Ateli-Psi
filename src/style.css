@@ -523,3 +523,16 @@ img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/
 /* leitura confortável: textos longos com no máximo ~70 caracteres por linha */
 #edIdeia,#edLeg,#legenda,#notas,#hashtags,.edlams:not(.car) textarea{max-width:680px}
 #view .topo p,#view .pan>p,#view .dica,.fcaixa dd,.fcaixa p,.peq.mut.expl{max-width:75ch}
+@keyframes edflash{0%{box-shadow:0 0 0 3px var(--ouro,#c9a45c)}100%{box-shadow:0 0 0 0 transparent}}.edflash{animation:edflash 1.6s ease-out}
+.edlams.car .edlam:focus-within{border-color:var(--ouro,#c9a45c)}
+/* destinos de inserção */
+.eddest{display:flex;gap:4px;flex-wrap:wrap;margin-top:auto}.eddest .mini{min-height:24px;padding:0 8px;font-size:11.5px}
+.edusos{display:block;margin-top:4px;font-size:10.5px;color:#7fa38a}
+.edmenu{position:fixed;z-index:80;background:var(--pan,#1e1d22);border:1px solid var(--lin,#3a3842);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.45);padding:4px;display:flex;flex-direction:column;min-width:220px}
+.edmenu button{background:none;border:0;text-align:left;padding:7px 10px;border-radius:7px;font-size:13px;color:inherit;cursor:pointer;display:flex;flex-direction:column}.edmenu button:hover{background:rgba(201,164,92,.15)}
+.edmenu small{color:var(--mut,#999);font-size:11px}
+/* prévia ao vivo em cada lâmina */
+.edprev{width:100%;aspect-ratio:4/5;height:auto;border-radius:6px;display:block;margin-bottom:6px;background:#0d0c10}
+.edlams.car textarea[data-edtx]{min-height:96px;flex:0 0 auto}
+.edmais{min-height:420px}
+.edgem{margin-top:10px;max-width:680px}.edgem textarea{margin-top:6px}
