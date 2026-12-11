@@ -99,6 +99,7 @@ fetch('acervo-ampliado.json').then(r => r.json()).then(d => {
 }).catch(() => { ampEstado = 'erro'; });
 
 function urlCommons(o, w) {
+  if (!o?.f && o?.img) return w <= 400 ? (o.imgm || o.img) : o.img;
   if (!o?.f || !o.h) return '';
   const e = encodeURIComponent(o.f);
   return `https://upload.wikimedia.org/wikipedia/commons/thumb/${o.h[0]}/${o.h}/${e}/${w}px-${e}${/\.tiff?$/i.test(o.f) ? '.jpg' : ''}`;
@@ -167,14 +168,14 @@ function abrirAmp(i) {
 function filtraAmp() {
   const q = norm(ampQ), xq = q ? expandeBusca(ampQ) : null;
   const casa = o => o.busca.includes(q) || o.temas.some(k => xq.temas.includes(k)) || xq.termos.some(w => w.length > 3 && (' ' + o.busca).includes(' ' + w));
-  return AMP.map((o, i) => [o, i]).filter(([o]) => (!ampArt || o.artista === ampArt) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
+  return AMP.map((o, i) => [o, i]).filter(([o]) => (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
 }
 function vistaAmp() {
   if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
   const l = filtraAmp(), n = 60 * ampPag, p = P();
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
   return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
-  <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
+  <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
   <div class="obras">${l.slice(0, n).map(([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:${esc(o.bg || '#0a090b')}">
     <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
@@ -186,8 +187,8 @@ function vistaAmp() {
 /* abas do acervo: curado · ampliado · mundial */
 const _acervoAntigo = V.acervo;
 V.acervo = () => {
-  if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Acervo ampliado (${AMP.length ? AMP.length.toLocaleString('pt-BR') + ' obras' : '…'})</button>`);
-  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length.toLocaleString("pt-BR")})</button><button data-act="abaAcervo" data-v="curado">Com ficha completa (${OBRAS.length})</button></div>` + vistaAmp();
+  if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length ? AMP.length.toLocaleString("pt-BR") : "…"})</button>`);
+  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length.toLocaleString("pt-BR")})</button><button data-act="fxMand" class="${ampArt === '__mand' ? 'on' : ''}">◎ Mandalas (${AMP.filter(o => o.col === 'mandala').length})</button><button data-act="abaAcervo" data-v="curado">Com ficha completa (${OBRAS.length})</button></div>` + vistaAmp();
 };
 /* artistas: atalho para as obras de cada um no acervo ampliado */
 const _artistasAntigo = V.artistas;
@@ -222,6 +223,7 @@ document.addEventListener('click', async e => {
   if (a === 'abaAcervo' && b.dataset.v === 'ampliado') { abaAc = 'ampliado'; return render(); }
   if (a === 'ampVer') return abrirAmp(+b.dataset.i);
   if (a === 'ampMais') { ampPag++; return render(); }
+  if (a === 'fxMand') { ampArt = ampArt === '__mand' ? '' : '__mand'; ampQ = ''; ampPag = 1; return render(); }
   if (a === 'ampArtista') { ampArt = b.dataset.n.replace(/&amp;/g, '&'); ampQ = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
   if (a === 'ampInsp') { inspirarExt(p, { titulo: AMP[+b.dataset.i].t, artista: AMP[+b.dataset.i].artista, ano: AMP[+b.dataset.i].a }); return toast('Obra adicionada como inspiração do post'); }
   if (a === 'ampUsar') { const o = AMP[+b.dataset.i]; try { await setImg(`img:${p.id}:0`, await baixarBlob(urlCommons(o, 1280))); inspirarExt(p, { titulo: o.t, artista: o.artista, ano: o.a }); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }

@@ -31,6 +31,7 @@ def cores(im):
 def main():
     os.makedirs(DIR, exist_ok=True); t0 = time.time()
     d = json.load(open(P, encoding='utf-8')); obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('f')]
+    obras = [o for o in obras if o.get('f') or o.get('imgm')]
     try: cor = json.load(open(CORES, encoding='utf-8'))
     except Exception: cor = {}
     feitas = erros = 0; espera = PAUSA
@@ -42,7 +43,7 @@ def main():
             print('tempo da rodada esgotado; continua no próximo build', flush=True); break
         for tent in range(6):
             try:
-                raw = urllib.request.urlopen(urllib.request.Request(thumb(o['f'], 250), headers=UA), timeout=40).read()
+                raw = urllib.request.urlopen(urllib.request.Request(o.get('imgm') or thumb(o['f'], 250), headers=UA), timeout=40).read()
                 im = Image.open(io.BytesIO(raw)).convert('RGB')
                 bg, pal = cores(im); cor[o['q']] = [bg, pal]
                 im.thumbnail((220, 330)); im.save(arq, 'WEBP', quality=72, method=6)
