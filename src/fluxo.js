@@ -142,3 +142,17 @@ function obraDoEstilo(k) {
     return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (b.desc ? 1 : 0) - (a.desc ? 1 : 0); });
   if (cand[0] && ampEstado !== "carregando") OBRA_ESTILO[k] = cand[0]; return cand[0] || null;
 }
+
+/* fileiras estilo Netflix: rodinha do mouse e arrastar deslizam para o lado */
+(() => {
+  const SEL = '.edfaixa,.seg.crow';
+  document.addEventListener('wheel', e => {
+    const f = e.target.closest?.(SEL); if (!f || f.scrollWidth <= f.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    const fim = e.deltaY > 0 ? f.scrollLeft + f.clientWidth >= f.scrollWidth - 2 : f.scrollLeft <= 0; if (fim) return;
+    e.preventDefault(); f.scrollBy({ left: e.deltaY * 1.5 });
+  }, { passive: false });
+  let arr = null;
+  document.addEventListener('pointerdown', e => { const f = e.target.closest?.(SEL); if (!f || e.button !== 0 || e.target.closest('input,textarea,select')) return; arr = { f, x: e.clientX, s: f.scrollLeft, mov: false }; });
+  document.addEventListener('pointermove', e => { if (!arr) return; const d = e.clientX - arr.x; if (Math.abs(d) > 6) { arr.mov = true; arr.f.style.scrollSnapType = 'none'; arr.f.scrollLeft = arr.s - d; } });
+  document.addEventListener('pointerup', () => { if (arr?.mov) { const f = arr.f; f.style.scrollSnapType = ''; const bloq = ev => { ev.stopPropagation(); ev.preventDefault(); }; document.addEventListener('click', bloq, { capture: true, once: true }); setTimeout(() => document.removeEventListener('click', bloq, { capture: true }), 50); } arr = null; });
+})();
