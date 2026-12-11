@@ -161,11 +161,14 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   if (modelo === 'fita' && img) {
     /* tira vertical estreita da obra (pode ser em preto e branco) sobre cor lisa; legendas pequenas nas laterais */
     const bg = si.corCasa || post.corCasa || corDaObra(img, .5) || '#f2c94c'; ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
-    const fw = W * .36, fh = H * .9, fx = (W - fw) / 2, fy = (H - fh) / 2;
+    const pos = si.fpos || post.fpos || 'centro', fw = W * .36, fh = H * .9, fx = pos === 'esq' ? W * .06 : pos === 'dir' ? W * .94 - fw : (W - fw) / 2, fy = (H - fh) / 2;
     ctx.save(); if (si.pb) ctx.filter = 'grayscale(1) contrast(1.1)'; capa(ctx, img, fx, fy, fw, fh); ctx.restore();
     const t = fs * .36, ink = bg[0] === '#' ? escuraOuClara(bg) : '#1b1b1b'; ctx.fillStyle = ink; ctx.font = `500 ${t}px "${CASA_FONTE}", sans-serif`; ctx.textBaseline = 'top';
-    if (si.rotulo) { ctx.textAlign = 'right'; ctx.fillText(si.rotulo.toUpperCase(), fx - t * .8, H * .3); }
-    if (txt) { ctx.textAlign = 'left'; quebrar(ctx, txt.toUpperCase(), W - fx - fw - t * 2).forEach((l, i) => ctx.fillText(l, fx + fw + t * .8, H * .5 + i * t * 1.25)); }
+    /* texto sempre no lado livre: nunca sobre a tira */
+    const livreE = fx, livreD = W - fx - fw, txtDir = pos !== 'dir';
+    if (si.rotulo) { if (pos === 'esq') { ctx.textAlign = 'left'; ctx.fillText(si.rotulo.toUpperCase(), fx + fw + t * .8, H * .3); } else { ctx.textAlign = 'right'; ctx.fillText(si.rotulo.toUpperCase(), fx - t * .8, H * .3); } }
+    if (txt) { if (txtDir) { ctx.textAlign = 'left'; quebrar(ctx, txt.toUpperCase(), Math.min(livreD - t * 2, W * .3)).forEach((l, i) => ctx.fillText(l, fx + fw + t * .8, H * .5 + i * t * 1.25)); }
+      else { ctx.textAlign = 'right'; quebrar(ctx, txt.toUpperCase(), Math.min(livreE - t * 2, W * .3)).forEach((l, i) => ctx.fillText(l, fx - t * .8, H * .5 + i * t * 1.25)); } }
     if (si.autor) { ctx.save(); ctx.translate(fx + fw + t * 1.6, fy + fh); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'left'; ctx.fillText(si.autor, 0, 0); ctx.restore(); }
     return;
   }
@@ -293,7 +296,7 @@ function painelCasa(p) {
     <div class="seg">${CASA_MODELOS.map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' : v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}" title="${esc(n)}">${esc(CASA_CURTO[v] ?? n.replace(/\s*\(.*\)/, ''))}</button>`).join('')}</div>${p.base !== 'col' && (si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
     ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
     <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><textarea data-casa-in="autor" rows="2" placeholder="Autor da citação (ex.: C. G. JUNG) · Enter quebra a linha" style="flex:1 1 100%;min-height:56px;resize:vertical">${esc(si.autor || '')}</textarea></div>
-    <div class="linha" style="margin-top:4px">${m === 'fita' ? `<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
+    <div class="linha" style="margin-top:4px">${m === 'fita' ? `<span class="peq mut">Faixa:</span>${[['esq', '◧ Esquerda'], ['centro', '▣ Centro'], ['dir', '◨ Direita']].map(([v, n]) => `<button class="mini ${(si.fpos || p.fpos || 'centro') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
 }
 const _renderCasa = render;
 render = function (...a) {
@@ -314,7 +317,8 @@ document.addEventListener('click', e => {
   if (b.dataset.casa === 'cor') si.corCasa = v;
   if (b.dataset.casa === 'rot') si.rotulo = si.rotulo === v ? '' : v;
   if (b.dataset.casa === 'pb') { si.pb = !si.pb; }
-  if (b.dataset.casa === 'todas') { p.casa = si.casa ?? p.casa; p.corCasa = si.corCasa || ''; for (const s of p.slides) { delete s.casa; delete s.corCasa; } toast('Estilo aplicado a todo o carrossel'); }
+  if (b.dataset.casa === 'fpos') { si.fpos = v; if (mSlot === 0) p.fpos = v; }
+  if (b.dataset.casa === 'todas') { p.casa = si.casa ?? p.casa; p.corCasa = si.corCasa || ''; if (si.fpos) p.fpos = si.fpos; for (const s of p.slides) { delete s.casa; delete s.corCasa; delete s.fpos; } toast('Estilo aplicado a todo o carrossel'); }
   casaRefaz();
 });
 document.addEventListener('input', e => { const t = e.target.closest('[data-casa-in]'); if (!t) return; slotInfo(P(), mSlot)[t.dataset.casaIn] = t.value; save(); redesenhar(); });
