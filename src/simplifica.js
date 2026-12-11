@@ -11,7 +11,7 @@ function enxuga(s) {
     .replace(/<div><span class="rot">Temas<\/span><div class="linha">[\s\S]*?<\/div><\/div>/, '')
     .replace(/<\/details>(\s*)<details class="jungbox"[^>]*><summary>[\s\S]*?<\/summary>/, '<h3 style="margin-top:12px">Leitura simbólica e referências</h3>')
     /* toda obra indicada mostra a miniatura inteira */
-    .replace(/(<div class="obra ?(?: on|on)?">)<b>([^<]*)<\/b>/g, (m, d, t) => { const tt = t.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'"); let mi = miniObra(tt); if (!mi && typeof AMP !== 'undefined') { const o = AMP.find(x => x.t === tt); if (o) mi = miniObra(tt, o); } return d + mi + `<b>${t}</b>`; })
+    .replace(/(<div class="obra ?(?: on|on)?">)<b>([^<]*)<\/b>/g, (m, d, t) => { const tt = t.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'"); let mi = miniObra(tt); if (!mi && typeof AMP !== 'undefined') { const nt = norm(tt), o = AMP.find(x => x.t === tt) || AMP.find(x => norm(x.t) === nt || norm(x.en || '') === nt); if (o) mi = miniObra(o.t, o); } return d + mi + `<b>${t}</b>`; })
     /* números antigos saem: a aba já diz o passo */
     .replace(/<div class="passo"><i>\d\.<\/i>(<h2>[^<]*<\/h2>)<\/div>/g, '$1')
     /* textos de explicação repetidos */
