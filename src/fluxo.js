@@ -52,6 +52,7 @@ document.addEventListener('click', e => {
     cel.dataset.i = i; cel.querySelectorAll('.fxdots i').forEach((d, j) => d.classList.toggle('on', j === i)); desenhar(cel.querySelector('canvas'), q, i, .5); return; }
   if (a === 'abrePost' && view === 'feed') { const q = S.posts.find(x => x.id === b.dataset.id); if (q && q.status === 'publicado' && !q.texto) { para(); return fxVer(q); } }
   if (a === 'fxFechaVer') { para(); return fxFecha(); }
+  if (a === 'fxInsta' && (P()?.legenda || '').length > 2200 && !confirm(`A legenda tem ${P().legenda.length} caracteres; o Instagram aceita 2.200 e corta o resto. Continuar mesmo assim?`)) return;
   if (a === 'fxInsta') { para(); /* prepara tudo: salva as imagens, copia a legenda, abre a pasta e o Instagram */
     (async () => { await exportar(p, p.formato === 'unico' ? [0] : p.slides.map((_, i) => i)); try { await navigator.clipboard.writeText(p.legenda || ''); } catch (er) {}
       if (typeof T !== 'undefined' && T) { try { await inv('abrir_pasta'); } catch (er) {} }
@@ -237,3 +238,13 @@ for (const nome of ['promptSlide', 'promptCarrossel', 'promptSequencia', 'prompt
   const orig = window[nome]; if (typeof orig !== 'function') continue;
   window[nome] = function (p, ...r) { const out = orig.call(this, p, ...r); const c = (p?.conceitoGem || '').trim(); return c ? `${out}\nConcepts the image should evoke (the psychologist's notes, in Portuguese; translate the idea into imagery, never write text in the image):\n${c}` : out; };
 }
+
+/* contador ao vivo da legenda: limite do Instagram é 2.200 caracteres */
+function legConta(t) {
+  let c = t.nextElementSibling?.classList?.contains('legcont') ? t.nextElementSibling : null;
+  if (!c) { c = document.createElement('div'); c.className = 'legcont mut peq'; t.after(c); }
+  const n = t.value.length, tx = `${n.toLocaleString('pt-BR')} / 2.200 caracteres` + (n > 2200 ? ` · passou ${n - 2200}: o Instagram corta o excesso` : n > 2000 ? ' · perto do limite' : ''); if (c.textContent !== tx) c.textContent = tx;
+  c.style.color = n > 2200 ? '#a3302a' : n > 2000 ? '#a86b12' : '';
+}
+document.addEventListener('input', e => { if (e.target.matches?.('#edLeg, #legenda')) legConta(e.target); });
+new MutationObserver(() => document.querySelectorAll('#edLeg, #legenda').forEach(legConta)).observe(document.body, { childList: true, subtree: true });
