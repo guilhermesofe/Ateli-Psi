@@ -429,3 +429,9 @@ main{padding:16px clamp(14px,2vw,28px) 40px}
 .nums2 div{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border-left:3px solid var(--ouro)}
 .nums2 div:nth-child(2){border-left-color:#7fa38a}.nums2 div:nth-child(3){border-left-color:#8a8794}
 .nums2 b{font-size:40px}
+.zoomctl{display:flex;align-items:center;gap:6px;margin:12px 10px 0;font-size:12px;color:var(--mut)}
+.zoomctl button{min-height:0;padding:3px 9px;font-size:12px}
+.zoomctl span{min-width:34px;text-align:center}
+.pvobra[hidden]{display:none}
+#view .obras{align-items:start}
+#view .obra .mini-obra{height:150px;max-height:150px;width:100%;object-fit:contain}
