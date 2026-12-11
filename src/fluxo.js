@@ -158,3 +158,11 @@ function obraDoEstilo(k) {
 })();
 
 document.addEventListener('click', e => { const b = e.target.closest('[data-acmov]'); if (!b) return; fA.m = b.dataset.acmov; render(); });
+/* clicar numa cor da paleta do cartão = fundo do post (modelo sólido e afins) */
+document.addEventListener('click', e => {
+  const c = e.target.closest('.obra .slotcor .bolinha, .obra .slotcor .sw span'); if (!c) return;
+  const p = P(); if (!p) return toast('Abra ou crie um post no Ateliê antes de escolher o fundo');
+  const im = c.closest('.obra').querySelector('[data-amp]'), o = im ? AMP[+im.dataset.amp] : null; if (!o) return;
+  const cor = getComputedStyle(c).backgroundColor.replace(/rgb\((\d+), (\d+), (\d+)\)/, (_, r, g, b) => '#' + [r, g, b].map(x => (+x).toString(16).padStart(2, '0')).join(''));
+  usarFundo(p, { ...fundoDe(o), bg: cor }); toast(`Fundo ${cor} de "${o.t}" aplicado ao post`);
+});

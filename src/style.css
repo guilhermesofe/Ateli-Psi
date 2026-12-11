@@ -484,3 +484,4 @@ html.claro .av div{border-color:var(--pan)}
 .nfrow{margin:4px 0 18px}.nftit{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}.nftit b{font-family:var(--serif,inherit);font-size:17px}.nftit .mini{margin-left:auto}
 #view .obras.nf{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin;align-items:stretch}
 #view .obras.nf>.obra{flex:0 0 210px;scroll-snap-align:start}
+.obra .slotcor .bolinha,.obra .slotcor .sw span{cursor:pointer}.obra .slotcor .bolinha:hover,.obra .slotcor .sw span:hover{outline:2px solid var(--ouro,#c9a45c);outline-offset:1px}
