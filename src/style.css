@@ -571,3 +571,6 @@ img.mold-tondo{padding:10px;border-radius:50%!important;background:url(molduras/
 .edferr button i{font-size:17px;line-height:1}
 .edferr button b{font-size:12px;font-weight:600}
 .edferr button span{display:none}
+
+/* usar a seleção: 4 ações com explicação curta */
+.eduso button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:8px 10px}.eduso button b{font-size:13px}.eduso button span{font-size:11px;color:#a59c8e;line-height:1.3;font-weight:400}.eduso button.edpri span{color:rgba(255,255,255,.85)}
