@@ -12,7 +12,7 @@ fetch('taxonomia.json').then(r => r.json()).then(d => {
   for (const e of d.eixos) { EIXO[e.n] = e; for (const r of e.ramos) { r.e = e.n; r.w = [...new Set(normT(r.nome + ' ' + r.d).split(/\s+/).filter(w => w.length >= 5 && !TAX_PARE.has(w)).map(raizT))]; RAMO[r.id] = r; } }
   TAXQ = d.obras || {};
   const liga = () => { if (typeof AMP === 'undefined' || !AMP.length) return setTimeout(liga, 400);
-    AMP.forEach((o, i) => { const t = TAXQ[o.q]; if (t) { o.ramos = t.map(x => x[0]); o.ancora = t.map(x => x[1]).join(' '); } });
+    AMP.forEach((o, i) => { const t = TAXQ[o.q] || TAXQ['amp:' + o.artista + ':' + o.t]; if (t) { o.ramos = t.map(x => x[0]); o.ancora = t.map(x => x[1]).join(' '); } });
     /* obras curadas herdam pela correspondência com o acervo (mesmo artista e título) */
     OBRAS.forEach((o, i) => { const a = AMP.find(x => x.ramos && x.artista === o[1] && (normT(x.t) === normT(o[0]) || normT(x.en || '') === normT(o[5] || '').replace(/ [a-z]+$/, ''))); if (a) TAXO[i] = a; });
     if (['atelie', 'acervo'].includes(view)) render(); };
