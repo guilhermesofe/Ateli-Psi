@@ -20,7 +20,7 @@ for l in lines(glob.glob(d+'/130281c5*')[0]):
 # Ramo names in master may have ':' inside; fix via lote headings
 ramnome={}
 obras=[]
-for f in sorted(glob.glob(d+'/*Lote_0*')):
+for f in sorted(glob.glob(d+'/*Lote_*')):
     ram=None
     for l in lines(f):
         m=re.match(r'(\d+\.\d+)\. (.+)$',l)
