@@ -4500,3 +4500,516 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Imagem das ambições desmesuradas do espírito, Ícaro é o símbolo do intelecto que se tornou insensato... da imaginação pervertida. É uma personificação mítica da deformação do psiquismo, caracterizada pela exaltação sentimental e vaidosa. [...] Ícaro é o símbolo do excesso e da temeridade, a dupla perversão do juízo e da coragem."
 
+
+## Bloco 15 (Arquivo 241–280, págs. 36–40, e Arquivo 281–320, págs. 1–8 | Livro pp. 499–524)
+
+- Páginas cobertas: verbetes ÍCONE a JUNO (JÚPITER começa na p. 524; fica para o Bloco 16)
+- Total do Bloco 15: 46 trechos (46 legenda / 0 base) — Trechos 1079–1124
+- Total acumulado (Dicionário de Símbolos): 1124 trechos (1113 legenda / 11 base)
+
+### Trecho 1079 — O ícone: uma janela aberta entre o céu e a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍCONE (p. 499)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O ícone não é retrato, mas suporte de meditação: janela que se abre nos dois sentidos, no limite entre o mundo sensorial e o espiritual; o fundo dourado é a luz da Transfiguração.
+- **Uso:** legenda
+- **Cruzamentos:** ícone, imagem sagrada, acheiropoitos, Mandilion, São Lucas, Buda, iconostásio, fundo dourado, Transfiguração, iconoclasmo, meditação; acervo: Jan van Eyck, Vera Icon; El Greco, Dormição da Virgem; O Homem e seus Símbolos — Jung, "A função dos símbolos"
+- **Citação completa:**
+
+> "O ícone não é, jamais, um fim em si, mas sempre um meio. Uma janela, digamos, aberta entre o céu e a terra, mas que abre nos dois sentidos."
+
+### Trecho 1080 — As idades planetárias: da Lua da infância ao Saturno da decrepitude
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IDADES PLANETÁRIAS (p. 499)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Cada planeta governa uma fase da vida: a Lua a primeira infância, o Sol a juventude, Marte a virilidade, Saturno a decrepitude.
+- **Uso:** legenda
+- **Cruzamentos:** idades planetárias, astrologia, Lua, Mercúrio, Vênus, Sol, Marte, Júpiter, Saturno, ciclos planetários, idades da vida; acervo: Ticiano, As Três Idades do Homem; Gustav Klimt, As Três Idades da Mulher; Peter Paul Rubens, Saturno
+- **Citação completa:**
+
+> "Na astrologia, cada planeta simboliza uma idade determinada: a Lua, a primeira infância; Mercúrio, a meninice; Vênus, a adolescência; o Sol, a juventude; Marte, a virilidade; Júpiter, a idade madura (ou a velhice, segundo Juntino de Florença); e Saturno, a decrepitude."
+
+### Trecho 1081 — A Igreja: a matrona velha que se torna noiva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IGREJA (p. 500)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Nas visões de Hermas, a Igreja é uma matrona velha que rejuvenesce até tornar-se noiva; para Durand de Mende, simboliza Jerusalém, o microcosmo e a alma humana.
+- **Uso:** legenda
+- **Cruzamentos:** Igreja, Sinagoga, videira, barca, torre, Esposa do Cristo, Mãe, Hildegarda, Hermas, Jerusalém celeste, microcosmo, alma humana
+- **Citação completa:**
+
+> "Pouco a pouco, essa matrona se irá despojando de sua velhice e acabará por tornar-se, na quarta visão, comparável a uma noiva que simboliza os eleitos de Deus."
+
+### Trecho 1082 — A ilha: a estabilidade polar no meio da agitação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ILHA (p. 501)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A ilha, que só se alcança navegando ou voando, é o centro espiritual: lugar de eleição, silêncio e paz em meio à agitação do mundo profano.
+- **Uso:** legenda
+- **Cruzamentos:** ilha, centro espiritual, ilha branca, Tula, Avalon, ilhas dos Bem-Aventurados, Monsalvat, Graal, nirvana, silêncio, paz, templo; acervo: Arnold Böcklin, A Ilha dos Mortos; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "Ela constitui a estabilidade polar no meio da agitação mundana, em suma, o nirvana. [...] A ilha é simbolicamente um lugar de eleição, de silêncio e de paz, em meio à ignorância e à agitação do mundo profano."
+
+### Trecho 1083 — A ilha como refúgio contra os assédios do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ILHA (p. 502)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A ilha deserta ou desconhecida é tema dos sonhos e da literatura: refúgio onde a consciência busca o rochedo contra as ondas do inconsciente.
+- **Uso:** legenda
+- **Cruzamentos:** ilha, refúgio, ilha deserta, rochedo, ondas, inconsciente, ilhas Afortunadas, Aquiles, Helena, idade de ouro, Hesíodo; acervo: Arnold Böcklin, A Ilha dos Mortos; Peter Paul Rubens, Odysseus on the island of the Phaecians
+- **Citação completa:**
+
+> "A ilha seria o refúgio, onde a consciência e a verdade se uniriam para escapar aos assédios do inconsciente: contra os embates das ondas o homem procura o socorro do rochedo*."
+
+### Trecho 1084 — O ímã: a atração cósmica, afetiva, mística
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍMÃ (p. 502)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A pedra imantada simboliza toda atração irresistível e misteriosa; na magia servia de talismã para provocar o amor.
+- **Uso:** legenda
+- **Cruzamentos:** ímã, magnetismo, Tales, atração, sedução, talismã, amor, Hórus, Set, ferro
+- **Citação completa:**
+
+> "O ímã simboliza toda atração magnética, irresistível e misteriosa."
+
+### Trecho 1085 — O Imperador: tomar posse de si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IMPERADOR, O (p. 503)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Quarto arcano do Tarô, o Imperador é a soberania temporal e a vontade de poder; no plano psicológico, convida a tomar posse de si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Imperador, arcano IV, Pedra Cúbica, cetro, trono, águia, vermelho e azul, autoridade, tirania, demiurgo; acervo: Albrecht Dürer, Emperor Maximilian I
+- **Citação completa:**
+
+> "No plano psicológico, o Imperador convida a que se tome posse de si mesmo, a tudo ordenar no sentido da vontade de poder."
+
+### Trecho 1086 — A Imperatriz: as riquezas e a debilidade da feminilidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IMPERATRIZ, A (p. 503)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Terceira lâmina do Tarô, a Imperatriz é figura ambígua: seu poder pode perverter-se em sedução vaidosa ou elevar-se à idealização; age pelo charme mais que pela razão.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Imperatriz, arcano III, Vênus uraniana, Ísis, Mãe Cósmica, fecundidade, charme, sedução, idealização; acervo: Ticiano, Retrato de Isabel de Portugal
+- **Citação completa:**
+
+> "A Imperatriz simboliza todas as riquezas da feminilidade, ideal, doçura, persuasão, mas também toda a sua debilidade."
+
+### Trecho 1087 — O incenso: o finito associado ao infinito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INCENSO (p. 503)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O incenso eleva a prece para o céu; por isso um dos Reis Magos o oferece ao Menino Jesus.
+- **Uso:** legenda
+- **Cruzamentos:** incenso, fumaça, perfume, resina, prece, Reis Magos, cachimbo, copal, maias, pira funerária, alma; acervo: Leonardo da Vinci, A Adoração dos Magos; Sandro Botticelli, A Adoração dos Magos
+- **Citação completa:**
+
+> "O uso do incensamento, que é universal, tem em toda parte o mesmo valor simbólico: associa o homem à divindade, o finito ao infinito, o mortal ao imortal."
+
+### Trecho 1088 — O incesto: o psiquismo fechado, incapaz de assimilar o outro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INCESTO (pp. 504–505)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** O incesto simboliza a união dos semelhantes, uma forma de autismo; corresponde aos psiquismos fechados e trai uma regressão.
+- **Uso:** legenda
+- **Cruzamentos:** incesto, endogamia, Ísis e Osíris, faraós, Édipo, Electra, complexo, autismo, regressão, Sófocles, horror sagrado; acervo: Gustave Moreau, Oedipus and the Sphinx; Jean-Auguste-Dominique Ingres, Édipo e a Esfinge
+- **Citação completa:**
+
+> "O incesto simboliza a tendência à união dos semelhantes, i. e., a exaltação da própria essência, da descoberta e preservação do eu mais profundo. É uma forma de autismo."
+
+### Trecho 1089 — O inferno: a psique que sucumbiu aos monstros
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INFERNO (Hades) (p. 505)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, Hades é o recalque; o inferno é o estado da psique vencida pelos monstros, recalcados ou aceitos.
+- **Uso:** legenda
+- **Cruzamentos:** inferno, Hades, Plutão, Tártaro, Perséfone, recalque, Paul Diel, monstros da perversão, subterrâneo, metamorfose; acervo: Hieronymus Bosch, Inferno; Caravaggio, Jupiter, Neptune and Pluto; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Dentro dessa concepção, o inferno é o estado da psique que, em sua luta, sucumbiu aos monstros, seja por ter tentado recalcá-los no inconsciente, seja porque aceitou identificar-se com eles numa perversão consciente."
+
+### Trecho 1090 — O inferno: a privação de Deus e da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INFERNO (Hades) (p. 506)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Na tradição cristã, céu e inferno são os opostos luz e trevas; se a luz é vida e Deus, o inferno é a privação de ambos.
+- **Uso:** legenda
+- **Cruzamentos:** inferno, luz e trevas, Tártaro, pecado mortal, danação, sol negro, Senhor da meia-noite, astecas, regressão; acervo: Hieronymus Bosch, Queda do Maldito ao Inferno; Edvard Munch, Autorretrato no Inferno
+- **Citação completa:**
+
+> "Se a luz* se identifica com a vida e com Deus, o inferno significa a privação de Deus e da vida."
+
+### Trecho 1091 — Iniciar é fazer morrer e introduzir
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INICIAÇÃO (p. 506)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Iniciar é fazer morrer, mas a morte é uma porta: o iniciado atravessa a cortina de fogo entre o profano e o sagrado e muda de nível.
+- **Uso:** legenda
+- **Cruzamentos:** iniciação, teleutai, morte iniciática, porta, cortina de fogo, profano e sagrado, alquimia, metamorfose, regressão fetal, noite cósmica, Eliade; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"; "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Iniciar é, de certo modo, fazer morrer, provocar a morte. Mas a morte é considerada uma saída, a passagem de uma porta que dá acesso a outro lugar."
+
+### Trecho 1092 — A imortalidade se forma no tempo: a morte iniciática
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INICIAÇÃO (pp. 506–507)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Os monges do deserto passam ao homem novo pelas provas dos demônios, como Santo Antão; a imortalidade não vem depois da morte, mas é fruto da morte iniciática.
+- **Uso:** legenda
+- **Cruzamentos:** iniciação, homem velho e homem novo, monges do deserto, tentações, Santo Antão, demônios, São Paulo, corpo glorioso, imortalidade; acervo: Hieronymus Bosch, As Tentações de Santo Antão; Michelangelo, Os Tormentos de Santo Antão
+- **Citação completa:**
+
+> "A imortalidade não surge depois da morte, ela não pertence à condição post mortem, ela se forma no tempo, e é fruto da morte iniciática."
+
+### Trecho 1093 — Íris, a mensageira do arco-íris entre os deuses e os homens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍRIS (p. 507)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Mensageira alada de Zeus e Hera, de véu com as cores do arco-celeste, Íris é a ligação entre a Terra e o Céu.
+- **Uso:** legenda
+- **Cruzamentos:** Íris, arco-íris, mensageira, Hermes, Hera, Zeus, caduceu, Taumante, espanto, Electra, âmbar, fluido psíquico; acervo: Peter Paul Rubens, Juno and Argus; Peter Paul Rubens, Landscape with a Rainbow
+- **Citação completa:**
+
+> "Simboliza o arco-íris, e, de modo mais geral, a ligação entre a Terra e o Céu, entre os deuses e os homens (GRID, 238)."
+
+### Trecho 1094 — Ísis, a Iniciadora: os segredos da vida, da morte e da ressurreição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍSIS (p. 507)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Deusa que ressuscita Osíris com o sopro e amamenta Hórus, Ísis torna-se deusa universal: o princípio feminino, fonte de toda fecundidade e transformação.
+- **Uso:** legenda
+- **Cruzamentos:** Ísis, Osíris, Hórus, Re, nome secreto, Grande Mãe, cruz ansada, ankh, nó de Ísis, mistérios, Iniciadora, princípio feminino; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Citação completa:**
+
+> "Em todos os círculos esotéricos, ela será considerada como a Iniciadora, aquela que detém os segredos da vida, da morte e da ressurreição."
+
+### Trecho 1095 — Ixião: seu céu é um inferno
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IXIÃO (ÍXION) (p. 508)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** Ixião abraça a nuvem que tomou por Hera e se julga o preferido da deusa: preso à roda solar ardente, é um simulacro do Sol, e sua eternidade é de tormentos.
+- **Uso:** legenda
+- **Cruzamentos:** Ixião, Hera, Zeus, nuvem, Centauros, roda ardente, serpentes, Tártaro, vaidade, megalomania, Paul Diel, falso herói; acervo: Jusepe de Ribera, Ixion
+- **Citação completa:**
+
+> "Sua impureza culpada e inconfessada transformou-se em vaidade e megalomania: julgou gozar da sublime perfeição, que Hera simboliza. [...] Ixião na sua roda solar não passa de um simulacro do Sol. Seu céu é um inferno."
+
+### Trecho 1096 — O jade: o yang essencial e o retorno ao estado primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JADE (p. 510)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Formado na terra pelo raio, o jade é fecundação cósmica: na alquimia não se distingue da Pedra filosofal e é símbolo de imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** jade, yang, ouro, pérola, yin, imortalidade, Pedra filosofal, alquimia, Embrião do Imortal, selo imperial, Mandato celeste, Tríade, Eixo do Mundo
+- **Citação completa:**
+
+> "O jade, como o ouro, é o yang essencial. Contribui para a restauração do ser, para o seu retorno ao estado primordial."
+
+### Trecho 1097 — O jaguar de quatro olhos: a clarividência dos espíritos noturnos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JAGUAR (pp. 510–511)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Para os maias, o jaguar é a força interna da terra: senhor do mundo subterrâneo, devora o Sol ao crepúsculo; o Sol em forma de jaguar é o sol negro.
+- **Uso:** legenda
+- **Cruzamentos:** jaguar, maias, astecas, tupinambás, deusa lua-terra, mundo subterrâneo, sol negro, psicopompo, águia, eclipse, fogo, guardião
+- **Citação completa:**
+
+> "Mas, para os maias, o jaguar é, sobretudo, uma divindade ctoniana, expressão suprema das forças internas da terra."
+
+### Trecho 1098 — A janela: a receptividade ao que vem do céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JANELA (pp. 511–512)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As três janelas do Templo maçônico recebem a luz do Sol em seus três estádios; redonda, a janela é receptividade da consciência; quadrada, receptividade terrestre.
+- **Uso:** legenda
+- **Cruzamentos:** janela, luz, maçonaria, Templo de Jerusalém, oriente, sul, ocidente, olho, consciência, clarabóia, círculo e quadrado; acervo: Johannes Vermeer, Moça lendo uma carta à janela; Caspar David Friedrich, Woman at a Window
+- **Citação completa:**
+
+> "Enquanto abertura para o ar e para a luz, a janela simboliza receptividade."
+
+### Trecho 1099 — Jano: o deus das transições e das passagens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JANO (p. 512)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Com dois rostos opostos, Jano guarda as portas, preside aos começos e olha o interior e o exterior, o pró e o contra.
+- **Uso:** legenda
+- **Cruzamentos:** Jano, dois rostos, portas, janeiro, começos, chave, passagem, passado e futuro, vigilância, arcos; acervo: Mandalas · Europa, Janus on his throne (the celestial god or sky) and Tellus (terrestrial goddess or earth) between animals; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "De deus dos deuses, criador bonachão, converteu-se em deus das transições e das passagens, marcando a evolução do passado ao futuro, de um estado a outro, de uma visão a outra, de um universo a outro, deus das portas*."
+
+### Trecho 1100 — O jardim: o Paraíso e os estados espirituais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (pp. 512–513)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O jardim é o Paraíso terrestre e celeste, o mundo em miniatura e o convite à restauração da natureza original do ser.
+- **Uso:** legenda
+- **Cruzamentos:** jardim, Paraíso, Éden, Adão, Jerusalém celeste, claustro, jardins japoneses e persas, fonte, São João da Cruz, Pardes, Cabala; acervo: Hieronymus Bosch, Paraíso Terrestre; Peter Paul Rubens, O Jardim do Éden e a Queda do Homem
+- **Citação completa:**
+
+> "O jardim é um símbolo do Paraíso* terrestre, do Cosmo de que ele é o centro, do Paraíso celeste, de que é a representação, dos estados espirituais, que correspondem às vivências paradisíacas."
+
+### Trecho 1101 — O jardim: a consciência por oposição ao inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 512)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** O jardim romano, de alamedas retas e natureza domesticada, é símbolo do poder do homem: cultura contra natureza selvagem, ordem contra desordem.
+- **Uso:** legenda
+- **Cruzamentos:** jardim, Roma, Quintiliano, quincôncio, natureza domesticada, cultura e natureza, ordem e desordem, consciência e inconsciente, Hespérides; acervo: Diego Velázquez, View of the Garden of the Villa Medici; Edward Burne-Jones, Garden Hesperides
+- **Citação completa:**
+
+> "Em nível mais elevado, o jardim é um símbolo de cultura por oposição à natureza selvagem, de reflexão por oposição à espontaneidade, da ordem por oposição à desordem, da consciência por oposição ao inconsciente."
+
+### Trecho 1102 — O jardim persa: um sonho do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 513)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O parque persa, em cruz com o palácio no centro, figura o universo de quatro quadrantes e os quatro rios do Paraíso; o místico vê Deus no jardim.
+- **Uso:** legenda
+- **Cruzamentos:** jardim persa, Gulistan, Bustan, tapete, quatro rios, quatro quadrantes, montanha central, perfume, rosa, Rumi, Wasiti, oásis, ilha; acervo: Sandro Botticelli, Madonna of the Rose Garden; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "O jardim representa um sonho do mundo, que transporta para fora do mundo."
+
+### Trecho 1103 — O jardim persa: a atenção que se volta para o centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 514)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Para Massignon, no jardim persa as árvores rareiam à medida que se aproximam do espelho d'água central, para onde se volta a atenção: é o jardim fechado do Cântico dos Cânticos.
+- **Uso:** legenda
+- **Cruzamentos:** jardim persa, Massignon, espelho d'água, centro, muro, árvore, jardim fechado, Cântico dos Cânticos, Corão, Paraíso, contemplação; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Há nisso uma espécie de símbolo: assim como as árvores são mais e mais esparsas e menores à medida que se aproximam do centro, assim também a gente as vê cada vez menos e tem cada vez menos vontade de olhar em torno: a atenção se volta para o centro, para o espelho."
+
+### Trecho 1104 — O jardim no sonho: a porta estreita e a alegoria do eu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 515)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, o jardim é o sítio do crescimento interior: cercado por um muro, só se entra por uma porta estreita; com uma árvore ou uma fonte no centro, é alegoria do eu.
+- **Uso:** legenda
+- **Cruzamentos:** jardim, sonho, muro, porta estreita, evolução psíquica, árvore central, fonte, eu, jardim das delícias, alma, mística; acervo: Hieronymus Bosch, O Jardim das Delícias Terrenas; John William Waterhouse, Psyche Opening the Door into Cupid's Garden; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "Só é possível penetrar no jardim por uma porta estreita. Aquele que sonha é obrigado freqüentemente a procurar essa porta dando a volta ao muro. É a imagem de uma longa evolução psíquica que alcançou uma riqueza interior... O jardim pode ser a alegoria do eu quando no seu centro se encontra uma grande árvore ou uma fonte..."
+
+### Trecho 1105 — As jarras de Zeus: os benefícios e os males
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARRA (urna, jarro, pote) (p. 515)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Na Índia, a jarra é o vaso da abundância e da imortalidade; em Creta, a urna que guarda a criança morta em posição fetal é a matriz e a volta às origens; na Ilíada, Zeus tira de duas jarras os benefícios e os males.
+- **Uso:** legenda
+- **Cruzamentos:** jarra, urna, vaso da abundância, amrita, imortalidade, matriz, volta às origens, Diógenes, Creta, Ilíada, Zeus, acaso, providência; acervo: John William Waterhouse, Diogenes; John William Waterhouse, Pandora
+- **Citação completa:**
+
+> "A urna ou jarra parece simbolizar, aí, a matriz, a fonte da vida, física e intelectual, uma espécie de volta às origens."
+
+### Trecho 1106 — O jaspe: a pedra grávida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JASPE (p. 515)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O jaspe, que ao quebrar-se dá nascimento a outras pedras, é símbolo do parto: pedra viva, sexuada e grávida.
+- **Uso:** legenda
+- **Cruzamentos:** jaspe, parto, pedra das águias, ginecologia, Marbode, Plínio, princípio lunar, pedras vivas, alquimia, Apocalipse, verde, juventude eterna
+- **Citação completa:**
+
+> "Pedra que se acredita possuidora de certa influência em ginecologia: símbolo do parto."
+
+### Trecho 1107 — O javali: o espiritual perseguido pelo temporal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JAVALI (p. 516)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** Na tradição hiperbórea, o javali representa a autoridade espiritual, em oposição ao urso do poder temporal; perseguido e morto, é o espiritual perseguido.
+- **Uso:** legenda
+- **Cruzamentos:** javali, urso, tradição hiperbórea, druida, brâmane, floresta, carvalho, trufa, Hércules, Erimanto, Meleagro, Calidão, Vixenu, Varaha, kalpa, porco; acervo: Nicolas Poussin, A Caçada de Meleagro; Franz Marc, Wild boars
+- **Citação completa:**
+
+> "Na Gália, assim como na Grécia, o javali é perseguido e até morto. É a imagem do espiritual perseguido pelo temporal."
+
+### Trecho 1108 — O javali e o porco: o nobre e o vil
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JAVALI (p. 516)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** No centro da Roda da Existência búdica, o javali negro é a ignorância e as paixões: o simbolismo do javali é tão nobre quanto é vil o do porco.
+- **Uso:** legenda
+- **Cruzamentos:** javali, porco, Roda da Existência, ignorância, paixões, devassidão, brutalidade, Japão, coragem, temeridade, Usa-Hachiman, Vajra varahi
+- **Citação completa:**
+
+> "o simbolismo do javali é tão nobre quanto é vil o do porco. O porco-selvagem é o símbolo da devassidão desenfreada e da brutalidade"
+
+### Trecho 1109 — A nova Jerusalém: a terra no céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JERUSALÉM (p. 517)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** A Jerusalém do Apocalipse não é volta ao paraíso, mas um novo absoluto: quadrada, é a terra no céu, enquanto o Paraíso redondo era o céu na terra.
+- **Uso:** legenda
+- **Cruzamentos:** Jerusalém, Apocalipse, Cidade santa, esposa, Alfa e Ômega, quadrado e círculo, Paraíso terrestre, reino messiânico, Igreja, fim dos tempos; acervo: Albrecht Dürer, Apocalipse; Giotto, Entry into Jerusalem; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "A transmutação do universo, representada pela Nova Jerusalém, não é uma volta a um passado idílico, mas uma projeção num futuro sem precedente."
+
+### Trecho 1110 — A joeira: separar o grão da palha
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOEIRA (p. 517)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Instrumento de separar o grão, a joeira é discriminação: São João Batista a atribui àquele que batizará no Espírito Santo e no Fogo; as orelhas de Ganeça peneiram o mal.
+- **Uso:** legenda
+- **Cruzamentos:** joeira, grão e palha, discriminação, São João Batista, Espírito Santo, fogo, recompensa e castigo, predestinação, Dhumavati, Sitala, Ganeça; acervo: Leonardo da Vinci, São João Batista
+- **Citação completa:**
+
+> "Como serve para separar o grão, a joeira é símbolo de discriminação."
+
+### Trecho 1111 — O joelho: a sede do poder
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOELHO (pp. 517–518)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Para muitas tradições, o joelho é a sede da força e da autoridade: dobrar o joelho é ato de humildade ou de vassalagem; fazer dobrar os joelhos é impor a vontade.
+- **Uso:** legenda
+- **Cruzamentos:** joelho, força, autoridade, poder social, ajoelhar-se, humildade, vassalagem, adoração, súplica, bambaras, Plínio; acervo: Ferdinand Hodler, O Eleito
+- **Citação completa:**
+
+> "Identificam-se, nisso, com numerosas tradições antigas, que fazem do joelho a sede principal da força do corpo... o símbolo da autoridade do homem e do seu poder social (LANS, 6, 1, 26)."
+
+### Trecho 1112 — O jogo: a luta, a regra e a liberdade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 518)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O jogo é luta contra a morte, os elementos, as forças hostis e si mesmo; como a vida, associa totalidade, regra e liberdade, e faz passar da natureza à cultura.
+- **Uso:** legenda
+- **Cruzamentos:** jogo, luta, jogos funerários, jogos agrários, combate, sorte, simulacro, vertigem, regra, liberdade, natureza e cultura, Caillois; acervo: Pieter Bruegel, Children's Games; Paul Cézanne, Os Jogadores de Cartas; Caravaggio, Os Trapaceiros
+- **Citação completa:**
+
+> "Como a vida real, mas num quadro previamente determinado, o jogo associa as noções de totalidade, de regra e de liberdade."
+
+### Trecho 1113 — Os jogos de Olímpia: a luta entre a vida e a morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 519)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Nos grandes jogos públicos calavam-se as rivalidades; a única mulher admitida em Olímpia era a sacerdotisa de Deméter, e os dois campos exprimiam o conflito cósmico do grão que morre e renasce.
+- **Uso:** legenda
+- **Cruzamentos:** jogos, Olímpia, Zeus, Apolo, Poseidon, Deméter, trégua, sentimento cívico, grão, colheitas, vida e morte; acervo: Pierre Puvis de Chavannes, Ludus pro patria (Patriotic Games)
+- **Citação completa:**
+
+> "Essa honra prestada à deusa da fecundidade inclina a ver nesses jogos como que o símbolo da luta entre as forças da vida e da morte, um símbolo da evolução do grão que fermenta e que morre"
+
+### Trecho 1114 — Os jogos perderam o sagrado: a pipa, a amarelinha e o pau-de-sebo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 519)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** O pau-de-sebo liga-se à conquista do céu, o futebol à disputa do globo solar, a pipa é a alma exterior do dono, a amarelinha figura o labirinto.
+- **Uso:** legenda
+- **Cruzamentos:** jogos, brinquedos, pau-de-sebo, futebol, globo solar, pipa, alma exterior, bode expiatório, amarelinha, labirinto, iniciação, Cuchulainn, triquetraque; acervo: Pieter Bruegel, Children's Games
+- **Citação completa:**
+
+> "Esses jogos e brinquedos não deixam de ter, ainda hoje, uma razão de ser; deixaram de ser sagrados mas ainda desempenham papel psicológico e social dos mais importantes como símbolos agonísticos e pedagógicos."
+
+### Trecho 1115 — Os jogos, diálogo do homem com o invisível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 519)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Os jogos opõem dois princípios, seco e úmido, leste e oeste; a luta entre eles é a preliminar da sua união e da fecundidade do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** jogos, agôn, oferenda, seco e úmido, leste e oeste, fecundidade, Jean Servier, berberes, bonecas, tempo sagrado e tempo comum
+- **Citação completa:**
+
+> "Os jogos se mostram sempre, de modo cônsciente ou inconsciente, como uma das formas do diálogo do homem com o invisível."
+
+### Trecho 1116 — Brincar: uma ponte entre a fantasia e a realidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 520)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Quem brinca investe a própria libido no objeto: o jogo é ação mágica, rito de entrada que prepara a adaptação ao real; para Groos, é desenvolvimento pessoal não intencional.
+- **Uso:** legenda
+- **Cruzamentos:** jogo, brincar, libido, fantasia e realidade, rito de entrada, adaptação, criança, bonecas, Groos, jogos infantis, energia psíquica; acervo: Pieter Bruegel, Children's Games; Berthe Morisot, Young girl with a doll
+- **Citação completa:**
+
+> "Brincar é lançar uma ponte entre a fantasia e a realidade pela eficácia mágica da própria libido; brincar é, então, um rito de entrada e prepara o caminho para a adaptação ao objeto real."
+
+### Trecho 1117 — O psicodrama: o jogo como símbolo vivo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (pp. 520–521)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** No psicodrama de Moreno, a pessoa vive por jogo uma cena inventada; a carapaça do convencional racha e a verdadeira espontaneidade se descobre.
+- **Uso:** legenda
+- **Cruzamentos:** jogo, psicodrama, Moreno, espontaneidade, cena, papéis, complexos, adaptação, criatividade, terapia, tarô, dados, xadrez, jogo do ganso
+- **Citação completa:**
+
+> "O jogo, para ser eficaz, deve com efeito engajar todo o ser, abrir todas as vias de comunicação. Libera, assim, uma intensa criatividade, uma energia que se ajusta sem cessar. Ele prepara para o futuro. É um símbolo vivo."
+
+### Trecho 1118 — A jóia: da atração dos sentidos às aspirações do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JÓIA (pp. 521–522)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Da palavra joie (alegria, gozo), a jóia vai da atração sensual até figurar a alma; tornou-se símbolo da vaidade das coisas humanas só por uma visão degradada.
+- **Uso:** legenda
+- **Cruzamentos:** jóia, gema, joie, gozo, vaidade, alma, Jung, pedras preciosas, ouro, energia primordial, dragão, serpente, conhecimento esotérico, inconsciente; acervo: John William Waterhouse, Psyche Opening the Golden Box
+- **Citação completa:**
+
+> "Por suas pedras preciosas, seu metal e sua forma, as jóias simbolizam o conhecimento esotérico. E, tendo como ponto de partida a alma junguiana, chegam a representar as riquezas desconhecidas do inconsciente."
+
+### Trecho 1119 — O jugo e o yoga: a disciplina sofrida ou escolhida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUGO (p. 522)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O jugo é servidão e opressão; mas da mesma raiz yug vem o yoga, unir: a disciplina escolhida conduz ao domínio de si e à união com Deus.
+- **Uso:** legenda
+- **Cruzamentos:** jugo, servidão, yoga, yug, unir, disciplina, forcas caudinas, meditação, domínio de si, unidade interior, união com Deus
+- **Citação completa:**
+
+> "O jugo simboliza a disciplina de duas maneiras: ou ela é sofrida de modo humilhante, e é o aspecto sombrio do símbolo [...] ou a disciplina é escolhida voluntariamente e conduz ao domínio de si, à unidade interior, à união com Deus."
+
+### Trecho 1120 — Passar sob o jugo: a reintegração na sociedade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUGO (pp. 522–523)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Horácio, depois de matar a irmã, teve de passar sob o jugo para recuperar seu lugar na cidade: vestígio das portas pelas quais o iniciado voltava ao mundo dos homens.
+- **Uso:** legenda
+- **Cruzamentos:** jugo, Horácio, Camila, expiação, purificação, sororium tigillum, porta, iniciação, retorno, reintegração; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "Era, sem dúvida, escreve Jean Beaujeu, um vestígio das portas* secretas ou artificiais pelas quais o moço, uma vez iniciado, passava de volta, do mundo sobrenatural onde vivera seu período de prova, ao mundo ordinário dos homens. Era, então, o símbolo da reintegração na sociedade."
+
+### Trecho 1121 — O Juízo, 20º arcano: o apelo vitorioso do Espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUÍZO (FINAL), O (p. 523)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Um anjo toca a trombeta e os homens saem nus do túmulo do corpo: para renascer à vida verdadeira, é preciso ter ouvido o apelo da trombeta por onde passa a voz de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Juízo, arcano XX, anjo, trombeta, ressurreição, túmulo, nudez, cabelos azuis, a Mãe e o Velho, Jung, renascimento, Mundo; acervo: Michelangelo, Juízo Final; Hieronymus Bosch, O Juízo Final; William Blake, A Vision of the Last Judgment
+- **Citação completa:**
+
+> "Assim, a última etapa antes da visão do Mundo*, o Juízo Final simboliza o apelo vitorioso do Espírito, princípio unificador que penetra e sublima a matéria."
+
+### Trecho 1122 — A Jujuba da Extremidade: o limite último da criatura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUJUBA (pp. 523–524)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na viagem noturna do Profeta, Gabriel se despede junto à Jujuba da Extremidade: além dela nenhuma criatura avança; é o limiar do deserto do Incognoscível.
+- **Uso:** legenda
+- **Cruzamentos:** jujuba, Islã, Maomé, Gabriel, limite, medida, deserto, Inconhecível, Noite do Meio de Shaaban, folhas, nomes, morte
+- **Citação completa:**
+
+> "É tomada como o limite último, para além do qual a criatura, mesmo a mais próxima de Deus, não pode avançar. Segundo a tradição, Gabriel se despediu do Profeta nesse ponto e contentou-se em indicar-lhe como ir adiante sozinho."
+
+### Trecho 1123 — A jujuba de Lótis: a defesa contra a agressão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUJUBA (p. 524)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Perseguida por Priapo, a ninfa Lótis pede para tornar-se arbusto espinhoso: a jujuba, cujos espinhos defendem o recém-nascido e protegem contra o mau-olhado.
+- **Uso:** legenda
+- **Cruzamentos:** jujuba, espinhos, defesa, Lótis, Priapo, metamorfose, ninfa, mau-olhado, Marrocos, taoístas, alimento da imortalidade
+- **Citação completa:**
+
+> "A jujuba pode simbolizar também uma medida de defesa contra a agressão."
+
+### Trecho 1124 — Juno: o princípio feminino em pleno vigor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUNO (p. 524)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Deusa da fecundidade e deusa-rainha, Juno preside aos matrimônios e aos partos; em sua festa os nós das vestes eram desatados para não impedir o parto.
+- **Uso:** legenda
+- **Cruzamentos:** Juno, Hera, Júpiter, força vital, Juvenis, fecundidade, matrimônio, parto, Matronalia, Lupercos, disco lunar, nós, cinto; acervo: Peter Paul Rubens, Juno and Argus; Élisabeth Vigée Le Brun, Juno Borrowing the Belt of Venus
+- **Citação completa:**
+
+> "Simboliza também o princípio feminino, na sua jovem maturidade, em pleno vigor, soberano, combativo, e fecundo."
+

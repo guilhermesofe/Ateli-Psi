@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 14). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 15). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -53,11 +53,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 12 | 400–429 | ESPIRRO (p. 400, que faltou no Bloco 11) e ESTAÇÕES a FILHA DO REI | 895–944 | 50/0 | Parte 2 |
 | 13 | 429–468 | FÍMBRIA a GÊNIO | 945–1031 | 87/0 | Parte 2 |
 | 14 | 468–499 | GEOMANCIA a ÍCARO | 1032–1078 | 47/0 | Parte 2 |
+| 15 | 499–524 | ÍCONE a JUNO | 1079–1124 | 46/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1078 trechos (1067 legenda / 11 base).
+**Acumulado do Dicionário:** 1124 trechos (1113 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1078, verbete ÍCARO (pp. 498–499), no Doc Parte 2.
-**Próximo:** Bloco 15, a partir do verbete ÍCONE, que começa na p. 499 do livro (arquivo `…-241-280.pdf`, pág. 36, coluna esquerda da página da direita), numerando a partir do Trecho 1079. Depois da p. 508 entra o arquivo `…-281-320.pdf` (pág. N = livro p. 2N+508 e 2N+509). Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1124, verbete JUNO (p. 524), no Doc Parte 2.
+**Próximo:** Bloco 16, a partir do verbete JÚPITER, que começa na p. 524 do livro (arquivo `…-281-320.pdf`, pág. 8, coluna direita da página da esquerda), numerando a partir do Trecho 1125. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
