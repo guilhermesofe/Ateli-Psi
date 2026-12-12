@@ -60,6 +60,7 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 19 | 566–572 | LUA NEGRA (cont.) a MAÇÃ, MACIEIRA | 1252–1277 | 26/0 | Parte 2 |
 | 20 | 573–582 | MAÇÃ, MACIEIRA (cont.) a MÃE | 1278–1311 | 34/0 | Parte 2 |
 | 21 | 582–586 | MAGO, O a MANDORLA | 1312–1331 | 20/0 | Parte 2 |
+| 22 | 586–592 | MANDRÁGORA a MÃO | 1332–1356 | 25/0 | Parte 2 |
 
 **Acumulado do Dicionário:** 1356 trechos (1345 legenda / 11 base).
 
@@ -153,7 +154,6 @@ Prompt e instruções: `gemini/prompt-gemini-arts-and-culture.md`. Uma conversa 
 | 12 | A Transfiguração (Fra Angelico); Madalena Penitente (Ticiano) | **falta** |
 | 13 | Caçadores na Neve (Bruegel); Santo Eustáquio (Dürer) | **falta** |
 | 14 | A Batalha dos Centauros (Michelangelo); São Jorge e o Dragão (Rafael) | **falta** |
-| 22 | 586–592 | MANDRÁGORA a MÃO | 1332–1356 | 25/0 | Parte 2 |
 
 Cuidados já aprendidos: o Gemini erra lados (conferir posições na imagem); inventa significados que a página não diz (ficam de fora); o site do Prado bloqueia acesso automático (usar a es.wikipedia). Colunas da planilha: Obra, Artista, Ano, Ramo no acervo, Elemento, Onde está, Verbete do Dicionário, Trechos do Dicionário (nº — título), Trechos de O Homem e seus Símbolos (nº), Situação, Conferência, Nota da conferência.
 
