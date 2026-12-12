@@ -6488,7 +6488,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
 - **Âncora editorial (Ateliê Psi):** Lançada, a luva é desafio; branca, na liturgia e na maçonaria, é pureza que evita o contato com a matéria impura; nos bispos e nobres, é emblema de investidura; tirá-la é desarmar-se diante do outro.
 - **Uso:** legenda
-- **Cruzamentos:** luva, desafio, cavalaria, liturgia, maçonaria, luvas brancas, pureza, magnetismo, investidura, bispos, nobreza, mão esquerda, falcão, direito de caça, homenagem, desarmar-se; acervo: El Greco, Saint Ildefonso of Toledo
+- **Cruzamentos:** luva, desafio, cavalaria, liturgia, maçonaria, luvas brancas, pureza, magnetismo, investidura, bispos, nobreza, mão esquerda, falcão, direito de caça, homenagem, desarmar-se; acervo: El Greco, Saint Ildefonso of Toledo; Rafael, Madona Sistina
 - **Citação completa:**
 
 > "As luvas são, também, um emblema de investidura."
