@@ -59,12 +59,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 18 | 555–566 | LOBO, LOBA a LUA NEGRA | 1214–1251 | 38/0 | Parte 2 |
 | 19 | 566–572 | LUA NEGRA (cont.) a MAÇÃ, MACIEIRA | 1252–1277 | 26/0 | Parte 2 |
 | 20 | 573–582 | MAÇÃ, MACIEIRA (cont.) a MÃE | 1278–1311 | 34/0 | Parte 2 |
-| 21 | 582–587 | MAGO, O a MANDORLA | 1312–1331 | 20/0 | Parte 2 |
+| 21 | 582–586 | MAGO, O a MANDORLA | 1312–1331 | 20/0 | Parte 2 |
 
 **Acumulado do Dicionário:** 1331 trechos (1320 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1331, verbete MANDORLA (p. 587), no Doc Parte 2.
-**Próximo:** Bloco 22, a partir do verbete MANDRÁGORA, que começa na p. 587 do livro (arquivo `…-281-320.pdf`, pág. 39, página da direita), numerando a partir do Trecho 1332. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1331, verbete MANDORLA (p. 586), no Doc Parte 2.
+**Próximo:** Bloco 22, a partir do verbete MANDRÁGORA, que começa na p. 586 do livro (arquivo `…-281-320.pdf`, pág. 39, página da esquerda), numerando a partir do Trecho 1332. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

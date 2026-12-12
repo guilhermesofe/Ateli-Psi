@@ -7106,9 +7106,9 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 > "o urso é uma personificação de sua fixação infantil sobre a imagem materna."
 
 
-## Bloco 21 (Arquivo 281–320, págs. 37–40 | Livro pp. 582–587)
+## Bloco 21 (Arquivo 281–320, págs. 37–39 | Livro pp. 582–586)
 
-- Páginas cobertas: verbetes MAGO, O a MANDORLA (MANDRÁGORA começa na p. 587; fica para o Bloco 22)
+- Páginas cobertas: verbetes MAGO, O a MANDORLA (MANDRÁGORA começa na p. 586; fica para o Bloco 22)
 - Total do Bloco 21: 20 trechos (20 legenda / 0 base) — Trechos 1312–1331
 - Total acumulado (Dicionário de Símbolos): 1331 trechos (1320 legenda / 11 base)
 
@@ -7125,7 +7125,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1313 — O Espírito que penetra a matéria
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 583)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 582)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** A mão do Mago que ergue a vara ao céu simboliza a evolução necessária da matéria; a que segura a moeda volta-se para baixo: é o Espírito que penetra a matéria. Seu chapéu tem a forma do signo do infinito.
 - **Uso:** legenda
@@ -7136,7 +7136,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1314 — Ilusionista ou sábio: a ambivalência do Mago
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 583)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 582)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 - **Âncora editorial (Ateliê Psi):** O Mago que abre o espetáculo é ilusionista que zomba de nós ou sábio que oculta os segredos essenciais? Designa o consulente e pode indicar vontade, habilidade e iniciativa, ou impostura e mentira.
 - **Uso:** legenda
@@ -7147,7 +7147,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1315 — O Mago, ponto de partida dos três mundos
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 583)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 582)
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** O número Um é o da causa primeira: no plano do Espírito o Mago manifesta o mistério da Unidade e, simbolizando Deus, o homem e o Universo, é em tudo o ponto de partida.
 - **Uso:** legenda
@@ -7180,7 +7180,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1318 — A mamona de Jonas: a lógica que escapa ao homem
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAMONA (pp. 583–584)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAMONA (p. 584)
 - **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
 - **Âncora editorial (Ateliê Psi):** Deus faz crescer uma mamona para dar sombra a Jonas e, no dia seguinte, um verme a faz secar: crescimento e morte repentinos simbolizam o absurdo que escapa à lógica humana, mas pode depender de uma outra lógica.
 - **Uso:** legenda
@@ -7213,7 +7213,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1321 — A mancha: o símbolo é aquilo que se afirma ver
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANCHA (pp. 584–585)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANCHA (p. 585)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 - **Âncora editorial (Ateliê Psi):** As manchas de Rorschach não formam desenho algum: o sujeito projeta nelas sua personalidade, e o símbolo é aquilo que ele afirma ver; nuvens, poças e marcas nas paredes desempenham o mesmo papel indutor.
 - **Uso:** legenda
@@ -7235,7 +7235,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1323 — A mandala: imagem psicagógica do mundo
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 584)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 585)
 - **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
 - **Âncora editorial (Ateliê Psi):** Círculo muitas vezes encerrado num quadrado, a mandala resume a manifestação espacial, é imagem do mundo e atualização de potências divinas: uma imagem psicagógica, que conduz à iluminação quem a contempla.
 - **Uso:** legenda
@@ -7246,7 +7246,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1324 — A Vastu-Purusha mandala: a Presença divina no centro
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (pp. 584–585)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 585)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** A mandala hindu determina, pelo rito da orientação, o espaço sagrado do altar e do templo: quadrado subdividido em casas, cujo centro é o lugar de Brama e a cella do templo; símbolo da Presença divina no centro do mundo.
 - **Uso:** legenda
@@ -7312,7 +7312,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1330 — O círculo e o quadrado: integridade e consciência
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (pp. 586–587)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 586)
 - **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
 - **Âncora editorial (Ateliê Psi):** As formas redondas da mandala simbolizam a integridade natural, e a quadrangular a tomada de consciência dessa integridade; a mandala conserva a ordem psíquica ou a restabelece, com função estimulante e criadora.
 - **Uso:** legenda
@@ -7323,7 +7323,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1331 — A mandorla: glória imortal e superação do dualismo
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDORLA (p. 587)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDORLA (p. 586)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** Forma oval em que se inscrevem Cristo, a Virgem e os santos, como numa glória imortal, a mandorla é um losango de ângulos arredondados: une céu e terra e simboliza a superação do dualismo matéria-espírito.
 - **Uso:** legenda
