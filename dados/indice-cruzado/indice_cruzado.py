@@ -91,9 +91,15 @@ ht = open(homem_p, encoding="utf-8-sig").read()
 for n, corpo in blocos(ht, r"\n\s*Trecho (\d+) — "):
     homem[n] = {"titulo": corpo.split("\n", 1)[0].strip(), "texto": corpo}
 
+# "homem" nas obras (Wikidata) é a figura masculina: só liga aos trechos em que "homem" = masculino,
+# não aos que falam do homem como humanidade (ex.: "Não foi o homem que criou o espírito").
+HOMEM_MASCULINO = {"homem": {31, 337}, "oc": {164, 212}}
+
 def homem_para(chave):
     if len(chave) < 4:
         return []
+    if chave == "homem":
+        return sorted(HOMEM_MASCULINO["homem"])
     rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
     return [n for n, h in sorted(homem.items()) if rx.search(norm(h["titulo"]))]
 
@@ -106,6 +112,8 @@ if oc91_p:
 def oc_para(chave):
     if len(chave) < 4:
         return []
+    if chave == "homem":
+        return sorted(n for n in HOMEM_MASCULINO["oc"] if n in oc)
     rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
     return [n for n, h in sorted(oc.items()) if rx.search(norm(h["titulo"]))]
 
