@@ -5301,7 +5301,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
 - **Âncora editorial (Ateliê Psi):** Nos templos japoneses, a lanterna é símbolo da iluminação; no Ocidente, a lanterna dos mortos vela a noite toda junto ao defunto.
 - **Uso:** legenda
-- **Cruzamentos:** lanterna, toro, iluminação, clareza de espírito, jardim japonês, cerimônia do chá, lanterna dos mortos, vigília, imortalidade, alma
+- **Cruzamentos:** lanterna, toro, iluminação, clareza de espírito, jardim japonês, cerimônia do chá, lanterna dos mortos, vigília, imortalidade, alma; acervo: Edvard Munch, At the Deathbed; Claude Monet, Camille Monet on her deathbed
 - **Citação completa:**
 
 > "A tradição ocidental conhece também o costume da lanterna dos mortos, que queima durante toda a noite perto do corpo do defunto ou diante de sua casa: ela simboliza a imortalidade das almas, que sobrevivem aos corpos perecíveis."
@@ -5367,7 +5367,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
 - **Âncora editorial (Ateliê Psi):** Com a lavandisca, Izanagi e Izanami aprenderam a copular; entre os gregos, presa a uma roda por Afrodite, ela é o pássaro dos filtros do amor.
 - **Uso:** legenda
-- **Cruzamentos:** lavandisca, alvéola, pássaro, Izanagi, Izanami, serpente do Gênesis, Afrodite, roda, zunidor, Medéia, Píndaro, filtros, encantamento
+- **Cruzamentos:** lavandisca, alvéola, pássaro, Izanagi, Izanami, serpente do Gênesis, Afrodite, roda, zunidor, Medéia, Píndaro, filtros, encantamento; acervo: John William Waterhouse, Jasão e Medeia; Gustave Moreau, Jason
 - **Citação completa:**
 
 > "A lavandisca simbolizaria os encantamentos do amor."
