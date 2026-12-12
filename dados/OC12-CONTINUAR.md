@@ -4,9 +4,9 @@ Este guia é para a próxima sessão do Claude que for continuar o trabalho. Lei
 
 ## Onde estamos (12/12/2026)
 - **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
-- **Feito:** Partes 01–03, que cobrem os §§ 1–190, com 101 trechos (o último é o 101, § 190).
-- **Doc no Google:** `18ds-t82yolwujHaChuNu9zOaGFOjFOeNWVFT2AUatlU`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
-- **Faltam os §§ 191–566.** O plano estimado:
+- **Feito:** Partes 01–05, que cobrem os §§ 1–331, com 200 trechos (o último é o 200, § 331). Próximo: Parte 06 (§§ 332–400), começando no Trecho 201.
+- **Doc no Google:** `1OfEw03Oo0r9lqhFGYkaOWSKPXeI174WyQGUnBASDbe0`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
+- **Faltam os §§ 332–566.** O plano estimado:
 
 | Parte | §§ | Conteúdo |
 |---|---|---|
@@ -68,7 +68,7 @@ Cada Parte começa com "Parte NN (§§ a–b — tema)" e "Total da Parte NN: X 
    ```
    - A saída precisa ser `ERROS: []`. O conferidor normaliza o texto e compara cada pedaço entre `[...]` com `fontes/oc12.txt`.
    - Confira também se todas as classes estão em `classes-arvore-mestre.txt`.
-4. **Montar o Doc completo:** as 8 primeiras linhas de `fontes/doc-trechos-oc12.txt` (o cabeçalho) e depois as Partes 1..N, cada uma gerada com o gerador. Os primeiros números são 1, 29, 67, 102… O resultado substitui `fontes/doc-trechos-oc12.txt`.
+4. **Montar o Doc completo:** as 8 primeiras linhas de `fontes/doc-trechos-oc12.txt` (o cabeçalho) e depois as Partes 1..N, cada uma gerada com o gerador. Os primeiros números são 1, 29, 67, 102, 152, 201… O resultado substitui `fontes/doc-trechos-oc12.txt`.
 5. **Google Doc:**
    - Crie um Doc novo com o Drive `create_file` (`contentMimeType: text/plain`, `base64Content: sha256:<hash>:<caminho>`) e o mesmo título.
    - Mande o Doc antigo para a lixeira com `trash_file`.

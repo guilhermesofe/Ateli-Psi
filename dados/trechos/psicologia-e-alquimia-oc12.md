@@ -1030,3 +1030,1003 @@ Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 
 > "Nada é tão ciumento quanto uma verdade."
 
+
+## Bloco 04 — (§§ 191–260 — II. 3. O simbolismo do mandala: II. Os mandalas dos sonhos (continuação))
+
+- Total da Parte 04: 50 trechos — 36 legenda e 14 base.
+
+### Trecho 102 — O macaco no espaço sagrado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 191)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Onde mora a divindade surge o macaco: a colisão de dois mundos.
+- **Uso:** base
+- **Citação completa:**
+
+> "Aliás, o sonho exprime com clareza que o macaco deve surgir lá, onde segundo uma antiga tradição mora a divindade. Tal substituição é quase tão grave quanto uma missa negra."
+
+### Trecho 103 — O ventre materno, escuro e temido
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 192)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O quadrado como yoni: a feminilidade do inconsciente.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O espaço quadrado que no simbolismo oriental significa terra (na China) e Padma (lótus, na Índia) tem o caráter da “yoni”, da feminilidade. [...] É o ventre materno, escuro e temido (fig. 74) e, enquanto tal, de natureza ambivalente."
+
+### Trecho 104 — A quarta pessoa do drama celeste
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 192)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Trindade e quaternidade: o elemento que falta está no escuro.
+- **Uso:** base
+- **Citação completa:**
+
+> "A divindade cristã é una, em três pessoas. A quarta pessoa no drama celeste é indubitavelmente o diabo. [...] O elemento feminino deverá obviamente estar em algum lugar, presumivelmente no escuro."
+
+### Trecho 105 — O par primordial de opostos
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 192)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Homem e mulher: símbolo de todos os opostos.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Este par primordial de opostos é o símbolo de todos os opostos possíveis e imagináveis: quente-frio, claro-escuro, sul-norte, seco-úmido, bom-mau etc., e também consciente-inconsciente."
+
+### Trecho 106 — A terra virgem ainda não regada
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 192)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Maria como terra escura a ser lavrada.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Maria era a terra escura a ser lavrada, “illa terra virgo nondum pluviis rigata” (aquela terra virgem que ainda não fora regada pela chuva), tal como Tertuliano a chamava"
+
+### Trecho 107 — O céu fecunda a terra
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 192)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Legenda da gravura de Thenaud.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O céu (o espiritual) fecunda a terra e gera o homem."
+
+### Trecho 108 — A esfera transparente e a planta verde
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 199)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A totalidade que renova a vida paralisada.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A esfera é uma totalidade que abrange todos os conteúdos; isto possibilita a renovação de uma vida paralisada por uma luta inútil."
+
+### Trecho 109 — A Trimurti: a convergência para a unidade
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 199)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Triângulo, tartaruga, crânio e lótus como opus.
+- **Uso:** base
+- **Citação completa:**
+
+> "O triângulo simboliza a convergência do todo para a ponta da unidade; a tartaruga representa Vishnu e o lótus sobre o crânio e as duas chamas, Shiva. Ao fundo, o sol radiante de Brahman – o todo corresponde ao “opus” alquímico"
+
+### Trecho 110 — O olhar voltado para um centro
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 200)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A mensagem do bilhete e a roda de oito raios.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“A salvação não pode ser obtida através da não participação ou da fuga. A inércia também de nada serve. A salvação vem de uma entrega total, e o olhar deve estar voltado para um centro”. Há um desenho na margem do bilhete, representando uma roda ou coroa de oito raios."
+
+### Trecho 111 — Os cabiros: pequenos e poderosos
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 203)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Deuses anões da invenção, protetores da viagem no escuro.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Sob a forma de dáctilos, são deuses da invenção, pequenos e insignificantes como a incitação do inconsciente, mas tão poderosos quanto este."
+
+### Trecho 112 — A tartaruga, animal primitivo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 203)
+- **Classificação Taxonômica:** SEM ENCAIXE (tartaruga como instinto do inconsciente)
+- **Âncora editorial (Ateliê Psi):** A forma severa irradia da carapaça.
+- **Uso:** base
+- **Citação completa:**
+
+> "Ela “irradia” do escudo (carapaça) de uma tartaruga (fig. 76), animal que, como a serpente, é um animal primitivo de sangue frio, simbolizando o aspecto instintivo do inconsciente."
+
+### Trecho 113 — Três trouxemos, o quarto recusou
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 203)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O canto das Nereidas no Fausto.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Três, nós trouxemos, O quarto, recusou. Disse ter razão. Pensando pelos quatro."
+
+### Trecho 114 — Ansiosos de perfeição
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 204)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Os cabiros, nostálgicos do inacessível.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "São seres incomparáveis Ansiosos de perfeição. Nostálgicos e famélicos De todo o Inacessível."
+
+### Trecho 115 — Apenas a ferrugem torna a moeda valiosa
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 206)
+- **Classificação Taxonômica:** SEM ENCAIXE (imperfeição como valor)
+- **Âncora editorial (Ateliê Psi):** O dito de Tales no Fausto.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Eis o que o homem ambiciona: Apenas a ferrugem torna a moeda valiosa."
+
+### Trecho 116 — O cisco no leite
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 207)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O inconsciente como defeito da perfeição.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O inconsciente é sempre o cisco no leite: o defeito temerosamente escondido da perfeição, o desmentido doloroso de todas as pretensões idealistas, os resquícios da terra que não se despegam da natureza humana"
+
+### Trecho 117 — O verde do bronze
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 207)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** A lepra do metal é a verdadeira matéria-prima.
+- **Uso:** base
+- **Citação completa:**
+
+> "Segundo a concepção dos alquimistas, a ferrugem e a pátina são doenças do metal. No entanto, é justamente esta lepra que constitui a “vera prima materia” (“verdadeira matéria-prima”), base para o preparo do ouro filosofal."
+
+### Trecho 118 — Não há luz sem sombra
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 208)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Completa, não perfeita.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "não há luz sem sombra, nem totalidade anímica sem imperfeição. A vida em sua plenitude não precisa ser perfeita, e sim completa."
+
+### Trecho 119 — Case goma com goma
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 209)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** O matrimônio alquímico de Maria Prophetissa.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Não deve ser por acaso que o tratado de Maria fala do “matrimonium alchymicum” (matrimônio alquímico), num diálogo com o filósofo Aros; daí provém um conhecido ditado que apareceu mais tarde: “Case goma com goma num matrimônio verdadeiro”."
+
+### Trecho 120 — O andrógino originário
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 209)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Homem e mulher abraçados: o atman dividido.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Seu tamanho era o de uma mulher e um homem abraçados. Ele dividiu o si-mesmo (atman) em duas partes, dando assim origem a esposo e esposa. Ele uniu-se a ela”"
+
+### Trecho 121 — O rei Sol e seus seis filhos-planetas
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 210)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** O um é o rei, os seis são servos.
+- **Uso:** base
+- **Citação completa:**
+
+> "O um é o rei, o seis são os servos e o filho: o rei-sol e os seis planetas, ou seja, os “homunculi” metálicos"
+
+### Trecho 122 — Mercúrio gira a roda de oito raios
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 211)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Legenda do Speculum veritatis.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Mercúrio gira a roda de oito raios, simbolizando o processo. Numa das mãos, segura o “telum passionis” (dardo da paixão)."
+
+### Trecho 123 — A roda e a circulatio
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 214)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Ascensão e descida dos pássaros; o ano da obra.
+- **Uso:** base
+- **Citação completa:**
+
+> "Quanto à roda, convém observar que ela é uma expressão favorita da alquimia para designar o processo de circulação, a “circulatio”. Por um lado, deve-se pensar na “ascensus” e “descensus” (ascensão e descida) dos pássaros, por exemplo, alçando voo e descendo, a modo de vapores que se precipitam"
+
+### Trecho 124 — A roda de Ezequiel em Böhme
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 214)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Uma roda esférica que gira para todos os lados.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Podemos compará-las a uma roda esférica que gira para todos os lados, tal como a roda de Ezequiel"
+
+### Trecho 125 — A roda de fogo da essência
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 215)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Mercúrio em forma de serpente.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O próprio Mercúrio é “a roda de fogo da essência”, em forma de serpente."
+
+### Trecho 126 — A árvore seca e a serpente verde
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 217)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Quatro montanhas, o lago na cratera, o anel vermelho.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "seguem-se as imagens de quatro montanhas em torno de um lago dentro de uma cratera; um anel vermelho está pousado por terra e dentro dele há uma árvore seca, na qual uma serpente verde se enrosca, subindo pela esquerda (fig. 13)."
+
+### Trecho 127 — Imaginação verdadeira, não fantasiosa
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 218)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Fechar bem a porta do vaso.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Cuida de fechar muito bem a tua porta, para que aquele que está dentro não possa escapar [...] E imagina tal coisa com a imaginação verdadeira e não com a imaginação fantasiosa”"
+
+### Trecho 128 — O vaso bem fechado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 219)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Equivalente do círculo mágico.
+- **Uso:** base
+- **Citação completa:**
+
+> "O “vas bene clausum” (vaso bem fechado), medida de precaução frequentemente aplicada pelos alquimistas, é um equivalente do círculo mágico."
+
+### Trecho 129 — O sol e sua sombra
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 219)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Legenda do Scrutinium chymicum.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Sol et ejus umbra” (o sol e sua sombra). A terra está situada entre a luz e as trevas."
+
+### Trecho 130 — Eu sou o branco negro e o vermelho amarelo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 220)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As quatro cores do abutre.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(O abutre [...] clama com voz alta, dizendo: ‘Eu sou o branco negro e o vermelho amarelo’)"
+
+### Trecho 131 — O redondo, mais próximo da simplicidade
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 220)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A receita de Raimundo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(Filho, toma do corpo mais simples e redondo, e não do triangular ou quadrangular, [toma] do redondo; porque o redondo está mais próximo da simplicidade do que o triangular."
+
+### Trecho 132 — O espelhamento no ponto central
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 225)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Dois mundos invertidos pelo espelho.
+- **Uso:** base
+- **Citação completa:**
+
+> "Continuando nosso raciocínio, poderíamos considerar o “ponto central” como uma intersecção de dois mundos correspondentes, mas invertidos pelo reflexo no espelho"
+
+### Trecho 133 — O movimento circular pode começar
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 227)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A estrela cadente desenha a flor cósmica.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "É noite, céu estrelado. Uma voz diz: “Agora vai começar”. O sonhador pergunta: “O quê?” A voz responde: “O movimento circular pode começar”."
+
+### Trecho 134 — A rosa do Paraíso de Dante
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 229)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Uma flor que abarca o céu estrelado.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A estrela cadente desenha o contorno de uma flor que abarca completamente o céu estrelado. Aqui começa o movimento circular da luz. Esta flor cósmica corresponde à rosa do “Paradiso” de Dante (fig. 83)."
+
+### Trecho 135 — Os selvagens não veem a árvore
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 232)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** Batalha em volta do centro verde.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Um círculo; em seu centro há uma árvore verde. No círculo desenrola-se uma batalha furiosa entre selvagens. Eles não veem a árvore."
+
+### Trecho 136 — A fonte no jardim cercado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 235)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Constância na adversidade; o jardim das rosas dos filósofos.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A fonte no jardim cercado de muros significa a “constantia in adversis” (constância na adversidade); situação bem característica na alquimia!"
+
+### Trecho 137 — O unum vas e a pedra viva
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 243)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** A pedra composta de corpo, alma e espírito.
+- **Uso:** base
+- **Citação completa:**
+
+> "O lápis não é somente uma “pedra”, mas, segundo é claramente constatado, compõe-se “de re animali, vegetabili et minerali” (coisas animais, vegetais e minerais), consistindo de corpo, alma e espírito"
+
+### Trecho 138 — O vento carregou-a em seu ventre
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 243)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A Tabula smaragdina.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O filósofo (Hermes na Tabula smaragdina) diz o seguinte: “O vento carregou-a em seu ventre” (cf. fig. 210). Vê-se claramente que “O vento é o ar, o ar é a vida e a vida, a alma”."
+
+### Trecho 139 — A Virgem como vaso da criança divina
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 246)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Legenda do Rosário de Veneza.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A Virgem representada como vaso da criança divina."
+
+### Trecho 140 — A imortalidade, um mandala que gira
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 246)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** O relógio que jamais para.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A imortalidade é um relógio que jamais para, um mandala que gira eternamente, tal como o céu."
+
+### Trecho 141 — Pedra de escândalo, pedra angular
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 247)
+- **Classificação Taxonômica:** SEM ENCAIXE (si-mesmo como conceito-limite)
+- **Âncora editorial (Ateliê Psi):** O lapis invisibilitatis da psique total.
+- **Uso:** base
+- **Citação completa:**
+
+> "Não obstante, defino o “si-mesmo” como sendo a totalidade da psique consciente e inconsciente. No entanto, essa totalidade transcende a nossa visão: é um verdadeiro “lapis invisibilitatis” (pedra da invisibilidade)."
+
+### Trecho 142 — Uma espécie de núcleo atômico
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 249)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O mandala como realidade psíquica autônoma.
+- **Uso:** base
+- **Citação completa:**
+
+> "Podemos afirmar por agora que o símbolo do mandala é uma realidade psíquica autônoma, caracterizada por uma fenomenologia que se repete e é idêntica em toda a parte. Parece tratar-se de uma espécie de núcleo atômico, sobre cuja estrutura mais profunda e sobre cujo sentido último nada sabemos."
+
+### Trecho 143 — Perseverar diante do Cristo ensanguentado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 252)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** A individuação sob o modelo da paixão.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Tenho que perseverar diante do Cristo ensanguentado e continuar trabalhando na minha salvação”."
+
+### Trecho 144 — Um Cristo pré-cristão
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 253)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** A eficácia do dogma está no símbolo.
+- **Uso:** base
+- **Citação completa:**
+
+> "Logo, existe um Cristo “pré-cristão”, bem como um Cristo “não cristão”, na medida em que se trata de uma realidade anímica existente por si mesma. A teoria da prefiguração repousa, aliás, sobre este pensamento."
+
+### Trecho 145 — O pelicano e o próprio sangue
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 253)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Legenda da Symbolographia.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O pelicano, alimentando seus filhotes com o próprio sangue, como alegoria de Cristo."
+
+### Trecho 146 — O chapéu que se revela mandala
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 255)
+- **Classificação Taxonômica:** SEM ENCAIXE (persona e si-mesmo)
+- **Âncora editorial (Ateliê Psi):** Renunciar ao ator, aceitar o si-mesmo.
+- **Uso:** base
+- **Citação completa:**
+
+> "O ator atira o chapéu contra a parede: o chapéu revela-se um mandala. O chapéu alheio era, pois, o si-mesmo que lhe parecia estranho na época em que o sonhador desempenhava um papel fictício."
+
+### Trecho 147 — A rosa mística e o temenos feminino
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 257)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Marienhof: o pátio de Maria.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "a natureza feminina do temenos, tal como a “rosa mystica” que é também um dos atributos da Virgem na litania de Loreto (fig. 26)."
+
+### Trecho 148 — O anel de diamante do príncipe onisciente
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 258)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O voto de compromisso com o si-mesmo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Mas nela há também um príncipe onisciente. Este oferece ao sonhador um anel de diamante, colocando-o em seu quarto dedo da mão esquerda."
+
+### Trecho 149 — O caminho para o si-mesmo é um conflito
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 259)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Coincidentia oppositorum na caverna sombria.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O si-mesmo manifesta-se nas oposições e no seu conflito; trata-se de uma “coincidentia oppositorum”. Eis por que o caminho para o Si-mesmo é inicialmente um conflito."
+
+### Trecho 150 — O urso e a prima materia
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 259)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Dragão, leão e urso: o perigo da matéria.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O urso, tal como o dragão e o leão, representa o aspecto perigoso da “prima materia”."
+
+### Trecho 151 — A mesa redonda vazia
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 260)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Quatro cadeiras à espera.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma mesa circular em torno da qual há quatro cadeiras. Mesa e cadeiras estão vazias."
+
+
+## Bloco 05 — (§§ 261–331 — II. 3. O simbolismo do mandala: II. Os mandalas dos sonhos (fim); III. A visão do relógio do mundo; IV. Os símbolos do si-mesmo)
+
+- Total da Parte 05: 49 trechos — 40 legenda e 9 base.
+
+### Trecho 152 — O urso de quatro olhos
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 262)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Do precipício ctônico às quatro cores e ao diamante.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Lá embaixo há um urso, cujos olhos brilham alternadamente em quatro cores: vermelho, amarelo, verde e azul. Na realidade, ele tem quatro olhos que se transformam em quatro luzes."
+
+### Trecho 153 — A pedra do Graal vem do Oriente
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 263)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O caminho rumo ao antípoda inconsciente.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Segundo a lenda, a pedra do Graal vem do Oriente e para lá deve voltar. Do ponto de vista da alquimia, o urso corresponde à “nigredo”, à “prima materia” (fig. 90), dela advindo a irisação da “cauda pavonis”."
+
+### Trecho 154 — No polo está o coração do Mercúrio
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 265)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O polo, ponto em torno do qual tudo gira.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O polo é o ponto em torno do qual tudo gira: eis de novo um símbolo do si-mesmo. A alquimia também usou a mesma analogia: “No polo está o coração do Mercúrio, o qual é verdadeiro fogo. Nele repousa seu Senhor. Ao navegar através do mar imenso, ele se orienta pela estrela boreal”."
+
+### Trecho 155 — Anima Mundi
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 265)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** A alma do mundo e o inconsciente coletivo.
+- **Uso:** base
+- **Citação completa:**
+
+> "O Mercúrio é a alma do mundo, e o polo, seu coração (fig. 149). A ideia da “anima mundi” (figs. 91 e 8) coincide com o conceito do inconsciente coletivo, cujo centro é o si-mesmo."
+
+### Trecho 156 — A aurora da rubedo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 269)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O antigo mestre aponta a mancha vermelha.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O “Philosophus” mostra-lhe o “centro”. A cor rubra poderia ser uma alusão à aurora, imagem da “rubedo” na alquimia, que geralmente precede imediatamente a conclusão da obra."
+
+### Trecho 157 — O sol turvo de oito raios
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 270)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A luz que ainda deve ser atravessada.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma luz amarela como o sol, embora turva, aparece na neblina. De seu centro partem oito raios."
+
+### Trecho 158 — A estrela de tropas na terra
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 275)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** O conflito superado em forma de estrela humana.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A estrela não está no céu, nem é um diamante, mas sim uma configuração sobre a terra constituída por seres humanos."
+
+### Trecho 159 — O leão, animal do fogo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 277)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Afetos latentes e o risco de ser tragado.
+- **Uso:** base
+- **Citação completa:**
+
+> "Na alquimia, o papel do leão é importante e tem um significado semelhante. Trata-se de um animal “do fogo”, alegoria do diabo, e indica o perigo do sonhador ser tragado pelo inconsciente."
+
+### Trecho 160 — O torno do oleiro
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 281)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Vasos de argila e o si-mesmo criador.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O torno de cerâmica gira sobre a terra (sonho 45), produzindo vasos de argila (“terrestres”), os quais podem designar simbolicamente o corpo humano. O torno, por ser redondo, alude ao si-mesmo e à sua atividade criadora, na qual se manifesta."
+
+### Trecho 161 — O ano, homem primordial
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 283)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A estrela em rotação com as estações.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "As estações do ano referem-se à divisão do círculo em quatro partes, e isso corresponde ao ciclo do ano (fig. 92). O ano é um símbolo do homem primordial (figs. 99, 100, 104). O tema da rotação alude ao fato de que o símbolo do círculo não deve ser concebido de uma forma estática, mas dinâmica."
+
+### Trecho 162 — O processo alquímico no zodíaco
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 283)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Legenda do Ripley Scrowle.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O processo alquímico no zodíaco."
+
+### Trecho 163 — O mandala perturbado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 287)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A horizontal que achata a altura e a profundidade.
+- **Uso:** base
+- **Citação completa:**
+
+> "A predominância das linhas horizontais sobre as verticais indica um predomínio da consciência do eu, em detrimento da altura e da profundidade."
+
+### Trecho 164 — Para o centro!
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 288)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O salão de baile e a descida até a água.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Um salão de baile retangular. Todos se deslocam na periferia da direita para a esquerda. Subitamente ecoa uma voz de comando: “Para o centro!”"
+
+### Trecho 165 — A Casa da Concentração
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 293)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Velas convergindo para o alto; os que saem estarão puros.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Chego a uma casa especial, solene: a “Casa da Concentração”. Ao fundo distingue-se muitas velas dispostas de um modo especial, as quatro pontas convergindo para o alto."
+
+### Trecho 166 — Da plenitude da vida, a religião
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 293)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A voz do sonho sobre a religião.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“A religião não é um sucedâneo, mas deve aliar-se às demais atividades da alma como complemento último. Da plenitude da vida é que deves engendrar a tua religião; somente então serás bem-aventurado!”"
+
+### Trecho 167 — Um fogo que não pode ser extinto
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 293)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O órgão, a Magia do Fogo e a montanha em chamas.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Ao sair da casa vejo uma montanha em chamas e sinto: “Um fogo que não pode ser extinto é um fogo sagrado” (Shaw, “Santa Joana”)."
+
+### Trecho 168 — A Montanha dos Adeptos
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 295)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Legenda de Michelspacher.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O templo dos Sábios (Casa da Concentração), iluminado pelo sol e pela lua, ergue-se sobre os sete patamares. Sobre o templo, a Fênix. O templo fica oculto na montanha, alusão ao fato de a pedra dos filósofos encontrar-se dentro da terra, de onde deve ser extraída e purificada."
+
+### Trecho 169 — Gela e arde
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 296)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** O Etna da Symbolographia.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O Etna. “Gelat et ardet” (gela e arde)."
+
+### Trecho 170 — Quem está perto de mim está perto do fogo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 297)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A palavra não canônica e o fogo de Heráclito.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Mas há uma palavra não canônica do Senhor que diz: “Quem está perto de mim está perto do fogo” (fig. 58). [...] Eis por que o velho Heráclito era cognominado o “obscuro”: ele dizia coisas demasiado claras e falava da vida como de um “fogo eternamente vivo”."
+
+### Trecho 171 — A árvore da sabedoria na sétima montanha
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 298)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Montanhas ardentes de Henoc e o fruto da vida.
+- **Uso:** base
+- **Citação completa:**
+
+> "Henoc vê as sete estrelas acorrentadas como enormes montanhas ardentes, no lugar da punição dos anjos. [...] O número sete entretanto não é somente nefasto, pois é na sétima montanha do país ocidental que se encontra a árvore que produz os frutos dispensadores de vida, a saber, a “arbor sapientiae” (árvore da sabedoria)"
+
+### Trecho 172 — O jogo de crianças
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 302)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Ludus puerorum: as forças infantis da obra.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A obra, ou uma determinada parte dela, é designada por “ludus puerorum” (jogo de crianças). [...] Tratar-se-ia de uma alusão à cooperação das forças “infantis”, isto é, inconscientes, representadas sob a forma de Cabiros e gnomos (homunculi) (fig. 96)."
+
+### Trecho 173 — A águia negra sai do ovo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 304)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O anel agora de ouro e o navio que segue o pássaro.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma águia negra sai do ovo e carrega no bico o anel que agora é de ouro. O sonhador está num navio à frente do qual o pássaro voa."
+
+### Trecho 174 — Pássaros, voos do pensamento
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 305)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** A ponte do arco-íris e o navio do método.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Os pássaros representam pensamentos e voos do pensamento. [...] O homem não pode atravessar a ponte do arco-íris, tal como um Deus, mas deve passar por baixo, mediante os meios de reflexão de que dispõe."
+
+### Trecho 175 — A grande viagem de navio
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 305)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Legenda do Viatorium de Maier.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A “grande viagem” (peregrinatio) de navio. As duas águias voam em sentido oposto em torno do globo terrestre, o que indica o caráter da viagem que abarca a totalidade."
+
+### Trecho 176 — O ovo, caos e alma do mundo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 306)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Do ovo levanta voo a Fênix.
+- **Uso:** base
+- **Citação completa:**
+
+> "Na alquimia, o ovo é o caos, tal como o concebe o “artifex” (artífice, adepto), a saber, a “prima materia” onde está aprisionada a alma do mundo. Do ovo, simbolizado pelo caldeirão redondo, levanta voo a águia ou a Fênix"
+
+### Trecho 177 — O relógio do mundo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 307)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A grande visão: dois círculos com centro comum.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Há um círculo vertical e outro horizontal com um centro comum. É o relógio do mundo. Ele é carregado por um pássaro negro."
+
+### Trecho 178 — Suprema harmonia
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 308)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O mandala tridimensional que ganha corpo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Esta visão extraordinária causou no sonhador a mais profunda e duradoura impressão, uma impressão de “suprema harmonia”, segundo ele mesmo disse. [...] É um mandala tridimensional, que adquire corporeidade e, através dela, a realização."
+
+### Trecho 179 — O homem torna-se aquilo que faz
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 308)
+- **Classificação Taxonômica:** SEM ENCAIXE (realização do si-mesmo)
+- **Âncora editorial (Ateliê Psi):** Frase de fecho do § 308.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O homem torna-se efetivamente aquilo que faz na realidade."
+
+### Trecho 180 — As 32 vias da sabedoria
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 313)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O 32 na cabala.
+- **Uso:** base
+- **Citação completa:**
+
+> "Na cabala, o número 32 desempenha um papel importante. Assim, no livro Jesirah (1,1), lemos: “No interior de 32 vias misteriosas da sabedoria, Yah, Yhwh dos Exércitos, o Deus de Israel, o Deus vivo e Rei do mundo [...] sepultou seu nome”."
+
+### Trecho 181 — O horóscopo, um mandala com centro escuro
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 314)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Mandalas do tempo e das igrejas.
+- **Uso:** base
+- **Citação completa:**
+
+> "O horóscopo (fig. 100) é um mandala (um relógio) com um centro escuro, uma “circumambulatio” para a esquerda, com “casas” e graus planetários."
+
+### Trecho 182 — Cristo Pantocrator e os quatro
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 314)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Cristo com os evangelistas; Hórus com os quatro filhos.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Por um lado, o Cristo Pantocrator em trono de glória, com os símbolos dos quatro evangelistas, três animais e um anjo (fig. 101), e, por outro, Hórus-Pai com seus quatro filhos ou então Osíris com os quatro filhos de Hórus"
+
+### Trecho 183 — O paraíso de esferas de Digulleville
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 315)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Sete esferas, rei e rainha em tronos redondos.
+- **Uso:** base
+- **Citação completa:**
+
+> "Este é constituído de sete esferas grandes, cada uma das quais contém sete esferas menores. Todas as esferas estão em rotação e a última é denominada “siècle” (saeculum)."
+
+### Trecho 184 — O círculo maravilhoso cor de safira
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 316)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O calendário que entra no céu de ouro.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(Olhando para o céu de ouro, o peregrino viu um círculo maravilhoso que parecia ter três pés de largura. Ele saía em um ponto do céu de ouro e tornava a entrar nele por outro lado, depois de uma volta completa.)"
+
+### Trecho 185 — Sponsus et sponsa
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 315)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Legenda de Stefano da Sant'Agnese.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Sponsus et sponsa (esposo e esposa)."
+
+### Trecho 186 — Três cores numa unidade
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 319)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O pavão e a Trindade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(Ora, há três cores principais, o verde, o vermelho e o ouro. As três cores se encontram reunidas em numerosos trabalhos de seda moirée e na plumagem de muitos pássaros, como o pavão. O rei todo-poderoso que coloca três cores numa unidade não poderá acaso fazer com que uma substância única seja três?)"
+
+### Trecho 187 — O azul do manto da Virgem
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 320)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Onde ficou o quarto? O azul esquecido.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Mas o inconsciente possui no homem uma característica feminina. E o azul é a cor tradicional do manto celeste da Virgem (fig. 105). Guillaume, por estar tão absorto na Trindade e no tríplice aspecto do “Roy”, esqueceu a “Reyne”."
+
+### Trecho 188 — A Virgem, céu estrelado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 320)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Legenda do Speculum humanae salvationis.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A Virgem como personificação do céu estrelado."
+
+### Trecho 189 — A totalidade só no instante
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 321)
+- **Classificação Taxonômica:** SEM ENCAIXE (tempo, espaço e realização)
+- **Âncora editorial (Ateliê Psi):** O instante que Fausto buscou.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Somente a interferência do tempo e do espaço no aqui e agora cria a realidade. A totalidade se concretiza apenas no instante, naquele instante que Fausto buscou pela vida afora."
+
+### Trecho 190 — O que é o céu sem a mãe-terra?
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 322)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A Rainha acrescenta o azul e cria o todo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Ora, o que é o céu sem a mãe-terra? E como pode o homem alcançar a sua plenitude se a Rainha não interceder em favor de sua alma negra? [...] Ela acrescenta o azul inexistente ao ouro, ao vermelho e ao verde, criando o todo harmonioso."
+
+### Trecho 191 — A teia de cristal
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 325)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O centro como ímã: Maya e a aranha.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Poderíamos talvez dizer inversamente que o centro – em si mesmo incognoscível – age como um ímã sobre o material e os processos disparatados do inconsciente, capturando-os pouco a pouco em sua teia de cristal."
+
+### Trecho 192 — Ressurgirei mudado, porém o mesmo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 325)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** O epitáfio de Bernoulli e a espiral.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "No epitáfio do grande Bernoulli lê-se acerca da espiral algo que ilustra o que acabamos de dizer: “Eadem mutata resurgo” (Ressurgirei mudado, porém o mesmo)."
+
+### Trecho 193 — Como um animal assustado
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 326)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A psique galopa em torno do centro.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Muitas vezes temos a impressão de que a psique pessoal galopa em torno deste ponto central como um animal assustado, ao mesmo tempo fascinado e temeroso; embora fuja constantemente, cada vez mais se aproxima do centro."
+
+### Trecho 194 — Maya circundada pelo Uróboro
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 326)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A eterna tecelã do mundo ilusório.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Maya, a eterna tecelã do mundo ilusório dos sentidos, circundada pelo Uróboro."
+
+### Trecho 195 — Carvão e diamante
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 327)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** O quatro do carbono.
+- **Uso:** base
+- **Citação completa:**
+
+> "O carbono é preto (carvão, grafito), mas o diamante é a “água mais límpida”."
+
+### Trecho 196 — Os quatro evangelistas e as rodas de Ezequiel
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 327)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Legenda do evangeliário de Aschaffenburg.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Os quatro evangelistas com seus símbolos e os quatro rios do paraíso; no centro, as rodas de Ezequiel com o “spiritus vitae” em seu interior (Ez 1,21)."
+
+### Trecho 197 — Sempre estivemos aqui
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 329)
+- **Classificação Taxonômica:** SEM ENCAIXE (arquétipo a priori)
+- **Âncora editorial (Ateliê Psi):** O arquétipo como presença eterna.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Aliás já se manifestaram desde o primeiro sonho (como dizem as “ninfas”: “Ora, sempre estivemos aqui, mas não o notaste”). [...] O arquétipo é por assim dizer uma presença “eterna” e a questão é de saber se a consciência o percebe ou não."
+
+### Trecho 198 — Polos secretos em torno dos quais tudo gira
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 330)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Cada vida, realização de uma totalidade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Afinal, cada vida é a realização de uma totalidade, isto é, de um “si-mesmo”, motivo pelo qual esta realização também pode ser chamada de individuação."
+
+### Trecho 199 — Gerar o semelhante a si mesmo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 331)
+- **Classificação Taxonômica:** SEM ENCAIXE (máxima alquímica)
+- **Âncora editorial (Ateliê Psi):** A obra mais natural e mais perfeita.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Naturalissimum et perfectissimum opus est generare tale quale ipsum est”. (A obra mais natural e mais perfeita é gerar o que é semelhante a si mesmo.)"
+
+### Trecho 200 — A cauda pavonis, todas as cores
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 3. O simbolismo do mandala (§ 331)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Legenda da Symbolographia.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A “cauda pavonis” que reúne todas as cores é um símbolo da totalidade."
+
