@@ -10947,3 +10947,349 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A propósito de perfeição, é preciso lembrar, além disso, a primordialidade da Idade de ouro tradicional, ao passo que as idades seguintes (de prata, bronze e ferro) marcam as etapas descendentes do ciclo."
 
+
+## Bloco 56 (Arquivo 361–400, pág. 1 | Livro p. 670)
+
+- Páginas cobertas: verbete OURO (cont.; a abertura da p. 669 já entrou no Bloco 55; o verbete termina na p. 671 e fica para o Bloco 57)
+- Total do Bloco 56: 3 trechos (3 legenda / 0 base) — Trechos 1639–1641
+- Total acumulado (Dicionário de Símbolos): 1641 trechos (1630 legenda / 11 base)
+
+### Trecho 1639 — O ouro, pedestal do saber
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 670)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Na África ocidental, o ouro é o metal régio, puro e inalterável, e um provérbio o põe a serviço da sabedoria: quem confunde o pedestal com o saber é esmagado por ele.
+- **Uso:** legenda
+- **Cruzamentos:** ouro, África ocidental, metal régio, provérbios, inalterabilidade, pedestal do saber, trono da sabedoria, fortuna, cavaleiro, cavalo, felicidade, perdição, busca do saber; acervo: Albrecht Dürer, Avarice; Hieronymus Bosch, Morte do Avarento
+- **Citação completa:**
+
+> "o ouro é o pedestal do saber, o trono da sabedoria; mas se confundis o pedestal com o saber, ele cai sobre vós e vos esmaga"
+
+### Trecho 1640 — O ouro, metal ambíguo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 670)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O ouro propicia a felicidade quando serve à busca do saber; do contrário, acelera a perdição de quem o possui: é chave que abre portas e fardo que quebra o pescoço.
+- **Uso:** legenda
+- **Cruzamentos:** ouro, ambigüidade, dualismo original, chave, portas, fardo, ossos, pescoço, felicidade, perdição, proprietário, bom uso, riqueza; acervo: Pieter Bruegel, O Triunfo da Morte; Albrecht Dürer, Avarice
+- **Citação completa:**
+
+> "Metal ambíguo, comportando o dualismo original: chave que pode abrir muitas portas, massa ou fardo que pode quebrar os ossos e o pescoço."
+
+### Trecho 1641 — A função noturna do ouro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 670)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Entre os bambaras, o colar de ouro de Faro lhe transmite as palavras secretas: o ouro é conhecimento esotérico, produto alquímico da digestão dos valores aparentes, e consagra até os excrementos — a ambivalência do sagrado.
+- **Uso:** legenda
+- **Cruzamentos:** ouro, bambaras, dogons, cobre vermelho, Faro, senhor do verbo, colar de ouro, palavras secretas, conhecimento esotérico, alquimia, digestão, excrementos, sagrado, ambivalência, Koré, coprofagia, serpente-arco-íris, Dan; acervo: Mandalas · Europa, O alquimista · nº 2; Mandalas · Europa, Representações da teosofia alquímica
+- **Citação completa:**
+
+> "Esta função noturna do ouro, símbolo do conhecimento esotérico, liga-se à significação alquímica deste metal, produto da digestão dos valores diurnos ou aparentes"
+
+
+## Bloco 57 (Arquivo 361–400, pág. 1 | Livro p. 671)
+
+- Páginas cobertas: verbetes OURO (fim) e OUTRO MUNDO, ALMA DO
+- Total do Bloco 57: 4 trechos (4 legenda / 0 base) — Trechos 1642–1645
+- Total acumulado (Dicionário de Símbolos): 1645 trechos (1634 legenda / 11 base)
+
+### Trecho 1642 — O ouro, arma de luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 671)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Facas de ouro serviam aos sacrifícios às divindades uranianas, os druidas cortavam o visgo com foice de ouro, e Apolo, deus-sol, era coberto e armado de ouro.
+- **Uso:** legenda
+- **Cruzamentos:** ouro, luz, arma, sacrifício, divindades uranianas, druidas, visgo, foice de ouro, Apolo, deus-sol, lira, arco, aljava, velocino de ouro, iniciador, Hermes; acervo: Eugène Delacroix, Apollo Vanquishing the Python; William Turner, Apolo e Píton
+- **Citação completa:**
+
+> "O ouro é uma arma de luz."
+
+### Trecho 1643 — Cristo de cabelos dourados como Apolo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 671)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Carne do Sol e dos faraós no Egito, o ouro tornou-se, pela identificação com a luz solar, um símbolo de Jesus: daí os cabelos louros dourados e a auréola que os artistas cristãos lhe deram.
+- **Uso:** legenda
+- **Cruzamentos:** ouro, Egito, carne do Sol, Hator, faraós, sobrevida divina, simbolismo funerário, Jesus, Luz, Sol, Oriente, cabelos louros, Apolo, auréola; acervo: Giotto, O Batismo de Cristo; Leonardo da Vinci, O Batismo de Cristo
+- **Citação completa:**
+
+> "Deve-se compreender por que artistas cristãos deram a Jesus Cristo cabelos louros dourados como os de Apolo e colocaram uma auréola sobre sua cabeça"
+
+### Trecho 1644 — O ouro-moeda: perversão dos desejos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 671)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Tesouro ambivalente: o ouro-cor e o ouro-metal puro são solares, mas o ouro-moeda materializa o espiritual e degrada o imortal em mortal.
+- **Uso:** legenda
+- **Cruzamentos:** ouro, ambivalência, ouro-cor, ouro-metal, símbolos solares, ouro-moeda, perversão, exaltação impura, desejos, Paul Diel, materialização, degradação, imortal, mortal, avareza; acervo: Albrecht Dürer, Avarice; Hieronymus Bosch, Morte do Avarento; Ticiano, Retrato de Jacopo Strada
+- **Citação completa:**
+
+> "Se o ouro-cor e o ouro-metal puro são símbolos solares, o ouro-moeda é um símbolo de perversão e de exaltação impura dos desejos"
+
+### Trecho 1645 — A alma do outro mundo: o eu desconhecido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OUTRO MUNDO, ALMA DO (p. 671)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Lavadeiras noturnas bretãs, banshees irlandesas, almas das mortas no parto: a alma do outro mundo materializa o medo dos mortos e talvez a aparição de um eu desconhecido, a realidade reprimida que retorna.
+- **Uso:** legenda
+- **Cruzamentos:** alma do outro mundo, folclore céltico, lavadeiras noturnas, mortalha, banshee, almas inquietas, mortas no parto, astecas, buriatas, coruja, mortos sem sepultura, medo, eu desconhecido, inconsciente, pânico, repressão, retorno do reprimido; acervo: Odilon Redon, Fantasmagorie; Hieronymus Bosch, As Visões do Além
+- **Citação completa:**
+
+> "A psicanálise veria nela um retorno do que foi reprimido, produtos do inconsciente"
+
+
+## Bloco 58 (Arquivo 361–400, pág. 2 | Livro p. 672)
+
+- Páginas cobertas: verbetes OVELHA e OVO (o verbete OVO continua na p. 673 e fica para o Bloco 59)
+- Total do Bloco 58: 4 trechos (4 legenda / 0 base) — Trechos 1646–1649
+- Total acumulado (Dicionário de Símbolos): 1649 trechos (1638 legenda / 11 base)
+
+### Trecho 1646 — Carneiros brancos e pretos: as almas que descem e sobem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVELHA (p. 672)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** No Mabinogi de Peredur, dois rebanhos separados por um rio trocam de cor ao atravessá-lo, junto a uma árvore metade em chamas, metade verde: imagem das almas que descem do céu e sobem da terra.
+- **Uso:** legenda
+- **Cruzamentos:** ovelha, cordeiro, carneiro, Mabinogi, Peredur, rebanhos, branco, preto, rio, Além, árvore ardente, folhagem, almas, descida, subida, César, sacrifício, transmigração; acervo: Ernst Ludwig Kirchner, Rebanho de ovelhas; Francisco de Zurbarán, Agnus Dei
+- **Citação completa:**
+
+> "Os carneiros brancos que se tornavam pretos simbolizavam as almas que desciam do céu para a terra; os carneiros pretos que se tornavam brancos figuravam, ao contrário, as que subiam da terra para o céu."
+
+### Trecho 1647 — As três ovelhas negras e Judite
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVELHA (p. 672)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Numa narrativa irlandesa, os druidas perversos do rei Cormac lançam três ovelhas negras cobertas de espetos de ferro que derrotam guerreiros: os autores as aproximam de Judite decapitando Holofernes.
+- **Uso:** legenda
+- **Cruzamentos:** ovelha, simbolismo maléfico, Irlanda, Druin Damghaire, rei Cormac, druidas, ovelhas negras, espetos de ferro, guerreiros, Judite, Holofernes, decapitação; acervo: Artemisia Gentileschi, Judite decapitando Holofernes; Caravaggio, Judite decapitando Holofernes
+- **Citação completa:**
+
+> "Não desempenham elas um papel análogo ao de Judite ao decapitar Holofernes?"
+
+### Trecho 1648 — O ovo de Leda e as duas metades do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 672)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O ovo cósmico, chocado sobre as águas primordiais, separa-se em duas metades, Céu e Terra: o Brahmanda hindu de ouro e prata, os Dióscuros nascidos do ovo de Leda, o yin-yang chinês.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, ovo cósmico, águas primordiais, Hamsa, Sopro divino, Céu, Terra, Andrógino, Brahmanda, ouro, prata, Leda, Dióscuros, yin-yang, Xintô, Ibn al-Walid, gema, clara; acervo: Leonardo da Vinci, Leda e o Cisne; Michelangelo, Leda and the Swan; Gustave Moreau, Leda
+- **Citação completa:**
+
+> "do ovo de Leda nascem os dois Dióscuros, possuindo cada um seu ornato de cabeça hemisférico"
+
+### Trecho 1649 — O ovo, realidade primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 672)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Símbolo universal do germe de onde se desenvolve a manifestação, o ovo contém a multiplicidade dos seres; no Egito, um deus sai do ovo sobre o cômoro emerso do Nun para organizar o caos.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, germe, manifestação, nascimento do mundo, celtas, gregos, egípcios, Prajapati, Panku, Verbo, Nun, oceano primordial, cômoro, demiurgo, caos, Khnum, oleiro, embriões; acervo: Paul Klee, Ab ovo; Hieronymus Bosch, O Concerto no Ovo
+- **Citação completa:**
+
+> "O ovo é uma realidade primordial, que contém em germe a multiplicidade dos seres."
+
+
+## Bloco 59 (Arquivo 361–400, pág. 2 | Livro p. 673)
+
+- Páginas cobertas: verbete OVO (cont.; continua na p. 674 e fica para o Bloco 60)
+- Total do Bloco 59: 2 trechos (2 legenda / 0 base) — Trechos 1650–1651
+- Total acumulado (Dicionário de Símbolos): 1651 trechos (1640 legenda / 11 base)
+
+### Trecho 1650 — Do Não-Ser nasce o ovo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 673)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Segundo o Chandogya Upanixade, o Ser surgiu do Não-Ser e tornou-se um ovo que, ao quebrar-se, deu uma casca de prata, a terra, e outra de ouro, o sol.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, Índia, Chandogya Upanixade, Não-Ser, Ser, casca, prata, ouro, terra, sol, membranas, montanhas, nuvens, rios, oceano, cosmogonia, Hermópolis, lótus, Ovo-Mãe; acervo: Paul Klee, Ab ovo; Michelangelo, Criação do Sol, Lua e Plantas
+- **Citação completa:**
+
+> "No começo só havia o Não-Ser. Surgiu o Ser. Cresceu e transformou-se num ovo."
+
+### Trecho 1651 — O caos com aparência de ovo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 673)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na China, antes da distinção entre céu e terra, o caos parecia um ovo de galinha; abriu-se, e o pesado formou a terra (yin), o leve e puro, o céu (yang).
+- **Uso:** legenda
+- **Cruzamentos:** ovo, China, caos, ovo de galinha, dezoito mil anos, terra, Yin, céu, Yang, P'an Ku, Huen-t'ien, gema, oceano primordial, estações; acervo: Hieronymus Bosch, O Concerto no Ovo; Paul Klee, Ab ovo
+- **Citação completa:**
+
+> "Nas tradições chinesas, antes de qualquer distinção entre o céu e a terra, o próprio caos tinha a aparência de um ovo de galinha."
+
+
+## Bloco 60 (Arquivo 361–400, pág. 3 | Livro pp. 674–675)
+
+- Páginas cobertas: verbetes OVO (fim) e ÓXALIS (ÓXALIS não rendeu trecho por falta de obra no acervo)
+- Total do Bloco 60: 5 trechos (5 legenda / 0 base) — Trechos 1652–1656
+- Total acumulado (Dicionário de Símbolos): 1656 trechos (1645 legenda / 11 base)
+
+### Trecho 1652 — O ovo e o poder criador da luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 674)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** No Kalevala, os ovos postos pelo pato no joelho da Virgem das águas se quebram e formam o firmamento, o sol, a lua e as estrelas: o ovo representa o poder criador da luz.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, Kalevala, Finlândia, Virgem das águas, joelho, pato, sete ovos, ouro, ferro, firmamento, sol, lua, estrelas, nuvem, tempo, luz; acervo: Michelangelo, Criação do Sol, Lua e Plantas; Paul Klee, Ab ovo
+- **Citação completa:**
+
+> "Assim o ovo é amiúde uma representação do poder criador da luz."
+
+### Trecho 1653 — O ovo de Páscoa: a renovação periódica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 674)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O ovo da Páscoa e os ovos coloridos ilustram o mito da criação periódica; para Eliade, o ovo promove a ressurreição — não um nascimento, mas um retorno, uma repetição.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, renovação periódica, Páscoa, ovos coloridos, criação periódica, Mircea Eliade, germe, renascimento, ressurreição, retorno, repetição, ciclo biológico, imortalidade, sepulturas; acervo: Piero della Francesca, Ressurreição; El Greco, A Ressurreição
+- **Citação completa:**
+
+> "O ovo aparece igualmente como um dos símbolos da renovação periódica da natureza: tradição do ovo da Páscoa, dos ovos coloridos, em numerosos países."
+
+### Trecho 1654 — Dioniso com um ovo na mão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 674)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Nas tumbas da Beócia, estátuas de Dioniso seguram um ovo: promessa de retorno à vida. Por isso as regras órficas, que querem libertar a alma da terra, proibiam comer ovos.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, tumbas, Beócia, Dioniso, retorno à vida, reencarnações, regras órficas, proibição, ascetas budistas, desejo, transfiguração espiritual, mortos, renascimento; acervo: Michelangelo, Baco; Caravaggio, Baco
+- **Citação completa:**
+
+> "Nas tumbas da Beócia, descobriram-se igualmente estátuas de Dioniso com um ovo na mão, promessa e signo de retorno à vida."
+
+### Trecho 1655 — O ovo psíquico: sair da casca
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 675)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Como a casa, o ninho e o seio da mãe, o ovo é repouso e segurança, mas nele luta o ser livre contra o ser aprisionado: o pinto quebra a casca, e o ovo psíquico encerra todos os germes do bem e do mal.
+- **Uso:** legenda
+- **Cruzamentos:** ovo, repouso, casa, ninho, concha, seio da mãe, Bachelard, ser livre, ser aprisionado, pinto, casca, conflitos interiores, burguês, aventureiro, extroversão, introversão, ovo psíquico, renascimentos; acervo: Hieronymus Bosch, O Concerto no Ovo; Paul Klee, Ab ovo
+- **Citação completa:**
+
+> "O ovo, como a mãe, torna-se o símbolo dos conflitos interiores entre o burguês ávido de conforto e o aventureiro apaixonado pelos desafios"
+
+### Trecho 1656 — O ovo filosófico dos alquimistas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OVO (p. 675)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O ovo filosófico, como o vaso hermeticamente fechado no atanor, é chocado para que o composto se transforme e nasça o filho da filosofia, o ouro: a sabedoria.
+- **Uso:** legenda
+- **Cruzamentos:** ovo filosófico, alquimia, vaso hermético, matraz, aludel, cucúrbita, atanor, incubação, elixir, transmutação, ouro, sabedoria, pedra que não é pedra, Monod-Herzen, ovo cósmico; acervo: Mandalas · Europa, O alquimista · nº 2; Mandalas · Europa, Representações da teosofia alquímica
+- **Citação completa:**
+
+> "O ovo simboliza a sede, o lugar e o sujeito de todas as transmutações."
+
+
+## Bloco 61 (Arquivo 361–400, pág. 4 | Livro pp. 676–677)
+
+- Páginas cobertas: verbetes ÓXALIS (fim, sem trecho), PÃ e PACTOLO (o verbete PACTOLO termina na p. 678 e fica para o Bloco 62)
+- Total do Bloco 61: 4 trechos (4 legenda / 0 base) — Trechos 1657–1660
+- Total acumulado (Dicionário de Símbolos): 1660 trechos (1649 legenda / 11 base)
+
+### Trecho 1657 — Pã, o deus do Tudo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÃ (p. 676)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Meio homem, meio animal, astuto e insaciável, Pã persegue ninfas e jovens; seu nome significa tudo, porque encarna a energia genésica de todo o universo.
+- **Uso:** legenda
+- **Cruzamentos:** Pã, cultos pastorais, meio humano, meio animal, chifres, astúcia bestial, ninfas, fome sexual, Tudo, energia genésica, avidez, universo, Grande Todo; acervo: Artemisia Gentileschi, Corisca e Sátiro; George Frederic Watts, Nymphs and Satyrs; Peter Paul Rubens, Two Satyrs
+- **Citação completa:**
+
+> "Seu nome, Pã, que significa tudo, lhe foi dado pelos deuses, não somente porque todos se assemelham a ele, em uma certa medida, por sua avidez, mas também porque ele encarna uma tendência própria de todo o universo."
+
+### Trecho 1658 — O pânico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÃ (p. 676)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Pã deu seu nome ao pânico, terror que se espalha pela natureza e por todo ser na presença do deus que perturba o espírito e enlouquece os sentidos.
+- **Uso:** legenda
+- **Cruzamentos:** Pã, pânico, terror, natureza, presença do deus, espírito, sentidos, loucura, instinto; acervo: Nicolas Poussin, Bacanal diante de uma estátua de Pã; Ticiano, The Bacchanal of the Andrians
+- **Citação completa:**
+
+> "Ele deu o seu nome à palavra pânico, esse terror que se espalha em toda a natureza e em todo ser, ao sentir a presença desse deus que perturba o espírito e enlouquece os sentidos."
+
+### Trecho 1659 — O Grande Pã morreu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÃ (p. 676)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Plutarco relata vozes que anunciavam em pleno mar a morte do Grande Pã — o fim dos deuses pagãos; a expressão passou a significar o fim de uma sociedade, e Proudhon a usa para a dissolução das instituições.
+- **Uso:** legenda
+- **Cruzamentos:** Pã, Grande Pã, Plutarco, morte dos deuses, paganismo, neoplatônicos, cristãos, nova era, fim de uma sociedade, Proudhon, dissolução, corrupção, instituições, energia vital; acervo: Pieter Bruegel, O Triunfo da Morte; Nicolas Poussin, Bacanal diante de uma estátua de Pã
+- **Citação completa:**
+
+> "A morte de Pã simboliza o fim das instituições."
+
+### Trecho 1660 — Midas e o Pactolo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PACTOLO (p. 676)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Midas pede a Dioniso que tudo o que tocar vire ouro; quase morre de fome, pois o pão e o vinho viram lingotes, e só perde o dom ao se purificar nas nascentes do Pactolo, que se torna rio de ouro.
+- **Uso:** legenda
+- **Cruzamentos:** Pactolo, Midas, mistérios dionisíacos, Sileno, Dioniso, desejo, ouro, pão, vinho, lingotes, purificação, nascente, rio de ouro, cisnes, Homero, inspiração do poeta; acervo: Nicolas Poussin, Midas na fonte de Pactolus; Nicolas Poussin, Midas lavando-se na fonte de Pactolus; Nicolas Poussin, Midas e Baco
+- **Citação completa:**
+
+> "Midas quase morreu; o pão e o vinho que trazia à boca se transformavam em lingotes de ouro."
+
+
+## Bloco 62 (Arquivo 361–400, pág. 5 | Livro pp. 678–679)
+
+- Páginas cobertas: verbetes PACTOLO (fim), PAI, PAINÇO, PALÁCIO e PALAVRA (PAINÇO não rendeu trecho por falta de obra no acervo; o verbete PALAVRA continua na p. 680 e fica para o Bloco 63)
+- Total do Bloco 62: 5 trechos (5 legenda / 0 base) — Trechos 1661–1665
+- Total acumulado (Dicionário de Símbolos): 1665 trechos (1654 legenda / 11 base)
+
+### Trecho 1661 — Morrer de fome: a morte da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PACTOLO (p. 678)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, as orelhas de asno e a lenda do Pactolo dizem o castigo de quem só deseja a riqueza: empobrecido em intensidade vital, ameaça morrer de fome, imagem da alma sem alimento espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** Pactolo, Midas, Apolo, orelhas de asno, Paul Diel, riqueza, castigo, intensidade vital, fortuna, inanição, fome, morte da alma, alimento espiritual; acervo: Nicolas Poussin, Midas lavando-se na fonte de Pactolus; Ticiano, The Flaying of Marsyas
+- **Citação completa:**
+
+> "A morte corporal por inanição é símbolo da morte da alma por falta de alimento espiritual"
+
+### Trecho 1662 — O pai, figura inibidora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAI (p. 678)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** Símbolo da geração, da posse e da dominação, o pai representa toda autoridade; para a psicanálise é figura castradora, que desencoraja a emancipação e mantém na dependência.
+- **Uso:** legenda
+- **Cruzamentos:** pai, geração, posse, dominação, valor, autoridade, chefe, patrão, deus, psicanálise, castração, emancipação, dependência, consciência, impulsos instintivos, tradição, mudança; acervo: Francisco de Goya, Saturno devorando um filho; Peter Paul Rubens, Saturno
+- **Citação completa:**
+
+> "Nesse sentido, ele é uma figura inibidora; castradora, nos termos da psicanálise."
+
+### Trecho 1663 — Do pai outro ao pai eu mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAI (p. 678)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Para Ricoeur, o pai é o que dá as leis, imagem de transcendência; quer-se não só possuí-lo, mas tornar-se ele, e esse progresso passa pela supressão do pai outro — Édipo, Brutus, Perseu —, morte dele e renascimento do eu.
+- **Uso:** legenda
+- **Cruzamentos:** pai, Paul Ricoeur, transcendência, lei, instituição, céu, Deus que vem, regeneração, novo nascimento, herói, ideal, identificação, Édipo, Brutus, Perseu, morte, renascimento, amor recíproco, Dagda, Dis Pater; acervo: Jean-Auguste-Dominique Ingres, Édipo e a Esfinge; Gustave Moreau, Oedipus and the Sphinx; Michelangelo, Brutus
+- **Citação completa:**
+
+> "E esse progresso passa pela via da supressão do pai outro, para o acesso ao pai eu mesmo"
+
+### Trecho 1664 — O palácio e os três níveis da psique
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PALÁCIO (p. 679)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Morada do soberano, das riquezas e dos segredos, orientado segundo a ordem cósmica, o palácio é centro do universo e reúne os três níveis — e, na leitura analítica, os três níveis da psique.
+- **Uso:** legenda
+- **Cruzamentos:** palácio, casa, magnificência, tesouro, segredo, soberano, Versalhes, Luís XIV, mito solar, orientação, harmonia, centro, eixo, três níveis, inconsciente, consciente, ideal, Palácio misterioso, alquimistas, ouro vivo; acervo: William Turner, Palácio de Linlithgow; Sandro Botticelli, A Calúnia de Apeles
+- **Citação completa:**
+
+> "Ele simbolizará igualmente, do ponto de vista analítico, os três níveis da psique: o inconsciente (o segredo), o consciente (o poder e a ciência) e o subconsciente (o tesouro ou ideal)."
+
+### Trecho 1665 — A palavra úmida que fecunda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PALAVRA (p. 679)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para os dogons, a palavra seca é o pensamento divino ainda inconsciente; a palavra úmida, dada aos homens, germinou no ovo cósmico e, como o esperma, penetra pela orelha e fecunda o germe.
+- **Uso:** legenda
+- **Cruzamentos:** palavra, dogons, palavra seca, palavra úmida, Amma, Espírito Primeiro, pensamento divino, inconsciente, ovo cósmico, som, semente masculina, esperma, orelha, útero, espiral, luz, cobre vermelho, Nommo, Verbo, Jacob Boehme; acervo: Leonardo da Vinci, A Anunciação; Sandro Botticelli, A Anunciação de Cestello
+- **Citação completa:**
+
+> "A palavra úmida germinou, como o próprio princípio da vida, no ovo cósmico."
+

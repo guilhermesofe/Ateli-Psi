@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 55). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 62). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -77,6 +77,13 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 53 | 321–360 (38) | 665 | ORVALHO–OSÍRIS | 1625–1628 | 4 |
 | 54 | 321–360 (39) | 666–667 | OSÍRIS–OSSO | 1629–1633 | 5 |
 | 55 | 321–360 (40) | 668–669 | OSSO–OURO | 1634–1638 | 5 |
+| 56 | 361–400 (1) | 670 | OURO | 1639–1641 | 3 |
+| 57 | 361–400 (1) | 671 | OURO–OUTRO MUNDO | 1642–1645 | 4 |
+| 58 | 361–400 (2) | 672 | OVELHA–OVO | 1646–1649 | 4 |
+| 59 | 361–400 (2) | 673 | OVO | 1650–1651 | 2 |
+| 60 | 361–400 (3) | 674–675 | OVO | 1652–1656 | 5 |
+| 61 | 361–400 (4) | 676–677 | PÃ–PACTOLO | 1657–1660 | 4 |
+| 62 | 361–400 (5) | 678–679 | PACTOLO–PALAVRA | 1661–1665 | 5 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -95,10 +102,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1638 (1627 legenda / 11 base)
+**Acumulado do Dicionário:** 1665 (1654 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1638 OURO (p. 669)
-**Próximo:** Bloco 56 a partir do Trecho 1639 (OURO cont., p. 669; spread 40 já tem OCR em w/c-40.txt, próximos precisam de OCR) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1665 PALAVRA (p. 679)
+**Próximo:** Bloco 63 a partir do Trecho 1666 (PALAVRA cont., p. 679/680; OCR whole-spread em ocr_361-400/w/c-01..05 feito, c-06 em diante falta) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
