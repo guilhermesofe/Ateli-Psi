@@ -11690,3 +11690,414 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "nas mitologias centro-asiáticas, siberianas e indonésias, os pássaros empoleirados nos ramos da Árvore do Mundo representam as almas dos homens."
 
+
+## Bloco 71 (Arquivo 361–400, pág. 11 | Livro p. 690)
+
+- Páginas cobertas: verbete PÁSSARO, AVE (fim)
+- Total do Bloco 71: 3 trechos (3 legenda / 0 base) — Trechos 1697–1699
+- Total acumulado (Dicionário de Símbolos): 1699 trechos (1688 legenda / 11 base)
+
+### Trecho 1697 — Pássaros, cores e pulsões
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 690)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A tradição esotérica faz corresponder pássaros, cores e pulsões psíquicas: o corvo preto, a inteligência; o pavão verde e azul, as aspirações amorosas; o cisne branco, a libido; a fênix vermelha, a sublimidade divina e a imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, tradição esotérica, cores, pulsões psíquicas, corvo, pavão, cisne, fênix, inteligência, aspirações amorosas, libido, logos, imortalidade, pomba, águia, pássaros noturnos, valores lunares; acervo: Franz Marc, Birds; Rembrandt, Natureza Morta com Pavões
+- **Citação completa:**
+
+> "A tradição esotérica (VALC, 185) esboçou todo um jogo de correspondências entre os pássaros, as cores, as pulsões psíquicas."
+
+### Trecho 1698 — O pássaro, personalidade do sonhador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 690)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Nos sonhos o pássaro figura a personalidade do sonhador; no relato de Truman Capote, o imenso pássaro amarelo que pairava nos sonhos de Perry era ora ave de rapina vingadora, ora pássaro protetor.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, sonho, personalidade, sonhador, Truman Capote, A sangue-frio, pássaro amarelo, anjo vingador, ave de rapina, pássaro-protetor, ambivalência, cólera, personalidade não integrada [fora do acervo: Truman Capote, A sangue-frio]; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros
+- **Citação completa:**
+
+> "Nos sonhos, o pássaro é um dos símbolos da personalidade do sonhador."
+
+### Trecho 1699 — Cruel e protetor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 690)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** A imagem onírica do pássaro, às vezes cruel, às vezes protetor, espelha o dualismo de uma personalidade não integrada, dominada por uma cólera que não consegue canalizar.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, sonho, dualismo, personalidade não integrada, cólera, impotência, ave de rapina, proteção, imagem onírica; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros
+- **Citação completa:**
+
+> "Esse dualismo da personalidade não integrada refletia-se na imagem onírica do pássaro, às vezes cruel, às vezes protetor."
+
+
+## Bloco 72 (Arquivo 361–400, pág. 11 | Livro p. 691)
+
+- Páginas cobertas: verbetes PASTA (sem obra no acervo, fora) e PASTOR
+- Total do Bloco 72: 3 trechos (3 legenda / 0 base) — Trechos 1700–1702
+- Total acumulado (Dicionário de Símbolos): 1702 trechos (1691 legenda / 11 base)
+
+### Trecho 1700 — Deus, pastor de Israel
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PASTOR (p. 691)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Numa civilização de criadores nômades, o pastor se carrega de simbolismo religioso: Deus é o pastor de Israel, que conduz, vela e protege seu rebanho, e delega parte dessa autoridade aos chefes.
+- **Uso:** legenda
+- **Cruzamentos:** pastor, nômades, simbolismo religioso, Deus, Israel, Salmo 23, rebanho, proteção, Davi, Juízes, rei, chefe temporal; acervo: Franz Marc, Young Boy with a Lamb; The Good Shepherd; Giotto, Joachim among the Shepherds
+- **Citação completa:**
+
+> "Deus é o pastor de Israel (Salmo 23, 1; Isaías 40, 11; Jeremias, 31, 10). Conduz seu rebanho, vela sobre ele e protege-o."
+
+### Trecho 1701 — Eu sou o bom pastor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PASTOR (p. 691)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na simbologia cristã, Jesus se diz o bom pastor, não mercenário mas dono das ovelhas e pronto a morrer por elas; daí a imagem do Cristo-pastor e o nome de pastores dado aos condutores espirituais.
+- **Uso:** legenda
+- **Cruzamentos:** pastor, bom pastor, Jesus, João 10, ovelhas, mercenário, sacrifício, rebanho universal, Apocalipse, pastor-juiz, Pastor de Hermas, condutores espirituais, arquipastor; acervo: Franz Marc, Young Boy with a Lamb; The Good Shepherd; Caravaggio, A Adoração dos Pastores
+- **Citação completa:**
+
+> "Eu sou o bom pastor, diz Jesus (João 10, 1 s), não um mercenário, mas aquele a quem pertencem as ovelhas e que está pronto a morrer por elas."
+
+### Trecho 1702 — O pastor simboliza a vigília
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PASTOR (p. 691)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O pastor comporta um sentido de sabedoria intuitiva e experimental: simboliza a vigília, e por isso é comparado ao sol, que tudo vê, e ao rei.
+- **Uso:** legenda
+- **Cruzamentos:** pastor, sabedoria intuitiva, vigília, vigilância, sol, rei, ver, desperto; acervo: Henry Füssli, The Shepherd's Dream; Georges de La Tour, A adoração dos pastores
+- **Citação completa:**
+
+> "O simbolismo do pastor comporta também um sentido de sabedoria intuitiva e experimental. O pastor simboliza a vigília;"
+
+
+## Bloco 73 (Arquivo 361–400, pág. 11 | Livro p. 692)
+
+- Páginas cobertas: verbete PASTOR (fim); PASTOREIO (remissão), PATO e PAULÓVNIA sem obra no acervo, fora
+- Total do Bloco 73: 3 trechos (3 legenda / 0 base) — Trechos 1703–1705
+- Total acumulado (Dicionário de Símbolos): 1705 trechos (1694 legenda / 11 base)
+
+### Trecho 1703 — A alma sempre de passagem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PASTOR (p. 692)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Nômade, o pastor está privado de raízes e representa a alma que no mundo jamais é sedentária; conhecedor do céu e dos ruídos, aparece como um sábio cuja ação deriva da contemplação.
+- **Uso:** legenda
+- **Cruzamentos:** pastor, nômade, raízes, alma, passagem, conhecimento, céu, estrelas, lobos, ovelha desgarrada, sábio, contemplação, visão interior, Abel, Caim; acervo: Giotto, Joachim among the Shepherds; Arnold Böcklin, The complaint of the shepherd
+- **Citação completa:**
+
+> "representa a alma que, no mundo, jamais é sedentária — está sempre de passagem."
+
+### Trecho 1704 — Um sábio contemplativo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PASTOR (p. 692)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Pelas diferentes funções que exerce — proteger, alimentar, observar o céu, escutar os lobos — o pastor aparece como um sábio, cuja ação nasce da contemplação e da visão interior.
+- **Uso:** legenda
+- **Cruzamentos:** pastor, sábio, contemplação, visão interior, observação do céu, Sol, Lua, estrelas, previsão do tempo, proteção, conhecimento; acervo: Henry Füssli, The Shepherd's Dream; Giotto, Joachim among the Shepherds
+- **Citação completa:**
+
+> "o pastor aparece como um sábio, cuja ação deriva da contemplação e da visão interior."
+
+### Trecho 1705 — Tamuz, pastor das estrelas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PASTOR (p. 692)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Nas civilizações assírio-babilônicas o pastor ganha sentido cósmico: Tamuz, deus lunar da vegetação que morre e ressuscita, é pastor dos rebanhos de estrelas e psicopompo que conduz as almas.
+- **Uso:** legenda
+- **Cruzamentos:** pastor, Assíria, Babilônia, Tamuz, deus lunar, estrelas, vegetação, morte, ressurreição, Istar, Adônis, Afrodite, Osíris, Ísis, fases da lua, psicopompo; acervo: Ticiano, Vênus e Adônis; Peter Paul Rubens, The Death of Adonis
+- **Citação completa:**
+
+> "O título de pastor é atribuído ao deus lunar Tamuz, que é o pastor dos rebanhos de estrelas, deus da vegetação, que morre e ressuscita."
+
+
+## Bloco 74 (Arquivo 361–400, pág. 12 | Livro pp. 692–693)
+
+- Páginas cobertas: verbete PAVÃO
+- Total do Bloco 74: 3 trechos (3 legenda / 0 base) — Trechos 1706–1708
+- Total acumulado (Dicionário de Símbolos): 1708 trechos (1697 legenda / 11 base)
+
+### Trecho 1706 — A ave de Hera, símbolo solar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAVÃO (p. 693)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Antes de imagem da vaidade, o pavão, ave de Hera, é um símbolo solar, o que corresponde ao desdobramento de sua cauda em forma de roda.
+- **Uso:** legenda
+- **Cruzamentos:** pavão, vaidade, Hera, Juno, Zeus, símbolo solar, cauda, roda, Birmânia, dinastia solar, Skanda, serpentes, fogo; acervo: Peter Paul Rubens, Juno and Argus; Rembrandt, Natureza Morta com Pavões
+- **Citação completa:**
+
+> "é antes de tudo um símbolo solar; o que corresponde ao desdobramento de sua cauda em forma de roda."
+
+### Trecho 1707 — Os venenos transmutados em beleza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAVÃO (p. 693)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O pavão é símbolo da beleza e do poder de transmutação: sua plumagem seria produzida pela transmutação espontânea dos venenos das serpentes que destrói — um simbolismo da imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** pavão, beleza, transmutação, venenos, serpentes, plumagem, imortalidade, Skanda, Bardo-Thodol, Amitabha, fogo; acervo: Paul Gauguin, Matamoe (Death), Landscape with Peacocks; Rembrandt, Natureza Morta com Pavões
+- **Citação completa:**
+
+> "É ainda nesse caso o símbolo da beleza e do poder de transmutação, pois a beleza de sua plumagem é supostamente produzida pela transmutação espontânea dos venenos que ele absorve ao destruir as serpentes."
+
+### Trecho 1708 — A cauda, céu estrelado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAVÃO (p. 693)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na tradição cristã o pavão simboliza a roda solar e é signo de imortalidade; sua cauda evoca o céu estrelado, e às vezes ele é representado bebendo no cálice eucarístico.
+- **Uso:** legenda
+- **Cruzamentos:** pavão, tradição cristã, roda solar, imortalidade, cauda, céu estrelado, cálice eucarístico, Árvore da Vida, alma incorruptível, dualidade psíquica; acervo: Peter Paul Rubens, Juno and Argus; Paul Gauguin, Matamoe (Death), Landscape with Peacocks
+- **Citação completa:**
+
+> "Na tradição cristã, o pavão simboliza também a roda solar e, por esse fato, é um signo de imortalidade; sua cauda evoca o céu estrelado."
+
+
+## Bloco 75 (Arquivo 361–400, pág. 12 | Livro p. 693)
+
+- Páginas cobertas: verbete PAVÃO (fim)
+- Total do Bloco 75: 3 trechos (3 legenda / 0 base) — Trechos 1709–1711
+- Total acumulado (Dicionário de Símbolos): 1711 trechos (1700 legenda / 11 base)
+
+### Trecho 1709 — O animal de cem olhos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAVÃO (p. 693)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Chamado de animal de cem olhos, o pavão torna-se símbolo da beatitude eterna, da visão face a face de Deus pela alma.
+- **Uso:** legenda
+- **Cruzamentos:** pavão, cem olhos, Argos, beatitude eterna, visão de Deus, alma, montaria, escultura romana, simbolismo funerário; acervo: Peter Paul Rubens, Juno and Argus; Diego Velázquez, Mercury and Argus
+- **Citação completa:**
+
+> "Chamado de animal de cem olhos, ele se torna o símbolo da beatitude eterna, da visão face a face de Deus pela alma."
+
+### Trecho 1710 — O Espírito criado como pavão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAVÃO (p. 693)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Uma lenda sufista conta que Deus criou o Espírito em forma de pavão e lhe mostrou sua imagem no espelho da Essência divina; das gotas de suor do pavão nasceram todos os seres.
+- **Uso:** legenda
+- **Cruzamentos:** pavão, lenda sufista, Pérsia, Espírito, espelho, Essência divina, criação, suor, desdobramento cósmico, cauda; acervo: Rembrandt, Natureza Morta com Pavões; Paul Gauguin, Matamoe (Death), Landscape with Peacocks
+- **Citação completa:**
+
+> "O desdobramento da cauda do pavão simboliza o desdobramento cósmico do Espírito (BURD, 85)."
+
+### Trecho 1711 — Todas as cores, fragilidade da manifestação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAVÃO (p. 693)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Nas tradições esotéricas o pavão é símbolo de totalidade, pois reúne todas as cores no leque da cauda; e indica a fragilidade das manifestações, que aparecem e desaparecem como o leque que se abre e fecha.
+- **Uso:** legenda
+- **Cruzamentos:** pavão, tradições esotéricas, totalidade, cores, leque, cauda, manifestações, fragilidade, iezides, Malik Taus, contrários; acervo: Paul Gauguin, Matamoe (Death), Landscape with Peacocks; Rembrandt, Natureza Morta com Pavões
+- **Citação completa:**
+
+> "Nas tradições esotéricas, o pavão é um símbolo de totalidade, na medida em que reúne todas as cores no leque de sua cauda aberta."
+
+
+## Bloco 76 (Arquivo 361–400, pág. 13 | Livro p. 694)
+
+- Páginas cobertas: verbete PAZ
+- Total do Bloco 76: 3 trechos (3 legenda / 0 base) — Trechos 1712–1714
+- Total acumulado (Dicionário de Símbolos): 1714 trechos (1703 legenda / 11 base)
+
+### Trecho 1712 — A paz do coração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAZ (p. 694)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A paz entre Estados e a paz civil são símbolos universais da paz do coração, e também os seus efeitos.
+- **Uso:** legenda
+- **Cruzamentos:** paz, Estados, paz civil, paz do coração, Grande Paz, T'ai-p'ing, harmonia social, Yu-o-Grande, centro espiritual; acervo: Peter Paul Rubens, Minerva Protects Pax from Mars; Pierre Puvis de Chavannes, Peace; Pedro Américo, Paz e concórdia
+- **Citação completa:**
+
+> "A paz entre Estados, como a paz civil, são símbolos universais da paz do coração. São também os seus efeitos."
+
+### Trecho 1713 — Paz do Cristo, contemplação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAZ (p. 694)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A Paz do Cristo, cara aos padres gregos, é um estado de contemplação espiritual; a Grande Paz corresponde à Shekinah, à visão beatífica dos místicos, à Jerusalém visão de paz.
+- **Uso:** legenda
+- **Cruzamentos:** paz, Paz do Cristo, padres gregos, contemplação, Salém, Melquisedeque, Jerusalém, Sakinah, Shekinah, Pax profunda, Rosa-Cruzes, visão beatífica; acervo: Pedro Américo, Paz e concórdia; Élisabeth Vigée Le Brun, Peace bringing back Prosperity
+- **Citação completa:**
+
+> "A Paz do Cristo, tão cara aos padres gregos, é um estado de contemplação espiritual."
+
+### Trecho 1714 — A extinção dos fogos passionais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAZ (p. 694)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** Entre os hindus a shanti é a procura da paz interior; a pacificação é extinção da agitação e dos fogos passionais, e para os budistas a Grande Paz é o Nirvana.
+- **Uso:** legenda
+- **Cruzamentos:** paz, shanti, paz interior, pacificação, agitação, fogos passionais, sacrifício, shantipada, samadhi, Buda, repouso, Nirvana; acervo: Odilon Redon, The Buddha; Mandalas · Tibete, Guru Rinpoche (Padmasambhava) in Multiple Forms, with Peaceful and Wrathful Meditational Deities and Protectors
+- **Citação completa:**
+
+> "A pacificação é a extinção da agitação, a extinção dos fogos passionais, é também a morte em sacrifício."
+
+
+## Bloco 77 (Arquivo 361–400, pág. 13 | Livro pp. 694–695)
+
+- Páginas cobertas: verbete PÉ (PASSO)
+- Total do Bloco 77: 3 trechos (3 legenda / 0 base) — Trechos 1715–1717
+- Total acumulado (Dicionário de Símbolos): 1717 trechos (1706 legenda / 11 base)
+
+### Trecho 1715 — Os três passos de Vixenu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 694)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Buda, ao nascer, media o universo com sete passos; Vixenu o media com três, correspondendo à terra, ao mundo intermediário e ao Céu.
+- **Uso:** legenda
+- **Cruzamentos:** pé, passo, Buda, sete passos, Vixenu, três passos, terra, mundo intermediário, Céu, medida do universo, Vishnupada; acervo: Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama); Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "de Vixenu, que ele media o universo com três passos, sendo que um corresponde à terra, o segundo ao mundo intermediário, o terceiro ao Céu,"
+
+### Trecho 1716 — Estou aqui e aqui fico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 695)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** As marcas de pés dos deuses, do Buda, do Cristo, de Maomé, e as dos peregrinos nos locais de culto não dizem "vim", mas afirmam o desejo de permanecer na presença da divindade.
+- **Uso:** legenda
+- **Cruzamentos:** pé, rastro, Vishnupada, Bouddhapada, Cristo, monte das Oliveiras, Maomé, peregrino, presença divina, permanência, vestigia pedis, caça espiritual; acervo: Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama); Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Não se trata, quando se imprime a marca dos pés, de dizer vim, mas de afirmar: estou aqui e aqui fico,"
+
+### Trecho 1717 — Ter os pés sobre a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 695)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Mais terra-a-terra, o pé simboliza um certo sentido da realidade; para os dogons é símbolo de consolidação e expressão de poder, e para os bambaras, a primeira germinação do embrião.
+- **Uso:** legenda
+- **Cruzamentos:** pé, sentido da realidade, terra, dogons, consolidação, poder, chefia, realeza, bambaras, origem, embrião, fim, chave, cabeça; acervo: Jusepe de Ribera, O Pé Boto
+- **Citação completa:**
+
+> "De uma maneira mais terra-a-terra, o pé simboliza também um certo sentido da realidade: ter os pés sobre a terra."
+
+
+## Bloco 78 (Arquivo 361–400, pág. 13 | Livro p. 695)
+
+- Páginas cobertas: verbete PÉ (PASSO) (cont.)
+- Total do Bloco 78: 3 trechos (3 legenda / 0 base) — Trechos 1718–1720
+- Total acumulado (Dicionário de Símbolos): 1720 trechos (1709 legenda / 11 base)
+
+### Trecho 1718 — A lavagem dos pés
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 695)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O pé deixa sua marca nas veredas escolhidas e, inversamente, leva a marca do caminho percorrido; daí os ritos de lavagem dos pés, ritos de purificação.
+- **Uso:** legenda
+- **Cruzamentos:** pé, marca, veredas, livre-arbítrio, caminho, lavagem dos pés, purificação, dervixes bektachi, iniciação, erro, rebeldia; acervo: Giotto, Washing of the Feet
+- **Citação completa:**
+
+> "Isso explica os ritos de lavagem dos pés, que são ritos de purificação."
+
+### Trecho 1719 — Asas nos pés
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 695)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Segundo Dionísio Areopagita, os pés dos anjos figuram sua agilidade e o movimento eterno que os lança às coisas divinas; por isso a teologia os mostra com asas nos pés, como Hermes as tem nos calcanhares.
+- **Uso:** legenda
+- **Cruzamentos:** pé, anjos, Dionísio Areopagita, agilidade, movimento, coisas divinas, asas, Hermes, Mercúrio, calcanhares; acervo: Sandro Botticelli, A Primavera; Diego Velázquez, Mercury and Argus
+- **Citação completa:**
+
+> "Hermes (Mercúrio) tem asas nos calcanhares."
+
+### Trecho 1720 — Significação fálica do pé
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 695)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Para alguns psicanalistas o pé teria significação fálica e o calçado seria símbolo feminino; mas, observa Hesnard, a atração erótica pelo corpo desejado é uma estrutura de conjunto, não uma soma de partes.
+- **Uso:** legenda
+- **Cruzamentos:** pé, psicanálise, Freud, Jung, falo, calçado, feminino, Hesnard, Gestalt, erotismo, fetiche, fixação infantil; acervo: Edgar Degas, Woman wiping her left foot
+- **Citação completa:**
+
+> "o pé teria também uma significação fálica e o calçado seria um símbolo feminino; cabe ao pé adaptar-se a ele."
+
+
+## Bloco 79 (Arquivo 361–400, pág. 14 | Livro p. 696)
+
+- Páginas cobertas: verbetes PÉ (PASSO) (fim) e PEDRA (início)
+- Total do Bloco 79: 3 trechos (3 legenda / 0 base) — Trechos 1721–1723
+- Total acumulado (Dicionário de Símbolos): 1723 trechos (1712 legenda / 11 base)
+
+### Trecho 1721 — O pé, força da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉ (PASSO) (p. 696)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel o pé é símbolo da força da alma, suporte da posição vertical; toda deformação do pé — o pé vulnerável de Aquiles, o manco Hefestos — revela uma fraqueza da alma.
+- **Uso:** legenda
+- **Cruzamentos:** pé, Paul Diel, força da alma, posição vertical, Aquiles, Hefestos, manco, deformação, fraqueza, calçado, sapato; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Artemisia Gentileschi, Ulysses finding Achilles at the Court of King Lycomedes; Jusepe de Ribera, O Pé Boto
+- **Citação completa:**
+
+> "toda deformação do pé revela uma fraqueza da alma"
+
+### Trecho 1722 — A pedra e a alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 696)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Entre a alma e a pedra há relação estreita: segundo a lenda de Prometeu, as pedras conservaram um odor humano; a pedra bruta desce do céu e, transmutada, ergue-se em sua direção.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, alma, Prometeu, gênero humano, odor humano, subida, descida, pedra bruta, céu, transmutação, templo; acervo: Gustave Moreau, Prometeu; Peter Paul Rubens, Prometheus Bound
+- **Citação completa:**
+
+> "Existe entre a alma e a pedra uma relação estreita."
+
+### Trecho 1723 — Pedra bruta, pedra talhada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 696)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O templo deve ser construído com pedra bruta: a pedra talhada é obra humana que dessacraliza a obra de Deus; a bruta é símbolo de liberdade, a talhada, de servidão e de trevas.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedra bruta, pedra talhada, templo, Êxodo, obra humana, dessacralização, liberdade, servidão, trevas, androginia, pedra cônica, pedra cúbica; acervo: Gustave Courbet, The Stone Breakers
+- **Citação completa:**
+
+> "A pedra bruta era também símbolo de liberdade; a talhada, de servidão e de trevas."
+
+
+## Bloco 80 (Arquivo 361–400, pág. 14 | Livro p. 697 + p. 683)
+
+- Páginas cobertas: verbete PEDRA (cont.; continua na p. 698 e fica para o Bloco 81) + PAPAGAIO, p. 683 (revisão dos verbetes fora: obra encontrada)
+- Total do Bloco 80: 4 trechos (4 legenda / 0 base) — Trechos 1724–1727
+- Total acumulado (Dicionário de Símbolos): 1727 trechos (1716 legenda / 11 base)
+
+### Trecho 1724 — Beith-el, a casa de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 697)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** As pedras erguidas têm função de ônfalo, e a mais conhecida é o Beith-el de Jacó, a casa de Deus; o ônfalo de Delfos e as pedras de altar são suportes da presença divina.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedra negra de Cibele, ônfalo, pedras erguidas, Beith-el, Jacó, casa de Deus, megálitos, cairn, Delfos, Arca da Aliança, altar, Westminster; acervo: William Blake, Jacob's Ladder
+- **Citação completa:**
+
+> "das quais a mais conhecida é o Beith-el de Jacó, a casa de Deus."
+
+### Trecho 1725 — Pedro, pedra fundamental
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 697)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A construção pedra sobre pedra evoca um edifício espiritual, com origem no Evangelho: Pedro, pedra fundamental da Igreja, e a pedra rejeitada que se tornou pedra angular, símbolo de Cristo.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, edifício espiritual, Pastor de Hermas, Pedro, Kephas, pedra fundamental, pedra angular, Salmo 118, chave da abóbada, Cristo, Maçonaria; acervo: Michelangelo, São Pedro; Rafael, A Libertação de São Pedro
+- **Citação completa:**
+
+> "a pedra que os construtores tinham rejeitado tornou-se a pedra angular."
+
+### Trecho 1726 — Da pedra bruta à alma iluminada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 697)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A passagem da pedra bruta à pedra talhada por Deus é a passagem da alma obscura à alma iluminada; a Pedra filosofal alquímica é o instrumento da regeneração.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedra bruta, pedra talhada, alma obscura, alma iluminada, conhecimento divino, Mestre Eckhart, Pedra filosofal, alquimia, regeneração, pedra cúbica, sal; acervo: Mandalas · Europa, O alquimista · nº 2
+- **Citação completa:**
+
+> "A passagem da pedra bruta à pedra talhada por Deus, e não pelo homem, é a passagem da alma obscura à alma iluminada pelo conhecimento divino."
+
+### Trecho 1727 — O papagaio de papel e a sublimação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPAGAIO (p. 683)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Soltar papagaios de papel é passatempo comum na Ásia oriental; no Vietnã o papagaio com apito afasta os espíritos malignos, e o papagaio de empinar lembra a sublimação filosófica dos alquimistas.
+- **Uso:** legenda
+- **Cruzamentos:** papagaio, pandorga, pipa, Ásia oriental, Vietnã, apito, espíritos malignos, epidemias, zunidor, cerf-volant, cervo-voador, cervo-Mercúrio, sublimação, alquimia, Jacques Coeur, Bourges; acervo: Katsushika Hokusai, A Sketch of the Mitsui Shop in Suruga in Edo; Katsushika Hokusai, Asakusa Hongan-ji temple in the Eastern capital
+- **Citação completa:**
+
+> "faz lembrar a grande lei físico-química que dá ao cervo-Mercúrio a possibilidade de elevar-se"
+

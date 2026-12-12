@@ -92,6 +92,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 68 | 361–400 (9) | 686 | PÁRA-SOL–PARTO | 1686–1688 | 3 |
 | 69 | 361–400 (9) | 687 | PÁSSARO | 1689–1692 | 4 |
 | 70 | 361–400 (10) | 688–689 | PÁSSARO | 1693–1696 | 4 |
+| 71 | 361–400 (11) | 690 | PÁSSARO (fim) | 1697–1699 | 3 |
+| 72 | 361–400 (11) | 691 | PASTOR | 1700–1702 | 3 |
+| 73 | 361–400 (11) | 692 | PASTOR (fim) | 1703–1705 | 3 |
+| 74 | 361–400 (12) | 692–693 | PAVÃO | 1706–1708 | 3 |
+| 75 | 361–400 (12) | 693 | PAVÃO (fim) | 1709–1711 | 3 |
+| 76 | 361–400 (13) | 694 | PAZ | 1712–1714 | 3 |
+| 77 | 361–400 (13) | 694–695 | PÉ (PASSO) | 1715–1717 | 3 |
+| 78 | 361–400 (13) | 695 | PÉ (PASSO) | 1718–1720 | 3 |
+| 79 | 361–400 (14) | 696 | PÉ (fim) / PEDRA | 1721–1723 | 3 |
+| 80 | 361–400 (14) | 697 + 683 | PEDRA / PAPAGAIO (pipa, revisão) | 1724–1727 | 4 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -110,10 +120,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1696 (1685 legenda / 11 base)
+**Acumulado do Dicionário:** 1727 (1716 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1696 PÁSSARO, AVE (p. 689)
-**Próximo:** Bloco 71 a partir do Trecho 1697 (PÁSSARO, AVE cont., p. 690; OCR whole-spread em ocr_361-400/w/c-01..10 feito, c-11 em diante falta) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1727 PAPAGAIO (pipa) (p. 683); na sequência, Trecho 1726 PEDRA (p. 697)
+**Próximo:** Bloco 81 a partir do Trecho 1728 (PEDRA cont., p. 698; OCR whole-spread em ocr_361-400/w/c-01..16 feito). Verbetes revistos sem obra no acervo: ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PÂNTANO, PAPEL, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
