@@ -8218,3 +8218,208 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Local de encontro e de equilíbrio do yin e do yang, os mercados eram os locais da paz: a vingança de sangue estava proibida neles (Granet)."
 
+
+## Bloco 26 (Arquivo 321–360, págs. 9–11 | Livro pp. 606–610)
+
+- Páginas cobertas: verbetes MERCÚRIO a MILHAFRE (MILHANO e MILHO, na p. 610, ficam para o Bloco 27)
+- Total do Bloco 26: 18 trechos (18 legenda / 0 base) — Trechos 1410–1427
+- Total acumulado (Dicionário de Símbolos): 1427 trechos (1416 legenda / 11 base)
+
+### Trecho 1410 — O mercúrio: regressão ao indiferenciado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCÚRIO (p. 606)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Símbolo alquímico universal, o mercúrio é o princípio passivo, úmido, yin; o retorno a ele é a solução, a regressão ao estado indiferenciado. Servidor do enxofre, alterna com o cinabre como o yin e o yang, a morte e a regenerescência.
+- **Uso:** legenda
+- **Cruzamentos:** mercúrio, alquimia, princípio passivo, úmido, yin, solução, regressão, estado indiferenciado, enxofre, chuei-yin, prata líquida, dragão, sangue, sêmen, elemento Água, cinabre, calcinação, morte, regenerescência, semente feminina, metais; acervo: Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave
+- **Citação completa:**
+
+> "O retorno ao mercúrio é, em termos de alquimia, a solução, a regressão ao estado indiferenciado."
+
+### Trecho 1411 — O mercúrio e o yoga: ciência da regeneração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCÚRIO (p. 606)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Na Índia, o mercúrio é o sêmen de Xiva, concentrado subterrâneo de energia solar, alimento de imortalidade e símbolo de libertação; sua ciência exprime uma regeneração interior que conhecemos pelo nome de yoga.
+- **Uso:** legenda
+- **Cruzamentos:** Índia, sêmen, Xiva, energia solar, linga, purificar o ouro, alimento de imortalidade, libertação, soma, tantrismo, fortificação do corpo, regeneração interior, yoga, ouro puro, imortalidade; acervo: Mandalas · Índia, Mercury (Budha), from a Mandi Astrology Series
+- **Citação completa:**
+
+> "A ciência do mercúrio é, em todo caso, a expressão de uma ciência da regeneração interior, que nós conhecemos pelo nome de yoga."
+
+### Trecho 1412 — Mercúrio, o Mediador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCÚRIO (p. 606)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Na astrologia, se o Sol é o Pai Celeste e a Lua a Mãe Universal, Mercúrio é o filho, o Mediador; planeta mais rápido, mensageiro alado do Olimpo, é um princípio de ligação, de intercâmbios, de movimento e de adaptação.
+- **Uso:** legenda
+- **Cruzamentos:** astrologia, Mercúrio, Sol, Lua, Pai Celeste, Mãe Universal, filho, Mediador, Virgem, Gêmeos, planeta rápido, mensageiro, Olimpo, Hermes, asas nos pés, ligação, intercâmbios, movimento, adaptação; acervo: Diego Velázquez, Mercury and Argus; Sandro Botticelli, A Primavera; Mandalas · Europa, Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42)
+- **Citação completa:**
+
+> "Vale dizer que Mercúrio é essencialmente um princípio de ligação, de intercâmbios, de movimento e de adaptação."
+
+### Trecho 1413 — O processo mercuriano, auxiliar do Ego
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCÚRIO (p. 607)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** O caduceu revela em Mercúrio uma natureza dualista de contrários complementares; essa circulação interna funda a inteligência, que separa as coisas e toma distância de si. Em cada um, o processo mercuriano auxilia o Ego e é o melhor agente de adaptação à vida.
+- **Uso:** legenda
+- **Cruzamentos:** caduceu, natureza dualista, trevas-luz, feminino-masculino, circulação interna, inteligência, distância de si, instinto, razão, socialização, lógica, comércio, Ego, subjetividade, adaptação; O Homem e seus Símbolos — Jung, "Chegando ao inconsciente"
+- **Citação completa:**
+
+> "Em cada um de nós, o processo mercuriano é esse auxiliar do Ego, encarregado de nos desviar das seduções da subjetividade obscurecedora"
+
+### Trecho 1414 — O metal puro: o espírito que se torna visível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAL (p. 607)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** O simbolismo dos metais é duplo: os ferreiros foram excluídos como de atividade infernal, mas também fundaram organizações iniciáticas. O aspecto benéfico está na purificação e na transmutação: o metal puro que sai do mineral bruto é o espírito que se torna visível.
+- **Uso:** legenda
+- **Cruzamentos:** metal, Lua, ferreiros, exclusão, atividade infernal, mistérios cabíricos, confrarias, fogo subterrâneo, purificação, transmutação, Jacob Boehme, espírito, substância, enxofre, fusão, morte; acervo: Diego Velázquez, Apollo in the Forge of Vulcan
+- **Citação completa:**
+
+> "O metal puro que se desprende do mineral bruto é, como diria Jacob Boehme, o espírito que se desprende da substância para se tornar visível."
+
+### Trecho 1415 — A hierarquia dos metais e as idades do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAL (p. 607)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Os metais são vivos e sexuados, casam-se pela fusão. Sua hierarquia — ouro, prata, bronze, ferro — acompanha a solidificação progressiva das idades do mundo, e se corresponde aos planetas, do chumbo de Saturno ao ouro do Sol.
+- **Uso:** legenda
+- **Cruzamentos:** liga, aliança, metais vivos, sexuados, Nicolas Flamel, fusão, crisol, yang, yin, impuro, Templo de Salomão, despojamento, yuga, idades de ouro, prata, bronze, ferro, hierarquia descendente, solidificação, endurecimento, planetas, Saturno, Júpiter, Marte, Vênus, Lua, Sol, Hesíodo
+- **Citação completa:**
+
+> "existe uma hierarquia descendente dos símbolos metálicos em relação com a solidificação, o endurecimento progressivo das idades do mundo"
+
+### Trecho 1416 — Metais e libido: do vil metal ao ouro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAL (p. 608)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Energias cósmicas solidificadas, os metais foram associados por Jung à libido; sublimar os desejos é transformar vil metal em ouro. A via da individuação é comparável às transmutações: passa pelo fogo, pela destruição e pela restauração a um nível superior.
+- **Uso:** legenda
+- **Cruzamentos:** metais, mundo subterrâneo, planetas, energias cósmicas, Jung, libido, desejos sexuais, sublimar, vil metal, ouro puro, alquimia, Grande Obra, individuação, transmutação, fogo, destruição, restauração, integração; O Homem e seus Símbolos — von Franz, "O processo de individuação"
+- **Citação completa:**
+
+> "Enquanto símbolos de energia, os metais foram associados à libido, no simbolismo de C. G. Jung."
+
+### Trecho 1417 — O despojamento dos metais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAL (p. 608)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Despojar-se dos metais é um rito iniciático antigo, ligado à impureza dos metais: Istar deixa seus ornatos nos sete recintos do mundo infernal e aparece nua; o iniciado maçônico entrega moedas e anéis para recuperar a inocência original.
+- **Uso:** legenda
+- **Cruzamentos:** despojamento, rito iniciático, impureza, Istar, Babilônia, descida, mundo infernal, ornatos, sete recintos, nudez, rainha dos mortos, maçonaria, moedas, anéis, bens materiais, convenções, inocência original; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "O despojamento dos metais é um rito iniciatório e simbólico muito antigo."
+
+### Trecho 1418 — Metamorfose: a unidade fundamental do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAMORFOSE (p. 608)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** As mitologias estão cheias de metamorfoses em animais, árvores, rios e rochedos; druidas e sacerdotisas se transformam à vontade. Elas revelam a crença na unidade fundamental do ser: a forma muda, mas a personalidade profunda guarda nome e psiquismo.
+- **Uso:** legenda
+- **Cruzamentos:** metamorfose, mitologias, deuses, animais, árvores, flores, rochedos, Grimal, druidas, sacerdotisas de Sena, metempsicose, recompensa, castigo, Zeus, cisne, Leda, unidade do ser, aparências, ilusão, personalidade profunda; acervo: Leonardo da Vinci, Leda e o Cisne; John William Waterhouse, Apollo and Daphne; Nicolas Poussin, Apolo apaixonado por Dafne
+- **Citação completa:**
+
+> "Elas revelam uma certa crença na unidade fundamental do ser, tendo as aparências sensíveis apenas um valor ilusório ou passageiro."
+
+### Trecho 1419 — A metamorfose, expressão do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAMORFOSE (p. 608)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Do ponto de vista analítico, as metamorfoses exprimem o desejo, a censura, o ideal e a sanção, saídos das profundezas do inconsciente e tomando forma na imaginação criadora.
+- **Uso:** legenda
+- **Cruzamentos:** ponto de vista analítico, metamorfose, desejo, censura, ideal, sanção, profundezas, inconsciente, imaginação criadora; acervo: Piet Mondrian, Metamorphosis; O Homem e seus Símbolos — Jung, "Chegando ao inconsciente"
+- **Citação completa:**
+
+> "as metamorfoses são expressões do desejo, da censura, do ideal, da sanção, saídas das profundezas do inconsciente"
+
+### Trecho 1420 — Metamorfose: símbolo de identificação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAMORFOSE (p. 609)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Nos romances do tipo “Se eu fosse você” e na poesia amorosa, o desejo de ser outro revela a metamorfose como símbolo de identificação, próprio de quem ainda não assumiu a totalidade do seu eu nem atualizou suas potencialidades.
+- **Uso:** legenda
+- **Cruzamentos:** romance, Se eu fosse você, ilusão, desejo, busca de outra coisa, poesia amorosa, ser amado, identificação, individuação, totalidade do eu, potencialidades, asno; O Homem e seus Símbolos — von Franz, "O processo de individuação"
+- **Citação completa:**
+
+> "A metamorfose é um símbolo de identificação, em uma personagem em via de individualização que ainda não assumiu a totalidade de seu eu nem atualizou todas as suas potencialidades"
+
+### Trecho 1421 — A metempsicose: continuidade moral e biológica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METEMPSICOSE (p. 609)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Atestada nas culturas indianas, helênicas e nórdicas, a metempsicose exprime o desejo de crescer na luz do Uno e o sentido de responsabilidade dos atos; símbolo da continuidade moral e biológica, ela abole o acaso.
+- **Uso:** legenda
+- **Cruzamentos:** metempsicose, transmigração, Índia, Grécia, culturas nórdicas, judaísmo, cristianismo, Islã, tempo cíclico, luz do Uno, responsabilidade, atos, pureza, renascimentos, roda da existência, eternidade, continuidade, acaso
+- **Citação completa:**
+
+> "A metempsicose aparece como um símbolo da continuidade moral e biológica."
+
+### Trecho 1422 — Gwion e Taliesin: os três estados
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METEMPSICOSE (p. 609)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** No mundo celta, a metempsicose cabe a predestinados: Gwion, fugindo de Ceridwen, torna-se lebre, peixe, pássaro e grão de trigo, que ela engole para gerar o poeta Taliesin; terra, água e ar, e o grão como reabsorção no princípio.
+- **Uso:** legenda
+- **Cruzamentos:** celtas, imortalidade da alma, Ceridwen, caldeirão, Gwion, lebre, peixe, pássaro, grão de trigo, Taliesin, estado corporal, estado sutil, estado informe, reabsorção, princípio, Amorgen, Etain, estados múltiplos, predestinados
+- **Citação completa:**
+
+> "O grão de trigo candial simboliza a reabsorção no princípio."
+
+### Trecho 1423 — O Bardo Thödol: as projeções do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METEMPSICOSE (p. 609)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O Livro dos mortos tibetano narra os 49 dias entre o último suspiro e a nova matriz; trata, antes de tudo, da natureza do nosso espírito e de suas projeções agradáveis ou assustadoras, mais poderosas no morto, cuja consciência flutua desorientada.
+- **Uso:** legenda
+- **Cruzamentos:** Egito, Sauneron, Heródoto, Livro dos mortos, Tibete, último suspiro, nova matriz, 49 dias, princípio consciente, carma, liberdade, responsabilidade, Bardo Thödol, espírito, projeções, princípio consciente, desorientação
+- **Citação completa:**
+
+> "O Livro dos mortos ou Bardo thódol trata antes de tudo da natureza de nosso próprio espírito e de suas projeções agradáveis ou assustadoras, serenas ou tumultuadas."
+
+### Trecho 1424 — Bardo: o entre-dois
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METEMPSICOSE (p. 610)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O Vajrayana ensina a reconhecer e dominar o mundo de projeções, essa auto-alucinação, para atravessar lúcido o Bardo e realizar a natureza adamantina do espírito; bardo, “entre dois”, é o trânsito entre morte e renascimento e todo intervalo entre os pensamentos.
+- **Uso:** legenda
+- **Cruzamentos:** Vajrayana, Veículo de diamante, budismo tântrico, projeções, auto-alucinação, lucidez, travessia, medos, espírito adamantino, bardo, entre dois, morte, renascimento, intervalo, pensamentos, meditação
+- **Citação completa:**
+
+> "O termo bardo, que significa entre dois, se aplica ao trânsito entre morte e renascimento, mas também a todo intervalo entre os pensamentos."
+
+### Trecho 1425 — A mica: alimento da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MICA (p. 610)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Para os chineses antigos, a mica, inalterável e de reflexos dourados, era alimento de imortalidade que permitia cavalgar as nuvens como os Imortais; na alquimia hindu, une-se ao mercúrio como o óvulo de Gauri ao sêmen de Xiva.
+- **Uso:** legenda
+- **Cruzamentos:** mica, China, imortalidade, inalterável, reflexos dourados, jade líquido, mar das nuvens, voar, Imortais, alquimia hindu, abhra, mercúrio, rasa, Gauri, Xiva, união
+- **Citação completa:**
+
+> "A mica era, entre os chineses antigos, um alimento da imortalidade muito valorizado"
+
+### Trecho 1426 — Mil: a imortalidade da felicidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MIL (p. 610)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O número mil tem sentido paradisíaco: os dias da árvore da vida e a longevidade dos justos são de mil anos. O milenarismo do reino do Messias deve ser entendido num sentido simbólico de data longínqua, indefinida, secreta.
+- **Uso:** legenda
+- **Cruzamentos:** mil, paraíso, imortalidade, felicidade, árvore da vida, justos, Salmo, Adão, milenarismo, Messias, Parúsia, reino terrestre, heresia, sentido simbólico, Justino, Jerusalém, Santo Agostinho, sete milenários, Barnabé, semana cósmica; acervo: Albrecht Dürer, Apocalipse
+- **Citação completa:**
+
+> "O número mil possui uma significação paradisíaca, é a imortalidade da felicidade."
+
+### Trecho 1427 — O milhafre: clarividência de Apolo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MILHAFRE (p. 610)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Pássaro vulgar na China, o milhafre é divino no Japão: um milhafre de ouro guia o imperador Jimmu à vitória. Consagrado a Apolo, que nele se transformou diante de Tifão, voa alto e vê longe: símbolo de clarividência.
+- **Uso:** legenda
+- **Cruzamentos:** milhafre, milhano, China, pega, Japão, Nihongi, milhafre de ouro, Jimmu, vitória, emblema de clã, Egito, Apolo, presságios, Tifão, vôo alto, visão aguda, clarividência; acervo: Michelangelo, Apolo
+- **Citação completa:**
+
+> "O milhafre, que voa alto no céu e tem uma visão aguda, é observado pelos presságios de suas evoluções significativas e normalmente associado a Apolo como símbolo de clarividência."
+
