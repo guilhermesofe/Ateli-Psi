@@ -1,15 +1,13 @@
-﻿Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
+Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 * Referência taxonômica fixa: 00 — Árvore Taxonômica Mestre (Acervo Ateliê Psi) — Versão Final.
 * Obra de referência: C. G. Jung — Psicologia e Alquimia (Obra Completa, vol. 12, Editora Vozes).
 * Formato padrão de registro: Trecho NN — título curto | Fonte | Classificação Taxonômica | Âncora editorial (Ateliê Psi) | Uso (legenda/base) | Citação fiel ao livro (com [...] nos cortes).
 * Regra de privacidade: a Parte II analisa a série de sonhos de um paciente; os trechos ficam no simbolismo, sem dados pessoais ou de saúde do sonhador.
 
 
-
-
+Parte 01 (§§ 1–43 — Introdução)
 Parte 01 (§§ 1–43 — Introdução)
 Total da Parte 01: 28 trechos — 17 legenda e 11 base.
-
 
 Trecho 01 — A Arte requer o homem inteiro
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 6)
@@ -18,7 +16,6 @@ Classificação Taxonômica: 4.2. Ascese, Solidão Contemplativa e Estudo Interi
 Uso: legenda
 Citação: "“Ars totum requirit hominem!” (a Arte requer o homem inteiro!), exclama um velho alquimista. Justamente é este “homo totus” que se procura."
 
-
 Trecho 02 — A longissima via serpenteia como o caduceu
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 6)
 Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
@@ -26,14 +23,12 @@ Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sab
 Uso: legenda
 Citação: "No entanto, o caminho correto que leva à totalidade é infelizmente feito de desvios e extravios do destino. Trata-se da “longissima via”, que não é uma reta, mas uma linha que serpenteia, unindo os opostos à maneira do caduceu, senda cujos meandros labirínticos não nos poupam do terror."
 
-
 Trecho 03 — O mediador divino permanece do lado de fora
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 7)
 Classificação Taxonômica: 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
 Âncora editorial (Ateliê Psi): A imitatio Christi exterior deixa o homem fragmentário.
 Uso: base
 Citação: "Dessa forma, o mediador divino permanece do lado de fora, como uma imagem, enquanto o homem continua fragmentário, intocado em sua natureza mais profunda."
-
 
 Trecho 04 — O feitiço das dez mil coisas
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 8)
@@ -43,14 +38,12 @@ Uso: base
 Citação: "O homem ocidental sucumbe ao feitiço das “dez mil coisas”: distingue o particular, uma vez que está preso ao eu e ao objeto, permanecendo inconsciente no que diz respeito às raízes profundas de todo o ser. Inversamente, o homem oriental vivencia o mundo das coisas particulares e o seu próprio eu como um sonho, pelo fato de seu ser encontrar-se enraizado no fundamento originário"
 Obs. editorial: corrigido o erro de digitação do livro (“insconsciente”).
 
-
 Trecho 05 — A alma corresponde a Deus como o olho ao sol
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 11)
 Classificação Taxonômica: 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 Âncora editorial (Ateliê Psi): A dignidade da alma capaz de relação consciente com o divino.
 Uso: legenda
 Citação: "Mesmo que se tratasse apenas da relação de uma gota de água com o mar, este último deixaria de existir sem a pluralidade das gotas. [...] Assim como o olho corresponde ao sol, a alma corresponde a Deus."
-
 
 Trecho 06 — No inconsciente nada se transforma
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 12)
@@ -59,14 +52,12 @@ Classificação Taxonômica: SEM ENCAIXE (projeção religiosa e arquétipo inco
 Uso: base
 Citação: "Todo arquétipo é capaz de uma diferenciação e de um desenvolvimento infinitos. [...] mais ainda, ele permanece inalterado em sua forma originária, pois no inconsciente nada se transforma."
 
-
 Trecho 07 — Os pagãos interiores que povoam a Europa
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 13)
 Classificação Taxonômica: 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
 Âncora editorial (Ateliê Psi): A cristianização ficou na superfície da alma.
 Uso: base
 Citação: "É verdade que os missionários cristãos pregam o Evangelho aos pobres pagãos nus, mas os pagãos interiores que povoam a Europa ainda não ouviram essa mensagem."
-
 
 Trecho 08 — Um olho destinado a contemplar a luz
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 14)
@@ -75,14 +66,12 @@ Classificação Taxonômica: 2.4. O Olho da Sombra: Vigilância do Inconsciente,
 Uso: legenda
 Citação: "Ela contém e corresponde a tudo quanto o dogma formulou a seu respeito e mais ainda, aquilo que torna a alma capaz de ser um olho destinado a contemplar a luz. Isto requer, de sua parte, uma extensão ilimitada e uma profundidade insondável."
 
-
 Trecho 09 — O tipo impresso na alma
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 15)
 Classificação Taxonômica: SEM ENCAIXE (Deus como arquétipo: typos)
 Âncora editorial (Ateliê Psi): Arquétipo como marca do impressor.
 Uso: base
 Citação: "Ao afirmar, como psicólogo, que Deus é um arquétipo, eu me refiro ao tipo impresso na alma; a origem da palavra tipo vem do grego τύπος, que significa batida, algo que imprime. Assim, a própria palavra arquétipo já pressupõe alguma coisa que imprime."
-
 
 Trecho 10 — Novos habitantes numa casa vazia
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 17)
@@ -91,14 +80,12 @@ Classificação Taxonômica: SEM ENCAIXE (psicologia e dogma)
 Uso: legenda
 Citação: "A psicologia faz, portanto, o contrário daquilo de que é acusada: ela proporciona possibilidades para um melhor entendimento do que existe, ela abre os olhos para a riqueza de sentido dos dogmas; não destrói, mas, pelo contrário, põe novos habitantes numa casa vazia."
 
-
 Trecho 11 — Certo porque é impossível
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 18)
 Classificação Taxonômica: 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
 Âncora editorial (Ateliê Psi): O paradoxo como essência da afirmação religiosa.
 Uso: legenda
 Citação: "Corroborando este ponto de vista, Tertuliano confessa: “Et mortuus est Dei filius, prorsus credibile est, quia ineptum est. Et sepultus resurrexit; certum est, quia impossibile est.” (E o Filho de Deus morreu, e é isto fidedigno por ser absurdo. E sepulto, ressuscitou; isto é certo porque é impossível.)"
-
 
 Trecho 12 — O impressor e o impresso
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 20)
@@ -107,14 +94,12 @@ Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Col
 Uso: base
 Citação: "No Ocidente, o arquétipo é preenchido pela imagem dogmática de Cristo; no Oriente, por Purusha, Atman, Hiranyagarbha, Buda etc. O ponto de vista religioso coloca obviamente a ênfase naquilo que imprime, o impressor, ao passo que a psicologia científica enfatiza o tipo (τύπος), o impresso, o qual é a única coisa que ela pode apreender."
 
-
 Trecho 13 — Cristo e Buda, símbolos do si-mesmo
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 22)
 Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
 Âncora editorial (Ateliê Psi): O único ligado ao eterno.
 Uso: legenda
 Citação: "O “símbolo de Cristo” é da maior importância para a psicologia, porquanto constitui, ao lado da figura de Buda, talvez o símbolo mais desenvolvido e diferenciado do si-mesmo. [...] corresponde ao individual absoluto do si-mesmo, que liga o único ao eterno e o individual ao mais geral."
-
 
 Trecho 14 — A luz e a treva, o Cristo e o demônio
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 23)
@@ -123,14 +108,12 @@ Classificação Taxonômica: 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profa
 Uso: legenda
 Citação: "Quando, mediante a exploração do inconsciente, a consciência se aproxima do arquétipo, o indivíduo é confrontado com a contradição abissal da natureza humana, o que lhe proporciona uma experiência imediata da luz e da treva, do Cristo e do demônio."
 
-
 Trecho 15 — Sem a vivência dos opostos não há totalidade
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 24)
 Classificação Taxonômica: 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
 Âncora editorial (Ateliê Psi): O abismo da contradição do mundo.
 Uso: base
 Citação: "Sem a vivência dos opostos não há experiência da totalidade e, portanto, também não há acesso interior às formas sagradas."
-
 
 Trecho 16 — O axioma de Maria Prophetissa
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 26)
@@ -139,14 +122,12 @@ Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sab
 Uso: legenda
 Citação: "“Um torna-se dois, dois torna-se três e do três provém o um que é o quarto”."
 
-
 Trecho 17 — A alquimia, sonho do cristianismo
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 26)
 Classificação Taxonômica: SEM ENCAIXE (alquimia como compensação histórica)
 Âncora editorial (Ateliê Psi): Uma corrente subterrânea sob a superfície cristã.
 Uso: base
 Citação: "A alquimia constitui como que uma corrente subterrânea em relação ao cristianismo que reina na superfície. A primeira se comporta em relação ao segundo como um sonho em relação à consciência e da mesma forma que o sonho compensa os conflitos do consciente, assim o esforço da alquimia visa preencher as lacunas deixadas pela tensão dos opostos no cristianismo."
-
 
 Trecho 18 — A máscara do inconsciente reflete nosso rosto
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 29)
@@ -155,14 +136,12 @@ Classificação Taxonômica: 2.4. O Olho da Sombra: Vigilância do Inconsciente,
 Uso: legenda
 Citação: "Sabe-se que a máscara do inconsciente não é rígida, mas reflete o rosto que voltamos para ele. A hostilidade confere-lhe um aspecto ameaçador, a benevolência suaviza seus traços."
 
-
 Trecho 19 — Toda tomada de consciência é um ato criador
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 30)
 Classificação Taxonômica: 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
 Âncora editorial (Ateliê Psi): Os opostos se buscam; a consciência os separa.
 Uso: legenda
 Citação: "Na natureza, os opostos se buscam – “les extrêmes se touchent” – o mesmo se dando no inconsciente, sobretudo no arquétipo da unidade, no si-mesmo. Neste último, como na divindade, os opostos são abolidos. Mas com a manifestação do inconsciente começa a cisão, do mesmo modo que na Criação: toda tomada de consciência é um ato criador e desta experiência psicológica derivam os múltiplos símbolos cosmogônicos."
-
 
 Trecho 20 — O germe da unidade no caos de Tiamat
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 31)
@@ -171,14 +150,12 @@ Classificação Taxonômica: 7.1. Cosmogonia, Separação dos Opostos e Criaçã
 Uso: base
 Citação: "A alquimia trata principalmente do germe da unidade que está oculto no caos de Tiamat e que corresponde à contrapartida da unidade divina. [...] O número três não é uma expressão natural da totalidade, ao passo que o número quatro representa o mínimo dos determinantes de um juízo de totalidade."
 
-
 Trecho 21 — Folhas secas caídas da grande árvore
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 33)
 Classificação Taxonômica: 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 Âncora editorial (Ateliê Psi): Quem perdeu o apoio externo procura chão em si mesmo.
 Uso: legenda
 Citação: "Eles poderiam ter permanecido na comunidade eclesial, mas o fato é que tombaram da grande árvore como folhas secas e se vincularam então ao tratamento. [...] Procuram um chão firme em que se apoiar. Como nenhum apoio externo é adequado devem encontrá-lo em si mesmos."
-
 
 Trecho 22 — O caminho em espiral em torno do centro
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 34)
@@ -187,14 +164,12 @@ Classificação Taxonômica: 7.6. Mandalas e Simetria Circular Sagrada
 Uso: legenda
 Citação: "O caminho não segue a linha reta, mas é aparentemente cíclico. Um conhecimento mais exato o define como uma espiral: os temas do sonho sempre reaparecem depois de determinados intervalos, sob certas formas que designam à sua maneira o centro. [...] Na alquimia, a árvore é o símbolo da filosofia hermética."
 
-
 Trecho 23 — A sombra, metade obscura da alma
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 36)
 Classificação Taxonômica: 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 Âncora editorial (Ateliê Psi): Projetamos no próximo os vícios que são nossos.
 Uso: base
 Citação: "No processo do tratamento psíquico, a relação dialética conduz logicamente ao confronto do paciente com sua sombra, essa metade obscura da alma da qual nos livramos invariavelmente através de projeções, ora carregando o próximo – num sentido mais ou menos lato – de todos os vícios que são nossos"
-
 
 Trecho 24 — Acolher o pecador que nós mesmos somos
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 37)
@@ -203,14 +178,12 @@ Classificação Taxonômica: 5.3. Via Crucis, Crucificação, Martírio e Entreg
 Uso: legenda
 Citação: "Cristo acolheu o pecador e não o condenou. A verdadeira imitação de Cristo fará o mesmo e como não se deve fazer ao outro o que não se faria a si mesmo, também devemos acolher o pecador que nós mesmos somos."
 
-
 Trecho 25 — O obscuro pelo mais obscuro
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 41)
 Classificação Taxonômica: SEM ENCAIXE (método alquímico)
 Âncora editorial (Ateliê Psi): A autoironia dos alquimistas.
 Uso: legenda
 Citação: "Ironizando-se a si mesmos, os alquimistas cunharam a expressão: “obscurum per obscurius” (o obscuro pelo mais obscuro)."
-
 
 Trecho 26 — A descida aos infernos do Fausto
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 42)
@@ -219,7 +192,6 @@ Classificação Taxonômica: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere,
 Uso: legenda
 Citação: "O “descensus ad inferos” (a descida aos infernos) do Fausto é um exemplo desse fenômeno que consciente ou inconscientemente representa um “opus alchymicum” (obra alquímica)."
 
-
 Trecho 27 — As núpcias químicas
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 43)
 Classificação Taxonômica: 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
@@ -227,10 +199,279 @@ Classificação Taxonômica: 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profa
 Uso: legenda
 Citação: "A problemática dos opostos suscitada pela sombra desempenha um papel importante e decisivo na alquimia, uma vez que conduz à unificação dos opostos no decorrer da obra, sob a forma arquetípica do “hieros gamos”, ou seja, das “núpcias químicas”. Nesta, os opostos supremos sob a forma do masculino e do feminino (como no yang e yin chinês) se fundem numa unidade em que os contrários desaparecem, unidade esta incorruptível."
 
-
 Trecho 28 — Da química ao Fausto
 Fonte: C. G. Jung, OC 12 — I. Introdução à problemática da psicologia religiosa da alquimia (§ 43)
 Classificação Taxonômica: SEM ENCAIXE (destino histórico da alquimia)
 Âncora editorial (Ateliê Psi): A parte anímica da obra sobrevive à ruína do laboratório.
 Uso: base
 Citação: "Daí resultou a ruína da alquimia de laboratório e sua substituição pela química. Mas a parte anímica da obra não desapareceu. Ela conquistou novos intérpretes, como vemos por exemplo no Fausto e na relação significativa da psicologia moderna do inconsciente com a simbólica alquímica."
+
+
+Parte 02 (§§ 44–121 — II. Símbolos oníricos do processo de individuação: 1. Introdução; 2. Os sonhos iniciais)
+Total da Parte 02: 38 trechos — 29 legenda e 9 base.
+
+Trecho 29 — O si-mesmo, centro e circunferência
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 1. Introdução (§ 44)
+Classificação Taxonômica: 7.6. Mandalas e Simetria Circular Sagrada
+Âncora editorial (Ateliê Psi): O novo centro da personalidade engloba consciência e inconsciente.
+Uso: base
+Citação: "O si-mesmo não é apenas o ponto central, mas também a circunferência que engloba tanto a consciência como o inconsciente. Ele é o centro dessa totalidade, do mesmo modo que o eu é o centro da consciência."
+
+Trecho 30 — A consciência domesticada como um papagaio
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 1. Introdução (§ 51)
+Classificação Taxonômica: SEM ENCAIXE (autonomia da psique objetiva)
+Âncora editorial (Ateliê Psi): O inconsciente não se deixa domesticar.
+Uso: legenda
+Citação: "A consciência é passível de ser domesticada como um papagaio, mas isto não se dá com o inconsciente. Por isso Santo Agostinho agradeceu a Deus por não tê-lo responsabilizado por seus sonhos."
+
+Trecho 31 — O chapéu que cobre a personalidade
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 53)
+Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+Âncora editorial (Ateliê Psi): Coroa, barrete e chapéu estranho: a primeira alusão ao mandala.
+Uso: legenda
+Citação: "O chapéu, sendo aquilo que cobre a cabeça, significa em geral o que simboliza a cabeça. [...] A coroação confere ao soberano a natureza divina do Sol, o barrete doutoral, a dignidade do erudito, um chapéu estranho, uma natureza estranha. [...] O chapéu que cinge a cabeça é redondo como o círculo solar da coroa, contendo por isso a primeira alusão ao mandala."
+
+Trecho 32 — Atrás é a região do invisível
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 55)
+Classificação Taxonômica: 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+Âncora editorial (Ateliê Psi): A janela da consciência e os que ficam atrás.
+Uso: base
+Citação: "Não temos olhos nas costas; por isso “atrás” é a região do invisível, isto é, do inconsciente. Liberando o espaço da janela, ou seja, da consciência, os conteúdos inconscientes tornar-se-ão conscientes."
+
+Trecho 33 — O mar, símbolo do inconsciente coletivo
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 57)
+Classificação Taxonômica: 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+Âncora editorial (Ateliê Psi): Profundidades insondáveis sob a superfície espelhante.
+Uso: legenda
+Citação: "O mar é o símbolo do inconsciente coletivo porque sob sua superfície espelhante se ocultam profundidades insondáveis."
+
+Trecho 34 — Fadas, sereias e lâmias
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 61)
+Classificação Taxonômica: 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+Âncora editorial (Ateliê Psi): As figuras femininas que enganam o viajante solitário.
+Uso: legenda
+Citação: "As figuras que aparecem no sonho em questão são femininas, o que indica a natureza feminina do inconsciente. Trata-se de fadas, sereias tentadoras e lâmias [...] que enganam o viajante solitário e o induzem ao erro. Encontram-se do mesmo modo virgens sedutoras no início da nekyia de Polifilo"
+
+Trecho 35 — A serpente traça um círculo
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 62)
+Classificação Taxonômica: 7.6. Mandalas e Simetria Circular Sagrada
+Âncora editorial (Ateliê Psi): O sonhador enraizado como uma árvore no centro.
+Uso: legenda
+Citação: "Uma serpente traça um círculo em torno do sonhador, que está enraizado como uma árvore no chão."
+
+Trecho 36 — O círculo protetor e o sulco primordial
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 63)
+Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+Âncora editorial (Ateliê Psi): Contra os perigos da alma; a fundação das cidades.
+Uso: legenda
+Citação: "Traçar um círculo protetor (fig. 13) é um antigo recurso usado por todos os que se propõem a realizar um projeto estranho e secreto. [...] Por outro lado, usa-se também tal recurso desde os tempos mais remotos, a fim de delimitar um território sagrado e inviolável; assim, o “sulcus primigenius”, por exemplo, era traçado por ocasião da fundação das cidades"
+
+Trecho 37 — A mulher velada na escada
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 64)
+Classificação Taxonômica: 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+Âncora editorial (Ateliê Psi): Primeira aparição da anima.
+Uso: legenda
+Citação: "Uma figura feminina oculta em véus está sentada nos degraus de uma escada."
+
+Trecho 38 — A escada planetária de sete degraus
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 66)
+Classificação Taxonômica: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+Âncora editorial (Ateliê Psi): Ascensão iniciática e regresso da alma à divindade.
+Uso: legenda
+Citação: "não seria supérfluo lembrar que a escada planetária de sete degraus desempenha um papel considerável nesses ritos, segundo nos relata por exemplo Apuleius. [...] A ascensão é frequentemente representada por uma escada (fig. 15); daí, a oferenda funerária egípcia de uma pequena escada para o ka dos mortos."
+
+Trecho 39 — O rosto radiante como o sol
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 67)
+Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+Âncora editorial (Ateliê Psi): A solificatio da anima.
+Uso: legenda
+Citação: "A mulher velada descobre seu rosto que é radiante como o sol."
+
+Trecho 40 — A solificatio e a illuminatio
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 68)
+Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+Âncora editorial (Ateliê Psi): A psique coletiva com raízes na bruma da pré-história.
+Uso: base
+Citação: "Consuma-se a “solificatio” na anima. Este processo corresponde certamente à “illuminatio” (iluminação)."
+
+Trecho 41 — A ponte do arco-íris
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 70)
+Classificação Taxonômica: 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+Âncora editorial (Ateliê Psi): Só os deuses caminham sobre ela; os mortais passam por baixo.
+Uso: legenda
+Citação: "Só os deuses conseguem caminhar sobre a ponte do arco-íris; os mortais sucumbiriam na queda, pois o arco-íris é apenas uma bela aparência traçada no céu e não um caminho para os seres humanos corpóreos. Estes devem passar “por baixo” (fig. 16). Mas sob as pontes a água flui, seguindo seu declive natural."
+
+Trecho 42 — O país das ovelhas
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 72)
+Classificação Taxonômica: 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+Âncora editorial (Ateliê Psi): Verdes campinas e a alegoria do bom pastor.
+Uso: legenda
+Citação: "Uma campina verde onde pastam muitas ovelhas. É o “pais das ovelhas”. [...] assim como, por exemplo, “O Senhor me apascenta em verdes campinas”, ou a alegoria do pastor e das ovelhas no cristianismo primitivo"
+
+Trecho 43 — A anima como psicopompo
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 74)
+Classificação Taxonômica: 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+Âncora editorial (Ateliê Psi): A mulher desconhecida mostra o caminho.
+Uso: legenda
+Citação: "A anima, que já antecipara a “solificatio” (solarização), apresenta-se aqui como o psicopompo que indica o caminho"
+
+Trecho 44 — Descer para subir
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 75)
+Classificação Taxonômica: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+Âncora editorial (Ateliê Psi): A quimérica ponte do arco-íris e o país onde os caminhos começam.
+Uso: legenda
+Citação: "No estado consciente mantemo-nos num cume e pensamos puerilmente que o caminho que prossegue leva ainda a maiores alturas. Esta é a quimérica ponte do arco-íris. Na realidade, para atingir o cume seguinte, teremos primeiro que descer àquele país onde os caminhos apenas começam a separar-se."
+
+Trecho 45 — És ainda uma criança
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 76)
+Classificação Taxonômica: 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+Âncora editorial (Ateliê Psi): A voz que impõe a volta ao mundo da infância.
+Uso: legenda
+Citação: "Uma voz diz: “És ainda uma criança”."
+
+Trecho 46 — O espírito da gravidade exige escadas
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 79)
+Classificação Taxonômica: SEM ENCAIXE (regressão e determinantes históricas)
+Âncora editorial (Ateliê Psi): A pré-história psíquica não voa.
+Uso: base
+Citação: "A pré-história psíquica é o espírito da gravidade, que exige degraus e escadas porque não pode voar, a modo do intelecto, sem corpo e sem peso."
+
+Trecho 47 — Os quinze degraus de luz e escuridão
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 80)
+Classificação Taxonômica: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+Âncora editorial (Ateliê Psi): Zósimo e a transformação anímica.
+Uso: legenda
+Citação: "Como afirmamos anteriormente, o tema dos degraus e das escadas (fig. 14 e 15) indica o processo de transformação anímica e suas peripécias. Zósimo dá-nos um exemplo clássico disso, com sua ascensão e descida pelos quinze degraus de luz e escuridão."
+
+Trecho 48 — O sétimo degrau
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 83)
+Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+Âncora editorial (Ateliê Psi): A meta iniciática.
+Uso: legenda
+Citação: "O “sete” corresponde ao degrau mais elevado e seria, do ponto de vista iniciático, a meta almejada"
+
+Trecho 49 — O Fausto, drama alquímico
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 85)
+Classificação Taxonômica: SEM ENCAIXE (Fausto e alquimia)
+Âncora editorial (Ateliê Psi): O inconsciente percebe os arcanos sagrados imemoriais.
+Uso: base
+Citação: "o sonhador, como homem culto, devia ter lido o Fausto. Este último é um drama alquímico do começo ao fim, embora o homem culto de hoje tenha apenas uma vaga ideia disto."
+
+Trecho 50 — Mefistófeles, o empregado de cavanhaque
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 87)
+Classificação Taxonômica: 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+Âncora editorial (Ateliê Psi): O intelecto como espírito serviçal.
+Uso: legenda
+Citação: "O “cavanhaque”, ou melhor, o “barbicha” é o velho e conhecido Mefistófeles, “empregado” de Fausto. A ele, porém, não é dado triunfar decisivamente de Fausto, apesar deste último ter ousado descer ao caos sinistro da alma histórica"
+
+Trecho 51 — Mercúrio, espírito e água
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 90)
+Classificação Taxonômica: SEM ENCAIXE (mercúrio alquímico)
+Âncora editorial (Ateliê Psi): A mobilidade da mente; aqua permanens.
+Uso: base
+Citação: "Mercúrio, enquanto mercúrio químico, presta-se perfeitamente à caracterização do elemento “líquido”, isto é, da mobilidade da mente (fig. 24). Para os alquimistas, portanto, o mercúrio ora é um “espírito”, “spiritus”, ora água, “aqua permanens”, que nada mais é do que o “argentum vivum”."
+
+Trecho 52 — A mãe, fonte da água da vida
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 92)
+Classificação Taxonômica: 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+Âncora editorial (Ateliê Psi): O fons signatus, atributo de Maria.
+Uso: legenda
+Citação: "Assim como o primeiro representa a consciência coletiva, o espírito tradicional, a mãe figura o inconsciente coletivo, a fonte da água da vida"
+
+Trecho 53 — Os nomes da aqua nostra
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 94)
+Classificação Taxonômica: SEM ENCAIXE (água alquímica e seus sinônimos)
+Âncora editorial (Ateliê Psi): Mercúrio vivo, vinho ardente, água da vida, suco lunar.
+Uso: legenda
+Citação: "A “aqua nostra” (nossa água) também era chamada “mercurius vivus” (mercúrio vivo), “argentum vivum” (prata viva), “vinum ardens” (vinho ardente), “aqua vitae” (água da vida), “succus lunariae” (suco lunar) etc., termos mediante os quais pretendiam caracterizar um ser vivo e não alheio à materialidade"
+
+Trecho 54 — Perdido no caos
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 96)
+Classificação Taxonômica: 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+Âncora editorial (Ateliê Psi): Condição de toda renovação do espírito.
+Uso: base
+Citação: "Não podemos subestimar o tremendo significado do sentimento de se estar perdido no caos, embora se saiba que esse estado é a “conditio sine qua non” de toda renovação do espírito e da personalidade."
+
+Trecho 55 — O ás de paus, cruz e trindade
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 98)
+Classificação Taxonômica: 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+Âncora editorial (Ateliê Psi): O mais baixo e o mais alto: Alfa e Ômega.
+Uso: legenda
+Citação: "O ás, sendo 1, é a carta mais baixa do baralho, e a mais alta pelo valor. O ás de paus, por ser cruciforme, indica o símbolo cristão. [...] As três folhas aludem também à tríplice natureza do Deus uno. O mais baixo e o mais alto significam princípio e fim, o Α e o Ω."
+
+Trecho 56 — Pela cruz à rosa
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 99)
+Classificação Taxonômica: 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+Âncora editorial (Ateliê Psi): A fórmula rosa-cruz.
+Uso: legenda
+Citação: "Trata-se da passagem para a rosa, expressa pela fórmula “per crucem ad rosam” (pela cruz à rosa)"
+
+Trecho 57 — A flor azul
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 101)
+Classificação Taxonômica: 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+Âncora editorial (Ateliê Psi): Evocação romântica e aceno numinoso do inconsciente.
+Uso: legenda
+Citação: "A caminhada é um andar por sendas sem fim e, portanto, simultaneamente busca e transformação. De repente o sonhador depara com uma flor azul, filha casual da natureza que se abre despretensiosamente para ele, no caminho. É como que uma gentil evocação de tudo o que era romântico e lírico e desabrochara em sua juventude"
+
+Trecho 58 — As moedas de ouro recusadas
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 103)
+Classificação Taxonômica: SEM ENCAIXE (lapis exilis)
+Âncora editorial (Ateliê Psi): A pedra vil encontrada no caminho.
+Uso: legenda
+Citação: "O “ouro” que é oferecido é recusado com indignação. A má interpretação do “aurum philosophicum” é compreensível. Mas logo aparece o remorso por haver rejeitado o precioso segredo, respondendo erroneamente à indagação da esfinge."
+
+Trecho 59 — A caveira que se torna cabeça luminosa
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 107)
+Classificação Taxonômica: 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+Âncora editorial (Ateliê Psi): Do crânio à bola vermelha e ao rosto de mulher que emite luz.
+Uso: legenda
+Citação: "Uma caveira. O sonhador quer chutá-la, mas não o consegue. Pouco a pouco o crânio transforma-se numa bola vermelha; depois, numa cabeça de mulher, que emite luz."
+
+Trecho 60 — Os monólogos da caveira
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 108)
+Classificação Taxonômica: 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+Âncora editorial (Ateliê Psi): Fausto, Hamlet e a enantiodromia.
+Uso: legenda
+Citação: "Os monólogos da caveira, no Fausto e em Hamlet, evocam o absurdo aterrador da existência quando é apenas considerada pelo “pálido esboço do pensamento”."
+
+Trecho 61 — O tesouro que aflora e submerge
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 111)
+Classificação Taxonômica: SEM ENCAIXE (movimento ondulatório do inconsciente)
+Âncora editorial (Ateliê Psi): Nove anos, nove meses e nove noites.
+Uso: legenda
+Citação: "tal como o tesouro que segundo a lenda leva nove anos, nove meses e nove noites para aflorar; no caso de não ser encontrado na última noite submergirá novamente e tudo recomeçará, a partir do início."
+
+Trecho 62 — A anima adora o sol sobre o globo
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 112)
+Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+Âncora editorial (Ateliê Psi): O sol, fonte da vida e totalidade.
+Uso: legenda
+Citação: "Um globo; a mulher desconhecida está de pé sobre ele, adorando o sol. [...] O sol, porém, é um símbolo da fonte da vida e da totalidade última do homem"
+
+Trecho 63 — Estivemos aqui, mas não o notaste
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 114)
+Classificação Taxonômica: 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+Âncora editorial (Ateliê Psi): As ninfas da Antiguidade.
+Uso: legenda
+Citação: "O sonhador está rodeado de ninfas. Uma voz diz: “estivemos aqui, mas não o notaste”."
+
+Trecho 64 — O vaso redondo como a cabeça
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 116)
+Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+Âncora editorial (Ateliê Psi): O redondo no início e no fim da obra.
+Uso: base
+Citação: "Por isso o vaso alquímico deve ser redondo como a cabeça, a fim de que aquilo que nele for produzido também seja “redondo”, isto é, simples e perfeito, tal como a “anima mundi” (alma do mundo)."
+
+Trecho 65 — Floresta virgem, elefante e homem das cavernas
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 117)
+Classificação Taxonômica: 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+Âncora editorial (Ateliê Psi): Tudo deve ser regido pela luz.
+Uso: legenda
+Citação: "Floresta virgem. Surge um elefante ameaçador. Um antropoide enorme, urso ou homem das cavernas com sua clava ameaça atacar o sonhador (fig. 35). De repente aparece o “homem de cavanhaque” e fixa o olhar no agressor de tal forma que este fica enfeitiçado. [...] A voz diz: “Tudo deve ser regido pela luz”."
+
+Trecho 66 — Anima, sombra e velho sábio
+Fonte: C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 121)
+Classificação Taxonômica: SEM ENCAIXE (figuras do processo de individuação)
+Âncora editorial (Ateliê Psi): A nova fase do confronto.
+Uso: base
+Citação: "a saber, o confronto da consciência com as imagens da mulher desconhecida (anima), do homem desconhecido (“sombra”), do velho sábio (“personalidade mana”) e com os símbolos do si-mesmo."

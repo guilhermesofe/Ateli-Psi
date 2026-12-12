@@ -9,7 +9,6 @@ Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 
 ## Bloco 01 — (§§ 1–43 — Introdução)
 
-- Total da Parte 01: 28 trechos — 17 legenda e 11 base.
 
 ### Trecho 01 — A Arte requer o homem inteiro
 
@@ -290,4 +289,389 @@ Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 - **Citação completa:**
 
 > "Daí resultou a ruína da alquimia de laboratório e sua substituição pela química. Mas a parte anímica da obra não desapareceu. Ela conquistou novos intérpretes, como vemos por exemplo no Fausto e na relação significativa da psicologia moderna do inconsciente com a simbólica alquímica."
+
+
+## Bloco 02 — (§§ 44–121 — II. Símbolos oníricos do processo de individuação: 1. Introdução; 2. Os sonhos iniciais)
+
+- Total da Parte 02: 38 trechos — 29 legenda e 9 base.
+
+### Trecho 29 — O si-mesmo, centro e circunferência
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 1. Introdução (§ 44)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O novo centro da personalidade engloba consciência e inconsciente.
+- **Uso:** base
+- **Citação completa:**
+
+> "O si-mesmo não é apenas o ponto central, mas também a circunferência que engloba tanto a consciência como o inconsciente. Ele é o centro dessa totalidade, do mesmo modo que o eu é o centro da consciência."
+
+### Trecho 30 — A consciência domesticada como um papagaio
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 1. Introdução (§ 51)
+- **Classificação Taxonômica:** SEM ENCAIXE (autonomia da psique objetiva)
+- **Âncora editorial (Ateliê Psi):** O inconsciente não se deixa domesticar.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A consciência é passível de ser domesticada como um papagaio, mas isto não se dá com o inconsciente. Por isso Santo Agostinho agradeceu a Deus por não tê-lo responsabilizado por seus sonhos."
+
+### Trecho 31 — O chapéu que cobre a personalidade
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 53)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Coroa, barrete e chapéu estranho: a primeira alusão ao mandala.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O chapéu, sendo aquilo que cobre a cabeça, significa em geral o que simboliza a cabeça. [...] A coroação confere ao soberano a natureza divina do Sol, o barrete doutoral, a dignidade do erudito, um chapéu estranho, uma natureza estranha. [...] O chapéu que cinge a cabeça é redondo como o círculo solar da coroa, contendo por isso a primeira alusão ao mandala."
+
+### Trecho 32 — Atrás é a região do invisível
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 55)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A janela da consciência e os que ficam atrás.
+- **Uso:** base
+- **Citação completa:**
+
+> "Não temos olhos nas costas; por isso “atrás” é a região do invisível, isto é, do inconsciente. Liberando o espaço da janela, ou seja, da consciência, os conteúdos inconscientes tornar-se-ão conscientes."
+
+### Trecho 33 — O mar, símbolo do inconsciente coletivo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 57)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Profundidades insondáveis sob a superfície espelhante.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O mar é o símbolo do inconsciente coletivo porque sob sua superfície espelhante se ocultam profundidades insondáveis."
+
+### Trecho 34 — Fadas, sereias e lâmias
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 61)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** As figuras femininas que enganam o viajante solitário.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "As figuras que aparecem no sonho em questão são femininas, o que indica a natureza feminina do inconsciente. Trata-se de fadas, sereias tentadoras e lâmias [...] que enganam o viajante solitário e o induzem ao erro. Encontram-se do mesmo modo virgens sedutoras no início da nekyia de Polifilo"
+
+### Trecho 35 — A serpente traça um círculo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 62)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O sonhador enraizado como uma árvore no centro.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma serpente traça um círculo em torno do sonhador, que está enraizado como uma árvore no chão."
+
+### Trecho 36 — O círculo protetor e o sulco primordial
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 63)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Contra os perigos da alma; a fundação das cidades.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Traçar um círculo protetor (fig. 13) é um antigo recurso usado por todos os que se propõem a realizar um projeto estranho e secreto. [...] Por outro lado, usa-se também tal recurso desde os tempos mais remotos, a fim de delimitar um território sagrado e inviolável; assim, o “sulcus primigenius”, por exemplo, era traçado por ocasião da fundação das cidades"
+
+### Trecho 37 — A mulher velada na escada
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 64)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Primeira aparição da anima.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma figura feminina oculta em véus está sentada nos degraus de uma escada."
+
+### Trecho 38 — A escada planetária de sete degraus
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 66)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Ascensão iniciática e regresso da alma à divindade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "não seria supérfluo lembrar que a escada planetária de sete degraus desempenha um papel considerável nesses ritos, segundo nos relata por exemplo Apuleius. [...] A ascensão é frequentemente representada por uma escada (fig. 15); daí, a oferenda funerária egípcia de uma pequena escada para o ka dos mortos."
+
+### Trecho 39 — O rosto radiante como o sol
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 67)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A solificatio da anima.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A mulher velada descobre seu rosto que é radiante como o sol."
+
+### Trecho 40 — A solificatio e a illuminatio
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 68)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A psique coletiva com raízes na bruma da pré-história.
+- **Uso:** base
+- **Citação completa:**
+
+> "Consuma-se a “solificatio” na anima. Este processo corresponde certamente à “illuminatio” (iluminação)."
+
+### Trecho 41 — A ponte do arco-íris
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 70)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Só os deuses caminham sobre ela; os mortais passam por baixo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Só os deuses conseguem caminhar sobre a ponte do arco-íris; os mortais sucumbiriam na queda, pois o arco-íris é apenas uma bela aparência traçada no céu e não um caminho para os seres humanos corpóreos. Estes devem passar “por baixo” (fig. 16). Mas sob as pontes a água flui, seguindo seu declive natural."
+
+### Trecho 42 — O país das ovelhas
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 72)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Verdes campinas e a alegoria do bom pastor.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma campina verde onde pastam muitas ovelhas. É o “pais das ovelhas”. [...] assim como, por exemplo, “O Senhor me apascenta em verdes campinas”, ou a alegoria do pastor e das ovelhas no cristianismo primitivo"
+
+### Trecho 43 — A anima como psicopompo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 74)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A mulher desconhecida mostra o caminho.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A anima, que já antecipara a “solificatio” (solarização), apresenta-se aqui como o psicopompo que indica o caminho"
+
+### Trecho 44 — Descer para subir
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 75)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A quimérica ponte do arco-íris e o país onde os caminhos começam.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "No estado consciente mantemo-nos num cume e pensamos puerilmente que o caminho que prossegue leva ainda a maiores alturas. Esta é a quimérica ponte do arco-íris. Na realidade, para atingir o cume seguinte, teremos primeiro que descer àquele país onde os caminhos apenas começam a separar-se."
+
+### Trecho 45 — És ainda uma criança
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 76)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** A voz que impõe a volta ao mundo da infância.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma voz diz: “És ainda uma criança”."
+
+### Trecho 46 — O espírito da gravidade exige escadas
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 79)
+- **Classificação Taxonômica:** SEM ENCAIXE (regressão e determinantes históricas)
+- **Âncora editorial (Ateliê Psi):** A pré-história psíquica não voa.
+- **Uso:** base
+- **Citação completa:**
+
+> "A pré-história psíquica é o espírito da gravidade, que exige degraus e escadas porque não pode voar, a modo do intelecto, sem corpo e sem peso."
+
+### Trecho 47 — Os quinze degraus de luz e escuridão
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 80)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Zósimo e a transformação anímica.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Como afirmamos anteriormente, o tema dos degraus e das escadas (fig. 14 e 15) indica o processo de transformação anímica e suas peripécias. Zósimo dá-nos um exemplo clássico disso, com sua ascensão e descida pelos quinze degraus de luz e escuridão."
+
+### Trecho 48 — O sétimo degrau
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 83)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A meta iniciática.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O “sete” corresponde ao degrau mais elevado e seria, do ponto de vista iniciático, a meta almejada"
+
+### Trecho 49 — O Fausto, drama alquímico
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 85)
+- **Classificação Taxonômica:** SEM ENCAIXE (Fausto e alquimia)
+- **Âncora editorial (Ateliê Psi):** O inconsciente percebe os arcanos sagrados imemoriais.
+- **Uso:** base
+- **Citação completa:**
+
+> "o sonhador, como homem culto, devia ter lido o Fausto. Este último é um drama alquímico do começo ao fim, embora o homem culto de hoje tenha apenas uma vaga ideia disto."
+
+### Trecho 50 — Mefistófeles, o empregado de cavanhaque
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 87)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** O intelecto como espírito serviçal.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O “cavanhaque”, ou melhor, o “barbicha” é o velho e conhecido Mefistófeles, “empregado” de Fausto. A ele, porém, não é dado triunfar decisivamente de Fausto, apesar deste último ter ousado descer ao caos sinistro da alma histórica"
+
+### Trecho 51 — Mercúrio, espírito e água
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 90)
+- **Classificação Taxonômica:** SEM ENCAIXE (mercúrio alquímico)
+- **Âncora editorial (Ateliê Psi):** A mobilidade da mente; aqua permanens.
+- **Uso:** base
+- **Citação completa:**
+
+> "Mercúrio, enquanto mercúrio químico, presta-se perfeitamente à caracterização do elemento “líquido”, isto é, da mobilidade da mente (fig. 24). Para os alquimistas, portanto, o mercúrio ora é um “espírito”, “spiritus”, ora água, “aqua permanens”, que nada mais é do que o “argentum vivum”."
+
+### Trecho 52 — A mãe, fonte da água da vida
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 92)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O fons signatus, atributo de Maria.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Assim como o primeiro representa a consciência coletiva, o espírito tradicional, a mãe figura o inconsciente coletivo, a fonte da água da vida"
+
+### Trecho 53 — Os nomes da aqua nostra
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 94)
+- **Classificação Taxonômica:** SEM ENCAIXE (água alquímica e seus sinônimos)
+- **Âncora editorial (Ateliê Psi):** Mercúrio vivo, vinho ardente, água da vida, suco lunar.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A “aqua nostra” (nossa água) também era chamada “mercurius vivus” (mercúrio vivo), “argentum vivum” (prata viva), “vinum ardens” (vinho ardente), “aqua vitae” (água da vida), “succus lunariae” (suco lunar) etc., termos mediante os quais pretendiam caracterizar um ser vivo e não alheio à materialidade"
+
+### Trecho 54 — Perdido no caos
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 96)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Condição de toda renovação do espírito.
+- **Uso:** base
+- **Citação completa:**
+
+> "Não podemos subestimar o tremendo significado do sentimento de se estar perdido no caos, embora se saiba que esse estado é a “conditio sine qua non” de toda renovação do espírito e da personalidade."
+
+### Trecho 55 — O ás de paus, cruz e trindade
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 98)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** O mais baixo e o mais alto: Alfa e Ômega.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O ás, sendo 1, é a carta mais baixa do baralho, e a mais alta pelo valor. O ás de paus, por ser cruciforme, indica o símbolo cristão. [...] As três folhas aludem também à tríplice natureza do Deus uno. O mais baixo e o mais alto significam princípio e fim, o Α e o Ω."
+
+### Trecho 56 — Pela cruz à rosa
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 99)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** A fórmula rosa-cruz.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Trata-se da passagem para a rosa, expressa pela fórmula “per crucem ad rosam” (pela cruz à rosa)"
+
+### Trecho 57 — A flor azul
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 101)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Evocação romântica e aceno numinoso do inconsciente.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A caminhada é um andar por sendas sem fim e, portanto, simultaneamente busca e transformação. De repente o sonhador depara com uma flor azul, filha casual da natureza que se abre despretensiosamente para ele, no caminho. É como que uma gentil evocação de tudo o que era romântico e lírico e desabrochara em sua juventude"
+
+### Trecho 58 — As moedas de ouro recusadas
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 103)
+- **Classificação Taxonômica:** SEM ENCAIXE (lapis exilis)
+- **Âncora editorial (Ateliê Psi):** A pedra vil encontrada no caminho.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O “ouro” que é oferecido é recusado com indignação. A má interpretação do “aurum philosophicum” é compreensível. Mas logo aparece o remorso por haver rejeitado o precioso segredo, respondendo erroneamente à indagação da esfinge."
+
+### Trecho 59 — A caveira que se torna cabeça luminosa
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 107)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Do crânio à bola vermelha e ao rosto de mulher que emite luz.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma caveira. O sonhador quer chutá-la, mas não o consegue. Pouco a pouco o crânio transforma-se numa bola vermelha; depois, numa cabeça de mulher, que emite luz."
+
+### Trecho 60 — Os monólogos da caveira
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 108)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Fausto, Hamlet e a enantiodromia.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Os monólogos da caveira, no Fausto e em Hamlet, evocam o absurdo aterrador da existência quando é apenas considerada pelo “pálido esboço do pensamento”."
+
+### Trecho 61 — O tesouro que aflora e submerge
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 111)
+- **Classificação Taxonômica:** SEM ENCAIXE (movimento ondulatório do inconsciente)
+- **Âncora editorial (Ateliê Psi):** Nove anos, nove meses e nove noites.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "tal como o tesouro que segundo a lenda leva nove anos, nove meses e nove noites para aflorar; no caso de não ser encontrado na última noite submergirá novamente e tudo recomeçará, a partir do início."
+
+### Trecho 62 — A anima adora o sol sobre o globo
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 112)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O sol, fonte da vida e totalidade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Um globo; a mulher desconhecida está de pé sobre ele, adorando o sol. [...] O sol, porém, é um símbolo da fonte da vida e da totalidade última do homem"
+
+### Trecho 63 — Estivemos aqui, mas não o notaste
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 114)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** As ninfas da Antiguidade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O sonhador está rodeado de ninfas. Uma voz diz: “estivemos aqui, mas não o notaste”."
+
+### Trecho 64 — O vaso redondo como a cabeça
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 116)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O redondo no início e no fim da obra.
+- **Uso:** base
+- **Citação completa:**
+
+> "Por isso o vaso alquímico deve ser redondo como a cabeça, a fim de que aquilo que nele for produzido também seja “redondo”, isto é, simples e perfeito, tal como a “anima mundi” (alma do mundo)."
+
+### Trecho 65 — Floresta virgem, elefante e homem das cavernas
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 117)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Tudo deve ser regido pela luz.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Floresta virgem. Surge um elefante ameaçador. Um antropoide enorme, urso ou homem das cavernas com sua clava ameaça atacar o sonhador (fig. 35). De repente aparece o “homem de cavanhaque” e fixa o olhar no agressor de tal forma que este fica enfeitiçado. [...] A voz diz: “Tudo deve ser regido pela luz”."
+
+### Trecho 66 — Anima, sombra e velho sábio
+
+- **Fonte:** C. G. Jung, OC 12 — II. Símbolos oníricos do processo de individuação — 2. Os sonhos iniciais (§ 121)
+- **Classificação Taxonômica:** SEM ENCAIXE (figuras do processo de individuação)
+- **Âncora editorial (Ateliê Psi):** A nova fase do confronto.
+- **Uso:** base
+- **Citação completa:**
+
+> "a saber, o confronto da consciência com as imagens da mulher desconhecida (anima), do homem desconhecido (“sombra”), do velho sábio (“personalidade mana”) e com os símbolos do si-mesmo."
 

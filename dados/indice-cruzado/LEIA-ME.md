@@ -14,3 +14,5 @@ Remissões pelo título (12/12): o script também liga palavras do título da ob
 
 Sentido de "homem" (12/12): nas obras, "homem" (Wikidata) é a figura masculina; liga só aos trechos em que "homem" = masculino (lista HOMEM_MASCULINO no script: O Homem 31, 337; OC 9/1 164, 212). Trechos sobre a humanidade ou o Homem Cósmico não entram nessa ligação.
 Exclusões (12/12): títulos em que a palavra é metáfora, nome próprio ou falso cognato não ligam a obras (lista EXCLUIR no script; ex.: FACA ← "Faça-se a luz", AZUL ← "Barba Azul", DEUS ← "deus ex machina").
+
+OC 12 (Psicologia e Alquimia): Doc de trechos `1pczHGbcnh_GhZyoPP5xJOBAwd6i0bsvnQ7ahYG-NcJc` (cópia em `fontes/doc-trechos-oc12.txt`); é o 7º argumento opcional do `indice_cruzado.py`. Gerador e conferência das citações: `ferramentas/gen_oc12.py <parte> <primeiro_trecho> <saida>`.
