@@ -10371,3 +10371,65 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "No Islã a oliveira é a árvore central, o eixo do mundo, símbolo do Homem universal, do Profeta."
 
+
+## Bloco 46 (Arquivo 321–360, págs. 34–35 | Livro pp. 657–658)
+
+- Páginas cobertas: verbetes OLIVEIRA (fim), OM e ONAGRO (ONDAS, na p. 658, fica para o Bloco 47)
+- Total do Bloco 46: 5 trechos (5 legenda / 0 base) — Trechos 1593–1597
+- Total acumulado (Dicionário de Símbolos): 1597 trechos (1586 legenda / 11 base)
+
+### Trecho 1593 — A oliveira da Luz: nem do leste, nem do oeste
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLIVEIRA (p. 657)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O versículo corânico da Luz compara a luz de Deus a uma lâmpada num nicho, alimentada pela árvore abençoada, a oliveira — nem do leste, nem do oeste —, cujo óleo ilumina sem que o fogo o alcance; a oliveira simboliza o Paraíso dos eleitos.
+- **Uso:** legenda
+- **Cruzamentos:** oliveira, Alcorão, versículo da Luz, nicho, lâmpada, vidro, astro, árvore abençoada, óleo, baraka, Abraão, hospitalidade, Ressurreição, bem-aventurados, Paraíso dos eleitos; acervo: Hieronymus Bosch, Paraíso Terrestre; Vincent van Gogh, Oliveiras
+- **Citação completa:**
+
+> "A oliveira simboliza definitivamente o Paraíso dos eleitos."
+
+### Trecho 1594 — Om: o som primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OM (p. 657)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O monossílabo Om é o símbolo mais carregado de sentido na tradição hindu: som primordial inaudível, som criador do qual se desenvolve a manifestação, imagem do Verbo e essência dos Veda.
+- **Uso:** legenda
+- **Cruzamentos:** Om, Aum, monossílabo, tradição hindu, som primordial, inaudível, som criador, manifestação, Verbo, Imperecível, akshara, Veda, Ganeça, suástica, centro primordial; acervo: Mandalas · Tibete, Altar Table with Mandala of Amitayus, the Buddha of Infinite Life
+- **Citação completa:**
+
+> "É o som primordial inaudível, o som criador a partir do qual se desenvolve a manifestação"
+
+### Trecho 1595 — Om: o arco, a flecha e o alvo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OM (p. 657)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O Om se decompõe em A, U e M, que regem as divisões ternárias — três Veda, três estados do ser, três mundos, três deuses; seu quarto aspecto, indiviso, é a Unidade indiferenciada, o mantra dos mantras: o arco, cuja flecha é o eu e cujo alvo é Brama.
+- **Uso:** legenda
+- **Cruzamentos:** Om, A, U, M, divisões ternárias, Veda, vigília, sonho, sono profundo, três mundos, guna, Brama, Vixenu, Xiva, quarto aspecto, Unidade indiferenciada, mantra, arco, flecha, alvo, concha; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "é, dizem os Upanixades, o arco, o eu constituindo a flecha e Brama, o alvo."
+
+### Trecho 1596 — Alfa e ômega: o começo e o fim
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OM (p. 658)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O equivalente cristão do Om é a sigla medieval do Verbo, ligada por engano às palavras Ave Maria: significa o alfa e o ômega, o começo e o fim, o desenvolvimento cíclico e a reabsorção da manifestação.
+- **Uso:** legenda
+- **Cruzamentos:** Om, equivalente cristão, sigla, Verbo, Ave Maria, Aum, alfa, ômega, começo, fim, Apocalipse, ciclo, reabsorção, manifestação, suástica, Idade Média; acervo: William Blake, O ancião de dias
+- **Citação completa:**
+
+> "significa o alfa e o ômega, o começo e o fim (Apocalipse, 21, 6), portanto, o desenvolvimento cíclico e a reabsorção da manifestação."
+
+### Trecho 1597 — O onagro: o homem selvagem indócil
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONAGRO (p. 658)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O onagro simboliza o homem selvagem, indócil e difícil de dominar; o anjo compara Ismael a um onagro por sua vida errante, e Guigues, o Cartuxo, compara-se a um onagro solitário que mal aceita o jugo divino.
+- **Uso:** legenda
+- **Cruzamentos:** onagro, burro selvagem, homem selvagem, indócil, temperamento, Bíblia, Ismael, vida errante, mística, Guigues II, Cartuxo, solidão, jugo divino; acervo: Caspar David Friedrich, Monge à Beira-Mar
+- **Citação completa:**
+
+> "Simboliza: o homem selvagem difícil de ser dominado, porque é indócil por temperamento."
+

@@ -337,6 +337,15 @@
     "Total do Bloco 45: 8 trechos (8 legenda / 0 base) — Trechos 1585–1592",
     "Total acumulado (Dicionário de Símbolos): 1592 trechos (1581 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 46,
+   "cabecalho": [
+    "Bloco 46 (Arquivo 321–360, págs. 34–35 | Livro pp. 657–658)",
+    "Páginas cobertas: verbetes OLIVEIRA (fim), OM e ONAGRO (ONDAS, na p. 658, fica para o Bloco 47)",
+    "Total do Bloco 46: 5 trechos (5 legenda / 0 base) — Trechos 1593–1597",
+    "Total acumulado (Dicionário de Símbolos): 1597 trechos (1586 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -12286,6 +12295,71 @@
    "citacao": "\"No Islã a oliveira é a árvore central, o eixo do mundo, símbolo do Homem universal, do Profeta.\"",
    "cruzamentos": "oliveira, Islã, árvore central, eixo do mundo, Homem universal, Profeta, Árvore abençoada, Luz, óleo, lâmpadas, ismaelismo, Sinai, Imâm, Angelus Silesius, Templo de Salomão; acervo: Vincent van Gogh, Oliveiras",
    "verbete": "OLIVEIRA"
+  },
+  {
+   "numero": 1593,
+   "titulo": "A oliveira da Luz: nem do leste, nem do oeste",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 46,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLIVEIRA (p. 657)",
+   "classificacao": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
+   "ancora": "O versículo corânico da Luz compara a luz de Deus a uma lâmpada num nicho, alimentada pela árvore abençoada, a oliveira — nem do leste, nem do oeste —, cujo óleo ilumina sem que o fogo o alcance; a oliveira simboliza o Paraíso dos eleitos.",
+   "uso": "legenda",
+   "citacao": "\"A oliveira simboliza definitivamente o Paraíso dos eleitos.\"",
+   "cruzamentos": "oliveira, Alcorão, versículo da Luz, nicho, lâmpada, vidro, astro, árvore abençoada, óleo, baraka, Abraão, hospitalidade, Ressurreição, bem-aventurados, Paraíso dos eleitos; acervo: Hieronymus Bosch, Paraíso Terrestre; Vincent van Gogh, Oliveiras",
+   "verbete": "OLIVEIRA"
+  },
+  {
+   "numero": 1594,
+   "titulo": "Om: o som primordial",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 46,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OM (p. 657)",
+   "classificacao": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
+   "ancora": "O monossílabo Om é o símbolo mais carregado de sentido na tradição hindu: som primordial inaudível, som criador do qual se desenvolve a manifestação, imagem do Verbo e essência dos Veda.",
+   "uso": "legenda",
+   "citacao": "\"É o som primordial inaudível, o som criador a partir do qual se desenvolve a manifestação\"",
+   "cruzamentos": "Om, Aum, monossílabo, tradição hindu, som primordial, inaudível, som criador, manifestação, Verbo, Imperecível, akshara, Veda, Ganeça, suástica, centro primordial; acervo: Mandalas · Tibete, Altar Table with Mandala of Amitayus, the Buddha of Infinite Life",
+   "verbete": "OM"
+  },
+  {
+   "numero": 1595,
+   "titulo": "Om: o arco, a flecha e o alvo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 46,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OM (p. 657)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "O Om se decompõe em A, U e M, que regem as divisões ternárias — três Veda, três estados do ser, três mundos, três deuses; seu quarto aspecto, indiviso, é a Unidade indiferenciada, o mantra dos mantras: o arco, cuja flecha é o eu e cujo alvo é Brama.",
+   "uso": "legenda",
+   "citacao": "\"é, dizem os Upanixades, o arco, o eu constituindo a flecha e Brama, o alvo.\"",
+   "cruzamentos": "Om, A, U, M, divisões ternárias, Veda, vigília, sonho, sono profundo, três mundos, guna, Brama, Vixenu, Xiva, quarto aspecto, Unidade indiferenciada, mantra, arco, flecha, alvo, concha; acervo: Odilon Redon, The Buddha",
+   "verbete": "OM"
+  },
+  {
+   "numero": 1596,
+   "titulo": "Alfa e ômega: o começo e o fim",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 46,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OM (p. 658)",
+   "classificacao": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+   "ancora": "O equivalente cristão do Om é a sigla medieval do Verbo, ligada por engano às palavras Ave Maria: significa o alfa e o ômega, o começo e o fim, o desenvolvimento cíclico e a reabsorção da manifestação.",
+   "uso": "legenda",
+   "citacao": "\"significa o alfa e o ômega, o começo e o fim (Apocalipse, 21, 6), portanto, o desenvolvimento cíclico e a reabsorção da manifestação.\"",
+   "cruzamentos": "Om, equivalente cristão, sigla, Verbo, Ave Maria, Aum, alfa, ômega, começo, fim, Apocalipse, ciclo, reabsorção, manifestação, suástica, Idade Média; acervo: William Blake, O ancião de dias",
+   "verbete": "OM"
+  },
+  {
+   "numero": 1597,
+   "titulo": "O onagro: o homem selvagem indócil",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 46,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONAGRO (p. 658)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "O onagro simboliza o homem selvagem, indócil e difícil de dominar; o anjo compara Ismael a um onagro por sua vida errante, e Guigues, o Cartuxo, compara-se a um onagro solitário que mal aceita o jugo divino.",
+   "uso": "legenda",
+   "citacao": "\"Simboliza: o homem selvagem difícil de ser dominado, porque é indócil por temperamento.\"",
+   "cruzamentos": "onagro, burro selvagem, homem selvagem, indócil, temperamento, Bíblia, Ismael, vida errante, mística, Guigues II, Cartuxo, solidão, jugo divino; acervo: Caspar David Friedrich, Monge à Beira-Mar",
+   "verbete": "ONAGRO"
   }
  ]
 }
