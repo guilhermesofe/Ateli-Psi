@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 13). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 14). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -52,11 +52,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 11 | 372–401 | ENGOLE-VENTO a ESQUELETO | 843–894 | 52/0 | Parte 2 |
 | 12 | 400–429 | ESPIRRO (p. 400, que faltou no Bloco 11) e ESTAÇÕES a FILHA DO REI | 895–944 | 50/0 | Parte 2 |
 | 13 | 429–468 | FÍMBRIA a GÊNIO | 945–1031 | 87/0 | Parte 2 |
+| 14 | 468–499 | GEOMANCIA a ÍCARO | 1032–1078 | 47/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1031 trechos (1020 legenda / 11 base).
+**Acumulado do Dicionário:** 1078 trechos (1067 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1031, verbete GÊNIO (p. 468), no Doc Parte 2.
-**Próximo:** Bloco 14, a partir do verbete GEOMANCIA, que começa na p. 468 do livro (arquivo `…-241-280.pdf`, pág. 20, coluna direita), numerando a partir do Trecho 1032. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1078, verbete ÍCARO (pp. 498–499), no Doc Parte 2.
+**Próximo:** Bloco 15, a partir do verbete ÍCONE, que começa na p. 499 do livro (arquivo `…-241-280.pdf`, pág. 36, coluna esquerda da página da direita), numerando a partir do Trecho 1079. Depois da p. 508 entra o arquivo `…-281-320.pdf` (pág. N = livro p. 2N+508 e 2N+509). Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
