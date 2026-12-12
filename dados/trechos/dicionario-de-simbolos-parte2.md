@@ -8818,3 +8818,153 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "simbolizam o termo da evolução humana e a função psíquica do supraconsciente, que é precisamente conduzir o homem ao cume de seu desenvolvimento"
 
+
+## Bloco 30 (Arquivo 321–360, págs. 16–17 | Livro pp. 620–623)
+
+- Páginas cobertas: verbetes MORANGO a MOSQUITO (MULETA, na p. 623, fica para o Bloco 31)
+- Total do Bloco 30: 13 trechos (13 legenda / 0 base) — Trechos 1462–1474
+- Total acumulado (Dicionário de Símbolos): 1474 trechos (1463 legenda / 11 base)
+
+### Trecho 1462 — O morango: o fruto do esquecimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORANGO (p. 620)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Para os ojibwas, a alma do morto encontra um enorme morango: se o prova, esquece os vivos e não pode mais voltar; se o recusa, conserva o retorno. Como a romã de Perséfone, o fruto dos vivos é proibido aos mortos.
+- **Uso:** legenda
+- **Cruzamentos:** morango, ojibwas, alma, país dos mortos, alimento de verão, boa estação, esquecimento, retorno à vida, Deméter, Perséfone, romã, Infernos, alimentos da terra, proibição; acervo: Dante Gabriel Rossetti, Proserpina
+- **Citação completa:**
+
+> "Aos mortos não se permite que tornem a comer as frutas dos vivos."
+
+### Trecho 1463 — O morcego: felicidade e longevidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORCEGO (p. 620)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Impuro e símbolo de idolatria e pavor na lei mosaica, o morcego é felicidade no Extremo Oriente, por homofonia: cinco morcegos representam as Cinco Felicidades. Habitante das cavernas, passagem para os Imortais, é também símbolo de longevidade.
+- **Uso:** legenda
+- **Cruzamentos:** morcego, lei mosaica, impureza, idolatria, pavor, Extremo Oriente, China, fou, felicidade, homofonia, longevidade, cervo, Cinco Felicidades, quincunce, cavernas, Imortais, concreções, fortificação do cérebro, taoístas, afrodisíaco, Plínio
+- **Citação completa:**
+
+> "No Extremo Oriente, o morcego é símbolo da felicidade porque o caracter fou que o designa é o homófono do caracter que significa felicidade."
+
+### Trecho 1464 — O morcego maia: devorador de luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORCEGO (p. 620)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Entre os maias, o morcego encarna as forças subterrâneas: sua casa é uma das regiões a atravessar rumo ao país da morte. Senhor do fogo, destruidor de vida, devorador de luz, substitui o Jaguar e o Crocodilo; para os tupinambás, devorará o Sol no fim do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** maias, morcego, forças subterrâneas, Popol Vuh, casa do morcego, país da morte, senhor do fogo, destruidor de vida, devorador de luz, divindades ctonianas, Jaguar, Crocodilo, México, Norte, faca sacrificial, tupis-guaranis, tupinambás, fim do mundo, arrancador de cabeças, vampiro
+- **Citação completa:**
+
+> "O morcego é o senhor do fogo. É destruidor de vida, devorador de luz"
+
+### Trecho 1465 — O morcego: um malogrado do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORCEGO (p. 621)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Ave falhada, imobilizada numa fase de sua evolução ascendente, o morcego realiza para a imaginação um vôo mau, mudo, negro e rasteiro, sem o repouso do vôo planado; em Victor Hugo, personifica o ateísmo: símbolo de uma evolução espiritual entravada.
+- **Uso:** legenda
+- **Cruzamentos:** morcego, evolução ascendente, ente-monstro, Buffon, Bachelard, vôo mau, vôo mudo, vôo negro, Shelley, vôo planado, Michelet, membrana, asa, Victor Hugo, ateísmo, evolução espiritual, malogro, inveja, andrógino, demônios
+- **Citação completa:**
+
+> "O morcego simbolizaria, sob esse aspecto, um ser cuja evolução espiritual tivesse sido entravada, um malogrado do espírito."
+
+### Trecho 1466 — A morte: o perecível da existência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORTE (p. 621)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Enquanto símbolo, a morte é o aspecto perecível e destrutível da existência, ligado à terra; mas é também a introdutora aos mundos desconhecidos dos Infernos ou dos Paraísos, o que revela sua ambivalência e a aproxima dos ritos de passagem.
+- **Uso:** legenda
+- **Cruzamentos:** morte, fim absoluto, perecível, destrutível, evolução irreversível, terra, Infernos, Paraísos, ambivalência, ritos de passagem, revelação, introdução; acervo: Pieter Bruegel, O Triunfo da Morte; Albrecht Dürer, O Cavaleiro, a Morte e o Diabo
+- **Citação completa:**
+
+> "Enquanto símbolo, a morte é o aspecto perecível e destrutível da existência."
+
+### Trecho 1467 — Toda iniciação atravessa a morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORTE (p. 621)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A morte é revelação e introdução: toda iniciação passa por uma fase de morte antes de abrir o acesso a uma vida nova. Psicologicamente, liberta das forças negativas e regressivas e libera as forças de ascensão do espírito.
+- **Uso:** legenda
+- **Cruzamentos:** revelação, introdução, iniciação, fase de morte, vida nova, valor psicológico, forças negativas, forças regressivas, desmaterialização, ascensão do espírito, morte e renascimento; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Todas as iniciações atravessam uma fase de morte, antes de abrir o acesso a uma vida nova."
+
+### Trecho 1468 — Filha da noite, irmã do sono
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORTE (p. 621)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Filha da noite e irmã do sono, a morte tem, como eles, o poder de regenerar: a quem vive só no nível material deixa na sombra dos Infernos; a quem vive no espiritual, revela os campos da luz. Em todo ser, morte e vida coexistem em tensão.
+- **Uso:** legenda
+- **Cruzamentos:** morte, noite, sono, regeneração, nível material, Infernos, nível espiritual, campos da luz, místicos, psicólogos, tensão, forças contrárias, vida superior; acervo: John William Waterhouse, Sono e o seu Meio-irmão, Morte
+- **Citação completa:**
+
+> "Se ela é, por si mesma, filha da noite e irmã do sono, ela possui, como sua mãe e seu irmão, o poder de regenerar."
+
+### Trecho 1469 — Tânatos e as figuras da morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORTE (p. 622)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O Dispater gaulês é deus da morte e pai da raça; o Ankou bretão prolonga o condutor da dança macabra. Na Grécia, a morte é Tânatos, arisco e impiedoso; a iconografia a figura como foice, esqueleto, cavaleiro, gênio alado ou animal psicopompo.
+- **Uso:** legenda
+- **Cruzamentos:** Dispater, César, gauleses, pai da raça, Ógmios, Ankou, Bretanha, dança macabra, condutor dos mortos, angústia, Eurínomo, Pausânias, divindades letíferas, Tânatos, Noite, Sono, foice, esqueleto, gênio alado, cavaleiro, psicopompo; acervo: Hieronymus Bosch, Morte do Avarento; Hieronymus Bosch, As Visões do Além
+- **Citação completa:**
+
+> "A morte é personificada por Tânatos, filho da Noite e irmão do Sono, arisco, insensível, impiedoso"
+
+### Trecho 1470 — O arcano XIII: a morte iniciática
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORTE (p. 622)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O arcano treze do Tarô, sem nome, é uma cesura entre pequenos e grandes mistérios. Seu esqueleto com foice de lâmina vermelha adverte que não se trata da morte individual, mas da destruição que ameaça a existência espiritual se a Iniciação não a salvar.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, arcano treze, número 13, ciclo, Ceifeiro, transformação, luto, fatalidade, Wirth, desilusão, desprendimento, cesura, pequenos mistérios, grandes mistérios, esqueleto, foice, vermelho, sangue, Iniciação, aniquilação, cabeças coroadas, mãos, nada cessa
+- **Citação completa:**
+
+> "Será para nos advertir de que a morte de que se trata não é a primeira morte individual, mas a destruição que ameaça a nossa existência espiritual se a Iniciação não a salvar da aniquilação?"
+
+### Trecho 1471 — A morte, porta da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MORTE (p. 622)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A morte tem inúmeras significações: libertadora das penas e preocupações, não é um fim em si, mas abre acesso ao reino do espírito e à vida verdadeira. No sentido esotérico, o profano deve morrer para renascer; na alquimia, a matéria deve morrer e apodrecer.
+- **Uso:** legenda
+- **Cruzamentos:** morte, libertação, penas, reino do espírito, vida verdadeira, mors janua vitae, esoterismo, mudança profunda, Iniciação, profano, renascimento, alquimia, pedra filosofal, apodrecimento, renovação, Enforcado; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Liberadora das penas e preocupações, ela não é um fim em si; ela abre o acesso ao reino do espírito, à vida verdadeira"
+
+### Trecho 1472 — As moscas e o senhor das moscas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOSCA (p. 623)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Solidariedade para os bamilekes, animal sagrado para os gregos, a mosca, insuportável, multiplica-se sobre a decomposição e desafia toda proteção: símbolo de busca incessante. Daí Belzebu, senhor das moscas, príncipe dos demônios; e a mosca da carruagem, pseudo-homem de ação.
+- **Uso:** legenda
+- **Cruzamentos:** mosca, bamilekes, bamuns, solidariedade, Grécia, Zeus, Apolo, onipresença, apodrecimento, decomposição, doenças, busca incessante, Síria, Belzebu, senhor das moscas, príncipe dos demônios, pseudo-homem de ação, fábula, mosca da carruagem
+- **Citação completa:**
+
+> "elas simbolizam uma busca incessante."
+
+### Trecho 1473 — Édipo, analista de si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOSQUITO (p. 623)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Para um historiador grego, a Esfinge de Tebas seria o mosquito da malária, vencido quando Édipo drenou os pântanos. O pântano é o inconsciente: só se abre pelos canais da expressão de si, sonhos, palavra, arte. Édipo é o analista de si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** mosquito, agressividade, sangue, Esfinge, Tebas, enigma, malária, Édipo, drenagem, pântanos, complexo de Édipo, Laio, rei, assassinato do pai, inconsciente, águas mortas, canais, sonhos, palavra, poesia, pintura, música, analista, cura, personalidade dissociada; acervo: Gustave Moreau, Oedipus and the Sphinx; Jean-Auguste-Dominique Ingres, Édipo e a Esfinge; O Homem e seus Símbolos — Jung, "Chegando ao inconsciente"
+- **Citação completa:**
+
+> "Édipo é o analista de si mesmo, como todo analisado vem a ser, em um determinado estado, seu próprio analista."
+
+### Trecho 1474 — Os canais do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOSQUITO (p. 623)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Quando o enigma interior se resolve, as partes dissociadas da personalidade se reúnem: abertos os canais do inconsciente, os mosquitos morrem e o monstro desaparece. Só é possível salvar-se por si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** cura, partes dissociadas, personalidade, integração, canais, inconsciente, mosquitos, monstro, Esfinge, salvação por si mesmo, autoanálise; acervo: Gustave Moreau, Œdipus the Wayfarer; O Homem e seus Símbolos — von Franz, "O processo de individuação"
+- **Citação completa:**
+
+> "Os canais são abertos, os mosquitos morrem, o monstro desaparece."
+
