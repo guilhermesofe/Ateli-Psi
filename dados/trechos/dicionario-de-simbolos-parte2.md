@@ -14879,3 +14879,315 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A serpente, escreve Bachelard (BACR, 212), é um dos mais importantes arquétipos da alma humana."
 
+
+## Bloco 151 (Arquivos 361–400, pág. 36, e 401–440, págs. 11, 12, 15 | Livro pp. 740–779)
+
+- Páginas cobertas: verbetes revistos PRESENTES (p. 740), REBIS (p. 771), RECINTO (p. 772) e RETORNO (p. 779), com obras do acervo achadas na revisão (Gemini, conferido)
+- Total do Bloco 151: 4 trechos (4 legenda / 0 base) — Trechos 1936–1939
+- Total acumulado (Dicionário de Símbolos): 1939 trechos (1928 legenda / 11 base)
+
+### Trecho 1936 — Os presentes, início de um novo ciclo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRESENTES (p. 740)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Os presentes festivos assinalam a inauguração de um novo ciclo — Ano-Novo, aniversário, festividades; ligados aos ritos sazonais, simbolizam um voto de abundância e de prosperidade, oferecidos em nome do Invisível.
+- **Uso:** legenda
+- **Cruzamentos:** presentes, dádiva, novo ciclo, inauguração, Ano-Novo, ritos sazonais, abundância, prosperidade, bom augúrio, Invisível; acervo: Sandro Botticelli, Venus and the Three Graces Presenting Gifts to Giovanna degli Albizzi
+- **Citação completa:**
+
+> "Tais presentes são oferecidos em nome do Invisível, a fim de dar início a um novo ciclo com um gesto de bom augúrio, presságio de abundância (SERH, 332)."
+
+### Trecho 1937 — O Rebis, símbolo do Andrógino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REBIS (p. 771)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O Rebis (res bina, coisa dupla) é a figura hermética do Andrógino: para os alquimistas, a matéria feita de macho e fêmea, dissolvente e corpo dissolúvel, que se basta a si mesma; em forma de ovo, evoca o ovo filosófico e o ovo cósmico.
+- **Uso:** legenda
+- **Cruzamentos:** Rebis, andrógino, alquimia, macho e fêmea, mercúrio, enxofre, ovo filosófico, ovo cósmico, Sol e Lua, coniunctio; acervo: Leonardo da Vinci, Allegory of Joy and Sorrow
+- **Citação completa:**
+
+> "O Rebis (de res bina) é o símbolo do Andrógino."
+
+### Trecho 1938 — O recinto, reserva sagrada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RECINTO (p. 772)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O espaço cercado — muro, fosso ou paliçada — é, no mundo céltico, um local protegido em que se guardavam o ouro e a prata consagrados aos deuses: o recinto é a reserva sagrada, interdita a todos, salvo ao iniciado.
+- **Uso:** legenda
+- **Cruzamentos:** recinto, espaço cercado, muralha, santuário, sagrado, tesouro, interdito, iniciado, círculo, Tara; acervo: Arnold Böcklin, The Sanctuary of Hercules
+- **Citação completa:**
+
+> "O recinto é o símbolo da reserva sagrada, do local intransponível, proibido a todos, exceto ao iniciado."
+
+### Trecho 1939 — O retorno ao centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RETORNO (p. 779)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Todo passo espiritual indica um retorno ao centro, à origem, ao Éden: a reintegração da manifestação no seu princípio, como o círculo que retorna ao ponto.
+- **Uso:** legenda
+- **Cruzamentos:** retorno, centro, origem, Éden, reintegração, labirinto, mandala, escada, alquimia, espiral, filho pródigo; acervo: Rembrandt, O Retorno do Filho Pródigo
+- **Citação completa:**
+
+> "Todo o simbolismo cósmico, todos os passos espirituais e os símbolos que lhe são comuns, como o labirinto, a mandala, a escada ou a alquimia, indicam um retorno ao centro, à origem, ao Éden, uma reintegração da manifestação no seu princípio."
+
+
+## Bloco 152 (Arquivo 401–440, pág. 34 | Livro p. 816)
+
+- Páginas cobertas: 816
+- Total do Bloco 152: 2 trechos (2 legenda / 0 base) — Trechos 1940–1941
+- Total acumulado (Dicionário de Símbolos): 1941 trechos (1930 legenda / 11 base)
+
+### Trecho 1940 — A serpente-Leviatã, mais antiga que os deuses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 816)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Serpente que enlaça a criação num círculo contínuo, a serpente cósmica, temível em sua ira, torna-se o Leviatã hebreu e o Midgardorm escandinavo; quando bebe, provoca as marés, quando bufa, as tempestades.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Leviatã, Midgardorm, Uróboro, oceano primordial, marés, tempestades, monstro marinho, caos; acervo: William Blake, The Spiritual Form of Nelson guiding Leviathan
+- **Citação completa:**
+
+> "Temível em sua ira, ela se torna o Leviatã hebreu, o Midgardorm escandinavo, mais antiga do que os próprios deuses, segundo os eddas"
+
+### Trecho 1941 — A serpente, espírito de todas as águas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 816)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Os infernos e os oceanos, a água primordial e a terra profunda formam uma só prima matéria, a da serpente: espírito da água primeira, ela é o espírito dos rios, das chuvas e das águas que vêm de cima.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, água primordial, prima matéria, rios, chuva, dilúvio, oceano, divindade das águas, regeneração; acervo: Nicolas Poussin, O Inverno
+- **Citação completa:**
+
+> "Enquanto espírito da água primeira, ela é o espírito de todas as águas, as que correm debaixo ou na superfície da terra, e as que vêm de cima."
+
+
+## Bloco 153 (Arquivo 401–440, pág. 35 | Livro pp. 818–819)
+
+- Páginas cobertas: 818–819
+- Total do Bloco 153: 2 trechos (2 legenda / 0 base) — Trechos 1942–1943
+- Total acumulado (Dicionário de Símbolos): 1943 trechos (1932 legenda / 11 base)
+
+### Trecho 1942 — A serpente, senhora do ventre do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 818)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Livro dos mortos, o sol atravessa as doze horas da noite num ventre da Terra todo ofídico, antes de renascer: a serpente é a grande regeneradora e iniciadora, senhora do ventre do mundo e inimiga da luz.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, ventre do mundo, infernos, noite, regeneração, iniciação, descida, mordida, Orfeu, Eurídice, engolidor-engolido; acervo: Nicolas Poussin, Paisagem com Orfeu e Eurídice
+- **Citação completa:**
+
+> "Globalmente, a serpente aparece como a grande regeneradora e iniciadora."
+
+### Trecho 1943 — A segunda Eva esmaga a serpente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 819)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Todas as grandes deusas-mães da natureza têm a serpente como atributo; no cristianismo elas voltam sob a forma de Maria, mas a Mãe de Cristo, segunda Eva, esmaga a cabeça da serpente em vez de escutá-la.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Grande Mãe, deusas-mães, Ísis, Cíbele, Deméter, Maria, segunda Eva, esmagar a cabeça; acervo: Caravaggio, Madona e o Menino com Santa Ana
+- **Citação completa:**
+
+> "Mas a Mãe de Cristo, segunda Eva, esmagar-lhe-á a cabeça ao invés de escutá-la."
+
+
+## Bloco 154 (Arquivo 401–440, pág. 35 | Livro p. 819)
+
+- Páginas cobertas: 819
+- Total do Bloco 154: 2 trechos (2 legenda / 0 base) — Trechos 1944–1945
+- Total acumulado (Dicionário de Símbolos): 1945 trechos (1934 legenda / 11 base)
+
+### Trecho 1944 — Tifão, as forças naturais contra o espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 819)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** Tifão, filho de Gaia, dragão de cem cabeças cercado de víboras, maior que as montanhas, combatido por Zeus apenas com Atena, a Razão: encarna as forças naturais insurgidas contra o espírito.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Tifão, Zeus, Atena, dragão, víboras, rebelião, forças naturais, caos, Apófis; acervo: Gustav Klimt, Beethoven Frieze
+- **Citação completa:**
+
+> "Assim, ele encarna bem a enormidade das forças naturais insurgidas contra o espírito."
+
+### Trecho 1945 — Apolo liberta o oráculo da serpente Píton
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 819)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Apolo inaugura sua carreira libertando o oráculo de Delfos da serpente Píton: não para negar a alma da natureza, mas para libertar a inteligência profunda que deve fecundar o espírito.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Píton, Apolo, Delfos, oráculo, Pítia, inspiração, combate, Dioniso, harmonia; acervo: Eugène Delacroix, Apollo Vanquishing the Python; William Turner, Apolo e Píton
+- **Citação completa:**
+
+> "Apolo, o mais solar, o mais olimpiano dos olimpianos, inaugura, por assim dizer, a sua carreira libertando o oráculo de Delfos dessa outra hipertrofia das forças naturais que é a serpente Píton."
+
+
+## Bloco 155 (Arquivo 401–440, págs. 35–37 | Livro pp. 819–822)
+
+- Páginas cobertas: 819–822
+- Total do Bloco 155: 2 trechos (2 legenda / 0 base) — Trechos 1946–1947
+- Total acumulado (Dicionário de Símbolos): 1947 trechos (1936 legenda / 11 base)
+
+### Trecho 1946 — Laocoonte, aliança da razão e das forças naturais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 819)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** As serpentes saem do mar para punir Laocoonte, sacerdote culpado de sacrilégio, e enroscam-se depois ao pé da estátua de Atena: imagem da aliança entre a razão e as forças naturais.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Laocoonte, sacrilégio, punição, mar, Atena, razão, forças naturais, Troia; acervo: El Greco, Laocoön
+- **Citação completa:**
+
+> "E que símbolo mais claro pode haver da aliança entre a razão e as forças naturais do que o mito de Laocoonte, em que as serpentes saem do mar para punir o sacerdote culpado de sacrilégio e vão em seguida enroscar-se ao pé da estátua de Atena?"
+
+### Trecho 1947 — A serpente, mestre das mulheres
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 822)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Por representar a fecundidade, a serpente é em toda parte o mestre das mulheres: serpente de madeira sob o leito nupcial, cobra que torna fecundas as estéreis; matriz e falo ao mesmo tempo.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, mulheres, fecundidade, leito nupcial, matriz, falo, menstruação, sombra, sociedades matriarcais; acervo: Gustav Klimt, A Hidra
+- **Citação completa:**
+
+> "A universalidade das tradições que fazem da serpente o mestre das mulheres, por representar a fecundidade, foi abundantemente demonstrada por Eliade"
+
+
+## Bloco 156 (Arquivo 401–440, pág. 37 | Livro p. 823)
+
+- Páginas cobertas: 823
+- Total do Bloco 156: 2 trechos (2 legenda / 0 base) — Trechos 1948–1949
+- Total acumulado (Dicionário de Símbolos): 1949 trechos (1938 legenda / 11 base)
+
+### Trecho 1948 — A serpente de bronze
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 823)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** Os textos sagrados atestam os dois aspectos do símbolo: as serpentes abrasadoras matam em Israel, mas o povo reencontra a vida contemplando a serpente de bronze erguida por Moisés numa haste, figura de Cristo na cruz.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, serpente de bronze, Moisés, Números, haste, cura, cruz, Cristo, contemplação; acervo: William Turner, Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis
+- **Citação completa:**
+
+> "Moisés, portanto, fez uma serpente de bronze e a colocou em uma haste; se alguém fosse mordido por uma serpente, contemplava a serpente de bronze e vivia"
+
+### Trecho 1949 — O grande Dragão expulso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 823)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O pensamento medieval retém a serpente de Eva e o dragão cósmico do Apocalipse, a antiga serpente expulsa do céu: de sedutora, ela passa a repugnante, e sua ciência torna-se maldita.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, dragão, Apocalipse, São Miguel, Satanás, queda, guerra no céu, ciência maldita, vícios; acervo: Albrecht Dürer, Combate de São Miguel contra o dragão
+- **Citação completa:**
+
+> "A partir de então, de sedutor passa a repugnante."
+
+
+## Bloco 157 (Arquivo 401–440, págs. 37–38 | Livro pp. 823–824)
+
+- Páginas cobertas: 823–824
+- Total do Bloco 157: 2 trechos (2 legenda / 0 base) — Trechos 1950–1951
+- Total acumulado (Dicionário de Símbolos): 1951 trechos (1940 legenda / 11 base)
+
+### Trecho 1950 — A áspide no seio de Cleópatra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (pp. 823–824)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** O barroco faz da serpente o réptil que rasteja entre flores envenenadas: nas divagações íntimas, ela é a áspide enroscada no seio de Cleópatra, ou no arbusto de rosas.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, áspide, Cleópatra, seio, morte, suicídio, rosas, barroco, veneno; acervo: Artemisia Gentileschi, Cleópatra; Eugène Delacroix, Cleopatra and the Peasant
+- **Citação completa:**
+
+> "É, nas divagações íntimas, a áspide, enroscada no seio de Cleópatra, ou no arbusto de rosas, essas feridas místicas da natureza."
+
+### Trecho 1951 — A árvore da morte disfarçada em árvore da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 824)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** A serpente rouba ao homem a imortalidade — a erva de Gilgamesh, a pele que muda; no relato bíblico, faz crer a Eva que a árvore da morte era a árvore da vida.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Éden, Eva, Adão, queda, árvore da vida, árvore da morte, imortalidade, Gilgamesh, muda de pele; acervo: Peter Paul Rubens, O Jardim do Éden e a Queda do Homem
+- **Citação completa:**
+
+> "No arquétipo do relato bíblico a serpente aparece fazendo Adão (ou melhor, Eva) acreditar que a árvore da morte era, na realidade, a árvore da vida"
+
+
+## Bloco 158 (Arquivo 401–440, pág. 38 | Livro p. 824)
+
+- Páginas cobertas: 824
+- Total do Bloco 158: 2 trechos (2 legenda / 0 base) — Trechos 1952–1953
+- Total acumulado (Dicionário de Símbolos): 1953 trechos (1942 legenda / 11 base)
+
+### Trecho 1952 — De senhor da força vital à luxúria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 824)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Acusada de todos os pecados, orgulhosa, egoísta, avarenta, a serpente perde o bom ser de que falava Jacob Boehme: senhora da força vital, já não simboliza a fecundidade, mas a luxúria.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, luxúria, orgulho, avareza, pecado, Jacob Boehme, Eva, sedução, prostituição; acervo: Hieronymus Bosch, O Jardim das Delícias Terrenas
+- **Citação completa:**
+
+> "Senhor da força vital, não simboliza mais a fecundidade, mas a luxúria"
+
+### Trecho 1953 — O Dragão, obstáculo a vencer
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 824)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Na noção medieval do herói, a serpente-dragão ganha sentido positivo: é o obstáculo a vencer para alcançar o Sagrado, a besta que o cristão deve matar em si, como São Jorge e São Miguel.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, dragão, herói, São Jorge, São Miguel, Siegfried, combate interior, Sagrado, besta; acervo: Rafael, São Jorge e o Dragão; Rafael, São Miguel e o Dragão
+- **Citação completa:**
+
+> "O Dragão é o obstáculo que é preciso vencer para alcançar o nível do Sagrado; é a besta que o bom cristão tem de esforçar-se em matar dentro dele, imitando São Jorge e São Miguel."
+
+
+## Bloco 159 (Arquivo 401–440, pág. 38 | Livro pp. 824–825)
+
+- Páginas cobertas: 824–825
+- Total do Bloco 159: 2 trechos (2 legenda / 0 base) — Trechos 1954–1955
+- Total acumulado (Dicionário de Símbolos): 1955 trechos (1944 legenda / 11 base)
+
+### Trecho 1954 — A serpente reabilitada, limo do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 824)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Renegar a serpente é renegar os valores noturnos que constituem o limo do espírito; foram os poetas e artistas malditos do Romantismo, e depois o surrealismo e a psicanálise, que a reabilitaram.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, vida original, valores noturnos, inconsciente, Romantismo, artistas malditos, surrealismo, Freud, sonho; acervo: Paul Gauguin, Autorretrato com Aréola e Cobra
+- **Citação completa:**
+
+> "Renegar a vida original e a serpente que a encarna equivale a renegar todos os valores noturnos de que ela participa e que constituem o limo do espírito."
+
+### Trecho 1955 — Atena segura a serpente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 825)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Arquétipo ligado às fontes da vida e da imaginação, a serpente retoma seu lugar na poesia, nas artes e na medicina; Atena, deusa da ciência verdadeira, continua a segurá-la na mão e sobre o peito.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, Atena, ciência, sabedoria, égide, Dioniso, Satanás, medicina, imaginação, harmonia; acervo: Gustav Klimt, Palas Atena
+- **Citação completa:**
+
+> "Assim, apesar de todas as perturbações do nosso tempo, Atena, deusa de toda ciência verdadeira, continua a segurar na mão e sobre o peito a serpente, da qual nasceram Dioniso, Satanás e os Imperadores da China."
+
+
+## Bloco 160 (Arquivo 401–440, pág. 39 | Livro pp. 826–827)
+
+- Páginas cobertas: 826–827
+- Total do Bloco 160: 2 trechos (2 legenda / 0 base) — Trechos 1956–1957
+- Total acumulado (Dicionário de Símbolos): 1957 trechos (1946 legenda / 11 base)
+
+### Trecho 1956 — O setenário, totalidade da vida moral
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SETE (p. 826)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Unindo o quatro da terra e o três do céu, o sete resume a totalidade da vida moral: as três virtudes teologais somadas às quatro virtudes cardeais.
+- **Uso:** legenda
+- **Cruzamentos:** sete, setenário, virtudes teologais, virtudes cardeais, fé, esperança, caridade, prudência, justiça, obras de misericórdia; acervo: Caravaggio, As sete obras de Misericórdia
+- **Citação completa:**
+
+> "O setenário resume também a totalidade da vida moral, acrescentando as três virtudes teologais — a fé, a esperança e a caridade — às quatro virtudes cardeais — a prudência, a temperança, a justiça e a força."
+
+### Trecho 1957 — O sete, totalidade em movimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SETE (p. 827)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O sete, número da conclusão cíclica e da renovação, é a chave do Apocalipse — sete igrejas, sete selos, sete taças: símbolo universal de uma totalidade dinâmica.
+- **Uso:** legenda
+- **Cruzamentos:** sete, totalidade, dinamismo, ciclo, Apocalipse, sete céus, sete planetas, sete pecados, sete dias, centro; acervo: Hieronymus Bosch, Os sete pecados capitais
+- **Citação completa:**
+
+> "O número 7 é o símbolo universal de uma totalidade, mas de uma totalidade em movimento ou de um dinamismo total."
+

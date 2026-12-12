@@ -172,6 +172,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 148 | 401–440 (28–33) | 804–814 | SARÇA / SERAFIM | 1930–1931 | 2 |
 | 149 | 401–440 (33) | 814 | SEREIAS | 1932–1933 | 2 |
 | 150 | 401–440 (33) | 815 | SERPENTE | 1934–1935 | 2 |
+| 151 | 361–400 (36); 401–440 (11, 12, 15) | 740–779 | PRESENTES, REBIS, RECINTO, RETORNO (revisão) | 1936–1939 | 4 |
+| 152 | 401–440 (34) | 816 | SERPENTE | 1940–1941 | 2 |
+| 153 | 401–440 (35) | 818–819 | SERPENTE | 1942–1943 | 2 |
+| 154 | 401–440 (35) | 819 | SERPENTE | 1944–1945 | 2 |
+| 155 | 401–440 (35–37) | 819–822 | SERPENTE | 1946–1947 | 2 |
+| 156 | 401–440 (37) | 823 | SERPENTE | 1948–1949 | 2 |
+| 157 | 401–440 (37–38) | 823–824 | SERPENTE | 1950–1951 | 2 |
+| 158 | 401–440 (38) | 824 | SERPENTE | 1952–1953 | 2 |
+| 159 | 401–440 (38) | 824–825 | SERPENTE | 1954–1955 | 2 |
+| 160 | 401–440 (39) | 826–827 | SETE | 1956–1957 | 2 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -190,10 +200,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1935 trechos (1924 legenda / 11 base)
+**Acumulado do Dicionário:** 1957 trechos (1946 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1935 SERPENTE (p. 815)
-**Próximo:** Bloco 151 a partir do Trecho 1936 (SERPENTE cont., p. 815; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..33 feito; seguir com c-34 em diante). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), REBIS, RECIFES, RECINTO, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO, RETORNO, RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
+**Último trecho gravado:** Trecho 1957 SETE (p. 827).
+**Próximo:** Bloco 161 a partir do Trecho 1958 (SETE cont., p. 827; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..39 feito; seguir com c-40 e arquivo 441–480. ATENÇÃO: nestas páginas duplas as colunas ficam em x≈700/1100 (pág. esquerda) e 1600/2000 (pág. direita): a divisa é x≈1550, não 1239): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), RECIFES, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO (Gemini: Malevich rejeitado, o verbete é o quadrado longo maçônico), RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN, SERPENTE (Uróboro, Quetzalcoatl, Dioniso, caduceu, Temperança: sem obra), SÉSAMO, SESSENTA E QUATRO, SET. Gemini 2ª tabela: aceitas PRESENTES (Botticelli, Graças), REBIS (Leonardo, Allegory of Joy and Sorrow), RECINTO (Böcklin, Sanctuary of Hercules), RETORNO (Rembrandt, Filho Pródigo); rejeitadas ORQUÍDEA, PERDA, QUERUBIM (putti/Cupido, não o querubim guardião), REPOUSO (o verbete é o repouso criador de Deus), RETÂNGULO, demais RETORNO; QUATRO já tinha obra. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
