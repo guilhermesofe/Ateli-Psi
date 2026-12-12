@@ -1,0 +1,201 @@
+Posição,Nº de trechos,Obra,Artista,Ano,Q,"Trechos (D = Dicionário, H = O Homem)"
+1,7,Apocalipse,Albrecht Dürer,1490,Q618854,"D11, D161, D412, D465, D476, D797, D878"
+2,6,Jacob's Ladder,William Blake,1805,Q17630850,"D721, D818, D858, D859, D860, D861"
+3,5,Capela Sistina,Michelangelo,1473,Q2943,"D21, D102, D180, D279, D296"
+4,5,Homem Vitruviano,Leonardo da Vinci,1490,Q215486,"D551, D555, D572, D844, D872"
+5,5,Torre de Babel,Pieter Bruegel,1563,Q699091,"D260, D269, D624, D653, D770"
+6,5,A Torre de Babel,Pieter Bruegel,1568,Q15295671,"D260, D269, D624, D653, D770"
+7,5,O beijo,Gustav Klimt,1907,Q698487,"D305, D370, D567, D854, D855"
+8,5,Palas Atena,Gustav Klimt,1899,Q6058798,"D240, D355, D669, D816, D871"
+9,4,O Nascimento de Vênus,Sandro Botticelli,1485,Q151047,"D357, D616, D834, D838"
+10,4,Escola de Atenas,Rafael,1512,Q186953,"D344, D484, D767, D789"
+11,4,São Miguel e o Dragão,Rafael,1504,Q2415259,"D468, D757, D798, D860"
+12,4,Melancolia I,Albrecht Dürer,1514,Q1362177,"D117, D615, D790, D844"
+13,4,"O Cavaleiro, a Morte e o Diabo",Albrecht Dürer,1513,Q1755464,"D117, D199, D466, D755"
+14,4,João Batista,Caravaggio,,Q2642756,"D363, D365, D442, D747"
+15,4,Mercury and Argus,Diego Velázquez,1659,Q780930,"D382, D386, D836, D839"
+16,4,O ancião de dias,William Blake,1794,Q2324840,"D611, D764, D773, D892"
+17,4,A Ilha dos Mortos,Arnold Böcklin,1886,Q669994,"D291, D340, D568, H287"
+18,4,The hunt of Diana,Arnold Böcklin,1896,Q17491887,"D379, D510, D649, D865"
+19,4,The Buddha,Odilon Redon,1906,Q23681758,"D763, D776, D794, D822"
+20,4,Primordial Chaos,Hilma af Klint,1900,Q140796541,"D426, D674, D693, D694"
+21,4,Hercules and Cerberus,Francisco de Zurbarán,1634,Q27700863,"D364, D415, D503, D851"
+22,4,O Combate: São Jorge mata o dragão,Edward Burne-Jones,1866,Q19826777,"D483, D798, D802, D875"
+23,3,Pallas and the Centaur,Sandro Botticelli,1482,Q2426058,"D352, D497, D777"
+24,3,Juízo Final,Michelangelo,1600,Q567861,"D87, D335, D441"
+25,3,Centauromaquia,Michelangelo,1492,Q2313006,"D352, D401, D496"
+26,3,"Criação do Sol, Lua e Plantas",Michelangelo,1511,Q3696827,"D427, D674, D773"
+27,3,A Morte de Acteon,Ticiano,1567,Q2898121,"D204, D379, D510"
+28,3,Os sete pecados capitais,Hieronymus Bosch,1507,Q2304870,"D231, D452, D894"
+29,3,The Hell and the Flood,Hieronymus Bosch,1515,Q2284243,"D463, D775, D778"
+30,3,Paisagem com a Queda de Ícaro,Pieter Bruegel,1603,Q1247110,"D172, D260, D748"
+31,3,Combate de São Miguel contra o dragão,Albrecht Dürer,1496,Q7401917,"D468, D798, D878"
+32,3,São Jerônimo Escrevendo,Caravaggio,1606,Q2715177,"D375, D440, D867"
+33,3,Palas Atena,Rembrandt,1655,Q3610098,"D240, D355, D816"
+34,3,The Four and Twenty Elders Casting their Crowns before the Divine Throne,William Blake,1805,Q7735049,"D660, D664, D726"
+35,3,Death on a Pale Horse,William Blake,1800,Q23688803,"D465, D476, D893"
+36,3,Psyche Opening the Golden Box,John William Waterhouse,1904,Q21192367,"D390, D827, D832"
+37,3,Oedipus and the Sphinx,Gustave Moreau,1864,Q293990,"D812, D837, D874"
+38,3,Prometeu,Gustave Moreau,1868,Q127420355,"D389, D496, D851"
+39,3,Achilles the Centaur Chiron,Gustave Moreau,1859,Q19368671,"D496, D682, D870"
+40,3,Campo de Trigo com uma Cotovia,Vincent van Gogh,1887,Q262360,"D677, D678, D885"
+41,3,Skeletons fighting over a Hanged Man,James Ensor,1891,Q21619970,"D841, D842, D894"
+42,3,O Casal Arnolfini,Jan van Eyck,1434,Q220859,"D132, D392, D458"
+43,3,Retábulo de Ghent,Jan van Eyck,1432,Q734834,"D414, D442, D658"
+44,3,Édipo e a Esfinge,Jean-Auguste-Dominique Ingres,1808,Q5818528,"D812, D837, D874"
+45,3,Proserpina,Dante Gabriel Rossetti,1874,Q977777,"D670, D752, D753"
+46,3,O Espelho de Vénus,Edward Burne-Jones,1877,Q25444944,"D880, D882, D884"
+47,2,A Criação de Adão,Michelangelo,1511,Q500242,"D675, D693"
+48,2,Rebellious Slave,Michelangelo,1514,Q3203231,"D564, D843"
+49,2,Hércules,Michelangelo,1492,Q2626926,"D352, D891"
+50,2,Studies of the Fetus in the Womb,Leonardo da Vinci,,Q21055389,"D830, D831"
+51,2,São Jorge e o Dragão,Rafael,1500,Q2529918,"D468, D483"
+52,2,Baco e Ariadne,Ticiano,1520,Q1206860,"D662, D780"
+53,2,Diana e Actéon,Ticiano,1557,Q2528177,"D204, D379"
+54,2,Madalena Penitente,Ticiano,1563,Q4448822,"D371, D375"
+55,2,Noli me tangere,Ticiano,1514,Q3877895,"D228, D371"
+56,2,As Tentações de Santo Antão,Hieronymus Bosch,1501,Q1217288,"D440, D758"
+57,2,Ecce Homo,Hieronymus Bosch,1490,Q430069,"D354, D887"
+58,2,The Hermit Saint,Hieronymus Bosch,1493,Q2389534,"D361, D852"
+59,2,As Visões do Além,Hieronymus Bosch,1502,Q2467518,"D63, D407"
+60,2,A Tentação de Santo Antão,Hieronymus Bosch,1500,Q22669126,"D440, D758"
+61,2,Caçadores na Neve,Pieter Bruegel,1565,Q500985,"D376, D432"
+62,2,A Boda Camponesa,Pieter Bruegel,1568,Q603751,"D459, D506"
+63,2,Os Ceifadores,Pieter Bruegel,1565,Q776175,"D599, D885"
+64,2,Saint Eustace,Albrecht Dürer,1501,Q3948861,"D376, D421"
+65,2,Davi com a Cabeça de Golias,Caravaggio,1605,Q2627056,"D363, D747"
+66,2,Saint Jerome penitent,Caravaggio,1600,Q626791,"D375, D440"
+67,2,Ecce Homo,Caravaggio,1605,Q2325834,"D533, D887"
+68,2,Cristo abençoando as crianças,Artemisia Gentileschi,1626,Q29021344,"D696, D697"
+69,2,The Blinding of Samson,Rembrandt,1636,Q1211651,"D367, D604"
+70,2,Minerva em Seu Escritório,Rembrandt,1635,Q18655576,"D355, D867"
+71,2,Vênus ao Espelho,Diego Velázquez,1644,Q275349,"D880, D883"
+72,2,Apollo in the Forge of Vulcan,Diego Velázquez,1630,Q247282,"D681, D684"
+73,2,The Hippopotamus and Crocodile Hunt,Peter Paul Rubens,1616,Q3825140,"D377, D710"
+74,2,Saturno devorando um filho,Francisco de Goya,1820,Q1150997,"D715, D716"
+75,2,"Oedipus Cursing His Son, Polynices",Henry Füssli,1786,Q20179419,"D813, D837"
+76,2,The Body of Abel Found by Adam and Eve,William Blake,1826,Q3605056,"D387, D695"
+77,2,The Great Red Dragon and the Woman Clothed with the Sun,William Blake,1805,Q20171681,"D761, D802"
+78,2,Árvore de Corvos,Caspar David Friedrich,1822,Q24213,"D210, D673"
+79,2,Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis,William Turner,1843,Q219271,"D463, D517"
+80,2,O Dilúvio,William Turner,1805,Q28540902,"D463, D517"
+81,2,Cavalos Saindo do Mar,Eugène Delacroix,1860,Q23940188,"D470, D482"
+82,2,A Bola de Cristal,John William Waterhouse,1902,Q7728326,"D701, D702"
+83,2,Odysseus and Polyphemus,Arnold Böcklin,1896,Q20537891,"D425, D542"
+84,2,Battle of the Centaurs,Arnold Böcklin,1873,Q60809612,"D352, D497"
+85,2,Landscape with Castle,Arnold Böcklin,1870,Q20355296,"D461, D462"
+86,2,The Cyclops,Odilon Redon,1914,Q3793426,"D425, D542"
+87,2,The Birth of Venus,Odilon Redon,1912,Q3211037,"D357, D616"
+88,2,Grécia Antiga e Egito Antigo,Gustav Klimt,1850,Q18020558,"D731, D824"
+89,2,"Os Poderes Hostis, o Titã Tífon, as Três Górgonas",Gustav Klimt,1902,Q19483805,"D676, D734"
+90,2,The Swan,Hilma af Klint,1910,Q105579741,"D581, D586"
+91,2,A Noite Estrelada,Vincent van Gogh,1889,Q45585,"D623, D771"
+92,2,Campo de Trigo com Corvos,Vincent van Gogh,1890,Q634122,"D673, D886"
+93,2,Amendoeira em Flor,Vincent van Gogh,1890,Q1432536,"D103, D505"
+94,2,A Tentação de Santo Antão,Paul Cézanne,1877,Q3983798,"D440, D758"
+95,2,The White Horse,Paul Gauguin,1898,Q11918682,"D338, D479"
+96,2,Friedrich Nietzsche,Edvard Munch,1906,Q18889896,"D706, D783"
+97,2,Young Boy with a Lamb; The Good Shepherd,Franz Marc,1911,Q19882760,"D442, D656"
+98,2,Circles in a Circle,Wassily Kandinsky,1923,Q18709472,"D569, D573"
+99,2,O Juízo Final,Giotto,1306,Q3769209,"D784, D864"
+100,2,Anunciação,Fra Angelico,1420,Q2378567,"D147, D822"
+101,2,Coroação da Virgem,Fra Angelico,1434,Q3797771,"D660, D665"
+102,2,Coroação da Virgem,Fra Angelico,1500,Q1215717,"D660, D665"
+103,2,Noli me tangere,Fra Angelico,1500,Q3877893,"D267, D343"
+104,2,Crucificação,Fra Angelico,1441,Q3005521,"D365, D722"
+105,2,Coroação da Virgem,Fra Angelico,1440,Q3797767,"D660, D665"
+106,2,Transfiguration of Christ,Fra Angelico,1500,Q3997714,"D337, D343"
+107,2,Adoration of the Lamb from the Ghent Altarpiece,Jan van Eyck,1432,Q67123638,"D442, D658"
+108,2,"Venus, Cupid, Folly and Time",Agnolo Bronzino,1545,Q1430990,"D715, D833"
+109,2,São Miguel,Agnolo Bronzino,1525,Q134959196,"D878, D879"
+110,2,Auto-retrato,Parmigianino,1523,Q699319,"D880, D884"
+111,2,Agnus Dei,Francisco de Zurbarán,1635,Q4693305,"D656, D657"
+112,2,Hercules Separates Mounts Calpe and Abylla,Francisco de Zurbarán,1634,Q24843240,"D605, D819"
+113,2,Immaculate Conception,Francisco de Zurbarán,1632,Q518940,"D691, D703"
+114,2,The Immaculate Conception,Francisco de Zurbarán,1628,Q11791669,"D691, D703"
+115,2,Paisagem com Orfeu e Eurídice,Nicolas Poussin,1650,Q6485124,"D503, D589"
+116,2,O Nascimento de Vénus,Nicolas Poussin,1635,Q18688230,"D357, D616"
+117,2,Moisés aparecido no rio,Nicolas Poussin,1654,Q9380048,"D515, D594"
+118,2,O nascimento de Baco e a morte de Narciso,Nicolas Poussin,1657,Q70781023,"D642, D680"
+119,2,A Tour of the Waterfalls of the Provinces,Katsushika Hokusai,,Q60228610,"D381, D445"
+120,2,Fuji from the Tea Plantation at Katakura in Suruga Province,Katsushika Hokusai,1831,Q18173435,"D868, D877"
+121,2,Os embaixadores de Agamemnon na tenda de Aquiles,Jean-Auguste-Dominique Ingres,1801,Q16020875,"D393, D870"
+122,2,A idade de ouro,Jean-Auguste-Dominique Ingres,1862,Q70781177,"D554, D716"
+123,2,The Oak at Flagey,Gustave Courbet,1864,Q16038598,"D454, D804"
+124,2,Deer by Water,Gustave Courbet,1861,Q105346934,"D508, D647"
+125,2,The Golden Stairs,Edward Burne-Jones,1876,Q7737113,"D857, D862"
+126,2,Garden Hesperides,Edward Burne-Jones,1870,Q19822332,"D690, D803"
+127,2,The Death of Medusa,Edward Burne-Jones,1888,Q20198458,"D646, D871"
+128,2,Mary Magdalene in the Desert,Pierre Puvis de Chavannes,1870,Q19820268,"D361, D759"
+129,2,Maria Madalena,Pierre Puvis de Chavannes,1897,Q50934341,"D361, D759"
+130,2,Death and Fire,Paul Klee,1940,Q17001528,"D688, D689"
+131,2,Woman With a Burning Candle,Alfons Mucha,1933,Q111829950,"D579, D580"
+132,2,Juno Borrowing the Belt of Venus,Élisabeth Vigée Le Brun,1781,Q105731234,"D561, D736"
+133,2,The Snail,Henri Matisse,1953,Q3203218,"D436, D888"
+134,1,A Primavera,Sandro Botticelli,1480,Q549847,D737
+135,1,Vênus e Marte,Sandro Botticelli,1485,Q2293953,D196
+136,1,As Tentações de Cristo,Sandro Botticelli,1480,Q1131272,D758
+137,1,A Natividade Mística,Sandro Botticelli,1500,Q974674,D487
+138,1,Mary with the Child and Singing Angels,Sandro Botticelli,1478,Q18689334,D414
+139,1,Madonna da Escada,Michelangelo,1490,Q2078173,D857
+140,1,Leda and the Swan,Michelangelo,1530,Q3829347,D584
+141,1,The Genius of Victory,Michelangelo,1532,Q2438217,D754
+142,1,Epifania,Michelangelo,1550,Q2709726,D779
+143,1,Deus separando a Luz das Trevas,Michelangelo,1512,Q3955636,D426
+144,1,Atlas Slave,Michelangelo,1530,Q3057930,D564
+145,1,Sibila Délfica,Michelangelo,1508,Q3482971,D373
+146,1,Prophet Daniel,Michelangelo,1508,Q3701849,D744
+147,1,O Dilúvio Universal,Michelangelo,1508,Q3707697,D463
+148,1,Prophet Jonah,Michelangelo,1508,Q3765109,D801
+149,1,A Última Ceia,Leonardo da Vinci,1490,Q128910,D640
+150,1,Salvator Mundi,Leonardo da Vinci,1500,Q1892745,D705
+151,1,Leda e o Cisne,Leonardo da Vinci,1505,Q3829345,D584
+152,1,Warrior with Helmet and Breastplate in Profile,Leonardo da Vinci,1500,Q3922633,D430
+153,1,Rearing Horse and Mounted Warrior,Leonardo da Vinci,,Q1000659,D480
+154,1,Study of the Hanged Bernardo di Bandino Baroncelli,Leonardo da Vinci,1480,Q11825876,D841
+155,1,La velata,Rafael,1513,Q948034,D549
+156,1,Galateia,Rafael,1510,Q2344368,D543
+157,1,Transfiguração,Rafael,1518,Q2344437,D343
+158,1,O Parnaso,Rafael,1600,Q2715152,D164
+159,1,Amor sacro e amor profano,Ticiano,1514,Q794077,D205
+160,1,Equestrian Portrait of Charles V,Ticiano,1548,Q1123378,D464
+161,1,Vênus e Adônis,Ticiano,1554,Q603703,D139
+162,1,Retrato de Charles V,Ticiano,1548,Q2609585,D464
+163,1,"Jacopo Pesaro, Bishop of Paphos, being presented by Pope Alexander VI to Saint Peter",Ticiano,1504,Q3805922,D429
+164,1,O Jardim das Delícias Terrenas,Hieronymus Bosch,1490,Q321303,D366
+165,1,Navio dos Loucos,Hieronymus Bosch,1500,Q405814,D354
+166,1,Cristo Carregando a Cruz,Hieronymus Bosch,1515,Q680128,D722
+167,1,O carro de feno,Hieronymus Bosch,1510,Q2213811,D452
+168,1,Morte do Avarento,Hieronymus Bosch,1500,Q2203011,D894
+169,1,Adoração dos Magos,Hieronymus Bosch,1494,Q2276130,D405
+170,1,O Juízo Final,Hieronymus Bosch,1450,Q1387483,D784
+171,1,Cristo Carregando a Cruz,Hieronymus Bosch,1500,Q2567058,D722
+172,1,Coroação de Cristo com espinhos,Hieronymus Bosch,1495,Q2733729,D887
+173,1,Cristo Carregando a Cruz,Hieronymus Bosch,1505,Q2328603,D722
+174,1,Adoração dos Magos,Hieronymus Bosch,1475,Q2489939,D405
+175,1,Tríptico do mártir crucificado,Hieronymus Bosch,1497,Q2390224,D724
+176,1,São João Batista no deserto,Hieronymus Bosch,1489,Q2453980,D760
+177,1,São Jerónimo,Hieronymus Bosch,1490,Q2566840,D440
+178,1,Adoração dos Magos,Hieronymus Bosch,1600,Q4680459,D405
+179,1,Ascensão do Abençoado,Hieronymus Bosch,1490,Q9301386,D228
+180,1,The Owls' Nest,Hieronymus Bosch,1600,Q2918420,D670
+181,1,Paraíso Terrestre,Hieronymus Bosch,1500,Q18707135,D407
+182,1,Queda do Maldito ao Inferno,Hieronymus Bosch,1490,Q16944824,D366
+183,1,The Haywain Tryptich,Hieronymus Bosch,,Q18655565,D452
+184,1,Adoração dos Magos,Hieronymus Bosch,1540,Q107440354,D405
+185,1,A Adoração dos Magos,Hieronymus Bosch,1650,Q17319820,D405
+186,1,O Triunfo da Morte,Pieter Bruegel,1560,Q644856,D893
+187,1,A Parábola dos Cegos,Pieter Bruegel,1568,Q1192570,D491
+188,1,A ceifa do feno,Pieter Bruegel,1565,Q1213437,D447
+189,1,The Fall of the Rebel Angels,Pieter Bruegel,1562,Q594406,D774
+190,1,A Dança de Casamento,Pieter Bruegel,1566,Q3702434,D741
+191,1,The Wine of Saint Martin's Day,Pieter Bruegel,1566,Q1198007,D829
+192,1,The Beggars,Pieter Bruegel,1568,Q3772184,D751
+193,1,The Peasant Dance,Pieter Bruegel,1568,Q95562,D740
+194,1,Os Meses (série),Pieter Bruegel,1565,Q3855265,D398
+195,1,The Drunkard pushed into the Pigsty,Pieter Bruegel,1557,Q47470067,D829
+196,1,O Juízo Final,Pieter Bruegel,,Q131374497,D599
+197,1,Quatro Apóstolos,Albrecht Dürer,1526,Q829270,D797
+198,1,Adão e Eva,Albrecht Dürer,1507,Q351300,D21
+199,1,Retrato do artista segurando um cardo,Albrecht Dürer,1493,Q2428778,D438
+200,1,São Jerónimo.,Albrecht Dürer,1496,Q3947309,D174

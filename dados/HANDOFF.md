@@ -1,0 +1,179 @@
+# HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
+
+Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+
+## 1. O que está nesta pasta
+
+| Caminho | Conteúdo |
+|---|---|
+| `trechos/o-homem-e-seus-simbolos.md` / `.json` | 355 trechos de *O Homem e seus Símbolos* (concluído) |
+| `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (Doc Parte 1, encerrado) |
+| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–944 (Doc Parte 2, em andamento) |
+| `planilhas/piloto-*.csv` | Planilha "Índice Cruzado — Piloto Elementos das Obras" (aba principal e aba "Grupos 9-11"); `piloto-inicial-11-12.csv` é a primeira versão do piloto |
+| `planilhas/indice-cruzado-*.csv` | Planilha "Índice Cruzado — Acervo completo" (abas Resumo, Ligações, Sem verbete, Obras mais citadas) |
+| `indice-cruzado/` | Script `indice_cruzado.py`, `LEIA-ME.md` e a cópia `.xlsx` da planilha do acervo completo |
+| `gemini/` | Prompt do Gemini com o Arts & Culture, caderno do Colab, como rodar e lista de itens não confirmados |
+| `arvore-taxonomica-mestre.txt` | Árvore Taxonômica Mestre (ramos usados na Classificação Taxonômica) |
+| `ferramentas/parse_trechos.py` | Converte o texto exportado de um Doc de trechos em `.md` + `.json` |
+| `ferramentas/xlsx2csv.py` | Converte cada aba de um `.xlsx` em CSV |
+
+Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (só Dicionário), `fonte`, `classificacao`, `ancora`, `uso`, `citacao`, `cruzamentos` (vazio em *O Homem e seus Símbolos*). Cada JSON traz também `blocos` (cabeçalho de cada bloco, com totais).
+
+### Fontes originais (Google Drive)
+
+- Trechos de *O Homem e seus Símbolos*: Doc `1rgp-LakUBVj2E7eiwGc_YsoDQP41kNVgn6_EzjH4VQs`
+- Dicionário, Parte 1 (trechos 1–673): Doc `1n0qOecXPtq6kMaQ5epUYAzy9tmUz8d5XiN_R6GaR8g8`
+- Dicionário, Parte 2 (trechos 674 em diante): Doc `1ckyNbGtQMIBAwnzV7B3keHBv1ADpCwtL7OZpnaHr7no`
+- Planilha do piloto: `1aBdzuRGz-trgwbok4nXjXx4x_SY6tuESKYX540HFml0`
+- Planilha do Índice Cruzado do acervo completo: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`
+- Árvore Taxonômica Mestre: Doc `1JNypeeyZS2km9G8HpNqVdjqtbk4VfqwmlZagylQO34U`
+- Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` no branch `claude/modest-bohr-vdkif5` deste repositório
+
+## 2. Onde o trabalho parou
+
+### O Homem e seus Símbolos — CONCLUÍDO
+Trechos 1–355 (Blocos 01–08, até a p. 310; Notas e fontes, pp. 311–316, sem trechos). 260 legenda / 95 base.
+Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centrados na figura "o negro" (linguagem racial datada); ficou só o trecho dos fósforos.
+
+### Dicionário de Símbolos (Chevalier & Gheerbrant) — EM ANDAMENTO
+
+| Bloco | Páginas do livro | Verbetes | Trechos | legenda/base | Doc |
+|---|---|---|---|---|---|
+| 01 | 1–40 | ABELHA a ALTURA | 1–85 | 81/4 | Parte 1 |
+| 02 | 40–59 | AMARELO a ANIMAL | 86–145 | 55/5 | Parte 1 |
+| 03 | 59–99 | ANIVERSÁRIO a AUM | 146–247 | 100/2 | Parte 1 |
+| 04 | 100–139 | AURA a BORBOLETA | 248–334 | 87/0 | Parte 1 |
+| 05 | 139–176 | BORNAL a CANTO | 335–414 | 80/0 | Parte 1 |
+| 06 | 176–217 | CÃO a CAVERNA | 415–488 | 74/0 | Parte 1 |
+| 07 | 217–256 | CEBOLA a CIRCUM-AMBULAÇÃO | 489–577 | 89/0 | Parte 1 |
+| 08 | 256–294 | CIRCUNCISÃO a CORVO | 578–673 | 96/0 | Parte 1 |
+| 09 | 294–334 | COSMOGONIA a DEZESSEIS | 674–770 | 97/0 | Parte 2 |
+| 10 | 334–371 | DEZESSETE a ENFORCADO | 771–842 | 72/0 | Parte 2 |
+| 11 | 372–401 | ENGOLE-VENTO a ESQUELETO | 843–894 | 52/0 | Parte 2 |
+| 12 | 400–429 | ESPIRRO (p. 400, que faltou no Bloco 11) e ESTAÇÕES a FILHA DO REI | 895–944 | 50/0 | Parte 2 |
+
+**Acumulado do Dicionário:** 944 trechos (933 legenda / 11 base).
+
+**Último trecho gravado:** Trecho 944, verbete FILHA DO REI (p. 429), no Doc Parte 2.
+**Próximo:** Bloco 13, a partir do verbete FÍMBRIA, que começa na p. 429 do livro (arquivo `…-201-240.pdf`, pág. 40; a p. 430 em diante está no `…-241-280.pdf`, cujo OCR por coluna já foi feito).
+
+### Mapeamento de páginas dos recortes em PDF do Dicionário
+
+Os recortes são imagens sem texto (fazer OCR, ex.: `tesseract` com `OMP_THREAD_LIMIT=1`). Cada página do PDF tem 2 páginas do livro. "n" é a página do arquivo recortado; o resultado é a primeira das duas páginas do livro (a segunda é +1).
+
+| Arquivo recortado | Página do livro |
+|---|---|
+| PDF inteiro no Drive (`1kanNgmsp3CWKavJxpgx3jmoiXbFr1DAK`) | 2(n − 22) e +1 (o conector só lê até a p. 51 do PDF = livro p. 59) |
+| `…-041-080.pdf` | 2n + 32 |
+| `…-081-120.pdf` | 2n + 112 |
+| `…-121-160.pdf` | 2n + 188 (até a p. 269) |
+| `…-161-200.pdf` | 2n + 268 (começa na p. 270) |
+| `…-201-240.pdf` | 2n + 348 (até a p. 429) |
+| `…-241-280.pdf` | 2n + 428 (pp. 430–509) |
+| `…-281-320.pdf` | 2n + 508 (pp. 510–589) |
+
+Dicas de OCR: as páginas têm 2 colunas; o OCR da página inteira embaralha as colunas. Recorte cada meia página (coluna) e corrija a inclinação (deskew) antes do OCR. Os arquivos de recorte ideais têm 40 páginas do livro e menos de 10 MB.
+
+## 3. Formato exato de cada trecho
+
+Cabeçalho de cada bloco (antes do primeiro trecho):
+
+```
+Bloco NN (Arquivo XXX–YYY, págs. a–b | Livro pp. P1–P2)
+Páginas cobertas: verbetes PRIMEIRO a ÚLTIMO
+Total do Bloco NN: N trechos (L legenda / B base)
+Total acumulado (Dicionário de Símbolos): N trechos (L legenda / B base)
+```
+
+Cada trecho (Dicionário):
+
+```
+Trecho N — Título curto e evocativo
+Fonte: Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOME (p. X)
+Classificação Taxonômica: ramo exato da Árvore Taxonômica Mestre (ex.: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção) ou SEM ENCAIXE (motivo)
+Âncora editorial (Ateliê Psi): uma frase que diz por que o trecho importa para o acervo
+Cruzamentos: símbolos; mitos; obras (de preferência do acervo); trechos ou capítulos de O Homem e seus Símbolos
+Uso: legenda | base
+Citação completa: "texto literal do livro, com [...] onde houver corte"
+```
+
+Em *O Homem e seus Símbolos* o formato é o mesmo, sem a linha Cruzamentos, e a Fonte é "Autor — capítulo: seção (p. X)". Nesse livro, página do livro = página do PDF + 5.
+
+Exemplo real (trecho 2 do Dicionário):
+
+```
+Trecho 2 — A abelha que desaparece no inverno e ressurge
+Fonte: Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ABELHA (pp. 3–4)
+Classificação Taxonômica: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+Âncora editorial (Ateliê Psi): A alma que desce aos infernos e volta: a abelha nos túmulos como sinal de ressurreição.
+Cruzamentos: crisálida, ressurreição, Perséfone; ciclo morte-renascimento em O Homem e seus Símbolos (Henderson, iniciação)
+Uso: legenda
+Citação completa: "Símbolo da alma, a abelha é por vezes identificada com Deméter [...]"
+```
+
+`legenda` = trecho curto e imagético, pronto para acompanhar uma obra. `base` = trecho teórico, de fundamento, que não se liga a uma imagem.
+
+## 4. Regras (obrigatórias)
+
+1. **Conferir cada citação no PDF antes de gravar.** A citação é literal (verbatim), só com `[...]` nos cortes. Depois de gravar, conferir no Doc que o bloco entrou inteiro, sem lacunas na numeração.
+2. **Nada de "não verificado".** O programa só aceita conteúdo conferido em fonte real (PDF do livro, página do museu, Google Arts & Culture, Wikidata, imagem da obra). O que não puder ser confirmado fica fora, numa lista à parte (ex.: `gemini/nao-confirmados-piloto.md`).
+3. **Priorizar o acervo do app nos Cruzamentos.** Citar de preferência obras de `src/acervo-ampliado.json`. Obra de arte citada que não esteja no acervo leva a marca `[fora do acervo]`. Quando houver obra do acervo com o mesmo símbolo, acrescentar `; acervo: Artista, Título`.
+4. **Linha Cruzamentos em todo trecho do Dicionário**: símbolos relacionados, mitos, obras e trechos/capítulos de *O Homem e seus Símbolos*, para associar ideias e cruzar símbolos, mitos e obras entre os livros.
+5. Classificação Taxonômica só com ramo que exista na Árvore Taxonômica Mestre; se não couber, `SEM ENCAIXE (motivo)`.
+6. Cada bloco cobre cerca de 40 páginas do livro e abre com o cabeçalho de totais e acumulado.
+7. Um Google Doc fica pesado perto de 750 mil caracteres: abrir um Doc novo (Parte 3) quando a Parte 2 chegar perto disso.
+8. Objetivo final: tudo entra no instalador do app (trechos, Cruzamentos, índice cruzado de símbolos e descritivo das obras).
+
+## 5. Gemini + Google Arts & Culture (elementos das obras)
+
+Prompt e instruções: `gemini/prompt-gemini-arts-and-culture.md`. Uma conversa nova por grupo de 2 obras. Cada resposta é conferida linha a linha (página do museu, Arts & Culture, Wikipédia ou a imagem) e só o que for confirmado entra na planilha do piloto; o resto vai para `gemini/nao-confirmados-piloto.md`.
+
+| Grupo | Obras | Situação |
+|---|---|---|
+| 1 | A Primavera; Vênus e Marte (Botticelli) | gravado (aba principal) |
+| 2 | Palas e o Centauro; Calúnia de Apeles (Botticelli) | gravado (aba principal) |
+| 3 | Criação de Adão; Juízo Final (Michelangelo) | gravado (aba principal) |
+| 4 | Natividade Mística (Botticelli); Baco (Michelangelo) | gravado (aba principal) |
+| 5 | Os Quatro Cavaleiros do Apocalipse (Dürer); A Morte no Cavalo Pálido (Blake) | gravado (aba principal) |
+| 6 | Visões do Além (Bosch); Hércules e Cérbero (Zurbarán) | gravado (aba principal) |
+| 7 | Paisagem com a Queda de Ícaro (Bruegel); Medusa (Caravaggio) | gravado (aba principal) |
+| 8 | O Beijo (Klimt); O Casal Arnolfini (van Eyck) | gravado (aba principal) |
+| 9 | Alegoria da Prudência (Ticiano); Mercúrio e Argos (Velázquez) | gravado (aba "Grupos 9-11") |
+| 10 | A Última Ceia (Leonardo); A Escola de Atenas (Rafael) | gravado (aba "Grupos 9-11") |
+| 11 | O Cavalo Branco (Gauguin); Cavalos Saindo do Mar (Delacroix) | gravado (aba "Grupos 9-11") |
+| 12 | A Transfiguração (Fra Angelico); Madalena Penitente (Ticiano) | **falta** |
+| 13 | Caçadores na Neve (Bruegel); Santo Eustáquio (Dürer) | **falta** |
+| 14 | A Batalha dos Centauros (Michelangelo); São Jorge e o Dragão (Rafael) | **falta** |
+
+Cuidados já aprendidos: o Gemini erra lados (conferir posições na imagem); inventa significados que a página não diz (ficam de fora); o site do Prado bloqueia acesso automático (usar a es.wikipedia). Colunas da planilha: Obra, Artista, Ano, Ramo no acervo, Elemento, Onde está, Verbete do Dicionário, Trechos do Dicionário (nº — título), Trechos de O Homem e seus Símbolos (nº), Situação, Conferência, Nota da conferência.
+
+Caderno do Colab (`gemini/descritivo_obras_colab.ipynb` + `como-rodar-no-colab.md`): gera os elementos das ~7 mil obras com a própria chave do Gemini (guardada no Secret `GEMINI_API_KEY` do Colab, nunca no código). Ficou de lado por ora e **nunca foi rodado com a API de verdade**.
+
+## 6. Índice Cruzado do acervo completo
+
+Estado atual: usa os trechos do Dicionário até o 894 (verbetes A–E) e os 355 de *O Homem e seus Símbolos*. São 1.974 obras e 2.636 ligações (2.065 pelo Wikidata "retrata" e 571 pelas palavras do título da obra).
+
+Como rodar de novo (detalhes em `indice-cruzado/LEIA-ME.md`):
+
+1. Exportar como texto puro os 3 Docs de trechos (Drive → Arquivo → Fazer download → Texto simples, ou a API do Drive com `text/plain`): `dic1.txt`, `dic2.txt`, `homem.txt`.
+2. Baixar `src/acervo-ampliado.json` do branch `claude/modest-bohr-vdkif5`.
+3. `pip install openpyxl` e rodar: `python3 -I indice_cruzado.py acervo-ampliado.json dic1.txt dic2.txt homem.txt saida.xlsx`
+4. Subir o `.xlsx` ao Drive (abrir como Planilhas) no lugar da planilha antiga, e rodar `ferramentas/xlsx2csv.py saida.xlsx planilhas indice-cruzado` para atualizar os CSVs aqui.
+
+Regras do script: liga só o nome exato do verbete, plural/singular ou sinônimo seguro da lista `ALIAS`; palavras ambíguas (`AMBIGUAS`) nunca ligam; as palavras do título passam pela lista de exclusões `TITULO_FORA`.
+
+Próximos passos do índice: rodar de novo a cada bloco novo do Dicionário; parte 2 = enriquecer as 200 obras mais citadas (aba "Obras mais citadas").
+
+## 7. Atualizar os trechos deste repositório
+
+```
+python3 -I ferramentas/parse_trechos.py dic2.txt "Dicionário de Símbolos (Chevalier & Gheerbrant)" trechos/dicionario-de-simbolos-parte2.json trechos/dicionario-de-simbolos-parte2.md
+```
+
+O script confere numeração (sem duplicatas nem lacunas), campos vazios e a contagem legenda/base.
+
+## 8. Decisões em aberto
+
+- Plano de cruzamentos do Dicionário como eixo entre os livros (fichas de verbete, linha "Símbolos-chave", séries de posts): aguardando aprovação do usuário.
+- Dürer, "Melancolia I": está no ramo 8.2 do Lote 02 com âncora genérica; o provável é 6.1 (não alterado).
+- O acervo traz o Juízo Final de Michelangelo com ano 1600 (o certo é 1536–1541).
