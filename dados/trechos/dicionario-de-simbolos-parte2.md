@@ -10506,3 +10506,54 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "este Deus, escreve Platão, intérprete tradicional da religião, estabeleceu-se no centro e no umbigo da terra, para guiar o gênero humano"
 
+
+## Bloco 48 (Arquivo 321–360, págs. 35–36 | Livro pp. 659–660)
+
+- Páginas cobertas: verbete ÔNFALO (cont.) (ÔNIX e ONZE, na p. 660, ficam para o Bloco 49)
+- Total do Bloco 48: 4 trechos (4 legenda / 0 base) — Trechos 1604–1607
+- Total acumulado (Dicionário de Símbolos): 1607 trechos (1596 legenda / 11 base)
+
+### Trecho 1604 — O altar: o umbigo do imortal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 659)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Sobre o umbigo do mundo se acende o fogo sacrifical védico, e todo altar ou lar é por extensão um centro: o umbigo do imortal, onde se resolvem espaço e tempo, ponto de retorno à origem e vestígio do eixo do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** ônfalo, umbigo do mundo, fogo sacrifical, Veda, altar, lar, centro, umbigo do imortal, espaço, tempo, retorno à origem, eixo do mundo, esculturas africanas, disco central, cordão; acervo: Michelangelo, O Sacrifício de Noé
+- **Citação completa:**
+
+> "O altar védico é o umbigo do imortal, o ponto central onde se resolvem as dimensões espaciais e temporais do estado humano, o ponto de retorno à origem, o vestígio do eixo do mundo."
+
+### Trecho 1605 — O umbigo: centro do microcosmo humano
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 659)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O umbigo é também o centro do microcosmo humano, na Ioga e no hesicasmo: a concentração espiritual nele é imagem do retorno ao centro, sentido da onfaloscopia, tão mal compreendida.
+- **Uso:** legenda
+- **Cruzamentos:** ônfalo, umbigo, microcosmo, Ioga, hesicasmo, concentração espiritual, retorno ao centro, manipurachakra, nabhi-padma, energias transformadoras, Fogo, onfaloscopia, Nabelcus, Marte, celtas, Mediolanum, Midhe; acervo: Mandalas · Tibete, The Medicine Buddha Bhaishajyaguru With His Mandala Retinue
+- **Citação completa:**
+
+> "A concentração espiritual se faz sobre o umbigo, imagem do retorno ao centro."
+
+### Trecho 1606 — Delfos: Apolo sobre a serpente Pitão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 660)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** O ônfalo de Delfos, pedra erguida sobre o lugar em que Apolo matou a serpente Pitão, unia os três mundos e simbolizava o poder vital que domina as forças cegas do caos — por um domínio interior, uma vitória sobre si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** ônfalo, Delfos, pedra branca, serpentes, Píndaro, três mundos, vivos, mortos, divindade, Apolo, Pitão, dilúvio, Deucalião, poder vital, caos, ordenação, domínio interior, vitória sobre si; acervo: William Turner, Apolo e Píton; Eugène Delacroix, Apollo Vanquishing the Python
+- **Citação completa:**
+
+> "Simbolizava o poder vital que domina as forças cegas e monstruosas do caos"
+
+### Trecho 1607 — Ônfalo e ovo cósmico: a hierogamia do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 660)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** O ônfalo cósmico opõe-se ao ovo cósmico como o princípio viril ao feminino; o mundo é fruto de sua hierogamia, e a serpente enlaçada ao ônfalo simboliza a união dos sexos.
+- **Uso:** legenda
+- **Cruzamentos:** ônfalo, ovo cósmico, princípio viril, princípio feminino, hierogamia, união sexual, serpente, linga, síntese, união dos sexos, Estrela Polar, umbigo do céu, eixo do céu; acervo: Hieronymus Bosch, O Concerto no Ovo; O Homem e seus Símbolos (Jaffé), A união dos contrários
+- **Citação completa:**
+
+> "O ônfalo cósmico foi oposto ao ovo cósmico, como o princípio viril ao princípio feminino do universo."
+

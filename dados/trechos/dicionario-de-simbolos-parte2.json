@@ -355,6 +355,15 @@
     "Total do Bloco 47: 6 trechos (6 legenda / 0 base) — Trechos 1598–1603",
     "Total acumulado (Dicionário de Símbolos): 1603 trechos (1592 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 48,
+   "cabecalho": [
+    "Bloco 48 (Arquivo 321–360, págs. 35–36 | Livro pp. 659–660)",
+    "Páginas cobertas: verbete ÔNFALO (cont.) (ÔNIX e ONZE, na p. 660, ficam para o Bloco 49)",
+    "Total do Bloco 48: 4 trechos (4 legenda / 0 base) — Trechos 1604–1607",
+    "Total acumulado (Dicionário de Símbolos): 1607 trechos (1596 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -12446,6 +12455,58 @@
    "uso": "legenda",
    "citacao": "\"este Deus, escreve Platão, intérprete tradicional da religião, estabeleceu-se no centro e no umbigo da terra, para guiar o gênero humano\"",
    "cruzamentos": "ônfalo, centro espiritual, bétilo, Jacó, Delfos, Apolo, Platão, umbigo da terra, menires, Ogígia, Homero, Arca da Aliança, Templo de Jerusalém, Santo Sepulcro, Bodh Gaya, Buda; acervo: Michelangelo, Apolo; Michelangelo, Sibila Délfica",
+   "verbete": "ÔNFALO"
+  },
+  {
+   "numero": 1604,
+   "titulo": "O altar: o umbigo do imortal",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 48,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 659)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "Sobre o umbigo do mundo se acende o fogo sacrifical védico, e todo altar ou lar é por extensão um centro: o umbigo do imortal, onde se resolvem espaço e tempo, ponto de retorno à origem e vestígio do eixo do mundo.",
+   "uso": "legenda",
+   "citacao": "\"O altar védico é o umbigo do imortal, o ponto central onde se resolvem as dimensões espaciais e temporais do estado humano, o ponto de retorno à origem, o vestígio do eixo do mundo.\"",
+   "cruzamentos": "ônfalo, umbigo do mundo, fogo sacrifical, Veda, altar, lar, centro, umbigo do imortal, espaço, tempo, retorno à origem, eixo do mundo, esculturas africanas, disco central, cordão; acervo: Michelangelo, O Sacrifício de Noé",
+   "verbete": "ÔNFALO"
+  },
+  {
+   "numero": 1605,
+   "titulo": "O umbigo: centro do microcosmo humano",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 48,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 659)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "O umbigo é também o centro do microcosmo humano, na Ioga e no hesicasmo: a concentração espiritual nele é imagem do retorno ao centro, sentido da onfaloscopia, tão mal compreendida.",
+   "uso": "legenda",
+   "citacao": "\"A concentração espiritual se faz sobre o umbigo, imagem do retorno ao centro.\"",
+   "cruzamentos": "ônfalo, umbigo, microcosmo, Ioga, hesicasmo, concentração espiritual, retorno ao centro, manipurachakra, nabhi-padma, energias transformadoras, Fogo, onfaloscopia, Nabelcus, Marte, celtas, Mediolanum, Midhe; acervo: Mandalas · Tibete, The Medicine Buddha Bhaishajyaguru With His Mandala Retinue",
+   "verbete": "ÔNFALO"
+  },
+  {
+   "numero": 1606,
+   "titulo": "Delfos: Apolo sobre a serpente Pitão",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 48,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 660)",
+   "classificacao": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
+   "ancora": "O ônfalo de Delfos, pedra erguida sobre o lugar em que Apolo matou a serpente Pitão, unia os três mundos e simbolizava o poder vital que domina as forças cegas do caos — por um domínio interior, uma vitória sobre si mesmo.",
+   "uso": "legenda",
+   "citacao": "\"Simbolizava o poder vital que domina as forças cegas e monstruosas do caos\"",
+   "cruzamentos": "ônfalo, Delfos, pedra branca, serpentes, Píndaro, três mundos, vivos, mortos, divindade, Apolo, Pitão, dilúvio, Deucalião, poder vital, caos, ordenação, domínio interior, vitória sobre si; acervo: William Turner, Apolo e Píton; Eugène Delacroix, Apollo Vanquishing the Python",
+   "verbete": "ÔNFALO"
+  },
+  {
+   "numero": 1607,
+   "titulo": "Ônfalo e ovo cósmico: a hierogamia do mundo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 48,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 660)",
+   "classificacao": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+   "ancora": "O ônfalo cósmico opõe-se ao ovo cósmico como o princípio viril ao feminino; o mundo é fruto de sua hierogamia, e a serpente enlaçada ao ônfalo simboliza a união dos sexos.",
+   "uso": "legenda",
+   "citacao": "\"O ônfalo cósmico foi oposto ao ovo cósmico, como o princípio viril ao princípio feminino do universo.\"",
+   "cruzamentos": "ônfalo, ovo cósmico, princípio viril, princípio feminino, hierogamia, união sexual, serpente, linga, síntese, união dos sexos, Estrela Polar, umbigo do céu, eixo do céu; acervo: Hieronymus Bosch, O Concerto no Ovo; O Homem e seus Símbolos (Jaffé), A união dos contrários",
    "verbete": "ÔNFALO"
   }
  ]

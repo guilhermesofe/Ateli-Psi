@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 47). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 48). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -71,6 +71,7 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 30 | 620–623 | MORANGO a MOSQUITO | 1462–1474 | 13/0 | Parte 2 |
 | 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
 | 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
+| 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
 | 46 | 321–360 (34–35) | 657–658 | OLIVEIRA–ONAGRO | 1593–1597 | 5 |
 | 45 | 321–360 (33–34) | 654–656 | OLHO–OLIVEIRA | 1585–1592 | 8 |
@@ -87,10 +88,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1603 (1592 legenda / 11 base)
+**Acumulado do Dicionário:** 1607 (1596 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1603 ÔNFALO (p. 659)
-**Próximo:** Bloco 48 a partir do Trecho 1604 (ÔNFALO cont., p. 659) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1607 ÔNFALO (p. 660)
+**Próximo:** Bloco 49 a partir do Trecho 1608 (ONZE, p. 660) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
