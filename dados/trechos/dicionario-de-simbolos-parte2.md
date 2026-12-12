@@ -10119,3 +10119,76 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Liga-se assim à simbólica do monstro, que engole e cospe, lugar das metamorfoses, de onde a vítima deve sair transfigurada."
 
+
+## Bloco 43 (Arquivo 321–360, págs. 31–32 | Livro pp. 651–653)
+
+- Páginas cobertas: verbete OITO (OLHAR, na p. 653, fica para o Bloco 44)
+- Total do Bloco 43: 6 trechos (6 legenda / 0 base) — Trechos 1572–1577
+- Total acumulado (Dicionário de Símbolos): 1577 trechos (1566 legenda / 11 base)
+
+### Trecho 1572 — Oito: o número do equilíbrio cósmico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OITO (p. 651)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O oito é universalmente o número do equilíbrio cósmico: as direções cardeais e intermediárias da rosa-dos-ventos, os raios da roda, as pétalas do lótus, os trigramas do I-Ching.
+- **Uso:** legenda
+- **Cruzamentos:** oito, equilíbrio cósmico, direções cardeais, rosa-dos-ventos, Torre dos Ventos, roda, Roda da lei, lótus, Caminho, trigramas, I-Ching, Ming-t'ang, anjos do Trono, espelho de Amaterasu; acervo: Mandalas · Tibete, The Medicine Buddha Bhaishajyaguru With His Mandala Retinue; O Homem e seus Símbolos (Jaffé), O símbolo do círculo
+- **Citação completa:**
+
+> "O oito é, universalmente, o número do equilíbrio cósmico."
+
+### Trecho 1573 — Oito: mediação entre o quadrado e o círculo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OITO (p. 651)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O octógono, como os pilares do Ming-t'ang e os anjos do trono, tem valor de mediação entre o quadrado e o círculo, entre a Terra e o Céu: liga-se ao mundo intermediário.
+- **Uso:** legenda
+- **Cruzamentos:** oito, octógono, Ming-t'ang, anjos do trono, linga, mediação, quadrado, círculo, Terra, Céu, mundo intermediário, quadratura do círculo, arquitetura sagrada; acervo: Leonardo da Vinci, Homem Vitruviano
+- **Citação completa:**
+
+> "o número oito, octógono, têm, também, um valor de mediação entre o quadrado e o círculo, entre a Terra e o Céu"
+
+### Trecho 1574 — O Buda no lótus de oito capelas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OITO (p. 652)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** No Bayon de Angkor-Thom, o Buda no centro de um lótus de oito capelas irradiantes assume as funções do rei Chakravarti, que faz girar a roda no centro do universo; esse equilíbrio central é também o da Justiça.
+- **Uso:** legenda
+- **Cruzamentos:** oito, Vixenu, oito guardiães, grahas, Xiva, oito lingas, Angkor, Bayon, Buda, lótus, oito capelas, Chakravarti, roda, centro do universo, equilíbrio central, Justiça, pitagóricos; acervo: Mandalas · Tibete, Altar Table with Mandala of Amitayus, the Buddha of Infinite Life; Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Esse simbolismo do equilíbrio central, que é também o da Justiça, encontra-se, cumpre repetir, nas concepções pitagóricas e gnósticas"
+
+### Trecho 1575 — Oito sábios num templo octogonal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OITO (p. 652)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** No Japão, Ilhas do Grande Oito, o oito é o inumerável enquanto entidade; em Iocoama, um templo octogonal reúne oito sábios do mundo, de Cakia Muni a Jesus, como sabedoria infinita no centro de todo esforço espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** oito, Japão, Ilhas do Grande Oito, inumerável, xintoísmo, Iocoama, templo octogonal, oito sábios, Cakia Muni, Confúcio, Sócrates, Jesus, Shotoku, sabedoria infinita, educação espiritual; acervo: Rafael, Escola de Atenas
+- **Citação completa:**
+
+> "A forma do templo e esse número de sábios significam a sabedoria infinita de formas inumeráveis no centro de todo esforço espiritual, de toda educação, de toda pesquisa."
+
+### Trecho 1576 — Os dogons: o oitavo ancestral é a palavra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OITO (p. 652)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para os dogons, o número da criação é o oito, quatro duplos: oito ancestrais bissexuais; o sétimo é o mestre da palavra, mas o oitavo é a própria palavra, que se enrola oito vezes em torno da matriz para fecundá-la.
+- **Uso:** legenda
+- **Cruzamentos:** oito, dogons, criação, quatro duplos, puro, oito heróis, oito ancestrais, bissexuais, mestre da palavra, Verbo, esperma, água, matriz, espiral de cobre, jarra solar, oito articulações, Antepassado, sacrifício, regeneração; acervo: Michelangelo, A Criação de Adão
+- **Citação completa:**
+
+> "O 7.º ancestral é o mestre da palavra, mas o 8.º é a própria palavra."
+
+### Trecho 1577 — O Oitavo Dia: a ressurreição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OITO (p. 653)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Para a tradição cristã, o oito é acabamento: o Oitavo Dia, depois dos seis da criação e do sábado, é símbolo da ressurreição e da transfiguração; se o sete é o Antigo Testamento, o oito é o Novo. O infinito é um oito deitado.
+- **Uso:** legenda
+- **Cruzamentos:** oito, tradição cristã, acabamento, Santo Agostinho, Oitavo Dia, criação, sabbat, ressurreição, transfiguração, era futura, Antigo Testamento, Novo Testamento, beatitude, infinito, tarô de Marselha, A Justiça; acervo: Piero della Francesca, Ressurreição; Mandalas · Europa, Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37)
+- **Citação completa:**
+
+> "Quanto ao Oitavo Dia, que sucede aos seis da criação e ao sabbat, ele é o símbolo da ressurreição, da transfiguração, anúncio da era futura eterna."
+
