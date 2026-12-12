@@ -256,6 +256,15 @@
     "Total do Bloco 36: 10 trechos (10 legenda / 0 base) — Trechos 1526–1535",
     "Total acumulado (Dicionário de Símbolos): 1535 trechos (1524 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 37,
+   "cabecalho": [
+    "Bloco 37 (Arquivo 321–360, pág. 28 | Livro pp. 644–645)",
+    "Páginas cobertas: verbete NOVE (cont.) (NUDEZ, iniciado na p. 645, fica para o Bloco 38)",
+    "Total do Bloco 37: 5 trechos (5 legenda / 0 base) — Trechos 1536–1540",
+    "Total acumulado (Dicionário de Símbolos): 1540 trechos (1529 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -11463,6 +11472,71 @@
    "uso": "legenda",
    "citacao": "\"É o símbolo da multiplicidade retornando à unidade e, por extensão, o da solidariedade cósmica e da redenção.\"",
    "cruzamentos": "nove, René Allendy, análise total, multiplicidade, unidade, solidariedade cósmica, redenção, Avicena, Montanha do Sol, Osíris, Ísis, Hórus, nove musas, ciências, artes, novena; acervo: Rafael, Escola de Atenas; O Homem e seus Símbolos (Jaffé), O símbolo do círculo",
+   "verbete": "NOVE"
+  },
+  {
+   "numero": 1536,
+   "titulo": "Nove: o fana, anulação na totalidade",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 37,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)",
+   "classificacao": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
+   "ancora": "O Uróboro, retorno do múltiplo ao Uno, assemelha-se ao traçado do nove; misticamente o nove evoca o Hak sufi, que conduz ao fana — a anulação do indivíduo na totalidade reencontrada, a perda da personalidade no amor universal.",
+   "uso": "legenda",
+   "citacao": "\"Misticamente, esta acepção do nove aproxima-o do Hak dos sufistas, suprema etapa do Caminho, beatitude que conduz ao fana: anulação do indivíduo na totalidade reencontrada\"",
+   "cruzamentos": "nove, Uróboro, serpente, múltiplo, Uno, unicidade primordial, alfabetos, sufismo, Hak, Caminho, beatitude, fana, anulação, totalidade, Allendy, amor universal; acervo: O Homem e seus Símbolos (Jaffé), O símbolo do círculo; O Homem e seus Símbolos (von Franz), O self: símbolo da totalidade",
+   "verbete": "NOVE"
+  },
+  {
+   "numero": 1537,
+   "titulo": "Nove: a hora em que Jesus expira",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 37,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)",
+   "classificacao": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
+   "ancora": "O nove é redentor: Vixenu se encarna nove vezes, sacrificando-se pela salvação dos homens; Jesus, crucificado na terceira hora, agoniza na sexta e expira na nona.",
+   "uso": "legenda",
+   "citacao": "\"Da mesma forma, segundo os Evangelhos, Jesus, crucificado na terceira hora, começa sua agonia na sexta hora (crepúsculo) e expira na nona.\"",
+   "cruzamentos": "nove, redenção, Vixenu, nove encarnações, sacrifício, salvação, Evangelhos, Jesus, crucificação, terceira hora, sexta hora, nona hora, agonia, Claude de Saint-Martin, Hiram, imortalidade; acervo: Rafael, Crucificação de Mond; Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama)",
+   "verbete": "NOVE"
+  },
+  {
+   "numero": 1538,
+   "titulo": "Nove dias de queda: do céu ao Tártaro",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 37,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)",
+   "classificacao": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+   "ancora": "Na Teogonia de Hesíodo, uma bigorna de bronze levaria nove dias e nove noites caindo do céu à terra e outros nove da terra ao Tártaro; os deuses perjuros ficam nove anos longe do Olimpo.",
+   "uso": "legenda",
+   "citacao": "\"Nove dias e nove noites são a medida do tempo que separa o céu da terra e esta do inferno\"",
+   "cruzamentos": "nove, Hesíodo, Teogonia, nove dias, nove noites, céu, terra, inferno, Tártaro, bigorna de bronze, deuses perjuros, Olimpo, punição; acervo: Gustave Moreau, Hesiod and the Muse",
+   "verbete": "NOVE"
+  },
+  {
+   "numero": 1539,
+   "titulo": "Nove: fim e recomeço",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 37,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 645)",
+   "classificacao": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+   "ancora": "Último dos algarismos, o nove anuncia um fim e um recomeço, a passagem a um plano novo: une a idéia de novo nascimento e germinação à de morte, e abre a fase das transmutações.",
+   "uso": "legenda",
+   "citacao": "\"Sendo o último da série dos algarismos, o nove anuncia ao mesmo tempo um fim e um recomeço, isto é, uma transposição para um plano novo.\"",
+   "cruzamentos": "nove, último algarismo, fim, recomeço, plano novo, novo nascimento, germinação, morte, transmutações, ciclo, corrida, fecho do círculo, feto, nove meses; acervo: Gustav Klimt, As Três Idades da Mulher",
+   "verbete": "NOVE"
+  },
+  {
+   "numero": 1540,
+   "titulo": "As Enéadas: o anel do universo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 37,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 645)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "Porfírio deu às obras de Plotino o título de Enéadas: 54 tratados, produto de seis por nove; a estrutura simboliza a visão total do mundo, da emanação do Uno ao retorno ao Uno, em que o anel do universo se completa.",
+   "uso": "legenda",
+   "citacao": "\"Depois da emanação do Uno e do retorno ao Uno, o anel do universo se completa.\"",
+   "cruzamentos": "nove, Plotino, Porfírio, Enéadas, pitagorismo, 54 tratados, seis, número perfeito, visão total, escatologia, emanação, Uno, retorno, anel do universo, escola; acervo: Rafael, Escola de Atenas",
    "verbete": "NOVE"
   }
  ]

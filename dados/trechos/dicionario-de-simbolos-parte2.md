@@ -9681,3 +9681,65 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "É o símbolo da multiplicidade retornando à unidade e, por extensão, o da solidariedade cósmica e da redenção."
 
+
+## Bloco 37 (Arquivo 321–360, pág. 28 | Livro pp. 644–645)
+
+- Páginas cobertas: verbete NOVE (cont.) (NUDEZ, iniciado na p. 645, fica para o Bloco 38)
+- Total do Bloco 37: 5 trechos (5 legenda / 0 base) — Trechos 1536–1540
+- Total acumulado (Dicionário de Símbolos): 1540 trechos (1529 legenda / 11 base)
+
+### Trecho 1536 — Nove: o fana, anulação na totalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O Uróboro, retorno do múltiplo ao Uno, assemelha-se ao traçado do nove; misticamente o nove evoca o Hak sufi, que conduz ao fana — a anulação do indivíduo na totalidade reencontrada, a perda da personalidade no amor universal.
+- **Uso:** legenda
+- **Cruzamentos:** nove, Uróboro, serpente, múltiplo, Uno, unicidade primordial, alfabetos, sufismo, Hak, Caminho, beatitude, fana, anulação, totalidade, Allendy, amor universal; acervo: O Homem e seus Símbolos (Jaffé), O símbolo do círculo; O Homem e seus Símbolos (von Franz), O self: símbolo da totalidade
+- **Citação completa:**
+
+> "Misticamente, esta acepção do nove aproxima-o do Hak dos sufistas, suprema etapa do Caminho, beatitude que conduz ao fana: anulação do indivíduo na totalidade reencontrada"
+
+### Trecho 1537 — Nove: a hora em que Jesus expira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** O nove é redentor: Vixenu se encarna nove vezes, sacrificando-se pela salvação dos homens; Jesus, crucificado na terceira hora, agoniza na sexta e expira na nona.
+- **Uso:** legenda
+- **Cruzamentos:** nove, redenção, Vixenu, nove encarnações, sacrifício, salvação, Evangelhos, Jesus, crucificação, terceira hora, sexta hora, nona hora, agonia, Claude de Saint-Martin, Hiram, imortalidade; acervo: Rafael, Crucificação de Mond; Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama)
+- **Citação completa:**
+
+> "Da mesma forma, segundo os Evangelhos, Jesus, crucificado na terceira hora, começa sua agonia na sexta hora (crepúsculo) e expira na nona."
+
+### Trecho 1538 — Nove dias de queda: do céu ao Tártaro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Na Teogonia de Hesíodo, uma bigorna de bronze levaria nove dias e nove noites caindo do céu à terra e outros nove da terra ao Tártaro; os deuses perjuros ficam nove anos longe do Olimpo.
+- **Uso:** legenda
+- **Cruzamentos:** nove, Hesíodo, Teogonia, nove dias, nove noites, céu, terra, inferno, Tártaro, bigorna de bronze, deuses perjuros, Olimpo, punição; acervo: Gustave Moreau, Hesiod and the Muse
+- **Citação completa:**
+
+> "Nove dias e nove noites são a medida do tempo que separa o céu da terra e esta do inferno"
+
+### Trecho 1539 — Nove: fim e recomeço
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 645)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Último dos algarismos, o nove anuncia um fim e um recomeço, a passagem a um plano novo: une a idéia de novo nascimento e germinação à de morte, e abre a fase das transmutações.
+- **Uso:** legenda
+- **Cruzamentos:** nove, último algarismo, fim, recomeço, plano novo, novo nascimento, germinação, morte, transmutações, ciclo, corrida, fecho do círculo, feto, nove meses; acervo: Gustav Klimt, As Três Idades da Mulher
+- **Citação completa:**
+
+> "Sendo o último da série dos algarismos, o nove anuncia ao mesmo tempo um fim e um recomeço, isto é, uma transposição para um plano novo."
+
+### Trecho 1540 — As Enéadas: o anel do universo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 645)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Porfírio deu às obras de Plotino o título de Enéadas: 54 tratados, produto de seis por nove; a estrutura simboliza a visão total do mundo, da emanação do Uno ao retorno ao Uno, em que o anel do universo se completa.
+- **Uso:** legenda
+- **Cruzamentos:** nove, Plotino, Porfírio, Enéadas, pitagorismo, 54 tratados, seis, número perfeito, visão total, escatologia, emanação, Uno, retorno, anel do universo, escola; acervo: Rafael, Escola de Atenas
+- **Citação completa:**
+
+> "Depois da emanação do Uno e do retorno ao Uno, o anel do universo se completa."
+
