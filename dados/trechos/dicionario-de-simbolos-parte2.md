@@ -9469,3 +9469,98 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O nó é aqui o símbolo da tomada de posse do deus"
 
+
+## Bloco 35 (Arquivo 321–360, págs. 25–26 | Livro pp. 639–640)
+
+- Páginas cobertas: verbetes NÓ (cont.) a NOITE (NOME, iniciado na p. 640, fica para o Bloco 36)
+- Total do Bloco 35: 8 trechos (8 legenda / 0 base) — Trechos 1518–1525
+- Total acumulado (Dicionário de Símbolos): 1525 trechos (1514 legenda / 11 base)
+
+### Trecho 1518 — O nó górdio: o enleamento do invisível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 639)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** Quem desatasse o nó de Górdio teria a Ásia; Alexandre cortou-o com a espada, conquistou-a e logo a perdeu. O nó górdio só é cortado ilusoriamente: refaz-se sem cessar, porque é o enleamento de realidades invisíveis.
+- **Uso:** legenda
+- **Cruzamentos:** nó górdio, Górdio, Frígia, carro, oráculo, Império da Ásia, Alexandre, espada, ilusão, realidades invisíveis, Deonna, nó cósmico, deus do raio, violência, clarão de gênio; acervo: Rafael, Escola de Atenas
+- **Citação completa:**
+
+> "É que o nó górdio só é cortado ilusoriamente: reconstitui-se sem cessar. É na realidade o enleamento de realidades invisíveis."
+
+### Trecho 1519 — Nós da morte: as Parcas que atam os fios
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 639)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Laços, cordas e nós ligam-se às divindades da morte: Yama e Nirrti na Índia, o demônio iraniano que ata o moribundo, o deus que amarra os defuntos; as Parcas tecem e atam os fios de cada existência.
+- **Uso:** legenda
+- **Cruzamentos:** nó, morte, laços, cordas, Yama, Nirrti, demônios, doenças, Irã, Astôvidhâtusch, arondas, alma, ilhas Danger, País dos Mortos, Parcas, Moiras, destino, fios da existência; acervo: Francisco de Goya, Atropos; John William Waterhouse, Destino
+- **Citação completa:**
+
+> "Sabe-se que as Parcas, ou Moiras, personificam o destino de cada ser: tecem e atam os fios de sua existência."
+
+### Trecho 1520 — A paciência que desfaz o nó
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 639)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Cortar um complexo como Alexandre cortou o nó górdio é falsa vitória, a da violência; a paciência que desata o nó assegura cura mais estável e conquista mais duradoura.
+- **Uso:** legenda
+- **Cruzamentos:** nó, complexo, psicoterapia, bloqueio, fixidez, nó górdio, Alexandre, espada, violência, falsa solução, paciência, cura, conquista duradoura; acervo: Rafael, Escola de Atenas; O Homem e seus Símbolos (von Franz), O processo de individuação
+- **Citação completa:**
+
+> "A paciência que desfaz o nó, ao invés de cortá-lo, assegura uma cura mais estável e uma conquista mais duradoura"
+
+### Trecho 1521 — A noite: filha do Caos, mãe do sono e da morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOITE (p. 639)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Para os gregos, Nyx é filha do Caos e mãe de Urano e Gaia; engendrou o sono e a morte, os sonhos e as angústias, a ternura e o engano, e percorre o céu num carro de cavalos negros seguida das Fúrias e das Parcas.
+- **Uso:** legenda
+- **Cruzamentos:** noite, Nyx, Caos, Urano, Gaia, sono, morte, sonhos, angústias, ternura, engano, véu sombrio, cavalos pretos, Fúrias, Parcas, divindade ctônica, ovelha negra; acervo: Henry Füssli, O Pesadelo; Henry Füssli, The Nightmare
+- **Citação completa:**
+
+> "Ela engendrou também o sono e a morte, os sonhos e as angústias, a ternura e o engano."
+
+### Trecho 1522 — A noite: imagem do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOITE (p. 640)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Tempo das gestações e germinações, a noite é rica de todas as virtualidades; mas entrar nela é voltar ao indeterminado, entre pesadelos e monstros. É a imagem do inconsciente, que se libera no sono.
+- **Uso:** legenda
+- **Cruzamentos:** noite, gestação, germinação, conspirações, virtualidades, indeterminado, pesadelos, monstros, idéias negras, inconsciente, sono, trevas, vir a ser, luz da vida; acervo: Henry Füssli, O Pesadelo; Vincent van Gogh, A Noite Estrelada; O Homem e seus Símbolos (Jung), Chegando ao inconsciente
+- **Citação completa:**
+
+> "Ela é a imagem do inconsciente e, no sono da noite, o inconsciente se libera."
+
+### Trecho 1523 — A noite: trevas e preparação do dia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOITE (p. 640)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Como todo símbolo, a noite tem dupla face: trevas onde fermenta o vir a ser e preparação do dia de onde brotará a luz.
+- **Uso:** legenda
+- **Cruzamentos:** noite, duplo aspecto, trevas, fermentação, vir a ser, preparação do dia, luz da vida, ambivalência, celtas, começo do dia, inverno, Samain; acervo: Caspar David Friedrich, Daytime cycle: The Evening; O Homem e seus Símbolos (Jaffé), A união dos contrários
+- **Citação completa:**
+
+> "Como todo símbolo, a noite apresenta um duplo aspecto, o das trevas onde fermenta o vir a ser; e o da preparação do dia, de onde brotará a luz da vida."
+
+### Trecho 1524 — A noite mística: purificação do intelecto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOITE (p. 640)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Na teologia mística, a noite é o desaparecimento de todo conhecimento distinto e a privação de todo apoio psicológico: obscuridade que purifica o intelecto, vazio que purifica a memória, aridez que purifica os desejos.
+- **Uso:** legenda
+- **Cruzamentos:** noite, teologia mística, noite escura, conhecimento distinto, privação, evidência, suporte psicológico, obscuridade, purificação, intelecto, vazio, despojamento, memória, aridez, desejos; acervo: Georges de La Tour, Saint Sebastian Attended by Saint Irene
+- **Citação completa:**
+
+> "Na teologia mística, a noite simboliza o desaparecimento de todo conhecimento distinto, analítico, exprimível; mais ainda, a privação de toda evidência e de todo suporte psicológico."
+
+### Trecho 1525 — Novalis: os olhos infinitos da Noite
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOITE (p. 640)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Nos Hinos à noite, Novalis canta a Noite do sono e do sonho como triunfo sobre o tempo: mais divinos que as estrelas são os olhos infinitos que a Noite mantém abertos em nós.
+- **Uso:** legenda
+- **Cruzamentos:** noite, Novalis, Hinos à noite, sono, sonho, triunfo sobre o tempo, sono sagrado, noite santa, estrelas, olhos infinitos, olhar, romantismo; acervo: Vincent van Gogh, A Noite Estrelada; Edvard Munch, Noite Estrelada; Caspar David Friedrich, Dois Homens Contemplando a Lua
+- **Citação completa:**
+
+> "Mais divinos que as estrelas cintilantes parecem-nos os olhos infinitos que a Noite mantêm abertos dentro de nós."
+
