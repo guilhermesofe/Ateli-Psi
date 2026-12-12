@@ -152,6 +152,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 128 | 361–400 (18–19, 27, 30) | 705–729 | PENACHO / PLANETA / POMBO (revisão, Gemini conferido) | 1874–1877 | 4 |
 | 129 | 401–440 (1–2) | 750–753 | QUADRADO | 1878–1880 | 3 |
 | 130 | 401–440 (3–5) | 755–759 | QUADRADO MÁGICO / QUARENTA / QUATRO | 1881–1883 | 3 |
+| 131 | 401–440 (7–8) | 763–764 | QUIMERA / RÃ | 1884–1886 | 3 |
+| 132 | 401–440 (8–9) | 764–767 | RÃ / RAIO | 1887–1889 | 3 |
+| 133 | 401–440 (10) | 768–769 | RAMO / RAMO DE OURO | 1890–1892 | 3 |
+| 134 | 401–440 (10–11) | 769–770 | RAPOSA / RATO | 1893–1895 | 3 |
+| 135 | 401–440 (11) | 770–771 | RATO / REBANHO | 1896–1898 | 3 |
+| 136 | 401–440 (12–13) | 772–775 | REDE / REI | 1899–1901 | 3 |
+| 137 | 401–440 (13–14) | 775–776 | REI / RELÂMPAGO | 1902–1904 | 3 |
+| 138 | 401–440 (15) | 778–779 | RESSURREIÇÃO | 1905–1907 | 3 |
+| 139 | 401–440 (16–18) | 780–784 | RIO / RODA | 1908–1910 | 3 |
+| 140 | 401–440 (18) | 785 | RODA | 1911–1912 | 2 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -170,10 +180,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1883 trechos (1872 legenda / 11 base)
+**Acumulado do Dicionário:** 1912 trechos (1901 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1883 QUATRO (p. 759)
-**Próximo:** Bloco 131 a partir do Trecho 1884 (QUATRO cont., p. 759; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..06 feito; seguir com tesseract OMP_THREAD_LIMIT=1 em ocr_401-440/pg/c-07 em diante). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
+**Último trecho gravado:** Trecho 1912 RODA (p. 785)
+**Próximo:** Bloco 141 a partir do Trecho 1913 (RODA cont., p. 785; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..18 feito; seguir com c-19 em diante). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), REBIS, RECIFES, RECINTO, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO, RETORNO, RINS, ROCA. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

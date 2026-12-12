@@ -14167,3 +14167,392 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O quatro simboliza o terrestre, a totalidade do criado e do revelado."
 
+
+## Bloco 131 (Arquivo 401–440, págs. 7–8 | Livro pp. 763–764)
+
+- Páginas cobertas: 763–764
+- Total do Bloco 131: 3 trechos (3 legenda / 0 base) — Trechos 1884–1886
+- Total acumulado (Dicionário de Símbolos): 1886 trechos (1875 legenda / 11 base)
+
+### Trecho 1884 — A quimera, criação imaginária
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUIMERA (p. 763)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Monstro híbrido de cabeça de leão, corpo de cabra e cauda de dragão, vencido por Belerofonte montado em Pégaso, a quimera é símbolo complexo de criações imaginárias saídas das profundezas do inconsciente, desejos que a frustração exaspera.
+- **Uso:** legenda
+- **Cruzamentos:** quimera, monstro híbrido, leão, cabra, dragão, Belerofonte, Pégaso, inconsciente, desejo, frustração, sedução; acervo: Gustave Moreau, The Chimera
+- **Citação completa:**
+
+> "Todos esses elementos fazem pressentir um símbolo muito complexo de criações imaginárias, saídas das profundezas do inconsciente"
+
+### Trecho 1885 — A quimera, exaltação imaginativa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUIMERA (p. 763)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, a quimera é deformação psíquica de imaginação fértil e incontrolável: a cauda de dragão é a vaidade, o corpo de cabra a sexualidade caprichosa, a cabeça de leão a tendência dominadora.
+- **Uso:** legenda
+- **Cruzamentos:** quimera, Diel, imaginação, exaltação, vaidade, sexualidade, dominação, perversão, tirania; acervo: Gustave Moreau, The Chimera
+- **Citação completa:**
+
+> "a quimera é uma deformação psíquica, caracterizada por uma imaginação fértil e incontrolável; ela exprime o perigo da exaltação imaginativa."
+
+### Trecho 1886 — A rã, ressurreição pelas metamorfoses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RÃ (p. 764)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Animal lunar ligado à água e ao yin, a rã foi tida no Ocidente como símbolo de ressurreição, por suas metamorfoses; no Vietnã, é forma da alma que viaja enquanto o corpo dorme.
+- **Uso:** legenda
+- **Cruzamentos:** rã, água, lua, yin, chuva, metamorfose, ressurreição, alma, sono, matéria indiferenciada; acervo: Gustav Klimt, Fábula
+- **Citação completa:**
+
+> "No próprio Ocidente, a rã foi considerada um símbolo de ressurreição, e isso em razão de suas metamorfoses."
+
+
+## Bloco 132 (Arquivo 401–440, págs. 8–9 | Livro pp. 764–767)
+
+- Páginas cobertas: 764–767
+- Total do Bloco 132: 3 trechos (3 legenda / 0 base) — Trechos 1887–1889
+- Total acumulado (Dicionário de Símbolos): 1889 trechos (1878 legenda / 11 base)
+
+### Trecho 1887 — As rãs e a terra fecundada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RÃ (p. 764)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Na poesia védica as rãs encarnam a terra fecundada pelas primeiras chuvas; seu coro, sacerdotes da terra-mãe, é a manifestação da renovação anual e do despertar da natureza.
+- **Uso:** legenda
+- **Cruzamentos:** rã, Veda, chuva, terra fecundada, terra-mãe, coro, renovação, despertar, primavera; acervo: Gustav Klimt, Fábula
+- **Citação completa:**
+
+> "Na poesia védica, as rãs são apresentadas como a encarnação da terra fecundada pelas primeiras chuvas."
+
+### Trecho 1888 — O raio, vida e morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAIO (p. 765)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Arma do deus do céu, o raio é bipolar: simboliza o poder criador e destruidor da divindade; gera e destrói ao mesmo tempo, como o duplo gume do machado e as duas pontas do vajra.
+- **Uso:** legenda
+- **Cruzamentos:** raio, deus do céu, Zeus, Indra, vajra, machado, criação, destruição, vida, morte, teofania; acervo: Katsushika Hokusai, A Tempestade sob o Cume
+- **Citação completa:**
+
+> "O raio gera e destrói, ao mesmo tempo, ele é vida e é morte"
+
+### Trecho 1889 — O raio, intervenção súbita do céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAIO (p. 767)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** O raio é uma violenta descarga de energia, intervenção súbita e brutal do céu, distinta da estrela, energia acumulada; é a criação que surge do nada em estado caótico, ou que se anula num incêndio apocalíptico.
+- **Uso:** legenda
+- **Cruzamentos:** raio, céu, energia, descarga, estrela, machado, caos, criação, incêndio, sagrado; acervo: Katsushika Hokusai, A Tempestade sob o Cume
+- **Citação completa:**
+
+> "Embora o raio simbolize a intervenção súbita e brutal do céu, seu simbolismo distingue-se dos simbolismos da estrela e do machado."
+
+
+## Bloco 133 (Arquivo 401–440, pág. 10 | Livro pp. 768–769)
+
+- Páginas cobertas: 768–769
+- Total do Bloco 133: 3 trechos (3 legenda / 0 base) — Trechos 1890–1892
+- Total acumulado (Dicionário de Símbolos): 1892 trechos (1881 legenda / 11 base)
+
+### Trecho 1890 — O ramo verde da pomba
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAMO (p. 768)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O ramo de oliveira trazido no bico da pomba, anunciando o fim do dilúvio, era mensagem de perdão, de paz recuperada e de salvação: o ramo verde simbolizava a vitória da vida e do amor.
+- **Uso:** legenda
+- **Cruzamentos:** ramo, oliveira, pomba, dilúvio, Noé, perdão, paz, salvação, Domingo de Ramos, vitória; acervo: John Everett Millais, The Return of the Dove to the Ark
+- **Citação completa:**
+
+> "O ramo verde simbolizava a vitória da vida e do amor."
+
+### Trecho 1891 — O ramo de ouro, regeneração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAMO DE OURO (p. 768)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O ramo de ouro liga-se ao ramo verde, símbolo universal de regeneração e de imortalidade; é o galho de visco, cujas folhas se douram na nova estação, colhido no nascimento do ano.
+- **Uso:** legenda
+- **Cruzamentos:** ramo de ouro, ramo verde, visco, carvalho, druidas, regeneração, imortalidade, sabedoria, força; acervo: William Turner, The Golden Bough
+- **Citação completa:**
+
+> "O ramo de ouro deve ser associado ao ramo verde, que é um símbolo universal de regeneração e de imortalidade."
+
+### Trecho 1892 — O ramo de ouro, luz nos infernos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAMO DE OURO (p. 769)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Munido do ramo de ouro, Enéias pode descer aos Infernos: é o símbolo da luz que permite explorar sem perigo as cavernas sombrias, sem que nelas se perca a alma.
+- **Uso:** legenda
+- **Cruzamentos:** ramo de ouro, Enéias, Virgílio, descida aos infernos, Proserpina, luz, alma, visco, catábase; acervo: William Turner, The Golden Bough
+- **Citação completa:**
+
+> "O ramo de ouro é o símbolo da luz que permite que as sombrias cavernas dos infernos sejam exploradas sem perigo e sem que se perca nelas a alma."
+
+
+## Bloco 134 (Arquivo 401–440, págs. 10–11 | Livro pp. 769–770)
+
+- Páginas cobertas: 769–770
+- Total do Bloco 134: 3 trechos (3 legenda / 0 base) — Trechos 1893–1895
+- Total acumulado (Dicionário de Símbolos): 1895 trechos (1884 legenda / 11 base)
+
+### Trecho 1893 — A raposa, fertilidade e abundância
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAPOSA (p. 769)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Símbolo de fertilidade, a raposa é no Japão companheira de Inari, divindade da abundância; seu vigor e a força de seus apetites a ligam às divindades da fertilidade.
+- **Uso:** legenda
+- **Cruzamentos:** raposa, fertilidade, Inari, abundância, Japão, Kitsune, possessão, apetite, sedução, longevidade; acervo: Franz Marc, The Foxes
+- **Citação completa:**
+
+> "Símbolo de fertilidade, ela é no Japão a companheira de Inari, divindade da abundância"
+
+### Trecho 1894 — A raposa, duplo da consciência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RAPOSA (p. 770)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Ambivalente, ativa e destruidora, audaciosa e medrosa, a raposa encarna as contradições da natureza humana; refletindo-as como um espelho, seria um duplo da consciência humana.
+- **Uso:** legenda
+- **Cruzamentos:** raposa, ambivalência, astúcia, contradições, espelho, consciência, psicopompo, trickster; acervo: Franz Marc, Fox
+- **Citação completa:**
+
+> "Refletindo como um espelho as contradições humanas, a raposa poderia ser considerada como um duplo da consciência humana."
+
+### Trecho 1895 — O rato, símbolo ctônico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RATO (p. 770)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Esfomeado, prolífico e noturno, o rato é criatura temível, até infernal: símbolo ctônico associado à serpente e à toupeira, ligado a Apolo Esminteu, que envia a peste e a cura.
+- **Uso:** legenda
+- **Cruzamentos:** rato, ctônico, noturno, peste, Apolo Esminteu, serpente, toupeira, Ganeça, doença, cura; acervo: Gustav Klimt, Fábula; Pieter Bruegel, Provérbios Neerlandeses
+- **Citação completa:**
+
+> "É pois um símbolo ctônico, que desempenha um papel importante na civilização mediterrânea, desde os tempos pré-helênicos"
+
+
+## Bloco 135 (Arquivo 401–440, pág. 11 | Livro pp. 770–771)
+
+- Páginas cobertas: 770–771
+- Total do Bloco 135: 3 trechos (3 legenda / 0 base) — Trechos 1896–1898
+- Total acumulado (Dicionário de Símbolos): 1898 trechos (1887 legenda / 11 base)
+
+### Trecho 1896 — O rato, avareza e riqueza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RATO (p. 770)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Para Freud, o rato, tido como impuro e que escava as entranhas da terra, tem conotação fálica e anal, ligando-se à riqueza e ao dinheiro: imagem da avareza, da cupidez e do roubo.
+- **Uso:** legenda
+- **Cruzamentos:** rato, Freud, homem dos ratos, impuro, riqueza, dinheiro, avareza, cupidez, ladrão, fecundidade; acervo: Pieter Bruegel, Provérbios Neerlandeses
+- **Citação completa:**
+
+> "este animal, tido como impuro, que escava as entranhas da terra, tem uma conotação fálica e anal, que o liga à noção de riquezas, de dinheiro."
+
+### Trecho 1897 — O rebanho, instinto gregário
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REBANHO (p. 771)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** O rebanho simboliza o instinto gregário: o homem está para a coletividade como o animal para o rebanho; o herói, o sábio e o santo têm destino pessoal e não pertencem mais ao rebanho.
+- **Uso:** legenda
+- **Cruzamentos:** rebanho, instinto gregário, massa, coletividade, grupo, indivíduo, pessoa, herói, sábio, santo; acervo: Ernst Ludwig Kirchner, Rebanho de ovelhas
+- **Citação completa:**
+
+> "O rebanho simboliza o instinto gregário."
+
+### Trecho 1898 — O rebanho, regressão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REBANHO (p. 771)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Nem toda comunidade é rebanho: este representa apenas a forma animal do grupo e, para os homens, significa uma regressão, perversão da vocação social do homem.
+- **Uso:** legenda
+- **Cruzamentos:** rebanho, comunidade, regressão, forma animal, personalização, perversão, vocação social; acervo: Jean-Honoré Fragonard, Landscape with Shepherds and Flock of Sheep
+- **Citação completa:**
+
+> "Este representa apenas a forma animal do grupo; para os homens, significa uma regressão."
+
+
+## Bloco 136 (Arquivo 401–440, págs. 12–13 | Livro pp. 772–775)
+
+- Páginas cobertas: 772–775
+- Total do Bloco 136: 3 trechos (3 legenda / 0 base) — Trechos 1899–1901
+- Total acumulado (Dicionário de Símbolos): 1901 trechos (1890 legenda / 11 base)
+
+### Trecho 1899 — A rede, os complexos que entravam
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REDE (p. 772)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Arma dos gladiadores reciários para imobilizar o adversário, a rede tornou-se em psicologia símbolo dos complexos que entravam a vida interior e exterior, de malhas difíceis de desatar.
+- **Uso:** legenda
+- **Cruzamentos:** rede, reciários, gladiador, imobilizar, complexos, malhas, enredamento, angústia, xeol; acervo: Alfred Sisley, Drying Nets
+- **Citação completa:**
+
+> "Essa arma temível tornou-se o símbolo, em psicologia, dos complexos que entravam a vida interior e exterior"
+
+### Trecho 1900 — A rede do Reino dos Céus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REDE (p. 772)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** No Evangelho as redes simbolizam a ação divina que apanha os homens para conduzi-los ao Reino após o Julgamento: rede lançada ao mar que apanha de tudo, separando o bom do que não presta.
+- **Uso:** legenda
+- **Cruzamentos:** rede, Evangelho, Reino dos Céus, Julgamento Final, pesca, mar, separação, peixes, anamnese; acervo: Alfred Sisley, Drying Nets
+- **Citação completa:**
+
+> "No Evangelho, as redes simbolizam a ação divina, que tende a apanhar os homens a fim de conduzi-los ao Reino dos Céus após o Julgamento Final"
+
+### Trecho 1901 — Os Reis Magos e a tradição primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REI (p. 775)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Guénon chamou atenção para o simbolismo dos Reis Magos, representantes da tradição primordial, cujos presentes ao Cristo recém-nascido reconhecem suas funções régia, sacerdotal e profética.
+- **Uso:** legenda
+- **Cruzamentos:** rei, Reis Magos, tradição primordial, Cristo, presentes, Guénon, Melquisedeque, justiça, paz; acervo: Sandro Botticelli, Adoração dos Magos
+- **Citação completa:**
+
+> "Guénon, igualmente, chamou atenção para o simbolismo dos Reis Magos, representantes da tradição primordial"
+
+
+## Bloco 137 (Arquivo 401–440, págs. 13–14 | Livro pp. 775–776)
+
+- Páginas cobertas: 775–776
+- Total do Bloco 137: 3 trechos (3 legenda / 0 base) — Trechos 1902–1904
+- Total acumulado (Dicionário de Símbolos): 1904 trechos (1893 legenda / 11 base)
+
+### Trecho 1902 — Ouro, incenso e mirra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete REI (p. 775)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Os presentes dos Magos atestam o reconhecimento das três funções do Cristo: régia pelo ouro, sacerdotal pelo incenso, profética pela mirra.
+- **Uso:** legenda
+- **Cruzamentos:** Reis Magos, presentes, ouro, incenso, mirra, realeza, sacerdócio, profecia, adoração, Epifania; acervo: Hieronymus Bosch, Adoração dos Magos
+- **Citação completa:**
+
+> "os presentes para o Cristo recém-nascido atestam o reconhecimento de suas funções régia (ouro), sacerdotal (incenso) e profética (mirra)."
+
+### Trecho 1903 — O relâmpago, centelha da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RELÂMPAGO (p. 776)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O relâmpago simboliza a centelha da vida e o poder fertilizante: fogo celeste de imensa potência e assustadora rapidez, benéfico ou nefasto, comparado ao ato viril de Deus na criação.
+- **Uso:** legenda
+- **Cruzamentos:** relâmpago, centelha, vida, fertilidade, fogo celeste, criação, Deus, trovão, chuva, sêmen; acervo: Eugène Delacroix, Horse Frightened by Lightning
+- **Citação completa:**
+
+> "Simboliza a centelha da vida e o poder fertilizante."
+
+### Trecho 1904 — O relâmpago, energia equilibradora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RELÂMPAGO (p. 776)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** No plano espiritual o relâmpago produz uma luz interior que obriga a fechar os olhos e recolher-se; sinal de poder e de força, deixa no homem uma marca gravada.
+- **Uso:** legenda
+- **Cruzamentos:** relâmpago, luz interior, recolhimento, Jó, poder, força, energia, marca, Deus do raio; acervo: Théodore Géricault, A Horse frightened by Lightning
+- **Citação completa:**
+
+> "O relâmpago é um sinal de poder e de força, que manifesta uma energia equilibradora"
+
+
+## Bloco 138 (Arquivo 401–440, pág. 15 | Livro pp. 778–779)
+
+- Páginas cobertas: 778–779
+- Total do Bloco 138: 3 trechos (3 legenda / 0 base) — Trechos 1905–1907
+- Total acumulado (Dicionário de Símbolos): 1907 trechos (1896 legenda / 11 base)
+
+### Trecho 1905 — A ressurreição, segredo divino da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RESSURREIÇÃO (p. 778)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A ressurreição é o símbolo mais patente da manifestação divina, pois o segredo da vida só pertence a Deus: Asclépio, que ressuscitava os mortos, foi fulminado por Zeus.
+- **Uso:** legenda
+- **Cruzamentos:** ressurreição, manifestação divina, segredo da vida, Deus, Asclépio, Zeus, proibição, ciência, morte; acervo: Rembrandt, The Raising of Lazarus
+- **Citação completa:**
+
+> "Símbolo mais patente da manifestação divina, porque o segredo da vida, segundo as tradições, só pode pertencer a Deus."
+
+### Trecho 1906 — A ressurreição, símbolo da transcendência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RESSURREIÇÃO (p. 779)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Mito, ideia ou fato, a ressurreição é símbolo da transcendência e de uma onipotência sobre a vida que pertence apenas a Deus.
+- **Uso:** legenda
+- **Cruzamentos:** ressurreição, transcendência, onipotência, vida, Deus, mistérios, Elêusis, esperança, imortalidade; acervo: Piero della Francesca, Ressurreição; Giotto, Ressurreição
+- **Citação completa:**
+
+> "A ressurreição, mito, idéia ou fato, é um símbolo da transcendência e de uma onipotência sobre a vida que pertence apenas a Deus."
+
+### Trecho 1907 — Os mistérios e a ressurreição esperada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RESSURREIÇÃO (p. 779)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Os mistérios de Elêusis e as cerimônias fúnebres egípcias testemunham a forte esperança humana na ressurreição; os ritos de iniciação eram símbolos da ressurreição esperada pelos iniciados.
+- **Uso:** legenda
+- **Cruzamentos:** ressurreição, mistérios, Elêusis, Egito, iniciação, iniciados, esperança, ritos fúnebres; acervo: Peter Paul Rubens, A Ressurreição de Cristo
+- **Citação completa:**
+
+> "Os ritos de iniciação aos grandes mistérios eram símbolos da ressurreição esperada pelos iniciados."
+
+
+## Bloco 139 (Arquivo 401–440, págs. 16–18 | Livro pp. 780–784)
+
+- Páginas cobertas: 780–784
+- Total do Bloco 139: 3 trechos (3 legenda / 0 base) — Trechos 1908–1910
+- Total acumulado (Dicionário de Símbolos): 1910 trechos (1899 legenda / 11 base)
+
+### Trecho 1908 — O rio, corrente da vida e da morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RIO (p. 780)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O simbolismo do rio é o da possibilidade universal e da fluidez das formas, da fertilidade, da morte e da renovação: o curso das águas é a corrente da vida e da morte.
+- **Uso:** legenda
+- **Cruzamentos:** rio, águas, fluidez, fertilidade, morte, renovação, oceano, nascente, travessia, margem; acervo: Vincent van Gogh, Noite Estrelada Sobre o Ródano
+- **Citação completa:**
+
+> "O curso das águas é a corrente da vida e da morte."
+
+### Trecho 1909 — A roda, ciclos e renovações
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RODA (p. 783)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A roda participa da perfeição do círculo, com certa valência de imperfeição, pois se refere ao mundo do vir a ser, da contingência e do perecível; simboliza os ciclos, os reinícios, as renovações.
+- **Uso:** legenda
+- **Cruzamentos:** roda, círculo, vir a ser, contingência, ciclos, renovação, Nicolau de Cusa, sol, deslocamento; acervo: Edward Burne-Jones, The Wheel of Fortune
+- **Citação completa:**
+
+> "Simboliza os ciclos, os reinícios, as renovações (CHAS, 24)."
+
+### Trecho 1910 — A Roda da Lei e a Roda da Fortuna
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RODA (p. 784)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A roda que o Buda põe em movimento é a Roda da Lei, lei do destino humano, que nenhum poder pode inverter; Guénon a relaciona à Roda da Fortuna ocidental.
+- **Uso:** legenda
+- **Cruzamentos:** roda, Dharmachakra, Buda, Lei, destino, Roda da Fortuna, Guénon, libertação, centro; acervo: Edward Burne-Jones, The Wheel of Fortune
+- **Citação completa:**
+
+> "Guénon a relaciona muito judiciosamente à Roda da Fortuna ocidental."
+
+
+## Bloco 140 (Arquivo 401–440, pág. 18 | Livro p. 785)
+
+- Páginas cobertas: 785
+- Total do Bloco 140: 2 trechos (2 legenda / 0 base) — Trechos 1911–1912
+- Total acumulado (Dicionário de Símbolos): 1912 trechos (1901 legenda / 11 base)
+
+### Trecho 1911 — As rodas de Ezequiel, revelação divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RODA (p. 785)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Ezequiel vê as rodas dos querubins, que avançam com eles porque o espírito do animal estava nelas; nos textos sagrados a roda simboliza o desenvolvimento da revelação divina.
+- **Uso:** legenda
+- **Cruzamentos:** roda, Ezequiel, querubins, galgal, revolução, revelação, Dionísio, inteligências, espírito; acervo: William Blake, Ezekiel's Wheels
+- **Citação completa:**
+
+> "Nos textos sagrados, a roda simboliza, portanto, o desenvolvimento da revelação divina."
+
+### Trecho 1912 — Rodas consteladas de olhos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RODA (p. 785)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** As rodas de Ezequiel cobertas de olhos são alegoria, como a das estrelas-olhos, da onisciência e da onipresença da divindade celeste: nada escapa ao seu olhar.
+- **Uso:** legenda
+- **Cruzamentos:** roda, olhos, Ezequiel, onisciência, onipresença, estrelas-olhos, divindade celeste, olhar; acervo: William Blake, Ezekiel's Wheels
+- **Citação completa:**
+
+> "A imagem de rodas consteladas de olhos é uma alegoria, como a das estrelas-olhos, que tende a exprimir a onisciência e a onipresença da divindade celeste."
+
