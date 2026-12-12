@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 28). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 29). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -67,11 +67,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 26 | 606–610 | MERCÚRIO a MILHAFRE | 1410–1427 | 18/0 | Parte 2 |
 | 27 | 610–614 | MILHO a MOLOC ou MOLOCH | 1428–1442 | 15/0 | Parte 2 |
 | 28 | 615–617 | MONOGRAMA DO CRISTO a MONTANHA | 1443–1452 | 10/0 | Parte 2 |
+| 29 | 618–619 | MONTANHA (continuação) | 1453–1461 | 9/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1452 (1441 legenda / 11 base)
+**Acumulado do Dicionário:** 1461 (1450 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1452 MONTANHA (p. 617)
-**Próximo:** Bloco 29, continuando o verbete MONTANHA na p. 617 (a partir de "O simbolismo mitológico da montanha primordial"; arquivo `…-321-360.pdf`, pág. 15, página da direita, 2ª coluna), numerando a partir do Trecho 1453 Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1461 MONTANHA (p. 619)
+**Próximo:** Bloco 30, a partir do verbete seguinte a MONTANHA, na p. 620 do livro (arquivo `…-321-360.pdf`, pág. 16, página da esquerda), numerando a partir do Trecho 1462 Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

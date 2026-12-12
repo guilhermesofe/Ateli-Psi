@@ -8712,3 +8712,109 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Na pintura chinesa clássica, a montanha se opõe à água como o yang ao yin, a imutabilidade à impermanência."
 
+
+## Bloco 29 (Arquivo 321–360, pág. 15 | Livro pp. 618–619)
+
+- Páginas cobertas: verbete MONTANHA (continuação, até o fim do verbete na p. 619)
+- Total do Bloco 29: 9 trechos (9 legenda / 0 base) — Trechos 1453–1461
+- Total acumulado (Dicionário de Símbolos): 1461 trechos (1450 legenda / 11 base)
+
+### Trecho 1453 — O sermão da montanha e a lei do Sinai
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 618)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Herdeira da montanha divina primordial, a montanha bíblica é presença de Deus: o Sinai, o sacrifício de Isaac, Elias no Carmelo e no Horeb. No Novo Testamento, o sermão da montanha responde à lei do Sinai, e Jesus se transfigura sobre uma alta montanha.
+- **Uso:** legenda
+- **Cruzamentos:** montanha, presença de Deus, revelação, Sinai, Isaac, colina do Templo, Elias, Carmelo, Horeb, apocalipses, teofania, sermão da montanha, nova aliança, lei, transfiguração, ascensão, monte das Oliveiras; acervo: Fra Angelico, Sermon on the Mount; Rafael, Transfiguração; Peter Paul Rubens, A Transfiguração de Cristo; Fra Angelico, Transfiguration of Christ
+- **Citação completa:**
+
+> "Deve-se lembrar o sermão sobre a montanha (Mateus 5, 1 s.) que, sem dúvida, na nova aliança, responde à lei do Sinai na antiga."
+
+### Trecho 1454 — Os cumes do orgulho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 618)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** As montanhas são também símbolo da grandeza e da pretensão humanas, e o fim do mundo trará seu desmoronamento. Duplo aspecto: Deus se comunica sobre os cumes, mas os cumes a que o homem sobe para adorar a si mesmo e a seus ídolos são signos de orgulho e presságios de ruína.
+- **Uso:** legenda
+- **Cruzamentos:** grandeza, pretensão, onipotência de Deus, cultos pagãos, lugares altos, nivelamento, exílio, fim do mundo, desmoronamento, Apocalipse, cumes, ídolos, orgulho, Babel, torre, zigurate, Salmo 48, monte Sião, cidade, palácio, fortaleza, templo; acervo: Pieter Bruegel, Torre de Babel; Pieter Bruegel, A Torre de Babel
+- **Citação completa:**
+
+> "Deus se comunica sobre os cumes, mas aqueles cumes aos quais o homem só se eleva com o fim de adorar o homem e seus ídolos, e não absolutamente o Deus verdadeiro, não são senão signos de orgulho e presságios de desmoronamento"
+
+### Trecho 1455 — As montanhas dos ascetas do deserto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 618)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Sinai, Sião, Thabor, Carmelo, Gólgota, os montes da Tentação, das Bem-aventuranças e da Ascensão: na Bíblia, os montes simbolizam hierofanias. Nas origens do cristianismo, simbolizaram os centros de iniciação formados pelos ascetas do deserto.
+- **Uso:** legenda
+- **Cruzamentos:** tradição bíblica, hierofania, Sinai, Horeb, Sião, Thabor, Garizim, Carmelo, Gólgota, Tentação, Bem-aventuranças, Transfiguração, Calvário, Ascensão, Salmos graduais, cristianismo primitivo, centros de iniciação, ascetas, deserto; acervo: Pieter Bruegel, Caminho do Calvário; Egon Schiele, Calvary
+- **Citação completa:**
+
+> "Na origem do cristianismo, as montanhas simbolizaram os centros de iniciação formados pelos ascetas do deserto."
+
+### Trecho 1456 — A montanha: junção da terra e do céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 618)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A Acrópole eleva seus templos ao cume de um monte sagrado; nas planícies, um monte é figurado por uma construção central, como o Meru em Angkor. Champeaux e Sterckx resumem: a montanha une terra e céu, situa-se no centro do mundo e associa-se ao templo.
+- **Uso:** legenda
+- **Cruzamentos:** Acrópole, Atenas, templos, Panatenéias, peregrinação, Angkor-Thom, Meru, construção central, África, América, morada dos deuses, brumas, nuvens, relâmpagos, sentimentos divinos, Champeaux, Sterckx, junção, terra, céu, centro do mundo, templo
+- **Citação completa:**
+
+> "1. a montanha faz a junção da terra e do céu; 2. a montanha santa se situa no centro do mundo"
+
+### Trecho 1457 — Qaf: o limite entre o visível e o invisível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 619)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na cosmologia muçulmana, o Qaf, de esmeralda que tinge de verde a abóbada celeste, é a estaca que sustenta a terra e a montanha-mãe de todas as montanhas. Inacessível, extremidade do mundo, marca o limite entre o visível e o invisível.
+- **Uso:** legenda
+- **Cruzamentos:** cosmologia muçulmana, Qaf, disco terrestre, região intransponível, esmeralda, abóbada celeste, estaca, apoio da terra, tremor, centro do mundo, umbigo, montanha-mãe, ramificações, veios subterrâneos, extremidade do mundo, visível, invisível, criaturas
+- **Citação completa:**
+
+> "o Qaf constitui o limite entre o mundo visível e o invisível"
+
+### Trecho 1458 — Simorgh e a montanha psicocósmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 619)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O Qaf é a morada do pássaro Simorgh, sábio conselheiro em solidão de claustro: montanha da sabedoria e do contentamento. Para os místicos, a montanha cósmica se interioriza em montanha psicocósmica: Simorgh é a Ipseidade absoluta, e o Qaf, a realidade eterna do homem.
+- **Uso:** legenda
+- **Cruzamentos:** Qaf, Simorgh, pássaro fabuloso, claustro, sábio conselheiro, reis, heróis, montanha da sabedoria, montanha do contentamento, Mil e Uma Noites, Shabestari, Rosal do Mistério, Lahiji, montanha cósmica, psicocósmica, Ipseidade, realidade eterna, haqiqat, epifania, nomes divinos; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "a montanha de Qaf como montanha cósmica é interiorizada em montanha psicocósmica."
+
+### Trecho 1459 — A montanha africana e o desejo de iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 619)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Para os africanos, as montanhas são seres fabulosos habitados por deuses, espíritos e forças ocultas; seu canto é mistério para o profano, e não se entra nelas sem um guia iniciador: símbolo do desejo de iniciação e de suas dificuldades.
+- **Uso:** legenda
+- **Cruzamentos:** África, seres fabulosos, deuses, espíritos, forças ocultas, barulho, canto, mistério, profano, mundo oculto, segredos, sagrado, guia, iniciador, perigos mortais, desejo de iniciação, dificuldades; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "símbolo do desejo de iniciação, ao mesmo tempo que das suas dificuldades"
+
+### Trecho 1460 — Gwynvryn: centro de isolamento e meditação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 619)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** No mundo celta, a colina branca de Gwynvryn guarda a cabeça de Bran, que protege a ilha da Bretanha; branca, cor sacerdotal, ela é um centro primordial. A montanha santa é lugar de isolamento e meditação, oposto à planície habitada pelos homens.
+- **Uso:** legenda
+- **Cruzamentos:** celtas, Gwynvryn, colina branca, Mabinogi, Branwen, Llyr, cabeça de Bran, proteção, Bretanha, branco, cor sacerdotal, centro primordial, isolamento, meditação, planície, seres humanos
+- **Citação completa:**
+
+> "A montanha santa é um centro de isolamento e de meditação, em oposição à planície, onde habitam os seres humanos"
+
+### Trecho 1461 — O cume: a função do supraconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 619)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Um pico erguido contra o céu, como nas pinturas chinesas ou nas de Leonardo, simboliza as divindades solares, as qualidades superiores da alma e o destino humano de ir de baixo para cima; o cimo representa o termo da evolução humana e a função do supraconsciente.
+- **Uso:** legenda
+- **Cruzamentos:** pico, céu, pintura chinesa, Leonardo da Vinci, divindades solares, qualidades superiores da alma, supraconsciente, forças vitais, princípios em luta, terra, água, destino do homem, ponto culminante, Louvre, Ana, Maria e Menino Jesus, evolução humana, Paul Diel, desenvolvimento; acervo: Leonardo da Vinci, A Virgem e o Menino com Santa Ana
+- **Citação completa:**
+
+> "simbolizam o termo da evolução humana e a função psíquica do supraconsciente, que é precisamente conduzir o homem ao cume de seu desenvolvimento"
+
