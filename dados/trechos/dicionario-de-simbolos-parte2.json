@@ -139,6 +139,15 @@
     "Total do Bloco 23: 23 trechos (23 legenda / 0 base) — Trechos 1357–1379",
     "Total acumulado (Dicionário de Símbolos): 1379 trechos (1368 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 24,
+   "cabecalho": [
+    "Bloco 24 (Arquivo 321–360, págs. 5–7 | Livro pp. 598–602)",
+    "Páginas cobertas: verbetes MASCULINO-FEMININO a MEFISTÓFELES (MEIO-DIA — MEIA-NOITE começa na p. 602; fica para o Bloco 25)",
+    "Total do Bloco 24: 17 trechos (17 legenda / 0 base) — Trechos 1380–1396",
+    "Total acumulado (Dicionário de Símbolos): 1396 trechos (1385 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -9319,6 +9328,227 @@
    "citacao": "\"eles então se apercebem de que são apenas máscaras, aparência, desejo, apetite insaciável, mas vazios de toda substância.\"",
    "cruzamentos": "máscaras, miniaturas, divindades, gênios, efígie, força sobrenatural, mitos hindus, chineses, leão, dragão, ogro, vítimas, devorar, alimentai-vos de vós mesmos, aparência, desejo, apetite insaciável, vazio, substância; acervo: James Ensor, Mask and Crustaceans",
    "verbete": "MÁSCARA"
+  },
+  {
+   "numero": 1380,
+   "titulo": "Masculino e feminino: dádiva e receptividade",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 598)",
+   "classificacao": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+   "ancora": "Masculino e feminino não designam apenas o sexo: a alma combina os dois princípios; no plano espiritual, são a dádiva e a receptividade, o celeste masculino e o terrestre feminino.",
+   "uso": "legenda",
+   "citacao": "\"Quando essas palavras são empregadas em um nível espiritual, elas não designam a sexualidade, mas a dádiva e a receptividade.\"",
+   "cruzamentos": "masculino, feminino, alma, Nefesh, Chajah, alma viva, Zohar, esferas cósmicas, força da vida, portadora de vida, Eva, Adão, Atena, Zeus, vela, sombra, claridade, separação, águas superiores, águas inferiores, céu, terra, andrógino, espírito, alma, animus, anima, dádiva, receptividade; acervo: Michelangelo, A Criação de Eva; O Homem e seus Símbolos — Jaffé, \"A união dos contrários\"",
+   "verbete": "MASCULINO-FEMININO"
+  },
+  {
+   "numero": 1381,
+   "titulo": "O homem comporta um elemento feminino",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 599)",
+   "classificacao": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+   "ancora": "Mesmo no plano da sexualidade, homem e mulher não são totalmente masculinos nem femininos: o homem comporta um elemento feminino e a mulher um masculino, e todo símbolo sexual apresenta um caráter oposto.",
+   "uso": "legenda",
+   "citacao": "\"O homem comporta um elemento feminino, e a mulher, um elemento masculino.\"",
+   "cruzamentos": "masculino, feminino, arte oriental, Índia, Cântico dos Cânticos, simbolismo erótico, plano do espírito, a letra mata, o espírito dá vida, sexualidade, elemento feminino, elemento masculino, caráter oposto, árvore, membro viril de Adão; O Homem e seus Símbolos — von Franz, \"O self: símbolo da totalidade\"; O Homem e seus Símbolos — Jaffé, \"A união dos contrários\"",
+   "verbete": "MASCULINO-FEMININO"
+  },
+  {
+   "numero": 1382,
+   "titulo": "O Eros transfigurado do reino",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 599)",
+   "classificacao": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
+   "ancora": "Para Paul Evdokimov, cada um passa pelo ponto crucial de seu eros, carregado de venenos mortais e de revelações celestes, para entrever o Eros transfigurado; em Cristo, masculino e feminino perdem a agressividade e conservam a energia própria.",
+   "uso": "legenda",
+   "citacao": "\"Assim, na existência terrestre, cada um passa pelo ponto crucial de seu eros, carregado ao mesmo tempo de venenos mortais e de revelações celestes, para em seguida entrever o Eros transfigurado do reino.\"",
+   "cruzamentos": "Paul Evdokimov, ortodoxia, mística, ontologia, Cristo, homem, mulher, plenitude humana, superação, eros, venenos mortais, revelações celestes, Eros transfigurado, pleroma, São Paulo, Gregório de Nissa, agressividade, energia própria, Espírito Santo, unidualidade; acervo: Gustav Klimt, O beijo",
+   "verbete": "MASCULINO-FEMININO"
+  },
+  {
+   "numero": 1383,
+   "titulo": "Dois aspectos do ser, do homem, de Deus",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 599)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Masculino e feminino não se limitam à expressão da sexualidade: simbolizam dois aspectos complementares ou perfeitamente unificados do ser, do homem e de Deus.",
+   "uso": "legenda",
+   "citacao": "\"Elas simbolizam dois aspectos complementares ou perfeitamente unificados do ser, do homem, de Deus.\"",
+   "cruzamentos": "masculino, feminino, Deus uno, Cristo, imagem perfeita de Deus, totalidade, sexualidade, aspectos complementares, unificação, ser, homem, Deus; O Homem e seus Símbolos — Jaffé, \"A união dos contrários\"",
+   "verbete": "MASCULINO-FEMININO"
+  },
+  {
+   "numero": 1384,
+   "titulo": "A matriz: Mãe Terra, cavernas e Delfos",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MATRIZ, ÚTERO (p. 599)",
+   "classificacao": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
+   "ancora": "O útero está ligado à manifestação, à fecundidade da natureza e à regeneração espiritual; homóloga à Mãe Terra, às cavernas e às minas, a matriz deu nome a Delfos, de delphys.",
+   "uso": "legenda",
+   "citacao": "\"O simbolismo do útero ou matriz está universalmente ligado à manifestação, à fecundidade da natureza e à regeneração espiritual.\"",
+   "cruzamentos": "matriz, útero, manifestação, fecundidade, regeneração espiritual, Mãe Terra, mundos subterrâneos, cavernas, precipícios, Mircea Eliade, delphys, Delfos, minas, obstetrícia, minerais, embriões, pedras preciosas, forno, crisol, alquimistas; acervo: Leonardo da Vinci, Virgem das Rochas; Michelangelo, Sibila Délfica; Leonardo da Vinci, Studies of the Fetus in the Womb",
+   "verbete": "MATRIZ, ÚTERO"
+  },
+  {
+   "numero": 1385,
+   "titulo": "O retorno à matriz: condição da regeneração",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MATRIZ, ÚTERO (pp. 599–600)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "No Veda, a matriz do universo é a Prakriti; garbha é o recipiente do fogo do sacrifício e a cella do templo; para os alquimistas, da Europa à China, o retorno à matriz é a condição da regeneração e da imortalidade.",
+   "uso": "legenda",
+   "citacao": "\"Os alquimistas, da Europa à China, encaram muito explicitamente o retorno à matriz como a condição para a regeneração, para a imortalidade.\"",
+   "cruzamentos": "Veda, Prakriti, Substância universal, Bhagavad-Gita, Brama, germe, Purana, yoni, Vixenu, Xiva, Parvati, xácti, linga, garbha, fogo do sacrifício, Agni, garbhagriha, stupa, relíquias, bija, imortalidade, diksha, iniciado, novo nascimento, alquimistas, regeneração, estado intemporal; acervo: Mandalas · Índia, Cosmic form of Shiva (Sadashiva); O Homem e seus Símbolos — Henderson, \"O rito de passagem: morte simbólica e novo nascimento\"",
+   "verbete": "MATRIZ, ÚTERO"
+  },
+  {
+   "numero": 1386,
+   "titulo": "A matriz e o Clemente: rahim e ar-rahman",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MATRIZ, ÚTERO (p. 600)",
+   "classificacao": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
+   "ancora": "O embrião é luminoso, da natureza do Fogo; a yoni é o triângulo invertido; e, em árabe, rahim, a matriz, tem a mesma raiz que o Nome divino ar-rahman, o Clemente: a misericórdia de Deus como matriz universal.",
+   "uso": "legenda",
+   "citacao": "\"Titus Burckhardt notou que em árabe rahim, a matriz, tem a mesma raiz que o Nome divino ar-rahman, o Clemente.\"",
+   "cruzamentos": "embrião, Agni, fogo, luminoso, seio maternal, Buda, Sol, Cristo, yoni, triângulo invertido, três guna, pitagóricos, tantrismo, muladharachakra, Kundalini, linga de luz, Verbo, sete vogais, sete mães da linguagem, Titus Burckhardt, rahim, ar-rahman, Clemente, beatitude misericordiosa, matriz universal; acervo: Sandro Botticelli, A Natividade Mística",
+   "verbete": "MATRIZ, ÚTERO"
+  },
+  {
+   "numero": 1387,
+   "titulo": "A medicina dos índios: o espírito protetor",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDICINA (p. 600)",
+   "classificacao": "3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal",
+   "ancora": "Entre os índios da pradaria, a medicina é a força essencial para adquirir a sabedoria do corpo e do espírito; entre os athabascas, é a arte de obter o espírito protetor, revelado à criança em jejum, sem o qual o caçador morre.",
+   "uso": "legenda",
+   "citacao": "\"A medicina é a arte de obter o espírito protetor ou animal — medicina, entre os athabascas (Canadá).\"",
+   "cruzamentos": "medicina, índios da pradaria, sabedoria do corpo e do espírito, curadores, sociedades de medicina, pacote de medicina, saco de medicina, guardião da vida, destino, athabascas, espírito protetor, animal, jejum, sonhos, semi-inconsciência, casca de bétula, tambor, caçador, Xamã, nômades; acervo: Mandalas · Outras tradições, Musikinstrument, trumma, trumpinne, drum, drumstick",
+   "verbete": "MEDICINA"
+  },
+  {
+   "numero": 1388,
+   "titulo": "Asclépio fulminado: a vida pertence a Deus",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDICINA (p. 601)",
+   "classificacao": "3.2. Hybris Artística e Esfolamento do Ego",
+   "ancora": "Asclépio curava e ressuscitava com o sangue da Górgona, veneno à esquerda e remédio à direita; Zeus o fulminou: o médico fulminado sublinha o caráter sagrado da vida, que só a Deus pertence, e o orgulho de se igualar a Deus.",
+   "uso": "legenda",
+   "citacao": "\"O símbolo de Asclépio, o médico fulminado, sublinha o caráter sagrado da vida, que apenas pertence a Deus.\"",
+   "cruzamentos": "Quirão, Asclépio, Esculápio, curas, ressurreições, sangue da Górgona, Atena, veneno, remédio, Zeus, raio, serpentário, caduceu, Adão, Paraíso, árvore do conhecimento, fonte da vida, caráter sagrado da vida, medida, Verdade, orgulho, índios do Mackenzie, manipulações genéticas; acervo: John William Waterhouse, A Sick Child brought into the Temple of Aesculapius; Gustave Moreau, Achilles the Centaur Chiron",
+   "verbete": "MEDICINA"
+  },
+  {
+   "numero": 1389,
+   "titulo": "A medida: exatidão, justiça e harmonia",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDIDA (p. 601)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "A medida é instrumento e símbolo da exatidão, da troca, da justiça e da harmonia; na China, as medidas não são só grandezas mas proporções, e sua normalização pelo imperador estabelece a harmonia universal.",
+   "uso": "legenda",
+   "citacao": "\"A medida é o instrumento e o símbolo da exatidão, da troca, da justiça, da harmonia\"",
+   "cruzamentos": "medida, exatidão, troca, justiça, harmonia, sociedade, conhecimento, tradição chinesa, Granet, proporções, qualidades, imperador Chuen, padrões, sons, harmonia universal, rei Wen, Yue-ling, equinócios, yin, yang, balanças; acervo: William Blake, O ancião de dias; Johannes Vermeer, Mulher Segurando uma Balança",
+   "verbete": "MEDIDA"
+  },
+  {
+   "numero": 1390,
+   "titulo": "O corpo do imperador, padrão das medidas",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDIDA (p. 601)",
+   "classificacao": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+   "ancora": "Yu, o Grande, tinha a voz como padrão dos sons e o corpo como padrão das medidas; e o padrão de todas as medidas é sonoro: o tubo musical do sino amarelo, base das unidades de comprimento.",
+   "uso": "legenda",
+   "citacao": "\"Sseu-ma Ts'ien assegura, a propósito de Yu-O Grande, que sua voz era o padrão dos sons, seu corpo, o padrão das medidas de comprimento e das medidas de peso.\"",
+   "cruzamentos": "Sseu-ma Ts'ien, Yu o Grande, voz, padrão dos sons, corpo, medidas de comprimento e de peso, Granet, imperadores, heróis lendários, propriedades morais e físicas, crime de rebelião, natureza sonora, huang-tchong, sino amarelo, nota kong, harmonia do mundo; acervo: Leonardo da Vinci, Homem Vitruviano",
+   "verbete": "MEDIDA"
+  },
+  {
+   "numero": 1391,
+   "titulo": "Com a medida com que medirdes",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDIDA (pp. 601–602)",
+   "classificacao": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+   "ancora": "A benevolência dos príncipes era receber as rendas com um pequeno alqueire e distribuir os grãos com um grande: quase uma resolução evangélica; e a vara de ouro do Apocalipse mede a cidade segundo a medida humana, em sentido simbólico.",
+   "uso": "legenda",
+   "citacao": "\"Da medida com a qual medirdes, medirão para vós em retorno\"",
+   "cruzamentos": "Reinos Combatentes, benevolência, alqueire, rendas, grãos, resolução evangélica, São Lucas, medida, vara de ouro, Apocalipse, cidade, medida humana, Anjo, portas, habitantes, sentido simbólico, profano, sagrado; acervo: Albrecht Dürer, Apocalipse; Mandalas · Europa, Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37)",
+   "verbete": "MEDIDA"
+  },
+  {
+   "numero": 1392,
+   "titulo": "O medronheiro: leito fúnebre de verdura",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDRONHEIRO (p. 602)",
+   "classificacao": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+   "ancora": "Para os Antigos, o medronheiro de folhas perenes ligava-se à morte e à imortalidade: nas exéquias de Palas, em Virgílio, seus galhos entrançam o esquife de um leito fúnebre sombreado de verdura.",
+   "uso": "legenda",
+   "citacao": "\"Para os Antigos, esse arbusto de folhas perenes ligava-se à morte e à imortalidade.\"",
+   "cruzamentos": "medronheiro, folhas perenes, morte, imortalidade, Virgílio, Eneida, Palas, Enéas, esquife, vime, carvalho, leito fúnebre, verdura; acervo: Hieronymus Bosch, O Jardim das Delícias Terrenas",
+   "verbete": "MEDRONHEIRO"
+  },
+  {
+   "numero": 1393,
+   "titulo": "Mefistófeles: aquele que odeia a luz",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)",
+   "classificacao": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+   "ancora": "Demônio que assiste Fausto desde que este vende a alma, Mefistófeles é amargo e sarcástico: sua ironia esconde a dor desesperada da criatura superior privada do Deus para o qual foi feita, prisioneira do inferno.",
+   "uso": "legenda",
+   "citacao": "\"Amargo e sarcástico, sua ironia esconde a dor desesperada da criatura de essência superior que, privada do Deus para o qual foi feita, se encontra em toda parte prisioneira do inferno\"",
+   "cruzamentos": "Mefistófeles, aquele que odeia a luz, demônio, literatura medieval, Fausto, venda da alma, Príncipe do Inferno, amargura, sarcasmo, ironia, dor desesperada, privação de Deus, prisioneiro do inferno, maldade fria, riso amargo, zombaria, calúnia, Satã; acervo: Pedro Américo, Fausto e Margarida; Henry Füssli, Satan and Death with Sin Intervening",
+   "verbete": "MEFISTÓFELES"
+  },
+  {
+   "numero": 1394,
+   "titulo": "A inquietude fecunda: querer o mal e criar o bem",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)",
+   "classificacao": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
+   "ancora": "Goethe fez de Mefistófeles um símbolo metafísico: Deus lhe dá a liberdade de ser a inquietude fecunda e criadora, para que a humanidade não adormeça numa paz enganadora; ele quer sempre o mal e cria o bem, e o mistificador é mistificado.",
+   "uso": "legenda",
+   "citacao": "\"Eu sou uma parte das forças que querem sempre o mal, diz ele a Fausto, e sem cessar, criam o bem.\"",
+   "cruzamentos": "Goethe, Mefistófeles, símbolo metafísico, humanidade, paz enganadora, inquietude fecunda e criadora, evolução progressiva, fator negativo, mal, bem, danação, saúde, mistificador mistificado; acervo: Pedro Américo, Fausto e Margarida; William Blake, Satan Smiting Job with Sore Boils",
+   "verbete": "MEFISTÓFELES"
+  },
+  {
+   "numero": 1395,
+   "titulo": "O aprendiz de feiticeiro do inconsciente",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)",
+   "classificacao": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+   "ancora": "Para a psicanálise, Mefistófeles é a tendência perversa do espírito que desperta as forças do inconsciente para tirar delas poderes, sem integrá-las: o aprendiz de feiticeiro que brinca com o inconsciente; desperta, a consciência deve sacudir seu jugo.",
+   "uso": "legenda",
+   "citacao": "\"É o aprendiz de feiticeiro que brinca com o inconsciente e que não o leva à luz da consciência, a não ser para levar a consciência ao ridículo.\"",
+   "cruzamentos": "psicanálise, Mefistófeles, tendência perversa, espírito, forças do inconsciente, poderes, satisfações, integração, aprendiz de feiticeiro, consciência, ridículo, falso senhor, ludibriado; O Homem e seus Símbolos — von Franz, \"A realização da sombra\"",
+   "verbete": "MEFISTÓFELES"
+  },
+  {
+   "numero": 1396,
+   "titulo": "Mefistófeles: o desafio da vida",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 24,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)",
+   "classificacao": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+   "ancora": "Mefistófeles é ainda o desafio da vida: Fausto, que não vivera plenamente a juventude e se perdia numa vã procura metafísica, recebe dele a lembrança do lado obscuro da personalidade, que prepara o herói para as lutas da vida.",
+   "uso": "legenda",
+   "citacao": "\"Essa lembrança do lado obscuro da personalidade, da energia que ele representa e de seu papel na preparação do herói para as lutas da vida é uma transição essencial\"",
+   "cruzamentos": "Mefistófeles, desafio da vida, equívocos, Fausto, juventude, ser incompleto, irreal, procura metafísica, mal, bem, inconsciente, lado obscuro da personalidade, energia, herói, lutas da vida, transição; O Homem e seus Símbolos — von Franz, \"A realização da sombra\"; O Homem e seus Símbolos — Henderson, \"Heróis e fabricantes de heróis\"",
+   "verbete": "MEFISTÓFELES"
   }
  ]
 }

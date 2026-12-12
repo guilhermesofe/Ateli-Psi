@@ -7874,3 +7874,197 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "eles então se apercebem de que são apenas máscaras, aparência, desejo, apetite insaciável, mas vazios de toda substância."
 
+
+## Bloco 24 (Arquivo 321–360, págs. 5–7 | Livro pp. 598–602)
+
+- Páginas cobertas: verbetes MASCULINO-FEMININO a MEFISTÓFELES (MEIO-DIA — MEIA-NOITE começa na p. 602; fica para o Bloco 25)
+- Total do Bloco 24: 17 trechos (17 legenda / 0 base) — Trechos 1380–1396
+- Total acumulado (Dicionário de Símbolos): 1396 trechos (1385 legenda / 11 base)
+
+### Trecho 1380 — Masculino e feminino: dádiva e receptividade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 598)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Masculino e feminino não designam apenas o sexo: a alma combina os dois princípios; no plano espiritual, são a dádiva e a receptividade, o celeste masculino e o terrestre feminino.
+- **Uso:** legenda
+- **Cruzamentos:** masculino, feminino, alma, Nefesh, Chajah, alma viva, Zohar, esferas cósmicas, força da vida, portadora de vida, Eva, Adão, Atena, Zeus, vela, sombra, claridade, separação, águas superiores, águas inferiores, céu, terra, andrógino, espírito, alma, animus, anima, dádiva, receptividade; acervo: Michelangelo, A Criação de Eva; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "Quando essas palavras são empregadas em um nível espiritual, elas não designam a sexualidade, mas a dádiva e a receptividade."
+
+### Trecho 1381 — O homem comporta um elemento feminino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 599)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Mesmo no plano da sexualidade, homem e mulher não são totalmente masculinos nem femininos: o homem comporta um elemento feminino e a mulher um masculino, e todo símbolo sexual apresenta um caráter oposto.
+- **Uso:** legenda
+- **Cruzamentos:** masculino, feminino, arte oriental, Índia, Cântico dos Cânticos, simbolismo erótico, plano do espírito, a letra mata, o espírito dá vida, sexualidade, elemento feminino, elemento masculino, caráter oposto, árvore, membro viril de Adão; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "O homem comporta um elemento feminino, e a mulher, um elemento masculino."
+
+### Trecho 1382 — O Eros transfigurado do reino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 599)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Para Paul Evdokimov, cada um passa pelo ponto crucial de seu eros, carregado de venenos mortais e de revelações celestes, para entrever o Eros transfigurado; em Cristo, masculino e feminino perdem a agressividade e conservam a energia própria.
+- **Uso:** legenda
+- **Cruzamentos:** Paul Evdokimov, ortodoxia, mística, ontologia, Cristo, homem, mulher, plenitude humana, superação, eros, venenos mortais, revelações celestes, Eros transfigurado, pleroma, São Paulo, Gregório de Nissa, agressividade, energia própria, Espírito Santo, unidualidade; acervo: Gustav Klimt, O beijo
+- **Citação completa:**
+
+> "Assim, na existência terrestre, cada um passa pelo ponto crucial de seu eros, carregado ao mesmo tempo de venenos mortais e de revelações celestes, para em seguida entrever o Eros transfigurado do reino."
+
+### Trecho 1383 — Dois aspectos do ser, do homem, de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MASCULINO-FEMININO (p. 599)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Masculino e feminino não se limitam à expressão da sexualidade: simbolizam dois aspectos complementares ou perfeitamente unificados do ser, do homem e de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** masculino, feminino, Deus uno, Cristo, imagem perfeita de Deus, totalidade, sexualidade, aspectos complementares, unificação, ser, homem, Deus; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "Elas simbolizam dois aspectos complementares ou perfeitamente unificados do ser, do homem, de Deus."
+
+### Trecho 1384 — A matriz: Mãe Terra, cavernas e Delfos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MATRIZ, ÚTERO (p. 599)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O útero está ligado à manifestação, à fecundidade da natureza e à regeneração espiritual; homóloga à Mãe Terra, às cavernas e às minas, a matriz deu nome a Delfos, de delphys.
+- **Uso:** legenda
+- **Cruzamentos:** matriz, útero, manifestação, fecundidade, regeneração espiritual, Mãe Terra, mundos subterrâneos, cavernas, precipícios, Mircea Eliade, delphys, Delfos, minas, obstetrícia, minerais, embriões, pedras preciosas, forno, crisol, alquimistas; acervo: Leonardo da Vinci, Virgem das Rochas; Michelangelo, Sibila Délfica; Leonardo da Vinci, Studies of the Fetus in the Womb
+- **Citação completa:**
+
+> "O simbolismo do útero ou matriz está universalmente ligado à manifestação, à fecundidade da natureza e à regeneração espiritual."
+
+### Trecho 1385 — O retorno à matriz: condição da regeneração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MATRIZ, ÚTERO (pp. 599–600)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Veda, a matriz do universo é a Prakriti; garbha é o recipiente do fogo do sacrifício e a cella do templo; para os alquimistas, da Europa à China, o retorno à matriz é a condição da regeneração e da imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** Veda, Prakriti, Substância universal, Bhagavad-Gita, Brama, germe, Purana, yoni, Vixenu, Xiva, Parvati, xácti, linga, garbha, fogo do sacrifício, Agni, garbhagriha, stupa, relíquias, bija, imortalidade, diksha, iniciado, novo nascimento, alquimistas, regeneração, estado intemporal; acervo: Mandalas · Índia, Cosmic form of Shiva (Sadashiva); O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Os alquimistas, da Europa à China, encaram muito explicitamente o retorno à matriz como a condição para a regeneração, para a imortalidade."
+
+### Trecho 1386 — A matriz e o Clemente: rahim e ar-rahman
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MATRIZ, ÚTERO (p. 600)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O embrião é luminoso, da natureza do Fogo; a yoni é o triângulo invertido; e, em árabe, rahim, a matriz, tem a mesma raiz que o Nome divino ar-rahman, o Clemente: a misericórdia de Deus como matriz universal.
+- **Uso:** legenda
+- **Cruzamentos:** embrião, Agni, fogo, luminoso, seio maternal, Buda, Sol, Cristo, yoni, triângulo invertido, três guna, pitagóricos, tantrismo, muladharachakra, Kundalini, linga de luz, Verbo, sete vogais, sete mães da linguagem, Titus Burckhardt, rahim, ar-rahman, Clemente, beatitude misericordiosa, matriz universal; acervo: Sandro Botticelli, A Natividade Mística
+- **Citação completa:**
+
+> "Titus Burckhardt notou que em árabe rahim, a matriz, tem a mesma raiz que o Nome divino ar-rahman, o Clemente."
+
+### Trecho 1387 — A medicina dos índios: o espírito protetor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDICINA (p. 600)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** Entre os índios da pradaria, a medicina é a força essencial para adquirir a sabedoria do corpo e do espírito; entre os athabascas, é a arte de obter o espírito protetor, revelado à criança em jejum, sem o qual o caçador morre.
+- **Uso:** legenda
+- **Cruzamentos:** medicina, índios da pradaria, sabedoria do corpo e do espírito, curadores, sociedades de medicina, pacote de medicina, saco de medicina, guardião da vida, destino, athabascas, espírito protetor, animal, jejum, sonhos, semi-inconsciência, casca de bétula, tambor, caçador, Xamã, nômades; acervo: Mandalas · Outras tradições, Musikinstrument, trumma, trumpinne, drum, drumstick
+- **Citação completa:**
+
+> "A medicina é a arte de obter o espírito protetor ou animal — medicina, entre os athabascas (Canadá)."
+
+### Trecho 1388 — Asclépio fulminado: a vida pertence a Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDICINA (p. 601)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Asclépio curava e ressuscitava com o sangue da Górgona, veneno à esquerda e remédio à direita; Zeus o fulminou: o médico fulminado sublinha o caráter sagrado da vida, que só a Deus pertence, e o orgulho de se igualar a Deus.
+- **Uso:** legenda
+- **Cruzamentos:** Quirão, Asclépio, Esculápio, curas, ressurreições, sangue da Górgona, Atena, veneno, remédio, Zeus, raio, serpentário, caduceu, Adão, Paraíso, árvore do conhecimento, fonte da vida, caráter sagrado da vida, medida, Verdade, orgulho, índios do Mackenzie, manipulações genéticas; acervo: John William Waterhouse, A Sick Child brought into the Temple of Aesculapius; Gustave Moreau, Achilles the Centaur Chiron
+- **Citação completa:**
+
+> "O símbolo de Asclépio, o médico fulminado, sublinha o caráter sagrado da vida, que apenas pertence a Deus."
+
+### Trecho 1389 — A medida: exatidão, justiça e harmonia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDIDA (p. 601)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A medida é instrumento e símbolo da exatidão, da troca, da justiça e da harmonia; na China, as medidas não são só grandezas mas proporções, e sua normalização pelo imperador estabelece a harmonia universal.
+- **Uso:** legenda
+- **Cruzamentos:** medida, exatidão, troca, justiça, harmonia, sociedade, conhecimento, tradição chinesa, Granet, proporções, qualidades, imperador Chuen, padrões, sons, harmonia universal, rei Wen, Yue-ling, equinócios, yin, yang, balanças; acervo: William Blake, O ancião de dias; Johannes Vermeer, Mulher Segurando uma Balança
+- **Citação completa:**
+
+> "A medida é o instrumento e o símbolo da exatidão, da troca, da justiça, da harmonia"
+
+### Trecho 1390 — O corpo do imperador, padrão das medidas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDIDA (p. 601)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Yu, o Grande, tinha a voz como padrão dos sons e o corpo como padrão das medidas; e o padrão de todas as medidas é sonoro: o tubo musical do sino amarelo, base das unidades de comprimento.
+- **Uso:** legenda
+- **Cruzamentos:** Sseu-ma Ts'ien, Yu o Grande, voz, padrão dos sons, corpo, medidas de comprimento e de peso, Granet, imperadores, heróis lendários, propriedades morais e físicas, crime de rebelião, natureza sonora, huang-tchong, sino amarelo, nota kong, harmonia do mundo; acervo: Leonardo da Vinci, Homem Vitruviano
+- **Citação completa:**
+
+> "Sseu-ma Ts'ien assegura, a propósito de Yu-O Grande, que sua voz era o padrão dos sons, seu corpo, o padrão das medidas de comprimento e das medidas de peso."
+
+### Trecho 1391 — Com a medida com que medirdes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDIDA (pp. 601–602)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** A benevolência dos príncipes era receber as rendas com um pequeno alqueire e distribuir os grãos com um grande: quase uma resolução evangélica; e a vara de ouro do Apocalipse mede a cidade segundo a medida humana, em sentido simbólico.
+- **Uso:** legenda
+- **Cruzamentos:** Reinos Combatentes, benevolência, alqueire, rendas, grãos, resolução evangélica, São Lucas, medida, vara de ouro, Apocalipse, cidade, medida humana, Anjo, portas, habitantes, sentido simbólico, profano, sagrado; acervo: Albrecht Dürer, Apocalipse; Mandalas · Europa, Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37)
+- **Citação completa:**
+
+> "Da medida com a qual medirdes, medirão para vós em retorno"
+
+### Trecho 1392 — O medronheiro: leito fúnebre de verdura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEDRONHEIRO (p. 602)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Para os Antigos, o medronheiro de folhas perenes ligava-se à morte e à imortalidade: nas exéquias de Palas, em Virgílio, seus galhos entrançam o esquife de um leito fúnebre sombreado de verdura.
+- **Uso:** legenda
+- **Cruzamentos:** medronheiro, folhas perenes, morte, imortalidade, Virgílio, Eneida, Palas, Enéas, esquife, vime, carvalho, leito fúnebre, verdura; acervo: Hieronymus Bosch, O Jardim das Delícias Terrenas
+- **Citação completa:**
+
+> "Para os Antigos, esse arbusto de folhas perenes ligava-se à morte e à imortalidade."
+
+### Trecho 1393 — Mefistófeles: aquele que odeia a luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Demônio que assiste Fausto desde que este vende a alma, Mefistófeles é amargo e sarcástico: sua ironia esconde a dor desesperada da criatura superior privada do Deus para o qual foi feita, prisioneira do inferno.
+- **Uso:** legenda
+- **Cruzamentos:** Mefistófeles, aquele que odeia a luz, demônio, literatura medieval, Fausto, venda da alma, Príncipe do Inferno, amargura, sarcasmo, ironia, dor desesperada, privação de Deus, prisioneiro do inferno, maldade fria, riso amargo, zombaria, calúnia, Satã; acervo: Pedro Américo, Fausto e Margarida; Henry Füssli, Satan and Death with Sin Intervening
+- **Citação completa:**
+
+> "Amargo e sarcástico, sua ironia esconde a dor desesperada da criatura de essência superior que, privada do Deus para o qual foi feita, se encontra em toda parte prisioneira do inferno"
+
+### Trecho 1394 — A inquietude fecunda: querer o mal e criar o bem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Goethe fez de Mefistófeles um símbolo metafísico: Deus lhe dá a liberdade de ser a inquietude fecunda e criadora, para que a humanidade não adormeça numa paz enganadora; ele quer sempre o mal e cria o bem, e o mistificador é mistificado.
+- **Uso:** legenda
+- **Cruzamentos:** Goethe, Mefistófeles, símbolo metafísico, humanidade, paz enganadora, inquietude fecunda e criadora, evolução progressiva, fator negativo, mal, bem, danação, saúde, mistificador mistificado; acervo: Pedro Américo, Fausto e Margarida; William Blake, Satan Smiting Job with Sore Boils
+- **Citação completa:**
+
+> "Eu sou uma parte das forças que querem sempre o mal, diz ele a Fausto, e sem cessar, criam o bem."
+
+### Trecho 1395 — O aprendiz de feiticeiro do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Para a psicanálise, Mefistófeles é a tendência perversa do espírito que desperta as forças do inconsciente para tirar delas poderes, sem integrá-las: o aprendiz de feiticeiro que brinca com o inconsciente; desperta, a consciência deve sacudir seu jugo.
+- **Uso:** legenda
+- **Cruzamentos:** psicanálise, Mefistófeles, tendência perversa, espírito, forças do inconsciente, poderes, satisfações, integração, aprendiz de feiticeiro, consciência, ridículo, falso senhor, ludibriado; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "É o aprendiz de feiticeiro que brinca com o inconsciente e que não o leva à luz da consciência, a não ser para levar a consciência ao ridículo."
+
+### Trecho 1396 — Mefistófeles: o desafio da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEFISTÓFELES (p. 602)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Mefistófeles é ainda o desafio da vida: Fausto, que não vivera plenamente a juventude e se perdia numa vã procura metafísica, recebe dele a lembrança do lado obscuro da personalidade, que prepara o herói para as lutas da vida.
+- **Uso:** legenda
+- **Cruzamentos:** Mefistófeles, desafio da vida, equívocos, Fausto, juventude, ser incompleto, irreal, procura metafísica, mal, bem, inconsciente, lado obscuro da personalidade, energia, herói, lutas da vida, transição; O Homem e seus Símbolos — von Franz, "A realização da sombra"; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Citação completa:**
+
+> "Essa lembrança do lado obscuro da personalidade, da energia que ele representa e de seu papel na preparação do herói para as lutas da vida é uma transição essencial"
+
