@@ -132,6 +132,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 108 | 361–400 (27) | 723 | PLANÍCIE / PLANTA | 1811–1813 | 3 |
 | 109 | 361–400 (28) | 725 | PLUMA / PLUTÃO | 1814–1816 | 3 |
 | 110 | 361–400 (29) | 726 | PLUTÃO / POBREZA / POÇO | 1817–1819 | 3 |
+| 111 | 361–400 (29–30) | 727–728 | POÇO / POMBA | 1820–1822 | 3 |
+| 112 | 361–400 (30) | 728 | POMBA / POLVO | 1823–1825 | 3 |
+| 113 | 361–400 (30) | 729 | PONTE | 1826–1828 | 3 |
+| 114 | 361–400 (31) | 730 | PONTE / PONTO | 1829–1831 | 3 |
+| 115 | 361–400 (31–32) | 730–733 | PONTO / PONTOS CARDEAIS | 1832–1834 | 3 |
+| 116 | 361–400 (33) | 734 | PORCA / PORCO | 1835–1837 | 3 |
+| 117 | 361–400 (33) | 734–735 | PORCO / PORTA | 1838–1840 | 3 |
+| 118 | 361–400 (33) | 735 | PORTA | 1841–1843 | 3 |
+| 119 | 361–400 (34) | 736 | PORTA | 1844–1846 | 3 |
+| 120 | 361–400 (34) | 736–737 | PORTA | 1847–1849 | 3 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -150,10 +160,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1819 trechos (1808 legenda / 11 base)
+**Acumulado do Dicionário:** 1849 trechos (1838 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1819 POÇO (p. 726)
-**Próximo:** Bloco 111 a partir do Trecho 1820 (POÇO cont., p. 726–727; OCR whole-spread em ocr_361-400/w/c-01..29 feito; c-30 em diante: tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO, PENACHO, PENEIRA, PENTÁCULO, PENTAGRAMA, PEÔNIA, PERCA, PERDA, PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES.
+**Último trecho gravado:** Trecho 1849 PORTA (p. 737)
+**Próximo:** Bloco 121 a partir do Trecho 1850 (PORTA fim, p. 737; OCR whole-spread em ocr_361-400/w/c-01..34 feito; c-35 em diante: tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO, PENACHO, PENEIRA, PENTÁCULO, PENTAGRAMA, PEÔNIA, PERCA, PERDA, PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, POMBO, PORCO-ESPINHO.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

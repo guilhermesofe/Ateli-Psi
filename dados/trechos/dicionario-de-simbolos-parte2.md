@@ -13323,3 +13323,403 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O poço é, além disso, símbolo de segredo, de dissimulação, especialmente de dissimulação da verdade; sabe-se que ela dele sai nua."
 
+
+## Bloco 111 (Arquivo 361–400, pág. 29 | Livro pp. 727–728)
+
+- Páginas cobertas: verbetes POÇO (fim), POEIRA, POLEGAR, POLEGAR PEQUENO, POLICROMIA e PÓLO (sem obra no acervo, fora) e POMBA
+- Total do Bloco 111: 3 trechos (3 legenda / 0 base) — Trechos 1820–1822
+- Total acumulado (Dicionário de Símbolos): 1822 trechos (1811 legenda / 11 base)
+
+### Trecho 1820 — O poço é o próprio homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POÇO (p. 727)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Simbolizando o conhecimento, o poço representa o homem que o atingiu; com Victor Hugo, o profundo espelho sombrio está no interior do homem: o poço é o próprio homem.
+- **Uso:** legenda
+- **Cruzamentos:** poço, conhecimento, homem, Victor Hugo, espelho sombrio, interior, claro-escuro, abismo, microcosmo, Durand; acervo: Edward Burne-Jones, The Baleful Head
+- **Citação completa:**
+
+> "O profundo espelho sombrio está no interior do homem."
+
+### Trecho 1821 — A pomba do ramo de oliveira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POMBA (p. 728)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Na simbologia judaico-cristã a pomba, que representará o Espírito Santo, é símbolo de pureza e simplicidade e, ao trazer o ramo de oliveira a Noé, de paz, harmonia, esperança e felicidade recuperada.
+- **Uso:** legenda
+- **Cruzamentos:** pomba, Espírito Santo, pureza, simplicidade, ramo de oliveira, Noé, arca, paz, harmonia, esperança, sublimação do eros; acervo: John Everett Millais, The Return of the Dove to the Ark; Michelangelo, O Sacrifício de Noé
+- **Citação completa:**
+
+> "quando trás o ramo de oliveira para Noé, na arca, de paz, harmonia, esperança, felicidade recuperada."
+
+### Trecho 1822 — A pomba, ave de Afrodite
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POMBA (p. 728)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Na acepção pagã, que associa a pureza ao amor carnal, a pomba, ave de Afrodite, representa a realização amorosa que o amante oferece ao objeto do seu desejo.
+- **Uso:** legenda
+- **Cruzamentos:** pomba, Afrodite, Vênus, amor carnal, realização amorosa, amante, desejo, pureza; acervo: Agnolo Bronzino, Venus, Cupid, Folly and Time
+- **Citação completa:**
+
+> "a pomba, ave de Afrodite, representa a realização amorosa que o amante oferece ao objeto do seu desejo."
+
+
+## Bloco 112 (Arquivo 361–400, pág. 30 | Livro p. 728)
+
+- Páginas cobertas: verbetes POMBA (fim) e POLVO
+- Total do Bloco 112: 3 trechos (3 legenda / 0 base) — Trechos 1823–1825
+- Total acumulado (Dicionário de Símbolos): 1825 trechos (1814 legenda / 11 base)
+
+### Trecho 1823 — A pomba, alma imorredoura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POMBA (p. 728)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A pomba representa o que o homem tem de imorredouro, o princípio vital, a alma; em vasos funerários gregos bebe da fonte da memória, e no martírio de São Policarpo sai do corpo do santo após a morte.
+- **Uso:** legenda
+- **Cruzamentos:** pomba, alma, princípio vital, imorredouro, vasos funerários, fonte da memória, São Policarpo, martírio, morte; acervo: Dante Gabriel Rossetti, Beata Beatrix
+- **Citação completa:**
+
+> "a pomba represente muitas vezes aquilo que o homem tem em si mesmo de imorredouro, quer dizer, o princípio vital, a alma."
+
+### Trecho 1824 — A alma na forma de pomba
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POMBA (p. 728)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Pela beleza, graça e alvura do pássaro, a pomba celebra a mulher; e, segundo Gregório Nazianzeno, a alma, aproximando-se da luz, faz-se bela e assume a forma de uma pomba.
+- **Uso:** legenda
+- **Cruzamentos:** pomba, alvura, arrulho, mulher, Cântico dos Cânticos, alma, luz, beleza, Gregório Nazianzeno, Daniélou, sociabilidade; acervo: Hilma af Klint, The Dove
+- **Citação completa:**
+
+> "À medida que a alma se aproxima da luz, diz Jean Daniélou citando São Gregório Nazianzeno, ela se vai fazendo bela, e assume, na luz, a forma de uma pomba."
+
+### Trecho 1825 — O polvo, monstro infernal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POLVO (p. 728)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O polvo, animal disforme e tentacular, representa os monstros que simbolizam os espíritos infernais e até o próprio inferno; corresponde ao signo de Câncer e se opõe ao golfinho.
+- **Uso:** legenda
+- **Cruzamentos:** polvo, tentáculos, monstro, espíritos infernais, inferno, Câncer, golfinho, solstício, porta dos infernos; acervo: Katsushika Hokusai, O Sonho da Mulher do Pescador
+- **Citação completa:**
+
+> "O polvo, animal disforme e tentacular, é uma representação significativa dos monstros que simbolizam habitualmente os espíritos infernais, e até o próprio inferno."
+
+
+## Bloco 113 (Arquivo 361–400, pág. 30 | Livro p. 729)
+
+- Páginas cobertas: verbetes POMBO (sem obra no acervo, fora) e PONTE
+- Total do Bloco 113: 3 trechos (3 legenda / 0 base) — Trechos 1826–1828
+- Total acumulado (Dicionário de Símbolos): 1828 trechos (1817 legenda / 11 base)
+
+### Trecho 1826 — A ponte, passagem da terra ao céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTE (p. 729)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O simbolismo da ponte, que permite passar de uma margem à outra, é dos mais universais: passagem da terra ao céu, do estado humano aos estados supra-humanos, da contingência à imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** ponte, margem, passagem, terra, céu, supra-humano, imortalidade, Lancelot, ponte-sabre, ponte Chinvat, viagem iniciatória; acervo: Rembrandt, Ponte de Pedra; Arnold Böcklin, Rocky hill country with bridge
+- **Citação completa:**
+
+> "Essa passagem é a passagem da terra ao céu, do estado humano aos estados supra-humanos, da contingência à imortalidade"
+
+### Trecho 1827 — A ponte em arco, arco-íris
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTE (p. 729)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** A passagem da terra ao céu identifica a ponte com o arco-íris de Íris; as pontes em arco do Extremo Oriente que dão acesso aos templos xintoístas são imagens da ponte celeste.
+- **Uso:** legenda
+- **Cruzamentos:** ponte, arco-íris, Íris, Zeus, pontes em arco, Extremo Oriente, templos xintoístas, ponte celeste, purificação, escada, eixo do mundo; acervo: Claude Monet, The Water Lily Pond: Green Harmony
+- **Citação completa:**
+
+> "A passagem da terra ao céu identifica a ponte com o arco-íris*, a passarela lançada por Zeus entre os dois mundos"
+
+### Trecho 1828 — O Pontífice, construtor de pontes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTE (p. 729)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** O título de Pontifex, do imperador romano e do Papa, significa construtor de pontes: o Pontífice é ao mesmo tempo o construtor e a própria ponte, mediador entre o céu e a terra.
+- **Uso:** legenda
+- **Cruzamentos:** ponte, Pontifex, imperador romano, Papa, construtor, mediador, céu, terra, Buda, Grande Ponte, Upanixade, rei Bran; acervo: Ticiano, Jacopo Pesaro, Bishop of Paphos, being presented by Pope Alexander VI to Saint Peter
+- **Citação completa:**
+
+> "O Pontífice é ao mesmo tempo o construtor e a própria ponte, como mediador entre o céu e a terra."
+
+
+## Bloco 114 (Arquivo 361–400, pág. 31 | Livro p. 730)
+
+- Páginas cobertas: verbetes PONTE (fim) e PONTO
+- Total do Bloco 114: 3 trechos (3 legenda / 0 base) — Trechos 1829–1831
+- Total acumulado (Dicionário de Símbolos): 1831 trechos (1820 legenda / 11 base)
+
+### Trecho 1829 — A ponte entre dois estados interiores
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTE (p. 730)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A ponte é local de passagem e de prova; pode simbolizar a transição entre dois estados interiores, entre dois desejos em conflito: é preciso atravessá-la, fugir à passagem nada resolveria.
+- **Uso:** legenda
+- **Cruzamentos:** ponte, passagem, prova, Sirat, transição, estados interiores, desejos em conflito, conflito, travessia; acervo: Vincent van Gogh, Langlois Bridge at Arles
+- **Citação completa:**
+
+> "poder-se-ia dizer que a ponte simboliza uma transição entre dois estados interiores, entre dois desejos em conflito"
+
+### Trecho 1830 — A ponte obriga a escolher
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTE (p. 730)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** As lendas das pontes do diabo exprimem a angústia de uma passagem difícil; a ponte põe o homem numa via estreita onde encontra a obrigação de escolher, e a escolha o dana ou o salva.
+- **Uso:** legenda
+- **Cruzamentos:** ponte, pontes do diabo, Lúcifer, angústia, perigo, via estreita, escolha, danação, salvação, sonho; acervo: William Turner, Bridge of Sighs, Ducal Palace and Custom House, Venice: Canaletto painting
+- **Citação completa:**
+
+> "A ponte coloca o homem sobre uma via estreita, onde ele encontra inexoravelmente a obrigação de escolher. E sua escolha o dana ou o salva."
+
+### Trecho 1831 — O ponto, centro e origem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTO (p. 730)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O ponto simboliza o estado limite da abstração do volume: o centro, a origem, o princípio da emanação e o termo do retorno; designa o poder criativo e o fim de todas as coisas.
+- **Uso:** legenda
+- **Cruzamentos:** ponto, abstração, centro, origem, emanação, retorno, poder criativo, Clemente de Alexandria, unidade primordial, iod, bindu; acervo: Wassily Kandinsky, Paisagem com Pontos Vermelhos, no. 2
+- **Citação completa:**
+
+> "O ponto simboliza o estado limite da abstração do volume, o centro, a origem, o lar, o princípio da emanação e o termo de retorno."
+
+
+## Bloco 115 (Arquivo 361–400, pág. 31 | Livro pp. 730–733)
+
+- Páginas cobertas: verbetes PONTO (fim) e PONTOS CARDEAIS
+- Total do Bloco 115: 3 trechos (3 legenda / 0 base) — Trechos 1832–1834
+- Total acumulado (Dicionário de Símbolos): 1834 trechos (1823 legenda / 11 base)
+
+### Trecho 1832 — O ponto, origem da meditação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTO (p. 730)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O ponto é a resolução das tendências antagonistas, o Meio invariável dos chineses, o centro imóvel do círculo; é a origem da meditação e o ponto de chegada da integração espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** ponto, Meio invariável, roda cósmica, centro imóvel, círculo, Tchuang-tse, equilíbrio, harmonia, meditação, integração espiritual, Angelus Silesius; acervo: Wassily Kandinsky, Paisagem com Pontos Vermelhos, no. 2; Piet Mondrian, Apple Tree, Pointillist Version
+- **Citação completa:**
+
+> "É a origem da meditação e também o ponto de chegada da integração espiritual."
+
+### Trecho 1833 — O Leste, região do renascimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTOS CARDEAIS (p. 731)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Para os antigos mexicanos o Leste é a região do nascimento ou do renascimento, do Sol e de Vênus, associado à renovação, ao milho, à juventude, às festas e ao amor.
+- **Uso:** legenda
+- **Cruzamentos:** pontos cardeais, Leste, nascimento, renascimento, Sol, Vênus, renovação, milho, juventude, Tlaloc, Quetzalcoatl, vermelho; acervo: Claude Monet, Impressão, nascer do sol
+- **Citação completa:**
+
+> "O Leste é a região do nascimento ou do renascimento, do Sol e de Vênus."
+
+### Trecho 1834 — Os quatro animais do trono
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PONTOS CARDEAIS (p. 733)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Segundo o Apocalipse, o trono celeste é guardado por quatro animais, um leão, um touro, um rosto de homem e uma águia em voo; em muitas tradições guardiães velam as quatro regiões do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** pontos cardeais, Apocalipse, trono celeste, quatro animais, leão, touro, homem, águia, guardiães, quatro regiões, cruz, totalidade; acervo: Albrecht Dürer, Apocalipse
+- **Citação completa:**
+
+> "Segundo o Apocalipse, o trono celeste é guardado por quatro animais que se parecem, o primeiro com um leão, o segundo com um touro, o terceiro com um rosto semelhante ao de um homem e o quarto com uma águia em vôo"
+
+
+## Bloco 116 (Arquivo 361–400, pág. 33 | Livro p. 734)
+
+- Páginas cobertas: verbetes PORCA e PORCO
+- Total do Bloco 116: 3 trechos (3 legenda / 0 base) — Trechos 1835–1837
+- Total acumulado (Dicionário de Símbolos): 1837 trechos (1826 legenda / 11 base)
+
+### Trecho 1835 — A porca, princípio feminino reprodutor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORCA (p. 734)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Embora o porco seja tido como o mais impuro dos animais, a porca foi divinizada como símbolo de fecundidade e abundância; a deusa Nut aparecia como porca amamentando seus filhotes, as estrelas.
+- **Uso:** legenda
+- **Cruzamentos:** porca, fecundidade, abundância, vaca, Nut, abóbada celeste, estrelas, Deméter, reprodução, princípio feminino; acervo: Albrecht Dürer, The Deformed Landser Sow
+- **Citação completa:**
+
+> "A porca simboliza o princípio feminino reduzido exclusivamente a seu papel de reprodução."
+
+### Trecho 1836 — O porco, tendências obscuras
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORCO (p. 734)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O porco simboliza a voracidade e as tendências obscuras: a ignorância, a gula, a luxúria e o egoísmo; segundo Heráclito, tira seu prazer da lama e do esterco.
+- **Uso:** legenda
+- **Cruzamentos:** porco, comilança, voracidade, tendências obscuras, ignorância, gula, luxúria, egoísmo, lama, Heráclito, Roda da Existência; acervo: Pieter Bruegel, The Drunkard pushed into the Pigsty
+- **Citação completa:**
+
+> "O porco é geralmente o símbolo das tendências obscuras, sob todas as suas formas, da ignorância, da gula, da luxúria e do egoísmo."
+
+### Trecho 1837 — Pérolas aos porcos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORCO (p. 734)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** A parábola das pérolas lançadas aos porcos figura as verdades espirituais reveladas de modo desconsiderado a quem não é digno de recebê-las nem capaz de apreendê-las.
+- **Uso:** legenda
+- **Cruzamentos:** porco, pérolas, parábola, Evangelho, verdades espirituais, indignidade, ignorância; acervo: Pieter Bruegel, Provérbios Neerlandeses
+- **Citação completa:**
+
+> "a parábola evangélica das pérolas lançadas aos porcos, imagens das verdades espirituais reveladas de maneira desconsiderada àqueles que não são nem dignos de recebê-las nem capazes de apreendê-las."
+
+
+## Bloco 117 (Arquivo 361–400, pág. 33 | Livro pp. 734–735)
+
+- Páginas cobertas: verbetes PORCO (fim), PORCO-ESPINHO (sem obra no acervo, fora) e PORTA
+- Total do Bloco 117: 3 trechos (3 legenda / 0 base) — Trechos 1838–1840
+- Total acumulado (Dicionário de Símbolos): 1840 trechos (1829 legenda / 11 base)
+
+### Trecho 1838 — Circe transforma os homens em porcos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORCO (p. 734)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** Nas lendas gregas Circe transformava em porcos os homens que a importunavam; tocando os convidados com sua vara, fazia-os animais vis segundo as tendências profundas de seu caráter.
+- **Uso:** legenda
+- **Cruzamentos:** porco, Circe, maga, Ulisses, vara mágica, metamorfose, animais vis, caráter, natureza; acervo: John William Waterhouse, Circe oferecendo a taça para Ulisses; Edward Burne-Jones, The Wine of Circe
+- **Citação completa:**
+
+> "Nas lendas gregas, Circe, a maga, costumava transformar em porcos os homens que a importunavam com seu amor."
+
+### Trecho 1839 — A porta, passagem entre dois mundos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 734)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A porta simboliza a passagem entre dois estados e dois mundos, o conhecido e o desconhecido, a luz e as trevas; abre-se sobre um mistério.
+- **Uso:** legenda
+- **Cruzamentos:** porta, passagem, dois estados, dois mundos, conhecido, desconhecido, luz, trevas, mistério; acervo: Vincent van Gogh, At Eternity's Gate
+- **Citação completa:**
+
+> "A porta simboliza o local de passagem entre dois estados, entre dois mundos, entre o conhecido e o desconhecido, a luz e as trevas, o tesouro e a pobreza extrema."
+
+### Trecho 1840 — A porta convida à viagem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 735)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A porta tem valor dinâmico e psicológico: não só indica uma passagem, mas convida a atravessá-la; é o convite à viagem rumo a um além.
+- **Uso:** legenda
+- **Cruzamentos:** porta, valor dinâmico, psicológico, passagem, convite, travessia, viagem, além; acervo: John William Waterhouse, Psyche Opening the Door into Cupid's Garden
+- **Citação completa:**
+
+> "É o convite à viagem rumo a um além..."
+
+
+## Bloco 118 (Arquivo 361–400, pág. 33 | Livro p. 735)
+
+- Páginas cobertas: verbete PORTA (cont.)
+- Total do Bloco 118: 3 trechos (3 legenda / 0 base) — Trechos 1841–1843
+- Total acumulado (Dicionário de Símbolos): 1843 trechos (1832 legenda / 11 base)
+
+### Trecho 1841 — Os portais das catedrais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 735)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A passagem a que a porta convida é, na maioria das vezes, do profano ao sagrado: assim são os portais das catedrais, os torana, os torii; os portais resumem o simbolismo do santuário, porta do Céu.
+- **Uso:** legenda
+- **Cruzamentos:** porta, profano, sagrado, portais, catedrais, torana, torii, Angkor-Thom, cella, Santo dos Santos, porta do Céu; acervo: Mandalas · Outras tradições, [Pointed Arches, Sculptural Saints, and Rose Window, Amiens Cathedral]
+- **Citação completa:**
+
+> "A passagem à qual ela convida é, na maioria das vezes, na acepção simbólica, do domínio profano ao domínio sagrado."
+
+### Trecho 1842 — Jano e as portas solsticiais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 735)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Jano, deus da iniciação aos mistérios, detinha as chaves das portas solsticiais, porta dos deuses e porta dos homens, Janua coeli e Janua inferni.
+- **Uso:** legenda
+- **Cruzamentos:** porta, Jano, iniciação, chaves, portas solsticiais, ciclo anual, porta dos deuses, porta dos homens, Ganeça, Janua coeli, Janua inferni; acervo: Mandalas · Europa, Janus on his throne (the celestial god or sky) and Tellus (terrestrial goddess or earth) between animals
+- **Citação completa:**
+
+> "Jano*, deus latino da iniciação aos mistérios, detinha as chaves das portas solsticiais, isto é, das fases ascendente e descendente do ciclo anual."
+
+### Trecho 1843 — A porta e o eixo: homem exterior e interior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 735)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Observando o vaivém da porta e a imutabilidade do eixo, Mestre Eckhart faz da porta o símbolo do homem exterior e do eixo o do homem interior, que o movimento de fora não atinge.
+- **Uso:** legenda
+- **Cruzamentos:** porta, eixo, vaivém, Mestre Eckhart, homem exterior, homem interior, centro, ritmo, sopro, Tao; acervo: Rembrandt, Philosopher in Meditation
+- **Citação completa:**
+
+> "Observando o vaivém da porta e a imutabilidade do eixo, o Mestre Eckhart faz da primeira o símbolo do homem exterior."
+
+
+## Bloco 119 (Arquivo 361–400, pág. 34 | Livro p. 736)
+
+- Páginas cobertas: verbete PORTA (cont.)
+- Total do Bloco 119: 3 trechos (3 legenda / 0 base) — Trechos 1844–1846
+- Total acumulado (Dicionário de Símbolos): 1846 trechos (1835 legenda / 11 base)
+
+### Trecho 1844 — Eu sou a porta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 736)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Se Cristo em glória é representado no alto dos frontispícios das catedrais, é porque ele próprio é a porta pela qual se chega ao Reino dos Céus.
+- **Uso:** legenda
+- **Cruzamentos:** porta, Cristo em glória, frontispício, catedral, Redenção, Reino dos Céus, Eu sou a porta, porta da justiça, Suger; acervo: Fra Angelico, Triptych of the Last Judgment, Ascension, and Pentecost
+- **Citação completa:**
+
+> "Eu sou a porta, quem entrar por Mim, será salvo"
+
+### Trecho 1845 — A Virgem, Porta do Céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 736)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A Virgem é chamada porta do céu; nas litanias recebe os nomes de Porta fechada de Ezequiel, Porta do Oriente e Porta do Céu, e às vezes é figurada como uma porta fechada.
+- **Uso:** legenda
+- **Cruzamentos:** porta, Virgem, porta do céu, Imaculada Conceição, litanias, Porta fechada, Ezequiel, Porta do Oriente, Porta Dourada; acervo: Albrecht Dürer, Joaquim e Ana se encontram na Porta Dourada; Giotto, Meeting at the Golden Gate
+- **Citação completa:**
+
+> "A Virgem também é chamada de porta do céu."
+
+### Trecho 1846 — Abrir a porta é mudar de nível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 736)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Na combinação da porta e do nicho, a porta celeste introduz as almas no reino de Deus e deixa cair sobre elas as mensagens divinas; abrir e atravessar uma porta é mudar de nível, de meio, de vida.
+- **Uso:** legenda
+- **Cruzamentos:** porta, nicho, caverna, coro, epifania, porta celeste, almas, mensagens divinas, nível, centro, vida, Burckhardt; acervo: John William Waterhouse, Psyche Opening the Door into Cupid's Garden
+- **Citação completa:**
+
+> "Abrir uma porta e atravessá-la é mudar de nível, de meio, de centro, de vida"
+
+
+## Bloco 120 (Arquivo 361–400, pág. 34 | Livro pp. 736–737)
+
+- Páginas cobertas: verbete PORTA (cont.)
+- Total do Bloco 120: 3 trechos (3 legenda / 0 base) — Trechos 1847–1849
+- Total acumulado (Dicionário de Símbolos): 1849 trechos (1838 legenda / 11 base)
+
+### Trecho 1847 — Estou à porta e bato
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 736)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O retorno de Cristo é descrito como o de um viajante que bate à porta: no Apocalipse, quem lhe abrir a porta cearão juntos; o cristianismo primitivo esperava esse bater na noite de Páscoa.
+- **Uso:** legenda
+- **Cruzamentos:** porta, escatologia, retorno de Cristo, viajante, Apocalipse, Ceia, Cântico dos Cânticos, Páscoa, Messias, Templo; acervo: Albrecht Dürer, Apocalipse
+- **Citação completa:**
+
+> "Eis-me, estou à porta e bato."
+
+### Trecho 1848 — As portas da morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 736)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** As portas da morte, dos infernos ou da morada dos mortos simbolizam o poder desse abismo do qual não se sai, mas sobre o qual Cristo se proclama vencedor e de que detém as chaves.
+- **Uso:** legenda
+- **Cruzamentos:** porta, portas da morte, infernos, morada dos mortos, abismo, Cristo vencedor, chaves; acervo: Arnold Böcklin, A Ilha dos Mortos
+- **Citação completa:**
+
+> "As portas da morte (Isaías, 38, 10), dos infernos ou da morada dos mortos (Mateus, 16, 18) simbolizam o poder notável desse abismo do qual não se pode sair"
+
+### Trecho 1849 — A porta aberta ou fechada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PORTA (p. 737)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** A porta evoca a transcendência, acessível ou proibida segundo esteja aberta ou fechada; sem mudar sua natureza é presença ou ausência, apelo ou defesa, inocência ou erro.
+- **Uso:** legenda
+- **Cruzamentos:** porta, transcendência, aberta, fechada, presença, ausência, apelo, defesa, Bresson, Cournot, mistério; acervo: Johannes Vermeer, Moça dormindo
+- **Citação completa:**
+
+> "A porta evoca também uma idéia de transcendência, acessível ou proibida, dependendo de se a porta estiver aberta ou fechada"
+
