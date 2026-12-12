@@ -1,0 +1,159 @@
+PROMPT PARA O GEMINI — verbetes do Dicionário de Símbolos ainda sem obra no acervo
+
+Contexto: tenho uma planilha (acervo do app Ateliê Psi) com obras de arte, com artista, título, ano e tags (campos "r" e descrição). Estou cruzando verbetes do Dicionário de Símbolos (Chevalier & Gheerbrant) com essas obras.
+
+Tarefa: para cada verbete abaixo, procure NA MINHA PLANILHA (só nela, não na internet) uma obra em que o símbolo apareça de forma VISÍVEL e CENTRAL — não basta uma tag solta nem uma associação vaga de tema.
+
+Regras:
+1. Use só obras que existem na planilha. Copie o título EXATAMENTE como está escrito lá (mesma grafia, mesmo idioma, inclusive pontuação).
+2. Informe a aba e a linha onde a obra está.
+3. Se nada servir de verdade, escreva "nenhuma". Prefiro "nenhuma" a um palpite.
+4. No máximo 2 obras por verbete, a mais forte primeiro.
+5. Não repita estas sugestões já recusadas: lamentações/Saudade/Separation para PERDA; Malevich para RETÂNGULO; putti/Cupido para QUERUBIM; Millais, The Return of the Dove to the Ark para POMBO.
+6. Não invente obra, ano, aba ou linha. Tudo será conferido na planilha antes de usar.
+
+Responda numa tabela com estas colunas:
+Verbete | Artista | Título exato como está na planilha | Ano | Aba/linha | Por que a obra mostra o símbolo (1 frase)
+
+Verbetes (141):
+OURIÇO-DO-MAR
+ÓXALIS
+PAINÇO
+PAPELOTE
+PAPIRO
+PASTA
+PATO
+PAULÓVNIA
+PELICANO
+PENTÁCULO
+PENTAGRAMA
+PERCA
+PICA-PAU VERDE
+PILÃO
+PIRANHAS
+PIRILAMPO
+PLACENTA
+PLÊIADES
+POEIRA
+POLEGAR
+POLICROMIA
+PÓLO
+PORCO-ESPINHO
+PORTA
+POUPA
+PREPÚCIO
+PROCUSTO
+PROIBIÇÕES
+PROSTITUIÇÃO SAGRADA
+PROTEU
+PSICOSTASIA
+PUNHO
+QUADRO
+QUARENTA E NOVE
+QUARTZO
+QUATERNÁRIO
+QUATRO
+QUATROCENTOS
+RABO/CAUDA
+RAIO
+RECIFES
+REDEMOINHO
+RÉGUA/REGRA
+RENA
+RESINA
+RESPIRAÇÃO
+RINS
+ROCA
+RODA
+ROLA
+ROSÁCEA
+ROUXINOL
+RUBI
+RUIVO
+RUPTURA
+SABÁ
+SAKAKI
+SAL
+SALAMANDRA
+SALIVA
+SALMÃO
+SALTO
+SAMSARA
+SAPO
+SARCÓFAGO
+SÁTIRA
+SCHEKINÁ
+SECO
+SEFIROT
+SEGREDO
+SEIO
+SEIS
+SELO DE SALOMÃO
+SEMANA
+SÊMEN
+SERPENTE
+SÉSAMO
+SESSENTA E QUATRO
+SET
+SETENTA
+SETENTA E DOIS
+SHALA
+SICÔMORO
+SID
+SIEGFRIED
+SIMETRIA
+SIMORGH
+SOBRANCELHAS
+SOMA
+SOPRO
+STUPA
+SUÁSTICA
+SUBSTITUIÇÃO
+SUDAÇÃO
+TABACO
+TABERNÁCULO
+TABU
+TÁBUA
+TÁBULA
+TABULEIRO
+TACHO
+TAMANDUÁ
+TAMAREIRA
+TAMBOR
+TAMBORIL
+TANCHAGEM
+TÂNTALO
+TAO
+TAPETE
+TAPIR
+TARTARUGA
+TEIXO
+TELHA
+TENDA
+TEOGONIA
+TESOURO
+TETRAKTYS
+TETRAZ
+TEXUGO
+TIARA
+TIFÃO
+TIJOLO
+TÍLIA
+TIRSO
+TITÃS
+TOMATE
+TONSURA
+TORI
+TORNOZELO
+TOTEM
+TOUPEIRA
+TRANÇA
+TRAPÉZIO
+TRÊS
+TREVO
+TRIÂNGULO
+TRICÉFALO
+TRIFORME
+TRIGRAMA
+TRIQUETRAQUE
+TROLHA
