@@ -7105,3 +7105,230 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "o urso é uma personificação de sua fixação infantil sobre a imagem materna."
 
+
+## Bloco 21 (Arquivo 281–320, págs. 37–40 | Livro pp. 582–587)
+
+- Páginas cobertas: verbetes MAGO, O a MANDORLA (MANDRÁGORA começa na p. 587; fica para o Bloco 22)
+- Total do Bloco 21: 20 trechos (20 legenda / 0 base) — Trechos 1312–1331
+- Total acumulado (Dicionário de Símbolos): 1331 trechos (1320 legenda / 11 base)
+
+### Trecho 1312 — O Mago: o saltimbanco que abre o Tarô
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 582)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Por um estranho paradoxo, é um saltimbanco, prestidigitador e criador de um mundo ilusório quem abre o jogo das vinte e duas lâminas maiores do Tarô, vestido de vermelho e azul alternados, cingido de amarelo.
+- **Uso:** legenda
+- **Cruzamentos:** Mago, saltimbanco, prestidigitador, mundo ilusório, gestos, palavra, Tarô, arcanos maiores, vermelho, azul, amarelo, cinto, vara, dinheiro, esquadro; acervo: Mandalas · Europa, Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42); Georges de La Tour, The Cheat with the Ace of Diamonds
+- **Citação completa:**
+
+> "Por um estranho paradoxo, é um saltimbanco, um prestidigitador, o criador de um mundo ilusório por seus gestos e por sua palavra, quem abre o jogo das vinte e duas lâminas (ou cartas) maiores do Tarô"
+
+### Trecho 1313 — O Espírito que penetra a matéria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 583)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A mão do Mago que ergue a vara ao céu simboliza a evolução necessária da matéria; a que segura a moeda volta-se para baixo: é o Espírito que penetra a matéria. Seu chapéu tem a forma do signo do infinito.
+- **Uso:** legenda
+- **Cruzamentos:** Mago, vara, céu, evolução da matéria, moeda, Espírito, matéria, dois princípios contrários, dualidade, equilíbrio, supremacia do Espírito, chapéu, lemniscata, infinito, Unidade, mesa, enxofre, sal, mercúrio, Ouros, Copas, Espadas, Paus, arcanos menores; acervo: Mandalas · Europa, XXXVI. ASTROLOGIA MAGICA.; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "Todas as aparências salientam a divisão de um ser produzido igualmente por dois princípios contrários, e a dominação de sua dualidade pelo equilíbrio e a supremacia do Espírito."
+
+### Trecho 1314 — Ilusionista ou sábio: a ambivalência do Mago
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 583)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O Mago que abre o espetáculo é ilusionista que zomba de nós ou sábio que oculta os segredos essenciais? Designa o consulente e pode indicar vontade, habilidade e iniciativa, ou impostura e mentira.
+- **Uso:** legenda
+- **Cruzamentos:** Mago, ilusionista, espetáculo, cabelos brancos, cachos dourados, fora do tempo, sabedoria, segredos essenciais, consulente, vontade, habilidade, iniciativa, impostura, mentira, ambivalência, alto e baixo; acervo: Georges de La Tour, The Cheat with the Ace of Diamonds; Hieronymus Bosch, Santiago e o mágico Hermógenes
+- **Citação completa:**
+
+> "Geralmente ele designa o consulente, e pode indicar tanto a vontade, a habilidade e a iniciativa pessoais, quanto a impostura e a mentira."
+
+### Trecho 1315 — O Mago, ponto de partida dos três mundos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAGO, O (p. 583)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O número Um é o da causa primeira: no plano do Espírito o Mago manifesta o mistério da Unidade e, simbolizando Deus, o homem e o Universo, é em tudo o ponto de partida.
+- **Uso:** legenda
+- **Cruzamentos:** Mago, número Um, causa primeira, Espírito, mistério da Unidade, três mundos, Deus, signo do Infinito, homem, diversidade do Universo, ponto de partida, criatura, destino; acervo: William Blake, O ancião de dias
+- **Citação completa:**
+
+> "o número Um é o da causa primeira"
+
+### Trecho 1316 — Maia: o despertar da natureza e a ilusão do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAIA (p. 583)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Mãe de Hermes, ninfa que abrigou seus amores com Zeus numa caverna; em Roma, personificava o despertar da natureza na primavera; no pensamento védico, Maia é a ilusão a que se reduz este mundo das aparências.
+- **Uso:** legenda
+- **Cruzamentos:** Maia, ninfa, Zeus, caverna, Hermes, Mercúrio, Arcádia, despertar da natureza, primavera, maio, fecundidade, energia vital, exteriorização do eu, sânscrito, pensamento védico, ilusão, mundo das aparências, operação mágica dos deuses; acervo: Sandro Botticelli, A Primavera; Nicolas Poussin, Primavera
+- **Citação completa:**
+
+> "Na tradição romana talvez seja uma outra Maia, diferente dessa ninfa da Arcádia, a que personificava o despertar da natureza na primavera"
+
+### Trecho 1317 — O makara: salvador ou devorador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAKARA (p. 583)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Monstro marinho da iconografia hindu, entre golfinho e crocodilo, o makara é porta solar do solstício: sua goela é salvadora ou devoradora, porta da libertação ou porta da morte.
+- **Uso:** legenda
+- **Cruzamentos:** makara, monstro marinho, iconografia hindu, golfinho, crocodilo, águas, Varuna, Ganga, naga, Bhagavad-Gita, mantra Vam, arco-íris, furbu, punhal mágico, vajra, Capricórnio, solstício de inverno, porta dos Deuses, porta solar, goela do monstro, glutão, libertação, morte, Vixenu; acervo: Rafael, Galateia; Mandalas · Tibete, The Wheel of Law (Dharmachakra), from a Set of Initiation Cards (Tsakali)
+- **Citação completa:**
+
+> "O simbolismo da goela do monstro* enquanto porta é bastante conhecido (glutão*) e comporta um aspecto duplo: ele é salvador ou devorador, aqui, golfinho ou crocodilo, porta da libertação ou porta da morte"
+
+### Trecho 1318 — A mamona de Jonas: a lógica que escapa ao homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAMONA (pp. 583–584)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Deus faz crescer uma mamona para dar sombra a Jonas e, no dia seguinte, um verme a faz secar: crescimento e morte repentinos simbolizam o absurdo que escapa à lógica humana, mas pode depender de uma outra lógica.
+- **Uso:** legenda
+- **Cruzamentos:** mamona, Jonas, Nínive, Deus, sombra, verme, vento abrasador, imprevisível, Jeremias, insegurança, lógica, incoerência, absurdo, dialética; acervo: Michelangelo, Prophet Jonah
+- **Citação completa:**
+
+> "A incoerência das coisas, o absurdo dos acontecimentos escapam à lógica humana, mas podem depender de uma outra lógica."
+
+### Trecho 1319 — O mana: a força misteriosa do sagrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANA (p. 584)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O mana, simbolizado por amuletos, pedras e ídolos, designa a força misteriosa e ativa que certos indivíduos possuem: os seres o têm porque participam misticamente do sagrado.
+- **Uso:** legenda
+- **Cruzamentos:** mana, amuletos, pedras, folhas, ídolos, Melanésia, Wakan, sioux, orenda, iroqueses, oki, hurons, zemi, megbe, bambutis, sagrado, força misteriosa, almas dos mortos, espíritos, criação cósmica, chefe do clã, maoris, participação mística, eficaz, dinâmico, criador; acervo: Mandalas · Outras tradições, Amulet, amulet
+- **Citação completa:**
+
+> "Ali onde ele se encontra, designa uma certa relação com o sagrado: a força misteriosa e ativa que certos indivíduos possuem, além das almas dos mortos e todos os espíritos."
+
+### Trecho 1320 — O maná: trigo do céu e pão dos anjos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANÁ (p. 584)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Alimento providencial dos israelitas no deserto, o maná é trigo do céu e pão dos anjos; escondido no céu para os justos, para João o pão da Eucaristia é o verdadeiro maná, o pão da vida.
+- **Uso:** legenda
+- **Cruzamentos:** maná, Êxodo, israelitas, deserto, quarenta anos, Man Hu, alimento celeste, trigo do céu, pão dos anjos, escritos rabínicos, justos, Messias, Apocalipse, maná oculto, Fílon, Logos, Evangelho de João, Eucaristia, pão da vida, apóstolo Paulo, Padres da Igreja, Crisóstomo; acervo: Nicolas Poussin, Os israelitas recolhendo maná no deserto; Agnolo Bronzino, Moses Striking the Rock and the Gathering of Manna; Nicolas Poussin, Eucaristia
+- **Citação completa:**
+
+> "Para o Evangelho de João (6, 31-35), o pão da Eucaristia é o verdadeiro maná, o pão de Deus que desce do céu e dá a vida, o pão da vida."
+
+### Trecho 1321 — A mancha: o símbolo é aquilo que se afirma ver
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANCHA (pp. 584–585)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** As manchas de Rorschach não formam desenho algum: o sujeito projeta nelas sua personalidade, e o símbolo é aquilo que ele afirma ver; nuvens, poças e marcas nas paredes desempenham o mesmo papel indutor.
+- **Uso:** legenda
+- **Cruzamentos:** mancha, Rorschach, diagnóstico psicológico, tinta, projeção, personalidade, cultura, obsessões, deformações, introdutor de símbolos, nuvens, poças de água, marcas numa parede, salitre; acervo: Wassily Kandinsky, Painting with a Red Stain; James Ensor, The White Cloud
+- **Citação completa:**
+
+> "O símbolo é aquilo que ele afirma ver."
+
+### Trecho 1322 — A mancha: marca da fraqueza e da morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANCHA (p. 585)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** A própria mancha é símbolo de degradação, anomalia e desordem; efeito do envelhecimento ou de um acidente, revela a contingência do ser e afirma que tudo passa como uma nuvem.
+- **Uso:** legenda
+- **Cruzamentos:** mancha, degradação, anomalia, desordem, antinatural, monstruoso, envelhecimento, acidente, contingência do ser, perfeição, fraqueza, morte, nuvem, transitoriedade; acervo: Gustave Courbet, O Homem Ferido
+- **Citação completa:**
+
+> "É a marca da fraqueza e da morte. Afirma que tudo passa como uma nuvem."
+
+### Trecho 1323 — A mandala: imagem psicagógica do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 584)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Círculo muitas vezes encerrado num quadrado, a mandala resume a manifestação espacial, é imagem do mundo e atualização de potências divinas: uma imagem psicagógica, que conduz à iluminação quem a contempla.
+- **Uso:** legenda
+- **Cruzamentos:** mandala, círculo, quadrado, iantra, manifestação espacial, imagem do mundo, potências divinas, imagem psicagógica, iluminação, contemplação; acervo: Mandalas · Índia, Mystical Diagram (Yantra); Mandalas · Tibete, Sadaksari-Lokesvara Mandala
+- **Citação completa:**
+
+> "a mandala é ao mesmo tempo um resumo da manifestação espacial, uma imagem do mundo, além de ser a representação e a atualização de potências divinas; é assim uma imagem psicagógica, própria para conduzir à iluminação quem a contempla."
+
+### Trecho 1324 — A Vastu-Purusha mandala: a Presença divina no centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (pp. 584–585)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A mandala hindu determina, pelo rito da orientação, o espaço sagrado do altar e do templo: quadrado subdividido em casas, cujo centro é o lugar de Brama e a cella do templo; símbolo da Presença divina no centro do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** mandala hindu, rito da orientação, espaço sagrado, altar, templo, Purusha, Vastu-Purusha mandala, Presença divina, centro do mundo, quadrado, casas, Xiva, Prithivi, Bramasthana, Garbhagriha, cella, ciclos solar e lunar, Khajuraho, Angkor; acervo: Mandalas · Índia, Mystical Diagram (Yantra)
+- **Citação completa:**
+
+> "É o símbolo espacial de Purusha (Vastu-Purusha mandala), da Presença divina no centro do mundo."
+
+### Trecho 1325 — A mandala tântrica: das portas ao centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 585)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Quadrado orientado com quatro portas guardadas, a mandala tântrica marca no acesso progressivo as etapas da progressão espiritual e os graus de iniciação, até o centro; pode ser interiorizada na caverna do coração.
+- **Uso:** legenda
+- **Cruzamentos:** mandala tântrica, meditação, ritos de iniciação, quadrado orientado, quatro portas, círculos, lótus, guardiães, progressão espiritual, graus de iniciação, centro, Buda-chakravarti, caverna do coração, Borobudur, Java; acervo: Mandalas · Tibete, Transcendent Buddha Vairocana as a Chakravartin; Mandalas · Tibete, Twenty-three Deity Nairatma Mandala
+- **Citação completa:**
+
+> "As portas dos cinturões exteriores são providas de guardiães: o seu acesso progressivo corresponde portanto às etapas na progressão espiritual, aos graus de iniciação, até que seja atingido o centro"
+
+### Trecho 1326 — A mandala dupla de Shingon: diamante e matriz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 585)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O budismo Shingon pinta mandalas em forma de lótus; na mandala dupla, Vairocana ocupa o centro do mundo de diamante, não-manifestado, e do mundo-matriz, universalmente manifesto: dois aspectos finalmente idênticos da realidade suprema.
+- **Uso:** legenda
+- **Cruzamentos:** budismo do Extremo Oriente, Shingon, lótus, Buda, Bodhisattva, mandala dupla, Vairocana, mundo de diamante, vajradhatu, mundo-matriz, garbhadhatu, liberação, razão original, conhecimento terminal, Nirvana; acervo: Mandalas · Japão, Scroll of Deities of the Diamond World Mandala; Mandalas · Japão, Daishōjin Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas”
+- **Citação completa:**
+
+> "Para os japoneses budistas da seita de Shingon, as figurações concêntricas das mandalas são a imagem dos dois aspectos complementares e finalmente idênticos da realidade suprema"
+
+### Trecho 1327 — A mandala: sintética e dinamogênica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 585)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A mandala é ao mesmo tempo sintética e dinamogênica: representa e tende a superar as oposições do múltiplo e do uno, do exterior e do interior, do visível aparente ao invisível real.
+- **Uso:** legenda
+- **Cruzamentos:** mandala, imagem sintética, dinamogênica, oposições, múltiplo, uno, decomposto, integrado, diferenciado, indiferenciado, exterior, interior, difuso, concentrado, visível, invisível, intemporal, Henry Corbin, diagramas ismaelianos; acervo: Mandalas · Tibete, Mandala · nº 1; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "A mandala é uma imagem ao mesmo tempo sintética e dinamogênica, que representa e tende a superar as oposições do múltiplo e do uno, do decomposto e do integrado, do diferenciado e do indiferenciado, do exterior e do interior, do difuso e do concentrado, do visível aparente ao invisível real, do espaço-temporal ao intemporal e extra-espacial."
+
+### Trecho 1328 — A mandala tibetana: o eu reintegrado no todo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 586)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Na tradição tibetana a mandala é guia da meditação e suporte da divindade: círculos, lótus e quadrados encaixados conduzem ao trono central; imagem e motor da ascensão espiritual, ela concentra o múltiplo no uno.
+- **Uso:** legenda
+- **Cruzamentos:** tradição tibetana, mandala, meditação, círculos, quadrados, plano cósmico, antropológico e divino, ritual, suporte da divindade, trono, Mestre, lótus de oito pétalas, quatro portas, pontos cardeais, Budas da meditação, raio, fogo, nuvens, flamas, animais tutelares, ascensão espiritual, interiorização, múltiplo, uno; acervo: Mandalas · Tibete, Sadaksari-Lokesvara Mandala; Mandalas · Tibete, Hevajra Kapaladhara and Nairatmya in Ritual Embrace (Yab-Yum)
+- **Citação completa:**
+
+> "A mandala, pela magia dos seus símbolos, é ao mesmo tempo a imagem e o motor da ascensão espiritual, que procede através de uma interiorização cada vez mais elevada da vida e através de uma concentração progressiva do múltiplo no uno: o eu reintegrado no todo, o todo reintegrado no eu."
+
+### Trecho 1329 — A mandala em Jung: representação simbólica da psique
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (p. 586)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Jung recorre à mandala para designar uma representação simbólica da psique; sua contemplação inspira serenidade, o sentimento de que a vida reencontrou sentido e ordem, e ela surge espontaneamente nos sonhos do homem moderno.
+- **Uso:** legenda
+- **Cruzamentos:** C. G. Jung, mandala, psique, discípulos, ser interior, meditação em profundidade, serenidade, sentido, ordem, sonhos, homem moderno, tradições religiosas; acervo: Wassily Kandinsky, Circles in a Circle; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "A contemplação de uma mandala supostamente inspira a serenidade, o sentimento de que a vida reencontrou seu sentido e sua ordem."
+
+### Trecho 1330 — O círculo e o quadrado: integridade e consciência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDALA (pp. 586–587)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** As formas redondas da mandala simbolizam a integridade natural, e a quadrangular a tomada de consciência dessa integridade; a mandala conserva a ordem psíquica ou a restabelece, com função estimulante e criadora.
+- **Uso:** legenda
+- **Cruzamentos:** mandala, formas redondas, integridade natural, forma quadrangular, tomada de consciência, disco quadrado, mesa redonda, centro, ordem psíquica, eficácia dupla, função estimulante e criadora; acervo: Kazimir Malevich, Black Circle; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "As formas redondas da mandala simbolizam, em geral, a integridade natural, enquanto a forma quadrangular representa a tomada de consciência dessa integridade."
+
+### Trecho 1331 — A mandorla: glória imortal e superação do dualismo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDORLA (p. 587)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Forma oval em que se inscrevem Cristo, a Virgem e os santos, como numa glória imortal, a mandorla é um losango de ângulos arredondados: une céu e terra e simboliza a superação do dualismo matéria-espírito.
+- **Uso:** legenda
+- **Cruzamentos:** mandorla, amêndoa, iconografia tradicional, forma oval, Cristo, Virgem Mãe, santos, glória imortal, losango, união do céu e da terra, mundos inferiores e superiores, dualismo, matéria, espírito, água, fogo, unidade; acervo: Giotto, Ascension; Rafael, Transfiguração; Ticiano, Assunção de Maria
+- **Citação completa:**
+
+> "Ela simboliza a superação do dualismo matéria-espírito, água-fogo, céu-terra, em uma unidade harmoniosamente realizada."
+
