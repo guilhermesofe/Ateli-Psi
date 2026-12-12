@@ -394,5 +394,7 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Fonte: `fontes/livro-dos-simbolos.txt` (pp. 1–46 transcritas pelo usuário; pp. 47–808 OCR, não revisado: conferir na imagem da página antes de gravar).
 - Gerador: `python3 ferramentas/gen_taschen.py N primeiroTrecho acumuladoAntes saida.txt` (dados em `ferramentas/taschen_blocos.py`; ERROS deve ser []). Depois juntar em `fontes/doc-trechos-livro-dos-simbolos.txt` e rodar `parse_trechos.py` → `trechos/livro-dos-simbolos.{json,md}`.
 - Google Doc: 1OhQC7o2yf-oYxuAE43_M-o3R0rJKwdlkq0DHr1X1g3M
-- Feito: Bloco 01 (Criação e Cosmo, OVO a COMETA, pp. 14–35), Trechos 1–29.
-- Próximo: Bloco 02 — ÁGUA (OCEANO, RIO, LAGO/LAGOA, REMOINHO, QUEDA DE ÁGUA, INUNDAÇÃO/DILÚVIO, BOLHA), pp. 36 ss., a partir do Trecho 30.
+- Feito: Bloco 01 (Criação e Cosmo, OVO a COMETA, pp. 14–35), Trechos 1–29; Bloco 02 (Água, OCEANO a BOLHA, pp. 36–55), Trechos 30–50.
+- Próximo: Bloco 03 — AR, VENTO E TEMPO METEOROLÓGICO (AR, CÉU, NUVEM, VENTO, CHUVA, TEMPESTADE, TROVÃO, RELÂMPAGO, ARCO-ÍRIS, ORVALHO, NEVOEIRO, NEVE), pp. 54 ss., a partir do Trecho 51.
+- Atenção: nos ficheiros do OCR (`=== p. N ===`) o número N está 2 acima da página impressa nesta zona do livro (o Remoinho impresso p. 46 está em `=== p. 48 ===`). Use sempre a página impressa na Fonte. Conferir cada citação do OCR na imagem da página; os erros achados (acento, travessão) são corrigidos na fonte.
+- Edição inglesa (The Book of Symbols, PDF com texto, numeração impressa igual): usar para conferir legendas e leitura, nunca para citar.

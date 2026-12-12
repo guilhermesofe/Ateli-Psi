@@ -161,6 +161,121 @@ B1 = [
    'Por causa da sua origem nos céus e da sua subitaneidade e brilho, os cometas, como os meteoros e os OVNI’s, são poderosos anzóis de projecções psíquicas. Jung especulou que eles representam «conteúdos estranhos» ao inconsciente colectivo e que se opõem aos valores conscientes da cultura. Por causa da sua estranheza e da sua insinuação de mudança revolucionária, tais conteúdos não podem ser integrados directamente. [...] Assim, os «conteúdos estranhos» que tantas vezes foram temidos podem ser a essência do início criativo (Broad, C1).'),
 ]
 
+C44 = '4.4. Travessia das Águas, Peregrinação da Vida e Exílio'
+C15 = '1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima'
+C55 = '5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção'
+C63 = '6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana'
+C102 = '10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica'
+IMG_OCEANO = ('1. Karen Arm, Sem título (Oceano n.º 1), 1994 [fora do acervo]; '
+              '2. Revolvendo o Oceano Leitoso, guache, final do séc. XIX, Uttar Pradesh [fora do acervo]; '
+              '3. Ogata Korin, Hatō Zu («Ondas Furiosas»), 1704–9 [fora do acervo]')
+IMG_RIO = ('1. Lily Sandover Kngwarreye, Sandover River, 1989 [fora do acervo]; '
+           '2. Maruyama Ōkyo, Ambas as Margens do Rio Yodo, 1765 [fora do acervo]; '
+           '3. O Nilo personificado, Livro dos Mortos de Pennesuttawy [fora do acervo]')
+IMG_LAGO = 'Georgia O’Keeffe, Lago George, 1922 [fora do acervo]'
+IMG_REM = 'Hiroshige, Paisagem com os Remoinhos em Awa, 1857 [fora do acervo; o acervo tem outras folhas de Hiroshige]'
+IMG_QUEDA = 'Hokusai, Queda de Água Amida na Estrada Kiso, da série Uma Excursão de Quedas de Água em Várias Províncias [fora do acervo; o acervo tem outras quedas de água da mesma série]'
+IMG_INUND = ('1. O dilúvio num dos primeiros manuscritos cristãos [fora do acervo]; '
+             '2. Carimbo sumério com o barco do sobrevivente do dilúvio [fora do acervo]; '
+             '3. Pintura de fios huichol, o mito de Watakami [fora do acervo]')
+IMG_BOLHA = ('1. Kobo Daishi (Kukai) em Rapaz (Chigo Daishi), rolo japonês do séc. XV [fora do acervo]; '
+             '2. Bosch, «Dentro da Bolha do Amor», pormenor do Jardim das Delícias = no acervo: Bosch, O Jardim das Delícias Terrenas')
+
+B2 = [
+ T('OCEANO', 'p. 36', 'Três epígrafes do oceano: Conrad, Beston e o Rig Veda', 'poesia', C71,
+   'O mar enlouquecido como o fim do mundo, a gaivota com o seu reflexo, e a água sem fundo antes da criação.',
+   'oceano, mar, tempestade, criação, água primordial; Hokusai, A Grande Onda de Kanagawa; Turner, Nevasca: Barco a Vapor na Entrada do Porto',
+   'Não era um mar severo – era um mar enlouque- cido! Imagino que o fim do mundo será algo assim... Joseph Conrad, The Secret Sharer Numa encantadora tarde de Outono, vi uma linda gaivota branca planando sobre a espiral de espuma, acompanhada do seu reflexo na onda. Henry Beston, The Outermost House Não havia não-existência nem existência, então; não havia o domínio do espaço nem o céu que está além. O que se agitava? Onde? Sob protecção de quem? Havia água, profundamente sem fundo? Rig Veda, 10.129 Hino da Criação',
+   img=IMG_OCEANO),
+ T('OCEANO', 'p. 36', 'O oceano e as profundezas psíquicas: formas da mesma realidade', 'explicação', C72,
+   'Os fósseis vivos do mar são como as energias arcaicas da psique: imutáveis e escondidas no escuro.',
+   'oceano, profundezas, inconsciente, memória, maré, lua; Friedrich, Nascer da Lua ao Mar',
+   'Sejamos inveterados amantes das zonas interiores ou habitemos perpetuamente junto ao mar, temos uma memória oceânica. Na verdade, são tais as correspondências entre o oceano e as nossas profundezas psíquicas que ambos podem ser formas visíveis e invisíveis da mesma realidade. Num e noutro, coalescem os fluidos subterrâneos e celestiais. As suas regiões mais abissais são largamente impenetráveis. Os «fósseis vivos» do mar, como as energias arcaicas da psique, mantiveram-se em grande parte imutáveis ao longo de milhões de anos, emboscados na gelada escuridão das águas profundas.'),
+ T('OCEANO', 'p. 36', 'O oceano, mãe das mães', 'explicação', C94,
+   'No fluido do oceano começou a vida; o ego entrega-se ao sono e ao sonho como uma criança embalada pelo mar.',
+   'oceano, mãe, origem da vida, berço, sono, sonho, inspiração; Botticelli, O Nascimento de Vênus (a deusa nascida do mar)',
+   'Antigo e essencial, o oceano é a nossa mãe das mães, a Grande Esfera no interior de cujo fluído se iniciou a vida e de cujas regiões férteis os primeiros pioneiros audaciosos se precipitaram sobre a areia. [...] Podemos ser embalados como uma criança cósmica no berço dos seus bancos de areia, do mesmo modo que o ego se rende à união universal de sono e sonho.'),
+ T('OCEANO', 'p. 36', 'Pequenos vasos de consciência sujeitos à submersão', 'explicação', C63,
+   'Como o oceano engole navios, as águas mais fundas da psique podem submergir a consciência; mas o sal amargo pode tornar-se sabedoria.',
+   'oceano, naufrágio, submersão, monstro marinho, abismo, sabedoria; Géricault, Scène du déluge; Turner, Nevasca: Barco a Vapor na Entrada do Porto',
+   'Somos gotas no vasto mar líquido, e assim como o oceano pode engolir todos os nossos navios titânicos e grandes aviões, também os nossos pequenos vasos de consciência humana estão sujeitos à submersão pelas águas mais profundas da psique. As suas energias vitais podem elevar-se como míticos monstros marinhos: absorvendo-nos, cuspindo-nos, desmembrando-nos. [...] O sal amargo do encontro com profundezas desconhecidas pode ser transmutado em sabedoria.'),
+ T('RIO', 'p. 40', 'Bachelard e a Upanixade: o ser em fluxo, entre sonho e vigília', 'poesia', C44,
+   'Ninguém se banha duas vezes no mesmo rio; como o peixe entre as margens, a pessoa viaja entre o sonho e a vigília.',
+   'rio, fluxo, tempo, sonho, vigília, margens; Patinir, Caronte atravessando o Estige',
+   '... é impossível banharmo-nos duas vezes no mesmo rio porque, nos seus recessos mais esconsos, o ser humano já partilha o destino da água que flui ... um ser dedicado à água é um ser em fluxo. Ele morre todos os minutos; algo da sua substância está constantemente a diminuir. Gaston Bachelard, Water and Dreams Como um peixe grande viaja entre ambas as margens, a mais próxima e a mais distante, também uma pessoa viaja entre ambos os estados, o estado do sonho e o estado desperto. Upanixade Brihadaranyaka, Livro IV.3:18',
+   img=IMG_RIO),
+ T('RIO', 'p. 40', 'Tudo o que vive é como um rio', 'explicação', C44,
+   'O rio fala da vida como fluxo e afogamento, e transporta a cabeça de Orfeu num rio de poesia.',
+   'rio, fluxo, nascente, foz, Orfeu, poesia, música; Waterhouse, Nymphs Finding the Head of Orpheus (a cabeça de Orfeu levada pelo rio)',
+   'O rio fala da vida como fluxo, liberdade, movimento, correntes perigosas, afogamento, partir constantemente, ir até ao fim, inundação, e também restrição, direcção, possessão, transmissão. O rio recorda-nos que nunca podemos escapar à nossa nascente [...] A linguagem é um rio de palavras ... um rio de poesia e de música que transporta a cabeça de Orfeu; os rios cansam-se, são fortes, fluem, cintilam, jorram, são rápidos, suaves, abundantes, brilhantes. Tudo o que vive é como um rio.'),
+ T('RIO', 'p. 40', 'O Ganges desce pelo cabelo de Shiva', 'explicação', C55,
+   'As águas sagradas são fortes demais para a terra; o cabelo de Shiva suaviza a descida e as cinzas dos antepassados sobem ao céu.',
+   'rio, Ganges, Shiva, cabelo, descida, renascimento, purificação, Jordão, batismo',
+   'As suas orações tiveram resposta, mas o poder das águas sagradas era demasiado para que a Terra o pudesse suportar, portanto Shiva ofereceu o seu cabelo emaranhado para capturar o rio na sua descida, de modo que a sua chegada à terra pudesse ser suavizada para a humanidade. O rio emergiu do cabelo de Shiva em sete correntes, uma das quais é o Ganges. No submundo, as águas caíram em cascata e fluíram sobre as cinzas dos 60 000, fazendo com que as suas almas se elevassem aos céus.'),
+ T('RIO', 'p. 42', 'Morrer é atravessar: as duas margens da mente', 'explicação', C62,
+   'A travessia do rio é a passagem para a terra dos mortos e também a viagem entre a margem consciente e a inconsciente.',
+   'rio, travessia, Caronte, Estige, morte, margem, inconsciente; Patinir, Caronte atravessando o Estige; Böcklin, A Ilha dos Mortos; Delacroix, A barca de Dante',
+   'A par da imagem de renascimento, está a travessia do rio, um antigo símbolo da passagem para a outra margem – a terra dos mortos. Morrer é «atravessar». Na mitologia grega, Caronte transporta os mortos através do rio Estige, no submundo. O rio é uma fronteira entre terras e entre os vivos e os mortos. A travessia é uma transição e uma metáfora da possibilidade de viajar entre as duas margens da mente, a margem consciente e familiar e a margem inconsciente, mais longínqua.'),
+ T('LAGO/LAGOA', 'p. 44', 'Bachelard: o lago é um grande olho tranquilo', 'poesia', C15,
+   'O lago toma a luz e faz dela um mundo: o mundo já contemplado e representado.',
+   'lago, olho, reflexo, contemplação, espelho; Caravaggio, Narciso (o olhar no espelho da água)',
+   'O lago é um grande olho tranquilo. O lago toma toda a luz e dela faz um mundo. Através dele, o mundo já é contemplado, já é representado. Ele também poderia dizer: «O mundo é a representação que faço dele.» Gaston Bachelard, Water and Dreams',
+   img=IMG_LAGO),
+ T('LAGO/LAGOA', 'p. 44', 'O lago, entrada das dimensões inconscientes', 'explicação', C15,
+   'Lago e lacuna têm a mesma raiz; à beira da água damos forma ao sonho e à ilusão, e o lago abre-se para o submundo.',
+   'lago, lacuna, olho da terra, espelho da alma, terra dos mortos, sonho, ilusão; Caravaggio, Narciso; Waterhouse, Eco e Narciso',
+   'É por isso que as palavras «lacuna» e «lago» têm a mesma raiz latina, com o significado de algo omitido ou em falta, um hiato. Para muitos povos, o lago tem sido símbolo da terra dos mortos, da vida que desaparece na substância fluida e na escuridão de outro mundo. [...] À beira da água e observando à superfície, fazemos uma pausa e damos forma ao sonho, à reflexão, à imaginação e à ilusão; mas também a outros mundos abaixo e para lá de nós próprios, fazendo com que, simbolicamente, o lago seja a entrada, para o bem e para o mal, das dimensões inconscientes da psique.'),
+ T('LAGO/LAGOA', 'p. 44', 'Ninfas do lago e a Dama do Lago', 'explicação', C11,
+   'As ninfas do lago atraem para o fundo; a Dama do Lago é benévola com quem respeita as águas femininas e aprisiona Merlin.',
+   'lago, ninfa, sedução, afogamento, Dama do Lago, Vivienne, Merlin; Burne-Jones, The Beguiling of Merlin (Vivienne aprisiona Merlin); Waterhouse, Ophelia; Millais, Ofélia',
+   'As ninfas e os génios do lago representam, como o próprio lago, um misto de superfície e profundidade, ilusão e realidade. Com as reflexões e fantasias dos anseios do coração, estas criaturas imaginais confundem as suas vítimas, afogando-as nos desejos paradisíacos da mente inconsciente. A Dama do Lago, da lenda arturiana, era benevolente para com os cavalheiros de virtude e compromisso, que respeitavam a sabedoria das águas femininas. Enquanto Vivienne, ela anulava as magias de Merlin, não porque a este lhe faltasse o respeito pela dimensão mágica mas porque a amava demais e acabou por ser aprisionado nela.'),
+ T('REMOINHO', 'p. 46', 'Caríbdis: a goela escancarada do maelstrom', 'explicação', C63,
+   'O remoinho personificado como cara monstruosa engole e vomita; para a consciência é o aprisionamento no maelstrom da psique.',
+   'remoinho, vórtice, Caríbdis, abismo, Odisseia, espiral; Hokusai, A Grande Onda de Kanagawa',
+   'O vórtice produzido por estas correntes pode parecer criar uma fenda, desvanecendo-se em profundezas imensuráveis, puxando todas as coisas para o vazio para as vomitar em seguida. Por essa razão, o remoinho é muitas vezes personificado como uma cara monstruosa. Na Odisseia de Homero, o remoinho Caríbdis engole o mar na «goela escancarada» do seu funil, expondo a areia negra do fundo do abismo, e então vomita-a «como um caldeirão fervendo sobre uma fogueira intensa» (Homero, 217), sugerindo o que ainda pode ser, para a consciência, o aprisionamento no maelstrom da psique.',
+   img=IMG_REM),
+ T('REMOINHO', 'p. 46', 'Poe: a ponte estreita entre o Tempo e a Eternidade', 'explicação', C55,
+   'O maelstrom funciona como iniciação: no centro do funil Poe acha a passagem do pavor à esperança.',
+   'remoinho, maelstrom, iniciação, centro, portal, submundo, Poe',
+   'Muitos mitos náuticos combinam os aspectos benignos e violentos do remoinho, fazendo com que o caótico maelstrom (da palavra holandesa para «corrente em rodopio») funcione como uma iniciação e o centro do vórtice revele uma visão normalmente escondida das percepções humanas. [...] Poe descreve um estado de tranquila inteligibilidade no centro do funil, uma transição do pavor para a esperança, descobrindo no precipício uma «ponte estreita e pouco firme que ... é o único caminho entre o Tempo e a Eternidade».'),
+ T('QUEDA DE ÁGUA', 'p. 48', 'A queda de água de Amida e o halo do Buda', 'explicação', C63,
+   'Na gravura de Hokusai a queda de água tem a forma do halo de Amida, e as figuras humanas são mínimas diante da natureza.',
+   'queda de água, cascata, halo, Amida, sublime, pequenez humana; Hokusai, Pilgrims at Kirifuri Waterfall; Hokusai, Yōrō Waterfall in Mino Province (da mesma série)',
+   'A gravura em madeira de Hokusai representa uma queda de água cujo nome, Amida, reflecte a semelhança entre o desfiladeiro redondo da queda de água e o halo luminoso de Amida, o Buda que preside ao Paraíso Ocidental',
+   img=IMG_QUEDA),
+ T('QUEDA DE ÁGUA', 'p. 48', 'O profundo chama pelo profundo', 'explicação', C63,
+   'A queda de água é movimento eterno que gera vida e morte; podemos ser destruídos sob o peso das águas.',
+   'queda de água, catarata, submundo, mudança, salmo, dragão, yin; Hokusai, Rōben Waterfall at Ōyama',
+   'A queda de água tem sido imaginada como uma corrente que alimenta os domínios sombrios do submundo e que dá a volta para emanar de novo das íngremes alturas.'),
+ T('INUNDAÇÃO/DILÚVIO', 'p. 50', 'Dilúvios dentro de nós', 'explicação', C73,
+   'Os dilúvios assustam porque anunciam forças semelhantes dentro de nós: afectos e ansiedades que submergem o ego.',
+   'dilúvio, inundação, afecto, ansiedade, inconsciente, ego, emoção coletiva; Michelangelo, O Dilúvio Universal; Géricault, Scène du déluge; Turner, O Dilúvio',
+   'Os dilúvios são particularmente assustadores porque anunciam forças imprevisíveis, de natureza semelhante, dentro de nós. Tempos de grande tensão ou de mudança, quando a consciência pode ser submersa por ansiedades e afectos que nos inundam.',
+   img=IMG_INUND),
+ T('INUNDAÇÃO/DILÚVIO', 'p. 50', 'Sobreviver ao dilúvio: sonhos, avisos e a arca', 'explicação', C72,
+   'Os mitos dizem que se sobrevive ao dilúvio dando atenção a visões e sonhos e abrigando-se num recipiente; o renascimento começa pelo mais pequeno pedaço de matéria.',
+   'dilúvio, arca, sonho, visão, aviso, renascimento; Watts, Depois do Dilúvio; Turner, Light and Colour – The Morning after the Deluge',
+   'Os mitos dizem-nos que a sobrevivência a um dilúvio depende da clarividência, da astúcia ou da sorte, da atenção aos avisos que vêm de fontes pouco comuns como visões ou sonhos; também nos dizem que depende do abrigo em recipientes isolantes.'),
+ T('INUNDAÇÃO/DILÚVIO', 'p. 50', 'A alquimia do dilúvio: dissolver o que já não serve ao self', 'explicação', C71,
+   'O dilúvio dissolve as estruturas psíquicas que já não servem a integridade do self e preserva, como numa arca, as que ainda servem.',
+   'dilúvio, alquimia, dissolução, self, arca, Nilo, criação, recomeço',
+   'A alquimia intuía na imagem do dilúvio a dissolução das estruturas psíquicas que já não servem a integridade do self, e a preservação do self, como numa arca, daquelas que ainda a servem (Edinger, 81).'),
+ T('INUNDAÇÃO/DILÚVIO', 'p. 50', 'Dylan Thomas: e o dilúvio floresce agora', 'poesia', C55,
+   'Dylan Thomas (Prólogo): também se é inundado pela exuberância do momento criativo; a arca canta ao sol.',
+   'dilúvio, arca, criação, alegria, Verão',
+   'A minha arca canta ao sol Para o final do Verão ao ritmo de Deus E o dilúvio floresce agora.'),
+ T('BOLHA', 'p. 52', 'O Tao Te Ching: algo informe mas completo', 'poesia', C71,
+   'A bolha arquetípica é um nada redondo que é a fonte de tudo, como o Tao antes do céu e da terra.',
+   'bolha, Tao, vazio, unicidade, mãe de todas as coisas; Manet, As Bolas de sabão; Millais, Bubbles',
+   'Havia alguma coisa informe mas completa Que existia antes do céu e da terra. Quão parada! Quão vazia! Dependente de nada, imutável, Dominando tudo. Infalível. Pode-se pensar nela como a mãe de todas as coisas sob o céu. Não sei o seu nome, Mas chamo-lhe «Significado».',
+   img=IMG_BOLHA),
+ T('BOLHA', 'p. 52', 'A bolha de sabão e a vida eterna da alma', 'explicação', C102,
+   'A bolha leva as crianças ao faz-de-conta e, ao dissolver-se sem vestígio, fala da esperança da alma.',
+   'bolha, criança, leveza, imaginação, efemeridade, alma; Manet, As Bolas de sabão; Millais, Bubbles; Bosch, O Jardim das Delícias Terrenas',
+   'Como a bolha brilhante de sabão, que logo se dissolve sem deixar vestígios, o símbolo arquetípico da bolha transmite – além da certeza do desaparecimento do corpo – a esperança da vida eterna da alma.'),
+]
+
 BLOCOS = {
     1: ('Criação e Cosmo: OVO a COMETA', '14–35', B1),
+    2: ('Água: OCEANO a BOLHA', '36–55', B2),
 }
