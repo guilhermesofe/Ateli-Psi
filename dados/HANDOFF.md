@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 21). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 22). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -61,10 +61,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 20 | 573–582 | MAÇÃ, MACIEIRA (cont.) a MÃE | 1278–1311 | 34/0 | Parte 2 |
 | 21 | 582–586 | MAGO, O a MANDORLA | 1312–1331 | 20/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1331 trechos (1320 legenda / 11 base).
+**Acumulado do Dicionário:** 1356 trechos (1345 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1331, verbete MANDORLA (p. 586), no Doc Parte 2.
-**Próximo:** Bloco 22, a partir do verbete MANDRÁGORA, que começa na p. 586 do livro (arquivo `…-281-320.pdf`, pág. 39, página da esquerda), numerando a partir do Trecho 1332. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1356, verbete MÃO (p. 592), no Doc Parte 2.
+**Próximo:** Bloco 23, a partir do verbete MAR, que começa na p. 592 do livro (arquivo `…-321-360.pdf`, pág. 2, página da esquerda), numerando a partir do Trecho 1357. Nesse arquivo, a pág. N corresponde às pp. 2N+588 (esquerda) e 2N+589 (direita) do livro. O arquivo `…-401-440.pdf` ainda não foi enviado. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
@@ -153,6 +153,7 @@ Prompt e instruções: `gemini/prompt-gemini-arts-and-culture.md`. Uma conversa 
 | 12 | A Transfiguração (Fra Angelico); Madalena Penitente (Ticiano) | **falta** |
 | 13 | Caçadores na Neve (Bruegel); Santo Eustáquio (Dürer) | **falta** |
 | 14 | A Batalha dos Centauros (Michelangelo); São Jorge e o Dragão (Rafael) | **falta** |
+| 22 | 586–592 | MANDRÁGORA a MÃO | 1332–1356 | 25/0 | Parte 2 |
 
 Cuidados já aprendidos: o Gemini erra lados (conferir posições na imagem); inventa significados que a página não diz (ficam de fora); o site do Prado bloqueia acesso automático (usar a es.wikipedia). Colunas da planilha: Obra, Artista, Ano, Ramo no acervo, Elemento, Onde está, Verbete do Dicionário, Trechos do Dicionário (nº — título), Trechos de O Homem e seus Símbolos (nº), Situação, Conferência, Nota da conferência.
 

@@ -7332,3 +7332,285 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Ela simboliza a superação do dualismo matéria-espírito, água-fogo, céu-terra, em uma unidade harmoniosamente realizada."
 
+
+## Bloco 22 (Arquivo 281–320, págs. 39–40, e Arquivo 321–360, págs. 1–2 | Livro pp. 586–592)
+
+- Páginas cobertas: verbetes MANDRÁGORA a MÃO (MAR começa na p. 592; fica para o Bloco 23)
+- Total do Bloco 22: 25 trechos (25 legenda / 0 base) — Trechos 1332–1356
+- Total acumulado (Dicionário de Símbolos): 1356 trechos (1345 legenda / 11 base)
+
+### Trecho 1332 — A mandrágora: fecundidade, riqueza e veneno
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDRÁGORA (p. 586)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A mandrágora simboliza a fecundidade, revela o futuro e busca a riqueza; de raiz nutritiva e curativa, é também um veneno, que só é benéfico se sabiamente dosado.
+- **Uso:** legenda
+- **Cruzamentos:** mandrágora, fecundidade, futuro, riqueza, operações mágicas, masculino, feminino, raiz, virtudes curativas, eficácia espiritual, veneno, esperma de um enforcado, Egito, amor, afrodisíaco, planta de Circe; acervo: Henry Füssli, The Mandrake: a Charm; John William Waterhouse, Circe oferecendo a taça para Ulisses
+- **Citação completa:**
+
+> "A mandrágora simboliza a fecundidade, revela o futuro, busca a riqueza."
+
+### Trecho 1333 — A mão da glória: colher a mandrágora com temor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANDRÁGORA (p. 587)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Colhida com temor reverente, em círculos traçados com a espada e de costas para o Sol poente, a mandrágora, chamada mão da glória, devolvia em dobro o que recebia; é uma das plantas que mais dão lugar a superstições e práticas mágicas.
+- **Uso:** legenda
+- **Cruzamentos:** mandrágora, Plínio, Teofrasto, temor reverente, vento, três círculos, espada, Sol poente, óleo de rosas, vinho, olhos, mão da glória, escudos de ouro, grãos, fecundidade, riqueza, precaução, respeito, superstições, práticas mágicas; acervo: Henry Füssli, The Mandrake: a Charm; John William Waterhouse, O Círculo Mágico
+- **Citação completa:**
+
+> "Reencontramos nessas lendas populares o simbolismo da fecundidade e da riqueza associado à mandrágora, mas na condição de ser ela tratada com precaução e respeito."
+
+### Trecho 1334 — O manequim: tomar a imagem pela realidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANEQUIM (p. 587)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Laodamia abraçava em segredo um manequim de cera à semelhança do marido morto e morreu queimada com ele: o manequim é símbolo da identificação, erro do espírito sob a paixão que torna a alma cega e escrava.
+- **Uso:** legenda
+- **Cruzamentos:** manequim, César, De Bello Gallico, cremação, celtas, vime, Laodamia, cera, marido defunto, fogo, identificação, matéria perecível, desejo pervertido, erro, efígie, imagem, realidade, paixão, alma cega, escrava; acervo: Edward Burne-Jones, Pygmalion and the Image - The Hand Refrains
+- **Citação completa:**
+
+> "É tomar a imagem pela realidade, erro do espírito sob o efeito da paixão, que torna a alma cega e escrava."
+
+### Trecho 1335 — O manequim da moda: o mito da identificação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANEQUIM (p. 587)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Nos desfiles das grandes casas de costura, as espectadoras se veem e se projetam nos vestidos animados por manequins, imagens admiráveis mas efêmeras que a realidade das compradoras substituirá.
+- **Uso:** legenda
+- **Cruzamentos:** manequim, desfiles, casas de costura, espectadoras, projeção, vestidos, beleza das formas, imagens admiráveis, efêmeras, compradoras, mito da identificação, costureiro; acervo: Henri de Toulouse-Lautrec, The modiste
+- **Citação completa:**
+
+> "O mito da identificação funciona, nessas horas, pela graça do manequim, somada à arte do costureiro."
+
+### Trecho 1336 — O maneta: fora do tempo, numa outra ordem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANETA (p. 587)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Privado da mão, que separa o dia da noite, o maneta é colocado fora do tempo, como a Bela Adormecida ferida pelo fuso; mas esse corte o faz participar de outra ordem, a do sagrado, e ele pode ser reintegrado no tempo.
+- **Uso:** legenda
+- **Cruzamentos:** maneta, mão, dia, noite, função criadora, fora do tempo, Bela Adormecida, fuso, isolamento, imparidade, sagrado, feitiçaria, vidência, perneta, caolho, deformidades, simetria, mendigo, mão da justiça, mutilação, grão, primavera, Sol; acervo: Edward Burne-Jones, The Sleeping Beauty
+- **Citação completa:**
+
+> "O maneta simbolizará o homem chamado a viver em um nível diferente de existência."
+
+### Trecho 1337 — Tyr, o Maneta: o membro como penhor do contrato
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANETA (p. 587)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Tyr aceitou perder um braço para que os outros deuses fossem salvos: o membro é o penhor físico do contrato, e quem se portou como fiador torna-se responsável e comanda.
+- **Uso:** legenda
+- **Cruzamentos:** Tyr, maneta, soberania jurídica, sacrifício, braço, deuses, palavra, penhor físico, contrato, fiador, responsabilidade, comando, lei; acervo: Pieter Bruegel, The Beggars
+- **Citação completa:**
+
+> "Ao consentir esse sacrifício, ele garantiu o valor de sua palavra: o membro é o penhor físico do contrato."
+
+### Trecho 1338 — A manhã: pureza e promessa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANHÃ (pp. 587–588)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** A manhã simboliza o tempo em que a luz ainda está pura, os inícios em que nada está corrompido: é símbolo de pureza e de promessa, a hora da vida paradisíaca e da confiança.
+- **Uso:** legenda
+- **Cruzamentos:** manhã, Bíblia, favores divinos, justiça, luz pura, inícios, pureza, promessa, vida paradisíaca, confiança; acervo: Caspar David Friedrich, Morning in the Riesengebirge; Claude Monet, Impressão, nascer do sol; Fragonard, Aurora Triumphing over Night
+- **Citação completa:**
+
+> "A manhã é ao mesmo tempo símbolo de pureza e de promessa: é a hora da vida paradisíaca."
+
+### Trecho 1339 — O Grande Manitó: a energia que anima a criação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANITÓ (p. 588)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para os algonquinos, o Manitó é a energia vital imanente em homens, animais, plantas e fenômenos naturais; a soma dessa energia é o Grande Manitó, que anima toda a criação.
+- **Uso:** legenda
+- **Cruzamentos:** Manitó, índios algonquinos, energia vital, homens, animais, plantas, fenômenos da natureza, energia individual, ser Supremo, Grande Manitó, criação
+- **Citação completa:**
+
+> "A soma dessa energia é o ser Supremo, Grande Manitó, que anima toda a criação"
+
+### Trecho 1340 — A manteiga: umbigo do Imortal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANTEIGA (p. 588)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Na Índia védica a Manteiga é divindade primordial, língua dos Deuses e umbigo do Imortal; lançada no fogo do sacrifício, regenera Agni e simboliza todas as energias, do Cosmo, da alma, dos deuses e dos homens.
+- **Uso:** legenda
+- **Cruzamentos:** manteiga, céltico, unção, mel, cera, magia, Bretanha, fixação, câncer, Goibniu, energia vital fixada, Plínio, Índia, tempos védicos, divindade primordial, Rig-Veda, língua dos Deuses, umbigo do Imortal, sacrifício, substância oblativa, fluir da vida, fogo, Agni, oração, energia sagrada
+- **Citação completa:**
+
+> "Ao concentrar forças vitais, a manteiga simboliza todas as energias: as do Cosmo, as da alma, as dos deuses e dos homens, que se supõe serem por ela revigorados quando posta a derreter no fogo dos sacrifícios."
+
+### Trecho 1341 — O manto de invisibilidade e de metamorfose
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANTO, CAPA (pp. 588–589)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** O manto de Manannan torna invisível e faz esquecer; quem o veste toma o aspecto, a forma e o rosto que quer: símbolo das metamorfoses e das personalidades diversas que um homem pode assumir.
+- **Uso:** legenda
+- **Cruzamentos:** manto, brat, deuses da Irlanda, Tochmarc Etain, Mider, Manannan, invisibilidade, esquecimento, tarnkappe, Siegfried, Nibelungenlied, Cuchulainn, Fand, Lug, Dagda, metamorfoses, artifícios humanos, personalidades; acervo: Parmigianino, Portrait of Pier Maria Rossi di San Secondo with a cloak and sword
+- **Citação completa:**
+
+> "Símbolo das metamorfoses por efeito de artifícios humanos e das personalidades diversas que um homem pode assumir."
+
+### Trecho 1342 — Vestir o manto: retirar-se para dentro de si
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANTO, CAPA (p. 589)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O monge que veste o hábito e se cobre com o manto simboliza a retirada para dentro de si e para junto de Deus, a separação do mundo; vestir o manto é escolher a Sabedoria, o manto do filósofo.
+- **Uso:** legenda
+- **Cruzamentos:** manto, capa, monge, monja, hábito, votos, retirada, Deus, separação do mundo, tentações, renúncia, instintos materiais, Sabedoria, manto do filósofo, dignidade, função, papel; acervo: Caspar David Friedrich, Monge à Beira-Mar; Rembrandt, Titus as a Monk; Almeida Júnior, Monge capuchinho
+- **Citação completa:**
+
+> "Esse gesto simboliza a retirada para dentro de si mesmo e para junto de Deus, a consequente separação do mundo e de suas tentações, a renúncia aos instintos materiais."
+
+### Trecho 1343 — Entregar o manto é dar-se a si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANTO, CAPA (p. 589)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** O manto é o símbolo de quem o veste: São Martinho, ao dividir o seu com um pobre, exprime a caridade; o manto de Elias deixado a Eliseu é a tradição espiritual transmitida ao discípulo.
+- **Uso:** legenda
+- **Cruzamentos:** manto, identificação, dar-se a si mesmo, São Martinho, pobre, caridade, Elias, Eliseu, discípulo, tradição espiritual, mestre, sufismo, proteção, túnica, khirka, vestes; acervo: El Greco, Saint Martin and the Beggar; Pieter Bruegel, The Wine of Saint Martin's Day
+- **Citação completa:**
+
+> "Entregar seu manto é dar-se a si mesmo."
+
+### Trecho 1344 — O mantra: comunhão sonora com o cosmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MANTRA (p. 589)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Fórmula ritual sonora dada pelo Mestre ao discípulo, o mantra põe em ação a influência espiritual correspondente e faz entrar no jogo das vibrações que constituem o universo: um sacramento de comunhão com o cosmo.
+- **Uso:** legenda
+- **Cruzamentos:** mantra, fórmula ritual sonora, Mestre, discípulo, hinduísmo, budismo, recitação, influência espiritual, vibrações, universo, cosmologia hindu, energia, sacramento, comunhão, cosmo; acervo: Mandalas · Tibete, Sadaksari-Lokesvara Mandala
+- **Citação completa:**
+
+> "O símbolo toma aqui a força de um sacramento de comunhão com o cosmo."
+
+### Trecho 1345 — A mão: atividade, poder e manifestação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 589)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** A mão exprime atividade, poder e dominação; manifestação tem a mesma raiz que mão, e em hebreu iad significa mão e poder. A mão da justiça foi insígnia da monarquia francesa.
+- **Uso:** legenda
+- **Cruzamentos:** mão, atividade, poder, dominação, Extremo Oriente, Tratado da Flor de Ouro, coagulação, dissolução, concentração espiritual, manifestação, emblema real, maestria, iad, mão da justiça, monarquia francesa, mão esquerda, mão direita, misericórdia, rigor, Shekinah, Cabala, autoridade sacerdotal; acervo: Leonardo da Vinci, Salvator Mundi
+- **Citação completa:**
+
+> "A mão exprime as idéias de atividade, ao mesmo tempo que as de poder e de dominação."
+
+### Trecho 1346 — A mão do Buda não é fechada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 589)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Segundo o cânone budista, a mão fechada é símbolo da dissimulação e do esoterismo; a mão do Buda não é fechada: ele não guarda em segredo nenhum ponto da doutrina.
+- **Uso:** legenda
+- **Cruzamentos:** mão fechada, cânone budista, dissimulação, segredo, esoterismo, Buda, doutrina, Dhiga-Nikaya, direita, esquerda, ação, não agir, sabedoria, Tao-te ching; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "A mão do Buda não é nada fechada (Dhiga-Nikaya 2, 100), quer dizer, ele não guarda em segredo nenhum ponto da doutrina."
+
+### Trecho 1347 — Os mudra: gesto e atitude espiritual
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (pp. 589–590)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Abhaya, varada, anjali, bhumisparsha, dhyana, dharmachakra: os mudra hindus e budistas, efetuados pelos Budas das mandalas segundo os quatro orientes, designam ao mesmo tempo o gesto e a atitude espiritual que ele exprime e desenvolve.
+- **Uso:** legenda
+- **Cruzamentos:** mudra, abhaya-mudra, ausência de medo, Kali, varada-mudra, dom, tarjani-mudra, suástica mudra, anjali-mudra, adoração, bhumisparsha-mudra, testemunho da terra, dhyana-mudra, meditação, dharmachakra-mudra, Roda da Lei, vitarka-mudra, mahayana, Borobudur, mandalas japonesas, Akshobhya, Ratnasambhava, Amitabha, Amogasiddhi, Vairocana; acervo: Mandalas · Nepal, Ratnasambhava, Akshobhya, Vairochana with attendants, Amitabha, and Amoghasiddhi, Top cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra); Mandalas · Tibete, Transcendent Buddha Vairocana as a Chakravartin
+- **Citação completa:**
+
+> "O simbolismo dos mudra não é apenas formal: é tão verdadeiro que a palavra designa ao mesmo tempo o gesto e a atitude espiritual que ele exprime e desenvolve"
+
+### Trecho 1348 — A linguagem das mãos nas artes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 590)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Nas danças rituais, na pintura e na escultura, as posições relativas das mãos e dos dedos simbolizam atitudes interiores: concentração meditativa, argumentação, caridade, pacificação, iluminação.
+- **Uso:** legenda
+- **Cruzamentos:** danças rituais, sul da Ásia, danças das mãos, artes plásticas, pintura, escultura, mãos, dedos, atitudes interiores, estereótipo hierático, concentração meditativa, argumentação, dialética, dom, caridade, pacificação, iluminação, Japão, Shingon, Bodhisattva pensativo; acervo: Rafael, Escola de Atenas; Leonardo da Vinci, A study of a woman's hands
+- **Citação completa:**
+
+> "O mesmo acontece com as artes plásticas, a pintura e a escultura: as posições relativas das mãos e dos dedos simbolizam atitudes interiores."
+
+### Trecho 1349 — A mão que invoca: os celtas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 591)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Entre os celtas, as mãos erguidas são gesto de súplica; o rei Buada, de braço direito amputado, não pode mais reinar; a rainha Boudicca invoca a deusa da guerra erguendo uma das mãos ao céu.
+- **Uso:** legenda
+- **Cruzamentos:** celtas, braço, lam, passis manibus, César, súplica, gaulesas, valor mágico, rei Buada, braço direito amputado, rei, juiz, filhos de Calatin, fomóiré, mutilações contra-iniciatórias, tomada de posse, cruz de Muiredach, invocação, Boudicca, Andrasta, druidas, Mona, imprecações
+- **Citação completa:**
+
+> "A mão serve, enfim, à invocação: a rainha bretã Boudicca invoca a deusa da guerra, Andrasta, erguendo uma das mãos ao céu"
+
+### Trecho 1350 — A mão mexicana: o deus do quinto dia e a morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 591)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Na América Central, a mão aberta é o número 5 e símbolo do deus do quinto dia, que é ctoniano: por isso torna-se símbolo de morte, associada à caveira, aos corações e à faca de sacrifício, chamada mão de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** mão aberta, América Central pré-colombiana, baixos-relevos, glíptica, número 5, deus do quinto dia, ctoniano, morte, arte mexicana, caveira, corações, escorpião, faca de sacrifício, obsidiana, sílex, yucatec, mão de Deus, jade, sangue, Xipe Totec, sacerdote, pele das vítimas, rito de substituição
+- **Citação completa:**
+
+> "Mas esse deus é ctoniano; por isso a mão se transforma em um símbolo de morte na arte mexicana."
+
+### Trecho 1351 — A mão de Deus que toca o homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 591)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Na tradição bíblica, ser alcançado pela mão de Deus é receber a manifestação de seu espírito: a mão de Jeová toca a boca de Jeremias antes de enviá-lo a pregar.
+- **Uso:** legenda
+- **Cruzamentos:** tradição bíblica, cristã, mão, poder, supremacia, mão de Deus, espírito, força divina, Jeová, Jeremias, Elias, Carmelo, nuvem, Abraão, rei de Sodoma, Midrash, Ismael, mão direita, bênçãos, mão esquerda, maldições; acervo: Michelangelo, A Criação de Adão; Michelangelo, Prophet Jeremiah
+- **Citação completa:**
+
+> "Quando a mão de Deus toca o homem, este recebe em si a força divina; assim, a mão de Jeová toca a boca de Jeremias antes de mandá-lo a pregar."
+
+### Trecho 1352 — A mão que sai das nuvens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 591)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A mão de Deus cria, protege e destrói; é muitas vezes representada saindo das nuvens, o corpo oculto no céu, cercada de uma auréola cruciforme para manifestar sua divindade.
+- **Uso:** legenda
+- **Cruzamentos:** mão de Deus, Antigo Testamento, totalidade do poder, eficácia, criar, proteger, destruir, nuvens, corpo oculto, céu, auréola cruciforme, divindade, cair nas mãos de Deus; acervo: William Blake, Elohim creating Adam
+- **Citação completa:**
+
+> "A mão de Deus é muitas vezes representada saindo das nuvens, o corpo permanecendo oculto no céu."
+
+### Trecho 1353 — A mão que vê
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 592)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A mão é às vezes comparada ao olho: ela vê, e a psicanálise considera a mão que aparece nos sonhos equivalente ao olho; para Gregório de Nissa, as mãos servem à linguagem, marca da razão.
+- **Uso:** legenda
+- **Cruzamentos:** mão, olho, ver, psicanálise, sonhos, O cego com dedos de luz, Gregório de Nissa, A criação do homem, conhecimento, visão, linguagem, natureza racional, letras, razão, caracteres escritos; acervo: Leonardo da Vinci, A study of a woman's hands
+- **Citação completa:**
+
+> "A mão é às vezes comparada com o olho: ela vê."
+
+### Trecho 1354 — As mãos nas mãos: entregar a própria liberdade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 592)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Pôr as mãos nas mãos de outro é entregar a própria liberdade: na homenagem feudal, o vassalo ajoelhado põe as mãos nas do soberano; a virgem e o ordinando as põem nas mãos do bispo, como Cristo: in manus tuas.
+- **Uso:** legenda
+- **Cruzamentos:** mãos, liberdade, força, homenagem feudal, immixtio manuum, vassalo, soberano, obrigações recíprocas, virgem, ordinando, bispo, in manus tuas, Domine, commendo spiritum meum; acervo: Albrecht Dürer, Mãos que Oram
+- **Citação completa:**
+
+> "Colocar as mãos nas mãos de outra pessoa é entregar a própria liberdade, ou melhor, desistir dela, confiando-a à outra pessoa, é abandonar a própria força."
+
+### Trecho 1355 — A imposição das mãos: transferência de poder
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 592)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A imposição das mãos significa transferência de energia ou de poder: virgens consagradas pela mão do bispo, a jovem que pôs na testa a mão do padre e foi considerada dotada de um poder divino.
+- **Uso:** legenda
+- **Cruzamentos:** imposição das mãos, transferência de energia, poder, comunidade cristã de Roma, voto de virgindade, bispo, consagração, ordenação dos padres, Tradição Apostólica de Hipólito, Ambrósio de Milão, De virginibus, altar, bênção, poder divino; acervo: Fra Angelico, Ordination of St Laurence
+- **Citação completa:**
+
+> "A imposição das mãos significa uma transferência de energia ou de poder."
+
+### Trecho 1356 — A mão: síntese do masculino e do feminino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃO (p. 592)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Símbolo da ação diferenciadora, como a flecha, a mão é síntese exclusivamente humana do masculino e do feminino: passiva no que contém, ativa no que segura; diferencia o homem dos animais e os objetos que modela.
+- **Uso:** legenda
+- **Cruzamentos:** mão, ação diferenciadora, flecha, Quirão, Sagitário, síntese, masculino, feminino, passiva, ativa, arma, utensílio, instrumentos, animais, objetos, tomada de posse, mão da justiça, mão dada em casamento; acervo: Gustave Moreau, Achilles the Centaur Chiron; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "A mão é como uma síntese, exclusivamente humana, do masculino e do feminino; ela é passiva naquilo que contém; ativa no que segura."
+
