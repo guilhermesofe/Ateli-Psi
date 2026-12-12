@@ -16641,3 +16641,282 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Basta olhar para o Adão e a Eva do tríptico do Cordeiro Místico de Van Eyck"
 
+
+## Bloco 211 (Arquivo 481–520, pág. 30 | Livro pp. 968, 969)
+
+- Páginas cobertas: 968, 969
+- Total do Bloco 211: 2 trechos (2 legenda / 0 base) — Trechos 2058–2059
+- Total acumulado (Dicionário de Símbolos): 2059 trechos (2048 legenda / 11 base)
+
+### Trecho 2058 — O tabuleiro do yin e do yang
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete YIN-YANG (p. 968)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A alternância e a união estática do yin e do yang exprimem-se no tabuleiro de xadrez, mandala quaternária simples: casas claras e escuras alternadas, em equilíbrio, sem que uma absorva a outra.
+- **Uso:** legenda
+- **Cruzamentos:** yin, yang, tabuleiro, xadrez, mandala quaternária, Xiva, alternância, dualidade, claro e escuro; acervo: Piet Mondrian, Composition Checkerboard, Dark Colors
+- **Citação completa:**
+
+> "A alternância, a união estática do yin e do yang também são expressas pelo tabuleiro de xadrez, a mandala quaternária simples de Xiva."
+
+### Trecho 2059 — A luz na escuridão e a escuridão na luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete YIN-YANG (p. 969)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Cada metade do círculo traz um ponto da outra: a interdependência das duas determinações, vestígio da luz na escuridão e da escuridão na luz — a separação dos opostos que nunca é completa.
+- **Uso:** legenda
+- **Cruzamentos:** yin, yang, círculo, opostos, interdependência, luz, escuridão, Tao, cosmogonia; acervo: Mandalas · Tibete, Hevajra Mandala · nº 1
+- **Citação completa:**
+
+> "metade yin contém um ponto yang e a metade yang um ponto yin, sinal da interdependência das duas determinações, vestígio da luz na escuridão e da escuridão na luz."
+
+
+## Bloco 212 (Arquivo 481–520, págs. 30, 31 | Livro pp. 969, 971)
+
+- Páginas cobertas: 969, 971
+- Total do Bloco 212: 2 trechos (2 legenda / 0 base) — Trechos 2060–2061
+- Total acumulado (Dicionário de Símbolos): 2061 trechos (2050 legenda / 11 base)
+
+### Trecho 2060 — O andrógino primordial reconstituído
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete YOGINI (p. 969)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Na união ritual com a yogini, o homem realiza em si a união dos princípios masculino e feminino e reconstitui o andrógino primordial — o yab-yum tântrico.
+- **Uso:** legenda
+- **Cruzamentos:** yogini, tantra, yab-yum, masculino, feminino, andrógino, coniunctio, união ritual, Xácti; acervo: Mandalas · Tibete, Hevajra Kapaladhara and Nairatmya in Ritual Embrace (Yab-Yum)
+- **Citação completa:**
+
+> "Deste modo, o homem realiza em si a união dos princípios masculino e feminino e reconstitui o andrógino primordial."
+
+### Trecho 2061 — Zeus, o reino do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ZEUS (p. 971)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Sucessor de Urano e de Cronos, Zeus simboliza o reino do espírito, organizador do mundo exterior e interior: soberano entronizado diante de quem Tétis se ajoelha em súplica.
+- **Uso:** legenda
+- **Cruzamentos:** Zeus, Júpiter, Urano, Cronos, soberania, espírito, ordem, Olimpo, Tétis, súplica; acervo: Jean-Auguste-Dominique Ingres, Júpiter e Tétis; Mandalas · Europa, Jupiter (from the Tarocchi, series A:  Firmaments of the Universe, #46)
+- **Citação completa:**
+
+> "Depois dos reinos de Urano e de Cronos, de quem descende, Zeus simboliza o reino do espírito."
+
+
+## Bloco 213 (Arquivo 481–520, págs. 31, 32 | Livro pp. 971, 972)
+
+- Páginas cobertas: 971, 972
+- Total do Bloco 213: 2 trechos (2 legenda / 0 base) — Trechos 2062–2063
+- Total acumulado (Dicionário de Símbolos): 2063 trechos (2052 legenda / 11 base)
+
+### Trecho 2062 — O raio justiceiro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ZEUS (p. 971)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Desencadeando o raio, Zeus é a cólera de Deus, a autoridade ultrajada, o justiceiro: Sêmele, que exige vê-lo em sua glória, é fulminada pela epifania do deus.
+- **Uso:** legenda
+- **Cruzamentos:** Zeus, raio, cólera, punição, autoridade, Sêmele, epifania, fulminação, hierogamia; acervo: Gustave Moreau, Jupiter and Semele
+- **Citação completa:**
+
+> "Desencadeando o raio, simboliza a cólera de Deus, a punição, o castigo, a autoridade ultrajada: é o justiceiro."
+
+### Trecho 2063 — Zigurates e a torre de Babel
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ZIGURATES (p. 972)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** As construções mesopotâmicas em degraus inspiraram a torre de Babel: na tradição bíblica, símbolo da desmedida que quer alcançar o céu.
+- **Uso:** legenda
+- **Cruzamentos:** zigurate, Mesopotâmia, torre de Babel, degraus, escada, desmedida, céu, hybris; acervo: Pieter Bruegel, Torre de Babel
+- **Citação completa:**
+
+> "Construções mesopotâmicas que inspiraram a torre de Babel."
+
+
+## Bloco 214 (Arquivo 481–520, pág. 32 | Livro p. 973)
+
+- Páginas cobertas: 973
+- Total do Bloco 214: 2 trechos (2 legenda / 0 base) — Trechos 2064–2065
+- Total acumulado (Dicionário de Símbolos): 2065 trechos (2054 legenda / 11 base)
+
+### Trecho 2064 — O babelismo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ZIGURATES (p. 973)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** A busca do poder substituiu a busca do divino: eis o babelismo, tentativa de alcançar o auge do poder, rebelião cósmica fadada à ruína.
+- **Uso:** legenda
+- **Cruzamentos:** babelismo, poder, divino, torre de Babel, onipotência, ruína, confusão das línguas; acervo: Pieter Bruegel, A Torre de Babel
+- **Citação completa:**
+
+> "A busca do poder substituiu a busca do divino; este é hoje o significado do babelismo"
+
+### Trecho 2065 — O Zodíaco, símbolo e conjunto de símbolos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ZODÍACO (p. 973)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O Zodíaco é ao mesmo tempo um símbolo em si — a roda celeste — e um conjunto de doze símbolos particulares dispostos em círculo.
+- **Uso:** legenda
+- **Cruzamentos:** Zodíaco, signos, roda celeste, círculo, astrologia, doze, mandala; acervo: Alfons Mucha, Zodiac
+- **Citação completa:**
+
+> "O Zodíaco é, ao mesmo tempo, um símbolo em si e um conjunto de símbolos particulares"
+
+
+## Bloco 215 (Arquivo 401–440 / 481–520, págs. 5, 32 | Livro pp. 759, 973)
+
+- Páginas cobertas: 759, 973
+- Total do Bloco 215: 2 trechos (2 legenda / 0 base) — Trechos 2066–2067
+- Total acumulado (Dicionário de Símbolos): 2067 trechos (2056 legenda / 11 base)
+
+### Trecho 2066 — O Zodíaco e o simbolismo do círculo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ZODÍACO (p. 973)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Soma dos símbolos cósmicos, fisiológicos e psicológicos, o Zodíaco ilustra e especifica o simbolismo fundamental do círculo.
+- **Uso:** legenda
+- **Cruzamentos:** Zodíaco, círculo, cosmos, mapa celeste, signos, mandala, totalidade; acervo: Mandalas · Europa, Mapa celeste of the Northern Sky with the Twelve Zodiac Signs
+- **Citação completa:**
+
+> "O Zodíaco é também uma soma dos símbolos cósmicos, fisiológicos e psicológicos, ilustrando e especificando o simbolismo fundamental do círculo"
+
+### Trecho 2067 — O quatro e a totalidade do criado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUATRO (p. 759)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O quatro simboliza o terrestre, a totalidade do criado e do revelado: quatro elementos, quatro humores, quatro Evangelistas — os Quatro Apóstolos de Dürer como os quatro temperamentos.
+- **Uso:** legenda
+- **Cruzamentos:** quatro, quaternário, quadrado, elementos, humores, temperamentos, Evangelistas, apóstolos; acervo: Albrecht Dürer, Quatro Apóstolos
+- **Citação completa:**
+
+> "quatro simboliza o terrestre, a totalidade do criado e do revelado."
+
+
+## Bloco 216 (Arquivo 401–440, págs. 18, 19 | Livro pp. 785, 787)
+
+- Páginas cobertas: 785, 787
+- Total do Bloco 216: 2 trechos (2 legenda / 0 base) — Trechos 2068–2069
+- Total acumulado (Dicionário de Símbolos): 2069 trechos (2058 legenda / 11 base)
+
+### Trecho 2068 — A Roda da Fortuna e a justiça imanente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RODA (p. 787)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A Roda da Fortuna, onde se sucedem sucesso e desgraça, é menos a imagem do acaso que a da justiça imanente.
+- **Uso:** legenda
+- **Cruzamentos:** roda, Fortuna, destino, ascensão e queda, ciclo, justiça imanente, tarô; acervo: Edward Burne-Jones, The Wheel of Fortune
+- **Citação completa:**
+
+> "De um ponto de vista mais interior, a roda da fortuna é menos a imagem do acaso que a da justiça imanente."
+
+### Trecho 2069 — As rodas de Ezequiel
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RODA (p. 785)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Rodas de fogo e rodas aladas dos Profetas: Ezequiel vê as rodas dos querubins, visão do carro divino.
+- **Uso:** legenda
+- **Cruzamentos:** roda, Ezequiel, querubins, carro divino, fogo, visão profética, Daniel; acervo: William Blake, Ezekiel's Wheels; Rafael, Ezekiel's Vision
+- **Citação completa:**
+
+> "Ezequiel vê as rodas dos querubins"
+
+
+## Bloco 217 (Arquivo 401–440, págs. 22, 34 | Livro pp. 792, 816)
+
+- Páginas cobertas: 792, 816
+- Total do Bloco 217: 2 trechos (2 legenda / 0 base) — Trechos 2070–2071
+- Total acumulado (Dicionário de Símbolos): 2071 trechos (2060 legenda / 11 base)
+
+### Trecho 2070 — O ruivo, fogo infernal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete RUIVO (p. 792)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Entre o vermelho e o ocre, o ruivo é o fogo impuro que queima sob a terra: evoca os delírios da luxúria e a paixão do desejo.
+- **Uso:** legenda
+- **Cruzamentos:** ruivo, vermelho-terra, fogo ctoniano, luxúria, desejo, Set-Tifão, Judas, sombra; acervo: Amedeo Modigliani, Red-Haired Girl
+- **Citação completa:**
+
+> "Em suma, o ruivo evoca o fogo infernal devorador, os delírios da luxúria, a paixão do desejo, o calor de baixo, que consomem o ser físico e espiritual."
+
+### Trecho 2071 — A serpente de Midgard
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 816)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Uróboro cósmico, a serpente primordial torna-se, em sua ira, o Leviatã hebreu e o Midgardorm escandinavo, mais antiga que os próprios deuses: Thor a combate.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, uróboro, Midgard, Jörmungandr, Leviatã, Thor, eddas, monstro primordial, combate heroico; acervo: Henry Füssli, Thor Battering the Midgard Serpent
+- **Citação completa:**
+
+> "Temível em sua ira, ela se torna o Leviatã hebreu, o Midgardorm escandinavo, mais antiga do que os próprios deuses, segundo os eddas"
+
+
+## Bloco 218 (Arquivo 441–480, págs. 13, 14 | Livro pp. 855, 857)
+
+- Páginas cobertas: 855, 857
+- Total do Bloco 218: 2 trechos (2 legenda / 0 base) — Trechos 2072–2073
+- Total acumulado (Dicionário de Símbolos): 2073 trechos (2062 legenda / 11 base)
+
+### Trecho 2072 — O tabaco que esclarece a inteligência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TABACO (p. 855)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Os tupinambás atribuíam ao tabaco o poder de esclarecer a inteligência e manter alegres os que o usavam: gesto ritual que sobrevive no caipira que pica o fumo.
+- **Uso:** legenda
+- **Cruzamentos:** tabaco, fumo, tupinambás, Brasil, rito, inteligência, alegria, caipira, cotidiano; acervo: Almeida Júnior, Caipira picando fumo
+- **Citação completa:**
+
+> "Os tupinambás do Brasil atribuíam ao tabaco diversas propriedades, em particular as de esclarecer a inteligência e de manter aqueles que o usavam bem-dispostos e alegres."
+
+### Trecho 2073 — A Tábua de Esmeralda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TÁBUA (p. 857)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A Tábua de Esmeralda de Hermes Trismegisto simboliza a revelação do segredo, mas sob forma reservada ao iniciado.
+- **Uso:** legenda
+- **Cruzamentos:** tábua, esmeralda, Hermes Trismegisto, alquimia, segredo, iniciação, revelação; acervo: Mandalas · Europa, Representação teosófica da alquimia (TABULA Schmaragdina Hermetis Trismegisti patris philosophorum)
+- **Citação completa:**
+
+> "A tábua simboliza, aqui, a revelação do segredo, mas sob uma forma reservada ao iniciado."
+
+
+## Bloco 219 (Arquivo 441–480, págs. 15, 27 | Livro pp. 858, 883)
+
+- Páginas cobertas: 858, 883
+- Total do Bloco 219: 2 trechos (2 legenda / 0 base) — Trechos 2074–2075
+- Total acumulado (Dicionário de Símbolos): 2075 trechos (2064 legenda / 11 base)
+
+### Trecho 2074 — O tabuleiro das forças antagônicas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TABULEIRO (p. 858)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Quadrados de cores alternadas, o tabuleiro simboliza as forças antagônicas que se opõem na luta pela vida e na constituição da pessoa e do universo.
+- **Uso:** legenda
+- **Cruzamentos:** tabuleiro, enxadrezado, xadrez, opostos, conflito, branco e preto, quadrado; acervo: Piet Mondrian, Composition Checkerboard, Dark Colors
+- **Citação completa:**
+
+> "simboliza as forças antagônicas, que se opõem na luta pela vida e, até, na constituição da pessoa e do universo."
+
+### Trecho 2075 — Tifão, inimigo do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TIFÃO (p. 883)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Tifão é o mais temível dos monstros inimigos do espírito: o recuo ao imediatismo dos desejos e da animalidade.
+- **Uso:** legenda
+- **Cruzamentos:** Tifão, Tífon, monstro, animalidade, desejo, Górgonas, potências hostis, sombra; acervo: Gustav Klimt, Os Poderes Hostis, o Titã Tífon, as Três Górgonas
+- **Citação completa:**
+
+> "Tifão é o mais temível de todos os monstros inimigos do espírito."
+
+
+## Bloco 220 (Arquivo 441–480, pág. 35 | Livro p. 899)
+
+- Páginas cobertas: 899
+- Total do Bloco 220: 1 trecho (1 legenda / 0 base) — Trecho 2076
+- Total acumulado (Dicionário de Símbolos): 2076 trechos (2065 legenda / 11 base)
+
+### Trecho 2076 — As três Graças e a triunidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRÊS (p. 899)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** O três, número fundamental, sintetiza a triunidade do ser vivo: as três Graças entrelaçadas, uma só beleza em três figuras.
+- **Uso:** legenda
+- **Cruzamentos:** três, tríade, triunidade, Graças, Cárites, beleza, harmonia; acervo: Rafael, As três Graças; Peter Paul Rubens, As três Graças
+- **Citação completa:**
+
+> "Sintetiza a triunidade do ser vivo ou resulta da conjunção de 1 e de 2"
+
