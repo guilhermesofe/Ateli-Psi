@@ -122,6 +122,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 98 | 361–400 (22) | 712–713 | PÉROLA (fim) | 1780–1782 | 3 |
 | 99 | 361–400 (22–23) | 713–714 | PERSÉFONE / PERSEU | 1783–1785 | 3 |
 | 100 | 361–400 (23) | 714 | PERSEU (fim) / PERU / PESCA | 1786–1789 | 4 |
+| 101 | 361–400 (23) | 715 | PESCOÇO / PÊSSEGO / PETRIFICAÇÃO | 1790–1792 | 3 |
+| 102 | 361–400 (24) | 716 | PETRIFICAÇÃO / PIA BATISMAL | 1793–1795 | 3 |
+| 103 | 361–400 (24–25) | 716–718 | PIA BATISMAL / PILAR | 1796–1798 | 3 |
+| 104 | 361–400 (25) | 718 | PILAR / PINHEIRO | 1799–1801 | 3 |
+| 105 | 361–400 (25) | 719 | PINHEIRO / PIRÂMIDES | 1802–1804 | 3 |
+| 106 | 361–400 (26) | 720 | PIRÂMIDES | 1805–1807 | 3 |
+| 107 | 361–400 (26–27) | 721–722 | PÍTON / PLANÍCIE | 1808–1810 | 3 |
+| 108 | 361–400 (27) | 723 | PLANÍCIE / PLANTA | 1811–1813 | 3 |
+| 109 | 361–400 (28) | 725 | PLUMA / PLUTÃO | 1814–1816 | 3 |
+| 110 | 361–400 (29) | 726 | PLUTÃO / POBREZA / POÇO | 1817–1819 | 3 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -140,10 +150,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1789 trechos (1778 legenda / 11 base)
+**Acumulado do Dicionário:** 1819 trechos (1808 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1789 PESCA (p. 714)
-**Próximo:** Bloco 101 a partir do Trecho 1790 (PESCOÇO, p. 714; OCR whole-spread em ocr_361-400/w/c-01..23 feito; c-24 em diante: rodar tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR no scratchpad). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO, PENACHO, PENEIRA, PENTÁCULO, PENTAGRAMA, PEÔNIA, PERCA, PERDA.
+**Último trecho gravado:** Trecho 1819 POÇO (p. 726)
+**Próximo:** Bloco 111 a partir do Trecho 1820 (POÇO cont., p. 726–727; OCR whole-spread em ocr_361-400/w/c-01..29 feito; c-30 em diante: tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO, PENACHO, PENEIRA, PENTÁCULO, PENTAGRAMA, PEÔNIA, PERCA, PERDA, PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

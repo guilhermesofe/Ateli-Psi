@@ -12923,3 +12923,403 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O inconsciente é aqui comparado à extensão de água, rio, lago, mar, onde estão encerradas as riquezas que a anamnese e a análise trarão à superfície, como o pescador de peixes, com sua rede."
 
+
+## Bloco 101 (Arquivo 361–400, pág. 23 | Livro p. 715)
+
+- Páginas cobertas: verbetes PESCOÇO, PÊSSEGO e PETRIFICAÇÃO (início)
+- Total do Bloco 101: 3 trechos (3 legenda / 0 base) — Trechos 1790–1792
+- Total acumulado (Dicionário de Símbolos): 1792 trechos (1781 legenda / 11 base)
+
+### Trecho 1790 — O pescoço, lugar de eleição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PESCOÇO (p. 715)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Em culturas independentes, Congo, guaranis e poesia árabe-persa, o pescoço é sede da primeira articulação vital, da alma animal ou da beleza: lugar de eleição no corpo humano.
+- **Uso:** legenda
+- **Cruzamentos:** pescoço, articulação, energia geradora, recém-nascido, agonizante, alma animal, guaranis, poesia árabe-persa, lingote de prata, beleza; acervo: Parmigianino, Madonna with the Long Neck; Edgar Degas, After a Bath. Woman Drying the Back of her Neck.
+- **Citação completa:**
+
+> "o pescoço tem, então, lugar de eleição no corpo humano, quer seja ele sinal da vida, da alma, ou da beleza."
+
+### Trecho 1791 — O pêssego da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÊSSEGO (p. 715)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** O pessegueiro e o pêssego são com frequência símbolos de imortalidade: o pessegueiro da Real Mãe do Oeste dá a cada três mil anos pêssegos que conferem a imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** pêssego, pessegueiro, imortalidade, Siwang mu, Real Mãe do Oeste, Imortais, seiva, primavera, Jardim dos Pessegueiros, Árvore da Vida; acervo: Paul Cézanne, Peaches and Pears; Francisco de Zurbarán, Basket of Apples and Peaches
+- **Citação completa:**
+
+> "Freqüentemente, o pessegueiro — e o pêssego — são símbolos de imortalidade."
+
+### Trecho 1792 — A cabeça da medusa no escudo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PETRIFICAÇÃO (p. 715)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Os olhos da medusa transformavam em pedra quem os visse; Perseu escapou com um escudo polido como espelho, e Atena pôs a cabeça da medusa em seu escudo para petrificar os inimigos.
+- **Uso:** legenda
+- **Cruzamentos:** petrificação, medusa, olhos, pedra, Perseu, escudo, espelho, Atena, inimigos, mulher de Ló, estátua de sal; acervo: Caravaggio, Medusa; Peter Paul Rubens, Cabeça de Medusa; Edward Burne-Jones, The Baleful Head
+- **Citação completa:**
+
+> "Os olhos da medusa* eram tão abrasadores que transformavam em pedra qualquer pessoa que os visse."
+
+
+## Bloco 102 (Arquivo 361–400, pág. 24 | Livro p. 716)
+
+- Páginas cobertas: verbetes PETRIFICAÇÃO (fim) e PIA BATISMAL
+- Total do Bloco 102: 3 trechos (3 legenda / 0 base) — Trechos 1793–1795
+- Total acumulado (Dicionário de Símbolos): 1795 trechos (1784 legenda / 11 base)
+
+### Trecho 1793 — A petrificação pelos olhos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PETRIFICAÇÃO (p. 716)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** O notável é que a petrificação se dá pelos olhos: quem vê a Górgona ou Sodoma e Gomorra torna-se estátua de pedra ou de sal; Níobe, transformada em rochedo, rumina suas dores.
+- **Uso:** legenda
+- **Cruzamentos:** petrificação, olhos, Górgona, Sodoma e Gomorra, estátua de sal, Deucalião e Pirra, Níobe, rochedo, Ártemis, Córidon; acervo: Edward Burne-Jones, The Baleful Head; Edward Burne-Jones, The Death of Medusa I
+- **Citação completa:**
+
+> "O notável é o fato de a petrificação se dar através dos olhos: quem vê a Górgona, quem vê Sodoma e Gomorra, transforma-se em estátua de pedra ou de sal."
+
+### Trecho 1794 — O castigo do olhar indevido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PETRIFICAÇÃO (p. 716)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** A petrificação castiga o olhar indevido: o olhar que se fixa depois da falta, o olhar que paralisa pela culpa excessiva, o olhar possessivo do orgulho e da cobiça; é o castigo do descomedimento.
+- **Uso:** legenda
+- **Cruzamentos:** petrificação, castigo, olhar indevido, falta, culpa, orgulho, cobiça, olhar possessivo, descomedimento, Ártemis banhando-se; acervo: Ticiano, Diana e Actéon; Rembrandt, Diana Bathing with her Nymphs with Actaeon and Callisto
+- **Citação completa:**
+
+> "A petrificação simboliza o castigo infligido ao olhar indevido."
+
+### Trecho 1795 — A pia batismal, símbolo de regeneração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PIA BATISMAL (p. 716)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Associada ao caldeirão celta, a pia batismal é o banho de purificação e revigoramento, o renascimento num novo ser; posta sobre um pilar central, eixo do mundo, ou sobre quatro colunas, é símbolo de regeneração.
+- **Uso:** legenda
+- **Cruzamentos:** pia batismal, caldeirão, banho, purificação, renascimento, ritos de passagem, iniciação, pilar central, eixo do mundo, quatro colunas, Evangelistas, regeneração; acervo: Piero della Francesca, O Batismo de Cristo; Leonardo da Vinci, O Batismo de Cristo
+- **Citação completa:**
+
+> "A pia batismal é um símbolo de regeneração."
+
+
+## Bloco 103 (Arquivo 361–400, pág. 24 | Livro pp. 716–718)
+
+- Páginas cobertas: verbetes PIA BATISMAL (fim), PICA-PAU VERDE e PILÃO (sem obra no acervo, fora) e PILAR
+- Total do Bloco 103: 3 trechos (3 legenda / 0 base) — Trechos 1796–1798
+- Total acumulado (Dicionário de Símbolos): 1798 trechos (1787 legenda / 11 base)
+
+### Trecho 1796 — O batismo como rito de passagem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PIA BATISMAL (p. 716)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A pia batismal é uma das imagens dos ritos de passagem, da iniciação que introduz num mundo superior.
+- **Uso:** legenda
+- **Cruzamentos:** pia batismal, ritos de passagem, iniciação, mundo superior, dignidade nova, renascimento; acervo: Rembrandt, O Batismo do Eunuco; Sandro Botticelli, Baptism of Saint Zenobius; Giotto, O Batismo de Cristo
+- **Citação completa:**
+
+> "A pia batismal é uma das numerosas imagens que correspondem aos ritos de passagem, à iniciação que introduz num mundo superior."
+
+### Trecho 1797 — O pilar, coluna vertebral de Osíris
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PILAR (p. 717)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Osíris era representado no Egito como o pilar djed: suas vértebras superpostas simbolizariam a passagem do fluxo vital pela coluna vertebral; o pilar é canal, mais que suporte, da vida divina.
+- **Uso:** legenda
+- **Cruzamentos:** pilar, djed, Osíris, vértebras, coluna vertebral, fluxo vital, sopro da vida, Kundalini, Ísis, espinha dorsal, fogo vital; acervo: Frida Kahlo, A Coluna Partida
+- **Citação completa:**
+
+> "essa construção vertical simbolizaria a passagem do fluxo vital, sopro da vida, através da coluna vertebral."
+
+### Trecho 1798 — O pilar quebrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PILAR (p. 718)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Nos rituais australianos o pilar é o eixo em torno do qual se organiza o mundo; o pilar quebrado é o fim do mundo, a invasão da angústia, o retorno ao caos primitivo.
+- **Uso:** legenda
+- **Cruzamentos:** pilar, pilastra, eixo, centro, Numbakula, achilpas, pilar quebrado, fim do mundo, angústia, caos, orientação, transcendente; acervo: Frida Kahlo, A Coluna Partida
+- **Citação completa:**
+
+> "O pilar quebrado é o fim do mundo, a invasão da angústia, o retorno ao caos primitivo."
+
+
+## Bloco 104 (Arquivo 361–400, pág. 25 | Livro p. 718)
+
+- Páginas cobertas: verbetes PILAR (fim) e PINHEIRO
+- Total do Bloco 104: 3 trechos (3 legenda / 0 base) — Trechos 1799–1801
+- Total acumulado (Dicionário de Símbolos): 1801 trechos (1790 legenda / 11 base)
+
+### Trecho 1799 — O pilar, passagem da energia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PILAR (p. 718)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A simbologia do pilar liga-se às do eixo do mundo, da árvore e da coluna: exprime a relação entre os níveis do universo e do eu e é ponto de passagem e de irradiação da energia cósmica, vital ou espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** pilar, eixo do mundo, árvore, coluna, níveis do universo, eu, energia cósmica, irradiação; acervo: Albrecht Dürer, Saint Sebastian at the Column
+- **Citação completa:**
+
+> "Ele exprime a relação entre os diversos níveis do universo e do eu, um ponto de passagem entre eles da energia cósmica, vital ou espiritual, e um lugar de irradiação dessa energia."
+
+### Trecho 1800 — Amarrado ao pilar para morrer de pé
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PILAR (p. 718)
+- **Classificação Taxonômica:** 5.2. Ecce Homo, Flagelação e Coroação de Espinhos (O Arquétipo do Servo Sofredor)
+- **Âncora editorial (Ateliê Psi):** Para morrer de pé, Cuchulainn amarra-se pela cintura a um pilar; o pilar central é centro do mundo, origem e canal da existência.
+- **Uso:** legenda
+- **Cruzamentos:** pilar, Cuchulainn, morrer de pé, menir, cabeças cortadas, Cromm Cruaich, pilar central, centro do mundo, guerreiro; acervo: Francisco de Zurbarán, Christ at the Column; Caravaggio, Flagelação de Cristo (Ruão)
+- **Citação completa:**
+
+> "Pilar central, centro do mundo, origem e canal da existência"
+
+### Trecho 1801 — O pinheiro, imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PINHEIRO (p. 718)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** No Extremo Oriente o pinheiro é símbolo de imortalidade pela resistência da folhagem e pela incorruptibilidade da resina; os imortais taoístas se alimentavam de seus grãos, agulhas e resina.
+- **Uso:** legenda
+- **Cruzamentos:** pinheiro, imortalidade, folhagem, resina, imortais taoístas, fu-ling, templos de Xintô, cipreste, longevidade, grou; acervo: Katsushika Hokusai, Cushion Pine at Aoyama
+- **Citação completa:**
+
+> "O pinheiro é muito comumente no Extremo Oriente um símbolo de imortalidade, o que se explica ao mesmo tempo pela resistência da folhagem e incorruptibilidade da resina."
+
+
+## Bloco 105 (Arquivo 361–400, pág. 25 | Livro p. 719)
+
+- Páginas cobertas: verbetes PINHEIRO (fim) e PIRÂMIDES
+- Total do Bloco 105: 3 trechos (3 legenda / 0 base) — Trechos 1802–1804
+- Total acumulado (Dicionário de Símbolos): 1804 trechos (1793 legenda / 11 base)
+
+### Trecho 1802 — O pinheiro, força inquebrantável
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PINHEIRO (p. 719)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** No Japão o pinheiro simboliza a força inquebrantável forjada em combates cotidianos e os homens que conservam intactos seus pensamentos, porque ele vence os ataques do vento e da tempestade.
+- **Uso:** legenda
+- **Cruzamentos:** pinheiro, matsu, Japão, força inquebrantável, combate, vento, tempestade, poder vital, bom agouro, perseverança; acervo: Paul Cézanne, Mont Sainte-Victoire with Large Pine
+- **Citação completa:**
+
+> "porque o pinheiro, ele mesmo, sai vencedor dos ataques do vento e da tempestade."
+
+### Trecho 1803 — Os pinheiros que atraem os kami
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PINHEIRO (p. 719)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** No Ano-Novo os japoneses põem dois pinheiros à entrada da casa: pela tradição xintoísta os Kami vivem nos ramos, e o pinheiro, de folhagem permanente, atrai a casa as divindades e seus benefícios.
+- **Uso:** legenda
+- **Cruzamentos:** pinheiro, Ano-Novo, Japão, entrada da casa, Kami, xintoísmo, ramos, folhagem permanente, shimenawa, Takasago, fidelidade; acervo: Katsushika Hokusai, Hodogaya on the Tōkaidō; Katsushika Hokusai, Lake Suwa in Shinano province
+- **Citação completa:**
+
+> "É uma tradição xintoísta que pretende que as divindades (Kami) vivam nos ramos das árvores."
+
+### Trecho 1804 — A pirâmide, montículo funerário
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PIRÂMIDES (p. 719)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** A pirâmide participa do simbolismo do montículo funerário: é um montículo de pedra gigantesco e perfeito, que evoca a colina emersa das águas primordiais e combate magicamente a morte.
+- **Uso:** legenda
+- **Cruzamentos:** pirâmides, túmulos, Quéops, Djoser, montículo funerário, pedra, colina primordial, águas primordiais, morte, magia; acervo: Mandalas · Europa, Pyramiden, Medum, Sakkara und Dahschur: Perspektivische Ansichten von Medum (Nach- oder Durchzeichnung nach M. Weidenbach), von der Lage der Pyramide von Dahsch; Paul Cézanne, Pirâmide de Caveiras
+- **Citação completa:**
+
+> "A pirâmide participa do simbolismo do montículo funerário com o qual se recobria o corpo dos defuntos"
+
+
+## Bloco 106 (Arquivo 361–400, pág. 26 | Livro p. 720)
+
+- Páginas cobertas: verbete PIRÂMIDES
+- Total do Bloco 106: 3 trechos (3 legenda / 0 base) — Trechos 1805–1807
+- Total acumulado (Dicionário de Símbolos): 1807 trechos (1796 legenda / 11 base)
+
+### Trecho 1805 — A pirâmide, símbolo de ascensão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PIRÂMIDES (p. 720)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Segundo as crenças heliopolitanas, o rei morto ia reunir-se ao deus-sol; a pirâmide era símbolo de ascensão pela forma, pelos degraus chamados escada e pelos corredores inclinados como raios do sol.
+- **Uso:** legenda
+- **Cruzamentos:** pirâmide, rei, deus-sol, Heliópolis, ascensão, degraus, escada, corredores, raios do sol, céu; acervo: Mandalas · Europa, Pyramiden, Medum, Sakkara und Dahschur: Perspektivische Ansichten von Medum (Nach- oder Durchzeichnung nach M. Weidenbach), von der Lage der Pyramide von Dahsch
+- **Citação completa:**
+
+> "É por isso que a pirâmide era também um símbolo de ascensão"
+
+### Trecho 1806 — A pirâmide, convergência ascendente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PIRÂMIDES (p. 720)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A pirâmide tem dupla significação de integração e convergência, individual e coletiva: sua ereção exprimiu a síntese ainda inconsciente que formou o Estado egípcio.
+- **Uso:** legenda
+- **Cruzamentos:** pirâmide, integração, convergência, síntese, Estado, coletividade, árvore invertida, imagem motriz, Sertillanges, consciência; acervo: Mandalas · Europa, Pyramiden, Medum, Sakkara und Dahschur: Perspektivische Ansichten von Medum (Nach- oder Durchzeichnung nach M. Weidenbach), von der Lage der Pyramide von Dahsch
+- **Citação completa:**
+
+> "A pirâmide tem a dupla significação de integração e de convergência, tanto no plano individual como no plano coletivo"
+
+### Trecho 1807 — O quadrado e o círculo da pirâmide
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PIRÂMIDES (p. 720)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As relações geométricas da Grande Pirâmide levaram os alquimistas à quadratura do círculo e à síntese dos quatro elementos; a dialética do quadrado e do círculo é a da terra e do céu.
+- **Uso:** legenda
+- **Cruzamentos:** pirâmide, Gizé, geometria, quadrado, círculo, quadratura do círculo, alquimia, quatro elementos, éter, terra, céu, Ghyka, crescimento vivo; acervo: Mandalas · Europa, Pyramiden, Medum, Sakkara und Dahschur: Perspektivische Ansichten von Medum (Nach- oder Durchzeichnung nach M. Weidenbach), von der Lage der Pyramide von Dahsch
+- **Citação completa:**
+
+> "A dialética do quadrado e do círculo simboliza a dialética da terra e do céu, do material e do espiritual"
+
+
+## Bloco 107 (Arquivo 361–400, pág. 26 | Livro pp. 721–722)
+
+- Páginas cobertas: verbetes PIRANHAS e PIRILAMPO (sem obra no acervo, fora), PÍTON, PLACENTA e PLANETA (sem obra no acervo, fora) e PLANÍCIE
+- Total do Bloco 107: 3 trechos (3 legenda / 0 base) — Trechos 1808–1810
+- Total acumulado (Dicionário de Símbolos): 1810 trechos (1799 legenda / 11 base)
+
+### Trecho 1808 — Apolo vence Píton
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÍTON (p. 721)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Apolo matou com seu arco a serpente-dragão fêmea de Delfos; o triunfo de Apolo sobre Píton é o da razão sobre o instinto, do consciente sobre o inconsciente.
+- **Uso:** legenda
+- **Cruzamentos:** Píton, Apolo, Delfos, dragão fêmea, serpente, flecha, razão, instinto, consciente, inconsciente, Freud; acervo: William Turner, Apolo e Píton; Eugène Delacroix, Apollo Vanquishing the Python
+- **Citação completa:**
+
+> "O triunfo de Apolo sobre o píton é o da razão sobre o instinto, do consciente sobre o inconsciente."
+
+### Trecho 1809 — Píton, a goela iniciatória
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÍTON (p. 721)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Representação ctoniana por excelência, Píton é portadora da goela iniciatória que se abre no poente para engolir o Sol e cuspi-lo na aurora.
+- **Uso:** legenda
+- **Cruzamentos:** Píton, ctoniano, Quimera, goela, iniciação, poente, Sol, aurora, monstro; acervo: Eugène Delacroix, Apollo Vanquishing the Python; William Turner, Apolo e Píton
+- **Citação completa:**
+
+> "ela é uma das portadoras da goela* iniciatória que se abre para o poente para engolir o Sol e cuspi-lo na aurora."
+
+### Trecho 1810 — A planície, o horizontal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLANÍCIE (p. 722)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A planície simboliza o espaço e a ausência de limites, com as significações do horizontal em oposição ao vertical; nas planícies do céu circulam os deuses uranianos.
+- **Uso:** legenda
+- **Cruzamentos:** planície, espaço, ausência de limites, horizontal, vertical, imensidão, deuses uranianos, psicopompos, Mitra; acervo: Alfred Sisley, Landscape, fields of Veneux-Nadon; Katsushika Hokusai, Fujimigahara in Owari Province
+- **Citação completa:**
+
+> "A planície é o símbolo do espaço, da ausência de limites terrestre, mas com todas as significações do horizontal, em oposição ao vertical*."
+
+
+## Bloco 108 (Arquivo 361–400, pág. 27 | Livro p. 723)
+
+- Páginas cobertas: verbetes PLANÍCIE (fim) e PLANTA
+- Total do Bloco 108: 3 trechos (3 legenda / 0 base) — Trechos 1811–1813
+- Total acumulado (Dicionário de Símbolos): 1813 trechos (1802 legenda / 11 base)
+
+### Trecho 1811 — A planície da Alegria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLANÍCIE (p. 723)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** A planície da Alegria celta era terra da juventude, morada elísia onde os séculos são minutos e os prados se cobrem de flores eternas; os Campos Elísios são planícies de felicidade maravilhosa.
+- **Uso:** legenda
+- **Cruzamentos:** planície, Mag Meld, Outro-Mundo, juventude, morada elísia, flores eternas, Campos Elísios, Campos de Ialu, paraíso; acervo: Hieronymus Bosch, Paraíso Terrestre
+- **Citação completa:**
+
+> "A planície da Alegria era também uma terra da juventude: é a morada elísia, onde os séculos são minutos, onde os habitantes não envelhecem mais, onde os prados estão cobertos de flores eternas."
+
+### Trecho 1812 — A planta, energia solar condensada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLANTA (p. 723)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A planta simboliza a energia solar condensada e manifesta: capta as forças ígneas da terra e a energia do sol, daí suas propriedades curativas ou venenosas.
+- **Uso:** legenda
+- **Cruzamentos:** planta, energia solar, forças ígneas, terra, cura, veneno, magia, crescimento, água, lótus, manifestação; acervo: Michelangelo, Criação do Sol, Lua e Plantas
+- **Citação completa:**
+
+> "A planta simboliza a energia solar condensada e manifesta."
+
+### Trecho 1813 — A planta, nascimento perpétuo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLANTA (p. 723)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Primeiro estágio da vida, a planta simboliza o nascimento perpétuo e o fluxo incessante da energia vital; as águas são o não manifesto, a flor é a criação cósmica.
+- **Uso:** legenda
+- **Cruzamentos:** planta, nascimento perpétuo, energia vital, águas, germes, rizoma, lótus, manifestação, Atharva Veda; acervo: Pieter Bruegel, Spring
+- **Citação completa:**
+
+> "A planta, primeiro estágio da vida, simboliza, acima de tudo, o nascimento perpétuo, o fluxo incessante da energia vital."
+
+
+## Bloco 109 (Arquivo 361–400, pág. 28 | Livro pp. 723–725)
+
+- Páginas cobertas: verbetes PLÊIADES (sem obra no acervo, fora), PLUMA e PLUTÃO
+- Total do Bloco 109: 3 trechos (3 legenda / 0 base) — Trechos 1814–1816
+- Total acumulado (Dicionário de Símbolos): 1816 trechos (1805 legenda / 11 base)
+
+### Trecho 1814 — As plumas na cabeleira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLUMA (p. 725)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** As plumas são o próprio pássaro; vestir-se delas é participar dele, e os primeiros que ornaram com elas a cabeleira se gabavam de fazer passar para si algo dessa virtude.
+- **Uso:** legenda
+- **Cruzamentos:** pluma, pena, pássaro, participação, magia, Lévy-Bruhl, flechas, ornamento, cabeleira, xamanismo, ascensão; acervo: Ernst Ludwig Kirchner, Dodo com um chapéu de plumas
+- **Citação completa:**
+
+> "Os primeiros que com elas ornaram a cabeleira sem dúvida se gabavam de fazer passar para si alguma coisa dessa virtude."
+
+### Trecho 1815 — A pluma, poder aéreo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLUMA (p. 725)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** A pluma é símbolo de um poder aéreo, liberado dos pesos deste mundo; a coroa de plumas dos reis lembra a coroa dos raios do sol.
+- **Uso:** legenda
+- **Cruzamentos:** pluma, poder aéreo, leveza, coroa de plumas, reis, raios do sol, auréola, pálio, Papa, justiça, balança; acervo: Ernst Ludwig Kirchner, Dodo com um chapéu de plumas
+- **Citação completa:**
+
+> "A pluma é, com efeito, símbolo de um poder aéreo, liberado dos pesos deste mundo."
+
+### Trecho 1816 — Plutão, príncipe das trevas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLUTÃO (p. 725)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Para a astrologia analítica Plutão, príncipe das trevas, simboliza as profundezas de nossas trevas interiores, ligadas às camadas mais arcaicas da Psique.
+- **Uso:** legenda
+- **Cruzamentos:** Plutão, príncipe das trevas, trevas interiores, noite original da alma, Psique arcaica, Jung, sáurio, dragão, mutação, reconstituição; acervo: Caravaggio, Jupiter, Neptune and Pluto
+- **Citação completa:**
+
+> "Plutão, o príncipe das trevas, é o símbolo das profundezas de nossas trevas interiores, ligadas à noite original da alma, isto é, às camadas mais arcaicas da Psique."
+
+
+## Bloco 110 (Arquivo 361–400, pág. 29 | Livro p. 726)
+
+- Páginas cobertas: verbetes PLUTÃO (fim), POBREZA e POÇO
+- Total do Bloco 110: 3 trechos (3 legenda / 0 base) — Trechos 1817–1819
+- Total acumulado (Dicionário de Símbolos): 1819 trechos (1808 legenda / 11 base)
+
+### Trecho 1817 — Plutão abre o abismo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLUTÃO (p. 726)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Se o ser recusa suas necessidades vitais mais fundamentais, fermentações interiores destroem o equilíbrio e Plutão abre o abismo pronto a devorar o homem: é a estação no inferno.
+- **Uso:** legenda
+- **Cruzamentos:** Plutão, abismo, inferno, necessidades vitais, fermentação, catástrofe, desequilíbrio, devoração; acervo: Caravaggio, Jupiter, Neptune and Pluto
+- **Citação completa:**
+
+> "Plutão abre o abismo pronto a precipitar o homem e a devorá-lo: é a estação no inferno..."
+
+### Trecho 1818 — A pobreza, desprendimento do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POBREZA (p. 726)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A pobreza é símbolo do desprendimento do espírito na busca ascética; semelhante à infância, é retorno à simplicidade, e sua essência é a alegria da possessão de Deus, como testemunhou o Pobrezinho de Assis.
+- **Uso:** legenda
+- **Cruzamentos:** pobreza, desprendimento, ascese, pobres de espírito, Mestre Eckhart, infância, simplicidade, faqr, Tchuang-tse, Assis; acervo: Caravaggio, São Francisco de Assis em Êxtase; Caravaggio, Saint Francis in Meditation; Nicolas Poussin, Paisagem com Diógenes
+- **Citação completa:**
+
+> "A pobreza é geralmente o símbolo do desprendimento do espírito na busca ascética."
+
+### Trecho 1819 — O poço da verdade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POÇO (p. 726)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O poço sintetiza céu, terra e infernos e é fonte de vida, como o poço de Jacó da Samaritana; é também símbolo do segredo e da dissimulação da verdade, que dele sai nua.
+- **Uso:** legenda
+- **Cruzamentos:** poço, céu, terra, infernos, fonte de vida, poço de Jacó, Samaritana, segredo, verdade nua, conhecimento, silêncio; acervo: Gustav Klimt, Nuda Veritas; Artemisia Gentileschi, Cristo e a mulher samaritana; Odilon Redon, Christ and the Samaritan Woman (The White Flower Bouquet)
+- **Citação completa:**
+
+> "O poço é, além disso, símbolo de segredo, de dissimulação, especialmente de dissimulação da verdade; sabe-se que ela dele sai nua."
+
