@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 24). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 25). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -63,11 +63,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 22 | 586–592 | MANDRÁGORA a MÃO | 1332–1356 | 25/0 | Parte 2 |
 | 23 | 592–598 | MAR a MÁSCARA | 1357–1379 | 23/0 | Parte 2 |
 | 24 | 598–602 | MASCULINO-FEMININO a MEFISTÓFELES | 1380–1396 | 17/0 | Parte 2 |
+| 25 | 602–606 | MEIO-DIA — MEIA-NOITE a MERCADO | 1397–1409 | 13/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1396 trechos (1385 legenda / 11 base).
+**Acumulado do Dicionário:** 1409 trechos (1398 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1396, verbete MEFISTÓFELES (p. 602), no Doc Parte 2.
-**Próximo:** Bloco 25, a partir do verbete MEIO-DIA — MEIA-NOITE, que começa na p. 602 do livro (arquivo `…-321-360.pdf`, pág. 7, página da esquerda), numerando a partir do Trecho 1397. Nesse arquivo, a pág. N corresponde às pp. 2N+588 (esquerda) e 2N+589 (direita) do livro. O arquivo `…-401-440.pdf` ainda não foi enviado. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1409, verbete MERCADO (p. 606), no Doc Parte 2.
+**Próximo:** Bloco 26, a partir do verbete MERCÚRIO, que começa na p. 606 do livro (arquivo `…-321-360.pdf`, pág. 9, página da esquerda), numerando a partir do Trecho 1410. Nesse arquivo, a pág. N corresponde às pp. 2N+588 (esquerda) e 2N+589 (direita) do livro. O arquivo `…-401-440.pdf` ainda não foi enviado. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

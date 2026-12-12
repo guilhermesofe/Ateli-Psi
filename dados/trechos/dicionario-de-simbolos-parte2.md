@@ -8068,3 +8068,153 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Essa lembrança do lado obscuro da personalidade, da energia que ele representa e de seu papel na preparação do herói para as lutas da vida é uma transição essencial"
 
+
+## Bloco 25 (Arquivo 321–360, págs. 7–9 | Livro pp. 602–606)
+
+- Páginas cobertas: verbetes MEIO-DIA — MEIA-NOITE a MERCADO (MERCÚRIO começa na p. 606; fica para o Bloco 26)
+- Total do Bloco 25: 13 trechos (13 legenda / 0 base) — Trechos 1397–1409
+- Total acumulado (Dicionário de Símbolos): 1409 trechos (1398 legenda / 11 base)
+
+### Trecho 1397 — Meio-dia e meia-noite: os pontos de virada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEIO-DIA — MEIA-NOITE (p. 602)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Meio-dia e meia-noite são, como os solstícios, os pontos de intensidade máxima do yang e do yin e a origem do movimento dos opostos: o Sol ao meio-dia já declina, a Lua plena é comida; Cristo nasce no solstício de inverno e à meia-noite.
+- **Uso:** legenda
+- **Cruzamentos:** meio-dia, meia-noite, solstícios, ciclo anual, yang, yin, movimento ascendente, princípios opostos, China, concepção, Cristo, Natal, I King, príncipe, Sol, sombra, eco, declínio, Lua, Tratado da Flor de Ouro, trigrama k'an, kien; acervo: Sandro Botticelli, A Natividade Mística
+- **Citação completa:**
+
+> "O meio-dia e a meia-noite são, como os solstícios no ciclo anual, os pontos de intensidade máxima do yang e do yin"
+
+### Trecho 1398 — O Sol da meia-noite: iniciação nos mistérios
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEIO-DIA — MEIA-NOITE (p. 603)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** No esoterismo tântrico, a meia-noite é o repouso absoluto na beatitude; como nota Guénon, a culminação do Sol espiritual se dá à meia-noite, e a iniciação nos mistérios antigos era associada ao Sol da meia-noite.
+- **Uso:** legenda
+- **Cruzamentos:** esoterismo tântrico, meia-noite, repouso absoluto, beatitude, Guénon, Sol espiritual, Sol físico, analogia inversa, iniciação, mistérios antigos, Sol da meia-noite, ismaelismo, Selo da Profecia, Luz espiritual, oculto, Revelação solar, Shabestari, noite luminosa, meio-dia obscuro; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "É que, como nota Guénon, a culminação do Sol espiritual se dá à meia-noite, em analogia inversa à do Sol físico."
+
+### Trecho 1399 — O meio-dia: o único momento sem sombra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEIO-DIA — MEIA-NOITE (p. 603)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Na tradição bíblica, o meio-dia é a luz em plenitude: ver Deus face a face é vê-lo à luz do meio-dia. Instante sagrado, parada no movimento cíclico, o meio-dia sugere uma imobilização da luz, o único momento sem sombra, imagem de eternidade.
+- **Uso:** legenda
+- **Cruzamentos:** meio-dia, tradição bíblica, luz em plenitude, Orígenes, Cântico dos Cânticos, Loth, Abraão, ver Deus face a face, instante sagrado, parada, movimento cíclico, equilíbrio, declínio, imobilização da luz, sem sombra, eternidade, Paul Valéry, Cemitério Marinho; acervo: Paul Klee, Winter Day, Shortly before Noon
+- **Citação completa:**
+
+> "Ele sugere uma imobilização da luz em seu curso — o único momento sem sombra — uma imagem de eternidade."
+
+### Trecho 1400 — O mel: riqueza, plenitude e doçura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEL (p. 603)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Alimento primeiro, o mel é símbolo de riqueza, de coisa completa e sobretudo de doçura; leite e mel correm em todas as terras prometidas e no amor imortal do Cântico dos Cânticos.
+- **Uso:** legenda
+- **Cruzamentos:** mel, alimento primeiro, leite, riqueza, coisa completa, doçura, fel, açúcar, terras prometidas, terra de Canaã, livros sagrados, conotação erótica, Cântico dos Cânticos, noiva, Isaías, Emmanuel, Veda, fecundação, imortalidade, soma, Atharva Veda, Asvin; acervo: Pieter Bruegel, The Beekeepers and the Birdnester; Peter Paul Rubens, Rubens e Isabella Brant no caramanchão de madressilva
+- **Citação completa:**
+
+> "o mel é antes de tudo um símbolo vasto de riqueza, de coisa completa e sobretudo de doçura"
+
+### Trecho 1401 — O mel do conhecimento e da sabedoria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEL (p. 604)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Alimento único, o mel estende seu simbolismo ao conhecimento, ao saber e à sabedoria, reservado aos seres de exceção; para Dionísio Areopagita, os ensinamentos de Deus são como mel, que purifica e conserva.
+- **Uso:** legenda
+- **Cruzamentos:** mel, hidromel, bebida de imortalidade, celtas, Outro Mundo, Tithne, cortesã, Provérbios, bajulador, sedução, conhecimento, saber, sabedoria, seres de exceção, China, elemento terra, centro, Imperador, Pitágoras, Dionísio Areopagita, purificar, conservar, cultura religiosa, conhecimento místico, iniciado, Virgílio, orvalho, bektachis, Hak, fana, Clemente de Alexandria, tradições órficas, doutrina budista
+- **Citação completa:**
+
+> "Enquanto alimento único, o mel estende a sua aplicação simbólica ao conhecimento, ao saber, à sabedoria, e seu consumo exclusivo está reservado aos seres de exceção, neste mundo assim como no outro."
+
+### Trecho 1402 — O mel iniciático: trevas e luz, morte e renascimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEL (p. 604)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O mel lava as mãos dos iniciados nos Leônticos e na seita de Mitra; deu a poesia a Píndaro e a ciência a Pitágoras; símbolo de morte e de vida, de sono e de boa visão, descreve as fases do ritual iniciatório.
+- **Uso:** legenda
+- **Cruzamentos:** mel, oferenda, proteção, pacificação, Grande Serpente, Islã, panacéia, ressuscitar os mortos, ameríndios, hopi, purificação, fertilidade, virtude iniciatória, Porfírio, antro das Ninfas, Leônticos, Mitra, Píndaro, Pitágoras, Iniciados, morte e vida, entorpecimento, boa visão, trevas e luz, mistérios eleusinos, vida nova; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Quando a religião grega diz que o mel é símbolo de morte e de vida, de entorpecimento (supõe-se que ele faz dormir um sono calmo e profundo) e de boa visão, não está ela a descrever, de maneira alusiva, as fases-chave do ritual iniciatório: trevas e luz, morte e renascimento?"
+
+### Trecho 1403 — O mel, símbolo do Self
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MEL (p. 605)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** No pensamento analítico moderno, o mel, resultado de um processo de elaboração, torna-se símbolo do Ego superior ou Self, consequência última do trabalho interior sobre si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** mel, cor amarelo-ouro, mortes e renascimentos, pensamento analítico, processo de elaboração, Ego superior, Self, trabalho interior, individuação; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "No pensamento analítico moderno, o mel, tomado como o resultado de um processo de elaboração, transformar-se-á no símbolo do Ego superior, ou Self, enquanto conseqüência última do trabalho interior sobre o si próprio"
+
+### Trecho 1404 — A melancia: fecundidade das pevides
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MELANCIA (p. 605)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Pelas numerosas pevides, a melancia é símbolo de fecundidade: no Vietnã ofereciam-se suas sementes aos jovens esposos, como no mundo helênico o grão da romã.
+- **Uso:** legenda
+- **Cruzamentos:** melancia, fecundidade, pevides, sementes, Vietnã, jovens esposos, laranjas, mundo helênico, romã, Deméter; acervo: Katsushika Hokusai, Watermelon
+- **Citação completa:**
+
+> "A melancia é um símbolo de fecundidade em razão das numerosas pevides que contém."
+
+### Trecho 1405 — Melusina: a morte do amor por falta de confiança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MELUSINA (p. 605)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Metade mulher e metade serpente, Melusina é vigiada pelo marido no sábado e foge clamando: a lenda, como a de Eros e Psique, simboliza a morte do amor por falta de confiança ou pela recusa de respeitar no amado a sua parte de segredo.
+- **Uso:** legenda
+- **Cruzamentos:** Melusina, romances de cavalaria, beleza, serpente, Lusignan, torre, gritos lúgubres, fada, Raimondin, sábado, ciúme, banho, metade mulher metade serpente, sereias, Eros, Psique, confiança, segredo, lucidez, individualização, limites do inconsciente, mistério, sombra, animalidade; acervo: John William Waterhouse, A Sereia; John William Waterhouse, Psyche Opening the Door into Cupid's Garden
+- **Citação completa:**
+
+> "Essa lenda, que lembra o mito de Eros e de Psique, simboliza a morte do amor por falta de confiança ou pela recusa de respeitar no ser amado a sua parte de segredo."
+
+### Trecho 1406 — Melusina: assumir a própria sombra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MELUSINA (p. 605)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Na lenda de Melusina pode-se ver a desintegração do ser que, querendo ser lúcido a qualquer preço, destrói o objeto de seu amor: no caminho da individuação, não soube assumir os limites do inconsciente e do mistério, sua sombra, sua animalidade.
+- **Uso:** legenda
+- **Cruzamentos:** Melusina, desintegração do ser, lucidez, objeto de amor, felicidade, individualização, limites do inconsciente, mistério, sombra, animalidade, obscuro, desconhecido; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Na via de sua individualização, ele não soube assumir os limites do inconsciente e do mistério, sua sombra, sua animalidade"
+
+### Trecho 1407 — O menir: guardião de sepultura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MENIR (p. 605)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Posto junto à tumba, o menir protege contra a morte: como a pedra incorruptível, a alma do defunto devia subsistir sem se dispersar. Símbolo masculino de proteção e de vigilância, aparenta-se à árvore da vida e ao eixo do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** menir, guardião de sepultura, tumba, pedra, proteção, animais, ladrões, morte, incorruptibilidade, alma do defunto, simbolismo fálico, existência, força, duração, vigilância, César, Mercúrio, Hermes, pilares, celtas, druidas, Planície feliz, litofania, árvore da vida, eixo do mundo, Índia central, megálitos, fertilidade, Varagnac, estátuas-menires, fogo, fecundidade, morte-vida; acervo: Caspar David Friedrich, Hutten's Grave
+- **Citação completa:**
+
+> "A pedra tem o atributo de proteger contra os animais, os ladrões, mas sobretudo contra a morte; pois, nos mesmos moldes da incorruptibilidade da pedra, a alma do defunto devia subsistir indefinidamente sem se dispersar."
+
+### Trecho 1408 — A mensageira dos deuses: o ramo de macieira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MENSAGEIRA (p. 606)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Nas narrações celtas, a mensageira dos deuses aparece ao eleito na noite de Samain, de beleza maravilhosa, trazendo um ramo de macieira de música encantadora ou a maçã da imortalidade, e chega muitas vezes em forma de cisne.
+- **Uso:** legenda
+- **Cruzamentos:** mensageira, deuses, celtas, eleito, Samain, beleza, amor, langor, ramo de macieira, música, maçã, imortalidade, cisne, Zeus, Leda, Cuchulainn, Hermes, Íris, água do Estige, vaso de ouro; acervo: Leonardo da Vinci, Leda e o Cisne; Michelangelo, Leda and the Swan; Élisabeth Vigée Le Brun, Princess Karoline von Liechtenstein (1768–1831), née Countess von Manderscheidt-Blankenheim as Iris
+- **Citação completa:**
+
+> "A mensageira dos deuses é uma mulher que, em quase todas as narrações celtas, aparece ao eleito na noite do primeiro de novembro (festa de Samain)."
+
+### Trecho 1409 — O mercado da Grande Paz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCADO (p. 606)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Na China antiga, os mercados eram lugar de trocas, de danças da primavera, de intercâmbios matrimoniais e de ritos da chuva; local de equilíbrio do yin e do yang, eram locais de paz, e o mercado da Grande Paz é imagem de um estado espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** mercado, China antiga, trocas comerciais, danças da primavera, intercâmbios matrimoniais, chuva, fecundidade, influência celeste, mulheres, yin, yang, paz, vingança de sangue, Granet, sociedades secretas, Grande Paz, t'ai-p'ing, navegação, Cidade da Paz, iniciação; acervo: Paul Gauguin, Ta Matete (O Mercado)
+- **Citação completa:**
+
+> "Local de encontro e de equilíbrio do yin e do yang, os mercados eram os locais da paz: a vingança de sangue estava proibida neles (Granet)."
+
