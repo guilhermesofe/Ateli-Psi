@@ -1,5 +1,5 @@
 /* ============ afixos: prefixos e sufixos para a leitura contextual ============
-   Ex.: "sincericídio" → radical "sincer" + "-cídio" → acrescenta ao texto analisado
+   Ex.: "sincericídio" (sinceridade desmedida) → radical "sincer" + "-cídio" → acrescenta ao texto analisado
    "sinceridade sincero sincera" e o sentido do sufixo ("excesso morte destruicao").
    Assim a busca e a análise entendem que sincericídio vem de sinceridade. */
 const AFX_PRE = { anti: 'contra oposicao', contra: 'oposicao', des: 'negacao perda', in: 'negacao', im: 'negacao', ir: 'negacao',
@@ -8,7 +8,7 @@ const AFX_PRE = { anti: 'contra oposicao', contra: 'oposicao', des: 'negacao per
   semi: 'metade', pseudo: 'falso mascara', proto: 'origem primordial', arqui: 'origem primordial', neo: 'novo renascimento', pan: 'totalidade',
   poli: 'multiplicidade', mono: 'unidade', uni: 'unidade', multi: 'multiplicidade', meta: 'alem reflexao', dis: 'dificuldade separacao',
   mal: 'mal sombra', ex: 'fora', retro: 'passado', necro: 'morte', psico: 'alma mente', teo: 'deus sagrado', andro: 'masculino', gine: 'feminino', gino: 'feminino' };
-const AFX_SUF = { cidio: 'excesso morte destruicao', cida: 'morte destruicao', fobia: 'medo aversao', fobico: 'medo', filia: 'amor desejo atracao', filo: 'amor',
+const AFX_SUF = { cidio: 'desmedida excesso morte destruicao', cida: 'morte destruicao', fobia: 'medo aversao', fobico: 'medo', filia: 'amor desejo atracao', filo: 'amor',
   mania: 'obsessao excesso compulsao', maniaco: 'obsessao', latria: 'adoracao idolatria', logia: 'estudo', grafia: 'escrita', ismo: 'excesso tendencia',
   ista: 'adepto', ite: 'excesso', ose: 'doenca estado', ice: 'qualidade', idade: 'qualidade', eza: 'qualidade', ura: 'estado', mento: 'acao processo',
   cao: 'acao processo', agem: 'acao', ancia: 'estado', encia: 'estado', vel: 'possibilidade', oso: 'excesso', osa: 'excesso', udo: 'excesso',
