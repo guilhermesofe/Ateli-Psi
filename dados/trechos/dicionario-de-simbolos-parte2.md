@@ -10557,3 +10557,65 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O ônfalo cósmico foi oposto ao ovo cósmico, como o princípio viril ao princípio feminino do universo."
 
+
+## Bloco 49 (Arquivo 321–360, pág. 36 | Livro pp. 660–661)
+
+- Páginas cobertas: verbetes ÔNIX, ONZE e ORELHA (ÔNIX não rendeu trecho; o verbete ORELHA continua na p. 662 e fica para o Bloco 50)
+- Total do Bloco 49: 5 trechos (5 legenda / 0 base) — Trechos 1608–1612
+- Total acumulado (Dicionário de Símbolos): 1612 trechos (1601 legenda / 11 base)
+
+### Trecho 1608 — Onze: o excesso que rompe o ciclo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONZE (p. 660)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Acrescentado à plenitude do dez, o onze é o signo do excesso, da desmesura e do transbordamento; pode ser começo de renovação ou ruptura do universo — Agostinho o chama de brasão do pecado.
+- **Uso:** legenda
+- **Cruzamentos:** onze, tradições africanas, fecundidade, onze aberturas, renovação, plenitude do dez, excesso, desmesura, transbordamento, incontinência, conflito, ruptura, falha no universo, Agostinho, brasão do pecado, desordem, doença, erro; acervo: Pieter Bruegel, Torre de Babel
+- **Citação completa:**
+
+> "Acrescentando-se à plenitude do 10, que simboliza um ciclo completo, o 11 é o signo do excesso, da desmesura, do transbordamento"
+
+### Trecho 1609 — Onze: a luta interior e a revolta dos anjos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONZE (p. 660)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** Número da iniciativa individual que ignora a harmonia cósmica, o onze reduz-se a dois, número da luta e da oposição: símbolo da luta interior, da rebelião, da transgressão e da revolta dos anjos.
+- **Uso:** legenda
+- **Cruzamentos:** onze, iniciativa individual, harmonia cósmica, adição teosófica, dois, luta, oposição, luta interior, dissonância, rebelião, extravio, transgressão, pecado, revolta dos anjos, Allendy; acervo: Pieter Bruegel, A Torre de Babel; William Blake, O ancião de dias
+- **Citação completa:**
+
+> "Onze seria então o símbolo da luta interior, da dissonância, da rebelião, do extravio"
+
+### Trecho 1610 — Onze: o número do Tao
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONZE (p. 661)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Chave da Divina Comédia, o onze une o cinco e o seis, microcosmo e macrocosmo, Céu e Terra: na China é o número que totaliza a via do Céu e da Terra, o número do Tao.
+- **Uso:** legenda
+- **Cruzamentos:** onze, Divina Comédia, cinco, seis, microcosmo, macrocosmo, Céu, Terra, tch'eng, via, Tao, bambaras, Teliko, Faro, rebelião, sociedades secretas, onze bandeiras; acervo: Sandro Botticelli, Retrato de Dante
+- **Citação completa:**
+
+> "Onze é o número pelo qual se constitui na sua totalidade (tch'eng) a via do Céu e da Terra."
+
+### Trecho 1611 — Orelhas longas: sabedoria e imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORELHA (p. 661)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** As orelhas de Vaishvanara correspondem às direções do espaço; na China, as orelhas longas são sinal de sabedoria e imortalidade: Lao-tse tinha orelhas de sete polegadas.
+- **Uso:** legenda
+- **Cruzamentos:** orelha, Vaishvanara, Inteligência cósmica, direções do espaço, canais semicirculares, Ganeça, joeira, discriminação, China, orelhas longas, sabedoria, imortalidade, Lao-tse, longevidade, sons inaudíveis, luz auricular; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Na China, o simbolismo mais notável é o das orelhas longas, sinal de sabedoria e imortalidade"
+
+### Trecho 1612 — O Verbo que entrou pela orelha de Maria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORELHA (p. 661)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Para dogons e bambaras, a palavra desce pela orelha como o esperma pela vagina; um hino medieval louva a Virgem que concebeu pela orelha. Mais profundamente, a orelha simboliza a obediência à palavra divina: Maria concebeu por ter escutado.
+- **Uso:** legenda
+- **Cruzamentos:** orelha, África, dogons, bambaras, símbolo sexual, palavra, esperma, água fecundante, Fon, Mawu, Eliano, Concílio de Niceia, Verbo, Maria, Anunciação, Gaude Virgo, obediência, palavra divina, compreensão; acervo: Leonardo da Vinci, A Anunciação; Sandro Botticelli, A Anunciação de Cestello
+- **Citação completa:**
+
+> "A interpretação sexual obstrui, neste caso, uma outra significação: a orelha simboliza a obediência à palavra divina."
+
