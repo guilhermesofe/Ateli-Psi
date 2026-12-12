@@ -4535,7 +4535,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
 - **Âncora editorial (Ateliê Psi):** Nas visões de Hermas, a Igreja é uma matrona velha que rejuvenesce até tornar-se noiva; para Durand de Mende, simboliza Jerusalém, o microcosmo e a alma humana.
 - **Uso:** legenda
-- **Cruzamentos:** Igreja, Sinagoga, videira, barca, torre, Esposa do Cristo, Mãe, Hildegarda, Hermas, Jerusalém celeste, microcosmo, alma humana
+- **Cruzamentos:** Igreja, Sinagoga, videira, barca, torre, Esposa do Cristo, Mãe, Hildegarda, Hermas, Jerusalém celeste, microcosmo, alma humana; acervo: Fra Angelico, Coroação da Virgem; Giotto, Pentecost; Parmigianino, The Mystic Marriage of Saint Catherine
 - **Citação completa:**
 
 > "Pouco a pouco, essa matrona se irá despojando de sua velhice e acabará por tornar-se, na quarta visão, comparável a uma noiva que simboliza os eleitos de Deus."
