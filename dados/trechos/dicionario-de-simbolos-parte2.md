@@ -9564,3 +9564,120 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Mais divinos que as estrelas cintilantes parecem-nos os olhos infinitos que a Noite mantêm abertos dentro de nós."
 
+
+## Bloco 36 (Arquivo 321–360, págs. 26–27 | Livro pp. 640–643)
+
+- Páginas cobertas: verbetes NOME a NOVE (o verbete NOVE continua na p. 643 e fica para o Bloco 37)
+- Total do Bloco 36: 10 trechos (10 legenda / 0 base) — Trechos 1526–1535
+- Total acumulado (Dicionário de Símbolos): 1535 trechos (1524 legenda / 11 base)
+
+### Trecho 1526 — O Nome invocado: presença real do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOME (p. 640)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O uso mais conhecido do Nome divino é a invocação, pela qual ele se identifica com a própria Divindade: há como que uma presença real no Nome invocado, e por isso São Bernardo o faz alimento, luz e remédio.
+- **Uso:** legenda
+- **Cruzamentos:** nome, Nome divino, invocação, Divindade, presença real, São Bernardo, alimento, luz, remédio, hesicasmo, oração de Jesus, dhikr, japa, Ram, Vixenu, Krishna, Tetragrama, noventa e nove Nomes; acervo: Rembrandt, Moses Breaking the Tablets of the Law
+- **Citação completa:**
+
+> "Há como que uma presença real no Nome invocado. A invocação do nome evoca o ser."
+
+### Trecho 1527 — Nomear é adquirir poder
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOME (p. 641)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na Índia o nome é o som das forças que constituem a coisa; pronunciá-lo é criá-la. Nomear uma coisa ou um ser é adquirir poder sobre ele: daí a importância das denominações corretas na China e o encargo de Adão de dar nome aos animais.
+- **Uso:** legenda
+- **Cruzamentos:** nome, som, shabda, nama, rupa, forma, criação, poder, nomear, China, denominações corretas, Escola dos Nomes, Adão, Gênesis, animais, condição edênica; acervo: Michelangelo, A Criação de Adão; Albrecht Dürer, Adão e Eva
+- **Citação completa:**
+
+> "Do que precede, deduz-se facilmente que nomear uma coisa ou um ser equivale a adquirir poder sobre ele"
+
+### Trecho 1528 — O nome egípcio: a mais radical condenação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOME (p. 641)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Para os egípcios o nome é uma dimensão do indivíduo: escrevê-lo ou pronunciá-lo faz viver ou sobreviver, conhecê-lo dá poder; apagá-lo é a mais radical das condenações à morte.
+- **Uso:** legenda
+- **Cruzamentos:** nome, Egito, dimensão do indivíduo, poder criador, coercitivo, coisa viva, sobrevivência, magia, feitiço, aniquilação, possessão, condenação, morte, memória; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Citação completa:**
+
+> "Seu nome não estará mais entre os vivos; essa sentença é a mais radical das condenações à morte"
+
+### Trecho 1529 — O Grande Nome: a centésima denominação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOME (p. 641)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Deus tem 99 nomes; o Grande Nome é a denominação desconhecida que completa as cem. Conhecê-lo permite milagres: por ele Salomão subjugou os demônios.
+- **Uso:** legenda
+- **Cruzamentos:** nome, Islã, Grande Nome, essência oculta, 99 nomes, hadith, Paraíso, Corão, belos nomes, milagres, Salomão, demônios, invocação, votos atendidos, El-Buni; acervo: Nicolas Poussin, The Judgment of Solomon
+- **Citação completa:**
+
+> "O conhecimento do Grande Nome de Deus permite realizar milagres, e foi graças a ele que Salomão conseguiu subjugar os demônios"
+
+### Trecho 1530 — O Grande Nome é o próprio homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOME (p. 642)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Nome todo-poderoso, conhecido de poucos iniciados e cobiçado pelos mágicos; mas, para o místico El-Buni, o Grande Nome não é senão o próprio homem.
+- **Uso:** legenda
+- **Cruzamentos:** nome, Grande Nome, virtude mágica, prece, mágicos, amuletos, talismãs, iniciados, Judaísmo, Islã, El-Buni, místico, homem, Si-mesmo; acervo: Michelangelo, A Criação de Adão; O Homem e seus Símbolos (von Franz), O self: símbolo da totalidade
+- **Citação completa:**
+
+> "Para um místico como El-Buni, o Grande Nome não é senão o próprio homem."
+
+### Trecho 1531 — O norte: lugar do infortúnio
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NORTE (p. 642)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Para o livro Bahir o mal está no norte, de onde vem Satã como princípio de sedução; em Jeremias, do setentrião se espalha a infelicidade e vem o destruidor.
+- **Uso:** legenda
+- **Cruzamentos:** norte, setentrião, livro Bahir, mal, Satã, sedução, infortúnio, Jeremias, destruidor, vento do norte, caldeirão, revelação, idolatria, hiperbóreos, sabedoria; acervo: Michelangelo, O Pecado Original e a Expulsão do Paraíso
+- **Citação completa:**
+
+> "O norte é o lugar do infortúnio."
+
+### Trecho 1532 — Nove: medida das gestações
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 642)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Deméter busca Perséfone por nove dias, Latona sofre nove dias as dores do parto, as Musas nascem de nove noites de amor: nove é a medida das gestações e o coroamento dos esforços.
+- **Uso:** legenda
+- **Cruzamentos:** nove, Homero, Deméter, Perséfone, Latona, parto, Musas, Zeus, noites de amor, gestação, buscas, coroamento, término, criação; acervo: Rembrandt, Santa Família com Anjos
+- **Citação completa:**
+
+> "Nove parece ser a medida das gestações, das buscas proveitosas e simboliza o coroamento dos esforços, o término de uma criação."
+
+### Trecho 1533 — Nove coros de anjos: totalidade dos três mundos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 642)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Segundo Dionísio, o Areopagita, os anjos formam nove coros ou três tríades; cada mundo — céu, terra, infernos — é um triângulo, e nove é a totalidade dos três mundos.
+- **Uso:** legenda
+- **Cruzamentos:** nove, Anjos, Dionísio Areopagita, nove coros, três tríades, perfeição, ordem, unidade, triângulo, ternário, céu, terra, infernos, três mundos, esferas celestes, círculos infernais; acervo: Rembrandt, Santa Família com Anjos; Édouard Manet, Cristo Morto Com Anjos
+- **Citação completa:**
+
+> "Nove é a totalidade dos três mundos."
+
+### Trecho 1534 — Nove: o número de Beatriz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 642)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Em Dante, como em toda parte, nove é o número do Céu; é também o de Beatriz, ela mesma símbolo do Amor.
+- **Uso:** legenda
+- **Cruzamentos:** nove, Dante, Céu, Beatriz, Amor, Vita Nuova, Divina Comédia, esferas celestes, guia; acervo: Odilon Redon, Dante and Beatrice; Dante Gabriel Rossetti, Beata Beatrix; William Blake, Beatrice Addressing Dante from the Car
+- **Citação completa:**
+
+> "Se nove é, em Dante, como aliás em toda parte, o número do Céu, é também o de Beatriz, que é ela própria um símbolo do Amor"
+
+### Trecho 1535 — Nove: a multiplicidade que retorna à unidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 643)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Para Allendy, nove é o número completo da análise total: a multiplicidade que retorna à unidade, a solidariedade cósmica e a redenção; as nove musas representam o total dos conhecimentos humanos.
+- **Uso:** legenda
+- **Cruzamentos:** nove, René Allendy, análise total, multiplicidade, unidade, solidariedade cósmica, redenção, Avicena, Montanha do Sol, Osíris, Ísis, Hórus, nove musas, ciências, artes, novena; acervo: Rafael, Escola de Atenas; O Homem e seus Símbolos (Jaffé), O símbolo do círculo
+- **Citação completa:**
+
+> "É o símbolo da multiplicidade retornando à unidade e, por extensão, o da solidariedade cósmica e da redenção."
+

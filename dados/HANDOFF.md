@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 35). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 36). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -71,14 +71,15 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 30 | 620–623 | MORANGO a MOSQUITO | 1462–1474 | 13/0 | Parte 2 |
 | 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
 | 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
+| 36 | 321–360 (26–27) | 640–643 | NOME–NOVE | 1526–1535 | 10 |
 | 35 | 321–360 (25–26) | 639–640 | NÓ–NOITE | 1518–1525 | 8 |
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1525 (1514 legenda / 11 base)
+**Acumulado do Dicionário:** 1535 (1524 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1525 NOITE (p. 640)
-**Próximo:** Bloco 36 a partir do Trecho 1526 (NOME, p. 640) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1535 NOVE (p. 643)
+**Próximo:** Bloco 37 a partir do Trecho 1536 (NOVE cont., p. 643) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
