@@ -14556,3 +14556,326 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A imagem de rodas consteladas de olhos é uma alegoria, como a das estrelas-olhos, que tende a exprimir a onisciência e a onipresença da divindade celeste."
 
+
+## Bloco 141 (Arquivo 401–440, págs. 19–20 | Livro pp. 787–788)
+
+- Páginas cobertas: 787–788
+- Total do Bloco 141: 3 trechos (3 legenda / 0 base) — Trechos 1913–1915
+- Total acumulado (Dicionário de Símbolos): 1915 trechos (1904 legenda / 11 base)
+
+### Trecho 1913 — A romã, posteridade numerosa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROMÃ (p. 787)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Fruto de muitas pevides, a romã é antes de tudo símbolo de fecundidade e de posteridade numerosa: atributo de Hera e de Afrodite, toucado das noivas em Roma, imagem da fecundidade maternal.
+- **Uso:** legenda
+- **Cruzamentos:** romã, sementes, fecundidade, posteridade, Hera, Afrodite, noivas, maternidade, esterilidade, vulva; acervo: Sandro Botticelli, Madonna of the Pomegranate
+- **Citação completa:**
+
+> "É, antes de mais nada, um símbolo de fecundidade, de posteridade numerosa."
+
+### Trecho 1914 — A romã, imagem da Igreja
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROMÃ (p. 787)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A mística cristã transpõe a fecundidade da romã ao plano espiritual: para São João da Cruz, suas sementes são as perfeições divinas; para os Padres, como a romã guarda muitas sementes sob uma só casca, a Igreja une povos diversos numa só crença.
+- **Uso:** legenda
+- **Cruzamentos:** romã, sementes, São João da Cruz, perfeições divinas, eternidade, beatitude, Igreja, unidade, povos; acervo: Fra Angelico, Madonna of the Pomegranate
+- **Citação completa:**
+
+> "Assim como a romã contém, debaixo de uma só casca, um grande número de sementes, assim também a Igreja une numa só crença povos diversos (TERS, 204)."
+
+### Trecho 1915 — A semente de Perséfone
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROMÃ (p. 788)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Perséfone, forçada a comer uma semente de romã, passa um terço do ano nos Infernos: a semente que condena aos infernos é símbolo das doçuras maléficas, e sua volta à superfície é a renovação primaveril.
+- **Uso:** legenda
+- **Cruzamentos:** romã, Perséfone, Proserpina, Hades, infernos, semente, sedução, Deméter, primavera, fogo ctoniano; acervo: Dante Gabriel Rossetti, Proserpina
+- **Citação completa:**
+
+> "A semente da romã, que condena aos infernos, é um símbolo das doçuras maléficas."
+
+
+## Bloco 142 (Arquivo 401–440, pág. 20 | Livro p. 788)
+
+- Páginas cobertas: 788
+- Total do Bloco 142: 2 trechos (2 legenda / 0 base) — Trechos 1916–1917
+- Total acumulado (Dicionário de Símbolos): 1917 trechos (1906 legenda / 11 base)
+
+### Trecho 1916 — A rosa, flor simbólica do Ocidente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSA (p. 788)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A rosa é a flor simbólica mais empregada no Ocidente, correspondente ao lótus na Ásia: designa uma perfeição acabada, a taça de vida, a alma, o coração, o amor, e pode ser contemplada como mandala e centro místico.
+- **Uso:** legenda
+- **Cruzamentos:** rosa, lótus, roda, perfeição, taça de vida, alma, coração, amor, mandala, centro místico; acervo: Sandro Botticelli, Madonna of the Rose Garden
+- **Citação completa:**
+
+> "Famosa por sua beleza, sua forma e seu perfume, a rosa é a flor simbólica mais empregada no Ocidente."
+
+### Trecho 1917 — A Rosa Mística, símbolo da Virgem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSA (p. 788)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O emblema rosa-cruz põe a rosa no centro da Cruz, no lugar do coração de Cristo; é o mesmo símbolo da Rosa Cândida de Dante e da Rosa Mística das litanias, símbolo da Virgem.
+- **Uso:** legenda
+- **Cruzamentos:** rosa, Rosa-Cruz, coração de Cristo, Rosa Cândida, Dante, Rosa Mística, Virgem, litanias, sangue, Graal; acervo: Rafael, Madona da Rosa
+- **Citação completa:**
+
+> "Este símbolo é o mesmo da Rosa Cândida da Divina Comédia, que não pode deixar de evocar a Rosa Mística das litanias cristãs, símbolo da Virgem"
+
+
+## Bloco 143 (Arquivo 401–440, pág. 20 | Livro p. 789)
+
+- Páginas cobertas: 789
+- Total do Bloco 143: 2 trechos (2 legenda / 0 base) — Trechos 1918–1919
+- Total acumulado (Dicionário de Símbolos): 1919 trechos (1908 legenda / 11 base)
+
+### Trecho 1918 — As rosas do sangue de Adônis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSA (p. 789)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Por sua relação com o sangue derramado, a rosa é símbolo de renascimento místico: rosas e anêmonas saíram do sangue de Adônis agonizante, e o sangue de Afrodite tingiu as rosas brancas.
+- **Uso:** legenda
+- **Cruzamentos:** rosa, sangue, Adônis, Afrodite, anêmona, renascimento, morte violenta, regeneração, tumbas; acervo: Peter Paul Rubens, The Death of Adonis
+- **Citação completa:**
+
+> "Rosas e anêmonas saíram do sangue de Adônis, enquanto o jovem deus agonizava."
+
+### Trecho 1919 — A rosa, dom do amor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSA (p. 789)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** A rosa tornou-se símbolo do amor e sobretudo do dom do amor, do amor puro: a rosa do Romance da Rosa, a rosa mística da Virgem, a imensa flor que Beatriz mostra a Dante no último círculo do Paraíso.
+- **Uso:** legenda
+- **Cruzamentos:** rosa, amor, dom do amor, amor puro, Romance da Rosa, cavalaria, Beatriz, Dante, Paraíso; acervo: John William Waterhouse, Gather Ye Rosebuds While Ye May
+- **Citação completa:**
+
+> "A rosa tornou-se um símbolo do amor e mais ainda do dom do amor, do amor puro"
+
+
+## Bloco 144 (Arquivo 401–440, pág. 21 | Livro p. 790)
+
+- Páginas cobertas: 790
+- Total do Bloco 144: 2 trechos (2 legenda / 0 base) — Trechos 1920–1921
+- Total acumulado (Dicionário de Símbolos): 1921 trechos (1910 legenda / 11 base)
+
+### Trecho 1920 — O rosário e a fórmula repetida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSÁRIO (p. 790)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Colar de contas sobre as quais se recitam fórmulas sempre semelhantes, o rosário aproxima-se do simbolismo do moinho: a encantação repetida tem valor próprio em todas as tradições.
+- **Uso:** legenda
+- **Cruzamentos:** rosário, contas, oração, fórmula, repetição, moinho, respiração, 108, Nomes divinos; acervo: Caravaggio, Madona do Rosário
+- **Citação completa:**
+
+> "Na medida em que fórmulas, sempre semelhantes, são recitadas sobre cada conta do rosário, pode-se aproximar seu simbolismo ao do moinho"
+
+### Trecho 1921 — O fio do rosário, o Atma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSÁRIO (p. 790)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O rosário são as fileiras de pérolas num fio de que fala o Bhagavad-Gita: o fio é o Atma, Espírito universal, no qual todos os mundos e estados da manifestação são enfiados.
+- **Uso:** legenda
+- **Cruzamentos:** rosário, pérolas, fio, Atma, Bhagavad-Gita, manifestação, Espírito universal, sopro, ciclo, retorno ao Uno; acervo: Albrecht Dürer, Festa do Rosário
+- **Citação completa:**
+
+> "O rosário são as fileiras de pérolas num fio de que fala o Bhagavad-Gita (7, 7), o fio sendo o Atma, no qual todas as coisas são enfiadas"
+
+
+## Bloco 145 (Arquivo 401–440, págs. 21–23 | Livro pp. 791–794)
+
+- Páginas cobertas: 791–794
+- Total do Bloco 145: 3 trechos (3 legenda / 0 base) — Trechos 1922–1924
+- Total acumulado (Dicionário de Símbolos): 1924 trechos (1913 legenda / 11 base)
+
+### Trecho 1922 — O rosto, o divino no homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ROSTO (p. 791)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** O rosto é desvendamento incompleto da pessoa, linguagem silenciosa, existe para o outro e para Deus; analisá-lo sem amá-lo é aviltá-lo: é o símbolo do que há de divino no homem.
+- **Uso:** legenda
+- **Cruzamentos:** rosto, face, pessoa, outro, Deus, amor, Max Picard, mistério, porta para o invisível, máscara; acervo: Leonardo da Vinci, Cabeça de Mulher
+- **Citação completa:**
+
+> "O rosto é o símbolo do que há de divino no homem, um divino apagado ou manifesto, perdido ou reencontrado."
+
+### Trecho 1923 — O sabá das feiticeiras
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SABÁ (p. 794)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Ligado a um antigo culto lunar e não ao relato do Gênesis, o sabá das feiticeiras reunia-as numa clareira, montadas em vassouras, para cenas delirantes e pavorosas.
+- **Uso:** legenda
+- **Cruzamentos:** sabá, feiticeiras, bruxas, lua, vassoura, clareira, noite, demônios, culto lunar; acervo: Francisco de Goya, O Sabá das Bruxas; Francisco de Goya, Witches' Flight
+- **Citação completa:**
+
+> "É a esta tradição antiga, e não ao relato bíblico do Gênesis, que se liga o sabá das feiticeiras."
+
+### Trecho 1924 — Quando Deus descansa, os demônios se agitam
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SABÁ (p. 794)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O sabá é o descanso santificado do sétimo dia; seu aspecto noturno é o das feiticeiras: quando Deus descansa, os demônios se agitam.
+- **Uso:** legenda
+- **Cruzamentos:** sabá, sétimo dia, descanso, noite, demônios, feiticeiras, sombra, tempo sagrado; acervo: Francisco de Goya, El Aquelarre
+- **Citação completa:**
+
+> "É o aspecto noturno do símbolo do sétimo dia: quando Deus descansa, os demônios se agitam."
+
+
+## Bloco 146 (Arquivo 401–440, pág. 23 | Livro pp. 794–795)
+
+- Páginas cobertas: 794–795
+- Total do Bloco 146: 3 trechos (3 legenda / 0 base) — Trechos 1925–1927
+- Total acumulado (Dicionário de Símbolos): 1927 trechos (1916 legenda / 11 base)
+
+### Trecho 1925 — O sacrifício, renúncia aos vínculos terrestres
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SACRIFÍCIO (p. 794)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Sacrificar é tornar sagrado, separar e oferecer a Deus; o sacrifício simboliza a renúncia aos vínculos terrestres por amor ao espírito, e o exemplo de Abraão e Isaac é o mais conhecido.
+- **Uso:** legenda
+- **Cruzamentos:** sacrifício, sagrado, oferenda, renúncia, Abraão, Isaac, filho imolado, Ifigênia, obediência; acervo: Caravaggio, Sacrifício de Isaac
+- **Citação completa:**
+
+> "O sacrifício é um símbolo da renúncia aos vínculos terrestres por amor ao espírito ou à divindade."
+
+### Trecho 1926 — O cordeiro, o único sacrifício válido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SACRIFÍCIO (p. 794)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Para Diel, o único sacrifício válido é a purificação da alma de toda exaltação, cujo símbolo mais constante é o animal inocente, o cordeiro; o sacrifício troca um bem material por um bem espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** sacrifício, purificação, exaltação, cordeiro, animal inocente, Diel, troca, energia espiritual, oferenda; acervo: Michelangelo, O Sacrifício de Noé
+- **Citação completa:**
+
+> "O único sacrifício válido é a purificação da alma de toda exaltação, purificação da qual um dos símbolos mais constantes é o animal inocente, o cordeiro (DIES, 69)."
+
+### Trecho 1927 — A dor de Abraão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SACRIFÍCIO (p. 795)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Se Deus pede sacrifícios, estes têm de ser feitos; o caso de Abraão e Isaac é típico: a dor do sacrifício consentido não é renegada, mas vivida tragicamente.
+- **Uso:** legenda
+- **Cruzamentos:** sacrifício, Abraão, Isaac, obediência, dor, tragédia, Sara, auto-sacrifício, humildade; acervo: Rembrandt, Sacrifício de Isaac
+- **Citação completa:**
+
+> "A dor diante do sacrifício consentido não tem de ser renegada; é vivida tragicamente, como a dor de Abraão."
+
+
+## Bloco 147 (Arquivo 401–440, pág. 26 | Livro p. 801)
+
+- Páginas cobertas: 801
+- Total do Bloco 147: 2 trechos (2 legenda / 0 base) — Trechos 1928–1929
+- Total acumulado (Dicionário de Símbolos): 1929 trechos (1918 legenda / 11 base)
+
+### Trecho 1928 — O sapato, posse da terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SAPATO (p. 801)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Andar de sapatos é tomar posse da terra: em Israel, entregar a sandália validava a troca; o calçado torna-se símbolo do direito de propriedade, e descalçar-se é renunciar a toda reivindicação.
+- **Uso:** legenda
+- **Cruzamentos:** sapato, calçado, sandália, posse da terra, propriedade, Rute, Hermes, viajante, descalçar-se; acervo: Vincent van Gogh, O par de sapatos
+- **Citação completa:**
+
+> "Assim, o calçado torna-se o símbolo do direito de propriedade."
+
+### Trecho 1929 — O sapato que revela a morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SAPATO (p. 801)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Nas tradições ocidentais o calçado teria significação funerária: o sapato ao lado do agonizante indica que ele não está em condições de andar e revela a morte.
+- **Uso:** legenda
+- **Cruzamentos:** sapato, morte, agonizante, partida, viagem, funerário, ausência; acervo: Vincent van Gogh, O par de sapatos
+- **Citação completa:**
+
+> "O sapato, a seu lado, indica que não está em condições de andar, revela a morte."
+
+
+## Bloco 148 (Arquivo 401–440, págs. 28–33 | Livro pp. 804–814)
+
+- Páginas cobertas: 804–814
+- Total do Bloco 148: 2 trechos (2 legenda / 0 base) — Trechos 1930–1931
+- Total acumulado (Dicionário de Símbolos): 1931 trechos (1920 legenda / 11 base)
+
+### Trecho 1930 — A sarça ardente, presença de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SARÇA (p. 804)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Na Bíblia a sarça ardente simboliza a presença de Deus, que aparece a Moisés na sarça que arde sem se consumir; nos textos litúrgicos medievais designava a Virgem, presença e amor abrasador de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** sarça ardente, Moisés, presença de Deus, fogo, revelação, Virgem, espinheiro, chamado; acervo: Sandro Botticelli, As Provações de Moisés
+- **Citação completa:**
+
+> "Na Bíblia, a sarça ardente simboliza a presença de Deus."
+
+### Trecho 1931 — O serafim, o Abrasador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERAFIM (p. 814)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Serafim significa o Abrasador: o anjo de Isaías que purifica os lábios com uma brasa; ardor, purificação, luz e dissipação das trevas, o serafim simboliza todos os poderes do fogo no plano mais espiritual da consciência.
+- **Uso:** legenda
+- **Cruzamentos:** serafim, fogo, abrasador, Isaías, seis asas, brasa, purificação, luz, Dionísio Areopagita, ardor; acervo: Sandro Botticelli, Madonna in Glory with Seraphim
+- **Citação completa:**
+
+> "O serafim simboliza todos esses poderes no plano mais espiritual da consciência."
+
+
+## Bloco 149 (Arquivo 401–440, pág. 33 | Livro p. 814)
+
+- Páginas cobertas: 814
+- Total do Bloco 149: 2 trechos (2 legenda / 0 base) — Trechos 1932–1933
+- Total acumulado (Dicionário de Símbolos): 1933 trechos (1922 legenda / 11 base)
+
+### Trecho 1932 — As sereias, sedução mortal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SEREIAS (p. 814)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Monstros marinhos de cabeça e tronco de mulher, as sereias seduziam os navegadores pela beleza e pelo canto para devorá-los; Ulisses amarrou-se ao mastro para não ceder: prevaleceu o simbolismo da sedução mortal.
+- **Uso:** legenda
+- **Cruzamentos:** sereias, canto, sedução, navegação, morte, Ulisses, mastro, Harpias, alma do morto; acervo: John William Waterhouse, Ulisses e as sirenas
+- **Citação completa:**
+
+> "Mas, na imaginação tradicional, o que prevaleceu foi o simbolismo da sedução mortal."
+
+### Trecho 1933 — As sereias, autodestruição do desejo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SEREIAS (p. 814)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Na viagem da vida, as sereias são emboscadas dos desejos e das paixões, criações do inconsciente: simbolizam a autodestruição do desejo, a que uma imaginação pervertida oferece um sonho insensato.
+- **Uso:** legenda
+- **Cruzamentos:** sereias, desejo, paixão, inconsciente, pulsões, imaginação pervertida, ilusão, mastro, espírito; acervo: John William Waterhouse, A Sereia
+- **Citação completa:**
+
+> "Elas simbolizam a autodestruição do desejo, ao qual uma imaginação pervertida apresenta apenas um sonho insensato, ao invés de um objeto real e uma ação realizável."
+
+
+## Bloco 150 (Arquivo 401–440, pág. 33 | Livro p. 815)
+
+- Páginas cobertas: 815
+- Total do Bloco 150: 2 trechos (2 legenda / 0 base) — Trechos 1934–1935
+- Total acumulado (Dicionário de Símbolos): 1935 trechos (1924 legenda / 11 base)
+
+### Trecho 1934 — A serpente, alma e libido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 815)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A serpente visível é breve encarnação de uma Grande Serpente invisível, senhora do princípio vital; no plano humano, é o símbolo duplo da alma e da libido.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, vida, princípio vital, Grande Serpente, alma, libido, Kundalini, cosmogonia, hierofania; acervo: Albrecht Dürer, Adão e Eva
+- **Citação completa:**
+
+> "No plano humano, é o símbolo duplo da alma e da libido"
+
+### Trecho 1935 — A serpente, arquétipo da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SERPENTE (p. 815)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Para Jung a serpente encarna a psique inferior, o psiquismo obscuro; para Bachelard é um dos mais importantes arquétipos da alma humana.
+- **Uso:** legenda
+- **Cruzamentos:** serpente, psique inferior, inconsciente, Jung, Bachelard, arquétipo, alma, mistério; acervo: Caravaggio, Madona e o Menino com Santa Ana
+- **Citação completa:**
+
+> "A serpente, escreve Bachelard (BACR, 212), é um dos mais importantes arquétipos da alma humana."
+

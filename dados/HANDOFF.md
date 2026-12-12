@@ -162,6 +162,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 138 | 401–440 (15) | 778–779 | RESSURREIÇÃO | 1905–1907 | 3 |
 | 139 | 401–440 (16–18) | 780–784 | RIO / RODA | 1908–1910 | 3 |
 | 140 | 401–440 (18) | 785 | RODA | 1911–1912 | 2 |
+| 141 | 401–440 (19–20) | 787–788 | ROMÃ | 1913–1915 | 3 |
+| 142 | 401–440 (20) | 788 | ROSA | 1916–1917 | 2 |
+| 143 | 401–440 (20) | 789 | ROSA | 1918–1919 | 2 |
+| 144 | 401–440 (21) | 790 | ROSÁRIO | 1920–1921 | 2 |
+| 145 | 401–440 (21–23) | 791–794 | ROSTO / SABÁ | 1922–1924 | 3 |
+| 146 | 401–440 (23) | 794–795 | SACRIFÍCIO | 1925–1927 | 3 |
+| 147 | 401–440 (26) | 801 | SAPATO | 1928–1929 | 2 |
+| 148 | 401–440 (28–33) | 804–814 | SARÇA / SERAFIM | 1930–1931 | 2 |
+| 149 | 401–440 (33) | 814 | SEREIAS | 1932–1933 | 2 |
+| 150 | 401–440 (33) | 815 | SERPENTE | 1934–1935 | 2 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -180,10 +190,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1912 trechos (1901 legenda / 11 base)
+**Acumulado do Dicionário:** 1935 trechos (1924 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1912 RODA (p. 785)
-**Próximo:** Bloco 141 a partir do Trecho 1913 (RODA cont., p. 785; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..18 feito; seguir com c-19 em diante). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), REBIS, RECIFES, RECINTO, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO, RETORNO, RINS, ROCA. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
+**Último trecho gravado:** Trecho 1935 SERPENTE (p. 815)
+**Próximo:** Bloco 151 a partir do Trecho 1936 (SERPENTE cont., p. 815; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..33 feito; seguir com c-34 em diante). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), REBIS, RECIFES, RECINTO, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO, RETORNO, RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
