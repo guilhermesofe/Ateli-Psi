@@ -9682,9 +9682,9 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 > "É o símbolo da multiplicidade retornando à unidade e, por extensão, o da solidariedade cósmica e da redenção."
 
 
-## Bloco 37 (Arquivo 321–360, pág. 28 | Livro pp. 644–645)
+## Bloco 37 (Arquivo 321–360, pág. 28 | Livro p. 644)
 
-- Páginas cobertas: verbete NOVE (cont.) (NUDEZ, iniciado na p. 645, fica para o Bloco 38)
+- Páginas cobertas: verbete NOVE (cont.) (NUDEZ, iniciado na p. 644, fica para o Bloco 38)
 - Total do Bloco 37: 5 trechos (5 legenda / 0 base) — Trechos 1536–1540
 - Total acumulado (Dicionário de Símbolos): 1540 trechos (1529 legenda / 11 base)
 
@@ -9723,7 +9723,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1539 — Nove: fim e recomeço
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 645)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
 - **Âncora editorial (Ateliê Psi):** Último dos algarismos, o nove anuncia um fim e um recomeço, a passagem a um plano novo: une a idéia de novo nascimento e germinação à de morte, e abre a fase das transmutações.
 - **Uso:** legenda
@@ -9734,7 +9734,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1540 — As Enéadas: o anel do universo
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 645)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NOVE (p. 644)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Porfírio deu às obras de Plotino o título de Enéadas: 54 tratados, produto de seis por nove; a estrutura simboliza a visão total do mundo, da emanação do Uno ao retorno ao Uno, em que o anel do universo se completa.
 - **Uso:** legenda
@@ -9869,7 +9869,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1551 — Os números: invólucros invisíveis dos seres
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 647)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 646)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Para São Martinho, os números são os invólucros invisíveis dos seres: regulam a harmonia física e as leis vitais e também as relações com o Princípio; são idéias e qualidades, não quantidades.
 - **Uso:** legenda
@@ -10066,7 +10066,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1567 — O octógono batismal: a ressurreição
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCTÓGONO (p. 650)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCTÓGONO (p. 651)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** As pias batismais são muitas vezes octogonais: segundo Santo Ambrósio, o octógono simboliza a ressurreição e o hexágono a morte; mergulhado na pia, o neófito atinge a vida eterna.
 - **Uso:** legenda
@@ -10077,7 +10077,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1568 — O odre: o caos sem aberturas
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ODRE (p. 650)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ODRE (p. 651)
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Na China, o odre é o caos primordial, animal sem cabeça e sem aberturas; quando lhe furaram as sete aberturas, uma por dia, ele morreu — morte e segundo nascimento iniciáticos.
 - **Uso:** legenda
@@ -10088,7 +10088,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1569 — O ogre: a força cega e devoradora
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 650)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 651)
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
 - **Âncora editorial (Ateliê Psi):** O ogre dos contos lembra os Gigantes, os Titãs e Cronos: força cega e devoradora que exige sua ração de carne fresca, e que o Pequeno Polegar engana facilmente.
 - **Uso:** legenda
@@ -10277,7 +10277,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 > "O olho único, sem pálpebra, é, por outro lado, o símbolo da Essência e do Conhecimento divino."
 
 
-## Bloco 45 (Arquivo 321–360, págs. 33–34 | Livro pp. 654–656)
+## Bloco 45 (Arquivo 321–360, págs. 33–34 | Livro pp. 654–657)
 
 - Páginas cobertas: verbetes OLHO (cont.) e OLIVEIRA (o verbete OLIVEIRA continua na p. 657 e fica para o Bloco 46)
 - Total do Bloco 45: 8 trechos (8 legenda / 0 base) — Trechos 1585–1592
@@ -10296,7 +10296,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1586 — O Udjat e o olho de Hórus
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 654)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 655)
 - **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
 - **Âncora editorial (Ateliê Psi):** No Egito, o olho Udjat era fonte de fluido mágico, olho-luz purificador; em torno do olho de Hórus desenvolve-se uma simbólica da fecundidade universal, e o olho revela-se solar e ígneo, fonte de luz, conhecimento e fecundidade.
 - **Uso:** legenda
@@ -10362,7 +10362,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1592 — A oliveira: eixo do mundo e fonte da luz
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLIVEIRA (p. 656)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLIVEIRA (p. 657)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** No Islã a oliveira é a árvore central, eixo do mundo e símbolo do Homem universal; a Árvore abençoada liga-se à Luz, porque o óleo da oliva alimenta as lâmpadas.
 - **Uso:** legenda
