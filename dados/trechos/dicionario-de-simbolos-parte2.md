@@ -6272,7 +6272,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
 - **Âncora editorial (Ateliê Psi):** Na lua cheia do equinócio de outono, a China celebra a deusa Heng-ugo com frutas, doces e amarantos; é uma festa das colheitas, da qual os homens não participam.
 - **Uso:** legenda
-- **Cruzamentos:** Lua, festa da Lua, Heng-ugo, China, equinócio de outono, amaranto, colheitas, fecundidade, yin, lebre, sapo, Lua Nova, casamentos, olho mau de Num, Ixchel; acervo: Pieter Bruegel, Os Ceifadores
+- **Cruzamentos:** Lua, festa da Lua, Heng-ugo, China, equinócio de outono, amaranto, colheitas, fecundidade, yin, lebre, sapo, Lua Nova, casamentos, olho mau de Num, Ixchel
 - **Citação completa:**
 
 > "É obviamente uma festa das colheitas: a Lua é aqui o símbolo da fecundidade."
@@ -6349,7 +6349,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
 - **Âncora editorial (Ateliê Psi):** Ísis, Istar, Ártemis, Hécate: a Lua dá às deusas a sua imagem e diz respeito à divindade da mulher e à força fecundadora da vida, fundidas no culto da Grande Mãe.
 - **Uso:** legenda
-- **Cruzamentos:** Lua, Ísis, Istar, Ártemis, Diana, Hécate, divindade da mulher, fecundidade vegetal e animal, Grande Mãe, Mater magna; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Cruzamentos:** Lua, Ísis, Istar, Ártemis, Diana, Hécate, divindade da mulher, fecundidade vegetal e animal, Grande Mãe, Mater magna; acervo: Gustav Klimt, As Três Idades da Mulher
 - **Citação completa:**
 
 > "Na mitologia, folclore, contos populares e poesia, este símbolo diz respeito à divindade da mulher e à força fecundadora da vida, encarnadas nas divindades da fecundidade vegetal e animal, fundidas no culto da Grande Mãe* (Mater magna)."
