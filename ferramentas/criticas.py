@@ -44,7 +44,7 @@ def main():
     t0 = time.time(); limite = float(sys.argv[1]) * 60 if len(sys.argv) > 1 else 1e9
     d = json.load(open(P, encoding='utf-8'))
     obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('q')]
-    ids = sorted({o['q'] for o in obras})
+    ids = sorted({o['q'] for o in obras if o.get('q')})
     try: res = json.load(open(OUT, encoding='utf-8'))
     except Exception: res = {}
     links = {}
