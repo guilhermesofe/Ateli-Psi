@@ -9118,3 +9118,120 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Se a música é a ciência das modulações (Varon), da medida, concebe-se que ela comande a ordem do cosmo, a ordem humana, a ordem instrumental."
 
+
+## Bloco 32 (Arquivo 321–360, págs. 20–21 | Livro pp. 628–631)
+
+- Páginas cobertas: verbetes MUTILAÇÃO a NAUSEABUNDO (o verbete seguinte, na p. 631, fica para o Bloco 33)
+- Total do Bloco 32: 10 trechos (10 legenda / 0 base) — Trechos 1488–1497
+- Total acumulado (Dicionário de Símbolos): 1497 trechos (1486 legenda / 11 base)
+
+### Trecho 1488 — A mutilação: a outra ordem, ímpar e noturna
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUTILAÇÃO (p. 628)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Socialmente, a mutilação desqualifica, como o rei Nuada sem o braço. Mas a ordem humana e diurna é par, e a oculta, noturna e transcendental é una e se apóia num vértice: o mutilado, fora da paridade, passa a participar da outra ordem, infernal ou celeste.
+- **Uso:** legenda
+- **Cruzamentos:** mutilação, desqualificação, Nuada, braço, Mider, olho, ordem da cidade, paridade, dois olhos, ordem humana, ordem diurna, ordem oculta, noturna, transcendental, unidade, vértice, dançarina, pirâmide invertida, deformado, amputado, margem da sociedade, satânico, divino; acervo: Nicolas Poussin, Órion cego procurando pelo raio de sol
+- **Citação completa:**
+
+> "Ao contrário da ordem humana ou diurna, a ordem oculta, noturna, transcendental é, por princípio, una e se apóia sobre um vértice, como a dançarina ou a pirâmide invertida."
+
+### Trecho 1489 — Mutilação: iniciação e contra-iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUTILAÇÃO (p. 628)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O número ímpar agrada a Deus, mas em inglês e francês o ímpar designa o esquisito e a transgressão: criminoso e herói saem igualmente do sagrado. Assim os mutilados: Medb fura um olho dos filhos de Calatin para fazê-los feiticeiros; o vidente é cego. A mutilação tem valor de iniciação e de contra-iniciação.
+- **Uso:** legenda
+- **Cruzamentos:** número ímpar, impair, transgressão, criminoso, herói, sagrado, orientação, rainha Medb, filhos de Calatin, feiticeiros, Cuchulainn, rei sem braço, vidente cego, gênio da eloqüência, gago, mudo, iniciação, contra-iniciação, Egito, hieróglifos mutilados, impotência; acervo: Pieter Bruegel, A Parábola dos Cegos
+- **Citação completa:**
+
+> "A mutilação, portanto, se reveste de um valor simbólico de iniciação, bem como de contra-iniciação."
+
+### Trecho 1490 — O naga: goela de morte e renascimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAGA (p. 629)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A serpente de sete cabeças de Angkor, puxada por deuses e demônios em torno do Meru, faz girar o mundo e bate o mar de leite de onde nascem a ambrosia e as aparências. Como o píton, o naga engole e cospe o sol ou o homem: símbolo iniciático de morte e renascimento.
+- **Uso:** legenda
+- **Cruzamentos:** naga, serpente de sete cabeças, Angkor, Camboja, arco-íris, morada dos deuses, Meru, deuses, demônios, eixo norte-sul, mar de leite, ambrosia, amrita, Vixenu, abundância, Apsaras, píton, goela, sol, horizonte, morte, renascimento, totalidade, stupas, crocodilo; acervo: Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama)
+- **Citação completa:**
+
+> "o Naga, como o píton, é um símbolo de goela, engolindo e cuspindo de novo o astro solar ou o homem, nas duas extremidades de um horizonte; portanto, um símbolo iniciatório de morte e renascimento."
+
+### Trecho 1491 — O narciso: morte, sono, renascimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NARCISO (p. 629)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Da raiz narke, de onde vem narcose, o narciso liga-se aos cultos infernais e aos mistérios de Elêusis; plantado sobre os túmulos, simboliza o entorpecimento da morte, talvez apenas um sono. Flor da primavera e da umidade, exprime a ambivalência morte-sono-renascimento.
+- **Uso:** legenda
+- **Cruzamentos:** narciso, narke, narcose, cultos infernais, iniciação, Deméter, Elêusis, túmulos, entorpecimento, morte, sono, Fúrias, primavera, umidade, águas, ritmos sazonais, fecundidade, ambivalência, renascimento, Ásia, felicidade, ano novo
+- **Citação completa:**
+
+> "Simbolizam o entorpecimento da morte, mas uma morte que não é talvez senão um sono."
+
+### Trecho 1492 — Narciso: o espelho aberto sobre o eu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NARCISO (p. 630)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Em nível inferior, o narciso é emblema moralizante da vaidade. Mas a água de Narciso é um espelho aberto sobre as profundezas do eu, que revela uma tendência à idealização: diante dela, Narciso sente que sua imagem não está acabada e precisa ser terminada.
+- **Uso:** legenda
+- **Cruzamentos:** Narciso, queda, águas, vaidade, egocentrismo, amor de si, Lavelle, Bachelard, Paul Valéry, espelho, profundezas do eu, reflexo, idealização, imagem inacabada, fonte, rio, imaginação; acervo: Caravaggio, Narciso; John William Waterhouse, Eco e Narciso; Nicolas Poussin, Eco e Narciso; John William Waterhouse, Narciso
+- **Citação completa:**
+
+> "A água serve de espelho, mas um espelho aberto sobre as profundezas do eu: o reflexo do eu, que aí se mira, trai uma tendência à idealização."
+
+### Trecho 1493 — O narcisismo idealizador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NARCISO (p. 630)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Para Bachelard, a psicanálise subestima a idealização narcísica: o narcisismo nem sempre é neurótico e tem papel positivo na obra estética. A sublimação pode ser não a negação de um desejo, mas uma sublimação por um ideal, frágil como o suspiro em Valéry.
+- **Uso:** legenda
+- **Cruzamentos:** Bachelard, psicanálise clássica, idealização, narcisismo, neurose, obra estética, sublimação, desejo, ideal, esperança, fragilidade, sopro, Paul Valéry, Narcisse; acervo: Caravaggio, Narciso
+- **Citação completa:**
+
+> "Com efeito, o narcisismo nem sempre é neurótico."
+
+### Trecho 1494 — O narcisismo cósmico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NARCISO (p. 630)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Bachelard descobre também um narcisismo cósmico: a floresta e o céu se miram na água com Narciso, e o universo se reflete com ele e o envolve. O mundo refletido é a conquista da calma: o mundo é um imenso Narciso empenhado em se pensar.
+- **Uso:** legenda
+- **Cruzamentos:** narcisismo cósmico, Bachelard, Joachim Gasquet, floresta, céu, água, universo, reflexo, alma de Narciso, imagens, cristal das fontes, repouso, calma, Perséfone, Hades, rapto, perfume, Hino a Deméter, poetas árabes, haste reta, devoto; acervo: Nicolas Poussin, O nascimento de Baco e a morte de Narciso
+- **Citação completa:**
+
+> "O mundo é um imenso Narciso empenhado em se pensar."
+
+### Trecho 1495 — O nardo: o perfume do Paraíso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NARDO (p. 630)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Do nardo extraía-se um perfume precioso de qualidades régias, que no Cântico dá seu aroma enquanto o rei repousa; é com nardo que Madalena unge os pés do Senhor. Ele entra na composição do Paraíso, onde desabrocha o amor; para os Padres, é símbolo de humildade.
+- **Uso:** legenda
+- **Cruzamentos:** nardo, perfume, Oriente, qualidades régias, Cântico dos Cânticos, rei, mirra, esposa, fonte, jardim, Paraíso, amor, açafrão, Madalena, unção, pés de Jesus, Padres da Igreja, humildade, santidade, Plínio; acervo: Caravaggio, Marta e Maria Madalena
+- **Citação completa:**
+
+> "Ele entra na composição do Paraíso, onde desabrocha o amor."
+
+### Trecho 1496 — Os tengu: os narizes do orgulho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NARIZ (p. 631)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O nariz é símbolo de clarividência e discernimento mais intuitivo que racional: entre os bambaras, órgão do faro que orienta desejos e palavras; para os caçadores siberianos, sede da alma do animal. No Japão, os orgulhosos têm longos narizes, como os tengu, espíritos diabólicos das montanhas.
+- **Uso:** legenda
+- **Cruzamentos:** nariz, olho, clarividência, perspicácia, discernimento, intuição, África, pós mágicos, hiena, bambaras, faro, simpatias, desejos, Sibéria, focinhos, alma do animal, lapões, urso, Japão, orgulho, pretensão, tengu, espíritos diabólicos, bico de rapina
+- **Citação completa:**
+
+> "No Japão, os orgulhosos e os pretensiosos passam por ter longos narizes, e diz-se que são tengu."
+
+### Trecho 1497 — A choça da putrefação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAUSEABUNDO (p. 631)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Na iniciação peúle, o iniciado entra na choça nauseabunda, infecta de excrementos, e não deve mostrar repulsa: é a etapa que o despoja do resto de materialismo. Como o Pudridero do Escorial, a choça simboliza a tumba onde os seres se transformam, da morte para a vida, da ignorância para o saber.
+- **Uso:** legenda
+- **Cruzamentos:** nauseabundo, peúle, iniciação, choça da putrefação, materialismo, excrementos, repulsa, domínio de si, conto, ovos maravilhosos, Escorial, Pudridero, reis da Espanha, Panteão, tumba, transformação, morte, vida, metamorfose, ignorância, saber; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "A choça nauseabunda simboliza a tumba, onde se transformam os seres; onde se efetua a passagem da morte para a vida"
+

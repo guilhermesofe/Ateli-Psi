@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 31). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 32). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -70,11 +70,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 29 | 618–619 | MONTANHA (continuação) | 1453–1461 | 9/0 | Parte 2 |
 | 30 | 620–623 | MORANGO a MOSQUITO | 1462–1474 | 13/0 | Parte 2 |
 | 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
+| 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1487 (1476 legenda / 11 base)
+**Acumulado do Dicionário:** 1497 (1486 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1487 MÚSICA (p. 627)
-**Próximo:** Bloco 32, continuando o verbete MÚSICA na p. 628 (arquivo `…-321-360.pdf`, pág. 20, página da esquerda), numerando a partir do Trecho 1488. Rascunhos do Gemini para T–Z ficam em `dados/rascunhos-gemini/` (citações já conferidas), para entrar na numeração quando a sequência chegar à p. 910 Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1497 NAUSEABUNDO (p. 631)
+**Próximo:** Bloco 33, a partir do verbete seguinte a NAUSEABUNDO, na p. 631 do livro (arquivo `…-321-360.pdf`, pág. 21, página da direita, 2ª coluna), numerando a partir do Trecho 1498. Rascunhos do Gemini para T–Z ficam em `dados/rascunhos-gemini/` (citações já conferidas), para entrar na numeração quando a sequência chegar à p. 910 Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
