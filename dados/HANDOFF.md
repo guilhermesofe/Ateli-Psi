@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 20). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -8,7 +8,7 @@ Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exat
 |---|---|
 | `trechos/o-homem-e-seus-simbolos.md` / `.json` | 355 trechos de *O Homem e seus Símbolos* (concluído) |
 | `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (Doc Parte 1, encerrado) |
-| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–944 (Doc Parte 2, em andamento) |
+| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–1031 (Doc Parte 2, em andamento) |
 | `planilhas/piloto-*.csv` | Planilha "Índice Cruzado — Piloto Elementos das Obras" (aba principal e aba "Grupos 9-11"); `piloto-inicial-11-12.csv` é a primeira versão do piloto |
 | `planilhas/indice-cruzado-*.csv` | Planilha "Índice Cruzado — Acervo completo" (abas Resumo, Ligações, Sem verbete, Obras mais citadas) |
 | `indice-cruzado/` | Script `indice_cruzado.py`, `LEIA-ME.md` e a cópia `.xlsx` da planilha do acervo completo |
@@ -51,11 +51,19 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 10 | 334–371 | DEZESSETE a ENFORCADO | 771–842 | 72/0 | Parte 2 |
 | 11 | 372–401 | ENGOLE-VENTO a ESQUELETO | 843–894 | 52/0 | Parte 2 |
 | 12 | 400–429 | ESPIRRO (p. 400, que faltou no Bloco 11) e ESTAÇÕES a FILHA DO REI | 895–944 | 50/0 | Parte 2 |
+| 13 | 429–468 | FÍMBRIA a GÊNIO | 945–1031 | 87/0 | Parte 2 |
+| 14 | 468–499 | GEOMANCIA a ÍCARO | 1032–1078 | 47/0 | Parte 2 |
+| 15 | 499–524 | ÍCONE a JUNO | 1079–1124 | 46/0 | Parte 2 |
+| 16 | 525–541 | JÚPITER a LEBRE-COELHO | 1125–1168 | 44/0 | Parte 2 |
+| 17 | 541–555 | LEBRE-COELHO (cont.) a LIVRO | 1169–1213 | 45/0 | Parte 2 |
+| 18 | 555–566 | LOBO, LOBA a LUA NEGRA | 1214–1251 | 38/0 | Parte 2 |
+| 19 | 566–572 | LUA NEGRA (cont.) a MAÇÃ, MACIEIRA | 1252–1277 | 26/0 | Parte 2 |
+| 20 | 573–582 | MAÇÃ, MACIEIRA (cont.) a MÃE | 1278–1311 | 34/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 944 trechos (933 legenda / 11 base).
+**Acumulado do Dicionário:** 1311 trechos (1300 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 944, verbete FILHA DO REI (p. 429), no Doc Parte 2.
-**Próximo:** Bloco 13, a partir do verbete FÍMBRIA, que começa na p. 429 do livro (arquivo `…-201-240.pdf`, pág. 40; a p. 430 em diante está no `…-241-280.pdf`, cujo OCR por coluna já foi feito).
+**Último trecho gravado:** Trecho 1311, verbete MÃE (p. 582), no Doc Parte 2.
+**Próximo:** Bloco 21, a partir do verbete MAGO, O, que começa na p. 582 do livro (arquivo `…-281-320.pdf`, pág. 37, página da esquerda), numerando a partir do Trecho 1312. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

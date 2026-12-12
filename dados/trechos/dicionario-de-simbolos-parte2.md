@@ -3012,3 +3012,4096 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A filha do rei interpreta-se também em relação com o mito quase universal do velho rei (LOEF, 7-18). O velho rei é a memória do mundo, o inconsciente coletivo — aquele que recolheu todos os arquétipos da longa história dos homens. Em geral, ele mantém a filha prisioneira: ela representa o inconsciente individual que, sem experiência própria, não consegue emergir do inconsciente coletivo — o pai — que a oprime com a carga de todo o seu passado. Mas o príncipe encantado (ou o princípio ativo da consciência) virá despertá-la e liberá-la do peso dessa opressão; em compensação, ela haverá de trazer-lhe um fragmento da memória do mundo. Sobre essa base, pois, poderá aumentar a ação conjugada do príncipe encantado e da filha do rei, simbolizando a aliança do inconsciente coletivo (o velho rei), do inconsciente individual (a filha do rei), e do consciente (o príncipe)."
 
+
+## Bloco 13 (Arquivo 201–240, pág. 40, e Arquivo 241–280, págs. 1–20 | Livro pp. 429–468)
+
+- Páginas cobertas: verbetes FÍMBRIA a GÊNIO (GEOMANCIA começa na p. 468; fica para o Bloco 14)
+- Total do Bloco 13: 87 trechos (87 legenda / 0 base) — Trechos 945–1031
+- Total acumulado (Dicionário de Símbolos): 1031 trechos (1020 legenda / 11 base)
+
+### Trecho 945 — A fímbria da veste: a pessoa inteira e o seu poder
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FÍMBRIA (p. 429)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** A orla do manto equivale à pessoa de quem a veste: segurá-la é jurar vassalagem; cortá-la é tomar posse de alguém.
+- **Uso:** legenda
+- **Cruzamentos:** manto, vestimenta, vassalagem, aliança, suserano, rei Panammu, Assíria, poder da pessoa, persona; acervo: Rembrandt, Saul and David; O Homem e seus Símbolos — von Franz, "O aspecto social do self" (persona e papel social)
+- **Citação completa:**
+
+> "No vasto campo da simbologia do vestuário, e especialmente no Oriente Próximo antigo, uma determinada expressão merece reparo. Trata-se do motivo da fímbria da veste, mais freqüentemente, do manto*. Tal motivo se divide em dois grupos de atestações — de significado simbólico antitético — quer se trate de agarrar a franja ou de cortá-la. Esse motivo, ambivalente, está ligado à equivalência simbólica da vestimenta com a pessoa do seu possuidor, bem atestada nesse particular. Porque a sua significação fundamental é a do poder da pessoa, visto como dado positivo ou negativo segundo o verbo de ação que acompanha e determina, assim, o motivo."
+
+### Trecho 946 — A hemorroíssa que toca a orla da veste
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FÍMBRIA (p. 430)
+- **Classificação Taxonômica:** SEM ENCAIXE (cura pelo toque da veste; a Árvore não tem ramo para os milagres de cura)
+- **Âncora editorial (Ateliê Psi):** Segurar a fímbria do manto de um deus é entregar-se a ele: a mulher que toca as vestes de Jesus no meio da multidão fica curada.
+- **Uso:** legenda
+- **Cruzamentos:** fímbria, manto, toque, cura, fé, Sin, Nabonido, Evangelho de Marcos, hemorroíssa, multidão; Veronese, Cristo e a mulher com fluxo de sangue [fora do acervo]; O Homem e seus Símbolos — Jung, "A função dos símbolos" (o símbolo religioso como força viva)
+- **Citação completa:**
+
+> "O ato de segurar a fímbria da veste, cuja origem deve, então, situar-se no contexto político-jurídico dos ritos de aliança, conheceu uma vasta expansão e acabou por exprimir — sobretudo no domínio religioso — a marcada obediência a um deus, concebido, dessa forma, como rei-suserano. [...] É incontestavelmente um eco a essa representação o que atesta o texto bíblico do Evangelho segundo Marcos 5, 25-29, com seu relato da cura da hemorroíssa: "Ora, uma mulher que havia doze anos tinha um fluxo de sangue, e que muito sofrera nas mãos de vários médicos, tendo gasto tudo o que possuía sem nenhum resultado, mas cada vez piorando mais, tinha ouvido falar de Jesus. Aproximou-se dele. por detrás, no meio da multidão, e tocou-lhe as vestes. Porque dizia: Sé ao menos tocar as suas vestes estarei curada. E logo estancou a hemorragia.""
+
+### Trecho 947 — Cortar a fímbria e um anel do cabelo: dispor da vida de alguém
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FÍMBRIA (p. 430)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** A orla da roupa, parte pelo todo, simboliza a personalidade inteira: quem a corta adquire poder de vida e de morte sobre o seu dono.
+- **Uso:** legenda
+- **Cruzamentos:** fímbria, cabeleira, repúdio, profeta, oráculo, Mari, pars pro toto, poder sobre a pessoa, cabelo; acervo: Rembrandt, The Blinding of Samson (o cabelo cortado = a força entregue a outro); O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Cortar a fímbria da veste: o direito sumeriano já impunha uma repudiação solene, no curso da qual o marido cortava a orla do vestido da mulher culpada. [...] O sentido disso parece claro quando se tem em mente que a roupa — ou, mais exatamente, a fímbria, parte tomada pelo todo, segundo um procedimento bem conhecido de intensificação simbólica — caracteriza e simboliza a personalidade inteira. Cortar essa fímbria equivale a adquirir o poder de dispor de uma pessoa no futuro e esse poder é de vida e de morte."
+
+### Trecho 948 — Davi corta a orla do manto de Saul
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FÍMBRIA (p. 431)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Na caverna de Judá, Davi corta furtivamente a barra do manto de Saul e lhe poupa a vida: com esse gesto ganha poder sobre o rei e chega à coroa.
+- **Uso:** legenda
+- **Cruzamentos:** Davi, Saul, manto, caverna, realeza, remorso, poder, coroa, obediência, aliança; acervo: Rembrandt, Saul and David; Pieter Bruegel, O Suicídio de Saul; Michelangelo, David
+- **Citação completa:**
+
+> "O dossiê se completa com um texto bíblico, o episódio da subida de Davi ao trono, que faz luz sobre todo o fundo do quadro: no primeiro livro de Samuel (24, 4-16), Davi, que surpreendeu Saul numa caverna do deserto de Judá, corta furtivamente a barra do seu manto mas poupa-lhe a vida. [...] Com seu gesto, Davi ganhou poder sobre o rei Saul, donde o remorso que, em seguida, o possui. Mas adquiriu, ao mesmo tempo, a possibilidade de demonstrar concretamente esse poder, primeiro ao próprio Saul, depois ao povo todo, se preciso fora. Consegue também modificar a atitude de Saul, que se vê forçado a deixar de persegui-lo, a negociar com ele, a ceder-lhe, finalmente, a coroa."
+
+### Trecho 949 — O fio que liga todos os estados da existência: Ariadne e as marionetes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIO (p. 431)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O fio liga este mundo ao outro e a todos os seres: o fio de Ariadne reconduz à luz, e os fios das marionetes ligam-nas à vontade central de quem as anima.
+- **Uso:** legenda
+- **Cruzamentos:** fio, sutra, Atma, prana, sopro, Sol, centro, Ariadne, labirinto, Teseu, marionetes, Upanixades; acervo: Ticiano, Baco e Ariadne; John William Waterhouse, Ariadne; George Frederic Watts, Ariadne; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis" (Teseu e o labirinto)
+- **Citação completa:**
+
+> "O simbolismo do fio é essencialmente o do agente que liga todos os estados da existência entre si, e ao seu Princípio (Guénon). Esse simbolismo exprime-se sobretudo nos Upanixades, onde se diz que o fio (sutra), com efeito, liga este mundo e o outro mundo e todos os seres. O fio é ao mesmo tempo Atma (self) e prana (sopro). A fim de que seja alcançada a ligação com o centro principal, às vezes representado pelo Sol, é necessário que o fio seja seguido passo a passo em todas as coisas. O que não pode deixar de evocar o simbolismo do fio de Ariadne, que é o agente de ligação do retorno à luz. Ainda sobre esse mesmo tema, deveríamos citar também os fios que ligam as marionetes à vontade central do homem, seu animador, como no teatro japonês."
+
+### Trecho 950 — Urdidura e trama: as Parcas e o tecido de Penélope
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIO (p. 431)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A urdidura liga os mundos; a trama é o tempo de cada um, fiado pelas Parcas; o tecido feito de dia e desfeito à noite é o ritmo da respiração, do dia e da noite.
+- **Uso:** legenda
+- **Cruzamentos:** urdidura, trama, tecelagem, Parcas, destino, Penélope, lançadeira, respiração, dia e noite, Xiva, Rig Veda, Tecelã e Boieiro, yin e yang; acervo: John William Waterhouse, Penelope and the Suitors; Diego Velázquez, As Fiandeiras; Peter Paul Rubens, Pallas and Arachne
+- **Citação completa:**
+
+> "No plano cósmico, é importante que se faça uma distinção entre o fio da urdidura e o fio da trama: a urdidura liga entre si os mundos e os estados; sendo que o desenvolvimento condicionado e temporal de cada um desses mundos e desses estados é figurado pela trama. E o conjunto da tecedura é designado como: os cabelos de Xiva. O desenrolamento do fio exclusivamente de trama é simbolizado pelas Parcas — pela fiação do tempo ou do destino. Notemos ainda, retornando ao sopro, que, para os taoístas, ele está associado ao vaivém da lançadeira sobre o bastidor: estado de vida, estado de morte, expansão e reabsorção da manifestação. A imagem do tecido que se termina durante o dia e é desmanchado à noite (e, aqui, reencontramos o mito de Penélope) é utilizada no Rig Veda para simbolizar, ainda uma vez, o ritmo vital e a alternância indefinida da respiração, semelhante à do dia e da noite."
+
+### Trecho 951 — Dois fios de seda vermelha: o destino comum dos esposos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIO (p. 432)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** No Extremo Oriente, o casamento é a torção de dois fios de seda vermelha entre os dedos de um gênio celeste: os dois destinos tornam-se um só fio.
+- **Uso:** legenda
+- **Cruzamentos:** fio do destino, casamento, seda vermelha, nó, laço, união, esposos, agulha, porta solar, flecha, alvo; acervo: Jan van Eyck, O Casal Arnolfini; Gustav Klimt, O beijo; O Homem e seus Símbolos — von Franz, "Rei e rainha: quando a paixão vira caminho de totalidade"
+- **Citação completa:**
+
+> "O enfiamento da agulha é, de resto, o símbolo da passagem pela porta solar, ou seja, da saída do cosmo. [...] Para retornar ao nível elementar, à noção de fio do destino, que, no Extremo Oriente, o casamento é simbolizado pela torção, entre os dedos de um gênio celeste, de dois fios de seda vermelha: os fios do destino dos dois esposos transformam-se num único fio. Em outros países do sudeste asiático, costuma-se amarrar aos pulsos dos recém-casados um mesmo fio de algodão branco: o fio do destino comum (DURV, ELIM, GOVM, GUEC, GUES, SILJ)."
+
+### Trecho 952 — Fiar e tecer como lavrar: a arte das almas que descem para a vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIO (p. 432)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Para a mulher do Mediterrâneo, fiar e tecer equivalem ao lavrar do homem: associar-se à obra criadora; para Porfírio, nada convém melhor às almas que descem para a vida do que a arte de tecer.
+- **Uso:** legenda
+- **Cruzamentos:** tecelagem, fiar, lavoura, fecundidade, criação, campos cultivados, Porfírio, Antro das Ninfas, alma, encarnação, Aracne; acervo: Diego Velázquez, As Fiandeiras; Gustave Courbet, The Sleeping Spinner; Leonardo da Vinci, Virgem do Fuso
+- **Citação completa:**
+
+> "Na região da bacia mediterrânica e, particularmente, em todo o norte da África, fiar e tecer significam para a mulher o mesmo que lavrar significa para o homem: associar-se à obra criadora. Nos mitos e nas tradições, a tecelagem e a lavoura estão sempre juntas; se bem que a tecelagem seja, em si mesma, um trabalho de lavoura, um ato de criação de onde saem, fixados na lã, os símbolos da fecundidade e a representação de campos cultivados. Porfírio, no Antro das Ninfas, dizia: Que símbolo conviria melhor às almas que descem para a vida, do que a arte de tecer? (SERP, 132-136)."
+
+### Trecho 953 — O fio da navalha: a passagem estreita para o outro mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIO DA NAVALHA (p. 432)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Lâmina afiada, ponte apertada, porta estreita, mandíbulas do monstro: imagens da passagem sem saída aparente, que exige transcender os contrários.
+- **Uso:** legenda
+- **Cruzamentos:** fio da navalha, porta estreita, ponte, passagem, Simplégades, mandíbulas do monstro, iniciação, contrários, realidade última, eixo; acervo: Hieronymus Bosch, Ascensão do Abençoado; Hieronymus Bosch, As Visões do Além; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "Imagem que simboliza a dificuldade da passagem para um estado superior. O símbolo mais usado para exprimir a ruptura de níveis e a penetração no outro mundo, no mundo supra-sensível (seja o dos mortos ou o dos deuses) é... o fio da navalha (ou a porta estreita do Evangelho, Mateus, 7, 14). É penoso passar pela lâmina afiada da navalha, pela ponte apertada e perigosa... encontrar uma porta numa parede que não apresenta porta alguma... subir ao céu por uma passagem que se entreabre apenas por um instante... passar entre dois móveis em contínuo movimento, entre duas rodas que se tocam a todo momento, entre as mandíbulas de um monstro... (todas as imagens mostrando uma situação que, na aparência, não tem saída)... todas essas imagens míticas exprimem a necessidade de transcender os contrários, de abolir a polaridade que caracteriza a condição humana, a fim de conseguir alcançar a realidade última (ELII, 109 s.), colocando-se no eixo de uma outra polaridade."
+
+### Trecho 954 — O fio de prumo: a vertical com o céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIO DE PRUMO (p. 432)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Suspenso do alto do arco até o chão, o fio de prumo figura o eixo cósmico e a retidão do esforço espiritual: a construção feita na vertical com o céu.
+- **Uso:** legenda
+- **Cruzamentos:** fio de prumo, eixo cósmico, pólo, Grande Ursa, letra G, suástica, Maçonaria, verticalidade, justiça, arquitetura, geometria, Le Corbusier; acervo: Albrecht Dürer, Melancolia I (instrumentos do construtor); Johannes Vermeer, O Astrónomo
+- **Citação completa:**
+
+> "O fio de prumo — na maioria das vezes designado pela palavra perpendicular — é um importante elemento da Maçonaria. É figurado suspenso do alto de uma abertura em arco (no centro de uma abóbada, janela ou porta), a tocar o chão: evidente representação do eixo cósmico e da direção de onde provém a Atividade celeste. [...] De maneira mais imediata, sua significação está ligada ao equilíbrio da construção ou — o que tem sentido semelhante — à retidão do esforço espiritual. O objetivo do fio de prumo, entretanto, é também o da identificação à Via do meio ou ao Eixo do mundo (BOUM, GUET, GUES). Em certas obras de arte, ele simboliza a justiça temperada de clemência, a arquitetura e a geometria (TERS, 181). É a regra viva de toda construção, material ou espiritual, que deve ser feita, segundo expressão de Le Corbusier, na vertical com o céu. O fio de prumo é o flexível símbolo da verticalidade."
+
+### Trecho 955 — A fita que recompensa e a fita que estrangula
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FITA (pp. 432–433)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Atada em forma de flor e de círculo, a fita é desabrochar e vitória; mas a fita que distingue pode também encerrar alguém em sua vaidade.
+- **Uso:** legenda
+- **Cruzamentos:** fita, nó, laço, flor, círculo, coroa, diadema, jarreteira, Dama e cavaleiro, vitória, vaidade, estrangulamento; acervo: Élisabeth Vigée Le Brun, Madame Grand (Noël Catherine Verlée, 1761–1835); Jean-Honoré Fragonard, A carta de amor
+- **Citação completa:**
+
+> "O simbolismo da fita pode ser aproximado ao do nó* e ao do laço*, mas sua significação, quando a fita é de fato amarrada, é de um modo geral positiva. O nó da fita, cuidadosamente feito, toma a aparência de uma flor*. É um signo de desabrochar, ao invés de marcar uma parada. [...] A forma circular que toma então, evoca, à maneira do círculo, uma participação na imortalidade, na perfeição, em uma ação generosa, até mesmo heróica. A Dama oferecia fitas ao seu cavaleiro; joga-se fitas ao vencedor. A fita recompensa um ato de coragem ou uma vida que se distingue, marca um sucesso, um triunfo, uma realização. Seu símbolo é orientado no sentido da manifestação de uma vitória. Mas ela não está completamente desprovida de toda potencialidade perigosa. A fita que distingue pode também encerrar um ser em sua vaidade e comprometer o seu desenvolvimento espiritual. Seres são estrangulados com fitas; pode-se também entender o estrangulamento com fita no sentido moral e psicológico."
+
+### Trecho 956 — A flagelação: pôr em fuga o que entrava a fecundidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLAGELAÇÃO (p. 433)
+- **Classificação Taxonômica:** 5.2. Ecce Homo, Flagelação e Coroação de Espinhos (O Arquétipo do Servo Sofredor)
+- **Âncora editorial (Ateliê Psi):** Rito para afugentar os demônios da esterilidade e penitência dos ascetas contra as tentações, a flagelação quer destruir toda causa de desordem na sociedade ou no indivíduo.
+- **Uso:** legenda
+- **Cruzamentos:** flagelação, chicote, escravo, sacrifício, esterilidade, fecundidade, ascetas, tentação, penitência, Servo Sofredor; acervo: Piero della Francesca, A Flagelação de Cristo; Caravaggio, Flagelação de Cristo (Nápoles); Jusepe de Ribera, The Flagellation of Christ
+- **Citação completa:**
+
+> "Símbolo de ações próprias a pôr em fuga forças ou demônios que entravam a fecundidade material ou o desenvolvimento espiritual. [...] Havia, igualmente, flagelações rituais, substitutos atenuados dos sacrifícios humanos, se bem pudessem chegar ao derramamento de sangue: ou então, simulacros de flagelação para afugentar os maus espíritos que comprometem a caça, as colheitas ou a fecundidade. Costumava-se chicotear as mulheres estéreis com correias (estreitas e compridas), feitas de couro de cabra; segundo Plutarco, chicoteavam-se os escravos, exclamando, ao mesmo tempo: Afasta-te. fome! Os ascetas de todas as religiões flagelaram-se sempre, até sangrar, não só por espírito de sacrifício, mas também para repelir as tentações. O objetivo da flagelação é o de destruir, simbólica e realmente, toda causa de desordem na sociedade ou no indivíduo, que perturbe ou iniba um funcionamento normal."
+
+### Trecho 957 — A fivela que morde a própria cauda e o anel de cabelos da Medusa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FIVELA (p. 433)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Como o Uróboro, a fivela fechada encerra um ciclo e evoca o eterno retorno; um só anel dos cabelos da Medusa bastava para pôr um exército em debandada.
+- **Uso:** legenda
+- **Cruzamentos:** fivela, Uróboro, cinto, nó, ciclo, eterno retorno, alfa e ômega, destino, anel de cabelos, Medusa, Górgona, lua crescente; acervo: Caravaggio, Medusa; Peter Paul Rubens, Cabeça de Medusa; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Do mesmo modo que o Uróboro*, a fivela, ao "morder a própria cauda", cumpre um percurso que leva ao seu ponto de partida; daí a expressão afivelar a fivela (em fr.: boucler la boucle, i.e., encerrar um ciclo, um circuito). E, neste caso, a fivela adquire um valor cíclico e simboliza o eterno retorno, em que alfa e ômega se reconduzem eternamente um ao outro: evoca o destino. [...] O anel de cabelos* (ou cacho — boucle de cheveux) é um símbolo de identificação. Um só anel de cabelos da Medusa. quando apresentado a um exército atacante, bastava para pô-lo em debandada (GRID, 168a). pois equivalia à presença da terrível Górgona."
+
+### Trecho 958 — O flâmine: a flama espiritual no homem e na sociedade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLÂMINE (p. 434)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Sacerdotes de Júpiter, Marte e Quirino, os flâmines exprimem um poder misterioso de crescimento pela prece ou pela presença ritual.
+- **Uso:** legenda
+- **Cruzamentos:** flâmine, sacerdote, flama, fogo, Júpiter, Marte, Quirino, tríade funcional indo-européia, brâmanes, prece, função; acervo: Rafael, Escola de Atenas
+- **Citação completa:**
+
+> "Sacerdotes romanos ligados ao serviço de várias divindades, os flâmines eram símbolo da flama espiritual no homem e na sociedade. Os principais eram os da tríade funcional indo-européia, Júpiter, Marte, Quirino. A etimologia aparenta a palavra aos brâmanes e exprime, segundo Jean Bayet, um poder misterioso de crescimento pela prece ou pela presença ritual. Ele é o símbolo da flama espiritual no homem e na sociedade."
+
+### Trecho 959 — O flamingo que ensina o quarto de luz do brahman
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLAMINGO (p. 434)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O grande pássaro rosado é o iniciador à luz: um dos símbolos da alma migrante das trevas à luz.
+- **Uso:** legenda
+- **Cruzamentos:** flamingo, iniciação, brahman, touro, fogo, ave mergulhadora, luz, alma migrante, Upanixades, pássaro, ascensão; O Homem e seus Símbolos — Henderson, "Símbolos de transcendência" (o pássaro como símbolo da libertação)
+- **Citação completa:**
+
+> "Nos Upanixades, encontra-se a seguinte narrativa: quando uma criança, órfã de pai e de uma sinceridade heróica, vai pedir a iniciação brâmica, o Mestre, para começar, faz dele um vaqueiro, confiando-lhe quatrocentas vacas magras e débeis. No momento em que ele já possui mil cabeças de gado, um touro lhe diz: Leva-nos à casa do teu mestre e eu te transmitirei um quarto do brahman. Então, o touro ensina-lhe as regiões do espaço; o fogo ensina-lhe um outro quarto — o que diz respeito aos mundos infinitos; depois, o flamingo ensina-lhe esse quarto do brahman, que é feito de luz; e, por fim, uma ave mergulhadora revela-lhe os sentidos (Chandogya Upanixades, 44, VEDV, 388). Assim, o flamingo, esse grande pássaro rosado, é aquele que conhece a luz; ele é o iniciador à luz; surge como um dos símbolos da alma migrante das trevas à luz."
+
+### Trecho 960 — A flauta de Pã e a do flautista de Hamelin
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLAUTA (p. 434)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Inventada por Pã, a flauta regozija deuses, ninfas, homens e animais; o seu som é música celeste e conduz ao paraíso ou à reintegração no estado edênico.
+- **Uso:** legenda
+- **Cruzamentos:** flauta, Pã, sátiros, faunos, ninfas, flautista de Hamelin, caverna, montanha, fênix, paraíso, música celeste, anjos, pássaros; acervo: Nicolas Poussin, Pã e Siringe; Arnold Böcklin, Forest Landscape with Reclining Pan; Edward Burne-Jones, The Garden of Pan; Ticiano, The Bacchanal of the Andrians
+- **Citação completa:**
+
+> "Pã, deus das grutas e dos bosques, personificação da vida pastoral, metade-animal e metade-homem (da cintura para baixo tinha corpo de bode, semelhante ao dos faunos e dos sátiros), teria sido o inventor da flauta, ao som da qual regozijava os deuses, as ninfas, os homens e os animais. [...] O som dessa flauta fazia soprar uma brisa suave, trazia nuvens coloridas e, sobretudo, fazia aparecerem as fênix que conduziam o casal ao paraíso dos Imortais. Do mesmo modo, a flauta de Hans, o "flautista de Hamelin", conduziu as crianças à caverna* da montanha*, que representa a reintegração no estado edênico. O som da flauta é a música celeste, a voz dos anjos."
+
+### Trecho 961 — O ney dos dervixes: a alma separada que chora a sua Fonte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLAUTA (pp. 434–435)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** A flauta de cana dos dervixes rodopiantes é a alma separada de sua Fonte divina, que aspira a ela retornar: "Nós somos a flauta, e a música vem de Ti".
+- **Uso:** legenda
+- **Cruzamentos:** flauta, ney, cana, dervixes, sama, dança giratória, Rumi, sufismo, alma, separação, nostalgia do divino, Mathnavi; acervo: El Greco, A concerto dos ángelos
+- **Citação completa:**
+
+> "A flauta de bambu ou cana* (ney), instrumento tocado pelos dervixes durante suas sessões de dhikr, e principalmente durante o oratório espiritual (sama) acompanhado de danças a cargo dos mawlawyya (dervixes rodopiantes), simboliza a alma separada de sua Fonte divina, que aspira a ela retornar. E esse é o motivo de suas lamentações. Assim, Jalal-od-Din Rumi, fundador da Ordem dos Mawlawiyya, dirige-se a Deus, dizendo: Nós somos a flauta, e a música vem de Ti (Mathnavi, 1, 599). E diz, ainda, numa de suas quadras: Escuta a cana — ela conta tantas coisas! Ela conta os segredos ocultos do Altíssimo; sua forma exterior é pálida, e seu interior é oco. Deu a cabeça ao vento, e repete: Deus, Deus, sem palavras e sem línguas. Os sufistas dizem que a flauta — o ney — e o homem de Deus são uma única e mesma coisa."
+
+### Trecho 962 — A cana que brotou no poço dos segredos de Ali
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLAUTA (p. 435)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Os segredos confiados a Ali, ditos ao fundo de um poço, brotam como cana; a flauta do pastor encanta multidões e camelos e é o comentário dos mistérios.
+- **Uso:** legenda
+- **Cruzamentos:** flauta, cana, poço, segredo, êxtase, pastor, Maomé, Ali, Orfeu, música que encanta os animais, mistério, pureza; acervo: Gustave Moreau, Orphés; Pierre Puvis de Chavannes, The Poet
+- **Citação completa:**
+
+> "Rumi conta que o Profeta Maomé, em certa ocasião, revelou ao genro, 'Ali, segredos que lhe proibiu repetir. Durante quarenta dias, 'Ali esforçou-se por manter a palavra dada; depois, incapaz de controlar-se por mais tempo, dirigiu-se ao deserto, onde, com a cabeça inclinada sobre a abertura de um poço, pôs-se a narrar as verdades esotéricas. Enquanto durou esse momento de êxtase, sua saliva foi tombando dentro do poço. Pouco tempo depois, brotou um pé de cana nesse mesmo poço. Um pastor cortou-o, fez buracos num dos pedaços, e começou a tocar no tubo de bambu. Essas melodias tornaram-se célebres; vinham multidões para ouvi-las, enlevadas. Até mesmo os camelos chegavam, e punham-se à escuta, em volta do pastor (v. Orfeu*). A notícia chegou aos ouvidos do Profeta, que chamou o pastor e lhe pediu para tocar. Todos os assistentes entraram em êxtase. Essas melodias, disse então o Profeta, são o comentário dos mistérios que eu comuniquei a 'Ali em segredo."
+
+### Trecho 963 — A flecha: o traço de luz que liga o céu e a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 435)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Pensamento que conduz à luz, órgão criador que abre para fecundar, raio solar: a flecha desce como raio divino e sobe como libertação das condições terrestres.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, raio, raio solar, escada, verticalidade, aljava, chuva, libertação, gravidade, Sagitário; acervo: Caravaggio, O Amor Conquista Tudo; Arnold Böcklin, The hunt of Diana; O Homem e seus Símbolos — Henderson, "O touro ornado e a flecha dourada: Mitras e o Minotauro de Picasso"
+- **Citação completa:**
+
+> "Na qualidade de utensílio ou instrumento, e já não mais somente na qualidade de signo, a flecha é o símbolo da penetração, da cobertura. A flecha simboliza também o pensamento, que conduz a luz e o órgão criador, que abre para fecundar, que desdobra a fim de permitir a síntese... é ainda o traço de luz, que ilumina o espaço fechado, porque o abrimos. Representação do raio solar, elemento fecundante também ele, e separador de imagens (VIRI, 194). Ela é, igualmente, assim como a escada*, símbolo dos intercâmbios entre o céu e a terra. No seu sentido descendente, é um atributo do poder divino, tal como o raio punitivo, o raio de luz ou a chuva fertilizante; os homens que Deus pode utilizar para executar suas obras são chamados, no Antigo Testamento, de filhos da aljava. Em seu sentido ascendente, a flecha está ligada aos símbolos da verticalidade; significa a retidão totalmente aérea de sua trajetória, que, desafiando a gravidade, realiza simbolicamente uma libertação das condições terrestres (CHAS, 162)."
+
+### Trecho 964 — É ao diferenciar-se que um ser alcança a sua identidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 435)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Oposta ao forcado, a flecha é ruptura de ambivalência, escolha e tempo orientado: símbolo de unificação, de decisão e de síntese.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, forcado, ambivalência, escolha, decisão, diferenciação, individualidade, identidade, Sagitário, intuição, relâmpago; acervo: Michelangelo, The Conversion of Saul (a escolha fulminante); O Homem e seus Símbolos — von Franz, "A configuração do crescimento psíquico"
+- **Citação completa:**
+
+> "De modo geral, a flecha é o símbolo universal da ultrapassagem de condições normais; é uma liberação imaginária da distância e da gravidade; uma antecipação mental da conquista de um bem fora de alcance (CHAS, 324). Por oposição ao forcado*, a flecha é um objeto apropriado para simbolizar a ruptura de ambivalência, a projeção desdobrada, a objetivação, a escolha, o tempo orientado (VIRI, 69). Ela indica a direção em cujo sentido é buscada a identificação, ou seja: é ao diferenciar-se que um ser consegue alcançar sua identidade, sua individualidade, sua personalidade. Ela é um símbolo de unificação, de decisão e de síntese (v. sagitário*)."
+
+### Trecho 965 — A flecha da morte súbita: Apolo, os filhos de Níobe e Deus arqueiro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 436)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Apolo traspassa os filhos de Níobe; numa miniatura do séc. XII, Deus expulsa Adão e Eva a flechadas: a flecha é o destino e a morte fulminante.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, destino, morte súbita, Apolo, Níobe, Ilíada, Deus arqueiro, Orígenes, expulsão do Paraíso, Adão e Eva, Dante; acervo: Michelangelo, O Pecado Original e a Expulsão do Paraíso; James Ensor, Adam and Eve expelled from Paradise; Jacques-Louis David, Apolo e Diana atacando os filhos de Níobe [fora do acervo]
+- **Citação completa:**
+
+> "A flecha simboliza também a morte súbita, fulminante: Apolo, deus da morte na Ilíada, traspassou com suas flechas os filhos de Níobe. [...] Faz-se alusão à aljava dos deuses e ao arco* dos Centauros. Numa de suas homilias, Orígenes qualifica Deus de arqueiro. Em um manuscrito de miniaturas italianas do séc. XII, Deus aparece expulsando Adão e Eva a flechadas, tal como Apolo, na Ilíada, perseguindo os gregos. Várias outras miniaturas do séc. XII representam Deus a segurar um arco e flechas (JUNL, JUNA, DIHD, DAFR)."
+
+### Trecho 966 — A flecha do amor e da busca da união divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 436)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Associada ao arco, a flecha simboliza o amor; o princípio masculino finca-se no elemento feminino, e no sentido místico ela é a busca da união divina.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, arco, amor, falo, princípio masculino, princípio feminino, união mística, êxtase, Cupido, Eros; acervo: Caravaggio, O Amor Conquista Tudo; Sandro Botticelli, A Primavera (o Cupido que dispara)
+- **Citação completa:**
+
+> "Nas tradições japonesas, quando associada ao arco, a flecha simboliza o amor. Sua aparência fálica é evidente, pois ela penetra no centro; o princípio masculino finca-se no elemento feminino. No sentido místico, a flecha significa a busca da união divina. Como imagens do destino, as flechas foram interrogadas, e simbolizaram a resposta de Deus às indagações dos homens."
+
+### Trecho 967 — A belomancia: as flechas que dão a resposta dos deuses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 436)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Na adivinhação árabe pelas flechas, confia-se a um aparente acaso o cuidado de revelar a vontade ou o pensamento da divindade.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, belomancia, oráculo, adivinhação, sorte, acaso, destino, cleromancia, resposta dos deuses, morte; acervo: Michelangelo, Sibila Délfica; O Homem e seus Símbolos — Jung, "O oráculo de Delfos, o rei Creso e a ambiguidade da natureza onírica"
+- **Citação completa:**
+
+> "A arte divinatória pelas flechas — ou belomancia — prática usual entre os árabes, baseia-se em um mecanismo comum a todos os procedimentos cleromânticos: utilizam-se objetos que servem para proporcionar a resposta dos deuses. Esse mecanismo consiste em confiar a um aparente acaso o cuidado de revelar a vontade ou o pensamento da divindade. [...] Consultar as flechas tornou-se uma imagem poética comum. O poeta Wahib considera como ilusórias as flechas do destino, e Abu 'Atâya compara a ação da morte entre os homens à de se agitarem violentamente as flechas (FAHD, 184-187)."
+
+### Trecho 968 — A dialética do abismo e dos cumes: a flecha ascensional
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 436)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Para Bachelard, a flecha reúne rapidez e retidão; seu dinamismo é ascensional e nos empenha, com todo o nosso ser, na dialética do abismo e dos cumes.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, Bachelard, ascensão, verticalidade, abismo, cume, voo, Ícaro, Zenão, Paul Valéry, Cemitério Marinho; acervo: Pieter Bruegel, Paisagem com a Queda de Ícaro; O Homem e seus Símbolos — Henderson, "Símbolos de transcendência"
+- **Citação completa:**
+
+> "Para Bachelard, a imagem da flecha reúne, corretamente, rapidez e retidão. [...] Mais do que formal, a representação da flecha é dinâmica, e seu dinamismo é ascensional, mais do que horizontal. [...] É por uma necessidade vital, como numa conquista vital sobre o nada, que se participa de uma ascensão imaginária. Através da imagem da flecha, estamos agora empenhados, com todo nosso ser, na dialética do abismo e dos cumes (FACS, 72-73). A flecha deve a segurança de sua trajetória e a força de seu impacto à coragem daquele que a lança. Identifica-se ao arqueiro, por assim dizer: através dela, é ele próprio quem se projeta e se lança sobre a presa. Por isso, a flecha de um deus jamais deixa de atingir o alvo. As de Apolo, de Diana e do Amor tinham fama de sempre atingir o alvo bem no meio."
+
+### Trecho 969 — As flechas de ouro e de chumbo do Amor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLECHA (p. 437)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O amor começa por um olhar semelhante ao relâmpago; segundo Ovídio, as flechas de ouro inflamam o amor e as de chumbo o extinguem.
+- **Uso:** legenda
+- **Cruzamentos:** flecha, Cupido, Eros, olhar, relâmpago, desejo, ouro, chumbo, Ovídio, Apolo e Dafne; acervo: Nicolas Poussin, Apolo apaixonado por Dafne; Caravaggio, O Amor Conquista Tudo; Caravaggio, Sleeping Cupid
+- **Citação completa:**
+
+> "Quanto ao amor, se suas flechas são infalíveis, é porque ele começa por um olhar, semelhante ao relâmpago. O amante, explica-nos Alexandre Aprodisias (em TERS, 186), vê e deseja ao mesmo tempo, sentimento que o faz emitir raios contínuos em direção ao objeto de seu desejo. Esses raios podem-se comparar a flechas que o amante estaria lançando sobre a amada. Todavia, o amor usa duas espécies de flechas, ensina-nos Ovídio, e todas atingem o alvo; segundo o metal de que são feitas, seu efeito sobre o amor varia: se forem de ouro, elas o inflamarão; mas quando são de chumbo, elas o extinguem."
+
+### Trecho 970 — A flor: o cálice que recebe a Atividade celeste
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLOR (p. 437)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** O cálice da flor é receptáculo da chuva e do orvalho; para Novalis, a flor é o amor e a harmonia da natureza primordial; na alquimia taoísta, a floração é o retorno ao centro.
+- **Uso:** legenda
+- **Cruzamentos:** flor, cálice, taça, chuva, orvalho, lótus, virtudes da alma, São João da Cruz, Novalis, flor azul, infância, estado edênico, Flor de Ouro, elixir da vida; acervo: Sandro Botticelli, A Primavera; Ticiano, Flora; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo" (a flor de ouro chinesa)
+- **Citação completa:**
+
+> "Embora cada flor possua, pelo menos secundariamente, um símbolo próprio, nem por isso a flor deixa de ser, de maneira geral, símbolo do princípio passivo. O cálice da flor, tal como a taça*, é o receptáculo da Atividade celeste, entre cujos símbolos se devem citar a chuva* e o orvalho*. Aliás, o desenvolvimento da flor a partir da terra e da água (lótus*) simboliza o da manifestação a partir dessa mesma substância passiva. São João da Cruz faz da flor a imagem das virtudes da alma, e do ramalhete que as reúne, a imagem da perfeição espiritual. Para Novalis (Heinrich von Ofterdingen), a flor é o símbolo do amor e da harmonia que caracterizam a natureza primordial; a flor identifica-se ao simbolismo da infância e, de certo modo, ao do estado edênico. O simbolismo tântrico-taoísta da Flor de Ouro é também o do atingimento de um estado espiritual: a floração é o resultado de uma alquimia interior, da união da essência (tsing) e do sopro (k'i), da água e do fogo. A flor é idêntica ao Elixir da vida; a floração é o retorno ao centro, à unidade, ao estado primordial."
+
+### Trecho 971 — O Ikebana: Céu, Homem e Terra no ramalhete
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLOR (p. 437)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** No arranjo japonês, o galho superior é o Céu, o médio o Homem e o inferior a Terra; as hastes descendentes exprimem a vertente declinante da vida.
+- **Uso:** legenda
+- **Cruzamentos:** flor, Ikebana, Rikka, tríade universal, Céu-Homem-Terra, mediador, ciclo vegetal, efemeridade, fé, abismo; acervo: Katsushika Hokusai, A Grande Onda de Kanagawa (a arte japonesa como ordem cósmica); O Homem e seus Símbolos — Jaffé, "A alma secreta das coisas"
+- **Citação completa:**
+
+> "O próprio arranjo das flores efetua-se conforme um esquema ternário: o galho superior é o do Céu, o galho médio, o do Homem, e o galho inferior, o da Terra; assim, exprime-se o ritmo da tríade universal, na qual o Homem é o mediador entre o Céu e a Terra. Nenhum arranjo vivo pode existir fora desse ritmo. E assim como essas três forças naturais devem harmonizar-se para formar o universo, as hastes das flores devem equilibrar-se no espaço, sem esforço aparente. Tal é o estilo verdadeiro do Ikebana, desde o séc. XIV; mas existe também um estilo complexo ou fluido, com as hastes colocadas em posição descendente. Esse arranjo de flores tende a exprimir a vertente declinante da vida, o escoamento de tudo para o abismo. E é por esse motivo que a curvatura das hastes deve inclinar-se, cada vez mais, em direção às extremidades."
+
+### Trecho 972 — A flor como figura-arquétipo da alma e suas cores
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLOR (p. 439)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** A flor apresenta-se muitas vezes como figura-arquétipo da alma: o amarelo é solar, o vermelho sanguíneo, o azul de sonhadora irrealidade.
+- **Uso:** legenda
+- **Cruzamentos:** flor, alma, centro espiritual, cores, amarelo, vermelho, azul, Perséfone, Hades, primavera, aurora, juventude, almas dos mortos, borboleta; acervo: John William Waterhouse, Pandora; Odilon Redon, Dante and Beatrice; O Homem e seus Símbolos — von Franz, "Anima: o elemento feminino"
+- **Citação completa:**
+
+> "Com efeito, muitas vezes a flor apresenta-se como figura-arquétipo da alma, como centro espiritual. Quando isso ocorre, seu significado se explica conforme suas cores, que revelam a orientação das tendências psíquicas: o amarelo* revela um simbolismo solar, o vermelho*, um simbolismo sanguíneo, o azul*, um simbolismo de sonhadora irrealidade. Entretanto, os matizes do psiquismo diversificam-se até ao infinito. Os usos alegóricos das flores são igualmente infinitos: elas podem estar entre os atributos da primavera, da aurora, da juventude, da retórica, da virtude etc. (TERS, 190-193)."
+
+### Trecho 973 — A floresta, santuário em estado natural
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLORESTA (p. 439)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Entre os celtas, a floresta é o santuário (nemeton); na Índia, os sannyasa e os ascetas búdicos nela fazem seus retiros: nas florestas, o santo encontra seu repouso.
+- **Uso:** legenda
+- **Cruzamentos:** floresta, santuário, nemeton, druidas, Brocéliande, Dodona, sannyasa, ascetas, Dhammapada, torii, montanha, árvore, eremitas; acervo: Leonardo da Vinci, São Jerónimo no deserto; Arnold Böcklin, The Sanctuary of Hercules; O Homem e seus Símbolos — von Franz, "Os Naskapi e o Grande Homem"
+- **Citação completa:**
+
+> "Em diversas regiões, e principalmente entre os celtas, a floresta constituía um verdadeiro santuário em estado natural: exemplos disso eram as florestas de Brocéliande (na Bretanha; hoje chamada Floresta de Paimpont) e a de Dodona, entre os gregos. Na Índia, os sannyasa fazem seus retiros nas florestas, tal como os ascetas búdicos: As florestas são tranqüilas, lê-se no Dhammapada, desde que o mundo se mantenha longe delas; nas florestas, o santo encontra seu repouso*. [...] Há uma estrita equivalência semântica, na época antiga, entre a floresta céltica e o santuário — nemeton. Na qualidade de símbolo de vida, a árvore pode ser considerada como um vínculo, um intermediário entre a terra, onde ela mergulha suas raízes, e a abóbada do céu, que ela alcança ou toca com sua copa."
+
+### Trecho 974 — A floresta devoradora e o mistério ambivalente da floresta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLORESTA (p. 439)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A grande floresta come os elementos; gera ao mesmo tempo angústia e serenidade, opressão e simpatia, como todas as poderosas manifestações da vida.
+- **Uso:** legenda
+- **Cruzamentos:** floresta, floresta virgem, devoração, Victor Hugo, Le Satyre, angústia, serenidade, montanha, mar, deserto, caverna, natureza implacável; acervo: Arnold Böcklin, Forest Landscape with Reclining Pan; Peter Paul Rubens, The Death of Adonis
+- **Citação completa:**
+
+> "A grande floresta devoradora tem sido cantada numa abundante literatura hispano-americana inspirada pela floresta virgem, a madre-selva (a Vorágine, a Voragem, de José Eustacio Rivera). Encontra-se concepção idêntica do símbolo-floresta em Victor Hugo: As árvores assemelham-se a mandíbulas que roem / Os elementos, dispersos no ar brando e desperto; / Para elas, tudo tem sabor: a noite, a morte... [...] Outros poetas são mais sensíveis ao mistério ambivalente da floresta, que gera, ao mesmo tempo, angústia e serenidade, opressão e simpatia, como todas as poderosas manifestações da vida."
+
+### Trecho 975 — Os terrores da floresta: o medo das revelações do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FLORESTA (p. 439)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Por sua obscuridade e enraizamento, a floresta simboliza o inconsciente; seus terrores, como os pânicos, nascem do medo das revelações do inconsciente.
+- **Uso:** legenda
+- **Cruzamentos:** floresta, inconsciente, Jung, terror pânico, Pã, obscuridade, raízes, caçador, sereias, Lorelei; acervo: Arnold Böcklin, Faun whistling to a Blackbird; Edward Burne-Jones, The Garden of Pan; O Homem e seus Símbolos — von Franz, "Sereias, Lorelei e o caçador solitário"; Jacobi, "O medo do inconsciente"
+- **Citação completa:**
+
+> "Para o psicanalista moderno, por sua obscuridade e seu enraizamento profundo, a floresta simboliza o inconsciente. Os terrores da floresta, tal como os terrores pânicos, seriam inspirados, segundo Jung, pelo medo das revelações do inconsciente."
+
+### Trecho 976 — A foca: a virgindade que vem do medo de se dar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOCA (p. 440)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** As ninfas perseguidas pelos deuses se transformavam em focas; as focas de Posêidon, guardadas por Proteu, seriam a parte do inconsciente nascida da repressão, capaz de todas as metamorfoses.
+- **Uso:** legenda
+- **Cruzamentos:** foca, virgindade, ninfas, Posêidon, Proteu, metamorfose, repressão, inconsciente, mulher-foca, pele, selkie; acervo: John William Waterhouse, Undine; John William Waterhouse, Hilas e as Ninfas; O Homem e seus Símbolos — von Franz, "Sereias, Lorelei e o caçador solitário"
+- **Citação completa:**
+
+> "Considerada um animal fugidio, oleoso, encerado, impossível de pegar, ela simboliza a virgindade, que não seria devida a uma vontade superior, mas procederia do medo de se dar, da falta de amor. Assim, as ninfas perseguidas pelos deuses se transformavam em focas, segundo as lendas gregas. Posêidon, o deus dos mares, possuía um bando de focas, cuja guarda ele havia confiado a Proteu, um dos deuses subalternos do mar, que tinha a propriedade de se transformar em qualquer coisa que desejasse. O simbolismo da foca hoje se entende com mais precisão: ela simbolizaria o inconsciente, ou pelo menos certa parte do inconsciente originária da repressão, cuidadosamente mantida sob as rédeas de Proteu, mas capaz, como seu senhor, de todas as metamorfoses. Conta-se, por exemplo, que focas fêmeas, desprendendo-se das peles à beira d'água, passeiam pelas praias como mulheres maravilhosas."
+
+### Trecho 977 — Agni, Indra e Surya: os fogos dos três mundos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 440)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O fogo comum, o raio e o Sol são os fogos dos mundos terrestre, intermediário e celeste; o fogo simboliza as paixões e também o espírito e o conhecimento intuitivo.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, Agni, Indra, Surya, raio, Sol, coração, paixão, espírito, conhecimento intuitivo, Gita, Brama, fogos-fátuos; acervo: Gustave Moreau, Prometeu; O Homem e seus Símbolos — Henderson, "O roubo do fogo sagrado: o Coiote Navajo e o suplício de Prometeu na rocha"
+- **Citação completa:**
+
+> "A maior parte dos aspectos do simbolismo do fogo está resumida na doutrina hindu, que lhe confere fundamental importância. Agni, Indra e Surya são os fogos dos mundos: terrestre, intermediário e celeste, i.e. o fogo comum, o raio e o Sol. [...] Segundo o I-Ching, o fogo corresponde ao sul, à cor vermelha, ao verão e ao coração. Essa última relação, aliás, é constante, quer o fogo simbolize as paixões (principalmente o amor e a cólera), quer ele simbolize o espírito (o fogo do espírito, que é também o sopro e o trigrama li) ou o conhecimento intuitivo a que se refere a Gita (4, 10; 3, 27). A significação sobrenatural do fogo estende-se das almas errantes (fogos-fátuos, lanternas do Extremo Oriente), até o Espírito divino. Brama é idêntico ao fogo, diz a Gita (4, 25)."
+
+### Trecho 978 — O fogo purificador: Pentecostes, o carro de Elias e o fogo que não queima
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 440)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Das línguas de fogo de Pentecostes ao carro de fogo de Elias e ao alquimista que fabrica a imortalidade: "o homem é fogo", diz São Martinho, e sua lei é unir-se ao manancial de que está separado.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, fogo novo, Páscoa, Pentecostes, ferreiro, alquimista, forja, Elias, carro de fogo, salamandra, hermetismo, ordálio, purificação; acervo: Giotto, Pentecost; El Greco, The Pentecost; Diego Velázquez, Apollo in the Forge of Vulcan; Francisco de Goya, The Forge
+- **Citação completa:**
+
+> "O fogo é o símbolo divino essencial do Masdeísmo. [...] O símbolo do fogo purificador e regenerador desenvolve-se do Ocidente ao Japão. A liturgia católica do fogo novo é celebrada na noite de Páscoa. [...] Há, ainda, as línguas de fogo de Pentecostes. O papel do ferreiro* conduz ao de um seu parente, o alquimista, que fabrica a imortalidade à chama de seu fornilho [...] De resto, os taoístas entram no fogo para liberar-se do condicionamento humano, apoteose a propósito da qual não se pode deixar de evocar a de Elias, em seu carro* de fogo. Além do mais, eles entram no fogo sem se queimar; e isso, segundo afirmam, permite-lhes chamar a chuva — bênção celeste — mas evoca, também, o fogo que não queima do hermetismo ocidental, ablução, purificação alquímica, simbolizada pela salamandra*. O homem é fogo, diz São Martinho; sua lei, como a de todos os fogos, é a de dissolver (seu invólucro) e unir-se ao manancial do qual está separado."
+
+### Trecho 979 — O fogo interior do Buda: o coração é a lareira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 440)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O Buda troca o fogo sacrifical pelo fogo interior, conhecimento penetrante e destruição do invólucro: "Meu coração é a lareira, e a chama é o self domado".
+- **Uso:** legenda
+- **Cruzamentos:** fogo interior, Buda, iluminação, coração, chama, self, Kundalini, tantrismo tibetano, sonho, estado sutil, ascese; acervo: Georges de La Tour, São Jerônimo (a chama da meditação); O Homem e seus Símbolos — von Franz, "As relações com o self"
+- **Citação completa:**
+
+> "O Buda substitui o fogo sacrifical do hinduísmo pelo fogo interior, que é, ao mesmo tempo, conhecimento penetrante, iluminação e destruição do invólucro: Atiço em mim uma chama... Meu coração é a lareira, e a chama é o "self" domado. (Sumyuttanikaya, 1, 169). Os Upanixades asseguram, paralelamente, que queimar pelo lado de fora não é queimar. Daí os símbolo da Kundalini ardente na Ioga hindu, e o do fogo interior no tantrismo tibetano."
+
+### Trecho 980 — O fogo de Lúcifer: queimar sem consumir
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 441)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O fogo da forja é a um só tempo celeste e subterrâneo; Lúcifer, portador da luz, é precipitado nas chamas do inferno, fogo que exclui para sempre a regeneração.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, forja, demiurgo, demônio, Lúcifer, queda, anjos rebeldes, inferno, chamas, castigo; acervo: Pieter Bruegel, The Fall of the Rebel Angels; Hieronymus Bosch, Inferno; Hieronymus Bosch, Queda do Maldito ao Inferno
+- **Citação completa:**
+
+> "O aspecto destruidor do fogo implica também, evidentemente, um lado negativo; e o domínio do fogo é igualmente uma função diabólica. A propósito da forja, deve-se observar que seu fogo é a um só tempo celeste e subterrâneo, instrumento de demiurgo e de demônio. A queda de nível é representada por Lúcifer, portador da luz celeste, no momento em que é precipitado nas chamas do inferno: fogo que queima sem consumir, embora exclua para sempre a possibilidade de regeneração (AVAS, BHAB, COOH, GOVM, HERS, SAIR)."
+
+### Trecho 981 — O fogo de Bel e a fogueira de São Patrício
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 441)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Em Beltane, os druidas acendiam grandes fogueiras e faziam passar o gado entre elas; a fogueira pascal de São Patrício marcou o triunfo do cristianismo: é a páscoa dos pagãos.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, Beltane, fogo de Bel, druidas, gado, verão, São Patrício, Páscoa, fogueira, rito de passagem, queimada, ritos agrários; acervo: acervo: Pieter Bruegel, O Combate entre o Carnaval e a Quaresma; Pieter Bruegel, Caçadores na Neve
+- **Citação completa:**
+
+> "Na Irlanda, por exemplo, os textos fazem menção unicamente à festividade denominada Beltane, que se realizava a 1.º de maio, data que marca o início do verão. Nessa ocasião, os druidas acendiam grandes fogueiras — o fogo de Bel — e faziam passar o gado por entre elas, a fim de preservá-lo das epidemias. Mais tarde, essas fogueiras druídicas foram substituídas pela de São Patrício (o grande apóstolo-missionário da Irlanda que, segundo a história, teria acendido na véspera da Páscoa uma fogueira em Uisnech, região central do país, em desafio às práticas pagãs da época): signo que marcou, decisivamente, o posterior prevalecimento do cristianismo. [...] É a páscoa dos pagãos (CELT, 173; OGAC, 14, 181-183). Os inumeráveis ritos de purificação pelo fogo — em geral, ritos de passagem — são característicos das culturas agrárias. Com efeito, simbolizam os incêndios dos campos que se adornam, após a queimada, com um manto verdejante de natureza viva (GUES)."
+
+### Trecho 982 — Os Gêmeos do milho: morrer no fogo, renascer da água
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 441)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Popol-Vuh, os Heróis Gêmeos morrem na fogueira sem se defender e renascem do rio onde lançaram suas cinzas: a purificação pelo fogo é complementar à purificação pela água.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, água, Popol-Vuh, Heróis Gêmeos, milho, morte e renascimento, cinzas, rio, novo Sol e nova Lua, Fogo Novo, dilúvio, grandes secas, iniciação; O Homem e seus Símbolos — Henderson, "Os quatro ciclos heroicos dos Winnebagos (Trickster, Hare, Red Horn e Twins)"; "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "No Popol-Vuh, os Heróis Gêmeos, deuses do milho, morrem queimados na fogueira acesa por seus inimigos, sem qualquer tentativa de defesa, para renascerem, depois, encarnados no rebento verde do milho. [...] O Fogo, nos ritos iniciáticos de morte e renascimento, associa-se ao seu princípio antagônico, a Água. Tanto é assim, que os Gêmeos do Popol-Vuh, após sua incineração, renascem de um rio onde suas cinzas foram lançadas. Mais tarde, os dois heróis transformar-se-ão no novo Sol e na nova Lua (maia-quiché), realizando, assim, mais uma diferenciação dos princípios antagônicos fogo e água, que haviam presidido sua morte e seu nascimento. A purificação pelo fogo, portanto, é complementar à purificação pela água, tanto no plano microcósmico (ritos iniciáticos), quanto no plano macrocósmico (mitos alternados de Dilúvios e de Grandes Secas ou Incêndios)."
+
+### Trecho 983 — O fogo é o filho do homem: a fricção e o amor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 442)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** O fogo obtido pela fricção é progenitura de uma união sexual; para Bachelard, o amor é a primeira hipótese científica para a reprodução do fogo.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, fricção, sexualidade, ato sexual, Eliade, Durand, Bachelard, feiticeiras, formigueiro, eros; acervo: Gustav Klimt, O beijo; Sandro Botticelli, Vênus e Marte
+- **Citação completa:**
+
+> "A significação sexual do fogo está ligada, universalmente, à primeira das técnicas usadas para a obtenção do fogo: por meio da fricção, num movimento de vaivém — imagem do ato sexual (ELIF). [...] O fogo obtido por meio da fricção é considerado como o resultado (a progenitura) de uma união sexual. Mircea Eliade assinala o caráter ambivalente do fogo: sua origem pode ser tanto divina quanto demoníaca (pois, conforme certas crenças arcaicas, ele é gerado, magicamente, no órgão genital das feiticeiras) (ELIF, 41). [...] Para G. Bachelard, o amor é a primeira hipótese científica para a reprodução objetiva do fogo e, antes de ser filho da madeira, o fogo é o filho do homem... O método da fricção surge como o método natural. E é natural, além do mais, porque o homem chega a ele por sua própria natureza. Na verdade, o fogo surgiu em nós, inesperadamente, antes de ter sido arrebatado ao céu..."
+
+### Trecho 984 — O fogo da percussão e o fogo da fricção
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 442)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O fogo da percussão aparenta-se ao relâmpago e à flecha e é purificação e luz; o da fricção é o fogo sexual: assim orientado, o fogo marca a intelectualização do cosmo.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, percussão, fricção, relâmpago, flecha, purificação, luz, incineração, Sol, sublimação, Agni, Cristo, pássaro, Durand, Bachelard; acervo: Giotto, Pentecost
+- **Citação completa:**
+
+> "G. Durand (DURS, 180-183) e Bachelard distinguem duas direções ou duas constelações psíquicas na simbologia do fogo, conforme a maneira como ele for obtido, tal como já dissemos, i.e.: por meio da percussão ou da fricção. No primeiro caso, o fogo aparenta-se ao relâmpago e à flecha, e possui um valor de purificação e de iluminação; ele é o prolongamento ígneo da luz. Puro e fogo, em sânscrito, são conceitos designados pela mesma palavra. Ao fogo espiritualizante relacionam-se os ritos de incineração, o Sol, as fogueiras de elevação e de sublimação, enfim, todo fogo que transmita uma intenção de purificação e de luz. Esse fogo opõe-se ao fogo sexual, obtido por meio da fricção, tal como a chama purificadora se opõe ao centro genital da sede matriarcal, e tal como a exaltação da luz celeste se distingue de um ritual de fecundidade agrária. Assim orientado, o simbolismo do fogo marca a etapa mais importante da intelectualização do cosmo, e afasta o homem cada vez mais da condição animal."
+
+### Trecho 985 — Os serafins incandescentes: o fogo na simbologia teológica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (pp. 442–443)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Para Dionísio, o Areopagita, a teologia prefere as alegorias do fogo: rodas inflamadas, animais ardentes, rios de chamas; os serafins são inteligências incandescentes.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, Deus, serafins, rodas inflamadas, visão de Ezequiel, anjos, brasas, rios de fogo, teofania, Dionísio Areopagita; acervo: William Blake, The number of the beast is 666; Fra Angelico, Triptych of the Last Judgment, Ascension, and Pentecost
+- **Citação completa:**
+
+> "Compreender-se-á, desde logo, que o fogo seja a melhor imagem do Die, a menos imperfeita de suas representações. E é por esse motivo, como já explicava Dionísio, o Areopagita, que o fogo é tantas vezes empregado na simbologia teológica: A teologia, como se pode constatar, situa as alegorias extraídas do fogo quase acima de todas as demais. Observarás, efetivamente, que ela não nos apresenta apenas a representação de rodas inflamadas, mas também a de animais ardentes e a de homens de certo modo, fulgurantes; e que ela imagina, em torno das essências celestes, amontoadas de brasas escaldantes, e rios que rolam, trazendo chamas em seu caudal, em meio a um ruído atroador. Ela afirma, além disso, que os troncos também são escaldantes, e invoca a etimologia da palavra serafins para declarar que essas inteligências superiores são incandescentes e para atribuir-lhes as propriedades e os atributos do fogo."
+
+### Trecho 986 — A chama que se eleva e o fogo que fumega
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOGO (p. 443)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, a chama que sobe é o impulso à espiritualização; o fogo fumegante e devorador é a imaginação exaltada e todas as formas de regressão psíquica; o fogo purifica pela compreensão, a água pela bondade.
+- **Uso:** legenda
+- **Cruzamentos:** fogo, chama, fumaça, intelecto, espírito, supraconsciente, imaginação exaltada, regressão, purificação, regeneração, água, verdade, bondade, Paul Diel; acervo: Georges de La Tour, Saint Sebastian Attended by Saint Irene (a chama na noite); O Homem e seus Símbolos — Jacobi, "A caixa de fósforos: fogo guardado em reserva"
+- **Citação completa:**
+
+> "Assim como o Sol, pelos seus raios, o fogo simboliza por suas chamas a ação fecundante, purificadora e iluminadora. Mas ele apresenta também um aspecto negativo: obscurece e sufoca, por causa da fumaça; queima, devora e destrói: o fogo das paixões, do castigo e da guerra. Segundo a interpretação analítica de Paul Diel, o fogo terrestre simboliza o intelecto, i.e., a consciência, com toda sua ambivalência. A chama, a elevar-se para o céu, representa o impulso em direção à espiritualização. [...] O fogo, fumegante e devorador, numa antítese completa da chama iluminante, simboliza a imaginação exaltada... o subconsciente... a cavidade subterrânea... o fogo infernal... o intelecto em sua forma revoltada: em suma, todas as formas de regressão psíquica. [...] Mas o fogo distingue-se da água porquanto ele simboliza a purificação pela compreensão, até a mais espiritual de suas formas, pela luz e pela verdade; ao passo que a água simboliza a purificação do desejo, até a mais sublime de suas formas — a bondade (DIES, 37-38)."
+
+### Trecho 987 — A foice da morte que tudo iguala e o arcano XIII
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOICE (p. 443)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** A partir do séc. XV, a foice aparece nas mãos do esqueleto como a inexorável igualizadora; no Tarô, porém, ela ceifa as ilusões deste mundo e dá acesso às realidades invisíveis.
+- **Uso:** legenda
+- **Cruzamentos:** foice, morte, esqueleto, igualdade diante da morte, Saturno, Cronos, Tempo, ceifa, Tarô, arcano XIII, ilusões, sufismo; acervo: Pieter Bruegel, O Triunfo da Morte; George Frederic Watts, Time and Death; James Ensor, Skeleton Painter in his Studio
+- **Citação completa:**
+
+> "Símbolo da morte, sob o seguinte aspecto: a foice, como a morte, iguala todas as coisas vivas. Mas foi somente a partir do séc. XV que a foice apareceu pela primeira vez nas mãos do esqueleto*, para significar a inexorável igualizadora. [...] Neste último sentido, porém, é mais comum ver-se o foicinho ou a foice nas mãos do velho Saturno (Cronos), o deus coxo do Tempo, como instrumentos que ceifam, cegamente, tudo o que é vivo. [...] Todavia, notemos que na lâmina da Morte, arcano XIII do jogo de Tarô, a foice aparece a ceifar, não a vida, mas as ilusões deste mundo; e isso, por estar em perfeita concordância com o sentido simbólico do número XIII (início, e não final de um ciclo), valoriza positivamente esse instrumento, que, no caso, é representado como aquele que dá o acesso ao domínio das realidades verdadeiras e invisíveis: o Hak dos sufistas."
+
+### Trecho 988 — O foicinho de Cronos: a morte e a colheita
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOICINHO (pp. 443–444)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Com o foicinho Cronos mutila Urano; a ceifa condena o grão à morte, como alimento ou como semente: por isso o foicinho é atributo de Saturno e de Ceres.
+- **Uso:** legenda
+- **Cruzamentos:** foicinho, lua crescente, Saturno, Cronos, Urano, castração, Ceres, colheita, ceifa, grão, cordão umbilical, visco, druidas, ciclo das searas; acervo: Pieter Bruegel, Os Ceifadores; Francisco de Goya, Saturno devorando um filho; Peter Paul Rubens, Saturno; Vincent van Gogh, Campo de Trigo com Corvos
+- **Citação completa:**
+
+> "Assim, o foicinho simbolizaria o ciclo das searas que se renovam: a morte e a esperança dos renascimentos. [...] Atributo, igualmente da morte e do tempo, que tudo destroem. Foi o instrumento usado por Cronos para amputar os órgãos de seu pai, Urano, a fim de impedir uma procriação intempestiva. Sob esse aspecto, o foicinho é o símbolo da decisão incisiva, da diferenciação resolvida no caminho da evolução individual ou coletiva. [...] Esse símbolo é claramente bipolar: significa a morte e a colheita. Mas a colheita, por sua vez, só é obtida quando se corta a haste que liga, como um cordão umbilical, o grão à terra nutriz. A colheita (ou ceifa) é a condenação do grão à morte, quer como alimento, quer como semente. Si le grain ne meurt... Por isso o foicinho é o atributo tanto de Saturno (Cronos) quanto de Ceres."
+
+### Trecho 989 — O fole cósmico: o entre-Céu-e-Terra que emite sem cessar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FOLE (p. 444)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para o Tao-te-king, o espaço entre o Céu e a Terra é como um fole de ferreiro: vazio, não encolhe; móvel, emite sem cessar.
+- **Uso:** legenda
+- **Cruzamentos:** fole, sopro, respiração, vida espiritual, ferreiro, Tao, k'i, vazio, Céu e Terra, dez mil seres, ritmo; acervo: Francisco de Goya, The Forge
+- **Citação completa:**
+
+> "O fole, pelo papel que desempenha e por seu ritmo, representa naturalmente a respiração: é um instrumento produtor de sopro, símbolo da vida e, particularmente, da vida espiritual. O símbolo do fole cósmico é uma constante no pensamento taoista. A sua mais famosa expressão é a de Tao-te-king (cap. 5): o entre-Céu-e-Terra é como um fole de ferreiro: vazio, não encolhe; móvel, emite sem cessar. Tem o Céu como tampa e a Terra como fundo, acrescenta Huai-nan-tseu. Esse espaço intermediário é, de fato, o da atmosfera (Bhuvas) de acordo com a tradição hindu e o domínio do sopro (k'i), segundo a tradição do Tao. O seu ritmo, campo de ação da Virtude principial, é o próprio ritmo da vida, produtor de dez mil seres (LIOT)."
+
+### Trecho 990 — A fonte ao pé da Árvore da Vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FONTE (pp. 444–445)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Do centro do Paraíso brota a fonte que se divide em quatro rios; suas águas sempre cambiantes não dão a imortalidade, mas um perpétuo rejuvenescimento.
+- **Uso:** legenda
+- **Cruzamentos:** fonte, Paraíso, jardim, Árvore da Vida, quatro rios, fonte da juventude, ambrosia, soma, hidromel, elixir, Alexandre, Graal, chagas de Cristo, José de Arimatéia; acervo: Jan van Eyck, Madona com Menino (a fonte do jardim fechado); Peter Paul Rubens, The Garden of Love; Jan van Eyck, The Virgin and Child at the Fountain
+- **Citação completa:**
+
+> "O simbolismo da fonte de água pura é expresso principalmente pelo manancial que brota no meio de um jardim*, ao pé da Árvore da Vida, no centro do Paraíso* terrestre, e que, depois, se divide em quatro rios, cujas águas correm para as quatro direções do espaço. Essa é, conforme as terminologias, a fonte da vida, ou da imortalidade, ou da juventude, ou ainda, a fonte do ensinamento. No constante dizer da tradição, a fonte da juventude nasce ao pé de uma árvore. Em virtude de suas águas sempre cambiantes, a fonte simboliza, não a imortalidade, mas sim um perpétuo rejuvenescimento. [...] Por vezes, estabelece-se uma aproximação entre a fonte de vida e o sangue e a água que brotaram das chagas do Cristo, e que teriam sido recolhidos por José de Arimatéia no Graal."
+
+### Trecho 991 — A fonte de Mimir: Odin dá um olho pela água do saber
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FONTE (p. 445)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Para beber a água do conhecimento, da profecia e da poesia, Odin aceitou entregar um de seus olhos.
+- **Uso:** legenda
+- **Cruzamentos:** fonte, Mimir, Odin, olho, sacrifício, saber, profecia, poesia, Yggdrasil, freixo, sabedoria; O Homem e seus Símbolos — von Franz, "Merlin, o guru e o velho alado das chaves" (o velho sábio)
+- **Citação completa:**
+
+> "Entre os germanos, a fonte de Mimir continha a água do saber: Sua água é tão preciosa que, a fim de que lhe fosse permitido bebê-la, o deus Odin aceitou entregar um de seus olhos. Por esse preço, ele bebeu a água do conhecimento, da profecia e da poesia (MYTE, 44)."
+
+### Trecho 992 — As duas fontes às portas dos Infernos: esquecimento e memória
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FONTE (p. 445)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Às portas do Hades há duas fontes: a do esquecimento, perto do cipreste branco, e a da memória, que dá a vida eterna a quem diz "minha raça é do céu".
+- **Uso:** legenda
+- **Cruzamentos:** fonte, Letes, esquecimento, Mnemósine, memória, Hades, cipreste branco, orfismo, placas de ouro, filho da terra e do céu, heróis, vida eterna; acervo: Dante Gabriel Rossetti, Mnemosyne; John William Waterhouse, Sono e o seu Meio-irmão, Morte; O Homem e seus Símbolos — Henderson, "Orfeu e o Filho do Homem"
+- **Citação completa:**
+
+> "Segundo as tradições órficas, existem duas fontes às portas dos Infernos; é preciso pertencer à raça do Céu, dos seres espiritualizados, para que se possa beber as águas da fonte da memória, que conferem a vida eterna: Quando tu desceres à morada de Hades, verás, à esquerda da porta, perto de um cipreste branco, uma fonte. É a fonte do esquecimento. Não bebas de sua água. Segue adiante. Encontrarás uma água clara e fresca, que sai do lago da memória. Nesse momento, deverás aproximar-te dos guardiães da entrada, e dizer-lhes: Eu sou um filho da terra e do céu, porém minha raça é do céu. E então, eles dar-te-ão a beber dessa água, e tu viverás eternamente entre os heróis."
+
+### Trecho 993 — A boca da água viva: a fonte, símbolo da maternidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FONTE (p. 445)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** As fontes são a boca da água viva ou virgem; o sangue divino e o sêmen do céu que delas corre fazem da fonte um símbolo da maternidade e da pureza.
+- **Uso:** legenda
+- **Cruzamentos:** fonte, água viva, água virgem, chuva, sêmen do céu, maternidade, tabu, água lustral, pureza, cura, Valetudo, Bretanha, Nossa Senhora, Santa Ana; acervo: John William Waterhouse, Hilas e as Ninfas; Leonardo da Vinci, A Virgem e o Menino com Santa Ana
+- **Citação completa:**
+
+> "A sacralização das fontes é universal, pelo fato de constituírem a boca da água viva ou da água virgem. Através delas se dá a primeira manifestação, no plano das realidades humanas, da matéria cósmica fundamental, sem a qual não seria possível assegurar a fecundação e o crescimento das espécies. A água viva que delas corre é, como a chuva*, o sangue divino, o sêmen do céu. É um símbolo da maternidade. Por isso, são freqüentemente protegidas por tabus: para os descendentes dos maia-quichés (América Central), é proibido pescar nas fontes ou podar as árvores à sua volta. A água da fonte é a água lustral, a própria substância da pureza (DURS)."
+
+### Trecho 994 — A fonte que vem do pântano da Memória: o inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FONTE (p. 446)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Se a fonte vem do pântano da Memória, mãe das Musas, como não evocar o inconsciente? Para Jung, a fonte é imagem da alma, origem da vida interior e da energia espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** fonte, Memória, Mnemósine, Musas, Letes, inconsciente, Jung, alma, vida interior, energia espiritual, iniciação órfica, beatitude; acervo: Dante Gabriel Rossetti, Mnemosyne; Gustave Moreau, The Muses Leaving Their Father Apollo to Go and Light the World; Gustave Moreau, Hesiod and the Muse
+- **Citação completa:**
+
+> "Sabe-se que, nas culturas tradicionais, a fonte simboliza a origem da vida e, de uma maneira mais geral, toda origem, a do gênio, da força, da graça, de toda felicidade. Se a própria fonte vem do pântano da Memória, como deixar de evocar, aqui, o inconsciente? A Memória era adorada como o receptáculo de todo conhecimento. A fonte, neste caso, é a fonte do conhecimento, mãe desse conhecimento que leva à perfeição e que deriva da Memória, local sagrado do Saber. Como esposa de Zeus, a Memória tornou-se mãe das Musas. [...] A primeira fonte da qual o texto órfico trata e com a qual deve-se ter cuidado é a de Letes, que leva ao sono da morte; a outra fonte é a da Memória, que garante uma vigília imortal. É desta que devemos beber, se formos filhos da Terra e do Céu estrelado. É esse mesmo simbolismo da fonte como arquetipo que Jung traduz, considerando-a uma imagem da alma, como origem da vida interior e da energia espiritual."
+
+### Trecho 995 — A Força do Tarô: a jovem que abre a goela do leão sem esforço
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORÇA (pp. 446–447)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** A jovem mantém aberta a goela do leão com a ponta dos dedos: não é Sansão nem Hércules, é um poder feminino irresistível em sua suavidade; a vontade doma e utiliza as forças do inconsciente.
+- **Uso:** legenda
+- **Cruzamentos:** Força, Tarô, leão, virgem, inocência, vontade, poder feminino, Sansão, Davi, Hércules, instintos, sublimação, Mago; acervo: Sandro Botticelli, Fortitude; Francisco de Zurbarán, Hercules Fighting the Nemean Lion; Peter Paul Rubens, Sansão e Dalila; O Homem e seus Símbolos — Henderson, "A Bela e a Fera"
+- **Citação completa:**
+
+> "Neste caso, porém, a Força de que se trata nada sugere de físico; de certo modo, a jovem mantém aberta a goela do leão sem esforço aparente, usando, por assim dizer, a ponta dos dedos; sua figura não evoca Sansão, nem Davi e nem Hércules; é o exercício de um poder feminino, muito mais irresistível, em sua suavidade e sutileza, do que todas as explosões da cólera e da força bruta (WIRT, 176). Matar o leão de nada serviria; o que é preciso é utilizar sua força e sua energia, pois o iniciado não despreza nada do que é inferior; considera como sagrados até mesmo os instintos menos nobres, pois eles são o estimulante necessário a toda ação... O que é vil não deve ser destruído, e sim enobrecido pela transmutação, à maneira do chumbo, que se deve saber elevar à dignidade do ouro (WIRT, 176). Esse simbolismo é claro no plano psicológico, em que nossa vontade precisa domar e utilizar as forças do inconsciente, a fim de realizar o melhor de nós mesmos."
+
+### Trecho 996 — A Força, carta sem complementar: na batalha interior estamos sós
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORÇA (p. 447)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** O leão domado pela virgem é a vitória do espírito sobre a matéria, sublimação e não destruição dos instintos; e a Força é a única carta do Tarô sem complementar.
+- **Uso:** legenda
+- **Cruzamentos:** Força, leão, virgem, sublimação, instintos, Tarô, Justiça, Temperança, Papisa, número onze, batalha interior, solidão; acervo: Pieter Bruegel, Fortitude; Pieter Bruegel, Temperance; Albrecht Dürer, São Jerônimo no estúdio (o leão aos pés do santo)
+- **Citação completa:**
+
+> "A oposição entre o leão, imagem da força bruta, e a virgem, imagem da força espiritual, transforma-se numa vitória do espírito sobre a matéria; e significa, não uma destruição, mas sim uma sublimação dos instintos. [...] Entretanto, no conjunto do Tarô, a Força é a única carta que não tem uma complementar: o número de nenhuma outra, acrescentado ao seu, soma 22. Acaso não será esse um sinal de que, na batalha que devemos travar dentro de nós mesmos, estamos sempre sós, e de que devemos redobrar nossas energias, a fim de poder prosseguir em nosso caminho?"
+
+### Trecho 997 — O forcado: ambivalência, mandíbula e emblema do diabo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORCADO (p. 447)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Inverso da flecha, o forcado é indiferenciação e ambivalência; usado para agarrar e aprisionar entre seus ramos, torna-se emblema do diabo e das forças inconscientes.
+- **Uso:** legenda
+- **Cruzamentos:** forcado, forquilha, encruzilhada, ambivalência, indiferenciação, flecha, diabo, tridente, mandíbulas, monstro, suplício, morte, forças inconscientes; acervo: Hieronymus Bosch, O Jardim das Delícias Terrenas; Hieronymus Bosch, Inferno
+- **Citação completa:**
+
+> "Símbolo por excelência da ambivalência, e que deve ser aproximado da encruzilhada*. Esse instrumento de lavoura, por causa da separação existente entre suas pontas (duas ou três, saídas de uma mesma haste de pau ou de ferro), ilustra a tendência à diferenciação manifestada por individualidades que tiveram origem comum. [...] Todavia, a significação do forcado poderá inverter-se se esse instrumento for utilizado como uma força objetiva que procura, por sua própria ambivalência, alcançar, captar e aprisionar entre seus ramos, como se eles fossem duas mandíbulas; o forcado torna-se, então, o emblema do diabo: uma flecha das trevas, a imagem do poder mágico, do dinamismo da afetividade e das forças inconscientes (VIRI, 202)."
+
+### Trecho 998 — O formigueiro, sexo da terra e boca de onde saiu o verbo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORMIGA (p. 448)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Para dogons e bambaras, o sexo da terra era um formigueiro que se tornou boca de onde saíram o verbo e a tecelagem; as mulheres estéreis sentam-se sobre ele para pedir fecundidade.
+- **Uso:** legenda
+- **Cruzamentos:** formiga, formigueiro, sexo da terra, hierogamia céu-terra, verbo, tecelagem, fecundidade, mulheres estéreis, Amma, água invisível, fonte, previdência
+- **Citação completa:**
+
+> "A formiga tem importante papel na organização do mundo segundo o pensamento cosmogônico dos dogons e bambaras do Mali. Nas origens, quando da primeira hierogamia céu-terra, o sexo da terra era um formigueiro. Na última etapa da criação do mundo, esse formigueiro tornou-se uma boca, de que saíram o verbo e seu suporte material, a técnica da tecelagem, que as formigas transmitiram aos homens (GRIE). Foram elas que lhes forneceram igualmente o modelo das suas habitações tradicionais. Os ritos de fecundidade permanecem associados à formiga: as mulheres estéreis vão sentar-se em cima de um formigueiro para pedir ao deus supremo, Amma, que as faça fecundas."
+
+### Trecho 999 — O forno, seio materno onde se prepara o renascimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORNO — FORNILHO (p. 448)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Forja, cerâmica e Grande Obra alquímica são casamento do yin e do yang ou retorno à matriz: o forno é o cadinho da união e o seio materno do renascimento.
+- **Uso:** legenda
+- **Cruzamentos:** forno, fornilho, atanor, cadinho, alquimia, útero, seio materno, regressão, renascimento, yin e yang, ampulheta, cabaça, monte Kuen-luen, regeneração; acervo: Francisco de Goya, The Forge; Diego Velázquez, Apollo in the Forge of Vulcan; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "O simbolismo do forno e do fornilho (pequeno forno, fogareiro) deriva dos rituais da metalurgia e, de maneira mais geral, dos rituais das artes do fogo. A fundição, a esmaltagem, o fabrico da louça e da cerâmica e a Grande Obra alquímica são: quer casamentos do yin e do yang, da água e do fogo, da Terra e do Céu; quer retornos à matriz (útero), regressões ao estado embrionário com vistas a um novo nascimento. O forno é o cadinho onde se elabora a união, é o seio materno onde se prepara o renascimento. O nome de seio materno era expressamente dado ao forno dos antigos esmaltadores europeus. [...] Nesse fornilho, a substância morre, para renascer uma configuração sublimada."
+
+### Trecho 1000 — A fortaleza interior: o castelo da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORTALEZA (pp. 448–449)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O castelo fortificado é o refúgio interior do homem, a caverna do coração, onde a alma se comunica com Deus; para Eckhart, nem o olhar de Deus em três pessoas ali penetra.
+- **Uso:** legenda
+- **Cruzamentos:** fortaleza, castelo, caverna do coração, refúgio, Salmos, Teolepto, Eckhart, Unidade, Bhagavad-Gita, corpo do iogue, nove portas, Flor de Ouro, castelo interior; acervo: Sandro Botticelli, Fortitude; Albrecht Dürer, São Jerônimo no estúdio; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo" (a cidade e o castelo como mandala)
+- **Citação completa:**
+
+> "O castelo fortificado (ou forte), a fortaleza, é, quase universalmente, o símbolo do refúgio interior do homem, da caverna do coração, do lugar privilegiado de comunicação entre a alma e a Divindade, ou o Absoluto. [...] E, em Teolepto de Filadélfia: Esforçai-vos por penetrar no mais interior castelo da alma, na morada do Cristo. E, ainda, nos Sermões de Eckhart: Há, na alma, uma fortaleza onde nem mesmo o olhar de Deus, nas suas três pessoas, pode penetrar, porque esse é o lugar da Unidade pura. [...] A Bhagavad-Gita faz da fortaleza de nove portas uma imagem do corpo do yogi (iogue), cerrado às percepções e vinculações exteriores, e protegendo, portanto, a concentração interior ao espírito (5, 13)."
+
+### Trecho 1001 — Fortuna: o capricho que comanda a existência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FORTUNA (p. 449)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Implacável não por ódio, mas por indiferença, Fortuna leva o leme da vida, ou anda de olhos vendados; depois recebe a cornucópia e vira a deusa da sorte.
+- **Uso:** legenda
+- **Cruzamentos:** Fortuna, destino, acaso, leme, timão, deusa cega, Ísis, Tique, cornucópia, sorte, Roda da Fortuna; acervo: Arnold Böcklin, Nymphe with Horn of Plenty
+- **Citação completa:**
+
+> "Em Roma, divindade do destino; símbolo do capricho e do arbitrário que comandam a existência. É implacável, não por perversidade ou ódio, mas por uma espécie de indiferença às conseqüências da sua volubilidade ou do acaso. Representada com um leme ou timão, ela é o piloto da vida. Mas pode ser representada também como deusa cega. Identificada, mais tarde, com Ísis, com a Tique grega, tornou-se a deusa da sorte, e a cornucópia da abundância lhe foi dada como atributo. Favorece a fecundidade, a prosperidade, a vitória."
+
+### Trecho 1002 — As colunas J. e B. e a Estrela Flamejante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FRANCO-MAÇONARIA (p. 450)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As duas colunas do Templo de Salomão são as polaridades masculina e feminina que se afrontam no mundo; a Estrela Flamejante seria a oposição convertida em fusão, unidade.
+- **Uso:** legenda
+- **Cruzamentos:** Franco-Maçonaria, Templo de Salomão, colunas Joaquim e Boaz, piso em xadrez, polaridades, Estrela Flamejante, pentagrama, letra G, pedra cúbica, quintessência, esquadro, compasso, Sol e Lua; acervo: Albrecht Dürer, Melancolia I; William Blake, O ancião de dias; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "As duas colunas, J.'. (Joaquim) e B.'. (Boaz) masculina e feminina, são as que, segundo a tradição, se encontravam à entrada do Templo de Salomão. Estão representadas, em todo Templo maçônico, no Ocidente; aparecem como uma simbolização palpável das duas polaridades (masculina e feminina, positiva e negativa etc.) que se afrontam incessantemente no mundo. Luta, oposição necessária: simbolismo do piso em xadrez, o qual assinala o caráter indissociável da confrontação perpétua das duas polaridades cósmicas. Quanto à Estrela* Flamejante, ou pentagrama, ela tem cinco pontas; [...] Não seria o caso de considerá-la como um símbolo andrógino? Com efeito, a Estrela Flamejante, que pôde ser aplicada, em diversas tradições religiosas, seja ao aspecto masculino da Divindade (simbolismo solar), seja à Feminidade divina (associação do pentagrama com a Virgem Maria), representaria como que o termo ideal da conjunção perfeita das duas polaridades opostas: a oposição convertida em fusão, unidade."
+
+### Trecho 1003 — O ataúde de Hirão: o sacrifício da personalidade e o ressuscitado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FRANCO-MAÇONARIA (p. 451)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Quadro de Mestre, o ataúde de Hirão com o galho de acácia: o herói iniciado que, aceitando o completo sacrifício da personalidade, alcança o estado de liberado.
+- **Uso:** legenda
+- **Cruzamentos:** Hirão, ataúde, acácia, crânios, tíbias, cruz, Ocidente, país dos mortos, morte e ressurreição, sacrifício, iniciação, losangos; acervo: Francisco de Zurbarán, Agnus Dei; O Homem e seus Símbolos — Henderson, "O herói não é o ego: a separação do self e a volta à totalidade"
+- **Citação completa:**
+
+> "A cruz* é, evidentemente, um símbolo de sacrifício. A presença de um galho de acácia, posto no meio do ataúde, lembra a lenda de Hirão*. Que é o próprio tipo dessas lendas iniciáticas, nas quais os símbolos de vida nova, de ressurreição, sucedem-se aos da morte. Hirão é o herói, o iniciado, o qual, aceitando o completo sacrifício da sua personalidade, alcança o estado de liberado, no qual poderá agir em prol da causa suprapessoal à que se dedicou. A cruz não é apenas um símbolo funéreo: é também, tradicionalmente, um símbolo de libertação humana total, do duplo desenvolvimento ou desabrochar do ser — horizontalmente e verticalmente —"
+
+### Trecho 1004 — O frango alquímico: negro, branco e vermelho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FRANGO (pp. 451–452)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Crista vermelha, penas brancas, patas negras: o frango figura as três fases da Obra, da putrefação ao vermelho perfeitamente fixado; o vaso dos filósofos é a habitação do frango.
+- **Uso:** legenda
+- **Cruzamentos:** frango, galo, alquimia, nigredo, albedo, rubedo, putrefação, orvalho filosófico, vaso dos filósofos, encruzilhada, pata de ganso, sol, sacrifício; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "Para os alquimistas, o frango simboliza as três fases de evolução da obra, em função de sua crista vermelha, suas penas brancas; suas patas negras. É a matéria da obra que começa a se tornar negra devido à putrefação; depois, branca, à medida que o orvalho filosófico ou ozoth a purifica; enfim, vermelha, quando está perfeitamente fixada... O vaso dos filósofos é chamado de habitação do frango (PERD, 397-398). O vaso dos filósofos é o princípio e a raiz de todo ensinamento, é a água e o receptáculo de todas as tinturas; essas palavras devendo ser entendidas no sentido da linguagem hermética: o conjunto dos conhecimentos ocultos (v. galo*)."
+
+### Trecho 1005 — Yggdrasil: o freixo do mundo que nada pode destruir
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FREIXO (p. 452)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O freixo Yggdrasil é a árvore do mundo: tira sua força da fonte de Urd, guardada pelas Nornas, e permanece de pé nos cataclismos, refúgio dos que vão repovoar a terra.
+- **Uso:** legenda
+- **Cruzamentos:** freixo, Yggdrasil, árvore do mundo, eixo, fonte de Urd, Nornas, destino, Niflheim, Hvergelmir, Mimir, deuses germânicos, cataclismo, perenidade da vida, galo; O Homem e seus Símbolos — von Franz, "O carvalho inútil de Chuang-Tzu"
+- **Citação completa:**
+
+> "Para os povos germânicos, o freixo Yggdrasil é a árvore do mundo. O universo se desenvolve à sombra da sua galhada, inumeráveis são os animais que nela habitam, e todos os seres derivam dela. Está sempre verdejante, pois tira sua força, sempre viva e renascente, da fonte de Urd. O freixo vive dessa água e faz viver o universo. A fonte é guardada por uma das Normas, que são as donas do destino. [...] Por ocasião dos grandes cataclismos cósmicos, em que um universo se aniquila e cede lugar a outro, Yggdrasil permanece imóvel, de pé, invencível. Nem as chamas, nem os gelos, nem as trevas o abalam. Serve de refúgio aos que, tendo escapado aos desastres, vão repovoar a terra. É o símbolo da perenidade da vida, que nada pode destruir."
+
+### Trecho 1006 — O freixo da mulher: toda fecundidade é também um risco
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FREIXO (p. 452)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Na Cabília, o freixo é a árvore da mulher por excelência; mas quem o planta pode perder um parente ou ter natimortos: tudo o que é fecundidade é também risco de perdê-la.
+- **Uso:** legenda
+- **Cruzamentos:** freixo, fecundidade, mulher, amuletos, magia, temor, oliveira, natimortos, compensação, ambivalência da Mãe; O Homem e seus Símbolos — Henderson, "A proteção materna da Madona e da deusa Nut antes da luta contra o monstro"
+- **Citação completa:**
+
+> "Na Grande Cabília como na Europa nórdica, o freixo é símbolo de fecundidade. O freixo taslent é a árvore da mulher por excelência, que ela tem de escalar para cortar as folhas necessárias à alimentação dos bois e das vacas. É do freixo que se suspendem certos amuletos, especialmente aqueles que fazem bater o coração dos homens. [...] Mas esse freixo forrageiro não é de todo tranqüilizador. Como tudo que encerra poderes mágicos, infunde temor. Se um homem planta um freixo, perderá um parente do sexo masculino, ou sua mulher dará à luz natimortos. Tudo o que é fecundidade e vida é, também, por via de compensação, um risco, o de perda da vida e da fecundidade, justamente (SERP, 252)."
+
+### Trecho 1007 — O grão que morre e renasce: a espiga de Elêusis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FRUMENTO (p. 453)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O trigo significa o alimento de imortalidade; a espiga dos mistérios de Elêusis é símbolo de ressurreição, e o grão que morre e renasce representa a iniciação.
+- **Uso:** legenda
+- **Cruzamentos:** frumento, trigo, espiga, Elêusis, Deméter, Perséfone, ressurreição, iniciação, novo nascimento, Grande Obra, mercúrio, oferenda; acervo: Vincent van Gogh, Campo de trigo com Ciprestes; Eliseu Visconti, Colheita do trigo; Pieter Bruegel, Os Ceifadores; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "O trigo como alimento fundamental significa o alimento de imortalidade, o que é um outro aspecto da Grande Obra (v. arroz*, cuja significação é análoga na China). A espiga de trigo dos mistérios de Elêusis é um símbolo de ressurreição. O grão que morre e renasce representa a iniciação, o novo nascimento no estado primordial (BENA, SAIR)."
+
+### Trecho 1008 — Fudô-Myôô: o corpo de cólera a serviço da compaixão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FUDO-MYOO (p. 453)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Com o gládio e o laço, sentado sobre um rochedo de diamante e cercado de chamas, Fudô destrói os obstáculos: é a força com a qual cumpre conquistar a compaixão, contra os inimigos interiores e exteriores.
+- **Uso:** legenda
+- **Cruzamentos:** Fudô, gládio, laço, chamas, auréola, cólera, compaixão, diamante, firmeza, purificação, inimigos interiores, demônios, budismo shingon; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Fudô é, as mais das vezes, representado em azul-marinho, raramente em amarelo ou vermelho, com uma silhueta de adolescente atarracado, que simbolizaria a pureza. Seu rosto, de expressão extremamente tensa, sua boca armada de caninos que escapam dos lábios, seus olhos, um dilatado, o outro semicerrado, indicam um imenso esforço. Ele traz na mão direita um gládio* e na esquerda um laço, que simbolizam a destruição dos obstáculos e a neutralização das forças do mal. Ele está sentado ou de pé sobre um rochedo duro como o diamante, símbolo da firmeza. Atrás dele, uma auréola de chamas simboliza a purificação (MYTF, 168). [...] No budismo, é a força com a qual cumpre conquistar e conservar a compaixão, que não é um dom natural. Não é preciso dizer que essa força se exerce tanto contra os inimigos interiores quanto sobre os outros, externos."
+
+### Trecho 1009 — A coluna de fumaça: o eixo do mundo que leva a alma ao Além
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FUMAÇA (pp. 453–454)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A fumaça dos sacrifícios leva a Deus as orações; a coluna de fumaça que sai pelo teto da iurte é o eixo do mundo; o vapor que escapa do moribundo é a saída da alma.
+- **Uso:** legenda
+- **Cruzamentos:** fumaça, incenso, sacrifício, oração, alma, Além, eixo do mundo, iurte, domo, saída para o cosmo, purificação, respiração da casa, alma que deixa o corpo; acervo: Fra Angelico, Triptych of the Last Judgment, Ascension, and Pentecost
+- **Citação completa:**
+
+> "A fumaça é a imagem das relações entre a terra e o céu; pois, seja ela fumo dos sacrifícios ou de incenso* que leva a Deus as orações e a homenagem dos fiéis, seja — como nos rituais chineses antigos — fumo de gordura ou de artemísia*, que chama do Céu a alma huen para reuni-la à alma p'o com vistas à restauração da vida. Na China ainda, e no Tibete, a fumaça eleva a alma até o Além*. [...] A coluna de fumaça se identifica, seja como for, com o eixo do mundo, e é isso que exprime claramente a que procede da lareira central da iurte mongol, que se eleva e sai pelo buraco do teto — que é, já o vimos a propósito de caverna* e domo* — uma saída para o cosmo. [...] Um certo vapor que escapa do ser que acaba de expirar, como uma leve fumaça, simbolizava ou realizava para os alquimistas a saída da alma do corpo."
+
+### Trecho 1010 — A funda de Davi: a força do fraco
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FUNDA (p. 455)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Arma que permitiu ao pequeno pastor abater o gigante Golias, a funda simboliza a força do fraco e a oposição ao poder constituído.
+- **Uso:** legenda
+- **Cruzamentos:** funda, Davi, Golias, gigante, pastor, força do fraco, Illapa, trovão, zunidor; acervo: Michelangelo, David; Caravaggio, Davi com a Cabeça de Golias; Artemisia Gentileschi, Davi e Golias; Jusepe de Ribera, David with the Head of Goliath
+- **Citação completa:**
+
+> "Para os incas do Peru a funda era a arma de Illapa, deus do Trovão e da Chuva. Ela é, então, simbolicamente, o equivalente do zunidor*, que tem papel essencial como voz de uma grande divindade uraniana. [...] Arma que permitiu ao pequeno pastor David abater o gigante Golias, a funda simboliza a força do fraco, a oposição ao poder constituído."
+
+### Trecho 1011 — O furacão: o fim de um tempo e a promessa de um tempo novo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FURACÃO (p. 455)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Para os ameríndios, o furacão é a revolta do ar, do fogo e da água contra a terra; depois da destruição, a terra infatigável reproduzirá outra coisa.
+- **Uso:** legenda
+- **Cruzamentos:** furacão, ciclone, tornado, redemoinho, tormenta, elementos, revolta, caos, fim do mundo, renovação; acervo: William Turner, Tempestade de Neve: Aníbal e o seu Exército a Atravessar os Alpes; William Turner, Nevasca: Barco a Vapor na Entrada do Porto
+- **Citação completa:**
+
+> "Nas tradições ameríndias, o furacão (ciclone, tromba, tornado, redemoinho) é concebido como uma conjuração dos três elementos (o ar, o fogo, a água) contra a terra: uma revolta dos elementos. É uma libertinagem quase orgiástica das energias cósmicas. Simboliza o fim de um tempo e a promessa de um tempo novo. Depois da destruição, a terra infatigável reproduzirá outra coisa (v. tormenta*)."
+
+### Trecho 1012 — O fuso da necessidade e as Parcas que fiam a vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete FUSO (p. 455)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** As Parcas, filhas da Necessidade, cantam como as Sereias fazendo girar os fusos: uma fia, outra enrola, a terceira corta o fio da vida.
+- **Uso:** legenda
+- **Cruzamentos:** fuso, Necessidade, Platão, Parcas, Moiras, Láquesis, Cloto, Átropos, destino, fio, tecelagem, morte, eterno, lua; acervo: Leonardo da Vinci, Virgem do Fuso; Diego Velázquez, As Fiandeiras; Francisco de Goya, Atropos; Henry Füssli, Psyche, Unperturbed, Passing the Fates
+- **Citação completa:**
+
+> "O fuso da necessidade, em Platão, simboliza a necessidade que reina no coração do universo. O fuso gira com um movimento uniforme e induz a rotação do conjunto cósmico. Indica uma espécie de automatismo no sistema planetário: a lei do eterno. É comparável, sob esse aspecto, ao simbolismo lunar. As filhas da Necessidade, as Parcas, cantam como as Sereias, fázendo girar os fusos: Láquesis (o passado), Cloto (o presente), Átropos (o futuro). Elas regulam a vida de todo ser vivo com o auxílio de um fio que a primeira fia, a outra enrola e a terceira corta. Esse simbolismo revela o caráter irredutível do destino: impiedosamente, as Parcas fiam e desfiam o tempo e a vida. [...] O fuso, instrumento e atributo das Parcas, simbolizará a morte."
+
+### Trecho 1013 — Os gafanhotos: a praga que vem do abismo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GAFANHOTO (p. 456)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Do Êxodo ao Apocalipse, os gafanhotos são a multiplicação devastadora; no Novo Testamento a praga torna-se suplício moral e espiritual; na China antiga, ao contrário, eram posteridade numerosa.
+- **Uso:** legenda
+- **Cruzamentos:** gafanhoto, praga, Êxodo, Apocalipse, abismo, tormento, exorcismo, desordem cósmica, posteridade, bênção, fecundidade; acervo: William Blake, The number of the beast is 666
+- **Citação completa:**
+
+> "Os gafanhotos são a própria imagem da praga, da multiplicação devastadora. Aparecem com este significado do Exôdo, 10, 14 ao Apocalipse, 9, 3, onde representam, segundo os exegetas, as invasões históricas ou os tormentos de origem demoníaca. [...] No Antigo Testamento, a invasão dos gafanhotos, embora provocada por uma decisão especial de Deus, permanece uma calamidade de ordem física; no Novo Testamento, o símbolo toma uma outra distinção: a invasão do gafanhoto torna-se um suplício de ordem moral e espiritual (Apocalipse 9, 1-6). [...] Pois, na verdade, o gafanhoto tinha um valor totalmente diferente na China antiga: a sua multiplicação era um símbolo de posteridade numerosa, portanto, de bênção celeste."
+
+### Trecho 1014 — O galo que faz sair o Sol da caverna
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GALO (p. 457)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Símbolo solar universal, o galo com seu canto fez sair Amaterasu da caverna onde se escondia: o nascer do Sol, a manifestação da luz.
+- **Uso:** legenda
+- **Cruzamentos:** galo, Sol, aurora, Amaterasu, caverna, luz, Skanda, xintoísmo, torii, coragem, cinco virtudes, bom augúrio, influências da noite; acervo: Katsushika Hokusai, Mixed Verses on Jōruri (Ehon jōruri zekku)
+- **Citação completa:**
+
+> "O galo é, universalmente, um símbolo solar, porque seu canto anuncia o nascimento do Sol. Por isso, consideram-no os hindus atributo de Skanda, que personifica a energia solar. No Japão, seu papel é importante, pois seu canto, associado ao dos deuses, fez sair Amaterasu, deusa do Sol, da caverna onde se escondia, o que corresponde ao nascer do Sol, à manifestação da luz. É por isso que, no recinto dos grandes templos xintoístas, galos magníficos circulam em liberdade; no templo de Ise criam-se galos sagrados. [...] E por anunciar o Sol ele tem poderes contra as influências maléficas da noite."
+
+### Trecho 1015 — O galo devido a Asclépio: o psicopompo que anuncia a nova luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GALO (p. 458)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Antes de morrer, Sócrates lembra que é preciso sacrificar um galo a Asclépio: o galo anunciaria no outro mundo o advento da alma, que abriria os olhos a uma nova luz.
+- **Uso:** legenda
+- **Cruzamentos:** galo, Sócrates, Críton, Asclépio, Apolo, psicopompo, morte, novo nascimento, Átis, Hermes, cura, ressurreição; acervo: Jacques-Louis David, A Morte de Sócrates [fora do acervo]; Rafael, Escola de Atenas; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "Apesar do conselho atribuído a Pitágoras, um galo era sacrificado ritualmente a Asclépio (Esculápio), filho de Apolo, e deus da medicina. Sócrates lembrou a Críton, pouco antes de morrer, que cumpria sacrificar um galo a Asclépio. Sem dúvida, deve-se ver nisso um papel de psicopompo atribuído ao galo; ele iria anunciar no outro mundo o advento da alma do defunto, e conduzi-la até lá. A alma abriria os olhos a uma nova luz, o que equivalia a um novo nascimento. [...] Esse papel de psicopompo explica também que o galo seja atribuído a Hermes (Mercúrio), o mensageiro, que percorre os três níveis do cosmo, dos Infernos ao Céu."
+
+### Trecho 1016 — O galo no alto das flechas das igrejas: a vigilância da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GALO (pp. 458–459)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Emblema do Cristo, luz e ressurreição, o galo no cimo dos templos é a vigilância da alma que percebe, nas trevas da noite que morre, os primeiros clarões do espírito.
+- **Uso:** legenda
+- **Cruzamentos:** galo, Cristo, ressurreição, Messias, vigilância, campanário, Yggdrasil, Jó, íbis, inteligência, aurora, negação de Pedro; acervo: Caravaggio, A negação de São Pedro; Rembrandt, Negação de Pedro
+- **Citação completa:**
+
+> "O galo é também um emblema do Cristo, como a águia* e o cordeiro*. Mas, nele, a ênfase recai no seu simbolismo solar: luz e ressurreição. [...] Como o Messias, o galo anuncia o dia que sucede à noite. Figura, também, no mais alto das flechas das igrejas e das torres das catedrais. Essa posição, no cimo dos templos, pode evocar a supremacia do espiritual na vida humana, a origem celeste da iluminação salvífica, a vigilância da alma atenta para perceber, nas trevas da noite que morre, os primeiros clarões do espírito que se levanta."
+
+### Trecho 1017 — O galo e a serpente nos sonhos: as forças ctonianas integradas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GALO (p. 459)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Pertencentes a Asclépio, que enviava os sonhos, o galo e a serpente são símbolos do tempo e marcam a integração das forças ctonianas numa vida pessoal em que espírito e matéria se equilibram.
+- **Uso:** legenda
+- **Cruzamentos:** galo, serpente, Asclépio, Hermes, sonhos, tempo, vida interior, forças ctonianas, espírito e matéria, mercúrio alquímico, vigilância, luz iniciática; acervo: Caravaggio, Madona e o Menino com Santa Ana (a serpente esmagada); O Homem e seus Símbolos — Jung, "A importância dos sonhos"; Henderson, "Símbolos de transcendência" (a serpente)
+- **Citação completa:**
+
+> "O galo é muitas vezes comparado à serpente, no caso de Hermes e Asclépio principalmente. Na análise dos sonhos, a serpente e o galo são, todos dois, interpretados como símbolos do tempo. Pertencem, ambos, ao deus médico Esculápio (Asclépio), que era, provavelmente, uma encarnação da vida interior e psíquica. Era ele quem enviava os sonhos (TEIR, 160). Marcam uma fase da evolução interior: a integração das forças ctonianas ao nível de uma vida pessoal, onde espírito e matéria tendem a equilibrar-se numa unidade harmoniosa. Como símbolo maçônico, o galo é, ao mesmo tempo, o signo da vigilância e o do advento da luz iniciática. Corresponde ao mercúrio alquímico."
+
+### Trecho 1018 — Ganeça: Maya, a contradição da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GANEÇA (p. 459)
+- **Classificação Taxonômica:** SEM ENCAIXE (divindade híbrida da manifestação; a Árvore não tem ramo para as figuras de Maya)
+- **Âncora editorial (Ateliê Psi):** Cabeça de elefante, corpo glutão, montado num rato: o grotesco e o solene de Ganeça representam Maya, a manifestação com todas as suas aventuras no mundo das aparências.
+- **Uso:** legenda
+- **Cruzamentos:** Ganeça, elefante, rato, lótus, Xiva, Maya, manifestação, aparências, grotesco, solene, híbrido, pensamento hindu
+- **Citação completa:**
+
+> "Figura venerada na Índia e muitas vezes reproduzida sob a forma de estatueta: cabeça de elefante com uma presa quebrada (ou as duas), uma grande tromba, um enorme corpo glutão, deformado, sentado num veículo minúsculo: um rato (!) ou uma flor de lótus, muitas vezes com uma tiara na cabeça. Swami Siddheswarananda vê nesse símbolo a integralidade do pensamento hindu... Maya, ou a contradição da vida. Essa mistura de elefante e homem, essa assimetria, essa falta de harmonia, esse conjunto de grotesco e de solene, de peso e ligeireza, gordo ventre em cima de um rato, de uma flor, todas essas oposições representariam Maya, a manifestação. Filho de Xiva, Ganeça exprime o princípio da manifestação, com todas as suas aventuras no mundo movediço e ilógico das aparências ou das realidades efêmeras."
+
+### Trecho 1019 — Os gansos selvagens: a rota longa dos refugiados e a alma do faraó
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GANSO (pp. 459–460)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Quando os chineses citam os gansos selvagens a chorar, aludem aos refugiados; no Egito, a alma do faraó tem forma de ganso, sol saído do ovo primordial.
+- **Uso:** legenda
+- **Cruzamentos:** ganso, migração, exílio, refugiados, ciladas, mensageiro, céu e terra, faraó, Sol, ovo primordial, pontos cardeais, Capitólio, Juno, xamã, cisne; acervo: Katsushika Hokusai, Tama River in Musashi Province
+- **Citação completa:**
+
+> "Ganso selvagem / Longa é a rota do Norte ao sul; / Milhares de arcos estão armados no seu trajeto / No meio da fumaça e da bruma, / Quantos de nós chegaremos a Hen-Yang? A migração de uma região à outra é, como a mudança de um lar para outro, cheia de surpresas e ciladas. Na literatura, quando os chineses citam os gansos selvagens a chorar, aludem aos refugiados, aos homens obrigados a deixar sua província. Quando os faraós foram identificados com o Sol, sua alma foi representada sob a forma de um ganso, porque o ganso é o sol oriundo do ovo primordial (CHAM, 118)."
+
+### Trecho 1020 — A garrafa lançada ao mar: com ela o náufrago vence a morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GARRAFA (pp. 460–461)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Tampada e hermética, a garrafa guarda o segredo e o sagrado; para Vigny, é a ciência humana lançada às tempestades, que leva o pensamento do náufrago a algum porto.
+- **Uso:** legenda
+- **Cruzamentos:** garrafa, segredo, sagrado, elixir, embriaguez, gênio aprisionado, arca, ramo, saber salvífico, naufrágio, Vigny, ciência, pensamento; acervo: William Turner, Naufrágio de um Cargueiro; Théodore Géricault, A Balsa da Medusa; Victor Meirelles, Le Radeau de la Meduse (O Naufrágio da Medusa)
+- **Citação completa:**
+
+> "O simbolismo da garrafa pode variar, de acordo com as inumeráveis formas e conteúdos dela. Fundamentalmente, porém, a garrafa vem da arca e traz o ramo, simboliza um saber e um saber salvífico, portador de paz. Ela é o navio e a arca dos conhecimentos secretos e das revelações que hão de vir. Vigny (Alfred de 1797-1863) fez da garrafa o símbolo da ciência humana, exposta a todas as tempestades, mas rica de um elixir divino, infinitamente mais apreciável do que todo o ouro, os diamantes e as pérolas do mundo. O navegador que lança sua garrafa ao mar, no momento em que seu navio soçobra: ... sorri ao sonhar que esse vidro frágil / Levará seu pensamento e seu nome a algum porto... / Que Deus pode permitir às águas enlouquecidas / Destruir os navios, mas não os pensamentos; / E que, com uma garrafa, ele venceu a morte."
+
+### Trecho 1021 — O garuda que esmaga as serpentes de cabeça humana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GARUDA (p. 461)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** A luta da ave com a serpente é a da vida contra a morte e das potências uranianas contra as ctonianas; talvez a serpente de cabeça humana seja o inconsciente sufocado pela razão.
+- **Uso:** legenda
+- **Cruzamentos:** garuda, Vixenu, ave de rapina, águia, nagas, serpente, luta, vida e morte, uraniano e ctoniano, repressão, inconsciente, razão; acervo: Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama); Eugène Delacroix, Apollo Vanquishing the Python; William Turner, Apolo e Píton
+- **Citação completa:**
+
+> "Montaria de Vixenu, é representado como uma ave de rapina com cabeça humana, três olhos e bico de águia. Primo e inimigo dos nagas, o garuda aparece freqüentemente destruindo serpentes com o bico e esmagando-as com suas garras. As serpentes que ele mata têm, muitas vezes, em vez de uma cabeça de réptil, um busto ou cabeça de homem. [...] A luta da ave com a serpente é um tema habitual da iconografia asiática: vê-se nele a imagem da luta da vida contra a morte, do bem contra o mal, das potências uranianas contra as forças ctonianas, do duplo aspecto de Vixenu, que mata e ressuscita, que destrói e reconstrói. Talvez o psicanalista possa descobrir na serpente de cabeça humana, esmagada pelo pássaro, a imagem do inconsciente, sufocado pela razão, ou dos desejos rechaçados pelas proibições morais."
+
+### Trecho 1022 — O gato de Bastet que decepa a serpente Apófis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GATO (p. 462)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** O Egito venerava no gato a deusa Bastet; com uma faca na pata, ele decepa a cabeça de Apófis, o Dragão das Trevas que quer fazer soçobrar a barca do Sol.
+- **Uso:** legenda
+- **Cruzamentos:** gato, Bastet, Egito, Apófis, dragão, serpente, barca solar, mundo subterrâneo, inimigos ocultos, Ra, luta contra o monstro; acervo: Paul Gauguin, De onde viemos? O que somos? Onde estamos indo?; Franz Marc, Cat behind a tree; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "O Egito antigo venerava, na figura do gato divino, a deusa Bastet, benfeitora e protetora do homem. Numerosas obras de arte o representam com uma faca numa das patas, decepando a cabeça da serpente Apófis, o Dragão das Trevas, que personifica os inimigos do Sol e que se esforça por fazer soçobrar a barca* sagrada, durante sua travessia pelo mundo subterrâneo. Neste caso, o gato simboliza a força e a agilidade do felino, postas a serviço do homem por uma deusa tutelar a fim de ajudá-lo a triunfar sobre seus inimigos ocultos."
+
+### Trecho 1023 — O gato preto: obscuridade, morte e servidor dos Infernos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GATO (p. 463)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Em muitas tradições, o gato preto simboliza a obscuridade e a morte; em Sumatra, um gato ajuda o guardião do céu a atirar as almas pecadoras nas águas do inferno.
+- **Uso:** legenda
+- **Cruzamentos:** gato preto, noite, morte, Djin, hemzad, duplo, magia, ponte dos mortos, inferno, guardião, almas, sagacidade, clarividência; acervo: Édouard Manet, Olympia (o gato preto aos pés); Francisco de Goya, Cat fight; O Homem e seus Símbolos — von Franz, "O gato diante do buraco do camundongo"
+- **Citação completa:**
+
+> "Em muitas tradições, o gato preto simboliza a obscuridade e a morte. Às vezes, o gato é concebido como um servidor dos Infernos. Os nias (Sumatra) conhecem a árvore cósmica que deu nascimento a todas as coisas. Os mortos, para subirem ao céu, passam por uma ponte: debaixo dessa ponte está o abismo do inferno. Um guardião está postado à entrada do céu, com um escudo e uma lança; um gato ajuda-o a atirar as almas pecadoras nas águas do inferno (ELIC, 260)."
+
+### Trecho 1024 — A última gavela: a força sagrada da vegetação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GAVELA (p. 463)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Toda a energia da vegetação reside na primeira e na última gavela; na África do Norte, o corte da última gavela é uma execução ritual, e o último feixe nunca é queimado.
+- **Uso:** legenda
+- **Cruzamentos:** gavela, feixe, espiga, colheita, abundância, força sagrada, última gavela, decapitação ritual, almas, fecundidade dos seres do fundo da Terra, concórdia, Deméter; acervo: Pieter Bruegel, Os Ceifadores; Camille Pissarro, Harvest; Vincent van Gogh, Peasant Woman Against a Background of Wheat
+- **Citação completa:**
+
+> "Símbolo da colheita, da abundância, da prosperidade. A primeira e a última gavela são comemoradas com ritos determinados. Acredita-se que uma e outra estejam saturadas de força sagrada. Toda a energia da vegetação reside nessa gavela e está concentrada em determinadas espigas que são poupadas, não se ceifam (ELIT, 285). [...] Em toda a África do Norte, a sega do último quadrilátero de um campo, o corte da última gavela tomam o aspecto de episódios de uma execução ritual, que assegura o desprendimento das almas que propiciaram a fecundidade. [...] O último feixe, que é conservado até o ano seguinte, não é jamais queimado, uma vez que não se deve pôr fim pelo fogo à úmida fecundidade dos seres do fundo da Terra (SERP, 226, 230 s.)."
+
+### Trecho 1025 — A gazela e o leão: o ideal espiritual esmagado pela fera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GAZELA (p. 464)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** A gazela de olhar penetrante é a vida contemplativa; nas imagens em que o leão a cobre antes de lhe abrir a garganta, a psicanálise vê o inconsciente destruindo o ideal espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** gazela, olhar, contemplação, Orígenes, Cântico dos Cânticos, Esposo, alma-esposa, Buda, Sarnath, leão, fera, bestialidade, paixão, corça; acervo: Peter Paul Rubens, The Tiger Hunt; Eugène Delacroix, Lion Hunt in Morocco
+- **Citação completa:**
+
+> "Os povos semitas parecem mais especificamente sensíveis à beleza e graça do animal, sobretudo de seus olhos. As de olhos de gazela são as Huri do Paraíso muçulmano. No Cântico dos cânticos, o Esposo é comparado a um gamo e a um filhote de gazela (2, 9). Com base numa aproximação fonética, Orígenes faz da gazela o símbolo da acuidade visual e, portanto, da vida contemplativa (GOVM, JACA, MALA, ORIC). [...] Finalmente, são inúmeras as obras de arte que representam uma gazela vítima de um animal feroz, de um leão as mais das vezes, que a cobre antes de abrir-lhe a garganta (v. corça*). A psicanálise vê nessas imagens a ação autodestrutiva do inconsciente, simbolizado pela fera, com relação ao ideal espiritual, que a gazela representa. Ela fica como que esmagada pelo peso da bestialidade. Seu claro olhar escurece sob o desencadeamento da paixão."
+
+### Trecho 1026 — A gema: o brilho implícito que só o polimento revela
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GEMA (pp. 464–465)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A gema, produto do ventre da terra, é manifestação do inconsciente coletivo; para Dôgen, seu brilho implícito só aparece pelo polimento, como as virtudes do homem pela disciplina espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** gema, jóia, pedra preciosa, inconsciente coletivo, esmeralda, Lúcifer, Graal, Intelecto, Vixenu, Om mani padme hum, lótus, Dôgen, polimento, disciplina; acervo: Johannes Vermeer, Mulher com colar de pérolas; O Homem e seus Símbolos — von Franz, "A Pedra do Destino e a Pedra Blarney"; Jaffé, "Símbolos sagrados: a pedra e o animal"
+- **Citação completa:**
+
+> "A nuança que as diferencia vem, sem dúvida, do fato de que o joyau, pedra pura, produto direto do ventre ctoniano da terra, constitui essa preciosa manifestação do insondável inconsciente coletivo que o bijou, obra humana, glorifica e celebra engastando-o. [...] No esoterismo islâmico, a gema singular (al-jawhar alfard) tem o sentido do Intelecto, da essência incorruptível do ser. [...] Dôgen emprega o simbolismo do brilho implícito da gema, que só o polimento pode fazer aparecer: o mesmo se aplica às virtudes implícitas do homem, que a disciplina espiritual revela."
+
+### Trecho 1027 — Os gêmeos: a dualidade de todo ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GÊMEOS (p. 465)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Um escuro e outro luminoso, um voltado para o céu e outro para a terra: os gêmeos exprimem as oposições internas do homem; idênticos, simbolizam a harmonia obtida pela redução do múltiplo ao um.
+- **Uso:** legenda
+- **Cruzamentos:** gêmeos, dualidade, dia e noite, céu e terra, oposições internas, sacrifício, abnegação, unidade, espelho, Castor e Pólux, Dióscuros, ambivalência; acervo: Leonardo da Vinci, Leda e o Cisne (os gêmeos saídos dos ovos); O Homem e seus Símbolos — Henderson, "Os quatro ciclos heroicos dos Winnebagos (Trickster, Hare, Red Horn e Twins)"
+- **Citação completa:**
+
+> "Todas as culturas e mitologias testemunham um interesse particular pelo fenômeno dos gêmeos. Quaisquer que sejam as formas pelas quais são eles imaginados: perfeitamente simétricos; ou bem um escuro e o outro luminoso; um voltado para o céu, outro para a terra; um negro, o outro branco, azul ou vermelho; um com cabeça de touro, o outro com cabeça de escorpião — exprimem, ao mesmo tempo, uma intervenção do Além* e a dualidade de todo ser ou o dualismo de suas tendências, espirituais e materiais, diurnas e noturnas. São o dia e a noite, os aspectos celeste e terrestre do cosmo e do homem. Quando eles simbolizam, assim, as oposições internas do homem e o combate que ele tem de travar para superá-las, revestem significado sacrifical: a necessidade de uma abnegação, da destruição ou da submissão, do abandono de uma parte de si mesmo, para o triunfo da outra. [...] Mas pode acontecer que os gêmeos sejam absolutamente idênticos, duplos ou cópias um do outro. Não exprimem então senão a unidade de uma dualidade equilibrada. Simbolizam a harmonia interior obtida pela redução do múltiplo ao um."
+
+### Trecho 1028 — O medo dos gêmeos: o medo da individuação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GÊMEOS (pp. 465–466)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Gêmeos se desentendem ou se ajudam, símbolo de todo ser humano dividido em si mesmo; o medo do primitivo diante deles é o medo da individuação; nos sonhos, como a encruzilhada, indicam que a escolha ainda não foi feita.
+- **Uso:** legenda
+- **Cruzamentos:** gêmeos, ambivalência, divisão interior, individuação, indiferenciação coletiva, contradição não resolvida, Alice no país das maravilhas, encruzilhada, sonho, André Virel; acervo: Dante Gabriel Rossetti, How They Met Themselves [fora do acervo]; O Homem e seus Símbolos — von Franz, "A realização da sombra"; Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "Em todas as tradições, gêmeos — deuses ou heróis — se desentendem ou se ajudam, marcando assim a ambivalência da sua situação, símbolo da própria situação de todo ser humano, dividido em si mesmo. André Virel (VIRI, 67) vê nas imagens gemelares, bem como nas imagens simétricas em geral, como que a tensão interna de uma situação permanente... O medo do primitivo em face da aparição gemelar é o medo da visão exterior da sua própria ambivalência, o medo da objetivação das analogias e das diferenças, o medo da tomada de consciência individualizadora... o medo da individuação, o medo da ruptura da indiferenciação coletiva. No fundo, os gêmeos simbolizam uma contradição não resolvida. Analisando os sonhos de Alice no país das maravilhas, quando ela encontra dois gêmeos depois de uma encruzilhada*, André Virel vê nos gêmeos o símbolo de uma ambivalência análoga ao cruzamento dos caminhos (VIRI, 75). Simbolicamente, os dois gêmeos desempenham o mesmo papel que a encruzilhada*: na realidade, quando surgem nos sonhos, a encruzilhada ainda não foi atravessada."
+
+### Trecho 1029 — Os Heróis Gêmeos, libertadores e guias da humanidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GÊMEOS (p. 466)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Os gêmeos da mitologia indo-européia são curandeiros e salvam navegantes; no México e entre os pueblos, os Heróis Gêmeos matam os monstros e abrem caminho para a humanidade.
+- **Uso:** legenda
+- **Cruzamentos:** gêmeos, Axvins, Dióscuros, Castor e Pólux, curandeiros, navegantes, Heróis Gêmeos, pueblos, monstros, manhã e noite, gêmeo bom e gêmeo mau, iroqueses, união de mortal e deus; O Homem e seus Símbolos — Henderson, "Os quatro ciclos heroicos dos Winnebagos (Trickster, Hare, Red Horn e Twins)"; "Morfologia universal do mito do herói"
+- **Citação completa:**
+
+> "A crença segundo a qual o nascimento de gêmeos pressupõe a união de um mortal e de um deus, e, sobretudo, de uma divindade celeste, é extremamente generalizada (ELIT, 93). Segundo o mesmo autor, todos os heróis gêmeos da mitologia indo-européia são benéficos (os Axvins, os Dióscuros, Castor e Pólux etc.): são curandeiros, protegem os mortais contra os perigos, salvam navegantes etc. [...] No México e entre os índios pueblos, os Heróis Gêmeos, deuses da manhã e da noite, abrem caminho para a humanidade nos relatos cosmogônicos, quando a humanidade chega à terra: eles matam os monstros e transformam as coisas caducas e imperfeitas em coisas novas. São, de modo geral, os libertadores e os guias da humanidade (ALEC, 115)."
+
+### Trecho 1030 — O signo de Gêmeos: ator e espectador de si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GÊMEOS (pp. 467–468)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Dois efebos enlaçados: no signo de Mercúrio o ser vive um desdobramento interior, uma metade sente, age e vive, a outra a observa, zombeteira e desabusada.
+- **Uso:** legenda
+- **Cruzamentos:** Gêmeos, zodíaco, Mercúrio, caduceu, dualidade, polaridades, masculino-feminino, desdobramento, ator e espectador, intelecto, lúdico, duplo, espelho; acervo: Alfons Mucha, Zodiac; Diego Velázquez, Mercury and Argus; O Homem e seus Símbolos — Henderson, "O arquétipo Trickster: o Macaco chinês, Hermes infante, Loki e Charlie Chaplin"
+- **Citação completa:**
+
+> "Símbolo geral da dualidade na semelhança e, até, na identidade. É a imagem de todas as oposições interiores e exteriores, contrárias ou complementares, relativas ou absolutas, que se resolvem numa tensão criadora. [...] Dois efebos enlaçados representam esse signo dito duplo, que nos introduz no mundo dos contrários polares: masculino-feminino, trevas-luz, sujeito-objeto, interior-exterior... E é nisso que ele se põe em afinidade com Mercúrio, esse mensageiro dos deuses provido de asas nos pés e armado do caduceu. [...] O ser vive, em suma, como que sob um desdobramento interior: uma de suas metades sente, age, vive, enquanto a outra se comporta como espectadora, vendo-a agir, sentir, viver. Ao mesmo tempo ator e espectador de si mesmo, o espectador mantendo sempre o ator sob sua vigilância — zombeteiro, desabusado."
+
+### Trecho 1031 — O gênio: o duplo que acompanha cada homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GÊNIO (p. 468)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Daimon, anjo da guarda, conselheiro, intuição: o gênio é a centelha de luz que escapa a todo controle, a voz de uma consciência supra-racional; com o tempo, os gênios tornam-se aspectos da personalidade.
+- **Uso:** legenda
+- **Cruzamentos:** gênio, Genius, daimon, demônio, anjo da guarda, duplo, intuição, consciência supra-racional, Sócrates, Nommo, dogons, gênios bons e perversos, Osíris; acervo: Pedro Américo, A noite acompanhada dos gênios do estudo e do amor; Gustav Klimt, Beethoven Frieze; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "Sob diversos nomes, e na maioria das tradições antigas, um gênio acompanha cada homem, como seu duplo, seu daimon, seu anjo da guarda, seu conselheiro, sua intuição, a voz de uma consciência supra-racional. Ele simboliza a centelha de luz que escapa a todo controle e que engendra a convicção mais íntima e mais forte. Imanente a cada pessoa, física ou moral, o gênio simboliza o ser espiritual (GRID, 165) (v. demônio*). [...] Mas só através de uma longa evolução da consciência foi possível chegar a considerar o ou os gênios como aspectos da personalidade de cada ser humano, com seus conflitos interiores de tendências, de pulsões, de ideal etc..."
+
+
+## Bloco 14 (Arquivo 241–280, págs. 20–36 | Livro pp. 468–499)
+
+- Páginas cobertas: verbetes GEOMANCIA a ÍCARO (ÍCONE começa na p. 499; fica para o Bloco 15)
+- Total do Bloco 14: 47 trechos (47 legenda / 0 base) — Trechos 1032–1078
+- Total acumulado (Dicionário de Símbolos): 1078 trechos (1067 legenda / 11 base)
+
+### Trecho 1032 — A geomancia: viver em harmonia com o quadro natural e com o Céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GEOMANCIA (pp. 468–469)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Mais que adivinhação pela terra, a geomancia chinesa busca as influências que permitem ao homem viver em harmonia com a natureza e com o Céu; a beleza da paisagem urbanizada é conseqüência da harmonia cósmica.
+- **Uso:** legenda
+- **Cruzamentos:** geomancia, fong-chuei, vento e água, yin e yang, Dragão azul, Tigre branco, bússola, cidade, túmulo, paisagem, harmonia cósmica; acervo: Katsushika Hokusai, A Grande Onda de Kanagawa; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Trata-se da determinação das influências que permitem ao homem viver em harmonia com o seu quadro natural e, em conseqüência, em harmonia com o Céu. [...] A estética da paisagem urbanizada é conseqüência da harmonia cósmica e da virtude daquele que está apto a senti-la e interpretá-la."
+
+### Trecho 1033 — A porta de Kefer Yesef: o Sol, a Lua e a volta da criação ao seu criador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GEOMETRIA (p. 469)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na porta de sepulcro do Louvre, rosácea e hélice, Sol e Lua, envolvem seis quadrados da criação; o triângulo com a ponta para o alto figuraria a volta da criação ao seu criador celeste.
+- **Uso:** legenda
+- **Cruzamentos:** geometria, figuras geométricas, religiões anicônicas, rosácea, hélice, Apolo, Ártemis, seis, quadrado, hexágono, círculo, triângulo, candelabro, Livro da Lei, ascendente e descendente; acervo: Albrecht Dürer, Melancolia I; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "O conjunto das figuras da direita simbolizam, então, a união dos dois reguladores, o Sol e a Lua, do tempo da vida terrestre, ou, em outras palavras, o desenvolvimento cósmico no tempo e no espaço. [...] O triângulo tem a ponta voltada para o alto. Poderia muito bem significar, na perspectiva de uma influência neoplatônica, a volta da criação, através das revoluções do tempo e pela graça da lei, para o seu criador celeste."
+
+### Trecho 1034 — O gigante: tudo o que o homem tem de vencer
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GIGANTE (p. 470)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Para abater os Gigantes é preciso que se juntem os golpes de um deus e de um homem: Deus precisa dos homens na luta contra a bestialidade terrestre, e o homem precisa de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** gigante, Gaia, Titãs, Zeus, Héracles, Porfírio, Efialtes, bestialidade, heroísmo humano, espiritualização, Fomóiré, Balor; acervo: Francisco de Goya, El coloso; Pieter Bruegel, Torre de Babel; Michelangelo, David; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Citação completa:**
+
+> "Para derrotá-los é preciso — e esta é uma das circunstâncias mais espantosas da mitologia — que se conjuguem os golpes de um deus e de um homem. [...] Deus precisa dos homens nessa luta contra a bestialidade terrestre; e que o homem também precisa de Deus. A evolução da vida no sentido de uma espiritualização crescente é o verdadeiro combate dos gigantes. [...] O mito dos Gigantes é um apelo ao heroísmo humano. O gigante representa tudo aquilo que o homem tem de vencer para libertar e expandir sua personalidade."
+
+### Trecho 1035 — Cortar não é resolver: o nó górdio
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GLÁDIO (pp. 470–471)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O gládio é arma de decisão, mas pode ser ilusório: Alexandre corta o nó górdio, ganha a Ásia e logo a perde; o desejo de um resultado imediato prevalece sobre a sabedoria.
+- **Uso:** legenda
+- **Cruzamentos:** gládio, espada, decisão, verdade operante, Paul Diel, nó górdio, Alexandre, solução aparente, sabedoria, paciência; acervo: Nicolas Poussin, Teseu encontra a espada de seu pai; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "O gládio parece ser, por vezes, o único meio de solucionar um problema e atingir um alvo. Mas pode ser arma ilusória: é o aspecto noturno do símbolo. Cortado, mas não resolvido, o problema não tarda a renascer. O carro do rei Górdio tinha um nó tão complicado que ninguém podia desfazê-lo. Um oráculo prometera o império da Ásia a quem tivesse êxito. Com um golpe do seu gládio, Alexandre cortou o nó. Tornou-se senhor de uma parte da Ásia, mas logo a perdeu. Cortar não é resolver. É o exemplo das soluções aparentes e efêmeras. O desejo de um resultado imediato prevalece sobre a sabedoria, que busca um resultado durável."
+
+### Trecho 1036 — Os querubins de gládio fulgurante à porta do Éden
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GLÁDIO (p. 471)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Expulsos Adão e Eva, querubins de gládios fulgurantes guardam o caminho da árvore da vida: a terra bem-aventurada torna-se terra proibida, cercada por uma muralha de fogo.
+- **Uso:** legenda
+- **Cruzamentos:** gládio, querubins, Éden, árvore da vida, expulsão, Adão e Eva, relâmpago, muralha de fogo, lugar sagrado, profanos; acervo: Michelangelo, O Pecado Original e a Expulsão do Paraíso; James Ensor, Adam and Eve expelled from Paradise
+- **Citação completa:**
+
+> "Quando Jeová expulsa Adão e Eva do Paraíso, ele põe diante do Jardim do Éden e do lado do Oriente querubins armados, cujos gládios fulgurantes guardam o caminho da árvore da vida (Gênesis, 3, 24). A terra bem-aventurada tornou-se terra proibida, O gládio dos anjos, turbilhonante, soltava relâmpagos como os do céu. impedia o acesso dos profanos ao lugar sagrado. A chama do gládio traçava uma cintura impenetrável, uma espécie de muralha de fogo."
+
+### Trecho 1037 — O gládio na boca do Cristo do Apocalipse
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GLÁDIO (p. 471)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O Cristo do Apocalipse tem na boca um gládio de dois gumes, fogo purificador e verdade que ilumina como o relâmpago; o gládio corta os limites entre o tempo e a eternidade.
+- **Uso:** legenda
+- **Cruzamentos:** gládio, Apocalipse, Cristo, sete candelabros, sete estrelas, São João, Beatus, fogo purificador, verdade, escatologia, Último Juízo; acervo: Albrecht Dürer, Apocalipse; El Greco, Opening of the Fifth Seal
+- **Citação completa:**
+
+> "O Cristo do Apocalipse, cuja face era como o Sol quando brilha com todo seu esplendor (1, 16), tinha na boca um gládio afiado de dois gumes, símbolo do fogo purificador e da verdade que ilumina como o relâmpago. [...] O gládio cortou os limites do tempo, entre o começo e os últimos dias, entre o tempo e a eternidade. Toma, enfim, valor de símbolo escatológico."
+
+### Trecho 1038 — O glutão: a morte não é destruição, mas transformação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GLUTÃO (t'ao-t'ie) (p. 472)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O monstro de goela aberta no dintel das portas devora e produz: a porta da morte é também a da redenção; a face de Glória é a face de Deus, velada e revelada.
+- **Uso:** legenda
+- **Cruzamentos:** glutão, t'ao-t'ie, kala-mukha, Rahu, eclipse, Yama, Tempo, devoração, porta, redenção, caverna, kalpa e pralaya, ilusão cósmica; acervo: Francisco de Goya, Saturno devorando um filho
+- **Citação completa:**
+
+> "Vê-se que o glutão é, ao mesmo tempo, destruição e criação, morte e vida [...] É significativo que o t'ao-t'ie, como o kala-mukha, seja as mais das vezes representado no dintel das portas. Se a porta pode ser a da morte, é também a da redenção, do livramento. A morte não é destruição, mas transformação. A vida emana do Princípio, retorna ao Princípio."
+
+### Trecho 1039 — Os gnomos: o lado feio e o lado belo de todo ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GNOMOS (pp. 472–473)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O gnomo feio e malicioso tem uma mulher de extraordinária beleza: o casal simboliza a aliança, em todo ser, de um lado terroso e outro cheio de luz — a coincidência dos contrários.
+- **Uso:** legenda
+- **Cruzamentos:** gnomos, anão, Cabala, tesouros subterrâneos, alma oculta das coisas, feio e belo, consciência, coincidência dos contrários, conhecimento secreto; acervo: Henry Füssli, Titania and Bottom; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "O casal, ou o gnomo desdobrado em complexo masculino e feminino, simboliza a aliança em todo ser de um lado feio e um lado belo, de um lado mau e um lado bom, de um lado terroso e outro cheio de luz. Trata-se, sem dúvida, de uma imagem dos estados de consciência, complexos e fugidios, em que coexistem ignorância e conhecimentos, riqueza e pobreza morais: exemplos da coincidência dos contrários, de conhecimento mantido em segredo ou ocultado."
+
+### Trecho 1040 — A goela: o iniciado devorado por um monstro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GOELA (p. 473)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A boca de sombra que devora o sol toda tarde e o vomita na aurora é a entrada e a saída das iniciações: diz-se do iniciado que ele foi "devorado por um monstro".
+- **Uso:** legenda
+- **Cruzamentos:** goela, boca de sombra, mundo subterrâneo, iniciação, devoração, Leviatã, baleia de Jonas, Quetzalcoatl, verde e vermelho, morte e renascimento; acervo: Hieronymus Bosch, Inferno; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "Esse símbolo ctoniano — ou infernal — é o da boca de sombra, entrada hiante para o mundo subterrâneo, que devora toda tarde o sol e o dia para vomitá-los sobre a terra na aurora. É a passagem entre o dia e a noite, entre a morte e a vida; é a entrada, portanto, e, ao mesmo tempo, a saída das iniciações, tradicionalmente consideradas como digestões: diz-se, aliás, com freqüência, do iniciado escondido no seu retiro, que ele foi "devorado por um monstro"."
+
+### Trecho 1041 — O Golem: a paixão que cresce e ameaça esmagar o seu criador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GOLEM (p. 474)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** O mágico escreve na fronte do boneco de argila a palavra vida; a criatura cresce até virar gigante; o golem é a imagem de uma das paixões do seu criador, e o homem, um desastrado aprendiz de feiticeiro.
+- **Uso:** legenda
+- **Cruzamentos:** golem, Cabala, argila, homem artificial, aprendiz de feiticeiro, Mefistófeles, criatura e criador, paixão, Gueto, Meyrink, sombra; acervo: Francisco de Goya, El coloso; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "O golem simboliza a criação do homem que quer imitar Deus fazendo também um ser à sua imagem e semelhança. Consegue apenas um ser sem liberdade, inclinado para o mal, escravo das paixões. A vida humana só procede de Deus. Num sentido mais interiorizado, o golem não passa da imagem do seu criador, imagem de uma das suas paixões, que cresce e ameaça esmagá-lo. Significa, enfim, que uma criatura pode superar o seu criador, que o homem é um desastrado aprendiz de feiticeiro, e que, se Mefistófeles tem razão, o primeiro ato é livre em nós; somos escravos, porém, do segundo."
+
+### Trecho 1042 — Arião e os golfinhos: da agitação à glória da paz interior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GOLFINHO (delfim) (pp. 474–475)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Salvo do mar pelos golfinhos, Arião passa deste mundo agitado à salvação; as três etapas: emotividade, intervenção da bondade, iluminação na paz interior.
+- **Uso:** legenda
+- **Cruzamentos:** golfinho, delfim, Arião, Plutarco, psicopompo, ilha dos Bem-Aventurados, Apolo Delfínio, Cristo-Salvador, piratas de Dioniso, conversão, bondade; acervo: Jean-Auguste-Dominique Ingres, Venus Anadyomene; Gustave Moreau, Return of the Argonauts
+- **Citação completa:**
+
+> "Esse relato é rico em símbolos, de interpretação transparente: Arião passa deste mundo agitado e violento ao mundo de uma salvação imortal, e isso graças à mediação dos golfinhos. Não admira, então, que o Cristo-Salvador tenha sido, mais tarde, representado sob a forma de um golfinho. De maneira mais psicológica e ética, O relato indica, também, a passagem da excitação e dos terrores imaginativos à serenidade da luz espiritual e da contemplação, pela mediação da bondade [...] São perceptíveis, aqui, as três etapas da evolução espiritual: predominância da emotividade e da imaginação, intervenção da bondade, ou do amor e do devotamento; iluminação na glória da paz interior."
+
+### Trecho 1043 — Os golfinhos, piratas arrependidos de Dioniso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GOLFINHO (delfim) (p. 475)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Dioniso transforma os remos em serpentes e enche o barco de hera; os piratas enlouquecidos lançam-se ao mar e viram golfinhos: por isso são amigos dos homens.
+- **Uso:** legenda
+- **Cruzamentos:** golfinho, Dioniso, piratas, Naxos, hera, parreira, flautas invisíveis, metamorfose, loucura, conversão, naufrágio; acervo: Diego Velázquez, O Triunfo de Baco; Ticiano, Baco e Ariadne
+- **Citação completa:**
+
+> "Dioniso, tendo obtido um navio para ir a Naxos, descobriu que a tripulação se dirigia para a Ásia a fim de vendê-lo, sem dúvida, como escravo. Transformou, então, seus remos em serpentes, encheu o barco de hera, e fez soar flautas invisíveis. Paralisou o navio em guirlandas de parreira, de tal modo que os piratas, tendo ficado loucos, lançaram-se ao mar, onde se transformaram em golfinhos. O que explica que os golfinhos sejam amigos dos homens e se esforcem por salvá-los nos naufrágios: são os piratas arrependidos (GRID, 127)."
+
+### Trecho 1044 — A Medusa: a imagem deformada do eu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GÓRGONAS (p. 476)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Quem via a cabeça da Medusa ficava petrificado: ela refletiria uma culpa pessoal; mas o exagero da culpa também paralisa — é preciso ver a falta sem exaltação nem inibição.
+- **Uso:** legenda
+- **Cruzamentos:** Górgonas, Medusa, Euríale, Esteno, petrificação, culpa, confissão, remorso, vaidade, conhecimento de si, justa medida, Paul Diel, Perseu, espelho; acervo: Caravaggio, Medusa; Peter Paul Rubens, Cabeça de Medusa; Edward Burne-Jones, The Baleful Head; Gustav Klimt, Os Poderes Hostis, o Titã Tífon, as Três Górgonas; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Quem via a cabeça da Medusa ficava petrificado. Não seria por refletir a Górgona a imagem de uma culpa pessoal? Mas o reconhecimento da falta, no contexto de um justo conhecimento de si mesmo, pode também perverter-se em exasperação doentia, em escrúpulos paralisantes de consciência. [...] Não basta descobrir a culpa. É preciso suportar a visão dela de maneira objetiva, nem exaltada nem inibida [...] A Medusa simboliza a imagem deformada do eu... que petrifica de horror ao invés de esclarecer na medida justa (DIES, 93-97)."
+
+### Trecho 1045 — O Graal: a plenitude interior que os homens sempre buscaram
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GRAAL (p. 476)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Herdeiro do caldeirão do Dagda e da taça de soberania, o Graal é, para Jung, a plenitude interior que os homens sempre buscaram; ele está perto e não é visto.
+- **Uso:** legenda
+- **Cruzamentos:** Graal, taça, cálice, caldeirão, Távola Redonda, Santa Ceia, Eucaristia, Crucifixão, plenitude interior, Jung, cegueira espiritual, demanda; acervo: George Frederic Watts, Sir Galahad; Leonardo da Vinci, A Última Ceia; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "O que não deixa de ter relação com a explicação analítica de Jung para quem o Graal simboliza a plenitude interior que os homens sempre buscaram (JUNS, 215). Mas a Demanda do Santo Graal exige condições de vida interior raramente reunidas. As atividades exteriores impedem a contemplação que seria necessária e desviam o desejo. Ele está perto e não é visto."
+
+### Trecho 1046 — A transparência de Galahad: a perfeição não se conquista a golpes de lança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GRAAL (p. 477)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A Demanda do Graal é a aventura espiritual e a exigência de interioridade: é preciso ir mais longe que Lancelote e Persival, até a transparência de Galahad.
+- **Uso:** legenda
+- **Cruzamentos:** Graal, demanda, Lancelote, Persival, Galahad, Jerusalém celeste, interioridade, transformação do coração, cavalaria espiritual; acervo: George Frederic Watts, Sir Galahad; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "A Demanda do Graal inacessível simboliza, no plano místico que é essencialmente o seu, a aventura espiritual e a exigência de interioridade, que só ela pode abrir a porta da Jerusalém celeste em que resplandece o divino cálice. A perfeição humana se conquista não a golpes de lança como um tesouro material, mas por uma transformação radical do espírito e do coração. É preciso ir mais longe do que Lancelote, mais longe do que Persival, para chegar à transparência de Galahad, imagem viva de Jesus Cristo."
+
+### Trecho 1047 — O grão: se o grão não morre...
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GRÃO (p. 477)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O grão que morre e se multiplica significa a alternância da vida e da morte; os mistérios de Elêusis querem livrar a alma dessa alternância e fixá-la na luz.
+- **Uso:** legenda
+- **Cruzamentos:** grão, trigo, semente, morte e renascimento, Elêusis, mistérios, vegetação, manifestação, luz; acervo: Vincent van Gogh, Campo de Trigo com Corvos; Pieter Bruegel, Os Ceifadores; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "O grão, que morre e se multiplica, é o símbolo das vicissitudes da vegetação. [...] Seu simbolismo se eleva, porém, acima dos ritmos da vegetação para significar a alternância da vida e da morte, da vida no mundo subterrâneo e da vida à luz do dia, do não manifestado à manifestação. Se o grão não morre... Os ritos de iniciação, sobretudo nos mistérios de Elêusis, têm por objetivo livrar a alma dessa alternância e fixá-la na luz (v. trigo*)."
+
+### Trecho 1048 — O grifo: o poder terrestre do leão e a energia celeste da águia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GRIFO (p. 478)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Corpo de leão, asas de águia: o grifo liga terra e céu, as duas naturezas do Cristo; para os gregos guarda tesouros e figura o obstáculo a superar para alcançá-los.
+- **Uso:** legenda
+- **Cruzamentos:** grifo, leão, águia, duas naturezas, força e sabedoria, Pérsia, Zoroastro, tesouro, Hiperbóreos, cratera de Dioniso, vigilância, obstáculo; acervo: William Blake, Beatrice Addressing Dante from the Car; Gustave Moreau, The Muses Leaving Their Father Apollo to Go and Light the World
+- **Citação completa:**
+
+> "Quando se compara a simbologia própria da águia com a do leão, pode-se dizer que o grifo liga o poder terrestre do leão à energia celeste da águia. Inscreve-se, desse modo, na simbólica geral das forças da salvação. [...] Para os gregos, os grifos são iguais aos monstros* que guardam tesouros. [...] Simbolizam a força e a vigilância, mas também o obstáculo a superar para chegar ao tesouro."
+
+### Trecho 1049 — O grito que mata e o grito que confirma a vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GRITO (pp. 478–479)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O grito de guerra é a cólera punitiva dos deuses, o de dor o protesto humano, o de alegria a exuberância da vida; a primeira entrada de ar do recém-nascido é um grito.
+- **Uso:** legenda
+- **Cruzamentos:** grito, Macha, maldição, grito de guerra, Halala, barritus, Corão, cataclismo, Iaco, Elêusis, Deméter, Dioniso, recém-nascido, alegria de existir; acervo: Edvard Munch, O Grito; Edvard Munch, The Scream
+- **Citação completa:**
+
+> "O grito de guerra simboliza a cólera punitiva dos deuses, como o grito de dor o protesto humano, e o grito de alegria a exuberância da vida. Segundo o pensamento mágico, proferir é, de certo modo, produzir. [...] Associado a Deméter e a Dioniso, o grito é, aqui, a expressão da fecundidade, do amor, da vida: simboliza toda a alegria de existir. A primeira entrada de ar nos pulmões do recém-nascido se manifesta por um grito. Um grito mata, outro confirma a vida."
+
+### Trecho 1050 — O grou: a dança de Teseu à saída do Labirinto e a imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GROU, GRUA (pp. 479–480)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A dança dos grous de Teseu, à saída do Labirinto, liga-se à prova cíclica de uma ave migratória; na China o grou é longevidade e montaria dos Imortais.
+- **Uso:** legenda
+- **Cruzamentos:** grou, Teseu, Labirinto, dança, migração, longevidade, imortalidade, taoísmo, tartaruga, pinheiro, cinábrio, primavera, regeneração; acervo: Nicolas Poussin, Teseu encontra a espada de seu pai; Katsushika Hokusai, A Grande Onda de Kanagawa
+- **Citação completa:**
+
+> "Mais significativa ainda é a dança dos grous, executada por Teseu à saída do Labirinto, e da qual se encontra forma equivalente na China. Está, sem dúvida, em relação com o aspecto cíclico da prova labiríntica, de vez que o grou é uma ave migratória. [...] Porque, se o grou é símbolo de longevidade — associado, no caso, à tartaruga — é, principalmente, um símbolo taoísta da imortalidade."
+
+### Trecho 1051 — O grou coroado: o conhecimento de Deus deriva do conhecimento de si
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GROU, GRUA (p. 480)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Para os bambaras, a palavra começa com o grou coroado, que tem consciência dos próprios dons: o homem só conheceu a palavra de Deus ao conhecer-se a si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** grou coroado, bambaras, verbo, palavra, beleza, som, movimento, dança nupcial, contemplação de si, conhecimento de si, conhecimento de Deus; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "É então, nessa sua qualidade de símbolo da contemplação de si mesmo, que o grou coroado está na origem do verbo de Deus, do conhecimento que o homem tem de Deus. O raciocínio (implícito, intuitivo) seria o seguinte: o homem só conheceu a palavra relativa a Deus a partir do momento em que se conheceu a si mesmo. Deixa-se, desse modo, entender que o conhecimento de Deus deriva do conhecimento de si mesmo."
+
+### Trecho 1052 — O guarda-chuva: fugir das realidades e das responsabilidades
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GUARDA-CHUVA (pp. 480–481)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Ao contrário do pára-sol, que é glorioso, o guarda-chuva é recusa tímida da fecundação: a pessoa se ergue sob o pára-sol, mas se curva sob o guarda-chuva.
+- **Uso:** legenda
+- **Cruzamentos:** guarda-chuva, pára-sol, sombrinha, pálio, proteção, sombra, encolhimento, fuga, responsabilidade, dignidade, independência; acervo: Pierre-Auguste Renoir, Os Guarda-chuvas
+- **Citação completa:**
+
+> "o guarda-chuva se prende ao lado da sombra, do encolhimento, da proteção. [...] Simbolicamente, ele antes revelaria uma recusa tímida aos princípios da fecundação, seja ela material ou espiritual. Abrigar-se sob um guarda-chuva é uma fuga das realidades e das responsabilidades. A pessoa se ergue debaixo de um pára-sol, mas se curva sob o guarda-chuva. A proteção assim aceita traduz-se em uma diminuição de dignidade, de independência e de potencial de vida."
+
+### Trecho 1053 — A guerra: o combate entre a luz e as trevas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GUERRA (p. 481)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** Idealmente, a guerra visa destruir o mal e restabelecer a harmonia; no Islã, a pequena guerra santa passa à grande, do equilíbrio cósmico ao equilíbrio interior.
+- **Uso:** legenda
+- **Cruzamentos:** guerra, kshatriya, Kurukshetra, Bhagavad-Gita, Krishna, Buda, guerra santa, Templários, jina, Vixenu, luz e trevas, xadrez; acervo: Albrecht Dürer, Combate de São Miguel contra o dragão; Peter Paul Rubens, As consequências da guerra; Arnold Böcklin, The War
+- **Citação completa:**
+
+> "De maneira ideal, a guerra tem por fim a destruição do mal, o restabelecimento da paz, da justiça, da harmonia, tanto nos planos cósmico e social (era, sobretudo, o caso na China antiga) quanto espiritual. [...] A mesma coisa acontece no Islã, onde a passagem da pequena guerra santa para a grande guerra santa é a do equilíbrio cósmico para o equilíbrio interior. O verdadeiro conquistador (jina) é o da paz de espírito. [...] No sentido místico como no sentido cósmico do termo, a guerra é o combate entre a luz e as trevas."
+
+### Trecho 1054 — A guerra santa é a luta que o homem trava em si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete GUERRA (pp. 481–482)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** "Guerreiros nos dizemos", diz o budismo, "pela elevada virtude"; a guerra interior reduz o múltiplo ao uno, e a guerra santa é a confrontação das trevas e da luz no homem.
+- **Uso:** legenda
+- **Cruzamentos:** guerra interior, Buda, Dhammapada, Anguttara-nikaya, samurai, eu domado, ordem e desordem, guerra santa, São Paulo, exército da luz, Cruzadas, ignorância e conhecimento; acervo: Albrecht Dürer, Combate de São Miguel contra o dragão; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "A guerra interior tende a reduzir o mundo da dispersão, o das aparências e das ilusões, ao mundo da concentração, a única realidade; o múltiplo ao uno; a desordem à ordem. [...] Não se trata de uma guerra exterior, que se trave com armas. A guerra santa é a luta que o homem trava em si mesmo. É a confrontação das trevas e da luz no homem. Cumpre-se na passagem da ignorância para o conhecimento."
+
+### Trecho 1055 — A Torre fulminada: a crise salutar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HABITAÇÃO DIVINA (A TORRE FULMINADA) (p. 483)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** O raio arranca a coroa da torre humana: castigo do orgulho prometeico; mas a lâmina pode ser crise salutar, que abre às ambições o único caminho autorizado pelos deuses — o espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, arcano XVI, Torre, raio, orgulho, Napoleão, Imperador, dezesseis, suástica, queda, crise, tomada de consciência, Vulcano, Minerva, Sísifo; acervo: Pieter Bruegel, Torre de Babel; Pieter Bruegel, A Torre de Babel; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "O símbolo da Habitação Divina se torna, então, positivo. Ele se transforma, segundo a expressão de F. X. Chaboche, em uma mudança inesperada, uma crise salutar (FRCH, 224) ou ainda, como sugere Virel, na tomada de consciência verdadeira [...] A Habitação Divina simboliza o golpe paralisador do destino, cuja brutalidade, na medida das ambições que golpeia, só faz abrir a elas o único caminho que os deuses lhes autorizam, caminho não mais material, mas espiritual."
+
+### Trecho 1056 — A harpa: as tensões entre os instintos e as aspirações espirituais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HARPA (p. 484)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Moldura de madeira e cordas de tripa, a harpa simboliza a tensão entre instintos materiais e aspirações espirituais; só soa harmoniosa numa tensão bem regulada: o domínio de si.
+- **Uso:** legenda
+- **Cruzamentos:** harpa, lira, cordas, psicagogo, Edas, pira, céu e terra, sono, harpista egípcio, equilíbrio da personalidade, domínio de si; acervo: Rembrandt, Saul and David; Arnold Böcklin, King David; Jean-Auguste-Dominique Ingres, O sonho de Ossian
+- **Citação completa:**
+
+> "A harpa liga o céu e a terra. Os heróis dos Edas querem ser queimados com uma harpa ao seu lado na pira fúnebre: ela os conduzirá ao outro mundo. [...] Durante a vida terrestre, ela simboliza as tensões entre os instintos materiais, representados por sua moldura de madeira e suas cordas de lince, e as aspirações espirituais, figuradas pelas vibrações das ditas cordas. Estas são harmoniosas apenas quando procedem de uma tensão bem regulada entre todas as energias do ser. Esse dinamismo medido simboliza o equilíbrio da personalidade e o domínio de si."
+
+### Trecho 1057 — As harpias: os tormentos do desejo e os remorsos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HARPIAS (p. 484)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Raptoras de corpo de ave e cabeça de mulher, as harpias simbolizam as paixões viciosas, o desejo obsedante e o remorso; só o vento, sopro do espírito, pode expulsá-las.
+- **Uso:** legenda
+- **Cruzamentos:** harpias, raptoras, Bóreas, vento, Erínias, paixões viciosas, remorso, desejo, Harpagão, sopro do espírito; acervo: William Blake, The Wood of the Self-Murderers: The Harpies and the Suicides
+- **Citação completa:**
+
+> "As harpias simbolizam as paixões viciosas, tanto os tormentos obsedantes que o desejo faz sofrer quanto os remorsos que se seguem à satisfação. [...] Podem ser comparadas às Erínias. Mas estas representam mais o castigo, ao passo que as Harpias figuram as importunações dos vícios e as provocações da maldade. O vento que, só ele, pode expulsá-las é o sopro do espírito."
+
+### Trecho 1058 — Hécate, deusa das encruzilhadas e do inferno vivo do psiquismo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HÉCATE (pp. 484–485)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Deusa tríplice da lua e das encruzilhadas, benfeitora e nigromante: escolher num cruzamento é escolher um nível de vida; suas aparições simbolizam o inconsciente, reserva de energias a organizar.
+- **Uso:** legenda
+- **Cruzamentos:** Hécate, lua, encruzilhada, tríade, fantasmas, feitiçaria, cães, archotes, Perséfone, três níveis do mundo, inconsciente, caos e cosmo; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"; von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Seria, sob esse aspecto, honrada como a deusa das encruzilhadas. Porque toda decisão a tomar num cruzamento implica não só uma direção horizontal, na superfície da terra, mas, mais profundamente, uma direção vertical para qualquer um dos níveis escolhidos de vida. Enfim, a nigromante das aparições noturnas simbolizaria o inconsciente, onde se agitam feras e monstros: o inferno vivo do psiquismo, mas também reserva de energias a organizar, como O caos se organizou em cosmo sob a influência do espírito."
+
+### Trecho 1059 — Hefestos: o saber fazer à custa do saber ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HEFESTOS (Vulcano) (p. 485)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Coxo e mal amado, mestre das artes do fogo, Hefestos ajuda Atena a nascer, acorrenta Prometeu e molda Pandora; a perfeição técnica lhe basta, e seu valor moral o deixa indiferente.
+- **Uso:** legenda
+- **Cruzamentos:** Hefestos, Vulcano, ferreiro, forja, fogo, Ciclopes, Afrodite, Ares, Atena, Prometeu, Pandora, técnica, Dédalo, Ptá; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Gustave Moreau, Prometeu; John William Waterhouse, Pandora
+- **Citação completa:**
+
+> "Três lendas de diferentes épocas caracterizam o papel atribuído ao ilustre artesão (Homero): teria ajudado no nascimento de Atena, abrindo o cérebro de Zeus, onde ela estava encerrada, com um golpe de seu machado de dois gumes; por ordem de Zeus, teria prendido Prometeu* no flanco do Cáucaso; enfim, teria moldado em argila o corpo de Pandora*, a primeira mulher."
+
+### Trecho 1060 — O heliotrópio: a alma que volta sem cessar o olhar para o amado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HELIOTRÓPIO (p. 486)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** A flor que acompanha o Sol é a alma voltada para o ser amado e é a prece; Clítia, abandonada pelo Sol, transforma-se em heliotrópio: a incapacidade de superar a paixão.
+- **Uso:** legenda
+- **Cruzamentos:** heliotrópio, girassol, Sol, Clítia, amante abandonada, prece, Proclo, contemplação, fidelidade, paixão, metamorfose; acervo: Vincent van Gogh, Doze Girassóis numa Jarra; Gustav Klimt, Girassol; Mary Cassatt, Mulher com um girassol
+- **Citação completa:**
+
+> "A propriedade que tem essa planta de mover-se constantemente para acompanhar a evolução do Sol simboliza a atitude do amante, da alma, que volta continuamente seu olhar e seu pensamento para o ser amado, a perfeição sempre dirigida para uma presença contemplativa e unitiva. [...] Na lenda grega, Clítia foi amada, depois abandonada pelo Sol — que a deixou por amor de outra donzela. Inconsolável, Clítia se consome de mágoa e se transforma em heliotrópio, a flor que gira sempre em torno do Sol, como que em torno do amante perdido. Simboliza a incapacidade de superar a paixão e a receptividade ao influxo do ser amado."
+
+### Trecho 1061 — A hera de Dioniso: a persistência do desejo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HERA (p. 486)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Sempre verde, a hera de Dioniso simboliza a força vegetativa e a persistência do desejo; com ela o deus provoca o delírio místico das mulheres que se juntam às Bacantes.
+- **Uso:** legenda
+- **Cruzamentos:** hera, Dioniso, Bacantes, Miníades, delírio místico, desejo, Átis, Cibele, eterno retorno, mortes e nascimentos; acervo: Michelangelo, Baco; Caravaggio, Baco; Ticiano, Baco e Ariadne
+- **Citação completa:**
+
+> "Um dos enfeites habituais de Dioniso*: verde em todas as estações, ela simboliza a força vegetativa e a persistência do desejo. [...] Dioniso servia-se da hera, como da videira, para provocar um delírio místico nas mulheres que se recusavam a participar do seu culto; mas, uma vez tomadas pelos eflúvios do deus, como o foram as Miníades (GRID, 229), elas corriam a se juntar às Bacantes* nas montanhas."
+
+### Trecho 1062 — Héracles: a vitória da alma humana sobre as suas fraquezas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HÉRACLES (Hércules) (p. 486)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Entre atleta de feira e Dom Quixote, Héracles é o representante idealizado da força combativa; desposa no Olimpo Hebe, a eterna juventude.
+- **Uso:** legenda
+- **Cruzamentos:** Héracles, Hércules, trabalhos, Hera, Pítia, túnica de Nessus, fogueira, apoteose, Hebe, força combativa, Cuchulainn, Lug; acervo: Gustave Moreau, Hercules and the Lernaean Hydra; Francisco de Zurbarán, Hercules Fighting the Nemean Lion; Albrecht Dürer, Hercules Killing the Stymphalian Birds; Gustave Moreau, Rape of Deianira; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Citação completa:**
+
+> "Se considerarmos como de ordem psíquica e moral, por transposição, os obstáculos dos quais ele triunfou, Héracles seria o representante idealizado da força combativa: o símbolo da vitória (e da dificuldade da vitória) da alma humana sobre as suas fraquezas (DIES, 216)."
+
+### Trecho 1063 — Hermes, psicopompo e mensageiro entre o Céu e a Terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HERMES (Mercúrio) (p. 487)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Inventor da lira, guia das almas, honrado nas encruzilhadas: Hermes simboliza a mediação, que pode perverter-se em comércio ou elevar-se até a santificação.
+- **Uso:** legenda
+- **Cruzamentos:** Hermes, Mercúrio, Crióforo, psicopompo, Bom Pastor, encruzilhada, lira, caduceu, mensageiro, boa-nova, mediação, Lug, hermetismo, hermenêutica; acervo: Diego Velázquez, Mercury and Argus; Sandro Botticelli, A Primavera; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "Mensageiro por excelência, chamado às vezes por uma palavra que deu Evangelho, mensageiro da boa-nova, Hermes simboliza os meios de troca entre o Céu e a Terra, a mediação, em suma, meios que se podem perverter em comércio simoníaco ou elevar-se, ao contrário, até a santificação. Assegura a viagem, a passagem entre os mundos infernais, terrestres, celestes. [...] Hermes é, ao mesmo tempo, o deus do hermetismo e da hermenêutica, do mistério e da arte de decifrá-lo."
+
+### Trecho 1064 — O herói: a primeira vitória é sobre si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HERÓI (pp. 488–489)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Filho de um deus e de um mortal, o herói une forças celestes e terrestres; simboliza o elã evolutivo contra os monstros da perversão, e Jung o identifica com o poder do espírito.
+- **Uso:** legenda
+- **Cruzamentos:** herói, semideus, Héracles, Cuchulainn, combate singular, cólera guerreira, Sol, Bergson, Jung, libido, elã evolutivo, vitória sobre si; acervo: George Frederic Watts, Memorial to Heroic Self-Sacrifice; Michelangelo, David; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"; "O herói não é o ego: a separação do self e a volta à totalidade"
+- **Citação completa:**
+
+> "O herói simboliza o elã evolutivo (o desejo essencial), a situação conflitante da psique humana agitada pelo combate contra os monstros da perversão (DIES, 40). [...] C. G. Jung, nos símbolos da libido, identificará o herói com o poder do espírito. A primeira vitória do herói é a que ele conquista sobre si mesmo."
+
+### Trecho 1065 — O jardim das Hespérides: a luta pela espiritualização
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HESPÉRIDES (p. 489)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Maçãs de ouro guardadas por um dragão: o Paraíso desejado e a imortalidade; Héracles, que vence o dragão, é o herói que triunfa de todos os obstáculos.
+- **Uso:** legenda
+- **Cruzamentos:** Hespérides, jardim, maçãs de ouro, dragão, Paraíso, imortalidade, Héracles, Atlas, astronomia, Sol, espiritualização; acervo: Edward Burne-Jones, Garden Hesperides; Edward Burne-Jones, Atlas Turned to Stone; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "O mito representa a existência de uma espécie de Paraíso*, objeto dos desejos humanos, e de uma possibilidade de imortalidade (a maçã de ouro). O dragão representa as terríveis dificuldades de acesso a esse Paraíso; Héracles, o herói que triunfa de todos os obstáculos. O conjunto é um dos símbolos da luta do homem para alcançar a espiritualização que lhe assegurará a imortalidade."
+
+### Trecho 1066 — O hexagrama: a união da alma com Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HEXAGRAMA (p. 490)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Dois triângulos entrelaçados, Selo de Salomão: para a escola de Jung, a união dos contrários, do Eu temporal com o não-Eu intemporal — a união da alma com Deus.
+- **Uso:** legenda
+- **Cruzamentos:** hexagrama, estrela de seis pontas, Selo de Salomão, Yantra, Xiva e Xácti, hierogamia, forças evolutivas e involutivas, Jaffé, I-Ching, yin e yang, mutações; acervo: Mandalas · Índia, Mystical Diagram (Yantra); O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "Em termos psicológicos, para a escola de Jung, essa união dos contrários simboliza a união dos mundos pessoal e temporal do Eu com o mundo não-pessoal e intemporal do não-Eu (Aniela Jaffé, in JUNS, 240-241). É, em definitivo, diz a mesma autoridade, a união da alma com Deus, alvo de todas as religiões."
+
+### Trecho 1067 — O híbrido: o monstruoso como sinal do sagrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HÍBRIDO (pp. 491–492)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O que é híbrido e disforme indica que uma força do Além interveio; a parte de cima é a mais nobre; o leão e a águia que se devoram figuram o corpo e a alma do homem.
+- **Uso:** legenda
+- **Cruzamentos:** híbrido, monstro, sagrado, esfinge, sereias, centauros, homem-serpente, iniciador, leão, águia, corpo e alma, antagonismo interior; acervo: Gustave Moreau, Oedipus and the Sphinx; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Tudo o que é híbrido, disforme (v. deformidade*), estranho, é rico de significado nas lendas africanas. O costumeiro e a ordem natural não podem ser perturbados gratuitamente: uma força do Além deve ter vindo. O monstruoso se torna sinal do sagrado. [...] Às vezes eles simbolizam o antagonismo feroz, que divide interiormente o homem entre as tentações do mal e sua aspiração ao bem."
+
+### Trecho 1068 — A hidra: as cabeças dos vícios que renascem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HIDRA (p. 492)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Enquanto a vaidade não for dominada, as cabeças da hidra — os vícios corriqueiros — brotam de novo, mesmo que uma vitória passageira tenha cortado alguma.
+- **Uso:** legenda
+- **Cruzamentos:** hidra, Lerna, Héracles, vícios, vaidade, pântano, veneno, flechas, corrupção, Paul Diel; acervo: Gustave Moreau, Hercules and the Lernaean Hydra; Francisco de Zurbarán, Hercules and the Hydra; Gustav Klimt, A Hidra
+- **Citação completa:**
+
+> "Vivendo nos alagados, a hidra é mais particularmente caracterizada como símbolo dos vícios corriqueiros. Enquanto o monstro está vivo, enquanto a vaidade não for dominada, as cabeças, símbolos dos vícios, brotam de novo, mesmo se, por uma vitória passageira, uma ou outra foi cortada (DIES, 208). [...] O que confirma a interpretação simbólica: tudo o que concerne aos vícios ou deles procede se corrompe e corrompe."
+
+### Trecho 1069 — O hidromel: a bebida dos deuses e dos sábios
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HIDROMEL (p. 492)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Bebida da imortalidade dos celtas na festa de Samain; para os bambaras, água, mel, pimenta e fermentação fazem do hidromel o conhecimento mais elevado.
+- **Uso:** legenda
+- **Cruzamentos:** hidromel, imortalidade, Samain, cerveja, deuses, sacerdotes, bambaras, mel, verdade, água, fermentação, embriaguez, ambrosia; acervo: Diego Velázquez, O Triunfo de Baco
+- **Citação completa:**
+
+> "O hidromel é a bebida da imortalidade, a bebida dos deuses no outro mundo [...] O hidromel ficou com esse caráter de bebida divina na África. Para os bambaras é a bebida dos sábios, representando o conhecimento sob a forma a mais elevada. [...] Os bambaras dizem que a verdade se assemelha ao mel porque, a exemplo do favo, não tem direito nem avesso e é a coisa mais doce do mundo (ZAHB, 166)."
+
+### Trecho 1070 — Hirão: morrer para si mesmo e renascer Mestre
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HIRÃO (p. 494)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Os três golpes que matam Hirão são a tríplice morte física, sentimental e mental do iniciado; o ramo de acácia sobre o túmulo anuncia o renascimento: a iniciação é individualização.
+- **Uso:** legenda
+- **Cruzamentos:** Hirão, Templo de Salomão, Franco-Maçonaria, Mestre, três assassinos, acácia, morte iniciática, renascimento, individuação, Ignorância, Hipocrisia, Ambição; acervo: Pieter Bruegel, A Torre de Babel; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "Na aplicação simbólica do mito às cerimônias maçônicas de iniciação do grau de Mestre, o candidato identifica-se com Hirão. Primeiro que tudo, tem de morrer para si mesmo. Os três golpes da lenda simbolizam a tríplice morte física (garganta), sentimental (lado esquerdo do peito) e mental (fronte). Mas, como em todas as mortes iniciáticas, essa fase é apenas o prelúdio de um renascimento [...] A iniciação é um processo de individualização."
+
+### Trecho 1071 — O hissopo: a erva humilde que purifica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HISSOPO (p. 494)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Erva das aspersões e do sangue do cordeiro pascal, o hissopo liga a primeira e a segunda aliança; para Bernardo de Claraval, simboliza a humildade, beleza da alma.
+- **Uso:** legenda
+- **Cruzamentos:** hissopo, purificação, água lustral, cordeiro pascal, aliança, cruz, São João, Salmo 50, Davi, humildade, Bernardo de Claraval; acervo: Francisco de Zurbarán, Agnus Dei
+- **Citação completa:**
+
+> "O hissopo é habitualmente associado aos ritos de purificação. [...] Assim, o hissopo é associado simultaneamente à primeira aliança e à segunda, proposta pelo Cristo-Cordeiro de Deus. O junco apresentado ao Cristo na cruz pelos sinópticos se transforma em hissopo no Evangelho de São João."
+
+### Trecho 1072 — O homem, microcosmo e pilar do cosmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HOMEM (p. 495)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O homem se concebe como síntese do mundo: toca a terra com os pés, a atmosfera com o busto, o céu com a cabeça; no Atharva-Veda é o pilar que sustenta Céu e Terra.
+- **Uso:** legenda
+- **Cruzamentos:** homem, microcosmo, macrocosmo, Upanixades, alquimistas, três níveis cósmicos, Atharva-Veda, Atlas, Brahman, imagem de Deus, Gênesis, astrologia, esfera; acervo: Leonardo da Vinci, Homem Vitruviano; Michelangelo, A Criação de Adão; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "O homem não deixou de a si mesmo se conceber como símbolo também. Em inúmeras tradições, desde as mais primitivas, ele é descrito como síntese do mundo, modelo reduzido do universo, microcosmo. Ocupa o centro do mundo dos símbolos. [...] O homem toca nos três níveis cósmicos: no terrestre, pelos pés; na atmosfera, pelo busto; no celeste, pela cabeça."
+
+### Trecho 1073 — Para cada homem, nascer é como uma criação do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HOMEM (pp. 495–496)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Para todo homem, nascer é a criação do mundo e morrer, o fim do mundo; cada homem ocupa o centro da esfera: o homem simboliza um nó de relações cósmicas.
+- **Uso:** legenda
+- **Cruzamentos:** homem, nascimento, morte, fim do mundo, esfera, centro, microcosmo, relações cósmicas, astrologia, individualidade; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Para todo homem seu nascimento é como uma criação do mundo: para ele é a mesma coisa que ele nasça ou o mundo. Assim, a sua morte é como o fim do mundo. Aquele que morre tanto lhe faz morrer para o mundo como que o mundo morra com ele. Esse conjunto Deus-universo-homem é expresso por uma esfera*, a imagem tradicional do mundo, de que cada homem ocupa o centro. [...] O homem simboliza um nó de relações cósmicas."
+
+### Trecho 1074 — Basílides: o tempo em que não haverá mais homens espirituais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HOMEM (p. 496)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** O gnóstico Basílides profetiza um tempo de ignorância em que ninguém se interessará pela vida eterna: quem falar de vida espiritual será ridículo como um peixe que quisesse pastar na montanha.
+- **Uso:** legenda
+- **Cruzamentos:** homem, espírito e carne, gnose, Basílides, ignorância, nostalgia do espiritual, materialismo, imortalidade, cegueira coletiva; acervo: Pieter Bruegel, A Parábola dos Cegos; O Homem e seus Símbolos — Jung, "A função dos símbolos"
+- **Citação completa:**
+
+> "Basílides fala em tom profético de um tempo por vir no qual não haverá mais homens espirituais mas apenas e exclusivamente ignorantes, que rejeitarão tudo o que diz respeito ao espírito. Cada um se contentará com o mundo em que vive, e ninguém se interessará pela vida eterna. Nesse momento, se um homem falar de vida espiritual será tão ridicularizado quanto um peixe que quisesse pastar com os carneiros no alto da montanha."
+
+### Trecho 1075 — Hórus: o olho aberto na busca da eternidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HORUS (pp. 496–497)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Deus de cabeça de falcão, Hórus é a acuidade do olhar justiceiro; seu combate com Set, que lhe vaza um olho, ilustra a luta da luz contra as trevas e a necessidade de vigilância.
+- **Uso:** legenda
+- **Cruzamentos:** Hórus, Osíris, Ísis, Set, olho, falcão, disco solar, justiça, vigilância, luz e trevas, faraó, equilíbrio de forças
+- **Citação completa:**
+
+> "Simboliza a implacável acuidade do olhar justiceiro, ao qual nada escapa, da vida íntima ou da vida pública. Hórus vela pela estrita execução dos ritos e das leis. Seu combate lendário com Set*, o maligno, cujas partes ele decepou, mas que lhe vazou um olho, ilustra a luta da luz contra as trevas e a necessidade da vigilância, ie., de ter o olho aberto na busca da eternidade através das emboscadas dos inimigos e através do erro."
+
+### Trecho 1076 — A hóstia: o pão vivificante, morada escondida da onipotência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete HÓSTIA (p. 497)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Vítima imolada para aplacar a ira dos deuses, a hóstia é no cristianismo o corpo sacrificado e ressuscitado do Cristo, cuja pequenez, brancura e forma o sermonário lê como virtudes.
+- **Uso:** legenda
+- **Cruzamentos:** hóstia, vítima, sacrifício, mártir, Eucaristia, Ceia, pão ázimo, humildade, pureza, perfeição, círculo, Santo Tomás de Aquino; acervo: Nicolas Poussin, Eucaristia; Leonardo da Vinci, A Última Ceia; Caravaggio, A Ceia em Emaús
+- **Citação completa:**
+
+> "No cristianismo, é o Cristo, cujo sacrifício na Cruz e a partilha do pão na Ceia são comemorados pela liturgia da Eucaristia. O corpo sacrificado e ressuscitado do Cristo é, então, representado e simbolizado pelo pão sem lêvedo em forma de disco fino, dito hóstia, distribuído na comunhão. [...] Ó pão vivificante, ó ázimo, morada escondida da onipotência! Sob modestas espécies visíveis ocultam-se espantosas e sublimes realidades."
+
+### Trecho 1077 — O iantra: a alma do iantra é o mantra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IANTRA (p. 498)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Figura geométrica das forças divinas, o iantra combina triângulos de Xiva e Xácti em torno do bindu, coroas de lótus e o quadrado da terra com quatro portas.
+- **Uso:** legenda
+- **Cruzamentos:** iantra, mantra, triângulos, Purusha, Prakriti, Xiva, xácti, bindu, shriiantra, lótus, quadrado, quatro portas, hinduísmo, meditação; acervo: Mandalas · Índia, Mystical Diagram (Yantra); O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "O iantra, figura geométrica, é literalmente um suporte, um instrumento. É, no hinduísmo, a representação puramente linear, essencialmente geométrica, das manifestações cósmicas, das forças divinas. É o equivalente gráfico do mantra, a fórmula mental; são utilizados ritualmente juntos: diz-se que o mantra é a alma do iantra."
+
+### Trecho 1078 — Ícaro: a imaginação pervertida e a mania das grandezas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍCARO (pp. 498–499)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Desprezando a altura média recomendada pelo pai, Ícaro voa perto demais do Sol: símbolo do intelecto que se tornou insensato, do excesso e da temeridade.
+- **Uso:** legenda
+- **Cruzamentos:** Ícaro, Dédalo, Labirinto, asas de cera, Sol, queda, desmesura, megalomania, exaltação vaidosa, falso amor, amor divino, Paul Diel; acervo: Pieter Bruegel, Paisagem com a Queda de Ícaro; O Homem e seus Símbolos — Henderson, "Símbolos de transcendência"
+- **Citação completa:**
+
+> "Imagem das ambições desmesuradas do espírito, Ícaro é o símbolo do intelecto que se tornou insensato... da imaginação pervertida. É uma personificação mítica da deformação do psiquismo, caracterizada pela exaltação sentimental e vaidosa. [...] Ícaro é o símbolo do excesso e da temeridade, a dupla perversão do juízo e da coragem."
+
+
+## Bloco 15 (Arquivo 241–280, págs. 36–40, e Arquivo 281–320, págs. 1–8 | Livro pp. 499–524)
+
+- Páginas cobertas: verbetes ÍCONE a JUNO (JÚPITER começa na p. 524; fica para o Bloco 16)
+- Total do Bloco 15: 46 trechos (46 legenda / 0 base) — Trechos 1079–1124
+- Total acumulado (Dicionário de Símbolos): 1124 trechos (1113 legenda / 11 base)
+
+### Trecho 1079 — O ícone: uma janela aberta entre o céu e a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍCONE (p. 499)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O ícone não é retrato, mas suporte de meditação: janela que se abre nos dois sentidos, no limite entre o mundo sensorial e o espiritual; o fundo dourado é a luz da Transfiguração.
+- **Uso:** legenda
+- **Cruzamentos:** ícone, imagem sagrada, acheiropoitos, Mandilion, São Lucas, Buda, iconostásio, fundo dourado, Transfiguração, iconoclasmo, meditação; acervo: Jan van Eyck, Vera Icon; El Greco, Dormição da Virgem; O Homem e seus Símbolos — Jung, "A função dos símbolos"
+- **Citação completa:**
+
+> "O ícone não é, jamais, um fim em si, mas sempre um meio. Uma janela, digamos, aberta entre o céu e a terra, mas que abre nos dois sentidos."
+
+### Trecho 1080 — As idades planetárias: da Lua da infância ao Saturno da decrepitude
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IDADES PLANETÁRIAS (p. 499)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Cada planeta governa uma fase da vida: a Lua a primeira infância, o Sol a juventude, Marte a virilidade, Saturno a decrepitude.
+- **Uso:** legenda
+- **Cruzamentos:** idades planetárias, astrologia, Lua, Mercúrio, Vênus, Sol, Marte, Júpiter, Saturno, ciclos planetários, idades da vida; acervo: Ticiano, As Três Idades do Homem; Gustav Klimt, As Três Idades da Mulher; Peter Paul Rubens, Saturno
+- **Citação completa:**
+
+> "Na astrologia, cada planeta simboliza uma idade determinada: a Lua, a primeira infância; Mercúrio, a meninice; Vênus, a adolescência; o Sol, a juventude; Marte, a virilidade; Júpiter, a idade madura (ou a velhice, segundo Juntino de Florença); e Saturno, a decrepitude."
+
+### Trecho 1081 — A Igreja: a matrona velha que se torna noiva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IGREJA (p. 500)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Nas visões de Hermas, a Igreja é uma matrona velha que rejuvenesce até tornar-se noiva; para Durand de Mende, simboliza Jerusalém, o microcosmo e a alma humana.
+- **Uso:** legenda
+- **Cruzamentos:** Igreja, Sinagoga, videira, barca, torre, Esposa do Cristo, Mãe, Hildegarda, Hermas, Jerusalém celeste, microcosmo, alma humana; acervo: Fra Angelico, Coroação da Virgem; Giotto, Pentecost; Parmigianino, The Mystic Marriage of Saint Catherine
+- **Citação completa:**
+
+> "Pouco a pouco, essa matrona se irá despojando de sua velhice e acabará por tornar-se, na quarta visão, comparável a uma noiva que simboliza os eleitos de Deus."
+
+### Trecho 1082 — A ilha: a estabilidade polar no meio da agitação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ILHA (p. 501)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A ilha, que só se alcança navegando ou voando, é o centro espiritual: lugar de eleição, silêncio e paz em meio à agitação do mundo profano.
+- **Uso:** legenda
+- **Cruzamentos:** ilha, centro espiritual, ilha branca, Tula, Avalon, ilhas dos Bem-Aventurados, Monsalvat, Graal, nirvana, silêncio, paz, templo; acervo: Arnold Böcklin, A Ilha dos Mortos; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "Ela constitui a estabilidade polar no meio da agitação mundana, em suma, o nirvana. [...] A ilha é simbolicamente um lugar de eleição, de silêncio e de paz, em meio à ignorância e à agitação do mundo profano."
+
+### Trecho 1083 — A ilha como refúgio contra os assédios do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ILHA (p. 502)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A ilha deserta ou desconhecida é tema dos sonhos e da literatura: refúgio onde a consciência busca o rochedo contra as ondas do inconsciente.
+- **Uso:** legenda
+- **Cruzamentos:** ilha, refúgio, ilha deserta, rochedo, ondas, inconsciente, ilhas Afortunadas, Aquiles, Helena, idade de ouro, Hesíodo; acervo: Arnold Böcklin, A Ilha dos Mortos; Peter Paul Rubens, Odysseus on the island of the Phaecians
+- **Citação completa:**
+
+> "A ilha seria o refúgio, onde a consciência e a verdade se uniriam para escapar aos assédios do inconsciente: contra os embates das ondas o homem procura o socorro do rochedo*."
+
+### Trecho 1084 — O ímã: a atração cósmica, afetiva, mística
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍMÃ (p. 502)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A pedra imantada simboliza toda atração irresistível e misteriosa; na magia servia de talismã para provocar o amor.
+- **Uso:** legenda
+- **Cruzamentos:** ímã, magnetismo, Tales, atração, sedução, talismã, amor, Hórus, Set, ferro; acervo: Caravaggio, O Amor Conquista Tudo
+- **Citação completa:**
+
+> "O ímã simboliza toda atração magnética, irresistível e misteriosa."
+
+### Trecho 1085 — O Imperador: tomar posse de si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IMPERADOR, O (p. 503)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Quarto arcano do Tarô, o Imperador é a soberania temporal e a vontade de poder; no plano psicológico, convida a tomar posse de si mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Imperador, arcano IV, Pedra Cúbica, cetro, trono, águia, vermelho e azul, autoridade, tirania, demiurgo; acervo: Albrecht Dürer, Emperor Maximilian I
+- **Citação completa:**
+
+> "No plano psicológico, o Imperador convida a que se tome posse de si mesmo, a tudo ordenar no sentido da vontade de poder."
+
+### Trecho 1086 — A Imperatriz: as riquezas e a debilidade da feminilidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IMPERATRIZ, A (p. 503)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Terceira lâmina do Tarô, a Imperatriz é figura ambígua: seu poder pode perverter-se em sedução vaidosa ou elevar-se à idealização; age pelo charme mais que pela razão.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Imperatriz, arcano III, Vênus uraniana, Ísis, Mãe Cósmica, fecundidade, charme, sedução, idealização; acervo: Ticiano, Retrato de Isabel de Portugal
+- **Citação completa:**
+
+> "A Imperatriz simboliza todas as riquezas da feminilidade, ideal, doçura, persuasão, mas também toda a sua debilidade."
+
+### Trecho 1087 — O incenso: o finito associado ao infinito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INCENSO (p. 503)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O incenso eleva a prece para o céu; por isso um dos Reis Magos o oferece ao Menino Jesus.
+- **Uso:** legenda
+- **Cruzamentos:** incenso, fumaça, perfume, resina, prece, Reis Magos, cachimbo, copal, maias, pira funerária, alma; acervo: Leonardo da Vinci, A Adoração dos Magos; Sandro Botticelli, A Adoração dos Magos
+- **Citação completa:**
+
+> "O uso do incensamento, que é universal, tem em toda parte o mesmo valor simbólico: associa o homem à divindade, o finito ao infinito, o mortal ao imortal."
+
+### Trecho 1088 — O incesto: o psiquismo fechado, incapaz de assimilar o outro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INCESTO (pp. 504–505)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** O incesto simboliza a união dos semelhantes, uma forma de autismo; corresponde aos psiquismos fechados e trai uma regressão.
+- **Uso:** legenda
+- **Cruzamentos:** incesto, endogamia, Ísis e Osíris, faraós, Édipo, Electra, complexo, autismo, regressão, Sófocles, horror sagrado; acervo: Gustave Moreau, Oedipus and the Sphinx; Jean-Auguste-Dominique Ingres, Édipo e a Esfinge
+- **Citação completa:**
+
+> "O incesto simboliza a tendência à união dos semelhantes, i. e., a exaltação da própria essência, da descoberta e preservação do eu mais profundo. É uma forma de autismo."
+
+### Trecho 1089 — O inferno: a psique que sucumbiu aos monstros
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INFERNO (Hades) (p. 505)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, Hades é o recalque; o inferno é o estado da psique vencida pelos monstros, recalcados ou aceitos.
+- **Uso:** legenda
+- **Cruzamentos:** inferno, Hades, Plutão, Tártaro, Perséfone, recalque, Paul Diel, monstros da perversão, subterrâneo, metamorfose; acervo: Hieronymus Bosch, Inferno; Caravaggio, Jupiter, Neptune and Pluto; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Dentro dessa concepção, o inferno é o estado da psique que, em sua luta, sucumbiu aos monstros, seja por ter tentado recalcá-los no inconsciente, seja porque aceitou identificar-se com eles numa perversão consciente."
+
+### Trecho 1090 — O inferno: a privação de Deus e da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INFERNO (Hades) (p. 506)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Na tradição cristã, céu e inferno são os opostos luz e trevas; se a luz é vida e Deus, o inferno é a privação de ambos.
+- **Uso:** legenda
+- **Cruzamentos:** inferno, luz e trevas, Tártaro, pecado mortal, danação, sol negro, Senhor da meia-noite, astecas, regressão; acervo: Hieronymus Bosch, Queda do Maldito ao Inferno; Edvard Munch, Autorretrato no Inferno
+- **Citação completa:**
+
+> "Se a luz* se identifica com a vida e com Deus, o inferno significa a privação de Deus e da vida."
+
+### Trecho 1091 — Iniciar é fazer morrer e introduzir
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INICIAÇÃO (p. 506)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Iniciar é fazer morrer, mas a morte é uma porta: o iniciado atravessa a cortina de fogo entre o profano e o sagrado e muda de nível.
+- **Uso:** legenda
+- **Cruzamentos:** iniciação, teleutai, morte iniciática, porta, cortina de fogo, profano e sagrado, alquimia, metamorfose, regressão fetal, noite cósmica, Eliade; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"; "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Iniciar é, de certo modo, fazer morrer, provocar a morte. Mas a morte é considerada uma saída, a passagem de uma porta que dá acesso a outro lugar."
+
+### Trecho 1092 — A imortalidade se forma no tempo: a morte iniciática
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete INICIAÇÃO (pp. 506–507)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Os monges do deserto passam ao homem novo pelas provas dos demônios, como Santo Antão; a imortalidade não vem depois da morte, mas é fruto da morte iniciática.
+- **Uso:** legenda
+- **Cruzamentos:** iniciação, homem velho e homem novo, monges do deserto, tentações, Santo Antão, demônios, São Paulo, corpo glorioso, imortalidade; acervo: Hieronymus Bosch, As Tentações de Santo Antão; Michelangelo, Os Tormentos de Santo Antão
+- **Citação completa:**
+
+> "A imortalidade não surge depois da morte, ela não pertence à condição post mortem, ela se forma no tempo, e é fruto da morte iniciática."
+
+### Trecho 1093 — Íris, a mensageira do arco-íris entre os deuses e os homens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍRIS (p. 507)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Mensageira alada de Zeus e Hera, de véu com as cores do arco-celeste, Íris é a ligação entre a Terra e o Céu.
+- **Uso:** legenda
+- **Cruzamentos:** Íris, arco-íris, mensageira, Hermes, Hera, Zeus, caduceu, Taumante, espanto, Electra, âmbar, fluido psíquico; acervo: Peter Paul Rubens, Juno and Argus; Peter Paul Rubens, Landscape with a Rainbow
+- **Citação completa:**
+
+> "Simboliza o arco-íris, e, de modo mais geral, a ligação entre a Terra e o Céu, entre os deuses e os homens (GRID, 238)."
+
+### Trecho 1094 — Ísis, a Iniciadora: os segredos da vida, da morte e da ressurreição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÍSIS (p. 507)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Deusa que ressuscita Osíris com o sopro e amamenta Hórus, Ísis torna-se deusa universal: o princípio feminino, fonte de toda fecundidade e transformação.
+- **Uso:** legenda
+- **Cruzamentos:** Ísis, Osíris, Hórus, Re, nome secreto, Grande Mãe, cruz ansada, ankh, nó de Ísis, mistérios, Iniciadora, princípio feminino; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Citação completa:**
+
+> "Em todos os círculos esotéricos, ela será considerada como a Iniciadora, aquela que detém os segredos da vida, da morte e da ressurreição."
+
+### Trecho 1095 — Ixião: seu céu é um inferno
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete IXIÃO (ÍXION) (p. 508)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** Ixião abraça a nuvem que tomou por Hera e se julga o preferido da deusa: preso à roda solar ardente, é um simulacro do Sol, e sua eternidade é de tormentos.
+- **Uso:** legenda
+- **Cruzamentos:** Ixião, Hera, Zeus, nuvem, Centauros, roda ardente, serpentes, Tártaro, vaidade, megalomania, Paul Diel, falso herói; acervo: Jusepe de Ribera, Ixion
+- **Citação completa:**
+
+> "Sua impureza culpada e inconfessada transformou-se em vaidade e megalomania: julgou gozar da sublime perfeição, que Hera simboliza. [...] Ixião na sua roda solar não passa de um simulacro do Sol. Seu céu é um inferno."
+
+### Trecho 1096 — O jade: o yang essencial e o retorno ao estado primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JADE (p. 510)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Formado na terra pelo raio, o jade é fecundação cósmica: na alquimia não se distingue da Pedra filosofal e é símbolo de imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** jade, yang, ouro, pérola, yin, imortalidade, Pedra filosofal, alquimia, Embrião do Imortal, selo imperial, Mandato celeste, Tríade, Eixo do Mundo; acervo: Mandalas · China, Eight Immortals and Twelve Zodiac Animals · nº 1
+- **Citação completa:**
+
+> "O jade, como o ouro, é o yang essencial. Contribui para a restauração do ser, para o seu retorno ao estado primordial."
+
+### Trecho 1097 — O jaguar de quatro olhos: a clarividência dos espíritos noturnos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JAGUAR (pp. 510–511)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Para os maias, o jaguar é a força interna da terra: senhor do mundo subterrâneo, devora o Sol ao crepúsculo; o Sol em forma de jaguar é o sol negro.
+- **Uso:** legenda
+- **Cruzamentos:** jaguar, maias, astecas, tupinambás, deusa lua-terra, mundo subterrâneo, sol negro, psicopompo, águia, eclipse, fogo, guardião
+- **Citação completa:**
+
+> "Mas, para os maias, o jaguar é, sobretudo, uma divindade ctoniana, expressão suprema das forças internas da terra."
+
+### Trecho 1098 — A janela: a receptividade ao que vem do céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JANELA (pp. 511–512)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As três janelas do Templo maçônico recebem a luz do Sol em seus três estádios; redonda, a janela é receptividade da consciência; quadrada, receptividade terrestre.
+- **Uso:** legenda
+- **Cruzamentos:** janela, luz, maçonaria, Templo de Jerusalém, oriente, sul, ocidente, olho, consciência, clarabóia, círculo e quadrado; acervo: Johannes Vermeer, Moça lendo uma carta à janela; Caspar David Friedrich, Woman at a Window
+- **Citação completa:**
+
+> "Enquanto abertura para o ar e para a luz, a janela simboliza receptividade."
+
+### Trecho 1099 — Jano: o deus das transições e das passagens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JANO (p. 512)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Com dois rostos opostos, Jano guarda as portas, preside aos começos e olha o interior e o exterior, o pró e o contra.
+- **Uso:** legenda
+- **Cruzamentos:** Jano, dois rostos, portas, janeiro, começos, chave, passagem, passado e futuro, vigilância, arcos; acervo: Mandalas · Europa, Janus on his throne (the celestial god or sky) and Tellus (terrestrial goddess or earth) between animals; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "De deus dos deuses, criador bonachão, converteu-se em deus das transições e das passagens, marcando a evolução do passado ao futuro, de um estado a outro, de uma visão a outra, de um universo a outro, deus das portas*."
+
+### Trecho 1100 — O jardim: o Paraíso e os estados espirituais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (pp. 512–513)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O jardim é o Paraíso terrestre e celeste, o mundo em miniatura e o convite à restauração da natureza original do ser.
+- **Uso:** legenda
+- **Cruzamentos:** jardim, Paraíso, Éden, Adão, Jerusalém celeste, claustro, jardins japoneses e persas, fonte, São João da Cruz, Pardes, Cabala; acervo: Hieronymus Bosch, Paraíso Terrestre; Peter Paul Rubens, O Jardim do Éden e a Queda do Homem
+- **Citação completa:**
+
+> "O jardim é um símbolo do Paraíso* terrestre, do Cosmo de que ele é o centro, do Paraíso celeste, de que é a representação, dos estados espirituais, que correspondem às vivências paradisíacas."
+
+### Trecho 1101 — O jardim: a consciência por oposição ao inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 512)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** O jardim romano, de alamedas retas e natureza domesticada, é símbolo do poder do homem: cultura contra natureza selvagem, ordem contra desordem.
+- **Uso:** legenda
+- **Cruzamentos:** jardim, Roma, Quintiliano, quincôncio, natureza domesticada, cultura e natureza, ordem e desordem, consciência e inconsciente, Hespérides; acervo: Diego Velázquez, View of the Garden of the Villa Medici; Edward Burne-Jones, Garden Hesperides
+- **Citação completa:**
+
+> "Em nível mais elevado, o jardim é um símbolo de cultura por oposição à natureza selvagem, de reflexão por oposição à espontaneidade, da ordem por oposição à desordem, da consciência por oposição ao inconsciente."
+
+### Trecho 1102 — O jardim persa: um sonho do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 513)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O parque persa, em cruz com o palácio no centro, figura o universo de quatro quadrantes e os quatro rios do Paraíso; o místico vê Deus no jardim.
+- **Uso:** legenda
+- **Cruzamentos:** jardim persa, Gulistan, Bustan, tapete, quatro rios, quatro quadrantes, montanha central, perfume, rosa, Rumi, Wasiti, oásis, ilha; acervo: Sandro Botticelli, Madonna of the Rose Garden; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "O jardim representa um sonho do mundo, que transporta para fora do mundo."
+
+### Trecho 1103 — O jardim persa: a atenção que se volta para o centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 514)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Para Massignon, no jardim persa as árvores rareiam à medida que se aproximam do espelho d'água central, para onde se volta a atenção: é o jardim fechado do Cântico dos Cânticos.
+- **Uso:** legenda
+- **Cruzamentos:** jardim persa, Massignon, espelho d'água, centro, muro, árvore, jardim fechado, Cântico dos Cânticos, Corão, Paraíso, contemplação; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Há nisso uma espécie de símbolo: assim como as árvores são mais e mais esparsas e menores à medida que se aproximam do centro, assim também a gente as vê cada vez menos e tem cada vez menos vontade de olhar em torno: a atenção se volta para o centro, para o espelho."
+
+### Trecho 1104 — O jardim no sonho: a porta estreita e a alegoria do eu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARDIM (p. 515)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, o jardim é o sítio do crescimento interior: cercado por um muro, só se entra por uma porta estreita; com uma árvore ou uma fonte no centro, é alegoria do eu.
+- **Uso:** legenda
+- **Cruzamentos:** jardim, sonho, muro, porta estreita, evolução psíquica, árvore central, fonte, eu, jardim das delícias, alma, mística; acervo: Hieronymus Bosch, O Jardim das Delícias Terrenas; John William Waterhouse, Psyche Opening the Door into Cupid's Garden; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "Só é possível penetrar no jardim por uma porta estreita. Aquele que sonha é obrigado freqüentemente a procurar essa porta dando a volta ao muro. É a imagem de uma longa evolução psíquica que alcançou uma riqueza interior... O jardim pode ser a alegoria do eu quando no seu centro se encontra uma grande árvore ou uma fonte..."
+
+### Trecho 1105 — As jarras de Zeus: os benefícios e os males
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JARRA (urna, jarro, pote) (p. 515)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Na Índia, a jarra é o vaso da abundância e da imortalidade; em Creta, a urna que guarda a criança morta em posição fetal é a matriz e a volta às origens; na Ilíada, Zeus tira de duas jarras os benefícios e os males.
+- **Uso:** legenda
+- **Cruzamentos:** jarra, urna, vaso da abundância, amrita, imortalidade, matriz, volta às origens, Diógenes, Creta, Ilíada, Zeus, acaso, providência; acervo: John William Waterhouse, Diogenes; John William Waterhouse, Pandora
+- **Citação completa:**
+
+> "A urna ou jarra parece simbolizar, aí, a matriz, a fonte da vida, física e intelectual, uma espécie de volta às origens."
+
+### Trecho 1106 — O jaspe: a pedra grávida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JASPE (p. 515)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** O jaspe, que ao quebrar-se dá nascimento a outras pedras, é símbolo do parto: pedra viva, sexuada e grávida.
+- **Uso:** legenda
+- **Cruzamentos:** jaspe, parto, pedra das águias, ginecologia, Marbode, Plínio, princípio lunar, pedras vivas, alquimia, Apocalipse, verde, juventude eterna; acervo: Piero della Francesca, Madonna del Parto; Rafael, La donna gravida
+- **Citação completa:**
+
+> "Pedra que se acredita possuidora de certa influência em ginecologia: símbolo do parto."
+
+### Trecho 1107 — O javali: o espiritual perseguido pelo temporal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JAVALI (p. 516)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** Na tradição hiperbórea, o javali representa a autoridade espiritual, em oposição ao urso do poder temporal; perseguido e morto, é o espiritual perseguido.
+- **Uso:** legenda
+- **Cruzamentos:** javali, urso, tradição hiperbórea, druida, brâmane, floresta, carvalho, trufa, Hércules, Erimanto, Meleagro, Calidão, Vixenu, Varaha, kalpa, porco; acervo: Nicolas Poussin, A Caçada de Meleagro; Franz Marc, Wild boars
+- **Citação completa:**
+
+> "Na Gália, assim como na Grécia, o javali é perseguido e até morto. É a imagem do espiritual perseguido pelo temporal."
+
+### Trecho 1108 — O javali e o porco: o nobre e o vil
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JAVALI (p. 516)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** No centro da Roda da Existência búdica, o javali negro é a ignorância e as paixões: o simbolismo do javali é tão nobre quanto é vil o do porco.
+- **Uso:** legenda
+- **Cruzamentos:** javali, porco, Roda da Existência, ignorância, paixões, devassidão, brutalidade, Japão, coragem, temeridade, Usa-Hachiman, Vajra varahi
+- **Citação completa:**
+
+> "o simbolismo do javali é tão nobre quanto é vil o do porco. O porco-selvagem é o símbolo da devassidão desenfreada e da brutalidade"
+
+### Trecho 1109 — A nova Jerusalém: a terra no céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JERUSALÉM (p. 517)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** A Jerusalém do Apocalipse não é volta ao paraíso, mas um novo absoluto: quadrada, é a terra no céu, enquanto o Paraíso redondo era o céu na terra.
+- **Uso:** legenda
+- **Cruzamentos:** Jerusalém, Apocalipse, Cidade santa, esposa, Alfa e Ômega, quadrado e círculo, Paraíso terrestre, reino messiânico, Igreja, fim dos tempos; acervo: Albrecht Dürer, Apocalipse; Giotto, Entry into Jerusalem; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "A transmutação do universo, representada pela Nova Jerusalém, não é uma volta a um passado idílico, mas uma projeção num futuro sem precedente."
+
+### Trecho 1110 — A joeira: separar o grão da palha
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOEIRA (p. 517)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Instrumento de separar o grão, a joeira é discriminação: São João Batista a atribui àquele que batizará no Espírito Santo e no Fogo; as orelhas de Ganeça peneiram o mal.
+- **Uso:** legenda
+- **Cruzamentos:** joeira, grão e palha, discriminação, São João Batista, Espírito Santo, fogo, recompensa e castigo, predestinação, Dhumavati, Sitala, Ganeça; acervo: Leonardo da Vinci, São João Batista
+- **Citação completa:**
+
+> "Como serve para separar o grão, a joeira é símbolo de discriminação."
+
+### Trecho 1111 — O joelho: a sede do poder
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOELHO (pp. 517–518)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Para muitas tradições, o joelho é a sede da força e da autoridade: dobrar o joelho é ato de humildade ou de vassalagem; fazer dobrar os joelhos é impor a vontade.
+- **Uso:** legenda
+- **Cruzamentos:** joelho, força, autoridade, poder social, ajoelhar-se, humildade, vassalagem, adoração, súplica, bambaras, Plínio; acervo: Ferdinand Hodler, O Eleito
+- **Citação completa:**
+
+> "Identificam-se, nisso, com numerosas tradições antigas, que fazem do joelho a sede principal da força do corpo... o símbolo da autoridade do homem e do seu poder social (LANS, 6, 1, 26)."
+
+### Trecho 1112 — O jogo: a luta, a regra e a liberdade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 518)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O jogo é luta contra a morte, os elementos, as forças hostis e si mesmo; como a vida, associa totalidade, regra e liberdade, e faz passar da natureza à cultura.
+- **Uso:** legenda
+- **Cruzamentos:** jogo, luta, jogos funerários, jogos agrários, combate, sorte, simulacro, vertigem, regra, liberdade, natureza e cultura, Caillois; acervo: Pieter Bruegel, Children's Games; Paul Cézanne, Os Jogadores de Cartas; Caravaggio, Os Trapaceiros
+- **Citação completa:**
+
+> "Como a vida real, mas num quadro previamente determinado, o jogo associa as noções de totalidade, de regra e de liberdade."
+
+### Trecho 1113 — Os jogos de Olímpia: a luta entre a vida e a morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 519)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Nos grandes jogos públicos calavam-se as rivalidades; a única mulher admitida em Olímpia era a sacerdotisa de Deméter, e os dois campos exprimiam o conflito cósmico do grão que morre e renasce.
+- **Uso:** legenda
+- **Cruzamentos:** jogos, Olímpia, Zeus, Apolo, Poseidon, Deméter, trégua, sentimento cívico, grão, colheitas, vida e morte; acervo: Pierre Puvis de Chavannes, Ludus pro patria (Patriotic Games)
+- **Citação completa:**
+
+> "Essa honra prestada à deusa da fecundidade inclina a ver nesses jogos como que o símbolo da luta entre as forças da vida e da morte, um símbolo da evolução do grão que fermenta e que morre"
+
+### Trecho 1114 — Os jogos perderam o sagrado: a pipa, a amarelinha e o pau-de-sebo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 519)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** O pau-de-sebo liga-se à conquista do céu, o futebol à disputa do globo solar, a pipa é a alma exterior do dono, a amarelinha figura o labirinto.
+- **Uso:** legenda
+- **Cruzamentos:** jogos, brinquedos, pau-de-sebo, futebol, globo solar, pipa, alma exterior, bode expiatório, amarelinha, labirinto, iniciação, Cuchulainn, triquetraque; acervo: Pieter Bruegel, Children's Games
+- **Citação completa:**
+
+> "Esses jogos e brinquedos não deixam de ter, ainda hoje, uma razão de ser; deixaram de ser sagrados mas ainda desempenham papel psicológico e social dos mais importantes como símbolos agonísticos e pedagógicos."
+
+### Trecho 1115 — Os jogos, diálogo do homem com o invisível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 519)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Os jogos opõem dois princípios, seco e úmido, leste e oeste; a luta entre eles é a preliminar da sua união e da fecundidade do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** jogos, agôn, oferenda, seco e úmido, leste e oeste, fecundidade, Jean Servier, berberes, bonecas, tempo sagrado e tempo comum
+- **Citação completa:**
+
+> "Os jogos se mostram sempre, de modo cônsciente ou inconsciente, como uma das formas do diálogo do homem com o invisível."
+
+### Trecho 1116 — Brincar: uma ponte entre a fantasia e a realidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (p. 520)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Quem brinca investe a própria libido no objeto: o jogo é ação mágica, rito de entrada que prepara a adaptação ao real; para Groos, é desenvolvimento pessoal não intencional.
+- **Uso:** legenda
+- **Cruzamentos:** jogo, brincar, libido, fantasia e realidade, rito de entrada, adaptação, criança, bonecas, Groos, jogos infantis, energia psíquica; acervo: Pieter Bruegel, Children's Games; Berthe Morisot, Young girl with a doll
+- **Citação completa:**
+
+> "Brincar é lançar uma ponte entre a fantasia e a realidade pela eficácia mágica da própria libido; brincar é, então, um rito de entrada e prepara o caminho para a adaptação ao objeto real."
+
+### Trecho 1117 — O psicodrama: o jogo como símbolo vivo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JOGO (pp. 520–521)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** No psicodrama de Moreno, a pessoa vive por jogo uma cena inventada; a carapaça do convencional racha e a verdadeira espontaneidade se descobre.
+- **Uso:** legenda
+- **Cruzamentos:** jogo, psicodrama, Moreno, espontaneidade, cena, papéis, complexos, adaptação, criatividade, terapia, tarô, dados, xadrez, jogo do ganso
+- **Citação completa:**
+
+> "O jogo, para ser eficaz, deve com efeito engajar todo o ser, abrir todas as vias de comunicação. Libera, assim, uma intensa criatividade, uma energia que se ajusta sem cessar. Ele prepara para o futuro. É um símbolo vivo."
+
+### Trecho 1118 — A jóia: da atração dos sentidos às aspirações do espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JÓIA (pp. 521–522)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Da palavra joie (alegria, gozo), a jóia vai da atração sensual até figurar a alma; tornou-se símbolo da vaidade das coisas humanas só por uma visão degradada.
+- **Uso:** legenda
+- **Cruzamentos:** jóia, gema, joie, gozo, vaidade, alma, Jung, pedras preciosas, ouro, energia primordial, dragão, serpente, conhecimento esotérico, inconsciente; acervo: John William Waterhouse, Psyche Opening the Golden Box
+- **Citação completa:**
+
+> "Por suas pedras preciosas, seu metal e sua forma, as jóias simbolizam o conhecimento esotérico. E, tendo como ponto de partida a alma junguiana, chegam a representar as riquezas desconhecidas do inconsciente."
+
+### Trecho 1119 — O jugo e o yoga: a disciplina sofrida ou escolhida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUGO (p. 522)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O jugo é servidão e opressão; mas da mesma raiz yug vem o yoga, unir: a disciplina escolhida conduz ao domínio de si e à união com Deus.
+- **Uso:** legenda
+- **Cruzamentos:** jugo, servidão, yoga, yug, unir, disciplina, forcas caudinas, meditação, domínio de si, unidade interior, união com Deus; acervo: Henri de Toulouse-Lautrec, Oxen under the yoke
+- **Citação completa:**
+
+> "O jugo simboliza a disciplina de duas maneiras: ou ela é sofrida de modo humilhante, e é o aspecto sombrio do símbolo [...] ou a disciplina é escolhida voluntariamente e conduz ao domínio de si, à unidade interior, à união com Deus."
+
+### Trecho 1120 — Passar sob o jugo: a reintegração na sociedade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUGO (pp. 522–523)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Horácio, depois de matar a irmã, teve de passar sob o jugo para recuperar seu lugar na cidade: vestígio das portas pelas quais o iniciado voltava ao mundo dos homens.
+- **Uso:** legenda
+- **Cruzamentos:** jugo, Horácio, Camila, expiação, purificação, sororium tigillum, porta, iniciação, retorno, reintegração; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "Era, sem dúvida, escreve Jean Beaujeu, um vestígio das portas* secretas ou artificiais pelas quais o moço, uma vez iniciado, passava de volta, do mundo sobrenatural onde vivera seu período de prova, ao mundo ordinário dos homens. Era, então, o símbolo da reintegração na sociedade."
+
+### Trecho 1121 — O Juízo, 20º arcano: o apelo vitorioso do Espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUÍZO (FINAL), O (p. 523)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Um anjo toca a trombeta e os homens saem nus do túmulo do corpo: para renascer à vida verdadeira, é preciso ter ouvido o apelo da trombeta por onde passa a voz de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Juízo, arcano XX, anjo, trombeta, ressurreição, túmulo, nudez, cabelos azuis, a Mãe e o Velho, Jung, renascimento, Mundo; acervo: Michelangelo, Juízo Final; Hieronymus Bosch, O Juízo Final; William Blake, A Vision of the Last Judgment
+- **Citação completa:**
+
+> "Assim, a última etapa antes da visão do Mundo*, o Juízo Final simboliza o apelo vitorioso do Espírito, princípio unificador que penetra e sublima a matéria."
+
+### Trecho 1122 — A Jujuba da Extremidade: o limite último da criatura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUJUBA (pp. 523–524)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na viagem noturna do Profeta, Gabriel se despede junto à Jujuba da Extremidade: além dela nenhuma criatura avança; é o limiar do deserto do Incognoscível.
+- **Uso:** legenda
+- **Cruzamentos:** jujuba, Islã, Maomé, Gabriel, limite, medida, deserto, Inconhecível, Noite do Meio de Shaaban, folhas, nomes, morte; acervo: Gustav Klimt, A Árvore da Vida
+- **Citação completa:**
+
+> "É tomada como o limite último, para além do qual a criatura, mesmo a mais próxima de Deus, não pode avançar. Segundo a tradição, Gabriel se despediu do Profeta nesse ponto e contentou-se em indicar-lhe como ir adiante sozinho."
+
+### Trecho 1123 — A jujuba de Lótis: a defesa contra a agressão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUJUBA (p. 524)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Perseguida por Priapo, a ninfa Lótis pede para tornar-se arbusto espinhoso: a jujuba, cujos espinhos defendem o recém-nascido e protegem contra o mau-olhado.
+- **Uso:** legenda
+- **Cruzamentos:** jujuba, espinhos, defesa, Lótis, Priapo, metamorfose, ninfa, mau-olhado, Marrocos, taoístas, alimento da imortalidade
+- **Citação completa:**
+
+> "A jujuba pode simbolizar também uma medida de defesa contra a agressão."
+
+### Trecho 1124 — Juno: o princípio feminino em pleno vigor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUNO (p. 524)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Deusa da fecundidade e deusa-rainha, Juno preside aos matrimônios e aos partos; em sua festa os nós das vestes eram desatados para não impedir o parto.
+- **Uso:** legenda
+- **Cruzamentos:** Juno, Hera, Júpiter, força vital, Juvenis, fecundidade, matrimônio, parto, Matronalia, Lupercos, disco lunar, nós, cinto; acervo: Peter Paul Rubens, Juno and Argus; Élisabeth Vigée Le Brun, Juno Borrowing the Belt of Venus
+- **Citação completa:**
+
+> "Simboliza também o princípio feminino, na sua jovem maturidade, em pleno vigor, soberano, combativo, e fecundo."
+
+
+## Bloco 16 (Arquivo 281–320, págs. 8–16 | Livro pp. 525–541)
+
+- Páginas cobertas: verbetes JÚPITER a LEBRE-COELHO (o restante de LEBRE-COELHO, p. 541, fica para o Bloco 17)
+- Total do Bloco 16: 44 trechos (44 legenda / 0 base) — Trechos 1125–1168
+- Total acumulado (Dicionário de Símbolos): 1168 trechos (1157 legenda / 11 base)
+
+### Trecho 1125 — Júpiter: a ordem autoritária imposta do exterior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JÚPITER (p. 525)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Deus do céu, do raio e do trovão, Júpiter preside ao conselho dos deuses e de quem emana toda autoridade: não dialoga nem persuade, troveja.
+- **Uso:** legenda
+- **Cruzamentos:** Júpiter, Zeus, céu, raio, trovão, autoridade, soberania, Taranis, roda cósmica, Dagda, caldeirão, maça, Mitra-Varuna; acervo: Caravaggio, Jupiter, Neptune and Pluto; Gustave Moreau, Jupiter and Semele
+- **Citação completa:**
+
+> "Júpiter simboliza a ordem autoritária, imposta do exterior. Seguro do seu direito e do seu poder de decisão, não busca nem diálogo nem persuasão: troveja."
+
+### Trecho 1126 — Júpiter, o grande benfeitor: o bebê que sorve o leite materno
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JÚPITER (p. 525)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Na astrologia, Júpiter é equilíbrio, ordem, abundância e confiança; a condição jupiteriana começa na hora em que o bebê sorve o leite e acumula bens e favores.
+- **Uso:** legenda
+- **Cruzamentos:** Júpiter, planeta, astrologia, grande benfeitor, abundância, otimismo, Sagitário, Peixes, Amalteia, cornucópia, leite materno, apetite, consumo; acervo: Peter Paul Rubens, The Origin of the Milky Way
+- **Citação completa:**
+
+> "Em analogia com esse lugar de eleição, Júpiter encarna, na astrologia, o princípio de equilíbrio, de autoridade, de ordem, de estabilidade no progresso, de abundância, de preservação da hierarquia estabelecida."
+
+### Trecho 1127 — O juramento de sangue: a fraternidade efetiva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JURAMENTO (de sangue e pelos elementos) (p. 526)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Beber o sangue uns dos outros cria uma consangüinidade verdadeira: juramento de guerreiros, como o dos heróis dos Três Reinos no Jardim dos Pessegueiros.
+- **Uso:** legenda
+- **Cruzamentos:** juramento, sangue, aliança, irmãos jurados, Três Reinos, sociedades secretas, vinho, Templários, kshatriya, Moisés, sangue da Aliança; acervo: Henry Füssli, The Oath on the Rütli; Alfons Mucha, The Oath of Omladina Under the Slavic Linden Tree
+- **Citação completa:**
+
+> "Sendo o sangue* o veículo da vida, o agente gerador, o juramento de sangue é um rito de aliança que realiza uma verdadeira consangüinidade."
+
+### Trecho 1128 — O juramento: uma aliança cósmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JURAMENTO (de sangue e pelos elementos) (p. 526)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Os celtas juravam pelo céu, pela terra e pelo mar, e os elementos castigavam o perjuro: quem jura inscreve sua palavra numa ordem que o ultrapassa.
+- **Uso:** legenda
+- **Cruzamentos:** juramento, elementos, céu, terra e mar, Dagda, Loegaire, Conchobar, perjúrio, castigo, ordem cósmica, solidariedade com o divino; acervo: Henry Füssli, The Oath on the Rütli
+- **Citação completa:**
+
+> "No fundo, o juramento se revela uma aliança cósmica à qual a testemunha recorre para garantir a sua palavra."
+
+### Trecho 1129 — A Justiça, 8º arcano: a espada e a balança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUSTIÇA, A (pp. 526–527)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** A espada pune e a balança equilibra; a Justiça é a nossa consciência no sentido mais elevado, a lei que organiza o caos no mundo e em nós.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, Justiça, arcano VIII, espada, balança, Maat, Osíris, Têmis, Aristóteles, oito, consciência, equilíbrio, caos; acervo: Pieter Bruegel, Justice; Mandalas · Europa, Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37); Johannes Vermeer, Mulher Segurando uma Balança
+- **Citação completa:**
+
+> "A espada representa seu poder distributivo (Justitia suum cuique tribuit); a balança, sua missão de equilíbrio (social) (RIJT, 126)."
+
+### Trecho 1130 — O justo: a coluna que sustenta o mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete JUSTO (p. 527)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O justo, como a balança em equilíbrio, está além dos contrários e realiza em si a unidade; é a coluna que liga o baixo ao alto: um único justo sustentaria o mundo.
+- **Uso:** legenda
+- **Cruzamentos:** justo, balança, unidade, contrários, eternidade, peso, ordem e medida, demiurgo, coluna, Talmude, Provérbios, gnose, homem perfeito; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"; acervo: Johannes Vermeer, Mulher Segurando uma Balança
+- **Citação completa:**
+
+> "O justo se encontra, portanto, além das oposições e dos contrários, realiza em si a unidade e, por isso, pertence já, de certo modo, à eternidade, que é una e total, ignorando a fragmentação do tempo."
+
+### Trecho 1131 — O Ka: a força vital que se personaliza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete KA (p. 528)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** O Ka egípcio é o reservatório das forças vitais, um duplo que acompanha o morto; "passar a seu Ka" é morrer.
+- **Uso:** legenda
+- **Cruzamentos:** Ka, Egito, duplo, forças vitais, Maat, ordem universal, estatuetas funerárias, morte, Ka coletivo, consciência individual; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo; Henri Matisse, Still life with African statuette; Egon Schiele, Prophets (Double Self-Portrait)
+- **Citação completa:**
+
+> "O Ka simbolizaria uma força vital, apta a personalizar-se cada vez mais, segundo a evolução da consciência individual e coletiva."
+
+### Trecho 1132 — Kaydara: o longínquo e o bem próximo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete KAYDARA (p. 528)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Deus peúle do ouro e do conhecimento, Kaydara mora sob a terra; o peregrino passa por onze provas até alcançá-lo; seu trono que gira é a estrutura do mundo e do tempo.
+- **Uso:** legenda
+- **Cruzamentos:** Kaydara, Peúles, Gueno, ouro, conhecimento, anões, pigmeus, viagem subterrânea, onze provas, sete cabeças, doze braços, tempo, ordem cósmica, iniciação; acervo: Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave; Mandalas · Europa, Scheme of the world, planets, sun, moon and zodiac · nº 1; Hieronymus Bosch, The Pilgrimage of Life Triptych
+- **Citação completa:**
+
+> "Kaydara parece ser o símbolo da síntese cósmica e moral, da luz para a qual se abre a iniciação final."
+
+### Trecho 1133 — A khirka: o abandono da própria personalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete KHIRKA (hábito religioso) (pp. 528–529)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O burel dos sufis, entregue depois de três anos de iniciação, é a flama interior e o voto de pobreza; ao revestir o discípulo, o xeque lhe comunica o seu estado espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** khirka, burel, hábito, Sufismo, voto de pobreza, xeque, discípulo, iniciação, via mística, manto de Elias, bênção, Ibn-Arabi, Khidr; acervo: Francisco de Zurbarán, São Francisco; Caravaggio, São Francisco de Assis em Êxtase; Giotto, Scenes of the life of Saint Francis
+- **Citação completa:**
+
+> "Sua entrega é — segundo Suhrawardi, o sinal tangível de que o homem entra na senda da verdade, o símbolo da entrada na via mística, o sinal do abandono da própria personalidade, de entrega absoluta às mãos do xeque"
+
+### Trecho 1134 — O labirinto: as provas antes do centro escondido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LABIRINTO (p. 530)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O labirinto de Minos, de que Teseu sai pelo fio de Ariadne, permite o acesso ao centro por uma viagem iniciatória e o proíbe aos não qualificados; aproxima-se da mandala.
+- **Uso:** legenda
+- **Cruzamentos:** labirinto, Minos, Minotauro, Teseu, Ariadne, fio, centro, caverna, sibila de Cumas, mandala, iniciação, provas; acervo: Gustave Moreau, Athenians being Delivered to the Minotaur in the Cretan Labyrinth; Mandalas · Europa, The minotaur in the labyrinth; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "Trata-se, portanto, de uma figuração de provas discriminatórias, de iniciação anteriores ao encaminhamento na direção do centro escondido."
+
+### Trecho 1135 — O labirinto das catedrais: o peregrino sem sair do lugar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LABIRINTO (p. 530)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Os labirintos no chão das igrejas substituíam a peregrinação à Terra Santa: o fiel os percorria de joelhos até o centro, como o de Chartres.
+- **Uso:** legenda
+- **Cruzamentos:** labirinto, catedral, Chartres, Amiens, peregrinação, Terra Santa, Templo de Jerusalém, construtores, centro do mundo, defesa, dança dos grous; acervo: Mandalas · Europa, Chartres. Catedral Esteva Marata, J.; Mandalas · Europa, Amiens. Catedral. Nave Esteva Marata, J.; O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "O crente que não podia realizar a peregrinação real percorria em imaginação o labirinto, até chegar ao ponto central, aos locais santos: era o peregrino sem sair do lugar (BIVR, 202)."
+
+### Trecho 1136 — O labirinto interior: a unidade perdida do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LABIRINTO (p. 531)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O labirinto conduz o homem ao santuário interior, às profundezas do inconsciente; na cripta do centro reencontra-se a unidade que se dispersara nos desejos.
+- **Uso:** legenda
+- **Cruzamentos:** labirinto, interior, santuário, inconsciente, concentração, iluminação, unidade, morte e ressurreição, labirinto de Salomão, alquimia, Obra; acervo: Mandalas · Outras tradições, Micrographic Design in the Shape of a Labyrinth; Mandalas · Europa, Labirinto-Parkanlage; Wassily Kandinsky, Circles in a Circle; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "É ali, nessa cripta, que se reencontra a unidade perdida do ser, que se dispersara na multidão dos desejos."
+
+### Trecho 1137 — O centro do labirinto: a passagem das trevas à luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LABIRINTO (p. 532)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Espiral e trança, o labirinto figura o infinito; quanto mais árdua a viagem, mais o adepto se transforma, e a volta à luz marca a vitória do espiritual sobre o material.
+- **Uso:** legenda
+- **Cruzamentos:** labirinto, espiral, trança, infinito, eterno retorno, transformação do eu, trevas e luz, Leonardo da Vinci, Marcel Brion, iniciação itinerante; acervo: Leonardo da Vinci, Sala delle Asse; Mandalas · Outras tradições, Cosmic labyrinth III; Hieronymus Bosch, Ascensão do Abençoado; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Quanto mais difícil a viagem, quanto mais numerosos e árduos os obstáculos, mais o adepto se transforma e, no curso desta iniciação itinerante, adquire um novo ser (BRIV, 199-200)."
+
+### Trecho 1138 — Ligar e desligar: o laço que se torna adesão voluntária
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAÇOS, LIAMES (pp. 532–533)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Os laços de Varuna são o poder mágico da soberania; no Evangelho, ligar e desligar é a autoridade dada a Pedro, e o liame passa a ser obrigação livremente desejada.
+- **Uso:** legenda
+- **Cruzamentos:** laços, liames, rede, Varuna, maya, soberania, contratos, Pedro, ligar e desligar, chaves, portas, Reino dos Céus, Hades, fé; acervo: Jean-Auguste-Dominique Ingres, Jesus entregando as chaves da Igreja a São Pedro
+- **Citação completa:**
+
+> "Há uma inversão da simbologia: o liame e a liberdade não são mais contraditórios; o liame torna-se adesão voluntária."
+
+### Trecho 1139 — A lagarta: a transmigração de uma folha a outra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAGARTA (p. 533)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Rastejante e feia, a lagarta é imagem de um mal aviltante; mas a Upanishad faz dela o símbolo da transmigração, pela passagem de larva a crisálida e borboleta.
+- **Uso:** legenda
+- **Cruzamentos:** lagarta, larva, crisálida, borboleta, transmigração, Upanishad, Atman, self universal, Coomaraswamy, metamorfose; acervo: Albrecht Dürer, The Holy Family with the Butterfly
+- **Citação completa:**
+
+> "No entanto, a Bhradarahyaka Upanishad faz desse animal o símbolo da transmigração, em função da maneira pela qual ele passa de uma folha à outra, e do estado de larva aos de crisálida e borboleta, assim como a vida passa de uma manifestação corporal a outra."
+
+### Trecho 1140 — O lagarto: a alma que busca humildemente a luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAGARTO (p. 533)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Serpente atenuada e amigo da casa, o lagarto imóvel ao sol figura um êxtase contemplativo: a alma que busca a luz rente ao chão, ao contrário do pássaro que voa para os cumes.
+- **Uso:** legenda
+- **Cruzamentos:** lagarto, serpente, camaleão, mensageiro da morte, herói civilizador, fogo, Provérbios, imobilidade, sol, êxtase contemplativo, humildade; acervo: Caravaggio, Rapaz Mordido por um Lagarto
+- **Citação completa:**
+
+> "O lagarto simbolizaria assim a alma que busca humildemente a luz, em oposição ao pássaro, que, como observa Gregório Magno possui asas para voar na direção dos cumes."
+
+### Trecho 1141 — O lago: o olho da Terra e os paraísos ilusórios
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAGO (p. 533)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** O lago é o olho por onde o mundo subterrâneo vê os vivos; palácio de fadas e sereias, atrai os humanos para a morte: paraíso ilusório da imaginação exaltada.
+- **Uso:** legenda
+- **Cruzamentos:** lago, olho da Terra, pântano, Fayum, Vaca do céu, Oceano primordial, abluções, oferendas gaulesas, fadas, sereias, ninfas, cilada; acervo: John William Waterhouse, Hilas e as Ninfas; William Turner, Eneias e a Sibila, Lago Averno; John William Waterhouse, A Senhora de Shalott
+- **Citação completa:**
+
+> "Tomam então a significação perigosa de paraísos ilusórios. Simbolizam as criações da imaginação exaltada"
+
+### Trecho 1142 — A lágrima: a gota que morre após dar testemunho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÁGRIMA (p. 533)
+- **Classificação Taxonômica:** 5.4. Pietà, Lamentação e Sepultamento: O Luto da Grande Mãe
+- **Âncora editorial (Ateliê Psi):** A lágrima é dor e intercessão; as lágrimas das Helíades, filhas do Sol, tornaram-se âmbar.
+- **Uso:** legenda
+- **Cruzamentos:** lágrima, dor, intercessão, pérola, âmbar, Helíades, Meleágrides, astecas, chuva, luto, pranto; acervo: Francisco de Zurbarán, São Pedro em Lágrimas; Nicolas Poussin, Venus Weeping for Adonis; Edvard Munch, Weeping Woman
+- **Citação completa:**
+
+> "Gota que morre evaporando-se, após ter dado testemunho: símbolo da dor e da intercessão."
+
+### Trecho 1143 — A lama: entre a terra vivificada e a água poluída
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAMA (pp. 533–534)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Mistura de terra e água, a lama une o princípio matricial ao da mutação: vista da terra, é nascimento de uma evolução; vista da água pura, é degradação e escória.
+- **Uso:** legenda
+- **Cruzamentos:** lama, lodo, terra, água, matéria-prima, princípio receptivo, mutação, fermentação, evolução, involução, degradação, escória, níveis inferiores do ser, Adão tirado do barro; acervo: William Blake, Elohim creating Adam; Michelangelo, A Criação de Adão
+- **Citação completa:**
+
+> "Entre a terra vivificada pela água e a água poluída pela terra, escalonam-se todos os níveis do simbolismo cósmico e moral."
+
+### Trecho 1144 — A lamentação: queixa, prece e conjuração do morto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAMENTAÇÕES (p. 534)
+- **Classificação Taxonômica:** 5.4. Pietà, Lamentação e Sepultamento: O Luto da Grande Mãe
+- **Âncora editorial (Ateliê Psi):** As Lamentações unem confissão, imprecação e esperança; nos ritos fúnebres de todos os povos, o lamento é também conjuração para que o morto não volte.
+- **Uso:** legenda
+- **Cruzamentos:** lamentações, Jeremias, carpideiras, trenos, Aquiles, Pátroclo, ritos fúnebres, conjuração, luto, álamo; acervo: Giotto, A lamentação sobre o Cristo morto; Sandro Botticelli, Lamentação Sobre o Corpo de Cristo; Albrecht Dürer, A lamentação sobre o Cristo morto.
+- **Citação completa:**
+
+> "Pensa-se, antes, neste mundo cultural nórdico, como também no mundo africano, numa conjuração, ou numa objurgação feita ao morto, para que não volte para junto dos vivos."
+
+### Trecho 1145 — Lâmia: a inveja inextinguível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÂMIAS (p. 534)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Amada por Zeus e privada dos filhos por Hera, Lâmia passa a devorar as crianças alheias: símbolo da inveja da mulher que não tem filhos, sempre à espreita.
+- **Uso:** legenda
+- **Cruzamentos:** Lâmia, Zeus, Hera, ciúme, inveja, mãe devoradora, olhos arrancados, bicho-papão, vampiro, monstro feminino; acervo: John William Waterhouse, Lamia
+- **Citação completa:**
+
+> "Ela experimentou desde então o sono, mas unicamente embriagando-se ou arrancando-se os olhos: imagem cruel de uma inveja inextinguível."
+
+### Trecho 1146 — A lâmpada: a transmissão da luz e da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÂMPADA (p. 534)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Suporte da luz, a lâmpada figura a transmissão da Doutrina e a cadeia dos renascimentos; o nirvana é sua extinção, e o iogue concentrado é a chama imóvel ao abrigo do vento.
+- **Uso:** legenda
+- **Cruzamentos:** lâmpada, luz, chama, Huei-neng, zen, Transmissão da Doutrina, renascimentos, nirvana, Bhagavad-Gita, iogue, santidade, vida contemplativa, fogo; acervo: Georges de La Tour, Boy blowing into a lamp
+- **Citação completa:**
+
+> "A libertação desta cadeia, o nirvana, é a extinção da lâmpada."
+
+### Trecho 1147 — A lâmpada como o homem: corpo de argila, óleo e chama
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÂMPADA (pp. 534–535)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Entre os berberes, a lâmpada é o próprio homem: argila, óleo vital e espírito em chama; oferecê-la num santuário é oferecer-se a si mesmo aos Invisíveis.
+- **Uso:** legenda
+- **Cruzamentos:** lâmpada, corpo, alma, espírito, berberes, nascimento, núpcias, santuário, oferenda, velas, sacrifício, presença; acervo: Georges de La Tour, A adoração dos pastores
+- **Citação completa:**
+
+> "A lâmpada é uma representação do homem: como ele, ela tem um corpo de argila, uma alma vegetativa ou princípio de vida, que é o óleo, e um espírito, que é a chama."
+
+### Trecho 1148 — A lança: eixo, raio solar e ferida que cura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LANÇA (p. 535)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Símbolo axial e solar, a lança de Izanagi cria a primeira ilha; a do Graal, de Longino, teria o poder de curar as feridas que causara.
+- **Uso:** legenda
+- **Cruzamentos:** lança, eixo do mundo, pilar, raio solar, Yang, falo, Izanagi, Izanami, Graal, Longino, Aquiles, Lug, Tuatha Dé Danann, fogo; acervo: Ticiano, Equestrian Portrait of Charles V
+- **Citação completa:**
+
+> "Símbolo axial, fálico, ígneo ou solar (Yang), assim aparece universalmente a lança."
+
+### Trecho 1149 — A lança sem ponta: a força a serviço do Direito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LANÇA (p. 536)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Em Roma, a lança honorífica oferecida ao bravo não tinha ponta: a força que ela exprime devia ser a da autoridade pública, e não a do indivíduo.
+- **Uso:** legenda
+- **Cruzamentos:** lança, libido, honra e repressão, Atena, Minerva, autoridade pública, Direito, contratos, caldeirão de Dagda, feixe de lanças, rei; acervo: Rembrandt, Palas Atena; Gustav Klimt, Palas Atena
+- **Citação completa:**
+
+> "Com efeito era necessário, evidentemente, que a força expressa pela lança fosse antes a da autoridade pública que a da pessoa humana."
+
+### Trecho 1150 — A lanterna: clareza de espírito e imortalidade das almas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LANTERNA (p. 536)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Nos templos japoneses, a lanterna é símbolo da iluminação; no Ocidente, a lanterna dos mortos vela a noite toda junto ao defunto.
+- **Uso:** legenda
+- **Cruzamentos:** lanterna, toro, iluminação, clareza de espírito, jardim japonês, cerimônia do chá, lanterna dos mortos, vigília, imortalidade, alma; acervo: Edvard Munch, At the Deathbed; Claude Monet, Camille Monet on her deathbed
+- **Citação completa:**
+
+> "A tradição ocidental conhece também o costume da lanterna dos mortos, que queima durante toda a noite perto do corpo do defunto ou diante de sua casa: ela simboliza a imortalidade das almas, que sobrevivem aos corpos perecíveis."
+
+### Trecho 1151 — O lápis-lazúli: a noite estrelada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÁPIS-LAZÚLI (p. 536)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Pedra da cor do céu, o lápis-lazúli figura a noite estrelada e participa da força sagrada celeste; a pedra azul protege do mau-olhado.
+- **Uso:** legenda
+- **Cruzamentos:** lápis-lazúli, pedra azul, turquesa, noite estrelada, céu, Mesopotâmia, sassânidas, América pré-colombiana, talismã, mau-olhado; acervo: Vincent van Gogh, A Noite Estrelada; Vincent van Gogh, Noite Estrelada Sobre o Ródano; Edvard Munch, Noite Estrelada; Johannes Vermeer, Mulher de azul lendo uma carta
+- **Citação completa:**
+
+> "Símbolo cósmico da noite estrelada, na Mesopotâmia, entre os sassânidas (ELIT, 238), e na América pré-colombiana."
+
+### Trecho 1152 — A laranja: fecundidade e pedido de casamento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LARANJA (p. 536)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Fruta de muitos caroços, a laranja simboliza a fecundidade; no Vietnã e na China, era presente de núpcias e pedido de casamento.
+- **Uso:** legenda
+- **Cruzamentos:** laranja, fruta, sementes, fecundidade, casamento, jovens casais, Vietnã, China; acervo: Francisco de Zurbarán, Still Life with Lemons, Oranges and a Rose
+- **Citação completa:**
+
+> "A laranja é, como todas as frutas de numerosos caroços, um símbolo de fecundidade."
+
+### Trecho 1153 — A lareira: centro de vida dada, conservada e propagada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAREIRA, LAR (p. 536)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Centro solar da casa, a lareira une o homem e a mulher, o fogo e seu receptáculo; torna-se santuário, altar e umbigo do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** lareira, lar, fogo, casa, vida em comum, união, amor, centro, umbigo do mundo, altar, Maia-Quiché, buriatas, iacutos, porta; acervo: Vincent van Gogh, At Eternity's Gate
+- **Citação completa:**
+
+> "Enquanto centro solar, que aproxima os seres, por seu calor e sua luz — além de ser também o local onde se cozinha a comida — a lareira é centro de vida, de vida dada, conservada e propagada."
+
+### Trecho 1154 — O lariço: a Árvore do mundo siberiana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LARIÇO (p. 536)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Conífera, o lariço é símbolo de imortalidade; na Sibéria é a Árvore do mundo de onde descendem o Sol e a Lua.
+- **Uso:** legenda
+- **Cruzamentos:** lariço, conífera, imortalidade, Árvore do mundo, Sibéria, Sol, Lua, pássaros de ouro e prata, cipreste, fúnebre; acervo: Franz Marc, Little larch tree; Vincent van Gogh, Ciprestes; Vincent van Gogh, Road with Cypress and Star
+- **Citação completa:**
+
+> "Entre os povos da Sibéria, desempenha em nome disso o papel de Árvore* do mundo, da qual descendem o Sol e a Lua, figurados por pássaros de ouro e de prata."
+
+### Trecho 1155 — A lavadeira tântrica: a aliança dos extremos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAVADEIRA (p. 536)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** No tantrismo, a união do sábio com a lavadeira de casta inferior é uma coincidentia oppositorum: ela figura a prima materia, o não-ego e a vacuidade.
+- **Uso:** legenda
+- **Cruzamentos:** lavadeira, dombi, tantrismo, casta, prima materia, coincidentia oppositorum, operação alquímica, Kundalini, nairatma, shunya, Eliade; O Homem e seus Símbolos — Jaffé, "A união dos contrários"; acervo: Henri de Toulouse-Lautrec, A Lavadeira; Edgar Degas, Washerwomen
+- **Citação completa:**
+
+> "A união do sábio e da lavadeira, exaltada pelos textos, representa assim uma coincidentia oppositorum, uma aliança dos extremos, uma verdadeira operação alquímica."
+
+### Trecho 1156 — A lavandisca: o pássaro do delírio amoroso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAVANDISCA (ou ALVÉLOA) (p. 537)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Com a lavandisca, Izanagi e Izanami aprenderam a copular; entre os gregos, presa a uma roda por Afrodite, ela é o pássaro dos filtros do amor.
+- **Uso:** legenda
+- **Cruzamentos:** lavandisca, alvéola, pássaro, Izanagi, Izanami, serpente do Gênesis, Afrodite, roda, zunidor, Medéia, Píndaro, filtros, encantamento; acervo: John William Waterhouse, Jasão e Medeia; Gustave Moreau, Jason
+- **Citação completa:**
+
+> "A lavandisca simbolizaria os encantamentos do amor."
+
+### Trecho 1157 — A lavoura: a fecundação da terra virgem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAVOURA (p. 537)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Traçar o primeiro sulco é tomar posse e fecundar a terra virgem: a relha é fálica, o sulco é a mulher, e a chuva é o sêmen do Céu.
+- **Uso:** legenda
+- **Cruzamentos:** lavoura, primeiro sulco, arado, relha, fecundação, terra virgem, hierogamia, chuva, sêmen do Céu, Sita, Rama, Buda; acervo: Camille Pissarro, Ploughed Fields; Pieter Bruegel, Paisagem com a Queda de Ícaro
+- **Citação completa:**
+
+> "A lavoura é universalmente considerada como um ato sagrado e, sobretudo, como um ato de fecundação da terra."
+
+### Trecho 1158 — A lavoura como ascese: Deus lavrador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LAVOURA (p. 538)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** No cânone pali, a lavoura figura o esforço espiritual que dá o fruto que não morre; São Paulo faz de Deus o lavrador e dos fiéis o seu campo.
+- **Uso:** legenda
+- **Cruzamentos:** lavoura, ascese, esforço espiritual, fruto imortal, Suttanipata, São Paulo, campo de Deus, Tao, sedentarização, celtas, Amaethon, Bres; acervo: Pieter Bruegel, Paisagem com a Parábola do Semeador
+- **Citação completa:**
+
+> "E é assim que esta lavoura é lavrada, e daqui sairá o fruto que não morre de modo algum (Suttanipata)."
+
+### Trecho 1159 — O leão: entre o soberano e o tirano
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEÃO (pp. 538–539)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Rei dos animais, solar e luminoso, o leão encarna Poder, Sabedoria e Justiça; mas, cego pela própria luz, torna-se o Pai tirano que se crê protetor.
+- **Uso:** legenda
+- **Cruzamentos:** leão, rei dos animais, sol, poder, sabedoria, justiça, orgulho, Pai, Mestre, Soberano, tirano, Krishna, Buda, Cristo leão de Judá, Ali; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"; acervo: Francisco de Zurbarán, Hercules Fighting the Nemean Lion; Peter Paul Rubens, Daniel in the Lions' Den
+- **Citação completa:**
+
+> "Pode ser portanto admirável, bem como insuportável: entre esses dois pólos oscilam suas numerosas acepções simbólicas."
+
+### Trecho 1160 — O leão de Judá: as duas naturezas de Cristo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEÃO (p. 539)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Trono de Salomão e emblema de São Marcos, o leão de Judá vence para abrir o livro dos sete selos; na iconografia medieval, sua frente é divina e sua traseira, humana.
+- **Uso:** legenda
+- **Cruzamentos:** leão, trono, Salomão, Cristo-Juiz, Cristo-Doutor, São Marcos, evangelista, leão de Judá, Apocalipse, sete selos, Dionísio Areopagita, anjos, Açoca; acervo: Albrecht Dürer, São Jerônimo no estúdio; Sandro Botticelli, Retábulo de São Marcos
+- **Citação completa:**
+
+> "Mais precisamente, na iconografia medieval, a cabeça e a parte anterior do leão correspondem à natureza divina de Cristo, a parte posterior — que contrasta por sua relativa fraqueza — à natureza humana."
+
+### Trecho 1161 — O rugido do leão: a força do Dharma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEÃO (p. 539)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Trono de Buda e montaria de Devi, o leão é a energia divina e o Nara-simha que destrói a ignorância; seu rugido é a lei que abala e desperta.
+- **Uso:** legenda
+- **Cruzamentos:** leão, Buda, rugido, Dharma, Xácti, Nara-simha, Vairocana, Manjushri, Devi, Maya, Verbo, despertar, bambaras, Saber divino; acervo: Mandalas · Tibete, Transcendent Buddha Vairocana as a Chakravartin
+- **Citação completa:**
+
+> "O que traduz a força da lei, seu poder de abalar e despertar, sua propagação no espaço e no tempo."
+
+### Trecho 1162 — O leão devorador: a vontade imperiosa e a avidez cega
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEÃO (p. 539)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O excesso da força tranquila faz do leão o déspota: vontade incontrolada, avidez cega, impulso social pervertido de dominar.
+- **Uso:** legenda
+- **Cruzamentos:** leão, sombra do poder, tirania, déspota, apetite irascível, São João da Cruz, Xiva, Anticristo, macho falocrata, psicanálise, dominação; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Eugène Delacroix, Lion Devouring a Rabbit
+- **Citação completa:**
+
+> "A psicanálise fará dele às vezes o símbolo de um impulso social pervertido: a tendência a dominar como déspota, a impor brutalmente a sua autoridade e a sua força."
+
+### Trecho 1163 — Os leões do horizonte: o Ontem e o Amanhã
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEÃO (pp. 539–540)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Egito, dois leões de costas vigiam os horizontes: o Sol passa da goela do Leão do Ocidente à do Leão do Oriente e renasce; a imagem de morte torna-se penhor de renovação.
+- **Uso:** legenda
+- **Cruzamentos:** leão, Egito, horizontes, Ontem e Amanhã, viagem noturna do Sol, rejuvenescimento, noite e dia, touro, verão e inverno, ressurreição, túmulos cristãos, dragão, Shishimai; acervo: Mandalas · Europa, XXI. ORTUS ET OCCASUS COSMICUS.; William Turner, Nascer do Sol com Monstros Marinhos; Théodore Géricault, Lions in a Mountainous Landscape; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Vigiando assim o escoamento do dia, representavam o Ontem e o Amanhã."
+
+### Trecho 1164 — Leão zodiacal: a chama irradiante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEÃO (p. 540)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Coração do Zodíaco, regido pelo Sol, o Leão transforma a centelha do Carneiro em força dominada e disponível: o caráter do Apaixonado.
+- **Uso:** legenda
+- **Cruzamentos:** Leão zodiacal, astrologia, Sol, Fogo, verão, meio-dia, Carneiro, chama, ambição, orgulho, Apaixonado, tipo hercúleo, tipo apolíneo; acervo: Mandalas · Europa, Esquema do zodíaco; Mandalas · Europa, James the Elder with the zodiac sign Lion; Alfons Mucha, Zodiac; Francisco de Zurbarán, Hercules Fighting the Nemean Lion
+- **Citação completa:**
+
+> "Coração do Zodíaco, exprimo a alegria de viver, a ambição, o orgulho e a elevação."
+
+### Trecho 1165 — Lebres e coelhos: o grande mistério da vida que se refaz pela morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (p. 540)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Lunares, prolíficos, aparecem e somem como sombras; ligados à Terra-Mãe e às águas regeneradoras, inquietam o espírito somente diurno.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, coelho, bestiário lunar, Lua, Terra-Mãe, águas fecundantes, vegetação, renovação, fecundidade, morte e renascimento, astecas, manchas da Lua; O Homem e seus Símbolos — Jung, "A função dos símbolos"; acervo: Albrecht Dürer, Holy Family with the Three Hares; Albrecht Dürer, Young Hare; Ticiano, Madonna of the Rabbit
+- **Citação completa:**
+
+> "Este é o mundo do grande mistério, onde a vida se refaz através da morte."
+
+### Trecho 1166 — Menebuch, o Grande Coelho: o intercessor entre os homens e o invisível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (p. 540)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Herói-Civilizador e demiurgo dos algonquinos, o Grande Coelho dá aos homens as artes e recria a terra após o dilúvio: familiar e inacessível, é o mediador com o outro mundo.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, coelho, Menebuch, Grande Coelho, Herói-Civilizador, demiurgo, ancestral mítico, dilúvio, Grande Manitu, Pai arquetípico, Herói-Filho, Cristo, Popol-Vuh, Lua; acervo: Albrecht Dürer, Holy Family with the Three Hares; Ticiano, Madonna of the Rabbit; Francisco de Goya, The Flower Girls or Spring; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Citação completa:**
+
+> "Por participar do que não pode ser conhecido, do inacessível, sem deixar de ser, entretanto, um vizinho, um familiar do homem sobre esta terra, o coelho ou a lebre míticos são um intercessor, um intermediário entre este mundo e as realidades transcendentes do outro."
+
+### Trecho 1167 — Do Trickster ao herói: o animal fraco que luta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (p. 541)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Para Radin, Menebuch é a segunda etapa do Herói, depois do Trickster de motivações instintivas: fraco, mas disposto a sacrificar sua infantilidade a uma evolução.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, Menebuch, Trickster, Radin, ciclos do herói, O Mago do Tarô, infantilidade, evolução, cordeiro, Messias lunar, Osíris, Ali, Bodhisattva, sacrifício; acervo: Albrecht Dürer, Young Hare; Francisco de Zurbarán, Agnus Dei; Paul Klee, Angel Applicant; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Citação completa:**
+
+> "Menebuch, define Radin, é um animal fraco, mas que luta e está pronto a sacrificar seu caráter infantil a uma evolução futura (ibid., 118)."
+
+### Trecho 1168 — A lebre lunar: a droga da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (p. 541)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Como a Lua, a lebre morre para renascer; no taoísmo ela mói, à sombra de uma figueira, as ervas da imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, Lua, morte e renascimento, imortalidade, taoísmo, almofariz, figueira, ervas medicinais, ferreiros chineses, espadas, dinastia lunar; acervo: Mandalas · China, Zodiac figure: rabbit
+- **Citação completa:**
+
+> "A lebre que, como a Lua, morre para renascer, tornou-se por essa razão a preparadora da droga da imortalidade, no taoísmo."
+
+
+## Bloco 17 (Arquivo 281–320, págs. 16–23 | Livro pp. 541–555)
+
+- Páginas cobertas: verbetes LEBRE-COELHO (continuação) a LIVRO (LOBO começa na p. 555; fica para o Bloco 18)
+- Total do Bloco 17: 45 trechos (45 legenda / 0 base) — Trechos 1169–1213
+- Total acumulado (Dicionário de Símbolos): 1213 trechos (1202 legenda / 11 base)
+
+### Trecho 1169 — A lebre ambivalente: abundância inesgotável e desmedida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (pp. 541–542)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Os quatrocentos coelhos astecas protegem as colheitas, mas são senhores da preguiça e da embriaguez: tudo o que multiplica traz consigo o germe da desmedida.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, coelho, Lua, fecundidade, chuva, quatrocentos coelhos, abundância, preguiça, embriaguez, luxúria, desmedida, ambivalência, yin; acervo: Pieter Bruegel, The Land of Cockaigne
+- **Citação completa:**
+
+> "Tudo que está ligado às idéias de abundância, de exuberância, de multiplicação dos seres e dos bens traz também em si os germes da incontinência, do desperdício, da luxúria, da desmedida."
+
+### Trecho 1170 — A lebre proibida: a puberdade sem as desculpas da infância
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (p. 542)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Na idade da razão, os povos tornam a lebre tabu; ligada ao Trickster, ela figura a puberdade, que colhe os primeiros frutos da infância, sob a guarda de Hécate.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, tabu, impureza, Deuteronômio, Levítico, celtas, César, Trickster, Menebuch, puberdade, macacos, raposas, Hécate, encruzilhadas, feitiçaria; acervo: Edvard Munch, Puberdade; Albrecht Dürer, As quatro feiticeiras
+- **Citação completa:**
+
+> "Se se pensa de novo em Menebuch e Trickster, pode-se então imaginar que a lebre está simbolicamente associada à puberdade, que não tem mais as desculpas da infância, mas produz os primeiros frutos desta."
+
+### Trecho 1171 — O leite: primeira bebida e caminho da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITE (p. 542)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Do mar de leite nasce a amrita; primeiro alimento, que contém todos os outros em potência, o leite é abundância, conhecimento esotérico e imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** leite, amrita, mar de leite, Ramaiana, Veda, Agnihotra, Indra, Agni, órficos, abundância, fertilidade, conhecimento, imortalidade; acervo: Johannes Vermeer, A Leiteira; Leonardo da Vinci, Madona Litta
+- **Citação completa:**
+
+> "Primeira bebida e primeiro alimento, no qual todos os outros existem em estado potencial, o leite é naturalmente o símbolo da abundância, da fertilidade e também do conhecimento, compreendida essa palavra num sentido esotérico; e enfim, como caminho de iniciação, símbolo da imortalidade."
+
+### Trecho 1172 — Mamar no seio da deusa: a adoção divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITE (pp. 542–543)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Héracles suga o leite de Hera, o faraó é amamentado por uma deusa, São Bernardo pela Virgem: a amamentação divina é adoção e conhecimento supremo.
+- **Uso:** legenda
+- **Cruzamentos:** leite, amamentação, Héracles, Hera, faraó, Osíris, 365 mesas, São Bernardo, Virgem, adoção, Leite da Virgem, Pedra filosofal, Dionísio Areopagita; acervo: Peter Paul Rubens, The Origin of the Milky Way; Francisco de Zurbarán, O Sagrada Família
+- **Citação completa:**
+
+> "A amamentação feita pela Mãe divina é o sinal da adoção e, em conseqüência, do conhecimento supremo."
+
+### Trecho 1173 — O leite lunar: a renovação da primavera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITE (p. 543)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Sonhar com leite é sonhar com o Conhecimento; símbolo lunar e feminino, o leite liga-se à primavera e às libações de brancura leitosa.
+- **Uso:** legenda
+- **Cruzamentos:** leite, Maomé, hadith, sonho, Conhecimento, tantrismo, boddhicitta, Lua, feminino, primavera, libações, iacutos, vaca branca; acervo: Peter Paul Rubens, The Origin of the Milky Way; Franz Marc, World Cow; Eliseu Visconti, A leiteira
+- **Citação completa:**
+
+> "Acrescentemos enfim que, como todos os vetores simbólicos da Vida e do Conhecimento considerados como valores absolutos, o leite é um símbolo lunar, feminino por excelência, e ligado à renovação da primavera."
+
+### Trecho 1174 — O leito: nascimento, amor e morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITO (p. 543)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Leito do nascimento, leito conjugal, leito fúnebre: como a terra, o leito dá e absorve a vida; os dogons põem as sementes debaixo dele e a coberta dos funerais por cima.
+- **Uso:** legenda
+- **Cruzamentos:** leito, sono, amor, morte, regenerescência, leito genial, ancestrais, terra, horizontalidade, dogons, sementes, Jacó, paralítico, corpo; acervo: Vincent van Gogh, Quarto em Arles; Gustav Klimt, Ria Munk no seu leito de morte
+- **Citação completa:**
+
+> "Símbolo da regenerescência pelo sono e pelo amor; também é o lugar da morte."
+
+### Trecho 1175 — O leito como corpo restaurado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITO (p. 543)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na tradição cristã, o leito simboliza o corpo: o paralítico curado carrega o seu leito, isto é, o corpo do pecado restaurado pela graça.
+- **Uso:** legenda
+- **Cruzamentos:** paralítico, cura, perdão, pecados, leito, pecado original, fé, graça, regeneração; acervo: Rembrandt, Gravura dos Cem Florins; Fra Angelico, The Healing of Justinian by Saint Cosmas and Saint Damian; O Homem e seus Símbolos — Jung, "A função dos símbolos"
+- **Citação completa:**
+
+> "O leito pode designar o corpo do pecado restaurado pela graça e purificado."
+
+### Trecho 1176 — O leme: responsabilidade e prudência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEME (p. 543)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Como o timão, o leme é responsabilidade, autoridade suprema e prudência; aparece em medalhas, colunas e brasões.
+- **Uso:** legenda
+- **Cruzamentos:** leme, timão, responsabilidade, autoridade suprema, prudência, governo, navegação; acervo: Édouard Manet, A Fuga de Rochefort
+- **Citação completa:**
+
+> "Símbolo de responsabilidade, tal como o timão. Por esse motivo, significa a autoridade suprema e a prudência."
+
+### Trecho 1177 — Os lêmures: as sombras dos antepassados
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÊMURES (pp. 543–544)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Almas dos mortos que atormentam os vivos com suas próprias inquietações, os lêmures são as sombras ancestrais que povoam lembranças e sonhos.
+- **Uso:** legenda
+- **Cruzamentos:** lêmures, manes, almas dos mortos, Ovídio, Fastos, Lemúrias, ancestrais, fantasmas, sonhos, consciência, inconsciente, Japão; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Katsushika Hokusai, One Hundred Ghost Stories; Odilon Redon, Fantasmagorie
+- **Citação completa:**
+
+> "Os Lêmures simbolizam as sombras dos antepassados, que povoam as lembranças e os sonhos, assim como tantas reprimendas endereçadas à consciência pelo subconsciente."
+
+### Trecho 1178 — A pele de leopardo: o adversário vencido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEOPARDO (p. 544)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Os sacerdotes egípcios vestiam a pele de leopardo nos funerais: Set, o adversário, fora imolado, e a pele trazia a prova e a virtude mágica do sacrifício.
+- **Uso:** legenda
+- **Cruzamentos:** leopardo, pele, sacerdotes egípcios, funerais, Set, adversário, sacrifício, xamãs, altivez, Inglaterra, Nemrod, casta guerreira, ferocidade; acervo: Peter Paul Rubens, The Tiger Hunt
+- **Citação completa:**
+
+> "Cobrir-se ridiculamente com ela significava que Set fora imolado, que o adversário estava vencido e que a pessoa trazia sobre si, ao mesmo tempo, a prova e a virtude mágica do sacrifício."
+
+### Trecho 1179 — O leopardo de Daniel: a força repentina e impiedosa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEOPARDO (p. 544)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Animal lunar oposto ao leão solar, o leopardo de quatro asas e quatro cabeças da visão de Daniel é a calamidade que se abate com rapidez desenfreada.
+- **Uso:** legenda
+- **Cruzamentos:** leopardo, Lua, leão, p'o-king, espelho quebrado, Daniel, quatro bestas, quatro asas, quatro cabeças, Pérsia, calamidade, tornado; acervo: Michelangelo, Prophet Daniel
+- **Citação completa:**
+
+> "O leopardo simboliza nesse nível a força repentina e impiedosa."
+
+### Trecho 1180 — O leque: o vôo para o país dos Imortais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEQUE (p. 544)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Atributo de Vixenu e de Agni, que atiça o fogo do sacrifício, o leque é também dignidade real; entre os taoístas, liga-se ao pássaro e ao vôo da libertação.
+- **Uso:** legenda
+- **Cruzamentos:** leque, Vixenu, Agni, Vayu, vento, fogo, sacrifício, dignidade real, mandarins, flabellum, Papa, taoísmo, pássaro, Imortais, Tchong-li K'iuan, tela protetora; acervo: Diego Velázquez, The Lady with a Fan; Gustav Klimt, Senhora com um Leque
+- **Citação completa:**
+
+> "Entre os taoístas, o leque parece relacionar-se ao pássaro, como instrumento de liberação da forma, como símbolo do vôo para o país dos Imortais."
+
+### Trecho 1181 — O leque abandonado: o amor inconstante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEQUE (pp. 544–545)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Tela protetora contra os maus espíritos, o leque também se torna, na poesia chinesa, a imagem da amada abandonada quando chega o vento do outono.
+- **Uso:** legenda
+- **Cruzamentos:** leque, proteção, maus espíritos, mitsu tomoye, yin-yang, abandono, inconstância, outono, poesia chinesa, despedida; acervo: Claude Monet, Madame Monet Usando um Kimono; Artemisia Gentileschi, Portrait of a Lady Holding a Fan
+- **Citação completa:**
+
+> "Compadeço-me do leque abandonado E não ouso culpar o vento do outono."
+
+### Trecho 1182 — As letras da Torá: a força criadora oculta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 545)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na Cabala, as letras hebraicas contêm uma força criadora: quem conhecesse a verdadeira ordem da Torá poderia criar um mundo e reanimar os mortos.
+- **Uso:** legenda
+- **Cruzamentos:** letras, alfabeto hebraico, Cabala, Torá, força criadora, livro Bahir, vogais, consoantes, alma, corpo, círculo, quadrado, Scholem, fases da lua; acervo: Rembrandt, Festa de Belsazar
+- **Citação completa:**
+
+> "Caso contrário, quem os lesse poderia criar um mundo, reanimar os mortos e fazer milagres: É por isso que a ordem da Torá é oculta e só é conhecida por Deus (citado por SCHS, 187)."
+
+### Trecho 1183 — O rosto de Adão: as letras da Face de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 545)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para os hurufis, o universo é produto das letras, mas é no homem que elas se manifestam: as linhas do rosto humano somam as 28 letras do alfabeto árabe.
+- **Uso:** legenda
+- **Cruzamentos:** letras, hurufis, nome, essência, 32 letras, 28 letras, Corão, aleph, unidade, Alá, Adão, Verbo, rosto, Face de Deus, microcosmo, Massignon; acervo: Michelangelo, A Criação de Adão
+- **Citação completa:**
+
+> "O rosto de Adão (ou do homem) é a representação exata da Face de Deus, mas com a condição de que se saiba analisar as suas linhas."
+
+### Trecho 1184 — A letra: o mistério do ser, uno e inumerável
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 546)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Oriunda do Verbo divino e combinável ao infinito, a letra é a imagem da multidão das criaturas e a própria substância dos seres nomeados.
+- **Uso:** legenda
+- **Cruzamentos:** letras, Verbo divino, unidade, diversidade, combinações, criaturas, nome, al-Bistami, quatro elementos, kashf, adivinhação, Da'wah; acervo: Francisco de Goya, Adoração do Nome de Deus; Mandalas · Japão, Mandala in Sanskrit with Buddhas, Bodhisattvas, and Eight Patriarchs of the Shingon Sect; Wassily Kandinsky, Composição X
+- **Citação completa:**
+
+> "A letra aparece como o símbolo do mistério do ser, com sua unidade fundamental oriunda do Verbo divino e com sua diversidade inumerável resultante de suas combinações virtualmente infinitas; é a imagem da multidão das criaturas, e até mesmo a própria substância dos seres nomeados."
+
+### Trecho 1185 — O ogam: a escrita mágica que fixa e imobiliza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 546)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Alfabeto vegetal gravado em madeira, o ogam celta servia a sortilégios e a fixar o morto no túmulo; a tradição viva devia ser oral, porque a escrita mata o que torna imutável.
+- **Uso:** legenda
+- **Cruzamentos:** letras, ogam, celtas, alfabeto vegetal, árvores, madeira, ciência, Ógmios, Cuchulainn, Dalan, Etain, sortilégio, maldição, tradição oral; acervo: Edward Burne-Jones, The Beguiling of Merlin; Ernst Ludwig Kirchner, Quatro esculturas de madeira; Caspar David Friedrich, Árvore de Corvos
+- **Citação completa:**
+
+> "Os celtas conhecem, entretanto, a escrita comum (os gauleses utilizavam o alfabeto grego), mas ela não podia ser usada para a transmissão de uma tradição que devia permanecer viva e, por isso, oral, porque a escrita mata o que torna imutável."
+
+### Trecho 1186 — Aleph e beth: a coroa da Sabedoria e a sua casa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (pp. 546–547)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na Cabala, o aleph reúne a origem e o fim de toda vida superior; o beth é a casa da Sabedoria, aberta ao espírito e fechada para deixar amadurecer seus germes.
+- **Uso:** legenda
+- **Cruzamentos:** letras, aleph, beth, vav, cabeça de touro, casa, Cabala, Sabedoria, Intelecto, Ciência, coluna do mundo, árvore da vida, Provérbios, Allbright; acervo: Hilma af Klint, Tree of Knowledge, No. 1; Gustav Klimt, A Árvore da Vida; Mandalas · Europa, Árvore filosófica dos alquimistas · nº 1
+- **Citação completa:**
+
+> "O aleph reuniria assim a origem e o fim de toda vida superior: esta letra simboliza a espiritualidade."
+
+### Trecho 1187 — A leveza: evasão ou superação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEVEZA (p. 547)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Dança, véu flutuante, música, tudo o que é aéreo e ascensional exprime a aspiração a uma vida superior; mas há uma leveza enganadora, a da fuga, e uma verdadeira, a da superação.
+- **Uso:** legenda
+- **Cruzamentos:** leveza, dança, véu, música, aéreo, ascensão, elevação, vida superior, angústia, libertação, evasão, superação, sonho; acervo: Gustav Klimt, A Dançarina; Rafael, La velata
+- **Citação completa:**
+
+> "Todos esses signos simbolizam uma aspiração a uma vida superior, a uma redenção da angústia já em fase de se realizar, a uma liberação que pode ser buscada ou por meio da evasão — seria uma leveza enganadora —, ou pela superação — seria a leveza verdadeira."
+
+### Trecho 1188 — O Leviatã: o monstro do caos que não se deve acordar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEVIATÃ (p. 547)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Monstro marinho do caos primitivo, capaz de engolir o Sol, o Leviatã adormece no mar; se o mar é o inconsciente, só o poder de Deus domina seus monstros.
+- **Uso:** legenda
+- **Cruzamentos:** Leviatã, caos primitivo, monstro marinho, Jó, Salmos, Apocalipse, Dragão, serpente fugitiva, crocodilo, Tiamat, eclipse, mar, inconsciente, instinto, graça; acervo: William Blake, The Spiritual Form of Nelson guiding Leviathan; Albrecht Dürer, The Sea Monster; William Turner, Nascer do Sol com Monstros Marinhos; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "Como não lembrar aqui os mistérios e as forças primitivas do instinto e do inconsciente?"
+
+### Trecho 1189 — O Leviatã político: o Estado rival de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEVIATÃ (p. 547)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Na filosofia política, o Leviatã é o Estado de soberania absoluta, com direito de vida e morte, que quer dominar corpos e consciências ao preço de toda liberdade.
+- **Uso:** legenda
+- **Cruzamentos:** Leviatã, Estado, soberania absoluta, Hobbes, tirania, totalitarismo, obediência passiva, liberdade, poder, persona coletiva; acervo: William Blake, The Spiritual Form of Pitt guiding Behemoth
+- **Citação completa:**
+
+> "Monstro sem freios e sem piedade; tirania arbitrária, cruel, totalitária, querendo dominar os corpos e as consciências."
+
+### Trecho 1190 — A liga: a união sexual perfeita dos metais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIGA (p. 548)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Na metalurgia chinesa, a grande obra só termina quando cobre e estanho não podem mais se separar; a liga é casamento, e as lendas lançam o próprio casal de ferreiros ao cadinho.
+- **Uso:** legenda
+- **Cruzamentos:** liga, metalurgia, fundidor, cobre, estanho, montanha, vale, yin e yang, fole, cadinho, ferreiro, sacrifício, gênio do forno, lebres, coniunctio, alquimia; O Homem e seus Símbolos — Jaffé, "A união dos contrários"; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave
+- **Citação completa:**
+
+> "A liga é a imagem de uma união sexual perfeita."
+
+### Trecho 1191 — Lilit: a primeira mulher, feita da terra como Adão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LILIT (p. 548)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Criada da terra ao mesmo tempo que Adão, Lilit exige igualdade, pronuncia o nome de Deus e foge para uma carreira demoníaca: inimiga de Eva e perturbadora do leito conjugal.
+- **Uso:** legenda
+- **Cruzamentos:** Lilit, Cabala, Adão, Eva, igualdade, nome de Deus, demônio, androginia, incesto, Caim e Abel, amores ilegítimos, profundezas do mar; acervo: Dante Gabriel Rossetti, Lady Lilith; Michelangelo, A Criação de Eva
+- **Citação completa:**
+
+> "Somos todos os dois iguais, dizia a Adão, já que viemos da terra."
+
+### Trecho 1192 — Lilit: a Lua negra e a sombra do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LILIT (p. 549)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Mulher desdenhada, lançada ao fundo do oceano, Lilit encarna o ódio aos casais e aos filhos; dá aos homens o leite venenoso dos sonhos e devora os recém-nascidos.
+- **Uso:** legenda
+- **Cruzamentos:** Lilit, mulher abandonada, ciúme, Lâmias, ninfa vampiro, fauno fêmea, leite venenoso dos sonhos, Lua negra, sombra, inconsciente, impulsos obscuros, mãe devoradora; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Dante Gabriel Rossetti, Lady Lilith; John William Waterhouse, Lamia
+- **Citação completa:**
+
+> "É comparada à Lua* negra, à sombra do inconsciente, aos impulsos obscuros."
+
+### Trecho 1193 — O limbo: a ante-sala do paraíso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIMBO (p. 549)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Morada das crianças mortas no limiar da existência em Virgílio, o limbo cristão abriga as almas sem batismo; na acepção corrente, é a ante-sala de uma nova era.
+- **Uso:** legenda
+- **Cruzamentos:** limbo, Virgílio, Eneida, órficos, crianças natimortas, batismo, pecado original, lei natural, beatitude, ante-sala do paraíso, Catábase; acervo: Agnolo Bronzino, Descent to Limbo; Hieronymus Bosch, Christ in Limbo
+- **Citação completa:**
+
+> "O limbo simbolizaria apenas, na acepção corrente, a ante-sala do paraíso ou os preparativos de uma nova era da civilização."
+
+### Trecho 1194 — O limiar: a fronteira do sagrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIMIAR (p. 549)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Passagem do profano ao sagrado, o limiar é separação e possibilidade de aliança; quem fica nele deseja aderir, mas ainda não foi recebido.
+- **Uso:** legenda
+- **Cruzamentos:** limiar, porta, passagem, profano, sagrado, acolhida, aliança, rejeição, pureza, descalçar-se, mesquita, ancestrais, bambaras, Ali, rito de passagem; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"; acervo: John William Waterhouse, Psyche Opening the Door into Cupid's Garden; Albrecht Dürer, Joaquim e Ana se encontram na Porta Dourada
+- **Citação completa:**
+
+> "O limiar é a fronteira do sagrado, que já participa da transcendência do centro (v. porta*)."
+
+### Trecho 1195 — O lince: a visão que atravessa as muralhas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINCE (p. 549)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Homônimo do deus Lug em irlandês, o lince de visão penetrante figura, nas gravuras renascentistas dos cinco sentidos, a própria Visão.
+- **Uso:** legenda
+- **Cruzamentos:** lince, lobo-cerval, Lug, visão penetrante, harpa, cinco sentidos, Visão, olhar, percepção oculta; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros; Odilon Redon, O Olho, como um Balão Bizarro, Dirige-se ao Infinito; Franz Marc, Foxes
+- **Citação completa:**
+
+> "Uma crença medieval atribuía ao olhar do lince ou do lobo-cerval o poder de penetrar muros e muralhas; gravuras da Renascença, representando os cinco sentidos, figuram a Visão com um lince"
+
+### Trecho 1196 — O linga: o signo de uma fonte de vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGA (p. 549)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Linga e arado têm a mesma raiz: o linga é falo e procriação, mas sem erotismo; ele não pertence a Xiva, é Xiva, e só passa à manifestação unido à yoni.
+- **Uso:** legenda
+- **Cruzamentos:** linga, falo, arado, procriação, Xiva, Brama, Vixenu, Rudra, terra, céu, yoni, matriz, bétilo, Jacó, omphalos, umbigo do mundo, Eixo do mundo; acervo: Mandalas · Índia, Cosmic form of Shiva (Sadashiva)
+- **Citação completa:**
+
+> "O linga não pertence a Xiva; ele é Xiva."
+
+### Trecho 1197 — O linga de luz: o poder do conhecimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGA (p. 550)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Na ioga, um linga de luz é visualizado no centro-raiz, envolvido pela Kundalini; a coluna de luz se eleva até a coroa da cabeça.
+- **Uso:** legenda
+- **Cruzamentos:** linga, luz, ioga, muladharachakra, yoni, Kundalini, serpente, conhecimento, coluna, Eixo do mundo, Angkor, mandala, oito lingas, mercúrio, criação e destruição rítmicas; acervo: Mandalas · Índia, Cosmic Form of Shiva (Sadashiva)
+- **Citação completa:**
+
+> "Esse linga é o poder do conhecimento; a união do linga e de yoni engendra o conhecimento."
+
+### Trecho 1198 — A língua: chama que cria ou aniquila
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍNGUA (órgão do corpo) (p. 550)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Com a forma e a mobilidade da chama, a língua destrói ou purifica; como a haste da balança, julga; a morte e a vida estão em seu poder.
+- **Uso:** legenda
+- **Cruzamentos:** língua, chama, palavra, balança, juízo, Provérbios, Salmos, língua má, calúnia, línguas de fogo, Espírito Santo, Pentecostes, dom das línguas; acervo: Sandro Botticelli, A Calúnia de Apeles; Giotto, Pentecost; El Greco, The Pentecost
+- **Citação completa:**
+
+> "A língua é considerada como uma chama. Possui a forma e a mobilidade desta. Destrói ou purifica. Enquanto instrumento da palavra, cria ou aniquila, seu poder é sem limites."
+
+### Trecho 1199 — A língua que corta: o discernimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍNGUA (órgão do corpo) (p. 550)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Para os bambaras, a língua só pode dizer a verdade, e dominá-la é ser dono de si; órgão do gosto, separa o bom do mau e corta como a faca.
+- **Uso:** legenda
+- **Cruzamentos:** língua, bambaras, verbo, fecundação, saliva, verdade, mentira, iniciação, chicote, autodomínio, Conhecimento, gosto, discernimento, faca, navalha, língua dos pássaros, alquimia; acervo: Nicolas Poussin, The Judgment of Solomon; Sandro Botticelli, A Calúnia de Apeles; Caravaggio, Sacrifício de Isaac
+- **Citação completa:**
+
+> "Saber controlar sua língua significa, para os bambaras e para os europeus, ter atingido a idade do homem, ser dono de si mesmo."
+
+### Trecho 1200 — A linguagem: o Verbo criador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 551)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O mundo é efeito da Palavra divina: o Verbo de São João, a Vak védica, a Kalimat do Islã; a linguagem liga os homens entre si e o ser à Divindade.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, Verbo, Logos, Palavra, Vak, Sarasvati, Brama, Kalimat Allah, Memra, Sefer Jetsirah, sphota, prece, dhikr, japa, sopro, criação; acervo: Diego Velázquez, Saint John the Evangelist on the Island of Patmos
+- **Citação completa:**
+
+> "O mundo é o efeito da Palavra divina: No começo era o Verbo... (São João, 1, 1)."
+
+### Trecho 1201 — A língua dos pássaros: o retorno ao estado edênico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 551)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** A língua do paraíso era compreendida pelos animais; entender a língua dos pássaros, celeste ou angélica, é voltar ao estado edênico por certos estados espirituais.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, Palavra perdida, Revelação primordial, língua siríaca, paraíso, animais, xamanismo, língua dos pássaros, língua angélica, Éden, Adão nomeia os animais; acervo: Giotto, Sermon to the Birds (fresco); Hieronymus Bosch, Paraíso Terrestre
+- **Citação completa:**
+
+> "A introdução xamanista à linguagem dos animais é, de modo inverso, um símbolo do retorno ao estado edênico."
+
+### Trecho 1202 — Babel e Pentecostes: confusão e dom das línguas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 552)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** A confusão de Babel marca a passagem da unidade à multiplicidade e o obscurecimento dos espíritos; o dom das línguas é o retorno ao estado central.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, Babel, confusão das línguas, dom das línguas, Espírito Santo, Apóstolos, unidade, multiplicidade, Mallarmé, Rosa-Cruz, universalismo, Confúcio, nomes corretos; acervo: Pieter Bruegel, A Torre de Babel; Giotto, Pentecost
+- **Citação completa:**
+
+> "A confusão consecutiva à tentativa de Babel* marca a diversificação da língua e, portanto, da tradição primordial."
+
+### Trecho 1203 — A língua, alma de uma cultura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 552)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A língua traduz uma unidade do ser e é fator de coesão: atacar uma língua é atacar o ser que a fala; uma sociedade se desagrega quando a abandona.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, língua, idioma, cultura, cidade, nação, vínculo social, coesão, identidade, minoria, individualização, intimidade, energia, moinho de preces; acervo: Alfons Mucha, The Introduction of Slavonic Liturgy; Pieter Bruegel, A Torre de Babel; Giotto, Pentecost
+- **Citação completa:**
+
+> "Atacar uma linguagem equivale a atacar um ser; respeitar uma linguagem é respeitar o ser que a fala."
+
+### Trecho 1204 — O cordel do pedreiro: o método que se abandona
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINHA (OU CORDEL) DE PEDREIRO (p. 552)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Símbolo do traçado retilíneo e da retidão moral, o cordel é também o método e o mestre: usado no começo da obra espiritual, é depois deixado de lado.
+- **Uso:** legenda
+- **Cruzamentos:** cordel, linha de pedreiro, retidão, ritos, Li-ki, Estado, método, mestre, caminho, Tratado da Flor de Ouro, taoísmo, realização espiritual, construção; acervo: William Blake, O ancião de dias; Albrecht Dürer, Melancolia I; Piet Mondrian, Composition No. 10
+- **Citação completa:**
+
+> "Como o pedreiro que fixa o seu cordel. Uma vez feito, ele põe mãos à obra, sem ficar todo o tempo de olho no cordel."
+
+### Trecho 1205 — A lira: a harmonia cósmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIRA (p. 552)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Instrumento de Apolo e de Orfeu, ao som da lira Anfião ergueu os muros de Tebas; suas sete cordas são os sete planetas, e sua harmonia ordena o mundo.
+- **Uso:** legenda
+- **Cruzamentos:** lira, cítara, harpa, alaúde, Hermes, Polímnia, Apolo, Orfeu, Anfião, Davi, sete planetas, doze signos, Chen-wenn, estações, Sarasvati, harmonia; acervo: Gustave Moreau, Orphés; Nicolas Poussin, Paisagem com Orfeu e Eurídice; Rembrandt, Saul and David
+- **Citação completa:**
+
+> "De modo mais geral, é o símbolo e o instrumento da harmonia cósmica: ao som da lira, Anfião construiu os muros de Tebas."
+
+### Trecho 1206 — A cítara é o coração: o tocador e a lembrança de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIRA (p. 553)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Para Calisto Xanthopoulos, a cítara é o coração, as cordas os sentidos, o tocador a inteligência; Avalokiteshvara toca o alaúde para acordar os deuses de suas ilusões.
+- **Uso:** legenda
+- **Cruzamentos:** lira, cítara, alaúde, coração, sentidos, inteligência, oração, lembrança de Deus, Avalokiteshvara, Roda da Existência, Dharma, Musas, Urânia, Érato, inspiração; acervo: Johannes Vermeer, Mulher com alaúde; Caravaggio, Os Músicos
+- **Citação completa:**
+
+> "Tomai como modelo o tocador de cítara, escreve Calisto II Xanthopoulos: a cítara é o coração, as cordas são os sentidos, o tocador a inteligência, e o arco a lembrança de Deus"
+
+### Trecho 1207 — Fazer vibrar a lira é fazer vibrar o mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIRA (p. 553)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Hermes fez a lira com a carapaça da tartaruga e a pele e os chifres do boi, o Touro Celeste: altar que une céu e terra, ela celebra as núpcias cósmicas.
+- **Uso:** legenda
+- **Cruzamentos:** lira, Hermes, Apolo, bois, tartaruga, chifres, Touro Celeste, altar, céu e terra, núpcias cósmicas, chuva, fecundidade, Servier, harmonia secreta; acervo: Gustave Moreau, Apollo and The Nine Muses
+- **Citação completa:**
+
+> "Fazer vibrar a lira é fazer vibrar o mundo."
+
+### Trecho 1208 — O lírio do vale: Cristo e a árvore da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (DO VALE) (p. 553)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na leitura mística do Cântico, o vale é o mundo e o lírio é Cristo, relacionado à árvore da vida: ele restitui a vida pura, promessa de imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** lírio do vale, Cântico dos Cânticos, Cristo, vale, mundo, árvore da vida, Paraíso, Orígenes, pureza, imortalidade, salvação; acervo: Mandalas · Europa, The Crucified Christ as the Tree of Life with Monks and Nuns; Leonardo da Vinci, A Anunciação; Dante Gabriel Rossetti, Ecce Ancilla Domini
+- **Citação completa:**
+
+> "É ele que restitui a vida pura, promessa de imortalidade e salvação."
+
+### Trecho 1209 — O lírio branco: pureza e eleição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (LIS) (pp. 553–554)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Sinônimo de brancura, o lírio é pureza e virgindade; na Bíblia, é a escolha do ser amado, entre os cardos, e o abandono confiante à Providência.
+- **Uso:** legenda
+- **Cruzamentos:** lírio, lis, brancura, pureza, inocência, virgindade, Boehme, Silesius, Cântico dos Cânticos, eleição, Virgem Maria, lírios do campo, Providência, abandono místico, Anunciação; acervo: Dante Gabriel Rossetti, Ecce Ancilla Domini; Leonardo da Vinci, A Anunciação; Alfons Mucha, Madonna of the Lilies
+- **Citação completa:**
+
+> "O lírio é sinônimo de brancura e, por conseguinte, de pureza, inocência, virgindade."
+
+### Trecho 1210 — O lírio de Perséfone: tentação e porta dos Infernos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (LIS) (p. 554)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Colhendo um lírio, Perséfone foi arrastada por Hades; o lírio vermelho evoca amores proibidos, e seu perfume, para Huysmans, nada tem de casto.
+- **Uso:** legenda
+- **Cruzamentos:** lírio, lírio martagão, Jacinto, Apolo, Perséfone, Hades, Infernos, tentação, Vênus, Sátiros, procriação, reis da França, Huysmans, perfume, sensualidade; acervo: Dante Gabriel Rossetti, Proserpina
+- **Citação completa:**
+
+> "o lírio poderia nesse sentido simbolizar a tentação ou a porta dos Infernos."
+
+### Trecho 1211 — O lírio lunar: o amor reprimido ou sublimado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (LIS) (p. 554)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Com a Lua, as águas e os sonhos de Mallarmé, o lírio torna-se a flor de um amor intenso e ambíguo, que pode ficar irrealizado, reprimido ou sublimado em glória.
+- **Uso:** legenda
+- **Cruzamentos:** lírio, Lua, feminino, águas, sonho, Mallarmé, Herodíade, amor, repressão, sublimação, glória, lótus, Eneida, Marcelo, Lete; acervo: Vincent van Gogh, Lírios; Gustave Moreau, Mystic Flower
+- **Citação completa:**
+
+> "O simbolismo das águas acrescenta-se aqui ao da Lua e dos sonhos para fazer do lírio a flor do amor, de um amor intenso, mas que, na sua ambiguidade, pode ficar irrealizado, reprimido ou sublimado."
+
+### Trecho 1212 — O Livro do Mundo: a Revelação e a manifestação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIVRO (p. 554)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O universo é um imenso livro; o Livro da Vida do Apocalipse, no centro do Paraíso, identifica-se com a Árvore da Vida, cujas folhas são os seres e os decretos divinos.
+- **Uso:** legenda
+- **Cruzamentos:** livro, Liber Mundi, universo, ibn-Arabi, Rosa-Cruz, Livro da Vida, Apocalipse, Árvore da Vida, livros sibilinos, Livro dos mortos, segredo divino, iniciado, Graal, Palavra perdida; acervo: Michelangelo, Sibila Délfica; Caravaggio, São Jerônimo Escrevendo
+- **Citação completa:**
+
+> "Em todos os casos, o livro aparece como o símbolo do segredo divino, que só é confiado ao iniciado."
+
+### Trecho 1213 — O livro fechado e o livro aberto: a matéria virgem e fecundada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIVRO (pp. 554–555)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Fechado, o livro guarda o segredo; aberto, entrega seu conteúdo, como o coração; para os alquimistas, o livro selado com sete fitas é a matéria bruta que sete operações abrem.
+- **Uso:** legenda
+- **Cruzamentos:** livro, fechado, aberto, matéria virgem, fecundação, coração, segredo, alquimia, matéria-prima, sete selos, sete operações, Grande Livro da Natureza, Fulcanelli; acervo: Juan Gris, The Open Book
+- **Citação completa:**
+
+> "Um livro fechado significa a matéria virgem. Se está aberto, a matéria está fecundada."
+
+
+## Bloco 18 (Arquivo 281–320, págs. 23–29 | Livro pp. 555–566)
+
+- Páginas cobertas: verbetes LOBO, LOBA a LUA NEGRA (LUA NEGRA continua na p. 566; fica para o Bloco 19)
+- Total do Bloco 18: 38 trechos (38 legenda / 0 base) — Trechos 1214–1251
+- Total acumulado (Dicionário de Símbolos): 1251 trechos (1240 legenda / 11 base)
+
+### Trecho 1214 — O lobo solar: ancestral mítico e herói guerreiro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 555)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Porque enxerga de noite, o lobo torna-se símbolo de luz, herói guerreiro e ancestral mítico: o lobo azul celeste está na origem das dinastias chinesa e mongol.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, loba, selvageria, luz, solar, Apolo lício, Belen, lobo azul celeste, Gêngis Khan, corça branca, hierogamia, Atatürk, lobo cinzento, lobo solitário; acervo: Franz Marc, The Wolves (Balkan War)
+- **Citação completa:**
+
+> "Torna-se então símbolo de luz, solar, herói guerreiro, ancestral mítico."
+
+### Trecho 1215 — A loba de Rômulo e Remo: a fecundidade terrestre
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 556)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A loba que amamenta os gêmeos de Roma é terrestre, senão ctônica; até hoje mulheres estéreis da Anatólia invocam o lobo para ter filhos.
+- **Uso:** legenda
+- **Cruzamentos:** loba, Rômulo, Remo, fundação de Roma, fecundidade, ctônico, bezoar, iacutos, Anatólia, esterilidade, Kamchatka, samoiedos, Sirius, Ursa Maior, guardião; acervo: Peter Paul Rubens, Histórias da fundação de Roma; Jean-Auguste-Dominique Ingres, Romulus
+- **Citação completa:**
+
+> "A loba de Rômulo e Remo é, por sua vez, não solar e celeste, mas terrestre, senão ctônica."
+
+### Trecho 1216 — O lobo infernal: a goela que devora e vomita
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 556)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Do Chapeuzinho Vermelho à capa de Hades, o lobo é o devorador; sua goela é a noite e os infernos, e libertar-se dela é a aurora iniciática.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, Chapeuzinho Vermelho, grande lobo malvado, Mormoliceu, Hades, Zeus Licaios, lobisomens, feiticeiros, Sabá, goela, devorador de astros, Fenrir, codorniz, Rig-Veda, pralaya, aurora; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"; acervo: John Everett Millais, The Wolf’s Den
+- **Citação completa:**
+
+> "a goela do lobo é a noite, a caverna, os infernos, a fase de pralaya cósmico; a libertação de dentro da garganta do lobo é a aurora, a luz iniciática que se segue à descida aos infernos"
+
+### Trecho 1217 — A mordida do tempo: Cronos com o rosto de Anúbis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (pp. 556–557)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A goela do lobo, que Marie Bonaparte liga aos medos da infância, une a mordida dos canídeos ao medo do tempo destruidor.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, goela, Marie Bonaparte, auto-análise, Perrault, Durand, canídeos, Cronos, Anúbis, tempo destruidor, astros, devoração, angústia; acervo: Francisco de Goya, Saturno devorando um filho
+- **Citação completa:**
+
+> "Há, portanto, observa G. Durand, uma convergência bem nítida entre a mordida dos canídeos e o medo do tempo destruidor."
+
+### Trecho 1218 — O lobo psicopompo: o irmão que conhece a ordem das florestas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 557)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Como o cão, o lobo conduz os mortos: no canto fúnebre romeno, toma-se o lobo como irmão para chegar ao Paraíso.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, psicopompo, cão, Menebuch, algonquinos, reino dos mortos, Ocidente, canto fúnebre romeno, florestas, Paraíso, loba, desejo sexual, peregrino, Meca, besta do Apocalipse
+- **Citação completa:**
+
+> "Toma-o como irmão Porque o lobo conhece A ordem das florestas"
+
+### Trecho 1219 — A lontra: o espírito iniciador que mata e ressuscita
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LONTRA (p. 557)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Aparecendo e sumindo na água, a lontra é lunar e iniciática: no rito ojibwa, os sacos de pele de lontra matam o candidato e o trazem de volta à vida.
+- **Uso:** legenda
+- **Cruzamentos:** lontra, Lua, água, iniciação, pele de lontra, Ozila, bantos, ojibwas, Midewiwin, xamã, Grande Espírito, imortalidade, morte e renascimento, psicopompo, cachorro da água, Cuchulainn; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "A lontra é, pois, o espírito iniciador, que mata e ressuscita."
+
+### Trecho 1220 — Lóqui: a perversão do espírito na perfídia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓQUI (p. 558)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Demônio do fogo destruidor e pai de Fenrir e da serpente de Midgard, Lóqui transita entre deuses e demônios; no fim do mundo, triunfará com um riso diabólico.
+- **Uso:** legenda
+- **Cruzamentos:** Lóqui, fogo destruidor, Fenrir, serpente de Midgard, fim do mundo, natureza dupla, Lúcifer, astúcia, trickster, perfídia, traição; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Pieter Bruegel, The Fall of the Rebel Angels
+- **Citação completa:**
+
+> "Simbolizaria as transigências triunfantes e as astúcias maldosas, a perversão do espírito na perfídia."
+
+### Trecho 1221 — Lorelei: o encantamento pernicioso dos sentidos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LORELEI (p. 558)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Ondina do Reno, Lorelei atrai os marinheiros aos recifes com seu canto: os sentidos que suplantam a razão e levam à perdição.
+- **Uso:** legenda
+- **Cruzamentos:** Lorelei, Reno, sereias, ondina, canto, marinheiros, recifes, sedução, sentidos, razão, perdição; acervo: John William Waterhouse, Undine; John William Waterhouse, A Sereia; John William Waterhouse, Ulisses e as sirenas
+- **Citação completa:**
+
+> "Esta ondina simboliza o encantamento pernicioso dos sentidos que, suplantando a razão, leva o homem à perdição."
+
+### Trecho 1222 — O losango: a matriz da vida e a porta subterrânea
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOSANGO (p. 558)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Desde as cavernas pré-históricas, o losango representa a vulva e a matriz da vida; por extensão, é a passagem iniciatória ao ventre do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** losango, feminino, vulva, matriz, serpente, falo, La Madeleine, Breuil, mundo subterrâneo, forças ctonianas, Palenque, Chalchiutlicue, jaguar, tartaruga, céu e terra, união dos sexos; acervo: Piet Mondrian, Lozenge Composition with Yellow, Black, Blue, Red, and Gray
+- **Citação completa:**
+
+> "Por extensão, significa também a porta dos mundos subterrâneos, a passagem iniciatória para o ventre do mundo, a entrada na residência das forças ctonianas."
+
+### Trecho 1223 — O lótus: a primeira aparição da vida sobre as águas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (p. 558)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Abrindo-se perfeito sobre águas turvas, o lótus é a primeira flor: dele brotam o demiurgo e o Sol; é a vulva arquetípica dos nascimentos e renascimentos.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, águas primordiais, demiurgo, Sol, Egito, lótus azul, vulva, nascimento, renascimento, hipogeus tebanos, Lótus de Ouro, pureza, nódoa do mundo; acervo: Claude Monet, Ninfeias; Gustave Moreau, The Daughters of Thespius
+- **Citação completa:**
+
+> "A flor do lótus é pois, antes de tudo, o sexo, a vulva arquetípica, garantia da perpetuação dos nascimentos e dos renascimentos."
+
+### Trecho 1224 — O lótus que não é maculado pelas águas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (pp. 558–559)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Abrindo-se intacto acima da lama, o lótus é o emblema do sábio e da pureza que não se deixa manchar pelo mundo.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, pureza, sábio, Anguttaranikaya, Tcheu Tuen-yi, sobriedade, retidão, firmeza, prosperidade, harmonia conjugal, botão, flor, grão, tempo, moralidade; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Como um lótus puro, admirável, não é de modo algum maculado pelas águas, eu não sou maculada pelo mundo (Anguttaranikaya, 2, 39)."
+
+### Trecho 1225 — O lótus do umbigo de Vixenu: o desabrochar do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (p. 559)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Saindo da obscuridade para a luz, o lótus é crescimento espiritual: seu botão é o Ovo do mundo, sua abertura é a realização das possibilidades do ser; suas oito pétalas traçam mandalas.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, crescimento espiritual, águas primordiais, Ovo do mundo, coração, oito pétalas, oito direções, harmonia cósmica, mandala, yantra, Vixenu, Brama, padma, utpala; acervo: Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama); O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Os grandes livros da Índia fazem do lótus, que surge da obscuridade e desabrocha em plena luz, o símbolo do crescimento espiritual."
+
+### Trecho 1226 — O trono de Buda e o lótus de mil pétalas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (p. 559)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O lótus sobre o qual se senta o Buda é sua natureza, intocada pela lama do samsara; no Tantra, os centros sutis são lótus, e o de mil pétalas é a totalidade da revelação.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, Buda, samsara, mani padme, Dharma, Maya, Nirvana, roda, Chakravarti, monte Meru, eixo do mundo, Tantra, chakras, sushumna, mil pétalas, flor de ouro, alquimia interna; acervo: Mandalas · Tibete, Altar Table with Mandala of Amitayus, the Buddha of Infinite Life
+- **Citação completa:**
+
+> "O lótus de mil pétalas significa a totalidade da revelação."
+
+### Trecho 1227 — O louco: por detrás da loucura, a transcendência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOUCO (p. 560)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O inspirado, o poeta e o iniciado parecem loucos; há o louco que tudo perdeu, o que tudo ganhou, o doente e o que tudo sacrifica pela sabedoria.
+- **Uso:** legenda
+- **Cruzamentos:** louco, loucura, inspirado, poeta, iniciado, bom-senso, peúles, sabedoria, Evangelho, transcendência, normas sociais; acervo: Hieronymus Bosch, Navio dos Loucos; Hieronymus Bosch, A Extração da Pedra da Loucura
+- **Citação completa:**
+
+> "Segundo o Evangelho, a sabedoria dos homens é loucura aos olhos de Deus e a sabedoria de Deus, loucura aos olhos dos homens: por detrás da palavra loucura se esconde a palavra transcendência."
+
+### Trecho 1228 — O Louco do Tarô: ele não vaga errante, ele avança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOUCO, O (p. 560)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Sem número, fora dos muros da cidade, o Louco é um louco para o observador e um Mestre para o hermetista: bastão de ouro, pés firmes no chão, um cão que lhe morde as calças.
+- **Uso:** legenda
+- **Cruzamentos:** Louco, Tarô, arcano sem número, curinga, zero, vinte e dois, bastão, trouxa, cão, natureza animal, Mestre, iniciação, peregrino, caminho; acervo: Hieronymus Bosch, Ship of Fools
+- **Citação completa:**
+
+> "E acima de tudo, ele caminha, isso é o importante, ele não vaga errante, ele avança."
+
+### Trecho 1229 — O zero do Louco: o vazio entre dois ciclos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOUCO, O (p. 560)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Zero ou vinte e dois, o Louco é o saber último que se torna ignorância, o vácuo do fana sufi: o vazio que separa o ciclo completo do ciclo que vai começar.
+- **Uso:** legenda
+- **Cruzamentos:** Louco, zero, vinte e dois, vazio, fana, sufis, desapego, ignorância, disponibilidade, consciência do mundo, ciclo, sol, terras virgens do conhecimento
+- **Citação completa:**
+
+> "O Louco não é o nada, mas o vácuo do fana dos sufis, uma vez que nenhum haver é mais necessário, tornando-se a consciência do ser a consciência do mundo, da totalidade humana e material, da qual ele se desligou para avançar mais à frente."
+
+### Trecho 1230 — O louro (cor): as forças psíquicas emanadas da divindade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOURO (cor) (p. 560)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Deuses e heróis antigos eram louros, como o rei Davi e o Cristo das imagens; cor solar do trigo maduro, o louro manifesta o calor, ao passo que o castanho guarda o amadurecimento interior.
+- **Uso:** legenda
+- **Cruzamentos:** louro, cabelo, deuses, heróis, Dioniso, Davi, Cristo, celtas, beleza real, Cuchulainn, Derdriu, sol, trigo maduro, calor, castanho, amadurecimento interior; acervo: Sandro Botticelli, O Nascimento de Vênus
+- **Citação completa:**
+
+> "Porque essa cor loura simboliza as forças psíquicas emanadas da divindade."
+
+### Trecho 1231 — O loureiro: a imortalidade adquirida pela vitória
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOURO (planta) (p. 561)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Sempre verde, o louro é imortalidade e glória das armas e do espírito; consagrado a Apolo, coroa heróis, gênios e sábios: a sabedoria unida ao heroísmo.
+- **Uso:** legenda
+- **Cruzamentos:** louro, loureiro, sempre-verde, imortalidade, glória, raio, Lua, lebre lunar, Apolo, Dafne, coroa, heróis, gênios, sábios, vitória, Pítia, adivinhação, conhecimento secreto; acervo: John William Waterhouse, Apollo and Daphne; Nicolas Poussin, Apolo apaixonado por Dafne
+- **Citação completa:**
+
+> "Arbusto consagrado a Apolo, simboliza a imortalidade adquirida pela vitória."
+
+### Trecho 1232 — A Lua: o astro dos ritmos da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 561)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Sem luz própria e mudando de forma, a Lua é dependência e princípio feminino, periodicidade e renovação; morre todo mês, mas sua morte nunca é definitiva.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Sol, reflexo, fases, feminino, periodicidade, renovação, crescente, ritmos biológicos, vir-a-ser, águas, chuva, vegetação, fertilidade, tempo, Eliade; acervo: Caspar David Friedrich, Dois Homens Contemplando a Lua; Michelangelo, Criação do Sol, Lua e Plantas
+- **Citação completa:**
+
+> "Este eterno retorno às suas formas iniciais, esta periodicidade sem fim fazem com que a lua seja por excelência o astro dos ritmos da vida..."
+
+### Trecho 1233 — A Lua, o primeiro morto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 561)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Por três noites a Lua parece morta, depois renasce e cresce: ela é para o homem o símbolo da passagem da vida à morte e da morte à vida.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, primeiro morto, três noites, lua nova, renascimento, mortos, nova existência, iniciação, destino após a morte, ressurreição; acervo: Caspar David Friedrich, Nascer da Lua ao Mar
+- **Citação completa:**
+
+> "A Lua é para o homem o símbolo desta passagem da vida à morte e da morte à vida"
+
+### Trecho 1234 — A Lua: o conhecimento por reflexo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Como sua luz é apenas reflexo da luz do Sol, a Lua simboliza o conhecimento indireto, teórico e racional; por isso se liga à coruja e é yin diante do Sol yang.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, conhecimento indireto, discursivo, reflexo, conhecimento teórico, coruja, yin, yang, passividade, receptividade, água, fogo solar, norte, inverno; acervo: Caspar David Friedrich, Dois Homens Contemplando a Lua; Caspar David Friedrich, An owl on a bare tree
+- **Citação completa:**
+
+> "Mas, como essa luz não é mais que um reflexo da luz do Sol, a Lua é apenas o símbolo do conhecimento por reflexo, isto é, do conhecimento teórico, conceptual, racional; é nesse ponto que é ligada ao simbolismo da coruja*."
+
+### Trecho 1235 — A Lua, taça da bebida da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Produtora da chuva e ligada às águas primordiais, a Lua é fonte de fecundidade e receptáculo dos germes do renascimento cíclico; os chineses vêem nela a lebre que prepara o Elixir da vida.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, chuva, Huai-nan-tse, fecundidade, águas primordiais, renascimento cíclico, taça, soma, imortalidade, Ibn al-Farid, lebre, Elixir da vida, orvalho; acervo: Mandalas · Europa, Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)
+- **Citação completa:**
+
+> "É o receptáculo dos germes do renascimento cíclico, a taça* que contém a bebida da imortalidade: por isso é chamada soma, como essa bebida."
+
+### Trecho 1236 — Diana e Hécate: as duas faces da Lua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Regente dos ciclos, a Lua é porta do Céu e porta do inferno: Diana é seu aspecto favorável, Hécate seu aspecto temível; a saída do cosmo, porém, só se faz pela porta solar.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, pitriyana, ancestrais, Xiva, crescente, ciclo mensal, Jano, porta do Céu, porta do inferno, Diana, Hécate, porta solar; acervo: Ticiano, Diana e Actéon; Arnold Böcklin, The hunt of Diana; Johannes Vermeer, Diana e as Ninfas
+- **Citação completa:**
+
+> "Diana seria o aspecto favorável, Hécate o aspecto temível da Lua"
+
+### Trecho 1237 — A festa da Lua: a fecundidade das colheitas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Na lua cheia do equinócio de outono, a China celebra a deusa Heng-ugo com frutas, doces e amarantos; é uma festa das colheitas, da qual os homens não participam.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, festa da Lua, Heng-ugo, China, equinócio de outono, amaranto, colheitas, fecundidade, yin, lebre, sapo, Lua Nova, casamentos, olho mau de Num, Ixchel
+- **Citação completa:**
+
+> "É obviamente uma festa das colheitas: a Lua é aqui o símbolo da fecundidade."
+
+### Trecho 1238 — Os deuses lunares da embriaguez
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Entre os astecas, os deuses da embriaguez são lunares: o bêbado que adormece e desperta sem lembrança exprime a renovação periódica, e a embriaguez acompanha os banquetes das colheitas.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, astecas, renovação periódica, embriaguez, bêbado, banquetes, colheitas, fertilidade, quatrocentos coelhos, coelho, Tlaloc; acervo: Diego Velázquez, O Triunfo de Baco
+- **Citação completa:**
+
+> "por um lado, porque o bêbado, que adormece e acorda sem de nada se lembrar, é uma expressão de renovação periódica (SOUM);"
+
+### Trecho 1239 — A Lua e o povo errante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 563)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Na tradição judia, a Lua que muda de aspecto é o povo hebreu que muda de itinerário: de Adão expulso a Caim vagabundo, de Abraão à diáspora.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, tradição judia, hebreus, nomadismo, errância, Adão, Caim, Abraão, diáspora, Judeu errante, Lua masculina, nômades, caravaneiros, cabalistas, filha do rei; acervo: Michelangelo, O Pecado Original e a Expulsão do Paraíso
+- **Citação completa:**
+
+> "Assim como a Lua muda de aspecto, o hebreu nômade modifica continuamente seus itinerários."
+
+### Trecho 1240 — O crescente: a morte e a ressurreição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 563)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Corão, a Lua é signo do poder de Alá e mede o tempo; suas fases e o crescente evocam a morte e a ressurreição.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Qamar, Corão, Alá, calendário lunar, quadraturas, crescente, Julgamento, eclipse, morte, ressurreição, Ibn al-Mottaz, foice de prata
+- **Citação completa:**
+
+> "As fases da Lua e o crescente* evocam a morte e a ressurreição."
+
+### Trecho 1241 — O místico se parece com a Lua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (pp. 563–564)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Para Rumi, o Profeta reflete Deus como a Lua reflete o Sol; e o místico, que vive do brilho de Deus, é a Lua pela qual os peregrinos se guiam de noite.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Jalalod Din Rumi, Profeta, reflexo, místico, brilho de Deus, peregrinos, noite, guia
+- **Citação completa:**
+
+> "o Profeta reflete Deus como a Lua reflete a luz do Sol. Também o místico, que vive do brilho de Deus, se parece com a Lua, pela qual se guiam os peregrinos de noite."
+
+### Trecho 1242 — A Lua na astrologia: o princípio passivo, mas fecundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Na astrologia, a Lua é a noite, o subconsciente, a imaginação, o sonho, a mulher e tudo o que é instável e influenciável, pois apenas reflete a luz solar.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, astrologia, princípio passivo, fecundidade, noite, umidade, subconsciente, imaginação, psiquismo, sonho, receptividade, mulher, instabilidade, Zodíaco lunar, 28 moradas, manchas da lua, bestiário lunar; acervo: Mandalas · Europa, Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)
+- **Citação completa:**
+
+> "Simboliza o princípio passivo, mas fecundo, a noite, a umidade, o subconsciente, a imaginação, o psiquismo, o sonho, a receptividade, a mulher e tudo que é instável, transitório e influenciável, por analogia com seu papel de refletor da luz solar."
+
+### Trecho 1243 — Os 28 dias de Buda: um mês lunar até o Nirvana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Buda meditou 28 dias sob a figueira, um ciclo lunar perfeito, antes do Nirvana; os hebreus ligam as 28 moradas lunares às mãos de Adão Kadmon.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Buda, figueira, 28 dias, mês lunar, Nirvana, brâmanes, estados angélicos, Adão Kadmon, falanges, mão direita, mão esquerda, Lua crescente, Lua minguante; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Os budistas crêem que Buda meditou 28 dias debaixo da figueira, isto é, um mês lunar, ou um ciclo perfeito de nosso mundo sublunar, antes de atingir o Nirvana e chegar ao conhecimento perfeito dos mistérios do mundo."
+
+### Trecho 1244 — A Lua e a Grande Mãe
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Ísis, Istar, Ártemis, Hécate: a Lua dá às deusas a sua imagem e diz respeito à divindade da mulher e à força fecundadora da vida, fundidas no culto da Grande Mãe.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Ísis, Istar, Ártemis, Diana, Hécate, divindade da mulher, fecundidade vegetal e animal, Grande Mãe, Mater magna; acervo: Gustav Klimt, As Três Idades da Mulher
+- **Citação completa:**
+
+> "Na mitologia, folclore, contos populares e poesia, este símbolo diz respeito à divindade da mulher e à força fecundadora da vida, encarnadas nas divindades da fecundidade vegetal e animal, fundidas no culto da Grande Mãe* (Mater magna)."
+
+### Trecho 1245 — A influência materna: mãe-alimento, mãe-calor, mãe-carinho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A astrologia associa à Lua a presença da influência materna no indivíduo: a mãe que alimenta, aquece, acaricia e envolve o universo afetivo.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, astrologia, influência materna, mãe-alimento, mãe-calor, mãe-carinho, mãe-universo afetivo, Grande Mãe
+- **Citação completa:**
+
+> "Essa corrente eterna e universal se prolonga no simbolismo astrológico, que associa ao astro das noites a presença da influência materna no indivíduo, enquanto mãe-alimento, mãe-calor, mãe-carinho, mãe-universo afetivo."
+
+### Trecho 1246 — A zona lunar da personalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A Lua fala da alma animal e da vida infantil e arcaica da psique: zona noturna e crepuscular dos impulsos instintivos, o primitivo que dormita em nós e modela a sensibilidade profunda.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, alma animal, vida infantil, psique arcaica, zona noturna, inconsciente, crepúsculo, tropismos, impulsos instintivos, primitivo, sono, sonhos, fantasias, imaginação, sensibilidade profunda, jardim secreto; acervo: Henry Füssli, O Pesadelo
+- **Citação completa:**
+
+> "A zona lunar da personalidade é esta zona noturna, inconsciente, crepuscular de nossos tropismos, de nossos impulsos instintivos."
+
+### Trecho 1247 — A Lua, símbolo do sonho e do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 565)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A Lua é o símbolo do sonho, do inconsciente e dos valores noturnos; une à noite a água e a terra, frias e úmidas, contra o ar e o fogo do dia solar e consciente.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, sonho, inconsciente, valores noturnos, dogons, Yurugu, raposa clara, divinação, água, terra, frio, umidade, ar, fogo, duplo, eco, Paul Diel, imaginação malsã, subconsciente; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros
+- **Citação completa:**
+
+> "A Lua é também o símbolo do sonho e do inconsciente, bem como dos valores noturnos."
+
+### Trecho 1248 — A Lua do Tarô: o enterro do espírito na matéria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 565)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** O 18.º arcano do Tarô exprime, segundo os intérpretes, a tristeza e a solidão, as aparências enganadoras e o falso caminho, a conquista penosa do verdadeiro pela dor e pelas ilusões.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Crepúsculo, Tarô, arcano XVIII, Enel, Muchery, neurastenia, fanatismo, falsidade, aparências enganadoras, falso caminho, Wirth, ilusões, decepções, sexta casa; acervo: Mandalas · Europa, Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)
+- **Citação completa:**
+
+> "A Lua — ou O Crepúsculo — 18.º arcano principal do Tarô*, exprimiria, segundo certos intérpretes, o enterro do espírito na matéria (Enel); a neurastenia, a tristeza, a solidão, as doenças (G. Muchery)"
+
+### Trecho 1249 — Os cães que latem para a Lua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 565)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Na lâmina, dois cães, guardiães e psicopompos, uivam para a Lua que só ilumina por reflexo e aspira as emanações do mundo; eram consagrados a Ártemis e a Hécate, poderosa nos Céus e nos Infernos.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Tarô, cães, Cérbero, guardiães, psicopompos, Ártemis, Hécate, duas torres, caranguejo, Câncer, reflexo, emanações, gotas, mentira, introspecção, escaravelho
+- **Citação completa:**
+
+> "Os dois cães* Cérberos, guardiães e psicopompos, latem para a Lua e lembram-nos que, em toda a mitologia grega, eles foram os animais consagrados a Artêmis, caçadora lunar, e a Hécate, tão poderosa nos Céus como nos Infernos, o que é sugerido pelas duas torres, limites dos dois mundos opostos."
+
+### Trecho 1250 — A Lua, morada entre as duas mortes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 566)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Segundo Plutarco, a Lua é a morada dos homens bons depois da morte, até a segunda morte, prelúdio do novo nascimento; o mundo dos reflexos não é o da realidade.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Plutarco, morada dos mortos, segunda morte, desencarnação, novo nascimento, almas, gotas, espiritualização, reflexos, aparências, imaginação, magia, Estrela, Sol
+- **Citação completa:**
+
+> "Assim a Lua é a morada dos humanos entre a desencarnação e a segunda morte, que será o prelúdio do novo nascimento."
+
+### Trecho 1251 — A Lua Negra: a presença desmedida da ausência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA NEGRA (p. 566)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Ponto fictício do céu astrológico, ligado a Lilit, a Lua Negra encarna o intangível, a hiperlucidez dolorosa e a solidão vertiginosa do Vazio absoluto.
+- **Uso:** legenda
+- **Cruzamentos:** Lua Negra, astrologia, foice, crescentes, olho do unicórnio, Lilit, Adão, intangível, inacessível, ausência, hiperlucidez, solidão, Vazio absoluto, Cheio
+- **Citação completa:**
+
+> "A Lua Negra, que é associada a Lilit, a primeira mulher de Adão, cujo sexo se abria no cérebro, está ligada essencialmente às noções do intangível, do inacessível, da presença desmedida da ausência (e o inverso), da hiperlucidez dolorosa, de tão intensa."
+
+
+## Bloco 19 (Arquivo 281–320, págs. 29–32 | Livro pp. 566–572)
+
+- Páginas cobertas: verbetes LUA NEGRA (continuação) a MAÇÃ, MACIEIRA (MAÇÃ continua na p. 572; fica para o Bloco 20)
+- Total do Bloco 19: 26 trechos (26 legenda / 0 base) — Trechos 1252–1277
+- Total acumulado (Dicionário de Símbolos): 1277 trechos (1266 legenda / 11 base)
+
+### Trecho 1252 — A Lua Negra: a porta estreita para a intensa libertação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA NEGRA (p. 566)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Ligada a Tamas, a Lua Negra é a energia a vencer e o carma a purgar; quem sabe transmutar o veneno em remédio encontra nela a porta estreita que leva ao centro luminoso do Ser.
+- **Uso:** legenda
+- **Cruzamentos:** Lua Negra, Hadês, Tamas, carma, obscuridade, recusa, fascinação, Absoluto, veneno, remédio, porta estreita, libertação, Jean Carteret, Unicórnio, paixões, centro luminoso, Unidade; acervo: Gustave Moreau, The Unicorns
+- **Citação completa:**
+
+> "Mas se ele sabe transmutar o veneno em remédio, a Lua Negra permite o acesso à porta estreita que abre para intensa libertação, intensa luz..."
+
+### Trecho 1253 — A Lua Negra, o buraco negro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA NEGRA (p. 566)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Aspecto nefasto da Lua, a Lua Negra é o aniquilamento, as paixões tenebrosas, o vazio absoluto: um buraco negro que atrai e absorve.
+- **Uso:** legenda
+- **Cruzamentos:** Lua Negra, aspecto nefasto, aniquilamento, paixões tenebrosas, energias hostis, Carma, vazio absoluto, buraco negro, atração, absorção; acervo: Kazimir Malevich, Black Square (1915); Caspar David Friedrich, Woman with a Raven at an Abyss
+- **Citação completa:**
+
+> "A Lua Negra é o aspecto nefasto da Lua: símbolo do aniquilamento, das paixões tenebrosas e maléficas, das energias hostis a vencer, do Carma*, do vazio absoluto, do buraco negro com seu poder assustador de atrair e absorver."
+
+### Trecho 1254 — As lutas rituais: o fomento da energia universal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUTA (p. 566)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Na primavera e nas colheitas, as lutas rituais entre grupos estimulam as forças genésicas e a vida vegetativa: repetem arquétipos imemoriais, como o combate de Jacó com o anjo.
+- **Uso:** legenda
+- **Cruzamentos:** luta, rituais, forças genésicas, vida vegetativa, primavera, colheitas, jogos brutais, energia universal, Eliade, arquétipos, Jacó, anjo, povo de Israel, Nova Aliança; acervo: Eugène Delacroix, Jacob Wrestling with the Angel; Odilon Redon, Jacob Wrestling with the Angel; Gustave Courbet, The Wrestlers
+- **Citação completa:**
+
+> "Essas lutas rituais repetem arquétipos imemoriais, que se encontram em todas as religiões."
+
+### Trecho 1255 — A vitória na luta: a criação que se renova
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUTA (p. 567)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Os povos antigos simulavam lutas para celebrar o triunfo da ordem sobre o caos; do ponto de vista interior, a criação se renova em cada conflito superado.
+- **Uso:** legenda
+- **Cruzamentos:** luta, ordem, caos, egípcios, assírio-babilônios, hititas, Novo Ano, Teshup, serpente Huyonkosh, criação do mundo, cosmogonia, conflito superado, poder mágico, sumô, sal; acervo: Eugène Delacroix, Jacob Wrestling with the Angel
+- **Citação completa:**
+
+> "A vitória na luta simboliza a criação do mundo, ou uma participação nessa criação contínua. De um ponto de vista interior, a criação se renova ou progride, simbolicamente, em cada conflito superado (v. cosmogonia*)."
+
+### Trecho 1256 — A luva: desafio, pureza e investidura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUVA (p. 567)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Lançada, a luva é desafio; branca, na liturgia e na maçonaria, é pureza que evita o contato com a matéria impura; nos bispos e nobres, é emblema de investidura; tirá-la é desarmar-se diante do outro.
+- **Uso:** legenda
+- **Cruzamentos:** luva, desafio, cavalaria, liturgia, maçonaria, luvas brancas, pureza, magnetismo, investidura, bispos, nobreza, mão esquerda, falcão, direito de caça, homenagem, desarmar-se; acervo: El Greco, Saint Ildefonso of Toledo; Rafael, Madona Sistina
+- **Citação completa:**
+
+> "As luvas são, também, um emblema de investidura."
+
+### Trecho 1257 — A luz que sucede à época sombria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 567)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Luz e obscuridade simbolizam as fases alternantes de uma evolução: a época sombria é seguida de uma época luminosa e regenerada, como na iniciação, na semente enterrada e nos ciclos históricos.
+- **Uso:** legenda
+- **Cruzamentos:** luz, obscuridade, evolução, China arcaica, época sombria, regeneração, saída das trevas, iniciação, drama vegetal, semente, ciclos históricos, Kali-Yuga, mahapralaya, Eliade, decadência; acervo: William Turner, Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "Sua significação é que, assim como acontece na vida humana em todos os seus níveis, uma época sombria é seguida, em todos os planos cósmicos, de uma época luminosa, pura, regenerada."
+
+### Trecho 1258 — Fiat lux: a luz primordial e o Verbo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 568)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A luz é o conhecimento; segundo a Cabala, sua irradiação a partir do ponto primordial engendra a extensão: é o Fiat lux, iluminação e ordenação do caos; em São João, a luz primordial é o Verbo.
+- **Uso:** legenda
+- **Cruzamentos:** luz, conhecimento, ming, iluminação, En-Nur, Er-Ruh, Espírito, Aor, Cabala, Fiat lux, Gênesis, caos, Guénon, São João, Verbo, Sol espiritual, intuição direta, luz solar, luz lunar; acervo: Michelangelo, Deus separando a Luz das Trevas
+- **Citação completa:**
+
+> "É a interpretação simbólica do Fiat lux do Gênesis, que é também a iluminação, ordenação do caos, por vibração, escreve Guénon"
+
+### Trecho 1259 — Post tenebras lux: luz e trevas, correlativos inseparáveis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 568)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A luz sucede às trevas no cosmo e na alma; luz e trevas formam uma dualidade universal, como o yang e o yin, que trazem cada um o traço do outro.
+- **Uso:** legenda
+- **Cruzamentos:** luz, trevas, Post tenebras lux, São Paulo, Corão, Rig-Veda, taoísmo, Amaterasu, caverna, yin, yang, Ormuz, Arimã, anjos, demônios, Deva, Asura, Mestre Eckhart, ts'ing-ming; acervo: Michelangelo, Deus separando a Luz das Trevas; William Turner, Shade and Darkness; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "Luz e trevas constituem, de modo mais geral, uma dualidade universal, que a dualidade do yang e do yin exprime com exatidão."
+
+### Trecho 1260 — Além dos dois princípios, até a unidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 568)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A criação separa a sombra e a luz, de início confundidas; o retorno à origem é a resolução dessa dualidade: os sábios sabem que iluminação e ignorância têm a mesma natureza.
+- **Uso:** legenda
+- **Cruzamentos:** luz, sombra, operação cosmogônica, separação, Gênesis, Índia, China, retorno à origem, unidade primeira, Tchuang-tse, Huei-neng, iluminação, ignorância, sábios; acervo: Michelangelo, Deus separando a Luz das Trevas; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "Tanto no Gênesis como na Índia e na China, a operação cosmogônica é uma separação da sombra e da luz, originalmente confundidas. O retorno à origem pode pois ser expresso pela resolução da dualidade, a reconstituição da unidade primeira"
+
+### Trecho 1261 — A treva divina: o além da luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 568)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Para certos místicos, o além da luz são as trevas, pois a Essência divina escapa à razão: no Sinai, Moisés penetra na treva divina.
+- **Uso:** legenda
+- **Cruzamentos:** luz, trevas, experiência mística, Essência divina, razão, muçulmanos, São Clemente de Alexandria, São Gregório de Nissa, Sinai, Moisés, Dionísio o Areopagita, luz interior, taoístas, corpo luminoso, imortalidade; acervo: Rembrandt, Moses Breaking the Tablets of the Law
+- **Citação completa:**
+
+> "Simbolismo próprio a certas experiências místicas: o além da luz são as trevas, a Essência divina não sendo conhecível pela razão humana."
+
+### Trecho 1262 — A luz fecundante: o sêmen celeste
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 569)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A luz exprime as forças fecundantes uranianas: nos mitos da Ásia Central, ela penetra no ventre da mulher; na China, heróis nascem depois que uma luz maravilhosa invade os aposentos da mãe.
+- **Uso:** legenda
+- **Cruzamentos:** luz, forças uranianas, água, forças ctônicas, Ásia Central, ventre da mulher, epifania, nimbo, monge tibetano, graça, heróis, lobos azuis, bestiário turco-mongol, dogons, espiral de cobre, sêmen celeste, hierogamia; acervo: Gustav Klimt, Dânae; Rembrandt, Dânae; Ticiano, Danaë
+- **Citação completa:**
+
+> "A luz é uma expressão das forças fecundantes uranianas, assim como a água é, muito freqüentemente, a expressão das forças criadoras ctônicas."
+
+### Trecho 1263 — A luz da graça fecunda o coração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 569)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Os antigos, conta um monge tibetano, multiplicavam-se por uma luz emanada do corpo; transposta ao plano espiritual, é a luz da graça que fecunda o coração da criatura chamada por Deus.
+- **Uso:** legenda
+- **Cruzamentos:** luz, J. P. Roux, monge tibetano, princípio dos tempos, matriz, fecundação, graça, coração, chamado, Anunciação, Pomba, Espírito Santo; acervo: Leonardo da Vinci, A Anunciação; Sandro Botticelli, A Anunciação de Cestello
+- **Citação completa:**
+
+> "da mesma forma, transposto o símbolo para o plano espiritual, a luz da graça fecunda o coração da criatura chamada por Deus."
+
+### Trecho 1264 — A luz que morre e renasce: a esperança do homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 569)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A luz solar poderia desaparecer, e com ela a vida: daí os ritos dos eclipses e as hecatombes astecas; mas, renascendo toda manhã, ela dá ao homem confiança na perenidade da vida.
+- **Uso:** legenda
+- **Cruzamentos:** luz solar, medo, esperança, eclipses, oferendas de sangue, astecas, chibchas, civilizações do medo, ciclo agrário, Van der Leeuw, Chesterton, amanhecer, renascimento, perenidade da vida, amuleto solar, mortalha, egípcios; acervo: Kazimir Malevich, Partial Eclipse
+- **Citação completa:**
+
+> "Mas, se a luz solar morre toda noite, também é verdade que ela renasce toda manhã, e o homem, assemelhando seu destino ao da luz, obtém dela esperança e confiança na perenidade da vida e de sua força."
+
+### Trecho 1265 — A moça na luz azul: Sol, Lua e Estrela
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 569)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A luz pode surgir também como ancestral fêmea: no Oghuz-Name, uma moça de grande beleza aparece no meio de uma luz azul caída do céu e dá a Oghuz três filhos, Sol, Lua e Estrela.
+- **Uso:** legenda
+- **Cruzamentos:** luz, Gêngis Khan, princesa, homem amarelo brilhante, filhos do céu, Pomba, Espírito Santo, epifania masculina, ancestral fêmea, Oghuz-Name, Tangri, luz azul, Sol, Lua, Estrela; acervo: Rafael, Madona Sistina
+- **Citação completa:**
+
+> "Mas a luz pode também aparecer, não mais como uma epifania masculina e fecundadora, mas como a ancestral fêmea que o homem fecunda."
+
+### Trecho 1266 — A luz de Boehme: o amor que se destaca do fogo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 570)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Para a Tábua da Esmeralda, a primeira coisa que apareceu foi a luz da palavra de Deus; para Jacob Boehme, a luz nasce do fogo doloroso, mas é amável, doce e fecunda: é Amor e Revelação.
+- **Uso:** legenda
+- **Cruzamentos:** luz, Tábua da Esmeralda, Apolônio de Tiana, Hermes Trismegisto, alquimistas, palavra de Deus, Jacob Boehme, fogo, Mysterium Magnum, Vênus, desejo, amor, purificação, Revelação, Epifania primordial, batismo, Iluminação, Dionísio Areopagita; acervo: Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave
+- **Citação completa:**
+
+> "A luz é Amor, porque a luz se destaca do fogo, assim como o desejo de amor se destaca da vontade de Deus (id. 18)."
+
+### Trecho 1267 — A lei de Deus, luz sobre o caminho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 570)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** No Antigo Testamento, a luz simboliza a vida, a salvação e a felicidade dadas por Deus, que é ele próprio a luz; sua lei e sua palavra iluminam o caminho dos homens.
+- **Uso:** legenda
+- **Cruzamentos:** luz, Antigo Testamento, Deus solar, dia, criação, vida, salvação, felicidade, Salmos, Isaías, lei de Deus, caminho, palavra, Messias, trevas, mal, castigo, perdição, morte; acervo: Rembrandt, Moses Breaking the Tablets of the Law
+- **Citação completa:**
+
+> "A luz simboliza constantemente a vida, a salvação, a felicidade dadas por Deus (Salmos 4, 7: 36, 10; 97, 11; Isaías 9, 1) que é ele próprio a luz (Salmos 27, 1; Isaías 60, 19-20)."
+
+### Trecho 1268 — Jesus, a luz do mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 570)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Jesus é a luz do mundo, e os crentes devem tornar-se reflexos dessa luz; caminhar na luz é viver segundo o amor.
+- **Uso:** legenda
+- **Cruzamentos:** luz, Jesus, luz do mundo, João, crentes, reflexos, Cristo, Mateus, amor, Novo Testamento, judaísmo tardio, dualismo; acervo: Rafael, Transfiguração; Fra Angelico, Transfiguration of Christ
+- **Citação completa:**
+
+> "Jesus é a luz do mundo (João, 8, 12; 9, 5); os crentes devem ser assim também (Mateus, 5, 14), tornando-se os reflexos da luz de Cristo (11 Coríntios 4, 6) e agindo de acordo com ela (Mateus 5, 16)."
+
+### Trecho 1269 — Filhos da luz contra filhos das trevas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 570)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Em Qumran, a história do mundo é o campo fechado onde se enfrentam os exércitos do Deus da luz e de Satã, príncipe das trevas; o Manual dos dois caminhos descreve a vida moral como escolha entre eles.
+- **Uso:** legenda
+- **Cruzamentos:** luz, trevas, Qumran, Livro da guerra, filhos da luz, filhos das trevas, eleitos, predestinação, Satã, Belial, Mastema, príncipe das trevas, Evangelho de João, Manual dos dois caminhos, Didaquê, anjo das trevas; acervo: Rafael, São Miguel e o Dragão; William Blake, Satan calling up his legions
+- **Citação completa:**
+
+> "Toda a história do mundo e dos homens é, por isso vista como o campo fechado, onde se afrontam os exércitos de dois chefes supremos: o Deus da luz e Satã (ou Belial, Mastema...), príncipe das trevas."
+
+### Trecho 1270 — A centelha de luz aprisionada na matéria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 570)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Para a gnose, o mundo sensível é uma impostura das trevas, que só conseguem aprisionar os reflexos da luz na matéria; os eleitos, que guardam uma centelha divina, devem reencontrar sua natureza luminosa.
+- **Uso:** legenda
+- **Cruzamentos:** luz, gnose, luz celeste primordial, trevas, mundo sensível, impostura, reflexos, matéria, eleitos, centelha divina, corpo, natureza divina; acervo: Michelangelo, Rebellious Slave
+- **Citação completa:**
+
+> "O mundo sensível é uma impostura das trevas, que procuram raptar a luz, mas conseguem apenas aprisionar seus reflexos na matéria."
+
+### Trecho 1271 — O meio-dia: o face-a-face com Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 571)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** As almas separadas do corpo mergulham num oceano de luz eterna; o pólo da luz é o meio-dia, instante imóvel da inspiração divina e do face-a-face com Deus.
+- **Uso:** legenda
+- **Cruzamentos:** luz, mundo celeste, eternidade, São Bernardo, almas, oceano de luz, meio-dia, instante imóvel, inspiração divina, face-a-face com Deus, Pérsia, Egito, Platão, estóicos, Santo Agostinho, lumen de lumine; acervo: Hieronymus Bosch, Ascensão do Abençoado
+- **Citação completa:**
+
+> "O pólo da luz é o meio-dia*, que é, no sentido simbólico, o instante imóvel... a hora prestigiosa da inspiração divina, ... a intensidade luminosa do face-a-face com Deus"
+
+### Trecho 1272 — Luz sobre luz: o coração como lanterna
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 571)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Deus é a luz dos céus e da terra, diz o Corão; para os sufis, o coração é uma lanterna de vidro no nicho do corpo, e nele a lâmpada da consciência mais secreta, iluminada pelo espírito.
+- **Uso:** legenda
+- **Cruzamentos:** luz, Islã, Corão, nicho, lâmpada, vidro, estrela, oliveira, luz sobre luz, Mirsadulabad, coração, mishkat, misbah, sirr, ruh, cinco sentidos, al-Ghazali, Nicho das luzes, espelho; acervo: Georges de La Tour, Magdalene with the Smoking Flame
+- **Citação completa:**
+
+> "O coração do homem parece uma lanterna de vidro no nicho (mishkat) do corpo, e no coração se encontra uma lâmpada (misbah), isto é, a consciência mais secreta (sirr), iluminada pela luz do espírito (ruh)."
+
+### Trecho 1273 — A luz da ascensão e o negro da descida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 571)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Os analistas observaram que a ascensão vem com imagens luminosas e euforia, a descida com imagens sombrias e medo: a luz é o desabrochar do ser que se eleva, o negro, o estado depressivo e ansioso.
+- **Uso:** legenda
+- **Cruzamentos:** luz, psicólogos, analistas, ascensão, imagens luminosas, euforia, descida, imagens sombrias, medo, elevação, alturas, obscuridade, negro, depressão, ansiedade, Set, Anúbis, luz vivificadora; acervo: Hieronymus Bosch, Ascensão do Abençoado; El Greco, Ascensão da Virgem
+- **Citação completa:**
+
+> "Essas observações confirmam que a luz simboliza o desabrochar de um ser pela sua elevação — ele se harmoniza nas alturas — enquanto que a obscuridade, o negro, simbolizaria um estado depressivo e ansioso."
+
+### Trecho 1274 — Receber a luz: o conhecimento transfigurador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUZ (p. 571)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Na maçonaria, receber a luz é ser aceito na iniciação: de olhos enfim desvendados, o neófito é ofuscado pela claridade súbita; essa luz é o conhecimento transfigurador.
+- **Uso:** legenda
+- **Cruzamentos:** luz, maçonaria, iniciação, neófito, olhos vendados, juramento, claridade súbita, espada, Verbo, Venerável, Vigilantes, vela, tocha, estrela, conhecimento transfigurador; acervo: Caravaggio, Conversão de São Paulo; Michelangelo, The Conversion of Saul
+- **Citação completa:**
+
+> "Essa luz a que se referem com tanta freqüência os ritos não é nada mais que o conhecimento transfigurador, que os maçons têm por dever adquirir."
+
+### Trecho 1275 — A maçã: conhecimento que unifica ou que faz cair
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 572)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Pomo da Discórdia, pomos de ouro das Hespérides, maçã de Adão e Eva: a maçã é sempre meio de conhecimento, ora fruto da Árvore da Vida, que dá imortalidade, ora da Árvore do Conhecimento, que provoca a queda.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, macieira, pomo da Discórdia, Páris, Hespérides, imortalidade, Adão, Eva, Cântico dos Cânticos, Orígenes, Verbo divino, Árvore da Vida, Árvore do Conhecimento, queda, enxofre; acervo: Ticiano, A Queda do Homem; Albrecht Dürer, Adão e Eva; Sandro Botticelli, Judgement of Paris; Edward Burne-Jones, Garden Hesperides
+- **Citação completa:**
+
+> "Trata-se, portanto, em todas as circunstâncias, de um meio de conhecimento, mas que ora é o fruto da Árvore da Vida, ora o da Árvore do Conhecimento do bem e do mal: conhecimento unificador, que confere a imortalidade, ou conhecimento desagregador, que provoca a queda."
+
+### Trecho 1276 — O pentagrama da maçã: o espírito dentro da matéria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 572)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Cortada ao meio, a maçã mostra uma estrela de cinco pontas formada pelas sementes; o pentagrama do homem-espírito dentro do fruto simboliza a involução do espírito na matéria carnal.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, estrela de cinco pontas, pentagrama, sementes, iniciados, conhecimento, liberdade, mal, inteligência, homem-espírito, involução, matéria carnal, Robert Ambelain, saber; acervo: Paul Cézanne, A Cesta de Maçãs
+- **Citação completa:**
+
+> "A colocação do pentagrama, símbolo do homem-espírito, no interior da maçã simboliza, por outro lado, a involução do espírito dentro da matéria carnal."
+
+### Trecho 1277 — Avalon, o pomar de macieiras dos heróis defuntos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 572)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Entre os celtas, a maçã é fruto de ciência, magia e revelação, e a macieira é árvore do Outro Mundo: Avalon, o pomar de macieiras, é a morada onde repousam os reis e os heróis defuntos, à espera de voltar.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, macieira, celtas, ciência, magia, revelação, alimento-prodígio, Condle, Outro Mundo, Lug, filhos de Tuireann, Hespérides, profecia, Abellio, Bran, Emain Ablach, Avalon, rei Artur, Merlim; acervo: Edward Burne-Jones, The Last Sleep of Arthur in Avalon; Edward Burne-Jones, The Beguiling of Merlin
+- **Citação completa:**
+
+> "Emain Ablach em irlandês, Ynis Afallach em galês (a ilha de Avalon), também chamada de pomar de macieiras, é o nome dessa morada mítica, onde repousam os reis e os heróis defuntos."
+
+
+## Bloco 20 (Arquivo 281–320, págs. 32–37 | Livro pp. 573–582)
+
+- Páginas cobertas: verbetes MAÇÃ, MACIEIRA (continuação) a MÃE (MAGO, O começa na p. 582; fica para o Bloco 21)
+- Total do Bloco 20: 34 trechos (34 legenda / 0 base) — Trechos 1278–1311
+- Total acumulado (Dicionário de Símbolos): 1311 trechos (1300 legenda / 11 base)
+
+### Trecho 1278 — A maçã que mantém a juventude
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 573)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Árvore sagrada dos gauleses, a macieira dá o fruto que mantém a juventude: Alexandre encontrou na Índia maçãs que prolongavam a vida, e os deuses escandinavos comem maçãs para permanecer jovens até o ragna rök.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, macieira, gauleses, carvalho, juventude, renovação, frescor perpétuo, Gervásio, Alexandre o Grande, Água da vida, Índia, mitologia escandinava, deuses, regeneração, ragna rök, fim do ciclo cósmico; acervo: Gustav Klimt, Macieira I; Gustav Klimt, Macieira II; John Everett Millais, Spring (Apple Blossoms)
+- **Citação completa:**
+
+> "Fruto que mantém a juventude, símbolo de renovação e de frescor perpétuo."
+
+### Trecho 1279 — A maçã e a necessidade de escolher
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 573)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, a maçã redonda são os desejos terrestres; a proibição divina mostra ao homem duas direções, a regressão materialista e a evolução espiritual, e o obriga a optar.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, Paul Diel, forma esférica, desejos terrestres, complacência, proibição, Jeová, vida materialista, regressão, vida espiritualizada, evolução progressiva, advertência, escolha; acervo: Ticiano, A Queda do Homem; Albrecht Dürer, Adão e Eva; Michelangelo, O Pecado Original e a Expulsão do Paraíso
+- **Citação completa:**
+
+> "A maçã seria o símbolo desse conhecimento e a colocação de uma necessidade: a de escolher."
+
+### Trecho 1280 — O macaco: a consciência que pula de galho em galho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 573)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Na Roda da Existência tibetana, o macaco é a consciência dissipada do mundo sensível, que pula de objeto em objeto como de galho em galho; assim também o coração sujeito à vadiagem.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, agilidade, imitação, comicidade, consciência dissipada, Schuon, Lie-tse, Roda da Existência, Tibete, mundo sensível, meditação búdica, coração, vadiagem; acervo: Pieter Bruegel, Two Chained Monkeys; Franz Marc, The Little Monkey
+- **Citação completa:**
+
+> "a consciência, do mundo sensível, pula de um objeto a outro, como o macaco de galho em galho."
+
+### Trecho 1281 — O Rei-macaco que alcança o estado de Buda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 573)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Ancestral dos tibetanos, filho do Céu e da Terra, companheiro mágico de Hiuan-tsang, Hanuman do Ramayana: o Rei-macaco alcança enfim o estado de Buda; os três macacos de Nikko exprimem sabedoria e felicidade.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, Bodhisattva, Si-yeu-ki, ovo primordial, Hiuan-tsang, Livros santos, mágico taoísta, Hanuman, Ramayana, Suen Hingtchô, vento, chuva, fecundidade, estado de Buda, desprendimento, Mori Sosen, Jingoro, Nikko, três macacos; acervo: Mandalas · China, Zodiac figure: monkey
+- **Citação completa:**
+
+> "O Rei-macaco alcança, enfim, o estado de Buda."
+
+### Trecho 1282 — Tot, o cinocéfalo: o escriba divino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 573)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Sob a forma do grande cinocéfalo branco, Tot é o patrono dos sábios, o escriba que anota a palavra de Ptá e o veredicto de Anúbis; mágico, psicopompo e senhor do tempo, ajuda o sol a nascer.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, Egito, cinocéfalo, Tot, Íbis, sábios, letrados, escriba divino, Ptá, Anúbis, pesagem das almas, mágico, hieróglifo, psicopompo, senhor do tempo, Baba, babuíno, sol nascente, Febo simiesco, Lua, Champollion
+- **Citação completa:**
+
+> "Sob a forma do grande cinocéfalo branco, o deus Tot — também representado por Íbis — é o patrono dos sábios e dos letrados; é o escriba divino que toma nota da palavra de Ptá, o Deus criador, como do veredicto de Anúbis, quando este pesa as almas dos mortos."
+
+### Trecho 1283 — O macaco do céu noturno, sacrificado na aurora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 574)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Entre astecas e maias, o macaco é solar e patrono das artes, mas também gêmeo do deus da morte e da meia-noite: representa o céu noturno e tudo o que se sacrifica na aurora para a volta do sol.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, astecas, maias, apolíneo, artes, cantores, artesanato, ferreiros, Sahagun, sol, príncipe das flores, título honorífico, caráter sexual, deus da morte, meia-noite, céu noturno, Vênus, Lua, sacrifício, aurora; acervo: Mandalas · Japão, Monkey (Saru), from the series "Fashionable Twelve Signs of the Zodiac (Furyu juni shi)"
+- **Citação completa:**
+
+> "Ele representa o céu noturno e simboliza, portanto, tudo o que é sacrificado, na aurora, para a volta do sol."
+
+### Trecho 1284 — O macaco que rouba o fogo: a viagem órfica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 574)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No mito bororo, o macaco inventa o fogo por atrito e engana o jaguar que o engole e o devolve: viagem órfica pela boca dos infernos que faz dele um iniciado, mágico esperto que esconde a inteligência sob traços caricaturais.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, ferreiro, Ladrão de Fogo, falis, alma, Índia, bororos, herói civilizador, fogo por atrito, jaguar, forças ctonianas, boca dos infernos, viagem órfica, iniciado, mágico, inteligência; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "o jaguar representa, aqui, as forças ctonianas; sua boca é a boca dos infernos; a viagem que o macaco realiza é tipicamente órfica e faz dele um iniciado, no momento em que ele acaba de descobrir e de apoderar-se do fogo."
+
+### Trecho 1285 — O macaco, grande iniciado tentador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 574)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Cunhado dionisíaco e priápico dos mitos ameríndios, o macaco provoca no homem devassidão e embriaguez para medir seu domínio sobre si; essas provas são as mesmas que esperam a alma após a morte.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, mitos ameríndios, brincadeiras, farsas, cunhado, dionisíaco, priápico, sabedoria oculta, devassidão, embriaguez, domínio de si, viagem post mortem, iniciado tentador, rede, guarayus, cócegas, Grande Ancião, Cércopes, Héracles; acervo: Pieter Bruegel, Two Chained Monkeys
+- **Citação completa:**
+
+> "Essas provações, neste mundo, são as mesmas que esperam a alma na sua viagem post mortem: também aí o homem encontra o macaco, grande iniciado tentador."
+
+### Trecho 1286 — O macaco e o Trickster: o sábio sob a aparência burlesca
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 575)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Os Cércopes são parentes do Trickster, herói dominado pelos apetites; mas o macaco chinês é, na realidade, um sábio iniciado que oculta sua natureza sob o burlesco, parente de Tot e de Hermes, como o Mago do Tarô.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, Cércopes, Trickster, winebagos, Paul Radin, herói primitivo, apetites, criança, Henderson, teatro chinês, sábio iniciado, bufão, Tot, Hermes, Mago, Tarô, arcano do Mundo, Coiote, navajos, bambu oco, Mestre iniciático, encruzilhada; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "Pois o macaco chinês, como tantos outros, é, na realidade, um sábio iniciado que oculta a sua verdadeira natureza sob essa aparência burlesca."
+
+### Trecho 1287 — O macaco, símbolo das atividades do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 575)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Imagem cristã do homem degradado pelos vícios, o macaco é também o inconsciente que age sem regulador: ora desencadeando forças instintivas degradantes, ora dando de súbito um traço de luz ou uma inspiração feliz.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, iconografia cristã, vícios, luxúria, malícia, inconsciente, forças instintivas, traço de luz, inspiração, feiticeiro, fada, irracional, Mani bka'bum, Demônia-das-rochas, Avalokiteçvara, Tara; acervo: Albrecht Dürer, A Virgem e o Menino com o macaco; Hieronymus Bosch, O Concerto no Ovo
+- **Citação completa:**
+
+> "A síntese dessas tradições, ao mesmo tempo contraditórias e homogêneas, talvez se encontre na interpretação que faz do macaco o símbolo das atividades do inconsciente."
+
+### Trecho 1288 — O macaco no sonho: um chamado ao desenvolvimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 576)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** No sonho, o macaco pode ser a caricatura lasciva do ego que o homem deve evitar em si; mas, para Aeppli, os sonhos com macacos são um chamado ao desenvolvimento da pessoa, estreitamente ligado à natureza.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, sonho, psicanálise, indecência, lascívia, agitação, vaidade, ancestral peludo, caricatura do ego, Ernest Aeppli, animal livre, deuses, demônios, Ramayana, ponte, orangotango, desenvolvimento, natureza; acervo: Franz Marc, The Little Monkey
+- **Citação completa:**
+
+> "Os sonhos com macacos são um chamado original em favor de um desenvolvimento da pessoa, ao mesmo tempo diverso e estreitamente ligado à natureza."
+
+### Trecho 1289 — O machado, pedra-de-raio que fecunda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 576)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Vivo como o relâmpago, o machado se associa ao raio e à chuva: o machado de pedra caiu do céu e, posto sobre as sementeiras, ativa a germinação com sua força fecundante.
+- **Uso:** legenda
+- **Cruzamentos:** machado, relâmpago, raio, chuva, fertilidade, maias, celtas, China, pedra-de-raio, dogons, bambaras, deus das águas, santuários, seca, sementeiras, germinação; acervo: Paul Gauguin, Homem com Machado
+- **Citação completa:**
+
+> "São também colocados sobre as sementeiras para fazer com que a força fecundante de que as pedras estão carregadas ative a germinação."
+
+### Trecho 1290 — O machado que fende: penetração espiritual e libertação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 576)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Arma da tempestade, o machado entreabre a Terra para uni-la ao Céu; ao fender a casca da árvore, é penetração espiritual até o coração do mistério e instrumento de libertação.
+- **Uso:** legenda
+- **Cruzamentos:** machado, azandés, Camboja, tempestade, força, Terra, Céu, fecundação, casca da árvore, penetração espiritual, mistério, libertação, cólera, destruição, Xiva; acervo: Ferdinand Hodler, The Woodcutter
+- **Citação completa:**
+
+> "Fende a casca da árvore: é um símbolo, aí, de penetração espiritual (até o coração do mistério) bem como um instrumento da libertação."
+
+### Trecho 1291 — O machado de dois gumes: destruidor e protetor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 576)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O que separa também une: o machado do arauto selava os casamentos chineses; o machado de dois gumes, destruidor e protetor, é a dualidade morte-vida, como o caduceu, o vajra e o martelo de Tor.
+- **Uso:** legenda
+- **Cruzamentos:** machado, separar, unir, casamento chinês, exogamia, arauto, feixes de lenha, epitalâmios, dois gumes, destruição, proteção, morte-vida, energias contrárias, caduceu, vajra, martelo de Tor, duas naturezas do Cristo, Dionísio o Areopagita, anjos; acervo: Henry Füssli, Thor Battering the Midgard Serpent; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "A ambivalência funcional torna-se totalmente materializada com o machado de dois gumes, que é, ao mesmo tempo, destruidor e protetor."
+
+### Trecho 1292 — O machado de Atena: o poder de diferenciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 577)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Separar é discernir: Atena sai do cérebro de Zeus, aberto com uma machadada; para o psicólogo, é a intervenção exterior necessária à criação individual.
+- **Uso:** legenda
+- **Cruzamentos:** machado, separação, discernimento, diferenciação, Atena, Zeus, machadada, meio social, consciência individual, criação individual, anjos, sagacidade; acervo: Gustav Klimt, Palas Atena; Rembrandt, Palas Atena
+- **Citação completa:**
+
+> "Separação, discernimento, é também um poder de diferenciação, nitidamente expresso na mitologia grega: Atena sai do cérebro de Zeus, aberto com uma machadada."
+
+### Trecho 1293 — O machado que abre o centro: o ato supremo da iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 577)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Primeira arma-ferramenta do homem, o machado é centro de integração e raio acumulado; plantado sobre a pedra cúbica maçônica, é a abertura do centro, do segredo e do céu: a tomada de consciência que se confunde com a iluminação.
+- **Uso:** legenda
+- **Cruzamentos:** machado, arma-ferramenta, centro de integração, permanência, raio acumulado, eixo, ax, pedra cúbica, documentos maçônicos, centro, cofre, segredo, céu, iniciação, tomada de consciência, iluminação, faísca
+- **Citação completa:**
+
+> "Nas perspectivas acima descritas, ele se compreenderia muito bem como a abertura do centro, do cofre, do segredo, do céu, i.e. como o ato supremo da iniciação, da tomada de consciência, que se confunde com a iluminação."
+
+### Trecho 1294 — O martelo de Hefesto: a atividade demiúrgica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (p. 577)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Arma de Tor e utensílio de Hefestos, o martelo, ligado ao raio, cria e destrói; batendo no cinzel, é a vontade espiritual que aciona a faculdade de conhecer e recorta as idéias.
+- **Uso:** legenda
+- **Cruzamentos:** maço, martelo, força bruta, raio, Tor, Sindri, Hefestos, Vulcano, forja, vajra, criador e destruidor, iniciação cabírica, metalurgia, atividade demiúrgica, cinzel, método, vontade espiritual, conhecimento distintivo; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Francisco de Goya, The Forge; Henry Füssli, Thor Battering the Midgard Serpent
+- **Citação completa:**
+
+> "Símbolo de Hefestos e da iniciação cabírica (metalurgia), o martelo representa a atividade formadora ou demiúrgica."
+
+### Trecho 1295 — O maço bendito: a passagem da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (p. 577)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O maço de Sucellus é o poder criador do deus; o maço bendito bretão, posto sobre a testa dos agonizantes, facilitava o vôo da alma, e um golpe de martelo na fronte do Papa morto precede a proclamação de sua morte.
+- **Uso:** legenda
+- **Cruzamentos:** maço, martelo, proteção mágica, Ghantakarma, Daikoku, ouro, Sucellus, clava, Dagda, poder criador, mell benniget, agonizantes, vôo da alma, decano do Sacro Colégio, Papa, inscrições rúnicas, repouso do defunto, casamentos, fecundidade
+- **Citação completa:**
+
+> "Ainda no século XIX ele era colocado sobre a testa dos agonizantes para facilitar a sua passagem, o vôo da alma."
+
+### Trecho 1296 — O martelo que libertou o Sol
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (pp. 577–578)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na Lituânia, os signos do Zodíaco despedaçaram com um martelo a torre onde o Sol estava preso e o devolveram aos homens: o martelo é o trovão que desfaz as nuvens, a neve e o gelo.
+- **Uso:** legenda
+- **Cruzamentos:** martelo, Lituânia, Jerônimo de Praga, Sol aprisionado, fortaleza, signos do Zodíaco, torre, luz, trovão, nuvens, tempestade, chuva, primavera, neve, gelo, força divina
+- **Citação completa:**
+
+> "eles despedaçaram a torre com um martelo muito grande e assim libertaram o Sol e o entregaram aos homens; esse instrumento merece, portanto, veneração, pois através dele a luz foi dada aos mortais"
+
+### Trecho 1297 — O malho maçônico: a inteligência que persevera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (p. 578)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na maçonaria, o malho é a inteligência que age e persevera, guiando a meditação de quem procura a verdade no silêncio da consciência; é inseparável do cinzel, o discernimento.
+- **Uso:** legenda
+- **Cruzamentos:** malho, maçonaria, inteligência, perseverança, pensamento, meditação, silêncio, consciência, verdade, cinzel, discernimento, vontade, comando, mão direita, determinação moral, autoridade do Mestre
+- **Citação completa:**
+
+> "Segundo a simbologia maçônica, o malho é o símbolo da inteligência que age e persevera; ela dirige o pensamento e anima a meditação daquele que, no silêncio de sua consciência, procura a verdade."
+
+### Trecho 1298 — A clava de Dagda: mata de um lado, ressuscita do outro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MAÇA, CLAVA (p. 578)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Arma de Héracles e força brutal, a clava é, nas mãos de Vixenu, o conhecimento primordial; a clava de Dagda tem uma extremidade que mata os vivos e outra que ressuscita os mortos: bipolaridade dos símbolos.
+- **Uso:** legenda
+- **Cruzamentos:** clava, força brutal, Héracles, Vixenu, conhecimento primordial, Kali, poder do tempo, Dagda, Livro Amarelo de Lecan, matar, ressuscitar, rei da Irlanda, bipolaridade, martelo de Tor, vajra, Indra, Fulmen, Zeus, bastão de Moisés, lança de Aquiles; acervo: Francisco de Zurbarán, Hercules and the Hydra; Agnolo Bronzino, Moses Striking the Rock and the Gathering of Manna
+- **Citação completa:**
+
+> "Essa grande clava que vês tem uma extremidade doce e uma extremidade rude. Uma das extremidades mata os vivos e a outra extremidade ressuscita os mortos."
+
+### Trecho 1299 — A clava e o raio: força dupla de essência única
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MAÇA, CLAVA (p. 578)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Como o raio, a clava é uma força dupla, de essência única, com efeitos opostos: distribui a vida ou a morte; o rastro da clava de Dagda faz fronteira, e o deus do contrato a torna árbitro e equilibrador.
+- **Uso:** legenda
+- **Cruzamentos:** clava, raio, força dupla, efeitos opostos, Dagda, Batalha de Mag Tured, fronteira, org, lerg, vida, morte, contrato, amizade, árbitro, equilíbrio, Lug, Cuchulainn, Morogan, senhor dos animais, Owen e Lunet; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "O valor simbólico da clava aproxima-se do do raio: força dupla, de essência única, mas com possíveis efeitos opostos."
+
+### Trecho 1300 — A clava: perversidade esmagadora ou esmagada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MAÇA, CLAVA (p. 579)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Psicologicamente, a clava é o poder de dominar pelo esmagamento: na mão do bandido, perversidade que esmaga; na do herói, esmagamento da perversidade. É a ambivalência de todos os símbolos da força.
+- **Uso:** legenda
+- **Cruzamentos:** clava, esmagamento, peles de animais, animalidade, bandido, herói, perdição, castigo, perversidade, Paul Diel, ambivalência, símbolos da força; acervo: Francisco de Zurbarán, Hercules Fighting the Nemean Lion; Gustave Moreau, Hercules and the Lernaean Hydra
+- **Citação completa:**
+
+> "A clava na mão do bandido é o símbolo da perversidade esmagadora; manipulada pelo herói, a clava se torna símbolo do esmagamento da perversidade"
+
+### Trecho 1301 — A madeira, matéria-prima
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MADEIRA (p. 579)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A madeira é a matéria por excelência: materia e hylé designaram a madeira; na China, ela é o Este e a primavera, o despertar do yang; na liturgia, o lenho é a Cruz.
+- **Uso:** legenda
+- **Cruzamentos:** madeira, matéria, materia, prima materia, hylé, Índia, Grécia, China, cinco elementos, Este, primavera, trigrama tch'en, trovão, yang, liturgia católica, lenho, madeiro, Cruz, árvore; acervo: Ernst Ludwig Kirchner, Quatro esculturas de madeira
+- **Citação completa:**
+
+> "A madeira é, por excelência, a matéria (o latim materia, antes de significar matéria, designou a madeira de construção)."
+
+### Trecho 1302 — A madeira que contém uma sabedoria sobre-humana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MADEIRA (p. 579)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Entre os celtas, ciência e madeira têm o mesmo nome; o ogam é gravado na madeira, a avelã é fruto de sabedoria, e o druida reencontra Etain gravando ogam em varas de teixo.
+- **Uso:** legenda
+- **Cruzamentos:** madeira, árvore, ciência, tradições nórdicas, ogam, irlandês, vidu, fid, druidas, carvalho, teixo, aveleira, sorveira, avelã, sabedoria, bétula, macieira, Outro Mundo, varas, magia, Dallan, Etain, Midir, Cuchulainn, Kat Godeu, Taliesin; acervo: Edward Burne-Jones, The Beguiling of Merlin
+- **Citação completa:**
+
+> "Mas o simbolismo geral da madeira permanece constante: contém uma sabedoria e uma ciência sobre-humanas."
+
+### Trecho 1303 — O bosque sagrado: um Deus reside nesse lugar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MADEIRA (pp. 579–580)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Cada deus tem seu bosque sagrado; centro de vida, frescor, água e calor, a floresta é uma espécie de útero, símbolo maternal e fonte de regenerescência, que nos sonhos exprime o desejo de segurança e renovação.
+- **Uso:** legenda
+- **Cruzamentos:** bosques sagrados, divindades, morada de Deus, Sêneca, sombra, temor reverencial, romanos, sacrifício expiatório, floresta, centro de vida, útero, símbolo maternal, regenerescência, sonhos, segurança, renovação, inconsciente, grutas, cavernas, sociedades iniciáticas, África; acervo: Arnold Böcklin, A Sacred Grove; Pierre Puvis de Chavannes, The Sacred Grove, Beloved of the Arts and the Muses; John William Waterhouse, The Mystic Wood
+- **Citação completa:**
+
+> "A floresta*, ou o bosque sagrado, é um centro de vida, uma reserva de frescor, de água e de calor associados, como uma espécie de útero. Por isso ela é também um símbolo MATERNAL."
+
+### Trecho 1304 — A mãe e o mar: receptáculos e matrizes da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 580)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Mãe e mar estão ligados, pois ambos são receptáculos e matrizes da vida; as Grandes Deusas Mães, Gaia, Deméter, Ísis, Istar, Kali, foram todas deusas da fertilidade.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, mar, receptáculo, matriz, terra, corpo materno, Grandes Deusas Mães, fertilidade, Gaia, Réia, Hera, Deméter, Ísis, Istar, Astarte, Kali; acervo: Gustav Klimt, As Três Idades da Mulher; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "O mar e a terra são símbolos do corpo materno."
+
+### Trecho 1305 — A mãe que abriga e a mãe que devora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 580)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Como a terra e o mar, a mãe é vida e morte: abrigo, calor, ternura e alimento, mas também o risco da opressão e do sufocamento, a generosidade que se torna captadora e castradora.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, ambivalência, terra, mar, vida, morte, nascer, ventre, morrer, segurança, abrigo, calor, ternura, alimentação, opressão, sufocamento, genitora devoradora, captadora, castradora, Igreja, tirania espiritual; acervo: Eliseu Visconti, Maternidade; Mary Cassatt, Maternal Caress
+- **Citação completa:**
+
+> "A mãe é a segurança do abrigo, do calor, da ternura e da alimentação; é também, em contrapartida, o risco da opressão pela estreiteza do meio e pelo sufocamento através de um prolongamento excessivo da função de alimentadora e guia: a genitora devorando o futuro genitor, a generosidade transformando-se em captadora e castradora."
+
+### Trecho 1306 — A Mãe divina: a sublimação perfeita do instinto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 580)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A Mãe divina simboliza a sublimação mais perfeita do instinto e a harmonia mais profunda do amor; Maria, Teotokos, é filha de seu filho e mãe de seu Deus.
+- **Uso:** legenda
+- **Cruzamentos:** Mãe divina, sublimação, instinto, amor, Mãe de Deus, Virgem Maria, Espírito Santo, virgindade, maternidade, Encarnação, Verbo, duas naturezas, Padres da Igreja, filha de seu filho, Teotokos, concílios; acervo: Fra Angelico, Madona da Humildade; Sandro Botticelli, Madona do Magnificat; Rafael, Madona Sistina
+- **Citação completa:**
+
+> "A Mãe divina simboliza, ao contrário, a sublimação mais perfeita do instinto e a harmonia mais profunda do amor"
+
+### Trecho 1307 — Kali: a Força Vital Universal em forma feminina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 581)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Kali, hedionda e ensangüentada, dança sobre um cadáver; nela não se venera a destruição, mas os três movimentos da vida, criação, manutenção e destruição: a Mãe divina é a Força Vital Universal.
+- **Uso:** legenda
+- **Cruzamentos:** Mãe divina, Índia, Kali, cadáver, Terrível, criação, manutenção, destruição, Força Vital Universal, Princípio espiritual, feminino, Durga, Laksmi, Sarasvati, microcosmo, macrocosmo, Prakriti, Maya, Xiva, Totalidade, energia criadora; acervo: Mandalas · Índia, Durga Destroying the Buffalo Demon
+- **Citação completa:**
+
+> "A Mãe divina é, assim, a Força Vital Universal que se manifesta, e essa Força é o Princípio espiritual expresso em forma feminina."
+
+### Trecho 1308 — Brigit, virgem e mãe de todos os deuses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 581)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Mãe dos deuses e filha de Dagda, inspiradora dos poetas, dos sábios e dos ferreiros, Brigit é o eterno feminino; virgem e mãe, ela é ao mesmo tempo a potencialidade do mundo e a beatitude divina.
+- **Uso:** legenda
+- **Cruzamentos:** Brigit, Brian, Tuchar, Iucharba, Lug, Cian, poetas, ciência, ferreiros, Dagda, Minerva, eterno feminino, Goethe, Matrona, Madron, água, Dana, Tuatha Dé Danann, Ana, Santa Ana, Goibniu, virgem, mãe, soberania, Ollathir; acervo: Gustav Klimt, Palas Atena
+- **Citação completa:**
+
+> "Pela sua natureza de mãe e de virgem, ela representa ao mesmo tempo a potencialidade do mundo e a beatitude divina."
+
+### Trecho 1309 — A mãe, primeira forma da ânima
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 581)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Na análise moderna, a mãe é um arquétipo: a primeira forma que toma para o indivíduo a experiência da ânima, isto é, do inconsciente, construtivo e destrutivo ao mesmo tempo.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, arquétipo, ânima, inconsciente, construtivo, destrutivo, instintos, totalidade dos arquétipos, experiência supra-individual, consciência, homem, animal; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "A mãe é a primeira forma que toma para o indivíduo a experiência da ânima, isto é, do inconsciente."
+
+### Trecho 1310 — A mãe devoradora e a fixação na mãe
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 582)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O inconsciente pode voltar-se contra a consciência nascida dele e destruí-la, como mãe devoradora absorvida pelo ciclo cego da criação; do lado do filho, a fixação na mãe ameaça paralisar o desenvolvimento do eu.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, inconsciente, poder, natureza impessoal, fonte, consciente, mãe devoradora, ciclo cego da criação, filho, imagem deformada, fixação na mãe, fascinação, desenvolvimento do eu, mãe pessoal, não-eu, ressentimento, medo, dominação; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "seu papel é, então, o de uma mãe devoradora, indiferente ao indivíduo, absorvida unicamente pelo ciclo cego da criação."
+
+### Trecho 1311 — O urso e o lobo: a mãe nos sonhos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 582)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, a mãe pode surgir como urso, personificação da fixação infantil na imagem materna, ou como o grande lobo mau, que confronta o sonhador com a contradição de seus instintos.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, sonhos, urso, instintos, projeção, fixação infantil, imagem materna, desejo de ser acariciado, lobo, grande lobo mau, voracidade, contradição dos instintos, fúria; acervo: John Everett Millais, The Wolf's Den
+- **Citação completa:**
+
+> "o urso é uma personificação de sua fixação infantil sobre a imagem materna."
+
