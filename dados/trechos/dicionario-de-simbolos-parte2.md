@@ -6724,3 +6724,384 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Emain Ablach em irlandês, Ynis Afallach em galês (a ilha de Avalon), também chamada de pomar de macieiras, é o nome dessa morada mítica, onde repousam os reis e os heróis defuntos."
 
+
+## Bloco 20 (Arquivo 281–320, págs. 32–37 | Livro pp. 573–582)
+
+- Páginas cobertas: verbetes MAÇÃ, MACIEIRA (continuação) a MÃE (MAGO, O começa na p. 582; fica para o Bloco 21)
+- Total do Bloco 20: 34 trechos (34 legenda / 0 base) — Trechos 1278–1311
+- Total acumulado (Dicionário de Símbolos): 1311 trechos (1300 legenda / 11 base)
+
+### Trecho 1278 — A maçã que mantém a juventude
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 573)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Árvore sagrada dos gauleses, a macieira dá o fruto que mantém a juventude: Alexandre encontrou na Índia maçãs que prolongavam a vida, e os deuses escandinavos comem maçãs para permanecer jovens até o ragna rök.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, macieira, gauleses, carvalho, juventude, renovação, frescor perpétuo, Gervásio, Alexandre o Grande, Água da vida, Índia, mitologia escandinava, deuses, regeneração, ragna rök, fim do ciclo cósmico; acervo: Gustav Klimt, Macieira I; Gustav Klimt, Macieira II; John Everett Millais, Spring (Apple Blossoms)
+- **Citação completa:**
+
+> "Fruto que mantém a juventude, símbolo de renovação e de frescor perpétuo."
+
+### Trecho 1279 — A maçã e a necessidade de escolher
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇÃ, MACIEIRA (p. 573)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, a maçã redonda são os desejos terrestres; a proibição divina mostra ao homem duas direções, a regressão materialista e a evolução espiritual, e o obriga a optar.
+- **Uso:** legenda
+- **Cruzamentos:** maçã, Paul Diel, forma esférica, desejos terrestres, complacência, proibição, Jeová, vida materialista, regressão, vida espiritualizada, evolução progressiva, advertência, escolha; acervo: Ticiano, A Queda do Homem; Albrecht Dürer, Adão e Eva; Michelangelo, O Pecado Original e a Expulsão do Paraíso
+- **Citação completa:**
+
+> "A maçã seria o símbolo desse conhecimento e a colocação de uma necessidade: a de escolher."
+
+### Trecho 1280 — O macaco: a consciência que pula de galho em galho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 573)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Na Roda da Existência tibetana, o macaco é a consciência dissipada do mundo sensível, que pula de objeto em objeto como de galho em galho; assim também o coração sujeito à vadiagem.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, agilidade, imitação, comicidade, consciência dissipada, Schuon, Lie-tse, Roda da Existência, Tibete, mundo sensível, meditação búdica, coração, vadiagem; acervo: Pieter Bruegel, Two Chained Monkeys; Franz Marc, The Little Monkey
+- **Citação completa:**
+
+> "a consciência, do mundo sensível, pula de um objeto a outro, como o macaco de galho em galho."
+
+### Trecho 1281 — O Rei-macaco que alcança o estado de Buda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 573)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Ancestral dos tibetanos, filho do Céu e da Terra, companheiro mágico de Hiuan-tsang, Hanuman do Ramayana: o Rei-macaco alcança enfim o estado de Buda; os três macacos de Nikko exprimem sabedoria e felicidade.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, Bodhisattva, Si-yeu-ki, ovo primordial, Hiuan-tsang, Livros santos, mágico taoísta, Hanuman, Ramayana, Suen Hingtchô, vento, chuva, fecundidade, estado de Buda, desprendimento, Mori Sosen, Jingoro, Nikko, três macacos; acervo: Mandalas · China, Zodiac figure: monkey
+- **Citação completa:**
+
+> "O Rei-macaco alcança, enfim, o estado de Buda."
+
+### Trecho 1282 — Tot, o cinocéfalo: o escriba divino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 573)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Sob a forma do grande cinocéfalo branco, Tot é o patrono dos sábios, o escriba que anota a palavra de Ptá e o veredicto de Anúbis; mágico, psicopompo e senhor do tempo, ajuda o sol a nascer.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, Egito, cinocéfalo, Tot, Íbis, sábios, letrados, escriba divino, Ptá, Anúbis, pesagem das almas, mágico, hieróglifo, psicopompo, senhor do tempo, Baba, babuíno, sol nascente, Febo simiesco, Lua, Champollion
+- **Citação completa:**
+
+> "Sob a forma do grande cinocéfalo branco, o deus Tot — também representado por Íbis — é o patrono dos sábios e dos letrados; é o escriba divino que toma nota da palavra de Ptá, o Deus criador, como do veredicto de Anúbis, quando este pesa as almas dos mortos."
+
+### Trecho 1283 — O macaco do céu noturno, sacrificado na aurora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 574)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Entre astecas e maias, o macaco é solar e patrono das artes, mas também gêmeo do deus da morte e da meia-noite: representa o céu noturno e tudo o que se sacrifica na aurora para a volta do sol.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, astecas, maias, apolíneo, artes, cantores, artesanato, ferreiros, Sahagun, sol, príncipe das flores, título honorífico, caráter sexual, deus da morte, meia-noite, céu noturno, Vênus, Lua, sacrifício, aurora; acervo: Mandalas · Japão, Monkey (Saru), from the series "Fashionable Twelve Signs of the Zodiac (Furyu juni shi)"
+- **Citação completa:**
+
+> "Ele representa o céu noturno e simboliza, portanto, tudo o que é sacrificado, na aurora, para a volta do sol."
+
+### Trecho 1284 — O macaco que rouba o fogo: a viagem órfica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 574)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No mito bororo, o macaco inventa o fogo por atrito e engana o jaguar que o engole e o devolve: viagem órfica pela boca dos infernos que faz dele um iniciado, mágico esperto que esconde a inteligência sob traços caricaturais.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, ferreiro, Ladrão de Fogo, falis, alma, Índia, bororos, herói civilizador, fogo por atrito, jaguar, forças ctonianas, boca dos infernos, viagem órfica, iniciado, mágico, inteligência; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Citação completa:**
+
+> "o jaguar representa, aqui, as forças ctonianas; sua boca é a boca dos infernos; a viagem que o macaco realiza é tipicamente órfica e faz dele um iniciado, no momento em que ele acaba de descobrir e de apoderar-se do fogo."
+
+### Trecho 1285 — O macaco, grande iniciado tentador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 574)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Cunhado dionisíaco e priápico dos mitos ameríndios, o macaco provoca no homem devassidão e embriaguez para medir seu domínio sobre si; essas provas são as mesmas que esperam a alma após a morte.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, mitos ameríndios, brincadeiras, farsas, cunhado, dionisíaco, priápico, sabedoria oculta, devassidão, embriaguez, domínio de si, viagem post mortem, iniciado tentador, rede, guarayus, cócegas, Grande Ancião, Cércopes, Héracles; acervo: Pieter Bruegel, Two Chained Monkeys
+- **Citação completa:**
+
+> "Essas provações, neste mundo, são as mesmas que esperam a alma na sua viagem post mortem: também aí o homem encontra o macaco, grande iniciado tentador."
+
+### Trecho 1286 — O macaco e o Trickster: o sábio sob a aparência burlesca
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 575)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Os Cércopes são parentes do Trickster, herói dominado pelos apetites; mas o macaco chinês é, na realidade, um sábio iniciado que oculta sua natureza sob o burlesco, parente de Tot e de Hermes, como o Mago do Tarô.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, Cércopes, Trickster, winebagos, Paul Radin, herói primitivo, apetites, criança, Henderson, teatro chinês, sábio iniciado, bufão, Tot, Hermes, Mago, Tarô, arcano do Mundo, Coiote, navajos, bambu oco, Mestre iniciático, encruzilhada; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"; O Homem e seus Símbolos — Henderson, "Hermes, o mensageiro das encruzilhadas"
+- **Citação completa:**
+
+> "Pois o macaco chinês, como tantos outros, é, na realidade, um sábio iniciado que oculta a sua verdadeira natureza sob essa aparência burlesca."
+
+### Trecho 1287 — O macaco, símbolo das atividades do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 575)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Imagem cristã do homem degradado pelos vícios, o macaco é também o inconsciente que age sem regulador: ora desencadeando forças instintivas degradantes, ora dando de súbito um traço de luz ou uma inspiração feliz.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, iconografia cristã, vícios, luxúria, malícia, inconsciente, forças instintivas, traço de luz, inspiração, feiticeiro, fada, irracional, Mani bka'bum, Demônia-das-rochas, Avalokiteçvara, Tara; acervo: Albrecht Dürer, A Virgem e o Menino com o macaco; Hieronymus Bosch, O Concerto no Ovo
+- **Citação completa:**
+
+> "A síntese dessas tradições, ao mesmo tempo contraditórias e homogêneas, talvez se encontre na interpretação que faz do macaco o símbolo das atividades do inconsciente."
+
+### Trecho 1288 — O macaco no sonho: um chamado ao desenvolvimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACACO (p. 576)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** No sonho, o macaco pode ser a caricatura lasciva do ego que o homem deve evitar em si; mas, para Aeppli, os sonhos com macacos são um chamado ao desenvolvimento da pessoa, estreitamente ligado à natureza.
+- **Uso:** legenda
+- **Cruzamentos:** macaco, sonho, psicanálise, indecência, lascívia, agitação, vaidade, ancestral peludo, caricatura do ego, Ernest Aeppli, animal livre, deuses, demônios, Ramayana, ponte, orangotango, desenvolvimento, natureza; acervo: Franz Marc, The Little Monkey
+- **Citação completa:**
+
+> "Os sonhos com macacos são um chamado original em favor de um desenvolvimento da pessoa, ao mesmo tempo diverso e estreitamente ligado à natureza."
+
+### Trecho 1289 — O machado, pedra-de-raio que fecunda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 576)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Vivo como o relâmpago, o machado se associa ao raio e à chuva: o machado de pedra caiu do céu e, posto sobre as sementeiras, ativa a germinação com sua força fecundante.
+- **Uso:** legenda
+- **Cruzamentos:** machado, relâmpago, raio, chuva, fertilidade, maias, celtas, China, pedra-de-raio, dogons, bambaras, deus das águas, santuários, seca, sementeiras, germinação; acervo: Paul Gauguin, Homem com Machado
+- **Citação completa:**
+
+> "São também colocados sobre as sementeiras para fazer com que a força fecundante de que as pedras estão carregadas ative a germinação."
+
+### Trecho 1290 — O machado que fende: penetração espiritual e libertação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 576)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Arma da tempestade, o machado entreabre a Terra para uni-la ao Céu; ao fender a casca da árvore, é penetração espiritual até o coração do mistério e instrumento de libertação.
+- **Uso:** legenda
+- **Cruzamentos:** machado, azandés, Camboja, tempestade, força, Terra, Céu, fecundação, casca da árvore, penetração espiritual, mistério, libertação, cólera, destruição, Xiva; acervo: Ferdinand Hodler, The Woodcutter
+- **Citação completa:**
+
+> "Fende a casca da árvore: é um símbolo, aí, de penetração espiritual (até o coração do mistério) bem como um instrumento da libertação."
+
+### Trecho 1291 — O machado de dois gumes: destruidor e protetor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 576)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O que separa também une: o machado do arauto selava os casamentos chineses; o machado de dois gumes, destruidor e protetor, é a dualidade morte-vida, como o caduceu, o vajra e o martelo de Tor.
+- **Uso:** legenda
+- **Cruzamentos:** machado, separar, unir, casamento chinês, exogamia, arauto, feixes de lenha, epitalâmios, dois gumes, destruição, proteção, morte-vida, energias contrárias, caduceu, vajra, martelo de Tor, duas naturezas do Cristo, Dionísio o Areopagita, anjos; acervo: Henry Füssli, Thor Battering the Midgard Serpent; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "A ambivalência funcional torna-se totalmente materializada com o machado de dois gumes, que é, ao mesmo tempo, destruidor e protetor."
+
+### Trecho 1292 — O machado de Atena: o poder de diferenciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 577)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Separar é discernir: Atena sai do cérebro de Zeus, aberto com uma machadada; para o psicólogo, é a intervenção exterior necessária à criação individual.
+- **Uso:** legenda
+- **Cruzamentos:** machado, separação, discernimento, diferenciação, Atena, Zeus, machadada, meio social, consciência individual, criação individual, anjos, sagacidade; acervo: Gustav Klimt, Palas Atena; Rembrandt, Palas Atena
+- **Citação completa:**
+
+> "Separação, discernimento, é também um poder de diferenciação, nitidamente expresso na mitologia grega: Atena sai do cérebro de Zeus, aberto com uma machadada."
+
+### Trecho 1293 — O machado que abre o centro: o ato supremo da iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MACHADO (p. 577)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Primeira arma-ferramenta do homem, o machado é centro de integração e raio acumulado; plantado sobre a pedra cúbica maçônica, é a abertura do centro, do segredo e do céu: a tomada de consciência que se confunde com a iluminação.
+- **Uso:** legenda
+- **Cruzamentos:** machado, arma-ferramenta, centro de integração, permanência, raio acumulado, eixo, ax, pedra cúbica, documentos maçônicos, centro, cofre, segredo, céu, iniciação, tomada de consciência, iluminação, faísca
+- **Citação completa:**
+
+> "Nas perspectivas acima descritas, ele se compreenderia muito bem como a abertura do centro, do cofre, do segredo, do céu, i.e. como o ato supremo da iniciação, da tomada de consciência, que se confunde com a iluminação."
+
+### Trecho 1294 — O martelo de Hefesto: a atividade demiúrgica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (p. 577)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Arma de Tor e utensílio de Hefestos, o martelo, ligado ao raio, cria e destrói; batendo no cinzel, é a vontade espiritual que aciona a faculdade de conhecer e recorta as idéias.
+- **Uso:** legenda
+- **Cruzamentos:** maço, martelo, força bruta, raio, Tor, Sindri, Hefestos, Vulcano, forja, vajra, criador e destruidor, iniciação cabírica, metalurgia, atividade demiúrgica, cinzel, método, vontade espiritual, conhecimento distintivo; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Francisco de Goya, The Forge; Henry Füssli, Thor Battering the Midgard Serpent
+- **Citação completa:**
+
+> "Símbolo de Hefestos e da iniciação cabírica (metalurgia), o martelo representa a atividade formadora ou demiúrgica."
+
+### Trecho 1295 — O maço bendito: a passagem da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (p. 577)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O maço de Sucellus é o poder criador do deus; o maço bendito bretão, posto sobre a testa dos agonizantes, facilitava o vôo da alma, e um golpe de martelo na fronte do Papa morto precede a proclamação de sua morte.
+- **Uso:** legenda
+- **Cruzamentos:** maço, martelo, proteção mágica, Ghantakarma, Daikoku, ouro, Sucellus, clava, Dagda, poder criador, mell benniget, agonizantes, vôo da alma, decano do Sacro Colégio, Papa, inscrições rúnicas, repouso do defunto, casamentos, fecundidade
+- **Citação completa:**
+
+> "Ainda no século XIX ele era colocado sobre a testa dos agonizantes para facilitar a sua passagem, o vôo da alma."
+
+### Trecho 1296 — O martelo que libertou o Sol
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (pp. 577–578)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na Lituânia, os signos do Zodíaco despedaçaram com um martelo a torre onde o Sol estava preso e o devolveram aos homens: o martelo é o trovão que desfaz as nuvens, a neve e o gelo.
+- **Uso:** legenda
+- **Cruzamentos:** martelo, Lituânia, Jerônimo de Praga, Sol aprisionado, fortaleza, signos do Zodíaco, torre, luz, trovão, nuvens, tempestade, chuva, primavera, neve, gelo, força divina
+- **Citação completa:**
+
+> "eles despedaçaram a torre com um martelo muito grande e assim libertaram o Sol e o entregaram aos homens; esse instrumento merece, portanto, veneração, pois através dele a luz foi dada aos mortais"
+
+### Trecho 1297 — O malho maçônico: a inteligência que persevera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MARTELO (p. 578)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na maçonaria, o malho é a inteligência que age e persevera, guiando a meditação de quem procura a verdade no silêncio da consciência; é inseparável do cinzel, o discernimento.
+- **Uso:** legenda
+- **Cruzamentos:** malho, maçonaria, inteligência, perseverança, pensamento, meditação, silêncio, consciência, verdade, cinzel, discernimento, vontade, comando, mão direita, determinação moral, autoridade do Mestre
+- **Citação completa:**
+
+> "Segundo a simbologia maçônica, o malho é o símbolo da inteligência que age e persevera; ela dirige o pensamento e anima a meditação daquele que, no silêncio de sua consciência, procura a verdade."
+
+### Trecho 1298 — A clava de Dagda: mata de um lado, ressuscita do outro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MAÇA, CLAVA (p. 578)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Arma de Héracles e força brutal, a clava é, nas mãos de Vixenu, o conhecimento primordial; a clava de Dagda tem uma extremidade que mata os vivos e outra que ressuscita os mortos: bipolaridade dos símbolos.
+- **Uso:** legenda
+- **Cruzamentos:** clava, força brutal, Héracles, Vixenu, conhecimento primordial, Kali, poder do tempo, Dagda, Livro Amarelo de Lecan, matar, ressuscitar, rei da Irlanda, bipolaridade, martelo de Tor, vajra, Indra, Fulmen, Zeus, bastão de Moisés, lança de Aquiles; acervo: Francisco de Zurbarán, Hercules and the Hydra; Agnolo Bronzino, Moses Striking the Rock and the Gathering of Manna
+- **Citação completa:**
+
+> "Essa grande clava que vês tem uma extremidade doce e uma extremidade rude. Uma das extremidades mata os vivos e a outra extremidade ressuscita os mortos."
+
+### Trecho 1299 — A clava e o raio: força dupla de essência única
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MAÇA, CLAVA (p. 578)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Como o raio, a clava é uma força dupla, de essência única, com efeitos opostos: distribui a vida ou a morte; o rastro da clava de Dagda faz fronteira, e o deus do contrato a torna árbitro e equilibrador.
+- **Uso:** legenda
+- **Cruzamentos:** clava, raio, força dupla, efeitos opostos, Dagda, Batalha de Mag Tured, fronteira, org, lerg, vida, morte, contrato, amizade, árbitro, equilíbrio, Lug, Cuchulainn, Morogan, senhor dos animais, Owen e Lunet; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "O valor simbólico da clava aproxima-se do do raio: força dupla, de essência única, mas com possíveis efeitos opostos."
+
+### Trecho 1300 — A clava: perversidade esmagadora ou esmagada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAÇO, MAÇA, CLAVA (p. 579)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Psicologicamente, a clava é o poder de dominar pelo esmagamento: na mão do bandido, perversidade que esmaga; na do herói, esmagamento da perversidade. É a ambivalência de todos os símbolos da força.
+- **Uso:** legenda
+- **Cruzamentos:** clava, esmagamento, peles de animais, animalidade, bandido, herói, perdição, castigo, perversidade, Paul Diel, ambivalência, símbolos da força; acervo: Francisco de Zurbarán, Hercules Fighting the Nemean Lion; Gustave Moreau, Hercules and the Lernaean Hydra
+- **Citação completa:**
+
+> "A clava na mão do bandido é o símbolo da perversidade esmagadora; manipulada pelo herói, a clava se torna símbolo do esmagamento da perversidade"
+
+### Trecho 1301 — A madeira, matéria-prima
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MADEIRA (p. 579)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A madeira é a matéria por excelência: materia e hylé designaram a madeira; na China, ela é o Este e a primavera, o despertar do yang; na liturgia, o lenho é a Cruz.
+- **Uso:** legenda
+- **Cruzamentos:** madeira, matéria, materia, prima materia, hylé, Índia, Grécia, China, cinco elementos, Este, primavera, trigrama tch'en, trovão, yang, liturgia católica, lenho, madeiro, Cruz, árvore; acervo: Ernst Ludwig Kirchner, Quatro esculturas de madeira
+- **Citação completa:**
+
+> "A madeira é, por excelência, a matéria (o latim materia, antes de significar matéria, designou a madeira de construção)."
+
+### Trecho 1302 — A madeira que contém uma sabedoria sobre-humana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MADEIRA (p. 579)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Entre os celtas, ciência e madeira têm o mesmo nome; o ogam é gravado na madeira, a avelã é fruto de sabedoria, e o druida reencontra Etain gravando ogam em varas de teixo.
+- **Uso:** legenda
+- **Cruzamentos:** madeira, árvore, ciência, tradições nórdicas, ogam, irlandês, vidu, fid, druidas, carvalho, teixo, aveleira, sorveira, avelã, sabedoria, bétula, macieira, Outro Mundo, varas, magia, Dallan, Etain, Midir, Cuchulainn, Kat Godeu, Taliesin; acervo: Edward Burne-Jones, The Beguiling of Merlin
+- **Citação completa:**
+
+> "Mas o simbolismo geral da madeira permanece constante: contém uma sabedoria e uma ciência sobre-humanas."
+
+### Trecho 1303 — O bosque sagrado: um Deus reside nesse lugar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MADEIRA (pp. 579–580)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Cada deus tem seu bosque sagrado; centro de vida, frescor, água e calor, a floresta é uma espécie de útero, símbolo maternal e fonte de regenerescência, que nos sonhos exprime o desejo de segurança e renovação.
+- **Uso:** legenda
+- **Cruzamentos:** bosques sagrados, divindades, morada de Deus, Sêneca, sombra, temor reverencial, romanos, sacrifício expiatório, floresta, centro de vida, útero, símbolo maternal, regenerescência, sonhos, segurança, renovação, inconsciente, grutas, cavernas, sociedades iniciáticas, África; acervo: Arnold Böcklin, A Sacred Grove; Pierre Puvis de Chavannes, The Sacred Grove, Beloved of the Arts and the Muses; John William Waterhouse, The Mystic Wood
+- **Citação completa:**
+
+> "A floresta*, ou o bosque sagrado, é um centro de vida, uma reserva de frescor, de água e de calor associados, como uma espécie de útero. Por isso ela é também um símbolo MATERNAL."
+
+### Trecho 1304 — A mãe e o mar: receptáculos e matrizes da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 580)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Mãe e mar estão ligados, pois ambos são receptáculos e matrizes da vida; as Grandes Deusas Mães, Gaia, Deméter, Ísis, Istar, Kali, foram todas deusas da fertilidade.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, mar, receptáculo, matriz, terra, corpo materno, Grandes Deusas Mães, fertilidade, Gaia, Réia, Hera, Deméter, Ísis, Istar, Astarte, Kali; acervo: Gustav Klimt, As Três Idades da Mulher; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "O mar e a terra são símbolos do corpo materno."
+
+### Trecho 1305 — A mãe que abriga e a mãe que devora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 580)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Como a terra e o mar, a mãe é vida e morte: abrigo, calor, ternura e alimento, mas também o risco da opressão e do sufocamento, a generosidade que se torna captadora e castradora.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, ambivalência, terra, mar, vida, morte, nascer, ventre, morrer, segurança, abrigo, calor, ternura, alimentação, opressão, sufocamento, genitora devoradora, captadora, castradora, Igreja, tirania espiritual; acervo: Eliseu Visconti, Maternidade; Mary Cassatt, Maternal Caress
+- **Citação completa:**
+
+> "A mãe é a segurança do abrigo, do calor, da ternura e da alimentação; é também, em contrapartida, o risco da opressão pela estreiteza do meio e pelo sufocamento através de um prolongamento excessivo da função de alimentadora e guia: a genitora devorando o futuro genitor, a generosidade transformando-se em captadora e castradora."
+
+### Trecho 1306 — A Mãe divina: a sublimação perfeita do instinto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 580)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A Mãe divina simboliza a sublimação mais perfeita do instinto e a harmonia mais profunda do amor; Maria, Teotokos, é filha de seu filho e mãe de seu Deus.
+- **Uso:** legenda
+- **Cruzamentos:** Mãe divina, sublimação, instinto, amor, Mãe de Deus, Virgem Maria, Espírito Santo, virgindade, maternidade, Encarnação, Verbo, duas naturezas, Padres da Igreja, filha de seu filho, Teotokos, concílios; acervo: Fra Angelico, Madona da Humildade; Sandro Botticelli, Madona do Magnificat; Rafael, Madona Sistina
+- **Citação completa:**
+
+> "A Mãe divina simboliza, ao contrário, a sublimação mais perfeita do instinto e a harmonia mais profunda do amor"
+
+### Trecho 1307 — Kali: a Força Vital Universal em forma feminina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 581)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Kali, hedionda e ensangüentada, dança sobre um cadáver; nela não se venera a destruição, mas os três movimentos da vida, criação, manutenção e destruição: a Mãe divina é a Força Vital Universal.
+- **Uso:** legenda
+- **Cruzamentos:** Mãe divina, Índia, Kali, cadáver, Terrível, criação, manutenção, destruição, Força Vital Universal, Princípio espiritual, feminino, Durga, Laksmi, Sarasvati, microcosmo, macrocosmo, Prakriti, Maya, Xiva, Totalidade, energia criadora; acervo: Mandalas · Índia, Durga Destroying the Buffalo Demon
+- **Citação completa:**
+
+> "A Mãe divina é, assim, a Força Vital Universal que se manifesta, e essa Força é o Princípio espiritual expresso em forma feminina."
+
+### Trecho 1308 — Brigit, virgem e mãe de todos os deuses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 581)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Mãe dos deuses e filha de Dagda, inspiradora dos poetas, dos sábios e dos ferreiros, Brigit é o eterno feminino; virgem e mãe, ela é ao mesmo tempo a potencialidade do mundo e a beatitude divina.
+- **Uso:** legenda
+- **Cruzamentos:** Brigit, Brian, Tuchar, Iucharba, Lug, Cian, poetas, ciência, ferreiros, Dagda, Minerva, eterno feminino, Goethe, Matrona, Madron, água, Dana, Tuatha Dé Danann, Ana, Santa Ana, Goibniu, virgem, mãe, soberania, Ollathir; acervo: Gustav Klimt, Palas Atena
+- **Citação completa:**
+
+> "Pela sua natureza de mãe e de virgem, ela representa ao mesmo tempo a potencialidade do mundo e a beatitude divina."
+
+### Trecho 1309 — A mãe, primeira forma da ânima
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 581)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Na análise moderna, a mãe é um arquétipo: a primeira forma que toma para o indivíduo a experiência da ânima, isto é, do inconsciente, construtivo e destrutivo ao mesmo tempo.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, arquétipo, ânima, inconsciente, construtivo, destrutivo, instintos, totalidade dos arquétipos, experiência supra-individual, consciência, homem, animal; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Citação completa:**
+
+> "A mãe é a primeira forma que toma para o indivíduo a experiência da ânima, isto é, do inconsciente."
+
+### Trecho 1310 — A mãe devoradora e a fixação na mãe
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 582)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O inconsciente pode voltar-se contra a consciência nascida dele e destruí-la, como mãe devoradora absorvida pelo ciclo cego da criação; do lado do filho, a fixação na mãe ameaça paralisar o desenvolvimento do eu.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, inconsciente, poder, natureza impessoal, fonte, consciente, mãe devoradora, ciclo cego da criação, filho, imagem deformada, fixação na mãe, fascinação, desenvolvimento do eu, mãe pessoal, não-eu, ressentimento, medo, dominação; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "seu papel é, então, o de uma mãe devoradora, indiferente ao indivíduo, absorvida unicamente pelo ciclo cego da criação."
+
+### Trecho 1311 — O urso e o lobo: a mãe nos sonhos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÃE (p. 582)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, a mãe pode surgir como urso, personificação da fixação infantil na imagem materna, ou como o grande lobo mau, que confronta o sonhador com a contradição de seus instintos.
+- **Uso:** legenda
+- **Cruzamentos:** mãe, sonhos, urso, instintos, projeção, fixação infantil, imagem materna, desejo de ser acariciado, lobo, grande lobo mau, voracidade, contradição dos instintos, fúria; acervo: John Everett Millais, The Wolf's Den
+- **Citação completa:**
+
+> "o urso é uma personificação de sua fixação infantil sobre a imagem materna."
+
