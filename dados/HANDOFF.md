@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 37). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 38). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -71,16 +71,17 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 30 | 620–623 | MORANGO a MOSQUITO | 1462–1474 | 13/0 | Parte 2 |
 | 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
 | 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
+| 38 | 321–360 (28) | 645 | NUDEZ | 1541–1548 | 8 |
 | 37 | 321–360 (28) | 644–645 | NOVE (cont.) | 1536–1540 | 5 |
 | 36 | 321–360 (26–27) | 640–643 | NOME–NOVE | 1526–1535 | 10 |
 | 35 | 321–360 (25–26) | 639–640 | NÓ–NOITE | 1518–1525 | 8 |
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1540 (1529 legenda / 11 base)
+**Acumulado do Dicionário:** 1548 (1537 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1540 NOVE (p. 645)
-**Próximo:** Bloco 38 a partir do Trecho 1541 (NUDEZ, p. 645) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1548 NUDEZ (p. 645)
+**Próximo:** Bloco 39 a partir do Trecho 1549 (NUDEZ cont., p. 646) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

@@ -9743,3 +9743,98 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Depois da emanação do Uno e do retorno ao Uno, o anel do universo se completa."
 
+
+## Bloco 38 (Arquivo 321–360, pág. 28 | Livro p. 645)
+
+- Páginas cobertas: verbete NUDEZ (o fim do verbete, na p. 646, e NÚMERO ficam para o Bloco 39)
+- Total do Bloco 38: 8 trechos (8 legenda / 0 base) — Trechos 1541–1548
+- Total acumulado (Dicionário de Símbolos): 1548 trechos (1537 legenda / 11 base)
+
+### Trecho 1541 — O nu: pureza ou vaidade lasciva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** A leitura da nudez como sensualidade e degradação não é universal; no cristianismo, resulta da queda de Adão e Eva. O simbolismo do nu desenvolve-se em duas direções: a pureza física, moral e espiritual, e a vaidade lasciva que desarma o espírito em favor dos sentidos.
+- **Uso:** legenda
+- **Cruzamentos:** nudez, nu, sensualidade, degradação, pecado original, queda, Adão, Eva, Izanagi, Izanami, Renascença, Antiguidade, Casa dos Mistérios, Pompéia, pureza, vaidade, lascívia, matéria, sentidos; acervo: Sandro Botticelli, O Nascimento de Vênus; Albrecht Dürer, Adão e Eva
+- **Citação completa:**
+
+> "De fato, o simbolismo do nu desenvolve-se em duas direções: a da pureza física, moral, intelectual, espiritual, e a da vaidade lasciva, provocante, desarmando o espírito em benefício da matéria e dos sentidos."
+
+### Trecho 1542 — A nudez ritual: retorno ao estado primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na óptica tradicional, a nudez é retorno ao estado primordial: os sacerdotes xintoístas purificam o corpo nu no ar do inverno, os ascetas hindus vestem-se de espaço, os sacerdotes hebreus entram nus no Santo dos Santos.
+- **Uso:** legenda
+- **Cruzamentos:** nudez, nudez ritual, estado primordial, perspectiva central, Xintô, purificação, inverno, ascetas hindus, vestidos de espaço, sacerdotes hebreus, Santo dos Santos, despojamento, guerreiros celtas, dançarinas sagradas, feiticeiros; acervo: Rafael, São Sebastião
+- **Citação completa:**
+
+> "A nudez do corpo é, na óptica tradicional, uma espécie de retorno ao estado primordial, à perspectiva central"
+
+### Trecho 1543 — A verdade nua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A nudez das Dakini budistas é a da verdade, que também na Europa se diz nua quando se fala do conhecimento puro; a nudez de Kali é a força do tempo despojada do Universo.
+- **Uso:** legenda
+- **Cruzamentos:** nudez, Dakini, budismo, verdade nua, conhecimento puro, Sejestani, Cristo na Cruz, esoterismo, Kali, força do tempo, Maia, Yogini, tantrismo, Prakriti, Substância cósmica; acervo: Gustav Klimt, Nuda Veritas; Francisco de Goya, Truth, Time and History; Nicolas Poussin, Tempo defendendo a Verdade contra os ataques da Inveja e da Discórdia
+- **Citação completa:**
+
+> "O desnudamento das Dakini budistas é o da verdade, que na Europa também se qualifica de nua, quando se fala do conhecimento puro."
+
+### Trecho 1544 — Adão e Eva: a nudez antes da queda
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Na Bíblia, a nudez é primeiro o estado em que tudo está manifesto, como Adão e Eva no Éden; o primeiro casal só recorre às vestes depois da queda, quando as relações com Deus e com os semelhantes perdem a simplicidade primitiva.
+- **Uso:** legenda
+- **Cruzamentos:** nudez, Bíblia, manifesto, não oculto, Adão, Eva, Éden, vestimentas, queda, relações com Deus, simplicidade, clareza primitiva, vergonha, pudor; acervo: Michelangelo, O Pecado Original e a Expulsão do Paraíso; Peter Paul Rubens, Adão e Eva; Gustav Klimt, Adão e Eva
+- **Citação completa:**
+
+> "Deve-se observar que o primeiro casal só recorre às vestimentas depois da queda"
+
+### Trecho 1545 — A nudez como vergonha
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 5.2. Ecce Homo, Flagelação e Coroação de Espinhos (O Arquétipo do Servo Sofredor)
+- **Âncora editorial (Ateliê Psi):** A nudez designa também a pobreza e a fraqueza espiritual e moral; às vezes é francamente pejorativa: Naum ameaça Israel de mostrar sua nudez às nações, revelando a vergonha do povo idólatra.
+- **Uso:** legenda
+- **Cruzamentos:** nudez, pobreza, fraqueza espiritual, despojamento, Deus juiz, Eclesiastes, Ezequiel, jovem nua, Israel, Naum, vergonha, idolatria, Apocalipse; acervo: James Ensor, Adam and Eve expelled from Paradise
+- **Citação completa:**
+
+> "O simbolismo é às vezes claramente pejorativo: a nudez é a vergonha."
+
+### Trecho 1546 — Davi dança nu diante da arca
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Davi, dançando diante da arca, mostrou sua nudez; Mikal sente-o como humilhação, mas o rei responde que o pudor nada vale diante de suas obrigações para com Deus.
+- **Uso:** legenda
+- **Cruzamentos:** nudez ritual, Davi, dança, arca, Samuel, Mikal, humilhação, pudor, obrigações religiosas, êxtase, helenismo, ideal esportivo; acervo: Michelangelo, David
+- **Citação completa:**
+
+> "Davi, dançando diante da arca, mostrou sua nudez."
+
+### Trecho 1547 — Os gnósticos: a nudez da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Os gnósticos fazem da nudez o ideal a atingir: a alma que rejeita o corpo, sua veste e prisão, para reencontrar o estado primitivo e voltar às origens divinas.
+- **Uso:** legenda
+- **Cruzamentos:** nudez, gnósticos, ideal, nudez da alma, corpo, vestimenta, prisão, estado primitivo, origens divinas, Evangelho de Tomé; acervo: Ferdinand Hodler, O Eleito
+- **Citação completa:**
+
+> "Trata-se então de uma nudez da alma que rejeita o corpo, sua vestimenta e sua prisão, para reencontrar seu estado primitivo e voltar às suas origens divinas"
+
+### Trecho 1548 — Cuchulainn e as mulheres nuas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 645)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Quando Cuchulainn volta em loucura guerreira, o rei envia cinqüenta mulheres nuas ao seu encontro; o herói baixa os olhos e é mergulhado em três cubas de água fria, que se rompem e fervem. A nudez feminina tem um poder temível.
+- **Uso:** legenda
+- **Cruzamentos:** nudez feminina, poder temível, Razia das Vacas de Cooley, Cuchulainn, loucura guerreira, Ulster, Emain Macha, lado esquerdo, Conchobar, rainha, cubas de água fria, Richis, transe guerreiro, gauleses; acervo: Ticiano, Diana e Actéon
+- **Citação completa:**
+
+> "A nudez feminina tem um poder temível."
+
