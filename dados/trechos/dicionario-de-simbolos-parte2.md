@@ -15191,3 +15191,873 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O número 7 é o símbolo universal de uma totalidade, mas de uma totalidade em movimento ou de um dinamismo total."
 
+
+## Bloco 161 (Arquivo 401–440, pág. 40 | Livro p. 828)
+
+- Páginas cobertas: 828
+- Total do Bloco 161: 2 trechos (2 legenda / 0 base) — Trechos 1958–1959
+- Total acumulado (Dicionário de Símbolos): 1959 trechos (1948 legenda / 11 base)
+
+### Trecho 1958 — A besta de sete cabeças
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SETE (p. 828)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** O sete, número de Deus, é também o de Satanás, que se esforça em imitá-lo — o macaco de Deus: a besta infernal do Apocalipse tem sete cabeças, mas ao Mal o vidente reserva a metade de sete, três e meio, sinal do seu fracasso.
+- **Uso:** legenda
+- **Cruzamentos:** sete, Apocalipse, besta, sete cabeças, Satanás, imitação de Deus, três e meio, dragão, mulher; acervo: William Blake, The number of the beast is 666
+- **Citação completa:**
+
+> "Assim, a besta infernal do Apocalipse (13, 1) tem sete cabeças."
+
+### Trecho 1959 — O sete, totalidade humana masculina e feminina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SETE (p. 828)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para o Talmude, o sete, soma de quatro e três, é o símbolo da totalidade humana, masculina e feminina: na hora quatro Adão recebe a alma, na hora sete recebe a companheira e se desdobra em Adão e Eva.
+- **Uso:** legenda
+- **Cruzamentos:** sete, quatro e três, Talmude, Adão, Eva, companheira, totalidade humana, masculino e feminino, criação; acervo: Michelangelo, A Criação de Eva
+- **Citação completa:**
+
+> "A crer no Talmude, os hebreus também viam no número sete o símbolo da totalidade humana, ao mesmo tempo masculina e feminina, através da soma de quatro e três."
+
+
+## Bloco 162 (Arquivo 441–480, pág. 2 | Livro p. 832)
+
+- Páginas cobertas: 832
+- Total do Bloco 162: 2 trechos (2 legenda / 0 base) — Trechos 1960–1961
+- Total acumulado (Dicionário de Símbolos): 1961 trechos (1950 legenda / 11 base)
+
+### Trecho 1960 — A união sexual, busca da unidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SEXO (p. 832)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Cada ser traz em si o masculino e o feminino, como o Sol e a Lua, o yang e o yin; a união sexual simboliza a busca da unidade e a realização plena do ser, e por isso os místicos adotam a linguagem erótica.
+- **Uso:** legenda
+- **Cruzamentos:** sexo, masculino e feminino, Sol e Lua, yin e yang, união sexual, unidade, tensão, plenitude, linguagem erótica, mística; acervo: Gustav Klimt, O beijo
+- **Citação completa:**
+
+> "Quanto à união sexual, ela simboliza a busca da unidade, a diminuição da tensão, a realização plena do ser."
+
+### Trecho 1961 — A sibila, instrumento da revelação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SIBILA (p. 832)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** As sibilas, profetisas lendárias de Delfos, Eritreia e Cumas, simbolizam o ser humano elevado a uma condição transnatural que lhe permite comunicar-se com o divino: o possuído, o profeta, o eco dos oráculos.
+- **Uso:** legenda
+- **Cruzamentos:** sibila, Pítia, Delfos, Cassandra, Apolo, profecia, oráculo, possessão, revelação, transe; acervo: Michelangelo, Sibila Délfica
+- **Citação completa:**
+
+> "A sibila simboliza o ser humano elevado a uma condição transnatural, que lhe permite comunicar-se com o divino e transmitir as suas mensagens: é o possuído, o profeta, o eco dos oráculos, o instrumento da revelação."
+
+
+## Bloco 163 (Arquivo 441–480, págs. 2–3 | Livro pp. 832–835)
+
+- Páginas cobertas: 832–835
+- Total do Bloco 163: 2 trechos (2 legenda / 0 base) — Trechos 1962–1963
+- Total acumulado (Dicionário de Símbolos): 1963 trechos (1952 legenda / 11 base)
+
+### Trecho 1962 — As doze sibilas e os doze apóstolos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SIBILA (p. 832)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Tidas por emanações da sabedoria divina, depositárias da revelação primitiva, as sibilas foram ligadas aos doze apóstolos e pintadas e esculpidas nas igrejas.
+- **Uso:** legenda
+- **Cruzamentos:** sibila, sabedoria divina, revelação primitiva, doze sibilas, doze apóstolos, igrejas, profecia, Cumas; acervo: Michelangelo, Cumaean Sibyl; Michelangelo, Erythraean Sibyl
+- **Citação completa:**
+
+> "Por isso, não se deixou de ligar o número das doze sibilas ao dos doze apóstolos e de pintar e esculpir as suas efígies nas igrejas."
+
+### Trecho 1963 — O sino, exorcismo e purificação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SINO (p. 835)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O som do sino, reflexo da vibração primordial, tem universalmente um poder de exorcismo e de purificação: afasta as influências malignas ou adverte da sua aproximação.
+- **Uso:** legenda
+- **Cruzamentos:** sino, som, vibração primordial, revelação, exorcismo, purificação, influências malignas, aviso, morte; acervo: Pieter Bruegel, O Triunfo da Morte
+- **Citação completa:**
+
+> "Mas o ruído dos sinos (ou das sinetas) tem, universalmente, um poder de exorcismo e de purificação."
+
+
+## Bloco 164 (Arquivo 441–480, pág. 4 | Livro p. 836)
+
+- Páginas cobertas: 836
+- Total do Bloco 164: 2 trechos (2 legenda / 0 base) — Trechos 1964–1965
+- Total acumulado (Dicionário de Símbolos): 1965 trechos (1954 legenda / 11 base)
+
+### Trecho 1964 — O Sol que se põe no reino dos mortos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 836)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O Sol imortal nasce toda manhã e se põe toda noite no reino dos mortos: pode levar os homens consigo e dar-lhes a morte, mas também guiá-los pelos infernos e trazê-los de volta à luz — psicopompo assassino e hierofante iniciático.
+- **Uso:** legenda
+- **Cruzamentos:** sol, pôr do sol, reino dos mortos, psicopompo, iniciação, morte e renascimento, noite, infernos; acervo: Arnold Böcklin, A Ilha dos Mortos
+- **Citação completa:**
+
+> "O Sol imortal nasce toda manhã e se põe toda noite no reino dos mortos; portanto, pode levar com ele os homens e, ao se pôr, dar-lhes a morte"
+
+### Trecho 1965 — O Ancião dos dias, deus solar com o compasso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 836)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O brilho do Sol mede o espaço e se liga à geometria cósmica: os raios solares são sete, e o Ancião dos dias de Blake é o deus solar que mede o céu e a terra com um compasso.
+- **Uso:** legenda
+- **Cruzamentos:** sol, raios, geometria cósmica, compasso, medida, criação, Pitágoras, Blake, Ancião dos dias; acervo: William Blake, O ancião de dias
+- **Citação completa:**
+
+> "É também o Ancião dos dias de Blake, deus solar medindo o céu e a terra com um compasso."
+
+
+## Bloco 165 (Arquivo 441–480, pág. 4 | Livro pp. 836–837)
+
+- Páginas cobertas: 836–837
+- Total do Bloco 165: 2 trechos (2 legenda / 0 base) — Trechos 1966–1967
+- Total acumulado (Dicionário de Símbolos): 1967 trechos (1956 legenda / 11 base)
+
+### Trecho 1966 — O Sol, ressurreição e imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 836)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** O ciclo solar, diário e anual, simboliza a alternância vida-morte-renascimento: o Sol é símbolo de ressurreição e de imortalidade, e os imortais chineses absorvem a essência solar como as sementes de girassol.
+- **Uso:** legenda
+- **Cruzamentos:** sol, ciclo solar, ressurreição, imortalidade, girassol, sementes, Árvore da vida, luz, calor; acervo: Vincent van Gogh, Doze Girassóis numa Jarra
+- **Citação completa:**
+
+> "Os imortais chineses absorvem a essência solar, assim como as sementes de girassol, cuja relação com o simbolismo solar é evidente."
+
+### Trecho 1967 — Apolo, deus solar e iniciador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 837)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Do mundo hiperbóreo, sede do centro espiritual primordial, saiu Apolo, deus solar por excelência e deus iniciador, cuja flecha é um raio de sol.
+- **Uso:** legenda
+- **Cruzamentos:** sol, Apolo, Hiperbórea, Heliópolis, centro espiritual, flecha, raio de sol, iniciação, luz; acervo: Diego Velázquez, Apollo in the Forge of Vulcan
+- **Citação completa:**
+
+> "Foi do mundo hiperbóreo que saiu Apolo, deus solar por excelência, e deus iniciador, cuja flecha é igual a um raio de sol."
+
+
+## Bloco 166 (Arquivo 441–480, pág. 4 | Livro p. 837)
+
+- Páginas cobertas: 837
+- Total do Bloco 166: 2 trechos (2 legenda / 0 base) — Trechos 1968–1969
+- Total acumulado (Dicionário de Símbolos): 1969 trechos (1958 legenda / 11 base)
+
+### Trecho 1968 — Cristo, Sol de justiça
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 837)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O Sol é emblema de Cristo: seus doze raios são os doze apóstolos, ele é chamado Sol de justiça e Sol invencível, Sol da verdade que evoca a transfiguração solar do Tabor.
+- **Uso:** legenda
+- **Cruzamentos:** sol, Cristo, Sol de justiça, Sol invictus, doze apóstolos, Tabor, transfiguração, luz, coração do mundo; acervo: Rafael, Transfiguração
+- **Citação completa:**
+
+> "Ele é, diz ainda Filoteu, o Sinaita, o Sol da verdade, o que evoca a transfiguração solar do Tabor."
+
+### Trecho 1969 — O Sol e a Lua, espírito e alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 837)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O Sol yang irradia a luz, a Lua yin a reflete: o Sol é o conhecimento intuitivo, a Lua o racional; correspondem ao espírito e à alma, ao coração e ao cérebro, ao pai e à mãe da Tábua de Esmeralda.
+- **Uso:** legenda
+- **Cruzamentos:** sol, lua, yang e yin, espírito, alma, conhecimento intuitivo, conhecimento racional, coração, cérebro, Tábua de Esmeralda, criação dos luminares; acervo: Michelangelo, Criação do Sol, Lua e Plantas
+- **Citação completa:**
+
+> "Conseqüentemente, o Sol e a Lua correspondem respectivamente ao espírito e à alma (spiritus e anima), assim como a suas sedes — o coração e o cérebro."
+
+
+## Bloco 167 (Arquivo 441–480, pág. 6 | Livro p. 840)
+
+- Páginas cobertas: 840
+- Total do Bloco 167: 2 trechos (2 legenda / 0 base) — Trechos 1970–1971
+- Total acumulado (Dicionário de Símbolos): 1971 trechos (1960 legenda / 11 base)
+
+### Trecho 1970 — O sol negro da Melancolia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 840)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O sol negro é o Sol em sua trajetória noturna: para os alquimistas, a matéria-prima não trabalhada; para o analista, o inconsciente em seu estado mais elementar; presságio de catástrofe — o sol negro da Melancolia de Nerval.
+- **Uso:** legenda
+- **Cruzamentos:** sol negro, noite, matéria-prima, alquimia, inconsciente, melancolia, eclipse, Nerval, catástrofe; acervo: Albrecht Dürer, Melancolia I
+- **Citação completa:**
+
+> "O sol negro é o Sol em sua trajetória noturna, quando deixa este mundo para iluminar o outro mundo."
+
+### Trecho 1971 — A chuva de ouro de Dânae
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 840)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** No arcano do Sol, treze gotas caem do disco em direção à Terra: o Sol propaga sua energia fecundadora, como a chuva de ouro em que Zeus se transformou para seduzir Dânae.
+- **Uso:** legenda
+- **Cruzamentos:** sol, chuva de ouro, Zeus, Dânae, fecundação, energia solar, Tarô, gotas, ouro; acervo: Gustav Klimt, Dânae; Rembrandt, Dânae
+- **Citação completa:**
+
+> "podemos evocar, aqui, a chuva de ouro na qual Zeus se transformou para seduzir Dânae, num sentido simbólico análogo."
+
+
+## Bloco 168 (Arquivo 441–480, pág. 6 | Livro p. 841)
+
+- Páginas cobertas: 841
+- Total do Bloco 168: 2 trechos (2 legenda / 0 base) — Trechos 1972–1973
+- Total acumulado (Dicionário de Símbolos): 1973 trechos (1962 legenda / 11 base)
+
+### Trecho 1972 — O arcano do Sol, luz do conhecimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOL (p. 841)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Décimo nono arcano maior do Tarô, o Sol mostra, depois de todas as ilusões, a verdade de nós mesmos e do mundo: aguça a consciência dos limites e é a luz do conhecimento.
+- **Uso:** legenda
+- **Cruzamentos:** sol, Tarô, arcano XIX, gêmeos, verdade, iluminação, consciência dos limites, conhecimento, energia; acervo: Mandalas · Europa, Genius of the Sun (from the Tarocchi, series B: Cosmic Principles & Virtues, #31)
+- **Citação completa:**
+
+> "O Sol aguça a consciência dos limites, é a luz do conhecimento e a fonte de energia."
+
+### Trecho 1973 — É necessário que ele cresça e eu diminua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOLSTÍCIO (p. 841)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** As portas solsticiais são as duas faces de Jano e, depois, os dois São João: Cristo nasce no solstício de inverno, que abre a fase luminosa, e João Batista no de verão, que abre a fase descendente.
+- **Uso:** legenda
+- **Cruzamentos:** solstício, Jano, portas solsticiais, São João Batista, Natal, ciclo anual, luz, crescer e diminuir; acervo: Leonardo da Vinci, São João Batista
+- **Citação completa:**
+
+> "Ainda a esse respeito, o nascimento de Cristo situa-se no solstício de inverno, o de João Batista no solstício de verão."
+
+
+## Bloco 169 (Arquivo 441–480, pág. 7 | Livro pp. 842–843)
+
+- Páginas cobertas: 842–843
+- Total do Bloco 169: 2 trechos (2 legenda / 0 base) — Trechos 1974–1975
+- Total acumulado (Dicionário de Símbolos): 1975 trechos (1964 legenda / 11 base)
+
+### Trecho 1974 — A sombra, imagem das coisas fugidias
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOMBRA (p. 842)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** A sombra é ao mesmo tempo o que se opõe à luz e a própria imagem das coisas fugidias, irreais e mutantes; para muitos povos, a segunda natureza dos seres, ligada à morte.
+- **Uso:** legenda
+- **Cruzamentos:** sombra, luz, imagem, ilusão, fugidio, irreal, duplo, alma, morte; acervo: John William Waterhouse, "Estou cansada de sombras", disse a Senhora de Shalott
+- **Citação completa:**
+
+> "A sombra é, de um lado, o que se opõe à luz; é, de outro lado, a própria imagem das coisas fugidias, irreais e mutantes."
+
+### Trecho 1975 — A sombra junguiana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOMBRA (p. 843)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Para Jung, sombra é tudo o que o sujeito recusa admitir e que sempre se impõe a ele: traços inferiores, tendências reprimidas que, trazidas à luz da consciência, têm tudo a ganhar.
+- **Uso:** legenda
+- **Cruzamentos:** sombra, Jung, inconsciente, recusa, repressão, duplo, projeção, consciência, puberdade; acervo: Edvard Munch, Puberdade
+- **Citação completa:**
+
+> "A análise junguiana qualifica de sombra tudo o que o sujeito recusa reconhecer ou admitir e que, entretanto, sempre se impõe a ele"
+
+
+## Bloco 170 (Arquivo 441–480, págs. 7–8 | Livro pp. 843–844)
+
+- Páginas cobertas: 843–844
+- Total do Bloco 170: 2 trechos (2 legenda / 0 base) — Trechos 1976–1977
+- Total acumulado (Dicionário de Símbolos): 1977 trechos (1966 legenda / 11 base)
+
+### Trecho 1976 — A sombrinha, nimbo da pessoa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SOMBRINHA (p. 843)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Símbolo solar como o pára-sol, a sombrinha é o nimbo de quem ela abriga: concentra a atenção não sobre o Sol acima, mas sobre o Sol que está embaixo, a própria pessoa; tende à interioridade.
+- **Uso:** legenda
+- **Cruzamentos:** sombrinha, guarda-sol, nimbo, dignidade, elegância, proteção, interioridade, sol; acervo: Claude Monet, Woman with a Parasol – Madame Monet and Her Son
+- **Citação completa:**
+
+> "A sombrinha concentra a atenção não sobre o Sol acima dela, mas sobre o Sol que se encontra embaixo, isto é, sobre a própria pessoa."
+
+### Trecho 1977 — O sonho, expressão secreta e impudica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 844)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Alojado tão fundo na intimidade da consciência que escapa ao próprio criador, o sonho é a expressão mais secreta e mais impudica de nós mesmos.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, intimidade, segredo, impudor, desejo, inconsciente, noite, erotismo; acervo: Katsushika Hokusai, O Sonho da Mulher do Pescador
+- **Citação completa:**
+
+> "o sonho nos aparece como a expressão mais secreta e mais impudica de nós mesmos."
+
+
+## Bloco 171 (Arquivo 441–480, pág. 8 | Livro p. 844)
+
+- Páginas cobertas: 844
+- Total do Bloco 171: 2 trechos (2 legenda / 0 base) — Trechos 1978–1979
+- Total acumulado (Dicionário de Símbolos): 1979 trechos (1968 legenda / 11 base)
+
+### Trecho 1978 — O drama sonhado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 844)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A dramaturgia noturna é espontânea e incontrolada: o homem vive o drama sonhado como se existisse fora de sua imaginação; a consciência das realidades se oblitera e o sentimento de identidade se dissolve.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, pesadelo, drama, noite, angústia, identidade, imaginação, inconsciente; acervo: Henry Füssli, O Pesadelo
+- **Citação completa:**
+
+> "É por isso que o homem vive o drama sonhado, como se ele existisse realmente fora de sua imaginação."
+
+### Trecho 1979 — A estrada principal para a alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 844)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Para Freud, o sonho realiza um desejo reprimido; para Jung, é a auto-representação simbólica do inconsciente: interpretá-lo é a estrada principal para conhecer a alma.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, Freud, Jung, interpretação, desejo reprimido, inconsciente, monstros, razão; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros
+- **Citação completa:**
+
+> "A interpretação dos sonhos, disse Freud, é a estrada principal para se chegar ao conhecimento da alma."
+
+
+## Bloco 172 (Arquivo 441–480, pág. 8 | Livro p. 845)
+
+- Páginas cobertas: 845
+- Total do Bloco 172: 2 trechos (2 legenda / 0 base) — Trechos 1980–1981
+- Total acumulado (Dicionário de Símbolos): 1981 trechos (1970 legenda / 11 base)
+
+### Trecho 1980 — O sonho profético
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 845)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** O Egito antigo atribuía aos sonhos um valor premonitório: o sonho profético é um aviso disfarçado sobre um acontecimento crítico, cuja origem se atribui a uma força celeste.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, profecia, premonição, aviso, força celeste, anjo, anúncio, oniromancia; acervo: Giotto, Joachim's Dream
+- **Citação completa:**
+
+> "o sonho profético ou didático, aviso mais ou menos disfarçado sobre um acontecimento crítico, passado, presente ou futuro"
+
+### Trecho 1981 — O sonho visionário, mundo das imagens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 845)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** O sonho visionário transporta ao mundo das imagens de Henry Corbin: não presságio nem viagem, mas visão, que supõe poderes que nossa civilização talvez tenha atrofiado.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, visão, mundo das imagens, Corbin, místicos, poesia, bardo, imaginação; acervo: Jean-Auguste-Dominique Ingres, O sonho de Ossian
+- **Citação completa:**
+
+> "o sonho visionário, que transporta ao que H. Corbin chama de o mundo das imagens"
+
+
+## Bloco 173 (Arquivo 441–480, pág. 10 | Livro pp. 848–849)
+
+- Páginas cobertas: 848–849
+- Total do Bloco 173: 2 trechos (2 legenda / 0 base) — Trechos 1982–1983
+- Total acumulado (Dicionário de Símbolos): 1983 trechos (1972 legenda / 11 base)
+
+### Trecho 1982 — As asas de Ícaro prefiguram o avião
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 848)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Todo sonho é uma realização irreal que aspira à realização prática: as utopias prefiguram as sociedades futuras, as alquimias as químicas, as asas de Ícaro as do avião; o sonho é o prelúdio da vida ativa.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, antecipação, Ícaro, voo, asas, utopia, alquimia, projeto, Bachelard; acervo: Pieter Bruegel, Paisagem com a Queda de Ícaro
+- **Citação completa:**
+
+> "É por isso que as utopias sociais prefiguram as sociedades futuras, as alquimias prefiguram as químicas, as asas de Ícaro prefiguram as asas do avião (MORC, 213)."
+
+### Trecho 1983 — O sonhador, ator e público do seu sonho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete SONHO (p. 849)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Sonha-se em primeiro lugar consigo mesmo: cada personagem do sonho é um símbolo do sujeito, e o sonho é o teatro onde o sonhador é ator, cena, diretor, autor, público e crítico.
+- **Uso:** legenda
+- **Cruzamentos:** sonho, Jung, sujeito, teatro, ator, cena, autor, público, interpretação subjetiva, pastor; acervo: Henry Füssli, The Shepherd's Dream
+- **Citação completa:**
+
+> "o sonho é o teatro onde o sonhador é ao mesmo tempo o ator, a cena, o ponto, o diretor, o autor, o público e o crítico"
+
+
+## Bloco 174 (Arquivo 441–480, págs. 18–21 | Livro pp. 864–871)
+
+- Páginas cobertas: 864–871
+- Total do Bloco 174: 2 trechos (2 legenda / 0 base) — Trechos 1984–1985
+- Total acumulado (Dicionário de Símbolos): 1985 trechos (1974 legenda / 11 base)
+
+### Trecho 1984 — O Tarô, um mundo de símbolos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TARÔ (p. 864)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Jogo de cartas dos mais antigos, de iconografia medieval mesclada a símbolos cristãos, o Tarô apresenta um mundo de símbolos e um ensinamento esotérico transmitido ao longo dos séculos.
+- **Uso:** legenda
+- **Cruzamentos:** Tarô, cartas, arcanos maiores, arcanos menores, vinte e dois, setenta e oito, esoterismo, Cabala, Idade Média; acervo: Mandalas · Europa, Sun (from the Tarocchi, series A:  Firmaments of the Universe, #44)
+- **Citação completa:**
+
+> "Jogo de cartas, sem dúvida, dos mais antigos, apresenta um mundo de símbolos."
+
+### Trecho 1985 — O teatro representa o mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEATRO (p. 871)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O teatro de origem divina — o quinto Veda, os mistérios — representa os três mundos; mais geralmente, manifesta o mundo aos olhos do espectador e o faz perceber ilusório e transitório.
+- **Uso:** legenda
+- **Cruzamentos:** teatro, Natyaveda, mistérios, representação, mundo, ilusão, Calderón, Artaud, ator; acervo: Edgar Degas, O ensaio de dança da Ópera na rua Le Peletier
+- **Citação completa:**
+
+> "De forma mais geral, o teatro representa o mundo, manifesta-o aos olhos do espectador."
+
+
+## Bloco 175 (Arquivo 441–480, pág. 22 | Livro p. 872)
+
+- Páginas cobertas: 872
+- Total do Bloco 175: 2 trechos (2 legenda / 0 base) — Trechos 1986–1987
+- Total acumulado (Dicionário de Símbolos): 1987 trechos (1976 legenda / 11 base)
+
+### Trecho 1986 — O teatro e a catarse
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEATRO (p. 872)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O espectador se projeta no ator, divide os seus sentimentos, e a expressão das paixões o liberta do que permanecia fechado nele: é a catarse, que ajuda a resolver os complexos.
+- **Uso:** legenda
+- **Cruzamentos:** teatro, espectador, ator, identificação, paixões, catarse, purificação, complexos, psicodrama, Moreno; acervo: Mary Cassatt, The Loge
+- **Citação completa:**
+
+> "O espectador é purgado, purificado, de tudo aquilo de que não conseguia libertar-se."
+
+### Trecho 1987 — As Moiras fiandeiras
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TECELAGEM (p. 872)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Tecido, fio, tear, fuso e roca são símbolos do destino: a lua tece os destinos, a aranha tece sua teia, e as Moiras, divindades lunares, são fiandeiras que atam o destino.
+- **Uso:** legenda
+- **Cruzamentos:** tecelagem, fiar, fuso, roca, tear, destino, Moiras, lua, aranha, tempo; acervo: Diego Velázquez, As Fiandeiras
+- **Citação completa:**
+
+> "As Moiras são fiandeiras, atam o destino, são divindades lunares."
+
+
+## Bloco 176 (Arquivo 441–480, pág. 22 | Livro pp. 872–873)
+
+- Páginas cobertas: 872–873
+- Total do Bloco 176: 2 trechos (2 legenda / 0 base) — Trechos 1988–1989
+- Total acumulado (Dicionário de Símbolos): 1989 trechos (1978 legenda / 11 base)
+
+### Trecho 1988 — Tecer é criar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TECELAGEM (p. 872)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** O trabalho da tecelagem é um parto; tecer não é só predestinar e reunir realidades diversas, mas criar, fazer sair de sua própria substância, como a aranha que tira de si a sua teia.
+- **Uso:** legenda
+- **Cruzamentos:** tecelagem, tear, criação, parto, aranha, teia, Aracne, Atena, forma; acervo: Peter Paul Rubens, Pallas and Arachne
+- **Citação completa:**
+
+> "Tecer não significa somente predestinar (com relação ao plano antropológico) e reunir realidades diversas (com relação ao plano cosmológico), mas também criar, fazer sair de sua própria substância, exatamente como faz a aranha, que tira de si própria a sua teia (ELIT, 159)."
+
+### Trecho 1989 — A temperança, domínio do desejo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEMPERANÇA (p. 873)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Quarta virtude cardeal, a temperança é o domínio do desejo, a moderação, a medida: o violeta que une o vermelho e o azul, o ativo e o passivo.
+- **Uso:** legenda
+- **Cruzamentos:** temperança, virtudes cardeais, moderação, medida, desejo, violeta, ativo e passivo, Tarô; acervo: Pieter Bruegel, Temperance
+- **Citação completa:**
+
+> "A temperança significa o domínio do desejo, a moderação, a medida"
+
+
+## Bloco 177 (Arquivo 441–480, pág. 23 | Livro p. 874)
+
+- Páginas cobertas: 874
+- Total do Bloco 177: 2 trechos (2 legenda / 0 base) — Trechos 1990–1991
+- Total acumulado (Dicionário de Símbolos): 1991 trechos (1980 legenda / 11 base)
+
+### Trecho 1990 — A Temperança e os dois vasos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEMPERANÇA (p. 874)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O gênio alado da Temperança passa de um vaso a outro um líquido que permanece inalterado: só o vaso muda de forma e de cor — símbolo da alquimia e da transmigração das almas.
+- **Uso:** legenda
+- **Cruzamentos:** temperança, Tarô, arcano XIV, dois vasos, líquido, alquimia, metempsicose, reencarnação, gênio alado; acervo: Mandalas · Europa, Temperance (from the Tarocchi, Series B: Cosmic Principles & Virtues, #34)
+- **Citação completa:**
+
+> "A Temperança contenta-se em passar, de um recipiente para outro, um líquido ondulante que permanece inalterado, sem que jamais se perca uma gota sequer."
+
+### Trecho 1991 — A tempestade, teofania da cólera divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEMPESTADE (p. 874)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A tempestade é símbolo teofânico da temível onipotência de Deus: diferente da tormenta, que pode prenunciar uma revelação, é manifestação da cólera divina e, às vezes, castigo.
+- **Uso:** legenda
+- **Cruzamentos:** tempestade, teofania, onipotência, cólera divina, castigo, Jó, abismo, mar, humildade; acervo: Rembrandt, A Tempestade no Mar da Galiléia
+- **Citação completa:**
+
+> "Símbolo teofânico manifestando a temível onipotência de Deus."
+
+
+## Bloco 178 (Arquivo 441–480, págs. 23–24 | Livro pp. 874–876)
+
+- Páginas cobertas: 874–876
+- Total do Bloco 178: 2 trechos (2 legenda / 0 base) — Trechos 1992–1993
+- Total acumulado (Dicionário de Símbolos): 1993 trechos (1982 legenda / 11 base)
+
+### Trecho 1992 — O templo, habitação de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEMPLO (p. 874)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Réplica terrestre dos arquétipos celestes, o templo é a habitação de Deus sobre a terra, o lugar da Presença real, situado no centro do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** templo, habitação de Deus, Presença real, centro do mundo, Jerusalém, Delfos, templum, recinto sagrado, cosmos; acervo: Rafael, A expulsão de Heliodoro do Templo
+- **Citação completa:**
+
+> "O templo é a habitação de Deus sobre a terra, o lugar da Presença real."
+
+### Trecho 1993 — O tempo, inimigo que nos corrói
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEMPO (p. 876)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A arte e a mística são um combate pela eternidade contra a morte: o tempo é, para Baudelaire, o inimigo vigilante e funesto que nos corrói o coração.
+- **Uso:** legenda
+- **Cruzamentos:** tempo, Cronos, Saturno, eternidade, morte, roda, círculo, Baudelaire, devorar; acervo: Francisco de Goya, Saturno devorando um filho
+- **Citação completa:**
+
+> "o tempo é, para Baudelaire, o inimigo vigilante e funesto, o obscuro inimigo que nos corrói o coração (Spleen e Ideal)."
+
+
+## Bloco 179 (Arquivo 441–480, págs. 24–26 | Livro pp. 876–881)
+
+- Páginas cobertas: 876–881
+- Total do Bloco 179: 2 trechos (2 legenda / 0 base) — Trechos 1994–1995
+- Total acumulado (Dicionário de Símbolos): 1995 trechos (1984 legenda / 11 base)
+
+### Trecho 1994 — O tempo, imagem móvel da eternidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TEMPO (p. 876)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** O tempo é simbolizado pela roda, pelo zodíaco, por todas as figuras circulares; o centro imóvel opõe-se ao movimento como a eternidade ao tempo — imagem móvel da imóvel eternidade.
+- **Uso:** legenda
+- **Cruzamentos:** tempo, roda, zodíaco, círculo, centro imóvel, eternidade, Santo Agostinho, ciclo; acervo: Peter Paul Rubens, Saturno
+- **Citação completa:**
+
+> "O que explica a definição agostiniana do tempo: imagem móvel da imóvel eternidade."
+
+### Trecho 1995 — O tetramorfo e os quatro Evangelistas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TETRAMORFO (p. 881)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As quatro figuras de Ezequiel e do Apocalipse — homem, touro, leão e águia — simbolizam a universalidade da presença divina e os quatro Evangelistas: a águia corresponde a João.
+- **Uso:** legenda
+- **Cruzamentos:** tetramorfo, quatro vivos, Ezequiel, Apocalipse, Evangelistas, homem, touro, leão, águia, João; acervo: Diego Velázquez, Saint John the Evangelist on the Island of Patmos
+- **Citação completa:**
+
+> "o homem do tetramorfo corresponde a Mateus; o leão, a Marcos; o touro, a Lucas; a águia, a João."
+
+
+## Bloco 180 (Arquivo 441–480, págs. 27–28 | Livro pp. 883–884)
+
+- Páginas cobertas: 883–884
+- Total do Bloco 180: 2 trechos (2 legenda / 0 base) — Trechos 1996–1997
+- Total acumulado (Dicionário de Símbolos): 1997 trechos (1986 legenda / 11 base)
+
+### Trecho 1996 — O tigre, poder e ferocidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TIGRE (p. 883)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** O tigre evoca o poder e a ferocidade; animal caçador, é símbolo da casta guerreira, e na China os Cinco Tigres guardam os pontos cardeais e o centro.
+- **Uso:** legenda
+- **Cruzamentos:** tigre, poder, ferocidade, caça, casta guerreira, Cinco Tigres, dragão, energia; acervo: Peter Paul Rubens, The Tiger Hunt
+- **Citação completa:**
+
+> "O tigre evoca, de forma geral, as idéias de poder e ferocidade"
+
+### Trecho 1997 — O tigre dos sonhos, instintos autônomos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TIGRE (p. 884)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Belo, cruel, rápido, o tigre fascina e apavora: nos sonhos, representa tendências que se tornaram autônomas, sempre prontas a nos atacar e despedaçar.
+- **Uso:** legenda
+- **Cruzamentos:** tigre, sonho, angústia, instinto, autonomia, ataque, despedaçar, fascínio, terror; acervo: Eugène Delacroix, Girl being mauled by a tiger
+- **Citação completa:**
+
+> "Segundo E. Aeppli, nos sonhos ele representa um conjunto de tendências que se tornaram completamente autônomas e que estão sempre prontas para nos atacar inesperadamente e para nos despedaçar."
+
+
+## Bloco 181 (Arquivo 441–480, págs. 29–30 | Livro pp. 887–888)
+
+- Páginas cobertas: 887–888
+- Total do Bloco 181: 2 trechos (2 legenda / 0 base) — Trechos 1998–1999
+- Total acumulado (Dicionário de Símbolos): 1999 trechos (1988 legenda / 11 base)
+
+### Trecho 1998 — O tonel sem fundo das Danaides
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TONEL (p. 887)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** As Danaides derramam água sem fim em tonéis sem fundo: como Sísifo, a repetição do mesmo ato, mas aqui o interminável desejo do homem.
+- **Uso:** legenda
+- **Cruzamentos:** tonel, Danaides, tonel sem fundo, desejo interminável, Sísifo, repetição, infernos, punição; acervo: John William Waterhouse, The Danaides
+- **Citação completa:**
+
+> "Compararíamos este símbolo ao de Sísifo, no que diz respeito à contínua repetição do mesmo ato; mas, aqui, trata-se do interminável desejo do homem que se revela."
+
+### Trecho 1999 — A torre, porta do céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TORRE (p. 888)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** A torre evoca Babel, a porta do céu, que pretendia restabelecer por artifício o eixo primordial rompido e subir à morada dos deuses; o zigurate une céu, terra e mundo subterrâneo.
+- **Uso:** legenda
+- **Cruzamentos:** torre, Babel, porta do céu, eixo do mundo, zigurate, montanha, Meru, três mundos; acervo: Pieter Bruegel, Torre de Babel
+- **Citação completa:**
+
+> "A construção de uma torre evoca imediatamente Babel, a porta do céu, cujo objetivo era o de restabelecer por um artifício o eixo primordial rompido e por ele elevar-se até a morada dos Deuses."
+
+
+## Bloco 182 (Arquivo 441–480, págs. 30–31 | Livro pp. 889–890)
+
+- Páginas cobertas: 889–890
+- Total do Bloco 182: 2 trechos (2 legenda / 0 base) — Trechos 2000–2001
+- Total acumulado (Dicionário de Símbolos): 2001 trechos (1990 legenda / 11 base)
+
+### Trecho 2000 — Babel, obra do orgulho humano
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TORRE (p. 889)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** Na revelação bíblica, a tradição do edifício sagrado se perverte: Babel torna-se a obra do orgulho humano, a cidade que se levanta contra Deus, e Jeová dispersa seus construtores.
+- **Uso:** legenda
+- **Cruzamentos:** torre, Babel, orgulho, hybris, cidade, rebelião, confusão das línguas, dispersão; acervo: Pieter Bruegel, A Torre de Babel
+- **Citação completa:**
+
+> "a Torre de Babel tornou-se a obra do orgulho humano, a tentativa do homem que pretende subir à altura da divindade e, sobre o plano coletivo, da cidade que se levanta contra Deus (BIBM, n. 5, 9)."
+
+### Trecho 2001 — O touro, força irresistível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TOURO (p. 890)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** O touro evoca a força irresistível e o arrebatamento, o macho impetuoso e o Minotauro guardião do labirinto, mas também o sêmen abundante que fertiliza a terra.
+- **Uso:** legenda
+- **Cruzamentos:** touro, força, arrebatamento, macho, Minotauro, labirinto, sêmen, fertilidade, Pasífae; acervo: Gustave Moreau, Pasiphaë
+- **Citação completa:**
+
+> "O touro evoca a idéia de irresistível força e arrebatamento."
+
+
+## Bloco 183 (Arquivo 441–480, pág. 31 | Livro p. 891)
+
+- Páginas cobertas: 891
+- Total do Bloco 183: 2 trechos (2 legenda / 0 base) — Trechos 2002–2003
+- Total acumulado (Dicionário de Símbolos): 2003 trechos (1992 legenda / 11 base)
+
+### Trecho 2002 — O touro branco e Europa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TOURO (p. 891)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Zeus toma a forma de um touro de resplandecente brancura para seduzir Europa, que se senta nas suas costas e é arrebatada através do mar até Creta.
+- **Uso:** legenda
+- **Cruzamentos:** touro, Zeus, Europa, rapto, sedução, mar, Creta, arrebatamento; acervo: Ticiano, The Rape of Europa; Rembrandt, O Rapto de Europa
+- **Citação completa:**
+
+> "É a forma de um touro de resplandecente brancura que Zeus escolhe tomar para seduzir Europa"
+
+### Trecho 2003 — Os touros indomados, violência sem freio
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TOURO (p. 891)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** Na tradição grega, os touros indomados simbolizam o desencadeamento sem freios da violência; consagrados a Posêidon e a Dioniso, animal altivo de ardor indomável.
+- **Uso:** legenda
+- **Cruzamentos:** touro, violência, ardor, Posêidon, Dioniso, combate, arena, morte, sacrifício; acervo: Édouard Manet, Corrida: a morte do touro
+- **Citação completa:**
+
+> "Na tradição grega, os touros indomados simbolizavam o desencadeamento sem freios da violência."
+
+
+## Bloco 184 (Arquivo 441–480, pág. 34 | Livro p. 897)
+
+- Páginas cobertas: 897
+- Total do Bloco 184: 2 trechos (2 legenda / 0 base) — Trechos 2004–2005
+- Total acumulado (Dicionário de Símbolos): 2005 trechos (1994 legenda / 11 base)
+
+### Trecho 2004 — O trem dos sonhos, veículo da evolução
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TREM (p. 897)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, a rede ferroviária é o Princípio cósmico impessoal com seu ritmo inexorável; o trem é a vida coletiva, o destino que nos leva, o veículo de uma evolução psíquica.
+- **Uso:** legenda
+- **Cruzamentos:** trem, estrada de ferro, sonho, destino, vida coletiva, evolução psíquica, velocidade, máquina; acervo: William Turner, Chuva, Vapor e Velocidade
+- **Citação completa:**
+
+> "simboliza uma evolução psíquica, uma tomada de consciência que prepara a uma nova vida."
+
+### Trecho 2005 — Perder o trem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TREM (p. 897)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Chegar com atraso, perder o trem, subir no trem em movimento: sonhos que indicam a oportunidade que deixamos passar, mas também um despertar da consciência.
+- **Uso:** legenda
+- **Cruzamentos:** trem, atraso, oportunidade, partida, escolha, consciência, sonho, paisagem; acervo: Vincent van Gogh, Landscape with a Carriage and a Train
+- **Citação completa:**
+
+> "Chegar com atraso, perder o trem, subir no trem já de partida: são tantos os sonhos que indicam que deixamos passar a oportunidade"
+
+
+## Bloco 185 (Arquivo 441–480, págs. 37–38 | Livro pp. 902–905)
+
+- Páginas cobertas: 902–905
+- Total do Bloco 185: 2 trechos (2 legenda / 0 base) — Trechos 2006–2007
+- Total acumulado (Dicionário de Símbolos): 2007 trechos (1996 legenda / 11 base)
+
+### Trecho 2006 — Os treze da Ceia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TREZE (p. 902)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Desde a Antiguidade o treze é de mau agouro: na última refeição de Cristo com os apóstolos eram treze à mesa; mas o décimo terceiro de um grupo é também o mais poderoso, como Zeus entre os doze deuses.
+- **Uso:** legenda
+- **Cruzamentos:** treze, mau agouro, Ceia, apóstolos, traição, Zeus, doze mais um, morte, recomeço; acervo: Leonardo da Vinci, A Última Ceia
+- **Citação completa:**
+
+> "Na última refeição de Cristo com os seus apóstolos, na Ceia, eram treze os presentes."
+
+### Trecho 2007 — O tridente de Posêidon
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRIDENTE (p. 905)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Símbolo das divindades do mar, o tridente — dentes dos monstros marinhos, ondas coroadas de espuma — é o emblema de Posêidon, senhor das águas que ele agita ou acalma.
+- **Uso:** legenda
+- **Cruzamentos:** tridente, Posêidon, Netuno, mar, ondas, domínio, poder, Trindade, raio; acervo: Agnolo Bronzino, Portrait of Andrea Doria as Neptune
+- **Citação completa:**
+
+> "O tridente é o emblema de Posêidon (Netuno), deus dos oceanos, e indica o seu domínio sobre o mundo das águas, que ele pode agitar ou acalmar."
+
+
+## Bloco 186 (Arquivo 441–480, pág. 39 | Livro p. 906)
+
+- Páginas cobertas: 906
+- Total do Bloco 186: 2 trechos (2 legenda / 0 base) — Trechos 2008–2009
+- Total acumulado (Dicionário de Símbolos): 2009 trechos (1998 legenda / 11 base)
+
+### Trecho 2008 — O grão de trigo que morre
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRIGO (p. 906)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** São João anuncia a glorificação de Jesus pela morte com o símbolo do grão de trigo: se não morrer, fica só; se morrer, produz muito fruto.
+- **Uso:** legenda
+- **Cruzamentos:** trigo, grão, morte e ressurreição, fruto, Cristo, Osíris, espiga, colheita; acervo: Vincent van Gogh, Campo de Trigo com Corvos
+- **Citação completa:**
+
+> "Se o grão de trigo que cai na terra não morrer permanecerá só; mas se morrer produzirá muito fruto."
+
+### Trecho 2009 — O grão de Elêusis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRIGO (p. 906)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Nos mistérios de Elêusis, um grão de trigo apresentado em silêncio honrava Deméter: evocava a perenidade das estações, o retorno das colheitas, a morte do grão e sua ressurreição em muitos grãos.
+- **Uso:** legenda
+- **Cruzamentos:** trigo, Elêusis, Deméter, mistérios, estações, colheita, morte e ressurreição, terra-mãe, ceifa; acervo: Pieter Bruegel, Os Ceifadores
+- **Citação completa:**
+
+> "Essa ostensão muda evocava a perenidade das estações, o retorno das colheitas, a alternância da morte do grão e de sua ressurreição em múltiplos grãos."
+
+
+## Bloco 187 (Arquivo 441–480, pág. 40 | Livro p. 908)
+
+- Páginas cobertas: 908
+- Total do Bloco 187: 2 trechos (2 legenda / 0 base) — Trechos 2010–2011
+- Total acumulado (Dicionário de Símbolos): 2011 trechos (2000 legenda / 11 base)
+
+### Trecho 2010 — Os símbolos da Trindade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRINDADE (p. 908)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Um só Deus em três Pessoas — poder, inteligência, amor: a Trindade é figurada pelo triângulo equilátero, o trevo, o trono, o livro e a pomba, a cruz com o Pai, o Filho e o Espírito.
+- **Uso:** legenda
+- **Cruzamentos:** Trindade, Pai, Filho, Espírito Santo, triângulo, trevo, pomba, cruz, três círculos; acervo: Sandro Botticelli, Santa Trindade
+- **Citação completa:**
+
+> "uma cruz com o Pai no alto, o Filho no meio e a pomba do Espírito Santo na base"
+
+### Trecho 2011 — As tríades, faces do poder divino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRINDADE (p. 908)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Em quase todas as tradições há tríades que correspondem às forças primordiais ou às faces do Deus supremo; em geral simbolizam as manifestações principais do poder divino.
+- **Uso:** legenda
+- **Cruzamentos:** Trindade, tríades, três, poder divino, Plotino, Um, glória, adoração; acervo: Albrecht Dürer, Pintura de Dürer, intitulada Adoração da Santíssima Trindade.
+- **Citação completa:**
+
+> "Em geral, as tríades simbolizam as manifestações principais do poder divino"
+
+
+## Bloco 188 (Arquivo 441–480 e 481–520, págs. 40 e 1 | Livro pp. 909–910)
+
+- Páginas cobertas: 909–910
+- Total do Bloco 188: 2 trechos (2 legenda / 0 base) — Trechos 2012–2013
+- Total acumulado (Dicionário de Símbolos): 2013 trechos (2002 legenda / 11 base)
+
+### Trecho 2012 — A trípode délfica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TRÍPODE (p. 909)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Pelo número três, a trípode é imagem do fogo e do céu dinâmico; a trípode sagrada de Delfos, onde a Pítia transmitia os oráculos de Apolo, é símbolo da participação nos segredos dos deuses.
+- **Uso:** legenda
+- **Cruzamentos:** trípode, três, Delfos, Pítia, Apolo, oráculo, inspiração, sabedoria apolínea; acervo: Michelangelo, Sibila Délfica
+- **Citação completa:**
+
+> "A mais célebre foi a trípode délfica, sede da mântica de inspiração."
+
+### Trecho 2013 — A trombeta do Juízo Final
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TROMBETA (p. 910)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** A trombeta anuncia os grandes acontecimentos históricos e cósmicos — o Juízo Final, o ataque, as cerimônias — e faz ruir os muros de Jericó; os anjos são muitas vezes representados tocando o clarim.
+- **Uso:** legenda
+- **Cruzamentos:** trombeta, Juízo Final, anjos, clarim, Jericó, sopro, som, celebração, céu e terra; acervo: Michelangelo, Juízo Final
+- **Citação completa:**
+
+> "Os anjos são muitas vezes representados tocando um clarim."
+
+
+## Bloco 189 (Arquivo 481–520, págs. 3–4 | Livro pp. 915–916)
+
+- Páginas cobertas: 915–916
+- Total do Bloco 189: 2 trechos (2 legenda / 0 base) — Trechos 2014–2015
+- Total acumulado (Dicionário de Símbolos): 2015 trechos (2004 legenda / 11 base)
+
+### Trecho 2014 — O cemitério interior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TÚMULO (p. 915)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O túmulo, morada do defunto e réplica dos montes sagrados, é para Jung um arquétipo feminino; os sonhos com túmulos revelam um cemitério interior de desejos insatisfeitos e dias felizes desaparecidos.
+- **Uso:** legenda
+- **Cruzamentos:** túmulo, morte, morada eterna, arquétipo materno, cemitério interior, memória, perda, Arcádia, metamorfose; acervo: Nicolas Poussin, Et in Arcadia ego
+- **Citação completa:**
+
+> "Os sonhos com túmulos revelam a existência de um cemitério interior: desejos insatisfeitos, amores perdidos, ambições frustradas, dias felizes desaparecidos etc."
+
+### Trecho 2015 — O corpo, túnica da alma
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete TÚNICA (p. 916)
+- **Classificação Taxonômica:** 5.2. Ecce Homo, Flagelação e Coroação de Espinhos (O Arquétipo do Servo Sofredor)
+- **Âncora editorial (Ateliê Psi):** O corpo é uma túnica para a alma; de todas as vestimentas, a túnica é a que mais se aproxima da alma: seus buracos e manchas evocam as feridas da alma.
+- **Uso:** legenda
+- **Cruzamentos:** túnica, corpo, alma, veste, despojamento, feridas, Néssus, Cristo; acervo: El Greco, El Expolio
+- **Citação completa:**
+
+> "O corpo é uma túnica para a alma."
+
+
+## Bloco 190 (Arquivo 481–520, pág. 5 | Livro p. 919)
+
+- Páginas cobertas: 919
+- Total do Bloco 190: 2 trechos (2 legenda / 0 base) — Trechos 2016–2017
+- Total acumulado (Dicionário de Símbolos): 2017 trechos (2006 legenda / 11 base)
+
+### Trecho 2016 — O unicórnio e a Virgem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete UNICÓRNIO (p. 919)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Com o chifre único na fronte — flecha espiritual, raio solar, espada de Deus —, o unicórnio representa a Virgem fecundada pelo Espírito Santo e, na Idade Média, a encarnação do Verbo.
+- **Uso:** legenda
+- **Cruzamentos:** unicórnio, chifre, pureza, Virgem, Espírito Santo, encarnação, dama, amor cavalheiresco; acervo: Rafael, Portrait of a Lady with a Unicorn
+- **Citação completa:**
+
+> "Representa na iconografia cristã a Virgem fecundada pelo Espírito Santo."
+
+### Trecho 2017 — O unicórnio, virgindade psíquica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete UNICÓRNIO (p. 919)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O chifre único marca uma etapa na diferenciação: da sexualidade ao desenvolvimento psíquico e à sublimação; símbolo da fecundidade espiritual e, ao mesmo tempo, da virgindade psíquica.
+- **Uso:** legenda
+- **Cruzamentos:** unicórnio, virgindade, sublimação, fecundidade espiritual, pureza, castidade, triunfo, poder; acervo: Gustave Moreau, The Unicorns; Piero della Francesca, Diptych of Federico da Montefeltro and Battista Sforza
+- **Citação completa:**
+
+> "Esse chifre único pode simbolizar uma etapa no caminho da diferenciação: da criação biológica (sexualidade) ao desenvolvimento psíquico (unidade assexuada) e à sublimação sexual."
+
