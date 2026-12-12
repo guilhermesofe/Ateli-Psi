@@ -95,13 +95,26 @@ for n, corpo in blocos(ht, r"\n\s*Trecho (\d+) — "):
 # não aos que falam do homem como humanidade (ex.: "Não foi o homem que criou o espírito").
 HOMEM_MASCULINO = {"homem": {31, 337}, "oc": {164, 212}}
 
+# Títulos em que a palavra é metáfora, nome próprio ou falso cognato (revisão manual de 12/12):
+# não ligam a obras que retratam a coisa. Chave = palavra normalizada (sem acento).
+EXCLUIR = {
+    "homem": {1: {"arvore"}, 43: {"ferro"}, 91: {"cabeca"}, 126: {"juizo"}, 147: {"azul", "barba"},
+              182: {"deserto"}, 259: {"chave", "chaves"}, 266: {"espelho"}, 278: {"forca"}, 284: {"dente", "dentes"},
+              340: {"braco", "bracos"}, 341: {"forca", "forcas"}, 354: {"chave", "chaves"}, 73: {"cinza"}, 80: {"forca"}},
+    "oc": {11: {"martelo"}, 23: {"face", "faces"}, 71: {"estrela"}, 72: {"ascensao"}, 100: {"casa"}, 132: {"faca"},
+           143: {"face", "faces"}, 164: {"esfera"}, 235: {"deus"}, 279: {"fonte"}, 360: {"amor"}},
+}
+
+def _ok(livro, n, chave):
+    return chave not in EXCLUIR[livro].get(n, set())
+
 def homem_para(chave):
     if len(chave) < 4:
         return []
     if chave == "homem":
         return sorted(HOMEM_MASCULINO["homem"])
     rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
-    return [n for n, h in sorted(homem.items()) if rx.search(norm(h["titulo"]))]
+    return [n for n, h in sorted(homem.items()) if rx.search(norm(h["titulo"])) and _ok("homem", n, chave)]
 
 # ---------- OC 9/1 (Os Arquétipos e o Inconsciente Coletivo) ----------
 oc = {}
@@ -115,7 +128,7 @@ def oc_para(chave):
     if chave == "homem":
         return sorted(n for n in HOMEM_MASCULINO["oc"] if n in oc)
     rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
-    return [n for n, h in sorted(oc.items()) if rx.search(norm(h["titulo"]))]
+    return [n for n, h in sorted(oc.items()) if rx.search(norm(h["titulo"])) and _ok("oc", n, chave)]
 
 # ---------- Acervo ----------
 acv = json.load(open(acervo_p, encoding="utf-8"))
