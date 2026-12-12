@@ -6587,7 +6587,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
 - **Âncora editorial (Ateliê Psi):** A luz pode surgir também como ancestral fêmea: no Oghuz-Name, uma moça de grande beleza aparece no meio de uma luz azul caída do céu e dá a Oghuz três filhos, Sol, Lua e Estrela.
 - **Uso:** legenda
-- **Cruzamentos:** luz, Gêngis Khan, princesa, homem amarelo brilhante, filhos do céu, Pomba, Espírito Santo, epifania masculina, ancestral fêmea, Oghuz-Name, Tangri, luz azul, Sol, Lua, Estrela
+- **Cruzamentos:** luz, Gêngis Khan, princesa, homem amarelo brilhante, filhos do céu, Pomba, Espírito Santo, epifania masculina, ancestral fêmea, Oghuz-Name, Tangri, luz azul, Sol, Lua, Estrela; acervo: Rafael, Madona Sistina
 - **Citação completa:**
 
 > "Mas a luz pode também aparecer, não mais como uma epifania masculina e fecundadora, mas como a ancestral fêmea que o homem fecunda."
