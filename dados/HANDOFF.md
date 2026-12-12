@@ -393,5 +393,6 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 
 - Fonte: `fontes/livro-dos-simbolos.txt` (pp. 1–46 transcritas pelo usuário; pp. 47–808 OCR, não revisado: conferir na imagem da página antes de gravar).
 - Gerador: `python3 ferramentas/gen_taschen.py N primeiroTrecho acumuladoAntes saida.txt` (dados em `ferramentas/taschen_blocos.py`; ERROS deve ser []). Depois juntar em `fontes/doc-trechos-livro-dos-simbolos.txt` e rodar `parse_trechos.py` → `trechos/livro-dos-simbolos.{json,md}`.
+- Google Doc: 1OhQC7o2yf-oYxuAE43_M-o3R0rJKwdlkq0DHr1X1g3M
 - Feito: Bloco 01 (Criação e Cosmo, OVO a COMETA, pp. 14–35), Trechos 1–29.
 - Próximo: Bloco 02 — ÁGUA (OCEANO, RIO, LAGO/LAGOA, REMOINHO, QUEDA DE ÁGUA, INUNDAÇÃO/DILÚVIO, BOLHA), pp. 36 ss., a partir do Trecho 30.
