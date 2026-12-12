@@ -21,7 +21,7 @@ Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exat
 | `ferramentas/parse_trechos.py` | Converte o texto exportado de um Doc de trechos em `.md` + `.json` |
 | `ferramentas/xlsx2csv.py` | Converte cada aba de um `.xlsx` em CSV |
 
-Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (só Dicionário), `fonte`, `classificacao`, `ancora`, `uso`, `citacao`, `cruzamentos` (vazio em *O Homem e seus Símbolos*). Cada JSON traz também `blocos` (cabeçalho de cada bloco, com totais).
+Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (só Dicionário), `fonte`, `classificacao`, `ancora`, `uso`, `citacao`, `cruzamentos` (vazio em *O Homem e seus Símbolos*), `obs` (Obs. editorial, quando houver). Cada JSON traz também `blocos` (cabeçalho de cada bloco, com totais).
 
 ### Fontes originais (Google Drive)
 

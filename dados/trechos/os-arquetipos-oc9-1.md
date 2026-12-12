@@ -40,7 +40,6 @@ Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 - **Citação completa:**
 
 > "Archetypus é uma perífrase explicativa do είδος platônico. Para aquilo que nos ocupa, a denominação é precisa e de grande ajuda, pois nos diz que, no concernente aos conteúdos do inconsciente coletivo, estamos tratando de tipos arcaicos ou melhor - primordiais, isto é, de imagens universais que existiram desde os tempos mais remotos. O termo représentations collectives, usado por Lévy-Bruhl para designar as figuras simbólicas da cosmovisão primitiva, poderia também ser aplicado aos conteúdos inconscientes, uma vez que ambos têm praticamente o mesmo significado."
-> Obs. editorial: no livro, a palavra grega está grafada com acento circunflexo (εῖδος).
 
 ### Trecho 04 — O arquétipo imediato nos sonhos e sua elaboração nos mitos
 
@@ -121,7 +120,6 @@ Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 - **Citação completa:**
 
 > "Quando o espírito se torna pesado, transforma-se em água e o intelecto tomado de presunção luciferina usurpa o trono onde reinava o espírito. O espírito pode reivindicar legitimamente o patria potestas (pátrio poder) sobre a alma; não, porém, o intelecto nascido da terra, por ser espada ou martelo do homem e não um criador de mundos espirituais, um pai da alma."
-> Obs. editorial: o PDF traz "patrias potestas"; corrigido para "patria potestas".
 
 ### Trecho 12 — O sopro do pneuma sobre o lago escuro e o Pã africano
 
@@ -228,7 +226,6 @@ Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 - **Citação completa:**
 
 > "Desde que as estrelas caíram do céu e nossos símbolos mais altos empalideceram, uma vida secreta governa o inconsciente. É por isso que temos hoje uma psicologia, e falamos do inconsciente. Tudo isto seria supérfluo, e o é de fato, numa época e numa forma de cultura que possui símbolos. Estes são espíritos do alto e assim, pois, o espírito também está no alto. [...] Nosso inconsciente, porém, contém a água viva, espírito que se tornou natureza, e por isso está perturbado. O céu tornou-se para nós espaço cósmico físico, o empíreo divino, uma encantadora lembrança de como as coisas eram outrora. Mas 'nosso coração arde' e uma secreta intranquilidade corrói as raízes do nosso ser. Podemos indagar com a Völuspâ: O que murmura Wotan sobre a cabeça de Mimir? A fonte já está fervendo."
-> Obs. editorial: o PDF traz "tomou-se" (duas vezes); corrigido para "tornou-se".
 
 ### Trecho 22 — O pescador das profundezas e a ninfa apanhada na rede
 
@@ -475,7 +472,6 @@ Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 - **Citação completa:**
 
 > "A psicologia sabe o quanto ideias religiosas têm a ver com imagens parentais. A história preservou testemunhos poderosos desta evidência, independentemente das descobertas médicas modernas, que levaram certas pessoas a supor que as relações com os pais são a origem real das ideias religiosas. Esta hipótese porém é baseada num conhecimento falho dos fatos. [...] A única coisa que sabemos positivamente a partir da experiência psicológica é que há ideias teístas associadas às imagines parentais, inconscientes para a maioria de nossos pacientes. [...] Na medida em que temos algum conhecimento acerca do homem, sabemos que ele sempre está sob a influência de ideias dominantes. Quem alegar que é isento de uma tal influência é suspeito de haver substituído uma forma conhecida de crença religiosa por uma variante desconhecida tanto para ele como para os outros. Em lugar do teísmo ele se devota ao ateísmo, em lugar de Dioniso ele prefere o Mitra mais moderno, e, em lugar do céu, procura o paraíso na terra. Um ser humano sem uma représentation collective dominante seria um fenômeno totalmente anormal. [...] O arquétipo das ideias religiosas possui, como todo instinto, a sua energia específica, que ele não perde ainda que sua consciência o ignore. [...] Quem consegue descartar um manto de fé, só pode fazê-lo graças à convicção de ter um outro à mão – plus ça change, plus ça reste la même chose! Ninguém escapa do preconceito da condição humana."
-> Obs. editorial: o PDF traz "represéntation"; corrigido para "représentation".
 
 ### Trecho 46 — A sizígia divina nas visões místicas de Nicolau de Flüe, Digulleville e Anna Kingsford
 
@@ -543,7 +539,6 @@ Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** Se a juventude pede emancipação do fascínio materno, a segunda metade da vida exige reatar o vínculo com a anima para não sucumbir à rigidez e ao esvaziamento.
 - **Uso:** legenda
-Obs. editorial: para post, usar só o início e o fim (metade da vida); o trecho do meio reflete visão da época sobre homossexualidade e não deve ir para legenda.
 - **Citação completa:**
 
 > "No entanto, quero esboçar rapidamente meu ponto de vista em relação a ela: pessoas mais jovens, antes de atingirem a metade da vida (por volta dos trinta e cinco anos) conseguem suportar sem dano até mesmo a perda aparentemente total da anima. Em todo caso, neste estágio um homem deveria conseguir ser um homem. À medida em que cresce, o jovem deve poder libertar-se do fascínio pela anima, exercido sobre ele pela mãe. Há, no entanto, exceções, especialmente no caso de artistas, onde o problema se coloca frequentemente de modo bastante diferente; o mesmo se dá com o homossexualismo que em geral se caracteriza por uma identificação com a anima. Em vista da conhecida frequência deste último fenômeno, concebê-lo como uma perversão patológica é extremamente questionável. Segundo as descobertas da psicologia, trata-se mais de um desligamento incompleto do arquétipo hermafrodita, unido a uma resistência expressa a identificar-se com o papel de um ser sexual unilateral. Uma tal disposição não deve ser julgada sempre como negativa, posto que conserva o tipo humano originário que, de certa maneira, se perde no ser sexualmente unilateral. Depois da metade da vida, no entanto, a perda permanente da anima significa uma diminuição progressiva de vitalidade, flexibilidade e humanidade. Em regra geral, disso vai resultar uma rigidez prematura, quando não uma esclerose, estereotipia, unilateralidade fanática, obstinação, pedantismo ou seu contrário: resignação, cansaço, desleixo, irresponsabilidade e finalmente um ramolissement infantil, com tendência ao alcoolismo. Depois da metade da vida deveria restabelecer-se, na medida do possível, a conexão com a esfera da vivência arquetípica."
@@ -640,7 +635,6 @@ Obs. editorial: para post, usar só o início e o fim (metade da vida); o trecho
 - **Classificação Taxonômica:** SEM ENCAIXE (tipologia do complexo materno no homem)
 - **Âncora editorial (Ateliê Psi):** No filho, o complexo materno nunca é puro porque se entrelaça à anima: pode aprisionar na busca sem fim pela mãe em cada mulher ou florescer em eros diferenciado, gosto estético e ousadia criadora.
 - **Uso:** base
-Obs. editorial: o texto reflete a visão da época sobre homossexualidade; não usar esses trechos em legenda.
 - **Citação completa:**
 
 > "Os efeitos do complexo materno diferem segundo ocorrerem no filho ou na filha. Efeitos típicos no filho são o homossexualismo, o dom-juanismo e eventualmente também a impotência. No homossexualismo o componente heterossexual fica preso à figura da mãe de modo inconsciente; no dom-juanismo, a mãe é procurada inconscientemente 'em cada mulher'. Os efeitos do complexo materno sobre o filho são representados pela ideologia do tipo Cibele-Átis: autocastração, loucura e morte prematura. O complexo materno no filho não é puro, na medida em que existe uma dessemelhança quanto ao sexo. Essa diferença é a razão pela qual em cada complexo materno masculino, ao lado do arquétipo materno, a anima do parceiro sexual masculino desempenha um papel importante. [...] No entanto, se o tirarmos desse quadro patológico demasiado estreito, dando-lhe uma conotação mais ampla e abrangente, poderemos fazer menção também de sua influência positiva: no filho, produz-se, além do homossexualismo ou em lugar dele, uma diferenciação do eros (algo neste sentido é sugerido no Simpósio de Platão); ou então um desenvolvimento do bom gosto e da estética, fomentados pela presença de um certo elemento feminino; podem ainda ocorrer dons de educador aperfeiçoados pela intuição e tato femininos ou um espírito histórico conservador no bom sentido que preserva cuidadosamente todos os valores do passado. [...] O que é dom-juanismo negativo pode significar uma masculinidade arrojada, uma ambição por metas supremas, em seu aspecto positivo; além de uma violência frente a toda estupidez, obstinação, injustiça e preguiça, uma prontidão para sacrificar-se pelo que reconhece como correto tocando as raias do heroísmo; perseverança, inflexibilidade e tenaz força de vontade; uma curiosidade que não se assusta diante dos enigmas do mundo; e, finalmente, um espírito revolucionário, que constrói uma nova morada para seus semelhantes ou renova a face do mundo."
@@ -674,7 +668,6 @@ Obs. editorial: o texto reflete a visão da época sobre homossexualidade; não 
 - **Citação completa:**
 
 > "Se não ocorrer uma exacerbação do eros no complexo materno feminino, produzir-se-á uma identificação com a mãe e um bloqueio da própria iniciativa feminina. Dá-se então uma projeção da personalidade da filha sobre a mãe, em virtude da inconsciência de seu mundo instintivo materno e de seu eros. [...] Involuntariamente admirada pela filha, a mãe vive tudo antecipadamente em seu lugar. A filha contenta-se em depender da mãe, de um modo desinteressado e inconscientemente ela se esforça contra sua vontade a ascender pouco a pouco a uma posição de tirana da própria mãe, no início sob a máscara da mais perfeita lealdade e devoção. Ela vive uma existência de sombra, muitas vezes visivelmente sugada pela mãe, cuja vida ela prolonga como que através de uma permanente transfusão de sangue. Tais virgens exangues não são imunes ao casamento. Pelo contrário, apesar de sua qualidade de sombra e de sua apatia, ou justamente por causa disso, elas são altamente cotadas no mercado do casamento. São de tal forma vazias que um homem pode nelas enxergar o que bem entender; além disso, são tão inconscientes que seu inconsciente estende inúmeras antenas, para não dizer tentáculos de pólipos invisíveis que captam todas as projeções masculinas, para a grande satisfação dos homens. Tamanha indefinição feminina é a contraface almejada de uma definição masculina inequívoca, a qual só pode ser estabelecida de uma forma algo satisfatória quando há condições de empurrar tudo o que é duvidoso, ambíguo, indefinido, obscuro para a projeção sobre uma encantadora inocência feminina. [...] Foi assim que Plutão raptou Perséfone da inconsolável Deméter, mas por um decreto dos deuses teve que ceder sua mulher para a sogra, a cada verão."
-> Obs. editorial: o PDF traz "inumeras" e "inocência femina"; corrigido para "inúmeras" e "inocência feminina".
 
 ### Trecho 65 — A defesa contra a mãe: a recusa do útero e o despertar reativo do intelecto crítico
 
@@ -745,7 +738,6 @@ Obs. editorial: o texto reflete a visão da época sobre homossexualidade; não 
 - **Citação completa:**
 
 > "Um complexo só é realmente superado quando a vida o esgota até o fim. Aquilo que afastamos de nós devido ao complexo, deveremos tragá-lo junto com a borra, se quisermos desvencilhar-nos dele. Este tipo de mulher aproxima-se do mundo desviando o rosto, tal como a mulher de Lót, o olhar voltado para Sodoma e Gomorra. Nesse ínterim, a vida passa por ela como um sonho, uma fonte enfadonha de ilusões, desapontamentos e irritações, que repousam unicamente em sua incapacidade de olhar para frente. Assim sua vida se torna o que mais combate, isto é, o apenas-materno-feminino, devido à sua atitude apenas inconsciente e reativa para com a realidade. Olhar para frente, porém, faz com que o mundo se abra para ela pela primeira vez na clara luz da maturidade, embelezada pelas cores e todos os maravilhosos encantos da juventude e, às vezes, até da infância. Olhar significa o conhecimento e descoberta da verdade que representa a condição indispensável da consciência. Uma parte da vida foi perdida, o sentido da vida, porém, está salvo. [...] Graças à sua lucidez, objetividade e masculinidade, este tipo de mulher é encontrado frequentemente ocupando cargos importantes, em que sua feminilidade materna, tardiamente descoberta, conduzida por uma inteligência fria, desenvolve uma eficiência propícia. [...] O eros do homem não leva unicamente para cima, mas também para baixo, àquele mundo sinistro e escuro de uma Hécate e de uma Kali, horror de todo homem espiritual. A inteligência dessa mulher será uma estrela para ele na escuridão desesperadora dos caminhos aparentemente equivocados e infindáveis da vida."
-> Obs. editorial: o PDF traz "desvencilharnos", "irritaçães" e "maternofeminino"; corrigido para "desvencilhar-nos", "irritações" e "materno-feminino".
 
 ### Trecho 72 — O "dentro" apriorístico e a ascensão do arquétipo da mãe pessoal à avó e à Grande Mãe
 
@@ -823,7 +815,6 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Citação completa:**
 
 > "A alquimia viu a simbologia da união dos opostos na árvore, e por isso não é de surpreender que o inconsciente do homem hodierno, o qual já não se sente à vontade no seu mundo, nem pode basear sua existência no passado transcorrido, nem no futuro ainda por vir, volte a buscar o símbolo da árvore da vida, enraizada neste mundo, crescendo em direção ao polo celeste, que o homem também é. Na história do símbolo, a árvore é descrita como o caminho e o crescimento para o imutável e eterno, gerada pela união dos opostos e possibilitando a mesma através do seu eterno já existir. É como se o homem, que procura em vão sua existência, disso fazendo uma filosofia, só encontrasse o caminho de volta àquele mundo no qual não se sente estranho, através da vivência da realidade simbólica."
-> Obs. editorial: o PDF traz "hordierno"; corrigido para "hodierno".
 
 ### Trecho 79 — Renovatio e transmutação: do ser mortal ao ser imortal
 
@@ -991,7 +982,6 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Classificação Taxonômica:** SEM ENCAIXE (psicologia das massas e crítica política)
 - **Âncora editorial (Ateliê Psi):** A comunidade dá coragem e dignidade, mas o presente imerecido tende a virar exigência em vez de conquista própria.
 - **Uso:** base
-Obs. editorial: o final do parágrafo traz juízo político (comunismo/Estado); não usar essa parte em legendas.
 - **Citação completa:**
 
 > "A comunidade pode conferir ao indivíduo coragem, decisão e dignidade que ele perderia facilmente no isolamento. Ela pode despertar nele a lembrança de ser um homem entre homens. [...] Tais presentes, muitas vezes imerecidos, significam no momento uma graça especial, mas a longo prazo há o perigo de o presente transformar-se em perda, uma vez que a natureza humana tem a debilidade de julgar que é indiscutivelmente sua tal dádiva; por isso, num momento de necessidade, passa a exigir esse presente como um direito seu em vez de obtê-lo mediante o próprio esforço."
@@ -1101,7 +1091,6 @@ Obs. editorial: o final do parágrafo traz juízo político (comunismo/Estado); 
 - **Citação completa:**
 
 > "A gruta é o lugar do renascimento, aquele espaço oco secreto em que se é encerrado, a fim de ser incubado e renovado. [...] A lenda tem o seguinte sentido: Quem por acaso chega nessa gruta, ou seja, na gruta que cada um tem dentro de si, ou na escuridão que fica por detrás da sua consciência, é envolvido num processo de transformação, a princípio inconsciente. Através dessa entrada no inconsciente ele produz uma conexão de sua consciência com os conteúdos inconscientes. Pode então ocorrer uma grande modificação de sua personalidade no sentido positivo ou negativo."
-> Obs. editorial: o PDF traz "fíca"; corrigido para "fica".
 
 ### Trecho 106 — A obediência à lei como substituto da transformação
 
@@ -1119,7 +1108,6 @@ Obs. editorial: o final do parágrafo traz juízo político (comunismo/Estado); 
 - **Classificação Taxonômica:** SEM ENCAIXE (narrativa corânica transcrita por Jung)
 - **Âncora editorial (Ateliê Psi):** Diante de atos que parecem absurdos ou injustos, Moisés aprende que a sabedoria superior age por razões que a consciência ainda não pode suportar.
 - **Uso:** base
-Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung; usar só como base narrativa.
 - **Citação completa:**
 
 > "Moisés disse-lhe: – Devo seguir-te para que me ensines uma parte da sabedoria que aprendeste, para minha orientação? Mas o servo respondeu: – Não aguentarás ficar a meu lado; como suportarias pacientemente estar perto de coisas que não podes compreender? [...] Eu não agi portanto por capricho. Vê, esta é a explicação daquilo que não conseguiste suportar com paciência."
@@ -1505,7 +1493,6 @@ Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung;
 - **Citação completa:**
 
 > "Só a própria imagem é concreta, clara ou nítida e sem ambiguidades, quando é representada em seu contexto habitual. Nesta forma ela diz tudo o que contém. Mas assim que procuramos abstrair a 'essência própria' da imagem, esta torna-se indistinta e se dissolve finalmente em brumas. Para compreender a sua função viva temos de preservá-la como um ser vivo em sua complexidade, sem pretender examiná-la cientificamente segundo a anatomia de seu cadáver ou, historicamente, segundo a arqueologia de suas ruínas."
-> Obs. editorial: o PDF traz "nitida"; corrigido para "nítida".
 
 ### Trecho 145 — Mãe e jovem: a figura dupla da Core na mulher
 
@@ -1536,7 +1523,6 @@ Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung;
 - **Citação completa:**
 
 > "As figuras correspondentes a Deméter e Hécate são figuras maternas superiores e de estatura sobrenatural, as quais vão do tipo Pietà até o tipo Baubo. [...] Em representações desenhadas ou plásticas, a 'mãe' é sempre escura e até preta ou vermelha (que são suas cores principais), o rosto tem uma expressão primitiva ou animal, sua forma assemelha-se não raro ao ideal neolítico da Vênus de Brassempouy, ou da de Willendorf ou ainda o da adormecida de Hal Saflieni. [...] A Mãe-Terra desempenha um papel importante no inconsciente da mulher, pois todas as suas manifestações são caracterizadas como sendo 'poderosas'. Isso mostra que nesses casos o 'elemento-Mãe-Terra', no consciente, é anormalmente fraco, necessitando, portanto, ser fortalecido."
-> Obs. editorial: o PDF traz "Pietá"; corrigido para "Pietà".
 
 ### Trecho 148 — A personalidade supraordenada: o ser humano total
 
@@ -1733,7 +1719,6 @@ Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung;
 - **Citação completa:**
 
 > "O 'sopro fresco do espírito' indica, por um lado, o parentesco originário da psyché com psychrós e psýchos sendo que estes dois últimos têm o sentido de frio e, por outro lado, o significado originário de pneúma, o que designa somente 'o ar em movimento'; animus e anima, por sua vez, têm a ver com ánemos (vento). [...] A emoção é concebida como possessão, desde os tempos mais remotos, e por isso dizemos ainda hoje que um indivíduo irascível é possuído pelo demônio ou por um mau espírito [...]."
-> Obs. editorial: as palavras gregas foram transliteradas (no livro estão em alfabeto grego).
 
 ### Trecho 167 — O espírito alado: o vivificante contra a inércia da matéria
 
@@ -1844,7 +1829,6 @@ Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung;
 - **Citação completa:**
 
 > "Do mesmo modo, o arquétipo do Sábio é minúsculo, quase imperceptível, e, no entanto, uma força do destino capaz de determiná-lo, quando se vai ao fundo das coisas. Os arquétipos têm esta peculiaridade em comum com o mundo atômico [...]. Tornou-se claro que não é só no âmbito físico, mas também na investigação psicológica, que o maior efeito provém do menor. Quantas vezes, num momento crítico da vida, tudo depende de um nada aparente!"
-> Obs. editorial: o PDF traz "provém no menor"; corrigido para "do menor".
 
 ### Trecho 178 — O Velho caolho: Osíris, Wotan e o vivificador que também mata
 
@@ -1865,7 +1849,6 @@ Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung;
 - **Citação completa:**
 
 > "Isto é claramente possível, como mostra a experiência do dia a dia: o saber superior, mas subliminar do destino, encerra o incidente desagradável, a fim de intimidar o João bobo da consciência do eu, para trazê-lo ao caminho próprio que ele jamais teria encontrado em sua estupidez. [...] O Velho, na realidade, também tem um aspecto mau, como um xamã primitivo que, por um lado, cura, e ainda, por outro, é o temível preparador de venenos. A palavra phármakon significa tanto remédio como veneno, e veneno afinal pode ser um ou outro."
-> Obs. editorial: a palavra grega foi transliterada (no livro está em alfabeto grego).
 
 ### Trecho 180 — Se o animal fosse consciente, seria mais piedoso que o homem
 
@@ -1893,7 +1876,6 @@ Obs. editorial: o texto é do Corão (tradução citada por Jung), não de Jung;
 - **Classificação Taxonômica:** SEM ENCAIXE (inclusão da sombra; crítica histórica)
 - **Âncora editorial (Ateliê Psi):** A inteireza só se conquista incluindo o espírito sombrio — ignorá-lo é entregar-se a ele.
 - **Uso:** base
-Obs. editorial: o parágrafo trata de wotanismo e nacional-socialismo; usar só o trecho citado, sem a parte histórico-política.
 - **Citação completa:**
 
 > "Por outro lado, o conto mostra que o homem só pode conseguir a totalidade, num sentido de inteireza, através da inclusão do espírito sombrio, e que este último até mesmo representa uma causa instrumentalis da individuação salvífica. [...] O conto no entanto mostra como proceder se quisermos superar o poder do espírito sombrio: devemos utilizar os seus métodos contra ele mesmo [...]."
@@ -1973,7 +1955,6 @@ Obs. editorial: o parágrafo trata de wotanismo e nacional-socialismo; usar só 
 - **Citação completa:**
 
 > "Tais costumes medievais demonstram o papel da figura do 'trickster' ad oculos, e quando desapareceram do âmbito eclesiástico, reapareceram no palco profano da Comédia italiana sob a forma de tipos cômicos [...]. O cinzel de Jacques Callot preservou essas figuras clássicas para a posteridade: as Pulcinellas, Cucorognas, Chico Sgarras etc. Em contos picarescos, na alegria desenfreada do carnaval, em rituais de cura e magia, nas angústias e iluminações religiosas, o fantasma do 'trickster' se imiscui em figuras ora inconfundíveis, ora vagas, na mitologia de todos os tempos e lugares [...]."
-> Obs. editorial: o PDF traz "Callots"; corrigido para "Callot".
 
 ### Trecho 190 — A insídia do objeto: o trickster como sombra
 
@@ -2031,7 +2012,6 @@ Obs. editorial: o parágrafo trata de wotanismo e nacional-socialismo; usar só 
 - **Classificação Taxonômica:** SEM ENCAIXE (sombra inconsciente e dependência do meio)
 - **Âncora editorial (Ateliê Psi):** Quem acredita que tudo vem de fora espera a salvação de fora — e perde a capacidade de olhar para dentro.
 - **Uso:** base
-Obs. editorial: o parágrafo contém crítica social (Estado, sociedade); usar com cuidado.
 - **Citação completa:**
 
 > "A opinião desastrosa de que a alma humana recebe tudo de fora pelo fato de ter nascido tabula rasa é responsável pela crença errônea de que em circunstâncias externas normais o indivíduo está em perfeita ordem. [...] Sob a influência desses preconceitos, o indivíduo sente-se dependente por completo do seu meio, perdendo a capacidade de introspecção. [...] Ele nem mesmo descobriu ainda sua possibilidade de ter um impulso moral espontâneo, independentemente de espectadores."
@@ -2085,7 +2065,6 @@ Obs. editorial: o parágrafo contém crítica social (Estado, sociedade); usar c
 - **Citação completa:**
 
 > "Somente no estado de total desamparo e desespero surgirá a nostalgia do 'salvador', isto é, o conhecimento e a integração inevitável da sombra criam um estado tal de angústia que, de certa forma, somente um salvador sobrenatural poderá desemaranhar o novelo do destino. [...] trata-se de um desenvolvimento da consciência, a qual se liberta gradualmente da prisão da agnoia, ou seja, da inconsciência, e o salvador é por isso um portador de luz. Tal como na forma coletivo-mitológica, a sombra individual também traz em si o germe da enantiodromia, da conversão, em seu oposto."
-> Obs. editorial: a palavra grega foi transliterada (no livro está em alfabeto grego).
 
 
 ## Bloco 11 — — §§ 489–524 (cap. X. Consciência, inconsciente e individuação)
@@ -2571,7 +2550,6 @@ Obs. editorial: o parágrafo contém crítica social (Estado, sociedade); usar c
 - **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
 - **Âncora editorial (Ateliê Psi):** A matéria mais pesada como símbolo do espírito mais alto.
 - **Uso:** legenda
-Obs. editorial: Omitida a fórmula em grego (líthos ou líthos), traduzida no próprio texto.
 - **Citação completa:**
 
 > "A antiga fórmula [...] (lapis non lapis, pedra não pedra) expressa esse dilema: trata-se de uma complexio oppositorum semelhante à natureza da luz, a qual se comporta ora como partícula, ora como pura onda [...]"
@@ -2592,7 +2570,6 @@ Obs. editorial: Omitida a fórmula em grego (líthos ou líthos), traduzida no p
 - **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
 - **Âncora editorial (Ateliê Psi):** As cores como linguagem simbólica de corpo e alma.
 - **Uso:** legenda
-Obs. editorial: Omitido o termo grego final (noûs), equivalente a mens.
 - **Citação completa:**
 
 > "[...] a vermelha, significando sangue e afetividade, ou seja, a reação fisiológica que liga espírito e corpo, e a azul, significando o processo espiritual [...]"
@@ -2693,7 +2670,6 @@ Obs. editorial: Omitido o termo grego final (noûs), equivalente a mens.
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
 - **Âncora editorial (Ateliê Psi):** A política de avestruz diante da sombra.
 - **Uso:** base
-Obs. editorial: Passagem com referência implícita ao contexto histórico da época (Segunda Guerra); usar só a reflexão geral sobre a sombra, sem alusão política.
 - **Citação completa:**
 
 > "Voltar as costas para o mal sem mais, a fim de poder assim evitá-lo, pertence ao vasto arsenal de ingenuidades antiquadas. Trata-se de uma política de avestruz, que não afeta de maneira nenhuma a realidade do mal."
@@ -2956,7 +2932,6 @@ Obs. editorial: Passagem com referência implícita ao contexto histórico da é
 - **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
 - **Âncora editorial (Ateliê Psi):** Dualidades que se equilibram até perderem a agudeza.
 - **Uso:** legenda
-Obs. editorial: Frase de Multatuli citada por Jung.
 - **Citação completa:**
 
 > "Nada é totalmente verdadeiro e mesmo isto não o é"
@@ -2997,7 +2972,6 @@ Obs. editorial: Frase de Multatuli citada por Jung.
 - **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
 - **Âncora editorial (Ateliê Psi):** Reencontrar as raízes deixadas para trás.
 - **Uso:** legenda
-Obs. editorial: O restante do § 617 critica os regimes totalitários da época; não usar essa parte em legenda.
 - **Citação completa:**
 
 > "A senhora X teve que voltar à pátria de sua mãe a fim de reencontrar a sua terra – vestigia retro! Esta é uma tarefa atualmente colocada não só às pessoas individualmente, mas a civilizações inteiras."
@@ -3008,7 +2982,6 @@ Obs. editorial: O restante do § 617 critica os regimes totalitários da época;
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** Toda transformação coletiva começa pela responsabilidade de cada um.
 - **Uso:** base
-Obs. editorial: Parágrafo com crítica política à tirania (contexto da época); usar só a ideia da responsabilidade individual.
 - **Citação completa:**
 
 > "Este problema não pode ser resolvido coletivamente, pois a massa não se modifica se o indivíduo não se modificar. [...] A melhoria de um mal generalizado começa pelo indivíduo, e isto só quando este se responsabiliza por si mesmo, sem culpar o outro."
@@ -3059,7 +3032,6 @@ Obs. editorial: Parágrafo com crítica política à tirania (contexto da época
 - **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
 - **Âncora editorial (Ateliê Psi):** Um arquétipo universal, anterior aos pacientes que o redescobrem.
 - **Uso:** base
-Obs. editorial: Corrigido erro tipográfico do livro ("todos aos tempos" → "todos os tempos").
 - **Citação completa:**
 
 > "Pude convencer-me, através de meu próprio estudo, de que mandalas foram desenhados, pintados, esculpidos na pedra e construídos em todos os tempos e lugares, muito antes que meus pacientes os descobrissem."

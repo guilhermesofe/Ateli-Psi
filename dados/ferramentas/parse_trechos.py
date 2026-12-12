@@ -34,6 +34,8 @@ for ln in lines:
         if field=='citacao' and k!='cruzamentos' and cur['citacao']:
             pass
         field=k; cur[k]=(cur[k]+'\n'+m.group(2)).strip() if cur[k] else m.group(2); continue
+    if cur is not None and ln.strip().startswith('Obs. editorial'):
+        cur['obs']=(cur.get('obs','')+'\n'+ln.strip()).strip(); field=None; continue
     if field and ln.strip():
         cur[field]=(cur[field]+'\n'+ln.strip()) if cur[field] else ln.strip()
 close()
