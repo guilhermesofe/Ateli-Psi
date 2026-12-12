@@ -1021,6 +1021,60 @@
     "Total do Bloco 121: 5 trechos (5 legenda / 0 base) — Trechos 1850–1854",
     "Total acumulado (Dicionário de Símbolos): 1854 trechos (1843 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 122,
+   "cabecalho": [
+    "Bloco 122 (Arquivo 361–400, pág. 737 | Livro 737)",
+    "Páginas cobertas: 737–739",
+    "Total do Bloco 122: 3 trechos (3 legenda / 0 base) — Trechos 1855–1857",
+    "Total acumulado (Dicionário de Símbolos): 1857 trechos (1846 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 123,
+   "cabecalho": [
+    "Bloco 123 (Arquivo 361–400, pág. 739 | Livro 739)",
+    "Páginas cobertas: 739–740",
+    "Total do Bloco 123: 3 trechos (3 legenda / 0 base) — Trechos 1858–1860",
+    "Total acumulado (Dicionário de Símbolos): 1860 trechos (1849 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 124,
+   "cabecalho": [
+    "Bloco 124 (Arquivo 361–400, pág. 741 | Livro 741)",
+    "Páginas cobertas: 741–742",
+    "Total do Bloco 124: 4 trechos (4 legenda / 0 base) — Trechos 1861–1864",
+    "Total acumulado (Dicionário de Símbolos): 1864 trechos (1853 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 125,
+   "cabecalho": [
+    "Bloco 125 (Arquivo 361–400, pág. 744 | Livro 744)",
+    "Páginas cobertas: 744–745",
+    "Total do Bloco 125: 3 trechos (3 legenda / 0 base) — Trechos 1865–1867",
+    "Total acumulado (Dicionário de Símbolos): 1867 trechos (1856 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 126,
+   "cabecalho": [
+    "Bloco 126 (Arquivo 361–400, pág. 745 | Livro 745)",
+    "Páginas cobertas: 745–748",
+    "Total do Bloco 126: 3 trechos (3 legenda / 0 base) — Trechos 1868–1870",
+    "Total acumulado (Dicionário de Símbolos): 1870 trechos (1859 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 127,
+   "cabecalho": [
+    "Bloco 127 (Arquivo 361–400, pág. 748 | Livro 748)",
+    "Páginas cobertas: 748–749",
+    "Total do Bloco 127: 3 trechos (3 legenda / 0 base) — Trechos 1871–1873",
+    "Total acumulado (Dicionário de Símbolos): 1873 trechos (1862 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -16376,6 +16430,253 @@
    "citacao": "\"A peônia é, na China, um símbolo de riqueza e de honra, em razão do porte de sua flor e de sua cor vermelha*.\"",
    "cruzamentos": "peônia, China, riqueza, honra, flor, vermelho, cinabre, imortalidade, fênix, vergonha, planta medicinal; acervo: Berthe Morisot, Peonies",
    "verbete": "PEÔNIA"
+  },
+  {
+   "numero": 1855,
+   "titulo": "Poseidon, deus do mar revolto",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 122,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POSEIDON (p. 738)",
+   "classificacao": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+   "ancora": "Senhor das águas, Poseidon tem por atributo o tridente, análogo ao raio de Zeus, imagem do jorrar das ondas e dos relâmpagos; é deus temível, antes do mar revolto que da bonança.",
+   "uso": "legenda",
+   "citacao": "\"Pois Poseidon é um deus temível: ele é antes o deus do mar revolto que da bonança\"",
+   "cruzamentos": "Poseidon, Netuno, tridente, águas, mar revolto, tempestade, raio, Zeus, cavalo, touro, golfinho; acervo: Agnolo Bronzino, Portrait of Andrea Doria as Neptune; Caravaggio, Jupiter, Neptune and Pluto",
+   "verbete": "POSEIDON"
+  },
+  {
+   "numero": 1856,
+   "titulo": "Poseidon, as águas de baixo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 122,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POSEIDON (p. 739)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Poseidon seria o símbolo das águas primordiais, das águas de baixo, onde a vida nasce ainda indiferenciada, tempestuosa e monstruosa: expressão ctoniana das forças criadoras à procura de formas sólidas.",
+   "uso": "legenda",
+   "citacao": "\"Poseidon é a expressão ctoniana das forças criadoras; ele encarna as forças elementares e ainda indeterminadas de uma natureza que está à procura de formas sólidas e duráveis.\"",
+   "cruzamentos": "Poseidon, águas primordiais, águas de baixo, força ctoniana, tremores de terra, forças criadoras, indiferenciado, monstruoso, Diel, perversão; acervo: Caravaggio, Jupiter, Neptune and Pluto; Agnolo Bronzino, Portrait of Andrea Doria as Neptune",
+   "verbete": "POSEIDON"
+  },
+  {
+   "numero": 1857,
+   "titulo": "O pote, símbolo feminino",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 122,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POTE (p. 738)",
+   "classificacao": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
+   "ancora": "Na Índia o pote é símbolo aquático e sobretudo feminino; em cultos dravidianos a própria Deusa é representada por um pote, e a água que ele contém é a substância da manifestação, nascida da fecundação celeste.",
+   "uso": "legenda",
+   "citacao": "\"Um simbolismo mais geral é o que conhece a Índia, onde o pote é um símbolo aquático, mas sobretudo um símbolo feminino.\"",
+   "cruzamentos": "pote, jarra, água, símbolo feminino, Deusa, Índia, Devi, dança do pote, fertilidade, tolo, plenitude, carma; acervo: Johannes Vermeer, Jovem com uma jarra de água",
+   "verbete": "POTE"
+  },
+  {
+   "numero": 1858,
+   "titulo": "A prata, luz pura",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 123,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRATA (p. 739)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "Branca e luminosa, a prata é símbolo de toda espécie de pureza: a luz pura recebida e restituída pelo cristal, pela água límpida, pelo espelho; assemelha-se à limpidez de consciência e à retidão dos atos.",
+   "uso": "legenda",
+   "citacao": "\"Branca e luminosa, a prata é igualmente símbolo de pureza, de toda espécie de pureza.\"",
+   "cruzamentos": "prata, pureza, luz, cristal, água, espelho, diamante, consciência, Lua, princípio feminino, sabedoria divina, cobiça; acervo: Francisco de Zurbarán, A Cup of Water and a Rose in a Plate of Silver",
+   "verbete": "PRATA"
+  },
+  {
+   "numero": 1859,
+   "titulo": "A prata e a dignidade real",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 123,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRATA (p. 739)",
+   "classificacao": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+   "ancora": "Ligada à Lua e ao branco brilhante, a prata se liga também à dignidade real: o rei Nuada voltou ao trono depois que o deus-médico lhe fez a prótese de um braço de prata.",
+   "uso": "legenda",
+   "citacao": "\"Assim, não será motivo de surpresa ver-se esse metal ligado à dignidade real.\"",
+   "cruzamentos": "prata, Lua, branco, brilho, dignidade real, rei, Nuada, braço de prata, Argantônios, ouro; acervo: Diego Velázquez, Filipe IV em Marrom e Prata",
+   "verbete": "PRATA"
+  },
+  {
+   "numero": 1860,
+   "titulo": "O preto, ausência ou soma das cores",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 123,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 740)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Oposto ao branco e seu igual em valor absoluto, o preto pode situar-se nos dois extremos da gama cromática: conforme sua opacidade ou brilho, é a ausência ou a soma das cores, sua negação ou sua síntese.",
+   "uso": "legenda",
+   "citacao": "\"Cor oposta ao branco, o preto é seu igual em valor absoluto.\"",
+   "cruzamentos": "preto, branco, cor, ausência, soma das cores, negação, síntese, trevas primordiais, indiferenciação; acervo: Kazimir Malevich, Black Square (1915)",
+   "verbete": "PRETO"
+  },
+  {
+   "numero": 1861,
+   "titulo": "O luto preto, luto sem esperança",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 124,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 741)",
+   "classificacao": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+   "ancora": "O luto branco tem algo de messiânico, ausência destinada a ser preenchida; o luto preto é o luto sem esperança, a perda definitiva, como um silêncio eterno sem futuro, escreve Kandinsky.",
+   "uso": "legenda",
+   "citacao": "\"O luto preto, por sua vez, é, poder-se-ia dizer, o luto sem esperança.\"",
+   "cruzamentos": "preto, luto, branco, perda definitiva, nada, silêncio, Kandinsky, condenação, viuvez, pomba preta; acervo: Francisco de Goya, The Black Duchess",
+   "verbete": "PRETO"
+  },
+  {
+   "numero": 1862,
+   "titulo": "O preto, renúncia à vaidade",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 124,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 741)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "Cor da condenação, o preto torna-se também a cor da renúncia à vaidade deste mundo; daí os mantos pretos, proclamação de fé, como o dos dervixes rodopiantes, que representa a pedra sepulcral.",
+   "uso": "legenda",
+   "citacao": "\"Cor da condenação, o preto torna-se também a cor da renúncia à vaidade deste mundo\"",
+   "cruzamentos": "preto, condenação, renúncia, vaidade, manto preto, fé, dervixes, pedra sepulcral, renascimento, branco; acervo: Diego Velázquez, Philip IV in black suit",
+   "verbete": "PRETO"
+  },
+  {
+   "numero": 1863,
+   "titulo": "O preto brilhante, soma das cores",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 124,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 741)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "O preto brilhante e quente, oriundo do vermelho, representa a soma das cores; para os místicos muçulmanos torna-se a luz divina por excelência, onde o Preto brilhante é idêntico ao Branco brilhante.",
+   "uso": "legenda",
+   "citacao": "\"Talvez seja realmente isto, porque o preto brilhante e quente, oriundo do vermelho, representa, por sua vez, a soma das cores.\"",
+   "cruzamentos": "preto brilhante, vermelho, soma das cores, luz divina, Rumi, Mevlana, êxtase, pedra de Meca, branco brilhante; acervo: Kazimir Malevich, Black Square (1930)",
+   "verbete": "PRETO"
+  },
+  {
+   "numero": 1864,
+   "titulo": "O preto, o caos e a angústia",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 124,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 742)",
+   "classificacao": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+   "ancora": "Na análise psicológica, nos sonhos e na vigília, o preto é a ausência de toda cor e de toda luz: absorve a luz sem restituí-la e evoca o caos, o nada, a noite, o mal, a angústia, o inconsciente e a Morte.",
+   "uso": "legenda",
+   "citacao": "\"Evoca, antes de tudo, o caos, o nada, o céu noturno, as trevas terrestres da noite, o mal, a angústia, o inconsciente e a Morte.\"",
+   "cruzamentos": "preto, sonho, ausência de luz, caos, nada, noite, mal, angústia, inconsciente, morte, sombra de Jung; acervo: Francisco de Goya, Saturno devorando um filho",
+   "verbete": "PRETO"
+  },
+  {
+   "numero": 1865,
+   "titulo": "O príncipe, juventude e radiância",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 125,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRÍNCIPE, PRINCESA (p. 744)",
+   "classificacao": "10.3. Eros Juvenil, Voo e Ímpeto Ascensional",
+   "ancora": "O príncipe simboliza a promessa de um poder supremo e as virtudes régias ainda no estado da adolescência; a ele se ligam juventude e radiância, e pertencem os grandes feitos, mais que a manutenção da ordem.",
+   "uso": "legenda",
+   "citacao": "\"Uma idéia de juventude e de radiância está ligada à de príncipe.\"",
+   "cruzamentos": "príncipe, princesa, poder supremo, primazia, adolescência, juventude, radiância, herói, grandes feitos, virtudes régias; acervo: Diego Velázquez, Retrato Equestre do Príncipe Baltasar Carlos",
+   "verbete": "PRÍNCIPE, PRINCESA"
+  },
+  {
+   "numero": 1866,
+   "titulo": "O Príncipe Encantado e a Bela Adormecida",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 125,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRÍNCIPE, PRINCESA (p. 744)",
+   "classificacao": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+   "ancora": "O Príncipe Encantado desperta a Bela Adormecida; nas lendas, vítima de feiticeiras, o príncipe só recupera sua forma pelo amor heroico: metamorfose do eu inferior em eu superior pela força do amor.",
+   "uso": "legenda",
+   "citacao": "\"O Príncipe Encantado desperta a Bela Adormecida e a Princesa distante faz sonhar os jovens.\"",
+   "cruzamentos": "príncipe encantado, Bela Adormecida, princesa, amor heroico, feitiço, metamorfose, A Bela e a Fera, eu superior, Lúcifer; acervo: Edward Burne-Jones, The Sleeping Beauty",
+   "verbete": "PRÍNCIPE, PRINCESA"
+  },
+  {
+   "numero": 1867,
+   "titulo": "Prometeu, o advento da consciência",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 125,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PROMETEU (p. 745)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "O mito de Prometeu situa-se numa criação evolutiva: marca o advento da consciência e o aparecimento do homem, pelo roubo das sementes do fogo, símbolo do espírito, trazidas à terra.",
+   "uso": "legenda",
+   "citacao": "\"O mito de Prometeu se situa na história de uma criação evolutiva: marca o advento da consciência, o aparecimento do homem.\"",
+   "cruzamentos": "Prometeu, consciência, homem, fogo, espírito, Zeus, roubo, titãs, revolta, pensamento que prevê; acervo: Gustave Moreau, Prometeu",
+   "verbete": "PROMETEU"
+  },
+  {
+   "numero": 1868,
+   "titulo": "Prometeu, a águia e o fígado",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 126,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PROMETEU (p. 745)",
+   "classificacao": "3.2. Hybris Artística e Esfolamento do Ego",
+   "ancora": "Zeus acorrentou Prometeu a um rochedo e soltou sobre ele uma águia que lhe devorava o fígado: símbolo dos tormentos de uma culpa reprimida e não expiada, até que Héracles o libertou.",
+   "uso": "legenda",
+   "citacao": "\"Zeus o teria castigado acorrentando-o a um rochedo e lançando sobre ele uma águia que devorava o seu fígado.\"",
+   "cruzamentos": "Prometeu, águia, fígado, rochedo, correntes, castigo, culpa reprimida, Héracles, Quirão, imortalidade; acervo: Peter Paul Rubens, Prometheus Bound; Gustave Moreau, Prometeu",
+   "verbete": "PROMETEU"
+  },
+  {
+   "numero": 1869,
+   "titulo": "O complexo de Prometeu",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 126,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PROMETEU (p. 746)",
+   "classificacao": "3.2. Hybris Artística e Esfolamento do Ego",
+   "ancora": "Para Bachelard, o mito ilustra a vontade humana de intelectualidade: o complexo de Prometeu reúne as tendências que nos levam a saber tanto ou mais que nossos pais e mestres.",
+   "uso": "legenda",
+   "citacao": "\"O complexo de Prometeu é o complexo de Édipo da vida intelectual.\"",
+   "cruzamentos": "Prometeu, Bachelard, complexo, intelectualidade, saber, pais, mestres, Édipo, conhecimento, espírito; acervo: Gustave Moreau, Prometheus, Variant",
+   "verbete": "PROMETEU"
+  },
+  {
+   "numero": 1870,
+   "titulo": "A purificação, retorno às fontes",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 126,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PURIFICAÇÃO (p. 748)",
+   "classificacao": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+   "ancora": "A purificação liga-se à água, ao fogo e ao sangue, enquanto o impuro vem da terra; simboliza a pureza das origens restituída, a aspiração a uma vida celeste e o retorno às fontes da vida.",
+   "uso": "legenda",
+   "citacao": "\"A purificação está ligada à água, ao fogo, ao sangue, enquanto que o impuro vem da terra.\"",
+   "cruzamentos": "purificação, água, fogo, sangue, impuro, terra, lustração, pureza das origens, falta, retorno às fontes; acervo: Leonardo da Vinci, O Batismo de Cristo",
+   "verbete": "PURIFICAÇÃO"
+  },
+  {
+   "numero": 1871,
+   "titulo": "A putrefação, da morte ao renascimento",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 127,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PUTREFAÇÃO (p. 748)",
+   "classificacao": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+   "ancora": "A redução da matéria à poeira ou à podridão simboliza a destruição da natureza antiga e o renascimento em outra maneira de ser; para os hermetistas, é a morte dos corpos que os dispõe à geração.",
+   "uso": "legenda",
+   "citacao": "\"Mas o simbolismo é o mesmo: da morte ao renascimento a uma outra vida.\"",
+   "cruzamentos": "putrefação, podridão, poeira, morte, renascimento, hermetistas, alquimia, negro, Cinzas, Baudelaire, carcaça; acervo: Rembrandt, Boi Dissecado",
+   "verbete": "PUTREFAÇÃO"
+  },
+  {
+   "numero": 1872,
+   "titulo": "Pito, lugar da putrefação de Píton",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 127,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PUTREFAÇÃO (p. 749)",
+   "classificacao": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
+   "ancora": "Morto pela flecha de Apolo, o monstro Píton apodreceu sob o ardor do Sol; daí o nome de Pito: o local da putrefação do monstro.",
+   "uso": "legenda",
+   "citacao": "\"Pito é o local da putrefação (pytho) do monstro.\"",
+   "cruzamentos": "putrefação, Píton, Apolo, flecha, Sol, monstro, Pito, Delfos, hino homérico; acervo: William Turner, Apolo e Píton; Eugène Delacroix, Apollo Vanquishing the Python",
+   "verbete": "PUTREFAÇÃO"
+  },
+  {
+   "numero": 1873,
+   "titulo": "Vitória do céu sobre a terra",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 127,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PUTREFAÇÃO (p. 749)",
+   "classificacao": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
+   "ancora": "Píton, monstro vindo da terra e que dava oráculos, era animal ctoniano; ao destruí-lo, Apolo uraniano assegurava a vitória do céu sobre a terra, e os oráculos passavam a vir do céu de Delfos.",
+   "uso": "legenda",
+   "citacao": "\"Ao destruí-lo e ao substituir-lhe o oráculo, Apolo, que é de origem uraniana, assegurava a vitória do céu sobre a terra.\"",
+   "cruzamentos": "Apolo, Píton, ctoniano, uraniano, céu, terra, oráculo, Delfos, flecha, raio solar; acervo: Eugène Delacroix, Apollo Vanquishing the Python; William Turner, Apolo e Píton",
+   "verbete": "PUTREFAÇÃO"
   }
  ]
 }

@@ -13785,3 +13785,254 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A peônia é, na China, um símbolo de riqueza e de honra, em razão do porte de sua flor e de sua cor vermelha*."
 
+
+## Bloco 122 (Arquivo 361–400, pág. 737 | Livro 737)
+
+- Páginas cobertas: 737–739
+- Total do Bloco 122: 3 trechos (3 legenda / 0 base) — Trechos 1855–1857
+- Total acumulado (Dicionário de Símbolos): 1857 trechos (1846 legenda / 11 base)
+
+### Trecho 1855 — Poseidon, deus do mar revolto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POSEIDON (p. 738)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Senhor das águas, Poseidon tem por atributo o tridente, análogo ao raio de Zeus, imagem do jorrar das ondas e dos relâmpagos; é deus temível, antes do mar revolto que da bonança.
+- **Uso:** legenda
+- **Cruzamentos:** Poseidon, Netuno, tridente, águas, mar revolto, tempestade, raio, Zeus, cavalo, touro, golfinho; acervo: Agnolo Bronzino, Portrait of Andrea Doria as Neptune; Caravaggio, Jupiter, Neptune and Pluto
+- **Citação completa:**
+
+> "Pois Poseidon é um deus temível: ele é antes o deus do mar revolto que da bonança"
+
+### Trecho 1856 — Poseidon, as águas de baixo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POSEIDON (p. 739)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Poseidon seria o símbolo das águas primordiais, das águas de baixo, onde a vida nasce ainda indiferenciada, tempestuosa e monstruosa: expressão ctoniana das forças criadoras à procura de formas sólidas.
+- **Uso:** legenda
+- **Cruzamentos:** Poseidon, águas primordiais, águas de baixo, força ctoniana, tremores de terra, forças criadoras, indiferenciado, monstruoso, Diel, perversão; acervo: Caravaggio, Jupiter, Neptune and Pluto; Agnolo Bronzino, Portrait of Andrea Doria as Neptune
+- **Citação completa:**
+
+> "Poseidon é a expressão ctoniana das forças criadoras; ele encarna as forças elementares e ainda indeterminadas de uma natureza que está à procura de formas sólidas e duráveis."
+
+### Trecho 1857 — O pote, símbolo feminino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POTE (p. 738)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Na Índia o pote é símbolo aquático e sobretudo feminino; em cultos dravidianos a própria Deusa é representada por um pote, e a água que ele contém é a substância da manifestação, nascida da fecundação celeste.
+- **Uso:** legenda
+- **Cruzamentos:** pote, jarra, água, símbolo feminino, Deusa, Índia, Devi, dança do pote, fertilidade, tolo, plenitude, carma; acervo: Johannes Vermeer, Jovem com uma jarra de água
+- **Citação completa:**
+
+> "Um simbolismo mais geral é o que conhece a Índia, onde o pote é um símbolo aquático, mas sobretudo um símbolo feminino."
+
+
+## Bloco 123 (Arquivo 361–400, pág. 739 | Livro 739)
+
+- Páginas cobertas: 739–740
+- Total do Bloco 123: 3 trechos (3 legenda / 0 base) — Trechos 1858–1860
+- Total acumulado (Dicionário de Símbolos): 1860 trechos (1849 legenda / 11 base)
+
+### Trecho 1858 — A prata, luz pura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRATA (p. 739)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Branca e luminosa, a prata é símbolo de toda espécie de pureza: a luz pura recebida e restituída pelo cristal, pela água límpida, pelo espelho; assemelha-se à limpidez de consciência e à retidão dos atos.
+- **Uso:** legenda
+- **Cruzamentos:** prata, pureza, luz, cristal, água, espelho, diamante, consciência, Lua, princípio feminino, sabedoria divina, cobiça; acervo: Francisco de Zurbarán, A Cup of Water and a Rose in a Plate of Silver
+- **Citação completa:**
+
+> "Branca e luminosa, a prata é igualmente símbolo de pureza, de toda espécie de pureza."
+
+### Trecho 1859 — A prata e a dignidade real
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRATA (p. 739)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Ligada à Lua e ao branco brilhante, a prata se liga também à dignidade real: o rei Nuada voltou ao trono depois que o deus-médico lhe fez a prótese de um braço de prata.
+- **Uso:** legenda
+- **Cruzamentos:** prata, Lua, branco, brilho, dignidade real, rei, Nuada, braço de prata, Argantônios, ouro; acervo: Diego Velázquez, Filipe IV em Marrom e Prata
+- **Citação completa:**
+
+> "Assim, não será motivo de surpresa ver-se esse metal ligado à dignidade real."
+
+### Trecho 1860 — O preto, ausência ou soma das cores
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 740)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Oposto ao branco e seu igual em valor absoluto, o preto pode situar-se nos dois extremos da gama cromática: conforme sua opacidade ou brilho, é a ausência ou a soma das cores, sua negação ou sua síntese.
+- **Uso:** legenda
+- **Cruzamentos:** preto, branco, cor, ausência, soma das cores, negação, síntese, trevas primordiais, indiferenciação; acervo: Kazimir Malevich, Black Square (1915)
+- **Citação completa:**
+
+> "Cor oposta ao branco, o preto é seu igual em valor absoluto."
+
+
+## Bloco 124 (Arquivo 361–400, pág. 741 | Livro 741)
+
+- Páginas cobertas: 741–742
+- Total do Bloco 124: 4 trechos (4 legenda / 0 base) — Trechos 1861–1864
+- Total acumulado (Dicionário de Símbolos): 1864 trechos (1853 legenda / 11 base)
+
+### Trecho 1861 — O luto preto, luto sem esperança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 741)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O luto branco tem algo de messiânico, ausência destinada a ser preenchida; o luto preto é o luto sem esperança, a perda definitiva, como um silêncio eterno sem futuro, escreve Kandinsky.
+- **Uso:** legenda
+- **Cruzamentos:** preto, luto, branco, perda definitiva, nada, silêncio, Kandinsky, condenação, viuvez, pomba preta; acervo: Francisco de Goya, The Black Duchess
+- **Citação completa:**
+
+> "O luto preto, por sua vez, é, poder-se-ia dizer, o luto sem esperança."
+
+### Trecho 1862 — O preto, renúncia à vaidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 741)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Cor da condenação, o preto torna-se também a cor da renúncia à vaidade deste mundo; daí os mantos pretos, proclamação de fé, como o dos dervixes rodopiantes, que representa a pedra sepulcral.
+- **Uso:** legenda
+- **Cruzamentos:** preto, condenação, renúncia, vaidade, manto preto, fé, dervixes, pedra sepulcral, renascimento, branco; acervo: Diego Velázquez, Philip IV in black suit
+- **Citação completa:**
+
+> "Cor da condenação, o preto torna-se também a cor da renúncia à vaidade deste mundo"
+
+### Trecho 1863 — O preto brilhante, soma das cores
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 741)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O preto brilhante e quente, oriundo do vermelho, representa a soma das cores; para os místicos muçulmanos torna-se a luz divina por excelência, onde o Preto brilhante é idêntico ao Branco brilhante.
+- **Uso:** legenda
+- **Cruzamentos:** preto brilhante, vermelho, soma das cores, luz divina, Rumi, Mevlana, êxtase, pedra de Meca, branco brilhante; acervo: Kazimir Malevich, Black Square (1930)
+- **Citação completa:**
+
+> "Talvez seja realmente isto, porque o preto brilhante e quente, oriundo do vermelho, representa, por sua vez, a soma das cores."
+
+### Trecho 1864 — O preto, o caos e a angústia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRETO (p. 742)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Na análise psicológica, nos sonhos e na vigília, o preto é a ausência de toda cor e de toda luz: absorve a luz sem restituí-la e evoca o caos, o nada, a noite, o mal, a angústia, o inconsciente e a Morte.
+- **Uso:** legenda
+- **Cruzamentos:** preto, sonho, ausência de luz, caos, nada, noite, mal, angústia, inconsciente, morte, sombra de Jung; acervo: Francisco de Goya, Saturno devorando um filho
+- **Citação completa:**
+
+> "Evoca, antes de tudo, o caos, o nada, o céu noturno, as trevas terrestres da noite, o mal, a angústia, o inconsciente e a Morte."
+
+
+## Bloco 125 (Arquivo 361–400, pág. 744 | Livro 744)
+
+- Páginas cobertas: 744–745
+- Total do Bloco 125: 3 trechos (3 legenda / 0 base) — Trechos 1865–1867
+- Total acumulado (Dicionário de Símbolos): 1867 trechos (1856 legenda / 11 base)
+
+### Trecho 1865 — O príncipe, juventude e radiância
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRÍNCIPE, PRINCESA (p. 744)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O príncipe simboliza a promessa de um poder supremo e as virtudes régias ainda no estado da adolescência; a ele se ligam juventude e radiância, e pertencem os grandes feitos, mais que a manutenção da ordem.
+- **Uso:** legenda
+- **Cruzamentos:** príncipe, princesa, poder supremo, primazia, adolescência, juventude, radiância, herói, grandes feitos, virtudes régias; acervo: Diego Velázquez, Retrato Equestre do Príncipe Baltasar Carlos
+- **Citação completa:**
+
+> "Uma idéia de juventude e de radiância está ligada à de príncipe."
+
+### Trecho 1866 — O Príncipe Encantado e a Bela Adormecida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PRÍNCIPE, PRINCESA (p. 744)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** O Príncipe Encantado desperta a Bela Adormecida; nas lendas, vítima de feiticeiras, o príncipe só recupera sua forma pelo amor heroico: metamorfose do eu inferior em eu superior pela força do amor.
+- **Uso:** legenda
+- **Cruzamentos:** príncipe encantado, Bela Adormecida, princesa, amor heroico, feitiço, metamorfose, A Bela e a Fera, eu superior, Lúcifer; acervo: Edward Burne-Jones, The Sleeping Beauty
+- **Citação completa:**
+
+> "O Príncipe Encantado desperta a Bela Adormecida e a Princesa distante faz sonhar os jovens."
+
+### Trecho 1867 — Prometeu, o advento da consciência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PROMETEU (p. 745)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O mito de Prometeu situa-se numa criação evolutiva: marca o advento da consciência e o aparecimento do homem, pelo roubo das sementes do fogo, símbolo do espírito, trazidas à terra.
+- **Uso:** legenda
+- **Cruzamentos:** Prometeu, consciência, homem, fogo, espírito, Zeus, roubo, titãs, revolta, pensamento que prevê; acervo: Gustave Moreau, Prometeu
+- **Citação completa:**
+
+> "O mito de Prometeu se situa na história de uma criação evolutiva: marca o advento da consciência, o aparecimento do homem."
+
+
+## Bloco 126 (Arquivo 361–400, pág. 745 | Livro 745)
+
+- Páginas cobertas: 745–748
+- Total do Bloco 126: 3 trechos (3 legenda / 0 base) — Trechos 1868–1870
+- Total acumulado (Dicionário de Símbolos): 1870 trechos (1859 legenda / 11 base)
+
+### Trecho 1868 — Prometeu, a águia e o fígado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PROMETEU (p. 745)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Zeus acorrentou Prometeu a um rochedo e soltou sobre ele uma águia que lhe devorava o fígado: símbolo dos tormentos de uma culpa reprimida e não expiada, até que Héracles o libertou.
+- **Uso:** legenda
+- **Cruzamentos:** Prometeu, águia, fígado, rochedo, correntes, castigo, culpa reprimida, Héracles, Quirão, imortalidade; acervo: Peter Paul Rubens, Prometheus Bound; Gustave Moreau, Prometeu
+- **Citação completa:**
+
+> "Zeus o teria castigado acorrentando-o a um rochedo e lançando sobre ele uma águia que devorava o seu fígado."
+
+### Trecho 1869 — O complexo de Prometeu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PROMETEU (p. 746)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Para Bachelard, o mito ilustra a vontade humana de intelectualidade: o complexo de Prometeu reúne as tendências que nos levam a saber tanto ou mais que nossos pais e mestres.
+- **Uso:** legenda
+- **Cruzamentos:** Prometeu, Bachelard, complexo, intelectualidade, saber, pais, mestres, Édipo, conhecimento, espírito; acervo: Gustave Moreau, Prometheus, Variant
+- **Citação completa:**
+
+> "O complexo de Prometeu é o complexo de Édipo da vida intelectual."
+
+### Trecho 1870 — A purificação, retorno às fontes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PURIFICAÇÃO (p. 748)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A purificação liga-se à água, ao fogo e ao sangue, enquanto o impuro vem da terra; simboliza a pureza das origens restituída, a aspiração a uma vida celeste e o retorno às fontes da vida.
+- **Uso:** legenda
+- **Cruzamentos:** purificação, água, fogo, sangue, impuro, terra, lustração, pureza das origens, falta, retorno às fontes; acervo: Leonardo da Vinci, O Batismo de Cristo
+- **Citação completa:**
+
+> "A purificação está ligada à água, ao fogo, ao sangue, enquanto que o impuro vem da terra."
+
+
+## Bloco 127 (Arquivo 361–400, pág. 748 | Livro 748)
+
+- Páginas cobertas: 748–749
+- Total do Bloco 127: 3 trechos (3 legenda / 0 base) — Trechos 1871–1873
+- Total acumulado (Dicionário de Símbolos): 1873 trechos (1862 legenda / 11 base)
+
+### Trecho 1871 — A putrefação, da morte ao renascimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PUTREFAÇÃO (p. 748)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** A redução da matéria à poeira ou à podridão simboliza a destruição da natureza antiga e o renascimento em outra maneira de ser; para os hermetistas, é a morte dos corpos que os dispõe à geração.
+- **Uso:** legenda
+- **Cruzamentos:** putrefação, podridão, poeira, morte, renascimento, hermetistas, alquimia, negro, Cinzas, Baudelaire, carcaça; acervo: Rembrandt, Boi Dissecado
+- **Citação completa:**
+
+> "Mas o simbolismo é o mesmo: da morte ao renascimento a uma outra vida."
+
+### Trecho 1872 — Pito, lugar da putrefação de Píton
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PUTREFAÇÃO (p. 749)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Morto pela flecha de Apolo, o monstro Píton apodreceu sob o ardor do Sol; daí o nome de Pito: o local da putrefação do monstro.
+- **Uso:** legenda
+- **Cruzamentos:** putrefação, Píton, Apolo, flecha, Sol, monstro, Pito, Delfos, hino homérico; acervo: William Turner, Apolo e Píton; Eugène Delacroix, Apollo Vanquishing the Python
+- **Citação completa:**
+
+> "Pito é o local da putrefação (pytho) do monstro."
+
+### Trecho 1873 — Vitória do céu sobre a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PUTREFAÇÃO (p. 749)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Píton, monstro vindo da terra e que dava oráculos, era animal ctoniano; ao destruí-lo, Apolo uraniano assegurava a vitória do céu sobre a terra, e os oráculos passavam a vir do céu de Delfos.
+- **Uso:** legenda
+- **Cruzamentos:** Apolo, Píton, ctoniano, uraniano, céu, terra, oráculo, Delfos, flecha, raio solar; acervo: Eugène Delacroix, Apollo Vanquishing the Python; William Turner, Apolo e Píton
+- **Citação completa:**
+
+> "Ao destruí-lo e ao substituir-lhe o oráculo, Apolo, que é de origem uraniana, assegurava a vitória do céu sobre a terra."
+

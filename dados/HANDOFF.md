@@ -143,6 +143,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 119 | 361–400 (34) | 736 | PORTA | 1844–1846 | 3 |
 | 120 | 361–400 (34) | 736–737 | PORTA | 1847–1849 | 3 |
 | 121 | 361–400 (17–20) | 703–708 | PEITO / PENEIRA / PEÔNIA (revisão, Gemini conferido) | 1850–1854 | 5 |
+| 122 | 361–400 (35–36) | 737–739 | POSEIDON / POTE | 1855–1857 | 3 |
+| 123 | 361–400 (36) | 739–740 | PRATA / PRETO | 1858–1860 | 3 |
+| 124 | 361–400 (37) | 741–742 | PRETO | 1861–1864 | 4 |
+| 125 | 361–400 (38) | 744–745 | PRÍNCIPE, PRINCESA / PROMETEU | 1865–1867 | 3 |
+| 126 | 361–400 (38–40) | 745–748 | PROMETEU / PURIFICAÇÃO | 1868–1870 | 3 |
+| 127 | 361–400 (40) | 748–749 | PUTREFAÇÃO | 1871–1873 | 3 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -161,10 +167,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1854 trechos (1843 legenda / 11 base)
+**Acumulado do Dicionário:** 1873 trechos (1862 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1854 PEÔNIA (p. 708, revisão)
-**Próximo:** Bloco 122 a partir do Trecho 1855 (PORTA fim, p. 737; OCR whole-spread em ocr_361-400/w/c-01..34 feito; c-35 em diante: tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENACHO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações — rejeitado: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, POMBO, PORCO-ESPINHO.
+**Último trecho gravado:** Trecho 1873 PUTREFAÇÃO (p. 749)
+**Próximo:** Bloco 128 a partir do Trecho 1874 (arquivo 401–440 = pp. 748–827, já com OCR; retomar depois de PUTREFAÇÃO, p. 749; arquivo 361–400 concluído, OCR c-01..40). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENACHO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações — rejeitado: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, POMBO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
