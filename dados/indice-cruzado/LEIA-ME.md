@@ -15,7 +15,7 @@ Remissões pelo título (12/12): o script também liga palavras do título da ob
 Sentido de "homem" (12/12): nas obras, "homem" (Wikidata) é a figura masculina; liga só aos trechos em que "homem" = masculino (lista HOMEM_MASCULINO no script: O Homem 31, 337; OC 9/1 164, 212). Trechos sobre a humanidade ou o Homem Cósmico não entram nessa ligação.
 Exclusões (12/12): títulos em que a palavra é metáfora, nome próprio ou falso cognato não ligam a obras (lista EXCLUIR no script; ex.: FACA ← "Faça-se a luz", AZUL ← "Barba Azul", DEUS ← "deus ex machina").
 
-OC 12 (Psicologia e Alquimia): Doc de trechos `1a_jcWBzXfBp59RbEmsvLo9cu_SFPlllQ9vj0A7t5AlM` (cópia em `fontes/doc-trechos-oc12.txt`); é o 7º argumento opcional do `indice_cruzado.py`. Gerador e conferência das citações: `ferramentas/gen_oc12.py <parte> <primeiro_trecho> <saida>`.
+OC 12 (Psicologia e Alquimia): Doc de trechos `1lZ9L8n4dyj0q7NRNo6DrFmRj5F0bVvKfoqg-ss5TrxA` (cópia em `fontes/doc-trechos-oc12.txt`); é o 7º argumento opcional do `indice_cruzado.py`. Gerador e conferência das citações: `ferramentas/gen_oc12.py <parte> <primeiro_trecho> <saida>`.
 
 ## Mandalas × OC 12
 `cruzar_mandalas.py` liga as 994 mandalas do acervo (campo `tipo_mandala`) aos trechos do OC 12 pelos símbolos em comum (mandala, lótus, rosa, quadrado, centro, serpente, Buda, estupa…), com peso maior para símbolos raros. Saída: `planilhas/mandalas-oc12.csv` (até 4 trechos por obra).

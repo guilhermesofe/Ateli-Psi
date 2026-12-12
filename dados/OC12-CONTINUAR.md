@@ -5,7 +5,7 @@ Este guia é para a próxima sessão do Claude que for continuar o trabalho. Lei
 ## Onde estamos (12/12/2026)
 - **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
 - **Feito:** Partes 01–07, que cobrem os §§ 1–446, com 322 trechos (o último é o 322, § 446). Próximo: Parte 08 (§§ 447 em diante, cap. 5 O paralelo lapis-Cristo), começando no Trecho 323. Constantes III1–III4 já criadas no gerador.
-- **Doc no Google:** `1a_jcWBzXfBp59RbEmsvLo9cu_SFPlllQ9vj0A7t5AlM`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
+- **Doc no Google:** `1lZ9L8n4dyj0q7NRNo6DrFmRj5F0bVvKfoqg-ss5TrxA`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
 - **Faltam os §§ 447–566.** O plano estimado:
 
 | Parte | §§ | Conteúdo |
