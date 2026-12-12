@@ -2030,3 +2030,528 @@ Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 
 > "A “cauda pavonis” que reúne todas as cores é um símbolo da totalidade."
 
+
+## Bloco 06 — (§§ 332–400 — III. As ideias de salvação na alquimia: 1. Os conceitos básicos da alquimia; 2. A natureza psíquica da obra alquímica)
+
+- Total da Parte 06: 52 trechos — 40 legenda e 12 base.
+
+### Trecho 201 — Todo desconhecido é preenchido com projeções
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 332)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O investigador se espelha na obscuridade da matéria.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Todo desconhecido e vazio é preenchido com projeções psicológicas; é como se o próprio fundamento psíquico do investigador se espelhasse na obscuridade."
+
+### Trecho 202 — Forno da Lua e do Sol
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 332)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Legenda do Mutus liber.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Forno da Lua e do Sol, aludindo à “coniunctio”, a união dos opostos."
+
+### Trecho 203 — Quatro cores, três cores
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 333)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A tetrameria da filosofia.
+- **Uso:** base
+- **Citação completa:**
+
+> "Quatro estágios (fig. 114) são assinalados, caracterizados pelas cores originárias já mencionadas em Heráclito: melanosis (o enegrecimento), leukosis (embranquecimento), xanthosis (amarelecimento), iosis (enrubescimento)."
+
+### Trecho 204 — A albedo é a aurora; a rubedo, o nascer do sol
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 334)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Do negrume às núpcias químicas.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A “albedo” é, por assim dizer, a aurora; mas só a “rubedo” é o nascer do sol. [...] O branco e o vermelho – Rainha e Rei – podem então celebrar suas “nuptiae chymicae” (núpcias químicas) nesta fase (fig. 116)."
+
+### Trecho 205 — A nigredo e o corvo
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 334)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Legenda do Viatorium spagyricum.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A “nigredo”. Obscurecimento do Mercúrio senex (velho Mercúrio), exalando o “spiritus” e a “anima”. O corvo simboliza a “nigredo”."
+
+### Trecho 206 — Hermafrodita coroado
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 334)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Rei e Rainha entre as árvores do Sol e da Lua.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Hermafrodita coroado, representando a união de Rei e Rainha entre as árvores do Sol e da Lua."
+
+### Trecho 207 — O Deus terrestre
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 335)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O lapis comparável ao Anthropos gnóstico.
+- **Uso:** base
+- **Citação completa:**
+
+> "ou ainda é simplesmente um ser místico às vezes chamado “Deus terrestris”, “Salvator”, ou “filius macrocosmi”, figura só comparável ao Anthropos gnóstico, o homem divino originário (fig. 117)."
+
+### Trecho 208 — A água de mil nomes
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 336)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Água e fogo, opostos e o mesmo.
+- **Uso:** base
+- **Citação completa:**
+
+> "Apesar destes dois elementos serem antagônicos e constituírem um típico par de opostos, são uma e a mesma coisa, de acordo com o testemunho dos autores. Como a “prima matéria”, a água tem mil nomes"
+
+### Trecho 209 — Irmão e irmã no banho da vida
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 336)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Legenda do Theatrum chemicum Britannicum.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O par irmão-irmã no “banho da vida” são mordidos na barriga da perna por dragões; sobre suas cabeças se derrama a água lunar fecundada pelo sopro divino."
+
+### Trecho 210 — O vaso maravilhoso
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 338)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Matriz redonda onde nasce o filho dos filósofos.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Para os alquimistas o vaso é algo verdadeiramente maravilhoso, um “vas mirabile”. Maria Prophetissa (fig. 78) diz que todo o segredo reside em conhecer o vaso hermético. [...] É uma espécie de “matrix” (matriz) ou “uterus” do qual deve nascer o “filius philosophorum”, a pedra milagrosa (fig. 120)."
+
+### Trecho 211 — As doze operações
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 340)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A arbor philosophica de Norton.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "As doze operações alquímicas representadas como “arborphilosophica”."
+
+### Trecho 212 — Buscar e achar
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 1. Os conceitos básicos da alquimia (§ 341)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A satisfação da aventura.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Nem poderíamos subestimar o sentido da satisfação que nasce do empreendimento, da aventura: o “quaerere” (buscar) e o “invenire” (achar)."
+
+### Trecho 213 — A Física e a Mística
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 342)
+- **Classificação Taxonômica:** SEM ENCAIXE (duas correntes da alquimia)
+- **Âncora editorial (Ateliê Psi):** Tanto ética quanto fisicamente.
+- **Uso:** base
+- **Citação completa:**
+
+> "O conhecimento desta diferença já se exprime no título de um tratado atribuído ao (pseudo-) Demócrito, o qual data do primeiro século: τὰ φυσικὰ καὶ τὰ μυστικά (a Física e a Mística)."
+
+### Trecho 214 — Os alquimistas operando
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 342)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** Legenda do Mutus liber.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Os alquimistas operando."
+
+### Trecho 215 — O verdadeiro segredo usa uma linguagem secreta
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 345)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Conhecido apenas por alusões.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O verdadeiro segredo não age ocultamente, mas apenas usa uma linguagem secreta: ele é prefigurado por uma grande variedade de imagens que apontam para a sua essência."
+
+### Trecho 216 — A projeção acontece
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 346)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Na escuridão exterior, a própria interioridade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A rigor, a projeção nunca é feita – ela acontece, ela simplesmente está aí. Na obscuridade de algo exterior eu me defronto, sem reconhecê-la, com minha própria interioridade ou vida anímica."
+
+### Trecho 217 — A ciência começou nas estrelas
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 346)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Astrologia e alquimia, experiências primordiais.
+- **Uso:** base
+- **Citação completa:**
+
+> "Como é sabido, a ciência teve início com a observação das estrelas, nas quais a humanidade descobria as dominantes do inconsciente, os “deuses”, bem como as estranhas qualidades psicológicas do zodíaco – uma teoria completa e projetada do caráter. A astrologia é uma experiência primordial, como a alquimia."
+
+### Trecho 218 — Rebis sobre o caos
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 346)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Legenda da Philosophia reformata.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Mercurius como hermafrodita do Sol e da Lua (Rebis), de pé sobre o caos (redondo)."
+
+### Trecho 219 — Como na primeira criação
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 348)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** A gota de vinho e a luz que sai da escuridão.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Instantaneamente verás surgir na superfície desta última névoa e uma densa obscuridade, tal como ocorreu na primeira criação. Pinga em seguida mais duas gotas e verás a luz sair da escuridão"
+
+### Trecho 220 — Os seis dias da Criação
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 348)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Legenda de Hildegard von Bingen.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Os seis dias da Criação, culminando no sétimo dia."
+
+### Trecho 221 — O firmamento sobre vossas cabeças
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 348)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** As sete moedas planetárias fundidas.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "sairá então imediatamente do cadinho uma chama (fig. 127) que se espalhará por todo o aposento (não temais qualquer dano) e o fará brilhar mais intensamente do que o sol e a lua, e vereis sobre vossas cabeças todo o firmamento como um céu estrelado"
+
+### Trecho 222 — Formas nas nuvens e no fogo
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 349)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** As figuras que aparecem durante a obra.
+- **Uso:** base
+- **Citação completa:**
+
+> "assim como imaginamos estranhas formas de animais, répteis ou árvores nas nuvens ou no fogo."
+
+### Trecho 223 — Os olhos do intelecto e da imaginação
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 350)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O Novum lumen.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Todas essas coisas acontecem e os olhos das pessoas comuns não as veem, mas os olhos do intelecto (intellectus) e da imaginação as percebem (percípiunt) com a verdadeira, a mais verdadeira das visões (visu)."
+
+### Trecho 224 — Centelhas que viram luz
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 352)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Os olhos mentais de Dorneus.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Com seus olhos mentais (oculis mentalibus) fará transparecer pouco a pouco um número indefinido de centelhas, que aumentarão a cada dia, transformando-se progressivamente numa luz intensíssima.”"
+
+### Trecho 225 — A serpente que devora a si mesma
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 355)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Legenda dos Elementa chemicae.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A serpente mercurial na água ou no fogo, devorando-se a si mesma."
+
+### Trecho 226 — A luz da natureza
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 356)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Lumen naturae, que o mundo não conhece.
+- **Uso:** base
+- **Citação completa:**
+
+> "“Esta luz é a luz verdadeira/ da natureza/ que ilumina todos os filósofos que vêm a este mundo e amam a Deus."
+
+### Trecho 227 — A árvore dos filósofos de Adão
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 357)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)
+- **Âncora editorial (Ateliê Psi):** Legenda da Miscellanea d'alchimia.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Adão como “prima materia” atravessado pela flecha de Mercúrio deixa que a “arbor philosophica” nasça de seu corpo."
+
+### Trecho 228 — Torna-te Um
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 358)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A unidade do artista, condição da obra.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Jamais farás com que os outros se tomem o Um, se antes tu mesmo não te tornares Um”."
+
+### Trecho 229 — O sal da sabedoria
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 360)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Dirige o coração a este sal.
+- **Uso:** base
+- **Citação completa:**
+
+> "Assim sendo, o sal não é apenas o centro físico da Terra, segundo Kunrath, mas também o “sal sapientiae (sal da sabedoria)."
+
+### Trecho 230 — O pescador da melusina
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 362)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Legenda do Mutus liber.
+- **Uso:** base
+- **Citação completa:**
+
+> "no centro, a mulher ligada ao rei do mar (como Netuno), e embaixo, à esquerda, como pescadora; à direita, o artifex como pescador da melusina."
+
+### Trecho 231 — Releia cinquenta vezes
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 364)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Onde os autores concordam, ali a verdade.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "que o releia dez, vinte, cinquenta vezes ou mais. Por fim, notará os pontos acerca dos quais os autores geralmente concordam: aí é que está oculta a verdade"
+
+### Trecho 232 — Quem semeia imundície colhe imundície
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 365)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Richardus Anglicus.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Um homem colhe aquilo que semeia. Se ele semear imundície, também colherá imundície”."
+
+### Trecho 233 — O sol traz a flor de ouro
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 366)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Legenda do Mutus liber.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Alquimistas trabalhando no opus várias etapas do processo. Abaixo, surge o sol, trazendo a flor de ouro."
+
+### Trecho 234 — A pomba branca sobe do banho
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 370)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Legenda do Splendor solis.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Saturno ou Mercurius senex é cozido no banho até que seu espírito, a pomba branca (pneuma), dele se eleve."
+
+### Trecho 235 — Eu circundei os três céus
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 374)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O céu da inteligência está fora do caminho.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“eu circundei os três céus, a saber, o das naturezas compostas, o das naturezas distintas e o da alma. Mas quando quis circundar o céu da inteligência, a alma me disse: ‘Aquele não é o teu caminho. Então a natureza me atraiu e eu fui atraído’."
+
+### Trecho 236 — O operador deve estar presente na obra
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 375)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** As coisas se aperfeiçoam pelo semelhante.
+- **Uso:** base
+- **Citação completa:**
+
+> "este devia realizar em si próprio o processo que atribuía à matéria, “uma vez que as coisas são levadas à perfeição pelo que lhes é semelhante”. Esta é a razão pela qual o operator deve “estar presente” na obra (oportet operatorem interesse operi)."
+
+### Trecho 237 — Pedras filosofais vivas
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 378)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** A pedra é o homem.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Neste sentido, Dorneus exclama: “Transformai-vos de pedras mortas em pedras filosofais vivas”!"
+
+### Trecho 238 — A árvore na cabeça de Eva
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 378)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Legenda: o crânio da mortificatio.
+- **Uso:** base
+- **Citação completa:**
+
+> "O crânio como símbolo da “mortificatio” de Eva, representando o aspecto feminino da “prima materia”."
+
+### Trecho 239 — O verdadeiro fogo da alma
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 379)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A gota que vira pérola e rubi.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "aparecerá uma espécie de gota ou flor ou chama ou pérola ou qualquer espécie similar de pedra preciosa, que se diversificará até escorrer em alvura claríssima, depois susceptível de vestir-se com a honra de belos rubis e de pedras etéreas, que são o verdadeiro fogo da alma e luz dos filósofos."
+
+### Trecho 240 — Espírito livre e vazio
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 381)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A mente em harmonia com a obra.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "basta abordá-la com “espírito livre e vazio”, tal como diz o texto. Há uma regra importante a ser observada: “o espírito (mens) deve estar em harmonia com a obra e esta deve estar acima de todas as coisas”."
+
+### Trecho 241 — As pavorosas trevas do nosso espírito
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 383)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** A nigredo como estado da alma.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Deste modo, as “trevas do nosso espírito” coincidem indubitavelmente com a “nigredo” ou “negrume”"
+
+### Trecho 242 — O caminho estreito da paz
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 386)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Morienus nas montanhas e desertos.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Não duvido que encontre mais tranquilidade nos mosteiros e comunidades e trabalho mais árduo nos desertos e montanhas; mas ninguém colhe aquilo que não semeia [...] O caminho que conduz à paz é extremamente estreito e ninguém o encontra a não ser pelo sofrimento da alma”."
+
+### Trecho 243 — Do vinagre à alegria
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 387)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Michael Maier.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "em seu começo reina a aflição com o vinagre, mas em seu fim reina a felicidade com alegria"
+
+### Trecho 244 — Deus ilumina o artifex
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 387)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Legenda dos Elementa chemicae.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Deus ilumina o artifex."
+
+### Trecho 245 — O diálogo interior com o invisível
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 390)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A meditatio segundo Ruland.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“A palavra “meditatio’ é usada quando ocorre um diálogo interior com alguém invisível que tanto pode ser Deus, quando invocado, como a própria pessoa ou seu anjo benigno” (fig. 137)."
+
+### Trecho 246 — A salamandra no fogo
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 391)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Legenda do Scrutinium chymicum.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O espírito mercurial da “prima materia” sob a forma da salamandra “deleitando-se” no fogo."
+
+### Trecho 247 — Hermes faz aparecer a alma alada
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 392)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Legenda do lekythos ático.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Hermes, fazendo aparecer magicamente a alma alada do interior de uma urna funerária."
+
+### Trecho 248 — A imaginação é o astro no homem
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 394)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A definição de Ruland.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Diz Ruland: “A imaginação é o astro no homem, o corpo celeste ou supraceleste”."
+
+### Trecho 249 — O reino intermediário dos corpos sutis
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 394)
+- **Classificação Taxonômica:** SEM ENCAIXE (entre matéria e mente)
+- **Âncora editorial (Ateliê Psi):** Nem matéria nem espírito.
+- **Uso:** base
+- **Citação completa:**
+
+> "Naquela época não havia a alternativa ou/ou, mas um reino intermediário entre a matéria e a mente, isto é, um domínio anímico de corpos sutis, cuja característica era manifestar-se tanto sob a forma espiritual, como material."
+
+### Trecho 250 — O artifex e a soror mystica
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 398)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Legenda: Sol e Lua com as chaves.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O artifex com sua “soror mystica”, segurando as chaves da obra. Eles representam o Sol e a Lua."
+
+### Trecho 251 — O símbolo não é nem abstrato nem concreto
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 400)
+- **Classificação Taxonômica:** SEM ENCAIXE (natureza do símbolo)
+- **Âncora editorial (Ateliê Psi):** O símbolo é sempre as duas coisas.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O símbolo não é nem abstrato nem concreto, nem racional nem irracional, nem real nem irreal. É sempre as duas coisas"
+
+### Trecho 252 — A Fênix e a multiplicação
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 2. A natureza psíquica da obra alquímica (§ 400)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Legenda de Libavius.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Uma fênix sobre a esfera, pegando fogo; de suas cinzas muitos pássaros de prata e de ouro levantam voo. É o sinal da multiplicação e da aumentação."
+
