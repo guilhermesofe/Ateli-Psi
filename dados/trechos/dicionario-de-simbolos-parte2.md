@@ -5224,7 +5224,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Mistura de terra e água, a lama une o princípio matricial ao da mutação: vista da terra, é nascimento de uma evolução; vista da água pura, é degradação e escória.
 - **Uso:** legenda
-- **Cruzamentos:** lama, lodo, terra, água, matéria-prima, princípio receptivo, mutação, fermentação, evolução, involução, degradação, escória, níveis inferiores do ser
+- **Cruzamentos:** lama, lodo, terra, água, matéria-prima, princípio receptivo, mutação, fermentação, evolução, involução, degradação, escória, níveis inferiores do ser, Adão tirado do barro; acervo: William Blake, Elohim creating Adam; Michelangelo, A Criação de Adão
 - **Citação completa:**
 
 > "Entre a terra vivificada pela água e a água poluída pela terra, escalonam-se todos os níveis do simbolismo cósmico e moral."
