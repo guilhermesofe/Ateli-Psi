@@ -149,6 +149,9 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 125 | 361–400 (38) | 744–745 | PRÍNCIPE, PRINCESA / PROMETEU | 1865–1867 | 3 |
 | 126 | 361–400 (38–40) | 745–748 | PROMETEU / PURIFICAÇÃO | 1868–1870 | 3 |
 | 127 | 361–400 (40) | 748–749 | PUTREFAÇÃO | 1871–1873 | 3 |
+| 128 | 361–400 (18–19, 27, 30) | 705–729 | PENACHO / PLANETA / POMBO (revisão, Gemini conferido) | 1874–1877 | 4 |
+| 129 | 401–440 (1–2) | 750–753 | QUADRADO | 1878–1880 | 3 |
+| 130 | 401–440 (3–5) | 755–759 | QUADRADO MÁGICO / QUARENTA / QUATRO | 1881–1883 | 3 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -167,10 +170,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1873 trechos (1862 legenda / 11 base)
+**Acumulado do Dicionário:** 1883 trechos (1872 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1873 PUTREFAÇÃO (p. 749)
-**Próximo:** Bloco 128 a partir do Trecho 1874 (arquivo 401–440 = pp. 748–827, já com OCR; retomar depois de PUTREFAÇÃO, p. 749; arquivo 361–400 concluído, OCR c-01..40). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENACHO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações — rejeitado: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, POMBO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO.
+**Último trecho gravado:** Trecho 1883 QUATRO (p. 759)
+**Próximo:** Bloco 131 a partir do Trecho 1884 (QUATRO cont., p. 759; arquivo 401–440, OCR whole-spread em ocr_401-440/w/c-01..06 feito; seguir com tesseract OMP_THREAD_LIMIT=1 em ocr_401-440/pg/c-07 em diante). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PRESENTES, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

@@ -14036,3 +14036,134 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Ao destruí-lo e ao substituir-lhe o oráculo, Apolo, que é de origem uraniana, assegurava a vitória do céu sobre a terra."
 
+
+## Bloco 128 (Arquivo 361–400, págs. 18–19, 27, 30 | Livro pp. 705–729)
+
+- Páginas cobertas: verbetes revistos PENACHO (p. 705), PLANETA (p. 722) e POMBO (p. 729), com obras do acervo achadas na revisão (Gemini, conferido)
+- Total do Bloco 128: 4 trechos (4 legenda / 0 base) — Trechos 1874–1877
+- Total acumulado (Dicionário de Símbolos): 1877 trechos (1866 legenda / 11 base)
+
+### Trecho 1874 — O penacho, o cimo da condição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENACHO (p. 705)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Emblema do que é predominante num ser, o penacho, acima da cabeça e do elmo, poderia representar o amor, a alma, a personalidade: o esforço de um homem para elevar-se ao cimo da sua condição.
+- **Uso:** legenda
+- **Cruzamentos:** penacho, crista, poupa, plumas, cabeça, elmo, predominância, amor, alma, personalidade, elevação; acervo: Ernst Ludwig Kirchner, Dodo com um chapéu de plumas
+- **Citação completa:**
+
+> "Acima da cabeça, acima do elmo, o penacho poderia representar o amor, a alma, a personalidade."
+
+### Trecho 1875 — Os planetas, simbiose da terra e do céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PLANETA (p. 722)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O simbolismo dos planetas deriva de um paralelismo imaginado desde a Antiguidade entre a ordem celeste e a ordem humana; aos sete planetas correspondem os sete céus, os sete dias, os sete metais, as sete operações da alma.
+- **Uso:** legenda
+- **Cruzamentos:** planeta, astros, sete, ordem celeste, destino, influência, sete céus, metais, Cabala, anjos, terra e céu; acervo: Paul Klee, Above mountain summit
+- **Citação completa:**
+
+> "A simbólica planetária, quase impossível de se esgotar, marca a crença em uma simbiose da terra e do céu, animada por uma constante interação entre os três níveis do cosmo."
+
+### Trecho 1876 — O pombo, símbolo do amor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POMBO (p. 729)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Tido em geral por ingênuo, o pombo é, mais poeticamente, símbolo do amor, pela doçura de seus costumes; o simbolismo se explicita no casal de pombinhos.
+- **Uso:** legenda
+- **Cruzamentos:** pombo, pomba, amor, doçura, casal, pombinhos, ingenuidade, gavião, primavera, yin e yang; acervo: Agnolo Bronzino, Venus, Cupid, Folly and Time
+- **Citação completa:**
+
+> "O pombo é tido, em geral, como um ingênuo, mas, mais poeticamente, é um símbolo do amor"
+
+### Trecho 1877 — O arrulho, lamento das almas penadas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete POMBO (p. 729)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Em Cabília os pombos cercam o túmulo do santo protetor da aldeia; em outros lugares são aves de mau agouro, pois seu arrulho é o lamento das almas penadas.
+- **Uso:** legenda
+- **Cruzamentos:** pombo, túmulo, santo, mau agouro, arrulho, almas penadas, morte, lamento; acervo: Dante Gabriel Rossetti, Beata Beatrix
+- **Citação completa:**
+
+> "mas, em outros lugares, são considerados pássaros de mau agouro, pois o seu arrulho é o lamento das almas penadas (SERP, 49)."
+
+
+## Bloco 129 (Arquivo 401–440, págs. 1–2 | Livro pp. 750–753)
+
+- Páginas cobertas: 750–753
+- Total do Bloco 129: 3 trechos (3 legenda / 0 base) — Trechos 1878–1880
+- Total acumulado (Dicionário de Símbolos): 1880 trechos (1869 legenda / 11 base)
+
+### Trecho 1878 — O quadrado, figura antidinâmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUADRADO (p. 750)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Um dos quatro símbolos fundamentais, com o centro, o círculo e a cruz, o quadrado é figura antidinâmica, ancorada sobre quatro lados: simboliza a parada, a estagnação, a solidificação, e até a estabilização na perfeição.
+- **Uso:** legenda
+- **Cruzamentos:** quadrado, terra, quatro lados, parada, estagnação, solidificação, estabilidade, perfeição, Jerusalém celeste, espaço sagrado; acervo: Kazimir Malevich, Four squares; Kazimir Malevich, Red Square
+- **Citação completa:**
+
+> "O quadrado é uma figura antidinâmica, ancorada sobre quatro lados."
+
+### Trecho 1879 — O homem quadrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUADRADO (p. 753)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O homem quadrado, de braços estendidos e pés juntos, designa os quatro pontos cardeais; a Idade Média o relacionou aos quatro Evangelhos e aos quatro rios do Paraíso, e o Cristo tornou-se o homem quadrado por excelência.
+- **Uso:** legenda
+- **Cruzamentos:** homem quadrado, braços estendidos, pontos cardeais, cruz, Evangelhos, rios do Paraíso, Cristo, Hildegarda, proporção, igreja; acervo: Leonardo da Vinci, Homem Vitruviano
+- **Citação completa:**
+
+> "O homem quadrado, de braços estendidos e pés juntos, designa os quatro pontos cardeais."
+
+### Trecho 1880 — O círculo e o quadrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUADRADO (p. 753)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O círculo e o quadrado simbolizam dois aspectos fundamentais de Deus, a unidade e a manifestação divina: o círculo é para o quadrado o que o céu é para a terra e a eternidade para o tempo.
+- **Uso:** legenda
+- **Cruzamentos:** círculo, quadrado, céu, terra, eternidade, tempo, unidade, manifestação, quadratura, inscrição; acervo: Leonardo da Vinci, Homem Vitruviano
+- **Citação completa:**
+
+> "O círculo e o quadrado simbolizam dois aspectos fundamentais de Deus: a unidade e a manifestação divina."
+
+
+## Bloco 130 (Arquivo 401–440, págs. 3–5 | Livro pp. 755–759)
+
+- Páginas cobertas: 755–759
+- Total do Bloco 130: 3 trechos (3 legenda / 0 base) — Trechos 1881–1883
+- Total acumulado (Dicionário de Símbolos): 1883 trechos (1872 legenda / 11 base)
+
+### Trecho 1881 — O quadrado mágico, poder encerrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUADRADO MÁGICO (p. 755)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Com seus limites estritos, o quadrado evoca o secreto e o poder oculto; o quadrado mágico capta e mobiliza um poder encerrando-o na representação simbólica do nome ou do algarismo de quem o detém.
+- **Uso:** legenda
+- **Cruzamentos:** quadrado mágico, segredo, poder oculto, número, nome, amuleto, planetas, metais, Saturno, Agrippa, talismã; acervo: Albrecht Dürer, Melancolia I
+- **Citação completa:**
+
+> "O quadrado evoca, com seus limites estritos, o sentido do secreto e do poder oculto."
+
+### Trecho 1882 — Quarenta, número da espera e da provação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUARENTA (p. 757)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Quarenta é o número da espera, da preparação, da provação ou do castigo: quarenta dias do dilúvio, quarenta anos no deserto, quarenta dias de tentação; marca um ciclo que leva a uma mudança radical.
+- **Uso:** legenda
+- **Cruzamentos:** quarenta, espera, preparação, provação, castigo, dilúvio, deserto, tentação, quaresma, ciclo, quarentena; acervo: Michelangelo, O Dilúvio Universal
+- **Citação completa:**
+
+> "É o número da espera, da preparação, da provação ou do castigo."
+
+### Trecho 1883 — O quatro, totalidade do criado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUATRO (p. 759)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Ligado ao quadrado e à cruz, o quatro significa o sólido e o tangível: quatro pontos cardeais, ventos, estações, elementos, rios do Paraíso, Evangelistas; simboliza o terrestre, a totalidade do criado e do revelado.
+- **Uso:** legenda
+- **Cruzamentos:** quatro, quadrado, cruz, pontos cardeais, estações, elementos, Evangelistas, totalidade, terra, quatro partes do mundo; acervo: Peter Paul Rubens, Os Quatro Continentes
+- **Citação completa:**
+
+> "O quatro simboliza o terrestre, a totalidade do criado e do revelado."
+
