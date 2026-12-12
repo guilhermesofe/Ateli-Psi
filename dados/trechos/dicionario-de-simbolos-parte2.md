@@ -5092,7 +5092,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
 - **Âncora editorial (Ateliê Psi):** O Ka egípcio é o reservatório das forças vitais, um duplo que acompanha o morto; "passar a seu Ka" é morrer.
 - **Uso:** legenda
-- **Cruzamentos:** Ka, Egito, duplo, forças vitais, Maat, ordem universal, estatuetas funerárias, morte, Ka coletivo, consciência individual
+- **Cruzamentos:** Ka, Egito, duplo, forças vitais, Maat, ordem universal, estatuetas funerárias, morte, Ka coletivo, consciência individual; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo; Henri Matisse, Still life with African statuette; Egon Schiele, Prophets (Double Self-Portrait)
 - **Citação completa:**
 
 > "O Ka simbolizaria uma força vital, apta a personalizar-se cada vez mais, segundo a evolução da consciência individual e coletiva."
@@ -5103,7 +5103,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Deus peúle do ouro e do conhecimento, Kaydara mora sob a terra; o peregrino passa por onze provas até alcançá-lo; seu trono que gira é a estrutura do mundo e do tempo.
 - **Uso:** legenda
-- **Cruzamentos:** Kaydara, Peúles, Gueno, ouro, conhecimento, anões, pigmeus, viagem subterrânea, onze provas, sete cabeças, doze braços, tempo, ordem cósmica, iniciação
+- **Cruzamentos:** Kaydara, Peúles, Gueno, ouro, conhecimento, anões, pigmeus, viagem subterrânea, onze provas, sete cabeças, doze braços, tempo, ordem cósmica, iniciação; acervo: Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave; Mandalas · Europa, Scheme of the world, planets, sun, moon and zodiac · nº 1; Hieronymus Bosch, The Pilgrimage of Life Triptych
 - **Citação completa:**
 
 > "Kaydara parece ser o símbolo da síntese cósmica e moral, da luz para a qual se abre a iniciação final."
@@ -5114,7 +5114,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** O burel dos sufis, entregue depois de três anos de iniciação, é a flama interior e o voto de pobreza; ao revestir o discípulo, o xeque lhe comunica o seu estado espiritual.
 - **Uso:** legenda
-- **Cruzamentos:** khirka, burel, hábito, Sufismo, voto de pobreza, xeque, discípulo, iniciação, via mística, manto de Elias, bênção, Ibn-Arabi, Khidr; acervo: Francisco de Zurbarán, São Francisco; Caravaggio, São Francisco de Assis em Êxtase
+- **Cruzamentos:** khirka, burel, hábito, Sufismo, voto de pobreza, xeque, discípulo, iniciação, via mística, manto de Elias, bênção, Ibn-Arabi, Khidr; acervo: Francisco de Zurbarán, São Francisco; Caravaggio, São Francisco de Assis em Êxtase; Giotto, Scenes of the life of Saint Francis
 - **Citação completa:**
 
 > "Sua entrega é — segundo Suhrawardi, o sinal tangível de que o homem entra na senda da verdade, o símbolo da entrada na via mística, o sinal do abandono da própria personalidade, de entrega absoluta às mãos do xeque"
@@ -5147,7 +5147,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
 - **Âncora editorial (Ateliê Psi):** O labirinto conduz o homem ao santuário interior, às profundezas do inconsciente; na cripta do centro reencontra-se a unidade que se dispersara nos desejos.
 - **Uso:** legenda
-- **Cruzamentos:** labirinto, interior, santuário, inconsciente, concentração, iluminação, unidade, morte e ressurreição, labirinto de Salomão, alquimia, Obra; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Cruzamentos:** labirinto, interior, santuário, inconsciente, concentração, iluminação, unidade, morte e ressurreição, labirinto de Salomão, alquimia, Obra; acervo: Mandalas · Outras tradições, Micrographic Design in the Shape of a Labyrinth; Mandalas · Europa, Labirinto-Parkanlage; Wassily Kandinsky, Circles in a Circle; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
 - **Citação completa:**
 
 > "É ali, nessa cripta, que se reencontra a unidade perdida do ser, que se dispersara na multidão dos desejos."
@@ -5158,7 +5158,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
 - **Âncora editorial (Ateliê Psi):** Espiral e trança, o labirinto figura o infinito; quanto mais árdua a viagem, mais o adepto se transforma, e a volta à luz marca a vitória do espiritual sobre o material.
 - **Uso:** legenda
-- **Cruzamentos:** labirinto, espiral, trança, infinito, eterno retorno, transformação do eu, trevas e luz, Leonardo da Vinci, Marcel Brion, iniciação itinerante; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Cruzamentos:** labirinto, espiral, trança, infinito, eterno retorno, transformação do eu, trevas e luz, Leonardo da Vinci, Marcel Brion, iniciação itinerante; acervo: Leonardo da Vinci, Sala delle Asse; Mandalas · Outras tradições, Cosmic labyrinth III; Hieronymus Bosch, Ascensão do Abençoado; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
 - **Citação completa:**
 
 > "Quanto mais difícil a viagem, quanto mais numerosos e árduos os obstáculos, mais o adepto se transforma e, no curso desta iniciação itinerante, adquire um novo ser (BRIV, 199-200)."
@@ -5444,7 +5444,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** No Egito, dois leões de costas vigiam os horizontes: o Sol passa da goela do Leão do Ocidente à do Leão do Oriente e renasce; a imagem de morte torna-se penhor de renovação.
 - **Uso:** legenda
-- **Cruzamentos:** leão, Egito, horizontes, Ontem e Amanhã, viagem noturna do Sol, rejuvenescimento, noite e dia, touro, verão e inverno, ressurreição, túmulos cristãos, dragão, Shishimai; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
+- **Cruzamentos:** leão, Egito, horizontes, Ontem e Amanhã, viagem noturna do Sol, rejuvenescimento, noite e dia, touro, verão e inverno, ressurreição, túmulos cristãos, dragão, Shishimai; acervo: Mandalas · Europa, XXI. ORTUS ET OCCASUS COSMICUS.; William Turner, Nascer do Sol com Monstros Marinhos; Théodore Géricault, Lions in a Mountainous Landscape; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"
 - **Citação completa:**
 
 > "Vigiando assim o escoamento do dia, representavam o Ontem e o Amanhã."
@@ -5455,7 +5455,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
 - **Âncora editorial (Ateliê Psi):** Coração do Zodíaco, regido pelo Sol, o Leão transforma a centelha do Carneiro em força dominada e disponível: o caráter do Apaixonado.
 - **Uso:** legenda
-- **Cruzamentos:** Leão zodiacal, astrologia, Sol, Fogo, verão, meio-dia, Carneiro, chama, ambição, orgulho, Apaixonado, tipo hercúleo, tipo apolíneo; acervo: Mandalas · Europa, Esquema do zodíaco
+- **Cruzamentos:** Leão zodiacal, astrologia, Sol, Fogo, verão, meio-dia, Carneiro, chama, ambição, orgulho, Apaixonado, tipo hercúleo, tipo apolíneo; acervo: Mandalas · Europa, Esquema do zodíaco; Mandalas · Europa, James the Elder with the zodiac sign Lion; Alfons Mucha, Zodiac; Francisco de Zurbarán, Hercules Fighting the Nemean Lion
 - **Citação completa:**
 
 > "Coração do Zodíaco, exprimo a alegria de viver, a ambição, o orgulho e a elevação."
@@ -5477,7 +5477,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
 - **Âncora editorial (Ateliê Psi):** Herói-Civilizador e demiurgo dos algonquinos, o Grande Coelho dá aos homens as artes e recria a terra após o dilúvio: familiar e inacessível, é o mediador com o outro mundo.
 - **Uso:** legenda
-- **Cruzamentos:** lebre, coelho, Menebuch, Grande Coelho, Herói-Civilizador, demiurgo, ancestral mítico, dilúvio, Grande Manitu, Pai arquetípico, Herói-Filho, Cristo, Popol-Vuh, Lua; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Cruzamentos:** lebre, coelho, Menebuch, Grande Coelho, Herói-Civilizador, demiurgo, ancestral mítico, dilúvio, Grande Manitu, Pai arquetípico, Herói-Filho, Cristo, Popol-Vuh, Lua; acervo: Albrecht Dürer, Holy Family with the Three Hares; Ticiano, Madonna of the Rabbit; Francisco de Goya, The Flower Girls or Spring; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
 - **Citação completa:**
 
 > "Por participar do que não pode ser conhecido, do inacessível, sem deixar de ser, entretanto, um vizinho, um familiar do homem sobre esta terra, o coelho ou a lebre míticos são um intercessor, um intermediário entre este mundo e as realidades transcendentes do outro."
@@ -5488,7 +5488,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
 - **Âncora editorial (Ateliê Psi):** Para Radin, Menebuch é a segunda etapa do Herói, depois do Trickster de motivações instintivas: fraco, mas disposto a sacrificar sua infantilidade a uma evolução.
 - **Uso:** legenda
-- **Cruzamentos:** lebre, Menebuch, Trickster, Radin, ciclos do herói, O Mago do Tarô, infantilidade, evolução, cordeiro, Messias lunar, Osíris, Ali, Bodhisattva, sacrifício; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Cruzamentos:** lebre, Menebuch, Trickster, Radin, ciclos do herói, O Mago do Tarô, infantilidade, evolução, cordeiro, Messias lunar, Osíris, Ali, Bodhisattva, sacrifício; acervo: Albrecht Dürer, Young Hare; Francisco de Zurbarán, Agnus Dei; Paul Klee, Angel Applicant; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
 - **Citação completa:**
 
 > "Menebuch, define Radin, é um animal fraco, mas que luta e está pronto a sacrificar seu caráter infantil a uma evolução futura (ibid., 118)."
@@ -5561,7 +5561,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
 - **Âncora editorial (Ateliê Psi):** Sonhar com leite é sonhar com o Conhecimento; símbolo lunar e feminino, o leite liga-se à primavera e às libações de brancura leitosa.
 - **Uso:** legenda
-- **Cruzamentos:** leite, Maomé, hadith, sonho, Conhecimento, tantrismo, boddhicitta, Lua, feminino, primavera, libações, iacutos, vaca branca
+- **Cruzamentos:** leite, Maomé, hadith, sonho, Conhecimento, tantrismo, boddhicitta, Lua, feminino, primavera, libações, iacutos, vaca branca; acervo: Peter Paul Rubens, The Origin of the Milky Way; Franz Marc, World Cow; Eliseu Visconti, A leiteira
 - **Citação completa:**
 
 > "Acrescentemos enfim que, como todos os vetores simbólicos da Vida e do Conhecimento considerados como valores absolutos, o leite é um símbolo lunar, feminino por excelência, e ligado à renovação da primavera."
@@ -5583,7 +5583,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** Na tradição cristã, o leito simboliza o corpo: o paralítico curado carrega o seu leito, isto é, o corpo do pecado restaurado pela graça.
 - **Uso:** legenda
-- **Cruzamentos:** leito, corpo, paralítico, Cristo, cura, graça, pecado, purificação, Orígenes; acervo: Rembrandt, Gravura dos Cem Florins
+- **Cruzamentos:** paralítico, cura, perdão, pecados, leito, pecado original, fé, graça, regeneração; acervo: Rembrandt, Gravura dos Cem Florins; Fra Angelico, The Healing of Justinian by Saint Cosmas and Saint Damian; O Homem e seus Símbolos — Jung, "A função dos símbolos"
 - **Citação completa:**
 
 > "O leito pode designar o corpo do pecado restaurado pela graça e purificado."
@@ -5682,7 +5682,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Oriunda do Verbo divino e combinável ao infinito, a letra é a imagem da multidão das criaturas e a própria substância dos seres nomeados.
 - **Uso:** legenda
-- **Cruzamentos:** letras, Verbo divino, unidade, diversidade, combinações, criaturas, nome, al-Bistami, quatro elementos, kashf, adivinhação, Da'wah
+- **Cruzamentos:** letras, Verbo divino, unidade, diversidade, combinações, criaturas, nome, al-Bistami, quatro elementos, kashf, adivinhação, Da'wah; acervo: Francisco de Goya, Adoração do Nome de Deus; Mandalas · Japão, Mandala in Sanskrit with Buddhas, Bodhisattvas, and Eight Patriarchs of the Shingon Sect; Wassily Kandinsky, Composição X
 - **Citação completa:**
 
 > "A letra aparece como o símbolo do mistério do ser, com sua unidade fundamental oriunda do Verbo divino e com sua diversidade inumerável resultante de suas combinações virtualmente infinitas; é a imagem da multidão das criaturas, e até mesmo a própria substância dos seres nomeados."
@@ -5693,7 +5693,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
 - **Âncora editorial (Ateliê Psi):** Alfabeto vegetal gravado em madeira, o ogam celta servia a sortilégios e a fixar o morto no túmulo; a tradição viva devia ser oral, porque a escrita mata o que torna imutável.
 - **Uso:** legenda
-- **Cruzamentos:** letras, ogam, celtas, alfabeto vegetal, árvores, madeira, ciência, Ógmios, Cuchulainn, Dalan, Etain, sortilégio, maldição, tradição oral
+- **Cruzamentos:** letras, ogam, celtas, alfabeto vegetal, árvores, madeira, ciência, Ógmios, Cuchulainn, Dalan, Etain, sortilégio, maldição, tradição oral; acervo: Edward Burne-Jones, The Beguiling of Merlin; Ernst Ludwig Kirchner, Quatro esculturas de madeira; Caspar David Friedrich, Árvore de Corvos
 - **Citação completa:**
 
 > "Os celtas conhecem, entretanto, a escrita comum (os gauleses utilizavam o alfabeto grego), mas ela não podia ser usada para a transmissão de uma tradição que devia permanecer viva e, por isso, oral, porque a escrita mata o que torna imutável."
@@ -5704,7 +5704,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Na Cabala, o aleph reúne a origem e o fim de toda vida superior; o beth é a casa da Sabedoria, aberta ao espírito e fechada para deixar amadurecer seus germes.
 - **Uso:** legenda
-- **Cruzamentos:** letras, aleph, beth, vav, cabeça de touro, casa, Cabala, Sabedoria, Intelecto, Ciência, coluna do mundo, árvore da vida, Provérbios, Allbright
+- **Cruzamentos:** letras, aleph, beth, vav, cabeça de touro, casa, Cabala, Sabedoria, Intelecto, Ciência, coluna do mundo, árvore da vida, Provérbios, Allbright; acervo: Hilma af Klint, Tree of Knowledge, No. 1; Gustav Klimt, A Árvore da Vida; Mandalas · Europa, Árvore filosófica dos alquimistas · nº 1
 - **Citação completa:**
 
 > "O aleph reuniria assim a origem e o fim de toda vida superior: esta letra simboliza a espiritualidade."
@@ -5803,7 +5803,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 - **Âncora editorial (Ateliê Psi):** Homônimo do deus Lug em irlandês, o lince de visão penetrante figura, nas gravuras renascentistas dos cinco sentidos, a própria Visão.
 - **Uso:** legenda
-- **Cruzamentos:** lince, lobo-cerval, Lug, visão penetrante, harpa, cinco sentidos, Visão, olhar, percepção oculta
+- **Cruzamentos:** lince, lobo-cerval, Lug, visão penetrante, harpa, cinco sentidos, Visão, olhar, percepção oculta; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros; Odilon Redon, O Olho, como um Balão Bizarro, Dirige-se ao Infinito; Franz Marc, Foxes
 - **Citação completa:**
 
 > "Uma crença medieval atribuía ao olhar do lince ou do lobo-cerval o poder de penetrar muros e muralhas; gravuras da Renascença, representando os cinco sentidos, figuram a Visão com um lince"
@@ -5847,7 +5847,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
 - **Âncora editorial (Ateliê Psi):** Para os bambaras, a língua só pode dizer a verdade, e dominá-la é ser dono de si; órgão do gosto, separa o bom do mau e corta como a faca.
 - **Uso:** legenda
-- **Cruzamentos:** língua, bambaras, verbo, fecundação, saliva, verdade, mentira, iniciação, chicote, autodomínio, Conhecimento, gosto, discernimento, faca, navalha, língua dos pássaros, alquimia
+- **Cruzamentos:** língua, bambaras, verbo, fecundação, saliva, verdade, mentira, iniciação, chicote, autodomínio, Conhecimento, gosto, discernimento, faca, navalha, língua dos pássaros, alquimia; acervo: Nicolas Poussin, The Judgment of Solomon; Sandro Botticelli, A Calúnia de Apeles; Caravaggio, Sacrifício de Isaac
 - **Citação completa:**
 
 > "Saber controlar sua língua significa, para os bambaras e para os europeus, ter atingido a idade do homem, ser dono de si mesmo."
@@ -5891,7 +5891,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
 - **Âncora editorial (Ateliê Psi):** A língua traduz uma unidade do ser e é fator de coesão: atacar uma língua é atacar o ser que a fala; uma sociedade se desagrega quando a abandona.
 - **Uso:** legenda
-- **Cruzamentos:** linguagem, língua, idioma, cultura, cidade, nação, vínculo social, coesão, identidade, minoria, individualização, intimidade, energia, moinho de preces
+- **Cruzamentos:** linguagem, língua, idioma, cultura, cidade, nação, vínculo social, coesão, identidade, minoria, individualização, intimidade, energia, moinho de preces; acervo: Alfons Mucha, The Introduction of Slavonic Liturgy; Pieter Bruegel, A Torre de Babel; Giotto, Pentecost
 - **Citação completa:**
 
 > "Atacar uma linguagem equivale a atacar um ser; respeitar uma linguagem é respeitar o ser que a fala."
@@ -5902,7 +5902,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Símbolo do traçado retilíneo e da retidão moral, o cordel é também o método e o mestre: usado no começo da obra espiritual, é depois deixado de lado.
 - **Uso:** legenda
-- **Cruzamentos:** cordel, linha de pedreiro, retidão, ritos, Li-ki, Estado, método, mestre, caminho, Tratado da Flor de Ouro, taoísmo, realização espiritual, construção
+- **Cruzamentos:** cordel, linha de pedreiro, retidão, ritos, Li-ki, Estado, método, mestre, caminho, Tratado da Flor de Ouro, taoísmo, realização espiritual, construção; acervo: William Blake, O ancião de dias; Albrecht Dürer, Melancolia I; Piet Mondrian, Composition No. 10
 - **Citação completa:**
 
 > "Como o pedreiro que fixa o seu cordel. Uma vez feito, ele põe mãos à obra, sem ficar todo o tempo de olho no cordel."
@@ -5946,7 +5946,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** Na leitura mística do Cântico, o vale é o mundo e o lírio é Cristo, relacionado à árvore da vida: ele restitui a vida pura, promessa de imortalidade.
 - **Uso:** legenda
-- **Cruzamentos:** lírio do vale, Cântico dos Cânticos, Cristo, vale, mundo, árvore da vida, Paraíso, Orígenes, pureza, imortalidade, salvação
+- **Cruzamentos:** lírio do vale, Cântico dos Cânticos, Cristo, vale, mundo, árvore da vida, Paraíso, Orígenes, pureza, imortalidade, salvação; acervo: Mandalas · Europa, The Crucified Christ as the Tree of Life with Monks and Nuns; Leonardo da Vinci, A Anunciação; Dante Gabriel Rossetti, Ecce Ancilla Domini
 - **Citação completa:**
 
 > "É ele que restitui a vida pura, promessa de imortalidade e salvação."
