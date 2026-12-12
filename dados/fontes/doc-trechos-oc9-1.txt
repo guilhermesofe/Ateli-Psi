@@ -1,4 +1,4 @@
-﻿Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
+Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 * Referência taxonômica fixa: 00 — Árvore Taxonômica Mestre (Acervo Ateliê Psi) — Versão Final.
 * Obra de referência: C. G. Jung — Os Arquétipos e o Inconsciente Coletivo (Obra Completa, vol. 9/1, Editora Vozes).
 * Formato padrão de registro: Trecho NN — título curto | Fonte | Classificação Taxonômica | Âncora editorial (Ateliê Psi) | Uso (legenda/base) | Citação fiel ao livro (com [...] nos cortes).
@@ -31,6 +31,7 @@ Classificação Taxonômica: SEM ENCAIXE (etimologia histórico-filosófica do t
 Âncora editorial (Ateliê Psi): Herdado da tradição hermética e platônica, o termo arquétipo designa tipos primordiais e imagens universais presentes desde os tempos mais remotos.
 Uso: base
 Citação: "Archetypus é uma perífrase explicativa do είδος platônico. Para aquilo que nos ocupa, a denominação é precisa e de grande ajuda, pois nos diz que, no concernente aos conteúdos do inconsciente coletivo, estamos tratando de tipos arcaicos ou melhor - primordiais, isto é, de imagens universais que existiram desde os tempos mais remotos. O termo représentations collectives, usado por Lévy-Bruhl para designar as figuras simbólicas da cosmovisão primitiva, poderia também ser aplicado aos conteúdos inconscientes, uma vez que ambos têm praticamente o mesmo significado."
+Obs. editorial: no livro, a palavra grega está grafada com acento circunflexo (εῖδος).
 
 
 Trecho 04 — O arquétipo imediato nos sonhos e sua elaboração nos mitos
@@ -95,6 +96,7 @@ Classificação Taxonômica: SEM ENCAIXE (distinção entre espírito criador e 
 Âncora editorial (Ateliê Psi): O intelecto nascido da terra é ferramenta — espada ou martelo —, mas jamais substitui o espírito criador de mundos espirituais.
 Uso: legenda
 Citação: "Quando o espírito se torna pesado, transforma-se em água e o intelecto tomado de presunção luciferina usurpa o trono onde reinava o espírito. O espírito pode reivindicar legitimamente o patria potestas (pátrio poder) sobre a alma; não, porém, o intelecto nascido da terra, por ser espada ou martelo do homem e não um criador de mundos espirituais, um pai da alma."
+Obs. editorial: o PDF traz "patrias potestas"; corrigido para "patria potestas".
 
 
 Trecho 12 — O sopro do pneuma sobre o lago escuro e o Pã africano
@@ -180,6 +182,7 @@ Classificação Taxonômica: 7.2. Sibilas, Profetas e a Voz Oracular do Inconsci
 Âncora editorial (Ateliê Psi): Despovoado o céu de seus antigos símbolos, o espírito desce às profundezas da psique e agita as águas subterrâneas onde murmura a voz profética.
 Uso: legenda
 Citação: "Desde que as estrelas caíram do céu e nossos símbolos mais altos empalideceram, uma vida secreta governa o inconsciente. É por isso que temos hoje uma psicologia, e falamos do inconsciente. Tudo isto seria supérfluo, e o é de fato, numa época e numa forma de cultura que possui símbolos. Estes são espíritos do alto e assim, pois, o espírito também está no alto. [...] Nosso inconsciente, porém, contém a água viva, espírito que se tornou natureza, e por isso está perturbado. O céu tornou-se para nós espaço cósmico físico, o empíreo divino, uma encantadora lembrança de como as coisas eram outrora. Mas 'nosso coração arde' e uma secreta intranquilidade corrói as raízes do nosso ser. Podemos indagar com a Völuspâ: O que murmura Wotan sobre a cabeça de Mimir? A fonte já está fervendo."
+Obs. editorial: o PDF traz "tomou-se" (duas vezes); corrigido para "tornou-se".
 
 
 Trecho 22 — O pescador das profundezas e a ninfa apanhada na rede
@@ -377,6 +380,7 @@ Classificação Taxonômica: SEM ENCAIXE (autonomia energética do arquétipo re
 Âncora editorial (Ateliê Psi): Como todo instinto, o arquétipo das ideias religiosas conserva sua energia específica mesmo quando ignorado pela consciência: despir um manto de fé exige ter outro à mão.
 Uso: base
 Citação: "A psicologia sabe o quanto ideias religiosas têm a ver com imagens parentais. A história preservou testemunhos poderosos desta evidência, independentemente das descobertas médicas modernas, que levaram certas pessoas a supor que as relações com os pais são a origem real das ideias religiosas. Esta hipótese porém é baseada num conhecimento falho dos fatos. [...] A única coisa que sabemos positivamente a partir da experiência psicológica é que há ideias teístas associadas às imagines parentais, inconscientes para a maioria de nossos pacientes. [...] Na medida em que temos algum conhecimento acerca do homem, sabemos que ele sempre está sob a influência de ideias dominantes. Quem alegar que é isento de uma tal influência é suspeito de haver substituído uma forma conhecida de crença religiosa por uma variante desconhecida tanto para ele como para os outros. Em lugar do teísmo ele se devota ao ateísmo, em lugar de Dioniso ele prefere o Mitra mais moderno, e, em lugar do céu, procura o paraíso na terra. Um ser humano sem uma représentation collective dominante seria um fenômeno totalmente anormal. [...] O arquétipo das ideias religiosas possui, como todo instinto, a sua energia específica, que ele não perde ainda que sua consciência o ignore. [...] Quem consegue descartar um manto de fé, só pode fazê-lo graças à convicção de ter um outro à mão – plus ça change, plus ça reste la même chose! Ninguém escapa do preconceito da condição humana."
+Obs. editorial: o PDF traz "represéntation"; corrigido para "représentation".
 
 
 Trecho 46 — A sizígia divina nas visões místicas de Nicolau de Flüe, Digulleville e Anna Kingsford
@@ -536,6 +540,7 @@ Classificação Taxonômica: 1.6. O Feminino Velado, Enigmático e a Persona da 
 Âncora editorial (Ateliê Psi): Paralisada à sombra de uma mãe que vive tudo em seu lugar, a filha torna-se uma tela em branco de aparente inocência — um vazio magnético onde o olhar masculino projeta seus próprios enigmas.
 Uso: legenda
 Citação: "Se não ocorrer uma exacerbação do eros no complexo materno feminino, produzir-se-á uma identificação com a mãe e um bloqueio da própria iniciativa feminina. Dá-se então uma projeção da personalidade da filha sobre a mãe, em virtude da inconsciência de seu mundo instintivo materno e de seu eros. [...] Involuntariamente admirada pela filha, a mãe vive tudo antecipadamente em seu lugar. A filha contenta-se em depender da mãe, de um modo desinteressado e inconscientemente ela se esforça contra sua vontade a ascender pouco a pouco a uma posição de tirana da própria mãe, no início sob a máscara da mais perfeita lealdade e devoção. Ela vive uma existência de sombra, muitas vezes visivelmente sugada pela mãe, cuja vida ela prolonga como que através de uma permanente transfusão de sangue. Tais virgens exangues não são imunes ao casamento. Pelo contrário, apesar de sua qualidade de sombra e de sua apatia, ou justamente por causa disso, elas são altamente cotadas no mercado do casamento. São de tal forma vazias que um homem pode nelas enxergar o que bem entender; além disso, são tão inconscientes que seu inconsciente estende inúmeras antenas, para não dizer tentáculos de pólipos invisíveis que captam todas as projeções masculinas, para a grande satisfação dos homens. Tamanha indefinição feminina é a contraface almejada de uma definição masculina inequívoca, a qual só pode ser estabelecida de uma forma algo satisfatória quando há condições de empurrar tudo o que é duvidoso, ambíguo, indefinido, obscuro para a projeção sobre uma encantadora inocência feminina. [...] Foi assim que Plutão raptou Perséfone da inconsolável Deméter, mas por um decreto dos deuses teve que ceder sua mulher para a sogra, a cada verão."
+Obs. editorial: o PDF traz "inumeras" e "inocência femina"; corrigido para "inúmeras" e "inocência feminina".
 
 
 Trecho 65 — A defesa contra a mãe: a recusa do útero e o despertar reativo do intelecto crítico
@@ -592,6 +597,7 @@ Classificação Taxonômica: 4.3. Encruzilhada da Escolha, Chamado Iniciático e
 Âncora editorial (Ateliê Psi): Enquanto olha para trás como a mulher de Ló, a vida se arrasta em ressentimento; mas ao voltar o rosto para a frente, a inteligência lúcida converte-se em estrela guia na escuridão.
 Uso: legenda
 Citação: "Um complexo só é realmente superado quando a vida o esgota até o fim. Aquilo que afastamos de nós devido ao complexo, deveremos tragá-lo junto com a borra, se quisermos desvencilhar-nos dele. Este tipo de mulher aproxima-se do mundo desviando o rosto, tal como a mulher de Lót, o olhar voltado para Sodoma e Gomorra. Nesse ínterim, a vida passa por ela como um sonho, uma fonte enfadonha de ilusões, desapontamentos e irritações, que repousam unicamente em sua incapacidade de olhar para frente. Assim sua vida se torna o que mais combate, isto é, o apenas-materno-feminino, devido à sua atitude apenas inconsciente e reativa para com a realidade. Olhar para frente, porém, faz com que o mundo se abra para ela pela primeira vez na clara luz da maturidade, embelezada pelas cores e todos os maravilhosos encantos da juventude e, às vezes, até da infância. Olhar significa o conhecimento e descoberta da verdade que representa a condição indispensável da consciência. Uma parte da vida foi perdida, o sentido da vida, porém, está salvo. [...] Graças à sua lucidez, objetividade e masculinidade, este tipo de mulher é encontrado frequentemente ocupando cargos importantes, em que sua feminilidade materna, tardiamente descoberta, conduzida por uma inteligência fria, desenvolve uma eficiência propícia. [...] O eros do homem não leva unicamente para cima, mas também para baixo, àquele mundo sinistro e escuro de uma Hécate e de uma Kali, horror de todo homem espiritual. A inteligência dessa mulher será uma estrela para ele na escuridão desesperadora dos caminhos aparentemente equivocados e infindáveis da vida."
+Obs. editorial: o PDF traz "desvencilharnos", "irritaçães" e "maternofeminino"; corrigido para "desvencilhar-nos", "irritações" e "materno-feminino".
 
 
 Trecho 72 — O "dentro" apriorístico e a ascensão do arquétipo da mãe pessoal à avó e à Grande Mãe
@@ -654,6 +660,7 @@ Classificação Taxonômica: SEM ENCAIXE (símbolo da árvore como união dos op
 Âncora editorial (Ateliê Psi): Sem chão no passado nem no futuro, o homem de hoje reencontra no símbolo da árvore — enraizada aqui e voltada para o céu — o caminho de volta a um mundo onde não se sente estranho.
 Uso: base
 Citação: "A alquimia viu a simbologia da união dos opostos na árvore, e por isso não é de surpreender que o inconsciente do homem hodierno, o qual já não se sente à vontade no seu mundo, nem pode basear sua existência no passado transcorrido, nem no futuro ainda por vir, volte a buscar o símbolo da árvore da vida, enraizada neste mundo, crescendo em direção ao polo celeste, que o homem também é. Na história do símbolo, a árvore é descrita como o caminho e o crescimento para o imutável e eterno, gerada pela união dos opostos e possibilitando a mesma através do seu eterno já existir. É como se o homem, que procura em vão sua existência, disso fazendo uma filosofia, só encontrasse o caminho de volta àquele mundo no qual não se sente estranho, através da vivência da realidade simbólica."
+Obs. editorial: o PDF traz "hordierno"; corrigido para "hodierno".
 
 
 Trecho 79 — Renovatio e transmutação: do ser mortal ao ser imortal
@@ -876,6 +883,7 @@ Classificação Taxonômica: 9.1. Continente Materno, Natividade e Nutriz (Madon
 Âncora editorial (Ateliê Psi): A gruta é o útero escuro atrás da consciência: quem entra nela é incubado, renovado e sai transformado.
 Uso: legenda
 Citação: "A gruta é o lugar do renascimento, aquele espaço oco secreto em que se é encerrado, a fim de ser incubado e renovado. [...] A lenda tem o seguinte sentido: Quem por acaso chega nessa gruta, ou seja, na gruta que cada um tem dentro de si, ou na escuridão que fica por detrás da sua consciência, é envolvido num processo de transformação, a princípio inconsciente. Através dessa entrada no inconsciente ele produz uma conexão de sua consciência com os conteúdos inconscientes. Pode então ocorrer uma grande modificação de sua personalidade no sentido positivo ou negativo."
+Obs. editorial: o PDF traz "fíca"; corrigido para "fica".
 
 
 Trecho 106 — A obediência à lei como substituto da transformação
@@ -1199,6 +1207,7 @@ Classificação Taxonômica: SEM ENCAIXE (método fenomenológico)
 Âncora editorial (Ateliê Psi): A imagem diz tudo em seu contexto; quando tentamos extrair sua "essência", ela se dissolve em brumas.
 Uso: base
 Citação: "Só a própria imagem é concreta, clara ou nítida e sem ambiguidades, quando é representada em seu contexto habitual. Nesta forma ela diz tudo o que contém. Mas assim que procuramos abstrair a 'essência própria' da imagem, esta torna-se indistinta e se dissolve finalmente em brumas. Para compreender a sua função viva temos de preservá-la como um ser vivo em sua complexidade, sem pretender examiná-la cientificamente segundo a anatomia de seu cadáver ou, historicamente, segundo a arqueologia de suas ruínas."
+Obs. editorial: o PDF traz "nitida"; corrigido para "nítida".
 
 
 Trecho 145 — Mãe e jovem: a figura dupla da Core na mulher
@@ -1223,6 +1232,7 @@ Classificação Taxonômica: 9.4. A Mãe Telúrica, Deméter-Perséfone e o Femi
 Âncora editorial (Ateliê Psi): Quando a Mãe-Terra irrompe poderosa nos sonhos de uma mulher, é sinal de que esse elemento está fraco demais na consciência.
 Uso: legenda
 Citação: "As figuras correspondentes a Deméter e Hécate são figuras maternas superiores e de estatura sobrenatural, as quais vão do tipo Pietà até o tipo Baubo. [...] Em representações desenhadas ou plásticas, a 'mãe' é sempre escura e até preta ou vermelha (que são suas cores principais), o rosto tem uma expressão primitiva ou animal, sua forma assemelha-se não raro ao ideal neolítico da Vênus de Brassempouy, ou da de Willendorf ou ainda o da adormecida de Hal Saflieni. [...] A Mãe-Terra desempenha um papel importante no inconsciente da mulher, pois todas as suas manifestações são caracterizadas como sendo 'poderosas'. Isso mostra que nesses casos o 'elemento-Mãe-Terra', no consciente, é anormalmente fraco, necessitando, portanto, ser fortalecido."
+Obs. editorial: o PDF traz "Pietá"; corrigido para "Pietà".
 
 
 Trecho 148 — A personalidade supraordenada: o ser humano total
@@ -1486,6 +1496,7 @@ Classificação Taxonômica: SEM ENCAIXE (saber subliminar do destino)
 Âncora editorial (Ateliê Psi): O incidente desagradável pode ser obra de um saber maior que nos tira do lugar — o mesmo xamã que cura prepara o veneno.
 Uso: base
 Citação: "Isto é claramente possível, como mostra a experiência do dia a dia: o saber superior, mas subliminar do destino, encerra o incidente desagradável, a fim de intimidar o João bobo da consciência do eu, para trazê-lo ao caminho próprio que ele jamais teria encontrado em sua estupidez. [...] O Velho, na realidade, também tem um aspecto mau, como um xamã primitivo que, por um lado, cura, e ainda, por outro, é o temível preparador de venenos. A palavra phármakon significa tanto remédio como veneno, e veneno afinal pode ser um ou outro."
+Obs. editorial: a palavra grega foi transliterada (no livro está em alfabeto grego).
 
 
 Trecho 180 — Se o animal fosse consciente, seria mais piedoso que o homem
@@ -1572,6 +1583,7 @@ Classificação Taxonômica: 8.2. Rito Comunitário, Festa Popular, Jogo e Traba
 Âncora editorial (Ateliê Psi): Expulso da igreja, o trickster subiu ao palco da comédia italiana — e nunca mais saiu da festa, do carnaval e do riso.
 Uso: legenda
 Citação: "Tais costumes medievais demonstram o papel da figura do 'trickster' ad oculos, e quando desapareceram do âmbito eclesiástico, reapareceram no palco profano da Comédia italiana sob a forma de tipos cômicos [...]. O cinzel de Jacques Callot preservou essas figuras clássicas para a posteridade: as Pulcinellas, Cucorognas, Chico Sgarras etc. Em contos picarescos, na alegria desenfreada do carnaval, em rituais de cura e magia, nas angústias e iluminações religiosas, o fantasma do 'trickster' se imiscui em figuras ora inconfundíveis, ora vagas, na mitologia de todos os tempos e lugares [...]."
+Obs. editorial: o PDF traz "Callots"; corrigido para "Callot".
 
 
 Trecho 190 — A insídia do objeto: o trickster como sombra
@@ -1661,6 +1673,7 @@ Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Col
 Âncora editorial (Ateliê Psi): Só no desamparo total nasce a nostalgia do salvador; e a própria sombra traz em si o germe de sua conversão.
 Uso: legenda
 Citação: "Somente no estado de total desamparo e desespero surgirá a nostalgia do 'salvador', isto é, o conhecimento e a integração inevitável da sombra criam um estado tal de angústia que, de certa forma, somente um salvador sobrenatural poderá desemaranhar o novelo do destino. [...] trata-se de um desenvolvimento da consciência, a qual se liberta gradualmente da prisão da agnoia, ou seja, da inconsciência, e o salvador é por isso um portador de luz. Tal como na forma coletivo-mitológica, a sombra individual também traz em si o germe da enantiodromia, da conversão, em seu oposto."
+Obs. editorial: a palavra grega foi transliterada (no livro está em alfabeto grego).
 
 
 
