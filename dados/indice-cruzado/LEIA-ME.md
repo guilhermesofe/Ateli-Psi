@@ -1,6 +1,6 @@
 # Índice Cruzado — como rodar de novo
 
-Planilha (com OC 9/1, 12/12): https://docs.google.com/spreadsheets/d/1sJYc8ogJ9Zao8Vl_6UyEIMegxf6IQb83w0qH5_Ek4-g
+Planilha (com OC 9/1, 12/12): https://docs.google.com/spreadsheets/d/1F-6jTAh3fwSIDRLHcitV4km67lv9WTlFbsmySFE2mo8
 (A anterior, sem o OC 9/1, é 1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY.)
 
 1. Exportar como texto (Drive download_file_content, text/plain) os Docs de trechos: Dicionário Parte 1 (1n0qOecXPtq6kMaQ5epUYAzy9tmUz8d5XiN_R6GaR8g8), Parte 2 (1ckyNbGtQMIBAwnzV7B3keHBv1ADpCwtL7OZpnaHr7no) e O Homem e seus Símbolos (1rgp-LakUBVj2E7eiwGc_YsoDQP41kNVgn6_EzjH4VQs).
@@ -11,3 +11,5 @@ Planilha (com OC 9/1, 12/12): https://docs.google.com/spreadsheets/d/1sJYc8ogJ9Z
 Regras do script: liga só nome exato do verbete, plural/singular ou sinônimo seguro da lista ALIAS; palavras ambíguas (AMBIGUAS) nunca ligam. Verbetes novos entram sozinhos quando os trechos crescem.
 
 Remissões pelo título (12/12): o script também liga palavras do título da obra a verbetes (coluna "Origem" = "Título da obra"), com a lista TITULO_FORA de exclusões (números, palavras genéricas, inglês que coincide com verbete, nomes de lugar).
+
+Sentido de "homem" (12/12): nas obras, "homem" (Wikidata) é a figura masculina; liga só aos trechos em que "homem" = masculino (lista HOMEM_MASCULINO no script: O Homem 31, 337; OC 9/1 164, 212). Trechos sobre a humanidade ou o Homem Cósmico não entram nessa ligação.
