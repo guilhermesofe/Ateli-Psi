@@ -113,7 +113,7 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 **Acumulado do Dicionário:** 1696 (1685 legenda / 11 base)
 
 **Último trecho gravado:** Trecho 1696 PÁSSARO, AVE (p. 689)
-**Próximo:** Bloco 63 a partir do Trecho 1666 (PALAVRA cont., p. 679/680; OCR whole-spread em ocr_361-400/w/c-01..05 feito, c-06 em diante falta) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Próximo:** Bloco 71 a partir do Trecho 1697 (PÁSSARO, AVE cont., p. 690; OCR whole-spread em ocr_361-400/w/c-01..10 feito, c-11 em diante falta) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
