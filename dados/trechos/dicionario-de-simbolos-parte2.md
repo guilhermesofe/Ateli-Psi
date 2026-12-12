@@ -10192,3 +10192,87 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Quanto ao Oitavo Dia, que sucede aos seis da criação e ao sabbat, ele é o símbolo da ressurreição, da transfiguração, anúncio da era futura eterna."
 
+
+## Bloco 44 (Arquivo 321–360, págs. 32–33 | Livro pp. 653–654)
+
+- Páginas cobertas: verbetes OLHAR e OLHO (o verbete OLHO continua na p. 654 e fica para o Bloco 45)
+- Total do Bloco 44: 7 trechos (7 legenda / 0 base) — Trechos 1578–1584
+- Total acumulado (Dicionário de Símbolos): 1584 trechos (1573 legenda / 11 base)
+
+### Trecho 1578 — O olhar: instrumento das ordens interiores
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHAR (p. 653)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** O olhar é carregado de todas as paixões da alma e de um poder mágico de terrível eficácia: mata, fascina, fulmina e seduz, como o de Tricastal, que matava um guerreiro só com os olhos.
+- **Uso:** legenda
+- **Cruzamentos:** olhar, bênção, África negra, paixões da alma, poder mágico, eficácia, ordens interiores, matar, fascinar, fulminar, seduzir, Tricastal, Ulster, olho de Balor, paralisia; acervo: Caravaggio, Medusa; Leonardo da Vinci, Medusa; Peter Paul Rubens, Cabeça de Medusa
+- **Citação completa:**
+
+> "O olhar é o instrumento das ordens interiores: ele mata, fascina, fulmina, seduz, assim como exprime."
+
+### Trecho 1579 — O olhar: espelho que reflete duas almas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHAR (p. 653)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** O olhar revela quem olha e quem é olhado: reator e revelador recíproco, espelho de duas almas, mutante e brilhante como o mar de Baudelaire, reflexo das profundezas e do céu.
+- **Uso:** legenda
+- **Cruzamentos:** olhar, revelação, quem olha, quem é olhado, Jean Paris, pintura, criaturas, reator, revelador recíproco, espelho, duas almas, Baudelaire, mar, profundezas, céu; acervo: Caravaggio, Narciso; Diego Velázquez, As Meninas
+- **Citação completa:**
+
+> "O olhar de outrem é um espelho que reflete duas almas."
+
+### Trecho 1580 — O olhar do Criador e da criatura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHAR (p. 653)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Para o sufismo, o olhar do Criador e o da criatura invocam-se mutuamente e são o que está em jogo na criação; a moral é ciência e arte do olhar, que desvenda no mundo o olhar de Deus.
+- **Uso:** legenda
+- **Cruzamentos:** olhar, sufismo, Criador, criatura, criação, Hafiz de Chiraz, fundamento do ser, moral, ciência do olhar, aparências, desvendar, jogo do olhar de Deus, Tesouro, epifania, face divina; acervo: Michelangelo, A Criação de Adão
+- **Citação completa:**
+
+> "A moral consiste em empregar bem o olhar, ela é ciência e arte do olhar."
+
+### Trecho 1581 — O olho: os três olhos que recebem a luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 653)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O olho, órgão da visão, é quase universalmente símbolo da percepção intelectual: o olho físico, o terceiro olho de Xiva e o olho do coração recebem, todos três, a luz espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** olho, percepção visual, percepção intelectual, olho físico, luz, olho frontal, terceiro olho, Xiva, olho do coração, luz espiritual, xamã, esquimós, clarividente, Bhagavad-Gita, Sol, Lua; acervo: Odilon Redon, O Olho, como um Balão Bizarro, Dirige-se ao Infinito
+- **Citação completa:**
+
+> "O olho, órgão da percepção visual, é, de modo natural e quase universal, o símbolo da percepção intelectual."
+
+### Trecho 1582 — O terceiro olho: visão unitiva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 654)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O olho direito, Sol, é atividade e futuro; o esquerdo, Lua, passividade e passado. A percepção unitiva cabe ao terceiro olho de Xiva, fogo que reduz tudo a cinzas: órgão da visão interior.
+- **Uso:** legenda
+- **Cruzamentos:** olho, Sol, Lua, olho direito, olho esquerdo, atividade, passividade, futuro, passado, dualidade, percepção unitiva, visão sintética, ming, terceiro olho, Xiva, fogo, cinzas, olho da sabedoria, visão interior; acervo: O Homem e seus Símbolos (Jaffé), A união dos contrários
+- **Citação completa:**
+
+> "Essa percepção unitiva é a função do terceiro olho, o olho frontal de Xiva."
+
+### Trecho 1583 — O olho do coração
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 654)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A alma tem dois olhos, diz Silesius: um olha o tempo, o outro a eternidade; a visão interior os unifica. O olho do coração é o homem vendo Deus, mas também Deus vendo o homem.
+- **Uso:** legenda
+- **Cruzamentos:** olho do coração, alma, dois olhos, Silesius, tempo, eternidade, vitorinos, amor, intelecto, Platão, Clemente de Alexandria, Plotino, Santo Agostinho, sufis, Al-Hallaj, sioux, unificação, Deus, alma; acervo: Francisco de Zurbarán, Saint Lucia (Chartres)
+- **Citação completa:**
+
+> "O olho do coração é o homem vendo Deus, mas também Deus vendo o homem."
+
+### Trecho 1584 — O olho único e os cem olhos de Argos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 654)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O olho único sem pálpebra, inscrito no triângulo, é a Essência e o Conhecimento divino; o olho único do Ciclope, ao contrário, indica uma condição sub-humana, assim como os cem olhos de Argos, vigilância sempre voltada para fora.
+- **Uso:** legenda
+- **Cruzamentos:** olho único, Essência, Conhecimento divino, triângulo, maçônico, cristão, caodaísmo, Ciclope, sub-humano, Argos, cem olhos, mundo exterior, vigilância; acervo: Diego Velázquez, Mercury and Argus; Peter Paul Rubens, Juno and Argus
+- **Citação completa:**
+
+> "O olho único, sem pálpebra, é, por outro lado, o símbolo da Essência e do Conhecimento divino."
+
