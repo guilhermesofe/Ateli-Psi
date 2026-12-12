@@ -13723,3 +13723,65 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A porta evoca também uma idéia de transcendência, acessível ou proibida, dependendo de se a porta estiver aberta ou fechada"
 
+
+## Bloco 121 (Arquivo 361–400, págs. 17–20 | Livro pp. 703–708)
+
+- Páginas cobertas: verbetes revistos PEITO (p. 703), PENEIRA (p. 706) e PEÔNIA (p. 708), com obras do acervo achadas na revisão (Gemini, conferido)
+- Total do Bloco 121: 5 trechos (5 legenda / 0 base) — Trechos 1850–1854
+- Total acumulado (Dicionário de Símbolos): 1854 trechos (1843 legenda / 11 base)
+
+### Trecho 1850 — O peito, impulso corajoso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEITO (p. 703)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** O peito dos anjos simboliza, segundo Dionísio Areopagita, o amparo inexpugnável e a proteção; outrora era o lugar da irascibilidade, no sentido do impulso corajoso provocado pela luta contra o mal.
+- **Uso:** legenda
+- **Cruzamentos:** peito, anjos, Dionísio Areopagita, amparo, proteção, coração generoso, irascibilidade, coragem, luta contra o mal; acervo: El Greco, The Nobleman with his Hand on his Chest; El Greco, O cavaleiro com a mão no peito
+- **Citação completa:**
+
+> "Ele constituía outrora o lugar da irascibilidade, não no sentido pejorativo do termo, mas em seu sentido de impulso corajoso, provocado pela luta contra o mal."
+
+### Trecho 1851 — O peito desnudado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEITO (p. 703)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** O desnudamento do peito foi muitas vezes tido como provocação sexual, símbolo de sensualidade ou do dote físico de uma mulher; nas mulheres gaulesas de Avaricum, porém, era gesto de humilhação e de súplica.
+- **Uso:** legenda
+- **Cruzamentos:** peito, desnudamento, sensualidade, provocação sexual, mulher, César, gaulesas, súplica, humilhação; acervo: Pierre-Auguste Renoir, Torse, effet de soleil
+- **Citação completa:**
+
+> "O desnudamento do peito foi muitas vezes considerado uma provocação sexual"
+
+### Trecho 1852 — A peneira, instrumento da escolha
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENEIRA (p. 706)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Imagem da seleção, da crítica e do crivo, a peneira é símbolo da separação: separa a fina flor da farinha e é o instrumento da escolha, cujas malhas são tão apertadas quanto severas as exigências.
+- **Uso:** legenda
+- **Cruzamentos:** peneira, crivo, seleção, crítica, separação, farinha, escolha, consciência exigente, trigo; acervo: Gustave Courbet, The Wheat Sifters
+- **Citação completa:**
+
+> "Imagem da seleção, da crítica, do crivo, a peneira é um dos símbolos da separação."
+
+### Trecho 1853 — Sacudir ou ser sacudido pela peneira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENEIRA (p. 706)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Cada um pode imaginar-se sacudindo a peneira ou sendo sacudido por ela: tomar decisões ou submeter-se a elas; a ambivalência gera a angústia de rejeitar mil grãos amados ou de ser rejeitado com os mil.
+- **Uso:** legenda
+- **Cruzamentos:** peneira, decisão, submissão, ambivalência, angústia, grãos, rejeição, sonho, trabalho; acervo: Gustave Courbet, The Wheat Sifters
+- **Citação completa:**
+
+> "No primeiro caso, trata-se de tomar decisões, no segundo, de submeter-se a decisões."
+
+### Trecho 1854 — A peônia, riqueza e honra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEÔNIA (p. 708)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Na China a peônia é símbolo de riqueza e de honra pelo porte de sua flor e pela cor vermelha; seu nome encerra a palavra do cinabre, droga da imortalidade, e a associa à fênix.
+- **Uso:** legenda
+- **Cruzamentos:** peônia, China, riqueza, honra, flor, vermelho, cinabre, imortalidade, fênix, vergonha, planta medicinal; acervo: Berthe Morisot, Peonies
+- **Citação completa:**
+
+> "A peônia é, na China, um símbolo de riqueza e de honra, em razão do porte de sua flor e de sua cor vermelha*."
+

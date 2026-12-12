@@ -142,6 +142,7 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 118 | 361–400 (33) | 735 | PORTA | 1841–1843 | 3 |
 | 119 | 361–400 (34) | 736 | PORTA | 1844–1846 | 3 |
 | 120 | 361–400 (34) | 736–737 | PORTA | 1847–1849 | 3 |
+| 121 | 361–400 (17–20) | 703–708 | PEITO / PENEIRA / PEÔNIA (revisão, Gemini conferido) | 1850–1854 | 5 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -160,10 +161,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1849 trechos (1838 legenda / 11 base)
+**Acumulado do Dicionário:** 1854 trechos (1843 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1849 PORTA (p. 737)
-**Próximo:** Bloco 121 a partir do Trecho 1850 (PORTA fim, p. 737; OCR whole-spread em ocr_361-400/w/c-01..34 feito; c-35 em diante: tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO, PENACHO, PENEIRA, PENTÁCULO, PENTAGRAMA, PEÔNIA, PERCA, PERDA, PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, POMBO, PORCO-ESPINHO.
+**Último trecho gravado:** Trecho 1854 PEÔNIA (p. 708, revisão)
+**Próximo:** Bloco 122 a partir do Trecho 1855 (PORTA fim, p. 737; OCR whole-spread em ocr_361-400/w/c-01..34 feito; c-35 em diante: tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENACHO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações — rejeitado: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLANETA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, POMBO, PORCO-ESPINHO.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
