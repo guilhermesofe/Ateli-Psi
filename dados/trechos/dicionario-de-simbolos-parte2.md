@@ -9363,3 +9363,109 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O nimbo designa a luz da aura."
 
+
+## Bloco 34 (Arquivo 321–360, págs. 23–25 | Livro pp. 635–639)
+
+- Páginas cobertas: verbetes NINFAS a NÓ (o verbete NÓ continua na p. 639 e fica para o Bloco 35)
+- Total do Bloco 34: 9 trechos (9 legenda / 0 base) — Trechos 1509–1517
+- Total acumulado (Dicionário de Símbolos): 1517 trechos (1506 legenda / 11 base)
+
+### Trecho 1509 — As ninfas: fascinação e loucura heroica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NINFAS (p. 636)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Divindades das águas claras, as ninfas engendram e educam heróis, mas vivem em cavernas úmidas e raptam crianças; ao meio-dia, quem as vê é tomado de entusiasmo ninfoléptico. Exprimem os aspectos femininos do inconsciente e a tentação da loucura heroica.
+- **Uso:** legenda
+- **Cruzamentos:** ninfas, Nereidas, Náiades, Oceânidas, Tétis, fontes, nascentes, cavernas, aspecto ctônico, nascimento, morte, aspectos femininos do inconsciente, meio-dia, epifania, ninfolepsia, fascinação, loucura, abolição da personalidade, proezas; acervo: John William Waterhouse, Hilas e as Ninfas; Nicolas Poussin, Paisagem com duas ninfas; Johannes Vermeer, Diana e as Ninfas; O Homem e seus Símbolos (von Franz), Anima: o elemento feminino
+- **Citação completa:**
+
+> "Simbolizam a tentação da loucura heróica, que quer se expandir em proezas guerreiras, eróticas ou de qualquer outra espécie."
+
+### Trecho 1510 — Nirvana: a extinção do eu no Ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NIRVANA (p. 636)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Nirvana significa a extinção do sopro, supremo apaziguamento: não o retorno ao nada, mas a extinção do eu no Ser, oposto ao Samsara, espírito obscurecido por construções mentais e paixões.
+- **Uso:** legenda
+- **Cruzamentos:** nirvana, sânscrito, extinção, sopro, apaziguamento, eu, Ser, Brama, Buda, Samsara, vajra, construções mentais, paixões, libertação, iluminação, Vacuidade; acervo: Odilon Redon, The Buddha; Mandalas · Tibete, Altar Table with Mandala of Amitayus, the Buddha of Infinite Life
+- **Citação completa:**
+
+> "Não é o retorno ao nada, mas antes a extinção do eu no Ser, quer este último se chame Brama, como no hinduísmo, ou Buda."
+
+### Trecho 1511 — Nirvana: a lua entre as nuvens dissipadas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NIRVANA (p. 637)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Desabado o feixe dos fenômenos conscientes, atinge-se o conhecimento místico do Tathagata; o Nirvana é a lua que de repente brilha na noite quando o vento dissipa as nuvens.
+- **Uso:** legenda
+- **Cruzamentos:** nirvana, sutras, visão intuitiva, Realidade, consciência diferenciada, conhecimento místico, Tathagata, estado de Buda, lua, noite, vento, nuvens, iluminação; acervo: Caspar David Friedrich, Dois Homens Contemplando a Lua; Caspar David Friedrich, Nascer da Lua ao Mar
+- **Citação completa:**
+
+> "O Nirvana é simbolizado pela imagem da lua que se mostra, de repente, brilhante dentro da noite, já que o vento dissipou as nuvens."
+
+### Trecho 1512 — O nível: horizontal e vertical na Maçonaria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÍVEL (p. 637)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na Maçonaria, o nível — esquadro com fio de prumo — dá a horizontal e a vertical ao mesmo tempo, aproximando-se da cruz cósmica; mais do que igualdade, evoca a equanimidade.
+- **Uso:** legenda
+- **Cruzamentos:** nível, fio de prumo, perpendicular, Maçonaria, Vigilantes, colunas, templo de Salomão, esquadro, horizontal, vertical, cruz cósmica, Aprendiz, Companheiro, Oswald Wirth, Enxofre, Venerável, equanimidade; acervo: Rafael, Escola de Atenas
+- **Citação completa:**
+
+> "Mas poderia ser útil evocar a equanimidade, que tem ligação com o desenvolvimento horizontal de que se trata aqui"
+
+### Trecho 1513 — O nó de Ísis: signo de imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 637)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Para os egípcios o nó é signo de vida; o nó de Ísis, na cabeça, na mão ou na cintura das figuras, é símbolo de imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** nó, Egito, signo de vida, nó de Ísis, imortalidade, laço, tecido, fibras, cordas, cintura; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Citação completa:**
+
+> "O nó de Ísis é um símbolo de imortalidade."
+
+### Trecho 1514 — Desfazer os nós: a verdadeira vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 637)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Para Abraham Abulafia, viver é tirar o selo da alma, desfazendo os liames que a encerram; desfeitos os nós, sobrevém a morte, isto é, a verdadeira vida. Espiritualmente, desatar é libertar-se das afeições.
+- **Uso:** legenda
+- **Cruzamentos:** nó, Abraham Abulafia, selo da alma, liames, morte, verdadeira vida, Budismo do Norte, Livro do desenlace dos nós, Tibete, libertação, afeições, nível mais elevado; acervo: Mandalas · Tibete, The Medicine Buddha Bhaishajyaguru With His Mandala Retinue; Albrecht Dürer, Retábulo de Heller
+- **Citação completa:**
+
+> "Quando os nós são desfeitos, sobrevém a morte, isto é, a verdadeira vida."
+
+### Trecho 1515 — Nós mágicos: ligar e proteger
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 637)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A magia distingue laços contra adversários humanos e nós benéficos contra feras, doenças, sortilégios, demônios e morte; em períodos críticos como gravidez, casamento e morte, muitas religiões proíbem usar nós.
+- **Uso:** legenda
+- **Cruzamentos:** nó, laços mágicos, feitiçaria, guerra, nós benéficos, defesa, animais selvagens, doenças, sortilégios, demônios, morte, gravidez, casamento, parto, Frazer, kalmuks, Nova Guiné, viúvas, redes; acervo: Johannes Vermeer, A carta de amor
+- **Citação completa:**
+
+> "Os etnólogos assinalam que, em numerosas religiões, é proibido aos homens e às mulheres usar qualquer nó sobre a sua pessoa em certos períodos críticos (gravidez, casamento, morte)"
+
+### Trecho 1516 — Os nós travam a circulação psíquica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 638)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Os nós podem ser nocivos: as mulheres soltam os cabelos nas procissões de Dioniso, e o sacerdote de Júpiter não deve ter nó algum na roupa nem no penteado.
+- **Uso:** legenda
+- **Cruzamentos:** nó, influência perniciosa, cabelos soltos, procissões de Dioniso, Roma, sacerdote de Júpiter, vestuário, penteado, circulação psíquica, talismãs, trança, espirais, entrelaçamentos; acervo: Ticiano, The Bacchanal of the Andrians
+- **Citação completa:**
+
+> "Os nós travam a circulação psíquica."
+
+### Trecho 1517 — Ógmios: o nó da posse divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 639)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Num desenho de Dürer, o celta Ógmios, deus da eloqüência, prende os ouvintes por correntes que saem de sua língua; os panos de sua túnica estão atados em nós, símbolo da tomada de posse do deus.
+- **Uso:** legenda
+- **Cruzamentos:** nó, Albrecht Dürer, Ógmios, deus celta, eloqüência, correntes, língua, orelhas, túnica, posse, domínio, deus; acervo: Albrecht Dürer, Retábulo de Heller
+- **Citação completa:**
+
+> "O nó é aqui o símbolo da tomada de posse do deus"
+
