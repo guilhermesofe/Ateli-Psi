@@ -9973,3 +9973,76 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A nuvem é o símbolo da metamorfose viva, não por causa de alguma de suas características, mas em virtude de seu próprio vir-a-ser"
 
+
+## Bloco 41 (Arquivo 321–360, págs. 30–31 | Livro pp. 649–650)
+
+- Páginas cobertas: verbetes O a OCEANO (OCO e seguintes, na p. 650, ficam para o Bloco 42)
+- Total do Bloco 41: 6 trechos (6 legenda / 0 base) — Trechos 1560–1565
+- Total acumulado (Dicionário de Símbolos): 1565 trechos (1554 legenda / 11 base)
+
+### Trecho 1560 — A obsidiana: lâmina do sacrifício
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OBSIDIANA (p. 649)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** O sílex ou obsidiana, antiga lâmina das facas de sacrifício, conservou entre os índios da América Central um valor mágico benéfico: conjura os malefícios e afasta os maus espíritos.
+- **Uso:** legenda
+- **Cruzamentos:** obsidiana, sílex, pedra de fogo, faca de sacrifício, lâmina, valor mágico, América Central, malefícios, maus espíritos, México, frio, noite, morte, Norte, dama da dualidade; acervo: Ticiano, The Flaying of Marsyas
+- **Citação completa:**
+
+> "O sílex — ou obsidiana —, antigamente a lâmina das facas de sacrifício, conservou um valor mágico benéfico entre os índios da América Central."
+
+### Trecho 1561 — A obsidiana que abre e fecha a carne
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OBSIDIANA (p. 650)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Os astecas recobriam as feridas com um bálsamo de pó de obsidiana: a pedra que tem o poder de abrir a carne humana também pode fechá-la — funções opostas num só símbolo.
+- **Uso:** legenda
+- **Cruzamentos:** obsidiana, astecas, ferida, cicatrização, bálsamo, pó, abrir, fechar, carne, funções opostas, ambivalência, cura, sacrifício; acervo: Caravaggio, A Incredulidade de São Tomé
+- **Citação completa:**
+
+> "tendo o poder de abrir a carne humana, a obsidiana também pode fechá-la."
+
+### Trecho 1562 — O oceano: a indistinção primordial
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCEANO (p. 650)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Por sua extensão sem limites, o oceano é imagem da indistinção primordial: o mar sem formas sobre o qual dorme Vixenu e paira o Espírito, de onde nascem o ovo, o lótus e a ilha.
+- **Uso:** legenda
+- **Cruzamentos:** oceano, mar, indistinção primordial, indeterminação, Vixenu, arnava, Águas inferiores, Espírito divino, germinação, ovo, lótus, ilha, Javali, Izanami, Deva, Asura, amrita; acervo: Caspar David Friedrich, Monge à Beira-Mar; Michelangelo, Criação do Sol, Lua e Plantas
+- **Citação completa:**
+
+> "O oceano, o mar são, em virtude de sua extensão aparentemente sem limites, as imagens da indistinção primordial, da indeterminação original."
+
+### Trecho 1563 — O mar incriado da divindade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCEANO (p. 650)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** O mar é também símbolo das Águas superiores, da Essência divina, do Nirvana e do Tao: o mar incriado de Silesius, o mar insondável de Eckhart; o Tao está para o mundo como o mar para os rios.
+- **Uso:** legenda
+- **Cruzamentos:** oceano, Águas superiores, Essência divina, Nirvana, Tao, Dionísio Areopagita, Tauler, Angelus Silesius, Mestre Eckhart, Dante, sufis, Upanixades, gota de orvalho, Tchuang-tse, beguinas, Paramatma, Dharma-kaya; acervo: Caspar David Friedrich, Mar de Gelo; Claude Monet, Belle-Île Rocks
+- **Citação completa:**
+
+> "Todas as águas confluem para o mar, sem enchê-lo; todas as águas saem do mar, sem esvaziá-lo."
+
+### Trecho 1564 — O oceano agitado: o mar das paixões
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCEANO (p. 650)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Agitado, o oceano é a extensão incerta cuja travessia perigosa condiciona a chegada à outra margem: o mar das paixões, o oceano das existências com seus tubarões e demônios.
+- **Uso:** legenda
+- **Cruzamentos:** oceano, agitação, travessia perigosa, costa, mar das paixões, Shankaracharya, mundo psíquico, Isaac de Nínive, oceano das existências, Neak-Pean, Angkor, sentidos, tubarões, demônios, fim do mundo; acervo: Rembrandt, A Tempestade no Mar da Galiléia; William Turner, Nevasca: Barco a Vapor na Entrada do Porto
+- **Citação completa:**
+
+> "Mas o oceano é também, quando está agitado, a extensão incerta, cuja travessia perigosa condiciona a chegada à costa."
+
+### Trecho 1565 — A terra que emerge
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCEANO (p. 650)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** No Egito, o nascimento da terra e da vida era uma emersão do oceano, como os montes de lama que o Nilo descobre ao baixar; até os deuses nascem das águas primordiais.
+- **Uso:** legenda
+- **Cruzamentos:** oceano, Egito, emersão, terra, vida, Nilo, águas primordiais, criação, deuses, Terra que emerge, Manannan, Mac Lir, filho do Oceano, primordialidade; acervo: George Frederic Watts, Depois do Dilúvio
+- **Citação completa:**
+
+> "É assim que a criação, mesmo a dos deuses, é oriunda das águas primordiais."
+
