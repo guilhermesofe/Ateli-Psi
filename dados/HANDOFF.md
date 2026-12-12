@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 26). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 27). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -65,11 +65,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 24 | 598–602 | MASCULINO-FEMININO a MEFISTÓFELES | 1380–1396 | 17/0 | Parte 2 |
 | 25 | 602–606 | MEIO-DIA — MEIA-NOITE a MERCADO | 1397–1409 | 13/0 | Parte 2 |
 | 26 | 606–610 | MERCÚRIO a MILHAFRE | 1410–1427 | 18/0 | Parte 2 |
+| 27 | 610–614 | MILHO a MOLOC ou MOLOCH | 1428–1442 | 15/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1427 (1416 legenda / 11 base)
+**Acumulado do Dicionário:** 1442 (1431 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1427 MILHAFRE (p. 610)
-**Próximo:** Bloco 27, a partir do verbete MILHANO (remissão) e MILHO, na p. 610 do livro (arquivo `…-321-360.pdf`, pág. 11, página da esquerda, 2ª coluna), numerando a partir do Trecho 1428 Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1442 MOLOC ou MOLOCH (p. 614)
+**Próximo:** Bloco 28, a partir do verbete MONOGRAMA DO CRISTO (remissão), na p. 615 do livro (arquivo `…-321-360.pdf`, pág. 13, página da direita), numerando a partir do Trecho 1443 Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

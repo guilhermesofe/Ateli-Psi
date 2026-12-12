@@ -8423,3 +8423,175 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O milhafre, que voa alto no céu e tem uma visão aguda, é observado pelos presságios de suas evoluções significativas e normalmente associado a Apolo como símbolo de clarividência."
 
+
+## Bloco 27 (Arquivo 321–360, págs. 11–13 | Livro pp. 610–614)
+
+- Páginas cobertas: verbetes MILHO a MOLOC ou MOLOCH (MONOGRAMA DO CRISTO, na p. 615, fica para o Bloco 28)
+- Total do Bloco 27: 15 trechos (15 legenda / 0 base) — Trechos 1428–1442
+- Total acumulado (Dicionário de Símbolos): 1442 trechos (1431 legenda / 11 base)
+
+### Trecho 1428 — O milho: o homem feito de milho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MILHO (p. 610)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Nas culturas mexicanas, o milho exprime ao mesmo tempo o Sol, o Mundo e o Homem: no Popol-Vuh, depois de homens de argila e de madeira destruídos, só o terceiro, feito de milho, é nosso pai. Símbolo da prosperidade considerada em sua origem: a semente.
+- **Uso:** legenda
+- **Cruzamentos:** milho, México, Sol, Mundo, Homem, Popol-Vuh, criação do homem, três tentativas, inundação, argila, madeira, chuva, pai, prosperidade, semente
+- **Citação completa:**
+
+> "somente o terceiro é nosso pai: ele é feito de milho"
+
+### Trecho 1429 — A mimosa: a morte como metamorfose
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MIMOSA (p. 611)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Confundida às vezes com a acácia nos símbolos maçônicos, a mimosa é emblema da segurança e da certeza de que a morte é metamorfose e não destruição: o iniciado, larva na terra, sai da crisálida como borboleta rumo ao Sol, anunciado pelas flores cor de ouro.
+- **Uso:** legenda
+- **Cruzamentos:** mimosa, acácia, maçonaria, Jules Boucher, segurança, certeza, morte, metamorfose, tumba, retiro, Iniciado, larva, verme, crisálida, borboleta, Sol, luz, flores amarelas, ouro, magnificência, potência; acervo: Odilon Redon, Butterflies
+- **Citação completa:**
+
+> "Essa é a certeza de que a morte é uma metamorfose do ser e não uma destruição total."
+
+### Trecho 1430 — As estatuetas mediterrâneas: símbolos de proteção
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MINIATURAS (p. 611)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** Na Antiguidade minóica e em todo o Mediterrâneo, estatuetas de divindades em terracota, bronze, madeira ou pedra, postas nos túmulos, santuários e lares, exerciam influência tutelar sobre o defunto, a família e a comunidade.
+- **Uso:** legenda
+- **Cruzamentos:** miniaturas, estatuetas, Antiguidade minóica, Mediterrâneo, divindades, forma humana, forma animal, terracota, bronze, túmulos, santuários, lares domésticos, influência tutelar, defunto, família, comunidade, proteção
+- **Citação completa:**
+
+> "Eram símbolos de proteção."
+
+### Trecho 1431 — O Minotauro: o combate contra o recalque
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MINOTAURO (p. 611)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Filho de Pasífae, preso por Minos no Labirinto e alimentado com jovens atenienses, o Minotauro simboliza a dominação perversa: um amor culpado, um erro recalcado e oculto no inconsciente do labirinto. Seu mito é o combate espiritual contra o recalque.
+- **Uso:** legenda
+- **Cruzamentos:** Minotauro, Minos, Labirinto, machado de dois gumes, sete rapazes, sete moças, Atenas, tributo, Teseu, Pasífae, perversidade, amor culpado, desejo injusto, erro, recalque, inconsciente, sacrifícios, mentiras, Paul Diel, combate espiritual; acervo: George Frederic Watts, The Minotaur; Gustave Moreau, Athenians being Delivered to the Minotaur in the Cretan Labyrinth; Gustave Moreau, Pasiphaë; Mandalas · Europa, The Minotaur in the labyrinth
+- **Citação completa:**
+
+> "O mito do Minotauro simboliza em seu conjunto o combate espiritual contra o recalque"
+
+### Trecho 1432 — O fio e a coroa de Ariadne
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MINOTAURO (p. 611)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O fio de Ariadne, que permite a Teseu voltar à luz, é o auxílio espiritual necessário para vencer o monstro; segundo uma lenda, foi também sua coroa luminosa que iluminou as voltas escuras do palácio: o combate só vence com as armas de luz.
+- **Uso:** legenda
+- **Cruzamentos:** Ariadne, fio, Teseu, retorno à luz, auxílio espiritual, monstro, armas de luz, coroa luminosa, labirinto, profundezas, punhal, palácio, escuridão; acervo: John William Waterhouse, Ariadne; George Frederic Watts, Ariadne; Ticiano, Baco e Ariadne; Nicolas Poussin, Teseu encontra a espada de seu pai
+- **Citação completa:**
+
+> "O fio de Ariadne, que permite a Teseu retornar à luz, representa o auxílio espiritual necessário para vencer o monstro."
+
+### Trecho 1433 — Os mitos: dramaturgia da vida interior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MITOS (p. 611)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para Paul Diel, as figuras da mitologia grega representam funções da psique: Zeus, o espírito; Apolo, a harmonia dos desejos; Atena, a inspiração intuitiva; o herói, o elã evolutivo; os monstros, a perversão. Os mitos se tornam uma dramaturgia da vida interior.
+- **Uso:** legenda
+- **Cruzamentos:** mitos, Paul Diel, interpretação ético-psicológica, mitologia grega, funções da psique, sublimação, perversão, Zeus, espírito, Apolo, Palas Atena, Hades, herói, elã evolutivo, monstros, vida interior, Evêmero, história poetizada; acervo: Gustav Klimt, Palas Atena; Rembrandt, Palas Atena; O Homem e seus Símbolos — Henderson, "Heróis e fabricantes de heróis"
+- **Citação completa:**
+
+> "Essa chave de interpretação permitiu ao autor renovar a inteligência dos mitos, fazendo uma dramaturgia da vida interior."
+
+### Trecho 1434 — O valor simbólico dos mitos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MITOS (p. 612)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Para além de Evêmero e da filosofia poetizada, os mitos não transmitem verdade científica, mas a verdade de certas percepções; sob a diversidade dramatúrgica e a analogia de suas estruturas, importa discernir seu valor simbólico, que revela seu sentido profundo.
+- **Uso:** legenda
+- **Cruzamentos:** mitos, filósofos, dogmas, idéias morais, filosofia poetizada, Platão, opinião, realidade humana, verdade, percepções, diversidade dramatúrgica, analogia de estruturas, valor simbólico, sentido profundo
+- **Citação completa:**
+
+> "o que importa discernir é o seu valor simbólico, que lhe revela o sentido profundo."
+
+### Trecho 1435 — Mitra: a regeneração pelo sangue e pelo Sol
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MITRA (p. 612)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** Deus de mistérios, Sol invicto nascido de um rochedo em 25 de dezembro, Mitra degola o touro de cujo sangue nascem vegetais e animais; no taurobólio, o devoto banhado de sangue renascia para a eternidade. Seu culto simboliza uma regeneração física, solar e divina.
+- **Uso:** legenda
+- **Cruzamentos:** Mitra, religiões de mistério, salvação, energia vital, Sol invicto, Tempo infinito, touro, sangue, vegetais, animais, cabeça de leão, serpente, rochedo, 25 de dezembro, Natalis Solis, cristianismo, Pérsia, legiões, taurobólio, renatus in aeternum, regeneração, símbolos superpostos; acervo: Franz Marc, Lying bull
+- **Citação completa:**
+
+> "O culto de Mitra simboliza a regeneração física e psíquica pela energia do sangue, em seguida, pela energia solar, e, por fim, pela energia divina."
+
+### Trecho 1436 — O mocho: tristeza e excesso de yang
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOCHO (p. 612)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Por não afrontar a luz do sol, o mocho é símbolo de tristeza, escuridão e retiro melancólico; intérprete de Átropos, que corta o fio da vida. Na China antiga, ave feroz, excesso de yang, ligada ao raio, à forja e ao solstício de verão.
+- **Uso:** legenda
+- **Cruzamentos:** mocho, luz do sol, tristeza, escuridão, retiro solitário, melancolia, Átropos, Parca, fio da vida, Egito, frio, noite, morte, Varahi, China, yang, solstício, tambor, raio, forja, Huangti, seca, Dragão-archote, ferreiros; acervo: Hieronymus Bosch, The Owls' Nest; Caspar David Friedrich, An owl on a bare tree
+- **Citação completa:**
+
+> "Por não afrontar a luz do sol, o mocho é símbolo de tristeza, de escuridão, de retiro solitário e melancólico."
+
+### Trecho 1437 — O homem-mocho: psicopompo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOCHO (p. 613)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Para os índios das pradarias, o mocho dá ajuda e proteção à noite; nos ritos da Sociedade Midé, um homem-mocho mostra o caminho da Terra do Sol Poente, o reino dos mortos. Mensageiro da morte entre os maias, é também ave de castigo no Mabinogi.
+- **Uso:** legenda
+- **Cruzamentos:** mocho, índios, pradarias, proteção noturna, penas, Sociedade Midé, algonquinos, homem-mocho, Terra do Sol Poente, reino dos mortos, psicopompo, mensageiro da morte, maia-quiché, feiticeiro chorti, coruja, celtas, Blodeuwedd, Llew, Mabinogi, adultério; acervo: Édouard Manet, Coruja morta
+- **Citação completa:**
+
+> "O mocho teria, aqui, uma função de psicopompo"
+
+### Trecho 1438 — A moeda: imagem da alma marcada por Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOEDA (p. 613)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na metáfora cristã, distinguir a verdadeira moeda da falsa é discernir segundo o Espírito; para Angelus Silesius, a alma é uma moeda que traz impressa a marca de Deus, como a moeda traz a do soberano.
+- **Uso:** legenda
+- **Cruzamentos:** moeda, metáfora, Clemente de Alexandria, verdadeira e falsa moeda, discernimento, Espírito, fé, cambista, pedra de toque, Angelus Silesius, alma, marca de Deus, soberano, noble da Rosa, rosa, Cristo, Rosa-cruz; acervo: Albrecht Dürer, Avarice
+- **Citação completa:**
+
+> "Angelus Silesius usa diversas vezes o símbolo da moeda como imagem da alma, pois a alma traz impressa a marca de Deus, como a moeda traz a do soberano."
+
+### Trecho 1439 — A sapeca chinesa: a tríade Céu, Homem, Terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOEDA (p. 613)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Na China, a moeda redonda com furo quadrado é a imagem da tríade suprema: entre o Céu redondo e a Terra quadrada, o espaço intermediário é ocupado pela marca do soberano, Filho do Céu e da Terra, o Homem universal.
+- **Uso:** legenda
+- **Cruzamentos:** China, sapeca, círculo, quadrado, tríade, Céu, Terra, espaço intermediário, soberano, Filho do Céu, Homem universal, sociedades secretas, três sapecas, T'ien-ti huei, valor, alteração da moeda, Felipe, o Belo, Templários, Guénon, Dante, cobiça
+- **Citação completa:**
+
+> "é a imagem da tríade suprema, o espaço intermediário entre o Céu (redondo) e a Terra (quadrada), sendo ocupada pela marca do soberano."
+
+### Trecho 1440 — A moeda quantitativa: o esquecimento do símbolo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOEDA (p. 614)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** As moedas antigas eram carregadas de símbolos e de influências espirituais; a concepção puramente quantitativa da moeda marca o esquecimento do simbolismo, e sua contrafação, a degeneração da tradição em emblema e efígie.
+- **Uso:** legenda
+- **Cruzamentos:** moedas gaulesas, cavalos, javalis, árvores, numismática, estáter, Felipe da Macedônia, bretões, lingotes, Irlanda, gado, pecunia, concepção quantitativa, esquecimento do simbolismo, contrafação, degenerescência, emblema, efígie; acervo: Ticiano, Retrato de Jacopo Strada
+- **Citação completa:**
+
+> "a concepção puramente quantitativa da moeda marca evidentemente o esquecimento do simbolismo"
+
+### Trecho 1441 — O moinho de orações: a força da palavra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOINHO (DE ORAÇÕES) (p. 614)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** No Tibete, o moinho de orações contém uma fórmula energética; girá-lo liga quem ora, o microcosmo, aos deuses do Universo, o macrocosmo. É o receptáculo de uma força sagrada encerrada no som da palavra revelada.
+- **Uso:** legenda
+- **Cruzamentos:** moinho de orações, Tibete, Hkhorlo, fórmula energética, movimento, microcosmo, macrocosmo, deuses, crânio humano, gema no lótus, texto sagrado, poder da palavra, palavras reveladas, força sagrada, som
+- **Citação completa:**
+
+> "o moinho é o receptáculo ou o veículo de uma força sagrada, encerrada no som da palavra"
+
+### Trecho 1442 — Moloc: o tirano devorador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MOLOC ou MOLOCH (p. 614)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Entregar crianças a Moloc era queimá-las ao deus cananeu, culto aproximado do Minotauro e de Cronos devorando os filhos. Moloc é a velha imagem do tirano ciumento e vingativo que exige obediência até à morte; nos tempos modernos, o Estado tirânico e devorador.
+- **Uso:** legenda
+- **Cruzamentos:** Moloc, Melek, rei, Canaã, sacrifício de crianças, fogo, Moisés, Levítico, idolatria, Salomão, estátua de bronze, tambores, Baal, Moab, Tiro, Cartago, Minotauro, Cronos, incas, tirano, obediência, Estado tirânico, Athanasius Kircher; acervo: Francisco de Goya, Saturno devorando um filho; Peter Paul Rubens, Saturno
+- **Citação completa:**
+
+> "Sem dúvida, deve-se ver em Moloc a velha imagem do tirano, ciumento, vingativo, sem pena, que exige de seus súditos obediência até à morte"
+
