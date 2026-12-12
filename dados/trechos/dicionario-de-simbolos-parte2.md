@@ -5312,7 +5312,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Pedra da cor do céu, o lápis-lazúli figura a noite estrelada e participa da força sagrada celeste; a pedra azul protege do mau-olhado.
 - **Uso:** legenda
-- **Cruzamentos:** lápis-lazúli, pedra azul, turquesa, noite estrelada, céu, Mesopotâmia, sassânidas, América pré-colombiana, talismã, mau-olhado
+- **Cruzamentos:** lápis-lazúli, pedra azul, turquesa, noite estrelada, céu, Mesopotâmia, sassânidas, América pré-colombiana, talismã, mau-olhado; acervo: Vincent van Gogh, A Noite Estrelada; Vincent van Gogh, Noite Estrelada Sobre o Ródano; Edvard Munch, Noite Estrelada; Johannes Vermeer, Mulher de azul lendo uma carta
 - **Citação completa:**
 
 > "Símbolo cósmico da noite estrelada, na Mesopotâmia, entre os sassânidas (ELIT, 238), e na América pré-colombiana."
