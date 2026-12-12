@@ -6006,3 +6006,428 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Um livro fechado significa a matéria virgem. Se está aberto, a matéria está fecundada."
 
+
+## Bloco 18 (Arquivo 281–320, págs. 23–29 | Livro pp. 555–566)
+
+- Páginas cobertas: verbetes LOBO, LOBA a LUA NEGRA (LUA NEGRA continua na p. 566; fica para o Bloco 19)
+- Total do Bloco 18: 38 trechos (38 legenda / 0 base) — Trechos 1214–1251
+- Total acumulado (Dicionário de Símbolos): 1251 trechos (1240 legenda / 11 base)
+
+### Trecho 1214 — O lobo solar: ancestral mítico e herói guerreiro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 555)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Porque enxerga de noite, o lobo torna-se símbolo de luz, herói guerreiro e ancestral mítico: o lobo azul celeste está na origem das dinastias chinesa e mongol.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, loba, selvageria, luz, solar, Apolo lício, Belen, lobo azul celeste, Gêngis Khan, corça branca, hierogamia, Atatürk, lobo cinzento, lobo solitário; acervo: Franz Marc, The Wolves (Balkan War)
+- **Citação completa:**
+
+> "Torna-se então símbolo de luz, solar, herói guerreiro, ancestral mítico."
+
+### Trecho 1215 — A loba de Rômulo e Remo: a fecundidade terrestre
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 556)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A loba que amamenta os gêmeos de Roma é terrestre, senão ctônica; até hoje mulheres estéreis da Anatólia invocam o lobo para ter filhos.
+- **Uso:** legenda
+- **Cruzamentos:** loba, Rômulo, Remo, fundação de Roma, fecundidade, ctônico, bezoar, iacutos, Anatólia, esterilidade, Kamchatka, samoiedos, Sirius, Ursa Maior, guardião; acervo: Peter Paul Rubens, Histórias da fundação de Roma; Jean-Auguste-Dominique Ingres, Romulus
+- **Citação completa:**
+
+> "A loba de Rômulo e Remo é, por sua vez, não solar e celeste, mas terrestre, senão ctônica."
+
+### Trecho 1216 — O lobo infernal: a goela que devora e vomita
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 556)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Do Chapeuzinho Vermelho à capa de Hades, o lobo é o devorador; sua goela é a noite e os infernos, e libertar-se dela é a aurora iniciática.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, Chapeuzinho Vermelho, grande lobo malvado, Mormoliceu, Hades, Zeus Licaios, lobisomens, feiticeiros, Sabá, goela, devorador de astros, Fenrir, codorniz, Rig-Veda, pralaya, aurora; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"; acervo: John Everett Millais, The Wolf’s Den
+- **Citação completa:**
+
+> "a goela do lobo é a noite, a caverna, os infernos, a fase de pralaya cósmico; a libertação de dentro da garganta do lobo é a aurora, a luz iniciática que se segue à descida aos infernos"
+
+### Trecho 1217 — A mordida do tempo: Cronos com o rosto de Anúbis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (pp. 556–557)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A goela do lobo, que Marie Bonaparte liga aos medos da infância, une a mordida dos canídeos ao medo do tempo destruidor.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, goela, Marie Bonaparte, auto-análise, Perrault, Durand, canídeos, Cronos, Anúbis, tempo destruidor, astros, devoração, angústia; acervo: Francisco de Goya, Saturno devorando um filho
+- **Citação completa:**
+
+> "Há, portanto, observa G. Durand, uma convergência bem nítida entre a mordida dos canídeos e o medo do tempo destruidor."
+
+### Trecho 1218 — O lobo psicopompo: o irmão que conhece a ordem das florestas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOBO, LOBA (p. 557)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Como o cão, o lobo conduz os mortos: no canto fúnebre romeno, toma-se o lobo como irmão para chegar ao Paraíso.
+- **Uso:** legenda
+- **Cruzamentos:** lobo, psicopompo, cão, Menebuch, algonquinos, reino dos mortos, Ocidente, canto fúnebre romeno, florestas, Paraíso, loba, desejo sexual, peregrino, Meca, besta do Apocalipse
+- **Citação completa:**
+
+> "Toma-o como irmão Porque o lobo conhece A ordem das florestas"
+
+### Trecho 1219 — A lontra: o espírito iniciador que mata e ressuscita
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LONTRA (p. 557)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Aparecendo e sumindo na água, a lontra é lunar e iniciática: no rito ojibwa, os sacos de pele de lontra matam o candidato e o trazem de volta à vida.
+- **Uso:** legenda
+- **Cruzamentos:** lontra, Lua, água, iniciação, pele de lontra, Ozila, bantos, ojibwas, Midewiwin, xamã, Grande Espírito, imortalidade, morte e renascimento, psicopompo, cachorro da água, Cuchulainn; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "A lontra é, pois, o espírito iniciador, que mata e ressuscita."
+
+### Trecho 1220 — Lóqui: a perversão do espírito na perfídia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓQUI (p. 558)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Demônio do fogo destruidor e pai de Fenrir e da serpente de Midgard, Lóqui transita entre deuses e demônios; no fim do mundo, triunfará com um riso diabólico.
+- **Uso:** legenda
+- **Cruzamentos:** Lóqui, fogo destruidor, Fenrir, serpente de Midgard, fim do mundo, natureza dupla, Lúcifer, astúcia, trickster, perfídia, traição; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Pieter Bruegel, The Fall of the Rebel Angels
+- **Citação completa:**
+
+> "Simbolizaria as transigências triunfantes e as astúcias maldosas, a perversão do espírito na perfídia."
+
+### Trecho 1221 — Lorelei: o encantamento pernicioso dos sentidos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LORELEI (p. 558)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Ondina do Reno, Lorelei atrai os marinheiros aos recifes com seu canto: os sentidos que suplantam a razão e levam à perdição.
+- **Uso:** legenda
+- **Cruzamentos:** Lorelei, Reno, sereias, ondina, canto, marinheiros, recifes, sedução, sentidos, razão, perdição; acervo: John William Waterhouse, Undine; John William Waterhouse, A Sereia; John William Waterhouse, Ulisses e as sirenas
+- **Citação completa:**
+
+> "Esta ondina simboliza o encantamento pernicioso dos sentidos que, suplantando a razão, leva o homem à perdição."
+
+### Trecho 1222 — O losango: a matriz da vida e a porta subterrânea
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOSANGO (p. 558)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Desde as cavernas pré-históricas, o losango representa a vulva e a matriz da vida; por extensão, é a passagem iniciatória ao ventre do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** losango, feminino, vulva, matriz, serpente, falo, La Madeleine, Breuil, mundo subterrâneo, forças ctonianas, Palenque, Chalchiutlicue, jaguar, tartaruga, céu e terra, união dos sexos; acervo: Piet Mondrian, Lozenge Composition with Yellow, Black, Blue, Red, and Gray
+- **Citação completa:**
+
+> "Por extensão, significa também a porta dos mundos subterrâneos, a passagem iniciatória para o ventre do mundo, a entrada na residência das forças ctonianas."
+
+### Trecho 1223 — O lótus: a primeira aparição da vida sobre as águas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (p. 558)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Abrindo-se perfeito sobre águas turvas, o lótus é a primeira flor: dele brotam o demiurgo e o Sol; é a vulva arquetípica dos nascimentos e renascimentos.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, águas primordiais, demiurgo, Sol, Egito, lótus azul, vulva, nascimento, renascimento, hipogeus tebanos, Lótus de Ouro, pureza, nódoa do mundo; acervo: Claude Monet, Ninfeias; Gustave Moreau, The Daughters of Thespius
+- **Citação completa:**
+
+> "A flor do lótus é pois, antes de tudo, o sexo, a vulva arquetípica, garantia da perpetuação dos nascimentos e dos renascimentos."
+
+### Trecho 1224 — O lótus que não é maculado pelas águas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (pp. 558–559)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Abrindo-se intacto acima da lama, o lótus é o emblema do sábio e da pureza que não se deixa manchar pelo mundo.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, pureza, sábio, Anguttaranikaya, Tcheu Tuen-yi, sobriedade, retidão, firmeza, prosperidade, harmonia conjugal, botão, flor, grão, tempo, moralidade; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Como um lótus puro, admirável, não é de modo algum maculado pelas águas, eu não sou maculada pelo mundo (Anguttaranikaya, 2, 39)."
+
+### Trecho 1225 — O lótus do umbigo de Vixenu: o desabrochar do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (p. 559)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Saindo da obscuridade para a luz, o lótus é crescimento espiritual: seu botão é o Ovo do mundo, sua abertura é a realização das possibilidades do ser; suas oito pétalas traçam mandalas.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, crescimento espiritual, águas primordiais, Ovo do mundo, coração, oito pétalas, oito direções, harmonia cósmica, mandala, yantra, Vixenu, Brama, padma, utpala; acervo: Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama); O Homem e seus Símbolos — Jaffé, "O símbolo do círculo"
+- **Citação completa:**
+
+> "Os grandes livros da Índia fazem do lótus, que surge da obscuridade e desabrocha em plena luz, o símbolo do crescimento espiritual."
+
+### Trecho 1226 — O trono de Buda e o lótus de mil pétalas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÓTUS (p. 559)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O lótus sobre o qual se senta o Buda é sua natureza, intocada pela lama do samsara; no Tantra, os centros sutis são lótus, e o de mil pétalas é a totalidade da revelação.
+- **Uso:** legenda
+- **Cruzamentos:** lótus, Buda, samsara, mani padme, Dharma, Maya, Nirvana, roda, Chakravarti, monte Meru, eixo do mundo, Tantra, chakras, sushumna, mil pétalas, flor de ouro, alquimia interna; acervo: Mandalas · Tibete, Altar Table with Mandala of Amitayus, the Buddha of Infinite Life
+- **Citação completa:**
+
+> "O lótus de mil pétalas significa a totalidade da revelação."
+
+### Trecho 1227 — O louco: por detrás da loucura, a transcendência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOUCO (p. 560)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O inspirado, o poeta e o iniciado parecem loucos; há o louco que tudo perdeu, o que tudo ganhou, o doente e o que tudo sacrifica pela sabedoria.
+- **Uso:** legenda
+- **Cruzamentos:** louco, loucura, inspirado, poeta, iniciado, bom-senso, peúles, sabedoria, Evangelho, transcendência, normas sociais; acervo: Hieronymus Bosch, Navio dos Loucos; Hieronymus Bosch, A Extração da Pedra da Loucura
+- **Citação completa:**
+
+> "Segundo o Evangelho, a sabedoria dos homens é loucura aos olhos de Deus e a sabedoria de Deus, loucura aos olhos dos homens: por detrás da palavra loucura se esconde a palavra transcendência."
+
+### Trecho 1228 — O Louco do Tarô: ele não vaga errante, ele avança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOUCO, O (p. 560)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Sem número, fora dos muros da cidade, o Louco é um louco para o observador e um Mestre para o hermetista: bastão de ouro, pés firmes no chão, um cão que lhe morde as calças.
+- **Uso:** legenda
+- **Cruzamentos:** Louco, Tarô, arcano sem número, curinga, zero, vinte e dois, bastão, trouxa, cão, natureza animal, Mestre, iniciação, peregrino, caminho; acervo: Hieronymus Bosch, Ship of Fools
+- **Citação completa:**
+
+> "E acima de tudo, ele caminha, isso é o importante, ele não vaga errante, ele avança."
+
+### Trecho 1229 — O zero do Louco: o vazio entre dois ciclos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOUCO, O (p. 560)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Zero ou vinte e dois, o Louco é o saber último que se torna ignorância, o vácuo do fana sufi: o vazio que separa o ciclo completo do ciclo que vai começar.
+- **Uso:** legenda
+- **Cruzamentos:** Louco, zero, vinte e dois, vazio, fana, sufis, desapego, ignorância, disponibilidade, consciência do mundo, ciclo, sol, terras virgens do conhecimento
+- **Citação completa:**
+
+> "O Louco não é o nada, mas o vácuo do fana dos sufis, uma vez que nenhum haver é mais necessário, tornando-se a consciência do ser a consciência do mundo, da totalidade humana e material, da qual ele se desligou para avançar mais à frente."
+
+### Trecho 1230 — O louro (cor): as forças psíquicas emanadas da divindade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOURO (cor) (p. 560)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** Deuses e heróis antigos eram louros, como o rei Davi e o Cristo das imagens; cor solar do trigo maduro, o louro manifesta o calor, ao passo que o castanho guarda o amadurecimento interior.
+- **Uso:** legenda
+- **Cruzamentos:** louro, cabelo, deuses, heróis, Dioniso, Davi, Cristo, celtas, beleza real, Cuchulainn, Derdriu, sol, trigo maduro, calor, castanho, amadurecimento interior; acervo: Sandro Botticelli, O Nascimento de Vênus
+- **Citação completa:**
+
+> "Porque essa cor loura simboliza as forças psíquicas emanadas da divindade."
+
+### Trecho 1231 — O loureiro: a imortalidade adquirida pela vitória
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LOURO (planta) (p. 561)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Sempre verde, o louro é imortalidade e glória das armas e do espírito; consagrado a Apolo, coroa heróis, gênios e sábios: a sabedoria unida ao heroísmo.
+- **Uso:** legenda
+- **Cruzamentos:** louro, loureiro, sempre-verde, imortalidade, glória, raio, Lua, lebre lunar, Apolo, Dafne, coroa, heróis, gênios, sábios, vitória, Pítia, adivinhação, conhecimento secreto; acervo: John William Waterhouse, Apollo and Daphne; Nicolas Poussin, Apolo apaixonado por Dafne
+- **Citação completa:**
+
+> "Arbusto consagrado a Apolo, simboliza a imortalidade adquirida pela vitória."
+
+### Trecho 1232 — A Lua: o astro dos ritmos da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 561)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Sem luz própria e mudando de forma, a Lua é dependência e princípio feminino, periodicidade e renovação; morre todo mês, mas sua morte nunca é definitiva.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Sol, reflexo, fases, feminino, periodicidade, renovação, crescente, ritmos biológicos, vir-a-ser, águas, chuva, vegetação, fertilidade, tempo, Eliade; acervo: Caspar David Friedrich, Dois Homens Contemplando a Lua; Michelangelo, Criação do Sol, Lua e Plantas
+- **Citação completa:**
+
+> "Este eterno retorno às suas formas iniciais, esta periodicidade sem fim fazem com que a lua seja por excelência o astro dos ritmos da vida..."
+
+### Trecho 1233 — A Lua, o primeiro morto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 561)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Por três noites a Lua parece morta, depois renasce e cresce: ela é para o homem o símbolo da passagem da vida à morte e da morte à vida.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, primeiro morto, três noites, lua nova, renascimento, mortos, nova existência, iniciação, destino após a morte, ressurreição; acervo: Caspar David Friedrich, Nascer da Lua ao Mar
+- **Citação completa:**
+
+> "A Lua é para o homem o símbolo desta passagem da vida à morte e da morte à vida"
+
+### Trecho 1234 — A Lua: o conhecimento por reflexo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Como sua luz é apenas reflexo da luz do Sol, a Lua simboliza o conhecimento indireto, teórico e racional; por isso se liga à coruja e é yin diante do Sol yang.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, conhecimento indireto, discursivo, reflexo, conhecimento teórico, coruja, yin, yang, passividade, receptividade, água, fogo solar, norte, inverno; acervo: Caspar David Friedrich, Dois Homens Contemplando a Lua; Caspar David Friedrich, An owl on a bare tree
+- **Citação completa:**
+
+> "Mas, como essa luz não é mais que um reflexo da luz do Sol, a Lua é apenas o símbolo do conhecimento por reflexo, isto é, do conhecimento teórico, conceptual, racional; é nesse ponto que é ligada ao simbolismo da coruja*."
+
+### Trecho 1235 — A Lua, taça da bebida da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Produtora da chuva e ligada às águas primordiais, a Lua é fonte de fecundidade e receptáculo dos germes do renascimento cíclico; os chineses vêem nela a lebre que prepara o Elixir da vida.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, chuva, Huai-nan-tse, fecundidade, águas primordiais, renascimento cíclico, taça, soma, imortalidade, Ibn al-Farid, lebre, Elixir da vida, orvalho; acervo: Mandalas · Europa, Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)
+- **Citação completa:**
+
+> "É o receptáculo dos germes do renascimento cíclico, a taça* que contém a bebida da imortalidade: por isso é chamada soma, como essa bebida."
+
+### Trecho 1236 — Diana e Hécate: as duas faces da Lua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Regente dos ciclos, a Lua é porta do Céu e porta do inferno: Diana é seu aspecto favorável, Hécate seu aspecto temível; a saída do cosmo, porém, só se faz pela porta solar.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, pitriyana, ancestrais, Xiva, crescente, ciclo mensal, Jano, porta do Céu, porta do inferno, Diana, Hécate, porta solar; acervo: Ticiano, Diana e Actéon; Arnold Böcklin, The hunt of Diana; Johannes Vermeer, Diana e as Ninfas
+- **Citação completa:**
+
+> "Diana seria o aspecto favorável, Hécate o aspecto temível da Lua"
+
+### Trecho 1237 — A festa da Lua: a fecundidade das colheitas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Na lua cheia do equinócio de outono, a China celebra a deusa Heng-ugo com frutas, doces e amarantos; é uma festa das colheitas, da qual os homens não participam.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, festa da Lua, Heng-ugo, China, equinócio de outono, amaranto, colheitas, fecundidade, yin, lebre, sapo, Lua Nova, casamentos, olho mau de Num, Ixchel; acervo: Pieter Bruegel, Os Ceifadores
+- **Citação completa:**
+
+> "É obviamente uma festa das colheitas: a Lua é aqui o símbolo da fecundidade."
+
+### Trecho 1238 — Os deuses lunares da embriaguez
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 562)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Entre os astecas, os deuses da embriaguez são lunares: o bêbado que adormece e desperta sem lembrança exprime a renovação periódica, e a embriaguez acompanha os banquetes das colheitas.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, astecas, renovação periódica, embriaguez, bêbado, banquetes, colheitas, fertilidade, quatrocentos coelhos, coelho, Tlaloc; acervo: Diego Velázquez, O Triunfo de Baco
+- **Citação completa:**
+
+> "por um lado, porque o bêbado, que adormece e acorda sem de nada se lembrar, é uma expressão de renovação periódica (SOUM);"
+
+### Trecho 1239 — A Lua e o povo errante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 563)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Na tradição judia, a Lua que muda de aspecto é o povo hebreu que muda de itinerário: de Adão expulso a Caim vagabundo, de Abraão à diáspora.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, tradição judia, hebreus, nomadismo, errância, Adão, Caim, Abraão, diáspora, Judeu errante, Lua masculina, nômades, caravaneiros, cabalistas, filha do rei; acervo: Michelangelo, O Pecado Original e a Expulsão do Paraíso
+- **Citação completa:**
+
+> "Assim como a Lua muda de aspecto, o hebreu nômade modifica continuamente seus itinerários."
+
+### Trecho 1240 — O crescente: a morte e a ressurreição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 563)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No Corão, a Lua é signo do poder de Alá e mede o tempo; suas fases e o crescente evocam a morte e a ressurreição.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Qamar, Corão, Alá, calendário lunar, quadraturas, crescente, Julgamento, eclipse, morte, ressurreição, Ibn al-Mottaz, foice de prata
+- **Citação completa:**
+
+> "As fases da Lua e o crescente* evocam a morte e a ressurreição."
+
+### Trecho 1241 — O místico se parece com a Lua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (pp. 563–564)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Para Rumi, o Profeta reflete Deus como a Lua reflete o Sol; e o místico, que vive do brilho de Deus, é a Lua pela qual os peregrinos se guiam de noite.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Jalalod Din Rumi, Profeta, reflexo, místico, brilho de Deus, peregrinos, noite, guia
+- **Citação completa:**
+
+> "o Profeta reflete Deus como a Lua reflete a luz do Sol. Também o místico, que vive do brilho de Deus, se parece com a Lua, pela qual se guiam os peregrinos de noite."
+
+### Trecho 1242 — A Lua na astrologia: o princípio passivo, mas fecundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Na astrologia, a Lua é a noite, o subconsciente, a imaginação, o sonho, a mulher e tudo o que é instável e influenciável, pois apenas reflete a luz solar.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, astrologia, princípio passivo, fecundidade, noite, umidade, subconsciente, imaginação, psiquismo, sonho, receptividade, mulher, instabilidade, Zodíaco lunar, 28 moradas, manchas da lua, bestiário lunar; acervo: Mandalas · Europa, Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)
+- **Citação completa:**
+
+> "Simboliza o princípio passivo, mas fecundo, a noite, a umidade, o subconsciente, a imaginação, o psiquismo, o sonho, a receptividade, a mulher e tudo que é instável, transitório e influenciável, por analogia com seu papel de refletor da luz solar."
+
+### Trecho 1243 — Os 28 dias de Buda: um mês lunar até o Nirvana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Buda meditou 28 dias sob a figueira, um ciclo lunar perfeito, antes do Nirvana; os hebreus ligam as 28 moradas lunares às mãos de Adão Kadmon.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Buda, figueira, 28 dias, mês lunar, Nirvana, brâmanes, estados angélicos, Adão Kadmon, falanges, mão direita, mão esquerda, Lua crescente, Lua minguante; acervo: Odilon Redon, The Buddha
+- **Citação completa:**
+
+> "Os budistas crêem que Buda meditou 28 dias debaixo da figueira, isto é, um mês lunar, ou um ciclo perfeito de nosso mundo sublunar, antes de atingir o Nirvana e chegar ao conhecimento perfeito dos mistérios do mundo."
+
+### Trecho 1244 — A Lua e a Grande Mãe
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Ísis, Istar, Ártemis, Hécate: a Lua dá às deusas a sua imagem e diz respeito à divindade da mulher e à força fecundadora da vida, fundidas no culto da Grande Mãe.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Ísis, Istar, Ártemis, Diana, Hécate, divindade da mulher, fecundidade vegetal e animal, Grande Mãe, Mater magna; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Citação completa:**
+
+> "Na mitologia, folclore, contos populares e poesia, este símbolo diz respeito à divindade da mulher e à força fecundadora da vida, encarnadas nas divindades da fecundidade vegetal e animal, fundidas no culto da Grande Mãe* (Mater magna)."
+
+### Trecho 1245 — A influência materna: mãe-alimento, mãe-calor, mãe-carinho
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A astrologia associa à Lua a presença da influência materna no indivíduo: a mãe que alimenta, aquece, acaricia e envolve o universo afetivo.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, astrologia, influência materna, mãe-alimento, mãe-calor, mãe-carinho, mãe-universo afetivo, Grande Mãe
+- **Citação completa:**
+
+> "Essa corrente eterna e universal se prolonga no simbolismo astrológico, que associa ao astro das noites a presença da influência materna no indivíduo, enquanto mãe-alimento, mãe-calor, mãe-carinho, mãe-universo afetivo."
+
+### Trecho 1246 — A zona lunar da personalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 564)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A Lua fala da alma animal e da vida infantil e arcaica da psique: zona noturna e crepuscular dos impulsos instintivos, o primitivo que dormita em nós e modela a sensibilidade profunda.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, alma animal, vida infantil, psique arcaica, zona noturna, inconsciente, crepúsculo, tropismos, impulsos instintivos, primitivo, sono, sonhos, fantasias, imaginação, sensibilidade profunda, jardim secreto; acervo: Henry Füssli, O Pesadelo
+- **Citação completa:**
+
+> "A zona lunar da personalidade é esta zona noturna, inconsciente, crepuscular de nossos tropismos, de nossos impulsos instintivos."
+
+### Trecho 1247 — A Lua, símbolo do sonho e do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 565)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A Lua é o símbolo do sonho, do inconsciente e dos valores noturnos; une à noite a água e a terra, frias e úmidas, contra o ar e o fogo do dia solar e consciente.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, sonho, inconsciente, valores noturnos, dogons, Yurugu, raposa clara, divinação, água, terra, frio, umidade, ar, fogo, duplo, eco, Paul Diel, imaginação malsã, subconsciente; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros
+- **Citação completa:**
+
+> "A Lua é também o símbolo do sonho e do inconsciente, bem como dos valores noturnos."
+
+### Trecho 1248 — A Lua do Tarô: o enterro do espírito na matéria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 565)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** O 18.º arcano do Tarô exprime, segundo os intérpretes, a tristeza e a solidão, as aparências enganadoras e o falso caminho, a conquista penosa do verdadeiro pela dor e pelas ilusões.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Crepúsculo, Tarô, arcano XVIII, Enel, Muchery, neurastenia, fanatismo, falsidade, aparências enganadoras, falso caminho, Wirth, ilusões, decepções, sexta casa; acervo: Mandalas · Europa, Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)
+- **Citação completa:**
+
+> "A Lua — ou O Crepúsculo — 18.º arcano principal do Tarô*, exprimiria, segundo certos intérpretes, o enterro do espírito na matéria (Enel); a neurastenia, a tristeza, a solidão, as doenças (G. Muchery)"
+
+### Trecho 1249 — Os cães que latem para a Lua
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 565)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Na lâmina, dois cães, guardiães e psicopompos, uivam para a Lua que só ilumina por reflexo e aspira as emanações do mundo; eram consagrados a Ártemis e a Hécate, poderosa nos Céus e nos Infernos.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Tarô, cães, Cérbero, guardiães, psicopompos, Ártemis, Hécate, duas torres, caranguejo, Câncer, reflexo, emanações, gotas, mentira, introspecção, escaravelho
+- **Citação completa:**
+
+> "Os dois cães* Cérberos, guardiães e psicopompos, latem para a Lua e lembram-nos que, em toda a mitologia grega, eles foram os animais consagrados a Artêmis, caçadora lunar, e a Hécate, tão poderosa nos Céus como nos Infernos, o que é sugerido pelas duas torres, limites dos dois mundos opostos."
+
+### Trecho 1250 — A Lua, morada entre as duas mortes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA (p. 566)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Segundo Plutarco, a Lua é a morada dos homens bons depois da morte, até a segunda morte, prelúdio do novo nascimento; o mundo dos reflexos não é o da realidade.
+- **Uso:** legenda
+- **Cruzamentos:** Lua, Plutarco, morada dos mortos, segunda morte, desencarnação, novo nascimento, almas, gotas, espiritualização, reflexos, aparências, imaginação, magia, Estrela, Sol
+- **Citação completa:**
+
+> "Assim a Lua é a morada dos humanos entre a desencarnação e a segunda morte, que será o prelúdio do novo nascimento."
+
+### Trecho 1251 — A Lua Negra: a presença desmedida da ausência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LUA NEGRA (p. 566)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Ponto fictício do céu astrológico, ligado a Lilit, a Lua Negra encarna o intangível, a hiperlucidez dolorosa e a solidão vertiginosa do Vazio absoluto.
+- **Uso:** legenda
+- **Cruzamentos:** Lua Negra, astrologia, foice, crescentes, olho do unicórnio, Lilit, Adão, intangível, inacessível, ausência, hiperlucidez, solidão, Vazio absoluto, Cheio
+- **Citação completa:**
+
+> "A Lua Negra, que é associada a Lilit, a primeira mulher de Adão, cujo sexo se abria no cérebro, está ligada essencialmente às noções do intangível, do inacessível, da presença desmedida da ausência (e o inverso), da hiperlucidez dolorosa, de tão intensa."
+
