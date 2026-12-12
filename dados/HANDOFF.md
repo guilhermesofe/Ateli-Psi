@@ -212,6 +212,26 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 188 | 441–480 e 481–520 (1, 40) | 909–910 | TRÍPODE / TROMBETA | 2012–2013 | 2 |
 | 189 | 481–520 (3, 4) | 915–916 | TÚMULO / TÚNICA | 2014–2015 | 2 |
 | 190 | 481–520 (5) | 919 | UNICÓRNIO | 2016–2017 | 2 |
+| 191 | 481–520 (6) | 920 | UNICÓRNIO | 2018–2019 | 2 |
+| 192 | 481–520 (6) | 921 | URANO | 2020–2021 | 2 |
+| 193 | 481–520 (7) | 922 | URANO / URNA | 2022–2023 | 2 |
+| 194 | 481–520 (8, 11) | 925–930 | URSO / VAMPIRO | 2024–2025 | 2 |
+| 195 | 481–520 (11) | 930 | VAMPIRO / VARA | 2026–2027 | 2 |
+| 196 | 481–520 (11, 12) | 930–932 | VARA / VASO | 2028–2029 | 2 |
+| 197 | 481–520 (12, 13) | 932–934 | VASSOURA / VELA | 2030–2031 | 2 |
+| 198 | 481–520 (13) | 934 | VELA | 2032–2033 | 2 |
+| 199 | 481–520 (13) | 934 | VELHICE | 2034–2035 | 2 |
+| 200 | 481–520 (13) | 934 | VELO DE OURO | 2036–2037 | 2 |
+| 201 | 481–520 (13) | 935 | VENDA | 2038–2039 | 2 |
+| 202 | 481–520 (13) | 935 | VENTO | 2040–2041 | 2 |
+| 203 | 481–520 (13, 14) | 935–937 | VENTO / VENTRE | 2042–2043 | 2 |
+| 204 | 481–520 (15, 18) | 939–944 | VERDE / VERMELHO | 2044–2045 | 2 |
+| 205 | 481–520 (18, 21) | 944–950 | VERMELHO / VÉU | 2046–2047 | 2 |
+| 206 | 481–520 (21) | 950–951 | VÉU / VIAGEM | 2048–2049 | 2 |
+| 207 | 481–520 (21, 22) | 951–953 | VIAGEM / VIA-LÁCTEA | 2050–2051 | 2 |
+| 208 | 481–520 (23, 24) | 955–956 | VIDEIRA / VINHO | 2052–2053 | 2 |
+| 209 | 481–520 (24, 26) | 956–960 | VINHO / VIOLETA | 2054–2055 | 2 |
+| 210 | 481–520 (26) | 961 | VIRGEM / VULVA | 2056–2057 | 2 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -230,10 +250,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 2017 trechos (2006 legenda / 11 base).
+**Acumulado do Dicionário:** 2057 trechos (2046 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 2017 UNICÓRNIO (p. 919).
-**Próximo:** Bloco 191 a partir do Trecho 2018 (UNICÓRNIO cont., p. 919, e seguintes; arquivo 481–520, OCR em ocr_481-520/w/c-01..10, tsv481/c-01..06; base de página 908+2·c, divisa x≈1550; rascunhos Gemini lote01 pp. 910–914 ainda por conferir). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), RECIFES, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO (Gemini: Malevich rejeitado, o verbete é o quadrado longo maçônico), RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN, SERPENTE (Uróboro, Quetzalcoatl, Dioniso, caduceu, Temperança: sem obra), SÉSAMO, SESSENTA E QUATRO, SET, SETENTA, SETENTA E DOIS, SHALA, SICÔMORO, SID, SIEGFRIED, SIMETRIA, SIMORGH, SOBRANCELHAS, SOMA, SOPRO, STUPA, SUÁSTICA, SUBSTITUIÇÃO, SUDAÇÃO, TABACO, TABERNÁCULO, TABU, TÁBUA, TÁBULA, TABULEIRO, TACHO, TAMANDUÁ, TAMAREIRA, TAMBOR, TAMBORIL, TANCHAGEM, TÂNTALO, TAO, TAPETE, TAPIR, TARTARUGA, TEIXO, TELHA, TENDA, TEOGONIA, TESOURO, TETRAKTYS, TETRAZ, TEXUGO, TIARA, TIFÃO, TIJOLO, TÍLIA, TIRSO, TITÃS, TOMATE, TONSURA, TORI, TORNOZELO, TOTEM, TOUPEIRA, TRANÇA, TRAPÉZIO, TRÊS, TREVO, TRIÂNGULO, TRICÉFALO, TRIFORME, TRIGRAMA, TRIQUETRAQUE, TROLHA. Gemini 2ª tabela: aceitas PRESENTES (Botticelli, Graças), REBIS (Leonardo, Allegory of Joy and Sorrow), RECINTO (Böcklin, Sanctuary of Hercules), RETORNO (Rembrandt, Filho Pródigo); rejeitadas ORQUÍDEA, PERDA, QUERUBIM (putti/Cupido, não o querubim guardião), REPOUSO (o verbete é o repouso criador de Deus), RETÂNGULO, demais RETORNO; QUATRO já tinha obra. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
+**Último trecho gravado:** Trecho 2057 VIRGEM (p. 961).
+**Próximo:** Bloco 211 a partir do Trecho 2058 (VULVA, XÁCTI, XEOL e Y–Z, pp. 961 ss.; arquivo 481–520, OCR em ocr_481-520/w/c-01..40, tsv481/c-01..27; base 908+2·c, divisa x≈1550). Depois: trechos para as obras aceitas da 3ª tabela Gemini (abaixo). Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), RECIFES, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO (Gemini: Malevich rejeitado, o verbete é o quadrado longo maçônico), RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN, SERPENTE (Uróboro, Quetzalcoatl, Dioniso, caduceu, Temperança: sem obra), SÉSAMO, SESSENTA E QUATRO, SET, SETENTA, SETENTA E DOIS, SHALA, SICÔMORO, SID, SIEGFRIED, SIMETRIA, SIMORGH, SOBRANCELHAS, SOMA, SOPRO, STUPA, SUÁSTICA, SUBSTITUIÇÃO, SUDAÇÃO, TABACO, TABERNÁCULO, TABU, TÁBUA, TÁBULA, TABULEIRO, TACHO, TAMANDUÁ, TAMAREIRA, TAMBOR, TAMBORIL, TANCHAGEM, TÂNTALO, TAO, TAPETE, TAPIR, TARTARUGA, TEIXO, TELHA, TENDA, TEOGONIA, TESOURO, TETRAKTYS, TETRAZ, TEXUGO, TIARA, TIFÃO, TIJOLO, TÍLIA, TIRSO, TITÃS, TOMATE, TONSURA, TORI, TORNOZELO, TOTEM, TOUPEIRA, TRANÇA, TRAPÉZIO, TRÊS, TREVO, TRIÂNGULO, TRICÉFALO, TRIFORME, TRIGRAMA, TRIQUETRAQUE, TROLHA, VALQUÍRIAS, VAU, VERME, VERTICALIDADE, VESTES, VÍBORA, VIÚVA. Gemini 3ª tabela (títulos conferidos no acervo): aceitas para trechos futuros QUATRO (Dürer, Quatro Apóstolos), RAIO (Poussin, Órion cego procurando pelo raio de sol), RODA (Burne-Jones, The Wheel of Fortune; Blake, Ezekiel's Wheels), RUIVO (Modigliani, Red-Haired Girl), SERPENTE/Uróboro (Füssli, Thor Battering the Midgard Serpent), TABACO (Almeida Júnior, Caipira picando fumo), TÁBULA (Mandalas · Europa, Representação teosófica da alquimia), TABULEIRO (Mondrian, Composition Checkerboard, Dark Colors), TIFÃO (Klimt, Os Poderes Hostis), TRÊS (Rafael e Rubens, As três Graças); rejeitadas SABÁ (o verbete é o sabá-descanso, não o das bruxas), QUATRO/As quatro feiticeiras, SERPENTE/Eve Tempted (não é Uróboro), RUPTURA/Moisés (a conferir no texto do verbete). Gemini 2ª tabela: aceitas PRESENTES (Botticelli, Graças), REBIS (Leonardo, Allegory of Joy and Sorrow), RECINTO (Böcklin, Sanctuary of Hercules), RETORNO (Rembrandt, Filho Pródigo); rejeitadas ORQUÍDEA, PERDA, QUERUBIM (putti/Cupido, não o querubim guardião), REPOUSO (o verbete é o repouso criador de Deus), RETÂNGULO, demais RETORNO; QUATRO já tinha obra. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

@@ -16061,3 +16061,583 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Esse chifre único pode simbolizar uma etapa no caminho da diferenciação: da criação biológica (sexualidade) ao desenvolvimento psíquico (unidade assexuada) e à sublimação sexual."
 
+
+## Bloco 191 (Arquivo 481–520, pág. 6 | Livro p. 920)
+
+- Páginas cobertas: 920
+- Total do Bloco 191: 2 trechos (2 legenda / 0 base) — Trechos 2018–2019
+- Total acumulado (Dicionário de Símbolos): 2019 trechos (2008 legenda / 11 base)
+
+### Trecho 2018 — A pureza ativa do unicórnio
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete UNICÓRNIO (p. 920)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Separa as águas poluídas, detecta os venenos, só se deixa tocar por uma virgem: o unicórnio evoca a sublimação milagrosa da vida carnal e a força sobrenatural que emana do que é puro.
+- **Uso:** legenda
+- **Cruzamentos:** unicórnio, chifre, pureza, virgem, sublimação, vida carnal, força sobrenatural, donzela, leite virginal; acervo: Gustave Moreau, The Unicorns
+- **Citação completa:**
+
+> "o unicórnio sempre evoca a idéia de uma sublimação milagrosa da vida carnal e de uma força sobrenatural que emana do que é puro."
+
+### Trecho 2019 — A fascinação da pureza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete UNICÓRNIO (p. 920)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Modelo das grandes apaixonadas que recusam a consumação do amor, o unicórnio opõe a lírica da renúncia à da posse: seu mito é o da fascinação que a pureza exerce sobre os corações corrompidos.
+- **Uso:** legenda
+- **Cruzamentos:** unicórnio, dama, amor cortês, renúncia, posse, donzela, pureza, fascinação; acervo: Rafael, Portrait of a Lady with a Unicorn
+- **Citação completa:**
+
+> "O mito do unicórnio é o da fascinação que a pureza continua a exercer sobre os corações mais corrompidos."
+
+
+## Bloco 192 (Arquivo 481–520, pág. 6 | Livro p. 921)
+
+- Páginas cobertas: 921
+- Total do Bloco 192: 2 trechos (2 legenda / 0 base) — Trechos 2020–2021
+- Total acumulado (Dicionário de Símbolos): 2021 trechos (2010 legenda / 11 base)
+
+### Trecho 2020 — Urano e o homem-prometeu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete URANO (p. 921)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Na astrologia, Urano é a força das mudanças bruscas e do progresso, que arranca o homem da terra rumo ao absoluto vertical: seu processo segue a linhagem do homem-prometeu, raptor do fogo celeste, sob o risco do aprendiz de feiticeiro.
+- **Uso:** legenda
+- **Cruzamentos:** Urano, astrologia, Prometeu, fogo celeste, progresso, verticalidade, excesso, hybris, aprendiz de feiticeiro; acervo: Gustave Moreau, Prometeu; Peter Paul Rubens, Prometheus Bound
+- **Citação completa:**
+
+> "Este processo uraniano desenvolve-se sobre a linhagem do homem-prometeu; este é verdadeiramente o raptor do fogo celeste"
+
+### Trecho 2021 — Urano, a fecundidade sem medida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete URANO (p. 921)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Deus do Céu em Hesíodo, Urano é a proliferação criadora sem medida que destrói o que engendra; sua mutilação põe fim a essa fecundidade e, com o nascimento de Afrodite da espuma, introduz a ordem no mundo.
+- **Uso:** legenda
+- **Cruzamentos:** Urano, Céu, Hesíodo, Teogonia, fecundidade, mutilação, Afrodite, espuma, ordem, cosmogênese; acervo: Sandro Botticelli, O Nascimento de Vênus
+- **Citação completa:**
+
+> "Deus do Céu, na teogonia de Hesíodo. Símbolo de uma proliferação criadora sem medida e sem diferenciação, que destrói, por sua própria abundância, tudo que engendra."
+
+
+## Bloco 193 (Arquivo 481–520, pág. 7 | Livro p. 922)
+
+- Páginas cobertas: 922
+- Total do Bloco 193: 2 trechos (2 legenda / 0 base) — Trechos 2022–2023
+- Total acumulado (Dicionário de Símbolos): 2023 trechos (2012 legenda / 11 base)
+
+### Trecho 2022 — Cronos corta e divide
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete URANO (p. 922)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Nas três fases da evolução criadora de André Virel, depois da efervescência caótica de Urano vem Cronos, que corta e divide com a foice: o tempo suspenso, regulador, que bloqueia a criação.
+- **Uso:** legenda
+- **Cruzamentos:** Urano, Cronos, Saturno, foice, esquizogênese, tempo, divisão, suspensão, Zeus, autogênese; acervo: Mandalas · Europa, Saturn (from the Tarocchi, series A:  Firmaments of the Universe, #47)
+- **Citação completa:**
+
+> "Cronos (Saturno) intervém na segunda fase, a da esquizogênese: ele corta, divide."
+
+### Trecho 2023 — A urna, símbolo da unidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete URNA (p. 922)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Vaso das cinzas, da água dos rios e dos votos, a urna une o princípio feminino à segurança da casa: misturando votos, águas e cinzas, torna-se o símbolo da unidade através da sucessão da vida e da morte.
+- **Uso:** legenda
+- **Cruzamentos:** urna, cinzas, vaso funerário, rio, fecundidade, voto, princípio feminino, unidade, vida e morte, Keats; acervo: Mandalas · Europa, Draped Female Figure with Urn and Wheel of Zodiac
+- **Citação completa:**
+
+> "Os votos, as águas, as cinzas, misturados numa mesma urna, fazem dela, definitivamente, o símbolo da unidade"
+
+
+## Bloco 194 (Arquivo 481–520, págs. 8–11 | Livro pp. 925–930)
+
+- Páginas cobertas: 925–930
+- Total do Bloco 194: 2 trechos (2 legenda / 0 base) — Trechos 2024–2025
+- Total acumulado (Dicionário de Símbolos): 2025 trechos (2014 legenda / 11 base)
+
+### Trecho 2024 — A ursa de Ártemis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete URSO (p. 925)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** Na mitologia grega, o urso acompanha Ártemis, divindade lunar de ritos cruéis, e é muitas vezes a forma que a deusa adota: animal lunar, pode ser monstro ou vítima, sacrificador ou sacrificado.
+- **Uso:** legenda
+- **Cruzamentos:** urso, ursa, Ártemis, Diana, Calisto, lua, monstro, vítima, sacrifício, inconsciente; acervo: Ticiano, Diana and Callisto; Peter Paul Rubens, Diana and Callisto
+- **Citação completa:**
+
+> "O animal lunar encarna uma das duas faces da dialética ligada ao mito lunar: pode ser monstro ou vítima, sacrificador ou sacrificado."
+
+### Trecho 2025 — O vampiro, inversão das forças psíquicas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VAMPIRO (p. 930)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O morto que suga o sangue dos vivos é a fome devoradora que transferimos ao outro, quando é autodestruição: enquanto o homem não assume sua sorte de mortal, o vampiro volta-se contra ele mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** vampiro, sangue, devorador e devorado, autodestruição, projeção, responsabilidade, mortalidade, amor e dor; acervo: Edvard Munch, Amor e Dor
+- **Citação completa:**
+
+> "O vampiro simboliza uma inversão das forças psíquicas contra nós mesmos."
+
+
+## Bloco 195 (Arquivo 481–520, pág. 11 | Livro p. 930)
+
+- Páginas cobertas: 930
+- Total do Bloco 195: 2 trechos (2 legenda / 0 base) — Trechos 2026–2027
+- Total acumulado (Dicionário de Símbolos): 2027 trechos (2016 legenda / 11 base)
+
+### Trecho 2026 — O apetite de viver que nunca se sacia
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VAMPIRO (p. 930)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Perseguidor e perseguido, o vampiro é o apetite de viver que renasce assim que saciado e se esgota em satisfazer-se em vão, enquanto não for dominado.
+- **Uso:** legenda
+- **Cruzamentos:** vampiro, apetite, desejo, saciedade, perseguidor e perseguido, vazio, sedução, dor; acervo: Edvard Munch, Amor e Dor
+- **Citação completa:**
+
+> "O vampiro representa o apetite de viver, que renasce tão logo é saciado e que se esgota em se satisfazer em vão, enquanto não for dominado."
+
+### Trecho 2027 — A vara da feiticeira
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VARA (p. 930)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Como o bastão, a vara é símbolo de poder e de clarividência, venha de Deus ou seja mágica, subtraída às forças celestes: a vara do mágico, da feiticeira, da fada — que toca o homem e o transforma em animal.
+- **Uso:** legenda
+- **Cruzamentos:** vara, varinha de condão, bastão, poder, clarividência, magia, feiticeira, metamorfose, animal; acervo: John William Waterhouse, Circe oferecendo a taça para Ulisses
+- **Citação completa:**
+
+> "Como o bastão, a vara é símbolo de poder e de clarividência"
+
+
+## Bloco 196 (Arquivo 481–520, págs. 11–12 | Livro pp. 930–932)
+
+- Páginas cobertas: 930–932
+- Total do Bloco 196: 2 trechos (2 legenda / 0 base) — Trechos 2028–2029
+- Total acumulado (Dicionário de Símbolos): 2029 trechos (2018 legenda / 11 base)
+
+### Trecho 2028 — A vara que adormece os homens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VARA (p. 930)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Apolo deu a Hermes, em troca da lira, uma vara maravilhosa, triplamente folheada a ouro, que tem entre outros privilégios o de adormecer e despertar os homens.
+- **Uso:** legenda
+- **Cruzamentos:** vara, Hermes, Mercúrio, Apolo, caduceu, sono, despertar, mensageiro, Kerykeion, Argos; acervo: Diego Velázquez, Mercury and Argus
+- **Citação completa:**
+
+> "Essa vara maravilhosa possui, entre outros privilégios, o de adormecer e despertar os homens."
+
+### Trecho 2029 — O vaso das metamorfoses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VASO (p. 932)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O vaso alquímico e hermético é o lugar onde se operam maravilhas, o útero onde se forma um novo nascimento: contém o segredo das metamorfoses e o elixir da vida.
+- **Uso:** legenda
+- **Cruzamentos:** vaso, tesouro, Graal, vaso alquímico, vaso hermético, útero, metamorfose, elixir da vida, alquimia; acervo: Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave
+- **Citação completa:**
+
+> "Daí vem a crença de que o vaso contém o segredo das metamorfoses."
+
+
+## Bloco 197 (Arquivo 481–520, págs. 12–13 | Livro pp. 932–934)
+
+- Páginas cobertas: 932–934
+- Total do Bloco 197: 2 trechos (2 legenda / 0 base) — Trechos 2030–2031
+- Total acumulado (Dicionário de Símbolos): 2031 trechos (2020 legenda / 11 base)
+
+### Trecho 2030 — As feiticeiras no cabo de vassoura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VASSOURA (p. 932)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Utensílio de purificação dos templos e de bom augúrio, a vassoura, quando inverte seu papel protetor, torna-se instrumento de malefício: nela as feiticeiras voam para o sabá, levadas pelas forças que deveria vencer.
+- **Uso:** legenda
+- **Cruzamentos:** vassoura, varrer, purificação, malefício, feiticeiras, bruxas, sabá, voo noturno, símbolo fálico; acervo: Francisco de Goya, Witches' Flight; Francisco de Goya, O Sabá das Bruxas
+- **Citação completa:**
+
+> "montadas em cabos de vassoura é que as feiticeiras de todos os países saem pelas chaminés e vão para o sabá."
+
+### Trecho 2031 — A vela, símbolo da individuação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELA (p. 934)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Na chama da vela, cera, pavio, fogo e ar se unem numa síntese de todos os elementos, mas individualizados numa chama isolada: a vela acesa é o símbolo da individuação.
+- **Uso:** legenda
+- **Cruzamentos:** vela, chama, elementos, individuação, luz pessoal, Novalis, Bachelard, verticalidade; acervo: Alfons Mucha, Woman With a Burning Candle
+- **Citação completa:**
+
+> "A vela acesa é como o símbolo da individuação ao cabo da vida cósmica elementar que nela se vem concentrar."
+
+
+## Bloco 198 (Arquivo 481–520, pág. 13 | Livro p. 934)
+
+- Páginas cobertas: 934
+- Total do Bloco 198: 2 trechos (2 legenda / 0 base) — Trechos 2032–2033
+- Total acumulado (Dicionário de Símbolos): 2033 trechos (2022 legenda / 11 base)
+
+### Trecho 2032 — A chama solitária
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELA (p. 934)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** É na lembrança da vela simples que reencontramos nossos devaneios de solitário: a chama é só, vertical valorosa e frágil que um sopro perturba, mas que se reergue.
+- **Uso:** legenda
+- **Cruzamentos:** vela, chama, solidão, devaneio, Bachelard, verticalidade, meditação, penitência, fragilidade; acervo: Georges de La Tour, Magdalen with the Smoking Flame
+- **Citação completa:**
+
+> "A chama é só, naturalmente só, e deseja permanecer solitária (BACC, 36)."
+
+### Trecho 2033 — Os círios acesos ao pé do defunto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELA (p. 934)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** As velas que ardem junto ao morto simbolizam a luz da alma em sua força ascensional, a pureza da chama espiritual que sobe ao céu, a perenidade da vida pessoal no seu zênite.
+- **Uso:** legenda
+- **Cruzamentos:** vela, círios, defunto, alma, ascensão, chama espiritual, morte, vaidade, meditação; acervo: Georges de La Tour, Madalena penitente
+- **Citação completa:**
+
+> "as velas que ardem ao pé de um defunto — os círios acesos — simbolizam a luz da alma em sua força ascensional"
+
+
+## Bloco 199 (Arquivo 481–520, pág. 13 | Livro p. 934)
+
+- Páginas cobertas: 934
+- Total do Bloco 199: 2 trechos (2 legenda / 0 base) — Trechos 2034–2035
+- Total acumulado (Dicionário de Símbolos): 2035 trechos (2024 legenda / 11 base)
+
+### Trecho 2034 — A velhice, sinal de sabedoria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELHICE (p. 934)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A velhice é sinal de sabedoria e de virtude: os presbíteros eram anciãos, sábios e guias, e a China sempre honrou os velhos como prefiguração da longevidade, acúmulo de experiência e reflexão.
+- **Uso:** legenda
+- **Cruzamentos:** velhice, sabedoria, virtude, ancião, presbítero, longevidade, experiência, reflexão, Lao-tse; acervo: Almeida Júnior, Velho pensador
+- **Citação completa:**
+
+> "Se a velhice é um sinal de sabedoria e de virtude (os presbíteros são originalmente anciãos, ie., sábios e guias)"
+
+### Trecho 2035 — Existir antes da origem e depois do fim
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELHICE (p. 934)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O Ancião dos Dias, o Verbo de cabelos brancos do Apocalipse: ser velho é escapar às limitações do tempo, existir desde antes da origem e depois do fim deste mundo.
+- **Uso:** legenda
+- **Cruzamentos:** velhice, Ancião dos Dias, cabelos brancos, eternidade, tempo, origem, fim do mundo, Apocalipse; acervo: William Blake, O ancião de dias
+- **Citação completa:**
+
+> "ser um velho é existir desde antes da origem; é existir depois do fim desse mundo."
+
+
+## Bloco 200 (Arquivo 481–520, pág. 13 | Livro p. 934)
+
+- Páginas cobertas: 934
+- Total do Bloco 200: 2 trechos (2 legenda / 0 base) — Trechos 2036–2037
+- Total acumulado (Dicionário de Símbolos): 2037 trechos (2026 legenda / 11 base)
+
+### Trecho 2036 — O Velo de Ouro, conquista do impossível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELO DE OURO (p. 934)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Para Jung, o Velo de Ouro simboliza a conquista do que a razão julga impossível: une a inocência do velo do carneiro à glória do ouro, como a busca do Graal, e é guardado por um Dragão.
+- **Uso:** legenda
+- **Cruzamentos:** Velo de Ouro, Jasão, Jung, carneiro, ouro, inocência, glória, tesouro, Graal, Dragão; acervo: Gustave Moreau, Jason
+- **Citação completa:**
+
+> "De acordo com Jung, o mito do Velo de Ouro simbolizaria a conquista do que a razão julga impossível."
+
+### Trecho 2037 — Jasão, o idealista pervertido pelos meios
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VELO DE OURO (p. 934)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Jasão não mata o Dragão: adormece-o com o filtro de Medéia e permanece submisso à feiticeira; esvazia sua empreitada, idealista que não compreendeu que certos fins não se atingem por quaisquer meios.
+- **Uso:** legenda
+- **Cruzamentos:** Velo de Ouro, Jasão, Medéia, feiticeira, Dragão, filtro, perversão, meios e fins, Paul Diel; acervo: John William Waterhouse, Jasão e Medeia
+- **Citação completa:**
+
+> "Jasão é o símbolo do idealista que não compreendeu que certos fins não podem ser atingidos por quaisquer meios"
+
+
+## Bloco 201 (Arquivo 481–520, pág. 13 | Livro p. 935)
+
+- Páginas cobertas: 935
+- Total do Bloco 201: 2 trechos (2 legenda / 0 base) — Trechos 2038–2039
+- Total acumulado (Dicionário de Símbolos): 2039 trechos (2028 legenda / 11 base)
+
+### Trecho 2038 — O amor fere cegamente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VENDA (p. 935)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** A venda sobre os olhos é símbolo de cegueira: Têmis não favorece ninguém, a Fortuna distribui ao acaso, e Eros vendado mostra que o amor fere cegamente.
+- **Uso:** legenda
+- **Cruzamentos:** venda, cegueira, Eros, Cupido, Têmis, justiça, Fortuna, acaso, flecha; acervo: Sandro Botticelli, A Primavera
+- **Citação completa:**
+
+> "Também Eros: o que significa que o amor fere cegamente."
+
+### Trecho 2039 — A venda sobre os olhos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VENDA (p. 935)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Símbolo de cegueira quando posta sobre os olhos, a venda é também, no plano esotérico, retiro interior e contemplação: olhos fechados à cupidez e à curiosidade, como na iniciação maçônica.
+- **Uso:** legenda
+- **Cruzamentos:** venda, cegueira, jogo, olhos fechados, retiro interior, contemplação, iniciação, luz; acervo: Francisco de Goya, Blind Man's Bluff; Jean-Honoré Fragonard, Blind Man's Bluff
+- **Citação completa:**
+
+> "Símbolo de cegueira quando a venda está colocada sobre os olhos."
+
+
+## Bloco 202 (Arquivo 481–520, pág. 13 | Livro p. 935)
+
+- Páginas cobertas: 935
+- Total do Bloco 202: 2 trechos (2 legenda / 0 base) — Trechos 2040–2041
+- Total acumulado (Dicionário de Símbolos): 2041 trechos (2030 legenda / 11 base)
+
+### Trecho 2040 — O vento, inconstância e violência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VENTO (p. 935)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Pela agitação que o caracteriza, o vento é símbolo de vaidade, instabilidade e inconstância; força elementar dos Titãs, revela violência e cegueira.
+- **Uso:** legenda
+- **Cruzamentos:** vento, agitação, vaidade, instabilidade, inconstância, Titãs, violência, Bóreas, força elementar; acervo: John William Waterhouse, Bóreas
+- **Citação completa:**
+
+> "Devido à agitação que o caracteriza, é um símbolo de vaidade, de instabilidade, de inconstância."
+
+### Trecho 2041 — O vento do Pentecostes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VENTO (p. 935)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O vento dá seu nome ao Espírito Santo: o Espírito de Deus sobre as Águas é Ruá, e é um vento que traz aos Apóstolos as línguas de fogo do Pentecostes.
+- **Uso:** legenda
+- **Cruzamentos:** vento, sopro, Espírito Santo, Ruá, Pentecostes, línguas de fogo, Apóstolos, anjos mensageiros; acervo: Giotto, Pentecost; El Greco, The Pentecost
+- **Citação completa:**
+
+> "é um vento que traz aos Apóstolos as línguas de fogo do Espírito Santo."
+
+
+## Bloco 203 (Arquivo 481–520, págs. 13–14 | Livro pp. 935–937)
+
+- Páginas cobertas: 935–937
+- Total do Bloco 203: 2 trechos (2 legenda / 0 base) — Trechos 2042–2043
+- Total acumulado (Dicionário de Símbolos): 2043 trechos (2032 legenda / 11 base)
+
+### Trecho 2042 — O vento, sopro do Espírito
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VENTO (p. 935)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** O vento é sinônimo do sopro e, portanto, do Espírito, influxo espiritual de origem celeste: os ventos são mensageiros divinos, como os anjos, que penetram, rompem e purificam.
+- **Uso:** legenda
+- **Cruzamentos:** vento, sopro, Espírito, influxo celeste, mensageiros, Zéfiro, Vayu, purificação, nascimento; acervo: Sandro Botticelli, O Nascimento de Vênus
+- **Citação completa:**
+
+> "Por outro lado, o vento é sinônimo do sopro e, por conseguinte, do Espírito, do influxo espiritual de origem celeste."
+
+### Trecho 2043 — O ventre, símbolo da mãe
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VENTRE (p. 937)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Análogo à caverna, o ventre é símbolo da mãe e da necessidade de ternura e proteção; laboratório das transformações, como o do alquimista, é refúgio mas também devorador.
+- **Uso:** legenda
+- **Cruzamentos:** ventre, mãe, caverna, ternura, proteção, útero, gestação, transformação, Genitrix; acervo: Gustav Klimt, Esperança
+- **Citação completa:**
+
+> "Símbolo da mãe, análogo à caverna, mas refletindo particularmente uma necessidade de ternura e de proteção."
+
+
+## Bloco 204 (Arquivo 481–520, págs. 15–18 | Livro pp. 939–944)
+
+- Páginas cobertas: 939–944
+- Total do Bloco 204: 2 trechos (2 legenda / 0 base) — Trechos 2044–2045
+- Total acumulado (Dicionário de Símbolos): 2045 trechos (2034 legenda / 11 base)
+
+### Trecho 2044 — O verde, despertar da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VERDE (p. 939)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A cada primavera a terra se reveste de um novo manto verde que traz de volta a esperança: cor do reino vegetal renascido pelas águas, o verde é o despertar das águas primordiais e da vida.
+- **Uso:** legenda
+- **Cruzamentos:** verde, primavera, esperança, reino vegetal, águas primordiais, renascimento, natureza, mediação; acervo: Sandro Botticelli, A Primavera
+- **Citação completa:**
+
+> "O verde é o despertar das águas primordiais, o verde é o despertar da vida."
+
+### Trecho 2045 — O vermelho, princípio de vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VERMELHO (p. 944)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Cor do fogo e do sangue, o vermelho é universalmente o símbolo do princípio de vida, com sua força, poder e brilho — e com a mesma ambivalência do fogo e do sangue.
+- **Uso:** legenda
+- **Cruzamentos:** vermelho, fogo, sangue, princípio de vida, força, brilho, ambivalência, vermelho-claro, vermelho-escuro; acervo: Henri Matisse, The Dessert: Harmony in Red (The Red Room)
+- **Citação completa:**
+
+> "Universalmente considerado como o símbolo fundamental do princípio de vida, com sua força, seu poder e seu brilho, o vermelho, cor de fogo e de sangue"
+
+
+## Bloco 205 (Arquivo 481–520, págs. 18–21 | Livro pp. 944–950)
+
+- Páginas cobertas: 944–950
+- Total do Bloco 205: 2 trechos (2 legenda / 0 base) — Trechos 2046–2047
+- Total acumulado (Dicionário de Símbolos): 2047 trechos (2036 legenda / 11 base)
+
+### Trecho 2046 — A lâmpada vermelha das casas de tolerância
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VERMELHO (p. 944)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** O vermelho noturno, fêmea e centrípeto, alerta e inquieta; a antiga lâmpada vermelha das casas de tolerância convida à transgressão da proibição lançada sobre as pulsões sexuais.
+- **Uso:** legenda
+- **Cruzamentos:** vermelho, noite, transgressão, proibição, pulsões, libido, bordel, desejo, mistério; acervo: Edvard Munch, Natal no Bordel
+- **Citação completa:**
+
+> "É também a antiga lâmpada vermelha das casas de tolerância"
+
+### Trecho 2047 — O véu do Templo rasgado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VÉU (p. 950)
+- **Classificação Taxonômica:** 5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal
+- **Âncora editorial (Ateliê Psi):** No Templo, um véu separava o Santo do Santo dos Santos; na morte de Cristo, rasgou-se de alto a baixo — a brutalidade da Revelação pelo desvelamento.
+- **Uso:** legenda
+- **Cruzamentos:** véu, Templo, Santo dos Santos, Crucificação, morte de Cristo, revelação, desvelamento, trevas; acervo: Rembrandt, Cristo crucificado entre os dois ladrões: as três cruzes
+- **Citação completa:**
+
+> "Foi dito (Mateus, 27, 51) que, no momento da morte de Cristo, o véu rasgou-se de alto a baixo."
+
+
+## Bloco 206 (Arquivo 481–520, pág. 21 | Livro pp. 950–951)
+
+- Páginas cobertas: 950–951
+- Total do Bloco 206: 2 trechos (2 legenda / 0 base) — Trechos 2048–2049
+- Total acumulado (Dicionário de Símbolos): 2049 trechos (2038 legenda / 11 base)
+
+### Trecho 2048 — Tomar o véu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VÉU (p. 950)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Hijab, véu, é o que separa duas coisas: conhecimento oculto ou revelado; tomar o véu é separar-se do mundo e separar o mundo da intimidade com Deus.
+- **Uso:** legenda
+- **Cruzamentos:** véu, hijab, separação, oculto e revelado, intimidade, recato, Ísis, revelação; acervo: Rafael, La velata
+- **Citação completa:**
+
+> "Assim, na tradição cristã monástica, tomar o véu significa separar-se do mundo, mas também separar o mundo da intimidade na qual entramos numa vida com Deus."
+
+### Trecho 2049 — A viagem, busca de um centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VIAGEM (p. 951)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O simbolismo da viagem resume-se na busca da verdade, da paz, da imortalidade, de um centro espiritual; essas viagens só se realizam no interior do próprio ser, e a que é fuga de si nunca terá êxito.
+- **Uso:** legenda
+- **Cruzamentos:** viagem, busca, verdade, imortalidade, centro espiritual, peregrinação, interioridade, fuga de si; acervo: Caspar David Friedrich, Caminhante Sobre o Mar de Névoa; Hieronymus Bosch, O hobo
+- **Citação completa:**
+
+> "A viagem que é uma fuga de si mesmo nunca terá êxito."
+
+
+## Bloco 207 (Arquivo 481–520, págs. 21–22 | Livro pp. 951–953)
+
+- Páginas cobertas: 951–953
+- Total do Bloco 207: 2 trechos (2 legenda / 0 base) — Trechos 2050–2051
+- Total acumulado (Dicionário de Símbolos): 2051 trechos (2040 legenda / 11 base)
+
+### Trecho 2050 — As viagens de Ulisses e de Dante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VIAGEM (p. 951)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** As buscas do conhecimento — o Graal — correspondem às viagens de Enéias, de Ulisses, de Dante; são provas preparatórias para a iniciação, como nos mistérios gregos.
+- **Uso:** legenda
+- **Cruzamentos:** viagem, Enéias, Ulisses, Dante, Graal, iniciação, provas, mistérios, travessia; acervo: Eugène Delacroix, A barca de Dante
+- **Citação completa:**
+
+> "Essas buscas, como sendo as do conhecimento, correspondem ainda às viagens de Enéias, de Ulisses, de Dante"
+
+### Trecho 2051 — O leite de Hera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VIA-LÁCTEA (p. 953)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Caminho das almas para muitos povos, a Via-Láctea é, na tradição européia já atestada na Grécia, leite derramado no céu: Hera retira o seio da boca de Héracles e o leite forma a Via-Láctea.
+- **Uso:** legenda
+- **Cruzamentos:** Via-Láctea, leite, Hera, Juno, Héracles, seio, céu, caminho das almas, nutriz; acervo: Peter Paul Rubens, The Origin of the Milky Way
+- **Citação completa:**
+
+> "Hera, irada com o seu filho Héracles, retira-lhe o seio da boca e o leite derramado forma a Via-Láctea"
+
+
+## Bloco 208 (Arquivo 481–520, págs. 23–24 | Livro pp. 955–956)
+
+- Páginas cobertas: 955–956
+- Total do Bloco 208: 2 trechos (2 legenda / 0 base) — Trechos 2052–2053
+- Total acumulado (Dicionário de Símbolos): 2053 trechos (2042 legenda / 11 base)
+
+### Trecho 2052 — O vinho, juventude triunfante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VIDEIRA (p. 955)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Por sua cor vermelha, o vinho é reabilitação do sangue e vitória sobre a fuga do tempo: símbolo da vida oculta, da juventude triunfante e secreta.
+- **Uso:** legenda
+- **Cruzamentos:** vinho, vida oculta, juventude, sangue, tempo, embriaguez, festa, Baco, Ariadne; acervo: Ticiano, Baco e Ariadne
+- **Citação completa:**
+
+> "O vinho é símbolo da vida oculta, da juventude triunfante e secreta."
+
+### Trecho 2053 — O vinho, sangue de Dioniso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VINHO (p. 956)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Associado ao sangue, o vinho é poção de vida e de imortalidade e, pela embriaguez, símbolo do conhecimento e da iniciação: na Grécia substituía o sangue de Dioniso.
+- **Uso:** legenda
+- **Cruzamentos:** vinho, sangue, Dioniso, Baco, embriaguez, imortalidade, iniciação, conhecimento; acervo: Caravaggio, Baco; Diego Velázquez, O Triunfo de Baco
+- **Citação completa:**
+
+> "Na Grécia antiga, o vinho substituía o sangue de Dioniso e representava a bebida da imortalidade."
+
+
+## Bloco 209 (Arquivo 481–520, págs. 24–26 | Livro pp. 956–960)
+
+- Páginas cobertas: 956–960
+- Total do Bloco 209: 2 trechos (2 legenda / 0 base) — Trechos 2054–2055
+- Total acumulado (Dicionário de Símbolos): 2055 trechos (2044 legenda / 11 base)
+
+### Trecho 2054 — O Cálice do Sangue
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VINHO (p. 956)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** O vinho, bebida de comunhão misturada ao sangue no juramento, é o Cálice do Sangue de Cristo na Eucaristia, prefigurada pelo sacrifício de Melquisedeque.
+- **Uso:** legenda
+- **Cruzamentos:** vinho, sangue, cálice, Eucaristia, Ceia, sacrifício, Melquisedeque, comunhão; acervo: Leonardo da Vinci, A Última Ceia
+- **Citação completa:**
+
+> "É também, evidentemente, o significado do Cálice do Sangue do Cristo na Eucaristia, prefigurada pelo sacrifício de Melquisedeque."
+
+### Trecho 2055 — O violeta, cor da temperança
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VIOLETA (p. 960)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Igual proporção de vermelho e azul, o violeta é a cor da temperança, do equilíbrio entre terra e céu, paixão e inteligência; invisível no arcano da Temperança, é o fruto da troca entre os dois vasos.
+- **Uso:** legenda
+- **Cruzamentos:** violeta, temperança, vermelho e azul, equilíbrio, Tarô, dois vasos, reencarnação, segredo; acervo: Mandalas · Europa, Temperance (from the Tarocchi, Series B: Cosmic Principles & Virtues, #34)
+- **Citação completa:**
+
+> "Cor da temperança, feita de uma proporção igual de vermelho e de azul, de lucidez e de ação refletida"
+
+
+## Bloco 210 (Arquivo 481–520, pág. 26 | Livro p. 961)
+
+- Páginas cobertas: 961
+- Total do Bloco 210: 2 trechos (2 legenda / 0 base) — Trechos 2056–2057
+- Total acumulado (Dicionário de Símbolos): 2057 trechos (2046 legenda / 11 base)
+
+### Trecho 2056 — A virgem alada com a espiga
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VIRGEM (p. 961)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Sexto signo, antes do equinócio de outono, Virgem é o signo da colheita: a terra ressecada espera nova semente, e o signo é representado por uma virgem alada que segura uma espiga.
+- **Uso:** legenda
+- **Cruzamentos:** Virgem, signo, zodíaco, colheita, espiga, trigo, Mercúrio, terra, outono, Ísis; acervo: Mandalas · Europa, Saint Bartholomew with the zodiac sign virgin
+- **Citação completa:**
+
+> "Daí vem a representação do signo por uma jovem, virgem alada que segura uma espiga ou um molho de trigo."
+
+### Trecho 2057 — Adão e Eva do Cordeiro Místico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete VULVA (p. 961)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Porta da vida e da morte, a vulva exerce seu fascínio sobre o homem: no Adão e Eva de Van Eyck, o espírito diante do mistério da vida, a cultura diante do segredo da natureza.
+- **Uso:** legenda
+- **Cruzamentos:** vulva, feminino, porta da vida e da morte, Adão, Eva, Van Eyck, Cordeiro Místico, espírito e natureza; acervo: Jan van Eyck, Retábulo de Ghent
+- **Citação completa:**
+
+> "Basta olhar para o Adão e a Eva do tríptico do Cordeiro Místico de Van Eyck"
+
