@@ -30,7 +30,7 @@ Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (
 - Dicionário, Parte 1 (trechos 1–673): Doc `1n0qOecXPtq6kMaQ5epUYAzy9tmUz8d5XiN_R6GaR8g8`
 - Dicionário, Parte 2 (trechos 674 em diante): Doc `1ckyNbGtQMIBAwnzV7B3keHBv1ADpCwtL7OZpnaHr7no`
 - Planilha do piloto: `1aBdzuRGz-trgwbok4nXjXx4x_SY6tuESKYX540HFml0`
-- Planilha do Índice Cruzado do acervo completo: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`
+- Planilha do Índice Cruzado do acervo completo (com OC 9/1): `1sJYc8ogJ9Zao8Vl_6UyEIMegxf6IQb83w0qH5_Ek4-g` (a anterior, sem o OC 9/1: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`)
 - Árvore Taxonômica Mestre: Doc `1JNypeeyZS2km9G8HpNqVdjqtbk4VfqwmlZagylQO34U`
 - Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` no branch `claude/modest-bohr-vdkif5` deste repositório
 
