@@ -9235,3 +9235,131 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A choça nauseabunda simboliza a tumba, onde se transformam os seres; onde se efetua a passagem da morte para a vida"
 
+
+## Bloco 33 (Arquivo 321–360, págs. 22–23 | Livro pp. 632–635)
+
+- Páginas cobertas: verbetes NAVE a NIMBO (NINFAS, iniciado na p. 635, fica para o Bloco 34)
+- Total do Bloco 33: 11 trechos (11 legenda / 0 base) — Trechos 1498–1508
+- Total acumulado (Dicionário de Símbolos): 1508 trechos (1497 legenda / 11 base)
+
+### Trecho 1498 — A nave: a vida cujo rumo cabe ao homem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVE (p. 632)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A nave evoca a força e a segurança numa travessia difícil; é a imagem da vida, cujo centro e direção o próprio homem tem de escolher.
+- **Uso:** legenda
+- **Cruzamentos:** nave, barco, navio, travessia, segurança, força, vida, centro, direção, escolha, viagem, rumo; acervo: Rembrandt, A Tempestade no Mar da Galiléia; Caspar David Friedrich, Ship in the early morning fog
+- **Citação completa:**
+
+> "É a imagem da vida, cujo centro e direção cabe ao homem escolher."
+
+### Trecho 1499 — O navio fantasma: o ideal impossível
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVE (p. 632)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Na lenda nórdica que inspirou Wagner, o Holandês errante busca a mulher eternamente fiel; Senta jura-lhe fidelidade, trai o noivo e é arrastada à mesma condenação. O navio fantasma simboliza os sonhos nobres mas irrealizáveis do ideal impossível.
+- **Uso:** legenda
+- **Cruzamentos:** navio fantasma, lenda nórdica, Wagner, Holandês errante, Senta, fidelidade eterna, amor, naufrágio, ideal, fantasma, sacrifício, transfiguração, realidade; acervo: Hieronymus Bosch, Navio dos Loucos; William Turner, Embarcações holandesas numa tempestade
+- **Citação completa:**
+
+> "A salvação não está no sonho ideal impossível, mas na corajosa aceitação da realidade."
+
+### Trecho 1500 — A nave da igreja: convite à grande viagem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVE (p. 632)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O centro da igreja chama-se nave não só pela forma de casco invertido: ela simboliza a circulação da vida espiritual e o convite à grande viagem.
+- **Uso:** legenda
+- **Cruzamentos:** nave, igreja, casco invertido, vida espiritual, circulação, grande viagem, vaso, receptáculo, matriz feminina, barco de Ísis, comunidade; acervo: Michelangelo, O Sacrifício de Noé
+- **Citação completa:**
+
+> "ela simboliza a circulação da vida espiritual e o convite para a grande viagem."
+
+### Trecho 1501 — O Grande Navegante: travessia à outra margem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVEGAÇÃO (p. 632)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A navegação é meio de alcançar a paz, o estado central ou o nirvana: a Arca, a Cidade da Paz, a travessia do mar das paixões. O Buda, que faz passar à outra margem, é chamado o Grande Navegante.
+- **Uso:** legenda
+- **Cruzamentos:** navegação, Shekinah, Presença, Grande Paz, Arca da Aliança, Arca de Noé, arco-íris, nirvana, Cidade da Paz, Livro dos mortos, Shankaracharya, mar das paixões, outra margem, Buda, Grande Navegante; acervo: Odilon Redon, The Buddha; John Everett Millais, The Return of the Dove to the Ark
+- **Citação completa:**
+
+> "O Buda, que faz passar à outra margem, atravessar o oceano da existência, é chamado de o Grande Navegante."
+
+### Trecho 1502 — Navegações míticas: busca do centro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVEGAÇÃO (p. 632)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** As navegações heroicas, como a dos Argonautas em busca do Velocino de Ouro, são sempre buscas do centro espiritual primordial ou da imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** navegação, Argonautas, Velocino de Ouro, viagem heroica, busca, centro espiritual primordial, imortalidade, ilha, travessia; acervo: Gustave Moreau, Return of the Argonauts
+- **Citação completa:**
+
+> "são sempre buscas do centro espiritual primordial ou da imortalidade."
+
+### Trecho 1503 — Negritude: a sombra a superar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NEGRITUDE (p. 633)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Jung vê na cor preta o lado sombrio da personalidade, uma das primeiras etapas a superar no caminho da individuação.
+- **Uso:** legenda
+- **Cruzamentos:** negritude, preto, negro, Jung, individualização, individuação, sombra, lado sombrio, personalidade, etapa, obra em negro, nigredo; acervo: Francisco de Goya, Saturno devorando um filho; O Homem e seus Símbolos (von Franz), A realização da sombra
+- **Citação completa:**
+
+> "Na via da individualização, Jung considera a cor preta como o lado sombrio da personalidade, uma das primeiras etapas a superar."
+
+### Trecho 1504 — O nenúfar: forças ctônicas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NENÚFAR (p. 633)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Símbolo de abundância e fertilidade, ligado à terra, à água, à vegetação e ao mundo subterrâneo, glifo do Jaguar e do Crocodilo que carrega a terra: o nenúfar exprime as poderosas e obscuras forças ctônicas.
+- **Uso:** legenda
+- **Cruzamentos:** nenúfar, ninféia, abundância, fertilidade, terra, água, vegetação, mundo subterrâneo, Jaguar, Crocodilo, forças ctônicas, obscuridade; acervo: Claude Monet, Nenúfares; Claude Monet, Ninfeias
+- **Citação completa:**
+
+> "É pois a expressão das poderosas e obscuras forças ctônicas"
+
+### Trecho 1505 — Netuno: integração ou dissolução universal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NETUNO (p. 634)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Barro original, matéria-prima, água primordial ou poeira do infinito cósmico e fusão final: Netuno é o arquétipo da integração ou da dissolução universal.
+- **Uso:** legenda
+- **Cruzamentos:** Netuno, Poseidon, barro original, matéria-prima, água primordial, poeira cósmica, fusão final, integração, dissolução universal, indiferenciação, grupo, misticismo, astrologia; acervo: Caravaggio, Jupiter, Neptune and Pluto; Agnolo Bronzino, Portrait of Andrea Doria as Neptune
+- **Citação completa:**
+
+> "Netuno é, sob todas as suas formas, o arquétipo da integração ou da dissolução universal"
+
+### Trecho 1506 — O nevoeiro: o indeterminado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NEVOEIRO (p. 634)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O nevoeiro simboliza o indeterminado, uma fase de evolução em que as formas antigas já se vão e as novas ainda não se fixaram; mescla de água e fogo, como o caos das origens antes da criação.
+- **Uso:** legenda
+- **Cruzamentos:** nevoeiro, névoa, indeterminado, evolução, formas, transição, água, fogo, caos das origens, criação, seis dias, pintura japonesa; acervo: Caspar David Friedrich, Caminhante Sobre o Mar de Névoa; Caspar David Friedrich, ‘‘Nevoeiro’‘; Alfred Sisley, Fog, Voisins
+- **Citação completa:**
+
+> "Símbolo do indeterminado, de uma fase de evolução: quando as formas não se distinguem ainda, ou quando as formas antigas que estão desaparecendo ainda não foram substituídas por formas novas precisas."
+
+### Trecho 1507 — O nicho: lugar da Presença
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NICHO (p. 635)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Abside, pórtico e sobretudo o mihrab são nichos: passagem como a caverna e lugar da Presença simbolizada pela lâmpada, que reverbera a palavra divina para o mundo.
+- **Uso:** legenda
+- **Cruzamentos:** nicho, caverna, abside, pórtico, catedral, porta, passagem, mihrab, mesquita, Presença, lâmpada, Corão, palavra recitada, reverberação; acervo: Piero della Francesca, Saint Nicholas of Tolentino
+- **Citação completa:**
+
+> "É também o lugar da Presença, simbolizada pela lâmpada"
+
+### Trecho 1508 — O nimbo: a luz divina irradiada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NIMBO (p. 635)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O nimbo designa a luz da aura: rodeia quem recebe a luz divina e a irradia — santos, reis, imperadores e animais sagrados; os cristãos o herdaram do círculo luminoso romano.
+- **Uso:** legenda
+- **Cruzamentos:** nimbo, aura, auréola, luz divina, santos, reis, imperadores, carneiro, fênix, Cristo, catacumbas, romanos, círculo luminoso; acervo: Giotto, Visitação; Fra Angelico, The Saints Cosmas and Damian; O Homem e seus Símbolos (Jaffé), O símbolo do círculo
+- **Citação completa:**
+
+> "O nimbo designa a luz da aura."
+

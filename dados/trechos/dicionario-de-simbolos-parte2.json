@@ -220,6 +220,15 @@
     "Total do Bloco 32: 10 trechos (10 legenda / 0 base) — Trechos 1488–1497",
     "Total acumulado (Dicionário de Símbolos): 1497 trechos (1486 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 33,
+   "cabecalho": [
+    "Bloco 33 (Arquivo 321–360, págs. 22–23 | Livro pp. 632–635)",
+    "Páginas cobertas: verbetes NAVE a NIMBO (NINFAS, iniciado na p. 635, fica para o Bloco 34)",
+    "Total do Bloco 33: 11 trechos (11 legenda / 0 base) — Trechos 1498–1508",
+    "Total acumulado (Dicionário de Símbolos): 1508 trechos (1497 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -10934,6 +10943,149 @@
    "citacao": "\"A choça nauseabunda simboliza a tumba, onde se transformam os seres; onde se efetua a passagem da morte para a vida\"",
    "cruzamentos": "nauseabundo, peúle, iniciação, choça da putrefação, materialismo, excrementos, repulsa, domínio de si, conto, ovos maravilhosos, Escorial, Pudridero, reis da Espanha, Panteão, tumba, transformação, morte, vida, metamorfose, ignorância, saber; O Homem e seus Símbolos — Henderson, \"O arquétipo de iniciação\"",
    "verbete": "NAUSEABUNDO"
+  },
+  {
+   "numero": 1498,
+   "titulo": "A nave: a vida cujo rumo cabe ao homem",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVE (p. 632)",
+   "classificacao": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+   "ancora": "A nave evoca a força e a segurança numa travessia difícil; é a imagem da vida, cujo centro e direção o próprio homem tem de escolher.",
+   "uso": "legenda",
+   "citacao": "\"É a imagem da vida, cujo centro e direção cabe ao homem escolher.\"",
+   "cruzamentos": "nave, barco, navio, travessia, segurança, força, vida, centro, direção, escolha, viagem, rumo; acervo: Rembrandt, A Tempestade no Mar da Galiléia; Caspar David Friedrich, Ship in the early morning fog",
+   "verbete": "NAVE"
+  },
+  {
+   "numero": 1499,
+   "titulo": "O navio fantasma: o ideal impossível",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVE (p. 632)",
+   "classificacao": "2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva",
+   "ancora": "Na lenda nórdica que inspirou Wagner, o Holandês errante busca a mulher eternamente fiel; Senta jura-lhe fidelidade, trai o noivo e é arrastada à mesma condenação. O navio fantasma simboliza os sonhos nobres mas irrealizáveis do ideal impossível.",
+   "uso": "legenda",
+   "citacao": "\"A salvação não está no sonho ideal impossível, mas na corajosa aceitação da realidade.\"",
+   "cruzamentos": "navio fantasma, lenda nórdica, Wagner, Holandês errante, Senta, fidelidade eterna, amor, naufrágio, ideal, fantasma, sacrifício, transfiguração, realidade; acervo: Hieronymus Bosch, Navio dos Loucos; William Turner, Embarcações holandesas numa tempestade",
+   "verbete": "NAVE"
+  },
+  {
+   "numero": 1500,
+   "titulo": "A nave da igreja: convite à grande viagem",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVE (p. 632)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "O centro da igreja chama-se nave não só pela forma de casco invertido: ela simboliza a circulação da vida espiritual e o convite à grande viagem.",
+   "uso": "legenda",
+   "citacao": "\"ela simboliza a circulação da vida espiritual e o convite para a grande viagem.\"",
+   "cruzamentos": "nave, igreja, casco invertido, vida espiritual, circulação, grande viagem, vaso, receptáculo, matriz feminina, barco de Ísis, comunidade; acervo: Michelangelo, O Sacrifício de Noé",
+   "verbete": "NAVE"
+  },
+  {
+   "numero": 1501,
+   "titulo": "O Grande Navegante: travessia à outra margem",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVEGAÇÃO (p. 632)",
+   "classificacao": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+   "ancora": "A navegação é meio de alcançar a paz, o estado central ou o nirvana: a Arca, a Cidade da Paz, a travessia do mar das paixões. O Buda, que faz passar à outra margem, é chamado o Grande Navegante.",
+   "uso": "legenda",
+   "citacao": "\"O Buda, que faz passar à outra margem, atravessar o oceano da existência, é chamado de o Grande Navegante.\"",
+   "cruzamentos": "navegação, Shekinah, Presença, Grande Paz, Arca da Aliança, Arca de Noé, arco-íris, nirvana, Cidade da Paz, Livro dos mortos, Shankaracharya, mar das paixões, outra margem, Buda, Grande Navegante; acervo: Odilon Redon, The Buddha; John Everett Millais, The Return of the Dove to the Ark",
+   "verbete": "NAVEGAÇÃO"
+  },
+  {
+   "numero": 1502,
+   "titulo": "Navegações míticas: busca do centro",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NAVEGAÇÃO (p. 632)",
+   "classificacao": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+   "ancora": "As navegações heroicas, como a dos Argonautas em busca do Velocino de Ouro, são sempre buscas do centro espiritual primordial ou da imortalidade.",
+   "uso": "legenda",
+   "citacao": "\"são sempre buscas do centro espiritual primordial ou da imortalidade.\"",
+   "cruzamentos": "navegação, Argonautas, Velocino de Ouro, viagem heroica, busca, centro espiritual primordial, imortalidade, ilha, travessia; acervo: Gustave Moreau, Return of the Argonauts",
+   "verbete": "NAVEGAÇÃO"
+  },
+  {
+   "numero": 1503,
+   "titulo": "Negritude: a sombra a superar",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NEGRITUDE (p. 633)",
+   "classificacao": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+   "ancora": "Jung vê na cor preta o lado sombrio da personalidade, uma das primeiras etapas a superar no caminho da individuação.",
+   "uso": "legenda",
+   "citacao": "\"Na via da individualização, Jung considera a cor preta como o lado sombrio da personalidade, uma das primeiras etapas a superar.\"",
+   "cruzamentos": "negritude, preto, negro, Jung, individualização, individuação, sombra, lado sombrio, personalidade, etapa, obra em negro, nigredo; acervo: Francisco de Goya, Saturno devorando um filho; O Homem e seus Símbolos (von Franz), A realização da sombra",
+   "verbete": "NEGRITUDE"
+  },
+  {
+   "numero": 1504,
+   "titulo": "O nenúfar: forças ctônicas",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NENÚFAR (p. 633)",
+   "classificacao": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
+   "ancora": "Símbolo de abundância e fertilidade, ligado à terra, à água, à vegetação e ao mundo subterrâneo, glifo do Jaguar e do Crocodilo que carrega a terra: o nenúfar exprime as poderosas e obscuras forças ctônicas.",
+   "uso": "legenda",
+   "citacao": "\"É pois a expressão das poderosas e obscuras forças ctônicas\"",
+   "cruzamentos": "nenúfar, ninféia, abundância, fertilidade, terra, água, vegetação, mundo subterrâneo, Jaguar, Crocodilo, forças ctônicas, obscuridade; acervo: Claude Monet, Nenúfares; Claude Monet, Ninfeias",
+   "verbete": "NENÚFAR"
+  },
+  {
+   "numero": 1505,
+   "titulo": "Netuno: integração ou dissolução universal",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NETUNO (p. 634)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Barro original, matéria-prima, água primordial ou poeira do infinito cósmico e fusão final: Netuno é o arquétipo da integração ou da dissolução universal.",
+   "uso": "legenda",
+   "citacao": "\"Netuno é, sob todas as suas formas, o arquétipo da integração ou da dissolução universal\"",
+   "cruzamentos": "Netuno, Poseidon, barro original, matéria-prima, água primordial, poeira cósmica, fusão final, integração, dissolução universal, indiferenciação, grupo, misticismo, astrologia; acervo: Caravaggio, Jupiter, Neptune and Pluto; Agnolo Bronzino, Portrait of Andrea Doria as Neptune",
+   "verbete": "NETUNO"
+  },
+  {
+   "numero": 1506,
+   "titulo": "O nevoeiro: o indeterminado",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NEVOEIRO (p. 634)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "O nevoeiro simboliza o indeterminado, uma fase de evolução em que as formas antigas já se vão e as novas ainda não se fixaram; mescla de água e fogo, como o caos das origens antes da criação.",
+   "uso": "legenda",
+   "citacao": "\"Símbolo do indeterminado, de uma fase de evolução: quando as formas não se distinguem ainda, ou quando as formas antigas que estão desaparecendo ainda não foram substituídas por formas novas precisas.\"",
+   "cruzamentos": "nevoeiro, névoa, indeterminado, evolução, formas, transição, água, fogo, caos das origens, criação, seis dias, pintura japonesa; acervo: Caspar David Friedrich, Caminhante Sobre o Mar de Névoa; Caspar David Friedrich, ‘‘Nevoeiro’‘; Alfred Sisley, Fog, Voisins",
+   "verbete": "NEVOEIRO"
+  },
+  {
+   "numero": 1507,
+   "titulo": "O nicho: lugar da Presença",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NICHO (p. 635)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "Abside, pórtico e sobretudo o mihrab são nichos: passagem como a caverna e lugar da Presença simbolizada pela lâmpada, que reverbera a palavra divina para o mundo.",
+   "uso": "legenda",
+   "citacao": "\"É também o lugar da Presença, simbolizada pela lâmpada\"",
+   "cruzamentos": "nicho, caverna, abside, pórtico, catedral, porta, passagem, mihrab, mesquita, Presença, lâmpada, Corão, palavra recitada, reverberação; acervo: Piero della Francesca, Saint Nicholas of Tolentino",
+   "verbete": "NICHO"
+  },
+  {
+   "numero": 1508,
+   "titulo": "O nimbo: a luz divina irradiada",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 33,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NIMBO (p. 635)",
+   "classificacao": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
+   "ancora": "O nimbo designa a luz da aura: rodeia quem recebe a luz divina e a irradia — santos, reis, imperadores e animais sagrados; os cristãos o herdaram do círculo luminoso romano.",
+   "uso": "legenda",
+   "citacao": "\"O nimbo designa a luz da aura.\"",
+   "cruzamentos": "nimbo, aura, auréola, luz divina, santos, reis, imperadores, carneiro, fênix, Cristo, catacumbas, romanos, círculo luminoso; acervo: Giotto, Visitação; Fra Angelico, The Saints Cosmas and Damian; O Homem e seus Símbolos (Jaffé), O símbolo do círculo",
+   "verbete": "NIMBO"
   }
  ]
 }
