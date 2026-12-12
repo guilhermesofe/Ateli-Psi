@@ -11293,3 +11293,400 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A palavra úmida germinou, como o próprio princípio da vida, no ovo cósmico."
 
+
+## Bloco 63 (Arquivo 361–400, pág. 6 | Livro p. 680)
+
+- Páginas cobertas: verbetes PALAVRA (fim), PALHAÇO, PÁLIO (só remissão) e PALMA; o verbete PANDORA começa aqui e fica para o Bloco 64
+- Total do Bloco 63: 4 trechos (4 legenda / 0 base) — Trechos 1666–1669
+- Total acumulado (Dicionário de Símbolos): 1669 trechos (1658 legenda / 11 base)
+
+### Trecho 1666 — O Verbo que estava em Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PALAVRA (p. 680)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** O Antigo Testamento conhecia a Sabedoria preexistente, enviada à terra para revelar a vontade divina; para São João, o Verbo estava em Deus, veio ao mundo enviado pelo Pai e a Ele retorna terminada a missão.
+- **Uso:** legenda
+- **Cruzamentos:** palavra, Verbo, Antigo Testamento, Sabedoria, preexistência, criação, revelação, São João, Pai, missão, Encarnação, logos, razão, estóicos, Padres da Igreja; acervo: Diego Velázquez, Saint John the Evangelist on the Island of Patmos; Leonardo da Vinci, A Anunciação
+- **Citação completa:**
+
+> "Do mesmo modo, para São João, o Verbo (a Palavra) estava em Deus; preexistente à criação; ele veio ao mundo, enviado pelo Pai, para desempenhar uma missão"
+
+### Trecho 1667 — A palavra, manifestação do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PALAVRA (p. 680)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Sejam quais forem as crenças, a palavra simboliza a manifestação da inteligência na linguagem, na natureza dos seres e na criação contínua do universo: é a verdade e a luz do ser.
+- **Uso:** legenda
+- **Cruzamentos:** palavra, inteligência, linguagem, natureza dos seres, criação contínua, verdade, luz do ser, Verbo divino, Verbo encarnado, Dionísio Areopagita, Nomes divinos, manifestação, expressão, comunicação; acervo: Diego Velázquez, Saint John the Evangelist on the Island of Patmos; Sandro Botticelli, A Anunciação de Cestello
+- **Citação completa:**
+
+> "A palavra é o símbolo mais puro da manifestação do ser, do ser que se pensa e que se exprime ele próprio ou do ser que é conhecido e comunicado por um outro."
+
+### Trecho 1668 — O palhaço, paródia encarnada da realeza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PALHAÇO (p. 680)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O palhaço é a figura do rei assassinado: inverte a compostura régia — à majestade, a chalaça; ao temor, o riso; à morte, a zombaria. É o reverso da medalha.
+- **Uso:** legenda
+- **Cruzamentos:** palhaço, rei assassinado, inversão, realeza, majestade, chalaça, irreverência, riso, derrota, ridículo, zombaria, paródia, bufão, anão; acervo: Diego Velázquez, Bufão com Livros; Paul Cézanne, Mardi Gras; Henri de Toulouse-Lautrec, Clown
+- **Citação completa:**
+
+> "O palhaço é como que o reverso da medalha, o contrário da realeza: a paródia encarnada"
+
+### Trecho 1669 — As palmas de Ramos e a palma dos mártires
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PALMA (p. 680)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Palma, ramo e galho verde são símbolos universais de vitória, ascensão e imortalidade; as palmas de Ramos prefiguram a Ressurreição de Cristo depois do Calvário, e a palma dos mártires diz o mesmo.
+- **Uso:** legenda
+- **Cruzamentos:** palma, ramo, galho verde, vitória, ascensão, regenerescência, imortalidade, ramo de ouro, Enéias, Elêusis, acácia, visgo, buxo, Ramos, Ressurreição, Calvário, mártires, Jung, alma; acervo: Giotto, Entry into Jerusalem; Caravaggio, O Martírio de São Mateus
+- **Citação completa:**
+
+> "As palmas de Ramos, que equivalem ao buxo europeu, prefiguravam a Ressurreição de Cristo, após o drama do Calvário; a palma dos mártires tem a mesma significação."
+
+
+## Bloco 64 (Arquivo 361–400, pág. 6 | Livro p. 681)
+
+- Páginas cobertas: verbetes PANDORA, PANDORGA (só remissão), PÂNTANO e PÃO (PÂNTANO não rendeu trecho por falta de obra no acervo; o verbete PÃO continua na p. 682 e fica para o Bloco 65)
+- Total do Bloco 64: 4 trechos (4 legenda / 0 base) — Trechos 1670–1673
+- Total acumulado (Dicionário de Símbolos): 1673 trechos (1662 legenda / 11 base)
+
+### Trecho 1670 — Pandora: os males vêm pela mulher
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PANDORA (p. 681)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Modelada por ordem de Zeus, adornada por todos os deuses e recheada de mentiras por Hermes, Pandora é o presente que faz da desgraça um presente para os homens: castigo pelo roubo do fogo por Prometeu.
+- **Uso:** legenda
+- **Cruzamentos:** Pandora, primeira mulher, Zeus, Hefestos, Atena, Afrodite, Hermes, mentiras, presente, desgraça, Hesíodo, Prometeu, fogo, castigo, desobediência; acervo: John William Waterhouse, Pandora; Dante Gabriel Rossetti, Pandora; Odilon Redon, Pandora
+- **Citação completa:**
+
+> "Pandora simboliza a origem dos males da humanidade: eles vêm através da mulher, segundo esse mito, e esta foi modelada sob as ordens de Zeus como um castigo pela desobediência de Prometeu"
+
+### Trecho 1671 — A mulher é o preço do fogo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PANDORA (p. 681)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** O homem recebeu o fogo contra a vontade dos deuses e a mulher contra a sua própria: a lenda mostra a ambivalência do fogo, poder imenso que se volta para a desgraça ou para a felicidade conforme o desejo humano.
+- **Uso:** legenda
+- **Cruzamentos:** Pandora, Prometeu, fogo, roubo, deuses, mulher, preço, ambivalência, poder, desgraça, felicidade, desejo bom ou perverso, amor, queimadura; acervo: Gustave Moreau, Prometeu; John William Waterhouse, Pandora
+- **Citação completa:**
+
+> "A mulher é o preço do fogo."
+
+### Trecho 1672 — Pandora, o fogo dos desejos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PANDORA (p. 681)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O fogo é também o amor que todo ser deseja mesmo sofrendo por ele: o homem que roubou o fogo dos deuses suporta a queimadura do fogo do seu desejo.
+- **Uso:** legenda
+- **Cruzamentos:** Pandora, fogo, amor, desejo, sofrimento, queimadura, Prometeu, desgraça dos homens, paixão, mulher; acervo: Dante Gabriel Rossetti, Pandora; Odilon Redon, Pandora
+- **Citação completa:**
+
+> "O homem, que arrebatou o fogo dos deuses, suportará a queimadura pelo fogo do seu desejo."
+
+### Trecho 1673 — O pão da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÃO (p. 681)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Símbolo do alimento essencial, o pão dá nome também à alimentação espiritual e ao Cristo eucarístico, o pão sagrado da vida eterna de que fala a liturgia.
+- **Uso:** legenda
+- **Cruzamentos:** pão, alimento essencial, não só de pão, alimentação espiritual, Cristo eucarístico, pão da vida, vida eterna, liturgia, Clemente de Alexandria, fome de justiça, pães de proposição, hóstia, pão ázimo; acervo: Leonardo da Vinci, A Última Ceia; Caravaggio, A Ceia em Emaús; Nicolas Poussin, Eucaristia
+- **Citação completa:**
+
+> "Se é verdade que o homem não vive só de pão, apesar disso, é o nome de pão que se dá à sua alimentação espiritual, assim como ao Cristo eucarístico, o pão da vida."
+
+
+## Bloco 65 (Arquivo 361–400, pág. 7 | Livro p. 682)
+
+- Páginas cobertas: verbetes PÃO (fim), PAPA, O e PAPAGAIO (PAPAGAIO não rendeu trecho por falta de obra no acervo)
+- Total do Bloco 65: 3 trechos (3 legenda / 0 base) — Trechos 1674–1676
+- Total acumulado (Dicionário de Símbolos): 1676 trechos (1665 legenda / 11 base)
+
+### Trecho 1674 — Belém, a casa do pão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÃO (p. 682)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Segundo a tradição, Beith-el, a pedra erguida de Jacó, transformou-se em Beith-lehem, a casa do pão: a presença simbólica de Deus torna-se presença substancial, alimento espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** pão, Beith-el, Habitação Divina, pedra de Jacó, Belém, casa do pão, presença de Deus, alimento espiritual, tentador, Evangelho, pedra em pão, Natividade; acervo: Caravaggio, Natividade com São Francisco e São Lourenço; Nicolas Poussin, Eucaristia
+- **Citação completa:**
+
+> "A casa de pedra é transformada em pão, isto é, a presença simbólica de Deus em presença substancial, em alimento espiritual, e não absolutamente material, como ainda o propõe o tentador no Evangelho."
+
+### Trecho 1675 — O pão e o vinho: quantidade e qualidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÃO (p. 682)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Nas espécies eucarísticas, o pão liga-se à vida ativa e aos pequenos mistérios, o vinho à vida contemplativa e aos grandes; o milagre da multiplicação dos pães é quantitativo, o das bodas de Caná, qualitativo.
+- **Uso:** legenda
+- **Cruzamentos:** pão, vinho, eucaristia, vida ativa, vida contemplativa, pequenos mistérios, grandes mistérios, Schuon, multiplicação dos pães, bodas de Caná, fermento, transformação espiritual, pão ázimo, pureza, sacrifício; acervo: Hieronymus Bosch, The Marriage Feast at Cana; Leonardo da Vinci, A Última Ceia
+- **Citação completa:**
+
+> "o milagre do pão (sua multiplicação) é de ordem quantitativa, enquanto que o milagre do vinho (nas bodas de Caná) é de ordem qualitativa."
+
+### Trecho 1676 — O Papa: aquele que sabe e transmite
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPA, O (p. 682)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Quinto arcano do Tarô, o Papa, entre duas colunas, abençoa dois discípulos, um ativo e outro passivo; já não precisa do livro da Papisa: transmite seu saber como mediador entre Deus e o universo.
+- **Uso:** legenda
+- **Cruzamentos:** Papa, Tarô, quinto arcano, Papisa, Imperador, vermelho, azul, cruz de três travessas, três mundos, setenário, colunas, Salomão, discípulos, doutrina, mediador, Ide e ensinai, dever, consciência; acervo: Rafael, Retrato do Papa Júlio II; Ticiano, Retrato de Pope Paul III
+- **Citação completa:**
+
+> "Ele não tem mais necessidade do livro, que está aberto sobre os joelhos da Papisa; símbolo daquele que sabe, ele transmite o seu conhecimento"
+
+
+## Bloco 66 (Arquivo 361–400, págs. 7–8 | Livro pp. 683–684)
+
+- Páginas cobertas: verbetes PAPAGAIO (fim), PAPEL, PAPELOTE, PAPIRO, PAPISA, A, PAPOULA e PARAÍSO (PAPEL, PAPELOTE e PAPIRO não renderam trecho por falta de obra no acervo; o verbete PARAÍSO continua na p. 685 e fica para o Bloco 67)
+- Total do Bloco 66: 5 trechos (5 legenda / 0 base) — Trechos 1677–1681
+- Total acumulado (Dicionário de Símbolos): 1681 trechos (1670 legenda / 11 base)
+
+### Trecho 1677 — A Papisa: o Espírito que ainda não se manifesta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPISA, A (p. 683)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Segundo arcano do Tarô, oposta ao Mago de pé, a Papisa é uma mulher sentada, imóvel e misteriosa, que esconde a força vermelha sob o manto azul.
+- **Uso:** legenda
+- **Cruzamentos:** Papisa, Tarô, segundo arcano, Mago, mulher sentada, imóvel, misteriosa, manto azul, vestido vermelho, cordões amarelos, força do Espírito, tiara, livro; acervo: Michelangelo, Sibila Délfica; Diego Velázquez, Female Figure (Sibyl with Tabula Rasa)
+- **Citação completa:**
+
+> "Segundo arcano maior do Tarô, a Papisa em oposição ao Mago, que está de pé, é uma mulher sentada, imóvel e misteriosa."
+
+### Trecho 1678 — O véu de Ísis
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPISA, A (p. 684)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** O véu branco da Papisa evoca Ísis e a inscrição de sua estátua em Saís; ela guarda o Livro dos Livros, pelo qual o Mundo será julgado.
+- **Uso:** legenda
+- **Cruzamentos:** Papisa, véu branco, Ísis, Plutarco, Saís, inscrição, mistério, Porta do Santuário oculto, Livro dos Livros, Dies irae, julgamento, Juno, sabedoria, reserva; acervo: Michelangelo, Cumaean Sibyl; Jan van Eyck, Cumaean Sibyl
+- **Citação completa:**
+
+> "Eu sou tudo o que foi, tudo o que é e tudo o que será, e meu véu mortal ninguém jamais suspendeu."
+
+### Trecho 1679 — A Mulher que guarda todos os segredos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPISA, A (p. 684)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Pouco importa se houve uma papisa na Idade Média: ela é a Mulher, sacerdotisa ou deusa, que guarda sem mostrar todos os segredos do mundo, aquela que espera — ainda não a deusa-mãe manifesta.
+- **Uso:** legenda
+- **Cruzamentos:** Papisa, Mulher, sacerdotisa, deusa, segredos do mundo, ocultação, aparências, cortina, espera, lei moral, sacerdócio, saber, poder, Existência, Essência, Wirth; acervo: Michelangelo, Erythraean Sibyl; Michelangelo, Sibila Délfica
+- **Citação completa:**
+
+> "O que ela simboliza aqui é a Mulher, sacerdotisa ou mesmo deusa, que detém, sem o querer mostrar, todos os segredos do mundo."
+
+### Trecho 1680 — A papoula de Deméter: sono e esquecimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPOULA (p. 684)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Oferecida a Deméter em Elêusis, a papoula simboliza a terra, onde se operam as transmutações, e a força de sono e esquecimento que toma os homens entre a morte e o renascimento.
+- **Uso:** legenda
+- **Cruzamentos:** papoula, Elêusis, Deméter, terra, sono, esquecimento, morte, renascimento, transmutação, reaparecimento, Rússia, beleza, solteirona; acervo: Gustav Klimt, Campo de Papoilas; John William Waterhouse, Sono e o seu Meio-irmão, Morte; Claude Monet, The Poppy Field near Argenteuil
+- **Citação completa:**
+
+> "No simbolismo eleusino, a papoula que é oferecida a Deméter simboliza a terra, mas representa também a força de sono e de esquecimento que toma os homens depois da morte e antes do renascimento"
+
+### Trecho 1681 — A nostalgia do Paraíso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PARAÍSO (p. 684)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Obras de arte e sonhos estão cheios da nostalgia do Paraíso: para Eliade, o desejo de estar sem esforço no coração do real e do sagrado, de superar a condição humana — a condição anterior à queda.
+- **Uso:** legenda
+- **Cruzamentos:** Paraíso, nostalgia, obras de arte, sonhos, drogas, Mircea Eliade, realidade, sacralidade, condição humana, condição divina, queda, Adão, árvore do conhecimento, Éden, quatro rios, paradesha, centro espiritual; acervo: Hieronymus Bosch, Paraíso Terrestre; Michelangelo, O Pecado Original e a Expulsão do Paraíso
+- **Citação completa:**
+
+> "o desejo de nos encontrarmos sempre e sem esforços no coração do mundo da realidade e da sacralidade, e em suma, o desejo de superar de uma maneira natural a condição humana e de recuperar a condição divina"
+
+
+## Bloco 67 (Arquivo 361–400, pág. 8 | Livro p. 685)
+
+- Páginas cobertas: verbete PARAÍSO (cont.; termina na p. 686 e o fim fica sem trecho)
+- Total do Bloco 67: 4 trechos (4 legenda / 0 base) — Trechos 1682–1685
+- Total acumulado (Dicionário de Símbolos): 1685 trechos (1674 legenda / 11 base)
+
+### Trecho 1682 — O Paraíso: menos um lugar que um estado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PARAÍSO (p. 685)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Centro imutável, coração do mundo, ponto de comunicação entre Céu e Terra, o Paraíso é situado ora a Oriente, ora a Ocidente ou ao norte: a convergência sugere um centro primordial único, que é um estado.
+- **Uso:** legenda
+- **Cruzamentos:** Paraíso, centro imutável, coração do mundo, Céu, Terra, montanha polar, Meru, Qaf, Uttarakura, caverna de Adão, queda, Paraíso perdido, Oriente, Amida, Kuen-luen, centro primordial, estado; acervo: Hieronymus Bosch, Paraíso Terrestre; Peter Paul Rubens, O Jardim do Éden e a Queda do Homem
+- **Citação completa:**
+
+> "Isso faz supor a intuição universal de um centro primordial único — sem localização, é claro — pois essa convergência perturbadora é menos dirigida a um lugar que a um estado."
+
+### Trecho 1683 — Adão nomeia os animais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PARAÍSO (p. 685)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** No jardim do Paraíso os animais vivem livres e o homem entende sua linguagem; Adão nomeando os animais traduz o domínio do intelecto sobre os sentidos e o conhecimento da natureza própria dos seres.
+- **Uso:** legenda
+- **Cruzamentos:** Paraíso, jardim, vegetação luxuriante, fonte, animais, liberdade, linguagem, Adão, nomeação, intelecto, sentidos, instintos, Ilhas dos Imortais, paraísos budistas, pássaros; acervo: Peter Paul Rubens, O Jardim do Éden e a Queda do Homem; Nicolas Poussin, Primavera
+- **Citação completa:**
+
+> "é a função de Adão nomeando os animais; ela traduz, diz a teologia, a dominação do intelecto sobre os sentidos e os instintos, assim como o conhecimento da natureza própria dos seres."
+
+### Trecho 1684 — O jardim da clara percepção interior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PARAÍSO (p. 685)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Voltar ao estado edênico é alcançar o estado central de onde parte a ascensão espiritual; para Abu Ya'qub, os conhecimentos e dons infundidos pelo Intelecto e pela Alma são o jardim interior.
+- **Uso:** legenda
+- **Cruzamentos:** Paraíso, estado edênico, estado central, eixo terra-céu, céus hierarquizados, Brahmaloka, imortalidade, Abu Ya'qub, jardim, Intelecto, Alma, percepção interior, contemplação; acervo: Hieronymus Bosch, Paraíso Terrestre; Nicolas Poussin, Primavera
+- **Citação completa:**
+
+> "também os altos conhecimentos e os dons infundidos pelo Intelecto e pela Alma são o jardim da clara percepção interior"
+
+### Trecho 1685 — A Voz de Deus que acolhe os Eleitos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PARAÍSO (p. 685)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Na tradição islâmica, música, anjos, eleitos, árvores e pássaros compõem a melodia universal das delícias do Paraíso, e a mais maravilhosa é a Voz de Deus, que aparece aos convidados como a Lua cheia.
+- **Uso:** legenda
+- **Cruzamentos:** Paraíso, Islã, oito portas, sétimo céu, Tawhid, primavera eterna, quatro rios, música, anjos, eleitos, melodia universal, Voz de Deus, Fátima, Ka'ba celeste, Cálamo, Véu de Luz, Lua; acervo: Hieronymus Bosch, Paraíso Terrestre; Jan van Eyck, Retábulo de Ghent
+- **Citação completa:**
+
+> "A mais maravilhosa melodia é a Voz de Deus a acolher os Eleitos."
+
+
+## Bloco 68 (Arquivo 361–400, pág. 9 | Livro p. 686)
+
+- Páginas cobertas: verbetes PARAÍSO (fim, sem trecho), PÁRA-SOL e PARTO
+- Total do Bloco 68: 3 trechos (3 legenda / 0 base) — Trechos 1686–1688
+- Total acumulado (Dicionário de Símbolos): 1688 trechos (1677 legenda / 11 base)
+
+### Trecho 1686 — O pára-sol, símbolo do Céu
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁRA-SOL (p. 686)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Na Ásia, o pára-sol é emblema real e insígnia do monarca universal: seus arcos convergem para o cabo como os raios para o centro da roda, e o soberano se identifica com esse eixo cósmico.
+- **Uso:** legenda
+- **Cruzamentos:** pára-sol, Céu, emblema real, Laos, chakravarti, monarca universal, roda, eixo cósmico, pálio, domo, Meru, ascensão da alma, carruagem chinesa, Vixenu, Buda, stupa, chakra; acervo: Ernst Ludwig Kirchner, Girl under a Japanese umbrella; Pierre-Auguste Renoir, Os Guarda-chuvas
+- **Citação completa:**
+
+> "O soberano se identifica com esse eixo cósmico, que representa o cabo do pára-sol."
+
+### Trecho 1687 — Visto de baixo e visto de cima
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁRA-SOL (p. 686)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Guénon nota a dupla perspectiva do pára-sol: de baixo, ele protege da luz; de cima, suas varetas são os raios do sol envolvendo o mundo.
+- **Uso:** legenda
+- **Cruzamentos:** pára-sol, Guénon, dupla perspectiva, proteção, luz, varetas, salaka, raios do sol, mundo, Brahmarandhra, crânio, sobrancelhas, Sol, Lua, baldaquim, Paraíso; acervo: Pierre-Auguste Renoir, Lise com Sombrinha; Pierre-Auguste Renoir, Os Guarda-chuvas
+- **Citação completa:**
+
+> "visto de baixo, ele protege da luz; visto de cima, suas ramificações (salaka) são os próprios raios do sol envolvendo o mundo."
+
+### Trecho 1688 — A mulher morta de parto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PARTO (p. 686)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** Entre os astecas, as mulheres mortas de parto juntam-se aos guerreiros sacrificados e acompanham o Sol no seu declínio; em todas as culturas, essa morte tem sentido sagrado, próximo do sacrifício que assegura a perenidade da vida.
+- **Uso:** legenda
+- **Cruzamentos:** parto, astecas, mulheres mortas de parto, guerreiros, Sol, meio-dia, evolução, involução, sagrado perigoso, encruzilhadas, epilepsia, paralisia, sacrifício humano, perenidade, tribo, família; acervo: Piero della Francesca, Madonna del Parto
+- **Citação completa:**
+
+> "A mulher que morre ao botar um filho no mundo assume, em todas as culturas, uma significação sagrada, que se aproxima à do sacrifício humano destinado a assegurar a perenidade, não apenas da vida, mas da tribo, da nação, da família."
+
+
+## Bloco 69 (Arquivo 361–400, pág. 9 | Livro p. 687)
+
+- Páginas cobertas: verbete PÁSSARO, AVE (continua na p. 688 e fica para o Bloco 70)
+- Total do Bloco 69: 4 trechos (4 legenda / 0 base) — Trechos 1689–1692
+- Total acumulado (Dicionário de Símbolos): 1692 trechos (1681 legenda / 11 base)
+
+### Trecho 1689 — O vôo dos pássaros: entre o céu e a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 687)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Pelo vôo, os pássaros simbolizam as relações entre o céu e a terra: presságio e mensagem celeste para os gregos, forma dos Imortais taoístas, alma que se liberta do corpo, vôo extasiado do xamã.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, vôo, céu, terra, presságio, mensagem, taoísmo, Imortais, leveza, brâmanes, alma, inteligência, Rig-Veda, homens-pássaros, Lascaux, xamã, serpente, anjos; acervo: Giotto, Sermon to the Birds (fresco); Franz Marc, Birds
+- **Citação completa:**
+
+> "O vôo dos pássaros os predispõe, é claro, a servir de símbolos às relações entre o céu e a terra."
+
+### Trecho 1690 — Os dois pássaros da árvore
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 687)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Nos Upanixades, dois pássaros pousam na Árvore do mundo: um come o fruto, o outro olha sem comer — a alma individual ativa e o Espírito universal, conhecimento puro; na verdade, um só pássaro de duas cabeças.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, Árvore do mundo, Upanixades, fruto, alma individual, jivatma, Espírito universal, Atma, conhecimento puro, pássaro de duas cabeças, anjos, Islã, linguagem dos pássaros, Corão; acervo: Franz Marc, Birds; Paul Klee, Bird Wandering Off
+- **Citação completa:**
+
+> "Nos Upanixades, eles são dois: um come o fruto da árvore, o outro olha sem comer, símbolos respectivos da alma individual (jivatma) ativa e do Espírito universal (Atma), que é conhecimento puro."
+
+### Trecho 1691 — O canto da criação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 687)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Adivinhar pelo vôo e pelo canto das aves é compreender a linguagem celeste; Saint-John Perse intui nela uma pureza primordial.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, linguagem dos pássaros, anjos, conhecimento espiritual, Attar, Avicena, busca iniciática, Guénon, vaticínios, Roma, adivinhação, canto, Saint-John Perse, criação, pureza primordial; acervo: Giotto, Sermon to the Birds (fresco); Franz Marc, Birds
+- **Citação completa:**
+
+> "Os pássaros guardam entre nós alguma coisa do canto da criação."
+
+### Trecho 1692 — O pássaro da imaginação instável
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 687)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** A leveza do pássaro tem um lado negativo: São João da Cruz vê nela as operações da imaginação, leves e instáveis, esvoaçando sem método — o que o budismo chamaria distração.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, leveza, aspecto negativo, São João da Cruz, imaginação, instabilidade, distração, divertimento, budismo, Tao, bárbaros, espontaneidade violenta, Caos, pássaro amarelo e vermelho, ninho destruído; acervo: Pieter Bruegel, Winter Landscape with a Bird Trap; Paul Klee, Cat and Bird
+- **Citação completa:**
+
+> "São João da Cruz vê nela o símbolo das operações da imaginação, leves, mas sobretudo instáveis, esvoaçando de lá para cá, sem método e sem seqüência"
+
+
+## Bloco 70 (Arquivo 361–400, pág. 10 | Livro pp. 688–689)
+
+- Páginas cobertas: verbete PÁSSARO, AVE (cont.; continua na p. 690 e fica para o Bloco 71)
+- Total do Bloco 70: 4 trechos (4 legenda / 0 base) — Trechos 1693–1696
+- Total acumulado (Dicionário de Símbolos): 1696 trechos (1685 legenda / 11 base)
+
+### Trecho 1693 — A alma, pássaro migrador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 688)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O ninho, refúgio no alto das árvores, representa o Paraíso, onde a alma só chega livre dos pesos humanos; daí a idéia de que a alma é um pássaro migrador que passa de corpo em corpo até o vôo final.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, amizade divina, liberdade divina, ninho, Paraíso, alma, pesos humanos, Upanixades, Hamsa, migração, transmigração, vôo final, Ramakrishna, êxtase, pássaro branco, nuvem preta; acervo: Giotto, Sermon to the Birds (fresco); Franz Marc, Birds
+- **Citação completa:**
+
+> "Daí surge ainda a idéia de que a própria alma é um pássaro, e os Upanixades especificam: um pássaro migrador"
+
+### Trecho 1694 — Os pássaros de Rhiannon
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 688)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** No mundo céltico o pássaro é mensageiro dos deuses e do Outro-Mundo; no Mabinogi, os pássaros da deusa Rhiannon acordavam os mortos e adormeciam os vivos com a suavidade de seu canto.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, mundo céltico, mensageiro, Outro-Mundo, cisne, grou, garça, ganso, corvo, veneração, Mabinogi, Pwyll, Rhiannon, música, mortos, vivos, divindades pássaros, Vótan-Odin; acervo: Franz Marc, Birds; John William Waterhouse, Sono e o seu Meio-irmão, Morte
+- **Citação completa:**
+
+> "a deusa gálica Rhiannon (grande rainha) tinha pássaros que acordavam os mortos e adormeciam (matavam) os vivos com a suavidade de sua música."
+
+### Trecho 1695 — O espírito de Deus paira como um pássaro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 689)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para os yezidis e os ahli haqq, antes da terra e do céu, Deus aparece como pássaro de asas de ouro; e no começo do Gênesis o espírito de Deus paira como um pássaro sobre as águas primordiais.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, Curdistão, yezidis, ahli haqq, mar primordial, árvore, raízes no ar, asas de ouro, Deus, cosmogonia, Gênesis, espírito de Deus, águas primordiais, Espírito Santo; acervo: Francisco de Zurbarán, Pentecost; El Greco, The Holy Trinity
+- **Citação completa:**
+
+> "Convém lembrar que no começo do Gênesis (1, 1) o espírito de Deus paira, como um pássaro, sobre as águas primordiais."
+
+### Trecho 1696 — As almas-pássaros na Árvore do Mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÁSSARO, AVE (p. 689)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Do Egito à Mesopotâmia e à Sibéria, os mortos tomam forma de pássaros; nas mitologias centro-asiáticas e indonésias, as aves pousadas na Árvore do Mundo são as almas dos homens, e os xamãs voam até lá para levá-las.
+- **Uso:** legenda
+- **Cruzamentos:** pássaro, iacutos, almas, Egito, pássaro com cabeça humana, Livro dos mortos, falcão, Mesopotâmia, Árvore Cósmica, alma-ancestral, Sibéria, Indonésia, xamãs, Fênix, alma das crianças, borboletas; acervo: Franz Marc, Birds; Pieter Bruegel, Winter Landscape with a Bird Trap
+- **Citação completa:**
+
+> "nas mitologias centro-asiáticas, siberianas e indonésias, os pássaros empoleirados nos ramos da Árvore do Mundo representam as almas dos homens."
+
