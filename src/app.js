@@ -108,7 +108,7 @@ const palDe = (b, t) => [...MOVS[b].pal.slice(0, 3), ...MOVS[t || b].pal.slice(2
 /* o texto manda: tudo o que ele escreveu (texto do post + o que quer dizer + pensamento central) */
 const PARE_TX = new Set('para pela pelo pelos pelas como mais menos muito muita quando onde porque porem pois entao assim isso isto esse essa este esta aquele aquela seus suas meus minhas nossa nosso voce voces ainda sempre nunca tambem depois antes entre sobre sendo seria pode podem deve devem quero queria fazer falar dizer coisa coisas cada todo toda todos todas outro outra mesmo mesma apenas qual quais tudo nada algo alguem dele dela deles delas'.split(' '));
 function textoDoPost(p) { const I = p.intencao || {}, d = String(I.desc || '').replace(/\b(eu )?(quero|queria|gostaria de|vou|preciso)( falar| mostrar| dizer| trazer| abordar| escrever)?( (sobre|de|da|do|que))?\b/gi, ' '); return [p.texto, d, I.pens].filter(Boolean).join('. '); }
-function palavrasDoTexto(t) { return [...new Set(normT(t).split(/\s+/).filter(w => w.length >= 4 && !PARE_TX.has(w)))]; }
+function palavrasDoTexto(t) { return [...new Set(normT(comAfixos(t)).split(/\s+/).filter(w => w.length >= 4 && !PARE_TX.has(w)))]; }
 /* afinidade de um item com o texto: palavras do texto no nome (vale 3) ou na descrição (vale 1), pelo radical */
 const _IDX_TX = new Map();
 function afinidade(item, chave, nome, resto, pals) {
@@ -119,7 +119,7 @@ const MOOD = { sombra: 'mysterious, confrontational, nocturnal', persona: 'theat
 const CLASS = ['ren', 'bar', 'rom'];
 
 function analisar(txt) {
-  const n = normT(txt);
+  const n = normT(comAfixos(txt));
   let temas = Object.keys(TEMAS).map(k => ({ k, sc: pontuaTema(n, k) })).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc);
   if (!temas.length) temas = [{ k: 'autoconhecimento', sc: 1 }, { k: 'alma', sc: 1 }];
   const top = temas.slice(0, 4);

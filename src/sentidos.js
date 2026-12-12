@@ -58,6 +58,6 @@ function pontuaTema(txtN, k) {
 }
 /* expande uma busca com os sinônimos dos temas que ela toca (para o acervo) */
 function expandeBusca(q) {
-  const n = normT(q); const ks = Object.keys(TEMAS).filter(k => pontuaTema(n, k) > 0);
+  const n = normT(typeof comAfixos === 'function' ? comAfixos(q) : q); const ks = Object.keys(TEMAS).filter(k => pontuaTema(n, k) > 0);
   return { n, temas: ks, termos: [...new Set(ks.flatMap(termosDoTema))] };
 }
