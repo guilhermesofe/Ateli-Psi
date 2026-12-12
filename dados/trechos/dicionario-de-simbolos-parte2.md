@@ -12512,3 +12512,414 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A proliferação dos pêlos traduz uma manifestação da vida vegetativa, instintiva e sensual."
 
+
+## Bloco 91 (Arquivo 361–400, pág. 19 | Livro p. 707)
+
+- Páginas cobertas: verbetes PENACHO (fim), PENEIRA, PENTÁCULO, PENTAGRAMA (sem obra no acervo, fora), PENTE e PENTEADO
+- Total do Bloco 91: 3 trechos (3 legenda / 0 base) — Trechos 1759–1761
+- Total acumulado (Dicionário de Símbolos): 1761 trechos (1750 legenda / 11 base)
+
+### Trecho 1759 — O pente, raios da luz celeste
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENTE (p. 707)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na mitologia japonesa o pente posto sobre a cabeça, sem fim utilitário, é meio de comunicação com os poderes sobrenaturais; seus dentes seriam os raios da luz celeste penetrando pelo alto da cabeça.
+- **Uso:** legenda
+- **Cruzamentos:** pente, cabeça, poderes sobrenaturais, dentes, raios, luz celeste, coroa, Japão; acervo: Mary Cassatt, Mother Combing Child's Hair 1879; Edgar Degas, Combing the Hair
+- **Citação completa:**
+
+> "Os dentes do pente representariam os raios da luz celeste, penetrando o ser pelo alto da cabeça"
+
+### Trecho 1760 — O pente que une os cabelos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENTE (p. 707)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** O pente mantém unidos os cabelos, componentes da individualidade como força, nobreza e elevação; o pente achado pode modificar a individualidade de quem o acha.
+- **Uso:** legenda
+- **Cruzamentos:** pente, cabelos, individualidade, força, nobreza, elevação, pente achado, proteção, moita de bambus; acervo: Edgar Degas, A Woman Combing Her Hair; Pierre Puvis de Chavannes, A Maid combing a Woman
+- **Citação completa:**
+
+> "O pente é ainda aquele que mantém unidos os cabelos, isto é, os componentes da individualidade sob seu aspecto de força, de nobreza, de capacidade de elevação"
+
+### Trecho 1761 — O penteado capta a força vital
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENTEADO (p. 707)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Os modos de pentear foram todos adotados porque o penteado é maneira de captar, dominar ou utilizar a força vital da cabeleira; torna-se signo de profissão, casta, estado, idade e ideal.
+- **Uso:** legenda
+- **Cruzamentos:** penteado, toucado, cabelos, força vital, cabeleira, eixo, disco solar, casta, idade, tendências inconscientes, diadema; acervo: Berthe Morisot, The Coiffure; Mary Cassatt, The Coiffure
+- **Citação completa:**
+
+> "é que os penteados são maneiras de captar, dominar, ou utilizar a força vital contida na cabeleira."
+
+
+## Bloco 92 (Arquivo 361–400, pág. 20 | Livro pp. 708–709)
+
+- Páginas cobertas: verbetes PENTEADO (tonsura), PEÔNIA, PERCA, PERDA (sem obra no acervo, fora), PERDIZ e PEREGRINO
+- Total do Bloco 92: 3 trechos (3 legenda / 0 base) — Trechos 1762–1764
+- Total acumulado (Dicionário de Símbolos): 1764 trechos (1753 legenda / 11 base)
+
+### Trecho 1762 — A tonsura, abertura da cúpula
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PENTEADO (p. 708)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A tonsura no alto da cabeça pode relacionar-se com a abertura da cúpula, que abre o templo ou o indivíduo às claridades celestes; a coroa de cabelos consagra o monge ao esplendor solar e indica a separação do mundo.
+- **Uso:** legenda
+- **Cruzamentos:** tonsura, padres, monges, cúpula, caixa craniana, templo, claridades celestes, coroa, esplendor solar, separação do mundo, tradição; acervo: Fra Angelico, Saint Peter Martyr; Fra Angelico, Christ as pilgrim welcomed by two Dominicans
+- **Citação completa:**
+
+> "A raspagem monástica, que deixa apenas uma coroa de cabelos, mais ou menos larga, em volta da cabeça, consagra o monge à perfeição e ao esplendor solares, transpostos para o plano espiritual, de que a coroa* é o símbolo."
+
+### Trecho 1763 — A perdiz e os funerais de Ícaro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERDIZ (p. 709)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Um sobrinho de Dédalo, lançado da Acrópole pelo tio ciumento, foi transformado em perdiz por Atena; e essa ave teria assistido com alegria aos funerais de Ícaro, morto numa queda.
+- **Uso:** legenda
+- **Cruzamentos:** perdiz, Dédalo, sobrinho, Acrópole, Atena, queda, Ícaro, funerais, ambiguidade, tentação, perdição; acervo: Pieter Bruegel, Paisagem com a Queda de Ícaro
+- **Citação completa:**
+
+> "Mas esse pássaro teria assistido com alegria aos funerais de Ícaro, o filho de Dédalo morto numa queda"
+
+### Trecho 1764 — O peregrino, estrangeiro sobre a terra
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEREGRINO (p. 709)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O peregrino corresponde à situação do homem sobre a terra, que cumpre seu tempo de provações para alcançar a Terra Prometida ou o Paraíso perdido; sente-se estrangeiro e busca a cidade ideal.
+- **Uso:** legenda
+- **Cruzamentos:** peregrino, homem sobre a terra, provações, morte, Terra Prometida, Paraíso perdido, estrangeiro, cidade ideal, desprendimento; acervo: Hieronymus Bosch, The Pilgrimage of Life Triptych; Pieter Bruegel, Landscape with Pilgrims
+- **Citação completa:**
+
+> "O termo designa o homem que se sente estrangeiro dentro do meio em que vive, onde não faz outra coisa senão buscar a cidade ideal."
+
+
+## Bloco 93 (Arquivo 361–400, pág. 20 | Livro p. 709)
+
+- Páginas cobertas: verbetes PEREGRINO (cont.) e PEREIRA
+- Total do Bloco 93: 3 trechos (3 legenda / 0 base) — Trechos 1765–1767
+- Total acumulado (Dicionário de Símbolos): 1767 trechos (1756 legenda / 11 base)
+
+### Trecho 1765 — O bordão do peregrino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEREGRINO (p. 709)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O peregrino viaja na pobreza, o que responde à ideia de purificação; o bastão ou bordão simboliza a prova da resistência e o despojamento, preparando a iluminação ao fim da viagem.
+- **Uso:** legenda
+- **Cruzamentos:** peregrino, pobreza, purificação, bastão, bordão, resistência, despojamento, iluminação, revelação, viagem; acervo: Jan van Eyck, St Christopher leading the pilgrims; Katsushika Hokusai, Pilgrims at Kirifuri Waterfall on Mount Kurokami in Shimotsuke Province
+- **Citação completa:**
+
+> "O bastão* ou bordão simboliza ao mesmo tempo a prova da resistência e o despojamento."
+
+### Trecho 1766 — A peregrinação como iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEREGRINO (p. 709)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O peregrino procura identificar-se com Aquele que santificou os lugares de peregrinação; a peregrinação se assemelha aos ritos de iniciação e identifica com o mestre escolhido.
+- **Uso:** legenda
+- **Cruzamentos:** peregrinação, iniciação, mestre, Cristo, Maomé, Osíris, Buda, expiação, identificação; acervo: Fra Angelico, Christ as pilgrim welcomed by two Dominicans; William Blake, The Canterbury Pilgrims
+- **Citação completa:**
+
+> "A peregrinação se assemelha aos ritos de iniciação: ela identifica com o mestre escolhido."
+
+### Trecho 1767 — A pereira, existência efêmera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEREIRA (p. 709)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Na China a flor da pereira, branca e de extrema fragilidade, simboliza o luto e o caráter efêmero da existência; nos sonhos a pêra é símbolo erótico pela doçura, pelo suco e pela forma feminina.
+- **Uso:** legenda
+- **Cruzamentos:** pereira, flor, China, luto, branco, efêmero, fragilidade, pêra, sonho, erotismo, feminino; acervo: Gustav Klimt, Pereira; Paul Cézanne, Peaches and Pears
+- **Citação completa:**
+
+> "A flor da pereira é às vezes utilizada na China como símbolo de luto, porque ela é branca e, sobretudo, como símbolo do caráter efêmero da existência, pois ela dura pouco e é de extrema fragilidade."
+
+
+## Bloco 94 (Arquivo 361–400, pág. 20 | Livro p. 709)
+
+- Páginas cobertas: verbete PERFUME
+- Total do Bloco 94: 3 trechos (3 legenda / 0 base) — Trechos 1768–1770
+- Total acumulado (Dicionário de Símbolos): 1770 trechos (1759 legenda / 11 base)
+
+### Trecho 1768 — O perfume, presença espiritual
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERFUME (p. 709)
+- **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
+- **Âncora editorial (Ateliê Psi):** A sutileza inapreensível e real do perfume o assemelha a uma presença espiritual e à natureza da alma.
+- **Uso:** legenda
+- **Cruzamentos:** perfume, oferenda, sacrifício, aromas, estátuas, embalsamar, túmulos, deusas, alma, presença espiritual; acervo: John William Waterhouse, The Soul of the Rose
+- **Citação completa:**
+
+> "A sutileza inapreensível e, apesar disso, real, do perfume, o assemelha simbolicamente a uma presença espiritual e à natureza da alma."
+
+### Trecho 1769 — O perfume e a memória
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERFUME (p. 709)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** A persistência do perfume de uma pessoa após sua partida evoca duração e lembrança; o perfume simbolizaria a memória, talvez um sentido de seu uso nos ritos funerários.
+- **Uso:** legenda
+- **Cruzamentos:** perfume, persistência, partida, duração, lembrança, memória, ritos funerários; acervo: John William Waterhouse, The Soul of the Rose
+- **Citação completa:**
+
+> "A persistência do perfume de uma pessoa, depois da partida dela, evoca uma idéia de duração e de lembrança."
+
+### Trecho 1770 — O perfume, expressão das virtudes
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERFUME (p. 709)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O perfume exprime as virtudes, como o odor do cipreste em Orígenes; na Yoga é manifestação de certa perfeição espiritual, e quem transmuta a energia seminal exala perfume de lótus.
+- **Uso:** legenda
+- **Cruzamentos:** perfume, virtudes, Orígenes, cipreste, Yoga, perfeição espiritual, energia seminal, lótus, incenso, purificação; acervo: John William Waterhouse, The Soul of the Rose
+- **Citação completa:**
+
+> "Mas o perfume é também expressão das virtudes"
+
+
+## Bloco 95 (Arquivo 361–400, pág. 21 | Livro pp. 710–711)
+
+- Páginas cobertas: verbetes PERNA (remissão) e PERNETA
+- Total do Bloco 95: 3 trechos (3 legenda / 0 base) — Trechos 1771–1773
+- Total acumulado (Dicionário de Símbolos): 1773 trechos (1762 legenda / 11 base)
+
+### Trecho 1771 — O deus do trovão, perneta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERNETA (p. 710)
+- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Âncora editorial (Ateliê Psi):** O deus do Trovão, senhor das chuvas e da fertilidade, é perneta entre astecas, maias, incas, samoiedos e australianos; num mito peruano o deus-raio torna-se manco como Hefestos-Vulcano.
+- **Uso:** legenda
+- **Cruzamentos:** perneta, deus do trovão, chuva, fertilidade, astecas, maias, incas, raio, Hefestos, Vulcano, manco, fogo; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave
+- **Citação completa:**
+
+> "torna-se, como Hefestos-Vulcano, manco* durante a luta que trava contra o deus do fogo ctoniano."
+
+### Trecho 1772 — Legba, o velho manco
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERNETA (p. 710)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Legba, intermediário vodu entre os homens e o sobrenatural, é representado no Haiti como um velho manco apoiado numa muleta; suas manifestações são brutais como o raio.
+- **Uso:** legenda
+- **Cruzamentos:** Legba, vodu, Haiti, intermediário, sobrenatural, velho manco, muleta, pé quebrado, possessão, raio; acervo: Odilon Redon, The Cyclops
+- **Citação completa:**
+
+> "é representada, no Haiti, como um velho manco, apoiado numa muleta"
+
+### Trecho 1773 — O perneta e o medo do Destino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERNETA (p. 711)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A força que o perneta encarna pode ser um Deus Supremo ou o Senhor dos infernos; em ambos os casos ele desperta no mais profundo de nós o medo do Destino.
+- **Uso:** legenda
+- **Cruzamentos:** perneta, mutilação, deformidade, Deus Supremo, Jeová, Kierkegaard, Senhor dos infernos, Destino, medo; acervo: Odilon Redon, The Cyclops; Diego Velázquez, Apollo in the Forge of Vulcan
+- **Citação completa:**
+
+> "Em ambos os casos, o perneta desperta no mais profundo de nós mesmos o medo do Destino."
+
+
+## Bloco 96 (Arquivo 361–400, pág. 21 | Livro p. 711)
+
+- Páginas cobertas: verbete PÉROLA (início)
+- Total do Bloco 96: 3 trechos (3 legenda / 0 base) — Trechos 1774–1776
+- Total acumulado (Dicionário de Símbolos): 1776 trechos (1765 legenda / 11 base)
+
+### Trecho 1774 — A pérola: Lua, Águas, Mulher
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 711)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Símbolo lunar ligado à água e à mulher, a pérola nascida das águas ou da Lua, encontrada na concha, representa o princípio Yin e a feminilidade criativa.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, Lua, água, mulher, concha, Yin, feminilidade criativa, Eliade, propriedades mágicas; acervo: Sandro Botticelli, O Nascimento de Vênus; Johannes Vermeer, Moça com o Brinco de Pérola
+- **Citação completa:**
+
+> "Nascida das águas ou nascida da Lua, encontrada em uma concha, a pérola representa o princípio Yin: ela é o símbolo essencial da feminilidade criativa."
+
+### Trecho 1775 — A pérola no túmulo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 711)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Depositada num túmulo, a pérola regenera o morto, inserindo-o num ritmo cósmico cíclico como as fases da Lua: nascimento, vida, morte e renascimento.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, túmulo, morto, regeneração, ritmo cósmico, ciclo, fases da Lua, renascimento, Cleópatra, Laos; acervo: Rembrandt, Dânae
+- **Citação completa:**
+
+> "Depositada em um túmulo, ela regenera o morto inserindo-o em um ritmo cósmico, por excelência cíclico"
+
+### Trecho 1776 — Pérola, emblema do amor e do casamento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 711)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Entre os gregos a pérola era o emblema do amor e do casamento; no Oriente predominam suas virtudes afrodisíacas e fecundantes.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, gregos, amor, casamento, afrodisíaco, fecundidade, talismã; acervo: Johannes Vermeer, Mulher com colar de pérolas; Ticiano, Venus with a Mirror
+- **Citação completa:**
+
+> "Entre os gregos, ela era o emblema do amor e do casamento."
+
+
+## Bloco 97 (Arquivo 361–400, pág. 22 | Livro p. 712)
+
+- Páginas cobertas: verbete PÉROLA (cont.)
+- Total do Bloco 97: 3 trechos (3 legenda / 0 base) — Trechos 1777–1779
+- Total acumulado (Dicionário de Símbolos): 1779 trechos (1768 legenda / 11 base)
+
+### Trecho 1777 — A busca da pérola nos Atos de Tomás
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 712)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Nos Atos de Tomás a busca da pérola simboliza o drama espiritual da queda do homem e de sua salvação; Orígenes identifica Cristo com a pérola.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, Atos de Tomás, gnose, queda, salvação, Cristo, Orígenes, Santo Efraim, Imaculada Conceição, manifestação de Deus; acervo: Caravaggio, Madalena Arrependida
+- **Citação completa:**
+
+> "a busca da pérola simboliza o drama espiritual da queda do homem e de sua salvação."
+
+### Trecho 1778 — A pérola, centro místico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 712)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A pérola tem papel de centro místico: simboliza a sublimação dos instintos, a espiritualização da matéria e o termo brilhante da evolução, como o homem esférico de Platão.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, centro místico, sublimação, instintos, espiritualização, matéria, transfiguração, homem esférico, Platão, perfeição angélica; acervo: Johannes Vermeer, Moça com o Brinco de Pérola
+- **Citação completa:**
+
+> "Ela simboliza a sublimação dos instintos, a espiritualização da matéria, a transfiguração dos elementos, o termo brilhante da evolução."
+
+### Trecho 1779 — O colar de pérolas, unidade cósmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 712)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** As pérolas enfiadas num cordão são o rosário, a cadeia dos mundos unidos pelo Espírito; o colar simboliza a unidade cósmica do múltiplo, e o colar quebrado, a pessoa desintegrada.
+- **Uso:** legenda
+- **Cruzamentos:** colar de pérolas, cordão, rosário, sutratma, Atma, unidade cósmica, integração, colar quebrado, desintegração; acervo: Johannes Vermeer, Mulher com colar de pérolas; Mary Cassatt, Woman with a Pearl Necklace in a Loge
+- **Citação completa:**
+
+> "Assim, o colar de pérolas simboliza a unidade cósmica do múltiplo, a integração dos elementos dissociados de um ser na unidade da pessoa, o relacionamento espiritual de dois ou mais seres"
+
+
+## Bloco 98 (Arquivo 361–400, pág. 22 | Livro pp. 712–713)
+
+- Páginas cobertas: verbete PÉROLA (fim)
+- Total do Bloco 98: 3 trechos (3 legenda / 0 base) — Trechos 1780–1782
+- Total acumulado (Dicionário de Símbolos): 1782 trechos (1771 legenda / 11 base)
+
+### Trecho 1780 — A pérola, gota de chuva na concha
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 712)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Na lenda persa retomada por Saadi, a pérola é uma gota de chuva caída do céu numa concha que se entreabre para recebê-la; essa semente celeste torna-se pérola.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, Saadi, Bustan, gota de chuva, céu, concha, mar, semente celeste, Rumi, Nizami; acervo: Sandro Botticelli, O Nascimento de Vênus
+- **Citação completa:**
+
+> "a pérola é considerada uma gota de chuva caída do céu dentro de uma concha que vem à superfície do mar e se entreabre para recebê-la."
+
+### Trecho 1781 — A pérola da virgindade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 713)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** A pérola intacta é símbolo da virgindade na literatura persa e entre os curdos; "furar a pérola da virgindade" indica a consumação do casamento.
+- **Uso:** legenda
+- **Cruzamentos:** pérola intacta, virgindade, Pérsia, curdos, Ahli Haqq, casamento, mães dos avatares, Segredo do oceano; acervo: Johannes Vermeer, Moça com o Brinco de Pérola
+- **Citação completa:**
+
+> "A pérola intacta é tida como símbolo da virgindade nas obras folclóricas e na literatura persa"
+
+### Trecho 1782 — Os brincos de pérola, nobreza sagrada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉROLA (p. 713)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** No Oriente a pérola tem caráter nobre derivado de sua sacralidade e orna a coroa dos reis; nos brincos de pérolas raras, algo dessa nobreza sagrada se projeta sobre quem os porta.
+- **Uso:** legenda
+- **Cruzamentos:** pérola, nobreza, sacralidade, coroa dos reis, brincos, adereços, Pérsia, sonhos, criança, mulher; acervo: Johannes Vermeer, Moça com o Brinco de Pérola; Mary Cassatt, Woman with a Pearl Necklace in a Loge
+- **Citação completa:**
+
+> "Encontram-se vestígios desse mesmo caráter nos adereços de pérolas, especialmente os brincos, ornados de pérolas raras e preciosas: algo dessa nobreza sagrada se projeta sobre aquele que os porta."
+
+
+## Bloco 99 (Arquivo 361–400, pág. 22 | Livro pp. 713–714)
+
+- Páginas cobertas: verbetes PERSÉFONE e PERSEU
+- Total do Bloco 99: 3 trechos (3 legenda / 0 base) — Trechos 1783–1785
+- Total acumulado (Dicionário de Símbolos): 1785 trechos (1774 legenda / 11 base)
+
+### Trecho 1783 — Perséfone e a semente de romã
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERSÉFONE (p. 713)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Perséfone passava três estações na terra e uma no inferno, simbolizando a alternância das estações; Hades a fizera comer uma semente de romã, o que a condenava para sempre.
+- **Uso:** legenda
+- **Cruzamentos:** Perséfone, Deméter, Zeus, Estige, estações, Hades, Infernos, rapto, romã, jejum, Adônis; acervo: Dante Gabriel Rossetti, Proserpina
+- **Citação completa:**
+
+> "Ela simboliza assim a alternância das estações."
+
+### Trecho 1784 — Perséfone, a candidata à iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERSÉFONE (p. 713)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Identificada em Roma com Prosérpina e chamada Cora, Perséfone tinha papel nos mistérios de Elêusis, onde talvez simbolizasse o candidato que passa pela morte para renascer.
+- **Uso:** legenda
+- **Cruzamentos:** Perséfone, Prosérpina, Cora, mistérios, Elêusis, iniciação, morte, renascimento, Infernos, Céu, grão; acervo: Dante Gabriel Rossetti, Proserpina
+- **Citação completa:**
+
+> "que passa pela morte para renascer, pelos Infernos para subir ao Céu."
+
+### Trecho 1785 — Perseu e as duas imagens do pai
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERSEU (p. 714)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** Perseu descende de Zeus, feito chuva de ouro, e de Dânae; segundo Diel, o mito simboliza duas representações do pai, o autoritário e hostil e o sublime e generoso, e a escolha entre eles.
+- **Uso:** legenda
+- **Cruzamentos:** Perseu, Zeus, chuva de ouro, Dânae, Acrísio, oráculo, caixa, pai, Diel, escolha; acervo: Ticiano, Danaë; Rembrandt, Dânae; Gustav Klimt, Dânae; Artemisia Gentileschi, Danae; Henry Füssli, Danaë and Perseus on Seriphos (?)
+- **Citação completa:**
+
+> "O mito de Perseu ilustra a complexidade da relação pai-filho, filho-pai, existente em todo homem."
+
+
+## Bloco 100 (Arquivo 361–400, pág. 23 | Livro p. 714)
+
+- Páginas cobertas: verbetes PERSEU (fim), PERU e PESCA
+- Total do Bloco 100: 4 trechos (4 legenda / 0 base) — Trechos 1786–1789
+- Total acumulado (Dicionário de Símbolos): 1789 trechos (1778 legenda / 11 base)
+
+### Trecho 1786 — Perseu decapita a culpa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERSEU (p. 714)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Vencedor da Medusa, Perseu corta a cabeça da imagem excessiva da culpa: domina o sentimento paralisante e mórbido e adquire o poder de se ver sem deformação.
+- **Uso:** legenda
+- **Cruzamentos:** Perseu, Medusa, Górgonas, Pégaso, culpa, decapitação, lucidez, espelho, vaidade, gládio, verdade; acervo: Caravaggio, Medusa; Peter Paul Rubens, Cabeça de Medusa; Ticiano, Perseu e Andrômeda; Peter Paul Rubens, Perseus Freeing Andromeda; Gustave Moreau, Perseu e Andrômeda
+- **Citação completa:**
+
+> "cortar sua cabeça é dominar de forma durável o sentimento excessivo, paralisante e mórbido da culpa, é adquirir o poder de se ver a si mesmo sem deformação para mais ou para menos."
+
+### Trecho 1787 — O peru, virilidade e fecundidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PERU (p. 714)
+- **Classificação Taxonômica:** 10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital
+- **Âncora editorial (Ateliê Psi):** Entre os índios da América do Norte o peru é símbolo duplo, de potência viril e de fecundidade maternal: ao inchar o papo evoca a ereção fálica, e seria a mais prolífica das aves.
+- **Uso:** legenda
+- **Cruzamentos:** peru, perua, índios da América do Norte, potência viril, fecundidade maternal, papo, falo, prolificidade; acervo: Claude Monet, The Turkeys
+- **Citação completa:**
+
+> "Símbolo duplo, de potência viril e de fecundidade maternal, entre os índios da América do Norte."
+
+### Trecho 1788 — O pescador de homens
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PESCA (p. 714)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** O pescador de homens, título dado a São Pedro, designa quem salva os homens da perdição; a pesca simboliza a pregação e o apostolado: o peixe a apanhar é o homem a converter.
+- **Uso:** legenda
+- **Cruzamentos:** pesca, pescador de homens, São Pedro, apóstolo, pregação, apostolado, conversão, rede, peixe, Ichthys; acervo: Caravaggio, The Calling of Saints Peter and Andrew; Eugène Delacroix, Christ on the Sea of Galilee; Giotto, Navicella
+- **Citação completa:**
+
+> "A pesca é aqui o símbolo da pregação e do apostolado: o peixe a se apanhar é o homem a ser convertido."
+
+### Trecho 1789 — Pescar no inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PESCA (p. 714)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Em sentido psicanalítico, pescar é uma anamnese: extrair do inconsciente, comparado à extensão de água, as riquezas que a análise traz à superfície, como o pescador com sua rede.
+- **Uso:** legenda
+- **Cruzamentos:** pesca, anamnese, inconsciente, água, rio, lago, mar, análise, rede, pescador, forças espontâneas; acervo: William Turner, Pescadores no Mar; Claude Monet, Fishermen in Poissy
+- **Citação completa:**
+
+> "O inconsciente é aqui comparado à extensão de água, rio, lago, mar, onde estão encerradas as riquezas que a anamnese e a análise trarão à superfície, como o pescador de peixes, com sua rede."
+

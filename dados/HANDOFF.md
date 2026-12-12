@@ -112,6 +112,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 88 | 361–400 (17–18) | 703–704 | PEIXE | 1750–1752 | 3 |
 | 89 | 361–400 (18) | 704–705 | PEIXE | 1753–1755 | 3 |
 | 90 | 361–400 (18) | 705 | PEIXE (fim) / PÊLO | 1756–1758 | 3 |
+| 91 | 361–400 (19) | 707 | PENTE / PENTEADO | 1759–1761 | 3 |
+| 92 | 361–400 (20) | 708–709 | PENTEADO (tonsura) / PERDIZ / PEREGRINO | 1762–1764 | 3 |
+| 93 | 361–400 (20) | 709 | PEREGRINO / PEREIRA | 1765–1767 | 3 |
+| 94 | 361–400 (20) | 709 | PERFUME | 1768–1770 | 3 |
+| 95 | 361–400 (21) | 710–711 | PERNETA | 1771–1773 | 3 |
+| 96 | 361–400 (21) | 711 | PÉROLA | 1774–1776 | 3 |
+| 97 | 361–400 (22) | 712 | PÉROLA | 1777–1779 | 3 |
+| 98 | 361–400 (22) | 712–713 | PÉROLA (fim) | 1780–1782 | 3 |
+| 99 | 361–400 (22–23) | 713–714 | PERSÉFONE / PERSEU | 1783–1785 | 3 |
+| 100 | 361–400 (23) | 714 | PERSEU (fim) / PERU / PESCA | 1786–1789 | 4 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -130,10 +140,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1758 (1747 legenda / 11 base)
+**Acumulado do Dicionário:** 1789 trechos (1778 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1758 PÊLO (p. 705)
-**Próximo:** Bloco 91 a partir do Trecho 1759 (PENACHO, p. 705; OCR whole-spread em ocr_361-400/w/c-01..20 feito; rodar tesseract com OMP_THREAD_LIMIT=1). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO.
+**Último trecho gravado:** Trecho 1789 PESCA (p. 714)
+**Próximo:** Bloco 101 a partir do Trecho 1790 (PESCOÇO, p. 714; OCR whole-spread em ocr_361-400/w/c-01..23 feito; c-24 em diante: rodar tesseract com OMP_THREAD_LIMIT=1; depois o arquivo 401–440 = pp. 748–827, já com OCR no scratchpad). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO, PENACHO, PENEIRA, PENTÁCULO, PENTAGRAMA, PEÔNIA, PERCA, PERDA.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
