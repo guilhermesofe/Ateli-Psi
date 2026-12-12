@@ -7614,3 +7614,263 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A mão é como uma síntese, exclusivamente humana, do masculino e do feminino; ela é passiva naquilo que contém; ativa no que segura."
 
+
+## Bloco 23 (Arquivo 321–360, págs. 2–5 | Livro pp. 592–598)
+
+- Páginas cobertas: verbetes MAR a MÁSCARA (MASCULINO-FEMININO começa na p. 598; fica para o Bloco 24)
+- Total do Bloco 23: 23 trechos (23 legenda / 0 base) — Trechos 1357–1379
+- Total acumulado (Dicionário de Símbolos): 1379 trechos (1368 legenda / 11 base)
+
+### Trecho 1357 — O mar: imagem da vida e imagem da morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAR (p. 592)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Tudo sai do mar e tudo retorna a ele: lugar dos nascimentos, das transformações e dos renascimentos, estado transitório e ambivalente entre o informe e o configurado, o mar é ao mesmo tempo imagem da vida e da morte.
+- **Uso:** legenda
+- **Cruzamentos:** mar, oceano, água, dinâmica da vida, nascimentos, transformações, renascimentos, águas em movimento, estado transitório, possibilidades informes, ambivalência, incerteza, dúvida, indecisão, vida, morte, sacrifícios de cavalos e touros, fecundidade, monstros, subconsciente; acervo: William Turner, O Naufrágio; Caspar David Friedrich, Monge à Beira-Mar
+- **Citação completa:**
+
+> "Vem daí que o mar é ao mesmo tempo a imagem da vida e a imagem da morte."
+
+### Trecho 1358 — Os monstros das profundezas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAR (pp. 592–593)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Do fundo do mar surgiam monstros, imagem do subconsciente, fonte de correntes mortais ou vivificadoras; na Bíblia, Jeová vence o Mar e seus monstros antes da organização do caos.
+- **Uso:** legenda
+- **Cruzamentos:** mar, monstros, profundezas, subconsciente, correntes, mortais, vivificadoras, Bíblia, águas primordiais, abismo, Tiamat, cosmologias babilônicas, Jeová, caos, Jó, hostilidade de Deus, Ezequiel, Tiro, Apocalipse, mundo novo; acervo: Albrecht Dürer, The Sea Monster; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "Mas surgiam monstros das profundezas: a imagem do subconsciente, fonte também de correntes que podiam ser mortais ou vivificadoras."
+
+### Trecho 1359 — O mar celta: dar e tirar a vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAR (p. 593)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** É por mar que os Tuatha Dé Danann chegaram à Irlanda e que se vai ao Outro Mundo; Morann, lançado ao mar ao nascer, tem sua máscara rompida pela água; Merlim é Mori-genos, nascido do mar.
+- **Uso:** legenda
+- **Cruzamentos:** mar, celtas, Tuatha Dé Danann, deusa Dana, Irlanda, Outro Mundo, criança jogada ao mar, Morann, Cairpre, monstro mudo, máscara, grande juiz, Arianrhod, Dylan eil Ton, filho da onda, Merlim, Mori-genos, Pelágio, Mori-dunon, Moritasgus; acervo: Edward Burne-Jones, The Beguiling of Merlin
+- **Citação completa:**
+
+> "O mar tem a propriedade divina de dar e tirar a vida"
+
+### Trecho 1360 — O mar acalmado: Deus domina a criação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAR (p. 593)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Para os escritores judeus, o mar é criação de Deus, que pode secá-lo para Israel passar e suscitar ou acalmar suas tempestades: símbolo da criação, que se acreditaria criadora ou seria dominada por Ele.
+- **Uso:** legenda
+- **Cruzamentos:** mar, criação de Deus, Gênesis, Jeremias, Êxodo, Israel, travessia, tempestades, Jonas, Mateus, Cristo, criação, criador; acervo: Rembrandt, A Tempestade no Mar da Galiléia; Eugène Delacroix, Christ Asleep during the Tempest; Michelangelo, Prophet Jonah
+- **Citação completa:**
+
+> "O mar seria o símbolo da criação, que ou se acreditaria o criador ou seria dominada por ele."
+
+### Trecho 1361 — O naufrágio da vida: o mar dos místicos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MAR (p. 593)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Para os místicos o mar é o mundo e o coração humano, lugar das paixões; Gregório Magno escapava do naufrágio da vida no mosteiro, e para atravessar o mar do século é preciso um navio.
+- **Uso:** legenda
+- **Cruzamentos:** místicos, mar, mundo, coração humano, paixões, naufrágio da vida, Gregório Magno, mosteiro, Aelred de Riévaulx, século presente, afogar-se, navio, casamento, vida cisterciense, Fluctuat nec mergitur, Paris; acervo: Théodore Géricault, A Balsa da Medusa; Eugène Delacroix, The Shipwreck of Don Juan; Caspar David Friedrich, Monge à Beira-Mar
+- **Citação completa:**
+
+> "Entre os místicos, o mar simboliza o mundo e o coração humano, enquanto lugar das paixões."
+
+### Trecho 1362 — O maracá: comunicação com o divino
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARACÁ (p. 593)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Instrumento sagrado dos xamãs americanos, como o tambor siberiano, o maracá recebe oferendas e é levado além-túmulo pelos tupinambás; para os pawnees simboliza os seios da Mãe Primeira.
+- **Uso:** legenda
+- **Cruzamentos:** maracá, instrumento sagrado, tambor, xamãs, tupinambás, oferendas, yaruros, divindades, transes, Métraux, xamanismo, pawnees, seios da Mãe Primeira, além-túmulo, antepassados, comunicação com o divino, presença
+- **Citação completa:**
+
+> "Um dos símbolos da entrada em comunicação com o divino e da presença."
+
+### Trecho 1363 — O marfim: pureza e incorruptibilidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARFIM (pp. 593–594)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Pela alvura, o marfim é pureza; no trono de Salomão, poder; duro e incorruptível, preserva o corpo de toda corrupção; na Odisséia, os sonhos que vêm pela porta de marfim são embuste.
+- **Uso:** legenda
+- **Cruzamentos:** marfim, alvura, pureza, trono de Salomão, poder, dureza, inquebrável, incorruptível, Homero, chifre, mentira, verdade, Odisséia, porta dos sonhos, embuste, Plínio, chernites, túmulo de Dario, persas, incorruptibilidade; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros
+- **Citação completa:**
+
+> "Pela sua alvura, símbolo de pureza."
+
+### Trecho 1364 — As marionetes: os seres sem consistência própria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARIONETES (p. 594)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Movidas por um artista invisível, as marionetes simbolizam os seres sem consistência que cedem a todos os impulsos exteriores; na caverna de Platão, os seres daqui de baixo não passam de marionetes diante das idéias puras.
+- **Uso:** legenda
+- **Cruzamentos:** marionetes, madeira pintada, tecido, marfim, artista invisível, cordões, dedos, seres sem consistência, impulsos exteriores, leviandade, frivolidade, Platão, alegoria da caverna, teatro de sombras, idéias puras, mundo superior, procissões sagradas, estatuetas, bufões, Igreja medieval; acervo: James Ensor, Theatre of Masks; Paul Cézanne, Harlequin (Arlequin)
+- **Citação completa:**
+
+> "Símbolo desses seres sem consistência própria que cedem a todos os impulsos exteriores: pessoa leviana, frívola, sem caráter e sem princípios."
+
+### Trecho 1365 — A marionete: confissão discreta de si mesmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARIONETES (p. 594)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** No teatro de Kioto, as marionetes são arquétipos das paixões e produzem catarse: nelas o espectador projeta as forças do inconsciente; a marionete diz o que ninguém ousaria dizer sem máscara.
+- **Uso:** legenda
+- **Cruzamentos:** marionetes, Europa, Ásia, Japão, Kioto, personagens tipos, arquétipos, paixões, comportamentos humanos, emoções, catarse, dramas cósmicos, projeção, inconsciente, tradições, lendas, poder mágico, antiquário, virtude secreta, máscara, desejos secretos, pensamentos ocultos, confissão; acervo: James Ensor, Theatre of Masks (1908); Juan Gris, Pierrot à la guitare
+- **Citação completa:**
+
+> "A marionete soube expressar aquilo que pessoa alguma ousaria dizer sem uma máscara: ela é a heroína dos desejos secretos e dos pensamentos ocultos, ela é a confissão discreta de si mesmo aos outros e de si para si."
+
+### Trecho 1366 — O fio de ouro: a marionete mística
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARIONETES (p. 594)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Os gestos do homem são dirigidos por outro, como os de um boneco suspenso por fios: quando a vontade humana se confunde com o fio de ouro platônico, a dança com os fenômenos nos identifica com o diretor de marionetes.
+- **Uso:** legenda
+- **Cruzamentos:** marionete, sentido místico, Mahabharata, Upanixades, fio, Mestre oculto, Desejo Indivisível, fio de ouro platônico, brinquedos de Deus, Jacob Boehme, renúncia à vontade própria, eu, Ananda Coomaraswamy, alegria extática, agir sem agir, Bhagavad-Gita, wei wu wei, liberdade, dança, Katha Sarit Sagara, autômatos, Novalis, Kleist; O Homem e seus Símbolos — Henderson, "O herói não é o ego: a separação do self e a volta à totalidade"
+- **Citação completa:**
+
+> "Os gestos do homem são dirigidos por um outro, como os de um boneco de madeira suspenso por fios, diz o Mahabharata."
+
+### Trecho 1367 — Marte: o pequeno maléfico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARTE (p. 595)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** Na astrologia Marte significa energia, vontade, ardor, tensão e agressividade; a Idade Média o chamou de pequeno maléfico. Governa a vida e a morte e simboliza o fogo dos desejos e a violência.
+- **Uso:** legenda
+- **Cruzamentos:** Marte, planeta, astrologia, energia, vontade, ardor, tensão, agressividade, Idade Média, pequeno maléfico, vida, morte, Carneiro, primavera, Escorpião, outono, fogo dos desejos, dinamismo, violência, órgãos genitais, deus da guerra, Ares; acervo: Mandalas · Europa, Mars (from the Tarocchi, series A: Firmaments of the Universe, #45); Diego Velázquez, Mars Resting; Sandro Botticelli, Vênus e Marte
+- **Citação completa:**
+
+> "O planeta Marte significa, principalmente na astrologia, a energia, a vontade, o ardor, a tensão e a agressividade."
+
+### Trecho 1368 — O tipo marciano: a luta pela vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARTE (p. 595)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** A agressividade marciana irrompe na criança com a dentição e os primeiros exercícios musculares: é o struggle for life, que continua nas competições e rivalidades; tipo marciano é o pintor expressionista incendiário Van Gogh.
+- **Uso:** legenda
+- **Cruzamentos:** Marte, luz avermelhada, chama, paixão, violência, deus da guerra, estatístico, chefes militares, acadêmicos de medicina, campeões de esporte, agressividade, criança, dentição, musculatura, struggle for life, competições, rivalidades, Henrique IV, Richelieu, Gambetta, Zola, Berlioz, Van Gogh, Gabin; acervo: Vincent van Gogh, Campo de Trigo com Corvos
+- **Citação completa:**
+
+> "É a situação primeira do struggle for life (luta pela vida), cheia de goelas, dentes e garras, em um mundo feito de riscos, quedas, ferimentos"
+
+### Trecho 1369 — Os martins-pescadores: fidelidade conjugal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MARTIM-PESCADOR (p. 595)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Na China, os martins-pescadores voando em pares são símbolos de fidelidade e de felicidade conjugal; os chineses opõem sua nobreza e delicadeza à vulgaridade dos pássaros tagarelas.
+- **Uso:** legenda
+- **Cruzamentos:** martim-pescador, pares, China, fidelidade, felicidade conjugal, beleza, nobreza, delicadeza, pássaros tagarelas, milhano; acervo: Vincent van Gogh, Kingfisher by the Waterside
+- **Citação completa:**
+
+> "Os martins-pescadores voando em pares são, como é frequente na China, símbolos de fidelidade, de felicidade conjugal."
+
+### Trecho 1370 — A máscara teatral: a Face divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 595)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** A máscara do teatro e das danças sagradas é manifestação do Self universal, imutável; o ator se identifica com a manifestação divina que figura: a máscara é a Face divina, a face do Sol atravessada pela luz espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** máscara, Oriente, teatro, carnaval, máscara funerária, egípcios, danças sagradas, Self universal, portador, identificação, manifestação divina, representação, Face divina, face do Sol, luz espiritual, t'ao-tie, glutão, esquecimento do símbolo; acervo: James Ensor, Theatre of Masks; O Homem e seus Símbolos — Jung, "A função dos símbolos"
+- **Citação completa:**
+
+> "Pois a máscara, especialmente sob seus aspectos irreais e animais, é a Face divina e mais particularmente a face do Sol, atravessada pelos raios da luz espiritual."
+
+### Trecho 1371 — A máscara carnavalesca: revelar para expulsar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 596)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Nas máscaras carnavalescas manifesta-se só o aspecto inferior, satânico, para ser expulso: ela é liberadora e opera como catarse; a máscara não esconde, revela as tendências inferiores que é preciso pôr a correr.
+- **Uso:** legenda
+- **Cruzamentos:** máscara, tendências demoníacas, teatro de Bali, carnaval, aspecto satânico, expulsão, liberação, festas chinesas, renovação do ano, catarse, tendências inferiores, cerimônias rituais, Kampuchea, dança do trot, perigo; acervo: Pieter Bruegel, O Combate entre o Carnaval e a Quaresma; James Ensor, Death and the Masks; Paul Cézanne, Mardi Gras
+- **Citação completa:**
+
+> "Ele opera como uma catarse. A máscara não esconde, mas revela, ao contrário, tendências inferiores, que é preciso pôr a correr."
+
+### Trecho 1372 — A máscara funerária: o arquétipo imutável
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 596)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** A máscara funerária é o arquétipo imutável em que a morte supostamente se reintegra; na China, a máscara fixava a alma errante, e lhe furavam os olhos como para significar o nascimento do defunto no outro mundo.
+- **Uso:** legenda
+- **Cruzamentos:** máscara funerária, arquétipo imutável, morte, múmia, alento dos ossos, Burckhardt, elevação espiritual, alma errante, houen, China, tábuas funerárias, olhos furados, defunto, outro mundo, Granet; acervo: James Ensor, Pierrot and Skeleton in a Yellow Robe
+- **Citação completa:**
+
+> "A máscara funerária é o arquétipo imutável, no qual supostamente a morte se reintegra."
+
+### Trecho 1373 — As máscaras que curam: o Irmão Mau
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (pp. 596–597)
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
+- **Âncora editorial (Ateliê Psi):** Entre os iroqueses, as danças mascaradas vêm do Irmão Mau, Tawiskaron, e expulsam as doenças nas aldeias; nascidas de ritos de caça, curavam porque os animais traziam doenças para vingar-se dos caçadores.
+- **Uso:** legenda
+- **Cruzamentos:** iroqueses, pensamento dualista, danças mascaradas, Gêmeo Criador, Irmão Mau, Trevas, confrarias, sociedades secretas, função médica, doenças físicas e psíquicas, criação falha, anões, monstros, Tawiskaron, primavera, outono, ritos de caça, vingança dos animais, pueblos, Coco Katchina, ancestrais, mortos, ervas medicinais, feitiçaria; acervo: James Ensor, Under the Shadow of Masks
+- **Citação completa:**
+
+> "Nos ritos praticados, os homens mascarados representam a criação falha (anões, monstros etc.) de Tawiskaron, o irmão mau."
+
+### Trecho 1374 — As máscaras africanas: cosmogonias representadas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (pp. 596–597)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na África, as danças mascaradas repetem os eventos das origens e reativam a realidade presente; os dogons refazem, com as máscaras Kanoga, os gestos do deus que, ao criar, fundou o espaço.
+- **Uso:** legenda
+- **Cruzamentos:** África, máscaras, ritos agrários, funerários, iniciação, agricultores sedentários, Jean Laude, escultura em movimento, procissões, origens, organização do mundo, sociedade, tempos fabulosos, kurumbas, Yrigué, dogons, Kanoga, mão de Deus, movimento circular, mitos, ética, gênese do cosmo, cosmogonias representadas, catarse; acervo: Pieter Bruegel, The Peasant Dance
+- **Citação completa:**
+
+> "As máscaras preenchem uma função social: as cerimônias mascaradas são cosmogonias representadas que regeneram o tempo e o espaço"
+
+### Trecho 1375 — A máscara iniciática: morrer para nascer adulto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 597)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Nos ritos de iniciação, o iniciador mascarado encarna o gênio que instrui os homens, e as danças mascaradas persuadem o adolescente de que morre na condição anterior para nascer na adulta.
+- **Uso:** legenda
+- **Cruzamentos:** ritos de iniciação, máscara, iniciador, gênio, instrução, danças mascaradas, adolescente, morte simbólica, condição adulta, poder mágico, proteção, malfeitores, bruxos, sociedades secretas; O Homem e seus Símbolos — Henderson, "O rito de passagem: morte simbólica e novo nascimento"; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"
+- **Citação completa:**
+
+> "as danças mascaradas insuflam no adolescente essa persuasão de que ele morre na sua condição anterior para nascer em sua condição adulta."
+
+### Trecho 1376 — A máscara que possui: o protetor se torna senhor
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 597)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A máscara capta a força vital que escapa no momento da morte e a redistribui à coletividade; mas não é inócua: quem quis captar as forças do outro pode por elas ser possuído, e o protetor se transforma em senhor.
+- **Uso:** legenda
+- **Cruzamentos:** máscara, possessão, força vital, morte, dançarino, gênio, animal mítico, poder, energias espirituais, armadilha, controle, coletividade, mundo invisível, figuras humanas, formas animais, monstruoso, portador, cilada, proibições, purificação, sacrifícios; acervo: James Ensor, Autorretrato com Máscaras; James Ensor, Astonishment of the Mask Wouse
+- **Citação completa:**
+
+> "A máscara e seu portador se alternam e a força vital que está condensada dentro da máscara pode apoderar-se daquele que se colocou sob a sua proteção: o protetor se transforma em senhor."
+
+### Trecho 1377 — A máscara: um êxtase imóvel
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 597)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Os etnólogos aproximaram as máscaras dos métodos de acesso à vida mística: Carl Einstein definiu a máscara como um êxtase imóvel; para Jean Laude, seria o meio consagrado de conduzir ao êxtase.
+- **Uso:** legenda
+- **Cruzamentos:** máscara, etnólogos, vida mística, transformações místicas, Carl Einstein, êxtase imóvel, Jean Laude, deus, gênio, Beier, máscaras iorubas, concentração, receptividade, adoração, união mística, mediadora
+- **Citação completa:**
+
+> "Carl Einstein definiu a máscara como um êxtase imóvel."
+
+### Trecho 1378 — Prosopon: a máscara que deu nome à pessoa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 598)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** A máscara teatral grega, o prosopon, deu nome à pessoa; quem a veste se identifica com o personagem e pode não conseguir mais retirá-la: daí a psicanálise buscar arrancar as máscaras para pôr a pessoa diante de sua realidade profunda.
+- **Uso:** legenda
+- **Cruzamentos:** máscara, celtas, Outro Mundo, Grécia, Minos, Micenas, máscaras rituais, funerárias, votivas, disfarce, teatro, prosopon, pessoa, teatro japonês, tipos humanos, ator, identificação, apropriação mágica, demônio, assimilação, psicanálise, realidade profunda, persona; acervo: Artemisia Gentileschi, Autorretrato como alegoria da pintura; Henry Füssli, The Infant Shakespeare between Tragedy and Comedy; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Citação completa:**
+
+> "Concebe-se também que a psicanálise tenha por objetivo arrancar as máscaras de uma pessoa, para colocá-la na presença de sua realidade profunda."
+
+### Trecho 1379 — Alimentai-vos de vós mesmos: só máscaras
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÁSCARA (p. 598)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Nos mitos hindus e chineses, o leão, o dragão e o ogro pedem vítimas ao deus e ouvem: alimentai-vos de vós mesmos; percebem então que são apenas máscaras, apetite insaciável, vazios de toda substância.
+- **Uso:** legenda
+- **Cruzamentos:** máscaras, miniaturas, divindades, gênios, efígie, força sobrenatural, mitos hindus, chineses, leão, dragão, ogro, vítimas, devorar, alimentai-vos de vós mesmos, aparência, desejo, apetite insaciável, vazio, substância; acervo: James Ensor, Mask and Crustaceans
+- **Citação completa:**
+
+> "eles então se apercebem de que são apenas máscaras, aparência, desejo, apetite insaciável, mas vazios de toda substância."
+
