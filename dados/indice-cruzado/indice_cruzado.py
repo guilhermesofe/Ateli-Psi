@@ -138,7 +138,8 @@ obras = [(a, o) for a, v in acv["artistas"].items() for o in v["obras"]]
 TITULO_FORA = {"retrato", "estudo", "paisagem", "natureza", "sem", "titulo", "composicao", "vista",
     "are", "atenas", "alem", "espaco", "construcao", "elementos", "capa", "campo", "campos", "dias", "anos", "ano",
     "um", "uma", "dois", "duas", "tres", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze",
-    "treze", "catorze", "quatorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte", "cem", "mil"}
+    "treze", "catorze", "quatorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte", "cem", "mil",
+    "pelo", "pela", "pelos", "pelas", "para", "com", "sua", "seu", "fim"}
 
 def termos_do_titulo(t):
     """n-gramas do título (3, 2 e 1 palavras) que batem com um verbete; palavras ambíguas ficam de fora."""
@@ -162,7 +163,7 @@ lig, sem = [], collections.defaultdict(list)
 obras_ligadas = set(); obras_com_r = 0; elementos_total = 0
 for artista, o in obras:
     itens = [x.strip() for x in (o.get("r") or "").split(",") if x.strip()]
-    link = f"https://www.wikidata.org/wiki/{o['q']}" if o.get("q") else ""
+    link = (f"https://www.wikidata.org/wiki/{o['q']}" if re.fullmatch(r"Q\d+", o.get("q") or "") else (o.get("refs") or [""])[0])
     ja = set()
     if itens:
         obras_com_r += 1
