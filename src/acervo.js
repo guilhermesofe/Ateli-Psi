@@ -294,6 +294,12 @@ window.FICHAS = {
 
 /* ---------- artistas ---------- */
 window.ARTISTAS = {
+  'Peter Nicolai Arbo': ['1831–1892', 'Noruega', 'rom', 'Pintor norueguês formado em Düsseldorf; dedicou-se à mitologia nórdica e à história da Noruega.', 'Pintura histórica, cenas mitológicas dramáticas.', 'Céus escuros, azuis e dourados.'],
+  'Hermann Hendrich': ['1854–1931', 'Alemanha', 'sim', 'Pintor de temas wagnerianos e da mitologia germânica; pintou o ciclo do Anel para a Nibelungenhalle de Königswinter.', 'Visões mitológicas, figuras diluídas na névoa e na luz.', 'Roxos, castanhos e clarões de fogo.'],
+  'Konrad Witz': ['c. 1400–c. 1446', 'Suíça / Alemanha', 'ren', 'Pintor ativo em Basileia; um dos pioneiros da paisagem realista na pintura do Norte.', 'Volumes sólidos, água e paisagem observadas do natural.', 'Vermelhos intensos e verdes de paisagem.'],
+  'Joachim Patinir': ['c. 1480–1524', 'Flandres', 'ren', 'Pintor de Antuérpia, considerado o criador da paisagem como gênero.', 'Paisagens vastas vistas do alto, figuras pequenas.', 'Azuis no fundo, verdes e castanhos no primeiro plano.'],
+  'Charles-François Daubigny': ['1817–1878', 'França', 'imp', 'Pintor da Escola de Barbizon, precursor do Impressionismo; pintava rios a bordo de seu barco-ateliê.', 'Paisagens de rio ao ar livre, pincelada solta.', 'Verdes, cinzas e reflexos na água.'],
+  'Max Beckmann': ['1884–1950', 'Alemanha', 'exp', 'Pintor alemão marcado pelas duas guerras; exilou-se em Amsterdã e nos Estados Unidos.', 'Figuras deformadas, contornos negros, trípticos alegóricos.', 'Negros fortes, vermelhos e azuis.'],
   'Sandro Botticelli': ['1445–1510', 'Itália', 'ren', 'Pintor florentino ligado aos Médici. No fim da vida aderiu às ideias de Savonarola e mudou de estilo.', 'Linha elegante, figuras etéreas, mitologia neoplatônica.', 'Verdes-água, ouro, rosados translúcidos.'],
   'Michelangelo': ['1475–1564', 'Itália', 'ren', 'Escultor, pintor e arquiteto. Pintou o teto e o Juízo Final da Capela Sistina.', 'Corpos monumentais, tensão física, terribilità.', 'Carnações quentes e azul-lápis.'],
   'Leonardo da Vinci': ['1452–1519', 'Itália', 'ren', 'Pintor, inventor e cientista; poucas pinturas concluídas.', 'Sfumato, observação científica, mistério psicológico.', 'Ocres e verdes velados.'],
