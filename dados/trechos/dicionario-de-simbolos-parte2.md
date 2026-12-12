@@ -2567,7 +2567,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
 - **Âncora editorial (Ateliê Psi):** Vermelha como a vida, anunciadora do perpétuo renascimento do dia, a estrela da manhã é para os pawnees o próprio princípio da vida, que deixa aos homens o dom de viver.
 - **Uso:** legenda
-- **Cruzamentos:** estrela da manhã, Vênus, vermelho, vida, renascimento do dia, eterno retorno, pawnees, Hako, pluma de águia, respiração, Tirawa-Atius, coras, Trindade, astecas, maias, poesia árabe e persa; Turner, The Evening Star (Vênus no céu do crepúsculo = a estrela que anuncia e se retira); Fragonard, Aurora Triumphing over Night
+- **Cruzamentos:** estrela da manhã, Vênus, vermelho, vida, renascimento do dia, eterno retorno, pawnees, Hako, pluma de águia, respiração, Tirawa-Atius, coras, Trindade, astecas, maias, poesia árabe e persa; Turner, The Evening Star (Vênus no céu do crepúsculo = a estrela que anuncia e se retira); Jean-Honoré Fragonard, Aurora Triumphing over Night
 - **Citação completa:**
 
 > "De cor vermelha, anunciadora do perpétuo renascimento do dia (princípio do eterno retorno), ela é símbolo do próprio princípio da vida. E é nesse sentido que a homenageiam os índios da pradaria (ALEC, 62). Eis um extrato de cantos do Hako, ritual dos pawnees (ibid., 145): A estrela da manhã assemelha-se a um homem inteiramente pintado de vermelho; tal é a cor da vida. [...] A macia e penugenta pluma é o símbolo da respiração e da vida... Estrela da Manhã, aproxima-te ainda mais. Traz-nos a força e a renovação... Seu brilho diminui de intensidade; ela recua, retornando para o lugar onde habita e de onde veio. Nós a contemplamos a desaparecer, diante de nossos olhos. Ela nos deixou o dom de vida,"
@@ -7411,7 +7411,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
 - **Âncora editorial (Ateliê Psi):** A manhã simboliza o tempo em que a luz ainda está pura, os inícios em que nada está corrompido: é símbolo de pureza e de promessa, a hora da vida paradisíaca e da confiança.
 - **Uso:** legenda
-- **Cruzamentos:** manhã, Bíblia, favores divinos, justiça, luz pura, inícios, pureza, promessa, vida paradisíaca, confiança; acervo: Caspar David Friedrich, Morning in the Riesengebirge; Claude Monet, Impressão, nascer do sol; Fragonard, Aurora Triumphing over Night
+- **Cruzamentos:** manhã, Bíblia, favores divinos, justiça, luz pura, inícios, pureza, promessa, vida paradisíaca, confiança; acervo: Caspar David Friedrich, Morning in the Riesengebirge; Claude Monet, Impressão, nascer do sol; Jean-Honoré Fragonard, Aurora Triumphing over Night
 - **Citação completa:**
 
 > "A manhã é ao mesmo tempo símbolo de pureza e de promessa: é a hora da vida paradisíaca."
