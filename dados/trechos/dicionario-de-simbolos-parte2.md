@@ -5345,7 +5345,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Conífera, o lariço é símbolo de imortalidade; na Sibéria é a Árvore do mundo de onde descendem o Sol e a Lua.
 - **Uso:** legenda
-- **Cruzamentos:** lariço, conífera, imortalidade, Árvore do mundo, Sibéria, Sol, Lua, pássaros de ouro e prata, cipreste, fúnebre
+- **Cruzamentos:** lariço, conífera, imortalidade, Árvore do mundo, Sibéria, Sol, Lua, pássaros de ouro e prata, cipreste, fúnebre; acervo: Franz Marc, Little larch tree; Vincent van Gogh, Ciprestes; Vincent van Gogh, Road with Cypress and Star
 - **Citação completa:**
 
 > "Entre os povos da Sibéria, desempenha em nome disso o papel de Árvore* do mundo, da qual descendem o Sol e a Lua, figurados por pássaros de ouro e de prata."
