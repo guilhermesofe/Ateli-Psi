@@ -7,6 +7,10 @@ Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exat
 | Caminho | Conteúdo |
 |---|---|
 | `trechos/o-homem-e-seus-simbolos.md` / `.json` | 355 trechos de *O Homem e seus Símbolos* (concluído) |
+| `trechos/os-arquetipos-oc9-1.md` / `.json` | 370 trechos de *Os Arquétipos e o Inconsciente Coletivo* (OC 9/1, concluído: Partes 01–18, 225 legenda / 145 base) |
+| `fontes/oc9-1.txt` | Texto do PDF do OC 9/1 (pdftotext), usado para conferir citações |
+| `fontes/doc-trechos-oc9-1.txt` | Exportação em texto do Doc de trechos do OC 9/1 |
+| `ferramentas/gen_oc91.py` | Gerador das Partes 17–18 do OC 9/1, com conferência automática das citações no texto do PDF |
 | `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (Doc Parte 1, encerrado) |
 | `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–944 (Doc Parte 2, em andamento) |
 | `planilhas/piloto-*.csv` | Planilha "Índice Cruzado — Piloto Elementos das Obras" (aba principal e aba "Grupos 9-11"); `piloto-inicial-11-12.csv` é a primeira versão do piloto |
@@ -17,19 +21,25 @@ Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exat
 | `ferramentas/parse_trechos.py` | Converte o texto exportado de um Doc de trechos em `.md` + `.json` |
 | `ferramentas/xlsx2csv.py` | Converte cada aba de um `.xlsx` em CSV |
 
-Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (só Dicionário), `fonte`, `classificacao`, `ancora`, `uso`, `citacao`, `cruzamentos` (vazio em *O Homem e seus Símbolos*). Cada JSON traz também `blocos` (cabeçalho de cada bloco, com totais).
+Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (só Dicionário), `fonte`, `classificacao`, `ancora`, `uso`, `citacao`, `cruzamentos` (vazio em *O Homem e seus Símbolos*), `obs` (Obs. editorial, quando houver). Cada JSON traz também `blocos` (cabeçalho de cada bloco, com totais).
 
 ### Fontes originais (Google Drive)
 
+- Trechos do OC 9/1 (*Os Arquétipos e o Inconsciente Coletivo*): Doc `1mEOruyF3aXRHmda__muwF5DsOGnWLbCaqZ8TofNmhC8`; PDF `1g2FpnUSYL99EoHMmilHA67dnuwsD36W4`
 - Trechos de *O Homem e seus Símbolos*: Doc `1rgp-LakUBVj2E7eiwGc_YsoDQP41kNVgn6_EzjH4VQs`
 - Dicionário, Parte 1 (trechos 1–673): Doc `1n0qOecXPtq6kMaQ5epUYAzy9tmUz8d5XiN_R6GaR8g8`
 - Dicionário, Parte 2 (trechos 674 em diante): Doc `1ckyNbGtQMIBAwnzV7B3keHBv1ADpCwtL7OZpnaHr7no`
 - Planilha do piloto: `1aBdzuRGz-trgwbok4nXjXx4x_SY6tuESKYX540HFml0`
-- Planilha do Índice Cruzado do acervo completo: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`
+- Planilha do Índice Cruzado do acervo completo (com OC 9/1): `1F-6jTAh3fwSIDRLHcitV4km67lv9WTlFbsmySFE2mo8` (a anterior, sem o OC 9/1: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`)
 - Árvore Taxonômica Mestre: Doc `1JNypeeyZS2km9G8HpNqVdjqtbk4VfqwmlZagylQO34U`
 - Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` no branch `claude/modest-bohr-vdkif5` deste repositório
 
 ## 2. Onde o trabalho parou
+
+### OC 9/1 — CONCLUÍDO
+Trechos 1–370 (Partes 01–18, §§ 1–718, incluindo o Anexo: Mandalas). 225 legenda / 145 base.
+Pendente: conferir à mão 34 trechos antigos (Partes 01–10) que a busca automática não achou no PDF.
+Para converter o Doc: trocar `PARTE n`/`Parte n` por `Bloco n —` e `Citação:` por `Citação completa:` antes de rodar `parse_trechos.py`.
 
 ### O Homem e seus Símbolos — CONCLUÍDO
 Trechos 1–355 (Blocos 01–08, até a p. 310; Notas e fontes, pp. 311–316, sem trechos). 260 legenda / 95 base.
