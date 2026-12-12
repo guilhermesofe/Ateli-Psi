@@ -301,6 +301,15 @@
     "Total do Bloco 41: 6 trechos (6 legenda / 0 base) — Trechos 1560–1565",
     "Total acumulado (Dicionário de Símbolos): 1565 trechos (1554 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 42,
+   "cabecalho": [
+    "Bloco 42 (Arquivo 321–360, pág. 31 | Livro pp. 650–651)",
+    "Páginas cobertas: verbetes OCO a OGRE (OITO, iniciado na p. 651, fica para o Bloco 43)",
+    "Total do Bloco 42: 6 trechos (6 legenda / 0 base) — Trechos 1566–1571",
+    "Total acumulado (Dicionário de Símbolos): 1571 trechos (1560 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -11899,6 +11908,84 @@
    "citacao": "\"É assim que a criação, mesmo a dos deuses, é oriunda das águas primordiais.\"",
    "cruzamentos": "oceano, Egito, emersão, terra, vida, Nilo, águas primordiais, criação, deuses, Terra que emerge, Manannan, Mac Lir, filho do Oceano, primordialidade; acervo: George Frederic Watts, Depois do Dilúvio",
    "verbete": "OCEANO"
+  },
+  {
+   "numero": 1566,
+   "titulo": "O oco: o verso do ser",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 42,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCO (p. 650)",
+   "classificacao": "2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo",
+   "ancora": "Oposto à montanha e ligado à caverna, o oco é o receptáculo vazio da existência, a outra face do ser e da vida: residência da morte, do passado, do inconsciente ou do possível.",
+   "uso": "legenda",
+   "citacao": "\"Por tudo isso se faz dele a residência da morte, do passado, do inconsciente, ou do possível.\"",
+   "cruzamentos": "oco, côncavo, montanha, caverna, profundeza, vazio, virtualidade, passivo, negativo, outra face, verso, receptáculo, morte, passado, inconsciente, possível, aspecto noturno, árvore oca; acervo: Caspar David Friedrich, Abadia no Carvalhal; O Homem e seus Símbolos (von Franz), A realização da sombra",
+   "verbete": "OCO"
+  },
+  {
+   "numero": 1567,
+   "titulo": "O octógono batismal: a ressurreição",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 42,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCTÓGONO (p. 650)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "As pias batismais são muitas vezes octogonais: segundo Santo Ambrósio, o octógono simboliza a ressurreição e o hexágono a morte; mergulhado na pia, o neófito atinge a vida eterna.",
+   "uso": "legenda",
+   "citacao": "\"A forma octogonal simboliza a ressurreição, enquanto o hexágono seria o signo da morte, segundo a simbólica cristã de Santo Ambrósio\"",
+   "cruzamentos": "octógono, pias batismais, oito pilares, rotunda, ressurreição, hexágono, morte, Santo Ambrósio, simbólica pagã, vida eterna, neófito, batismo, enterro, renascimento, estado de graça; acervo: Leonardo da Vinci, O Batismo de Cristo; Piero della Francesca, O Batismo de Cristo",
+   "verbete": "OCTÓGONO"
+  },
+  {
+   "numero": 1568,
+   "titulo": "O odre: o caos sem aberturas",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 42,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ODRE (p. 650)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Na China, o odre é o caos primordial, animal sem cabeça e sem aberturas; quando lhe furaram as sete aberturas, uma por dia, ele morreu — morte e segundo nascimento iniciáticos.",
+   "uso": "legenda",
+   "citacao": "\"O que representa, ao mesmo tempo, uma morte e um segundo nascimento iniciatórios.\"",
+   "cruzamentos": "odre, China, caos primordial, Huen-Tuen, indiferenciado, sem cabeça, aberturas, órgãos dos sentidos, Tchuang-tse, sete aberturas, morte, segundo nascimento, iniciação, Relâmpago, fole, forja, Céu, chuva de sangue; acervo: Hieronymus Bosch, O Concerto no Ovo",
+   "verbete": "ODRE"
+  },
+  {
+   "numero": 1569,
+   "titulo": "O ogre: a força cega e devoradora",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 42,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 650)",
+   "classificacao": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+   "ancora": "O ogre dos contos lembra os Gigantes, os Titãs e Cronos: força cega e devoradora que exige sua ração de carne fresca, e que o Pequeno Polegar engana facilmente.",
+   "uso": "legenda",
+   "citacao": "\"Ele precisa de sua ração quotidiana de carne fresca, e o Pequeno Polegar engana-o facilmente, fazendo-o engolir suas próprias filhas\"",
+   "cruzamentos": "ogre, contos, Gigantes, Titãs, Cronos, força cega, devoração, carne fresca, Pequeno Polegar, filhas, voracidade, monstro; acervo: Francisco de Goya, Saturno devorando um filho; Peter Paul Rubens, Saturno",
+   "verbete": "OGRE"
+  },
+  {
+   "numero": 1570,
+   "titulo": "O ogre: o pai que não suporta partilhar",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 42,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 651)",
+   "classificacao": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+   "ancora": "O ogre é o tempo que se engendra e se devora, mas também a imagem hipertrofiada do pai que quer guardar a onipotência e prefere a morte dos filhos ao seu crescimento; é ainda o Estado, o imposto, a guerra, o tirano.",
+   "uso": "legenda",
+   "citacao": "\"Não é a imagem hipertrofiada e caricatural do pai que deseja guardar indefinidamente sua onipotência e não suporta a idéia de partilhá-la ou de renunciar a ela?\"",
+   "cruzamentos": "ogre, tempo, devoração, pai, onipotência, filhos, desenvolvimento, função, espantalho, Estado, imposto, guerra, tirano, Cronos, complexo paterno; acervo: Francisco de Goya, Saturno devorando um filho; O Homem e seus Símbolos (Henderson), Heróis e fabricantes de heróis",
+   "verbete": "OGRE"
+  },
+  {
+   "numero": 1571,
+   "titulo": "O ogre: lugar das metamorfoses",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 42,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 651)",
+   "classificacao": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
+   "ancora": "O ogre liga-se ao monstro que engole e cospe, lugar das metamorfoses de onde a vítima deve sair transfigurada; junta-se ao mito do tempo e da morte, que desfaz tudo o que nasce da matéria.",
+   "uso": "legenda",
+   "citacao": "\"Liga-se assim à simbólica do monstro, que engole e cospe, lugar das metamorfoses, de onde a vítima deve sair transfigurada.\"",
+   "cruzamentos": "ogre, monstro, engolir, cuspir, metamorfose, vítima, transfiguração, Cronos, tempo, morte, matéria, Espírito imortal, aniquilação, Cibele, deuses; acervo: Hieronymus Bosch, Last Judgement; O Homem e seus Símbolos (Henderson), A batalha pela libertação contra o dragão",
+   "verbete": "OGRE"
   }
  ]
 }

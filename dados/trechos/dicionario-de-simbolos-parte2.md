@@ -10046,3 +10046,76 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "É assim que a criação, mesmo a dos deuses, é oriunda das águas primordiais."
 
+
+## Bloco 42 (Arquivo 321–360, pág. 31 | Livro pp. 650–651)
+
+- Páginas cobertas: verbetes OCO a OGRE (OITO, iniciado na p. 651, fica para o Bloco 43)
+- Total do Bloco 42: 6 trechos (6 legenda / 0 base) — Trechos 1566–1571
+- Total acumulado (Dicionário de Símbolos): 1571 trechos (1560 legenda / 11 base)
+
+### Trecho 1566 — O oco: o verso do ser
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCO (p. 650)
+- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Âncora editorial (Ateliê Psi):** Oposto à montanha e ligado à caverna, o oco é o receptáculo vazio da existência, a outra face do ser e da vida: residência da morte, do passado, do inconsciente ou do possível.
+- **Uso:** legenda
+- **Cruzamentos:** oco, côncavo, montanha, caverna, profundeza, vazio, virtualidade, passivo, negativo, outra face, verso, receptáculo, morte, passado, inconsciente, possível, aspecto noturno, árvore oca; acervo: Caspar David Friedrich, Abadia no Carvalhal; O Homem e seus Símbolos (von Franz), A realização da sombra
+- **Citação completa:**
+
+> "Por tudo isso se faz dele a residência da morte, do passado, do inconsciente, ou do possível."
+
+### Trecho 1567 — O octógono batismal: a ressurreição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OCTÓGONO (p. 650)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** As pias batismais são muitas vezes octogonais: segundo Santo Ambrósio, o octógono simboliza a ressurreição e o hexágono a morte; mergulhado na pia, o neófito atinge a vida eterna.
+- **Uso:** legenda
+- **Cruzamentos:** octógono, pias batismais, oito pilares, rotunda, ressurreição, hexágono, morte, Santo Ambrósio, simbólica pagã, vida eterna, neófito, batismo, enterro, renascimento, estado de graça; acervo: Leonardo da Vinci, O Batismo de Cristo; Piero della Francesca, O Batismo de Cristo
+- **Citação completa:**
+
+> "A forma octogonal simboliza a ressurreição, enquanto o hexágono seria o signo da morte, segundo a simbólica cristã de Santo Ambrósio"
+
+### Trecho 1568 — O odre: o caos sem aberturas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ODRE (p. 650)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na China, o odre é o caos primordial, animal sem cabeça e sem aberturas; quando lhe furaram as sete aberturas, uma por dia, ele morreu — morte e segundo nascimento iniciáticos.
+- **Uso:** legenda
+- **Cruzamentos:** odre, China, caos primordial, Huen-Tuen, indiferenciado, sem cabeça, aberturas, órgãos dos sentidos, Tchuang-tse, sete aberturas, morte, segundo nascimento, iniciação, Relâmpago, fole, forja, Céu, chuva de sangue; acervo: Hieronymus Bosch, O Concerto no Ovo
+- **Citação completa:**
+
+> "O que representa, ao mesmo tempo, uma morte e um segundo nascimento iniciatórios."
+
+### Trecho 1569 — O ogre: a força cega e devoradora
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 650)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O ogre dos contos lembra os Gigantes, os Titãs e Cronos: força cega e devoradora que exige sua ração de carne fresca, e que o Pequeno Polegar engana facilmente.
+- **Uso:** legenda
+- **Cruzamentos:** ogre, contos, Gigantes, Titãs, Cronos, força cega, devoração, carne fresca, Pequeno Polegar, filhas, voracidade, monstro; acervo: Francisco de Goya, Saturno devorando um filho; Peter Paul Rubens, Saturno
+- **Citação completa:**
+
+> "Ele precisa de sua ração quotidiana de carne fresca, e o Pequeno Polegar engana-o facilmente, fazendo-o engolir suas próprias filhas"
+
+### Trecho 1570 — O ogre: o pai que não suporta partilhar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 651)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** O ogre é o tempo que se engendra e se devora, mas também a imagem hipertrofiada do pai que quer guardar a onipotência e prefere a morte dos filhos ao seu crescimento; é ainda o Estado, o imposto, a guerra, o tirano.
+- **Uso:** legenda
+- **Cruzamentos:** ogre, tempo, devoração, pai, onipotência, filhos, desenvolvimento, função, espantalho, Estado, imposto, guerra, tirano, Cronos, complexo paterno; acervo: Francisco de Goya, Saturno devorando um filho; O Homem e seus Símbolos (Henderson), Heróis e fabricantes de heróis
+- **Citação completa:**
+
+> "Não é a imagem hipertrofiada e caricatural do pai que deseja guardar indefinidamente sua onipotência e não suporta a idéia de partilhá-la ou de renunciar a ela?"
+
+### Trecho 1571 — O ogre: lugar das metamorfoses
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OGRE (p. 651)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** O ogre liga-se ao monstro que engole e cospe, lugar das metamorfoses de onde a vítima deve sair transfigurada; junta-se ao mito do tempo e da morte, que desfaz tudo o que nasce da matéria.
+- **Uso:** legenda
+- **Cruzamentos:** ogre, monstro, engolir, cuspir, metamorfose, vítima, transfiguração, Cronos, tempo, morte, matéria, Espírito imortal, aniquilação, Cibele, deuses; acervo: Hieronymus Bosch, Last Judgement; O Homem e seus Símbolos (Henderson), A batalha pela libertação contra o dragão
+- **Citação completa:**
+
+> "Liga-se assim à simbólica do monstro, que engole e cospe, lugar das metamorfoses, de onde a vítima deve sair transfigurada."
+
