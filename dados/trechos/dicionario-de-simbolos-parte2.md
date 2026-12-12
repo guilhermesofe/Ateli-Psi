@@ -14128,15 +14128,15 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 > "O círculo e o quadrado simbolizam dois aspectos fundamentais de Deus: a unidade e a manifestação divina."
 
 
-## Bloco 130 (Arquivo 401–440, págs. 3–5 | Livro pp. 755–759)
+## Bloco 130 (Arquivo 401–440, págs. 3–5 | Livro pp. 754–759)
 
-- Páginas cobertas: 755–759
+- Páginas cobertas: 754–759
 - Total do Bloco 130: 3 trechos (3 legenda / 0 base) — Trechos 1881–1883
 - Total acumulado (Dicionário de Símbolos): 1883 trechos (1872 legenda / 11 base)
 
 ### Trecho 1881 — O quadrado mágico, poder encerrado
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUADRADO MÁGICO (p. 755)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete QUADRADO MÁGICO (p. 754)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Com seus limites estritos, o quadrado evoca o secreto e o poder oculto; o quadrado mágico capta e mobiliza um poder encerrando-o na representação simbólica do nome ou do algarismo de quem o detém.
 - **Uso:** legenda
