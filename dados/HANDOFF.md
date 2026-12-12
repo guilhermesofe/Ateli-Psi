@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 18). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 19). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -57,11 +57,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 16 | 525–541 | JÚPITER a LEBRE-COELHO | 1125–1168 | 44/0 | Parte 2 |
 | 17 | 541–555 | LEBRE-COELHO (cont.) a LIVRO | 1169–1213 | 45/0 | Parte 2 |
 | 18 | 555–566 | LOBO, LOBA a LUA NEGRA | 1214–1251 | 38/0 | Parte 2 |
+| 19 | 566–572 | LUA NEGRA (cont.) a MAÇÃ, MACIEIRA | 1252–1277 | 26/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1251 trechos (1240 legenda / 11 base).
+**Acumulado do Dicionário:** 1277 trechos (1266 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1251, verbete LUA NEGRA (p. 566), no Doc Parte 2.
-**Próximo:** Bloco 19, a partir da continuação de LUA NEGRA, na p. 566 do livro (arquivo `…-281-320.pdf`, pág. 29, página da esquerda), numerando a partir do Trecho 1252. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1277, verbete MAÇÃ, MACIEIRA (p. 572), no Doc Parte 2.
+**Próximo:** Bloco 20, a partir da continuação de MAÇÃ, MACIEIRA (depois de Avalon/Merlim), na p. 572 do livro (arquivo `…-281-320.pdf`, pág. 32, página da esquerda), numerando a partir do Trecho 1278. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
