@@ -1,0 +1,212 @@
+"""Índice Cruzado — liga o que cada obra retrata (campo "r" do acervo, vindo do Wikidata)
+aos verbetes e trechos do Dicionário de Símbolos e de O Homem e seus Símbolos.
+Uso: python3 -I indice_cruzado.py acervo.json dic1.txt dic2.txt homem.txt saida.xlsx
+Rodar de novo sempre que houver mais trechos: os verbetes novos entram sozinhos."""
+import json, re, sys, unicodedata, collections, datetime
+from openpyxl import Workbook
+
+acervo_p, dic1, dic2, homem_p, out = sys.argv[1:6]
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+def blocos(txt, rx):
+    partes = re.split(rx, txt)
+    # partes: [antes, num, resto, num, resto...]
+    for i in range(1, len(partes) - 1, 2):
+        yield int(partes[i]), partes[i + 1]
+
+# ---------- Dicionário ----------
+dic = {}
+txt = open(dic1, encoding="utf-8-sig").read() + "\n" + open(dic2, encoding="utf-8-sig").read()
+for n, corpo in blocos(txt, r"\n\s*Trecho (\d+) — "):
+    titulo = corpo.split("\n", 1)[0].strip()
+    m = re.search(r"verbetes? (.+?) \(pp?\.", corpo)
+    cit = re.search(r'Citação completa:\s*"?(.*?)"?\s*(?:\n\s*\n|\Z)', corpo, re.S)
+    if not m:
+        continue
+    dic[n] = {"titulo": titulo, "verbete_bruto": m.group(1).strip(), "cit": (cit.group(1).strip() if cit else ""), "texto": corpo}
+
+def chaves_do_verbete(v):
+    """'ASNO, JUMENTA' -> ASNO, JUMENTA ; 'AFRODITE (Vênus)' -> AFRODITE, VÊNUS ; 'AUM (ou OM)' -> AUM, OM"""
+    nomes = []
+    for p in re.findall(r"\(([^)]*)\)", v):
+        p = re.sub(r"^ou\s+", "", p.strip())
+        if p and (p.isupper() or re.fullmatch(r"[A-ZÀ-Ü][a-zà-ü]+", p)):
+            nomes.append(p)
+    base = re.sub(r"\([^)]*\)", "", v)
+    for p in re.split(r",| e | ou ", base):
+        p = p.strip()
+        if p and p.upper() == p:
+            nomes.append(p)
+    return nomes
+
+def singular(w):
+    cands = [w]
+    for suf, rep in (("oes", "ao"), ("aes", "ao"), ("ais", "al"), ("eis", "el"), ("is", "il"), ("res", "r"), ("zes", "z"), ("ses", "s"), ("s", "")):
+        if w.endswith(suf) and len(w) > len(suf) + 2:
+            cands.append(w[: -len(suf)] + rep)
+    return cands
+
+verbetes = collections.defaultdict(list)   # chave normalizada -> [nº trecho]
+nome_verbete = {}
+for n, d in sorted(dic.items()):
+    principal = chaves_do_verbete(d["verbete_bruto"])
+    rotulo = d["verbete_bruto"]
+    for k in principal:
+        nk = norm(k)
+        for forma in {nk, *singular(nk)}:   # ANJOS também responde por "anjo"
+            if n not in verbetes[forma]:
+                verbetes[forma].append(n)
+            nome_verbete.setdefault(forma, re.sub(r"\s*\([^)]*\)", "", rotulo).strip())
+
+# Sinônimos seguros (rótulo do Wikidata -> verbete). Só valem se o verbete já existir.
+ALIAS = {
+    "jesus": "cristo", "jesus cristo": "cristo", "cristo": "cristo",
+    "cachorro": "cao", "barco": "barca", "pomba": "pomba", "pombo": "pomba",
+    "cobra": "serpente", "veado": "cervo", "caveira": "cranio", "venus": "afrodite",
+    "lua": "lua", "sol": "sol", "estrela": "estrela", "satanas": "diabo", "lucifer": "diabo",
+    "cupido": "eros", "monte": "montanha", "rio": "rio", "mar": "mar", "oceano": "oceano",
+    "fogo": "fogo", "chama": "chama", "nu": "nudez", "nudez": "nudez",
+}
+
+# Palavras ambíguas em português (ex.: "canto" = canção ou esquina; "arco" = arma ou arquitetura): nunca ligar.
+AMBIGUAS = {"banco", "corte", "canto", "arco", "arcos", "disco", "antigo", "antigos", "antiga", "antigas", "cor", "dia", "assento"}
+
+def acha_verbete(rotulo):
+    r = norm(rotulo)
+    if r in AMBIGUAS:
+        return None
+    for c in [ALIAS.get(r, r)] + singular(r):
+        c = ALIAS.get(c, c)
+        if c in verbetes:
+            return c
+    return None
+
+# ---------- O Homem e seus Símbolos ----------
+homem = {}
+ht = open(homem_p, encoding="utf-8-sig").read()
+for n, corpo in blocos(ht, r"\n\s*Trecho (\d+) — "):
+    homem[n] = {"titulo": corpo.split("\n", 1)[0].strip(), "texto": corpo}
+
+def homem_para(chave):
+    if len(chave) < 4:
+        return []
+    rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
+    return [n for n, h in sorted(homem.items()) if rx.search(norm(h["titulo"]))]
+
+# ---------- Acervo ----------
+acv = json.load(open(acervo_p, encoding="utf-8"))
+obras = [(a, o) for a, v in acv["artistas"].items() for o in v["obras"]]
+
+# No título: palavras genéricas, números, inglês que coincide com verbete e nomes de lugar.
+TITULO_FORA = {"retrato", "estudo", "paisagem", "natureza", "sem", "titulo", "composicao", "vista",
+    "are", "atenas", "alem", "espaco", "construcao", "elementos", "capa", "campo", "campos", "dias", "anos", "ano",
+    "um", "uma", "dois", "duas", "tres", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze",
+    "treze", "catorze", "quatorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte", "cem", "mil"}
+
+def termos_do_titulo(t):
+    """n-gramas do título (3, 2 e 1 palavras) que batem com um verbete; palavras ambíguas ficam de fora."""
+    orig = re.findall(r"[A-Za-zÀ-ÿ]+(?:[-'][A-Za-zÀ-ÿ]+)*", t or "")
+    pal = [norm(w) for w in orig]
+    usados, out = set(), []
+    for tam in (3, 2, 1):
+        for i in range(len(pal) - tam + 1):
+            if any(j in usados for j in range(i, i + tam)):
+                continue
+            g = " ".join(pal[i:i + tam])
+            if (tam == 1 and len(g) < 3) or g in TITULO_FORA:
+                continue
+            k = acha_verbete(" ".join(orig[i:i + tam]))
+            if k:
+                out.append((" ".join(orig[i:i + tam]), k)); usados.update(range(i, i + tam))
+    return out
+
+titulo_lig = 0; obras_tit = set(); obras_sem_r_tit = set()
+lig, sem = [], collections.defaultdict(list)
+obras_ligadas = set(); obras_com_r = 0; elementos_total = 0
+for artista, o in obras:
+    itens = [x.strip() for x in (o.get("r") or "").split(",") if x.strip()]
+    link = f"https://www.wikidata.org/wiki/{o['q']}" if o.get("q") else ""
+    ja = set()
+    if itens:
+        obras_com_r += 1
+    for it in itens:
+        elementos_total += 1
+        k = acha_verbete(it)
+        if not k:
+            sem[it].append(f"{artista}, {o.get('t','')}")
+            continue
+        ns = verbetes[k]
+        hs = homem_para(k)
+        d0 = dic[ns[0]]
+        ja.add(nome_verbete[k])
+        lig.append([o.get("q", ""), o.get("t", ""), artista, o.get("a", ""), o.get("m", ""), "Wikidata (retrata)", it, nome_verbete[k],
+                    "; ".join(f"{n} — {dic[n]['titulo']}" for n in ns),
+                    f"{ns[0]} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
+                    "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), link])
+        obras_ligadas.add(o.get("q") or o.get("t"))
+    # Remissões pelo título da obra (mesmo critério estrito)
+    for termo, k in termos_do_titulo(o.get("t", "")):
+        if nome_verbete[k] in ja:
+            continue
+        ja.add(nome_verbete[k])
+        ns = verbetes[k]; hs = homem_para(k); d0 = dic[ns[0]]
+        lig.append([o.get("q", ""), o.get("t", ""), artista, o.get("a", ""), o.get("m", ""), "Título da obra", termo, nome_verbete[k],
+                    "; ".join(f"{n} — {dic[n]['titulo']}" for n in ns),
+                    f"{ns[0]} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
+                    "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), link])
+        titulo_lig += 1
+        obras_tit.add(o.get("q") or o.get("t"))
+        if not itens: obras_sem_r_tit.add(o.get("q") or o.get("t"))
+
+# ---------- Obras mais citadas nos trechos ----------
+textos = [("Dicionário", n, norm(d["texto"])) for n, d in dic.items()] + [("Homem", n, norm(h["texto"])) for n, h in homem.items()]
+cit = []
+for artista, o in obras:
+    sobren = norm(artista).split()[-1]
+    titulos = {norm(o.get("t", "")), norm(o.get("en", ""))}
+    titulos = {t for t in titulos if len(t) >= 8 or len(t.split()) >= 2}
+    if not titulos:
+        continue
+    achados = []
+    for livro, n, tx in textos:
+        if sobren in tx.split() and any(re.search(r"\b" + re.escape(t) + r"\b", tx) for t in titulos):
+            achados.append(("D" if livro == "Dicionário" else "H") + str(n))
+    if achados:
+        cit.append([len(achados), o.get("t", ""), artista, o.get("a", ""), o.get("q", ""), ", ".join(achados)])
+cit.sort(key=lambda x: -x[0])
+
+# ---------- Planilha ----------
+wb = Workbook()
+ws = wb.active; ws.title = "Resumo"
+hoje = datetime.date.today().isoformat()
+res = [["Índice Cruzado — Acervo completo", ""], ["Gerado em", hoje],
+       ["Trechos do Dicionário lidos", f"{len(dic)} (até o nº {max(dic)}; verbetes {len(verbetes)})"],
+       ["Trechos de O Homem e seus Símbolos lidos", len(homem)],
+       ["Obras no acervo", len(obras)], ["Obras com lista do que retratam (Wikidata)", obras_com_r],
+       ["Obras com ao menos 1 elemento ligado (total)", len(obras_ligadas | obras_tit)],
+       ["  … pelo Wikidata (retrata)", len(obras_ligadas)],
+       ["Elementos (obra × item) no total", elementos_total], ["Elementos ligados a verbete", len(lig)],
+       ["Itens distintos sem verbete (aba à parte)", len(sem)],
+       ["Obras citadas nos trechos (aba Obras mais citadas)", len(cit)],
+       ["Regra", "Só ligação exata (ou plural/sinônimo seguro) entre o item do Wikidata e o nome do verbete. O resto fica na aba Sem verbete."],
+       ["Fonte do elemento", "Página do Wikidata da obra (P180, retrata, ou o próprio título registrado lá)."],
+       ["Significado", "Do próprio trecho do Dicionário (primeiro trecho do verbete)."]]
+for r in res: ws.append(r)
+w2 = wb.create_sheet("Ligações")
+w2.append(["Q", "Obra", "Artista", "Ano", "Museu", "Origem", "Elemento", "Verbete do Dicionário", "Trechos do Dicionário (nº — título)",
+           "Significado (segundo o trecho)", "Trechos de O Homem e seus Símbolos", "Fonte do elemento"])
+for r in lig: w2.append(r)
+w3 = wb.create_sheet("Sem verbete")
+w3.append(["Elemento (Wikidata)", "Nº de obras", "Exemplos"])
+for it, lst in sorted(sem.items(), key=lambda x: -len(x[1])):
+    w3.append([it, len(lst), "; ".join(lst[:3])])
+w4 = wb.create_sheet("Obras mais citadas")
+w4.append(["Posição", "Nº de trechos", "Obra", "Artista", "Ano", "Q", "Trechos (D = Dicionário, H = O Homem)"])
+for i, r in enumerate(cit[:200], 1): w4.append([i] + r)
+wb.save(out)
+print(json.dumps({"trechos_dic": len(dic), "max": max(dic), "verbetes": len(verbetes), "homem": len(homem), "obras_com_r": obras_com_r,
+                  "obras_ligadas": len(obras_ligadas), "elementos": elementos_total, "ligados": len(lig), "sem_distintos": len(sem),
+                  "obras_citadas": len(cit), "titulo_lig": titulo_lig, "obras_tit": len(obras_tit), "obras_sem_r_tit": len(obras_sem_r_tit)}, ensure_ascii=False))
