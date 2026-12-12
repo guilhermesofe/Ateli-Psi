@@ -373,6 +373,15 @@
     "Total do Bloco 49: 5 trechos (5 legenda / 0 base) — Trechos 1608–1612",
     "Total acumulado (Dicionário de Símbolos): 1612 trechos (1601 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 50,
+   "cabecalho": [
+    "Bloco 50 (Arquivo 321–360, pág. 37 | Livro p. 662)",
+    "Páginas cobertas: verbetes ORELHA (fim) e ORFEU (o verbete ORFEU continua na p. 663 e fica para o Bloco 51)",
+    "Total do Bloco 50: 4 trechos (4 legenda / 0 base) — Trechos 1613–1616",
+    "Total acumulado (Dicionário de Símbolos): 1616 trechos (1605 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -12582,6 +12591,58 @@
    "citacao": "\"A interpretação sexual obstrui, neste caso, uma outra significação: a orelha simboliza a obediência à palavra divina.\"",
    "cruzamentos": "orelha, África, dogons, bambaras, símbolo sexual, palavra, esperma, água fecundante, Fon, Mawu, Eliano, Concílio de Niceia, Verbo, Maria, Anunciação, Gaude Virgo, obediência, palavra divina, compreensão; acervo: Leonardo da Vinci, A Anunciação; Sandro Botticelli, A Anunciação de Cestello",
    "verbete": "ORELHA"
+  },
+  {
+   "numero": 1613,
+   "titulo": "A orelha: matriz da vida espiritual",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 50,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORELHA (p. 662)",
+   "classificacao": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+   "ancora": "A orelha é símbolo da comunicação recebida e passiva: em Pozan, um Buda recebe a revelação pelas orelhas, e São Paulo diz que a fé vem do ouvir — a orelha seria matriz ou canal da vida espiritual.",
+   "uso": "legenda",
+   "citacao": "\"A orelha apareceria aqui como uma matriz ou, pelo menos, como um canal da vida espiritual.\"",
+   "cruzamentos": "orelha, comunicação, passiva, Pozan, Birmânia, Buda, revelação, São Paulo, fides ex auditu, tradição oral, audição, matriz, canal, vida espiritual, bektachis, argola, druidas, Ógmios; acervo: Odilon Redon, The Buddha; Sandro Botticelli, A Anunciação",
+   "verbete": "ORELHA"
+  },
+  {
+   "numero": 1614,
+   "titulo": "As orelhas de Midas",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 50,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORELHA (p. 662)",
+   "classificacao": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+   "ancora": "Por preferir a flauta de Pã à lira de Apolo, Midas escolheu a sedução dos prazeres em lugar da harmonia da razão; suas grandes orelhas significam a imbecilidade nascida da perversão dos desejos, e escondê-las acrescenta a vaidade à luxúria e à estupidez.",
+   "uso": "legenda",
+   "citacao": "\"Suas grandes orelhas significam a imbecilidade, originária da perversão de seus desejos.\"",
+   "cruzamentos": "orelha, Midas, grandes orelhas, estupidez, flauta de Pã, lira de Apolo, sedução dos prazeres, harmonia da razão, imbecilidade, perversão dos desejos, vaidade, luxúria, vulgaridade; acervo: Nicolas Poussin, Midas e Baco; Ticiano, The Flaying of Marsyas",
+   "verbete": "ORELHA"
+  },
+  {
+   "numero": 1615,
+   "titulo": "Orfeu: o músico que enfeitiça o cosmo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 50,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORFEU (p. 662)",
+   "classificacao": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
+   "ancora": "Orfeu é o músico por excelência que, com a lira, apazigua os elementos e enfeitiça plantas, animais, homens e deuses; por essa magia obtém dos infernos a libertação de Eurídice, mas, voltando-se antes da hora, perde-a para sempre.",
+   "uso": "legenda",
+   "citacao": "\"Orfeu se destaca sempre como o músico por excelência que, com a lira ou a cítara, apazigua os elementos desencadeados pela tempestade, enfeitiça as plantas, os animais, os homens e os deuses.\"",
+   "cruzamentos": "Orfeu, músico, lira, cítara, tempestade, encantamento, plantas, animais, homens, deuses, magia da música, deuses infernais, Eurídice, serpente, Aristeu, olhar, mulheres trácias, mistérios de Elêusis, Cristo; acervo: Nicolas Poussin, Paisagem com Orfeu e Eurídice; Gustave Moreau, Orpheus on Eurydice's Tomb; John William Waterhouse, Nymphs Finding the Head of Orpheus",
+   "verbete": "ORFEU"
+  },
+  {
+   "numero": 1616,
+   "titulo": "Orfeu: a falta de coragem de escolher",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 50,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORFEU (p. 662)",
+   "classificacao": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
+   "ancora": "Sedutor em todos os níveis do cosmo e da psique, Orfeu fracassa em trazer a amada dos infernos: símbolo de quem só adormece o mal sem destruí-lo, preso entre o sublime e o banal, que morre por não ter tido a coragem de escolher.",
+   "uso": "legenda",
+   "citacao": "\"Orfeu não consegue escapar da contradição de suas aspirações ao sublime e à banalidade, e morre por não ter tido a coragem de escolher\"",
+   "cruzamentos": "Orfeu, sedutor, cosmo, psiquismo, infernos, subconsciente, consciência, fracasso, bem-amada, despojos, rio, lutador, mal, ideal, palavras, atos, vaidade, desejos, força anímica, sublime, banalidade, escolha; acervo: Gustave Moreau, Orphés; Nicolas Poussin, Paisagem com Orfeu e Eurídice",
+   "verbete": "ORFEU"
   }
  ]
 }

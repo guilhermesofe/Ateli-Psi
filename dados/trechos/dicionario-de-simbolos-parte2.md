@@ -10619,3 +10619,54 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A interpretação sexual obstrui, neste caso, uma outra significação: a orelha simboliza a obediência à palavra divina."
 
+
+## Bloco 50 (Arquivo 321–360, pág. 37 | Livro p. 662)
+
+- Páginas cobertas: verbetes ORELHA (fim) e ORFEU (o verbete ORFEU continua na p. 663 e fica para o Bloco 51)
+- Total do Bloco 50: 4 trechos (4 legenda / 0 base) — Trechos 1613–1616
+- Total acumulado (Dicionário de Símbolos): 1616 trechos (1605 legenda / 11 base)
+
+### Trecho 1613 — A orelha: matriz da vida espiritual
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORELHA (p. 662)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A orelha é símbolo da comunicação recebida e passiva: em Pozan, um Buda recebe a revelação pelas orelhas, e São Paulo diz que a fé vem do ouvir — a orelha seria matriz ou canal da vida espiritual.
+- **Uso:** legenda
+- **Cruzamentos:** orelha, comunicação, passiva, Pozan, Birmânia, Buda, revelação, São Paulo, fides ex auditu, tradição oral, audição, matriz, canal, vida espiritual, bektachis, argola, druidas, Ógmios; acervo: Odilon Redon, The Buddha; Sandro Botticelli, A Anunciação
+- **Citação completa:**
+
+> "A orelha apareceria aqui como uma matriz ou, pelo menos, como um canal da vida espiritual."
+
+### Trecho 1614 — As orelhas de Midas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORELHA (p. 662)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Por preferir a flauta de Pã à lira de Apolo, Midas escolheu a sedução dos prazeres em lugar da harmonia da razão; suas grandes orelhas significam a imbecilidade nascida da perversão dos desejos, e escondê-las acrescenta a vaidade à luxúria e à estupidez.
+- **Uso:** legenda
+- **Cruzamentos:** orelha, Midas, grandes orelhas, estupidez, flauta de Pã, lira de Apolo, sedução dos prazeres, harmonia da razão, imbecilidade, perversão dos desejos, vaidade, luxúria, vulgaridade; acervo: Nicolas Poussin, Midas e Baco; Ticiano, The Flaying of Marsyas
+- **Citação completa:**
+
+> "Suas grandes orelhas significam a imbecilidade, originária da perversão de seus desejos."
+
+### Trecho 1615 — Orfeu: o músico que enfeitiça o cosmo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORFEU (p. 662)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Orfeu é o músico por excelência que, com a lira, apazigua os elementos e enfeitiça plantas, animais, homens e deuses; por essa magia obtém dos infernos a libertação de Eurídice, mas, voltando-se antes da hora, perde-a para sempre.
+- **Uso:** legenda
+- **Cruzamentos:** Orfeu, músico, lira, cítara, tempestade, encantamento, plantas, animais, homens, deuses, magia da música, deuses infernais, Eurídice, serpente, Aristeu, olhar, mulheres trácias, mistérios de Elêusis, Cristo; acervo: Nicolas Poussin, Paisagem com Orfeu e Eurídice; Gustave Moreau, Orpheus on Eurydice's Tomb; John William Waterhouse, Nymphs Finding the Head of Orpheus
+- **Citação completa:**
+
+> "Orfeu se destaca sempre como o músico por excelência que, com a lira ou a cítara, apazigua os elementos desencadeados pela tempestade, enfeitiça as plantas, os animais, os homens e os deuses."
+
+### Trecho 1616 — Orfeu: a falta de coragem de escolher
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORFEU (p. 662)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Sedutor em todos os níveis do cosmo e da psique, Orfeu fracassa em trazer a amada dos infernos: símbolo de quem só adormece o mal sem destruí-lo, preso entre o sublime e o banal, que morre por não ter tido a coragem de escolher.
+- **Uso:** legenda
+- **Cruzamentos:** Orfeu, sedutor, cosmo, psiquismo, infernos, subconsciente, consciência, fracasso, bem-amada, despojos, rio, lutador, mal, ideal, palavras, atos, vaidade, desejos, força anímica, sublime, banalidade, escolha; acervo: Gustave Moreau, Orphés; Nicolas Poussin, Paisagem com Orfeu e Eurídice
+- **Citação completa:**
+
+> "Orfeu não consegue escapar da contradição de suas aspirações ao sublime e à banalidade, e morre por não ter tido a coragem de escolher"
+
