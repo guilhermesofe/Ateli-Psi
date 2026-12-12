@@ -104,7 +104,7 @@ EXCLUIR = {
               340: {"braco", "bracos"}, 341: {"forca", "forcas"}, 354: {"chave", "chaves"}, 73: {"cinza"}, 80: {"forca"}},
     "oc": {11: {"martelo"}, 23: {"face", "faces"}, 71: {"estrela"}, 72: {"ascensao"}, 100: {"casa"}, 132: {"faca"},
            143: {"face", "faces"}, 164: {"esfera"}, 235: {"deus"}, 279: {"fonte"}, 360: {"amor"}},
-    "oc12": {10: {"casa"}, 21: {"arvore", "folha", "folhas"}, 25: {"pelo"}, 41: {"iris"}, 65: {"virgem"}},
+    "oc12": {10: {"casa"}, 21: {"arvore", "folha", "folhas"}, 25: {"pelo"}, 41: {"iris"}, 65: {"virgem"}, 83: {"pelo"}, 96: {"igreja"}},
 }
 
 def _ok(livro, n, chave):
