@@ -4568,7 +4568,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
 - **Âncora editorial (Ateliê Psi):** A pedra imantada simboliza toda atração irresistível e misteriosa; na magia servia de talismã para provocar o amor.
 - **Uso:** legenda
-- **Cruzamentos:** ímã, magnetismo, Tales, atração, sedução, talismã, amor, Hórus, Set, ferro
+- **Cruzamentos:** ímã, magnetismo, Tales, atração, sedução, talismã, amor, Hórus, Set, ferro; acervo: Caravaggio, O Amor Conquista Tudo
 - **Citação completa:**
 
 > "O ímã simboliza toda atração magnética, irresistível e misteriosa."
@@ -4700,7 +4700,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** Formado na terra pelo raio, o jade é fecundação cósmica: na alquimia não se distingue da Pedra filosofal e é símbolo de imortalidade.
 - **Uso:** legenda
-- **Cruzamentos:** jade, yang, ouro, pérola, yin, imortalidade, Pedra filosofal, alquimia, Embrião do Imortal, selo imperial, Mandato celeste, Tríade, Eixo do Mundo
+- **Cruzamentos:** jade, yang, ouro, pérola, yin, imortalidade, Pedra filosofal, alquimia, Embrião do Imortal, selo imperial, Mandato celeste, Tríade, Eixo do Mundo; acervo: Mandalas · China, Eight Immortals and Twelve Zodiac Animals · nº 1
 - **Citação completa:**
 
 > "O jade, como o ouro, é o yang essencial. Contribui para a restauração do ser, para o seu retorno ao estado primordial."
@@ -4810,7 +4810,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
 - **Âncora editorial (Ateliê Psi):** O jaspe, que ao quebrar-se dá nascimento a outras pedras, é símbolo do parto: pedra viva, sexuada e grávida.
 - **Uso:** legenda
-- **Cruzamentos:** jaspe, parto, pedra das águias, ginecologia, Marbode, Plínio, princípio lunar, pedras vivas, alquimia, Apocalipse, verde, juventude eterna
+- **Cruzamentos:** jaspe, parto, pedra das águias, ginecologia, Marbode, Plínio, princípio lunar, pedras vivas, alquimia, Apocalipse, verde, juventude eterna; acervo: Piero della Francesca, Madonna del Parto; Rafael, La donna gravida
 - **Citação completa:**
 
 > "Pedra que se acredita possuidora de certa influência em ginecologia: símbolo do parto."
@@ -4953,7 +4953,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** O jugo é servidão e opressão; mas da mesma raiz yug vem o yoga, unir: a disciplina escolhida conduz ao domínio de si e à união com Deus.
 - **Uso:** legenda
-- **Cruzamentos:** jugo, servidão, yoga, yug, unir, disciplina, forcas caudinas, meditação, domínio de si, unidade interior, união com Deus
+- **Cruzamentos:** jugo, servidão, yoga, yug, unir, disciplina, forcas caudinas, meditação, domínio de si, unidade interior, união com Deus; acervo: Henri de Toulouse-Lautrec, Oxen under the yoke
 - **Citação completa:**
 
 > "O jugo simboliza a disciplina de duas maneiras: ou ela é sofrida de modo humilhante, e é o aspecto sombrio do símbolo [...] ou a disciplina é escolhida voluntariamente e conduz ao domínio de si, à unidade interior, à união com Deus."
@@ -4986,7 +4986,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** Na viagem noturna do Profeta, Gabriel se despede junto à Jujuba da Extremidade: além dela nenhuma criatura avança; é o limiar do deserto do Incognoscível.
 - **Uso:** legenda
-- **Cruzamentos:** jujuba, Islã, Maomé, Gabriel, limite, medida, deserto, Inconhecível, Noite do Meio de Shaaban, folhas, nomes, morte
+- **Cruzamentos:** jujuba, Islã, Maomé, Gabriel, limite, medida, deserto, Inconhecível, Noite do Meio de Shaaban, folhas, nomes, morte; acervo: Gustav Klimt, A Árvore da Vida
 - **Citação completa:**
 
 > "É tomada como o limite último, para além do qual a criatura, mesmo a mais próxima de Deus, não pode avançar. Segundo a tradição, Gabriel se despediu do Profeta nesse ponto e contentou-se em indicar-lhe como ir adiante sozinho."
