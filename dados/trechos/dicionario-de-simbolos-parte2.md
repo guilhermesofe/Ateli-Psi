@@ -10276,3 +10276,98 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "O olho único, sem pálpebra, é, por outro lado, o símbolo da Essência e do Conhecimento divino."
 
+
+## Bloco 45 (Arquivo 321–360, págs. 33–34 | Livro pp. 654–656)
+
+- Páginas cobertas: verbetes OLHO (cont.) e OLIVEIRA (o verbete OLIVEIRA continua na p. 657 e fica para o Bloco 46)
+- Total do Bloco 45: 8 trechos (8 legenda / 0 base) — Trechos 1585–1592
+- Total acumulado (Dicionário de Símbolos): 1592 trechos (1581 legenda / 11 base)
+
+### Trecho 1585 — A abertura dos olhos: rito de iniciação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 654)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Abrir os olhos é rito de abertura ao conhecimento e de iniciação: abrem-se os olhos das estátuas sagradas e das máscaras para vivificá-las, e no Vietnã pintam-se dois grandes olhos na proa do barco novo.
+- **Uso:** legenda
+- **Cruzamentos:** olho, conhecimento, percepção sobrenatural, fueguinos, Imortais taoístas, pupila quadrada, abertura dos olhos, iniciação, estátuas sagradas, máscaras, Vietnã, junco, proa, vivificar; acervo: James Ensor, Autorretrato com Máscaras
+- **Citação completa:**
+
+> "A abertura dos olhos é um rito de abertura ao conhecimento, um rito de iniciação."
+
+### Trecho 1586 — O Udjat e o olho de Hórus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 654)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** No Egito, o olho Udjat era fonte de fluido mágico, olho-luz purificador; em torno do olho de Hórus desenvolve-se uma simbólica da fecundidade universal, e o olho revela-se solar e ígneo, fonte de luz, conhecimento e fecundidade.
+- **Uso:** legenda
+- **Cruzamentos:** olho, Egito, Udjat, fluido mágico, olho-luz, falcão, Hórus, fecundidade universal, Ré, olho incandescente, uraeus, sarcófagos, natureza solar, ígnea, Plotino, Sol-espírito; acervo: Gustav Klimt, Grécia Antiga e Egito Antigo
+- **Citação completa:**
+
+> "Em todas as tradições egípcias, o olho se revela como sendo de natureza solar e ígnea, fonte de luz, de conhecimento e fecundidade."
+
+### Trecho 1587 — O olho da amada: magia, perigo e embriaguez
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 655)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A poesia elegíaca árabe e persa associa o olho à magia, ao perigo e à embriaguez: o olho da amada é ébrio, mas não de vinho, persegue leões, é assassino, mas também taça, narciso, gazela.
+- **Uso:** legenda
+- **Cruzamentos:** olho, ayn, contemplação, intuição, poesia elegíaca, árabe, persa, magia, perigo, embriaguez, amada, leões, sangue, taça, narciso, gazela, concha; acervo: Henri Matisse, The Girl with Green Eyes; John William Waterhouse, Narciso
+- **Citação completa:**
+
+> "O olho da amada é descrito como um tanto inebriado, ou ébrio mas não de vinho."
+
+### Trecho 1588 — O mau-olhado: o poder da inveja
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 655)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** No mundo islâmico, o mau-olhado é a tomada de poder sobre alguém por inveja e má intenção; diz-se que esvazia as casas e enche as tumbas. Defende-se dele com véus, sal, chifres e a mão de Fátima.
+- **Uso:** legenda
+- **Cruzamentos:** mau-olhado, Islã, poder, inveja, má intenção, morte, casas, tumbas, velhas, recém-casadas, crianças, parturientes, ma'ian, desejo, víbora, véu, sal, chifres, mão de Fatma, ferradura; acervo: Pieter Bruegel, Provérbios Neerlandeses
+- **Citação completa:**
+
+> "O mau-olhado esvazia as casas e enche as tumbas."
+
+### Trecho 1589 — O olho e a consciência soberana
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 656)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Nas lendas irlandesas, o deus Mider, tendo perdido um olho, não pode reinar; o olho é equivalente da consciência soberana: o erro cego impede de reinar, a generosidade torna clarividente.
+- **Uso:** legenda
+- **Cruzamentos:** olho, Irlanda, Eochaid, Aithirne, Mider, cegueira, desqualificação, Diancecht, Etain, Soberania, Boand, consciência soberana, erro, cólera, adultério, generosidade, confissão, clarividência, Balor; acervo: Pieter Bruegel, A Parábola dos Cegos
+- **Citação completa:**
+
+> "O olho aparece aqui como uma equivalência simbólica da consciência soberana."
+
+### Trecho 1590 — A visão é o desejo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLHO (p. 656)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Para os bambaras, a visão resume todos os sentidos e dá percepção integral; durante o ato sexual a mulher se une ao marido pelos olhos e pelo sexo. A visão é o desejo, o olho é a cobiça, e o mundo do homem é seu olho.
+- **Uso:** legenda
+- **Cruzamentos:** olho, bambaras, visão, integralidade, imagem, duplo, ato sexual, união, desejo, cobiça, mundo, beleza, luz, universo, vida, África Central, maçonaria, Grande Arquiteto; acervo: Ticiano, Vénus adormecida
+- **Citação completa:**
+
+> "a visão é o desejo; o olho é a cobiça, e enfim o mundo do homem é seu olho."
+
+### Trecho 1591 — A oliveira: paz, fecundidade e vitória
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLIVEIRA (p. 656)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Árvore de grande riqueza simbólica — paz, fecundidade, purificação, força, vitória e recompensa —, a oliveira era consagrada a Atena; o ramo que a pomba trouxe a Noé fez dela, para judeus e cristãos, o símbolo da paz.
+- **Uso:** legenda
+- **Cruzamentos:** oliveira, paz, fecundidade, purificação, força, vitória, recompensa, Atena, Poseidon, Acrópole, Elêusis, Deméter, Júpiter, Minerva, Japão, pomba, Noé, dilúvio, cruz de Cristo; acervo: John Everett Millais, The Return of the Dove to the Ark; Vincent van Gogh, Oliveiras; Rembrandt, Palas Atena
+- **Citação completa:**
+
+> "Árvore de uma riqueza simbólica muito grande: paz, fecundidade, purificação, força, vitória e recompensa."
+
+### Trecho 1592 — A oliveira: eixo do mundo e fonte da luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OLIVEIRA (p. 656)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** No Islã a oliveira é a árvore central, eixo do mundo e símbolo do Homem universal; a Árvore abençoada liga-se à Luz, porque o óleo da oliva alimenta as lâmpadas.
+- **Uso:** legenda
+- **Cruzamentos:** oliveira, Islã, árvore central, eixo do mundo, Homem universal, Profeta, Árvore abençoada, Luz, óleo, lâmpadas, ismaelismo, Sinai, Imâm, Angelus Silesius, Templo de Salomão; acervo: Vincent van Gogh, Oliveiras
+- **Citação completa:**
+
+> "No Islã a oliveira é a árvore central, o eixo do mundo, símbolo do Homem universal, do Profeta."
+

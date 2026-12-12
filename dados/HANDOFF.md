@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 44). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 45). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -71,6 +71,7 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 30 | 620–623 | MORANGO a MOSQUITO | 1462–1474 | 13/0 | Parte 2 |
 | 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
 | 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
+| 45 | 321–360 (33–34) | 654–656 | OLHO–OLIVEIRA | 1585–1592 | 8 |
 | 44 | 321–360 (32–33) | 653–654 | OLHAR–OLHO | 1578–1584 | 7 |
 | 43 | 321–360 (31–32) | 651–653 | OITO | 1572–1577 | 6 |
 | 42 | 321–360 (31) | 650–651 | OCO–OGRE | 1566–1571 | 6 |
@@ -84,10 +85,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1584 (1573 legenda / 11 base)
+**Acumulado do Dicionário:** 1592 (1581 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1584 OLHO (p. 654)
-**Próximo:** Bloco 45 a partir do Trecho 1585 (OLHO cont., p. 654) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1592 OLIVEIRA (p. 656)
+**Próximo:** Bloco 46 a partir do Trecho 1593 (OLIVEIRA cont., p. 657) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
