@@ -9838,3 +9838,76 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A nudez feminina tem um poder temível."
 
+
+## Bloco 39 (Arquivo 321–360, pág. 29 | Livro pp. 646–647)
+
+- Páginas cobertas: verbetes NUDEZ (fim) e NÚMERO (o fim de NÚMERO, na p. 648, não rendeu trecho)
+- Total do Bloco 39: 6 trechos (6 legenda / 0 base) — Trechos 1549–1554
+- Total acumulado (Dicionário de Símbolos): 1554 trechos (1543 legenda / 11 base)
+
+### Trecho 1549 — A nudez masculina e o transe guerreiro
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUDEZ (p. 646)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** A nudez masculina liga-se ao transe guerreiro: na Razia das Vacas de Cooley, o ardor dos guerreiros derrete a neve a trinta passos; daí a lenda dos gauleses que combatiam nus.
+- **Uso:** legenda
+- **Cruzamentos:** nudez masculina, transe guerreiro, calor guerreiro, Razia das Vacas de Cooley, neve, gauleses, combate, mito, Richis, Loeg, Cuchulainn; acervo: Michelangelo, David; Caravaggio, Davi e Golias
+- **Citação completa:**
+
+> "A nudez masculina tem relação com o transe guerreiro."
+
+### Trecho 1550 — Números: idéias e forças
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 646)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Os números não exprimem só quantidades, mas idéias e forças; para a mentalidade tradicional, que não conhece o acaso, o número das coisas permite às vezes uma verdadeira compreensão dos seres e dos acontecimentos.
+- **Uso:** legenda
+- **Cruzamentos:** número, quantidades, idéias, forças, mentalidade tradicional, acaso, compreensão, personalidade dos números, Platão, harmonia cósmica, Pitágoras, Boécio, I-Ching, Huang-ti; acervo: Rafael, Escola de Atenas; Jusepe de Ribera, Plato
+- **Citação completa:**
+
+> "Exprimem não apenas quantidades, mas idéias e forças."
+
+### Trecho 1551 — Os números: invólucros invisíveis dos seres
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 647)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para São Martinho, os números são os invólucros invisíveis dos seres: regulam a harmonia física e as leis vitais e também as relações com o Princípio; são idéias e qualidades, não quantidades.
+- **Uso:** legenda
+- **Cruzamentos:** número, São Martinho, invólucros invisíveis, harmonia, leis vitais, Princípio, verdade, qualidades, geometria, astronomia, ritmos do universo, criaturas, unidade, Silésio, número de ouro, música, arquitetura; acervo: Leonardo da Vinci, Homem Vitruviano; Rafael, Escola de Atenas
+- **Citação completa:**
+
+> "Os números, diz São Martinho, são os invólucros invisíveis dos seres"
+
+### Trecho 1552 — O número, engodo do mistério
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 647)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Para os peúles, o número é o engodo do mistério: ninguém diz quantos filhos, bois ou mulheres tem, porque números, como nomes, deslocam forças e dão a outros domínio sobre a pessoa; o número é a raiz secreta do signo.
+- **Uso:** legenda
+- **Cruzamentos:** número, peúles, engodo do mistério, palavra, signo, filhos, bois, idade, animismo, nomes, forças, corrente, domínio, verbo, raiz secreta, som; acervo: Pieter Bruegel, Provérbios Neerlandeses
+- **Citação completa:**
+
+> "se a palavra é a explicação do signo, o número é com efeito a raiz secreta deste, porque é o produto do som e do signo e, portanto, ao mesmo tempo mais forte e mais misterioso"
+
+### Trecho 1553 — O número: um nó de relações
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 647)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O pensamento tradicional põe tudo em relação, e o número não é senão um nó de relações; para Kant, é a unidade resultante da síntese do múltiplo. A imaginação, porém, tece malhas de relações que a razão não percebe.
+- **Uso:** legenda
+- **Cruzamentos:** número, relatividade, relações, nó, Kant, síntese do múltiplo, inteligência, espírito, imaginação, razão, astecas, deuses, cores, pontos do espaço; acervo: O Homem e seus Símbolos (Jung), A função dos símbolos
+- **Citação completa:**
+
+> "Mas a imaginação estabeleceu malhas de relações, que a razão não consegue perceber e que ela é naturalmente levada a contestar e a negar."
+
+### Trecho 1554 — O número de ouro: a pulsação do crescimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÚMERO (p. 647)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O número de ouro divide a reta de modo que a parte menor está para a maior como esta para o todo; Valéry via nele um dinamismo equilibrado, e Ghyka, o símbolo abreviado da forma viva e da pulsação do crescimento.
+- **Uso:** legenda
+- **Cruzamentos:** número de ouro, proporção áurea, Divina Proporção, Matila Ghyka, razão média e extrema, 1,618, Paul Valéry, dinamismo equilibrado, saber, sentir, poder, forma viva, crescimento, pitagorismo, obras de arte; acervo: Leonardo da Vinci, Homem Vitruviano; Sandro Botticelli, O Nascimento de Vênus
+- **Citação completa:**
+
+> "Como dizia Paul Valéry, essa relação é a de um dinamismo equilibrado"
+
