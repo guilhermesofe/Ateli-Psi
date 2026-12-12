@@ -5081,7 +5081,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** O justo, como a balança em equilíbrio, está além dos contrários e realiza em si a unidade; é a coluna que liga o baixo ao alto: um único justo sustentaria o mundo.
 - **Uso:** legenda
-- **Cruzamentos:** justo, balança, unidade, contrários, eternidade, peso, ordem e medida, demiurgo, coluna, Talmude, Provérbios, gnose, homem perfeito; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"
+- **Cruzamentos:** justo, balança, unidade, contrários, eternidade, peso, ordem e medida, demiurgo, coluna, Talmude, Provérbios, gnose, homem perfeito; O Homem e seus Símbolos — von Franz, "O self: símbolo da totalidade"; acervo: Johannes Vermeer, Mulher Segurando uma Balança
 - **Citação completa:**
 
 > "O justo se encontra, portanto, além das oposições e dos contrários, realiza em si a unidade e, por isso, pertence já, de certo modo, à eternidade, que é una e total, ignorando a fragmentação do tempo."
@@ -5114,7 +5114,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** O burel dos sufis, entregue depois de três anos de iniciação, é a flama interior e o voto de pobreza; ao revestir o discípulo, o xeque lhe comunica o seu estado espiritual.
 - **Uso:** legenda
-- **Cruzamentos:** khirka, burel, hábito, Sufismo, voto de pobreza, xeque, discípulo, iniciação, via mística, manto de Elias, bênção, Ibn-Arabi, Khidr
+- **Cruzamentos:** khirka, burel, hábito, Sufismo, voto de pobreza, xeque, discípulo, iniciação, via mística, manto de Elias, bênção, Ibn-Arabi, Khidr; acervo: Francisco de Zurbarán, São Francisco; Caravaggio, São Francisco de Assis em Êxtase
 - **Citação completa:**
 
 > "Sua entrega é — segundo Suhrawardi, o sinal tangível de que o homem entra na senda da verdade, o símbolo da entrada na via mística, o sinal do abandono da própria personalidade, de entrega absoluta às mãos do xeque"
@@ -5389,7 +5389,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** No cânone pali, a lavoura figura o esforço espiritual que dá o fruto que não morre; São Paulo faz de Deus o lavrador e dos fiéis o seu campo.
 - **Uso:** legenda
-- **Cruzamentos:** lavoura, ascese, esforço espiritual, fruto imortal, Suttanipata, São Paulo, campo de Deus, Tao, sedentarização, celtas, Amaethon, Bres
+- **Cruzamentos:** lavoura, ascese, esforço espiritual, fruto imortal, Suttanipata, São Paulo, campo de Deus, Tao, sedentarização, celtas, Amaethon, Bres; acervo: Pieter Bruegel, Paisagem com a Parábola do Semeador
 - **Citação completa:**
 
 > "E é assim que esta lavoura é lavrada, e daqui sairá o fruto que não morre de modo algum (Suttanipata)."
@@ -5422,7 +5422,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
 - **Âncora editorial (Ateliê Psi):** Trono de Buda e montaria de Devi, o leão é a energia divina e o Nara-simha que destrói a ignorância; seu rugido é a lei que abala e desperta.
 - **Uso:** legenda
-- **Cruzamentos:** leão, Buda, rugido, Dharma, Xácti, Nara-simha, Vairocana, Manjushri, Devi, Maya, Verbo, despertar, bambaras, Saber divino
+- **Cruzamentos:** leão, Buda, rugido, Dharma, Xácti, Nara-simha, Vairocana, Manjushri, Devi, Maya, Verbo, despertar, bambaras, Saber divino; acervo: Mandalas · Tibete, Transcendent Buddha Vairocana as a Chakravartin
 - **Citação completa:**
 
 > "O que traduz a força da lei, seu poder de abalar e despertar, sua propagação no espaço e no tempo."
@@ -5433,7 +5433,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
 - **Âncora editorial (Ateliê Psi):** O excesso da força tranquila faz do leão o déspota: vontade incontrolada, avidez cega, impulso social pervertido de dominar.
 - **Uso:** legenda
-- **Cruzamentos:** leão, sombra do poder, tirania, déspota, apetite irascível, São João da Cruz, Xiva, Anticristo, macho falocrata, psicanálise, dominação; O Homem e seus Símbolos — von Franz, "A realização da sombra"
+- **Cruzamentos:** leão, sombra do poder, tirania, déspota, apetite irascível, São João da Cruz, Xiva, Anticristo, macho falocrata, psicanálise, dominação; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Eugène Delacroix, Lion Devouring a Rabbit
 - **Citação completa:**
 
 > "A psicanálise fará dele às vezes o símbolo de um impulso social pervertido: a tendência a dominar como déspota, a impor brutalmente a sua autoridade e a sua força."
@@ -5455,7 +5455,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
 - **Âncora editorial (Ateliê Psi):** Coração do Zodíaco, regido pelo Sol, o Leão transforma a centelha do Carneiro em força dominada e disponível: o caráter do Apaixonado.
 - **Uso:** legenda
-- **Cruzamentos:** Leão zodiacal, astrologia, Sol, Fogo, verão, meio-dia, Carneiro, chama, ambição, orgulho, Apaixonado, tipo hercúleo, tipo apolíneo
+- **Cruzamentos:** Leão zodiacal, astrologia, Sol, Fogo, verão, meio-dia, Carneiro, chama, ambição, orgulho, Apaixonado, tipo hercúleo, tipo apolíneo; acervo: Mandalas · Europa, Esquema do zodíaco
 - **Citação completa:**
 
 > "Coração do Zodíaco, exprimo a alegria de viver, a ambição, o orgulho e a elevação."
@@ -5517,7 +5517,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
 - **Âncora editorial (Ateliê Psi):** Os quatrocentos coelhos astecas protegem as colheitas, mas são senhores da preguiça e da embriaguez: tudo o que multiplica traz consigo o germe da desmedida.
 - **Uso:** legenda
-- **Cruzamentos:** lebre, coelho, Lua, fecundidade, chuva, quatrocentos coelhos, abundância, preguiça, embriaguez, luxúria, desmedida, ambivalência, yin
+- **Cruzamentos:** lebre, coelho, Lua, fecundidade, chuva, quatrocentos coelhos, abundância, preguiça, embriaguez, luxúria, desmedida, ambivalência, yin; acervo: Pieter Bruegel, The Land of Cockaigne
 - **Citação completa:**
 
 > "Tudo que está ligado às idéias de abundância, de exuberância, de multiplicação dos seres e dos bens traz também em si os germes da incontinência, do desperdício, da luxúria, da desmedida."
@@ -5528,7 +5528,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
 - **Âncora editorial (Ateliê Psi):** Na idade da razão, os povos tornam a lebre tabu; ligada ao Trickster, ela figura a puberdade, que colhe os primeiros frutos da infância, sob a guarda de Hécate.
 - **Uso:** legenda
-- **Cruzamentos:** lebre, tabu, impureza, Deuteronômio, Levítico, celtas, César, Trickster, Menebuch, puberdade, macacos, raposas, Hécate, encruzilhadas, feitiçaria
+- **Cruzamentos:** lebre, tabu, impureza, Deuteronômio, Levítico, celtas, César, Trickster, Menebuch, puberdade, macacos, raposas, Hécate, encruzilhadas, feitiçaria; acervo: Edvard Munch, Puberdade; Albrecht Dürer, As quatro feiticeiras
 - **Citação completa:**
 
 > "Se se pensa de novo em Menebuch e Trickster, pode-se então imaginar que a lebre está simbolicamente associada à puberdade, que não tem mais as desculpas da infância, mas produz os primeiros frutos desta."
@@ -5583,7 +5583,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** Na tradição cristã, o leito simboliza o corpo: o paralítico curado carrega o seu leito, isto é, o corpo do pecado restaurado pela graça.
 - **Uso:** legenda
-- **Cruzamentos:** leito, corpo, paralítico, Cristo, cura, graça, pecado, purificação, Orígenes
+- **Cruzamentos:** leito, corpo, paralítico, Cristo, cura, graça, pecado, purificação, Orígenes; acervo: Rembrandt, Gravura dos Cem Florins
 - **Citação completa:**
 
 > "O leito pode designar o corpo do pecado restaurado pela graça e purificado."
@@ -5671,7 +5671,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Para os hurufis, o universo é produto das letras, mas é no homem que elas se manifestam: as linhas do rosto humano somam as 28 letras do alfabeto árabe.
 - **Uso:** legenda
-- **Cruzamentos:** letras, hurufis, nome, essência, 32 letras, 28 letras, Corão, aleph, unidade, Alá, Adão, Verbo, rosto, Face de Deus, microcosmo, Massignon
+- **Cruzamentos:** letras, hurufis, nome, essência, 32 letras, 28 letras, Corão, aleph, unidade, Alá, Adão, Verbo, rosto, Face de Deus, microcosmo, Massignon; acervo: Michelangelo, A Criação de Adão
 - **Citação completa:**
 
 > "O rosto de Adão (ou do homem) é a representação exata da Face de Deus, mas com a condição de que se saiba analisar as suas linhas."
@@ -5748,7 +5748,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
 - **Âncora editorial (Ateliê Psi):** Na metalurgia chinesa, a grande obra só termina quando cobre e estanho não podem mais se separar; a liga é casamento, e as lendas lançam o próprio casal de ferreiros ao cadinho.
 - **Uso:** legenda
-- **Cruzamentos:** liga, metalurgia, fundidor, cobre, estanho, montanha, vale, yin e yang, fole, cadinho, ferreiro, sacrifício, gênio do forno, lebres, coniunctio, alquimia; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Cruzamentos:** liga, metalurgia, fundidor, cobre, estanho, montanha, vale, yin e yang, fole, cadinho, ferreiro, sacrifício, gênio do forno, lebres, coniunctio, alquimia; O Homem e seus Símbolos — Jaffé, "A união dos contrários"; acervo: Diego Velázquez, Apollo in the Forge of Vulcan; Mandalas · Europa, The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave
 - **Citação completa:**
 
 > "A liga é a imagem de uma união sexual perfeita."
@@ -5858,7 +5858,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 - **Âncora editorial (Ateliê Psi):** O mundo é efeito da Palavra divina: o Verbo de São João, a Vak védica, a Kalimat do Islã; a linguagem liga os homens entre si e o ser à Divindade.
 - **Uso:** legenda
-- **Cruzamentos:** linguagem, Verbo, Logos, Palavra, Vak, Sarasvati, Brama, Kalimat Allah, Memra, Sefer Jetsirah, sphota, prece, dhikr, japa, sopro, criação
+- **Cruzamentos:** linguagem, Verbo, Logos, Palavra, Vak, Sarasvati, Brama, Kalimat Allah, Memra, Sefer Jetsirah, sphota, prece, dhikr, japa, sopro, criação; acervo: Diego Velázquez, Saint John the Evangelist on the Island of Patmos
 - **Citação completa:**
 
 > "O mundo é o efeito da Palavra divina: No começo era o Verbo... (São João, 1, 1)."
@@ -5869,7 +5869,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
 - **Âncora editorial (Ateliê Psi):** A língua do paraíso era compreendida pelos animais; entender a língua dos pássaros, celeste ou angélica, é voltar ao estado edênico por certos estados espirituais.
 - **Uso:** legenda
-- **Cruzamentos:** linguagem, Palavra perdida, Revelação primordial, língua siríaca, paraíso, animais, xamanismo, língua dos pássaros, língua angélica, Éden, Adão nomeia os animais
+- **Cruzamentos:** linguagem, Palavra perdida, Revelação primordial, língua siríaca, paraíso, animais, xamanismo, língua dos pássaros, língua angélica, Éden, Adão nomeia os animais; acervo: Giotto, Sermon to the Birds (fresco); Hieronymus Bosch, Paraíso Terrestre
 - **Citação completa:**
 
 > "A introdução xamanista à linguagem dos animais é, de modo inverso, um símbolo do retorno ao estado edênico."
