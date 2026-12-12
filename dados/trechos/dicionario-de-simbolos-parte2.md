@@ -6455,7 +6455,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
 - **Âncora editorial (Ateliê Psi):** Aspecto nefasto da Lua, a Lua Negra é o aniquilamento, as paixões tenebrosas, o vazio absoluto: um buraco negro que atrai e absorve.
 - **Uso:** legenda
-- **Cruzamentos:** Lua Negra, aspecto nefasto, aniquilamento, paixões tenebrosas, energias hostis, Carma, vazio absoluto, buraco negro, atração, absorção
+- **Cruzamentos:** Lua Negra, aspecto nefasto, aniquilamento, paixões tenebrosas, energias hostis, Carma, vazio absoluto, buraco negro, atração, absorção; acervo: Kazimir Malevich, Black Square (1915); Caspar David Friedrich, Woman with a Raven at an Abyss
 - **Citação completa:**
 
 > "A Lua Negra é o aspecto nefasto da Lua: símbolo do aniquilamento, das paixões tenebrosas e maléficas, das energias hostis a vencer, do Carma*, do vazio absoluto, do buraco negro com seu poder assustador de atrair e absorver."
@@ -6488,7 +6488,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
 - **Âncora editorial (Ateliê Psi):** Lançada, a luva é desafio; branca, na liturgia e na maçonaria, é pureza que evita o contato com a matéria impura; nos bispos e nobres, é emblema de investidura; tirá-la é desarmar-se diante do outro.
 - **Uso:** legenda
-- **Cruzamentos:** luva, desafio, cavalaria, liturgia, maçonaria, luvas brancas, pureza, magnetismo, investidura, bispos, nobreza, mão esquerda, falcão, direito de caça, homenagem, desarmar-se
+- **Cruzamentos:** luva, desafio, cavalaria, liturgia, maçonaria, luvas brancas, pureza, magnetismo, investidura, bispos, nobreza, mão esquerda, falcão, direito de caça, homenagem, desarmar-se; acervo: El Greco, Saint Ildefonso of Toledo
 - **Citação completa:**
 
 > "As luvas são, também, um emblema de investidura."
@@ -6686,7 +6686,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 - **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
 - **Âncora editorial (Ateliê Psi):** Na maçonaria, receber a luz é ser aceito na iniciação: de olhos enfim desvendados, o neófito é ofuscado pela claridade súbita; essa luz é o conhecimento transfigurador.
 - **Uso:** legenda
-- **Cruzamentos:** luz, maçonaria, iniciação, neófito, olhos vendados, juramento, claridade súbita, espada, Verbo, Venerável, Vigilantes, vela, tocha, estrela, conhecimento transfigurador
+- **Cruzamentos:** luz, maçonaria, iniciação, neófito, olhos vendados, juramento, claridade súbita, espada, Verbo, Venerável, Vigilantes, vela, tocha, estrela, conhecimento transfigurador; acervo: Caravaggio, Conversão de São Paulo; Michelangelo, The Conversion of Saul
 - **Citação completa:**
 
 > "Essa luz a que se referem com tanta freqüência os ritos não é nada mais que o conhecimento transfigurador, que os maçons têm por dever adquirir."
