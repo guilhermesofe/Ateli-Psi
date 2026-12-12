@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 50). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 55). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -72,6 +72,11 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
 | 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
 | 50 | 321–360 (37) | 662 | ORELHA–ORFEU | 1613–1616 | 4 |
+| 51 | 321–360 (37) | 663 | ORFEU–ORIENTE-OCIDENTE | 1617–1621 | 5 |
+| 52 | 321–360 (38) | 664 | ORIENTE-OCIDENTE–ORVALHO | 1622–1624 | 3 |
+| 53 | 321–360 (38) | 665 | ORVALHO–OSÍRIS | 1625–1628 | 4 |
+| 54 | 321–360 (39) | 666–667 | OSÍRIS–OSSO | 1629–1633 | 5 |
+| 55 | 321–360 (40) | 668–669 | OSSO–OURO | 1634–1638 | 5 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -90,10 +95,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1616 (1605 legenda / 11 base)
+**Acumulado do Dicionário:** 1638 (1627 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1616 ORFEU (p. 662)
-**Próximo:** Bloco 51 a partir do Trecho 1617 (ORFEU cont., p. 663) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1638 OURO (p. 669)
+**Próximo:** Bloco 56 a partir do Trecho 1639 (OURO cont., p. 669; spread 40 já tem OCR em w/c-40.txt, próximos precisam de OCR) Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 

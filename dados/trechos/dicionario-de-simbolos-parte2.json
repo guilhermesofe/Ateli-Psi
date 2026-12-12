@@ -382,6 +382,51 @@
     "Total do Bloco 50: 4 trechos (4 legenda / 0 base) — Trechos 1613–1616",
     "Total acumulado (Dicionário de Símbolos): 1616 trechos (1605 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 51,
+   "cabecalho": [
+    "Bloco 51 (Arquivo 321–360, pág. 37 | Livro p. 663)",
+    "Páginas cobertas: verbetes ORFEU (fim), ORGIAS e ORIENTE-OCIDENTE (o verbete ORIENTE-OCIDENTE continua na p. 664 e fica para o Bloco 52)",
+    "Total do Bloco 51: 5 trechos (5 legenda / 0 base) — Trechos 1617–1621",
+    "Total acumulado (Dicionário de Símbolos): 1621 trechos (1610 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 52,
+   "cabecalho": [
+    "Bloco 52 (Arquivo 321–360, pág. 38 | Livro p. 664)",
+    "Páginas cobertas: verbetes ORIENTE-OCIDENTE (fim), ORQUÍDEA e ORVALHO (ORQUÍDEA não rendeu trecho por falta de obra no acervo; o verbete ORVALHO continua na p. 665 e fica para o Bloco 53)",
+    "Total do Bloco 52: 3 trechos (3 legenda / 0 base) — Trechos 1622–1624",
+    "Total acumulado (Dicionário de Símbolos): 1624 trechos (1613 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 53,
+   "cabecalho": [
+    "Bloco 53 (Arquivo 321–360, pág. 38 | Livro p. 665)",
+    "Páginas cobertas: verbetes ORVALHO (fim) e OSÍRIS (o verbete OSÍRIS continua na p. 666 e fica para o Bloco 54)",
+    "Total do Bloco 53: 4 trechos (4 legenda / 0 base) — Trechos 1625–1628",
+    "Total acumulado (Dicionário de Símbolos): 1628 trechos (1617 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 54,
+   "cabecalho": [
+    "Bloco 54 (Arquivo 321–360, pág. 39 | Livro pp. 666–667)",
+    "Páginas cobertas: verbetes OSÍRIS (fim) e OSSO (o verbete OSSO termina na p. 668 e fica para o Bloco 55)",
+    "Total do Bloco 54: 5 trechos (5 legenda / 0 base) — Trechos 1629–1633",
+    "Total acumulado (Dicionário de Símbolos): 1633 trechos (1622 legenda / 11 base)"
+   ]
+  },
+  {
+   "bloco": 55,
+   "cabecalho": [
+    "Bloco 55 (Arquivo 321–360, pág. 40 | Livro pp. 668–669)",
+    "Páginas cobertas: verbetes OSSO (fim), OSTRA, OURIÇO-CACHEIRO, OURIÇO-DO-MAR e OURO (OURIÇO-DO-MAR não rendeu trecho por falta de obra no acervo; o verbete OURO continua na p. 670 e fica para o Bloco 56)",
+    "Total do Bloco 55: 5 trechos (5 legenda / 0 base) — Trechos 1634–1638",
+    "Total acumulado (Dicionário de Símbolos): 1638 trechos (1627 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -12643,6 +12688,292 @@
    "citacao": "\"Orfeu não consegue escapar da contradição de suas aspirações ao sublime e à banalidade, e morre por não ter tido a coragem de escolher\"",
    "cruzamentos": "Orfeu, sedutor, cosmo, psiquismo, infernos, subconsciente, consciência, fracasso, bem-amada, despojos, rio, lutador, mal, ideal, palavras, atos, vaidade, desejos, força anímica, sublime, banalidade, escolha; acervo: Gustave Moreau, Orphés; Nicolas Poussin, Paisagem com Orfeu e Eurídice",
    "verbete": "ORFEU"
+  },
+  {
+   "numero": 1617,
+   "titulo": "Orfeu: o homem que ousou olhar o invisível",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 51,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORFEU (p. 663)",
+   "classificacao": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+   "ancora": "Jean Servier aproxima a proibição imposta a Orfeu nos Infernos dos silêncios rituais da lavoura e do cortejo fúnebre: forças invisíveis estão presentes e não devem ser vistas por cima do ombro. Orfeu é quem viola a proibição.",
+   "uso": "legenda",
+   "citacao": "\"Orfeu é o homem que violou a proibição e ousou olhar o invisível.\"",
+   "cruzamentos": "Orfeu, Eurídice, Infernos, proibição, Jean Servier, lavoura, primeiro sulco, silêncio, tecelãs, tumba, cortejo fúnebre, não se virar, forças invisíveis, olhar, invisível, transgressão; acervo: Nicolas Poussin, Paisagem com Orfeu e Eurídice; Gustave Moreau, Orpheus on Eurydice's Tomb",
+   "verbete": "ORFEU"
+  },
+  {
+   "numero": 1618,
+   "titulo": "Orgias: retorno ao caos e mergulho nas forças da vida",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 51,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORGIAS (p. 663)",
+   "classificacao": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
+   "ancora": "Festas orgíacas e bacanais são ao mesmo tempo regressão ao caos, com a perda de todo controle racional, e renovação de recursos, mergulho nas forças elementares da vida depois do desgaste do quotidiano civilizado.",
+   "uso": "legenda",
+   "citacao": "\"As festas orgíacas, as bacanais, ou até as meras tendências às orgias vulgares são, por um lado, uma manifestação regressiva, um retorno ao caos\"",
+   "cruzamentos": "orgias, bacanais, regressão, caos, devassidão, embriaguez, cantoria, luxúria, travestis, Carnaval, controle racional, renovação, forças elementares, sementeiras, colheitas, vindimas, desejo de mudança, vida instintiva; acervo: Ticiano, The Bacchanal of the Andrians; Nicolas Poussin, Bacanal diante de uma estátua de Pã; Diego Velázquez, O Triunfo de Baco",
+   "verbete": "ORGIAS"
+  },
+  {
+   "numero": 1619,
+   "titulo": "A embriaguez mística: sublimação do desejo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 51,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORGIAS (p. 663)",
+   "classificacao": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
+   "ancora": "Só as orgias místicas — o Soma védico, a dança sufista, as privações do asceta, o êxtase do santo — abrem outro caminho que não o da banalidade, conduzindo a uma sublimação do desejo e a uma existência renovada.",
+   "uso": "legenda",
+   "citacao": "\"Apenas as orgias místicas, a embriaguez mística, como o Soma Védico, a dança sufista, as privações do asceta ou o êxtase do santo\"",
+   "cruzamentos": "orgias místicas, embriaguez mística, Soma, Veda, dança sufista, asceta, êxtase, santo, banalidade, vida instintiva, sublimação, desejo, existência renovada; acervo: Ticiano, Baco e Ariadne; Nicolas Poussin, Bacanal com um tocador de alaúde",
+   "verbete": "ORGIAS"
+  },
+  {
+   "numero": 1620,
+   "titulo": "A orgia: simulacro da vida divina",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 51,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORGIAS (p. 663)",
+   "classificacao": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+   "ancora": "As orgias imitam a vida divina, sem limites nem leis, e elevam seus atores ao nível dos deuses; acabado o simulacro, resta a degradação — ou, pela humildade, o simulacro pede o auxílio do deus e se transforma em reconhecimento da diferença.",
+   "uso": "legenda",
+   "citacao": "\"As orgias aparecem como simulacros da vida divina, sem limites e sem leis, que transportam seus atores a um estado acima de si mesmos, até mesmo a um nível igual ao dos deuses.\"",
+   "cruzamentos": "orgias, simulacro, vida divina, sem limites, sem leis, deuses, dissipação de energias, força criadora, efêmero, ilusão, degradação, destruição, novo impulso, superação de si, humildade, diferença; acervo: Caravaggio, Baco; Michelangelo, Baco; Nicolas Poussin, Midas e Baco",
+   "verbete": "ORGIAS"
+  },
+  {
+   "numero": 1621,
+   "titulo": "Ex oriente lux",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 51,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORIENTE-OCIDENTE (p. 663)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "O Sol nasce no leste e se põe no oeste: o Oriente é a origem da luz, e as viagens ao Oriente são buscas de luz. Para o sufismo, o Ocidente é o corpo e a matéria; o Oriente, a Alma universal e a ciência espiritual.",
+   "uso": "legenda",
+   "citacao": "\"Existem, aliás, outras razões para esta dualidade, das quais a principal é que o Sol se levanta no leste e se põe no oeste: Ex oriente lux. As viagens ao Oriente, como as de Christian Rosenkreuz, são buscas de luz.\"",
+   "cruzamentos": "Oriente, Ocidente, orientação, espiritualidade, materialismo, contemplação, ação, Sol nascente, Ex oriente lux, Christian Rosenkreuz, busca de luz, sufismo, corpo, Alma universal, exoterismo, esoterismo, Prakriti, Purusha, tamas, sattva, primavera, outono, yang, yin; acervo: Claude Monet, Impressão, nascer do sol; Caspar David Friedrich, Daytime cycle: The Morning",
+   "verbete": "ORIENTE-OCIDENTE"
+  },
+  {
+   "numero": 1622,
+   "titulo": "O exílio ocidental",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 52,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORIENTE-OCIDENTE (p. 664)",
+   "classificacao": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+   "ancora": "Na mística sufista, Oriente e Ocidente deixam de ser lugares e se tornam estados da alma: o Ocidente é o mundo das trevas e da decomposição, e Sohravardi narra sua queda e cativeiro no país do Ocidente.",
+   "uso": "legenda",
+   "citacao": "\"Em oposição ao Oriente espiritual, o Ocidente é o mundo das trevas, do materialismo, da imoralidade, da perda dos direitos, da decomposição.\"",
+   "cruzamentos": "Oriente, Ocidente, sufismo, sentido metafísico, trevas, materialismo, decomposição, Sohravardi, queda, abismo, Inferno, prisioneiro, exílio ocidental, prima materia, despojamento alquímico, retorno à fonte; acervo: Odilon Redon, The Buddha",
+   "verbete": "ORIENTE-OCIDENTE"
+  },
+  {
+   "numero": 1623,
+   "titulo": "Oriente e Ocidente: a dualidade da vida e da morte",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 52,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORIENTE-OCIDENTE (p. 664)",
+   "classificacao": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+   "ancora": "O buda Amitabha reside no oeste e acolhe as almas dos mortos; os templos de Angkor se abrem para o levante, exceto Angkor Vat, templo funerário, aberto para o Ocidente: Oriente-Ocidente é a dualidade da vida e da morte, da contemplação e da ação.",
+   "uso": "legenda",
+   "citacao": "\"Segundo uma lenda budista, o buda Amitabha reside no oeste e acolhe as almas dos defuntos depois de sua morte no oeste.\"",
+   "cruzamentos": "Oriente, Ocidente, Amitabha, oeste, almas dos defuntos, Higan, margem do além, paraíso, equinócio, templos hindus, Angkor, levante, Angkor Vat, templo funerário, vida, morte, contemplação, ação; acervo: Mandalas · Nepal, Ratnasambhava, Akshobhya, Vairochana with attendants, Amitabha, and Amoghasiddhi; Odilon Redon, The Buddha",
+   "verbete": "ORIENTE-OCIDENTE"
+  },
+  {
+   "numero": 1624,
+   "titulo": "O orvalho: a graça vivificante",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 52,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORVALHO (p. 664)",
+   "classificacao": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
+   "ancora": "Mais sutil que a chuva, o orvalho é a bênção celeste e a graça vivificante; o sangue que, na iconografia medieval, cai gota a gota da lança do centurião é também orvalho celeste, símbolo de Redenção.",
+   "uso": "legenda",
+   "citacao": "\"Ora, o sangue que, na iconografia medieval, cai gota a gota da lança do centurião — e de cada uma dessas gotas desabrocha às vezes uma flor de rosa — é também o orvalho celeste, símbolo de Redenção e de revivificação.\"",
+   "cruzamentos": "orvalho, chuva, bênção celeste, graça vivificante, Calisto II Xantopoulos, homem interior, Angelus Silesius, orvalho de pérola, sangue redentor, Cristo, lança do centurião, gota, rosa, Redenção, Hermetismo, Cabala, Árvore da Vida, K'uen-luen; acervo: Sandro Botticelli, Mystic Crucifixion; Michelangelo, Crucifixo",
+   "verbete": "ORVALHO"
+  },
+  {
+   "numero": 1625,
+   "titulo": "Céus, espalhai como um orvalho a justiça",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 53,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORVALHO (p. 665)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "Na Bíblia, o orvalho é palavra e regeneração: o orvalho revivificante faz a terra devolver as sombras à luz, e o Advento pede aos céus que derramem a justiça como orvalho, para amadurecer na terra a salvação.",
+   "uso": "legenda",
+   "citacao": "\"Céus! espalhai como um orvalho a justiça (ou a vitória)... lê-se no Livro de Isaías (45, 8); fórmula retomada pela liturgia católica do Advento. Trata-se de fazer amadurecer na terra a salvação.\"",
+   "cruzamentos": "orvalho, Plínio, suor do céu, saliva dos astros, palavra divina, Deuteronômio, cântico de Moisés, regeneração, Isaías, pó, ressurreição, justiça, Advento, salvação, ossadas dessecadas; acervo: Piero della Francesca, Ressurreição; El Greco, A Ressurreição",
+   "verbete": "ORVALHO"
+  },
+  {
+   "numero": 1626,
+   "titulo": "O mundo de orvalho: o efêmero das aparências",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 53,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORVALHO (p. 665)",
+   "classificacao": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+   "ancora": "Na China, o orvalho lunar dá a imortalidade e o orvalho doce marca a união do Céu e da Terra; mas, na linguagem budista, o mundo de orvalho é o das aparências, signo do caráter efêmero das coisas.",
+   "uso": "legenda",
+   "citacao": "\"Mas, por outro lado, na linguagem budista, o mundo de orvalho é o das aparências, o signo do caráter efêmero das coisas e da vida\"",
+   "cruzamentos": "orvalho, Lua, imortalidade, Lie-tse, Ho-tcheu, Wu dos Han, taça de jade, yang, yin, Lao-tse, Céu, Terra, alaúde, budismo, mundo de orvalho, aparências, efêmero, impermanência; acervo: Odilon Redon, The Buddha; Katsushika Hokusai, Vento Firme, Manhã Clara",
+   "verbete": "ORVALHO"
+  },
+  {
+   "numero": 1627,
+   "titulo": "O orvalho fecundante dos deuses do amor",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 53,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ORVALHO (p. 665)",
+   "classificacao": "1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)",
+   "ancora": "Entre os gregos, o orvalho liga-se aos mitos da fecundidade: Dioniso encarna o orvalho fecundante do céu; Astartéia e Afrodite também se relacionam com o mar e o orvalho — são deuses do amor.",
+   "uso": "legenda",
+   "citacao": "\"Entre os gregos, o orvalho está ligado aos mitos da fecundidade; Dioniso encarna o orvalho fecundante do céu.\"",
+   "cruzamentos": "orvalho, gregos, fecundidade, Dioniso, orvalho fecundante, céu, Ras Shamra, Astartéia, mar, Afrodite, deuses do amor, águas de cima e de baixo, água-Mãe, águas primordiais; acervo: Sandro Botticelli, O Nascimento de Vênus; Arnold Böcklin, Venus Anadyomene; Michelangelo, Baco",
+   "verbete": "ORVALHO"
+  },
+  {
+   "numero": 1628,
+   "titulo": "Osíris: o drama da existência humana",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 53,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSÍRIS (p. 665)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "Deus agrário e depois solar noturno, Osíris desce ao mundo dos mortos para regenerá-los; encerrado num cofre, despedaçado e ressuscitado pelo sopro de Ísis e Néftis, simboliza a existência destinada à morte que triunfa periodicamente sobre ela.",
+   "uso": "legenda",
+   "citacao": "\"Mutilado, despedaçado, ressuscitado pelo sopro das duas deusas, Ísis e Néftis, frequentemente representadas com grandes asas, ele simboliza o drama da existência humana, destinada à morte, mas triunfando periodicamente sobre a morte.\"",
+   "cruzamentos": "Osíris, Egito, deus agrário, vegetação, Sol noturno, mundo dos mortos, regeneração, ressurreição, grão de trigo, cofre, Set, Nilo, Graal, despedaçamento, Ísis, Néftis, asas, religiões de mistério, deus morto e ressuscitado, cetro, chicote; acervo: Piero della Francesca, Ressurreição; Rembrandt, The Raising of Lazarus; Gustav Klimt, Grécia Antiga e Egito Antigo",
+   "verbete": "OSÍRIS"
+  },
+  {
+   "numero": 1629,
+   "titulo": "Osíris: a morte como castração final da vida",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 54,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSÍRIS (p. 666)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "Ísis reúne o corpo de Osíris, menos o pênis, que um peixe engolira: a germinação depende da decomposição, e a morte é a castração final da vida, mas também a condição de uma outra vida.",
+   "uso": "legenda",
+   "citacao": "\"A morte aparece como a castração final da vida, mas também como a condição que torna possível uma outra vida.\"",
+   "cruzamentos": "Osíris, Ísis, Nilo, pênis, peixe, agricultura, germinação, decomposição, aniquilamento, Se o grão não morrer, iniciador, cadáver, fluido seminal, grão seco, libações fúnebres, castração, outra vida; acervo: Rembrandt, The Raising of Lazarus; Giotto, The Raising of Lazarus",
+   "verbete": "OSÍRIS"
+  },
+  {
+   "numero": 1630,
+   "titulo": "Osíris e as três fases da individuação",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 54,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSÍRIS (p. 666)",
+   "classificacao": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+   "ancora": "Segundo André Virel, o mito de Osíris mostra três fases: o ego integrado e delimitado no cofre, a dissociação do corpo mutilado e a reintegração numa forma mais elevada, dotada de alma eterna.",
+   "uso": "legenda",
+   "citacao": "\"c) Osíris reconstituído e dotado de uma alma eterna: reintegração sob uma forma mais elevada, comportando uma significação espiritual.\"",
+   "cruzamentos": "Osíris, André Virel, individualização psíquica, cofre, integração do ego, delimitação, mutilação, dissociação, desintegração, reconstituição, alma eterna, reintegração, síntese, cume da evolução; acervo: Piero della Francesca, Ressurreição; El Greco, A Ressurreição",
+   "verbete": "OSÍRIS"
+  },
+  {
+   "numero": 1631,
+   "titulo": "Quebrar o osso e sugar o tutano",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 54,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSSO (p. 666)",
+   "classificacao": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+   "ancora": "O osso é o esqueleto, firmeza e essência permanente do corpo, e contém o tutano como o caroço contém a amêndoa: daí a contemplação do esqueleto pelos xamãs, retorno ao estado primordial, e a revivificação das ossadas como imagem da ressurreição.",
+   "uso": "legenda",
+   "citacao": "\"A contemplação do esqueleto pelos xamãs é uma espécie de retorno ao estado primordial, pelo despojamento dos elementos perecíveis do corpo.\"",
+   "cruzamentos": "osso, esqueleto, firmeza, força, virtude, tutano, caroço, amêndoa, luz, imortalidade, xamãs, estado primordial, despojamento, ossos humanos, Tibete, ascese, ossadas dessecadas, ressurreição, Rabelais; acervo: Paul Cézanne, Pirâmide de Caveiras; Francisco de Zurbarán, St. Francis Contemplating a Skull; James Ensor, Skeleton Painter in his Studio",
+   "verbete": "OSSO"
+  },
+  {
+   "numero": 1632,
+   "titulo": "Os ossos: a Essência da criação",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 54,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSSO (p. 666)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Para os bambaras, os ossos, parte imperecível e interior do corpo, simbolizam a Essência da criação; Yo, o Espírito Primeiro, é o construtor do tutano, e o centro da cruz cardeal chama-se o osso do meio do mundo.",
+   "uso": "legenda",
+   "citacao": "\"Para os bambaras, os ossos, constituindo a parte mais durável, senão imperecível, do corpo humano, o interior, o suporte do visível, simbolizam o essencial, a Essência da criação (ZAHB).\"",
+   "cruzamentos": "osso, bambaras, imperecível, interior, suporte do visível, Essência da criação, Yo, Espírito Primeiro, tutano, cruz, direções cardeais, espiral, verbo criador, Faro, osso do meio do mundo, caçadores, culto dos crânios; acervo: Paul Cézanne, Pirâmide de Caveiras; Michelangelo, Criação do Sol, Lua e Plantas",
+   "verbete": "OSSO"
+  },
+  {
+   "numero": 1633,
+   "titulo": "Os ossos e a ressurreição dos animais",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 54,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSSO (p. 667)",
+   "classificacao": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+   "ancora": "Povos caçadores da Sibéria e da Lapônia reconstroem o esqueleto da caça e não quebram seus ossos, para que o animal ressuscite; ou os queimam, para que ele suba ao céu purificado pela chama — talvez a origem do mito da fênix.",
+   "uso": "legenda",
+   "citacao": "\"A senhora Lot-Falck, na sua obra sobre os ritos de caça dos povos siberianos, afirma que os ossos são indispensáveis para a ressurreição dos animais.\"",
+   "cruzamentos": "osso, caça, urso, lapões, Sibéria, orotches, tungúsios, esqueleto reconstruído, crânio, troféu, Uno Harva, Lot-Falck, ressurreição dos animais, espinhas de peixe, fogo, céu, chama, fênix, púrpura, Hesíodo, Teogonia; acervo: Paul Cézanne, Natureza-Morta com Crânio; James Ensor, Skeletons fighting over a Hanged Man",
+   "verbete": "OSSO"
+  },
+  {
+   "numero": 1634,
+   "titulo": "Os bodes de Tor",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 55,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSSO (p. 668)",
+   "classificacao": "3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal",
+   "ancora": "Na mitologia germânica, Tor manda pôr os ossos dos bodes sobre suas peles e os ressuscita com o martelo; um dos animais manca porque o filho do anfitrião quebrara um fêmur para sugar o tutano, e o deus pune a transgressão.",
+   "uso": "legenda",
+   "citacao": "\"No dia seguinte, toma seu martelo e abençoa as peles: os bodes ressuscitam.\"",
+   "cruzamentos": "osso, mitologia germânica, Tor, bodes, camponês, peles, martelo, bênção, ressurreição, fêmur, tutano, ordem divina, transgressão, cólera, castigo; acervo: Henry Füssli, Thor Battering the Midgard Serpent",
+   "verbete": "OSSO"
+  },
+  {
+   "numero": 1635,
+   "titulo": "A ostra: a verdadeira humildade",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 55,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OSTRA (p. 668)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "A ostra secreta a pérola e a esconde na concha: abre-se ao sol, acumula riquezas interiores e se fecha sobre elas para que não sejam profanadas — símbolo da humildade, fonte de toda perfeição espiritual.",
+   "uso": "legenda",
+   "citacao": "\"As ostras não fazem mais que se abrir ao sol e acumular riquezas interiores, sobre as quais se fecham depois, zelosamente, para que elas não sejam profanadas.\"",
+   "cruzamentos": "ostra, concha bivalve, China, cinza, túmulos, feminilidade, vida, pérola, humildade, perfeição espiritual, sábio, santo, sol, riquezas interiores, recolhimento, profanação; acervo: James Ensor, Still Life with Oysters; James Ensor, The Oyster Eater; Johannes Vermeer, Moça com o Brinco de Pérola",
+   "verbete": "OSTRA"
+  },
+  {
+   "numero": 1636,
+   "titulo": "O ouriço-cacheiro: avareza e gula",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 55,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURIÇO-CACHEIRO (p. 668)",
+   "classificacao": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+   "ancora": "Herói civilizador e inventor do fogo nos mitos da Ásia central, o ouriço-cacheiro tornou-se na iconografia medieval símbolo da avareza e da gula, por rolar sobre os frutos e escondê-los, espetados nos espinhos, nos ocos das árvores.",
+   "uso": "legenda",
+   "citacao": "\"A iconografia medieval fez do ouriço-cacheiro um símbolo da avareza e da gula\"",
+   "cruzamentos": "ouriço-cacheiro, iranianos, Ásia central, buriatas, fogo, porco-espinho, kikuyus, Sol, Lua, agricultura, herói civilizador, acúleos, iconografia medieval, avareza, gula, figos, maçãs, entesourar; acervo: Pieter Bruegel, Gluttony; Pieter Bruegel, The Land of Cockaigne",
+   "verbete": "OURIÇO-CACHEIRO"
+  },
+  {
+   "numero": 1637,
+   "titulo": "O ouro: a transformação do homem em Deus",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 55,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 669)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "O ouro nasce da terra pela gestação lenta dos metais; a alquimia só acelera a transmutação, e seu verdadeiro alvo é místico: a do chumbo em ouro, diz Silesius, é a transformação do homem, por meio de Deus, em Deus.",
+   "uso": "legenda",
+   "citacao": "\"A transmutação é uma redenção; a do chumbo em ouro, diria Silesius, é a transformação do homem, por meio de Deus, em Deus. Esse é o alvo místico da alquimia espiritual.\"",
+   "cruzamentos": "ouro, metal perfeito, luz mineral, solar, real, divino, Buda, ícones bizantinos, Extremo-Oriente, embrião, alquimia, transmutação, Nagarjuna, Ramakrishna, redenção, chumbo, Angelus Silesius, alquimia espiritual; acervo: Mandalas · Europa, O alquimista · nº 2; Mandalas · Europa, Representações da teosofia alquímica",
+   "verbete": "OURO"
+  },
+  {
+   "numero": 1638,
+   "titulo": "A Idade de ouro",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 55,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete OURO (p. 669)",
+   "classificacao": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+   "ancora": "O ouro-luz é o conhecimento e a imortalidade; e a Idade de ouro tradicional é a perfeição primordial, a que as idades de prata, bronze e ferro seguem como etapas descendentes do ciclo.",
+   "uso": "legenda",
+   "citacao": "\"A propósito de perfeição, é preciso lembrar, além disso, a primordialidade da Idade de ouro tradicional, ao passo que as idades seguintes (de prata, bronze e ferro) marcam as etapas descendentes do ciclo.\"",
+   "cruzamentos": "ouro, luz, conhecimento, yang, imortalidade, brâmanes, drogas de imortalidade, che-jen, homem verdadeiro, perfeição, Idade de ouro, prata, bronze, ferro, ciclo, decadência; acervo: Jean-Auguste-Dominique Ingres, A idade de ouro",
+   "verbete": "OURO"
   }
  ]
 }
