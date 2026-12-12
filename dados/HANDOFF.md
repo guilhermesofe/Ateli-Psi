@@ -385,3 +385,6 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Plano de cruzamentos do Dicionário como eixo entre os livros (fichas de verbete, linha "Símbolos-chave", séries de posts): aguardando aprovação do usuário.
 - Dürer, "Melancolia I": está no ramo 8.2 do Lote 02 com âncora genérica; o provável é 6.1 (não alterado).
 - O acervo traz o Juízo Final de Michelangelo com ano 1600 (o certo é 1536–1541).
+
+## Pendente para o app (enviar junto com a próxima leva, quando o usuário pedir o instalador)
+- `dados/pendente-app/*.patch`: prefixos e sufixos na busca e na análise (novo `src/afixos.js`; ganchos em `app.js`, `sentidos.js`, `index.html`). Ex.: sincericídio = sinceridade desmedida. Aplicar no branch do app (`claude/modest-bohr-vdkif5`) com `git am dados/pendente-app/*.patch`. Não enviado antes porque todo push no app dispara o instalador.
