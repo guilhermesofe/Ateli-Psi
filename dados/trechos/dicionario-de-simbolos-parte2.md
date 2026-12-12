@@ -5504,3 +5504,505 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "A lebre que, como a Lua, morre para renascer, tornou-se por essa razão a preparadora da droga da imortalidade, no taoísmo."
 
+
+## Bloco 17 (Arquivo 281–320, págs. 16–23 | Livro pp. 541–555)
+
+- Páginas cobertas: verbetes LEBRE-COELHO (continuação) a LIVRO (LOBO começa na p. 555; fica para o Bloco 18)
+- Total do Bloco 17: 45 trechos (45 legenda / 0 base) — Trechos 1169–1213
+- Total acumulado (Dicionário de Símbolos): 1213 trechos (1202 legenda / 11 base)
+
+### Trecho 1169 — A lebre ambivalente: abundância inesgotável e desmedida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (pp. 541–542)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Os quatrocentos coelhos astecas protegem as colheitas, mas são senhores da preguiça e da embriaguez: tudo o que multiplica traz consigo o germe da desmedida.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, coelho, Lua, fecundidade, chuva, quatrocentos coelhos, abundância, preguiça, embriaguez, luxúria, desmedida, ambivalência, yin
+- **Citação completa:**
+
+> "Tudo que está ligado às idéias de abundância, de exuberância, de multiplicação dos seres e dos bens traz também em si os germes da incontinência, do desperdício, da luxúria, da desmedida."
+
+### Trecho 1170 — A lebre proibida: a puberdade sem as desculpas da infância
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEBRE-COELHO (p. 542)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** Na idade da razão, os povos tornam a lebre tabu; ligada ao Trickster, ela figura a puberdade, que colhe os primeiros frutos da infância, sob a guarda de Hécate.
+- **Uso:** legenda
+- **Cruzamentos:** lebre, tabu, impureza, Deuteronômio, Levítico, celtas, César, Trickster, Menebuch, puberdade, macacos, raposas, Hécate, encruzilhadas, feitiçaria
+- **Citação completa:**
+
+> "Se se pensa de novo em Menebuch e Trickster, pode-se então imaginar que a lebre está simbolicamente associada à puberdade, que não tem mais as desculpas da infância, mas produz os primeiros frutos desta."
+
+### Trecho 1171 — O leite: primeira bebida e caminho da imortalidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITE (p. 542)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Do mar de leite nasce a amrita; primeiro alimento, que contém todos os outros em potência, o leite é abundância, conhecimento esotérico e imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** leite, amrita, mar de leite, Ramaiana, Veda, Agnihotra, Indra, Agni, órficos, abundância, fertilidade, conhecimento, imortalidade; acervo: Johannes Vermeer, A Leiteira; Leonardo da Vinci, Madona Litta
+- **Citação completa:**
+
+> "Primeira bebida e primeiro alimento, no qual todos os outros existem em estado potencial, o leite é naturalmente o símbolo da abundância, da fertilidade e também do conhecimento, compreendida essa palavra num sentido esotérico; e enfim, como caminho de iniciação, símbolo da imortalidade."
+
+### Trecho 1172 — Mamar no seio da deusa: a adoção divina
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITE (pp. 542–543)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Héracles suga o leite de Hera, o faraó é amamentado por uma deusa, São Bernardo pela Virgem: a amamentação divina é adoção e conhecimento supremo.
+- **Uso:** legenda
+- **Cruzamentos:** leite, amamentação, Héracles, Hera, faraó, Osíris, 365 mesas, São Bernardo, Virgem, adoção, Leite da Virgem, Pedra filosofal, Dionísio Areopagita; acervo: Peter Paul Rubens, The Origin of the Milky Way; Francisco de Zurbarán, O Sagrada Família
+- **Citação completa:**
+
+> "A amamentação feita pela Mãe divina é o sinal da adoção e, em conseqüência, do conhecimento supremo."
+
+### Trecho 1173 — O leite lunar: a renovação da primavera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITE (p. 543)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Sonhar com leite é sonhar com o Conhecimento; símbolo lunar e feminino, o leite liga-se à primavera e às libações de brancura leitosa.
+- **Uso:** legenda
+- **Cruzamentos:** leite, Maomé, hadith, sonho, Conhecimento, tantrismo, boddhicitta, Lua, feminino, primavera, libações, iacutos, vaca branca
+- **Citação completa:**
+
+> "Acrescentemos enfim que, como todos os vetores simbólicos da Vida e do Conhecimento considerados como valores absolutos, o leite é um símbolo lunar, feminino por excelência, e ligado à renovação da primavera."
+
+### Trecho 1174 — O leito: nascimento, amor e morte
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITO (p. 543)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Leito do nascimento, leito conjugal, leito fúnebre: como a terra, o leito dá e absorve a vida; os dogons põem as sementes debaixo dele e a coberta dos funerais por cima.
+- **Uso:** legenda
+- **Cruzamentos:** leito, sono, amor, morte, regenerescência, leito genial, ancestrais, terra, horizontalidade, dogons, sementes, Jacó, paralítico, corpo; acervo: Vincent van Gogh, Quarto em Arles; Gustav Klimt, Ria Munk no seu leito de morte
+- **Citação completa:**
+
+> "Símbolo da regenerescência pelo sono e pelo amor; também é o lugar da morte."
+
+### Trecho 1175 — O leito como corpo restaurado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEITO (p. 543)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na tradição cristã, o leito simboliza o corpo: o paralítico curado carrega o seu leito, isto é, o corpo do pecado restaurado pela graça.
+- **Uso:** legenda
+- **Cruzamentos:** leito, corpo, paralítico, Cristo, cura, graça, pecado, purificação, Orígenes
+- **Citação completa:**
+
+> "O leito pode designar o corpo do pecado restaurado pela graça e purificado."
+
+### Trecho 1176 — O leme: responsabilidade e prudência
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEME (p. 543)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Como o timão, o leme é responsabilidade, autoridade suprema e prudência; aparece em medalhas, colunas e brasões.
+- **Uso:** legenda
+- **Cruzamentos:** leme, timão, responsabilidade, autoridade suprema, prudência, governo, navegação; acervo: Édouard Manet, A Fuga de Rochefort
+- **Citação completa:**
+
+> "Símbolo de responsabilidade, tal como o timão. Por esse motivo, significa a autoridade suprema e a prudência."
+
+### Trecho 1177 — Os lêmures: as sombras dos antepassados
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÊMURES (pp. 543–544)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Almas dos mortos que atormentam os vivos com suas próprias inquietações, os lêmures são as sombras ancestrais que povoam lembranças e sonhos.
+- **Uso:** legenda
+- **Cruzamentos:** lêmures, manes, almas dos mortos, Ovídio, Fastos, Lemúrias, ancestrais, fantasmas, sonhos, consciência, inconsciente, Japão; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Katsushika Hokusai, One Hundred Ghost Stories; Odilon Redon, Fantasmagorie
+- **Citação completa:**
+
+> "Os Lêmures simbolizam as sombras dos antepassados, que povoam as lembranças e os sonhos, assim como tantas reprimendas endereçadas à consciência pelo subconsciente."
+
+### Trecho 1178 — A pele de leopardo: o adversário vencido
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEOPARDO (p. 544)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Os sacerdotes egípcios vestiam a pele de leopardo nos funerais: Set, o adversário, fora imolado, e a pele trazia a prova e a virtude mágica do sacrifício.
+- **Uso:** legenda
+- **Cruzamentos:** leopardo, pele, sacerdotes egípcios, funerais, Set, adversário, sacrifício, xamãs, altivez, Inglaterra, Nemrod, casta guerreira, ferocidade; acervo: Peter Paul Rubens, The Tiger Hunt
+- **Citação completa:**
+
+> "Cobrir-se ridiculamente com ela significava que Set fora imolado, que o adversário estava vencido e que a pessoa trazia sobre si, ao mesmo tempo, a prova e a virtude mágica do sacrifício."
+
+### Trecho 1179 — O leopardo de Daniel: a força repentina e impiedosa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEOPARDO (p. 544)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Animal lunar oposto ao leão solar, o leopardo de quatro asas e quatro cabeças da visão de Daniel é a calamidade que se abate com rapidez desenfreada.
+- **Uso:** legenda
+- **Cruzamentos:** leopardo, Lua, leão, p'o-king, espelho quebrado, Daniel, quatro bestas, quatro asas, quatro cabeças, Pérsia, calamidade, tornado; acervo: Michelangelo, Prophet Daniel
+- **Citação completa:**
+
+> "O leopardo simboliza nesse nível a força repentina e impiedosa."
+
+### Trecho 1180 — O leque: o vôo para o país dos Imortais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEQUE (p. 544)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Atributo de Vixenu e de Agni, que atiça o fogo do sacrifício, o leque é também dignidade real; entre os taoístas, liga-se ao pássaro e ao vôo da libertação.
+- **Uso:** legenda
+- **Cruzamentos:** leque, Vixenu, Agni, Vayu, vento, fogo, sacrifício, dignidade real, mandarins, flabellum, Papa, taoísmo, pássaro, Imortais, Tchong-li K'iuan, tela protetora; acervo: Diego Velázquez, The Lady with a Fan; Gustav Klimt, Senhora com um Leque
+- **Citação completa:**
+
+> "Entre os taoístas, o leque parece relacionar-se ao pássaro, como instrumento de liberação da forma, como símbolo do vôo para o país dos Imortais."
+
+### Trecho 1181 — O leque abandonado: o amor inconstante
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEQUE (pp. 544–545)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Tela protetora contra os maus espíritos, o leque também se torna, na poesia chinesa, a imagem da amada abandonada quando chega o vento do outono.
+- **Uso:** legenda
+- **Cruzamentos:** leque, proteção, maus espíritos, mitsu tomoye, yin-yang, abandono, inconstância, outono, poesia chinesa, despedida; acervo: Claude Monet, Madame Monet Usando um Kimono; Artemisia Gentileschi, Portrait of a Lady Holding a Fan
+- **Citação completa:**
+
+> "Compadeço-me do leque abandonado E não ouso culpar o vento do outono."
+
+### Trecho 1182 — As letras da Torá: a força criadora oculta
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 545)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Na Cabala, as letras hebraicas contêm uma força criadora: quem conhecesse a verdadeira ordem da Torá poderia criar um mundo e reanimar os mortos.
+- **Uso:** legenda
+- **Cruzamentos:** letras, alfabeto hebraico, Cabala, Torá, força criadora, livro Bahir, vogais, consoantes, alma, corpo, círculo, quadrado, Scholem, fases da lua; acervo: Rembrandt, Festa de Belsazar
+- **Citação completa:**
+
+> "Caso contrário, quem os lesse poderia criar um mundo, reanimar os mortos e fazer milagres: É por isso que a ordem da Torá é oculta e só é conhecida por Deus (citado por SCHS, 187)."
+
+### Trecho 1183 — O rosto de Adão: as letras da Face de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 545)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para os hurufis, o universo é produto das letras, mas é no homem que elas se manifestam: as linhas do rosto humano somam as 28 letras do alfabeto árabe.
+- **Uso:** legenda
+- **Cruzamentos:** letras, hurufis, nome, essência, 32 letras, 28 letras, Corão, aleph, unidade, Alá, Adão, Verbo, rosto, Face de Deus, microcosmo, Massignon
+- **Citação completa:**
+
+> "O rosto de Adão (ou do homem) é a representação exata da Face de Deus, mas com a condição de que se saiba analisar as suas linhas."
+
+### Trecho 1184 — A letra: o mistério do ser, uno e inumerável
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 546)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Oriunda do Verbo divino e combinável ao infinito, a letra é a imagem da multidão das criaturas e a própria substância dos seres nomeados.
+- **Uso:** legenda
+- **Cruzamentos:** letras, Verbo divino, unidade, diversidade, combinações, criaturas, nome, al-Bistami, quatro elementos, kashf, adivinhação, Da'wah
+- **Citação completa:**
+
+> "A letra aparece como o símbolo do mistério do ser, com sua unidade fundamental oriunda do Verbo divino e com sua diversidade inumerável resultante de suas combinações virtualmente infinitas; é a imagem da multidão das criaturas, e até mesmo a própria substância dos seres nomeados."
+
+### Trecho 1185 — O ogam: a escrita mágica que fixa e imobiliza
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (p. 546)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Alfabeto vegetal gravado em madeira, o ogam celta servia a sortilégios e a fixar o morto no túmulo; a tradição viva devia ser oral, porque a escrita mata o que torna imutável.
+- **Uso:** legenda
+- **Cruzamentos:** letras, ogam, celtas, alfabeto vegetal, árvores, madeira, ciência, Ógmios, Cuchulainn, Dalan, Etain, sortilégio, maldição, tradição oral
+- **Citação completa:**
+
+> "Os celtas conhecem, entretanto, a escrita comum (os gauleses utilizavam o alfabeto grego), mas ela não podia ser usada para a transmissão de uma tradição que devia permanecer viva e, por isso, oral, porque a escrita mata o que torna imutável."
+
+### Trecho 1186 — Aleph e beth: a coroa da Sabedoria e a sua casa
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LETRAS (do alfabeto) (pp. 546–547)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na Cabala, o aleph reúne a origem e o fim de toda vida superior; o beth é a casa da Sabedoria, aberta ao espírito e fechada para deixar amadurecer seus germes.
+- **Uso:** legenda
+- **Cruzamentos:** letras, aleph, beth, vav, cabeça de touro, casa, Cabala, Sabedoria, Intelecto, Ciência, coluna do mundo, árvore da vida, Provérbios, Allbright
+- **Citação completa:**
+
+> "O aleph reuniria assim a origem e o fim de toda vida superior: esta letra simboliza a espiritualidade."
+
+### Trecho 1187 — A leveza: evasão ou superação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEVEZA (p. 547)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Dança, véu flutuante, música, tudo o que é aéreo e ascensional exprime a aspiração a uma vida superior; mas há uma leveza enganadora, a da fuga, e uma verdadeira, a da superação.
+- **Uso:** legenda
+- **Cruzamentos:** leveza, dança, véu, música, aéreo, ascensão, elevação, vida superior, angústia, libertação, evasão, superação, sonho; acervo: Gustav Klimt, A Dançarina; Rafael, La velata
+- **Citação completa:**
+
+> "Todos esses signos simbolizam uma aspiração a uma vida superior, a uma redenção da angústia já em fase de se realizar, a uma liberação que pode ser buscada ou por meio da evasão — seria uma leveza enganadora —, ou pela superação — seria a leveza verdadeira."
+
+### Trecho 1188 — O Leviatã: o monstro do caos que não se deve acordar
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEVIATÃ (p. 547)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Monstro marinho do caos primitivo, capaz de engolir o Sol, o Leviatã adormece no mar; se o mar é o inconsciente, só o poder de Deus domina seus monstros.
+- **Uso:** legenda
+- **Cruzamentos:** Leviatã, caos primitivo, monstro marinho, Jó, Salmos, Apocalipse, Dragão, serpente fugitiva, crocodilo, Tiamat, eclipse, mar, inconsciente, instinto, graça; acervo: William Blake, The Spiritual Form of Nelson guiding Leviathan; Albrecht Dürer, The Sea Monster; William Turner, Nascer do Sol com Monstros Marinhos; O Homem e seus Símbolos — Henderson, "A batalha pela libertação contra o dragão"
+- **Citação completa:**
+
+> "Como não lembrar aqui os mistérios e as forças primitivas do instinto e do inconsciente?"
+
+### Trecho 1189 — O Leviatã político: o Estado rival de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LEVIATÃ (p. 547)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Na filosofia política, o Leviatã é o Estado de soberania absoluta, com direito de vida e morte, que quer dominar corpos e consciências ao preço de toda liberdade.
+- **Uso:** legenda
+- **Cruzamentos:** Leviatã, Estado, soberania absoluta, Hobbes, tirania, totalitarismo, obediência passiva, liberdade, poder, persona coletiva; acervo: William Blake, The Spiritual Form of Pitt guiding Behemoth
+- **Citação completa:**
+
+> "Monstro sem freios e sem piedade; tirania arbitrária, cruel, totalitária, querendo dominar os corpos e as consciências."
+
+### Trecho 1190 — A liga: a união sexual perfeita dos metais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIGA (p. 548)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Na metalurgia chinesa, a grande obra só termina quando cobre e estanho não podem mais se separar; a liga é casamento, e as lendas lançam o próprio casal de ferreiros ao cadinho.
+- **Uso:** legenda
+- **Cruzamentos:** liga, metalurgia, fundidor, cobre, estanho, montanha, vale, yin e yang, fole, cadinho, ferreiro, sacrifício, gênio do forno, lebres, coniunctio, alquimia; O Homem e seus Símbolos — Jaffé, "A união dos contrários"
+- **Citação completa:**
+
+> "A liga é a imagem de uma união sexual perfeita."
+
+### Trecho 1191 — Lilit: a primeira mulher, feita da terra como Adão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LILIT (p. 548)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Criada da terra ao mesmo tempo que Adão, Lilit exige igualdade, pronuncia o nome de Deus e foge para uma carreira demoníaca: inimiga de Eva e perturbadora do leito conjugal.
+- **Uso:** legenda
+- **Cruzamentos:** Lilit, Cabala, Adão, Eva, igualdade, nome de Deus, demônio, androginia, incesto, Caim e Abel, amores ilegítimos, profundezas do mar; acervo: Dante Gabriel Rossetti, Lady Lilith; Michelangelo, A Criação de Eva
+- **Citação completa:**
+
+> "Somos todos os dois iguais, dizia a Adão, já que viemos da terra."
+
+### Trecho 1192 — Lilit: a Lua negra e a sombra do inconsciente
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LILIT (p. 549)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Mulher desdenhada, lançada ao fundo do oceano, Lilit encarna o ódio aos casais e aos filhos; dá aos homens o leite venenoso dos sonhos e devora os recém-nascidos.
+- **Uso:** legenda
+- **Cruzamentos:** Lilit, mulher abandonada, ciúme, Lâmias, ninfa vampiro, fauno fêmea, leite venenoso dos sonhos, Lua negra, sombra, inconsciente, impulsos obscuros, mãe devoradora; O Homem e seus Símbolos — von Franz, "A realização da sombra"; acervo: Dante Gabriel Rossetti, Lady Lilith; John William Waterhouse, Lamia
+- **Citação completa:**
+
+> "É comparada à Lua* negra, à sombra do inconsciente, aos impulsos obscuros."
+
+### Trecho 1193 — O limbo: a ante-sala do paraíso
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIMBO (p. 549)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Morada das crianças mortas no limiar da existência em Virgílio, o limbo cristão abriga as almas sem batismo; na acepção corrente, é a ante-sala de uma nova era.
+- **Uso:** legenda
+- **Cruzamentos:** limbo, Virgílio, Eneida, órficos, crianças natimortas, batismo, pecado original, lei natural, beatitude, ante-sala do paraíso, Catábase; acervo: Agnolo Bronzino, Descent to Limbo; Hieronymus Bosch, Christ in Limbo
+- **Citação completa:**
+
+> "O limbo simbolizaria apenas, na acepção corrente, a ante-sala do paraíso ou os preparativos de uma nova era da civilização."
+
+### Trecho 1194 — O limiar: a fronteira do sagrado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIMIAR (p. 549)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Passagem do profano ao sagrado, o limiar é separação e possibilidade de aliança; quem fica nele deseja aderir, mas ainda não foi recebido.
+- **Uso:** legenda
+- **Cruzamentos:** limiar, porta, passagem, profano, sagrado, acolhida, aliança, rejeição, pureza, descalçar-se, mesquita, ancestrais, bambaras, Ali, rito de passagem; O Homem e seus Símbolos — Henderson, "O arquétipo de iniciação"; acervo: John William Waterhouse, Psyche Opening the Door into Cupid's Garden; Albrecht Dürer, Joaquim e Ana se encontram na Porta Dourada
+- **Citação completa:**
+
+> "O limiar é a fronteira do sagrado, que já participa da transcendência do centro (v. porta*)."
+
+### Trecho 1195 — O lince: a visão que atravessa as muralhas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINCE (p. 549)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Homônimo do deus Lug em irlandês, o lince de visão penetrante figura, nas gravuras renascentistas dos cinco sentidos, a própria Visão.
+- **Uso:** legenda
+- **Cruzamentos:** lince, lobo-cerval, Lug, visão penetrante, harpa, cinco sentidos, Visão, olhar, percepção oculta
+- **Citação completa:**
+
+> "Uma crença medieval atribuía ao olhar do lince ou do lobo-cerval o poder de penetrar muros e muralhas; gravuras da Renascença, representando os cinco sentidos, figuram a Visão com um lince"
+
+### Trecho 1196 — O linga: o signo de uma fonte de vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGA (p. 549)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Linga e arado têm a mesma raiz: o linga é falo e procriação, mas sem erotismo; ele não pertence a Xiva, é Xiva, e só passa à manifestação unido à yoni.
+- **Uso:** legenda
+- **Cruzamentos:** linga, falo, arado, procriação, Xiva, Brama, Vixenu, Rudra, terra, céu, yoni, matriz, bétilo, Jacó, omphalos, umbigo do mundo, Eixo do mundo; acervo: Mandalas · Índia, Cosmic form of Shiva (Sadashiva)
+- **Citação completa:**
+
+> "O linga não pertence a Xiva; ele é Xiva."
+
+### Trecho 1197 — O linga de luz: o poder do conhecimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGA (p. 550)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Na ioga, um linga de luz é visualizado no centro-raiz, envolvido pela Kundalini; a coluna de luz se eleva até a coroa da cabeça.
+- **Uso:** legenda
+- **Cruzamentos:** linga, luz, ioga, muladharachakra, yoni, Kundalini, serpente, conhecimento, coluna, Eixo do mundo, Angkor, mandala, oito lingas, mercúrio, criação e destruição rítmicas; acervo: Mandalas · Índia, Cosmic Form of Shiva (Sadashiva)
+- **Citação completa:**
+
+> "Esse linga é o poder do conhecimento; a união do linga e de yoni engendra o conhecimento."
+
+### Trecho 1198 — A língua: chama que cria ou aniquila
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍNGUA (órgão do corpo) (p. 550)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Com a forma e a mobilidade da chama, a língua destrói ou purifica; como a haste da balança, julga; a morte e a vida estão em seu poder.
+- **Uso:** legenda
+- **Cruzamentos:** língua, chama, palavra, balança, juízo, Provérbios, Salmos, língua má, calúnia, línguas de fogo, Espírito Santo, Pentecostes, dom das línguas; acervo: Sandro Botticelli, A Calúnia de Apeles; Giotto, Pentecost; El Greco, The Pentecost
+- **Citação completa:**
+
+> "A língua é considerada como uma chama. Possui a forma e a mobilidade desta. Destrói ou purifica. Enquanto instrumento da palavra, cria ou aniquila, seu poder é sem limites."
+
+### Trecho 1199 — A língua que corta: o discernimento
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍNGUA (órgão do corpo) (p. 550)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Para os bambaras, a língua só pode dizer a verdade, e dominá-la é ser dono de si; órgão do gosto, separa o bom do mau e corta como a faca.
+- **Uso:** legenda
+- **Cruzamentos:** língua, bambaras, verbo, fecundação, saliva, verdade, mentira, iniciação, chicote, autodomínio, Conhecimento, gosto, discernimento, faca, navalha, língua dos pássaros, alquimia
+- **Citação completa:**
+
+> "Saber controlar sua língua significa, para os bambaras e para os europeus, ter atingido a idade do homem, ser dono de si mesmo."
+
+### Trecho 1200 — A linguagem: o Verbo criador
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 551)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O mundo é efeito da Palavra divina: o Verbo de São João, a Vak védica, a Kalimat do Islã; a linguagem liga os homens entre si e o ser à Divindade.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, Verbo, Logos, Palavra, Vak, Sarasvati, Brama, Kalimat Allah, Memra, Sefer Jetsirah, sphota, prece, dhikr, japa, sopro, criação
+- **Citação completa:**
+
+> "O mundo é o efeito da Palavra divina: No começo era o Verbo... (São João, 1, 1)."
+
+### Trecho 1201 — A língua dos pássaros: o retorno ao estado edênico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 551)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** A língua do paraíso era compreendida pelos animais; entender a língua dos pássaros, celeste ou angélica, é voltar ao estado edênico por certos estados espirituais.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, Palavra perdida, Revelação primordial, língua siríaca, paraíso, animais, xamanismo, língua dos pássaros, língua angélica, Éden, Adão nomeia os animais
+- **Citação completa:**
+
+> "A introdução xamanista à linguagem dos animais é, de modo inverso, um símbolo do retorno ao estado edênico."
+
+### Trecho 1202 — Babel e Pentecostes: confusão e dom das línguas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 552)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** A confusão de Babel marca a passagem da unidade à multiplicidade e o obscurecimento dos espíritos; o dom das línguas é o retorno ao estado central.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, Babel, confusão das línguas, dom das línguas, Espírito Santo, Apóstolos, unidade, multiplicidade, Mallarmé, Rosa-Cruz, universalismo, Confúcio, nomes corretos; acervo: Pieter Bruegel, A Torre de Babel; Giotto, Pentecost
+- **Citação completa:**
+
+> "A confusão consecutiva à tentativa de Babel* marca a diversificação da língua e, portanto, da tradição primordial."
+
+### Trecho 1203 — A língua, alma de uma cultura
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINGUAGEM (p. 552)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A língua traduz uma unidade do ser e é fator de coesão: atacar uma língua é atacar o ser que a fala; uma sociedade se desagrega quando a abandona.
+- **Uso:** legenda
+- **Cruzamentos:** linguagem, língua, idioma, cultura, cidade, nação, vínculo social, coesão, identidade, minoria, individualização, intimidade, energia, moinho de preces
+- **Citação completa:**
+
+> "Atacar uma linguagem equivale a atacar um ser; respeitar uma linguagem é respeitar o ser que a fala."
+
+### Trecho 1204 — O cordel do pedreiro: o método que se abandona
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LINHA (OU CORDEL) DE PEDREIRO (p. 552)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Símbolo do traçado retilíneo e da retidão moral, o cordel é também o método e o mestre: usado no começo da obra espiritual, é depois deixado de lado.
+- **Uso:** legenda
+- **Cruzamentos:** cordel, linha de pedreiro, retidão, ritos, Li-ki, Estado, método, mestre, caminho, Tratado da Flor de Ouro, taoísmo, realização espiritual, construção
+- **Citação completa:**
+
+> "Como o pedreiro que fixa o seu cordel. Uma vez feito, ele põe mãos à obra, sem ficar todo o tempo de olho no cordel."
+
+### Trecho 1205 — A lira: a harmonia cósmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIRA (p. 552)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Instrumento de Apolo e de Orfeu, ao som da lira Anfião ergueu os muros de Tebas; suas sete cordas são os sete planetas, e sua harmonia ordena o mundo.
+- **Uso:** legenda
+- **Cruzamentos:** lira, cítara, harpa, alaúde, Hermes, Polímnia, Apolo, Orfeu, Anfião, Davi, sete planetas, doze signos, Chen-wenn, estações, Sarasvati, harmonia; acervo: Gustave Moreau, Orphés; Nicolas Poussin, Paisagem com Orfeu e Eurídice; Rembrandt, Saul and David
+- **Citação completa:**
+
+> "De modo mais geral, é o símbolo e o instrumento da harmonia cósmica: ao som da lira, Anfião construiu os muros de Tebas."
+
+### Trecho 1206 — A cítara é o coração: o tocador e a lembrança de Deus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIRA (p. 553)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Para Calisto Xanthopoulos, a cítara é o coração, as cordas os sentidos, o tocador a inteligência; Avalokiteshvara toca o alaúde para acordar os deuses de suas ilusões.
+- **Uso:** legenda
+- **Cruzamentos:** lira, cítara, alaúde, coração, sentidos, inteligência, oração, lembrança de Deus, Avalokiteshvara, Roda da Existência, Dharma, Musas, Urânia, Érato, inspiração; acervo: Johannes Vermeer, Mulher com alaúde; Caravaggio, Os Músicos
+- **Citação completa:**
+
+> "Tomai como modelo o tocador de cítara, escreve Calisto II Xanthopoulos: a cítara é o coração, as cordas são os sentidos, o tocador a inteligência, e o arco a lembrança de Deus"
+
+### Trecho 1207 — Fazer vibrar a lira é fazer vibrar o mundo
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIRA (p. 553)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Hermes fez a lira com a carapaça da tartaruga e a pele e os chifres do boi, o Touro Celeste: altar que une céu e terra, ela celebra as núpcias cósmicas.
+- **Uso:** legenda
+- **Cruzamentos:** lira, Hermes, Apolo, bois, tartaruga, chifres, Touro Celeste, altar, céu e terra, núpcias cósmicas, chuva, fecundidade, Servier, harmonia secreta; acervo: Gustave Moreau, Apollo and The Nine Muses
+- **Citação completa:**
+
+> "Fazer vibrar a lira é fazer vibrar o mundo."
+
+### Trecho 1208 — O lírio do vale: Cristo e a árvore da vida
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (DO VALE) (p. 553)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na leitura mística do Cântico, o vale é o mundo e o lírio é Cristo, relacionado à árvore da vida: ele restitui a vida pura, promessa de imortalidade.
+- **Uso:** legenda
+- **Cruzamentos:** lírio do vale, Cântico dos Cânticos, Cristo, vale, mundo, árvore da vida, Paraíso, Orígenes, pureza, imortalidade, salvação
+- **Citação completa:**
+
+> "É ele que restitui a vida pura, promessa de imortalidade e salvação."
+
+### Trecho 1209 — O lírio branco: pureza e eleição
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (LIS) (pp. 553–554)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Sinônimo de brancura, o lírio é pureza e virgindade; na Bíblia, é a escolha do ser amado, entre os cardos, e o abandono confiante à Providência.
+- **Uso:** legenda
+- **Cruzamentos:** lírio, lis, brancura, pureza, inocência, virgindade, Boehme, Silesius, Cântico dos Cânticos, eleição, Virgem Maria, lírios do campo, Providência, abandono místico, Anunciação; acervo: Dante Gabriel Rossetti, Ecce Ancilla Domini; Leonardo da Vinci, A Anunciação; Alfons Mucha, Madonna of the Lilies
+- **Citação completa:**
+
+> "O lírio é sinônimo de brancura e, por conseguinte, de pureza, inocência, virgindade."
+
+### Trecho 1210 — O lírio de Perséfone: tentação e porta dos Infernos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (LIS) (p. 554)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Colhendo um lírio, Perséfone foi arrastada por Hades; o lírio vermelho evoca amores proibidos, e seu perfume, para Huysmans, nada tem de casto.
+- **Uso:** legenda
+- **Cruzamentos:** lírio, lírio martagão, Jacinto, Apolo, Perséfone, Hades, Infernos, tentação, Vênus, Sátiros, procriação, reis da França, Huysmans, perfume, sensualidade; acervo: Dante Gabriel Rossetti, Proserpina
+- **Citação completa:**
+
+> "o lírio poderia nesse sentido simbolizar a tentação ou a porta dos Infernos."
+
+### Trecho 1211 — O lírio lunar: o amor reprimido ou sublimado
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LÍRIO (LIS) (p. 554)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Com a Lua, as águas e os sonhos de Mallarmé, o lírio torna-se a flor de um amor intenso e ambíguo, que pode ficar irrealizado, reprimido ou sublimado em glória.
+- **Uso:** legenda
+- **Cruzamentos:** lírio, Lua, feminino, águas, sonho, Mallarmé, Herodíade, amor, repressão, sublimação, glória, lótus, Eneida, Marcelo, Lete; acervo: Vincent van Gogh, Lírios; Gustave Moreau, Mystic Flower
+- **Citação completa:**
+
+> "O simbolismo das águas acrescenta-se aqui ao da Lua e dos sonhos para fazer do lírio a flor do amor, de um amor intenso, mas que, na sua ambiguidade, pode ficar irrealizado, reprimido ou sublimado."
+
+### Trecho 1212 — O Livro do Mundo: a Revelação e a manifestação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIVRO (p. 554)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O universo é um imenso livro; o Livro da Vida do Apocalipse, no centro do Paraíso, identifica-se com a Árvore da Vida, cujas folhas são os seres e os decretos divinos.
+- **Uso:** legenda
+- **Cruzamentos:** livro, Liber Mundi, universo, ibn-Arabi, Rosa-Cruz, Livro da Vida, Apocalipse, Árvore da Vida, livros sibilinos, Livro dos mortos, segredo divino, iniciado, Graal, Palavra perdida; acervo: Michelangelo, Sibila Délfica; Caravaggio, São Jerônimo Escrevendo
+- **Citação completa:**
+
+> "Em todos os casos, o livro aparece como o símbolo do segredo divino, que só é confiado ao iniciado."
+
+### Trecho 1213 — O livro fechado e o livro aberto: a matéria virgem e fecundada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete LIVRO (pp. 554–555)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Fechado, o livro guarda o segredo; aberto, entrega seu conteúdo, como o coração; para os alquimistas, o livro selado com sete fitas é a matéria bruta que sete operações abrem.
+- **Uso:** legenda
+- **Cruzamentos:** livro, fechado, aberto, matéria virgem, fecundação, coração, segredo, alquimia, matéria-prima, sete selos, sete operações, Grande Livro da Natureza, Fulcanelli; acervo: Juan Gris, The Open Book
+- **Citação completa:**
+
+> "Um livro fechado significa a matéria virgem. Se está aberto, a matéria está fecundada."
+

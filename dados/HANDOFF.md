@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 16). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 17). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -55,11 +55,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 14 | 468–499 | GEOMANCIA a ÍCARO | 1032–1078 | 47/0 | Parte 2 |
 | 15 | 499–524 | ÍCONE a JUNO | 1079–1124 | 46/0 | Parte 2 |
 | 16 | 525–541 | JÚPITER a LEBRE-COELHO | 1125–1168 | 44/0 | Parte 2 |
+| 17 | 541–555 | LEBRE-COELHO (cont.) a LIVRO | 1169–1213 | 45/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 1168 trechos (1157 legenda / 11 base).
+**Acumulado do Dicionário:** 1213 trechos (1202 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 1168, verbete LEBRE-COELHO (p. 541), no Doc Parte 2.
-**Próximo:** Bloco 17, continuando LEBRE-COELHO na p. 541 do livro (arquivo `…-281-320.pdf`, pág. 16, página da direita, a partir de "A ambivalência simbólica da lebre"), numerando a partir do Trecho 1169. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
+**Último trecho gravado:** Trecho 1213, verbete LIVRO (p. 555), no Doc Parte 2.
+**Próximo:** Bloco 18, a partir do verbete LOBO, LOBA, que começa na p. 555 do livro (arquivo `…-281-320.pdf`, pág. 23, página da direita), numerando a partir do Trecho 1214. Nesse arquivo, a pág. N corresponde às pp. 2N+508 (esquerda) e 2N+509 (direita) do livro. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
