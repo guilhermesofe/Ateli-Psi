@@ -202,6 +202,15 @@
     "Total do Bloco 30: 13 trechos (13 legenda / 0 base) — Trechos 1462–1474",
     "Total acumulado (Dicionário de Símbolos): 1474 trechos (1463 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 31,
+   "cabecalho": [
+    "Bloco 31 (Arquivo 321–360, págs. 17–19 | Livro pp. 623–627)",
+    "Páginas cobertas: verbetes MULETA a MÚSICA (o verbete MÚSICA continua na p. 628 e fica para o Bloco 32)",
+    "Total do Bloco 31: 13 trechos (13 legenda / 0 base) — Trechos 1475–1487",
+    "Total acumulado (Dicionário de Símbolos): 1487 trechos (1476 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -10617,6 +10626,175 @@
    "citacao": "\"Os canais são abertos, os mosquitos morrem, o monstro desaparece.\"",
    "cruzamentos": "cura, partes dissociadas, personalidade, integração, canais, inconsciente, mosquitos, monstro, Esfinge, salvação por si mesmo, autoanálise; acervo: Gustave Moreau, Œdipus the Wayfarer; O Homem e seus Símbolos — von Franz, \"O processo de individuação\"",
    "verbete": "MOSQUITO"
+  },
+  {
+   "numero": 1475,
+   "titulo": "A muleta: fraqueza, vontade e fé",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MULETA (p. 624)",
+   "classificacao": "5.2. Ecce Homo, Flagelação e Coroação de Espinhos (O Arquétipo do Servo Sofredor)",
+   "ancora": "A muleta revela uma fraqueza, autêntica nos velhos e em Saturno, simulada nos feiticeiros e ladrões; como o pé, a enfermidade física marca uma enfermidade espiritual. Mas é também o que ajuda a avançar: vontade de mudar a situação, fé, luz que guia os passos vacilantes.",
+   "uso": "legenda",
+   "citacao": "\"a muleta pode ter também um sentido positivo: é aquilo que nos ajuda a avançar, símbolo da vontade que se proíbe aceitar determinada situação sem procurar modificá-la\"",
+   "cruzamentos": "muleta, apoio, auxílio, fraqueza, velhice, Saturno, tempo, feiticeiros, ladrões, simulação, pé, alma, enfermidade espiritual, vontade, fé, Evangelho, milagre, luz espiritual, deficiência física; acervo: Pieter Bruegel, The Beggars; Jusepe de Ribera, O Pé Boto",
+   "verbete": "MULETA"
+  },
+  {
+   "numero": 1476,
+   "titulo": "Os três mundos: a vida interior projetada no espaço",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 624)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Os três níveis do mundo, celeste, terrestre e infernal, correspondem a três níveis de existência ou modos da atividade espiritual: a vida interior se projeta no espaço, como na formação dos mitos, e o eixo vertical inscreve esses mundos numa dialética de ascensão.",
+   "uso": "legenda",
+   "citacao": "\"A vida interior é assim projetada no espaço, seguindo o processo geral de formação de mitos\"",
+   "cruzamentos": "mundo, três níveis, celeste, terrestre, infernal, níveis de existência, atividade espiritual, vida interior, projeção, espaço, formação de mitos, constelações, paraíso, eixo vertical, ascensão, luz, fissuras morais, fendas, inferno",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1477,
+   "titulo": "O cá embaixo: lugar de provação",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 624)",
+   "classificacao": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
+   "ancora": "O mundo intermediário, a terra em oposição ao céu, recebe a luz do alto na medida de seu desejo e abertura. Ele é o lugar da provação e da mutação interior, em vista da ascensão espiritual, mas com o risco do aviltamento, da perversão e da queda.",
+   "uso": "legenda",
+   "citacao": "\"Ele simboliza o local de provação e da mutação interior, com vistas à ascensão espiritual, mas com o risco do aviltamento, da perversão e da queda para o inferno.\"",
+   "cruzamentos": "cá embaixo, terra, céu, mundo intermediário, luz, desejo, abertura, orientação, provação, mutação interior, ascensão espiritual, aviltamento, perversão, queda, inferno",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1478,
+   "titulo": "O mundo de baixo: o movimento sem fim",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 624)",
+   "classificacao": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+   "ancora": "O mundo de baixo é fluxo e refluxo, repetição e ciclos: come-se e volta a fome, como o asno que gira a mó ou a criança que ergue castelos de areia. Mas esse movimento pode tornar-se agente de aperfeiçoamento e de metamorfose; o mundo de cima é a imóvel eternidade.",
+   "uso": "legenda",
+   "citacao": "\"O mundo de baixo é símbolo do movimento e o mundo de cima simboliza a imóvel eternidade.\"",
+   "cruzamentos": "mundo de baixo, movimento, fluxo, refluxo, repetição, ciclos, fome, sede, saciedade, ímpios, círculos, asno, mó, Gregório de Nissa, castelo de areia, aperfeiçoamento, metamorfose, progresso, mundo de cima, eternidade",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1479,
+   "titulo": "O morto egípcio e a barca do Sol",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 624)",
+   "classificacao": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+   "ancora": "Para os egípcios, o mundo inferior é réplica invertida do terrestre ou vasta extensão de água onde o sol noturno reencontra as forças do renascimento. À noite, o morto acompanha o Sol, puxando sua barca e parando nos campos de Osíris; ao amanhecer, volta ao túmulo.",
+   "uso": "legenda",
+   "citacao": "\"o morto acompanhará o Sol ao outro mundo, puxando sua barca e fazendo uma parada nos campos de Osíris\"",
+   "cruzamentos": "Egito, mundo inferior, céu invertido, Nilo, sol noturno, morte, renascimento, criação, campos, pântanos, além-túmulo, tumba, viagem subterrânea, barca solar, Osíris, aurora, alma errante, sombra, frescura",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1480,
+   "titulo": "O Mundo, último arcano do Tarô",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 625)",
+   "classificacao": "7.6. Mandalas e Simetria Circular Sagrada",
+   "ancora": "O Mundo, vigésimo primeiro arcano, é a recompensa, o coroamento da obra, a iluminação. O número 21 tem valor de síntese suprema: corresponde ao conjunto do manifestado, resultado da ação criadora permanente. Uma jovem nua dança no centro de uma guirlanda oval.",
+   "uso": "legenda",
+   "citacao": "\"Última lâmina numerada do Tarô, O Mundo, vigésimo primeiro arcano maior, simboliza o desabrochar da evolução\"",
+   "cruzamentos": "Tarô, O Mundo, Coroa dos Magos, recompensa, coroamento, sucesso, iluminação, Roda da Fortuna, vigésimo primeiro arcano, ternários, septenários, número 21, síntese suprema, manifestação, ação criadora, jovem nua, véu, guirlanda oval",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1481,
+   "titulo": "Os quatro viventes e os quatro elementos",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 625)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "Nos quatro cantos da lâmina do Mundo, cavalo, leão, águia e anjo são lidos como os evangelistas; melhor vê-los como os quatro elementos — terra, fogo, ar e água fecundadora — e como as quatro direções e estações da harmonia cósmica.",
+   "uso": "legenda",
+   "citacao": "\"Sem dúvida, é melhor ver nessa lâmina os símbolos dos quatro elementos: o cavalo sendo a terra; o leão, o fogo; a águia, o ar; e o anjo, que parece carregar nuvens, a água fecundadora.\"",
+   "cruzamentos": "quatro evangelistas, Ezequiel, boi, cavalo, leão, águia, anjo, quatro elementos, terra, fogo, ar, água, quatro direções, bússola, harmonia cósmica, oriente, meio-dia, ocidente, setentrião, equinócios, solstícios, Vaillant; O Homem e seus Símbolos — Jaffé, \"O símbolo do círculo\"",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1482,
+   "titulo": "O Mundo: totalidade do mundo e do homem",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MUNDO (p. 626)",
+   "classificacao": "7.6. Mandalas e Simetria Circular Sagrada",
+   "ancora": "Do cavalo cor de carne ao anjo de asas vermelhas, a lâmina percorre a sublimação da matéria até o Espírito; a guirlanda em amêndoa une céu e terra e a mulher dança. O arcano XXI simboliza a totalidade do mundo, criado pelo movimento harmonioso, e do homem em ascensão espiritual.",
+   "uso": "legenda",
+   "citacao": "\"o vigésimo primeiro arcano simboliza ao mesmo tempo a totalidade do mundo e do homem\"",
+   "cruzamentos": "cavalo, carne, matéria, leão, espiritualização, águia, asas azuis, inconsciente, intuição, anjo, Espírito, auréola, amêndoa, mandorla, união do céu e da terra, movimento, turbilhão, dança perpétua, totalidade, equilíbrio, ascensão espiritual, Gilbert Durand, antagonismo equilibrado; O Homem e seus Símbolos — von Franz, \"O self: símbolo da totalidade\"",
+   "verbete": "MUNDO"
+  },
+  {
+   "numero": 1483,
+   "titulo": "A muralha: a cinta protetora",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MURO, MURALHA (p. 626)",
+   "classificacao": "7.6. Mandalas e Simetria Circular Sagrada",
+   "ancora": "A muralha é a cinta protetora que encerra um mundo e impede a entrada das influências inferiores: limita o domínio, mas o defende, deixando aberto o caminho para a influência celeste. Na Índia, é a muralha de rochedos Lokaloka em torno do cosmo e do Meru.",
+   "uso": "legenda",
+   "citacao": "\"A muralha, ou a grande muralha, é tradicionalmente a cinta protetora que encerra um mundo e evita que nele penetrem influências nefastas de origem inferior.\"",
+   "cruzamentos": "muralha, cinta protetora, mundo fechado, influências nefastas, limite, defesa, influência celeste, esoterismo muçulmano, Índia, Lokaloka, Meru, templos, Angkor-Thom, montanha de vitória, fissuras, influências satânicas, Niukua, cinco cores; acervo: Pieter Bruegel, O torre de Babel",
+   "verbete": "MURO, MURALHA"
+  },
+  {
+   "numero": 1484,
+   "titulo": "O muro: segurança e sufocação",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MURO, MURALHA (p. 626)",
+   "classificacao": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+   "ancora": "No Egito, a altura do muro significa elevação; o Muro das Lamentações sugere separação. Separação entre exilados e os que ficaram, entre nações, entre Deus e a criatura, entre os outros e eu: o muro é comunicação cortada, segurança e sufocação, defesa e prisão.",
+   "uso": "legenda",
+   "citacao": "\"O muro é a comunicação cortada, com a sua dupla incidência psicológica: segurança, sufocação; defesa, mas prisão.\"",
+   "cruzamentos": "muro, Egito, altura, elevação, vertical, fortaleza, fronteira, Muro branco, Muro das Lamentações, separação, exílio, propriedade, nações, famílias, Deus e criatura, soberano e povo, os outros e eu, comunicação cortada, segurança, sufocação, defesa, prisão, matriz, feminino",
+   "verbete": "MURO, MURALHA"
+  },
+  {
+   "numero": 1485,
+   "titulo": "A música, mediadora do divino",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÚSICA (p. 627)",
+   "classificacao": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
+   "ancora": "Para os pitagóricos, a música é a harmonia dos números do cosmo, de onde vem a música das esferas; entre os chineses, os doze lius ligam a técnica musical a uma imagem do Mundo. Em todas as civilizações, a música media os atos mais intensos e alarga a comunicação até os limites do divino.",
+   "uso": "legenda",
+   "citacao": "\"a música desempenha um papel mediador para alargar as comunicações até os limites do divino\"",
+   "cruzamentos": "música, Apolo, Tot, Osíris, Brama, Jubal, Pitágoras, monocórdio, China, Haung-Ti, doze lius, yin, yang, Granet, harmonia dos números, música das esferas, plenitude cósmica, ritos, mediação, divino, Platão, cidade; acervo: Rafael, O Êxtase de Santa Cecília; Jan van Eyck, Music-making Angels; El Greco, A concerto dos ángelos",
+   "verbete": "MÚSICA"
+  },
+  {
+   "numero": 1486,
+   "titulo": "O modo do sono: a música do Outro Mundo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÚSICA (p. 627)",
+   "classificacao": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
+   "ancora": "O harpista celta tocava em três modos: do sono, do sorriso e da lamentação, que lembram o lídio, o dórico e o frígio. O modo do sono leva ao Outro Mundo: é a música dos deuses e do povo do sid, como o canto dos filhos de Llyr transformados em cisnes.",
+   "uso": "legenda",
+   "citacao": "\"O modo do sono leva ao Outro Mundo: é a música dos deuses que embalam magicamente os vivos\"",
+   "cruzamentos": "celtas, harpa, gaita de fole, três modos, sono, sorriso, lamentação, lídio, dórico, frígio, Outro Mundo, música dos deuses, encantamento, sid, mensageiros, cisnes, filhos de Llyr, Irlanda; acervo: Jean-Auguste-Dominique Ingres, O sonho de Ossian; Gustave Moreau, Orphés",
+   "verbete": "MÚSICA"
+  },
+  {
+   "numero": 1487,
+   "titulo": "Música do mundo, do homem e dos instrumentos",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 31,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MÚSICA (p. 627)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "A tradição cristã herdou o simbolismo pitagórico por Agostinho e Boécio: o ritmo ternário é perfeição, o sete é número musical. Boécio distingue a música do mundo, harmonia dos astros; a do homem, acordo da alma e do corpo; e a instrumental. A música é a arte de atingir a perfeição.",
+   "uso": "legenda",
+   "citacao": "\"Se a música é a ciência das modulações (Varon), da medida, concebe-se que ela comande a ordem do cosmo, a ordem humana, a ordem instrumental.\"",
+   "cruzamentos": "tradição cristã, Pitágoras, Santo Agostinho, Boécio, ritmo ternário, perfeição, binário, número 7, Atena, música do mundo, harmonia dos astros, estações, elementos, música do homem, alma e corpo, música instrumental, Varrão, modulações, medida, ordem do cosmo; acervo: Sandro Botticelli, A Young Man Being Introduced to the Seven Liberal Arts",
+   "verbete": "MÚSICA"
   }
  ]
 }
