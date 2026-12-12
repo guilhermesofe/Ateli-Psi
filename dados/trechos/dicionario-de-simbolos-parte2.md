@@ -12101,3 +12101,414 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "faz lembrar a grande lei físico-química que dá ao cervo-Mercúrio a possibilidade de elevar-se"
 
+
+## Bloco 81 (Arquivo 361–400, pág. 15 | Livro p. 698)
+
+- Páginas cobertas: verbete PEDRA (cont.)
+- Total do Bloco 81: 3 trechos (3 legenda / 0 base) — Trechos 1728–1730
+- Total acumulado (Dicionário de Símbolos): 1730 trechos (1719 legenda / 11 base)
+
+### Trecho 1728 — Pedra estática, árvore dinâmica
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 698)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Para Jean-Paul Roux, entre os povos altaicos a pedra, sempre igual a si mesma, é o símbolo da vida estática, e a árvore, que morre e se regenera, o da vida dinâmica.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, árvore, povos altaicos, Jean-Paul Roux, ancestrais, eternidade, vida estática, vida dinâmica, regeneração, pedras erguidas, mandchus, colunas de pedra; acervo: Caspar David Friedrich, Dólmem na neve
+- **Citação completa:**
+
+> "ela é eterna, ela é o símbolo da vida estática, enquanto que a árvore, submetida a ciclos de vida e de morte, mas que possui o dom inaudito da perpétua regeneração, é o símbolo da vida dinâmica."
+
+### Trecho 1729 — As pedras de raio
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 698)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** As pedras de raio, quase sempre sílex pré-históricos, eram tidas como a ponta da flecha do relâmpago; tudo o que cai do alto participa da sacralidade uraniana.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedras de raio, sílex, relâmpago, meteoritos, sacralidade uraniana, deuses do céu, fertilidade, chuva, bétilo; acervo: Katsushika Hokusai, A Tempestade sob o Cume
+- **Citação completa:**
+
+> "Tudo o que cai das regiões superiores participa da sacralidade uraniana;"
+
+### Trecho 1730 — Os símbolos do Poder que faz tremer
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 698)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Dos projéteis caídos do céu nasceram o machado duplo minóico, a triaina de Poseidon e o Keraunos de Zeus: símbolos do Poder que faz tremer e, depois, atributos do deus que o detém.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedras de raio, machado duplo, relâmpago, tridente, triaina, Poseidon, Keraunos, Zeus, poder, atributos divinos; acervo: Caravaggio, Jupiter, Neptune and Pluto
+- **Citação completa:**
+
+> "todos esses objetos tornam-se os símbolos do Poder que faz tremer, e mais tarde atributos pintados do deus ao qual é dado esse poder"
+
+
+## Bloco 82 (Arquivo 361–400, pág. 15 | Livro p. 699)
+
+- Páginas cobertas: verbete PEDRA (cont.)
+- Total do Bloco 82: 3 trechos (3 legenda / 0 base) — Trechos 1731–1733
+- Total acumulado (Dicionário de Símbolos): 1733 trechos (1722 legenda / 11 base)
+
+### Trecho 1731 — A pedra fixa a alma dos ancestrais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 699)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** As pedras de chuva personificam o espírito petrificado dos ancestrais: a pedra fixa, pacifica e retém a alma deles para fertilizar o solo e atrair a chuva.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedras de chuva, ancestrais, espírito petrificado, fertilidade, chuva, culto, pedras de amor, guardiães da morte, lar; acervo: Caspar David Friedrich, Dólmem na neve
+- **Citação completa:**
+
+> "A pedra fixa, por assim dizer, a alma dos ancestrais, pacifica-a, retém-na, para fertilizar o solo e atrair a chuva"
+
+### Trecho 1732 — Receptáculo de uma força sagrada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 699)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Segundo Eliade, a eficácia das pedras de chuva nunca está nelas mesmas: elas participam de um princípio ou encarnam um símbolo, signos de uma realidade espiritual outra.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedras de chuva, Eliade, princípio, signo, realidade espiritual, força sagrada, receptáculo, nuvens, raio, origem celeste; acervo: Caspar David Friedrich, Dólmem na neve
+- **Citação completa:**
+
+> "Nunca a eficiência dessas pedras reside nelas próprias; elas participam de um princípio ou encarnam um símbolo..."
+
+### Trecho 1733 — A pedra erguida, símbolo universal
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 699)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A pedra erguida, linga hindu ou menir bretão, é símbolo universal: hindus e bretões buscam junto a ela, por ritos análogos, a cura da esterilidade.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedra erguida, linga, menir, Bretanha, Índia, esterilidade, fecundidade, árvores sagradas, pedra de raio, serpente, Lua, Vênus; acervo: Caspar David Friedrich, Dólmem na neve
+- **Citação completa:**
+
+> "A pedra erguida, quer seja o linga hindu ou o menir bretão, é um símbolo universal."
+
+
+## Bloco 83 (Arquivo 361–400, pág. 16 | Livro p. 700)
+
+- Páginas cobertas: verbete PEDRA (cont.)
+- Total do Bloco 83: 3 trechos (3 legenda / 0 base) — Trechos 1734–1736
+- Total acumulado (Dicionário de Símbolos): 1736 trechos (1725 legenda / 11 base)
+
+### Trecho 1734 — O dólmen, casa dos Ancestrais
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 700)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** As bretãs esfregavam o ventre com o pó do dólmen ou do menir; o dólmen é tido como habitação dos Ancestrais, que o fecundam.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, dólmen, menir, Bretanha, Boulnois, fecundidade, Ancestrais, drávidas, fixador de espíritos, cura, cerimônia funerária; acervo: Caspar David Friedrich, Dólmem na neve
+- **Citação completa:**
+
+> "O dólmen é considerado a habitação dos Ancestrais, que o fecundam."
+
+### Trecho 1735 — A pedra da sibila
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 700)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Certas pedras eram instrumentos da adivinhação, mediadoras entre Deus e o profeta: a sibila levava consigo uma pedra e subia nela para dizer as profecias.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, adivinhação, mediação, Deus, profeta, sibila, profecia, Lia Fail, Pedra da Soberania, Tara, Apolo, lira, pedras sonoras; acervo: Michelangelo, Sibila Délfica; Michelangelo, Cumaean Sibyl
+- **Citação completa:**
+
+> "A sibila transportava consigo uma pedra e subia nela para dizer as profecias."
+
+### Trecho 1736 — A alma coletiva das pilhas de pedras
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 700)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Nos Andes e na Sibéria o viajante acrescenta uma pedra às pilhas; para Jean-Paul Roux, as almas frágeis dos seixos se somam numa grande força numinosa coletiva.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pilhas de pedras, Andes, Sibéria, viajantes, alma coletiva, seixo, força numinosa, obo, solo sagrado, Jean-Paul Roux; acervo: Caspar David Friedrich, Dólmem na neve
+- **Citação completa:**
+
+> "A alma de um seixo qualquer é frágil."
+
+
+## Bloco 84 (Arquivo 361–400, pág. 16 | Livro p. 701 + pp. 681 e 683)
+
+- Páginas cobertas: verbete PEDRA (cont.; continua na p. 702) + PÂNTANO, p. 681, e PAPEL, p. 683 (revisão dos verbetes fora: obra encontrada)
+- Total do Bloco 84: 4 trechos (4 legenda / 0 base) — Trechos 1737–1740
+- Total acumulado (Dicionário de Símbolos): 1740 trechos (1729 legenda / 11 base)
+
+### Trecho 1737 — Das trevas à luz
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 701)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** As pedras preciosas simbolizam a transmutação do opaco ao translúcido, das trevas à luz, da imperfeição à perfeição; por isso a nova Jerusalém é toda revestida de pedrarias.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pedras preciosas, transmutação, opaco, translúcido, trevas, luz, perfeição, nova Jerusalém, Apocalipse, jaspe, safira, esmeralda, pérolas; acervo: Albrecht Dürer, Apocalipse
+- **Citação completa:**
+
+> "As pedras preciosas são o símbolo de uma transmutação do opaco ao translúcido e, em um sentido espiritual, das trevas à luz, da imperfeição à perfeição."
+
+### Trecho 1738 — A pedra, a água e a sabedoria
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 701)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na tradição bíblica, pelo seu caráter imutável, a pedra simboliza a sabedoria; associada à água, outro símbolo da sabedoria, ela jorra a fonte que Moisés faz surgir no deserto.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, tradição bíblica, imutável, sabedoria, água, Moisés, fonte, deserto, Êxodo, mel, óleo, pão; acervo: Agnolo Bronzino, Moses Striking the Rock and the Gathering of Manna
+- **Citação completa:**
+
+> "Segundo a tradição bíblica, em função de seu caráter imutável, a pedra simboliza a sabedoria."
+
+### Trecho 1739 — O pântano, água estagnada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÂNTANO (p. 681)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Para o Ocidente o pântano significa imobilismo e preguiça; a Ásia não vê na falta de movimento o mesmo inconveniente, e para os sumérios ele é a matéria indiferenciada, passiva e feminina.
+- **Uso:** legenda
+- **Cruzamentos:** pântano, imobilismo, preguiça, Ásia, Europa, hexagrama tuei, água estagnada, concórdia, prosperidade, matéria indiferenciada, Suméria, caça ritual, Yu-o-Grande, Glastonbury, lago; acervo: Paul Klee, Sumpflegende; Caspar David Friedrich, Swans in the reeds at the first dawn
+- **Citação completa:**
+
+> "O pântano é a matéria indiferenciada, passiva e feminina segundo a mitologia suméria."
+
+### Trecho 1740 — O papel e a escrita
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PAPEL (p. 683)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O simbolismo corrente do papel liga-se à escrita que ele recebe ou à fragilidade de sua textura; no Xintô, tiras de papel dobradas são oferenda e signo da presença do kami.
+- **Uso:** legenda
+- **Cruzamentos:** papel, escrita, fragilidade, textura, Xintô, gohei, oferenda, kami, dobras; acervo: Johannes Vermeer, Moça lendo uma carta à janela; Johannes Vermeer, Senhora escrevendo uma carta com a Criada
+- **Citação completa:**
+
+> "O simbolismo corrente do papel está ligado ou à escrita que ele recebe ou à fragilidade de sua textura"
+
+
+## Bloco 85 (Arquivo 361–400, pág. 17 | Livro p. 702)
+
+- Páginas cobertas: verbetes PEDRA (fim) e PEGA (início)
+- Total do Bloco 85: 3 trechos (3 legenda / 0 base) — Trechos 1741–1743
+- Total acumulado (Dicionário de Símbolos): 1743 trechos (1732 legenda / 11 base)
+
+### Trecho 1741 — Beith-el e Beithlehem: a pedra e o pão
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 702)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** O diabo sugere a Cristo transformar as pedras em pão; e Belém, casa do pão, é estreitamente aparentada a Beith-el, casa de Deus: o pão eucarístico ocupa o lugar da pedra.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, pão, tentação, deserto, diabo, Cristo, bétilo, Jacó, Beith-el, Belém, casa do pão, casa de Deus, Eucaristia; acervo: Sandro Botticelli, As Tentações de Cristo; Pieter Bruegel, The People's Census at Bethlehem
+- **Citação completa:**
+
+> "O sentido de Belém (Beithlehem), que significa casa do pão, é estreitamente aparentado, como notamos, a Beith-el."
+
+### Trecho 1742 — A casa das vigílias
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEDRA (p. 702)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Guillaume de Saint-Thierry comenta que Beithel, a casa de Deus, é a casa das vigílias: os que nela pernoitam são filhos de Deus visitados pelo Espírito Santo, à espera do Esposo.
+- **Uso:** legenda
+- **Cruzamentos:** pedra, Beith-el, casa de Deus, vigília, vigilância, Guillaume de Saint-Thierry, Cântico dos Cânticos, Espírito Santo, Esposo, espera; acervo: William Blake, Jacob's Ladder
+- **Citação completa:**
+
+> "Essa casa é chamada a casa das vigílias porque aqueles que aí permanecem esperam a visita do Esposo."
+
+### Trecho 1743 — A pega, ponte da Via-Láctea
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEGA (p. 702)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Na China a pega denuncia as infidelidades conjugais, mas é também instrumento de uma célebre fidelidade: as pegas fazem a ponte sobre a Via-Láctea para o encontro da Tecedeira celeste com o Boieiro.
+- **Uso:** legenda
+- **Cruzamentos:** pega, tagarela, ladra, China, espelho, infidelidade conjugal, fidelidade, Via-Láctea, Tecedeira, Boieiro, cortejo nupcial, fada, Imortal taoísta; acervo: Claude Monet, A Pega
+- **Citação completa:**
+
+> "Em contrapartida, a pega é também o instrumento de uma célebre fidelidade:"
+
+
+## Bloco 86 (Arquivo 361–400, pág. 17 | Livro p. 703)
+
+- Páginas cobertas: verbetes PEGA (fim) e PÉGASO
+- Total do Bloco 86: 3 trechos (3 legenda / 0 base) — Trechos 1744–1746
+- Total acumulado (Dicionário de Símbolos): 1746 trechos (1735 legenda / 11 base)
+
+### Trecho 1744 — As Piérides transformadas em pegas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEGA (p. 703)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** As Piérides quiseram competir com as nove Musas e, vencidas no canto, foram transformadas em pegas: símbolo da inveja, da presunção e da tagarelice.
+- **Uso:** legenda
+- **Cruzamentos:** pega, Piérides, Trácia, Musas, concurso de canto, metamorfose, Ovídio, inveja, presunção, tagarelice, esnobismo; acervo: Gustave Moreau, Apollo and The Nine Muses; Gustave Moreau, The Muses Leaving Their Father Apollo to Go and Light the World
+- **Citação completa:**
+
+> "elas foram transformadas em pegas."
+
+### Trecho 1745 — A pega, signo nefasto
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEGA (p. 703)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** No folclore ocidental o simbolismo da pega é geralmente sombrio, e suas aparições são lidas como signo nefasto.
+- **Uso:** legenda
+- **Cruzamentos:** pega, folclore ocidental, sombrio, signo nefasto, mau agouro, forca; acervo: Pieter Bruegel, The Magpie on the Gallows
+- **Citação completa:**
+
+> "O simbolismo da pega, no folclore ocidental, geralmente é sombrio e as manifestações desse pássaro são interpretadas como um signo nefasto"
+
+### Trecho 1746 — Pégaso, uma fonte alada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉGASO (p. 703)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Filho de Posêidon e da Górgona, nascido nas fontes do Oceano, Pégaso faz brotar uma fonte com os cascos: uma fonte alada, eixo fecundidade-elevação, nuvem portadora da água fecunda.
+- **Uso:** legenda
+- **Cruzamentos:** Pégaso, cavalo alado, água, Posêidon, Górgona, fonte, pege, Belerofonte, Pirene, tempestade, raio, Zeus, fecundidade, elevação, nuvem; acervo: Odilon Redon, Pegasus and the Hydra; Edward Burne-Jones, The Death of Medusa II
+- **Citação completa:**
+
+> "Uma fonte alada."
+
+
+## Bloco 87 (Arquivo 361–400, pág. 17 | Livro p. 703)
+
+- Páginas cobertas: verbetes PÉGASO (fim), PEITO (sem obra no acervo, fora) e PEIXE (início)
+- Total do Bloco 87: 3 trechos (3 legenda / 0 base) — Trechos 1747–1749
+- Total acumulado (Dicionário de Símbolos): 1749 trechos (1738 legenda / 11 base)
+
+### Trecho 1747 — A imaginação sublimada
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉGASO (p. 703)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O cavalo figura a impetuosidade dos desejos; o cavalo alado, ao contrário, a imaginação criadora e sua elevação real. Montado em Pégaso, Belerofonte vence a Quimera.
+- **Uso:** legenda
+- **Cruzamentos:** Pégaso, cavalo, desejos, centauro, instintos, cavalo alado, imaginação criadora, sublimação, Belerofonte, Quimera, Paul Diel, elevação; acervo: Peter Paul Rubens, Perseu e Andrômeda; Odilon Redon, Pegasus and the Hydra
+- **Citação completa:**
+
+> "Pégaso aparece assim como o símbolo da imaginação sublimada..."
+
+### Trecho 1748 — Pégaso, a inspiração poética
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÉGASO (p. 703)
+- **Classificação Taxonômica:** 7.5. Música Celeste, Êxtase Sonoro e Transcendência
+- **Âncora editorial (Ateliê Psi):** Unindo a fonte e as asas, Pégaso é a criatividade espiritual e tornou-se correntemente o símbolo da inspiração poética, como no Pégaso caprichoso de Heinrich Heine.
+- **Uso:** legenda
+- **Cruzamentos:** Pégaso, fonte, asas, criatividade espiritual, inspiração poética, Heinrich Heine, fábulas, capricho, Musas [fora do acervo: Heinrich Heine]; acervo: Odilon Redon, Pegasus and the Hydra; Gustave Moreau, Apollo and The Nine Muses
+- **Citação completa:**
+
+> "Ele se transformou correntemente no símbolo da inspiração poética."
+
+### Trecho 1749 — O peixe, símbolo da Água
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 703)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O peixe é o símbolo do elemento Água em que vive; esculpido na base dos monumentos khmers, indicava que eles mergulhavam nas águas inferiores, no mundo subterrâneo.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, água, khmers, águas inferiores, mundo subterrâneo, impureza, São Martinho, Levítico, Varuna, restauração cíclica; acervo: Paul Klee, Fish Magic; Gustav Klimt, Peixe dourado
+- **Citação completa:**
+
+> "O peixe é, bem entendido, o símbolo do elemento Água, dentro do qual ele vive."
+
+
+## Bloco 88 (Arquivo 361–400, pág. 17–18 | Livro pp. 703–704)
+
+- Páginas cobertas: verbete PEIXE (cont.)
+- Total do Bloco 88: 3 trechos (3 legenda / 0 base) — Trechos 1750–1752
+- Total acumulado (Dicionário de Símbolos): 1752 trechos (1741 legenda / 11 base)
+
+### Trecho 1750 — Salvador e instrumento da Revelação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 703)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Associado ao nascimento e à restauração cíclica, o peixe é ao mesmo tempo Salvador e instrumento da Revelação: Matsya, avatar de Vixenu, salva Manu do dilúvio e lhe envia os Vedas.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, Varuna, nascimento, restauração cíclica, Salvador, Revelação, Matsya, Vixenu, Manu, dilúvio, Vedas, ciência sagrada, Oannes; acervo: Paul Klee, Fish Magic
+- **Citação completa:**
+
+> "Ele é ao mesmo tempo Salvador e instrumento da Revelação."
+
+### Trecho 1751 — Cristo, o Peixe que guia a Arca
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 704)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Cristo é representado como pescador e os cristãos como peixes, pois a água do batismo é o seu elemento; ele próprio é simbolizado pelo peixe que guia a Arca eclesial.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, Cristo, pescador, cristãos, batismo, regeneração, Arca eclesial, Matsya, Manu, Avalokiteshvara, Oannes, golfinho; acervo: Giotto, Navicella; Eugène Delacroix, Christ on the Sea of Galilee
+- **Citação completa:**
+
+> "Ele próprio é simbolizado pelo peixe."
+
+### Trecho 1752 — Vida e fecundidade
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 704)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Pela prodigiosa faculdade de reprodução e pelo número infinito de ovas, o peixe é símbolo de vida e de fecundidade; no Extremo Oriente, os peixes em pares são símbolos de união.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, vida, fecundidade, reprodução, ovas, plano espiritual, Extremo Oriente, pares, união, Islã, fertilidade, chuva, prosperidade; acervo: Gustav Klimt, Peixe dourado
+- **Citação completa:**
+
+> "o peixe é ainda símbolo de vida e de fecundidade, em função de sua prodigiosa faculdade de reprodução e do número infinito de suas ovas."
+
+
+## Bloco 89 (Arquivo 361–400, pág. 18 | Livro pp. 704–705)
+
+- Páginas cobertas: verbete PEIXE (cont.)
+- Total do Bloco 89: 3 trechos (3 legenda / 0 base) — Trechos 1753–1755
+- Total acumulado (Dicionário de Símbolos): 1755 trechos (1744 legenda / 11 base)
+
+### Trecho 1753 — Ichtus
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 704)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Os cristãos tomaram a palavra grega Ichtus como ideograma: suas cinco letras são as iniciais de Jesus Cristo, Filho de Deus, Salvador; daí as figurações do peixe nos monumentos cristãos antigos.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, Ichtus, ideograma, Jesus Cristo, Filho de Deus, Salvador, monumentos cristãos, arte funerária; acervo: Rafael, Madonna with the Fish
+- **Citação completa:**
+
+> "A palavra grega Ichtus (= peixe) é, com efeito, tomada pelos cristãos como ideograma,"
+
+### Trecho 1754 — O peixe eucarístico
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 704)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** Porque o peixe é alimento e o Cristo ressuscitado o comeu, ele se torna símbolo do alimento eucarístico e figura frequentemente ao lado do pão.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, alimento, Cristo ressuscitado, Lucas 24, alimento eucarístico, pão, Eucaristia, Ceia; acervo: Leonardo da Vinci, A Última Ceia
+- **Citação completa:**
+
+> "ele se transforma no símbolo do alimento eucarístico, e figura frequentemente ao lado do pão."
+
+### Trecho 1755 — Peixes, o mundo interior
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 705)
+- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Âncora editorial (Ateliê Psi):** Último signo do Zodíaco, Peixes simboliza o psiquismo, mundo interior tenebroso por onde se comunica com o deus ou com o diabo; seus senhores são Júpiter e Netuno.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, Peixes, astrologia, Zodíaco, equinócio, psiquismo, mundo interior, deus, diabo, receptividade, Júpiter, Netuno; acervo: Mandalas · Índia, Pisces (Mina), from a Mandi Astrology Series
+- **Citação completa:**
+
+> "Eles simbolizam o psiquismo, esse mundo interior, tenebroso, através do qual se faz a comunicação com o deus ou com o diabo;"
+
+
+## Bloco 90 (Arquivo 361–400, pág. 18 | Livro p. 705)
+
+- Páginas cobertas: verbetes PEIXE (fim), PELERINE (remissão), PELICANO (sem obra no acervo, fora) e PÊLO
+- Total do Bloco 90: 3 trechos (3 legenda / 0 base) — Trechos 1756–1758
+- Total acumulado (Dicionário de Símbolos): 1758 trechos (1747 legenda / 11 base)
+
+### Trecho 1756 — A gota d'água no oceano
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 705)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** O signo de Peixes é figurado por dois peixes invertidos e ligados de guelra a guelra; sob ele participamos da maré do grande universo, como a gota d'água agregada ao oceano.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, Peixes, dois peixes, cordão umbilical, maré, universo, comunidade, gota d'água, oceano, indiferenciado, Netuno, dissolução, plasticidade psíquica; acervo: Mandalas · Índia, Pisces (Mina), from a Mandi Astrology Series
+- **Citação completa:**
+
+> "Sob seus auspícios, participamos da maré do grande universo e pertencemos à comunidade de todos os homens da terra, como a gota d'água agregada ao oceano."
+
+### Trecho 1757 — O peixe nas Catacumbas
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PEIXE (p. 705)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O peixe inspirou rica iconografia cristã: com uma nau no dorso é Cristo e sua Igreja; com cesta de pão ou num prato, a Eucaristia; nas Catacumbas, a imagem do Cristo.
+- **Uso:** legenda
+- **Cruzamentos:** peixe, iconografia cristã, nau, Igreja, cesta de pão, prato, Eucaristia, Catacumbas, Cristo, batismo, Tertuliano; acervo: Giotto, Navicella; Leonardo da Vinci, A Última Ceia
+- **Citação completa:**
+
+> "nas Catacumbas, ele é a imagem do Cristo."
+
+### Trecho 1758 — O pêlo, vida instintiva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete PÊLO (p. 705)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** O pêlo simboliza a virilidade: benéfico em parte do corpo, maléfico quando o recobre todo, como no deus Pã; sua proliferação traduz a vida vegetativa, instintiva e sensual.
+- **Uso:** legenda
+- **Cruzamentos:** pêlo, virilidade, Pã, cabelo, bode, vida vegetativa, instinto, sensualidade, Ilíada, sacrifício, purificação; acervo: Arnold Böcklin, Forest Landscape with Reclining Pan; Peter Paul Rubens, Two Satyrs
+- **Citação completa:**
+
+> "A proliferação dos pêlos traduz uma manifestação da vida vegetativa, instintiva e sensual."
+

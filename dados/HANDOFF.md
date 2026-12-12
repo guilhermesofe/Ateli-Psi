@@ -102,6 +102,16 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 78 | 361–400 (13) | 695 | PÉ (PASSO) | 1718–1720 | 3 |
 | 79 | 361–400 (14) | 696 | PÉ (fim) / PEDRA | 1721–1723 | 3 |
 | 80 | 361–400 (14) | 697 + 683 | PEDRA / PAPAGAIO (pipa, revisão) | 1724–1727 | 4 |
+| 81 | 361–400 (15) | 698 | PEDRA | 1728–1730 | 3 |
+| 82 | 361–400 (15) | 699 | PEDRA | 1731–1733 | 3 |
+| 83 | 361–400 (16) | 700 | PEDRA | 1734–1736 | 3 |
+| 84 | 361–400 (16) | 701 + 681 + 683 | PEDRA / PÂNTANO e PAPEL (revisão) | 1737–1740 | 4 |
+| 85 | 361–400 (17) | 702 | PEDRA (fim) / PEGA | 1741–1743 | 3 |
+| 86 | 361–400 (17) | 703 | PEGA / PÉGASO | 1744–1746 | 3 |
+| 87 | 361–400 (17) | 703 | PÉGASO / PEIXE | 1747–1749 | 3 |
+| 88 | 361–400 (17–18) | 703–704 | PEIXE | 1750–1752 | 3 |
+| 89 | 361–400 (18) | 704–705 | PEIXE | 1753–1755 | 3 |
+| 90 | 361–400 (18) | 705 | PEIXE (fim) / PÊLO | 1756–1758 | 3 |
 | 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
 | 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
 | 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
@@ -120,10 +130,10 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
 | 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 1727 (1716 legenda / 11 base)
+**Acumulado do Dicionário:** 1758 (1747 legenda / 11 base)
 
-**Último trecho gravado:** Trecho 1727 PAPAGAIO (pipa) (p. 683); na sequência, Trecho 1726 PEDRA (p. 697)
-**Próximo:** Bloco 81 a partir do Trecho 1728 (PEDRA cont., p. 698; OCR whole-spread em ocr_361-400/w/c-01..16 feito). Verbetes revistos sem obra no acervo: ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PÂNTANO, PAPEL, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA.
+**Último trecho gravado:** Trecho 1758 PÊLO (p. 705)
+**Próximo:** Bloco 91 a partir do Trecho 1759 (PENACHO, p. 705; OCR whole-spread em ocr_361-400/w/c-01..20 feito; rodar tesseract com OMP_THREAD_LIMIT=1). Verbetes sem obra no acervo (revistos): ORQUÍDEA, OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PEITO, PELICANO.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
