@@ -175,6 +175,15 @@
     "Total do Bloco 27: 15 trechos (15 legenda / 0 base) — Trechos 1428–1442",
     "Total acumulado (Dicionário de Símbolos): 1442 trechos (1431 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 28,
+   "cabecalho": [
+    "Bloco 28 (Arquivo 321–360, págs. 13–15 | Livro pp. 615–617)",
+    "Páginas cobertas: verbetes MONOGRAMA DO CRISTO (remissão) a MONTANHA (o verbete MONTANHA continua na p. 617 e fica para o Bloco 29)",
+    "Total do Bloco 28: 10 trechos (10 legenda / 0 base) — Trechos 1443–1452",
+    "Total acumulado (Dicionário de Símbolos): 1452 trechos (1441 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -10174,6 +10183,136 @@
    "citacao": "\"Sem dúvida, deve-se ver em Moloc a velha imagem do tirano, ciumento, vingativo, sem pena, que exige de seus súditos obediência até à morte\"",
    "cruzamentos": "Moloc, Melek, rei, Canaã, sacrifício de crianças, fogo, Moisés, Levítico, idolatria, Salomão, estátua de bronze, tambores, Baal, Moab, Tiro, Cartago, Minotauro, Cronos, incas, tirano, obediência, Estado tirânico, Athanasius Kircher; acervo: Francisco de Goya, Saturno devorando um filho; Peter Paul Rubens, Saturno",
    "verbete": "MOLOC ou MOLOCH"
+  },
+  {
+   "numero": 1443,
+   "titulo": "O monstro, guardião do tesouro",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONSTRO (p. 615)",
+   "classificacao": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
+   "ancora": "O monstro guarda o tesouro da imortalidade: é o conjunto das dificuldades a vencer e convoca ao esforço, ao domínio do medo, ao heroísmo. Dragões, nagas e grifos montam guarda às portas dos templos; onde está o monstro, está o tesouro, e só um ato heroico abre o acesso.",
+   "uso": "legenda",
+   "citacao": "\"Poder-se-ia dizer: ali onde está o monstro, está o tesouro.\"",
+   "cruzamentos": "monstro, guardião, tesouro, imortalidade, dificuldades, obstáculos, esforço, medo, heroísmo, ritos iniciáticos, provas, dragão, serpente, grifo, naga, árvore da vida, Hespérides, tosão de ouro, Dioniso, sagrado, acesso; acervo: Rafael, São Jorge e o Dragão; Edward Burne-Jones, Garden Hesperides; O Homem e seus Símbolos — Henderson, \"A batalha pela libertação contra o dragão\"",
+   "verbete": "MONSTRO"
+  },
+  {
+   "numero": 1444,
+   "titulo": "O monstro: o eu que é preciso vencer",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONSTRO (p. 615)",
+   "classificacao": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
+   "ancora": "Muitas vezes o monstro não é mais do que a imagem de um certo eu, que é preciso vencer para desenvolver um eu superior; na imagística antiga, esse conflito é o combate entre a águia e a serpente.",
+   "uso": "legenda",
+   "citacao": "\"o monstro não é, na verdade, mais do que a imagem de um certo eu, esse eu que é preciso vencer para desenvolver um eu superior.\"",
+   "cruzamentos": "monstro, eu, eu superior, vitória sobre si, conflito, águia, serpente, bens superiores, cobiça, palácios, templos, túmulos; acervo: Albrecht Dürer, Combate de São Miguel contra o dragão; O Homem e seus Símbolos — von Franz, \"A realização da sombra\"",
+   "verbete": "MONSTRO"
+  },
+  {
+   "numero": 1445,
+   "titulo": "O monstro devorador: morra o homem velho",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONSTRO (p. 615)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "Nos ritos de passagem, o monstro devora o homem velho para que nasça o novo; o mundo a que introduz é o mundo interior do espírito, acessível apenas por uma transformação interior. Às vezes, porém, a devoração é definitiva: os condenados nas goelas do inferno.",
+   "uso": "legenda",
+   "citacao": "\"Morra o homem velho, viva o homem novo; essa fórmula poderia resumir a simbologia do monstro.\"",
+   "cruzamentos": "ritos de passagem, devoração, homem velho, homem novo, mundo interior, espírito, transformação interior, monstros devoradores, andrófagos, psicopompos, regeneração, revolução, inferno, condenados, goelas, demônios; O Homem e seus Símbolos — Henderson, \"O rito de passagem: morte simbólica e novo nascimento\"",
+   "verbete": "MONSTRO"
+  },
+  {
+   "numero": 1446,
+   "titulo": "Cada homem e seu monstro",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONSTRO (p. 615)",
+   "classificacao": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+   "ancora": "Na tradição bíblica, o monstro simboliza as forças irracionais: disforme, caótico, tenebroso, abissal, anterior à criação da ordem, ligado à tempestade, ao vento e à água subterrânea. Como o homem também nasce do vento e da água, cada um traz seu próprio monstro.",
+   "uso": "legenda",
+   "citacao": "\"Assim, cada homem comporta seu próprio monstro, com o qual deve lutar constantemente.\"",
+   "cruzamentos": "tradição bíblica, forças irracionais, disforme, caótico, tenebroso, abissal, desordem, criação, Ezequiel, tempestade, nuvem, fogo, quatro ventos, pontos cardeais, trovão, água, mundo subterrâneo, espírito, luta, terror; acervo: Francisco de Goya, O Sonho da Razão Produz Monstros; William Turner, Nascer do Sol com Monstros Marinhos",
+   "verbete": "MONSTRO"
+  },
+  {
+   "numero": 1447,
+   "titulo": "Atravessar o próprio caos",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONSTRO (p. 615)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "O monstro é também símbolo de ressurreição: devora o homem para provocar um novo nascimento. Todo ser atravessa seu caos antes de se estruturar, e a passagem pelas trevas precede a entrada na luz, como Jonas, que sai transformado do ventre do monstro marinho.",
+   "uso": "legenda",
+   "citacao": "\"Todo ser atravessa o seu próprio caos antes de poder estruturar-se, a passagem pelas trevas precede a entrada na luz.\"",
+   "cruzamentos": "ressurreição, devoração, novo nascimento, caos, estruturação, trevas, luz, incompreensível, aterrador, leis próprias, Jonas, monstro marinho, ventre, baleia, leviatã, transformação; acervo: Albrecht Dürer, The Sea Monster; O Homem e seus Símbolos — Henderson, \"O rito de passagem: morte simbólica e novo nascimento\"",
+   "verbete": "MONSTRO"
+  },
+  {
+   "numero": 1448,
+   "titulo": "A montanha: estabilidade e imutabilidade",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 616)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "Alta, vertical, próxima do céu, a montanha participa da transcendência e é centro das hierofanias: centro e eixo do mundo, morada dos deuses. Exprime ainda estabilidade, imutabilidade e pureza; para os sumérios, a massa primordial indiferenciada, o Ovo do mundo.",
+   "uso": "legenda",
+   "citacao": "\"A montanha exprime ainda as noções de estabilidade, de imutabilidade, às vezes, até mesmo de pureza.\"",
+   "cruzamentos": "montanha, altura, centro, céu, transcendência, hierofanias, teofanias, eixo do mundo, escada, montanha sagrada, São João da Cruz, subida do Carmelo, Santa Teresa d'Ávila, Castelo Interior, estabilidade, imutabilidade, pureza, sumérios, Ovo do mundo, triângulo; acervo: Katsushika Hokusai, Trinta e seis vistas do monte Fuji",
+   "verbete": "MONTANHA"
+  },
+  {
+   "numero": 1449,
+   "titulo": "A ascensão: do conhecimento de si ao de Deus",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 616)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "Subir a montanha é entrar em relação com a Divindade e retornar ao Princípio: Moisés no Sinai, os Imortais taoístas, o Meru, o Olimpo, o Montsalvat do Graal. A ascensão é espiritual: para Richard de Saint-Victor, pertence ao conhecimento de si e conduz ao de Deus.",
+   "uso": "legenda",
+   "citacao": "\"a ascensão dessa montanha, escreve Richard de Saint-Victor, pertence ao conhecimento de si, e aquilo que se passa no topo da montanha conduz ao conhecimento de Deus.\"",
+   "cruzamentos": "ascensão, Céu, Divindade, Princípio, imperadores chineses, Moisés, Sinai, Tábuas da Lei, Xiva, Imortais taoístas, Meru, Kuen-luen, Fuji-Yama, Olimpo, Thabor, umbigo, Meca, Montsalvat, Graal, Qaf, Potala, caverna, Dante, Purgatório, René Daumal, Monte Análogo, Richard de Saint-Victor, conhecimento de si, conhecimento de Deus; acervo: Rembrandt, Moses Breaking the Tablets of the Law; Sandro Botticelli, As Provações de Moisés",
+   "verbete": "MONTANHA"
+  },
+  {
+   "numero": 1450,
+   "titulo": "A montanha polar e a caverna",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 616)",
+   "classificacao": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+   "ancora": "Todas essas montanhas são a montanha central ou polar de uma tradição. Que o Montsalvat e o Qaf se tenham tornado inacessíveis indica um distanciamento do estado primordial e a transferência do centro espiritual do pico visível para a caverna que a montanha esconde.",
+   "uso": "legenda",
+   "citacao": "\"Isso implica um distanciamento do estado primordial, assim como a transferência do centro espiritual do pico visível da montanha à caverna que ela esconde.\"",
+   "cruzamentos": "montanha central, montanha polar, tradição, Montsalvat, Lie-ku-ye, ilhas inacessíveis, Qaf, estado primordial, centro espiritual, pico, caverna, ocultamento, taoístas, perigos da ascensão, entidades, Sohrawardi, ismaelismo, haqiqat, verdade profunda",
+   "verbete": "MONTANHA"
+  },
+  {
+   "numero": 1451,
+   "titulo": "Os Imortais, homens da montanha",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 617)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "Via que conduz ao Céu, a montanha é o refúgio dos taoístas: sair do mundo é entrar na montanha e identificar-se com a via celeste; os Imortais são literalmente homens da montanha. Templos-montanhas, stupas e o Borobudur repetem a montanha central.",
+   "uso": "legenda",
+   "citacao": "\"Os Sien, Imortais taoístas, são literalmente homens da montanha.\"",
+   "cruzamentos": "Meru, Kailasa, Xiva, Mar de Leite, Kuen-luen, nove estágios, T'ai-chan, morada da imortalidade, Rainha do Ocidente, pessegueiro, Cibele, Parvati, linga, templo-montanha, Camboja, Rei da Montanha, tumulus, cairn, stupa, Borobudur, taoístas, refúgio, via celeste, Sien, Imortais",
+   "verbete": "MONTANHA"
+  },
+  {
+   "numero": 1452,
+   "titulo": "Montanha e água na pintura chinesa",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 28,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MONTANHA (p. 617)",
+   "classificacao": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+   "ancora": "Na pintura chinesa clássica, a montanha se opõe à água como o yang ao yin, a imutabilidade à impermanência: a primeira representada pelo rochedo, a segunda pela cascata.",
+   "uso": "legenda",
+   "citacao": "\"Na pintura chinesa clássica, a montanha se opõe à água como o yang ao yin, a imutabilidade à impermanência.\"",
+   "cruzamentos": "pintura chinesa, montanha, água, yang, yin, imutabilidade, impermanência, rochedo, cascata, paisagem, Antigo Testamento, segurança, Garizim, umbigo da terra, montanha de Deus, Isaías, Miquéias; acervo: Katsushika Hokusai, A Grande Onda de Kanagawa; Katsushika Hokusai, A Tempestade sob o Cume",
+   "verbete": "MONTANHA"
   }
  ]
 }
