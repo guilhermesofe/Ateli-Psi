@@ -346,6 +346,15 @@
     "Total do Bloco 46: 5 trechos (5 legenda / 0 base) — Trechos 1593–1597",
     "Total acumulado (Dicionário de Símbolos): 1597 trechos (1586 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 47,
+   "cabecalho": [
+    "Bloco 47 (Arquivo 321–360, pág. 35 | Livro pp. 658–659)",
+    "Páginas cobertas: verbetes ONDAS, ONDINAS e ÔNFALO (o verbete ÔNFALO continua na p. 659 e fica para o Bloco 48)",
+    "Total do Bloco 47: 6 trechos (6 legenda / 0 base) — Trechos 1598–1603",
+    "Total acumulado (Dicionário de Símbolos): 1603 trechos (1592 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -12360,6 +12369,84 @@
    "citacao": "\"Simboliza: o homem selvagem difícil de ser dominado, porque é indócil por temperamento.\"",
    "cruzamentos": "onagro, burro selvagem, homem selvagem, indócil, temperamento, Bíblia, Ismael, vida errante, mística, Guigues II, Cartuxo, solidão, jugo divino; acervo: Caspar David Friedrich, Monge à Beira-Mar",
    "verbete": "ONAGRO"
+  },
+  {
+   "numero": 1598,
+   "titulo": "O mergulho nas ondas: ruptura e batismo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 47,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONDAS (p. 658)",
+   "classificacao": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+   "ancora": "Como nas chamas ou nas nuvens, mergulhar nas ondas é romper com a vida habitual — mudança radical de idéias e existência —, simbolismo próximo do batismo, com sua imersão e ressurgência.",
+   "uso": "legenda",
+   "citacao": "\"Como nas chamas ou nas nuvens, o mergulho nas ondas indica uma ruptura com a vida habitual\"",
+   "cruzamentos": "ondas, mergulho, chamas, nuvens, ruptura, vida habitual, mudança radical, batismo, imersão, ressurgência, perigos mortais, Salmos, ondas da Morte, Belial, Xeol; acervo: Leonardo da Vinci, O Batismo de Cristo; Théodore Géricault, La tempête ou L'épave",
+   "verbete": "ONDAS"
+  },
+  {
+   "numero": 1599,
+   "titulo": "As ondas: a força da profunda inércia",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 47,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONDAS (p. 658)",
+   "classificacao": "2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva",
+   "ancora": "Como as Nereidas, que não tiveram papel ativo no mito, as ondas simbolizam o princípio passivo, quem se deixa levar; mas, erguidas por outra força, revelam uma passividade tão perigosa quanto a ação descontrolada.",
+   "uso": "legenda",
+   "citacao": "\"Representam toda a força da profunda inércia.\"",
+   "cruzamentos": "ondas, Nereidas, Oceano, beleza, fiar, tecer, cantar, golfinhos, princípio passivo, deixar-se levar, sabor das ondas, violência, passividade, ação descontrolada, inércia; acervo: Peter Paul Rubens, The Disembarkation at Marseilles; Jean-Auguste-Dominique Ingres, Venus Anadyomene",
+   "verbete": "ONDAS"
+  },
+  {
+   "numero": 1600,
+   "titulo": "As ondas da tempestade: irrupções do inconsciente",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 47,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONDAS (p. 658)",
+   "classificacao": "2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo",
+   "ancora": "Levantadas pela tempestade, as ondas foram comparadas aos dragões das profundezas: simbolizam as súbitas irrupções do inconsciente, impelido pelas pulsões a atacar o ego dirigido pela razão.",
+   "uso": "legenda",
+   "citacao": "\"Passam a simbolizar, então, as súbitas irrupções do inconsciente\"",
+   "cruzamentos": "ondas, tempestade, dragões das profundezas, irrupção, inconsciente, massa psíquica, inércia enganadora, pulsões instintivas, espírito, ego, razão, nona onda, Irlanda, Moran, Dylan filho da onda, matriz; acervo: Théodore Géricault, Scène du déluge; O Homem e seus Símbolos (Jung), Chegando ao inconsciente",
+   "verbete": "ONDAS"
+  },
+  {
+   "numero": 1601,
+   "titulo": "As ondinas: sedução e morte",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 47,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ONDINAS (p. 659)",
+   "classificacao": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
+   "ancora": "As ondinas, fadas das águas germânicas, atraem pescadores e cavaleiros para o fundo do lago, onde morrem exaustos em seus braços: sortilégios da água e do amor ligados à morte, perigo de uma sedução a que se cede sem controle.",
+   "uso": "legenda",
+   "citacao": "\"Simbolizam, elas também, os sortilégios da água e do amor ligados à morte\"",
+   "cruzamentos": "ondinas, mitologia germânica, escandinava, ninfas, fadas das águas, bruma, pântanos, extravio, afogamento, cabeleira verde-mar, pescador, cavaleiro, palácio de cristal, sortilégios, água, amor, morte, sedução; acervo: John William Waterhouse, Undine; John William Waterhouse, Hilas e as Ninfas; John William Waterhouse, A Sereia",
+   "verbete": "ONDINAS"
+  },
+  {
+   "numero": 1602,
+   "titulo": "O ônfalo: o centro do mundo",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 47,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 659)",
+   "classificacao": "7.6. Mandalas e Simetria Circular Sagrada",
+   "ancora": "O ônfalo é universalmente o símbolo do centro do mundo: muitas tradições fazem partir de um umbigo a origem do mundo, que se irradia nas quatro direções; do umbigo de Vixenu germina o lótus do universo.",
+   "uso": "legenda",
+   "citacao": "\"O ônfalo é universalmente o símbolo do centro do mundo.\"",
+   "cruzamentos": "ônfalo, umbigo, centro do mundo, origem, quatro direções, Índia, Rig-Veda, Não Criado, germe, Vixenu, oceano primordial, lótus, universo manifestado; acervo: O Homem e seus Símbolos (Jaffé), O símbolo do círculo; Mandalas · Índia, God Vishnu Measures the Universe in Three Strides (Trivikrama)",
+   "verbete": "ÔNFALO"
+  },
+  {
+   "numero": 1603,
+   "titulo": "Delfos: o umbigo da terra",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 47,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ÔNFALO (p. 659)",
+   "classificacao": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+   "ancora": "O umbigo é também o centro espiritual de um mundo: o bétilo de Jacó, o Ônfalo de Delfos, onde Apolo se estabeleceu para guiar o gênero humano, a ilha Ogígia, a pedra da Arca no Templo.",
+   "uso": "legenda",
+   "citacao": "\"este Deus, escreve Platão, intérprete tradicional da religião, estabeleceu-se no centro e no umbigo da terra, para guiar o gênero humano\"",
+   "cruzamentos": "ônfalo, centro espiritual, bétilo, Jacó, Delfos, Apolo, Platão, umbigo da terra, menires, Ogígia, Homero, Arca da Aliança, Templo de Jerusalém, Santo Sepulcro, Bodh Gaya, Buda; acervo: Michelangelo, Apolo; Michelangelo, Sibila Délfica",
+   "verbete": "ÔNFALO"
   }
  ]
 }
