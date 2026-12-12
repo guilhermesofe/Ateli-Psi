@@ -5,7 +5,7 @@ Este guia é para a próxima sessão do Claude que for continuar o trabalho. Lei
 ## Onde estamos (12/12/2026)
 - **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
 - **Feito:** Partes 01–08, que cobrem os §§ 1–489, com 386 trechos (o último é o 386, § 489). Próximo: Parte 09 (§§ 490 em diante, g) Georgius Riplaeus), começando no Trecho 387. Constantes III1–III5 já criadas no gerador.
-- **Doc no Google:** `1lZ9L8n4dyj0q7NRNo6DrFmRj5F0bVvKfoqg-ss5TrxA`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
+- **Doc no Google:** `1bD5CM49Rg2aNOmAa14q-8EtKBpOhOw3fsilc0XUbQXs`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
 - **Faltam os §§ 490–566.** O plano estimado:
 
 | Parte | §§ | Conteúdo |
