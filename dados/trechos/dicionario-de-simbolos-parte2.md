@@ -8250,7 +8250,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1412 — Mercúrio, o Mediador
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCÚRIO (p. 606)
-- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
 - **Âncora editorial (Ateliê Psi):** Na astrologia, se o Sol é o Pai Celeste e a Lua a Mãe Universal, Mercúrio é o filho, o Mediador; planeta mais rápido, mensageiro alado do Olimpo, é um princípio de ligação, de intercâmbios, de movimento e de adaptação.
 - **Uso:** legenda
 - **Cruzamentos:** astrologia, Mercúrio, Sol, Lua, Pai Celeste, Mãe Universal, filho, Mediador, Virgem, Gêmeos, planeta rápido, mensageiro, Olimpo, Hermes, asas nos pés, ligação, intercâmbios, movimento, adaptação; acervo: Diego Velázquez, Mercury and Argus; Sandro Botticelli, A Primavera; Mandalas · Europa, Mercury (from the Tarocchi, series A: Firmaments of the Universe, #42)
@@ -8261,7 +8261,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1413 — O processo mercuriano, auxiliar do Ego
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MERCÚRIO (p. 607)
-- **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** O caduceu revela em Mercúrio uma natureza dualista de contrários complementares; essa circulação interna funda a inteligência, que separa as coisas e toma distância de si. Em cada um, o processo mercuriano auxilia o Ego e é o melhor agente de adaptação à vida.
 - **Uso:** legenda
 - **Cruzamentos:** caduceu, natureza dualista, trevas-luz, feminino-masculino, circulação interna, inteligência, distância de si, instinto, razão, socialização, lógica, comércio, Ego, subjetividade, adaptação; O Homem e seus Símbolos — Jung, "Chegando ao inconsciente"
@@ -8283,7 +8283,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1415 — A hierarquia dos metais e as idades do mundo
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAL (p. 607)
-- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
 - **Âncora editorial (Ateliê Psi):** Os metais são vivos e sexuados, casam-se pela fusão. Sua hierarquia — ouro, prata, bronze, ferro — acompanha a solidificação progressiva das idades do mundo, e se corresponde aos planetas, do chumbo de Saturno ao ouro do Sol.
 - **Uso:** legenda
 - **Cruzamentos:** liga, aliança, metais vivos, sexuados, Nicolas Flamel, fusão, crisol, yang, yin, impuro, Templo de Salomão, despojamento, yuga, idades de ouro, prata, bronze, ferro, hierarquia descendente, solidificação, endurecimento, planetas, Saturno, Júpiter, Marte, Vênus, Lua, Sol, Hesíodo
@@ -8294,7 +8294,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1416 — Metais e libido: do vil metal ao ouro
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAL (p. 608)
-- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
 - **Âncora editorial (Ateliê Psi):** Energias cósmicas solidificadas, os metais foram associados por Jung à libido; sublimar os desejos é transformar vil metal em ouro. A via da individuação é comparável às transmutações: passa pelo fogo, pela destruição e pela restauração a um nível superior.
 - **Uso:** legenda
 - **Cruzamentos:** metais, mundo subterrâneo, planetas, energias cósmicas, Jung, libido, desejos sexuais, sublimar, vil metal, ouro puro, alquimia, Grande Obra, individuação, transmutação, fogo, destruição, restauração, integração; O Homem e seus Símbolos — von Franz, "O processo de individuação"
@@ -8316,7 +8316,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1418 — Metamorfose: a unidade fundamental do ser
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAMORFOSE (p. 608)
-- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Classificação Taxonômica:** 3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal
 - **Âncora editorial (Ateliê Psi):** As mitologias estão cheias de metamorfoses em animais, árvores, rios e rochedos; druidas e sacerdotisas se transformam à vontade. Elas revelam a crença na unidade fundamental do ser: a forma muda, mas a personalidade profunda guarda nome e psiquismo.
 - **Uso:** legenda
 - **Cruzamentos:** metamorfose, mitologias, deuses, animais, árvores, flores, rochedos, Grimal, druidas, sacerdotisas de Sena, metempsicose, recompensa, castigo, Zeus, cisne, Leda, unidade do ser, aparências, ilusão, personalidade profunda; acervo: Leonardo da Vinci, Leda e o Cisne; John William Waterhouse, Apollo and Daphne; Nicolas Poussin, Apolo apaixonado por Dafne
@@ -8327,7 +8327,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1419 — A metamorfose, expressão do inconsciente
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAMORFOSE (p. 608)
-- **Classificação Taxonômica:** 2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 - **Âncora editorial (Ateliê Psi):** Do ponto de vista analítico, as metamorfoses exprimem o desejo, a censura, o ideal e a sanção, saídos das profundezas do inconsciente e tomando forma na imaginação criadora.
 - **Uso:** legenda
 - **Cruzamentos:** ponto de vista analítico, metamorfose, desejo, censura, ideal, sanção, profundezas, inconsciente, imaginação criadora; acervo: Piet Mondrian, Metamorphosis; O Homem e seus Símbolos — Jung, "Chegando ao inconsciente"
@@ -8338,7 +8338,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1420 — Metamorfose: símbolo de identificação
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete METAMORFOSE (p. 609)
-- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
 - **Âncora editorial (Ateliê Psi):** Nos romances do tipo “Se eu fosse você” e na poesia amorosa, o desejo de ser outro revela a metamorfose como símbolo de identificação, próprio de quem ainda não assumiu a totalidade do seu eu nem atualizou suas potencialidades.
 - **Uso:** legenda
 - **Cruzamentos:** romance, Se eu fosse você, ilusão, desejo, busca de outra coisa, poesia amorosa, ser amado, identificação, individuação, totalidade do eu, potencialidades, asno; O Homem e seus Símbolos — von Franz, "O processo de individuação"
@@ -8393,7 +8393,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1425 — A mica: alimento da imortalidade
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MICA (p. 610)
-- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
 - **Âncora editorial (Ateliê Psi):** Para os chineses antigos, a mica, inalterável e de reflexos dourados, era alimento de imortalidade que permitia cavalgar as nuvens como os Imortais; na alquimia hindu, une-se ao mercúrio como o óvulo de Gauri ao sêmen de Xiva.
 - **Uso:** legenda
 - **Cruzamentos:** mica, China, imortalidade, inalterável, reflexos dourados, jade líquido, mar das nuvens, voar, Imortais, alquimia hindu, abhra, mercúrio, rasa, Gauri, Xiva, união
@@ -8404,7 +8404,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1426 — Mil: a imortalidade da felicidade
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MIL (p. 610)
-- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
 - **Âncora editorial (Ateliê Psi):** O número mil tem sentido paradisíaco: os dias da árvore da vida e a longevidade dos justos são de mil anos. O milenarismo do reino do Messias deve ser entendido num sentido simbólico de data longínqua, indefinida, secreta.
 - **Uso:** legenda
 - **Cruzamentos:** mil, paraíso, imortalidade, felicidade, árvore da vida, justos, Salmo, Adão, milenarismo, Messias, Parúsia, reino terrestre, heresia, sentido simbólico, Justino, Jerusalém, Santo Agostinho, sete milenários, Barnabé, semana cósmica; acervo: Albrecht Dürer, Apocalipse
@@ -8415,7 +8415,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 ### Trecho 1427 — O milhafre: clarividência de Apolo
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete MILHAFRE (p. 610)
-- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
 - **Âncora editorial (Ateliê Psi):** Pássaro vulgar na China, o milhafre é divino no Japão: um milhafre de ouro guia o imperador Jimmu à vitória. Consagrado a Apolo, que nele se transformou diante de Tifão, voa alto e vê longe: símbolo de clarividência.
 - **Uso:** legenda
 - **Cruzamentos:** milhafre, milhano, China, pega, Japão, Nihongi, milhafre de ouro, Jimmu, vitória, emblema de clã, Egito, Apolo, presságios, Tifão, vôo alto, visão aguda, clarividência; acervo: Michelangelo, Apolo
