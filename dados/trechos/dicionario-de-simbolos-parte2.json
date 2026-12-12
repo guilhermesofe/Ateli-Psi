@@ -283,6 +283,15 @@
     "Total do Bloco 39: 6 trechos (6 legenda / 0 base) — Trechos 1549–1554",
     "Total acumulado (Dicionário de Símbolos): 1554 trechos (1543 legenda / 11 base)"
    ]
+  },
+  {
+   "bloco": 40,
+   "cabecalho": [
+    "Bloco 40 (Arquivo 321–360, pág. 30 | Livro p. 648)",
+    "Páginas cobertas: verbete NUVEM (O e OBSIDIANA, na p. 649, ficam para o Bloco 41)",
+    "Total do Bloco 40: 5 trechos (5 legenda / 0 base) — Trechos 1555–1559",
+    "Total acumulado (Dicionário de Símbolos): 1559 trechos (1548 legenda / 11 base)"
+   ]
   }
  ],
  "trechos": [
@@ -11738,6 +11747,71 @@
    "citacao": "\"Como dizia Paul Valéry, essa relação é a de um dinamismo equilibrado\"",
    "cruzamentos": "número de ouro, proporção áurea, Divina Proporção, Matila Ghyka, razão média e extrema, 1,618, Paul Valéry, dinamismo equilibrado, saber, sentir, poder, forma viva, crescimento, pitagorismo, obras de arte; acervo: Leonardo da Vinci, Homem Vitruviano; Sandro Botticelli, O Nascimento de Vênus",
    "verbete": "NÚMERO"
+  },
+  {
+   "numero": 1555,
+   "titulo": "A nuvem: o estado incognoscível antes da manifestação",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 40,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)",
+   "classificacao": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+   "ancora": "A nuvem é confusa e mal definida, mas também instrumento das apoteoses e epifanias. Em sânscrito, ghana designa o embrião primordial; no esoterismo islâmico, a Nuvem é o estado primordial e incognoscível de Alá antes da manifestação.",
+   "uso": "legenda",
+   "citacao": "\"No esoterismo islamítico, a Nuvem (al'amã) é o estado primordial, incognoscível de Alá, antes da manifestação.\"",
+   "cruzamentos": "nuvem, natureza confusa, apoteose, epifania, nevoeiro, ghana, embrião primordial, Hiranyagarbha, esoterismo islâmico, al'amã, estado primordial, Alá, manifestação, Saint-Martin, luz, trevas; acervo: Michelangelo, Criação do Sol, Lua e Plantas; Caspar David Friedrich, Caminhante Sobre o Mar de Névoa",
+   "verbete": "NUVEM"
+  },
+  {
+   "numero": 1556,
+   "titulo": "As nuvens: o tabique entre dois graus cósmicos",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 40,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)",
+   "classificacao": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+   "ancora": "Segundo a interpretação esotérica, as nuvens separam dois graus cósmicos; na China antiga, desciam sobre os sacrifícios felizes e levavam os Imortais ao Céu.",
+   "uso": "legenda",
+   "citacao": "\"Segundo a interpretação esotérica, as nuvens são o tabique que separa dois graus cósmicos.\"",
+   "cruzamentos": "nuvem, epifania, Corão, Padre Eterno, interpretação esotérica, tabique, graus cósmicos, China antiga, nuvens brancas, sacrifícios, tumbas, Imortais, ascensão, nuvens vermelhas, Lao-tse, Huang-ti; acervo: Ticiano, Madona de Pesaro; William Blake, O ancião de dias",
+   "verbete": "NUVEM"
+  },
+  {
+   "numero": 1557,
+   "titulo": "O sábio que se dissolve como a nuvem",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 40,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)",
+   "classificacao": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+   "ancora": "Na tradição chinesa, a nuvem que se dissolve no éter simboliza o sacrifício do sábio, que renuncia ao ser perecível para conquistar a eternidade; ecoa no Estrangeiro de Baudelaire: “Amo as nuvens... as nuvens que passam”.",
+   "uso": "legenda",
+   "citacao": "\"As nuvens dissolvendo-se no éter não serão apenas proezas do habokis, mas símbolo do sacrifício a que o sábio deve entregar-se, renunciando a seu ser perecível para conquistar a eternidade.\"",
+   "cruzamentos": "nuvem, tradição chinesa, transformação, sábio, aniquilamento, disco de jade, éter, sacrifício, ser perecível, eternidade, Tchuang Tse, almas, Baudelaire, Estrangeiro, Spleen de Paris; acervo: Gustave Courbet, Retrato de Charles Baudelaire; Caspar David Friedrich, Dois Homens Contemplando a Lua",
+   "verbete": "NUVEM"
+  },
+  {
+   "numero": 1558,
+   "titulo": "Néfele: a nuvem com forma de Hera",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 40,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)",
+   "classificacao": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+   "ancora": "A nuvem produtora de chuva liga-se às fontes de fecundidade, das revelações às teofanias. Néfele é a nuvem com forma de Hera que Zeus usou para desviar o desejo de Ixião, e dessa união nasceram os Centauros; Helena não passaria de um fantasma de nuvens.",
+   "uso": "legenda",
+   "citacao": "\"Na mitologia grega, Néfele é esta Nuvem mágica, de formas semelhantes às de Hera, que Zeus usou para desviar os desejos libidinosos de Ixião\"",
+   "cruzamentos": "nuvem, chuva, fecundidade, revelações proféticas, teofanias, Néfele, Hera, Zeus, Ixião, desejo, Centauros, Helena, Páris, Tróia, Proteu, fantasma, Aristófanes, Oceano; acervo: Michelangelo, Centauromaquia; Arnold Böcklin, Battle of the Centaurs; Ticiano, The Rape of Europa",
+   "verbete": "NUVEM"
+  },
+  {
+   "numero": 1559,
+   "titulo": "A nuvem: metamorfose viva",
+   "livro": "Dicionário de Símbolos (Chevalier & Gheerbrant)",
+   "bloco": 40,
+   "fonte": "Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)",
+   "classificacao": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+   "ancora": "A nuvem é o símbolo da metamorfose viva, não por alguma característica, mas pelo seu próprio vir-a-ser.",
+   "uso": "legenda",
+   "citacao": "\"A nuvem é o símbolo da metamorfose viva, não por causa de alguma de suas características, mas em virtude de seu próprio vir-a-ser\"",
+   "cruzamentos": "nuvem, metamorfose, vir-a-ser, transformação, fluxo, forma, impermanência, céu, água, fecundidade; acervo: Caspar David Friedrich, Mountain Landscape with Rainbow; Alfred Sisley, Fog, Voisins",
+   "verbete": "NUVEM"
   }
  ]
 }

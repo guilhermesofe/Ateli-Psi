@@ -9911,3 +9911,65 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 > "Como dizia Paul Valéry, essa relação é a de um dinamismo equilibrado"
 
+
+## Bloco 40 (Arquivo 321–360, pág. 30 | Livro p. 648)
+
+- Páginas cobertas: verbete NUVEM (O e OBSIDIANA, na p. 649, ficam para o Bloco 41)
+- Total do Bloco 40: 5 trechos (5 legenda / 0 base) — Trechos 1555–1559
+- Total acumulado (Dicionário de Símbolos): 1559 trechos (1548 legenda / 11 base)
+
+### Trecho 1555 — A nuvem: o estado incognoscível antes da manifestação
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A nuvem é confusa e mal definida, mas também instrumento das apoteoses e epifanias. Em sânscrito, ghana designa o embrião primordial; no esoterismo islâmico, a Nuvem é o estado primordial e incognoscível de Alá antes da manifestação.
+- **Uso:** legenda
+- **Cruzamentos:** nuvem, natureza confusa, apoteose, epifania, nevoeiro, ghana, embrião primordial, Hiranyagarbha, esoterismo islâmico, al'amã, estado primordial, Alá, manifestação, Saint-Martin, luz, trevas; acervo: Michelangelo, Criação do Sol, Lua e Plantas; Caspar David Friedrich, Caminhante Sobre o Mar de Névoa
+- **Citação completa:**
+
+> "No esoterismo islamítico, a Nuvem (al'amã) é o estado primordial, incognoscível de Alá, antes da manifestação."
+
+### Trecho 1556 — As nuvens: o tabique entre dois graus cósmicos
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Segundo a interpretação esotérica, as nuvens separam dois graus cósmicos; na China antiga, desciam sobre os sacrifícios felizes e levavam os Imortais ao Céu.
+- **Uso:** legenda
+- **Cruzamentos:** nuvem, epifania, Corão, Padre Eterno, interpretação esotérica, tabique, graus cósmicos, China antiga, nuvens brancas, sacrifícios, tumbas, Imortais, ascensão, nuvens vermelhas, Lao-tse, Huang-ti; acervo: Ticiano, Madona de Pesaro; William Blake, O ancião de dias
+- **Citação completa:**
+
+> "Segundo a interpretação esotérica, as nuvens são o tabique que separa dois graus cósmicos."
+
+### Trecho 1557 — O sábio que se dissolve como a nuvem
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Na tradição chinesa, a nuvem que se dissolve no éter simboliza o sacrifício do sábio, que renuncia ao ser perecível para conquistar a eternidade; ecoa no Estrangeiro de Baudelaire: “Amo as nuvens... as nuvens que passam”.
+- **Uso:** legenda
+- **Cruzamentos:** nuvem, tradição chinesa, transformação, sábio, aniquilamento, disco de jade, éter, sacrifício, ser perecível, eternidade, Tchuang Tse, almas, Baudelaire, Estrangeiro, Spleen de Paris; acervo: Gustave Courbet, Retrato de Charles Baudelaire; Caspar David Friedrich, Dois Homens Contemplando a Lua
+- **Citação completa:**
+
+> "As nuvens dissolvendo-se no éter não serão apenas proezas do habokis, mas símbolo do sacrifício a que o sábio deve entregar-se, renunciando a seu ser perecível para conquistar a eternidade."
+
+### Trecho 1558 — Néfele: a nuvem com forma de Hera
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A nuvem produtora de chuva liga-se às fontes de fecundidade, das revelações às teofanias. Néfele é a nuvem com forma de Hera que Zeus usou para desviar o desejo de Ixião, e dessa união nasceram os Centauros; Helena não passaria de um fantasma de nuvens.
+- **Uso:** legenda
+- **Cruzamentos:** nuvem, chuva, fecundidade, revelações proféticas, teofanias, Néfele, Hera, Zeus, Ixião, desejo, Centauros, Helena, Páris, Tróia, Proteu, fantasma, Aristófanes, Oceano; acervo: Michelangelo, Centauromaquia; Arnold Böcklin, Battle of the Centaurs; Ticiano, The Rape of Europa
+- **Citação completa:**
+
+> "Na mitologia grega, Néfele é esta Nuvem mágica, de formas semelhantes às de Hera, que Zeus usou para desviar os desejos libidinosos de Ixião"
+
+### Trecho 1559 — A nuvem: metamorfose viva
+
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NUVEM (p. 648)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A nuvem é o símbolo da metamorfose viva, não por alguma característica, mas pelo seu próprio vir-a-ser.
+- **Uso:** legenda
+- **Cruzamentos:** nuvem, metamorfose, vir-a-ser, transformação, fluxo, forma, impermanência, céu, água, fecundidade; acervo: Caspar David Friedrich, Mountain Landscape with Rainbow; Alfred Sisley, Fog, Voisins
+- **Citação completa:**
+
+> "A nuvem é o símbolo da metamorfose viva, não por causa de alguma de suas características, mas em virtude de seu próprio vir-a-ser"
+
