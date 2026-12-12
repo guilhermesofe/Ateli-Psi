@@ -9364,7 +9364,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 > "O nimbo designa a luz da aura."
 
 
-## Bloco 34 (Arquivo 321–360, págs. 23–25 | Livro pp. 635–639)
+## Bloco 34 (Arquivo 321–360, págs. 23–25 | Livro pp. 635–638)
 
 - Páginas cobertas: verbetes NINFAS a NÓ (o verbete NÓ continua na p. 639 e fica para o Bloco 35)
 - Total do Bloco 34: 9 trechos (9 legenda / 0 base) — Trechos 1509–1517
@@ -9394,7 +9394,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1511 — Nirvana: a lua entre as nuvens dissipadas
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NIRVANA (p. 637)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NIRVANA (p. 636)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 - **Âncora editorial (Ateliê Psi):** Desabado o feixe dos fenômenos conscientes, atinge-se o conhecimento místico do Tathagata; o Nirvana é a lua que de repente brilha na noite quando o vento dissipa as nuvens.
 - **Uso:** legenda
@@ -9405,7 +9405,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1512 — O nível: horizontal e vertical na Maçonaria
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÍVEL (p. 637)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÍVEL (p. 636)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Na Maçonaria, o nível — esquadro com fio de prumo — dá a horizontal e a vertical ao mesmo tempo, aproximando-se da cruz cósmica; mais do que igualdade, evoca a equanimidade.
 - **Uso:** legenda
@@ -9460,7 +9460,7 @@ Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato
 
 ### Trecho 1517 — Ógmios: o nó da posse divina
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 639)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete NÓ (p. 638)
 - **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
 - **Âncora editorial (Ateliê Psi):** Num desenho de Dürer, o celta Ógmios, deus da eloqüência, prende os ouvintes por correntes que saem de sua língua; os panos de sua túnica estão atados em nós, símbolo da tomada de posse do deus.
 - **Uso:** legenda
