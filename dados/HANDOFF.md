@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 13). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -8,7 +8,7 @@ Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exat
 |---|---|
 | `trechos/o-homem-e-seus-simbolos.md` / `.json` | 355 trechos de *O Homem e seus Símbolos* (concluído) |
 | `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (Doc Parte 1, encerrado) |
-| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–944 (Doc Parte 2, em andamento) |
+| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–1031 (Doc Parte 2, em andamento) |
 | `planilhas/piloto-*.csv` | Planilha "Índice Cruzado — Piloto Elementos das Obras" (aba principal e aba "Grupos 9-11"); `piloto-inicial-11-12.csv` é a primeira versão do piloto |
 | `planilhas/indice-cruzado-*.csv` | Planilha "Índice Cruzado — Acervo completo" (abas Resumo, Ligações, Sem verbete, Obras mais citadas) |
 | `indice-cruzado/` | Script `indice_cruzado.py`, `LEIA-ME.md` e a cópia `.xlsx` da planilha do acervo completo |
@@ -51,11 +51,12 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 10 | 334–371 | DEZESSETE a ENFORCADO | 771–842 | 72/0 | Parte 2 |
 | 11 | 372–401 | ENGOLE-VENTO a ESQUELETO | 843–894 | 52/0 | Parte 2 |
 | 12 | 400–429 | ESPIRRO (p. 400, que faltou no Bloco 11) e ESTAÇÕES a FILHA DO REI | 895–944 | 50/0 | Parte 2 |
+| 13 | 429–468 | FÍMBRIA a GÊNIO | 945–1031 | 87/0 | Parte 2 |
 
-**Acumulado do Dicionário:** 944 trechos (933 legenda / 11 base).
+**Acumulado do Dicionário:** 1031 trechos (1020 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 944, verbete FILHA DO REI (p. 429), no Doc Parte 2.
-**Próximo:** Bloco 13, a partir do verbete FÍMBRIA, que começa na p. 429 do livro (arquivo `…-201-240.pdf`, pág. 40; a p. 430 em diante está no `…-241-280.pdf`, cujo OCR por coluna já foi feito).
+**Último trecho gravado:** Trecho 1031, verbete GÊNIO (p. 468), no Doc Parte 2.
+**Próximo:** Bloco 14, a partir do verbete GEOMANCIA, que começa na p. 468 do livro (arquivo `…-241-280.pdf`, pág. 20, coluna direita), numerando a partir do Trecho 1032. Obs.: a p. 438 (FLOR, com ilustração) sai embaralhada no OCR por coluna; o Bloco 13 não tirou trechos dela.
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
