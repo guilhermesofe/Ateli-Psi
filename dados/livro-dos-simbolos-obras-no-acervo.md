@@ -13,6 +13,7 @@ Limite: o OCR das páginas com imagem é ruim e o livro tem mais imagens do que 
 | 69 | TEMPESTADE | Turner, Tempestade de Neve – Barco a Vapor, 1842 | Turner, Nevasca: Barco a Vapor na Entrada do Porto (1842) | a tempestade como força que envolve e arrasta |
 | 142 | RAÍZES | Van Gogh, Raízes de Árvore, 1890 | Van Gogh, Tree Roots (1890) | raízes que crescem num monte aparentemente caótico |
 | 152 | FLOR | Botticelli, Primavera (Flora), pormenor | Botticelli, A Primavera (1480) | Flora, deusa romana das flores |
+| 204 | PEIXE | Klee, Peixinhos Dourados | Klee, The Goldfish (1925) | o peixe banhado por luz fantasmagórica no seu mundo submarino |
 | 232 | ABELHA | Bruegel, Os Apicultores, pormenor | Bruegel, The Beekeepers and the Birdnester (1568) | o mel e a colmeia como sabedoria e iniciação |
 | 323 | OVELHA | Van Eyck, Adoração do Cordeiro, Retábulo de Gand | Van Eyck, Retábulo de Ghent / Adoration of the Lamb (1432) | o cordeiro como inocência e auto-sacrifício de Jesus |
 | 352 | CALVÍCIE | Giotto, Sermão aos Pássaros, Assis | Giotto, Sermon to the Birds (1295) | a tonsura de São Francisco: passagem da vida de privilégio à religiosa |
@@ -45,8 +46,9 @@ Limite: o OCR das páginas com imagem é ruim e o livro tem mais imagens do que 
 - p. 49 REMOINHO, p. 96 CREPÚSCULO, p. 113 VALE: Hiroshige (Remoinhos em Awa; Cem Vistas de Edo; Kisokaido). O acervo tem as séries, mas não estas folhas.
 - p. 518 FIO: Burne-Jones, Fio Dourado (Teseu), ca. 1882
 - p. 635 PRISÃO: Redon, O Acusado, 1881 · p. 678 TAMBOR: Redon, Silêncio, ca. 1911
+- p. 391 SEIO: Frida Kahlo, A Minha Ama e Eu (o acervo tem outras obras de Kahlo)
 - p. 670 CINZENTO: Fra Angelico, Tríptico de Linaiuoli
 - p. 135 CARVALHO: Leonardo, estudo de bolotas a sanguina
 
 ## Fora do acervo (artistas que o acervo não tem)
-Klee (Peixinhos Dourados, p. 204), Frida Kahlo (A Minha Ama e Eu, p. 391), Louise Bourgeois (Pernas, p. 419), Magritte (O Desasseis de Setembro, p. 30; Le bouchon d'épouvante, p. 536) e as peças arqueológicas, etnográficas e fotográficas do livro.
+Louise Bourgeois (Pernas, p. 419), Magritte (O Desasseis de Setembro, p. 30; Le bouchon d'épouvante, p. 536) e as peças arqueológicas, etnográficas e fotográficas do livro.
