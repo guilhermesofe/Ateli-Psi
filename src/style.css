@@ -586,3 +586,20 @@ label.btn{display:inline-flex;align-items:center;cursor:pointer;padding:8px 14px
 
 .edentrada{justify-content:center}
 .edentrada button{padding:5px 12px;font-size:13px;min-height:0}
+
+/* Cartão do post */
+.cpost{position:relative;display:flex;align-items:stretch;gap:4px}
+.cp-seta{min-width:30px;padding:0 6px;font-size:20px;line-height:1}
+.cp-corpo{display:flex;align-items:center;gap:10px;width:340px;padding:6px 10px 6px 6px;text-align:left}
+.cp-corpo canvas,.cp-item canvas,.cp-vazio{width:42px;height:56px;border-radius:4px;flex:none;background:var(--pan2);display:block}
+.cp-txt{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.cp-txt b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cp-abre{opacity:.6}
+.cp-n{opacity:.7;margin-left:4px}
+.etq{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;text-transform:capitalize}
+.etq.st-rascunho{background:#3a3530;color:#d8cfc2}
+.etq.st-pronto{background:#2f4a2c;color:#bfe3b5}
+.etq.st-publicado{background:#24405a;color:#b8d7f2}
+.cp-lista{position:absolute;top:calc(100% + 6px);right:0;z-index:30;width:420px;max-height:60vh;overflow:auto;background:var(--pan);border:1px solid var(--lin);border-radius:10px;padding:6px;box-shadow:0 10px 30px #0008;display:flex;flex-direction:column;gap:4px}
+.cp-item{display:flex;align-items:center;gap:10px;text-align:left;padding:6px;border:1px solid transparent}
+.cp-item.on{border-color:var(--ouro)}

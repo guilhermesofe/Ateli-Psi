@@ -412,6 +412,21 @@ new MutationObserver(() => { for (const im of document.querySelectorAll('img[dat
 document.addEventListener('error', e => { const im = e.target; if (!im.classList?.contains('mini-obra')) return; if (im.dataset.remoto2 && !im.dataset.t2) { im.dataset.t2 = 1; im.src = im.dataset.remoto2; } else im.remove(); }, true);
 const sw = pal => `<div class="sw">${pal.map(c => `<span style="background:${c}"></span>`).join('')}</div>`;
 const optPosts = () => S.posts.map(p => `<option value="${p.id}" ${p.id === P()?.id ? 'selected' : ''}>${esc((p.data ? fmtD(p.data) + ' · ' : '') + (p.slides[0]?.texto || p.texto || 'Post sem texto').slice(0, 60))}</option>`).join('');
+/* Cartão do post: miniatura da 1ª lâmina, primeira frase, data e status; ‹ › passa de post; clique abre a lista com miniaturas */
+let cpAberto = false;
+const frase1 = p => { const t = (p.slides[0]?.texto || p.texto || '').trim(); if (!t) return 'Post sem texto'; const m = t.match(/^[^.!?\n]+[.!?]?/); return (m ? m[0] : t).slice(0, 90); };
+const etqStatus = p => `<span class="etq st-${esc(p.status || 'rascunho')}">${esc(p.status || 'rascunho')}</span>`;
+function cartaoPost() {
+  const p = P(); if (!p) return '';
+  const i = S.posts.findIndex(x => x.id === p.id), n = S.posts.length;
+  return `<div class="cpost">
+    <button class="cp-seta" data-act="postPassa" data-d="-1" ${i <= 0 ? 'disabled' : ''} title="Post anterior">‹</button>
+    <button class="cp-corpo" data-act="postLista" title="Escolher outro post">${p.slides.length ? `<canvas data-capa="${p.id}"></canvas>` : '<span class="cp-vazio"></span>'}
+      <span class="cp-txt"><b>${esc(frase1(p))}</b><span class="peq mut">${p.data ? esc(fmtD(p.data)) + ' · ' : 'sem data · '}${etqStatus(p)} <span class="cp-n">${i + 1}/${n}</span></span></span><span class="cp-abre">▾</span></button>
+    <button class="cp-seta" data-act="postPassa" data-d="1" ${i >= n - 1 ? 'disabled' : ''} title="Próximo post">›</button>
+    ${cpAberto ? `<div class="cp-lista">${S.posts.map(x => `<button class="cp-item ${x.id === p.id ? 'on' : ''}" data-act="postEscolhe" data-id="${x.id}">${x.slides.length ? `<canvas data-capa="${x.id}"></canvas>` : '<span class="cp-vazio"></span>'}<span class="cp-txt"><b>${esc(frase1(x))}</b><span class="peq mut">${x.data ? esc(fmtD(x.data)) + ' · ' : 'sem data · '}${etqStatus(x)}</span></span></button>`).join('')}</div>` : ''}
+  </div>`;
+}
 
 V.inicio = () => {
   const hj = ymd(new Date());
@@ -440,7 +455,7 @@ V.atelie = () => {
   const obrasSel = [...new Set([...p.obras, ...sug])];
   return `
   <div class="topo"><div><h1>Ateliê</h1><p>Do texto à arte, em quatro passos.</p></div>
-    <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select><button data-act="novo">Novo post</button></div></div>
+    <div class="linha">${cartaoPost()}<button data-act="novo">Novo post</button></div></div>
   <div class="grid2">
     <div>
       <section class="pan">
@@ -499,7 +514,7 @@ V.montagem = () => {
   const si = slotInfo(p, mSlot), L = si.layout;
   const abas = [...p.slides.map((s, i) => [i, `${i + 1}`]), ['story', 'Story'], ['reels', 'Capa Reels']];
   return `<div class="topo"><div><h1>Montagem</h1><p>A arte final de cada lâmina.</p></div>
-    <div class="linha"><select id="selPost" style="width:280px">${optPosts()}</select>
+    <div class="linha">${cartaoPost()}
     <select id="status" style="width:auto">${['rascunho', 'pronto', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
   <div class="mont">
     <div class="palco"><canvas id="cv"></canvas></div>
@@ -801,6 +816,9 @@ document.addEventListener('click', async e => {
   const ab = e.target.closest('[data-abrir]'); if (ab) { const [r, u, t] = URLS[ab.dataset.abrir]; return abrir(r, u, t); }
   const b = e.target.closest('[data-act]'); if (!b) return;
   const p = P(); const a = b.dataset.act;
+  if (a === 'postLista') { cpAberto = !cpAberto; return render(); }
+  if (a === 'postPassa') { const i = S.posts.findIndex(x => x.id === p.id) + +b.dataset.d; if (S.posts[i]) { S.atual = S.posts[i].id; mSlot = 0; cpAberto = false; save(); } return render(); }
+  if (a === 'postEscolhe') { S.atual = b.dataset.id; mSlot = 0; cpAberto = false; save(); return render(); }
   if (a === 'novo') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
   if (a === 'mandala') { p.mandala = b.dataset.v; save(); return render(); }
   if (a === 'ficha') return abrirFicha(+b.dataset.i);
@@ -970,3 +988,4 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
   }
   ir(location.hash.slice(1) || 'inicio');
 })();
+document.addEventListener('click', e => { if (cpAberto && !e.target.closest('.cpost')) { cpAberto = false; render(); } });
