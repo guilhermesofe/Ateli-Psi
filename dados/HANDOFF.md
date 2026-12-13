@@ -393,7 +393,7 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 
 - Fonte: `fontes/livro-dos-simbolos.txt` (pp. 1–46 transcritas pelo usuário; pp. 47–808 OCR, não revisado: conferir na imagem da página antes de gravar).
 - Gerador: `python3 ferramentas/gen_taschen.py N primeiroTrecho acumuladoAntes saida.txt` (dados em `ferramentas/taschen_blocos.py`; ERROS deve ser []). Depois juntar em `fontes/doc-trechos-livro-dos-simbolos.txt` e rodar `parse_trechos.py` → `trechos/livro-dos-simbolos.{json,md}`.
-- Google Doc: 1fO37pDG3oc3wRnDpHAc2U1OLVffgAKIB9mS3ezcU6-g
+- Google Doc: 1FzuB-iz1RykoebXC7hnGG6mEct9NCqcGWNKhHL2eO_4
 - Feito: Bloco 01 (Criação e Cosmo, OVO a COMETA, pp. 14–35), Trechos 1–29; Bloco 02 (Água, OCEANO a BOLHA, pp. 36–55), Trechos 30–50; Bloco 03 (Ar, Vento e Tempo Meteorológico, CÉU a NEVE, pp. 56–79), Trechos 51–104. Citações do Bloco 03 conferidas nas imagens das páginas; ~80 erros de OCR corrigidos em fontes/livro-dos-simbolos.txt (inclui a legenda 2 da p. 64, que faltava).
 - Próximo: Bloco 04 — FOGO, LUZ E ESCURIDÃO (OCR p. 84 = página impressa 82), a partir do Trecho 105.
 - Atenção: nos ficheiros do OCR (`=== p. N ===`) o número N está 2 acima da página impressa nesta zona do livro (o Remoinho impresso p. 46 está em `=== p. 48 ===`). Use sempre a página impressa na Fonte. Conferir cada citação do OCR na imagem da página; os erros achados (acento, travessão) são corrigidos na fonte.
