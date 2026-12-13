@@ -8,7 +8,7 @@ Cole este arquivo inteiro no começo da nova conversa.
 - Repositório `guilhermesofe/ateli-psi`.
   - Branch de dados: `claude/hopeful-mccarthy-to3kx3`. Faça commit e push aqui.
   - Branch do app: `claude/modest-bohr-vdkif5`. **NÃO faça push** sem o usuário pedir, porque cada push dispara a geração do instalador. O instalador só sai no final.
-  - Mudanças no app ficam como patches em `dados/pendente-app/` (0001–0033 JÁ APLICADOS no ramo do app, commit ce3b921; 0034–0040 PENDENTES: gravação junta e aspas penduradas, cores da obra com contraste APCA, limpezas, Arte obra-ou-cor e partes da lâmina; 0038 emoção só com prova e sem sentidos; 0039 voltar/avançar em toda navegação, conta-gotas com mira e lupa, variações das cores sólidas; 0040 motor oculto de 679 vivências no cruzamento), mais `correcoes-acervo.md`.
+  - Mudanças no app ficam como patches em `dados/pendente-app/` (0001–0041 JÁ APLICADOS no ramo do app; antes pendentes: gravação junta e aspas penduradas, cores da obra com contraste APCA, limpezas, Arte obra-ou-cor e partes da lâmina; 0038 emoção só com prova e sem sentidos; 0039 voltar/avançar em toda navegação, conta-gotas com mira e lupa, variações das cores sólidas; 0040 motor oculto de 679 vivências no cruzamento; 0041 vivências casam na ordem e sem falso "casa"≈"casamento"), mais `correcoes-acervo.md`.
 - O Google Drive também deve ser atualizado (pasta `1OeKgeUhRRl33OKor2FxLgrMnrIPVK31R`). Arquivos que você mesmo criou e que foram substituídos vão para a lixeira.
 - Citações sempre literais, mantendo a grafia de Portugal (edição Taschen).
 - Obs. editorial só em 4 casos:
