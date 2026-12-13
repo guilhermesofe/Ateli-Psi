@@ -30,7 +30,8 @@ Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (
 - Dicionário, Parte 1 (trechos 1–673): Doc `1n0qOecXPtq6kMaQ5epUYAzy9tmUz8d5XiN_R6GaR8g8`
 - Dicionário, Parte 2 (trechos 674 em diante): Doc `1ckyNbGtQMIBAwnzV7B3keHBv1ADpCwtL7OZpnaHr7no`
 - Planilha do piloto: `1aBdzuRGz-trgwbok4nXjXx4x_SY6tuESKYX540HFml0`
-- Planilha do Índice Cruzado do acervo completo (com OC 9/1): `1YTV_-yvJV86xQmqjjDqtAXsE7PFeP5ifUWjVUNI62kI` (a anterior, sem o OC 9/1: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`)
+- Planilha do Índice Cruzado atual (com OC 9/1, OC 12 e O Livro dos Símbolos, 13/12): `15iMUB7iHJ1Ix26JfwSfcoTn3vvXxzal7LWs86QfOrP0`; 8º argumento do `indice_cruzado.py` = `fontes/doc-trechos-livro-dos-simbolos.txt` (use `-` no 7º para pular o OC 12)
+- Planilha anterior (com OC 9/1): `1YTV_-yvJV86xQmqjjDqtAXsE7PFeP5ifUWjVUNI62kI` (a anterior, sem o OC 9/1: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`)
 - Árvore Taxonômica Mestre: Doc `13g59iitk4oytYHlKmS9wZBf0F2bBdSZS59U4RpYdT34` (com Eixo XI, 13/12; o antigo `1JNypeeyZS2km9G8HpNqVdjqtbk4VfqwmlZagylQO34U` só tem I–X)
 - Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` no branch `claude/modest-bohr-vdkif5` deste repositório
 
@@ -403,7 +404,7 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 
 - Fonte: `fontes/livro-dos-simbolos.txt` (pp. 1–46 transcritas pelo usuário; pp. 47–808 OCR, não revisado: conferir na imagem da página antes de gravar).
 - Gerador: `python3 ferramentas/gen_taschen.py N primeiroTrecho acumuladoAntes saida.txt` (dados em `ferramentas/taschen_blocos.py`; ERROS deve ser []). Depois juntar em `fontes/doc-trechos-livro-dos-simbolos.txt` e rodar `parse_trechos.py` → `trechos/livro-dos-simbolos.{json,md}`.
-- Google Doc: 1ukbHIvCxe1uAqd64vMeRhWhUeGvMw9aLfGPXKQqd7-8 (13/12, após o Bloco 08; o anterior era 1F0H16QmGNuRxTp9bTjRyePgC7HfVUKm6Otp6OHeWXd8)
+- Google Doc atual (completo, 1130 trechos, 13/12): 14B7cQ1BXWw9e5j8thMGjQ3vGhyBNsyfpjYdYcHqRBxg. Doc intermediário: 1ukbHIvCxe1uAqd64vMeRhWhUeGvMw9aLfGPXKQqd7-8 (após o Bloco 08; o anterior era 1F0H16QmGNuRxTp9bTjRyePgC7HfVUKm6Otp6OHeWXd8)
 - Feito: Bloco 01 (Criação e Cosmo, OVO a COMETA, pp. 14–35), Trechos 1–29; Bloco 02 (Água, OCEANO a BOLHA, pp. 36–55), Trechos 30–50; Bloco 03 (Ar, Vento e Tempo Meteorológico, CÉU a NEVE, pp. 56–79), Trechos 51–104; Bloco 04 (Fogo, Luz e Escuridão, FOGO a ESCURIDÃO, pp. 82–103), Trechos 105–155; Bloco 05 (Terra, PEDRA a ILHA, pp. 104–125), Trechos 156–200; Bloco 06 (Árvores, ÁRVORE a YAKSHI, pp. 128–145), Trechos 201–235; Bloco 07 (Plantas e Flores Mágicas, JARDIM a MANDRÁGORA, pp. 146–182), Trechos 236–291; Bloco 08 (Criaturas Primordiais, CARACOL a COBRA, pp. 184–201), Trechos 292–321, conferido nas imagens do PDF em partes (13/12). Citações dos Blocos 03 a 07 conferidas nas imagens das páginas; ~80 erros de OCR corrigidos em fontes/livro-dos-simbolos.txt (inclui a legenda 2 da p. 64, que faltava); no Bloco 04, blocos ilegíveis do OCR reescritos a partir da imagem (Fogo, Centelha, Solstício, Crepúsculo, Pôr-do-sol, Noite, Escuridão).
 - Bloco 09 (Criaturas Aquáticas, PEIXE a AMÊIJOA/OSTRA, pp. 202–216), Trechos 322–346. Blocos 10 em diante: feitos em paralelo por agentes (guia `AGENTE-TASCHEN.md`; cada Bloco em `ferramentas/taschen_bNN.py`). PDF em partes de 100 pp. (enviadas pelo usuário em 13/12): página do PDF = número do OCR; nesta zona a página impressa = OCR − 1.
 - Atenção: nos ficheiros do OCR (`=== p. N ===`) o número N está 2 acima da página impressa nesta zona do livro (o Remoinho impresso p. 46 está em `=== p. 48 ===`). Use sempre a página impressa na Fonte. Conferir cada citação do OCR na imagem da página; os erros achados (acento, travessão) são corrigidos na fonte.
@@ -414,3 +415,9 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Livro dos Símbolos, Bloco 07: 11 trechos reclassificados (Jardim → 11.1; Cogumelo e Mandrágora → 11.2; cálice do lírio, lótus da lama e pêssego → 11.3). Não há mais SEM ENCAIXE nesse livro.
 - Dicionário parte 1 (Doc e json/md): Trechos 1 abelha, 145 animais → 11.4; 66 alho, 207 artemísia → 11.2; 18 acanto, 116 amor-perfeito → 11.3.
 - O app (`src/taxonomia.json`, branch do app) ainda não tem o Eixo XI. Não foi alterado: precisa de pedido do usuário.
+
+## A Psicologia das Cores (Eva Heller) — fonte não junguiana (13/12)
+- 154 trechos, um Bloco por cor (13 cores). Âncora sempre começa com "Fonte não junguiana (psicologia das cores)"; Classificação = ramo da Árvore só em 12 casos, senão `SEM ENCAIXE (psicologia das cores)`.
+- Referência: capítulo da cor + seção (o ePub não tem paginação).
+- Arquivos: `fontes/doc-trechos-psicologia-das-cores.txt`, `trechos/psicologia-das-cores.json/.md`, `cores/acordes-heller.json` (194 acordes com porcentagens; os acordes só em prosa ficaram fora).
+- Google Doc: 13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps
