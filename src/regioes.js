@@ -133,3 +133,40 @@ const _irReg = ir;
 ir = function (...a) { document.querySelectorAll('.ftmodal').forEach(m => m.remove()); return _irReg.apply(this, a); };
 document.addEventListener('click', e => { if (e.target.closest?.('[data-act="passo"]')) document.querySelectorAll('.ftmodal').forEach(m => m.remove()); }, true);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.ftmodal').forEach(m => m.remove()); });
+
+/* Variações de uma cor sólida: a mesma cor, do bem claro ao bem escuro (passos iguais de claridade, OKLab).
+   Aparecem embaixo das cores do fundo (lâmina sem obra) e embaixo das cores do "Fundo:" de cada modelo. */
+function variacoesCor(hex, n = 9) {
+  if (!/^#[0-9a-f]{6}$/i.test(hex || '') || typeof rgbOklab !== 'function') return [];
+  const [, a, b] = rgbOklab(hexRgb(hex)), out = [];
+  const dentro = (L, a, b) => { const l = (L + .3963377774 * a + .2158037573 * b) ** 3, m = (L - .1055613458 * a - .0638541728 * b) ** 3, s = (L - .0894841775 * a - 1.291485548 * b) ** 3;
+    return [4.0767416621 * l - 3.3077115913 * m + .2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - .3413193965 * s, -.0041960863 * l - .7034186147 * m + 1.707614701 * s].every(v => v >= -.002 && v <= 1.002); };
+  for (let i = 0; i < n; i++) {
+    const L = .96 - i * (.80 / (n - 1)); let k = 1;
+    while (k > 0 && !dentro(L, a * k, b * k)) k -= .05;
+    out.push(rgbHex(oklabRgb([L, a * Math.max(k, 0), b * Math.max(k, 0)])));
+  }
+  return [...new Set(out)];
+}
+const linhaVariacoes = (base, atual, attrs) => {
+  const v = variacoesCor(base); if (!v.length) return '';
+  return `<div class="linha cvar" style="margin:4px 0 8px;gap:4px;flex-wrap:wrap;align-items:center"><span class="peq mut">Variações:</span>${v.map(c => `<button class="corb ${String(atual || '').toLowerCase() === c ? 'on' : ''}" ${attrs(c)} style="background:${c};width:20px;height:20px" title="${c}"></button>`).join('')}</div>`;
+};
+/* a cor-base das variações fica guardada enquanto se escolhe uma variação dela (senão a escala mudaria a cada clique) */
+const _varBase = {};
+const _painelCasaVar = painelCasa;
+painelCasa = function (p) {
+  let h = _painelCasaVar(p); const si = slotInfo(p, mSlot) || {}, chave = p.id + ':' + mSlot;
+  if (usaDe(p, mSlot) === 'cor') {
+    const cs = corSolidaDe(p, mSlot), b = _varBase['s' + chave] && variacoesCor(_varBase['s' + chave]).includes(cs.toLowerCase()) ? _varBase['s' + chave] : (_varBase['s' + chave] = cs);
+    h = h.replace(/(<input type="color" data-corsolida-in[^>]*><\/div>)/, `$1${linhaVariacoes(b, cs, c => `data-corsolida="${c}"`)}`);
+  }
+  const i = h.indexOf('data-casacor');
+  if (i > 0) {
+    const atual = si.corCasa || p.corCasa || (CORES_OBRA[p.id] || [])[0] || '';
+    const b = _varBase['c' + chave] && variacoesCor(_varBase['c' + chave]).includes(String(atual).toLowerCase()) ? _varBase['c' + chave] : (_varBase['c' + chave] = atual);
+    const fim = h.indexOf('</div>', i) + 6;
+    if (fim > 5) h = h.slice(0, fim) + linhaVariacoes(b, si.corCasa || p.corCasa, c => `data-casa="cor" data-v="${c}"`) + h.slice(fim);
+  }
+  return h;
+};
