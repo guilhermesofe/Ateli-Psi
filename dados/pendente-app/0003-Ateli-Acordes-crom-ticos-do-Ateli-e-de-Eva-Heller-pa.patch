@@ -1,4 +1,4 @@
-From b64d35e63e661c896c78fb4fb388b0672c861d9f Mon Sep 17 00:00:00 2001
+From ef2ec80d6e65d301ed2e9a37c7d27517af31759d Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 13 Dec 2026 14:52:32 +0000
 Subject: [PATCH] =?UTF-8?q?Ateli=C3=AA:=20Acordes=20crom=C3=A1ticos=20(do?=
@@ -18,7 +18,7 @@ Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
 
 diff --git a/src/acordes-heller.js b/src/acordes-heller.js
 new file mode 100644
-index 0000000..b92451e
+index 0000000..c8f69c7
 --- /dev/null
 +++ b/src/acordes-heller.js
 @@ -0,0 +1,49 @@
@@ -40,7 +40,7 @@ index 0000000..b92451e
 +  const tm = (e[2] || '').split(' ').filter(Boolean);
 +  return (window.ACORDES || []).filter(a => (a[1] || '').split(' ').some(k => tm.includes(k)));
 +}
-+const _hi = t => `<span class="hinfo" data-t="${esc(t)}" style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;flex:none;border-radius:50%;background:rgba(200,164,93,.25);color:#c8a45d;font:700 10px/14px -apple-system,Segoe UI,Arial,sans-serif;cursor:help;margin-left:5px;vertical-align:middle;user-select:none">i</span>`;
++const _hi = t => `<span class="hinfo" data-t="${esc(t)}" style="display:inline-flex;flex:none;margin-left:6px;opacity:.6;cursor:help;vertical-align:middle"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="7.3" y="7" width="1.4" height="5" rx=".7" fill="currentColor"/><circle cx="8" cy="4.6" r=".9" fill="currentColor"/></svg></span>`;
 +(() => { let tip;
 +  document.addEventListener('mouseover', e => { const h = e.target.closest('.hinfo'); if (!h) return;
 +    tip = tip || Object.assign(document.body.appendChild(document.createElement('div')), { className: 'hinfo-tip' });
@@ -53,16 +53,16 @@ index 0000000..b92451e
 +function explicaHeller(a) {
 +  const cores = a.k.map(([c, p]) => c + (p ? ' ' + p + '%' : '')).join(', ');
 +  return a.f
-+    ? `Eva Heller descreve este acorde no texto (capítulo ${a.cap.charAt(0) + a.cap.slice(1).toLowerCase()}): “${a.f}”`
-+    : `${a.c.charAt(0).toUpperCase() + a.c.slice(1)}: na pesquisa de Eva Heller (cerca de 2 mil pessoas), as cores mais associadas foram ${cores}. A primeira cor dá o tom; as seguintes dizem como esse sentimento é vivido.${a.s ? ' No livro, o acorde aparece no capítulo ' + a.cap.charAt(0) + a.cap.slice(1).toLowerCase() + ', em “' + a.s + '”.' : ''}`;
++    ? `Eva Heller descreve este acorde no livro A Psicologia das Cores (capítulo ${a.cap.charAt(0) + a.cap.slice(1).toLowerCase()}): “${a.f}”`
++    : `${a.c.charAt(0).toUpperCase() + a.c.slice(1)}: na pesquisa de Eva Heller para o livro A Psicologia das Cores (cerca de 2 mil pessoas), as cores mais associadas foram ${cores}. A primeira cor dá o tom; as seguintes dizem como esse sentimento é vivido.${a.s ? ' O acorde aparece no capítulo ' + a.cap.charAt(0) + a.cap.slice(1).toLowerCase() + ', em “' + a.s + '”.' : ''}`;
 +}
 +function blocoHeller(ems) {
 +  const linhas = ems.map(e => {
 +    const ap = acordesApp(e), hs = acordesHeller(e[0]); if (!ap.length && !hs.length) return '';
-+    const lApp = ap.map(a => `<div style="display:flex;align-items:center;gap:8px;margin:3px 0;flex-wrap:nowrap"><span class="peq mut" style="width:150px;flex:none">${esc(a[0])}${_hi('Acorde do Ateliê Psi: ' + a[3])}</span><span style="display:flex;gap:3px">${a[2].map(c => _faixa(c, 22, c)).join('')}</span></div>`).join('');
++    const lApp = ap.map(a => `<div style="display:flex;align-items:center;gap:8px;margin:3px 0;flex-wrap:nowrap"><span class="peq mut" style="width:150px;flex:none">${esc(a[0])}${_hi('Acorde do próprio Ateliê Psi (não vem de livro): ' + a[3])}</span><span style="display:flex;gap:3px">${a[2].map(c => _faixa(c, 22, c)).join('')}</span></div>`).join('');
 +    const lHel = hs.map(a => `<div style="display:flex;align-items:center;gap:8px;margin:3px 0;flex-wrap:nowrap"><span class="peq mut" style="width:150px;flex:none">${esc(a.c.charAt(0).toUpperCase() + a.c.slice(1))} <span style="opacity:.6">(Heller${a.f ? ', texto' : ''})</span>${_hi(explicaHeller(a))}</span><span style="display:flex;gap:3px">${a.k.map(([c, p]) => _faixa(HELLER_HEX[c] || '#999', p ? Math.max(10, p * 1.2) : 18, c + (p ? ' ' + p + '%' : ''))).join('')}</span></div>`).join('');
 +    return `<p class="peq" style="margin:6px 0 2px"><b>${esc(e[0])}</b></p>${lApp}${lHel}`; }).join('');
-+  return linhas ? `<div><span class="rot">Acordes cromáticos${_hi('Acorde cromático (Eva Heller): nenhuma cor age sozinha; o efeito de uma cor depende das cores ao lado dela. Para cada sentimento existe uma combinação típica de cores, o acorde. Aqui aparecem os acordes do Ateliê Psi e os da pesquisa de Heller para as emoções escolhidas. Passe o mouse no i de cada acorde para ver a explicação.')}</span>${linhas}</div>` : '';
++  return linhas ? `<div><span class="rot">Acordes cromáticos${_hi('Acorde cromático (Eva Heller, A Psicologia das Cores): nenhuma cor age sozinha; o efeito de uma cor depende das cores ao lado dela. Para cada sentimento existe uma combinação típica de cores, o acorde. Aqui aparecem os acordes do Ateliê Psi e os do livro de Heller para as emoções escolhidas. Passe o mouse no i de cada acorde para ver a explicação.')}</span>${linhas}</div>` : '';
 +}
 +const _atelieHeller = V.atelie;
 +V.atelie = () => {
