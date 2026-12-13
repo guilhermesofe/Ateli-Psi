@@ -630,3 +630,668 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Como a bolha brilhante de sabão, que logo se dissolve sem deixar vestígios, o símbolo arquetípico da bolha transmite – além da certeza do desaparecimento do corpo – a esperança da vida eterna da alma."
 
+
+## Bloco 03 — (Ar, Vento e Tempo Meteorológico: CÉU a NEVE | Livro pp. 56–79)
+
+- Total do Bloco 03: 54 trechos (48 legenda / 6 base) — Trechos 51–104
+- Total acumulado (O Livro dos Símbolos): 104 trechos
+
+### Trecho 51 — A grande taça azul invertida
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÉU (p. 56)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O céu antigo era taça, tenda ou prato de metal sobre a terra: a casa de Deus.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** céu, cúpula, Deus, Nut, tenda cósmica; Michelangelo, Deus separando a Luz das Trevas
+- **Imagens do livro:** 1. Céu com nuvens, fotografia [fora do acervo]; 2. Nut, a deusa do céu, baixo-relevo num sarcófago, 380-300 a. C., Egipto [fora do acervo]
+- **Citação completa:**
+
+> "Houve um tempo em que vivíamos a uma grande e respeitável distância do céu. O céu era uma grande taça azul invertida, uma ampla tenda, ou, de acordo com a Bíblia, um grande prato metálico arqueado sobre a terra"
+
+### Trecho 52 — A nossa própria pequenez
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÉU (p. 56)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Diante do céu, a pequenez humana; por isso o céu passou a representar Deus.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** céu, estrelas, pequenez, imensidade, Deus; Van Gogh, Noite Estrelada Sobre o Ródano; Friedrich, Caminhante Sobre o Mar de Névoa
+- **Citação completa:**
+
+> "Olhávamos para cima, para o céu nocturno e estrelado ou para o infinito e radioso azul do dia, e percebíamos a nossa própria pequenez. Não admira que o céu viesse a representar Deus – a imensidade de Deus mas também o seu poder."
+
+### Trecho 53 — O deus do céu afasta-se
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÉU (p. 56)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Nos mitos, o céu esteve perto da terra e depois afastou-se, distante e indiferente.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** céu, separação, deus distante, origem; Michelangelo, Deus separando a Luz das Trevas
+- **Citação completa:**
+
+> "Então, abruptamente, muitas vezes com violência e fúria, o céu e os seres divinos afastaram-se para cima. Depois disso, o céu divino tornou-se distante, difícil de alcançar, aparentemente indiferente à vida na terra"
+
+### Trecho 54 — Centelhas de consciência na vastidão da psique
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÉU (p. 56)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** O céu estrelado como imagem das centelhas de consciência no escuro do inconsciente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** céu, estrelas, consciência, inconsciente, noite; Van Gogh, Noite Estrelada Sobre o Ródano
+- **Citação completa:**
+
+> "Agora, a psicologia do profundo vê a imagem do céu salpicado de estrelas como uma visualização das tremeluzentes centelhas de consciência no seio da escura vastidão da psique inconsciente."
+
+### Trecho 55 — Entre o etéreo e o terrestre
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NUVEM (p. 58)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A nuvem é troca sem fim entre forma e ausência de forma.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** nuvem, céu, forma, informe, troca, ciclo
+- **Imagens do livro:** 1. Georgia O’Keeffe, Sobre as Nuvens I, 1962-3 [fora do acervo]; 2. Cristo sobre as nuvens, Apocalipse de Silos, ca. 1073-1109 [fora do acervo]; 3. Correggio, Júpiter e Io, ca. 1530 [fora do acervo]
+- **Citação completa:**
+
+> "As nuvens fazem parte de uma interminável e recíproca troca entre o etéreo e o terrestre, a alternância entre a forma e a ausência de forma."
+
+### Trecho 56 — Ocultamento e manifestação do divino
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NUVEM (p. 58)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Suspensa entre céu e terra, a nuvem esconde e revela Deus; guiou os israelitas no êxodo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** nuvem, coluna de nuvem, êxodo, Moisés, divino oculto
+- **Citação completa:**
+
+> "A imagem das nuvens suspensas entre o céu e a terra transmitia tanto o ocultamento como a manifestação do divino. [...] Nas escrituras hebraicas, Deus apresenta-se a Moisés e aos israelitas numa coluna de nuvens, no seu longo êxodo do Egipto."
+
+### Trecho 57 — Nas nuvens vemos anjos, dragões e animais
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NUVEM (p. 58)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A nuvem como tela das imagens psíquicas em mudança.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** nuvem, imaginação, projecção, anjos, dragões, formas
+- **Citação completa:**
+
+> "Simbolicamente, a nuvem também evoca as imagens mentais sempre em mudança que pairam na natureza intermédia, entre espírito e matéria, da psique. Nas nuvens vemos anjos, dragões e animais, as formas geométricas e os símbolos religiosos que formam o pano de fundo do processo psíquico."
+
+### Trecho 58 — O sábio chinês comparado a uma nuvem
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NUVEM (p. 58)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Perdendo a rigidez do ego, o sábio mistura-se com o informe do infinito.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** nuvem, sábio, metamorfose, ego, infinito, Tao
+- **Citação completa:**
+
+> "O sábio chinês chega a ser comparado a uma nuvem: ele transforma-se, pela prática espiritual; perdendo a rigidez do ego e sofrendo uma metamorfose, mistura-se com a massa informe do infinito"
+
+### Trecho 59 — Júpiter e Io: a união com Deus numa nuvem
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NUVEM (p. 58)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Legenda do quadro de Correggio: a nuvem como abraço do deus.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** nuvem, Júpiter, Io, Zeus, hierogamia, êxtase; Correggio, Júpiter e Io [fora do acervo]
+- **Citação completa:**
+
+> "A submissão de Io a Júpiter (Zeus na Grécia) na forma de uma nuvem exprime a ânsia humana em unir-se com Deus."
+
+### Trecho 60 — O vento, força unificadora da natureza
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VENTO (p. 60)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Para os navajos, o vento une nevoeiros, luz, escuridão, montanhas e os quatro pontos cardeais.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vento, navajo, quatro pontos cardeais, unidade, natureza; Botticelli, O Nascimento de Vênus (Zéfiro)
+- **Imagens do livro:** Cobras de madeira emplumadas do ritual navajo do «Caminho do vento» [fora do acervo]
+- **Citação completa:**
+
+> "Para os navajos, o vento é a força unificadora da natureza, abarcando nevoeiros primordiais, a luz e a escuridão, a grandeza das montanhas e os quatro pontos cardeais."
+
+### Trecho 61 — A força selvagem e autónoma da psique
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VENTO (p. 60)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** O vento, que não obedece ao nosso comando, evoca espírito, inspiração e êxtase.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vento, psique, autonomia, inspiração, êxtase, espírito
+- **Citação completa:**
+
+> "A força selvagem e autónoma da psique encontrou uma correspondência ancestral nesta natureza animada do vento e no espectro do seu temperamento. [...] Totalmente independente do nosso comando e do nosso controlo, o vento evoca um espírito invisível mas sentido de produção, inspiração e êxtase religioso."
+
+### Trecho 62 — Pneuma, ruh, ruach
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VENTO (p. 60)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O vento é a respiração divina sobre as águas da criação e o vínculo que une as coisas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vento, sopro, espírito, criação, águas primordiais, Espírito Santo, Mercurius; Michelangelo, A Criação de Adão
+- **Citação completa:**
+
+> "O vento é o grego pneuma, o árabe ruh, o hebraico ruach, a respiração divina que incuba as águas primordiais da criação."
+
+### Trecho 63 — Os ventos presos na pasta de couro
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VENTO (p. 60)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Os marinheiros de Ulisses soltam os ventos contrários: vinte anos de errância.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** vento, Ulisses, viagem, errância, regresso, navegação
+- **Citação completa:**
+
+> "O herói Ulisses recebeu a dádiva de bons ventos na sua viagem de regresso a casa a partir de Tróia, mas os seus marinheiros libertaram inadvertidamente os ventos de proa que estavam presos numa pasta de couro e obrigaram o seu capitão a vinte anos de errância."
+
+### Trecho 64 — Ventos adversos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VENTO (p. 60)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** O vento como libido turbulenta: desgraça, incoerência, loucura.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vento, tempestade, loucura, raiva, paixão, furacão
+- **Citação completa:**
+
+> "Há «ventos adversos» que implicam desgraça, um espírito de incoerência ou até de loucura."
+
+### Trecho 65 — A compaixão cai como a chuva
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 62)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Epígrafe de Shakespeare, O Mercador de Veneza.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** chuva, compaixão, graça, céu, chão
+- **Imagens do livro:** 1. Hiroshige, Um Aguaceiro Repentino Sobre Ohashi, da série Cem Vistas Famosas de Edo, 1856-8 = no acervo: Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake (1857); 2. Franc J. Newcomb, Povo das Nuvens, pintura navajo com areia, antes de 1933 [fora do acervo]; 3. Vaqueiros pedem a Krishna que os proteja da chuva, miniatura, ca. 1700, Índia [fora do acervo]
+- **Citação completa:**
+
+> "A natureza da compaixão não é forçada, Cai como a chuva suave do céu Sobre o chão ..."
+
+### Trecho 66 — Visita miraculosa do poder celeste
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 62)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A chuva purifica, liberta, dissolve e inunda.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** chuva, céu, purificação, dissolução, água; Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake; Turner, Chuva, Vapor e Velocidade
+- **Citação completa:**
+
+> "A chuva é uma visita miraculosa do poder celeste, natural e imensa, necessária e temida, purificadora, libertadora, dissolvente, inundante, mitigante e doce."
+
+### Trecho 67 — O casamento sagrado de céu e terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 62)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** A chuva fecunda a terra: hierogamia do céu com a terra.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** chuva, hierogamia, céu e terra, fertilidade, Dánae, Zeus; Ticiano, Danaë (a chuva de ouro)
+- **Citação completa:**
+
+> "A imagem da chuva nas mitologias de muitos povos representa a penetração da terra por forças celestiais descendentes e fertilizantes e indica o casamento sagrado de céu e terra."
+
+### Trecho 68 — A chuva que lava o nigredo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 62)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Para os alquimistas, a chuva lava o negro e prepara nova coniunctio.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** chuva, nigredo, alquimia, ablutio, coniunctio, renascimento
+- **Citação completa:**
+
+> "Os alquimistas viam na chuva a cair a «lavagem» do nigredo, iluminando e reanimando o que parecia morto e escuro. Esta intervenção divina de graça, ocorrendo no ponto mais escuro, precedia uma nova coniunctio, uma união psíquica de emoção, corpo, imaginação e mente num novo nível de consciência."
+
+### Trecho 69 — Procurar lugares mais altos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 62)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Diante do dilúvio, é preciso nova perspectiva acima da inundação.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** chuva, dilúvio, inundação, monte, perspectiva; Michelangelo, O Dilúvio Universal
+- **Citação completa:**
+
+> "Quando as águas inundam, as pessoas têm de procurar lugares mais altos; é necessária uma nova perspectiva que as leve acima da inundação."
+
+### Trecho 70 — A circulação da água na estampa de Hiroshige
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 62)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Legenda da estampa de Hiroshige: pessoas no meio do ciclo da água.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** chuva, ciclo da água, ponte, guarda-chuva; Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake (no acervo)
+- **Citação completa:**
+
+> "O azul da água e do céu domina esta imagem, uma expressão dos seres humanos no meio da imensa e complexa circulação de água na natureza, levantando-se de baixo, condensando-se em cima e descendo de novo na forma de chuva."
+
+### Trecho 71 — Sob os guarda-chuvas, na ponte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 64)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A atitude humilde diante da chuva e da travessia.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** chuva, ponte, travessia, humildade; Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake (no acervo)
+- **Citação completa:**
+
+> "a característica humilde da imagem de Hiroshige, representando as pessoas protegidas sob guarda-chuvas e passando para um e outro lado de uma ponte, numa paisagem aquática, pode ser vista como uma atitude correcta ante a superioridade tanto da chuva como da travessia em si."
+
+### Trecho 72 — Turner amarrado ao mastro
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPESTADE (p. 66)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Como Ulisses, Turner pede que o amarrem ao mastro para ver a tempestade.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** tempestade, neve, mar, navio, Ulisses; Turner, Nevasca: Barco a Vapor na Entrada do Porto (no acervo)
+- **Imagens do livro:** 1. Turner, Tempestade de Neve - Barco a Vapor Fora da Embocadura de um Porto, 1842 = no acervo: Turner, Nevasca: Barco a Vapor na Entrada do Porto (1842); 2. Deus da tempestade em pedra vulcânica, Teotihuacan [fora do acervo]
+- **Citação completa:**
+
+> "Qual Ulisses, Turner pedira, como viria a relatar mais tarde, que os marinheiros do navio o amarrassem ao mastro para assim poder observar a turbulência."
+
+### Trecho 73 — Manifestações do sagrado
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPESTADE (p. 66)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A tempestade como força celeste e criadora comunicada à terra.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** tempestade, sagrado, deuses da tempestade, raio, chuva
+- **Citação completa:**
+
+> "Em todo o mundo, as tempestades eram vistas como manifestações do sagrado, expressões da força celestial e criadora que eram comunicadas ao domínio terrestre."
+
+### Trecho 74 — Tensão psíquica até explodir
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPESTADE (p. 66)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A tempestade devasta a paisagem psíquica, mas também a refresca.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** tempestade, emoção, explosão, purificação, catarse; Turner, Nevasca: Barco a Vapor na Entrada do Porto
+- **Citação completa:**
+
+> "Simbolicamente, a tempestade evoca uma tensão psíquica que aumenta gradualmente até explodir, ou então acessos repentinos de enormes energias transpessoais. Tais tempestades podem devastar ou inundar a paisagem psíquica mas também a podem refrescar ou purificar."
+
+### Trecho 75 — Um dilúvio de chuva fecundante
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPESTADE (p. 66)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O bloqueio criativo resolve-se como uma tempestade que fecunda.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** tempestade, criatividade, libido, catarse, chuva
+- **Citação completa:**
+
+> "Temporadas de bloqueio criativo e emocional são resolvidas em acessos catárticos da libido, que acontecem como um dilúvio de chuva fecundante."
+
+### Trecho 76 — Próspero convoca a tempestade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPESTADE (p. 66)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Versos de Shakespeare, A Tempestade.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** tempestade, mago, Próspero, ventos, mar, guerra
+- **Citação completa:**
+
+> "O sol do meio-dia, evoquei os ventos amotinados E entre o mar verde e a abóbada azulada Provoquei tremenda guerra"
+
+### Trecho 77 — Raijin e o círculo de tambores
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROVÃO (p. 68)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** O deus japonês do trovão pisa um círculo de tambores.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** trovão, Raijin, tambor, deus da tempestade; Ogata Korin, Deuses do Vento e do Trovão [fora do acervo]
+- **Imagens do livro:** Ogata Korin, Raijin, pormenor de Deuses do Vento e do Trovão [fora do acervo]
+- **Citação completa:**
+
+> "De semblante tempestuoso, o deus japonês Raijin faz o trovão ao pisar um grande círculo de tambores."
+
+### Trecho 78 — A voz do todo-poderoso
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROVÃO (p. 68)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** O trovão é voz divina: fúria, aquiescência ou presença.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** trovão, voz de Deus, Zeus, Jeová, Tor, Indra
+- **Citação completa:**
+
+> "O trovão em si era a voz do todo-poderoso, majestoso e aterrorizador, ouvida de várias maneiras como expressão de fúria, aquiescência ou simples presença."
+
+### Trecho 79 — Os três estrondos de Prajapati
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROVÃO (p. 68)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Deuses, homens e demónios ouvem no mesmo trovão o que lhes falta.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** trovão, Prajapati, Upanixade, deuses, homens, demónios
+- **Citação completa:**
+
+> "«Contende-vos», ouviam os deuses indisciplinados; «dai», percebiam os homens avarentos no som do trovão; «tende piedade», chegava aos demónios cruéis."
+
+### Trecho 80 — O primeiro trovão da Primavera
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROVÃO (p. 68)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Entre os pawnee, o trovão anuncia o regresso dos deuses e pede festa.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** trovão, Primavera, regresso dos deuses, cerimónia, pawnee
+- **Citação completa:**
+
+> "O primeiro trovão da Primavera era um anúncio de que os deuses estavam finalmente de regresso, e as pessoas imediatamente preparavam uma cerimónia para lhes dar as boas-vindas."
+
+### Trecho 81 — O estrondo que nos acorda
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROVÃO (p. 68)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O trovão tira-nos da consciência adormecida.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** trovão, despertar, choque, consciência, I Ching
+- **Citação completa:**
+
+> "O trovão evoca os portentosos ruídos da psique, um estrondo que nos tira da consciência adormecida e nos torna atentos. [...] O trovão é eléctrico, quente, revelador, cheio de relâmpago, sacode-nos até ao âmago e deixa-nos fulminados."
+
+### Trecho 82 — O relâmpago revela a semente do milho
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RELÂMPAGO (p. 70)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** No mito mexicano, o relâmpago racha a pedra e revela a semente original.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** relâmpago, milho, semente, fertilidade, México
+- **Imagens do livro:** 1. Walter De Maria, Campo de Relâmpagos, 1977 [fora do acervo]; 2. Baal, o deus da tempestade, relevo em calcário, Síria [fora do acervo]
+- **Citação completa:**
+
+> "O mito mexicano situa a descoberta do milho no momento em que um clarão de relâmpago rachou e revelou a semente original"
+
+### Trecho 83 — O vajra destrói as ilusões do ego
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RELÂMPAGO (p. 70)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** No hinduísmo e no budismo, o raio é arma de transformação espiritual.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** relâmpago, vajra, raio, ego, ilusão, budismo
+- **Citação completa:**
+
+> "Para o hinduísmo e para o budismo, o raio do relâmpago está envolto no vajra, uma arma de transformação espiritual que «destrói sem piedade» as ilusões inchadas do ego"
+
+### Trecho 84 — Iluminação quintessencial
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RELÂMPAGO (p. 70)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** O xamã conhece o relâmpago como contacto com o inconsciente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** relâmpago, xamanismo, iluminação, clarividência, inconsciente
+- **Citação completa:**
+
+> "Mas o relâmpago também é iluminação quintessencial. O xamanismo sabe que a experiência mística do qaumaneq («relâmpago») contacta com o inconsciente, abrindo os domínios psíquicos da clarividência"
+
+### Trecho 85 — Relâmpagos que ligam as nuvens ao chão
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RELÂMPAGO (p. 70)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A intuição súbita, as visões e conversões são os nossos relâmpagos.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** relâmpago, intuição, conversão, visão, súbito; Caravaggio, Conversão de São Paulo
+- **Citação completa:**
+
+> "Mas a intuição também «surge como um clarão», a consciência repentina «atinge-nos em cheio» e há visões invulgares, inspirações e conversões que representam os nossos próprios relâmpagos que ligam as nuvens ao chão."
+
+### Trecho 86 — O arco nas nuvens: a aliança
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARCO-ÍRIS (p. 72)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Epígrafe do Génesis: depois do dilúvio, o arco como sinal da aliança.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** arco-íris, aliança, dilúvio, Noé, promessa; Rubens, Landscape with a Rainbow; Friedrich, Mountain Landscape with Rainbow
+- **Imagens do livro:** 1. Arco-íris sobre Noé e os filhos, Génesis de Viena, séc. VI [fora do acervo]; 2. Nishikawa Sukenobu, Izanagi e Izanami na ponte do arco-íris celeste, séc. XVIII [fora do acervo]; 3. Robin Jaqua, fotografia de um arco-íris [fora do acervo]
+- **Citação completa:**
+
+> "Quando cobrir a terra de nuvens e aparecer o arco nas nuvens recordar-me-ei da aliança que firmei convosco e com todos os seres vivos da terra, e as águas do dilúvio não voltarão mais a destruir todas as criaturas."
+
+### Trecho 87 — O sinal de renovação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARCO-ÍRIS (p. 72)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Depois da tempestade, o arco-íris é promessa e pacto entre céu e terra.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** arco-íris, renovação, promessa, céu e terra; Millais, The Blind Girl; Delaunay, Paris with Rainbow
+- **Citação completa:**
+
+> "Após a tempestade, surge o arco-íris, símbolo de promessa. [...] O arco-íris é o sinal de renovação, das mudanças transformadoras do coração e o eros do pacto entre céu e terra."
+
+### Trecho 88 — A cauda do pavão
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARCO-ÍRIS (p. 72)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na alquimia, o arco-íris é a cauda pavonis, que une todas as qualidades.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** arco-íris, cauda pavonis, pavão, alquimia, cores
+- **Citação completa:**
+
+> "A alquimia representa o arco-íris como uma forma da cauda pavonis, a cauda do pavão com as suas brilhantes tonalidades, aludindo ao pincel que une todas as qualidades"
+
+### Trecho 89 — A ponte imaginal
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARCO-ÍRIS (p. 72)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** O arco-íris liga o visível ao invisível; por ele descem os kachinas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** arco-íris, ponte, visível e invisível, kachinas, antepassados
+- **Citação completa:**
+
+> "Para muitos, contudo, o arco-íris representa a ponte imaginal que liga o mundo visível a tudo que é invisível, mágico e sobrenatural. [...] Entre os hopis, os espíritos dos kachinas, ou antepassados, descem do domínio celeste dos mortos para a terra dos vivos através do arco-íris, cuja contraparte terrena é a escada que desce para o kiva."
+
+### Trecho 90 — A nossa frágil ponte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARCO-ÍRIS (p. 72)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** O arco-íris aparece e desaparece como os sentimentos entre o conhecido e o desconhecido.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** arco-íris, efemeridade, sentimento, ponte, desconhecido
+- **Citação completa:**
+
+> "Entretanto, os empolgantes e variados matizes do arco-íris continuam a materializar-se, a dissolver-se e a regressar à existência uma e outra vez, sugerindo o processo matizado dos sentimentos entre o conhecido e o desconhecido que é a nossa frágil ponte de expansivas possibilidades."
+
+### Trecho 91 — Eos esparge o orvalho
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORVALHO (p. 74)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** A deusa alada do amanhecer derrama o orvalho das ânforas.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** orvalho, Eos, aurora, deusa alada, ânfora
+- **Imagens do livro:** Xilogravura com orvalho a cair das nuvens sobre um corpo num túmulo (p. 74) [fora do acervo]
+- **Citação completa:**
+
+> "Eos, a deusa alada do amanhecer, esparge o orvalho das suas ânforas iguais enquanto voa sobre a terra."
+
+### Trecho 92 — O mistério da escuridão que faz cintilar
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORVALHO (p. 74)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O orvalho nasce de noite e faz brilhar a vida com a primeira luz.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** orvalho, noite, aurora, luz, vida vegetal
+- **Citação completa:**
+
+> "A ciência explicou o orvalho como gotas de água condensada a partir do ar, à noite, sobre superfícies frias. Este mistério da escuridão que leva toda a vida vegetal a cintilar com a primeira luz contribuiu para a energia simbólica do orvalho."
+
+### Trecho 93 — O orvalho doce da compaixão
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORVALHO (p. 74)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Kuan Yin emerge do lótus com o vaso de orvalho doce.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** orvalho, Kuan Yin, compaixão, lótus, vaso
+- **Citação completa:**
+
+> "A literatura budista fala de Kuan Yin emergindo do centro do lótus com o seu vaso de «orvalho doce» da compaixão"
+
+### Trecho 94 — A dádiva do Espírito Santo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORVALHO (p. 74)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Para os primeiros cristãos, o orvalho revitalizava as almas ressequidas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** orvalho, Espírito Santo, bênção, maná, alma
+- **Citação completa:**
+
+> "Para os primeiros cristãos, o orvalho simbolizava a dádiva do Espírito Santo, uma bênção do céu que revitalizava as almas ressequidas."
+
+### Trecho 95 — A humidade que anuncia o regresso da alma
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORVALHO (p. 74)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na alquimia, o orvalho é aqua sapientiae e anuncia o regresso da alma.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** orvalho, alquimia, aqua sapientiae, Mercurius, alma, regresso
+- **Citação completa:**
+
+> "a alquimia via no orvalho um sinónimo da aqua sapientia, a água mercurial da sabedoria [...] A iluminação destes conteúdos, qual gotas brilhantes de orvalho, representa a «humidade que anuncia o regresso da alma»"
+
+### Trecho 96 — Niflheim, terra de bruma e de mortos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVOEIRO (p. 76)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O nevoeiro escandinavo envolve monstros e o domínio dos mortos.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** nevoeiro, Niflheim, mortos, bruma, monstros
+- **Imagens do livro:** Senju Hiroshi, Floresta, fusuma, 2001 [fora do acervo]
+- **Citação completa:**
+
+> "As imagens mais sombrias surgiram na Escandinávia, onde Niflheim, uma mítica terra desoladora envolta numa bruma glacial e nevoeiro, povoada por monstros, também incluía o domínio dos mortos"
+
+### Trecho 97 — Entre o real e o irreal
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVOEIRO (p. 76)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** O nevoeiro é confusão e indefinição, oposto à luz da certeza.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** nevoeiro, névoa, incerteza, indefinição; Friedrich, Caminhante Sobre o Mar de Névoa
+- **Citação completa:**
+
+> "No entanto, é associado amplamente à representação de confusão, incerteza, indefinição, um estado entre o real e o irreal. Nesse sentido, é oposto à luz brilhante da certeza."
+
+### Trecho 98 — Uma consciência mais lenta das coisas
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVOEIRO (p. 76)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O nevoeiro abre lugar ao devaneio e a um saber com mais gradações.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** nevoeiro, devaneio, ambiguidade, lentidão, Oriente
+- **Citação completa:**
+
+> "O nevoeiro não favorece a acção. [...] Simbolicamente, o mundo do pensamento racional claro dá lugar ao devaneio, à ambiguidade, a um tipo de conhecimento com mais gradações, menos absoluto."
+
+### Trecho 99 — A lua enevoada numa noite de Primavera
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVOEIRO (p. 76)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Versos do mestre zen Keizan Zenji.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** nevoeiro, lua, zen, mente, limpidez
+- **Citação completa:**
+
+> "Embora as águas límpidas abranjam o vasto céu azul do Outono, Como se podem elas comparar com a lua enevoada numa noite de Primavera!"
+
+### Trecho 100 — A suspensão do tempo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVE (p. 78)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Na estampa de Hiroshige, os flocos suspensos suspendem o tempo.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** neve, Inverno, tempo, silêncio; Bruegel, Caçadores na Neve; Hiroshige, Nihonbashi: Clearing after Snow
+- **Imagens do livro:** 1. Hiroshige, Neve Caindo numa Cidade, Mariko, Estação n.º 21 de Cinquenta e três Estações na Estrada Tōkaidō, 1851-2 [fora do acervo; o acervo tem «Mariko» de Hiroshige, mas é a casa de chá de ca. 1834, outra folha]; 2. Floco de neve, fotografia [fora do acervo]; 3. Georgia O’Keeffe, Porta Negra com Neve, 1955 [fora do acervo]; 4. David Hammons, Venda de Bolas de Neve, 1983 [fora do acervo]
+- **Citação completa:**
+
+> "Na delicada impressão de Hiroshige, a suspensão de flocos de neve no ar sugere uma quase mágica suspensão do tempo."
+
+### Trecho 101 — O sono do Inverno
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVE (p. 78)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A paisagem de neve dorme e sonha antes da Primavera.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** neve, Inverno, sono, sonho, ciclo das estações; Bruegel, Caçadores na Neve; Monet, Neve em Argenteuil
+- **Citação completa:**
+
+> "A paisagem coberta de neve parece estar adormecida, sonhando até. No ciclo das estações, o sono do Inverno cheio de neve precede o despertar na Primavera."
+
+### Trecho 102 — A donzela da neve
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVE (p. 78)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** O feminino arquetípico frio e remoto, belo mas mortal.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** neve, donzela da neve, feminino, frieza, sedução
+- **Citação completa:**
+
+> "Em muitas culturas, a neve torna-se a «donzela da neve», uma forma sumptuosa mas remota do feminino arquetípico que inspira paixão apenas para sugar do amante o sangue da alma do calor emocional."
+
+### Trecho 103 — O chão gelado psíquico
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVE (p. 78)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Sentimentos congelados que só se fundem quando há consciência para os receber.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** neve, gelo, sentimentos reprimidos, degelo, fusão
+- **Citação completa:**
+
+> "Por outro lado, a neve pode projectar o «chão gelado» psíquico como sentimentos reprimidos ou dissociados de um modo protector. Talvez só na altura certa esses sentimentos se possam fundir, quando há uma consciência capaz de resistir à fusão."
+
+### Trecho 104 — O sublimado branco cai como neve
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NEVE (p. 78)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na retorta, a neve alquímica anuncia a pedra filosofal.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** neve, alquimia, albedo, sublimação, pedra filosofal
+- **Citação completa:**
+
+> "Assim podemos compreender por que tanto se regozijavam os alquimistas medievais ao verem o sublimado branco «cair como neve», repentinamente, nas suas retortas – um acontecimento fulcral para a obtenção da evasiva pedra filosofal"
+
