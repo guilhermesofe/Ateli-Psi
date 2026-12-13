@@ -75,7 +75,5 @@ document.addEventListener('click', e => { const s = e.target.closest('[data-acor
 window.addEventListener('DOMContentLoaded', () => {
   const _mont = V.montagem;
   V.montagem = () => { const h = _mont(); const f = faixaAcordes(P()); return f ? f + h : h; };
-  const _painel = painelEd;
-  painelEd = function () { const r = _painel.apply(this, arguments); const pn = document.getElementById('edPainel'); const f = ED && faixaAcordes(ED.post, true);
-    if (pn && f && !pn.querySelector('.faixa-acordes')) pn.insertAdjacentHTML('afterbegin', f); return r; };
+  /* no editor a faixa não aparece: ali o painel é só das ferramentas */
 });

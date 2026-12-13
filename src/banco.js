@@ -113,7 +113,6 @@ edPinta = async function () {
   const B = ED_SUG.dados.banco, par = [];
   if (B.sits.length) par.push('situação: ' + B.sits.slice(0, 2).map(s => s.n.toLowerCase()).join('; '));
   if (B.mts.length) par.push('mitos: ' + B.mts.map(m => m.t.split(/[,(]/)[0].trim()).join(', '));
-  if (B.fz) par.push('fase: ' + B.fz.f.n);
   if (par.length && !box.querySelector('.edbanco')) box.insertAdjacentHTML('afterbegin', `<p class="peq edbanco" style="color:var(--ouro);margin:0 0 6px">O programa leu: ${esc(par.join(' · '))}</p>`);
 };
 
@@ -124,7 +123,7 @@ render = function (...a) {
   try { if (view === 'montagem' && BANCO && P()) {
     const p = P(), cores = [...(CORES_OBRA[p.id] || []), ...(p.pal || [])].slice(0, 6), fz = faseDoPost(p, cores);
     const cor = [...document.querySelectorAll('.casa-pan .peq.mut, .pan .peq.mut')].find(e => e.textContent.trim() === 'Cor:')?.parentElement;
-    if (fz && cor && !document.querySelector('.edfase')) cor.insertAdjacentHTML('afterend', `<p class="peq mut edfase" style="margin:6px 0 2px"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;background:${fz.f.cor};border:1px solid #8886"></span> ${esc(fz.f.linha)} <span style="opacity:.7">(${fz.porCor ? 'pelas cores e pelo texto' : 'pelo texto'})</span></p>`);
+    if (false && fz && cor && !document.querySelector('.edfase')) cor.insertAdjacentHTML('afterend', `<p class="peq mut edfase" style="margin:6px 0 2px"><span style="display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;background:${fz.f.cor};border:1px solid #8886"></span> ${esc(fz.f.linha)} <span style="opacity:.7">(${fz.porCor ? 'pelas cores e pelo texto' : 'pelo texto'})</span></p>`);
   } } catch (e) { }
   return r;
 };

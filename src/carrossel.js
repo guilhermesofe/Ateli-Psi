@@ -165,7 +165,7 @@ document.addEventListener('click', async e => { const b = e.target.closest('[dat
   p.panQ = b.dataset.panqV === 'inteira' ? { z: R0 / Math.max(m.width, m.height * ar * n), x: .5, y: .5 } : { z: 1, x: .5, y: .5 }; save(); render(); });
 
 /* arrastar em qualquer lâmina do panorama (na faixa da Arte, na faixa da Montagem ou na lâmina grande da Montagem)
-   move a mesma janela sobre a obra: todas as lâminas mudam juntas e a continuidade se mantém; a roda do mouse aproxima/afasta */
+   move a mesma janela sobre a obra: todas as lâminas mudam juntas e a continuidade se mantém; Ctrl + roda do mouse aproxima/afasta */
 const panAtivo = p => p && p.formato !== 'unico' && unica(p) && !seq(p) && (p.carModo || 'panorama') === 'panorama';
 const naPanL = x => !x?.fonte && (x?.obraI ?? '') === '';
 const panAlvo = e => { const c = e.target.closest?.('.tira canvas[data-tira], #cv'); if (!c) return null; const p = P(); if (!panAtivo(p)) return null;
@@ -191,6 +191,7 @@ document.addEventListener('pointerup', () => {
   const bloq = ev => { ev.stopPropagation(); ev.preventDefault(); }; window.addEventListener('click', bloq, { capture: true, once: true }); setTimeout(() => window.removeEventListener('click', bloq, true), 60);
 });
 document.addEventListener('wheel', e => {
+  if (!e.ctrlKey) return; /* só Ctrl + rodinha dá zoom; a rodinha sozinha rola a tela */
   const c = panAlvo(e); if (!c) return; const p = P(); e.preventDefault(); e.stopPropagation();
   const z = Math.max(.3, Math.min(4, (p.panQ?.z || 1) * (e.deltaY < 0 ? 1.06 : 1 / 1.06))); p.panQ = { ...(p.panQ || {}), z }; save();
   const i = $('[data-panq="z"]'); if (i) i.value = z; clearTimeout(window._panT); window._panT = setTimeout(panRedesenhaTudo, 30);

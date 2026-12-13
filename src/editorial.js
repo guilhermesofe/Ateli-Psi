@@ -70,7 +70,7 @@ async function edPinta() {
   const D = await edMotor(p); if (document.getElementById('edTrilhos') !== box) return;
   if (!D) return;
   box.innerHTML = trilhoEd('Frases para as lâminas', D.frases, 'frases') + trilhoEd('Trechos', D.trechos, 'trechos') + trilhoEd('Para a legenda', D.leg, 'leg')
-    + (temLivros ? '' : '<p class="peq mut">Dica: com os livros na Biblioteca, os trechos trazem autor, obra e página.</p>');
+;
 }
 const edAgenda = () => { clearTimeout(edTimer); edTimer = setTimeout(edPinta, 900); };
 
@@ -82,7 +82,6 @@ function painelEditorial(p) {
   return `<div class="edtopo">
       <div class="linha" style="gap:6px">
         ${car ? `<span class="peq mut">Lâminas</span><button class="mini sec" data-edlam="menos" ${lams.length < 2 ? 'disabled' : ''}>−</button><b>${lams.length}</b><button class="mini sec" data-edlam="mais">+</button>` : ''}
-        <label class="edsel">Tom<select id="edTom">${Object.entries(TONS_ED).map(([k, v]) => `<option value="${k}" ${(I.tom || 'auto') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
         <label class="edsel">Fechamento<select id="edFecho">${Object.entries(FECHOS).map(([k, v]) => `<option value="${k}" ${(p.fecho || 'pergunta') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
         <button class="mini sec" data-act="ftAbrir" title="Fotografe uma página grifada">📷 Trecho de foto</button>
       </div>

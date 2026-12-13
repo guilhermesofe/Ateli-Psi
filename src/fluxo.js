@@ -162,11 +162,7 @@ function obraDoEstilo(k) {
 /* fileiras estilo Netflix: rodinha do mouse e arrastar deslizam para o lado */
 (() => {
   const SEL = '.edfaixa,.seg.crow,.obras.nf,.edlams.car,.dirs.est8';
-  document.addEventListener('wheel', e => {
-    const f = e.target.closest?.(SEL); if (!f || f.scrollWidth <= f.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-    const fim = e.deltaY > 0 ? f.scrollLeft + f.clientWidth >= f.scrollWidth - 2 : f.scrollLeft <= 0; if (fim) return;
-    e.preventDefault(); f.scrollBy({ left: e.deltaY * 1.5 });
-  }, { passive: false });
+  /* a rodinha do mouse rola só a tela, na vertical; as fileiras andam para o lado arrastando ou pelas setas */
   let arr = null;
   document.addEventListener('pointerdown', e => { const f = e.target.closest?.(SEL); if (!f || e.button !== 0 || e.target.closest('input,textarea,select')) return; arr = { f, x: e.clientX, s: f.scrollLeft, mov: false }; });
   document.addEventListener('pointermove', e => { if (!arr) return; const d = e.clientX - arr.x; if (Math.abs(d) > 6) { arr.mov = true; arr.f.style.scrollSnapType = 'none'; arr.f.scrollLeft = arr.s - d; } });

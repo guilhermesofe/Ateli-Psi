@@ -163,8 +163,7 @@ salvarArte = (prev => async function () {
 /* ---------- 4. editor: botões claros ---------- */
 const _painelEdArte = painelEd;
 painelEd = function () {
-  _painelEdArte(); const el = $('#edPainel'); if (!el || !ED || ED.aba === 'mover' || el.querySelector('.edpronto')) return;
-  el.insertAdjacentHTML('afterbegin', '<button class="edpronto mini pri" data-ed="aba" data-k="mover" style="width:100%;margin-bottom:10px">✓ Pronto, voltar à arte</button>');
+  _painelEdArte(); /* sem o botão "Pronto, voltar à arte": repetia o "Concluir e voltar" de cima */
 };
 const _montaEdArte = montaEditor;
 montaEditor = function () { _montaEdArte(); const b = $('#editor [data-ed="concluir"]'); if (b) b.textContent = '✓ Concluir e voltar'; const t = $('#editor .edtit'); if (t && typeof ED.slot === 'number') t.textContent = 'Lâmina ' + (ED.slot + 1); };

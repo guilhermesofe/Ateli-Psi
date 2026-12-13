@@ -367,11 +367,11 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     return blocoTexto(ctx, { ...t, x: W * .14, y: H * .12, w: W * .72, h: H * .76, cor: escuraOuClara(fundo) });
   }
   if (modelo === 'faixa') {
-    const hi = txt ? Math.round(H * .62) : H;
-    capa(ctx, img, 0, 0, W, hi);
+    const hi = txt ? Math.round(H * .62) : H, cima = (si.fpos || post.fpos) === 'cima' && txt, oy = cima ? H - hi : 0, fy = cima ? 0 : hi;
+    capa(ctx, img, 0, oy, W, hi);
     if (!txt) return;
-    ctx.fillStyle = fundo; ctx.fillRect(0, hi, W, H - hi);
-    return blocoTexto(ctx, { ...t, x: W * .1, y: hi, w: W * .8, h: H - hi, cor: escuraOuClara(fundo) });
+    ctx.fillStyle = fundo; ctx.fillRect(0, fy, W, H - hi);
+    return blocoTexto(ctx, { ...t, x: W * .1, y: fy, w: W * .8, h: H - hi, cor: escuraOuClara(fundo) });
   }
   /* cartão: obra inteira ao fundo, cartão claro centralizado */
   capa(ctx, img, 0, 0, W, H);
@@ -403,9 +403,9 @@ function painelCasa(p) {
   return `<div class="casa-pan"><label>Modelos de composição</label>
     ${CASA_GRUPOS.map(g => `<div class="casalin"><b class="peq mut">${g[0]}</b><div class="seg crow">${CASA_MODELOS.filter(x => g[1].includes(x[0])).map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' :  v === '' ? !(si.casa ?? p.casa) || CASA_SEM_MOLDURA.has(si.casa ?? p.casa) : (si.casa ?? p.casa) === v) ? 'on' : ''}" title="${esc(n)}">${esc(CASA_CURTO[v] ?? n.replace(/\s*\(.*\)/, ''))}</button>`).join('')}</div></div>`).join('')}
     ${m === 'mandala' ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Mandala:</span>${MAND_TIPOS.map(([k, n]) => `<button class="mini ${(si.mtipo || p.mtipo || 'flor') === k ? 'pri' : 'sec'}" data-casa="mtipo" data-v="${k}">${n}</button>`).join('')}</div>` : ''}
-    ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
+    ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}<input type="color" data-casacor value="${/^#[0-9a-f]{6}$/i.test(si.corCasa || p.corCasa || '') ? (si.corCasa || p.corCasa) : '#efe6dc'}" title="Escolher outra cor" style="width:34px;height:26px;padding:1px"></div>
     <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><textarea data-casa-in="autor" rows="2" placeholder="Autor do trecho (ex.: C. G. JUNG) · Enter quebra a linha" style="flex:1 1 100%;min-height:56px;resize:vertical">${esc(si.autor || '')}</textarea></div>
-    <div class="linha" style="margin-top:4px">${m === 'fita' ? `<span class="peq mut">Faixa:</span>${[['esq', '◧ Esquerda'], ['centro', '▣ Centro'], ['dir', '◨ Direita']].map(([v, n]) => `<button class="mini ${(si.fpos || p.fpos || 'centro') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
+    <div class="linha" style="margin-top:4px">${m === 'faixa' ? `<span class="peq mut">Faixa do texto:</span>${[['baixo', '▄ Embaixo da obra'], ['cima', '▀ Em cima da obra']].map(([v, n]) => `<button class="mini ${((si.fpos || p.fpos) === 'cima' ? 'cima' : 'baixo') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}` : ''}${m === 'fita' ? `<span class="peq mut">Faixa:</span>${[['esq', '◧ Esquerda'], ['centro', '▣ Centro'], ['dir', '◨ Direita']].map(([v, n]) => `<button class="mini ${(si.fpos || p.fpos || 'centro') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
 }
 const _renderCasa = render;
 render = function (...a) {
@@ -676,7 +676,7 @@ async function docCasa(post, slot) {
   const texto = (nome, t, x, y, larg, cor, extra = {}) => t && cam.push({ id: id(), t: 'txt', nome, texto: t, fonte: CASA_FONTE, peso: 300, ital: false, tam: fs, cor, alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: false, esp: 0, lh: 1.32, larg, x, y, s: 1, rot: 0, vis: true, aj: {}, ...extra });
   const quadro = (nome, w, h, x, y) => img && cam.push({ id: id(), t: 'img', nome, src: cobre(img, w, h), x, y, s: 1, rot: 0, aj: {}, vis: true });
   let tx = W / 2, ty = H / 2, larg = W * .72, cor = escuraOuClara(fundo);
-  if (m === 'faixa') { const hi = Math.round(H * .62); forma('Fundo (faixa)', W / 2, H / 2, W, H, fundo); quadro('Obra', W, hi, W / 2, hi / 2); ty = hi + (H - hi) / 2; larg = W * .8; }
+  if (m === 'faixa') { const hi = Math.round(H * .62), cima = (si.fpos || post.fpos) === 'cima'; forma('Fundo (faixa)', W / 2, H / 2, W, H, fundo); quadro('Obra', W, hi, W / 2, cima ? H - hi / 2 : hi / 2); ty = cima ? (H - hi) / 2 : hi + (H - hi) / 2; larg = W * .8; }
   else if (m === 'cartao' && img) { quadro('Obra', W, H, W / 2, H / 2); const card = si.corCasa || post.corCasa || '#efe6dc'; forma('Cartão', W / 2, H / 2, W * .62, H * .58, card); larg = W * .5; cor = escuraOuClara(card); }
   else if (m === 'citacao') { forma('Fundo', W / 2, H / 2, W, H, '#fbf9f4'); forma('Faixa', W / 2, H - H * .03 - H * .0175, W * .92, H * .035, si.corCasa || post.corCasa || '#e9c46a'); cor = '#2b2724'; larg = W * .66; }
   else { forma('Fundo', W / 2, H / 2, W, H, fundo); }
@@ -710,3 +710,11 @@ render = function (...a) { const r = _renderObra.apply(this, a); document.body.c
 /* panorama contínuo: a imagem atravessa todas as lâminas; nenhum modelo automático pode trocá-la por cor sólida */
 const _casaModeloPan = casaModelo;
 casaModelo = (p, slot) => typeof slot === 'number' && p.formato !== 'unico' && unica(p) && !seq(p) && (p.carModo || 'panorama') === 'panorama' && p.base !== 'col' && p.slides[slot]?.casa == null ? null : _casaModeloPan(p, slot);
+
+/* cor livre (com conta-gotas) ao lado das bolinhas de cor do modelo */
+document.addEventListener('change', e => {
+  if (!e.target.matches?.('[data-casacor]')) return;
+  const p = P(); if (!p) return; const v = e.target.value;
+  if (p.base === 'col') p.corFundo = v; else slotInfo(p, mSlot).corCasa = v;
+  casaRefaz();
+});
