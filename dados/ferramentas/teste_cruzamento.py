@@ -11,7 +11,14 @@ for art, v in A['artistas'].items():
 TXO = json.load(open(tx))['obras']; RAM = {q: [r[0] for r in v] for q, v in TXO.items()}
 STOP = set('entre sobre como contra diante mesmo outra outro pelo pela pelos pelas desde ainda quando onde sendo seus suas aquele aquela isto isso este esta essa esse coisa porque'.split())
 import unicodedata
-def pal(x): x = unicodedata.normalize('NFD', (x or '').lower()); x = ''.join(ch for ch in x if not unicodedata.combining(ch)); return {w[:6] for w in re.findall(r'[a-z]{5,}', x) if w not in STOP}
+def _sem(x): x = unicodedata.normalize('NFD', (x or '').lower()); return ''.join(ch for ch in x if not unicodedata.combining(ch))
+import os
+SIN = {}
+_sp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sinonimos-grafia.json')
+if os.path.exists(_sp):
+    for g in json.load(open(_sp, encoding='utf-8'))['grupos']:
+        for v in g[1:]: SIN[_sem(v)] = _sem(g[0])
+def pal(x): return {SIN.get(w, w)[:6] for w in re.findall(r'[a-z]{4,}', _sem(x)) if len(SIN.get(w, w)) >= 5 and w not in STOP}
 ANC = {q: pal(' '.join(r[1] for r in v)) for q, v in TXO.items()}
 USO = collections.Counter(); SOLO = collections.Counter()
 COL = {'Psicologia e Alquimia (OC 12)': 'Trechos do OC 12', 'Os Arquétipos e o Inconsciente Coletivo (OC 9/1)': 'Trechos do OC 9/1', 'O Homem e seus Símbolos': 'Trechos de O Homem e seus Símbolos', 'O Livro dos Símbolos (Taschen/ARAS)': 'Trechos de O Livro dos Símbolos'}
