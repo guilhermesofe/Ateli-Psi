@@ -1,0 +1,4531 @@
+{
+ "livro": "Eva Heller, A Psicologia das Cores (ePub, sem paginação)",
+ "nota": "Fonte não junguiana (psicologia das cores). Acordes cromáticos da pesquisa da autora: conceito -> cores na ordem e porcentagem impressas no livro (só cores com mais de 5% de citações, segundo a autora). Referência: capítulo da cor e seção onde o acorde aparece.",
+ "total": 194,
+ "cores": {
+  "azul": [
+   {
+    "conceito": "A simpatia",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 25
+     },
+     {
+      "cor": "verde",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 13
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "2. A cor da simpatia e da harmonia"
+   },
+   {
+    "conceito": "A harmonia",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 27
+     },
+     {
+      "cor": "verde",
+      "pct": 23
+     },
+     {
+      "cor": "branco",
+      "pct": 9
+     },
+     {
+      "cor": "vermelho",
+      "pct": 8
+     },
+     {
+      "cor": "ouro",
+      "pct": 6
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "2. A cor da simpatia e da harmonia"
+   },
+   {
+    "conceito": "A amizade",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 25
+     },
+     {
+      "cor": "verde",
+      "pct": 20
+     },
+     {
+      "cor": "vermelho",
+      "pct": 18
+     },
+     {
+      "cor": "ouro",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "2. A cor da simpatia e da harmonia"
+   },
+   {
+    "conceito": "A confiança",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 35
+     },
+     {
+      "cor": "verde",
+      "pct": 24
+     },
+     {
+      "cor": "ouro",
+      "pct": 11
+     },
+     {
+      "cor": "amarelo",
+      "pct": 11
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "2. A cor da simpatia e da harmonia"
+   },
+   {
+    "conceito": "A distância / a amplidão",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 50
+     },
+     {
+      "cor": "cinza",
+      "pct": 10
+     },
+     {
+      "cor": "branco",
+      "pct": 10
+     },
+     {
+      "cor": "verde",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "3. Por que o azul tem um efeito distante e infinito?"
+   },
+   {
+    "conceito": "A eternidade / o infinito",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 29
+     },
+     {
+      "cor": "branco",
+      "pct": 26
+     },
+     {
+      "cor": "preto",
+      "pct": 25
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "3. Por que o azul tem um efeito distante e infinito?"
+   },
+   {
+    "conceito": "A grandeza",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 21
+     },
+     {
+      "cor": "preto",
+      "pct": 16
+     },
+     {
+      "cor": "ouro",
+      "pct": 15
+     },
+     {
+      "cor": "cinza",
+      "pct": 11
+     },
+     {
+      "cor": "vermelho",
+      "pct": 11
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "3. Por que o azul tem um efeito distante e infinito?"
+   },
+   {
+    "conceito": "A fidelidade",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 35
+     },
+     {
+      "cor": "verde",
+      "pct": 18
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     },
+     {
+      "cor": "vermelho",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "4. Por que a fidelidade é azul?"
+   },
+   {
+    "conceito": "A fantasia",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "violeta",
+      "pct": 19
+     },
+     {
+      "cor": "laranja",
+      "pct": 16
+     },
+     {
+      "cor": "verde",
+      "pct": 10
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "5. A maravilha azul da fantasia"
+   },
+   {
+    "conceito": "O gélido / o frio",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 44
+     },
+     {
+      "cor": "branco",
+      "pct": 23
+     },
+     {
+      "cor": "prata",
+      "pct": 15
+     },
+     {
+      "cor": "cinza",
+      "pct": 11
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "7. A cor mais fria"
+   },
+   {
+    "conceito": "A inteligência",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 25
+     },
+     {
+      "cor": "branco",
+      "pct": 25
+     },
+     {
+      "cor": "prata",
+      "pct": 15
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "10. A cor das virtudes intelectuais e masculinas"
+   },
+   {
+    "conceito": "A ciência",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "branco",
+      "pct": 20
+     },
+     {
+      "cor": "cinza",
+      "pct": 15
+     },
+     {
+      "cor": "prata",
+      "pct": 14
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "10. A cor das virtudes intelectuais e masculinas"
+   },
+   {
+    "conceito": "A concentração",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 23
+     },
+     {
+      "cor": "branco",
+      "pct": 18
+     },
+     {
+      "cor": "preto",
+      "pct": 15
+     },
+     {
+      "cor": "cinza",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "10. A cor das virtudes intelectuais e masculinas"
+   },
+   {
+    "conceito": "A independência",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 28
+     },
+     {
+      "cor": "verde",
+      "pct": 15
+     },
+     {
+      "cor": "preto",
+      "pct": 11
+     },
+     {
+      "cor": "ouro",
+      "pct": 9
+     },
+     {
+      "cor": "amarelo",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "10. A cor das virtudes intelectuais e masculinas"
+   },
+   {
+    "conceito": "A esportividade",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 32
+     },
+     {
+      "cor": "branco",
+      "pct": 20
+     },
+     {
+      "cor": "verde",
+      "pct": 12
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "10. A cor das virtudes intelectuais e masculinas"
+   },
+   {
+    "conceito": "O masculino",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 36
+     },
+     {
+      "cor": "preto",
+      "pct": 28
+     },
+     {
+      "cor": "marrom",
+      "pct": 15
+     },
+     {
+      "cor": "cinza",
+      "pct": 7
+     },
+     {
+      "cor": "vermelho",
+      "pct": 5
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "10. A cor das virtudes intelectuais e masculinas"
+   },
+   {
+    "conceito": "O prático",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "cinza",
+      "pct": 17
+     },
+     {
+      "cor": "branco",
+      "pct": 16
+     },
+     {
+      "cor": "verde",
+      "pct": 14
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "18. O azul real e o azul operário"
+   },
+   {
+    "conceito": "O técnico e funcional",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "prata",
+      "pct": 19
+     },
+     {
+      "cor": "cinza",
+      "pct": 18
+     },
+     {
+      "cor": "branco",
+      "pct": 16
+     },
+     {
+      "cor": "preto",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "18. O azul real e o azul operário"
+   },
+   {
+    "conceito": "A diversão / a descontração",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 28
+     },
+     {
+      "cor": "verde",
+      "pct": 25
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "20. A descontração das blue hours"
+   },
+   {
+    "conceito": "A passividade",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 24
+     },
+     {
+      "cor": "branco",
+      "pct": 18
+     },
+     {
+      "cor": "prata",
+      "pct": 14
+     },
+     {
+      "cor": "verde",
+      "pct": 13
+     },
+     {
+      "cor": "cinza",
+      "pct": 10
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "20. A descontração das blue hours"
+   },
+   {
+    "conceito": "O anseio",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 28
+     },
+     {
+      "cor": "verde",
+      "pct": 11
+     },
+     {
+      "cor": "vermelho",
+      "pct": 11
+     },
+     {
+      "cor": "violeta",
+      "pct": 9
+     },
+     {
+      "cor": "rosa",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "21. As flores azuis do anseio"
+   },
+   {
+    "conceito": "O mérito",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AZUL",
+    "secao": "23. A faixa azul: honra ao mérito"
+   }
+  ],
+  "vermelho": [
+   {
+    "conceito": "O amor",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 75
+     },
+     {
+      "cor": "rosa",
+      "pct": 7
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "2. O vermelho: do amor até o ódio"
+   },
+   {
+    "conceito": "O ódio",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 38
+     },
+     {
+      "cor": "preto",
+      "pct": 35
+     },
+     {
+      "cor": "amarelo",
+      "pct": 15
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "2. O vermelho: do amor até o ódio"
+   },
+   {
+    "conceito": "A força / a potência",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 28
+     },
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "azul",
+      "pct": 17
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "3. A cor do sangue e da vida"
+   },
+   {
+    "conceito": "A coragem",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 28
+     },
+     {
+      "cor": "azul",
+      "pct": 23
+     },
+     {
+      "cor": "ouro",
+      "pct": 12
+     },
+     {
+      "cor": "prata",
+      "pct": 8
+     },
+     {
+      "cor": "verde",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "3. A cor do sangue e da vida"
+   },
+   {
+    "conceito": "O atrativo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 23
+     },
+     {
+      "cor": "azul",
+      "pct": 14
+     },
+     {
+      "cor": "ouro",
+      "pct": 12
+     },
+     {
+      "cor": "preto",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "3. A cor do sangue e da vida"
+   },
+   {
+    "conceito": "O calor",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 47
+     },
+     {
+      "cor": "amarelo",
+      "pct": 26
+     },
+     {
+      "cor": "laranja",
+      "pct": 17
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "4. A simbologia do fogo"
+   },
+   {
+    "conceito": "A energia",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 38
+     },
+     {
+      "cor": "amarelo",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 12
+     },
+     {
+      "cor": "azul",
+      "pct": 11
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "4. A simbologia do fogo"
+   },
+   {
+    "conceito": "A paixão",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 62
+     },
+     {
+      "cor": "laranja",
+      "pct": 12
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     },
+     {
+      "cor": "amarelo",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "4. A simbologia do fogo"
+   },
+   {
+    "conceito": "O desejo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 50
+     },
+     {
+      "cor": "amarelo",
+      "pct": 14
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "4. A simbologia do fogo"
+   },
+   {
+    "conceito": "O regozijo / a alegria de viver",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 22
+     },
+     {
+      "cor": "amarelo",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 15
+     },
+     {
+      "cor": "verde",
+      "pct": 13
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "6. A cor da felicidade"
+   },
+   {
+    "conceito": "A felicidade",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 22
+     },
+     {
+      "cor": "vermelho",
+      "pct": 15
+     },
+     {
+      "cor": "verde",
+      "pct": 15
+     },
+     {
+      "cor": "amarelo",
+      "pct": 13
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "6. A cor da felicidade"
+   },
+   {
+    "conceito": "A proximidade",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 12
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "8. Próximo e sonoro"
+   },
+   {
+    "conceito": "O sonoro",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 28
+     },
+     {
+      "cor": "amarelo",
+      "pct": 25
+     },
+     {
+      "cor": "laranja",
+      "pct": 23
+     },
+     {
+      "cor": "preto",
+      "pct": 12
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "8. Próximo e sonoro"
+   },
+   {
+    "conceito": "A extroversão",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 27
+     },
+     {
+      "cor": "laranja",
+      "pct": 19
+     },
+     {
+      "cor": "amarelo",
+      "pct": 19
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "8. Próximo e sonoro"
+   },
+   {
+    "conceito": "A ira",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 52
+     },
+     {
+      "cor": "preto",
+      "pct": 21
+     },
+     {
+      "cor": "laranja",
+      "pct": 8
+     },
+     {
+      "cor": "verde",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "11. A cor da agressividade, da guerra, de Áries e de Escorpião"
+   },
+   {
+    "conceito": "A agressividade",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 37
+     },
+     {
+      "cor": "preto",
+      "pct": 21
+     },
+     {
+      "cor": "laranja",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "11. A cor da agressividade, da guerra, de Áries e de Escorpião"
+   },
+   {
+    "conceito": "A excitação",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 37
+     },
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "violeta",
+      "pct": 11
+     },
+     {
+      "cor": "amarelo",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "11. A cor da agressividade, da guerra, de Áries e de Escorpião"
+   },
+   {
+    "conceito": "O perigo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 40
+     },
+     {
+      "cor": "preto",
+      "pct": 22
+     },
+     {
+      "cor": "laranja",
+      "pct": 14
+     },
+     {
+      "cor": "amarelo",
+      "pct": 14
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "12. Vermelho e preto: o perigo e o proibido"
+   },
+   {
+    "conceito": "O proibido / o não permitido",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 35
+     },
+     {
+      "cor": "preto",
+      "pct": 26
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "12. Vermelho e preto: o perigo e o proibido"
+   },
+   {
+    "conceito": "A sedução",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 35
+     },
+     {
+      "cor": "violeta",
+      "pct": 14
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     },
+     {
+      "cor": "ouro",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "13. Vermelho com violeta e rosa: vermelho com sexo"
+   },
+   {
+    "conceito": "A sexualidade",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 50
+     },
+     {
+      "cor": "rosa",
+      "pct": 10
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     },
+     {
+      "cor": "preto",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "13. Vermelho com violeta e rosa: vermelho com sexo"
+   },
+   {
+    "conceito": "O erotismo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 55
+     },
+     {
+      "cor": "preto",
+      "pct": 15
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     },
+     {
+      "cor": "violeta",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "13. Vermelho com violeta e rosa: vermelho com sexo"
+   },
+   {
+    "conceito": "O imoral",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 25
+     },
+     {
+      "cor": "violeta",
+      "pct": 20
+     },
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "rosa",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "14. A cor do imoral: Rouge e cabelos ruivos, Deus nos livre!"
+   },
+   {
+    "conceito": "O dinamismo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 24
+     },
+     {
+      "cor": "prata",
+      "pct": 22
+     },
+     {
+      "cor": "azul",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "17. A cor do dinamismo"
+   },
+   {
+    "conceito": "A atividade",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 25
+     },
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "verde",
+      "pct": 15
+     }
+    ],
+    "capitulo": "VERMELHO",
+    "secao": "17. A cor do dinamismo"
+   }
+  ],
+  "amarelo": [
+   {
+    "conceito": "O lúdico",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 30
+     },
+     {
+      "cor": "laranja",
+      "pct": 28
+     },
+     {
+      "cor": "vermelho",
+      "pct": 16
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "2. A cor da recreação, da jovialidade e do otimismo"
+   },
+   {
+    "conceito": "A recreação",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 15
+     },
+     {
+      "cor": "azul",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 11
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "2. A cor da recreação, da jovialidade e do otimismo"
+   },
+   {
+    "conceito": "A jovialidade",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 20
+     },
+     {
+      "cor": "azul",
+      "pct": 18
+     },
+     {
+      "cor": "rosa",
+      "pct": 13
+     },
+     {
+      "cor": "verde",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "2. A cor da recreação, da jovialidade e do otimismo"
+   },
+   {
+    "conceito": "O otimismo",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 27
+     },
+     {
+      "cor": "verde",
+      "pct": 21
+     },
+     {
+      "cor": "azul",
+      "pct": 15
+     },
+     {
+      "cor": "laranja",
+      "pct": 9
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "2. A cor da recreação, da jovialidade e do otimismo"
+   },
+   {
+    "conceito": "O verão",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 38
+     },
+     {
+      "cor": "verde",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 9
+     },
+     {
+      "cor": "vermelho",
+      "pct": 9
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "5. A cor da maturidade e do amor sensual"
+   },
+   {
+    "conceito": "A inveja",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 38
+     },
+     {
+      "cor": "verde",
+      "pct": 22
+     },
+     {
+      "cor": "cinza",
+      "pct": 10
+     },
+     {
+      "cor": "preto",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "6. A cor da inveja, do ciúme e de todo tipo de hipocrisia"
+   },
+   {
+    "conceito": "O ciúme",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 35
+     },
+     {
+      "cor": "verde",
+      "pct": 17
+     },
+     {
+      "cor": "preto",
+      "pct": 15
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "6. A cor da inveja, do ciúme e de todo tipo de hipocrisia"
+   },
+   {
+    "conceito": "A avareza",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 26
+     },
+     {
+      "cor": "cinza",
+      "pct": 21
+     },
+     {
+      "cor": "preto",
+      "pct": 13
+     },
+     {
+      "cor": "marrom",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 10
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "6. A cor da inveja, do ciúme e de todo tipo de hipocrisia"
+   },
+   {
+    "conceito": "O egoísmo",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "vermelho",
+      "pct": 14
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     },
+     {
+      "cor": "ouro",
+      "pct": 9
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "6. A cor da inveja, do ciúme e de todo tipo de hipocrisia"
+   },
+   {
+    "conceito": "A acidez",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 43
+     },
+     {
+      "cor": "verde",
+      "pct": 40
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "7. O sabor dos ácidos"
+   },
+   {
+    "conceito": "A espontaneidade / a impulsividade",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 24
+     },
+     {
+      "cor": "azul",
+      "pct": 17
+     },
+     {
+      "cor": "laranja",
+      "pct": 15
+     },
+     {
+      "cor": "verde",
+      "pct": 14
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "9. O amarelo chamativo, berrante, como cor de advertência"
+   },
+   {
+    "conceito": "A intrusão / o penetrante",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "violeta",
+      "pct": 16
+     },
+     {
+      "cor": "vermelho",
+      "pct": 13
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "9. O amarelo chamativo, berrante, como cor de advertência"
+   },
+   {
+    "conceito": "A ostentação",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 28
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "laranja",
+      "pct": 16
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "9. O amarelo chamativo, berrante, como cor de advertência"
+   },
+   {
+    "conceito": "O triangular",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "verde",
+      "pct": 13
+     },
+     {
+      "cor": "preto",
+      "pct": 11
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "10. Cores e formas. O amarelo é pontudo, concordam os estudiosos"
+   },
+   {
+    "conceito": "O redondo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 18
+     },
+     {
+      "cor": "laranja",
+      "pct": 16
+     },
+     {
+      "cor": "amarelo",
+      "pct": 15
+     },
+     {
+      "cor": "ouro",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "10. Cores e formas. O amarelo é pontudo, concordam os estudiosos"
+   },
+   {
+    "conceito": "O angular",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "cinza",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     },
+     {
+      "cor": "azul",
+      "pct": 8
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "10. Cores e formas. O amarelo é pontudo, concordam os estudiosos"
+   },
+   {
+    "conceito": "O oval",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 15
+     },
+     {
+      "cor": "laranja",
+      "pct": 14
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "10. Cores e formas. O amarelo é pontudo, concordam os estudiosos"
+   },
+   {
+    "conceito": "A hipocrisia",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 18
+     },
+     {
+      "cor": "preto",
+      "pct": 16
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 11
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     }
+    ],
+    "capitulo": "AMARELO",
+    "secao": "13. O amarelo na política: a cor do traidor"
+   }
+  ],
+  "verde": [
+   {
+    "conceito": "O agradável",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 22
+     },
+     {
+      "cor": "azul",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 14
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "rosa",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "2. A cor do meio"
+   },
+   {
+    "conceito": "A tolerância",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 20
+     },
+     {
+      "cor": "azul",
+      "pct": 18
+     },
+     {
+      "cor": "branco",
+      "pct": 17
+     },
+     {
+      "cor": "violeta",
+      "pct": 14
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "2. A cor do meio"
+   },
+   {
+    "conceito": "O natural",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 47
+     },
+     {
+      "cor": "branco",
+      "pct": 18
+     },
+     {
+      "cor": "marrom",
+      "pct": 12
+     },
+     {
+      "cor": "azul",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "3. A natureza e o natural"
+   },
+   {
+    "conceito": "A vivacidade",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 32
+     },
+     {
+      "cor": "amarelo",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 12
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "4. A cor da vida e da saúde"
+   },
+   {
+    "conceito": "O saudável",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 40
+     },
+     {
+      "cor": "vermelho",
+      "pct": 20
+     },
+     {
+      "cor": "azul",
+      "pct": 11
+     },
+     {
+      "cor": "rosa",
+      "pct": 10
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "4. A cor da vida e da saúde"
+   },
+   {
+    "conceito": "A primavera",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 62
+     },
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "azul",
+      "pct": 6
+     },
+     {
+      "cor": "rosa",
+      "pct": 5
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "5. A cor da primavera, dos negócios que florescem e da fertilidade"
+   },
+   {
+    "conceito": "O refrescante / o fresco",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 27
+     },
+     {
+      "cor": "azul",
+      "pct": 24
+     },
+     {
+      "cor": "amarelo",
+      "pct": 22
+     },
+     {
+      "cor": "laranja",
+      "pct": 14
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "6. A cor do frescor"
+   },
+   {
+    "conceito": "A juventude",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 22
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "rosa",
+      "pct": 13
+     },
+     {
+      "cor": "branco",
+      "pct": 12
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "7. A imaturidade e os jovens"
+   },
+   {
+    "conceito": "A esperança / a confiança",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 48
+     },
+     {
+      "cor": "azul",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "prata",
+      "pct": 5
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "9. Verde é esperança"
+   },
+   {
+    "conceito": "O venenoso",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 45
+     },
+     {
+      "cor": "amarelo",
+      "pct": 20
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "13. O verde venenoso"
+   },
+   {
+    "conceito": "O tranquilizador",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 38
+     },
+     {
+      "cor": "azul",
+      "pct": 24
+     },
+     {
+      "cor": "branco",
+      "pct": 8
+     },
+     {
+      "cor": "marrom",
+      "pct": 6
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "18. A cor que acalma"
+   },
+   {
+    "conceito": "O abrigo",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 24
+     },
+     {
+      "cor": "marrom",
+      "pct": 20
+     },
+     {
+      "cor": "azul",
+      "pct": 19
+     },
+     {
+      "cor": "vermelho",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "18. A cor que acalma"
+   },
+   {
+    "conceito": "A credibilidade / a segurança",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 27
+     },
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "branco",
+      "pct": 10
+     },
+     {
+      "cor": "marrom",
+      "pct": 9
+     },
+     {
+      "cor": "ouro",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "21. O verde funcional"
+   },
+   {
+    "conceito": "A primavera",
+    "cores": [
+     {
+      "cor": "verde",
+      "pct": 62
+     },
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "azul",
+      "pct": 6
+     },
+     {
+      "cor": "rosa",
+      "pct": 5
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "22. As cores das estações de Itten. Impressões cromáticas individuais e compreensão universal"
+   },
+   {
+    "conceito": "O verão",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 38
+     },
+     {
+      "cor": "verde",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 9
+     },
+     {
+      "cor": "vermelho",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "22. As cores das estações de Itten. Impressões cromáticas individuais e compreensão universal"
+   },
+   {
+    "conceito": "O outono",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 48
+     },
+     {
+      "cor": "ouro",
+      "pct": 22
+     },
+     {
+      "cor": "laranja",
+      "pct": 12
+     },
+     {
+      "cor": "amarelo",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "22. As cores das estações de Itten. Impressões cromáticas individuais e compreensão universal"
+   },
+   {
+    "conceito": "O inverno",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 60
+     },
+     {
+      "cor": "cinza",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     },
+     {
+      "cor": "azul",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VERDE",
+    "secao": "22. As cores das estações de Itten. Impressões cromáticas individuais e compreensão universal"
+   }
+  ],
+  "preto": [
+   {
+    "conceito": "O fim",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 56
+     },
+     {
+      "cor": "cinza",
+      "pct": 15
+     },
+     {
+      "cor": "branco",
+      "pct": 12
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "3. O preto é o fim"
+   },
+   {
+    "conceito": "O luto",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 80
+     },
+     {
+      "cor": "cinza",
+      "pct": 8
+     },
+     {
+      "cor": "violeta",
+      "pct": 5
+     },
+     {
+      "cor": "branco",
+      "pct": 5
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "4. A cor da dor. Regras para os trajes de luto"
+   },
+   {
+    "conceito": "O amor",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 75
+     },
+     {
+      "cor": "rosa",
+      "pct": 7
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "5. A cor da negação: o preto transforma amor em ódio"
+   },
+   {
+    "conceito": "O ódio",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 38
+     },
+     {
+      "cor": "preto",
+      "pct": 35
+     },
+     {
+      "cor": "amarelo",
+      "pct": 15
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "5. A cor da negação: o preto transforma amor em ódio"
+   },
+   {
+    "conceito": "O egoísmo",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "vermelho",
+      "pct": 14
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     },
+     {
+      "cor": "ouro",
+      "pct": 9
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "6. Preto com amarelo: egoísmo e culpa"
+   },
+   {
+    "conceito": "A infidelidade",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 28
+     },
+     {
+      "cor": "amarelo",
+      "pct": 24
+     },
+     {
+      "cor": "violeta",
+      "pct": 17
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "6. Preto com amarelo: egoísmo e culpa"
+   },
+   {
+    "conceito": "O misterioso",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 33
+     },
+     {
+      "cor": "violeta",
+      "pct": 28
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     },
+     {
+      "cor": "ouro",
+      "pct": 8
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "7. Preto com violeta: misterioso e introvertido. Os signos zodiacais negros"
+   },
+   {
+    "conceito": "A magia",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 48
+     },
+     {
+      "cor": "violeta",
+      "pct": 15
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "7. Preto com violeta: misterioso e introvertido. Os signos zodiacais negros"
+   },
+   {
+    "conceito": "A introversão",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "azul",
+      "pct": 18
+     },
+     {
+      "cor": "cinza",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "7. Preto com violeta: misterioso e introvertido. Os signos zodiacais negros"
+   },
+   {
+    "conceito": "O mau / o ruim",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 52
+     },
+     {
+      "cor": "marrom",
+      "pct": 15
+     },
+     {
+      "cor": "cinza",
+      "pct": 12
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "8. A cor da sujeira e do mau"
+   },
+   {
+    "conceito": "O conservador",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 24
+     },
+     {
+      "cor": "cinza",
+      "pct": 24
+     },
+     {
+      "cor": "marrom",
+      "pct": 20
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "10. De cor dos sacerdotes a cor dos conservadores"
+   },
+   {
+    "conceito": "A elegância",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 30
+     },
+     {
+      "cor": "prata",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 16
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "16. A cor da elegância"
+   },
+   {
+    "conceito": "A violência / a brutalidade",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 47
+     },
+     {
+      "cor": "vermelho",
+      "pct": 20
+     },
+     {
+      "cor": "marrom",
+      "pct": 14
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "21. O preto dos fascistas e da brutalidade"
+   },
+   {
+    "conceito": "O poder",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 36
+     },
+     {
+      "cor": "ouro",
+      "pct": 23
+     },
+     {
+      "cor": "vermelho",
+      "pct": 20
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "22. Preto-vermelho-ouro: por que a bandeira da Alemanha está errada?"
+   },
+   {
+    "conceito": "O apertado / a compressão",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 50
+     },
+     {
+      "cor": "cinza",
+      "pct": 22
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "23. Apertado e desajeitado, duro e pesado"
+   },
+   {
+    "conceito": "O desajeitado",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 20
+     },
+     {
+      "cor": "cinza",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     },
+     {
+      "cor": "azul",
+      "pct": 8
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "23. Apertado e desajeitado, duro e pesado"
+   },
+   {
+    "conceito": "A dureza",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 45
+     },
+     {
+      "cor": "prata",
+      "pct": 16
+     },
+     {
+      "cor": "cinza",
+      "pct": 9
+     },
+     {
+      "cor": "azul",
+      "pct": 9
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "23. Apertado e desajeitado, duro e pesado"
+   },
+   {
+    "conceito": "O pesado",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 54
+     },
+     {
+      "cor": "marrom",
+      "pct": 18
+     },
+     {
+      "cor": "ouro",
+      "pct": 8
+     },
+     {
+      "cor": "cinza",
+      "pct": 8
+     }
+    ],
+    "capitulo": "PRETO",
+    "secao": "23. Apertado e desajeitado, duro e pesado"
+   }
+  ],
+  "branco": [
+   {
+    "conceito": "O princípio",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 45
+     },
+     {
+      "cor": "verde",
+      "pct": 22
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "2. O princípio e a ressurreição"
+   },
+   {
+    "conceito": "O novo",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 28
+     },
+     {
+      "cor": "amarelo",
+      "pct": 13
+     },
+     {
+      "cor": "azul",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 11
+     },
+     {
+      "cor": "prata",
+      "pct": 9
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "2. O princípio e a ressurreição"
+   },
+   {
+    "conceito": "O bem",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 42
+     },
+     {
+      "cor": "azul",
+      "pct": 18
+     },
+     {
+      "cor": "ouro",
+      "pct": 15
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "3. A cor do bem e da perfeição"
+   },
+   {
+    "conceito": "A verdade",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 35
+     },
+     {
+      "cor": "azul",
+      "pct": 23
+     },
+     {
+      "cor": "ouro",
+      "pct": 21
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "3. A cor do bem e da perfeição"
+   },
+   {
+    "conceito": "O ideal / a perfeição",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 26
+     },
+     {
+      "cor": "ouro",
+      "pct": 19
+     },
+     {
+      "cor": "azul",
+      "pct": 17
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "3. A cor do bem e da perfeição"
+   },
+   {
+    "conceito": "A honestidade",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 33
+     },
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "ouro",
+      "pct": 16
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "3. A cor do bem e da perfeição"
+   },
+   {
+    "conceito": "A clareza",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 36
+     },
+     {
+      "cor": "preto",
+      "pct": 25
+     },
+     {
+      "cor": "azul",
+      "pct": 13
+     },
+     {
+      "cor": "vermelho",
+      "pct": 10
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "4. A cor unívoca"
+   },
+   {
+    "conceito": "A exatidão",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 20
+     },
+     {
+      "cor": "preto",
+      "pct": 17
+     },
+     {
+      "cor": "azul",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 8
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "4. A cor unívoca"
+   },
+   {
+    "conceito": "O sussurrante",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 30
+     },
+     {
+      "cor": "rosa",
+      "pct": 15
+     },
+     {
+      "cor": "cinza",
+      "pct": 12
+     },
+     {
+      "cor": "azul",
+      "pct": 10
+     },
+     {
+      "cor": "prata",
+      "pct": 8
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "5. O branco feminino"
+   },
+   {
+    "conceito": "A pureza / a limpeza",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 85
+     },
+     {
+      "cor": "azul",
+      "pct": 8
+     },
+     {
+      "cor": "prata",
+      "pct": 3
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "7. Limpo e esterilizado"
+   },
+   {
+    "conceito": "A inocência",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 68
+     },
+     {
+      "cor": "rosa",
+      "pct": 16
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "8. A cor da inocência e do sacrifício"
+   },
+   {
+    "conceito": "A objetividade / a neutralidade",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 44
+     },
+     {
+      "cor": "azul",
+      "pct": 11
+     },
+     {
+      "cor": "prata",
+      "pct": 6
+     },
+     {
+      "cor": "preto",
+      "pct": 6
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "14. A cor do design minimalista"
+   },
+   {
+    "conceito": "A leveza",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 37
+     },
+     {
+      "cor": "amarelo",
+      "pct": 21
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     },
+     {
+      "cor": "prata",
+      "pct": 8
+     },
+     {
+      "cor": "azul",
+      "pct": 8
+     }
+    ],
+    "capitulo": "BRANCO",
+    "secao": "15. O branco é vazio e leve – e fica acima"
+   }
+  ],
+  "laranja": [
+   {
+    "conceito": "O deleite / o prazer",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 16
+     },
+     {
+      "cor": "vermelho",
+      "pct": 16
+     },
+     {
+      "cor": "verde",
+      "pct": 14
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "3. A cor que é puro sabor"
+   },
+   {
+    "conceito": "O aromático",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 27
+     },
+     {
+      "cor": "verde",
+      "pct": 22
+     },
+     {
+      "cor": "marrom",
+      "pct": 14
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "3. A cor que é puro sabor"
+   },
+   {
+    "conceito": "A recreação",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 15
+     },
+     {
+      "cor": "azul",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 11
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "4. A cor da recreação e da sociabilidade"
+   },
+   {
+    "conceito": "A sociabilidade",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 20
+     },
+     {
+      "cor": "amarelo",
+      "pct": 19
+     },
+     {
+      "cor": "verde",
+      "pct": 16
+     },
+     {
+      "cor": "azul",
+      "pct": 13
+     },
+     {
+      "cor": "ouro",
+      "pct": 8
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "4. A cor da recreação e da sociabilidade"
+   },
+   {
+    "conceito": "O lúdico",
+    "cores": [
+     {
+      "cor": "amarelo",
+      "pct": 30
+     },
+     {
+      "cor": "laranja",
+      "pct": 28
+     },
+     {
+      "cor": "vermelho",
+      "pct": 16
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "4. A cor da recreação e da sociabilidade"
+   },
+   {
+    "conceito": "O intrusivo / o assediante",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "violeta",
+      "pct": 16
+     },
+     {
+      "cor": "vermelho",
+      "pct": 13
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "5. A cor intrusiva da má publicidade"
+   },
+   {
+    "conceito": "O controverso",
+    "cores": [
+     {
+      "cor": "laranja",
+      "pct": 20
+     },
+     {
+      "cor": "violeta",
+      "pct": 20
+     },
+     {
+      "cor": "rosa",
+      "pct": 14
+     },
+     {
+      "cor": "cinza",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "6. Controversa, porém não convencional"
+   },
+   {
+    "conceito": "O inconformismo / o não convencional",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 22
+     },
+     {
+      "cor": "amarelo",
+      "pct": 11
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "6. Controversa, porém não convencional"
+   },
+   {
+    "conceito": "A originalidade",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 23
+     },
+     {
+      "cor": "laranja",
+      "pct": 19
+     },
+     {
+      "cor": "prata",
+      "pct": 12
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     },
+     {
+      "cor": "rosa",
+      "pct": 9
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "6. Controversa, porém não convencional"
+   },
+   {
+    "conceito": "A extroversão",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 27
+     },
+     {
+      "cor": "laranja",
+      "pct": 19
+     },
+     {
+      "cor": "amarelo",
+      "pct": 19
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "9. A intensificação do amarelo"
+   },
+   {
+    "conceito": "A atividade",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 25
+     },
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "verde",
+      "pct": 15
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "9. A intensificação do amarelo"
+   },
+   {
+    "conceito": "A proximidade",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 12
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "verde",
+      "pct": 10
+     }
+    ],
+    "capitulo": "LARANJA",
+    "secao": "9. A intensificação do amarelo"
+   }
+  ],
+  "violeta": [
+   {
+    "conceito": "A devoção / a fé",
+    "cores": [
+     {
+      "cor": "branco",
+      "pct": 33
+     },
+     {
+      "cor": "preto",
+      "pct": 25
+     },
+     {
+      "cor": "violeta",
+      "pct": 20
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "5. A cor da teologia"
+   },
+   {
+    "conceito": "A extravagância",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 26
+     },
+     {
+      "cor": "prata",
+      "pct": 18
+     },
+     {
+      "cor": "ouro",
+      "pct": 16
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "7. A mais singular e extravagante das cores"
+   },
+   {
+    "conceito": "A singularidade",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 22
+     },
+     {
+      "cor": "prata",
+      "pct": 15
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "7. A mais singular e extravagante das cores"
+   },
+   {
+    "conceito": "A vaidade",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 24
+     },
+     {
+      "cor": "rosa",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 7
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "8. A cor da vaidade e de todos os pecados ligados à beleza"
+   },
+   {
+    "conceito": "A magia",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 48
+     },
+     {
+      "cor": "violeta",
+      "pct": 15
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "9. A cor da magia, da metempsicose e do signo de Gêmeos"
+   },
+   {
+    "conceito": "O misterioso",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 33
+     },
+     {
+      "cor": "violeta",
+      "pct": 28
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     },
+     {
+      "cor": "ouro",
+      "pct": 8
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "9. A cor da magia, da metempsicose e do signo de Gêmeos"
+   },
+   {
+    "conceito": "A fantasia",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "violeta",
+      "pct": 19
+     },
+     {
+      "cor": "laranja",
+      "pct": 16
+     },
+     {
+      "cor": "verde",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "9. A cor da magia, da metempsicose e do signo de Gêmeos"
+   },
+   {
+    "conceito": "O inconformista / o não convencional",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 22
+     },
+     {
+      "cor": "amarelo",
+      "pct": 11
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "12. A cor dos originais e dos inconformistas"
+   },
+   {
+    "conceito": "O original",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 23
+     },
+     {
+      "cor": "laranja",
+      "pct": 19
+     },
+     {
+      "cor": "prata",
+      "pct": 12
+     },
+     {
+      "cor": "ouro",
+      "pct": 10
+     },
+     {
+      "cor": "rosa",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "12. A cor dos originais e dos inconformistas"
+   },
+   {
+    "conceito": "O que está na moda",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 19
+     },
+     {
+      "cor": "violeta",
+      "pct": 16
+     },
+     {
+      "cor": "laranja",
+      "pct": 14
+     },
+     {
+      "cor": "azul",
+      "pct": 10
+     },
+     {
+      "cor": "amarelo",
+      "pct": 9
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "12. A cor dos originais e dos inconformistas"
+   },
+   {
+    "conceito": "O artificial / o antinatural",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 22
+     },
+     {
+      "cor": "prata",
+      "pct": 18
+     },
+     {
+      "cor": "rosa",
+      "pct": 17
+     },
+     {
+      "cor": "ouro",
+      "pct": 14
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "13. A mais antinatural das cores"
+   },
+   {
+    "conceito": "A ambivalência",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 21
+     },
+     {
+      "cor": "cinza",
+      "pct": 20
+     },
+     {
+      "cor": "marrom",
+      "pct": 13
+     },
+     {
+      "cor": "rosa",
+      "pct": 11
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "16. Ambivalente e oscilante no sentimento"
+   },
+   {
+    "conceito": "A imprecisão",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 20
+     },
+     {
+      "cor": "rosa",
+      "pct": 14
+     },
+     {
+      "cor": "cinza",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     }
+    ],
+    "capitulo": "VIOLETA",
+    "secao": "16. Ambivalente e oscilante no sentimento"
+   }
+  ],
+  "rosa": [
+   {
+    "conceito": "O charme",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 14
+     },
+     {
+      "cor": "verde",
+      "pct": 13
+     },
+     {
+      "cor": "prata",
+      "pct": 9
+     },
+     {
+      "cor": "azul",
+      "pct": 9
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "2. A cor do charme e da gentileza"
+   },
+   {
+    "conceito": "A cortesia",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 15
+     },
+     {
+      "cor": "prata",
+      "pct": 14
+     },
+     {
+      "cor": "branco",
+      "pct": 14
+     },
+     {
+      "cor": "cinza",
+      "pct": 13
+     },
+     {
+      "cor": "verde",
+      "pct": 12
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "2. A cor do charme e da gentileza"
+   },
+   {
+    "conceito": "A sensibilidade / a sentimentalidade",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 33
+     },
+     {
+      "cor": "violeta",
+      "pct": 14
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     },
+     {
+      "cor": "amarelo",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "2. A cor do charme e da gentileza"
+   },
+   {
+    "conceito": "A ternura",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 43
+     },
+     {
+      "cor": "vermelho",
+      "pct": 16
+     },
+     {
+      "cor": "branco",
+      "pct": 14
+     },
+     {
+      "cor": "violeta",
+      "pct": 11
+     },
+     {
+      "cor": "azul",
+      "pct": 11
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "3. A cor do carinho erótico e da nudez"
+   },
+   {
+    "conceito": "A vaidade",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 24
+     },
+     {
+      "cor": "rosa",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 7
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "3. A cor do carinho erótico e da nudez"
+   },
+   {
+    "conceito": "O erotismo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 55
+     },
+     {
+      "cor": "preto",
+      "pct": 15
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     },
+     {
+      "cor": "violeta",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "3. A cor do carinho erótico e da nudez"
+   },
+   {
+    "conceito": "A sedução / a tentação",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 35
+     },
+     {
+      "cor": "violeta",
+      "pct": 14
+     },
+     {
+      "cor": "rosa",
+      "pct": 12
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     },
+     {
+      "cor": "ouro",
+      "pct": 8
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "3. A cor do carinho erótico e da nudez"
+   },
+   {
+    "conceito": "A infância",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 46
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     },
+     {
+      "cor": "vermelho",
+      "pct": 12
+     },
+     {
+      "cor": "amarelo",
+      "pct": 9
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "4. O rosa infantil: gentil, suave, pequeno"
+   },
+   {
+    "conceito": "A suavidade a maciez o terno",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 45
+     },
+     {
+      "cor": "branco",
+      "pct": 16
+     },
+     {
+      "cor": "amarelo",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "4. O rosa infantil: gentil, suave, pequeno"
+   },
+   {
+    "conceito": "O pequeno",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 24
+     },
+     {
+      "cor": "amarelo",
+      "pct": 19
+     },
+     {
+      "cor": "branco",
+      "pct": 12
+     },
+     {
+      "cor": "prata",
+      "pct": 11
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "4. O rosa infantil: gentil, suave, pequeno"
+   },
+   {
+    "conceito": "O feminino",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 30
+     },
+     {
+      "cor": "vermelho",
+      "pct": 25
+     },
+     {
+      "cor": "violeta",
+      "pct": 10
+     },
+     {
+      "cor": "branco",
+      "pct": 9
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "5. A transformação do rosa masculino em rosa feminino"
+   },
+   {
+    "conceito": "O sentimentalismo / o sonho",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 44
+     },
+     {
+      "cor": "azul",
+      "pct": 12
+     },
+     {
+      "cor": "violeta",
+      "pct": 11
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "7. A cor do sentimentalismo e dos milagres"
+   },
+   {
+    "conceito": "O romantismo",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 32
+     },
+     {
+      "cor": "vermelho",
+      "pct": 25
+     },
+     {
+      "cor": "azul",
+      "pct": 12
+     },
+     {
+      "cor": "violeta",
+      "pct": 7
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "7. A cor do sentimentalismo e dos milagres"
+   },
+   {
+    "conceito": "O doce / a delícia",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 30
+     },
+     {
+      "cor": "laranja",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 15
+     },
+     {
+      "cor": "vermelho",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "8. A cor dos confeitos"
+   },
+   {
+    "conceito": "A brandura",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 23
+     },
+     {
+      "cor": "branco",
+      "pct": 15
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     },
+     {
+      "cor": "azul",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "8. A cor dos confeitos"
+   },
+   {
+    "conceito": "O artificial / o não natural",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 22
+     },
+     {
+      "cor": "prata",
+      "pct": 18
+     },
+     {
+      "cor": "rosa",
+      "pct": 17
+     },
+     {
+      "cor": "ouro",
+      "pct": 14
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "8. A cor dos confeitos"
+   },
+   {
+    "conceito": "O barato",
+    "cores": [
+     {
+      "cor": "rosa",
+      "pct": 28
+     },
+     {
+      "cor": "laranja",
+      "pct": 14
+     },
+     {
+      "cor": "cinza",
+      "pct": 13
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     }
+    ],
+    "capitulo": "ROSA",
+    "secao": "9. Pink: o rosa choque"
+   }
+  ],
+  "ouro": [
+   {
+    "conceito": "A felicidade",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 22
+     },
+     {
+      "cor": "vermelho",
+      "pct": 15
+     },
+     {
+      "cor": "verde",
+      "pct": 15
+     },
+     {
+      "cor": "amarelo",
+      "pct": 13
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "4. Símbolo da felicidade, da sorte, da bem-aventurança"
+   },
+   {
+    "conceito": "O orgulho",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 24
+     },
+     {
+      "cor": "azul",
+      "pct": 14
+     },
+     {
+      "cor": "vermelho",
+      "pct": 12
+     },
+     {
+      "cor": "prata",
+      "pct": 11
+     },
+     {
+      "cor": "branco",
+      "pct": 10
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "6. O brilho da fama"
+   },
+   {
+    "conceito": "O mérito",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 18
+     },
+     {
+      "cor": "vermelho",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 8
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "6. O brilho da fama"
+   },
+   {
+    "conceito": "A beleza",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 24
+     },
+     {
+      "cor": "branco",
+      "pct": 23
+     },
+     {
+      "cor": "vermelho",
+      "pct": 18
+     },
+     {
+      "cor": "prata",
+      "pct": 13
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "9. A cor da beleza. Os trajes dourados"
+   },
+   {
+    "conceito": "A pompa",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 57
+     },
+     {
+      "cor": "prata",
+      "pct": 11
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     },
+     {
+      "cor": "vermelho",
+      "pct": 8
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "9. A cor da beleza. Os trajes dourados"
+   },
+   {
+    "conceito": "A solenidade",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 32
+     },
+     {
+      "cor": "prata",
+      "pct": 17
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     },
+     {
+      "cor": "preto",
+      "pct": 13
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "9. A cor da beleza. Os trajes dourados"
+   },
+   {
+    "conceito": "O luxo",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 38
+     },
+     {
+      "cor": "prata",
+      "pct": 13
+     },
+     {
+      "cor": "vermelho",
+      "pct": 12
+     },
+     {
+      "cor": "violeta",
+      "pct": 10
+     },
+     {
+      "cor": "preto",
+      "pct": 8
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "10. A cor do luxo"
+   },
+   {
+    "conceito": "A ostentação",
+    "cores": [
+     {
+      "cor": "ouro",
+      "pct": 28
+     },
+     {
+      "cor": "amarelo",
+      "pct": 16
+     },
+     {
+      "cor": "laranja",
+      "pct": 16
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     }
+    ],
+    "capitulo": "OURO",
+    "secao": "15. O dourado na publicidade: a cor da ostentação"
+   }
+  ],
+  "prata": [
+   {
+    "conceito": "A velocidade",
+    "cores": [
+     {
+      "cor": "prata",
+      "pct": 28
+     },
+     {
+      "cor": "vermelho",
+      "pct": 20
+     },
+     {
+      "cor": "amarelo",
+      "pct": 14
+     },
+     {
+      "cor": "preto",
+      "pct": 11
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "3. A mais veloz das cores – contudo, sempre em segundo lugar"
+   },
+   {
+    "conceito": "O dinamismo",
+    "cores": [
+     {
+      "cor": "vermelho",
+      "pct": 24
+     },
+     {
+      "cor": "prata",
+      "pct": 22
+     },
+     {
+      "cor": "azul",
+      "pct": 20
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "3. A mais veloz das cores – contudo, sempre em segundo lugar"
+   },
+   {
+    "conceito": "O moderno",
+    "cores": [
+     {
+      "cor": "prata",
+      "pct": 18
+     },
+     {
+      "cor": "preto",
+      "pct": 15
+     },
+     {
+      "cor": "branco",
+      "pct": 14
+     },
+     {
+      "cor": "azul",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 11
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "11. O brilho moderno"
+   },
+   {
+    "conceito": "A tecnologia / a funcionalidade",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "prata",
+      "pct": 19
+     },
+     {
+      "cor": "cinza",
+      "pct": 18
+     },
+     {
+      "cor": "branco 16% .preto",
+      "pct": 12
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "11. O brilho moderno"
+   },
+   {
+    "conceito": "A elegância",
+    "cores": [
+     {
+      "cor": "preto",
+      "pct": 30
+     },
+     {
+      "cor": "prata",
+      "pct": 20
+     },
+     {
+      "cor": "ouro",
+      "pct": 16
+     },
+     {
+      "cor": "branco",
+      "pct": 13
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "12. Mais singular e mais elegante que o dourado"
+   },
+   {
+    "conceito": "O singular",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 22
+     },
+     {
+      "cor": "prata",
+      "pct": 15
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "laranja",
+      "pct": 10
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "12. Mais singular e mais elegante que o dourado"
+   },
+   {
+    "conceito": "O extravagante",
+    "cores": [
+     {
+      "cor": "violeta",
+      "pct": 26
+     },
+     {
+      "cor": "prata",
+      "pct": 18
+     },
+     {
+      "cor": "ouro",
+      "pct": 16
+     }
+    ],
+    "capitulo": "PRATA",
+    "secao": "12. Mais singular e mais elegante que o dourado"
+   }
+  ],
+  "marrom": [
+   {
+    "conceito": "O feio",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 25
+     },
+     {
+      "cor": "cinza",
+      "pct": 25
+     },
+     {
+      "cor": "preto",
+      "pct": 19
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "2. A cor do feio e do desagradável"
+   },
+   {
+    "conceito": "O antipático",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 25
+     },
+     {
+      "cor": "cinza",
+      "pct": 18
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     },
+     {
+      "cor": "rosa",
+      "pct": 8
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "2. A cor do feio e do desagradável"
+   },
+   {
+    "conceito": "O antierótico",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 30
+     },
+     {
+      "cor": "cinza",
+      "pct": 26
+     },
+     {
+      "cor": "branco",
+      "pct": 6
+     },
+     {
+      "cor": "verde",
+      "pct": 6
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "2. A cor do feio e do desagradável"
+   },
+   {
+    "conceito": "O intragável",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 20
+     },
+     {
+      "cor": "cinza",
+      "pct": 17
+     },
+     {
+      "cor": "verde",
+      "pct": 14
+     },
+     {
+      "cor": "violeta",
+      "pct": 12
+     },
+     {
+      "cor": "preto",
+      "pct": 12
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "2. A cor do feio e do desagradável"
+   },
+   {
+    "conceito": "A preguiça",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 44
+     },
+     {
+      "cor": "cinza",
+      "pct": 12
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "3. A cor da preguiça e da burrice"
+   },
+   {
+    "conceito": "A burrice",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 24
+     },
+     {
+      "cor": "cinza",
+      "pct": 20
+     },
+     {
+      "cor": "rosa",
+      "pct": 18
+     },
+     {
+      "cor": "preto",
+      "pct": 8
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "3. A cor da preguiça e da burrice"
+   },
+   {
+    "conceito": "O aconchegante",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 27
+     },
+     {
+      "cor": "verde",
+      "pct": 20
+     },
+     {
+      "cor": "amarelo",
+      "pct": 10
+     },
+     {
+      "cor": "azul",
+      "pct": 13
+     },
+     {
+      "cor": "laranja",
+      "pct": 9
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "4. A cor do aconchego"
+   },
+   {
+    "conceito": "A acidez",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 27
+     },
+     {
+      "cor": "cinza",
+      "pct": 16
+     },
+     {
+      "cor": "verde",
+      "pct": 15
+     },
+     {
+      "cor": "violeta",
+      "pct": 10
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "5. A cor de mais forte sabor"
+   },
+   {
+    "conceito": "O amargor",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 22
+     },
+     {
+      "cor": "verde",
+      "pct": 18
+     },
+     {
+      "cor": "amarelo",
+      "pct": 12
+     },
+     {
+      "cor": "cinza",
+      "pct": 10
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "5. A cor de mais forte sabor"
+   },
+   {
+    "conceito": "O pequeno-burguês",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 25
+     },
+     {
+      "cor": "cinza",
+      "pct": 23
+     },
+     {
+      "cor": "ouro",
+      "pct": 9
+     },
+     {
+      "cor": "rosa",
+      "pct": 8
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "6. A cor do pequeno-burguês e do antiquado"
+   },
+   {
+    "conceito": "O antiquado",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 37
+     },
+     {
+      "cor": "cinza",
+      "pct": 25
+     }
+    ],
+    "capitulo": "MARROM",
+    "secao": "6. A cor do pequeno-burguês e do antiquado"
+   }
+  ],
+  "cinza": [
+   {
+    "conceito": "O entediante / o chato",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 50
+     },
+     {
+      "cor": "marrom",
+      "pct": 18
+     },
+     {
+      "cor": "preto",
+      "pct": 8
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "2. A cor de todos os sentimentos sombrios"
+   },
+   {
+    "conceito": "A solidão / o vazio",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 34
+     },
+     {
+      "cor": "preto",
+      "pct": 28
+     },
+     {
+      "cor": "branco",
+      "pct": 16
+     },
+     {
+      "cor": "azul",
+      "pct": 9
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "2. A cor de todos os sentimentos sombrios"
+   },
+   {
+    "conceito": "O inamistoso / o hostil",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 28
+     },
+     {
+      "cor": "preto",
+      "pct": 22
+     },
+     {
+      "cor": "marrom",
+      "pct": 20
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "3. A cor do inamistoso"
+   },
+   {
+    "conceito": "O feio",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 25
+     },
+     {
+      "cor": "marrom",
+      "pct": 25
+     },
+     {
+      "cor": "preto",
+      "pct": 19
+     },
+     {
+      "cor": "violeta",
+      "pct": 8
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "3. A cor do inamistoso"
+   },
+   {
+    "conceito": "A reflexão",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 26
+     },
+     {
+      "cor": "azul",
+      "pct": 21
+     },
+     {
+      "cor": "branco",
+      "pct": 15
+     },
+     {
+      "cor": "preto",
+      "pct": 11
+     },
+     {
+      "cor": "marrom",
+      "pct": 9
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "4. A cor da teoria"
+   },
+   {
+    "conceito": "A insegurança",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 32
+     },
+     {
+      "cor": "amarelo",
+      "pct": 18
+     },
+     {
+      "cor": "rosa",
+      "pct": 15
+     },
+     {
+      "cor": "marrom",
+      "pct": 10
+     },
+     {
+      "cor": "branco",
+      "pct": 10
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "4. A cor da teoria"
+   },
+   {
+    "conceito": "A insensibilidade / a indiferença",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 32
+     },
+     {
+      "cor": "preto",
+      "pct": 16
+     },
+     {
+      "cor": "branco",
+      "pct": 16
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     },
+     {
+      "cor": "marrom",
+      "pct": 8
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "5. O terrível, o cruel e o insensível"
+   },
+   {
+    "conceito": "A velhice",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 42
+     },
+     {
+      "cor": "marrom",
+      "pct": 20
+     },
+     {
+      "cor": "prata",
+      "pct": 10
+     },
+     {
+      "cor": "preto",
+      "pct": 10
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "9. A cor da velhice"
+   },
+   {
+    "conceito": "A modéstia",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 28
+     },
+     {
+      "cor": "branco",
+      "pct": 22
+     },
+     {
+      "cor": "marrom",
+      "pct": 16
+     },
+     {
+      "cor": "rosa",
+      "pct": 10
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "12. A cor dos pobres e da modéstia"
+   },
+   {
+    "conceito": "A falta de imaginação / o conformismo",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 32
+     },
+     {
+      "cor": "marrom",
+      "pct": 24
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "15. A mediocridade desejada: a moda cinzenta dos homens"
+   },
+   {
+    "conceito": "A monotonia / a caretice",
+    "cores": [
+     {
+      "cor": "marrom",
+      "pct": 25
+     },
+     {
+      "cor": "cinza",
+      "pct": 23
+     },
+     {
+      "cor": "ouro",
+      "pct": 9
+     },
+     {
+      "cor": "rosa",
+      "pct": 8
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "15. A mediocridade desejada: a moda cinzenta dos homens"
+   },
+   {
+    "conceito": "O conservador",
+    "cores": [
+     {
+      "cor": "cinza",
+      "pct": 24
+     },
+     {
+      "cor": "preto",
+      "pct": 24
+     },
+     {
+      "cor": "marrom",
+      "pct": 20
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "15. A mediocridade desejada: a moda cinzenta dos homens"
+   },
+   {
+    "conceito": "O prático",
+    "cores": [
+     {
+      "cor": "azul",
+      "pct": 22
+     },
+     {
+      "cor": "cinza",
+      "pct": 17
+     },
+     {
+      "cor": "branco",
+      "pct": 16
+     },
+     {
+      "cor": "verde",
+      "pct": 14
+     }
+    ],
+    "capitulo": "CINZA",
+    "secao": "15. A mediocridade desejada: a moda cinzenta dos homens"
+   }
+  ]
+ }
+}
