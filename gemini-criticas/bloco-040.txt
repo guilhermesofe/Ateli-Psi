@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 40 de 162):
+{"id": "Eugène Delacroix#48", "artista": "Eugène Delacroix", "titulo": "George Sand's Garden at Nohant", "ano": "1842"}
+{"id": "Eugène Delacroix#54", "artista": "Eugène Delacroix", "titulo": "Babylonian Captivity", "ano": "1842"}
+{"id": "Eugène Delacroix#12", "artista": "Eugène Delacroix", "titulo": "Últimas Palavras do Imperador Marcus Aurelius", "ano": "1844"}
+{"id": "Eugène Delacroix#15", "artista": "Eugène Delacroix", "titulo": "Muley-Abd-Err-Rahmann, sultan du Maroc sortant de son palais de Mequinez", "ano": "1845"}
+{"id": "Eugène Delacroix#14", "artista": "Eugène Delacroix", "titulo": "O Rapto de Rebecca", "ano": "1846"}
+{"id": "Eugène Delacroix#19", "artista": "Eugène Delacroix", "titulo": "A Noiva de Abidos", "ano": "1846"}
+{"id": "Eugène Delacroix#31", "artista": "Eugène Delacroix", "titulo": "Arabs playing chess", "ano": "1847"}
+{"id": "Eugène Delacroix#63", "artista": "Eugène Delacroix", "titulo": "Exercices militaires des marocains", "ano": "1847"}
+{"id": "Eugène Delacroix#61", "artista": "Eugène Delacroix", "titulo": "Apollo Vanquishing the Python", "ano": "1850"}
+{"id": "Eugène Delacroix#67", "artista": "Eugène Delacroix", "titulo": "Sunset", "ano": "1850"}
+{"id": "Eugène Delacroix#69", "artista": "Eugène Delacroix", "titulo": "Romeo and Juliet at the tomb of the Capulets", "ano": "1850"}
+{"id": "Eugène Delacroix#49", "artista": "Eugène Delacroix", "titulo": "Marphise", "ano": "1852"}
+{"id": "Eugène Delacroix#37", "artista": "Eugène Delacroix", "titulo": "Christ Asleep during the Tempest", "ano": "1853"}
+{"id": "Eugène Delacroix#38", "artista": "Eugène Delacroix", "titulo": "Lion Devouring a Rabbit", "ano": "1853"}
+{"id": "Eugène Delacroix#53", "artista": "Eugène Delacroix", "titulo": "The Death of Ophelia", "ano": "1853"}
+{"id": "Eugène Delacroix#44", "artista": "Eugène Delacroix", "titulo": "Christ on the Sea of Galilee", "ano": "1854"}
+{"id": "Eugène Delacroix#50", "artista": "Eugène Delacroix", "titulo": "Lion Hunt in Morocco", "ano": "1854"}
+{"id": "Eugène Delacroix#29", "artista": "Eugène Delacroix", "titulo": "The Two Foscari", "ano": "1855"}
+{"id": "Eugène Delacroix#64", "artista": "Eugène Delacroix", "titulo": "Arab Saddling his Horse", "ano": "1855"}
+{"id": "Eugène Delacroix#55", "artista": "Eugène Delacroix", "titulo": "Girl being mauled by a tiger", "ano": "1856"}
+{"id": "Eugène Delacroix#57", "artista": "Eugène Delacroix", "titulo": "The Abduction of Rebecca", "ano": "1858"}
+{"id": "Eugène Delacroix#22", "artista": "Eugène Delacroix", "titulo": "Ovid Among the Scythians", "ano": "1859"}
+{"id": "Eugène Delacroix#32", "artista": "Eugène Delacroix", "titulo": "Cavalos Árabes Lutando em um Estábulo", "ano": "1860"}
+{"id": "Eugène Delacroix#51", "artista": "Eugène Delacroix", "titulo": "Cavalos Saindo do Mar", "ano": "1860"}
+{"id": "Eugène Delacroix#28", "artista": "Eugène Delacroix", "titulo": "La Chasse aux lions au Maroc", "ano": "1861"}
+{"id": "Eugène Delacroix#30", "artista": "Eugène Delacroix", "titulo": "Jacob Wrestling with the Angel", "ano": "1861"}
+{"id": "Eugène Delacroix#72", "artista": "Eugène Delacroix", "titulo": "Heliodorus Driven from the Temple", "ano": "1861"}
+{"id": "Eugène Delacroix#26", "artista": "Eugène Delacroix", "titulo": "Tiger with a Tortoise", "ano": "1862"}
+{"id": "Eugène Delacroix#56", "artista": "Eugène Delacroix", "titulo": "Medeia furiosa", "ano": "1862"}
+{"id": "Eugène Delacroix#73", "artista": "Eugène Delacroix", "titulo": "Shipwreck on the Coast", "ano": "1862"}
+{"id": "Ferdinand Hodler#24", "artista": "Ferdinand Hodler", "titulo": "Unemployed", "ano": ""}
+{"id": "Ferdinand Hodler#38", "artista": "Ferdinand Hodler", "titulo": "Landschaft in den Schweizer Alpen", "ano": ""}
+{"id": "Ferdinand Hodler#22", "artista": "Ferdinand Hodler", "titulo": "Gymnasts' Banquet", "ano": "1877"}
+{"id": "Ferdinand Hodler#16", "artista": "Ferdinand Hodler", "titulo": "Modern Rütli", "ano": "1878"}
+{"id": "Ferdinand Hodler#28", "artista": "Ferdinand Hodler", "titulo": "The Aare Canal near Thun", "ano": "1879"}
+{"id": "Ferdinand Hodler#27", "artista": "Ferdinand Hodler", "titulo": "Devotion", "ano": "1882"}
+{"id": "Ferdinand Hodler#34", "artista": "Ferdinand Hodler", "titulo": "The Reader", "ano": "1885"}
+{"id": "Ferdinand Hodler#1", "artista": "Ferdinand Hodler", "titulo": "The Miller, his Son and the Donkey", "ano": "1888"}
+{"id": "Ferdinand Hodler#0", "artista": "Ferdinand Hodler", "titulo": "The Night", "ano": "1889"}
+{"id": "Ferdinand Hodler#33", "artista": "Ferdinand Hodler", "titulo": "The Disillusioned One", "ano": "1892"}

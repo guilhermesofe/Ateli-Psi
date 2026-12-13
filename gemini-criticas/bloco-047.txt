@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 47 de 162):
+{"id": "Francisco de Zurbarán#13", "artista": "Francisco de Zurbarán", "titulo": "Apparition of the Apostle Peter to Saint Peter Nolasco", "ano": "1629"}
+{"id": "Francisco de Zurbarán#22", "artista": "Francisco de Zurbarán", "titulo": "The Vision of Saint Peter Nolasco", "ano": "1629"}
+{"id": "Francisco de Zurbarán#34", "artista": "Francisco de Zurbarán", "titulo": "Saint Bonaventure at the Council of Lyon", "ano": "1629"}
+{"id": "Francisco de Zurbarán#69", "artista": "Francisco de Zurbarán", "titulo": "Appearance of the Virgin to Saint Peter Nolasco", "ano": "1629"}
+{"id": "Francisco de Zurbarán#72", "artista": "Francisco de Zurbarán", "titulo": "Saint Bonaventure and Saint Thomas Aquinas in Front of the Crucifix", "ano": "1629"}
+{"id": "Francisco de Zurbarán#4", "artista": "Francisco de Zurbarán", "titulo": "Saint Margaret of Antioch", "ano": "1630"}
+{"id": "Francisco de Zurbarán#8", "artista": "Francisco de Zurbarán", "titulo": "Saint Agatha", "ano": "1630"}
+{"id": "Francisco de Zurbarán#21", "artista": "Francisco de Zurbarán", "titulo": "São Lucas como pintor, diante de Cristo na Cruz", "ano": "1630"}
+{"id": "Francisco de Zurbarán#24", "artista": "Francisco de Zurbarán", "titulo": "Christ and the Virgin in the House at Nazareth", "ano": "1630"}
+{"id": "Francisco de Zurbarán#30", "artista": "Francisco de Zurbarán", "titulo": "A Cup of Water and a Rose in a Plate of Silver", "ano": "1630"}
+{"id": "Francisco de Zurbarán#33", "artista": "Francisco de Zurbarán", "titulo": "The Vision of Saint Alphonsus Rodriguez", "ano": "1630"}
+{"id": "Francisco de Zurbarán#36", "artista": "Francisco de Zurbarán", "titulo": "São Francisco", "ano": "1630"}
+{"id": "Francisco de Zurbarán#53", "artista": "Francisco de Zurbarán", "titulo": "Bruno di Segni with Urban II", "ano": "1630"}
+{"id": "Francisco de Zurbarán#61", "artista": "Francisco de Zurbarán", "titulo": "Basket of Apples and Peaches", "ano": "1630"}
+{"id": "Francisco de Zurbarán#62", "artista": "Francisco de Zurbarán", "titulo": "Crucified Christ", "ano": "1630"}
+{"id": "Francisco de Zurbarán#70", "artista": "Francisco de Zurbarán", "titulo": "Family of the Virgin", "ano": "1630"}
+{"id": "Francisco de Zurbarán#15", "artista": "Francisco de Zurbarán", "titulo": "Apoteose de São Tomás de Aquino", "ano": "1631"}
+{"id": "Francisco de Zurbarán#17", "artista": "Francisco de Zurbarán", "titulo": "The Archangel Gabriel", "ano": "1631"}
+{"id": "Francisco de Zurbarán#29", "artista": "Francisco de Zurbarán", "titulo": "Immaculate Conception", "ano": "1632"}
+{"id": "Francisco de Zurbarán#9", "artista": "Francisco de Zurbarán", "titulo": "Still Life with Lemons, Oranges and a Rose", "ano": "1633"}
+{"id": "Francisco de Zurbarán#10", "artista": "Francisco de Zurbarán", "titulo": "The Young Virgin", "ano": "1633"}
+{"id": "Francisco de Zurbarán#42", "artista": "Francisco de Zurbarán", "titulo": "Os Doze Apóstolos", "ano": "1633"}
+{"id": "Francisco de Zurbarán#43", "artista": "Francisco de Zurbarán", "titulo": "Still Life with Dish of Quince", "ano": "1633"}
+{"id": "Francisco de Zurbarán#74", "artista": "Francisco de Zurbarán", "titulo": "São Pedro em Lágrimas", "ano": "1633"}
+{"id": "Francisco de Zurbarán#1", "artista": "Francisco de Zurbarán", "titulo": "Hercules Fighting the Nemean Lion", "ano": "1634"}
+{"id": "Francisco de Zurbarán#3", "artista": "Francisco de Zurbarán", "titulo": "Hercules and the Hydra", "ano": "1634"}
+{"id": "Francisco de Zurbarán#5", "artista": "Francisco de Zurbarán", "titulo": "Hercules Separates Mounts Calpe and Abylla", "ano": "1634"}
+{"id": "Francisco de Zurbarán#6", "artista": "Francisco de Zurbarán", "titulo": "The Defense of Cadiz Against the English", "ano": "1634"}
+{"id": "Francisco de Zurbarán#14", "artista": "Francisco de Zurbarán", "titulo": "The Death of Hercules", "ano": "1634"}
+{"id": "Francisco de Zurbarán#44", "artista": "Francisco de Zurbarán", "titulo": "Hercules and Cerberus", "ano": "1634"}
+{"id": "Francisco de Zurbarán#55", "artista": "Francisco de Zurbarán", "titulo": "Hercules and the Cretan Bull", "ano": "1634"}
+{"id": "Francisco de Zurbarán#0", "artista": "Francisco de Zurbarán", "titulo": "Agnus Dei", "ano": "1635"}
+{"id": "Francisco de Zurbarán#7", "artista": "Francisco de Zurbarán", "titulo": "Rainha Santa Isabel", "ano": "1635"}
+{"id": "Francisco de Zurbarán#27", "artista": "Francisco de Zurbarán", "titulo": "Saint Andrew", "ano": "1635"}
+{"id": "Francisco de Zurbarán#32", "artista": "Francisco de Zurbarán", "titulo": "Saint Casilda", "ano": "1635"}
+{"id": "Francisco de Zurbarán#57", "artista": "Francisco de Zurbarán", "titulo": "St. Francis Contemplating a Skull", "ano": "1635"}
+{"id": "Francisco de Zurbarán#60", "artista": "Francisco de Zurbarán", "titulo": "The Veil of Saint Veronica, The Holy Face", "ano": "1635"}
+{"id": "Francisco de Zurbarán#71", "artista": "Francisco de Zurbarán", "titulo": "Pentecost", "ano": "1635"}
+{"id": "Francisco de Zurbarán#23", "artista": "Francisco de Zurbarán", "titulo": "Saint Lawrence", "ano": "1636"}
+{"id": "Francisco de Zurbarán#11", "artista": "Francisco de Zurbarán", "titulo": "Saint Apollonia", "ano": "1637"}

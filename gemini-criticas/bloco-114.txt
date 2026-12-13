@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 114 de 162):
+{"id": "Pieter Bruegel#51", "artista": "Pieter Bruegel", "titulo": "Temperance", "ano": "1560"}
+{"id": "Pieter Bruegel#68", "artista": "Pieter Bruegel", "titulo": "Peasants fighting over cards", "ano": "1560"}
+{"id": "Pieter Bruegel#69", "artista": "Pieter Bruegel", "titulo": "Landscape with Rabbit Hunt", "ano": "1560"}
+{"id": "Pieter Bruegel#72", "artista": "Pieter Bruegel", "titulo": "Fortitude", "ano": "1560"}
+{"id": "Pieter Bruegel#32", "artista": "Pieter Bruegel", "titulo": "Two Chained Monkeys", "ano": "1562"}
+{"id": "Pieter Bruegel#29", "artista": "Pieter Bruegel", "titulo": "Fuga para o Egito", "ano": "1563"}
+{"id": "Pieter Bruegel#35", "artista": "Pieter Bruegel", "titulo": "Adoration of the Magi in a Winter Landscape", "ano": "1563"}
+{"id": "Pieter Bruegel#41", "artista": "Pieter Bruegel", "titulo": "O torre de Babel", "ano": "1563"}
+{"id": "Pieter Bruegel#39", "artista": "Pieter Bruegel", "titulo": "Death of the Virgin", "ano": "1564"}
+{"id": "Pieter Bruegel#44", "artista": "Pieter Bruegel", "titulo": "Os Meses (série)", "ano": "1565"}
+{"id": "Pieter Bruegel#49", "artista": "Pieter Bruegel", "titulo": "Spring", "ano": "1565"}
+{"id": "Pieter Bruegel#33", "artista": "Pieter Bruegel", "titulo": "The Sermon of Saint John the Baptist", "ano": "1566"}
+{"id": "Pieter Bruegel#43", "artista": "Pieter Bruegel", "titulo": "The Painter and The Buyer", "ano": "1566"}
+{"id": "Pieter Bruegel#34", "artista": "Pieter Bruegel", "titulo": "Conversão de S. Paulo", "ano": "1567"}
+{"id": "Pieter Bruegel#37", "artista": "Pieter Bruegel", "titulo": "Retrato de mulher idosa", "ano": "1568"}
+{"id": "Pieter Bruegel#42", "artista": "Pieter Bruegel", "titulo": "A Torre de Babel", "ano": "1568"}
+{"id": "Pieter Bruegel#45", "artista": "Pieter Bruegel", "titulo": "The Three Soldiers", "ano": "1568"}
+{"id": "Pieter Bruegel#53", "artista": "Pieter Bruegel", "titulo": "The Beekeepers and the Birdnester", "ano": "1568"}
+{"id": "Pieter Bruegel#67", "artista": "Pieter Bruegel", "titulo": "John the Baptist preaching", "ano": "1600"}
+{"id": "Rafael#60", "artista": "Rafael", "titulo": "Baronci Altarpiece", "ano": "1500"}
+{"id": "Rafael#65", "artista": "Rafael", "titulo": "Retrato de Agnolo Doni", "ano": "1500"}
+{"id": "Rafael#71", "artista": "Rafael", "titulo": "Madonna Colonna", "ano": "1500"}
+{"id": "Rafael#70", "artista": "Rafael", "titulo": "Madonna Diotallevi", "ano": "1502"}
+{"id": "Rafael#56", "artista": "Rafael", "titulo": "São Miguel e o Dragão", "ano": "1504"}
+{"id": "Rafael#58", "artista": "Rafael", "titulo": "Portrait of a Young Man with an Apple", "ano": "1504"}
+{"id": "Rafael#66", "artista": "Rafael", "titulo": "Madona e o Menino Entronados com Santos", "ano": "1504"}
+{"id": "Rafael#61", "artista": "Rafael", "titulo": "Retrato de Maddalena Doni", "ano": "1505"}
+{"id": "Rafael#62", "artista": "Rafael", "titulo": "Terranuova Madonna", "ano": "1505"}
+{"id": "Rafael#59", "artista": "Rafael", "titulo": "Madonna with Beardless Saint Joseph", "ano": "1506"}
+{"id": "Rafael#69", "artista": "Rafael", "titulo": "Madonna d'Orleans", "ano": "1506"}
+{"id": "Rafael#55", "artista": "Rafael", "titulo": "Portrait of a Young Woman", "ano": "1507"}
+{"id": "Rafael#75", "artista": "Rafael", "titulo": "Retrato de Cardinal Alessandro Farnese", "ano": "1509"}
+{"id": "Rafael#76", "artista": "Rafael", "titulo": "Cartões de Rafael", "ano": "1510"}
+{"id": "Rafael#68", "artista": "Rafael", "titulo": "Cardeais e virtudes teologais", "ano": "1511"}
+{"id": "Rafael#74", "artista": "Rafael", "titulo": "Niccolini-Cowper Madonna", "ano": "1511"}
+{"id": "Rafael#57", "artista": "Rafael", "titulo": "O Êxtase de Santa Cecília", "ano": "1514"}
+{"id": "Rafael#72", "artista": "Rafael", "titulo": "Holy Family with Saint Elizabeth and the infant St. John", "ano": "1517"}
+{"id": "Rafael#63", "artista": "Rafael", "titulo": "São Rafael Derrota o Satanás", "ano": "1518"}
+{"id": "Rafael#64", "artista": "Rafael", "titulo": "Ezekiel's Vision", "ano": "1518"}
+{"id": "Rafael#73", "artista": "Rafael", "titulo": "A Sagrada Família de Francisco I", "ano": "1518"}

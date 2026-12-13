@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 73 de 162):
+{"id": "James Ensor#58", "artista": "James Ensor", "titulo": "The Wait", "ano": "1880"}
+{"id": "James Ensor#61", "artista": "James Ensor", "titulo": "The Skate", "ano": "1880"}
+{"id": "James Ensor#70", "artista": "James Ensor", "titulo": "After the storm", "ano": "1880"}
+{"id": "James Ensor#10", "artista": "James Ensor", "titulo": "The Bourgeois Salon", "ano": "1881"}
+{"id": "James Ensor#16", "artista": "James Ensor", "titulo": "Woman with Blue Shawl", "ano": "1881"}
+{"id": "James Ensor#34", "artista": "James Ensor", "titulo": "Theo Hannon", "ano": "1881"}
+{"id": "James Ensor#77", "artista": "James Ensor", "titulo": "The Van Iseghemlaan in the snow", "ano": "1881"}
+{"id": "James Ensor#2", "artista": "James Ensor", "titulo": "The Oyster Eater", "ano": "1882"}
+{"id": "James Ensor#13", "artista": "James Ensor", "titulo": "Retrato de Willy Finch", "ano": "1882"}
+{"id": "James Ensor#14", "artista": "James Ensor", "titulo": "The Lady in Distress", "ano": "1882"}
+{"id": "James Ensor#32", "artista": "James Ensor", "titulo": "Still Life with Oysters", "ano": "1882"}
+{"id": "James Ensor#71", "artista": "James Ensor", "titulo": "Fisherwoman", "ano": "1882"}
+{"id": "James Ensor#7", "artista": "James Ensor", "titulo": "Self-portrait with flowered hat", "ano": "1883"}
+{"id": "James Ensor#39", "artista": "James Ensor", "titulo": "The Rower", "ano": "1883"}
+{"id": "James Ensor#6", "artista": "James Ensor", "titulo": "The Rooftops of Ostend", "ano": "1884"}
+{"id": "James Ensor#27", "artista": "James Ensor", "titulo": "The White Cloud", "ano": "1884"}
+{"id": "James Ensor#44", "artista": "James Ensor", "titulo": "Large seascape - Sunset", "ano": "1885"}
+{"id": "James Ensor#53", "artista": "James Ensor", "titulo": "Skeleton Looking at Chinoiseries", "ano": "1885"}
+{"id": "James Ensor#25", "artista": "James Ensor", "titulo": "Children at their Morning Toilet", "ano": "1886"}
+{"id": "James Ensor#17", "artista": "James Ensor", "titulo": "Adam and Eve expelled from Paradise", "ano": "1887"}
+{"id": "James Ensor#0", "artista": "James Ensor", "titulo": "Christ's Entry Into Brussels in 1889", "ano": "1888"}
+{"id": "James Ensor#64", "artista": "James Ensor", "titulo": "Lust", "ano": "1888"}
+{"id": "James Ensor#15", "artista": "James Ensor", "titulo": "Old Lady with Masks", "ano": "1889"}
+{"id": "James Ensor#43", "artista": "James Ensor", "titulo": "Astonishment of the Mask Wouse", "ano": "1889"}
+{"id": "James Ensor#57", "artista": "James Ensor", "titulo": "Theatre of Masks", "ano": "1889"}
+{"id": "James Ensor#60", "artista": "James Ensor", "titulo": "Fall of the Rebel Angels", "ano": "1889"}
+{"id": "James Ensor#1", "artista": "James Ensor", "titulo": "The Intrigue (Ensor)", "ano": "1890"}
+{"id": "James Ensor#22", "artista": "James Ensor", "titulo": "Ensor and Leman discussing painting", "ano": "1890"}
+{"id": "James Ensor#33", "artista": "James Ensor", "titulo": "Ensor at his Easel", "ano": "1890"}
+{"id": "James Ensor#46", "artista": "James Ensor", "titulo": "Sloops", "ano": "1890"}
+{"id": "James Ensor#50", "artista": "James Ensor", "titulo": "View of Phnosie, luminous waves and vibrations", "ano": "1890"}
+{"id": "James Ensor#4", "artista": "James Ensor", "titulo": "Skeletons fighting over a Hanged Man", "ano": "1891"}
+{"id": "James Ensor#5", "artista": "James Ensor", "titulo": "Man of Sorrows", "ano": "1891"}
+{"id": "James Ensor#8", "artista": "James Ensor", "titulo": "The wise judges", "ano": "1891"}
+{"id": "James Ensor#19", "artista": "James Ensor", "titulo": "Christ calming the water", "ano": "1891"}
+{"id": "James Ensor#20", "artista": "James Ensor", "titulo": "Skeletons Fighting over a Pickled Herring", "ano": "1891"}
+{"id": "James Ensor#26", "artista": "James Ensor", "titulo": "Mask and Crustaceans", "ano": "1891"}
+{"id": "James Ensor#31", "artista": "James Ensor", "titulo": "Music in the Vlaanderenstraat", "ano": "1891"}
+{"id": "James Ensor#9", "artista": "James Ensor", "titulo": "The Ray", "ano": "1892"}
+{"id": "James Ensor#21", "artista": "James Ensor", "titulo": "The Bad Doctors", "ano": "1892"}

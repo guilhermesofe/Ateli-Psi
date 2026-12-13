@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 76 de 162):
+{"id": "Jean-Auguste-Dominique Ingres#69", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "O Barão Joseph Vialètes de Mortarieu", "ano": "1805"}
+{"id": "Jean-Auguste-Dominique Ingres#74", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Vénus ferida por Diomedes regressa ao Olimpo", "ano": "1805"}
+{"id": "Jean-Auguste-Dominique Ingres#13", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Mademoiselle Caroline Rivière", "ano": "1806"}
+{"id": "Jean-Auguste-Dominique Ingres#32", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A Bela Zélie", "ano": "1806"}
+{"id": "Jean-Auguste-Dominique Ingres#24", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Madame Devaucay", "ano": "1807"}
+{"id": "Jean-Auguste-Dominique Ingres#30", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A Banhista a meio corpo", "ano": "1807"}
+{"id": "Jean-Auguste-Dominique Ingres#36", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "François Marius Granet", "ano": "1807"}
+{"id": "Jean-Auguste-Dominique Ingres#51", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A Adormecida de Nápoles", "ano": "1809"}
+{"id": "Jean-Auguste-Dominique Ingres#34", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Paul Lemoyne", "ano": "1810"}
+{"id": "Jean-Auguste-Dominique Ingres#41", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Joseph-Antoine Moltedo", "ano": "1810"}
+{"id": "Jean-Auguste-Dominique Ingres#48", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Marcotte d'Argenteuil", "ano": "1810"}
+{"id": "Jean-Auguste-Dominique Ingres#58", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Jean-Baptiste Desdéban", "ano": "1810"}
+{"id": "Jean-Auguste-Dominique Ingres#73", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Monsieur de Norvins", "ano": "1810"}
+{"id": "Jean-Auguste-Dominique Ingres#10", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Júpiter e Tétis", "ano": "1811"}
+{"id": "Jean-Auguste-Dominique Ingres#21", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Virgil reading The Aeneid before Augustus, Livia and Octavia", "ano": "1811"}
+{"id": "Jean-Auguste-Dominique Ingres#40", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Madame Panckoucke", "ano": "1811"}
+{"id": "Jean-Auguste-Dominique Ingres#53", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Edme Bochet", "ano": "1811"}
+{"id": "Jean-Auguste-Dominique Ingres#72", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Charles Cordier", "ano": "1811"}
+{"id": "Jean-Auguste-Dominique Ingres#27", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Romulus", "ano": "1812"}
+{"id": "Jean-Auguste-Dominique Ingres#43", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Augusto ouvindo a leitura da Eneida", "ano": "1812"}
+{"id": "Jean-Auguste-Dominique Ingres#76", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato da Condessa de Tournon", "ano": "1812"}
+{"id": "Jean-Auguste-Dominique Ingres#29", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "O sonho de Ossian", "ano": "1813"}
+{"id": "Jean-Auguste-Dominique Ingres#75", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "O noivado de Rafael e a sobrinha do cardeal Bibbiena", "ano": "1813"}
+{"id": "Jean-Auguste-Dominique Ingres#19", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Madame de Senonnes", "ano": "1814"}
+{"id": "Jean-Auguste-Dominique Ingres#45", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Caroline Murat, Rainha de Nápoles", "ano": "1814"}
+{"id": "Jean-Auguste-Dominique Ingres#46", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Rafael e a Fornarina", "ano": "1814"}
+{"id": "Jean-Auguste-Dominique Ingres#44", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Henrique IV recebendo o embaixador espanhol", "ano": "1817"}
+{"id": "Jean-Auguste-Dominique Ingres#50", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Paolo e Francesca", "ano": "1817"}
+{"id": "Jean-Auguste-Dominique Ingres#15", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A morte de Leonardo da Vinci", "ano": "1818"}
+{"id": "Jean-Auguste-Dominique Ingres#17", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Angélica Acorrentada", "ano": "1819"}
+{"id": "Jean-Auguste-Dominique Ingres#52", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Jesus entregando as chaves da Igreja a São Pedro", "ano": "1820"}
+{"id": "Jean-Auguste-Dominique Ingres#25", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato do Conde Nikolay Guryev", "ano": "1821"}
+{"id": "Jean-Auguste-Dominique Ingres#38", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A entrada do Delfim em Paris", "ano": "1821"}
+{"id": "Jean-Auguste-Dominique Ingres#65", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Mademoiselle Jeanne-Suzanne-Catherine Gonin", "ano": "1821"}
+{"id": "Jean-Auguste-Dominique Ingres#37", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Madame Jacques-Louis Leblanc (nascida Françoise Poncelle, 1788–1839)", "ano": "1823"}
+{"id": "Jean-Auguste-Dominique Ingres#42", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Amédée-David, o Conde de Pastoret", "ano": "1823"}
+{"id": "Jean-Auguste-Dominique Ingres#28", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "O voto de Luís XIII", "ano": "1824"}
+{"id": "Jean-Auguste-Dominique Ingres#39", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Madame Marcotte de Sainte-Marie", "ano": "1826"}
+{"id": "Jean-Auguste-Dominique Ingres#9", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A Apoteose de Homero", "ano": "1827"}
+{"id": "Jean-Auguste-Dominique Ingres#61", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "D. Pedro de Toledo Beijando a Espada de Henrique IV", "ano": "1831"}

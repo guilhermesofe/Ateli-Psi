@@ -1,0 +1,48 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (35 obras, bloco 162 de 162):
+{"id": "Mandalas · Tibete#23", "artista": "Mandalas · Tibete", "titulo": "Mandala de Manjuvajra, Tantric Form of the Bodhisattva Manjushri", "ano": "late 14th century"}
+{"id": "Mandalas · Tibete#26", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 5", "ano": "late 18th century"}
+{"id": "Mandalas · Índia#21", "artista": "Mandalas · Índia", "titulo": "Celestial Beauty (Apsara) · nº 1", "ano": "12th century"}
+{"id": "Mandalas · Índia#6", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 1", "ano": "1500s"}
+{"id": "Mandalas · Índia#7", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 2", "ano": "1500s"}
+{"id": "Mandalas · Índia#8", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 3", "ano": "1500s"}
+{"id": "Mandalas · Índia#9", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 4", "ano": "1500s"}
+{"id": "Mandalas · Índia#11", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 6", "ano": "1500s"}
+{"id": "Mandalas · Índia#14", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 9", "ano": "1500s"}
+{"id": "Mandalas · Índia#15", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 10", "ano": "1500s"}
+{"id": "Mandalas · Índia#30", "artista": "Mandalas · Índia", "titulo": "Mahavira Sitting at the Top of the Universe: Folio from a Kalpasutra Manuscript", "ano": "15th century"}
+{"id": "Mandalas · Índia#1", "artista": "Mandalas · Índia", "titulo": "Diagrams of the Universe: The Two-and-a-Half Continents, the Universe in the Shape of a Person, and the Seven Levels of Hell", "ano": "1613"}
+{"id": "Mandalas · Índia#31", "artista": "Mandalas · Índia", "titulo": "Quoit (<i>Chakra</i>)", "ano": "18th–19th century"}
+{"id": "Mandalas · Índia#28", "artista": "Mandalas · Índia", "titulo": "Jain cosmological map of adhaidvipa", "ano": "1900"}
+{"id": "Mandalas · Índia#24", "artista": "Mandalas · Índia", "titulo": "Mystical Diagram (Yantra)", "ano": "19th century"}
+{"id": "Mandalas · Índia#3", "artista": "Mandalas · Índia", "titulo": "Nine Celestial Bodies (Navagraha)", "ano": "700s"}
+{"id": "Mandalas · Índia#4", "artista": "Mandalas · Índia", "titulo": "Durga Destroying the Buffalo Demon", "ano": "800s–900s"}
+{"id": "Mandalas · Índia#22", "artista": "Mandalas · Índia", "titulo": "Celestial Beauty (Apsara) · nº 2", "ano": "8th century"}
+{"id": "Mandalas · Índia#23", "artista": "Mandalas · Índia", "titulo": "Celestial Beauty (Apsara) · nº 3", "ano": "8th century"}
+{"id": "Mandalas · Índia#25", "artista": "Mandalas · Índia", "titulo": "God Vishnu Measures the Universe in Three Strides (Trivikrama)", "ano": "About 12th century"}
+{"id": "Mandalas · Índia#20", "artista": "Mandalas · Índia", "titulo": "Cosmic Form of Shiva (Sadashiva)", "ano": "Pala period, c. 11th century"}
+{"id": "Mandalas · Índia#16", "artista": "Mandalas · Índia", "titulo": "The parrot brings a fruit from the Tree of Life to the king of Syria, from a Tuti-nama (Tales of a Parrot): Ninth Night", "ano": "c. 1560"}
+{"id": "Mandalas · Índia#17", "artista": "Mandalas · Índia", "titulo": "The king plucks fruit from the Tree of Life with his own hands and feeds it to a lady, from a Tuti-nama (Tales of a Parrot): Ninth Night", "ano": "c. 1560"}
+{"id": "Mandalas · Índia#18", "artista": "Mandalas · Índia", "titulo": "The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night", "ano": "c. 1560"}
+{"id": "Mandalas · Índia#0", "artista": "Mandalas · Índia", "titulo": "Markandeya Viewing Krishna in the Cosmic Ocean", "ano": "c. 1680"}
+{"id": "Mandalas · Índia#10", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 5", "ano": "c. 1700s"}
+{"id": "Mandalas · Índia#12", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 7", "ano": "c. 1700s"}
+{"id": "Mandalas · Índia#13", "artista": "Mandalas · Índia", "titulo": "Page from the Prasnapradipa, a Hindu Astrology Text · nº 8", "ano": "c. 1700s"}
+{"id": "Mandalas · Índia#2", "artista": "Mandalas · Índia", "titulo": "Mercury (Budha), from a Mandi Astrology Series", "ano": "c. 1810"}
+{"id": "Mandalas · Índia#5", "artista": "Mandalas · Índia", "titulo": "Taurus, from a \"Mandi Astrology Series\"", "ano": "c. 1810"}
+{"id": "Mandalas · Índia#19", "artista": "Mandalas · Índia", "titulo": "Cosmic form of Shiva (Sadashiva)", "ano": "c. 18th century"}
+{"id": "Mandalas · Índia#26", "artista": "Mandalas · Índia", "titulo": "Celestial Performers: Folios from a Kalpasutra Manuscript · nº 1", "ano": "ca. 1490"}
+{"id": "Mandalas · Índia#27", "artista": "Mandalas · Índia", "titulo": "Celestial Performers: Folios from a Kalpasutra Manuscript · nº 2", "ano": "ca. 1490"}
+{"id": "Mandalas · Índia#29", "artista": "Mandalas · Índia", "titulo": "Pisces (Mina), from a Mandi Astrology Series", "ano": "ca. 1810"}
+{"id": "Mandalas · Índia#32", "artista": "Mandalas · Índia", "titulo": "King Siddharta Listens to an Astrologer Forecast the Conception and Birth of His Son, the Jina Mahavira: Folio from a Kalpasutra Manuscript", "ano": "late 14th century"}

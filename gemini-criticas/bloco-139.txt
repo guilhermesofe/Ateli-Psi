@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 139 de 162):
+{"id": "Mandalas · Europa#63", "artista": "Mandalas · Europa", "titulo": "San Zeno, Verona, Front Portal, from the side", "ano": ""}
+{"id": "Mandalas · Europa#64", "artista": "Mandalas · Europa", "titulo": "Rouen Cathedral, South Transept Door (reversed) · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#65", "artista": "Mandalas · Europa", "titulo": "San Zeno, Verona", "ano": ""}
+{"id": "Mandalas · Europa#66", "artista": "Mandalas · Europa", "titulo": "Saint Bartholomew with the zodiac sign virgin", "ano": ""}
+{"id": "Mandalas · Europa#67", "artista": "Mandalas · Europa", "titulo": "Peter with the zodiac sign Aquarius", "ano": ""}
+{"id": "Mandalas · Europa#68", "artista": "Mandalas · Europa", "titulo": "Heiliger Philippus mit dem Tierkreiszeichen Zwillinge", "ano": ""}
+{"id": "Mandalas · Europa#69", "artista": "Mandalas · Europa", "titulo": "Saint Simon with the zodiac sign scorpion", "ano": ""}
+{"id": "Mandalas · Europa#70", "artista": "Mandalas · Europa", "titulo": "James the Elder with the zodiac sign Lion", "ano": ""}
+{"id": "Mandalas · Europa#71", "artista": "Mandalas · Europa", "titulo": "Heiliger Thomas mit dem Tierkreiszeichen Krebs", "ano": ""}
+{"id": "Mandalas · Europa#72", "artista": "Mandalas · Europa", "titulo": "Mätthäus mit dem Tierkreiszeichen Waage", "ano": ""}
+{"id": "Mandalas · Europa#73", "artista": "Mandalas · Europa", "titulo": "Saint Judas with the zodiac sign Steinbock", "ano": ""}
+{"id": "Mandalas · Europa#74", "artista": "Mandalas · Europa", "titulo": "Heiliger Paulus mit dem Tierkreiszeichen Fische", "ano": ""}
+{"id": "Mandalas · Europa#75", "artista": "Mandalas · Europa", "titulo": "John with the zodiac sign Aries", "ano": ""}
+{"id": "Mandalas · Europa#76", "artista": "Mandalas · Europa", "titulo": "Heiliger Andreas mit dem Tierkreiszeichen Schütze", "ano": ""}
+{"id": "Mandalas · Europa#77", "artista": "Mandalas · Europa", "titulo": "Amiens. Sockelrelief vom nördlichen Westportal der Kathedrale. Tierkreiszeichen Zwillinge (1220/1230)", "ano": ""}
+{"id": "Mandalas · Europa#78", "artista": "Mandalas · Europa", "titulo": "James the Younger with the zodiac sign bull", "ano": ""}
+{"id": "Mandalas · Europa#79", "artista": "Mandalas · Europa", "titulo": "April: man en vrouw in Franse kleding ca. 1615-'20", "ano": ""}
+{"id": "Mandalas · Europa#80", "artista": "Mandalas · Europa", "titulo": "Winterlandschap met winterse activiteiten", "ano": ""}
+{"id": "Mandalas · Europa#82", "artista": "Mandalas · Europa", "titulo": "Two Zodiac jugs. Kawali, Ciamis district, West Java privonce, 14th-16th century · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#83", "artista": "Mandalas · Europa", "titulo": "Two Zodiac jugs. Kawali, Ciamis district, West Java privonce, 14th-16th century · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#84", "artista": "Mandalas · Europa", "titulo": "Zodiac-beker van brons", "ano": ""}
+{"id": "Mandalas · Europa#85", "artista": "Mandalas · Europa", "titulo": "Deksel van zodiac-beker van brons", "ano": ""}
+{"id": "Mandalas · Europa#86", "artista": "Mandalas · Europa", "titulo": "Zodiac-beker met deksel van brons", "ano": ""}
+{"id": "Mandalas · Europa#87", "artista": "Mandalas · Europa", "titulo": "Zwaardstootplaat · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#88", "artista": "Mandalas · Europa", "titulo": "Zwaardstootplaat · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#89", "artista": "Mandalas · Europa", "titulo": "Zodíaco · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#90", "artista": "Mandalas · Europa", "titulo": "Zodíaco · nº 3", "ano": ""}
+{"id": "Mandalas · Europa#91", "artista": "Mandalas · Europa", "titulo": "Zodíaco · nº 4", "ano": ""}
+{"id": "Mandalas · Europa#92", "artista": "Mandalas · Europa", "titulo": "Porphyrius and Plotinus discussing the purification of the soul by means of theurgy; gods, souls and zodiac signs", "ano": ""}
+{"id": "Mandalas · Europa#93", "artista": "Mandalas · Europa", "titulo": "Scheme of the elements, the planets and the zodiac", "ano": ""}
+{"id": "Mandalas · Europa#94", "artista": "Mandalas · Europa", "titulo": "Esquema do zodíaco", "ano": ""}
+{"id": "Mandalas · Europa#102", "artista": "Mandalas · Europa", "titulo": "Cracks for the construction of a horizontal sundial with zodiac sign", "ano": ""}
+{"id": "Mandalas · Europa#103", "artista": "Mandalas · Europa", "titulo": "Zodiac sign twin", "ano": ""}
+{"id": "Mandalas · Europa#104", "artista": "Mandalas · Europa", "titulo": "Rotary disk with monthly information, zodiac sign and position of some planets", "ano": ""}
+{"id": "Mandalas · Europa#105", "artista": "Mandalas · Europa", "titulo": "XXXVI. ASTROLOGIA MAGICA.", "ano": ""}
+{"id": "Mandalas · Europa#106", "artista": "Mandalas · Europa", "titulo": "Construction of a Zodiac", "ano": ""}
+{"id": "Mandalas · Europa#107", "artista": "Mandalas · Europa", "titulo": "Zodiac sign Aries, bull, twin and cancer", "ano": ""}
+{"id": "Mandalas · Europa#108", "artista": "Mandalas · Europa", "titulo": "Zodiac sign Aquarius", "ano": ""}
+{"id": "Mandalas · Europa#109", "artista": "Mandalas · Europa", "titulo": "XXI. ORTUS ET OCCASUS COSMICUS.", "ano": ""}
+{"id": "Mandalas · Europa#110", "artista": "Mandalas · Europa", "titulo": "XIV. TOPIC ASTROLOGICUM.", "ano": ""}

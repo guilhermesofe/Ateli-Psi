@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 68 de 162):
+{"id": "Henri de Toulouse-Lautrec#18", "artista": "Henri de Toulouse-Lautrec", "titulo": "Henry Samary de la Comédie Française", "ano": "1889"}
+{"id": "Henri de Toulouse-Lautrec#23", "artista": "Henri de Toulouse-Lautrec", "titulo": "A Ruiva Com Blusa Branca", "ano": "1889"}
+{"id": "Henri de Toulouse-Lautrec#25", "artista": "Henri de Toulouse-Lautrec", "titulo": "Woman with a parasol", "ano": "1889"}
+{"id": "Henri de Toulouse-Lautrec#58", "artista": "Henri de Toulouse-Lautrec", "titulo": "Moulin de la Galette", "ano": "1889"}
+{"id": "Henri de Toulouse-Lautrec#1", "artista": "Henri de Toulouse-Lautrec", "titulo": "At the Moulin Rouge, The Dance", "ano": "1890"}
+{"id": "Henri de Toulouse-Lautrec#45", "artista": "Henri de Toulouse-Lautrec", "titulo": "Mademoiselle Dihau au piano - Toulouse-Lautrec - 1890 - MTL.132", "ano": "1890"}
+{"id": "Henri de Toulouse-Lautrec#47", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Streetwalker", "ano": "1890"}
+{"id": "Henri de Toulouse-Lautrec#11", "artista": "Henri de Toulouse-Lautrec", "titulo": "Moulin Rouge: La Goulue", "ano": "1891"}
+{"id": "Henri de Toulouse-Lautrec#35", "artista": "Henri de Toulouse-Lautrec", "titulo": "At the Café La Mie", "ano": "1891"}
+{"id": "Henri de Toulouse-Lautrec#9", "artista": "Henri de Toulouse-Lautrec", "titulo": "Le Lit", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#12", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Englishman (William Tom Warrener, 1861–1934) at the Moulin Rouge", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#17", "artista": "Henri de Toulouse-Lautrec", "titulo": "Duas mulheres dançando no Moulin Rouge", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#19", "artista": "Henri de Toulouse-Lautrec", "titulo": "In bed - the kiss", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#20", "artista": "Henri de Toulouse-Lautrec", "titulo": "Ambassadeurs (Aristide Bruant dans son cabaret)", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#24", "artista": "Henri de Toulouse-Lautrec", "titulo": "O beijo", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#30", "artista": "Henri de Toulouse-Lautrec", "titulo": "Jane Avril Leaving the Moulin Rouge", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#36", "artista": "Henri de Toulouse-Lautrec", "titulo": "Jeanne avril dansant", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#54", "artista": "Henri de Toulouse-Lautrec", "titulo": "A Corner of the Moulin de la Galette", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#57", "artista": "Henri de Toulouse-Lautrec", "titulo": "Flirt", "ano": "1892"}
+{"id": "Henri de Toulouse-Lautrec#16", "artista": "Henri de Toulouse-Lautrec", "titulo": "Divan Japonais", "ano": "1893"}
+{"id": "Henri de Toulouse-Lautrec#50", "artista": "Henri de Toulouse-Lautrec", "titulo": "Loie Fuller at the Folies-Bergère", "ano": "1893"}
+{"id": "Henri de Toulouse-Lautrec#69", "artista": "Henri de Toulouse-Lautrec", "titulo": "Monsieur Louis Pascal", "ano": "1893"}
+{"id": "Henri de Toulouse-Lautrec#6", "artista": "Henri de Toulouse-Lautrec", "titulo": "In the Salon at the Rue des Moulins", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#32", "artista": "Henri de Toulouse-Lautrec", "titulo": "Rue des Moulins, 1894", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#38", "artista": "Henri de Toulouse-Lautrec", "titulo": "O sofá", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#44", "artista": "Henri de Toulouse-Lautrec", "titulo": "Study for In the Salon on the Rue des Moulins", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#61", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Two Friends", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#62", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Ladies in the Dining Room", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#70", "artista": "Henri de Toulouse-Lautrec", "titulo": "Le Docteur Tapié de Céleyran", "ano": "1894"}
+{"id": "Henri de Toulouse-Lautrec#26", "artista": "Henri de Toulouse-Lautrec", "titulo": "La danse mauresque by Henri de Toulouse-Lautrec", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#27", "artista": "Henri de Toulouse-Lautrec", "titulo": "The clownesse cha-u-kao at the Moulin Rouge", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#37", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Two Girl Friends", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#39", "artista": "Henri de Toulouse-Lautrec", "titulo": "May Belfort", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#43", "artista": "Henri de Toulouse-Lautrec", "titulo": "Lender from the Back Dancing the Bolero in \"Chilperic\"", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#46", "artista": "Henri de Toulouse-Lautrec", "titulo": "Two Friends", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#56", "artista": "Henri de Toulouse-Lautrec", "titulo": "Panneaux pour la baraque de la Goulue, à la Foire du Trône à Paris", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#67", "artista": "Henri de Toulouse-Lautrec", "titulo": "Luce Myres in Profile (Luce Myrès, de profil)", "ano": "1895"}
+{"id": "Henri de Toulouse-Lautrec#28", "artista": "Henri de Toulouse-Lautrec", "titulo": "Conquête de passage", "ano": "1896"}
+{"id": "Henri de Toulouse-Lautrec#8", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Rope Dancer", "ano": "1899"}
+{"id": "Henri de Toulouse-Lautrec#22", "artista": "Henri de Toulouse-Lautrec", "titulo": "In a Private Dining Room", "ano": "1899"}

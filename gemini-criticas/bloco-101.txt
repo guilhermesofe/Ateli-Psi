@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 101 de 162):
+{"id": "Paul Gauguin#14", "artista": "Paul Gauguin", "titulo": "Estudo de um Nu", "ano": "1880"}
+{"id": "Paul Gauguin#17", "artista": "Paul Gauguin", "titulo": "Natureza Morta com Perfil de Laval", "ano": "1886"}
+{"id": "Paul Gauguin#76", "artista": "Paul Gauguin", "titulo": "Quatro Mulheres Bretãs", "ano": "1886"}
+{"id": "Paul Gauguin#38", "artista": "Paul Gauguin", "titulo": "Natureza Morta com Esboço de Delacroix", "ano": "1887"}
+{"id": "Paul Gauguin#75", "artista": "Paul Gauguin", "titulo": "Martinique Landscape", "ano": "1887"}
+{"id": "Paul Gauguin#24", "artista": "Paul Gauguin", "titulo": "Landscape near Arles", "ano": "1888"}
+{"id": "Paul Gauguin#31", "artista": "Paul Gauguin", "titulo": "The Night Café in Arles", "ano": "1888"}
+{"id": "Paul Gauguin#37", "artista": "Paul Gauguin", "titulo": "Self-portrait with Portrait of Bernard", "ano": "1888"}
+{"id": "Paul Gauguin#48", "artista": "Paul Gauguin", "titulo": "Madame Roulin", "ano": "1888"}
+{"id": "Paul Gauguin#53", "artista": "Paul Gauguin", "titulo": "The Wave", "ano": "1888"}
+{"id": "Paul Gauguin#65", "artista": "Paul Gauguin", "titulo": "The White River", "ano": "1888"}
+{"id": "Paul Gauguin#74", "artista": "Paul Gauguin", "titulo": "Retrato de Madeleine Bernard", "ano": "1888"}
+{"id": "Paul Gauguin#18", "artista": "Paul Gauguin", "titulo": "La Belle Angèle", "ano": "1889"}
+{"id": "Paul Gauguin#35", "artista": "Paul Gauguin", "titulo": "Natureza Morta com Vaso em Forma de Cabeça e Xilogravura Japonesa", "ano": "1889"}
+{"id": "Paul Gauguin#40", "artista": "Paul Gauguin", "titulo": "Christ in the Garden of Olives", "ano": "1889"}
+{"id": "Paul Gauguin#41", "artista": "Paul Gauguin", "titulo": "Schuffenecker's Studio", "ano": "1889"}
+{"id": "Paul Gauguin#43", "artista": "Paul Gauguin", "titulo": "Autorretrato com Aréola e Cobra", "ano": "1889"}
+{"id": "Paul Gauguin#44", "artista": "Paul Gauguin", "titulo": "Landscape from Bretagne", "ano": "1889"}
+{"id": "Paul Gauguin#62", "artista": "Paul Gauguin", "titulo": "Jug in the form of a Head, Self-portrait", "ano": "1889"}
+{"id": "Paul Gauguin#63", "artista": "Paul Gauguin", "titulo": "Fruit on a Table with a Small Dog", "ano": "1889"}
+{"id": "Paul Gauguin#68", "artista": "Paul Gauguin", "titulo": "Soyez amoureuses vous serez heureuses", "ano": "1889"}
+{"id": "Paul Gauguin#73", "artista": "Paul Gauguin", "titulo": "The Flageolet Player on the Cliff", "ano": "1889"}
+{"id": "Paul Gauguin#19", "artista": "Paul Gauguin", "titulo": "Autorretrato com Cristo Amarelo", "ano": "1890"}
+{"id": "Paul Gauguin#13", "artista": "Paul Gauguin", "titulo": "Tahitian Woman with a Flower", "ano": "1891"}
+{"id": "Paul Gauguin#27", "artista": "Paul Gauguin", "titulo": "Conversation (Les Parau Parau)", "ano": "1891"}
+{"id": "Paul Gauguin#45", "artista": "Paul Gauguin", "titulo": "Homem com Machado", "ano": "1891"}
+{"id": "Paul Gauguin#49", "artista": "Paul Gauguin", "titulo": "The Bunch of Flowers", "ano": "1891"}
+{"id": "Paul Gauguin#71", "artista": "Paul Gauguin", "titulo": "The Brooding Woman", "ano": "1891"}
+{"id": "Paul Gauguin#12", "artista": "Paul Gauguin", "titulo": "Fatata te Miti", "ano": "1892"}
+{"id": "Paul Gauguin#16", "artista": "Paul Gauguin", "titulo": "Arearea", "ano": "1892"}
+{"id": "Paul Gauguin#36", "artista": "Paul Gauguin", "titulo": "The Royal End", "ano": "1892"}
+{"id": "Paul Gauguin#42", "artista": "Paul Gauguin", "titulo": "Vairumati tei oa", "ano": "1892"}
+{"id": "Paul Gauguin#51", "artista": "Paul Gauguin", "titulo": "Woman of the Mango", "ano": "1892"}
+{"id": "Paul Gauguin#54", "artista": "Paul Gauguin", "titulo": "Ta Matete (O Mercado)", "ano": "1892"}
+{"id": "Paul Gauguin#55", "artista": "Paul Gauguin", "titulo": "Parau na te Varua ino (Words of the Devil)", "ano": "1892"}
+{"id": "Paul Gauguin#57", "artista": "Paul Gauguin", "titulo": "Matamoe (Death), Landscape with Peacocks", "ano": "1892"}
+{"id": "Paul Gauguin#67", "artista": "Paul Gauguin", "titulo": "Fatata Te Moua (At the Foot of a Mountain)", "ano": "1892"}
+{"id": "Paul Gauguin#77", "artista": "Paul Gauguin", "titulo": "Mata Mua", "ano": "1892"}
+{"id": "Paul Gauguin#79", "artista": "Paul Gauguin", "titulo": "Pastorales tahitiennes", "ano": "1892"}
+{"id": "Paul Gauguin#21", "artista": "Paul Gauguin", "titulo": "Autorretrato com chapéu", "ano": "1893"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 104 de 162):
+{"id": "Paul Klee#40", "artista": "Paul Klee", "titulo": "Little Jester in a Trance", "ano": "1929"}
+{"id": "Paul Klee#67", "artista": "Paul Klee", "titulo": "Joyful Mountain Landscape", "ano": "1929"}
+{"id": "Paul Klee#35", "artista": "Paul Klee", "titulo": "Rhythmisches", "ano": "1930"}
+{"id": "Paul Klee#36", "artista": "Paul Klee", "titulo": "Fruits on Red", "ano": "1930"}
+{"id": "Paul Klee#49", "artista": "Paul Klee", "titulo": "Diana", "ano": "1931"}
+{"id": "Paul Klee#55", "artista": "Paul Klee", "titulo": "C. - C. = Fish", "ano": "1931"}
+{"id": "Paul Klee#8", "artista": "Paul Klee", "titulo": "Ad Parnassum", "ano": "1932"}
+{"id": "Paul Klee#43", "artista": "Paul Klee", "titulo": "Six Fish", "ano": "1933"}
+{"id": "Paul Klee#48", "artista": "Paul Klee", "titulo": "Fire at Full Moon", "ano": "1933"}
+{"id": "Paul Klee#15", "artista": "Paul Klee", "titulo": "In the Magic Mirror", "ano": "1934"}
+{"id": "Paul Klee#30", "artista": "Paul Klee", "titulo": "One Who Understands", "ano": "1934"}
+{"id": "Paul Klee#58", "artista": "Paul Klee", "titulo": "Plant in late automn", "ano": "1935"}
+{"id": "Paul Klee#38", "artista": "Paul Klee", "titulo": "Revolution of the Viaduct", "ano": "1937"}
+{"id": "Paul Klee#17", "artista": "Paul Klee", "titulo": "Insula dulcamara", "ano": "1938"}
+{"id": "Paul Klee#18", "artista": "Paul Klee", "titulo": "Heroic Roses", "ano": "1938"}
+{"id": "Paul Klee#6", "artista": "Paul Klee", "titulo": "Angel, Still Groping", "ano": "1939"}
+{"id": "Paul Klee#20", "artista": "Paul Klee", "titulo": "Angel Applicant", "ano": "1939"}
+{"id": "Paul Klee#39", "artista": "Paul Klee", "titulo": "Conquest of the Mountain", "ano": "1939"}
+{"id": "Paul Klee#59", "artista": "Paul Klee", "titulo": "Blue-Bird-Pumpkin", "ano": "1939"}
+{"id": "Paul Klee#16", "artista": "Paul Klee", "titulo": "Death and Fire", "ano": "1940"}
+{"id": "Pedro Américo#6", "artista": "Pedro Américo", "titulo": "Leão", "ano": ""}
+{"id": "Pedro Américo#18", "artista": "Pedro Américo", "titulo": "Retrato de Silvino de Almeida Brito", "ano": ""}
+{"id": "Pedro Américo#27", "artista": "Pedro Américo", "titulo": "Cavalo Árabe - Estudo", "ano": ""}
+{"id": "Pedro Américo#28", "artista": "Pedro Américo", "titulo": "Chapéu de D. Pedro I - Estudo", "ano": ""}
+{"id": "Pedro Américo#29", "artista": "Pedro Américo", "titulo": "Capacetes - Estudo", "ano": ""}
+{"id": "Pedro Américo#32", "artista": "Pedro Américo", "titulo": "Homem e Chapéis - Estudo", "ano": ""}
+{"id": "Pedro Américo#34", "artista": "Pedro Américo", "titulo": "Homem a Cavalo - Estudo 1/6", "ano": ""}
+{"id": "Pedro Américo#35", "artista": "Pedro Américo", "titulo": "Homem a Cavalo - Estudo 2/6", "ano": ""}
+{"id": "Pedro Américo#36", "artista": "Pedro Américo", "titulo": "Homem a Cavalo - Estudo 3/6", "ano": ""}
+{"id": "Pedro Américo#37", "artista": "Pedro Américo", "titulo": "Mãos - Estudo", "ano": ""}
+{"id": "Pedro Américo#38", "artista": "Pedro Américo", "titulo": "Homem a Cavalo - Estudo 4/6", "ano": ""}
+{"id": "Pedro Américo#39", "artista": "Pedro Américo", "titulo": "Homem a Cavalo - Estudo 5/6", "ano": ""}
+{"id": "Pedro Américo#40", "artista": "Pedro Américo", "titulo": "Homem a Cavalo - Estudo 6/6", "ano": ""}
+{"id": "Pedro Américo#16", "artista": "Pedro Américo", "titulo": "Fausto e Margarida", "ano": "1500"}
+{"id": "Pedro Américo#20", "artista": "Pedro Américo", "titulo": "São Jerônimo", "ano": "1867"}
+{"id": "Pedro Américo#17", "artista": "Pedro Américo", "titulo": "Retrato de Maria Custódia Guimarães de Almeida", "ano": "1870"}
+{"id": "Pedro Américo#3", "artista": "Pedro Américo", "titulo": "Passagem do Chaco", "ano": "1871"}
+{"id": "Pedro Américo#5", "artista": "Pedro Américo", "titulo": "Batalha de Campo Grande", "ano": "1871"}
+{"id": "Pedro Américo#21", "artista": "Pedro Américo", "titulo": "Fala do trono", "ano": "1872"}
+{"id": "Pedro Américo#1", "artista": "Pedro Américo", "titulo": "Batalha do Avaí", "ano": "1874"}

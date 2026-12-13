@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 160 de 162):
+{"id": "Mandalas · Outras tradições#31", "artista": "Mandalas · Outras tradições", "titulo": "Celestial globe with clockwork", "ano": "1579"}
+{"id": "Mandalas · Outras tradições#33", "artista": "Mandalas · Outras tradições", "titulo": "Man with a Celestial Globe", "ano": "1624"}
+{"id": "Mandalas · Outras tradições#381", "artista": "Mandalas · Outras tradições", "titulo": "Planisfério ou carte generale du monde", "ano": "1668"}
+{"id": "Mandalas · Outras tradições#370", "artista": "Mandalas · Outras tradições", "titulo": "Trompe l'Oeil with Trumpet, Celestial Globe and Proclamation by Frederik III", "ano": "1670"}
+{"id": "Mandalas · Outras tradições#30", "artista": "Mandalas · Outras tradições", "titulo": "Celestial globe · nº 2", "ano": "1695"}
+{"id": "Mandalas · Outras tradições#36", "artista": "Mandalas · Outras tradições", "titulo": "Design for an Altar with a Celestial Subject Above", "ano": "16th century"}
+{"id": "Mandalas · Outras tradições#351", "artista": "Mandalas · Outras tradições", "titulo": "[World]", "ano": "1703"}
+{"id": "Mandalas · Outras tradições#350", "artista": "Mandalas · Outras tradições", "titulo": "Planiglobii Terrestris Cum Utroq. Hemisphaerio Caelesti Generalis Repraesentatio Quam ex novissimis probatissimisque recentium Geographorum scriptis concinnatam", "ano": "1739"}
+{"id": "Mandalas · Outras tradições#379", "artista": "Mandalas · Outras tradições", "titulo": "Mappa Mundi Generalis ad emendatiora exempla adhuc edita jusfu Acad, Geg, scient et eleg. litt. Borufs descripta. /", "ano": "1745"}
+{"id": "Mandalas · Outras tradições#371", "artista": "Mandalas · Outras tradições", "titulo": "Diversi globi terr-aqvei statione variante et visu intercedente per coluros tropicorum, per ambos polos et particul", "ano": "1770"}
+{"id": "Mandalas · Outras tradições#18", "artista": "Mandalas · Outras tradições", "titulo": "Astrology · nº 2", "ano": "17th century"}
+{"id": "Mandalas · Outras tradições#19", "artista": "Mandalas · Outras tradições", "titulo": "Astrology · nº 3", "ano": "17th century"}
+{"id": "Mandalas · Outras tradições#38", "artista": "Mandalas · Outras tradições", "titulo": "Astrology · nº 4", "ano": "17th century"}
+{"id": "Mandalas · Outras tradições#37", "artista": "Mandalas · Outras tradições", "titulo": "Head of Augustus (Gaius Julius Caesar Octavianus 63 B.C.–14 A.D.) wearing the celestial crown", "ano": "17th–18th century"}
+{"id": "Mandalas · Outras tradições#13", "artista": "Mandalas · Outras tradições", "titulo": "Rosácea, Notre-Dame Cathedral, Paris (277. Troyes. 1841. Cathedrale. Gde. Rose. Fichot-Paris [sic])", "ano": "1841"}
+{"id": "Mandalas · Outras tradições#11", "artista": "Mandalas · Outras tradições", "titulo": "[Rose Window]", "ano": "1850s"}
+{"id": "Mandalas · Outras tradições#364", "artista": "Mandalas · Outras tradições", "titulo": "Decoration from \"[A Strappado for the Diuell. Epigrams and satyres alluding to the time, with diuers measures of no lesse delight. By Μισοσυκος to his friend Φι", "ano": "1878"}
+{"id": "Mandalas · Outras tradições#0", "artista": "Mandalas · Outras tradições", "titulo": "Water Jar (Olla) with Rosettes", "ano": "1880s"}
+{"id": "Mandalas · Outras tradições#12", "artista": "Mandalas · Outras tradições", "titulo": "[Pointed Arches, Sculptural Saints, and Rose Window, Amiens Cathedral]", "ano": "1880s"}
+{"id": "Mandalas · Outras tradições#8", "artista": "Mandalas · Outras tradições", "titulo": "Rosette Fragment from the E.G. Raymond Store and Flats, Chicago, Illinois", "ano": "1884 (demolished 1985)"}
+{"id": "Mandalas · Outras tradições#34", "artista": "Mandalas · Outras tradições", "titulo": "The Celestial Art · nº 5", "ano": "1894"}
+{"id": "Mandalas · Outras tradições#373", "artista": "Mandalas · Outras tradições", "titulo": "The celestial world of the World. From the series“Cavalry”", "ano": "1978"}
+{"id": "Mandalas · Outras tradições#361", "artista": "Mandalas · Outras tradições", "titulo": "Cosmic labyrinth III", "ano": "2014"}
+{"id": "Mandalas · Outras tradições#41", "artista": "Mandalas · Outras tradições", "titulo": "Mandala [Екслибрис]", "ano": "2015"}
+{"id": "Mandalas · Outras tradições#352", "artista": "Mandalas · Outras tradições", "titulo": "Zodiac [Екслибрис]", "ano": "2018"}
+{"id": "Mandalas · Outras tradições#365", "artista": "Mandalas · Outras tradições", "titulo": "Symbols of the Tree of Life [Екслибрис]", "ano": "2018"}
+{"id": "Mandalas · Outras tradições#366", "artista": "Mandalas · Outras tradições", "titulo": "The Tree of Life [Екслибрис]", "ano": "2018"}
+{"id": "Mandalas · Outras tradições#363", "artista": "Mandalas · Outras tradições", "titulo": "Pan’s Labyrinth [Екслибрис]", "ano": "2019"}
+{"id": "Mandalas · Outras tradições#354", "artista": "Mandalas · Outras tradições", "titulo": "Zodiac dilemma [Зодиакална дилема] [Екслибрис]", "ano": "2023"}
+{"id": "Mandalas · Outras tradições#14", "artista": "Mandalas · Outras tradições", "titulo": "Panel with Chinese Zodiac", "ano": "8th–9th century"}
+{"id": "Mandalas · Outras tradições#3", "artista": "Mandalas · Outras tradições", "titulo": "Mandala de Surya, the Sun God, and Lesser Planetary Deities", "ano": "Angkor period, 10th century"}
+{"id": "Mandalas · Outras tradições#6", "artista": "Mandalas · Outras tradições", "titulo": "Group of Four Celestial Dancing Beauties", "ano": "Angkor period, 11th century"}
+{"id": "Mandalas · Outras tradições#7", "artista": "Mandalas · Outras tradições", "titulo": "Celestial Beauty (<em>Apsara</em>) in Adoration", "ano": "Champa period,  11th–12th century"}
+{"id": "Mandalas · Outras tradições#22", "artista": "Mandalas · Outras tradições", "titulo": "O alquimista · nº 1", "ano": "after 1558"}
+{"id": "Mandalas · Outras tradições#29", "artista": "Mandalas · Outras tradições", "titulo": "Celestial globe · nº 1", "ano": "after 1621"}
+{"id": "Mandalas · Outras tradições#1", "artista": "Mandalas · Outras tradições", "titulo": "Labirinto Mola Panel", "ano": "before 1960"}
+{"id": "Mandalas · Outras tradições#2", "artista": "Mandalas · Outras tradições", "titulo": "Hours of Queen Isabella the Catholic, Queen of Spain:  Fol. 69r, Christ Carrying the Cross", "ano": "c. 1500"}
+{"id": "Mandalas · Outras tradições#4", "artista": "Mandalas · Outras tradições", "titulo": "\"Slashed Star\" or \"Rose Window\" Quilt", "ano": "c. 1840"}
+{"id": "Mandalas · Outras tradições#25", "artista": "Mandalas · Outras tradições", "titulo": "Temple Pendant with Two Birds Flanking a Tree of Life (front) and Geometric Lead Motifs (back)", "ano": "ca. 1000–1200"}
+{"id": "Mandalas · Outras tradições#15", "artista": "Mandalas · Outras tradições", "titulo": "Two women of the zodiac standing beneath the signs of Libra and Scorpio · nº 1", "ano": "ca. 1517–20"}

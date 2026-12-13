@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 56 de 162):
+{"id": "Georges Seurat#59", "artista": "Georges Seurat", "titulo": "Seascape at Port-en-Bessin, Normandy", "ano": "1888"}
+{"id": "Georges Seurat#4", "artista": "Georges Seurat", "titulo": "Le Chahut", "ano": "1889"}
+{"id": "Georges Seurat#5", "artista": "Georges Seurat", "titulo": "Jovem Maquiando-se", "ano": "1889"}
+{"id": "Georges Seurat#7", "artista": "Georges Seurat", "titulo": "Torre Eiffel", "ano": "1889"}
+{"id": "Georges Seurat#14", "artista": "Georges Seurat", "titulo": "The Seine at La Grande Jatte", "ano": "1889"}
+{"id": "Georges Seurat#31", "artista": "Georges Seurat", "titulo": "The Ladies' Man", "ano": "1889"}
+{"id": "Georges Seurat#46", "artista": "Georges Seurat", "titulo": "Le Chahut (Study I)", "ano": "1889"}
+{"id": "Georges Seurat#8", "artista": "Georges Seurat", "titulo": "O Canal de Gravelines", "ano": "1890"}
+{"id": "Georges Seurat#15", "artista": "Georges Seurat", "titulo": "The Channel at Gravelines, Evening", "ano": "1890"}
+{"id": "Georges Seurat#19", "artista": "Georges Seurat", "titulo": "The Gravelines Channel, towards the sea", "ano": "1890"}
+{"id": "Georges Seurat#29", "artista": "Georges Seurat", "titulo": "The Circus (Study)", "ano": "1890"}
+{"id": "Georges Seurat#41", "artista": "Georges Seurat", "titulo": "Beach at Gravelines", "ano": "1890"}
+{"id": "Georges Seurat#73", "artista": "Georges Seurat", "titulo": "Gravelines Channel", "ano": "1890"}
+{"id": "Georges de La Tour#19", "artista": "Georges de La Tour", "titulo": "The Apostles of Albi", "ano": ""}
+{"id": "Georges de La Tour#32", "artista": "Georges de La Tour", "titulo": "Paintings of penitent Magdalene by La Tour", "ano": ""}
+{"id": "Georges de La Tour#42", "artista": "Georges de La Tour", "titulo": "Saint Sebastian Nursed by Saint Irene", "ano": ""}
+{"id": "Georges de La Tour#45", "artista": "Georges de La Tour", "titulo": "The Image of Saint Alexis", "ano": ""}
+{"id": "Georges de La Tour#34", "artista": "Georges de La Tour", "titulo": "Old Woman", "ano": "1618"}
+{"id": "Georges de La Tour#37", "artista": "Georges de La Tour", "titulo": "Old Man", "ano": "1618"}
+{"id": "Georges de La Tour#11", "artista": "Georges de La Tour", "titulo": "The Musicians' Brawl", "ano": "1620"}
+{"id": "Georges de La Tour#12", "artista": "Georges de La Tour", "titulo": "Job Mocked by his Wife", "ano": "1620"}
+{"id": "Georges de La Tour#17", "artista": "Georges de La Tour", "titulo": "The Penitent St Jerome", "ano": "1620"}
+{"id": "Georges de La Tour#30", "artista": "Georges de La Tour", "titulo": "The Blind Hurdy-Gurdy Player", "ano": "1620"}
+{"id": "Georges de La Tour#39", "artista": "Georges de La Tour", "titulo": "Diogenes", "ano": "1620"}
+{"id": "Georges de La Tour#41", "artista": "Georges de La Tour", "titulo": "São Jerônimo", "ano": "1621"}
+{"id": "Georges de La Tour#20", "artista": "Georges de La Tour", "titulo": "The Hurdy-Gurdy Player with a Dog", "ano": "1622"}
+{"id": "Georges de La Tour#15", "artista": "Georges de La Tour", "titulo": "Peasant couple eating peas", "ano": "1623"}
+{"id": "Georges de La Tour#4", "artista": "Georges de La Tour", "titulo": "Madalena penitente", "ano": "1625"}
+{"id": "Georges de La Tour#13", "artista": "Georges de La Tour", "titulo": "The Hurdy-gurdy Player or The Hurdy-gurdy Player With A Fly", "ano": "1625"}
+{"id": "Georges de La Tour#27", "artista": "Georges de La Tour", "titulo": "Saint Philip", "ano": "1625"}
+{"id": "Georges de La Tour#16", "artista": "Georges de La Tour", "titulo": "St Thomas", "ano": "1627"}
+{"id": "Georges de La Tour#31", "artista": "Georges de La Tour", "titulo": "The money paid", "ano": "1627"}
+{"id": "Georges de La Tour#35", "artista": "Georges de La Tour", "titulo": "Saint Jerome reading a letter", "ano": "1627"}
+{"id": "Georges de La Tour#3", "artista": "Georges de La Tour", "titulo": "A advinha", "ano": "1630"}
+{"id": "Georges de La Tour#24", "artista": "Georges de La Tour", "titulo": "The Cheat with the Ace of Clubs", "ano": "1630"}
+{"id": "Georges de La Tour#40", "artista": "Georges de La Tour", "titulo": "The Repentant Magdalene", "ano": "1630"}
+{"id": "Georges de La Tour#43", "artista": "Georges de La Tour", "titulo": "Saint Sebastian Tended by Irene", "ano": "1632"}
+{"id": "Georges de La Tour#2", "artista": "Georges de La Tour", "titulo": "The Cheat with the Ace of Diamonds", "ano": "1635"}
+{"id": "Georges de La Tour#10", "artista": "Georges de La Tour", "titulo": "Woman Catching Fleas", "ano": "1635"}
+{"id": "Georges de La Tour#5", "artista": "Georges de La Tour", "titulo": "The Repentant Magdalen", "ano": "1637"}

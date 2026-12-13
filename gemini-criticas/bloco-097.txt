@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 97 de 162):
+{"id": "Odilon Redon#24", "artista": "Odilon Redon", "titulo": "Mystery", "ano": "1910"}
+{"id": "Odilon Redon#52", "artista": "Odilon Redon", "titulo": "Flowers in a Vase", "ano": "1910"}
+{"id": "Odilon Redon#1", "artista": "Odilon Redon", "titulo": "The Birth of Venus", "ano": "1912"}
+{"id": "Odilon Redon#15", "artista": "Odilon Redon", "titulo": "Chariot of Apollo", "ano": "1912"}
+{"id": "Odilon Redon#23", "artista": "Odilon Redon", "titulo": "Evocation of Roussel", "ano": "1912"}
+{"id": "Odilon Redon#28", "artista": "Odilon Redon", "titulo": "Two Young Girls among Flowers", "ano": "1912"}
+{"id": "Odilon Redon#50", "artista": "Odilon Redon", "titulo": "Bouquet in a Chinese Vase", "ano": "1912"}
+{"id": "Odilon Redon#54", "artista": "Odilon Redon", "titulo": "Andrômeda", "ano": "1912"}
+{"id": "Odilon Redon#55", "artista": "Odilon Redon", "titulo": "Large Vase with Flowers", "ano": "1912"}
+{"id": "Odilon Redon#0", "artista": "Odilon Redon", "titulo": "The Cyclops", "ano": "1914"}
+{"id": "Odilon Redon#59", "artista": "Odilon Redon", "titulo": "Dante and Beatrice", "ano": "1914"}
+{"id": "Odilon Redon#53", "artista": "Odilon Redon", "titulo": "Bouquet of Flowers in a Green Vase", "ano": "1915"}
+{"id": "Odilon Redon#18", "artista": "Odilon Redon", "titulo": "Fantasmagorie", "ano": "2000"}
+{"id": "Parmigianino#53", "artista": "Parmigianino", "titulo": "Girl's head in profile", "ano": ""}
+{"id": "Parmigianino#56", "artista": "Parmigianino", "titulo": "Saint Cecilia", "ano": ""}
+{"id": "Parmigianino#59", "artista": "Parmigianino", "titulo": "Profile Head of a Youth to the Right", "ano": ""}
+{"id": "Parmigianino#60", "artista": "Parmigianino", "titulo": "A Sphinx, Probably for S. Maria della Steccata, Parma", "ano": ""}
+{"id": "Parmigianino#61", "artista": "Parmigianino", "titulo": "Profile Head of a Young Negro", "ano": ""}
+{"id": "Parmigianino#63", "artista": "Parmigianino", "titulo": "Profile Head of a Man Wearing a Headdress of the Fifteenth Century", "ano": ""}
+{"id": "Parmigianino#64", "artista": "Parmigianino", "titulo": "Four Studies for the Drapery over the Bosom of the Virgin in the \"Madonna dal collo lungo\"", "ano": ""}
+{"id": "Parmigianino#65", "artista": "Parmigianino", "titulo": "Two écorché left legs", "ano": ""}
+{"id": "Parmigianino#66", "artista": "Parmigianino", "titulo": "A Crab", "ano": ""}
+{"id": "Parmigianino#67", "artista": "Parmigianino", "titulo": "Lucretia, Seated on a Bed about to Stab Herself", "ano": ""}
+{"id": "Parmigianino#68", "artista": "Parmigianino", "titulo": "Study for the \"Madonna dal collo lungo\" with the Infant St. John and a Male Saint; a Man Walking to the Left", "ano": ""}
+{"id": "Parmigianino#70", "artista": "Parmigianino", "titulo": "Studies of Saints John the Baptist and Jerome, a Crucifix, and Various Heads (recto); Studies of the Christ Child, a Crucifix, a", "ano": ""}
+{"id": "Parmigianino#71", "artista": "Parmigianino", "titulo": "Figure Study", "ano": ""}
+{"id": "Parmigianino#72", "artista": "Parmigianino", "titulo": "Studies of the Madonna and Child (recto); Studies of the Madonna and Child and of an Architectural Detail (verso)", "ano": ""}
+{"id": "Parmigianino#22", "artista": "Parmigianino", "titulo": "Batismo de Cristo", "ano": "1519"}
+{"id": "Parmigianino#17", "artista": "Parmigianino", "titulo": "Bardi Altarpiece", "ano": "1521"}
+{"id": "Parmigianino#34", "artista": "Parmigianino", "titulo": "O Adoração dos Pastores", "ano": "1521"}
+{"id": "Parmigianino#20", "artista": "Parmigianino", "titulo": "Saint Barbara", "ano": "1522"}
+{"id": "Parmigianino#1", "artista": "Parmigianino", "titulo": "Auto-retrato", "ano": "1523"}
+{"id": "Parmigianino#10", "artista": "Parmigianino", "titulo": "The Circumcision", "ano": "1523"}
+{"id": "Parmigianino#26", "artista": "Parmigianino", "titulo": "Descanso na fuga para o Egito", "ano": "1523"}
+{"id": "Parmigianino#32", "artista": "Parmigianino", "titulo": "Saint with two angels", "ano": "1523"}
+{"id": "Parmigianino#43", "artista": "Parmigianino", "titulo": "Saint Agatha and the Executioner", "ano": "1523"}
+{"id": "Parmigianino#45", "artista": "Parmigianino", "titulo": "Saint Vitalis and the horse", "ano": "1523"}
+{"id": "Parmigianino#47", "artista": "Parmigianino", "titulo": "Saints Stephen and Lawrence", "ano": "1523"}
+{"id": "Parmigianino#49", "artista": "Parmigianino", "titulo": "Saint Cecilia and David", "ano": "1523"}
+{"id": "Parmigianino#51", "artista": "Parmigianino", "titulo": "Saints Apollonia and Lucy", "ano": "1523"}

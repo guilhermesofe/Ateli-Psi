@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 82 de 162):
+{"id": "John William Waterhouse#52", "artista": "John William Waterhouse", "titulo": "Lamia", "ano": "1905"}
+{"id": "John William Waterhouse#57", "artista": "John William Waterhouse", "titulo": "Phyllis and Demophoon", "ano": "1905"}
+{"id": "John William Waterhouse#49", "artista": "John William Waterhouse", "titulo": "The Danaides", "ano": "1906"}
+{"id": "John William Waterhouse#10", "artista": "John William Waterhouse", "titulo": "Jasão e Medeia", "ano": "1907"}
+{"id": "John William Waterhouse#21", "artista": "John William Waterhouse", "titulo": "Gather Ye Rosebuds While Ye May", "ano": "1908"}
+{"id": "John William Waterhouse#56", "artista": "John William Waterhouse", "titulo": "Apollo and Daphne", "ano": "1908"}
+{"id": "John William Waterhouse#65", "artista": "John William Waterhouse", "titulo": "The Bouquet", "ano": "1908"}
+{"id": "John William Waterhouse#15", "artista": "John William Waterhouse", "titulo": "Gather Ye Rosebuds While Ye May (Waterhouse painting 1909)", "ano": "1909"}
+{"id": "John William Waterhouse#60", "artista": "John William Waterhouse", "titulo": "Spring Spreads One Green Lap of Flowers", "ano": "1910"}
+{"id": "John William Waterhouse#74", "artista": "John William Waterhouse", "titulo": "The Rose Bower", "ano": "1910"}
+{"id": "John William Waterhouse#13", "artista": "John William Waterhouse", "titulo": "A Feiticeira", "ano": "1911"}
+{"id": "John William Waterhouse#45", "artista": "John William Waterhouse", "titulo": "The Charmer", "ano": "1911"}
+{"id": "John William Waterhouse#64", "artista": "John William Waterhouse", "titulo": "Sketch for Maidens picking Flowers by a Stream", "ano": "1911"}
+{"id": "John William Waterhouse#69", "artista": "John William Waterhouse", "titulo": "Miss Betty Pollock", "ano": "1911"}
+{"id": "John William Waterhouse#50", "artista": "John William Waterhouse", "titulo": "Penelope and the Suitors", "ano": "1912"}
+{"id": "John William Waterhouse#70", "artista": "John William Waterhouse", "titulo": "Narciso", "ano": "1912"}
+{"id": "John William Waterhouse#71", "artista": "John William Waterhouse", "titulo": "Mrs. Charles Schreiber", "ano": "1912"}
+{"id": "John William Waterhouse#72", "artista": "John William Waterhouse", "titulo": "Sweet Summer", "ano": "1912"}
+{"id": "John William Waterhouse#58", "artista": "John William Waterhouse", "titulo": "A Anunciação", "ano": "1914"}
+{"id": "John William Waterhouse#62", "artista": "John William Waterhouse", "titulo": "The Mystic Wood", "ano": "1914"}
+{"id": "John William Waterhouse#20", "artista": "John William Waterhouse", "titulo": "\"Estou cansada de sombras\", disse a Senhora de Shalott", "ano": "1916"}
+{"id": "John William Waterhouse#24", "artista": "John William Waterhouse", "titulo": "Um Conto de Decamerão", "ano": "1916"}
+{"id": "John William Waterhouse#31", "artista": "John William Waterhouse", "titulo": "O Jardim Encantado", "ano": "1916"}
+{"id": "John William Waterhouse#34", "artista": "John William Waterhouse", "titulo": "Miranda", "ano": "1916"}
+{"id": "John William Waterhouse#68", "artista": "John William Waterhouse", "titulo": "Gathering Almond Blossoms", "ano": "1916"}
+{"id": "John William Waterhouse#76", "artista": "John William Waterhouse", "titulo": "Fair Rosamund", "ano": "1916"}
+{"id": "John William Waterhouse#77", "artista": "John William Waterhouse", "titulo": "Head study for 'The Enchanted Garden'", "ano": "1916"}
+{"id": "Juan Gris#63", "artista": "Juan Gris", "titulo": "Seated Angel (cover design for \"L'Humoriste\")", "ano": "1909"}
+{"id": "Juan Gris#5", "artista": "Juan Gris", "titulo": "Juan Legua", "ano": "1911"}
+{"id": "Juan Gris#10", "artista": "Juan Gris", "titulo": "Houses in Paris", "ano": "1911"}
+{"id": "Juan Gris#14", "artista": "Juan Gris", "titulo": "The Book", "ano": "1911"}
+{"id": "Juan Gris#1", "artista": "Juan Gris", "titulo": "Retrato de Pablo Picasso", "ano": "1912"}
+{"id": "Juan Gris#17", "artista": "Juan Gris", "titulo": "Man in a Café", "ano": "1912"}
+{"id": "Juan Gris#42", "artista": "Juan Gris", "titulo": "Still Life with Flowers", "ano": "1912"}
+{"id": "Juan Gris#3", "artista": "Juan Gris", "titulo": "Violin and Playing Cards on a Table", "ano": "1913"}
+{"id": "Juan Gris#4", "artista": "Juan Gris", "titulo": "Still Life with a Guitar", "ano": "1913"}
+{"id": "Juan Gris#11", "artista": "Juan Gris", "titulo": "Playing Cards and Glass of Beer", "ano": "1913"}
+{"id": "Juan Gris#13", "artista": "Juan Gris", "titulo": "Still Life with a Book", "ano": "1913"}
+{"id": "Juan Gris#15", "artista": "Juan Gris", "titulo": "The Guitar", "ano": "1913"}
+{"id": "Juan Gris#18", "artista": "Juan Gris", "titulo": "Violin and Glass", "ano": "1913"}

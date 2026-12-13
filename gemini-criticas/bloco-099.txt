@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 99 de 162):
+{"id": "Parmigianino#6", "artista": "Parmigianino", "titulo": "Cupido Fazendo Seu Arco", "ano": "1536"}
+{"id": "Parmigianino#69", "artista": "Parmigianino", "titulo": "Portrait of Pier Maria Rossi di San Secondo with a cloak and sword", "ano": "1538"}
+{"id": "Parmigianino#23", "artista": "Parmigianino", "titulo": "The Madonna with Saint Stephen and John the Baptist", "ano": "1539"}
+{"id": "Parmigianino#13", "artista": "Parmigianino", "titulo": "Lucretia", "ano": "1540"}
+{"id": "Parmigianino#30", "artista": "Parmigianino", "titulo": "Portrait of a Man in a Red Beret", "ano": "1540"}
+{"id": "Paul Cézanne#50", "artista": "Paul Cézanne", "titulo": "Still Life with Bread and Eggs", "ano": "1865"}
+{"id": "Paul Cézanne#39", "artista": "Paul Cézanne", "titulo": "O Negro Cipião", "ano": "1867"}
+{"id": "Paul Cézanne#43", "artista": "Paul Cézanne", "titulo": "Achille Emperaire", "ano": "1867"}
+{"id": "Paul Cézanne#67", "artista": "Paul Cézanne", "titulo": "Nature morte à la bouilloire (Still life with kettle)", "ano": "1867"}
+{"id": "Paul Cézanne#8", "artista": "Paul Cézanne", "titulo": "Menina ao Piano", "ano": "1869"}
+{"id": "Paul Cézanne#76", "artista": "Paul Cézanne", "titulo": "Paul Alexis lê um manuscrito a Zola", "ano": "1869"}
+{"id": "Paul Cézanne#47", "artista": "Paul Cézanne", "titulo": "Neve derretida em L'Estaque", "ano": "1870"}
+{"id": "Paul Cézanne#75", "artista": "Paul Cézanne", "titulo": "La Maison du docteur Gachet", "ano": "1872"}
+{"id": "Paul Cézanne#16", "artista": "Paul Cézanne", "titulo": "A Modern Olympia", "ano": "1873"}
+{"id": "Paul Cézanne#9", "artista": "Paul Cézanne", "titulo": "Casa do Carrasco", "ano": "1874"}
+{"id": "Paul Cézanne#70", "artista": "Paul Cézanne", "titulo": "Trois Baigneuses", "ano": "1874"}
+{"id": "Paul Cézanne#24", "artista": "Paul Cézanne", "titulo": "L'Après-midi à Naples [Afternoon in Naples]", "ano": "1875"}
+{"id": "Paul Cézanne#66", "artista": "Paul Cézanne", "titulo": "The pool at Jas de Bouffan", "ano": "1876"}
+{"id": "Paul Cézanne#37", "artista": "Paul Cézanne", "titulo": "The Eternal Feminine", "ano": "1877"}
+{"id": "Paul Cézanne#52", "artista": "Paul Cézanne", "titulo": "Madame Cézanne à la jupe rayée (Madame Cézanne in a Red Armchair)", "ano": "1877"}
+{"id": "Paul Cézanne#74", "artista": "Paul Cézanne", "titulo": "A Tentação de Santo Antão", "ano": "1877"}
+{"id": "Paul Cézanne#34", "artista": "Paul Cézanne", "titulo": "View of Auvers-sur-Oise", "ano": "1878"}
+{"id": "Paul Cézanne#58", "artista": "Paul Cézanne", "titulo": "Le Golfe de Marseille vu de l'Estaque (The Gulf of Marseille Seen from L'Estaque)", "ano": "1878"}
+{"id": "Paul Cézanne#21", "artista": "Paul Cézanne", "titulo": "Pont de Maincy", "ano": "1879"}
+{"id": "Paul Cézanne#35", "artista": "Paul Cézanne", "titulo": "Three Bathers", "ano": "1879"}
+{"id": "Paul Cézanne#53", "artista": "Paul Cézanne", "titulo": "Natureza morta com prato de frutas", "ano": "1879"}
+{"id": "Paul Cézanne#59", "artista": "Paul Cézanne", "titulo": "Les Peupliers", "ano": "1879"}
+{"id": "Paul Cézanne#77", "artista": "Paul Cézanne", "titulo": "The farm of Auvers", "ano": "1879"}
+{"id": "Paul Cézanne#78", "artista": "Paul Cézanne", "titulo": "Artist's portrait with hat", "ano": "1879"}
+{"id": "Paul Cézanne#33", "artista": "Paul Cézanne", "titulo": "A Colina dos Pobres", "ano": "1880"}
+{"id": "Paul Cézanne#45", "artista": "Paul Cézanne", "titulo": "Harlequin (Arlequin)", "ano": "1880"}
+{"id": "Paul Cézanne#49", "artista": "Paul Cézanne", "titulo": "Apples and biscuits", "ano": "1880"}
+{"id": "Paul Cézanne#26", "artista": "Paul Cézanne", "titulo": "Monte Sainte-Victoire e o Viaduto do Vale do Rio Arc", "ano": "1882"}
+{"id": "Paul Cézanne#44", "artista": "Paul Cézanne", "titulo": "Retrato de Louis Guillaume", "ano": "1882"}
+{"id": "Paul Cézanne#65", "artista": "Paul Cézanne", "titulo": "The Road Bridge at L'Estaque", "ano": "1882"}
+{"id": "Paul Cézanne#46", "artista": "Paul Cézanne", "titulo": "Farmhouse and Chestnut Trees at Jas de Bouffan", "ano": "1884"}
+{"id": "Paul Cézanne#11", "artista": "Paul Cézanne", "titulo": "Casa em Frente a Sainte-Victoire Perto de Gardanne", "ano": "1885"}
+{"id": "Paul Cézanne#31", "artista": "Paul Cézanne", "titulo": "The Bather", "ano": "1885"}
+{"id": "Paul Cézanne#41", "artista": "Paul Cézanne", "titulo": "Retrato de Madame Cézanne com Cabelo Solto", "ano": "1885"}
+{"id": "Paul Cézanne#62", "artista": "Paul Cézanne", "titulo": "Retrato de Madame Cézanne", "ano": "1885"}

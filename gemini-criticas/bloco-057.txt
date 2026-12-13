@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 57 de 162):
+{"id": "Georges de La Tour#29", "artista": "Georges de La Tour", "titulo": "Jacob", "ano": "1637"}
+{"id": "Georges de La Tour#47", "artista": "Georges de La Tour", "titulo": "Philip the Apostle", "ano": "1637"}
+{"id": "Georges de La Tour#14", "artista": "Georges de La Tour", "titulo": "Magdalen with the Smoking Flame", "ano": "1640"}
+{"id": "Georges de La Tour#33", "artista": "Georges de La Tour", "titulo": "Boy blowing into a lamp", "ano": "1640"}
+{"id": "Georges de La Tour#36", "artista": "Georges de La Tour", "titulo": "The Hurdy-gurdy Player", "ano": "1640"}
+{"id": "Georges de La Tour#44", "artista": "Georges de La Tour", "titulo": "Young Virgin Mary", "ano": "1640"}
+{"id": "Georges de La Tour#0", "artista": "Georges de La Tour", "titulo": "Magdalene with the Smoking Flame", "ano": "1642"}
+{"id": "Georges de La Tour#1", "artista": "Georges de La Tour", "titulo": "Joseph the Carpenter", "ano": "1642"}
+{"id": "Georges de La Tour#7", "artista": "Georges de La Tour", "titulo": "The Newborn", "ano": "1645"}
+{"id": "Georges de La Tour#9", "artista": "Georges de La Tour", "titulo": "A adoração dos pastores", "ano": "1645"}
+{"id": "Georges de La Tour#25", "artista": "Georges de La Tour", "titulo": "Saint Peter Repentant", "ano": "1645"}
+{"id": "Georges de La Tour#46", "artista": "Georges de La Tour", "titulo": "The Young Singer", "ano": "1645"}
+{"id": "Georges de La Tour#22", "artista": "Georges de La Tour", "titulo": "Smoker", "ano": "1646"}
+{"id": "Georges de La Tour#23", "artista": "Georges de La Tour", "titulo": "A Girl Blowing on a Brazier", "ano": "1647"}
+{"id": "Georges de La Tour#48", "artista": "Georges de La Tour", "titulo": "Saint Anne with the Infant Jesus", "ano": "1647"}
+{"id": "Georges de La Tour#6", "artista": "Georges de La Tour", "titulo": "Saint Sebastian Attended by Saint Irene", "ano": "1649"}
+{"id": "Georges de La Tour#18", "artista": "Georges de La Tour", "titulo": "The Denial of Saint Peter", "ano": "1650"}
+{"id": "Georges de La Tour#21", "artista": "Georges de La Tour", "titulo": "The Dice Players", "ano": "1650"}
+{"id": "Georges de La Tour#28", "artista": "Georges de La Tour", "titulo": "Saint Jude the Apostle", "ano": "1650"}
+{"id": "Georges de La Tour#38", "artista": "Georges de La Tour", "titulo": "The Education of the Virgin", "ano": "1650"}
+{"id": "Georges de La Tour#26", "artista": "Georges de La Tour", "titulo": "Saint John the Baptist in the Desert", "ano": "1651"}
+{"id": "Georges de La Tour#8", "artista": "Georges de La Tour", "titulo": "The Dream of Saint Joseph", "ano": "1700"}
+{"id": "Giotto#23", "artista": "Giotto", "titulo": "Santa Maria Novella Crucifix by Giotto", "ano": "1290"}
+{"id": "Giotto#69", "artista": "Giotto", "titulo": "Madonna of Borgo San Lorenzo", "ano": "1290"}
+{"id": "Giotto#32", "artista": "Giotto", "titulo": "Scenes from the New Testament: Lamentation", "ano": "1291"}
+{"id": "Giotto#51", "artista": "Giotto", "titulo": "Madonna with the laughing Child", "ano": "1291"}
+{"id": "Giotto#71", "artista": "Giotto", "titulo": "St Paul", "ano": "1291"}
+{"id": "Giotto#72", "artista": "Giotto", "titulo": "St Peter", "ano": "1291"}
+{"id": "Giotto#75", "artista": "Giotto", "titulo": "Isaac Rejecting Esau", "ano": "1291"}
+{"id": "Giotto#76", "artista": "Giotto", "titulo": "Joseph in the well", "ano": "1291"}
+{"id": "Giotto#5", "artista": "Giotto", "titulo": "Scenes of the life of Saint Francis", "ano": "1292"}
+{"id": "Giotto#12", "artista": "Giotto", "titulo": "Sermon to the Birds (fresco)", "ano": "1295"}
+{"id": "Giotto#30", "artista": "Giotto", "titulo": "Institution of the Crib at Greccio", "ano": "1295"}
+{"id": "Giotto#50", "artista": "Giotto", "titulo": "Madona com Menino", "ano": "1295"}
+{"id": "Giotto#59", "artista": "Giotto", "titulo": "Exorcism of the Demons at Arezzo", "ano": "1295"}
+{"id": "Giotto#61", "artista": "Giotto", "titulo": "Legenda de São Francisco de Assis, 14 : Milagre da primavera", "ano": "1295"}
+{"id": "Giotto#63", "artista": "Giotto", "titulo": "Ecstasy of St Francis", "ano": "1295"}
+{"id": "Giotto#64", "artista": "Giotto", "titulo": "Stigmatization of St Francis", "ano": "1295"}
+{"id": "Giotto#74", "artista": "Giotto", "titulo": "Vision of the Flaming Chariot", "ano": "1295"}
+{"id": "Giotto#9", "artista": "Giotto", "titulo": "St. Francis of Assisi Receiving the Stigmata", "ano": "1297"}

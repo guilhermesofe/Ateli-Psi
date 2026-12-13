@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 149 de 162):
+{"id": "Mandalas · Europa#39", "artista": "Mandalas · Europa", "titulo": "The Celestial Art · nº 4", "ano": "1894"}
+{"id": "Mandalas · Europa#49", "artista": "Mandalas · Europa", "titulo": "The Labyrinth of Animals; Including Mammals, Birds, Reptiles, & Amphibians - Vol. II", "ano": "1900/08"}
+{"id": "Mandalas · Europa#48", "artista": "Mandalas · Europa", "titulo": "The Labyrinth of Animals; Including Mammals, Birds, Reptiles, & Amphibians - Vol. I", "ano": "1907; 1900/08"}
+{"id": "Mandalas · Europa#44", "artista": "Mandalas · Europa", "titulo": "Little Rosette", "ano": "June 1900"}
+{"id": "Mandalas · Europa#0", "artista": "Mandalas · Europa", "titulo": "Temperance (from the Tarocchi, Series B: Cosmic Principles & Virtues, #34)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#1", "artista": "Mandalas · Europa", "titulo": "Genius of the Sun (from the Tarocchi, series B: Cosmic Principles & Virtues, #31)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#2", "artista": "Mandalas · Europa", "titulo": "Forteza (from the Tarocchi, series B: Cosmic Principles & Virtues, #36)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#3", "artista": "Mandalas · Europa", "titulo": "Faith (from the Tarocchi, series B: Cosmic Principles & Virtues, #40)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#4", "artista": "Mandalas · Europa", "titulo": "Prudence (from the Tarocchi, series B: Cosmic Principles & Virtues, #35)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#5", "artista": "Mandalas · Europa", "titulo": "Hope (from the Tarocchi, series B: Cosmic Principles & Virtues, #39)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#6", "artista": "Mandalas · Europa", "titulo": "Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#7", "artista": "Mandalas · Europa", "titulo": "Genius of the World (from the Tarocchi, series B: Cosmic Principles & Virtues, #33)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#8", "artista": "Mandalas · Europa", "titulo": "Charity (from the Tarocchi, series B: Cosmic Principles & Virtues, #38)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#9", "artista": "Mandalas · Europa", "titulo": "Genius of Time (from the Tarocchi, series B: Cosmic Principles & Virtues, #32)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#11", "artista": "Mandalas · Europa", "titulo": "Jupiter (from the Tarocchi, series A:  Firmaments of the Universe, #46)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#12", "artista": "Mandalas · Europa", "titulo": "Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#13", "artista": "Mandalas · Europa", "titulo": "The Empyrean Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #50)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#14", "artista": "Mandalas · Europa", "titulo": "Mars (from the Tarocchi, series A:  Firmaments of the Universe, #45)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#15", "artista": "Mandalas · Europa", "titulo": "The Angel of the Eighth Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #48)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#16", "artista": "Mandalas · Europa", "titulo": "Venus (from the Tarocchi, series A:  Firmaments of the Universe, #43)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#17", "artista": "Mandalas · Europa", "titulo": "Saturn (from the Tarocchi, series A:  Firmaments of the Universe, #47)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#18", "artista": "Mandalas · Europa", "titulo": "Mercury (from the Tarocchi, series A:  Firmaments of the Universe, #42)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#19", "artista": "Mandalas · Europa", "titulo": "Sun (from the Tarocchi, series A:  Firmaments of the Universe, #44)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#20", "artista": "Mandalas · Europa", "titulo": "The Angel of the Ninth Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #49)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#25", "artista": "Mandalas · Europa", "titulo": "Astrology (from the Tarocchi, series C:  Liberal Arts, #29)", "ano": "before 1467"}
+{"id": "Mandalas · Europa#37", "artista": "Mandalas · Europa", "titulo": "Celestial Venus (recto); Main Hall, Baths of Diocletian (verso)", "ano": "c. 1535"}
+{"id": "Mandalas · Europa#29", "artista": "Mandalas · Europa", "titulo": "The Crucified Christ as the Tree of Life with Monks and Nuns", "ano": "c. 1639"}
+{"id": "Mandalas · Europa#55", "artista": "Mandalas · Europa", "titulo": "Astrology · nº 6", "ano": "ca. 1524–30"}
+{"id": "Mandalas · Europa#53", "artista": "Mandalas · Europa", "titulo": "Design for the Decoration of a Ceiling with the Allegories of the Four Continents and the Signs of the Zodiac", "ano": "ca. 1680–1710"}
+{"id": "Mandalas · Europa#54", "artista": "Mandalas · Europa", "titulo": "Astrology · nº 5", "ano": "early 16th century"}
+{"id": "Mandalas · Europa#52", "artista": "Mandalas · Europa", "titulo": "Game Piece with Zodiac Sign of Cancer or Scorpio", "ano": "mid-12th century"}
+{"id": "Mandalas · Europa#10", "artista": "Mandalas · Europa", "titulo": "Allegorical Figure Holding a Sphere", "ano": "mid-1560s"}
+{"id": "Mandalas · Europa#30", "artista": "Mandalas · Europa", "titulo": "Draped Female Figure with Urn and Wheel of Zodiac", "ano": "n.d."}
+{"id": "Mandalas · Europa#38", "artista": "Mandalas · Europa", "titulo": "Celestial Scene with Angels", "ano": "n.d."}
+{"id": "Mandalas · Europa#45", "artista": "Mandalas · Europa", "titulo": "Astrology · nº 1", "ano": "n.d."}
+{"id": "Mandalas · Japão#39", "artista": "Mandalas · Japão", "titulo": "Case (Inrō) with Design of Zodiac Animals beside Chinese Sages and Scrolls", "ano": ""}
+{"id": "Mandalas · Japão#28", "artista": "Mandalas · Japão", "titulo": "Scroll of Deities of the Diamond World Mandala", "ano": "1083"}
+{"id": "Mandalas · Japão#1", "artista": "Mandalas · Japão", "titulo": "Iconographical Sketch (Zuzō) for the \"Benevolent Kings Sutra Mandala\"", "ano": "1100s"}
+{"id": "Mandalas · Japão#26", "artista": "Mandalas · Japão", "titulo": "Iconographical Drawing of the Mandala of the Wisdom King Aizen", "ano": "1107 (Kashō 2)"}
+{"id": "Mandalas · Japão#24", "artista": "Mandalas · Japão", "titulo": "Iconographic Drawing of a Rainmaking Mandala", "ano": "12th century"}

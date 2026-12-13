@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 12 de 162):
+{"id": "Amedeo Modigliani#40", "artista": "Amedeo Modigliani", "titulo": "Homem Sentado (Apoiado em Bengala)", "ano": "1918"}
+{"id": "Amedeo Modigliani#41", "artista": "Amedeo Modigliani", "titulo": "Woman with Blue Eyes", "ano": "1918"}
+{"id": "Amedeo Modigliani#42", "artista": "Amedeo Modigliani", "titulo": "Little Girl in Blue", "ano": "1918"}
+{"id": "Amedeo Modigliani#45", "artista": "Amedeo Modigliani", "titulo": "Retrato de Madame Hanka Zborowska", "ano": "1918"}
+{"id": "Amedeo Modigliani#51", "artista": "Amedeo Modigliani", "titulo": "Retrato de Jeanne Hébuterne", "ano": "1918"}
+{"id": "Amedeo Modigliani#52", "artista": "Amedeo Modigliani", "titulo": "Portrait of Jeanne Hébuterne in profile", "ano": "1918"}
+{"id": "Amedeo Modigliani#54", "artista": "Amedeo Modigliani", "titulo": "Frontal portrait of Jeanne Hébuterne", "ano": "1918"}
+{"id": "Amedeo Modigliani#64", "artista": "Amedeo Modigliani", "titulo": "Retrato de Léopold Zborowski", "ano": "1918"}
+{"id": "Amedeo Modigliani#9", "artista": "Amedeo Modigliani", "titulo": "Ritratto di Lunia Czechowska con ventaglio", "ano": "1919"}
+{"id": "Amedeo Modigliani#11", "artista": "Amedeo Modigliani", "titulo": "Autorretrato", "ano": "1919"}
+{"id": "Amedeo Modigliani#12", "artista": "Amedeo Modigliani", "titulo": "Árvore e Casa", "ano": "1919"}
+{"id": "Amedeo Modigliani#16", "artista": "Amedeo Modigliani", "titulo": "Jeanne Hébuterne", "ano": "1919"}
+{"id": "Amedeo Modigliani#34", "artista": "Amedeo Modigliani", "titulo": "O Menino", "ano": "1919"}
+{"id": "Amedeo Modigliani#47", "artista": "Amedeo Modigliani", "titulo": "Gypsy Woman with Baby", "ano": "1919"}
+{"id": "Amedeo Modigliani#49", "artista": "Amedeo Modigliani", "titulo": "Girl with a Polka-Dot Blouse", "ano": "1919"}
+{"id": "Amedeo Modigliani#55", "artista": "Amedeo Modigliani", "titulo": "Retrato de Lunia Czechowska (1919)", "ano": "1919"}
+{"id": "Amedeo Modigliani#67", "artista": "Amedeo Modigliani", "titulo": "Blue Eyes (Portrait of Madame Jeanne Hébuterne)", "ano": "1919"}
+{"id": "Amedeo Modigliani#68", "artista": "Amedeo Modigliani", "titulo": "Jeanne Hébuterne in a yellow Sweater", "ano": "1919"}
+{"id": "Amedeo Modigliani#69", "artista": "Amedeo Modigliani", "titulo": "Cypresses and Houses at Cagnes", "ano": "1919"}
+{"id": "Amedeo Modigliani#72", "artista": "Amedeo Modigliani", "titulo": "Jeanne Hebuterne in Red Shawl", "ano": "1919"}
+{"id": "Arnold Böcklin#4", "artista": "Arnold Böcklin", "titulo": "Villa by the Sea", "ano": ""}
+{"id": "Arnold Böcklin#30", "artista": "Arnold Böcklin", "titulo": "Landscape with castle ruins", "ano": "1847"}
+{"id": "Arnold Böcklin#36", "artista": "Arnold Böcklin", "titulo": "Retrato de Jakob Mähly", "ano": "1848"}
+{"id": "Arnold Böcklin#64", "artista": "Arnold Böcklin", "titulo": "Moonlit Landscape", "ano": "1849"}
+{"id": "Arnold Böcklin#42", "artista": "Arnold Böcklin", "titulo": "Roman Landscape", "ano": "1852"}
+{"id": "Arnold Böcklin#44", "artista": "Arnold Böcklin", "titulo": "Centaurus and Nymph", "ano": "1855"}
+{"id": "Arnold Böcklin#61", "artista": "Arnold Böcklin", "titulo": "Forest Landscape with Reclining Pan", "ano": "1855"}
+{"id": "Arnold Böcklin#45", "artista": "Arnold Böcklin", "titulo": "Rocky hill country with bridge", "ano": "1858"}
+{"id": "Arnold Böcklin#29", "artista": "Arnold Böcklin", "titulo": "Campagna Landscape", "ano": "1859"}
+{"id": "Arnold Böcklin#55", "artista": "Arnold Böcklin", "titulo": "Zelfportret", "ano": "1862"}
+{"id": "Arnold Böcklin#14", "artista": "Arnold Böcklin", "titulo": "Faun whistling to a Blackbird", "ano": "1863"}
+{"id": "Arnold Böcklin#25", "artista": "Arnold Böcklin", "titulo": "The Artist and his Wife", "ano": "1863"}
+{"id": "Arnold Böcklin#27", "artista": "Arnold Böcklin", "titulo": "The sculptor Joseph von Kopf", "ano": "1863"}
+{"id": "Arnold Böcklin#28", "artista": "Arnold Böcklin", "titulo": "Angela Böcklin with a red hairnet", "ano": "1863"}
+{"id": "Arnold Böcklin#37", "artista": "Arnold Böcklin", "titulo": "Cabeça de a Roman", "ano": "1863"}
+{"id": "Arnold Böcklin#38", "artista": "Arnold Böcklin", "titulo": "Retrato de Augusto Fratelli", "ano": "1864"}
+{"id": "Arnold Böcklin#40", "artista": "Arnold Böcklin", "titulo": "Villa by the Sea, version I", "ano": "1864"}
+{"id": "Arnold Böcklin#20", "artista": "Arnold Böcklin", "titulo": "Villa by the Sea, version II", "ano": "1865"}
+{"id": "Arnold Böcklin#15", "artista": "Arnold Böcklin", "titulo": "The complaint of the shepherd", "ano": "1866"}
+{"id": "Arnold Böcklin#60", "artista": "Arnold Böcklin", "titulo": "Nymphe with Horn of Plenty", "ano": "1866"}

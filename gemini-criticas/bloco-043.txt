@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 43 de 162):
+{"id": "Fernand Léger#45", "artista": "Fernand Léger", "titulo": "Woman with a vase", "ano": "1925"}
+{"id": "Fernand Léger#15", "artista": "Fernand Léger", "titulo": "Musical Instruments", "ano": "1926"}
+{"id": "Fernand Léger#33", "artista": "Fernand Léger", "titulo": "Woman", "ano": "1926"}
+{"id": "Fernand Léger#4", "artista": "Fernand Léger", "titulo": "Three Women on Red Background", "ano": "1927"}
+{"id": "Fernand Léger#44", "artista": "Fernand Léger", "titulo": "The dancers with the keys, study", "ano": "1928"}
+{"id": "Fernand Léger#22", "artista": "Fernand Léger", "titulo": "Mona Lisa with keys", "ano": "1930"}
+{"id": "Fernand Léger#54", "artista": "Fernand Léger", "titulo": "The dancers with the keys", "ano": "1930"}
+{"id": "Fernand Léger#59", "artista": "Fernand Léger", "titulo": "The Blue Dancer", "ano": "1930"}
+{"id": "Fernand Léger#26", "artista": "Fernand Léger", "titulo": "The Acrobats in Grey", "ano": "1940"}
+{"id": "Fernand Léger#28", "artista": "Fernand Léger", "titulo": "The Divers (Red and Black)", "ano": "1942"}
+{"id": "Fernand Léger#39", "artista": "Fernand Léger", "titulo": "The Wheels", "ano": "1945"}
+{"id": "Fernand Léger#0", "artista": "Fernand Léger", "titulo": "Battle of the Bulge Monument", "ano": "1946"}
+{"id": "Fernand Léger#1", "artista": "Fernand Léger", "titulo": "Église Notre-Dame de Toute Grâce du Plateau d'Assy", "ano": "1946"}
+{"id": "Fernand Léger#49", "artista": "Fernand Léger", "titulo": "La Fermière", "ano": "1953"}
+{"id": "Fra Angelico#1", "artista": "Fra Angelico", "titulo": "Anunciação", "ano": "1420"}
+{"id": "Fra Angelico#7", "artista": "Fra Angelico", "titulo": "Pala di Fiesole", "ano": "1420"}
+{"id": "Fra Angelico#15", "artista": "Fra Angelico", "titulo": "Tríptico de São Pedro Mártir", "ano": "1420"}
+{"id": "Fra Angelico#29", "artista": "Fra Angelico", "titulo": "Madonna and Child with Four Аngels", "ano": "1420"}
+{"id": "Fra Angelico#45", "artista": "Fra Angelico", "titulo": "Thebaid", "ano": "1420"}
+{"id": "Fra Angelico#51", "artista": "Fra Angelico", "titulo": "Compagnia di San Francesco altarpiece", "ano": "1420"}
+{"id": "Fra Angelico#72", "artista": "Fra Angelico", "titulo": "Madonna and Child Enthroned and Twelve Angels", "ano": "1420"}
+{"id": "Fra Angelico#73", "artista": "Fra Angelico", "titulo": "A Bishop Saint", "ano": "1425"}
+{"id": "Fra Angelico#75", "artista": "Fra Angelico", "titulo": "Deus o Pai", "ano": "1425"}
+{"id": "Fra Angelico#27", "artista": "Fra Angelico", "titulo": "Madonna of the Pomegranate", "ano": "1426"}
+{"id": "Fra Angelico#42", "artista": "Fra Angelico", "titulo": "Predella of Saints James and Lucia", "ano": "1426"}
+{"id": "Fra Angelico#66", "artista": "Fra Angelico", "titulo": "Predella with scenes from Saint Francis", "ano": "1429"}
+{"id": "Fra Angelico#2", "artista": "Fra Angelico", "titulo": "Adoração dos Reis Magos", "ano": "1430"}
+{"id": "Fra Angelico#9", "artista": "Fra Angelico", "titulo": "Anunciação de Cortona", "ano": "1430"}
+{"id": "Fra Angelico#11", "artista": "Fra Angelico", "titulo": "Madonna and Child with Saints Dominic and Thomas Aquinas", "ano": "1430"}
+{"id": "Fra Angelico#14", "artista": "Fra Angelico", "titulo": "Anunciação de San Giovanni Valdarno", "ano": "1430"}
+{"id": "Fra Angelico#23", "artista": "Fra Angelico", "titulo": "Tríptico de Cortona", "ano": "1430"}
+{"id": "Fra Angelico#39", "artista": "Fra Angelico", "titulo": "Annalena Altarpiece", "ano": "1430"}
+{"id": "Fra Angelico#47", "artista": "Fra Angelico", "titulo": "Christ crowned with thorns", "ano": "1430"}
+{"id": "Fra Angelico#74", "artista": "Fra Angelico", "titulo": "Beheading of St. John the Baptist and Herod's Banquet", "ano": "1430"}
+{"id": "Fra Angelico#12", "artista": "Fra Angelico", "titulo": "O Juízo Final", "ano": "1431"}
+{"id": "Fra Angelico#6", "artista": "Fra Angelico", "titulo": "Madona da Humildade", "ano": "1433"}
+{"id": "Fra Angelico#20", "artista": "Fra Angelico", "titulo": "Tabernacle of the Linaioli", "ano": "1433"}
+{"id": "Fra Angelico#8", "artista": "Fra Angelico", "titulo": "Coroação da Virgem", "ano": "1434"}
+{"id": "Fra Angelico#17", "artista": "Fra Angelico", "titulo": "A Deposição", "ano": "1436"}
+{"id": "Fra Angelico#13", "artista": "Fra Angelico", "titulo": "Crucificação com os enlutados e São Domingos", "ano": "1438"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 138 de 162):
+{"id": "Élisabeth Vigée Le Brun#30", "artista": "Élisabeth Vigée Le Brun", "titulo": "The Duchesse de Berry in a Blue Velvet Dress", "ano": "1824"}
+{"id": "Mandalas · China#0", "artista": "Mandalas · China", "titulo": "Thangka · nº 1", "ano": "1368–1424"}
+{"id": "Mandalas · China#12", "artista": "Mandalas · China", "titulo": "Chinese zodiac figure, tiger", "ano": "13th century"}
+{"id": "Mandalas · China#13", "artista": "Mandalas · China", "titulo": "Chinese zodiac figure, pig", "ano": "13th century"}
+{"id": "Mandalas · China#14", "artista": "Mandalas · China", "titulo": "Chinese zodiac figure, snake", "ano": "13th century"}
+{"id": "Mandalas · China#21", "artista": "Mandalas · China", "titulo": "Chinese zodiac figure, mouse", "ano": "13th century"}
+{"id": "Mandalas · China#2", "artista": "Mandalas · China", "titulo": "Zhang Qian Chances upon Douniu Celestial Palace", "ano": "1723–95"}
+{"id": "Mandalas · China#4", "artista": "Mandalas · China", "titulo": "Three prints: Zhang Qian Chances upon Douniu Celestial Palace; The Twenty Four Paragons of Filial Piety; A Scene of Early Spring", "ano": "1723–95"}
+{"id": "Mandalas · China#1", "artista": "Mandalas · China", "titulo": "Eight Immortals and Twelve Zodiac Animals · nº 1", "ano": "1736–95"}
+{"id": "Mandalas · China#30", "artista": "Mandalas · China", "titulo": "Daoist priest’s ritual robe with celestial palace · nº 2", "ano": "1820"}
+{"id": "Mandalas · China#25", "artista": "Mandalas · China", "titulo": "Eight Immortals and Twelve Zodiac Animals · nº 2", "ano": "18th century"}
+{"id": "Mandalas · China#18", "artista": "Mandalas · China", "titulo": "Twelve animals of the Chinese zodiac", "ano": "18th–19th century"}
+{"id": "Mandalas · China#3", "artista": "Mandalas · China", "titulo": "Square Urn with Celestial Guardians", "ano": "700s"}
+{"id": "Mandalas · China#16", "artista": "Mandalas · China", "titulo": "Set of twelve zodiac animals", "ano": "8th century"}
+{"id": "Mandalas · China#5", "artista": "Mandalas · China", "titulo": "Taima Mandala · nº 2", "ano": "Late 18th century"}
+{"id": "Mandalas · China#7", "artista": "Mandalas · China", "titulo": "One of the Five Celestial Buddhas, Seated with Hands in Gestures of Meditation (Dhyanamudra) and Reassurance (Abhaymudra)", "ano": "Ming dynasty (1368–1644), Yongle period (1403–24)"}
+{"id": "Mandalas · China#8", "artista": "Mandalas · China", "titulo": "Head of a Celestial Official", "ano": "Ming dynasty (1368–1662); 15th–16th century"}
+{"id": "Mandalas · China#6", "artista": "Mandalas · China", "titulo": "Snuff Bottle with Zodiac Animals", "ano": "Qing dynasty (1644–1911), Yongzheng reign mark and period (1723–1735)"}
+{"id": "Mandalas · China#28", "artista": "Mandalas · China", "titulo": "Three Celestial Attendants", "ano": "ca. 6th–7th century"}
+{"id": "Mandalas · China#10", "artista": "Mandalas · China", "titulo": "Mandala de Vajradhara, Manjushri and Sadakshari -Lokeshvara", "ano": "dated 1479"}
+{"id": "Mandalas · China#9", "artista": "Mandalas · China", "titulo": "Base for a mandala", "ano": "first half 15th century"}
+{"id": "Mandalas · China#11", "artista": "Mandalas · China", "titulo": "Zodiac figure: dragon", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#15", "artista": "Mandalas · China", "titulo": "Zodiac figure: tiger", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#17", "artista": "Mandalas · China", "titulo": "Zodiac figure: dog", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#19", "artista": "Mandalas · China", "titulo": "Zodiac figure: monkey", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#20", "artista": "Mandalas · China", "titulo": "Zodiac figure: pig", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#22", "artista": "Mandalas · China", "titulo": "Zodiac figure: rooster", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#23", "artista": "Mandalas · China", "titulo": "Zodiac figure: snake", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#24", "artista": "Mandalas · China", "titulo": "Zodiac figure: rat", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#26", "artista": "Mandalas · China", "titulo": "Zodiac figure: goat", "ano": "late 17th–early 18th century"}
+{"id": "Mandalas · China#29", "artista": "Mandalas · China", "titulo": "Daoist priest’s ritual robe with celestial palace · nº 1", "ano": "late 18th century"}
+{"id": "Mandalas · China#31", "artista": "Mandalas · China", "titulo": "Daoist priest’s ritual robe with celestial palace · nº 3", "ano": "late 18th century"}
+{"id": "Mandalas · China#27", "artista": "Mandalas · China", "titulo": "Zodiac figure: rabbit", "ano": "latee 17tth–early 18th century"}
+{"id": "Mandalas · Europa#56", "artista": "Mandalas · Europa", "titulo": "Thangka · nº 15", "ano": ""}
+{"id": "Mandalas · Europa#57", "artista": "Mandalas · Europa", "titulo": "Sakyamuni", "ano": ""}
+{"id": "Mandalas · Europa#58", "artista": "Mandalas · Europa", "titulo": "MODELE POUR TAPIS - EMBRASEMENT DE FENETRE", "ano": ""}
+{"id": "Mandalas · Europa#59", "artista": "Mandalas · Europa", "titulo": "Amiens. Catedral. Nave Esteva Marata, J.", "ano": ""}
+{"id": "Mandalas · Europa#60", "artista": "Mandalas · Europa", "titulo": "Chartres. Catedral Esteva Marata, J.", "ano": ""}
+{"id": "Mandalas · Europa#61", "artista": "Mandalas · Europa", "titulo": "Amiens. Cathedral. General view Esteva Marata, J.", "ano": ""}
+{"id": "Mandalas · Europa#62", "artista": "Mandalas · Europa", "titulo": "Rouen Cathedral, South Transept Door (reversed) · nº 1", "ano": ""}

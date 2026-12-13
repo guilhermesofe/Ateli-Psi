@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 62 de 162):
+{"id": "Gustave Caillebotte#42", "artista": "Gustave Caillebotte", "titulo": "View Seen Through a Balcony", "ano": "1880"}
+{"id": "Gustave Caillebotte#45", "artista": "Gustave Caillebotte", "titulo": "Man on a Balcony", "ano": "1880"}
+{"id": "Gustave Caillebotte#59", "artista": "Gustave Caillebotte", "titulo": "Cliffs in Normandy", "ano": "1880"}
+{"id": "Gustave Caillebotte#67", "artista": "Gustave Caillebotte", "titulo": "La Place Saint-Augustin", "ano": "1880"}
+{"id": "Gustave Caillebotte#11", "artista": "Gustave Caillebotte", "titulo": "The Bezique Game", "ano": "1881"}
+{"id": "Gustave Caillebotte#19", "artista": "Gustave Caillebotte", "titulo": "Retrato de Richard Gallo", "ano": "1881"}
+{"id": "Gustave Caillebotte#27", "artista": "Gustave Caillebotte", "titulo": "Fruit Displayed on a Stand", "ano": "1881"}
+{"id": "Gustave Caillebotte#12", "artista": "Gustave Caillebotte", "titulo": "The Uphill Path", "ano": "1882"}
+{"id": "Gustave Caillebotte#20", "artista": "Gustave Caillebotte", "titulo": "Calf's Head and Ox Tongue", "ano": "1882"}
+{"id": "Gustave Caillebotte#32", "artista": "Gustave Caillebotte", "titulo": "Garden at Trouville", "ano": "1882"}
+{"id": "Gustave Caillebotte#33", "artista": "Gustave Caillebotte", "titulo": "Blossoming Tree", "ano": "1882"}
+{"id": "Gustave Caillebotte#51", "artista": "Gustave Caillebotte", "titulo": "Yellow Roses in a Vase", "ano": "1882"}
+{"id": "Gustave Caillebotte#52", "artista": "Gustave Caillebotte", "titulo": "Villa at Trouville", "ano": "1882"}
+{"id": "Gustave Caillebotte#54", "artista": "Gustave Caillebotte", "titulo": "Woman Seated on a Red-Flowered Sofa", "ano": "1882"}
+{"id": "Gustave Caillebotte#57", "artista": "Gustave Caillebotte", "titulo": "Cottage in Trouville", "ano": "1882"}
+{"id": "Gustave Caillebotte#62", "artista": "Gustave Caillebotte", "titulo": "rib of beef", "ano": "1882"}
+{"id": "Gustave Caillebotte#24", "artista": "Gustave Caillebotte", "titulo": "Henri Cordier", "ano": "1883"}
+{"id": "Gustave Caillebotte#34", "artista": "Gustave Caillebotte", "titulo": "bouquet of roses in a cristal vase", "ano": "1883"}
+{"id": "Gustave Caillebotte#61", "artista": "Gustave Caillebotte", "titulo": "Avenue of the Villa des Fleurs in Trouville", "ano": "1883"}
+{"id": "Gustave Caillebotte#6", "artista": "Gustave Caillebotte", "titulo": "Man at His Bath", "ano": "1884"}
+{"id": "Gustave Caillebotte#17", "artista": "Gustave Caillebotte", "titulo": "Man dries his leg", "ano": "1884"}
+{"id": "Gustave Caillebotte#23", "artista": "Gustave Caillebotte", "titulo": "Richard Gallo and His Dog at Petit Gennevilliers", "ano": "1884"}
+{"id": "Gustave Caillebotte#31", "artista": "Gustave Caillebotte", "titulo": "Villas at Trouville", "ano": "1884"}
+{"id": "Gustave Caillebotte#36", "artista": "Gustave Caillebotte", "titulo": "The Yellow Fields at Gennevilliers", "ano": "1884"}
+{"id": "Gustave Caillebotte#63", "artista": "Gustave Caillebotte", "titulo": "The Woman with Roses", "ano": "1884"}
+{"id": "Gustave Caillebotte#43", "artista": "Gustave Caillebotte", "titulo": "The Seine and the Railroad Bridge at Argenteuil", "ano": "1885"}
+{"id": "Gustave Caillebotte#56", "artista": "Gustave Caillebotte", "titulo": "Sunflowers along the Seine", "ano": "1885"}
+{"id": "Gustave Caillebotte#8", "artista": "Gustave Caillebotte", "titulo": "Voiliers à Argenteuil", "ano": "1888"}
+{"id": "Gustave Caillebotte#39", "artista": "Gustave Caillebotte", "titulo": "Drying laundry at the bank of the Seine, Petit Gennevilliers", "ano": "1888"}
+{"id": "Gustave Caillebotte#40", "artista": "Gustave Caillebotte", "titulo": "The banks of the Seine", "ano": "1891"}
+{"id": "Gustave Caillebotte#65", "artista": "Gustave Caillebotte", "titulo": "The Yellow Boat", "ano": "1891"}
+{"id": "Gustave Caillebotte#35", "artista": "Gustave Caillebotte", "titulo": "Auto-retrato", "ano": "1892"}
+{"id": "Gustave Caillebotte#49", "artista": "Gustave Caillebotte", "titulo": "Retrato de Pierre Rabot", "ano": "1892"}
+{"id": "Gustave Caillebotte#26", "artista": "Gustave Caillebotte", "titulo": "White and yellow chrysanthemums. Petit Gennevilliers garden", "ano": "1893"}
+{"id": "Gustave Caillebotte#28", "artista": "Gustave Caillebotte", "titulo": "Garden entrance, Petit Gennevilliers", "ano": "1893"}
+{"id": "Gustave Caillebotte#48", "artista": "Gustave Caillebotte", "titulo": "Sailing ship on the Seine at Argenteuil", "ano": "1893"}
+{"id": "Gustave Courbet#47", "artista": "Gustave Courbet", "titulo": "Still Life with Fruit", "ano": ""}
+{"id": "Gustave Courbet#57", "artista": "Gustave Courbet", "titulo": "Juliette Courbet at the Age of Ten", "ano": "1841"}
+{"id": "Gustave Courbet#16", "artista": "Gustave Courbet", "titulo": "Autorretrato com um cachorro preto", "ano": "1842"}
+{"id": "Gustave Courbet#18", "artista": "Gustave Courbet", "titulo": "The Bacchante", "ano": "1844"}

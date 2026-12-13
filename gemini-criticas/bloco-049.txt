@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 49 de 162):
+{"id": "Franz Marc#38", "artista": "Franz Marc", "titulo": "Cats on a red cloth", "ano": "1909"}
+{"id": "Franz Marc#41", "artista": "Franz Marc", "titulo": "Two Cats", "ano": "1909"}
+{"id": "Franz Marc#61", "artista": "Franz Marc", "titulo": "Little oak tree", "ano": "1909"}
+{"id": "Franz Marc#15", "artista": "Franz Marc", "titulo": "horse in a landscape", "ano": "1910"}
+{"id": "Franz Marc#36", "artista": "Franz Marc", "titulo": "nude with Cat", "ano": "1910"}
+{"id": "Franz Marc#37", "artista": "Franz Marc", "titulo": "Grazing Horses III", "ano": "1910"}
+{"id": "Franz Marc#48", "artista": "Franz Marc", "titulo": "Grazing Horses I", "ano": "1910"}
+{"id": "Franz Marc#71", "artista": "Franz Marc", "titulo": "Cows under trees", "ano": "1910"}
+{"id": "Franz Marc#1", "artista": "Franz Marc", "titulo": "Blue Horse I", "ano": "1911"}
+{"id": "Franz Marc#2", "artista": "Franz Marc", "titulo": "Horses in landscape", "ano": "1911"}
+{"id": "Franz Marc#3", "artista": "Franz Marc", "titulo": "Yellow Cow", "ano": "1911"}
+{"id": "Franz Marc#5", "artista": "Franz Marc", "titulo": "The Large Blue Horses", "ano": "1911"}
+{"id": "Franz Marc#7", "artista": "Franz Marc", "titulo": "Fox", "ano": "1911"}
+{"id": "Franz Marc#24", "artista": "Franz Marc", "titulo": "Dog Lying in the snow", "ano": "1911"}
+{"id": "Franz Marc#25", "artista": "Franz Marc", "titulo": "Cat behind a tree", "ano": "1911"}
+{"id": "Franz Marc#27", "artista": "Franz Marc", "titulo": "Retrato de Henri Rousseau", "ano": "1911"}
+{"id": "Franz Marc#49", "artista": "Franz Marc", "titulo": "Small Blue Horses", "ano": "1911"}
+{"id": "Franz Marc#50", "artista": "Franz Marc", "titulo": "Grazing Horses IV", "ano": "1911"}
+{"id": "Franz Marc#51", "artista": "Franz Marc", "titulo": "Blue Horse II", "ano": "1911"}
+{"id": "Franz Marc#55", "artista": "Franz Marc", "titulo": "Hay stacks in the snow", "ano": "1911"}
+{"id": "Franz Marc#56", "artista": "Franz Marc", "titulo": "Deer in the snow", "ano": "1911"}
+{"id": "Franz Marc#64", "artista": "Franz Marc", "titulo": "Mountains", "ano": "1911"}
+{"id": "Franz Marc#76", "artista": "Franz Marc", "titulo": "White Bull", "ano": "1911"}
+{"id": "Franz Marc#77", "artista": "Franz Marc", "titulo": "Young Boy with a Lamb; The Good Shepherd", "ano": "1911"}
+{"id": "Franz Marc#6", "artista": "Franz Marc", "titulo": "Cavalo azul", "ano": "1912"}
+{"id": "Franz Marc#11", "artista": "Franz Marc", "titulo": "The Dream", "ano": "1912"}
+{"id": "Franz Marc#16", "artista": "Franz Marc", "titulo": "The Little Yellow Horses", "ano": "1912"}
+{"id": "Franz Marc#17", "artista": "Franz Marc", "titulo": "Tiger", "ano": "1912"}
+{"id": "Franz Marc#26", "artista": "Franz Marc", "titulo": "The Little Monkey", "ano": "1912"}
+{"id": "Franz Marc#28", "artista": "Franz Marc", "titulo": "Deer in the woods II", "ano": "1912"}
+{"id": "Franz Marc#29", "artista": "Franz Marc", "titulo": "Deer in a Monastery Garden", "ano": "1912"}
+{"id": "Franz Marc#30", "artista": "Franz Marc", "titulo": "Cows Red Green Yellow", "ano": "1912"}
+{"id": "Franz Marc#35", "artista": "Franz Marc", "titulo": "Three Animals", "ano": "1912"}
+{"id": "Franz Marc#39", "artista": "Franz Marc", "titulo": "Girl with Cat II", "ano": "1912"}
+{"id": "Franz Marc#40", "artista": "Franz Marc", "titulo": "Two Cats, Blue and Yellow", "ano": "1912"}
+{"id": "Franz Marc#47", "artista": "Franz Marc", "titulo": "Red and Blue Horses", "ano": "1912"}
+{"id": "Franz Marc#52", "artista": "Franz Marc", "titulo": "The green horse", "ano": "1912"}
+{"id": "Franz Marc#60", "artista": "Franz Marc", "titulo": "In the rain", "ano": "1912"}
+{"id": "Franz Marc#70", "artista": "Franz Marc", "titulo": "The White Cat", "ano": "1912"}
+{"id": "Franz Marc#72", "artista": "Franz Marc", "titulo": "Tiger in the Jungle", "ano": "1912"}

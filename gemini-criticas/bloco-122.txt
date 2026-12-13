@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 122 de 162):
+{"id": "Ticiano#49", "artista": "Ticiano", "titulo": "A Queda do Homem", "ano": "1550"}
+{"id": "Ticiano#63", "artista": "Ticiano", "titulo": "Venus and Music", "ano": "1550"}
+{"id": "Ticiano#45", "artista": "Ticiano", "titulo": "Philip II in Armour", "ano": "1551"}
+{"id": "Ticiano#67", "artista": "Ticiano", "titulo": "Jupiter and Antiope", "ano": "1551"}
+{"id": "Ticiano#72", "artista": "Ticiano", "titulo": "La Gloria", "ano": "1552"}
+{"id": "Ticiano#33", "artista": "Ticiano", "titulo": "Vênus e Adônis", "ano": "1554"}
+{"id": "Ticiano#53", "artista": "Ticiano", "titulo": "Perseu e Andrômeda", "ano": "1554"}
+{"id": "Ticiano#28", "artista": "Ticiano", "titulo": "Diana and Callisto", "ano": "1557"}
+{"id": "Ticiano#73", "artista": "Ticiano", "titulo": "The Martyrdom of Saint Lawrence", "ano": "1558"}
+{"id": "Ticiano#51", "artista": "Ticiano", "titulo": "O Sepultamento", "ano": "1559"}
+{"id": "Ticiano#37", "artista": "Ticiano", "titulo": "Anunciação", "ano": "1564"}
+{"id": "Ticiano#38", "artista": "Ticiano", "titulo": "Retrato de Jacopo Strada", "ano": "1567"}
+{"id": "Ticiano#42", "artista": "Ticiano", "titulo": "A Morte de Acteon", "ano": "1567"}
+{"id": "Ticiano#74", "artista": "Ticiano", "titulo": "São Sebastião", "ano": "1570"}
+{"id": "Ticiano#36", "artista": "Ticiano", "titulo": "The Flaying of Marsyas", "ano": "1573"}
+{"id": "Ticiano#68", "artista": "Ticiano", "titulo": "Religion saved by Spain", "ano": "1573"}
+{"id": "Ticiano#60", "artista": "Ticiano", "titulo": "Políptico de Averoldi", "ano": "1600"}
+{"id": "Umberto Boccioni#65", "artista": "Umberto Boccioni", "titulo": "Paisagem", "ano": ""}
+{"id": "Umberto Boccioni#38", "artista": "Umberto Boccioni", "titulo": "Young Man on a Riverbank", "ano": "1902"}
+{"id": "Umberto Boccioni#32", "artista": "Umberto Boccioni", "titulo": "La signora Virginia", "ano": "1905"}
+{"id": "Umberto Boccioni#39", "artista": "Umberto Boccioni", "titulo": "Auto-retrato", "ano": "1905"}
+{"id": "Umberto Boccioni#49", "artista": "Umberto Boccioni", "titulo": "Two Old Women Sitting", "ano": "1907"}
+{"id": "Umberto Boccioni#52", "artista": "Umberto Boccioni", "titulo": "The Grand Canal in Venice", "ano": "1907"}
+{"id": "Umberto Boccioni#61", "artista": "Umberto Boccioni", "titulo": "The Mother", "ano": "1907"}
+{"id": "Umberto Boccioni#14", "artista": "Umberto Boccioni", "titulo": "Contadini al lavoro", "ano": "1908"}
+{"id": "Umberto Boccioni#21", "artista": "Umberto Boccioni", "titulo": "Autoritratto di Umberto Boccioni", "ano": "1908"}
+{"id": "Umberto Boccioni#28", "artista": "Umberto Boccioni", "titulo": "Lombard countryside", "ano": "1908"}
+{"id": "Umberto Boccioni#41", "artista": "Umberto Boccioni", "titulo": "Romanzo di una cucitrice (Boccioni)", "ano": "1908"}
+{"id": "Umberto Boccioni#43", "artista": "Umberto Boccioni", "titulo": "Study for peasants at work", "ano": "1908"}
+{"id": "Umberto Boccioni#47", "artista": "Umberto Boccioni", "titulo": "moorland", "ano": "1908"}
+{"id": "Umberto Boccioni#48", "artista": "Umberto Boccioni", "titulo": "Landscape of Via Ripamonti of Milano", "ano": "1908"}
+{"id": "Umberto Boccioni#64", "artista": "Umberto Boccioni", "titulo": "Study for the Lombard countryside", "ano": "1908"}
+{"id": "Umberto Boccioni#5", "artista": "Umberto Boccioni", "titulo": "Três Mulheres", "ano": "1909"}
+{"id": "Umberto Boccioni#9", "artista": "Umberto Boccioni", "titulo": "Officine a Porta Romana", "ano": "1909"}
+{"id": "Umberto Boccioni#15", "artista": "Umberto Boccioni", "titulo": "Twilight at Porta Romana", "ano": "1909"}
+{"id": "Umberto Boccioni#18", "artista": "Umberto Boccioni", "titulo": "Farmer at work", "ano": "1909"}
+{"id": "Umberto Boccioni#19", "artista": "Umberto Boccioni", "titulo": "Il Mattino", "ano": "1909"}
+{"id": "Umberto Boccioni#51", "artista": "Umberto Boccioni", "titulo": "Retrato de Mrs. Adalgisa Maffi", "ano": "1909"}
+{"id": "Umberto Boccioni#1", "artista": "Umberto Boccioni", "titulo": "The City Rises", "ano": "1910"}
+{"id": "Umberto Boccioni#6", "artista": "Umberto Boccioni", "titulo": "Rixa na galeria", "ano": "1910"}

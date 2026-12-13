@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 111 de 162):
+{"id": "Pierre-Auguste Renoir#72", "artista": "Pierre-Auguste Renoir", "titulo": "In the Garden", "ano": "1885"}
+{"id": "Pierre-Auguste Renoir#66", "artista": "Pierre-Auguste Renoir", "titulo": "The Braid", "ano": "1886"}
+{"id": "Pierre-Auguste Renoir#55", "artista": "Pierre-Auguste Renoir", "titulo": "Mulher Jovem com Gargantilha Azul", "ano": "1888"}
+{"id": "Pierre-Auguste Renoir#73", "artista": "Pierre-Auguste Renoir", "titulo": "The Daughters of Catulle Mendès", "ano": "1888"}
+{"id": "Pierre-Auguste Renoir#79", "artista": "Pierre-Auguste Renoir", "titulo": "Retrato de Stéphane Mallarmé", "ano": "1892"}
+{"id": "Pierre-Auguste Renoir#40", "artista": "Pierre-Auguste Renoir", "titulo": "Gabrielle and Jean", "ano": "1895"}
+{"id": "Pierre-Auguste Renoir#34", "artista": "Pierre-Auguste Renoir", "titulo": "Yvonne e Christine Lerolle ao Piano", "ano": "1897"}
+{"id": "Pierre-Auguste Renoir#62", "artista": "Pierre-Auguste Renoir", "titulo": "Mulher Tocando Violão", "ano": "1897"}
+{"id": "Pierre-Auguste Renoir#58", "artista": "Pierre-Auguste Renoir", "titulo": "Portrait of Ambroise Vollard in a Red Headscarf", "ano": "1900"}
+{"id": "Pierre-Auguste Renoir#61", "artista": "Pierre-Auguste Renoir", "titulo": "Gabrielle with Open Blouse", "ano": "1907"}
+{"id": "Pierre-Auguste Renoir#74", "artista": "Pierre-Auguste Renoir", "titulo": "Naked woman, lying", "ano": "1907"}
+{"id": "Pierre-Auguste Renoir#75", "artista": "Pierre-Auguste Renoir", "titulo": "Ambroise Vollard", "ano": "1908"}
+{"id": "Pierre-Auguste Renoir#57", "artista": "Pierre-Auguste Renoir", "titulo": "Claude Renoir as a Clown", "ano": "1909"}
+{"id": "Pierre-Auguste Renoir#65", "artista": "Pierre-Auguste Renoir", "titulo": "Nu couché, vu de dos", "ano": "1909"}
+{"id": "Pierre-Auguste Renoir#59", "artista": "Pierre-Auguste Renoir", "titulo": "Nude", "ano": "1910"}
+{"id": "Pierre-Auguste Renoir#71", "artista": "Pierre-Auguste Renoir", "titulo": "After the Bath (La Sortie du bain)", "ano": "1910"}
+{"id": "Pierre-Auguste Renoir#46", "artista": "Pierre-Auguste Renoir", "titulo": "Gabrielle à la rose", "ano": "1911"}
+{"id": "Pierre-Auguste Renoir#60", "artista": "Pierre-Auguste Renoir", "titulo": "Fazenda em Les Collettes, Cagnes", "ano": "1911"}
+{"id": "Pierre-Auguste Renoir#52", "artista": "Pierre-Auguste Renoir", "titulo": "Judgement of Paris", "ano": "1913"}
+{"id": "Pierre-Auguste Renoir#54", "artista": "Pierre-Auguste Renoir", "titulo": "Blonde Girl with a Rose", "ano": "1915"}
+{"id": "Pierre-Auguste Renoir#25", "artista": "Pierre-Auguste Renoir", "titulo": "As Banhistas", "ano": "1918"}
+{"id": "Pierre-Auguste Renoir#31", "artista": "Pierre-Auguste Renoir", "titulo": "Retrato de Adèle Besson", "ano": "1918"}
+{"id": "Piet Mondrian#25", "artista": "Piet Mondrian", "titulo": "Farmhouse with Haystack", "ano": "1898"}
+{"id": "Piet Mondrian#48", "artista": "Piet Mondrian", "titulo": "Retrato de uma Menina com Flores", "ano": "1900"}
+{"id": "Piet Mondrian#56", "artista": "Piet Mondrian", "titulo": "Grazende kalfjes", "ano": "1901"}
+{"id": "Piet Mondrian#74", "artista": "Piet Mondrian", "titulo": "Truncated View of the Broekzijder Mill on the Gein Wings Facing West", "ano": "1902"}
+{"id": "Piet Mondrian#23", "artista": "Piet Mondrian", "titulo": "Oostzijdse Mill along the River Gein by Moonlight", "ano": "1903"}
+{"id": "Piet Mondrian#33", "artista": "Piet Mondrian", "titulo": "Brabants boerenerf", "ano": "1904"}
+{"id": "Piet Mondrian#41", "artista": "Piet Mondrian", "titulo": "A Farmhouse Behind a Fence", "ano": "1904"}
+{"id": "Piet Mondrian#63", "artista": "Piet Mondrian", "titulo": "Mill at Heeswijk", "ano": "1904"}
+{"id": "Piet Mondrian#22", "artista": "Piet Mondrian", "titulo": "Moinho em Gein", "ano": "1905"}
+{"id": "Piet Mondrian#27", "artista": "Piet Mondrian", "titulo": "Stammer Mill with Streaked Sky", "ano": "1906"}
+{"id": "Piet Mondrian#44", "artista": "Piet Mondrian", "titulo": "Chrysanthemum", "ano": "1906"}
+{"id": "Piet Mondrian#46", "artista": "Piet Mondrian", "titulo": "Landscape at Night", "ano": "1906"}
+{"id": "Piet Mondrian#53", "artista": "Piet Mondrian", "titulo": "Windmill with Summerhouse II", "ano": "1906"}
+{"id": "Piet Mondrian#14", "artista": "Piet Mondrian", "titulo": "The red cloud", "ano": "1907"}
+{"id": "Piet Mondrian#21", "artista": "Piet Mondrian", "titulo": "Windmill by Moonlight", "ano": "1907"}
+{"id": "Piet Mondrian#24", "artista": "Piet Mondrian", "titulo": "Nas margens do Gein: sai a lua", "ano": "1907"}
+{"id": "Piet Mondrian#26", "artista": "Piet Mondrian", "titulo": "Windmolen at the Gein", "ano": "1907"}
+{"id": "Piet Mondrian#49", "artista": "Piet Mondrian", "titulo": "Still Life with Sunflower", "ano": "1907"}

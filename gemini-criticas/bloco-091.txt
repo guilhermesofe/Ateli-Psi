@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 91 de 162):
+{"id": "Mary Cassatt#26", "artista": "Mary Cassatt", "titulo": "Portrait of a Young Girl in a White Hat", "ano": "1879"}
+{"id": "Mary Cassatt#27", "artista": "Mary Cassatt", "titulo": "On a Balcony", "ano": "1879"}
+{"id": "Mary Cassatt#52", "artista": "Mary Cassatt", "titulo": "Portrait of an Italian Lady", "ano": "1879"}
+{"id": "Mary Cassatt#55", "artista": "Mary Cassatt", "titulo": "Mother Combing Child's Hair 1879", "ano": "1879"}
+{"id": "Mary Cassatt#3", "artista": "Mary Cassatt", "titulo": "The Cup of Tea", "ano": "1880"}
+{"id": "Mary Cassatt#12", "artista": "Mary Cassatt", "titulo": "Lydia Crocheting in the Garden at Marly", "ano": "1880"}
+{"id": "Mary Cassatt#13", "artista": "Mary Cassatt", "titulo": "Lilacs in a Window", "ano": "1880"}
+{"id": "Mary Cassatt#15", "artista": "Mary Cassatt", "titulo": "Five O'Clock Tea", "ano": "1880"}
+{"id": "Mary Cassatt#20", "artista": "Mary Cassatt", "titulo": "A Child's Bath", "ano": "1880"}
+{"id": "Mary Cassatt#29", "artista": "Mary Cassatt", "titulo": "Girl in the Garden", "ano": "1880"}
+{"id": "Mary Cassatt#31", "artista": "Mary Cassatt", "titulo": "Autumn, Portrait of Lydia Cassatt", "ano": "1880"}
+{"id": "Mary Cassatt#44", "artista": "Mary Cassatt", "titulo": "Woman with a Fan", "ano": "1880"}
+{"id": "Mary Cassatt#11", "artista": "Mary Cassatt", "titulo": "A Woman and a Girl Driving", "ano": "1881"}
+{"id": "Mary Cassatt#38", "artista": "Mary Cassatt", "titulo": "Baby in Blue in Its Carriage", "ano": "1881"}
+{"id": "Mary Cassatt#61", "artista": "Mary Cassatt", "titulo": "The Visitor (verso)", "ano": "1881"}
+{"id": "Mary Cassatt#64", "artista": "Mary Cassatt", "titulo": "Susan Comforting the Baby", "ano": "1881"}
+{"id": "Mary Cassatt#67", "artista": "Mary Cassatt", "titulo": "Lydia at a Tapestry Frame", "ano": "1881"}
+{"id": "Mary Cassatt#36", "artista": "Mary Cassatt", "titulo": "Susan Seated in a Garden", "ano": "1882"}
+{"id": "Mary Cassatt#46", "artista": "Mary Cassatt", "titulo": "Portrait of a Woman", "ano": "1882"}
+{"id": "Mary Cassatt#7", "artista": "Mary Cassatt", "titulo": "Dama tomando o chá", "ano": "1884"}
+{"id": "Mary Cassatt#33", "artista": "Mary Cassatt", "titulo": "Children Playing on the Beach", "ano": "1884"}
+{"id": "Mary Cassatt#63", "artista": "Mary Cassatt", "titulo": "Louisine Havemeyer and Her Daughter Electra", "ano": "1885"}
+{"id": "Mary Cassatt#74", "artista": "Mary Cassatt", "titulo": "Young Girl at a Window", "ano": "1885"}
+{"id": "Mary Cassatt#5", "artista": "Mary Cassatt", "titulo": "Girl Arranging Her Hair", "ano": "1886"}
+{"id": "Mary Cassatt#21", "artista": "Mary Cassatt", "titulo": "Child in a Straw Hat", "ano": "1886"}
+{"id": "Mary Cassatt#50", "artista": "Mary Cassatt", "titulo": "Portrait of an Elderly Lady in a Bonnet: Red Background", "ano": "1887"}
+{"id": "Mary Cassatt#69", "artista": "Mary Cassatt", "titulo": "Retrato de Alexander J. Cassatt", "ano": "1888"}
+{"id": "Mary Cassatt#32", "artista": "Mary Cassatt", "titulo": "Gardner Held by His Mother", "ano": "1889"}
+{"id": "Mary Cassatt#25", "artista": "Mary Cassatt", "titulo": "The Coiffure", "ano": "1890"}
+{"id": "Mary Cassatt#34", "artista": "Mary Cassatt", "titulo": "The Toilette", "ano": "1890"}
+{"id": "Mary Cassatt#58", "artista": "Mary Cassatt", "titulo": "Woman Bathing (La Toilette)", "ano": "1890"}
+{"id": "Mary Cassatt#18", "artista": "Mary Cassatt", "titulo": "Woman with a Red Zinnia", "ano": "1891"}
+{"id": "Mary Cassatt#23", "artista": "Mary Cassatt", "titulo": "Young Women Picking Fruit", "ano": "1891"}
+{"id": "Mary Cassatt#37", "artista": "Mary Cassatt", "titulo": "A Caress", "ano": "1891"}
+{"id": "Mary Cassatt#51", "artista": "Mary Cassatt", "titulo": "The Stocking", "ano": "1891"}
+{"id": "Mary Cassatt#4", "artista": "Mary Cassatt", "titulo": "The Boating Party", "ano": "1893"}
+{"id": "Mary Cassatt#48", "artista": "Mary Cassatt", "titulo": "Child Picking a Fruit", "ano": "1893"}
+{"id": "Mary Cassatt#49", "artista": "Mary Cassatt", "titulo": "Baby Reaching for an Apple", "ano": "1893"}
+{"id": "Mary Cassatt#19", "artista": "Mary Cassatt", "titulo": "Girl with a Banjo", "ano": "1894"}
+{"id": "Mary Cassatt#60", "artista": "Mary Cassatt", "titulo": "Summertime", "ano": "1894"}

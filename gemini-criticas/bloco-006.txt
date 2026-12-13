@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 6 de 162):
+{"id": "Alfons Mucha#16", "artista": "Alfons Mucha", "titulo": "The Introduction of Slavonic Liturgy", "ano": "1912"}
+{"id": "Alfons Mucha#28", "artista": "Alfons Mucha", "titulo": "Slavs in their Original Homeland", "ano": "1912"}
+{"id": "Alfons Mucha#29", "artista": "Alfons Mucha", "titulo": "The Celebration of Svantovit in Rujana", "ano": "1912"}
+{"id": "Alfons Mucha#36", "artista": "Alfons Mucha", "titulo": "Retrato de Hanna Vitousek", "ano": "1912"}
+{"id": "Alfons Mucha#14", "artista": "Alfons Mucha", "titulo": "The Abolition of Serfdom in Russia", "ano": "1914"}
+{"id": "Alfons Mucha#60", "artista": "Alfons Mucha", "titulo": "The Printing of the Bible of Kralice in Ivančice", "ano": "1914"}
+{"id": "Alfons Mucha#31", "artista": "Alfons Mucha", "titulo": "Jan Milíč of Kroměříž", "ano": "1916"}
+{"id": "Alfons Mucha#32", "artista": "Alfons Mucha", "titulo": "Master Jan Hus Preaching at the Bethlehem Chapel", "ano": "1916"}
+{"id": "Alfons Mucha#33", "artista": "Alfons Mucha", "titulo": "The Meeting at Křížky", "ano": "1916"}
+{"id": "Alfons Mucha#59", "artista": "Alfons Mucha", "titulo": "Defense of Sziget Against the Turks", "ano": "1916"}
+{"id": "Alfons Mucha#66", "artista": "Alfons Mucha", "titulo": "Czech Heart", "ano": "1917"}
+{"id": "Alfons Mucha#2", "artista": "Alfons Mucha", "titulo": "Song of Bohemia", "ano": "1918"}
+{"id": "Alfons Mucha#57", "artista": "Alfons Mucha", "titulo": "Petr Chelčický at Vodňany", "ano": "1918"}
+{"id": "Alfons Mucha#61", "artista": "Alfons Mucha", "titulo": "The Last days of Jan Amos Komenský in Naarden", "ano": "1918"}
+{"id": "Alfons Mucha#20", "artista": "Alfons Mucha", "titulo": "France Embraces Bohemia", "ano": "1919"}
+{"id": "Alfons Mucha#12", "artista": "Alfons Mucha", "titulo": "Girl with loose hair and tulips", "ano": "1920"}
+{"id": "Alfons Mucha#44", "artista": "Alfons Mucha", "titulo": "Fate", "ano": "1920"}
+{"id": "Alfons Mucha#9", "artista": "Alfons Mucha", "titulo": "Woman in the Wilderness", "ano": "1923"}
+{"id": "Alfons Mucha#11", "artista": "Alfons Mucha", "titulo": "Study for Woman in the Wilderness", "ano": "1923"}
+{"id": "Alfons Mucha#30", "artista": "Alfons Mucha", "titulo": "The Bulgarian Tsar Simeon", "ano": "1923"}
+{"id": "Alfons Mucha#38", "artista": "Alfons Mucha", "titulo": "The Bohemian King Přemysl Otakar II", "ano": "1923"}
+{"id": "Alfons Mucha#39", "artista": "Alfons Mucha", "titulo": "After the Battle of Vítkov Hill", "ano": "1923"}
+{"id": "Alfons Mucha#49", "artista": "Alfons Mucha", "titulo": "Study for Woman in the Wilderness 2", "ano": "1923"}
+{"id": "Alfons Mucha#58", "artista": "Alfons Mucha", "titulo": "The Hussite King Jiří of Poděbrady", "ano": "1923"}
+{"id": "Alfons Mucha#43", "artista": "Alfons Mucha", "titulo": "After the Battle of Grunwald", "ano": "1924"}
+{"id": "Alfons Mucha#37", "artista": "Alfons Mucha", "titulo": "Portrait of Mucha's Son, Jiří", "ano": "1925"}
+{"id": "Alfons Mucha#56", "artista": "Alfons Mucha", "titulo": "The coronation of the Serbian Tsar Stefan Dušan as East Roman Emperor", "ano": "1926"}
+{"id": "Alfons Mucha#62", "artista": "Alfons Mucha", "titulo": "Holy Mount Athos", "ano": "1926"}
+{"id": "Alfons Mucha#63", "artista": "Alfons Mucha", "titulo": "The Oath of Omladina Under the Slavic Linden Tree", "ano": "1926"}
+{"id": "Alfons Mucha#64", "artista": "Alfons Mucha", "titulo": "Apotheosis of the Slavs", "ano": "1928"}
+{"id": "Alfons Mucha#19", "artista": "Alfons Mucha", "titulo": "Portrait of Mucha's Daughter, Jaroslava", "ano": "1931"}
+{"id": "Alfons Mucha#10", "artista": "Alfons Mucha", "titulo": "Woman With a Burning Candle", "ano": "1933"}
+{"id": "Alfons Mucha#51", "artista": "Alfons Mucha", "titulo": "The Light of Hope", "ano": "1933"}
+{"id": "Alfons Mucha#52", "artista": "Alfons Mucha", "titulo": "Looking into the Future", "ano": "1938"}
+{"id": "Alfred Sisley#25", "artista": "Alfred Sisley", "titulo": "Moret Church", "ano": ""}
+{"id": "Alfred Sisley#6", "artista": "Alfred Sisley", "titulo": "Avenue of Chestnut Trees in La Celle-Saint-Cloud", "ano": "1865"}
+{"id": "Alfred Sisley#50", "artista": "Alfred Sisley", "titulo": "Women Going to the Woods", "ano": "1866"}
+{"id": "Alfred Sisley#54", "artista": "Alfred Sisley", "titulo": "Avenue of Chestnut Trees at La Celle-Saint-Cloud", "ano": "1867"}
+{"id": "Alfred Sisley#21", "artista": "Alfred Sisley", "titulo": "View of Montmartre from the Cité des Fleurs", "ano": "1869"}
+{"id": "Alfred Sisley#7", "artista": "Alfred Sisley", "titulo": "Vue du canal Saint-Martin", "ano": "1870"}

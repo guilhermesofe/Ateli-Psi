@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 88 de 162):
+{"id": "Kazimir Malevich#40", "artista": "Kazimir Malevich", "titulo": "Portrait of a Woman", "ano": "1908"}
+{"id": "Kazimir Malevich#45", "artista": "Kazimir Malevich", "titulo": "Autorretrato", "ano": "1908"}
+{"id": "Kazimir Malevich#15", "artista": "Kazimir Malevich", "titulo": "Head of a Peasant", "ano": "1911"}
+{"id": "Kazimir Malevich#7", "artista": "Kazimir Malevich", "titulo": "The Knife Grinder", "ano": "1912"}
+{"id": "Kazimir Malevich#11", "artista": "Kazimir Malevich", "titulo": "The Woodcutter", "ano": "1912"}
+{"id": "Kazimir Malevich#17", "artista": "Kazimir Malevich", "titulo": "Woman with Pails: Dynamic Arrangement", "ano": "1912"}
+{"id": "Kazimir Malevich#43", "artista": "Kazimir Malevich", "titulo": "Morning in the Village after Snowstorm", "ano": "1912"}
+{"id": "Kazimir Malevich#50", "artista": "Kazimir Malevich", "titulo": "Portrait of a Man (Alexei Morgunov?)", "ano": "1912"}
+{"id": "Kazimir Malevich#61", "artista": "Kazimir Malevich", "titulo": "Taking in the Rye", "ano": "1912"}
+{"id": "Kazimir Malevich#66", "artista": "Kazimir Malevich", "titulo": "Peasant Woman with Buckets", "ano": "1912"}
+{"id": "Kazimir Malevich#16", "artista": "Kazimir Malevich", "titulo": "Head of a Peasant Girl", "ano": "1913"}
+{"id": "Kazimir Malevich#27", "artista": "Kazimir Malevich", "titulo": "Retrato de Mikhail Matyushin", "ano": "1913"}
+{"id": "Kazimir Malevich#28", "artista": "Kazimir Malevich", "titulo": "Samovar", "ano": "1913"}
+{"id": "Kazimir Malevich#62", "artista": "Kazimir Malevich", "titulo": "Lamp / Musical Instruments", "ano": "1913"}
+{"id": "Kazimir Malevich#63", "artista": "Kazimir Malevich", "titulo": "Cubo-Futurist Composition with Piano", "ano": "1913"}
+{"id": "Kazimir Malevich#64", "artista": "Kazimir Malevich", "titulo": "Woman at the Tram Stop", "ano": "1913"}
+{"id": "Kazimir Malevich#67", "artista": "Kazimir Malevich", "titulo": "The Guardsman", "ano": "1913"}
+{"id": "Kazimir Malevich#8", "artista": "Kazimir Malevich", "titulo": "An Englishman in Moscow", "ano": "1914"}
+{"id": "Kazimir Malevich#22", "artista": "Kazimir Malevich", "titulo": "Partial Eclipse", "ano": "1914"}
+{"id": "Kazimir Malevich#32", "artista": "Kazimir Malevich", "titulo": "Aviator", "ano": "1914"}
+{"id": "Kazimir Malevich#55", "artista": "Kazimir Malevich", "titulo": "Reservist of the First Division", "ano": "1914"}
+{"id": "Kazimir Malevich#68", "artista": "Kazimir Malevich", "titulo": "Lady at a Poster Column", "ano": "1914"}
+{"id": "Kazimir Malevich#6", "artista": "Kazimir Malevich", "titulo": "Black Cross", "ano": "1915"}
+{"id": "Kazimir Malevich#9", "artista": "Kazimir Malevich", "titulo": "Four squares", "ano": "1915"}
+{"id": "Kazimir Malevich#14", "artista": "Kazimir Malevich", "titulo": "Dynamic Suprematism", "ano": "1915"}
+{"id": "Kazimir Malevich#20", "artista": "Kazimir Malevich", "titulo": "Suprematist Painting: Eight Red Rectangles", "ano": "1915"}
+{"id": "Kazimir Malevich#29", "artista": "Kazimir Malevich", "titulo": "Suprematism", "ano": "1915"}
+{"id": "Kazimir Malevich#38", "artista": "Kazimir Malevich", "titulo": "Automobil and Lady – Color Masses in the 4th Dimension", "ano": "1915"}
+{"id": "Kazimir Malevich#51", "artista": "Kazimir Malevich", "titulo": "Painterly Realism of a Football Player - Color Masses in the 4th Dimension", "ano": "1915"}
+{"id": "Kazimir Malevich#52", "artista": "Kazimir Malevich", "titulo": "Suprematism: Self-Portrait in Two Dimensions", "ano": "1915"}
+{"id": "Kazimir Malevich#56", "artista": "Kazimir Malevich", "titulo": "Suprematist Composition: Airplane Flying", "ano": "1915"}
+{"id": "Kazimir Malevich#57", "artista": "Kazimir Malevich", "titulo": "Painterly Realism of a Boy with a Knapsack - Color Masses in the Fourth Dimension", "ano": "1915"}
+{"id": "Kazimir Malevich#69", "artista": "Kazimir Malevich", "titulo": "Supremus No. 50", "ano": "1915"}
+{"id": "Kazimir Malevich#70", "artista": "Kazimir Malevich", "titulo": "Suprematist Composition (with blue triangle and black rectangle)", "ano": "1915"}
+{"id": "Kazimir Malevich#3", "artista": "Kazimir Malevich", "titulo": "Suprematist Composition", "ano": "1916"}
+{"id": "Kazimir Malevich#18", "artista": "Kazimir Malevich", "titulo": "Supremus #58: Yellow and Black", "ano": "1916"}
+{"id": "Kazimir Malevich#23", "artista": "Kazimir Malevich", "titulo": "Suprematist Composition 1", "ano": "1916"}
+{"id": "Kazimir Malevich#31", "artista": "Kazimir Malevich", "titulo": "Supremus No. 38", "ano": "1916"}
+{"id": "Kazimir Malevich#46", "artista": "Kazimir Malevich", "titulo": "Compact Magnetic Composition", "ano": "1916"}
+{"id": "Kazimir Malevich#48", "artista": "Kazimir Malevich", "titulo": "Suprematism (Supremus no. 56)", "ano": "1916"}

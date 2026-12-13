@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 78 de 162):
+{"id": "Jean-Honoré Fragonard#8", "artista": "Jean-Honoré Fragonard", "titulo": "The Bathers", "ano": "1765"}
+{"id": "Jean-Honoré Fragonard#14", "artista": "Jean-Honoré Fragonard", "titulo": "Coresus Sacrificing Himself to Save Callirhoe", "ano": "1765"}
+{"id": "Jean-Honoré Fragonard#43", "artista": "Jean-Honoré Fragonard", "titulo": "O triunfo de Vênus", "ano": "1765"}
+{"id": "Jean-Honoré Fragonard#22", "artista": "Jean-Honoré Fragonard", "titulo": "Jérôme de La Lande", "ano": "1767"}
+{"id": "Jean-Honoré Fragonard#44", "artista": "Jean-Honoré Fragonard", "titulo": "Essaim d Amours - Jean-Honore Fragonard - RF 1949-2", "ano": "1767"}
+{"id": "Jean-Honoré Fragonard#32", "artista": "Jean-Honoré Fragonard", "titulo": "Portrait of a Young Artist", "ano": "1768"}
+{"id": "Jean-Honoré Fragonard#11", "artista": "Jean-Honoré Fragonard", "titulo": "The Model's First Sitting", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#17", "artista": "Jean-Honoré Fragonard", "titulo": "A Woman with a Dog", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#31", "artista": "Jean-Honoré Fragonard", "titulo": "Fanciful Figure", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#33", "artista": "Jean-Honoré Fragonard", "titulo": "Fantastical Portraits", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#41", "artista": "Jean-Honoré Fragonard", "titulo": "Marie-Anne-Éléonore de Grave", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#42", "artista": "Jean-Honoré Fragonard", "titulo": "So-called Diderot", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#45", "artista": "Jean-Honoré Fragonard", "titulo": "The Two Sisters", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#46", "artista": "Jean-Honoré Fragonard", "titulo": "Presumed portrait of Louis-François Prault, formerly known as 'The Inspiration'", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#48", "artista": "Jean-Honoré Fragonard", "titulo": "La Musique - Monsieur de la breteche", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#61", "artista": "Jean-Honoré Fragonard", "titulo": "The Philosopher (Saint Jerome?)", "ano": "1769"}
+{"id": "Jean-Honoré Fragonard#7", "artista": "Jean-Honoré Fragonard", "titulo": "The Music Lesson", "ano": "1770"}
+{"id": "Jean-Honoré Fragonard#9", "artista": "Jean-Honoré Fragonard", "titulo": "The Chemise Withdrawn", "ano": "1770"}
+{"id": "Jean-Honoré Fragonard#12", "artista": "Jean-Honoré Fragonard", "titulo": "La Gimblette", "ano": "1770"}
+{"id": "Jean-Honoré Fragonard#13", "artista": "Jean-Honoré Fragonard", "titulo": "A carta de amor", "ano": "1770"}
+{"id": "Jean-Honoré Fragonard#37", "artista": "Jean-Honoré Fragonard", "titulo": "Young Girl with a Cat", "ano": "1770"}
+{"id": "Jean-Honoré Fragonard#18", "artista": "Jean-Honoré Fragonard", "titulo": "The Progress of Love: The Meeting", "ano": "1771"}
+{"id": "Jean-Honoré Fragonard#34", "artista": "Jean-Honoré Fragonard", "titulo": "The Lover Crowned", "ano": "1771"}
+{"id": "Jean-Honoré Fragonard#15", "artista": "Jean-Honoré Fragonard", "titulo": "A Visit to the Nursery", "ano": "1775"}
+{"id": "Jean-Honoré Fragonard#24", "artista": "Jean-Honoré Fragonard", "titulo": "A Adoração dos Pastores", "ano": "1775"}
+{"id": "Jean-Honoré Fragonard#47", "artista": "Jean-Honoré Fragonard", "titulo": "A Shaded Avenue", "ano": "1775"}
+{"id": "Jean-Honoré Fragonard#52", "artista": "Jean-Honoré Fragonard", "titulo": "The Swing", "ano": "1775"}
+{"id": "Jean-Honoré Fragonard#55", "artista": "Jean-Honoré Fragonard", "titulo": "The Happy Family", "ano": "1775"}
+{"id": "Jean-Honoré Fragonard#3", "artista": "Jean-Honoré Fragonard", "titulo": "The Lock", "ano": "1777"}
+{"id": "Jean-Honoré Fragonard#35", "artista": "Jean-Honoré Fragonard", "titulo": "Cabra-cega", "ano": "1777"}
+{"id": "Jean-Honoré Fragonard#40", "artista": "Jean-Honoré Fragonard", "titulo": "Curiosity", "ano": "1777"}
+{"id": "Jean-Honoré Fragonard#39", "artista": "Jean-Honoré Fragonard", "titulo": "Le feu aux poudres", "ano": "1778"}
+{"id": "Jean-Honoré Fragonard#38", "artista": "Jean-Honoré Fragonard", "titulo": "Le Voeu à l'Amour", "ano": "1780"}
+{"id": "Jean-Honoré Fragonard#63", "artista": "Jean-Honoré Fragonard", "titulo": "Le serment d'amour", "ano": "1780"}
+{"id": "Jean-Honoré Fragonard#20", "artista": "Jean-Honoré Fragonard", "titulo": "The Angora Cat", "ano": "1783"}
+{"id": "Jean-Honoré Fragonard#19", "artista": "Jean-Honoré Fragonard", "titulo": "The Fountain of Love", "ano": "1785"}
+{"id": "Jean-Honoré Fragonard#28", "artista": "Jean-Honoré Fragonard", "titulo": "I Was Thinking of You", "ano": "1785"}
+{"id": "Jean-Honoré Fragonard#60", "artista": "Jean-Honoré Fragonard", "titulo": "The First Steps", "ano": "1785"}
+{"id": "Jean-Honoré Fragonard#26", "artista": "Jean-Honoré Fragonard", "titulo": "The Interesting Student", "ano": "1786"}
+{"id": "Jean-Honoré Fragonard#53", "artista": "Jean-Honoré Fragonard", "titulo": "Pastoral", "ano": "1850"}

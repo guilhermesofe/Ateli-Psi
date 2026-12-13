@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 96 de 162):
+{"id": "Odilon Redon#44", "artista": "Odilon Redon", "titulo": "Triumph of Truth", "ano": "1870"}
+{"id": "Odilon Redon#60", "artista": "Odilon Redon", "titulo": "O Olho, como um Balão Bizarro, Dirige-se ao Infinito", "ano": "1882"}
+{"id": "Odilon Redon#21", "artista": "Odilon Redon", "titulo": "Closed Eyes", "ano": "1889"}
+{"id": "Odilon Redon#4", "artista": "Odilon Redon", "titulo": "Les Yeux clos", "ano": "1890"}
+{"id": "Odilon Redon#11", "artista": "Odilon Redon", "titulo": "The Winged Man", "ano": "1890"}
+{"id": "Odilon Redon#19", "artista": "Odilon Redon", "titulo": "The Prayer", "ano": "1893"}
+{"id": "Odilon Redon#12", "artista": "Odilon Redon", "titulo": "Christ and the Samaritan Woman (The White Flower Bouquet)", "ano": "1895"}
+{"id": "Odilon Redon#37", "artista": "Odilon Redon", "titulo": "The Mount of Calvary", "ano": "1895"}
+{"id": "Odilon Redon#7", "artista": "Odilon Redon", "titulo": "São Sebastião", "ano": "1900"}
+{"id": "Odilon Redon#16", "artista": "Odilon Redon", "titulo": "Ophelia with a Blue Wimple in the Water", "ano": "1900"}
+{"id": "Odilon Redon#17", "artista": "Odilon Redon", "titulo": "Baronne Robert de Domecy", "ano": "1900"}
+{"id": "Odilon Redon#27", "artista": "Odilon Redon", "titulo": "The Gothic Window", "ano": "1900"}
+{"id": "Odilon Redon#39", "artista": "Odilon Redon", "titulo": "Siren", "ano": "1900"}
+{"id": "Odilon Redon#42", "artista": "Odilon Redon", "titulo": "Profile on Red Meanders (formery known as Jeanne d'Arc) (see Google Books)", "ano": "1900"}
+{"id": "Odilon Redon#58", "artista": "Odilon Redon", "titulo": "Vision- vase of flowers", "ano": "1900"}
+{"id": "Odilon Redon#40", "artista": "Odilon Redon", "titulo": "Madame Arthur Fontaine (Marie Escudier, born 1865)", "ano": "1901"}
+{"id": "Odilon Redon#47", "artista": "Odilon Redon", "titulo": "Figure", "ano": "1901"}
+{"id": "Odilon Redon#48", "artista": "Odilon Redon", "titulo": "Figure, yellow flower", "ano": "1901"}
+{"id": "Odilon Redon#31", "artista": "Odilon Redon", "titulo": "Panneau décoratif", "ano": "1902"}
+{"id": "Odilon Redon#51", "artista": "Odilon Redon", "titulo": "Bouquet of Flowers", "ano": "1902"}
+{"id": "Odilon Redon#57", "artista": "Odilon Redon", "titulo": "Flower Clouds", "ano": "1903"}
+{"id": "Odilon Redon#41", "artista": "Odilon Redon", "titulo": "A Crucificação", "ano": "1904"}
+{"id": "Odilon Redon#46", "artista": "Odilon Redon", "titulo": "Eve", "ano": "1904"}
+{"id": "Odilon Redon#9", "artista": "Odilon Redon", "titulo": "The Chariot of Apollo", "ano": "1905"}
+{"id": "Odilon Redon#10", "artista": "Odilon Redon", "titulo": "Vase of Flowers", "ano": "1905"}
+{"id": "Odilon Redon#20", "artista": "Odilon Redon", "titulo": "The Red Tree", "ano": "1905"}
+{"id": "Odilon Redon#22", "artista": "Odilon Redon", "titulo": "Apparition", "ano": "1905"}
+{"id": "Odilon Redon#26", "artista": "Odilon Redon", "titulo": "Ophelia Among the Flowers", "ano": "1905"}
+{"id": "Odilon Redon#29", "artista": "Odilon Redon", "titulo": "Woman in a gothic arcade- woman with flowers", "ano": "1905"}
+{"id": "Odilon Redon#36", "artista": "Odilon Redon", "titulo": "At the Bottom of the Sea", "ano": "1905"}
+{"id": "Odilon Redon#49", "artista": "Odilon Redon", "titulo": "Etruscan Vase with Flowers", "ano": "1905"}
+{"id": "Odilon Redon#56", "artista": "Odilon Redon", "titulo": "Still Life with Flowers", "ano": "1905"}
+{"id": "Odilon Redon#3", "artista": "Odilon Redon", "titulo": "The Buddha", "ano": "1906"}
+{"id": "Odilon Redon#5", "artista": "Odilon Redon", "titulo": "Pegasus and the Hydra", "ano": "1907"}
+{"id": "Odilon Redon#32", "artista": "Odilon Redon", "titulo": "Jacob Wrestling with the Angel", "ano": "1907"}
+{"id": "Odilon Redon#34", "artista": "Odilon Redon", "titulo": "Battle with the dragon", "ano": "1907"}
+{"id": "Odilon Redon#43", "artista": "Odilon Redon", "titulo": "Spring", "ano": "1907"}
+{"id": "Odilon Redon#35", "artista": "Odilon Redon", "titulo": "Fishing Boats: Memory of Venice", "ano": "1908"}
+{"id": "Odilon Redon#8", "artista": "Odilon Redon", "titulo": "Pandora", "ano": "1910"}
+{"id": "Odilon Redon#14", "artista": "Odilon Redon", "titulo": "Butterflies", "ano": "1910"}

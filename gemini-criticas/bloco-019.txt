@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 19 de 162):
+{"id": "Camille Pissarro#73", "artista": "Camille Pissarro", "titulo": "Still Life with a Coffeepot", "ano": "1900"}
+{"id": "Camille Pissarro#0", "artista": "Camille Pissarro", "titulo": "Colheita do feno em Éragny", "ano": "1901"}
+{"id": "Camille Pissarro#46", "artista": "Camille Pissarro", "titulo": "Afternoon Sunshine, Pont Neuf", "ano": "1901"}
+{"id": "Camille Pissarro#64", "artista": "Camille Pissarro", "titulo": "Apple Trees and Poplars, Éragny, Sunset", "ano": "1901"}
+{"id": "Camille Pissarro#65", "artista": "Camille Pissarro", "titulo": "The Town Fair by the Church of Saint-Jacques in Dieppe, Morning, Sunlight", "ano": "1901"}
+{"id": "Camille Pissarro#74", "artista": "Camille Pissarro", "titulo": "Statue d’Henry IV et hôtel de la Monnaie, matin, soleil", "ano": "1901"}
+{"id": "Camille Pissarro#35", "artista": "Camille Pissarro", "titulo": "The Pont-Neuf, Sunlight (Second Series)", "ano": "1902"}
+{"id": "Camille Pissarro#57", "artista": "Camille Pissarro", "titulo": "View from the Harbour in Dieppe", "ano": "1902"}
+{"id": "Camille Pissarro#25", "artista": "Camille Pissarro", "titulo": "The Quai Malaquais and the Institute", "ano": "1903"}
+{"id": "Camille Pissarro#56", "artista": "Camille Pissarro", "titulo": "L'anse des pilotes au Havre. Haute mer. Après-midi. Soleil", "ano": "1903"}
+{"id": "Caravaggio#57", "artista": "Caravaggio", "titulo": "João Batista", "ano": ""}
+{"id": "Caravaggio#60", "artista": "Caravaggio", "titulo": "Retrato de uma Cortesã", "ano": "1590"}
+{"id": "Caravaggio#45", "artista": "Caravaggio", "titulo": "Rapaz Descascando Fruta", "ano": "1592"}
+{"id": "Caravaggio#63", "artista": "Caravaggio", "titulo": "Sacrifício de Isaac", "ano": "1598"}
+{"id": "Caravaggio#46", "artista": "Caravaggio", "titulo": "Natividade com São Francisco e São Lourenço", "ano": "1600"}
+{"id": "Caravaggio#49", "artista": "Caravaggio", "titulo": "Saint Jerome penitent", "ano": "1600"}
+{"id": "Caravaggio#61", "artista": "Caravaggio", "titulo": "Sacrifice of Isaac", "ano": "1600"}
+{"id": "Caravaggio#65", "artista": "Caravaggio", "titulo": "Portrait of Alof de Wignacourt and his Page", "ano": "1600"}
+{"id": "Caravaggio#66", "artista": "Caravaggio", "titulo": "The Conversion of Saint Paul", "ano": "1600"}
+{"id": "Caravaggio#67", "artista": "Caravaggio", "titulo": "Contarelli Chapel", "ano": "1600"}
+{"id": "Caravaggio#72", "artista": "Caravaggio", "titulo": "Still Life with Fruit", "ano": "1601"}
+{"id": "Caravaggio#55", "artista": "Caravaggio", "titulo": "Coroação de Cristo com espinhos", "ano": "1602"}
+{"id": "Caravaggio#64", "artista": "Caravaggio", "titulo": "São Mateus e o Anjo", "ano": "1602"}
+{"id": "Caravaggio#69", "artista": "Caravaggio", "titulo": "Young Saint John the Baptist with ram", "ano": "1602"}
+{"id": "Caravaggio#68", "artista": "Caravaggio", "titulo": "Christ on the Mount of Olives", "ano": "1603"}
+{"id": "Caravaggio#73", "artista": "Caravaggio", "titulo": "The Calling of Saints Peter and Andrew", "ano": "1603"}
+{"id": "Caravaggio#74", "artista": "Caravaggio", "titulo": "São João Batista", "ano": "1604"}
+{"id": "Caravaggio#44", "artista": "Caravaggio", "titulo": "Madona e o Menino com Santa Ana", "ano": "1605"}
+{"id": "Caravaggio#50", "artista": "Caravaggio", "titulo": "Ecce Homo", "ano": "1605"}
+{"id": "Caravaggio#56", "artista": "Caravaggio", "titulo": "Retrato do Papa Paulo V", "ano": "1605"}
+{"id": "Caravaggio#75", "artista": "Caravaggio", "titulo": "Saint John the Baptist in the Wilderness", "ano": "1605"}
+{"id": "Caravaggio#51", "artista": "Caravaggio", "titulo": "Flagelação de Cristo (Ruão)", "ano": "1606"}
+{"id": "Caravaggio#58", "artista": "Caravaggio", "titulo": "Maria Madalena em Êxtase", "ano": "1606"}
+{"id": "Caravaggio#62", "artista": "Caravaggio", "titulo": "Saint Francis in Meditation", "ano": "1606"}
+{"id": "Caravaggio#47", "artista": "Caravaggio", "titulo": "Salome with the Head of John the Baptist", "ano": "1607"}
+{"id": "Caravaggio#70", "artista": "Caravaggio", "titulo": "The Crucifixion of Saint Andrew", "ano": "1607"}
+{"id": "Caravaggio#71", "artista": "Caravaggio", "titulo": "Retrato de Fra Antonio Martelli", "ano": "1607"}
+{"id": "Caravaggio#48", "artista": "Caravaggio", "titulo": "The Burial of Saint Lucy", "ano": "1608"}
+{"id": "Caravaggio#43", "artista": "Caravaggio", "titulo": "The Raising of Lazarus", "ano": "1609"}
+{"id": "Caravaggio#52", "artista": "Caravaggio", "titulo": "A Adoração dos Pastores", "ano": "1609"}

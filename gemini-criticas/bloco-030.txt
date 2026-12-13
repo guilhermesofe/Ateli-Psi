@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 30 de 162):
+{"id": "Edvard Munch#48", "artista": "Edvard Munch", "titulo": "Dr. Linde's Sons", "ano": "1903"}
+{"id": "Edvard Munch#70", "artista": "Edvard Munch", "titulo": "Garden in Lübeck", "ano": "1903"}
+{"id": "Edvard Munch#74", "artista": "Edvard Munch", "titulo": "Autorretrato no Inferno", "ano": "1903"}
+{"id": "Edvard Munch#13", "artista": "Edvard Munch", "titulo": "Natal no Bordel", "ano": "1904"}
+{"id": "Edvard Munch#45", "artista": "Edvard Munch", "titulo": "Trees and Garden Wall in Åsgårdstrand", "ano": "1904"}
+{"id": "Edvard Munch#55", "artista": "Edvard Munch", "titulo": "Beach", "ano": "1904"}
+{"id": "Edvard Munch#17", "artista": "Edvard Munch", "titulo": "Retrato em Caricatura de Tulla Larsen", "ano": "1905"}
+{"id": "Edvard Munch#50", "artista": "Edvard Munch", "titulo": "Four Girls on the Bridge", "ano": "1905"}
+{"id": "Edvard Munch#68", "artista": "Edvard Munch", "titulo": "Hanni Esche", "ano": "1905"}
+{"id": "Edvard Munch#26", "artista": "Edvard Munch", "titulo": "Friedrich Nietzsche", "ano": "1906"}
+{"id": "Edvard Munch#46", "artista": "Edvard Munch", "titulo": "Felix Auerbach", "ano": "1906"}
+{"id": "Edvard Munch#51", "artista": "Edvard Munch", "titulo": "Self-Portrait With a Bottle of Wine", "ano": "1906"}
+{"id": "Edvard Munch#23", "artista": "Edvard Munch", "titulo": "The Death of Marat", "ano": "1907"}
+{"id": "Edvard Munch#60", "artista": "Edvard Munch", "titulo": "Rodin's \"Le Penseur\" in Dr. Linde's Garden", "ano": "1907"}
+{"id": "Edvard Munch#53", "artista": "Edvard Munch", "titulo": "The Scream", "ano": "1910"}
+{"id": "Edvard Munch#63", "artista": "Edvard Munch", "titulo": "The Researchers", "ano": "1911"}
+{"id": "Edvard Munch#65", "artista": "Edvard Munch", "titulo": "The Sun", "ano": "1911"}
+{"id": "Edvard Munch#33", "artista": "Edvard Munch", "titulo": "Galloping Horse", "ano": "1912"}
+{"id": "Edvard Munch#21", "artista": "Edvard Munch", "titulo": "Bocejo Matinal", "ano": "1913"}
+{"id": "Edvard Munch#44", "artista": "Edvard Munch", "titulo": "Jealousy", "ano": "1913"}
+{"id": "Edvard Munch#56", "artista": "Edvard Munch", "titulo": "Retrato de Elsa Glaser", "ano": "1913"}
+{"id": "Edvard Munch#29", "artista": "Edvard Munch", "titulo": "Modelo ao Lado de uma Cadeira de Vime", "ano": "1919"}
+{"id": "Edvard Munch#37", "artista": "Edvard Munch", "titulo": "Self-Portrait with the Spanish Flu", "ano": "1919"}
+{"id": "Edvard Munch#15", "artista": "Edvard Munch", "titulo": "Autorretrato entre o relógio e a cama", "ano": "1940"}
+{"id": "Edvard Munch#5", "artista": "Edvard Munch", "titulo": "Dança da Vida", "ano": "2000"}
+{"id": "Edward Burne-Jones#11", "artista": "Edward Burne-Jones", "titulo": "Love Among the Ruins", "ano": ""}
+{"id": "Edward Burne-Jones#53", "artista": "Edward Burne-Jones", "titulo": "Alfred, Lord Tennyson", "ano": "1840"}
+{"id": "Edward Burne-Jones#13", "artista": "Edward Burne-Jones", "titulo": "Oxford Union murals", "ano": "1859"}
+{"id": "Edward Burne-Jones#28", "artista": "Edward Burne-Jones", "titulo": "Sidonia von Bork", "ano": "1860"}
+{"id": "Edward Burne-Jones#3", "artista": "Edward Burne-Jones", "titulo": "The Merciful Knight", "ano": "1863"}
+{"id": "Edward Burne-Jones#60", "artista": "Edward Burne-Jones", "titulo": "Cinderella", "ano": "1863"}
+{"id": "Edward Burne-Jones#46", "artista": "Edward Burne-Jones", "titulo": "O Combate: São Jorge mata o dragão", "ano": "1866"}
+{"id": "Edward Burne-Jones#20", "artista": "Edward Burne-Jones", "titulo": "A canção de amor", "ano": "1868"}
+{"id": "Edward Burne-Jones#23", "artista": "Edward Burne-Jones", "titulo": "Phyllis and Demophoon", "ano": "1870"}
+{"id": "Edward Burne-Jones#26", "artista": "Edward Burne-Jones", "titulo": "Garden Hesperides", "ano": "1870"}
+{"id": "Edward Burne-Jones#17", "artista": "Edward Burne-Jones", "titulo": "The Sleeping Beauty", "ano": "1872"}
+{"id": "Edward Burne-Jones#22", "artista": "Edward Burne-Jones", "titulo": "Pan and Psyche by Edward Burne-Jones", "ano": "1872"}
+{"id": "Edward Burne-Jones#36", "artista": "Edward Burne-Jones", "titulo": "The Prince Enters the Wood", "ano": "1872"}
+{"id": "Edward Burne-Jones#37", "artista": "Edward Burne-Jones", "titulo": "The King and His Court", "ano": "1872"}
+{"id": "Edward Burne-Jones#6", "artista": "Edward Burne-Jones", "titulo": "Pigmaleão e a Imagem", "ano": "1875"}

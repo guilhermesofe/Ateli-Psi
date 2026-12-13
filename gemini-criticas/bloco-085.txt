@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 85 de 162):
+{"id": "Jusepe de Ribera#9", "artista": "Jusepe de Ribera", "titulo": "Saint Andrew", "ano": "1631"}
+{"id": "Jusepe de Ribera#17", "artista": "Jusepe de Ribera", "titulo": "Ixion", "ano": "1632"}
+{"id": "Jusepe de Ribera#19", "artista": "Jusepe de Ribera", "titulo": "The Blind Sculptor", "ano": "1632"}
+{"id": "Jusepe de Ribera#20", "artista": "Jusepe de Ribera", "titulo": "Tityos", "ano": "1632"}
+{"id": "Jusepe de Ribera#5", "artista": "Jusepe de Ribera", "titulo": "Pietà", "ano": "1633"}
+{"id": "Jusepe de Ribera#37", "artista": "Jusepe de Ribera", "titulo": "The Martyrdom of Saint Bartholomew", "ano": "1634"}
+{"id": "Jusepe de Ribera#55", "artista": "Jusepe de Ribera", "titulo": "Saint Bartholomew", "ano": "1634"}
+{"id": "Jusepe de Ribera#25", "artista": "Jusepe de Ribera", "titulo": "The Penitent St. Peter", "ano": "1635"}
+{"id": "Jusepe de Ribera#42", "artista": "Jusepe de Ribera", "titulo": "The Trinity", "ano": "1635"}
+{"id": "Jusepe de Ribera#51", "artista": "Jusepe de Ribera", "titulo": "Main altarpiece of the church of La Purísima, Salamanca", "ano": "1635"}
+{"id": "Jusepe de Ribera#59", "artista": "Jusepe de Ribera", "titulo": "Martyrdom of St. Bartholomew", "ano": "1635"}
+{"id": "Jusepe de Ribera#21", "artista": "Jusepe de Ribera", "titulo": "São Sebastião", "ano": "1636"}
+{"id": "Jusepe de Ribera#28", "artista": "Jusepe de Ribera", "titulo": "The Assumption of Mary Magdalene", "ano": "1636"}
+{"id": "Jusepe de Ribera#38", "artista": "Jusepe de Ribera", "titulo": "Philosopher Crates", "ano": "1636"}
+{"id": "Jusepe de Ribera#6", "artista": "Jusepe de Ribera", "titulo": "Apollo Flaying Marsyas", "ano": "1637"}
+{"id": "Jusepe de Ribera#8", "artista": "Jusepe de Ribera", "titulo": "Aristotle", "ano": "1637"}
+{"id": "Jusepe de Ribera#11", "artista": "Jusepe de Ribera", "titulo": "Isaac and Jacob", "ano": "1637"}
+{"id": "Jusepe de Ribera#12", "artista": "Jusepe de Ribera", "titulo": "Lamentation over the dead Christ", "ano": "1637"}
+{"id": "Jusepe de Ribera#49", "artista": "Jusepe de Ribera", "titulo": "Diogenes", "ano": "1637"}
+{"id": "Jusepe de Ribera#47", "artista": "Jusepe de Ribera", "titulo": "The Old Usurer", "ano": "1638"}
+{"id": "Jusepe de Ribera#4", "artista": "Jusepe de Ribera", "titulo": "The Martyrdom of Saint Philip", "ano": "1639"}
+{"id": "Jusepe de Ribera#27", "artista": "Jusepe de Ribera", "titulo": "Saint Agnes", "ano": "1640"}
+{"id": "Jusepe de Ribera#14", "artista": "Jusepe de Ribera", "titulo": "Saint Mary of Egypt", "ano": "1641"}
+{"id": "Jusepe de Ribera#3", "artista": "Jusepe de Ribera", "titulo": "O Pé Boto", "ano": "1642"}
+{"id": "Jusepe de Ribera#34", "artista": "Jusepe de Ribera", "titulo": "Saint Paul the Hermit", "ano": "1642"}
+{"id": "Jusepe de Ribera#36", "artista": "Jusepe de Ribera", "titulo": "David with the Head of Goliath", "ano": "1642"}
+{"id": "Jusepe de Ribera#22", "artista": "Jusepe de Ribera", "titulo": "Saint Bruno Receiving the Rule", "ano": "1643"}
+{"id": "Jusepe de Ribera#32", "artista": "Jusepe de Ribera", "titulo": "Batismo de Cristo", "ano": "1643"}
+{"id": "Jusepe de Ribera#18", "artista": "Jusepe de Ribera", "titulo": "Martyrdom of Saint Bartholomew", "ano": "1644"}
+{"id": "Jusepe de Ribera#15", "artista": "Jusepe de Ribera", "titulo": "Saint Januarius leaves the furnace", "ano": "1646"}
+{"id": "Jusepe de Ribera#54", "artista": "Jusepe de Ribera", "titulo": "Virgem e o Menino", "ano": "1646"}
+{"id": "Jusepe de Ribera#43", "artista": "Jusepe de Ribera", "titulo": "A Sagrada Família com Santa Ana e Santa Catarina de Alexandria", "ano": "1648"}
+{"id": "Jusepe de Ribera#40", "artista": "Jusepe de Ribera", "titulo": "Adoração dos Pastores", "ano": "1650"}
+{"id": "Jusepe de Ribera#44", "artista": "Jusepe de Ribera", "titulo": "A Adoração dos Pastores", "ano": "1650"}
+{"id": "Jusepe de Ribera#29", "artista": "Jusepe de Ribera", "titulo": "Communion of the Apostle", "ano": "1651"}
+{"id": "Jusepe de Ribera#30", "artista": "Jusepe de Ribera", "titulo": "São Jerônimo", "ano": "1651"}
+{"id": "Jusepe de Ribera#41", "artista": "Jusepe de Ribera", "titulo": "Mary of Egypt", "ano": "1651"}
+{"id": "Jusepe de Ribera#50", "artista": "Jusepe de Ribera", "titulo": "Le Miracle de saint Donat", "ano": "1652"}
+{"id": "Katsushika Hokusai#7", "artista": "Katsushika Hokusai", "titulo": "One Hundred Views of Mt. Fuji", "ano": ""}
+{"id": "Katsushika Hokusai#10", "artista": "Katsushika Hokusai", "titulo": "One Hundred Ghost Stories", "ano": ""}

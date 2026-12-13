@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 117 de 162):
+{"id": "Robert Delaunay#41", "artista": "Robert Delaunay", "titulo": "The Tower", "ano": "1911"}
+{"id": "Robert Delaunay#9", "artista": "Robert Delaunay", "titulo": "Windows Open", "ano": "1912"}
+{"id": "Robert Delaunay#15", "artista": "Robert Delaunay", "titulo": "Window", "ano": "1912"}
+{"id": "Robert Delaunay#19", "artista": "Robert Delaunay", "titulo": "The city of Paris", "ano": "1912"}
+{"id": "Robert Delaunay#22", "artista": "Robert Delaunay", "titulo": "The Towers of Laon", "ano": "1912"}
+{"id": "Robert Delaunay#25", "artista": "Robert Delaunay", "titulo": "Windows Open Simultaneously (First Part, Second Motif)", "ano": "1912"}
+{"id": "Robert Delaunay#33", "artista": "Robert Delaunay", "titulo": "The Three Windows, the Tower and the Wheel", "ano": "1912"}
+{"id": "Robert Delaunay#35", "artista": "Robert Delaunay", "titulo": "Window with Orange Curtains", "ano": "1912"}
+{"id": "Robert Delaunay#37", "artista": "Robert Delaunay", "titulo": "The Road to Laon", "ano": "1912"}
+{"id": "Robert Delaunay#39", "artista": "Robert Delaunay", "titulo": "The Window", "ano": "1912"}
+{"id": "Robert Delaunay#56", "artista": "Robert Delaunay", "titulo": "Les Trois Grâces (study for La Ville de Paris)", "ano": "1912"}
+{"id": "Robert Delaunay#1", "artista": "Robert Delaunay", "titulo": "L'Équipe de Cardiff", "ano": "1913"}
+{"id": "Robert Delaunay#40", "artista": "Robert Delaunay", "titulo": "Study for \"The Cardiff Team\"", "ano": "1913"}
+{"id": "Robert Delaunay#42", "artista": "Robert Delaunay", "titulo": "The Tower and the Wheel", "ano": "1913"}
+{"id": "Robert Delaunay#46", "artista": "Robert Delaunay", "titulo": "Study for L'Équipe de Cardiff", "ano": "1913"}
+{"id": "Robert Delaunay#6", "artista": "Robert Delaunay", "titulo": "Hommage to Blériot", "ano": "1914"}
+{"id": "Robert Delaunay#30", "artista": "Robert Delaunay", "titulo": "Paris with Rainbow", "ano": "1914"}
+{"id": "Robert Delaunay#18", "artista": "Robert Delaunay", "titulo": "Colorful Symphony", "ano": "1915"}
+{"id": "Robert Delaunay#27", "artista": "Robert Delaunay", "titulo": "Mulher nua lendo", "ano": "1915"}
+{"id": "Robert Delaunay#50", "artista": "Robert Delaunay", "titulo": "Naked Reading Woman", "ano": "1915"}
+{"id": "Robert Delaunay#5", "artista": "Robert Delaunay", "titulo": "Portuguese Woman", "ano": "1916"}
+{"id": "Robert Delaunay#20", "artista": "Robert Delaunay", "titulo": "Mulher Portuguesa", "ano": "1916"}
+{"id": "Robert Delaunay#43", "artista": "Robert Delaunay", "titulo": "Football. L'Équipe de Cardiff", "ano": "1916"}
+{"id": "Robert Delaunay#51", "artista": "Robert Delaunay", "titulo": "The jug", "ano": "1916"}
+{"id": "Robert Delaunay#36", "artista": "Robert Delaunay", "titulo": "Stage Design for Cleopatra", "ano": "1918"}
+{"id": "Robert Delaunay#44", "artista": "Robert Delaunay", "titulo": "Tour Eiffel", "ano": "1918"}
+{"id": "Robert Delaunay#10", "artista": "Robert Delaunay", "titulo": "Carousel of Pigs", "ano": "1922"}
+{"id": "Robert Delaunay#53", "artista": "Robert Delaunay", "titulo": "The Poet Philippe Soupault", "ano": "1922"}
+{"id": "Robert Delaunay#54", "artista": "Robert Delaunay", "titulo": "Eiffel Tower and Gardens, Champ de Mars", "ano": "1922"}
+{"id": "Robert Delaunay#8", "artista": "Robert Delaunay", "titulo": "Retrato de Tristan Tzara", "ano": "1923"}
+{"id": "Robert Delaunay#16", "artista": "Robert Delaunay", "titulo": "The Runners", "ano": "1924"}
+{"id": "Robert Delaunay#45", "artista": "Robert Delaunay", "titulo": "La Tour", "ano": "1925"}
+{"id": "Robert Delaunay#7", "artista": "Robert Delaunay", "titulo": "The Eiffel Tower", "ano": "1926"}
+{"id": "Robert Delaunay#13", "artista": "Robert Delaunay", "titulo": "Rhythm, Joie de vivre", "ano": "1930"}
+{"id": "Robert Delaunay#58", "artista": "Robert Delaunay", "titulo": "Formas Circulares", "ano": "1930"}
+{"id": "Robert Delaunay#0", "artista": "Robert Delaunay", "titulo": "Ritmos", "ano": "1934"}
+{"id": "Robert Delaunay#14", "artista": "Robert Delaunay", "titulo": "Endless Rhythm", "ano": "1934"}
+{"id": "Robert Delaunay#55", "artista": "Robert Delaunay", "titulo": "Air, Iron and Water, Study", "ano": "1937"}
+{"id": "Robert Delaunay#12", "artista": "Robert Delaunay", "titulo": "Rythme n°1, décoration pour le Salon des Tuileries", "ano": "1938"}
+{"id": "Robert Delaunay#4", "artista": "Robert Delaunay", "titulo": "Eiffel Tower", "ano": "2000"}

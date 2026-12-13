@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 126 de 162):
+{"id": "Utagawa Hiroshige#77", "artista": "Utagawa Hiroshige", "titulo": "Fukagawa Susaki and Jūmantsubo", "ano": "1857"}
+{"id": "Utagawa Hiroshige#79", "artista": "Utagawa Hiroshige", "titulo": "Minami Shinagawa and Samezu Coast", "ano": "1857"}
+{"id": "Utagawa Hiroshige#70", "artista": "Utagawa Hiroshige", "titulo": "The Sea at Satta in Suruga Province", "ano": "1858"}
+{"id": "Utagawa Hiroshige#2", "artista": "Utagawa Hiroshige", "titulo": "Trinta e seis vistas do monte Fuji", "ano": "1859"}
+{"id": "Victor Meirelles#13", "artista": "Victor Meirelles", "titulo": "Estrada para os Guararapes", "ano": ""}
+{"id": "Victor Meirelles#17", "artista": "Victor Meirelles", "titulo": "Estudo para retrato", "ano": ""}
+{"id": "Victor Meirelles#25", "artista": "Victor Meirelles", "titulo": "Estudo para retrato 11", "ano": ""}
+{"id": "Victor Meirelles#34", "artista": "Victor Meirelles", "titulo": "Batalha do Riachuelo", "ano": ""}
+{"id": "Victor Meirelles#35", "artista": "Victor Meirelles", "titulo": "Cabeça de homem", "ano": ""}
+{"id": "Victor Meirelles#36", "artista": "Victor Meirelles", "titulo": "Cabeça de mulher", "ano": ""}
+{"id": "Victor Meirelles#38", "artista": "Victor Meirelles", "titulo": "A morta", "ano": ""}
+{"id": "Victor Meirelles#39", "artista": "Victor Meirelles", "titulo": "Cristo sobre as ondas", "ano": ""}
+{"id": "Victor Meirelles#44", "artista": "Victor Meirelles", "titulo": "Estudo de paisagem", "ano": ""}
+{"id": "Victor Meirelles#14", "artista": "Victor Meirelles", "titulo": "Vista Parcial da Cidade de Nossa Senhora do Desterro", "ano": "1846"}
+{"id": "Victor Meirelles#8", "artista": "Victor Meirelles", "titulo": "Uma Visão de Nossa Senhora do Desterro", "ano": "1847"}
+{"id": "Victor Meirelles#56", "artista": "Victor Meirelles", "titulo": "Vista parcial da cidade de Nossa Senhora do Desterro (atual Q132997)", "ano": "1849"}
+{"id": "Victor Meirelles#19", "artista": "Victor Meirelles", "titulo": "Estudo para \"Passagem do Humaitá\"", "ano": "1850"}
+{"id": "Victor Meirelles#3", "artista": "Victor Meirelles", "titulo": "São João Batista no Cárcere", "ano": "1852"}
+{"id": "Victor Meirelles#26", "artista": "Victor Meirelles", "titulo": "Sem título 05", "ano": "1852"}
+{"id": "Victor Meirelles#30", "artista": "Victor Meirelles", "titulo": "Estudo de traje italiano", "ano": "1854"}
+{"id": "Victor Meirelles#46", "artista": "Victor Meirelles", "titulo": "Estudo de traje", "ano": "1854"}
+{"id": "Victor Meirelles#40", "artista": "Victor Meirelles", "titulo": "Degolação de São João Batista", "ano": "1855"}
+{"id": "Victor Meirelles#47", "artista": "Victor Meirelles", "titulo": "Estudo dos tipos populares", "ano": "1855"}
+{"id": "Victor Meirelles#55", "artista": "Victor Meirelles", "titulo": "Vista de Ronciglione", "ano": "1855"}
+{"id": "Victor Meirelles#20", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 25", "ano": "1856"}
+{"id": "Victor Meirelles#27", "artista": "Victor Meirelles", "titulo": "Sem título 08", "ano": "1856"}
+{"id": "Victor Meirelles#37", "artista": "Victor Meirelles", "titulo": "Estudo de cabeça de menina", "ano": "1856"}
+{"id": "Victor Meirelles#45", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento", "ano": "1856"}
+{"id": "Victor Meirelles#57", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 02", "ano": "1856"}
+{"id": "Victor Meirelles#58", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 03", "ano": "1856"}
+{"id": "Victor Meirelles#59", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 07", "ano": "1856"}
+{"id": "Victor Meirelles#60", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 08", "ano": "1856"}
+{"id": "Victor Meirelles#61", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 09", "ano": "1856"}
+{"id": "Victor Meirelles#62", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 10", "ano": "1856"}
+{"id": "Victor Meirelles#63", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 11", "ano": "1856"}
+{"id": "Victor Meirelles#64", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 12", "ano": "1856"}
+{"id": "Victor Meirelles#65", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 13", "ano": "1856"}
+{"id": "Victor Meirelles#66", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 14", "ano": "1856"}
+{"id": "Victor Meirelles#67", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 15", "ano": "1856"}
+{"id": "Victor Meirelles#68", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 16", "ano": "1856"}

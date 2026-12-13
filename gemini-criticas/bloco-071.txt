@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 71 de 162):
+{"id": "Hieronymus Bosch#28", "artista": "Hieronymus Bosch", "titulo": "Ascensão do Abençoado", "ano": "1490"}
+{"id": "Hieronymus Bosch#35", "artista": "Hieronymus Bosch", "titulo": "Cabeça de a Halberdier", "ano": "1490"}
+{"id": "Hieronymus Bosch#39", "artista": "Hieronymus Bosch", "titulo": "Inferno", "ano": "1490"}
+{"id": "Hieronymus Bosch#40", "artista": "Hieronymus Bosch", "titulo": "Queda do Maldito ao Inferno", "ano": "1490"}
+{"id": "Hieronymus Bosch#46", "artista": "Hieronymus Bosch", "titulo": "Morte do Reprovado", "ano": "1490"}
+{"id": "Hieronymus Bosch#16", "artista": "Hieronymus Bosch", "titulo": "The Hermit Saint", "ano": "1493"}
+{"id": "Hieronymus Bosch#13", "artista": "Hieronymus Bosch", "titulo": "Coroação de Cristo com espinhos", "ano": "1495"}
+{"id": "Hieronymus Bosch#34", "artista": "Hieronymus Bosch", "titulo": "Ecce Homo Triptych", "ano": "1496"}
+{"id": "Hieronymus Bosch#22", "artista": "Hieronymus Bosch", "titulo": "Tríptico do mártir crucificado", "ano": "1497"}
+{"id": "Hieronymus Bosch#15", "artista": "Hieronymus Bosch", "titulo": "An Allegory of Intemperance", "ano": "1500"}
+{"id": "Hieronymus Bosch#19", "artista": "Hieronymus Bosch", "titulo": "São Cristóvão", "ano": "1500"}
+{"id": "Hieronymus Bosch#31", "artista": "Hieronymus Bosch", "titulo": "A Tentação de Santo Antão", "ano": "1500"}
+{"id": "Hieronymus Bosch#36", "artista": "Hieronymus Bosch", "titulo": "Head of an old woman", "ano": "1500"}
+{"id": "Hieronymus Bosch#37", "artista": "Hieronymus Bosch", "titulo": "Paraíso Terrestre", "ano": "1500"}
+{"id": "Hieronymus Bosch#38", "artista": "Hieronymus Bosch", "titulo": "The Tree-Man", "ano": "1500"}
+{"id": "Hieronymus Bosch#50", "artista": "Hieronymus Bosch", "titulo": "Christ Mocked", "ano": "1500"}
+{"id": "Hieronymus Bosch#51", "artista": "Hieronymus Bosch", "titulo": "A Tavern Quarrel", "ano": "1500"}
+{"id": "Hieronymus Bosch#54", "artista": "Hieronymus Bosch", "titulo": "The Marriage Feast at Cana", "ano": "1500"}
+{"id": "Hieronymus Bosch#56", "artista": "Hieronymus Bosch", "titulo": "The Temptation of St Anthony", "ano": "1500"}
+{"id": "Hieronymus Bosch#60", "artista": "Hieronymus Bosch", "titulo": "Ship of Fools", "ano": "1500"}
+{"id": "Hieronymus Bosch#67", "artista": "Hieronymus Bosch", "titulo": "Saint Joseph Gathering Firewood (triptych, inside of left wing)", "ano": "1500"}
+{"id": "Hieronymus Bosch#69", "artista": "Hieronymus Bosch", "titulo": "Franco van Langhel and His Sons with Saint John the Evangelist (outer face); Pieter van Os with Saint Peter (inner face)", "ano": "1500"}
+{"id": "Hieronymus Bosch#25", "artista": "Hieronymus Bosch", "titulo": "As Visões do Além", "ano": "1502"}
+{"id": "Hieronymus Bosch#14", "artista": "Hieronymus Bosch", "titulo": "Cristo Carregando a Cruz", "ano": "1505"}
+{"id": "Hieronymus Bosch#48", "artista": "Hieronymus Bosch", "titulo": "The Pilgrimage of Life Triptych", "ano": "1505"}
+{"id": "Hieronymus Bosch#55", "artista": "Hieronymus Bosch", "titulo": "The Temptations of Saint Anthony", "ano": "1510"}
+{"id": "Hieronymus Bosch#42", "artista": "Hieronymus Bosch", "titulo": "Paradise and Hell", "ano": "1513"}
+{"id": "Hieronymus Bosch#44", "artista": "Hieronymus Bosch", "titulo": "The Adoration of the Kings", "ano": "1514"}
+{"id": "Hieronymus Bosch#27", "artista": "Hieronymus Bosch", "titulo": "The Hell and the Flood", "ano": "1515"}
+{"id": "Hieronymus Bosch#53", "artista": "Hieronymus Bosch", "titulo": "The Deadly Sins", "ano": "1520"}
+{"id": "Hieronymus Bosch#29", "artista": "Hieronymus Bosch", "titulo": "O Último Julgamento", "ano": "1530"}
+{"id": "Hieronymus Bosch#49", "artista": "Hieronymus Bosch", "titulo": "Adoração dos Magos", "ano": "1540"}
+{"id": "Hieronymus Bosch#64", "artista": "Hieronymus Bosch", "titulo": "Tondal's Vision", "ano": "1549"}
+{"id": "Hieronymus Bosch#43", "artista": "Hieronymus Bosch", "titulo": "Santiago e o mágico Hermógenes", "ano": "1550"}
+{"id": "Hieronymus Bosch#57", "artista": "Hieronymus Bosch", "titulo": "Christ in Limbo", "ano": "1550"}
+{"id": "Hieronymus Bosch#59", "artista": "Hieronymus Bosch", "titulo": "Cutting the Stone", "ano": "1552"}
+{"id": "Hieronymus Bosch#21", "artista": "Hieronymus Bosch", "titulo": "O Concerto no Ovo", "ano": "1560"}
+{"id": "Hieronymus Bosch#26", "artista": "Hieronymus Bosch", "titulo": "Adoração dos Magos", "ano": "1600"}
+{"id": "Hieronymus Bosch#32", "artista": "Hieronymus Bosch", "titulo": "The Owls' Nest", "ano": "1600"}
+{"id": "Hieronymus Bosch#68", "artista": "Hieronymus Bosch", "titulo": "A Adoração dos Magos", "ano": "1650"}

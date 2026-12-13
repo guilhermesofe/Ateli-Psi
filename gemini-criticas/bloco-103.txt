@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 103 de 162):
+{"id": "Paul Klee#3", "artista": "Paul Klee", "titulo": "Sumpflegende", "ano": "1919"}
+{"id": "Paul Klee#4", "artista": "Paul Klee", "titulo": "Villa R", "ano": "1919"}
+{"id": "Paul Klee#37", "artista": "Paul Klee", "titulo": "Mit der rotierenden Schwarzen Sonne und dem Pfeile", "ano": "1919"}
+{"id": "Paul Klee#44", "artista": "Paul Klee", "titulo": "Tomcat's Turf", "ano": "1919"}
+{"id": "Paul Klee#0", "artista": "Paul Klee", "titulo": "Angelus Novus", "ano": "1920"}
+{"id": "Paul Klee#5", "artista": "Paul Klee", "titulo": "Camel (en paisagem de ritmos con árvores]", "ano": "1920"}
+{"id": "Paul Klee#21", "artista": "Paul Klee", "titulo": "The Lamb", "ano": "1920"}
+{"id": "Paul Klee#34", "artista": "Paul Klee", "titulo": "Rose Garden", "ano": "1920"}
+{"id": "Paul Klee#57", "artista": "Paul Klee", "titulo": "The Village Madwoman", "ano": "1920"}
+{"id": "Paul Klee#10", "artista": "Paul Klee", "titulo": "Rotating House", "ano": "1921"}
+{"id": "Paul Klee#56", "artista": "Paul Klee", "titulo": "Night Feast", "ano": "1921"}
+{"id": "Paul Klee#1", "artista": "Paul Klee", "titulo": "Twittering Machine", "ano": "1922"}
+{"id": "Paul Klee#2", "artista": "Paul Klee", "titulo": "Senecio", "ano": "1922"}
+{"id": "Paul Klee#23", "artista": "Paul Klee", "titulo": "Red Balloon", "ano": "1922"}
+{"id": "Paul Klee#32", "artista": "Paul Klee", "titulo": "Flower Family V.", "ano": "1922"}
+{"id": "Paul Klee#42", "artista": "Paul Klee", "titulo": "Ghost of a Genius", "ano": "1922"}
+{"id": "Paul Klee#46", "artista": "Paul Klee", "titulo": "A Young Lady's Adventure", "ano": "1922"}
+{"id": "Paul Klee#53", "artista": "Paul Klee", "titulo": "Popular Wall-Painting", "ano": "1922"}
+{"id": "Paul Klee#65", "artista": "Paul Klee", "titulo": "Winter Day, Shortly before Noon", "ano": "1922"}
+{"id": "Paul Klee#12", "artista": "Paul Klee", "titulo": "Architecture", "ano": "1923"}
+{"id": "Paul Klee#41", "artista": "Paul Klee", "titulo": "Dance of the Moth", "ano": "1923"}
+{"id": "Paul Klee#63", "artista": "Paul Klee", "titulo": "Flowers in Pots", "ano": "1923"}
+{"id": "Paul Klee#51", "artista": "Paul Klee", "titulo": "Medicinal Flora", "ano": "1924"}
+{"id": "Paul Klee#52", "artista": "Paul Klee", "titulo": "Astrological Fantasy Portrait", "ano": "1924"}
+{"id": "Paul Klee#54", "artista": "Paul Klee", "titulo": "A Pride of Lions (Take Note!)", "ano": "1924"}
+{"id": "Paul Klee#13", "artista": "Paul Klee", "titulo": "Fish Magic", "ano": "1925"}
+{"id": "Paul Klee#19", "artista": "Paul Klee", "titulo": "The Goldfish", "ano": "1925"}
+{"id": "Paul Klee#28", "artista": "Paul Klee", "titulo": "Oriental Pleasure Garden", "ano": "1925"}
+{"id": "Paul Klee#27", "artista": "Paul Klee", "titulo": "Around the Fish", "ano": "1926"}
+{"id": "Paul Klee#47", "artista": "Paul Klee", "titulo": "Village Carnival", "ano": "1926"}
+{"id": "Paul Klee#60", "artista": "Paul Klee", "titulo": "Bird Wandering Off", "ano": "1926"}
+{"id": "Paul Klee#11", "artista": "Paul Klee", "titulo": "Limits of Reason", "ano": "1927"}
+{"id": "Paul Klee#24", "artista": "Paul Klee", "titulo": "Natureza-morta", "ano": "1927"}
+{"id": "Paul Klee#29", "artista": "Paul Klee", "titulo": "Variations (Progressive Motif)", "ano": "1927"}
+{"id": "Paul Klee#31", "artista": "Paul Klee", "titulo": "Omega 5 (Traps)", "ano": "1927"}
+{"id": "Paul Klee#33", "artista": "Paul Klee", "titulo": "Resting Ships", "ano": "1927"}
+{"id": "Paul Klee#69", "artista": "Paul Klee", "titulo": "The Adventure Ship", "ano": "1927"}
+{"id": "Paul Klee#9", "artista": "Paul Klee", "titulo": "Cat and Bird", "ano": "1928"}
+{"id": "Paul Klee#7", "artista": "Paul Klee", "titulo": "Highway and Byways", "ano": "1929"}
+{"id": "Paul Klee#22", "artista": "Paul Klee", "titulo": "Arrow in the Garden", "ano": "1929"}

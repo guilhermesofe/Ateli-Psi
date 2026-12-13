@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 26 de 162):
+{"id": "Diego Velázquez#78", "artista": "Diego Velázquez", "titulo": "Crucifixion of Christ", "ano": "1631"}
+{"id": "Diego Velázquez#21", "artista": "Diego Velázquez", "titulo": "Retrato de Pablo de Valladolid", "ano": "1632"}
+{"id": "Diego Velázquez#32", "artista": "Diego Velázquez", "titulo": "O Bobo Chamado Dom João da Áustria", "ano": "1632"}
+{"id": "Diego Velázquez#36", "artista": "Diego Velázquez", "titulo": "Temptation of St. Thomas", "ano": "1632"}
+{"id": "Diego Velázquez#37", "artista": "Diego Velázquez", "titulo": "Doña Antonia de Ipeñarrieta y Galdós and Her Son Don Luis", "ano": "1632"}
+{"id": "Diego Velázquez#54", "artista": "Diego Velázquez", "titulo": "Felipe IV, caçador", "ano": "1632"}
+{"id": "Diego Velázquez#62", "artista": "Diego Velázquez", "titulo": "Retrato de Don Pedro de Barberana", "ano": "1632"}
+{"id": "Diego Velázquez#44", "artista": "Diego Velázquez", "titulo": "The Jester Barbarroja", "ano": "1633"}
+{"id": "Diego Velázquez#56", "artista": "Diego Velázquez", "titulo": "Cardinal-Infante Ferdinand of Austria, in Hunting Dress", "ano": "1633"}
+{"id": "Diego Velázquez#20", "artista": "Diego Velázquez", "titulo": "Coroação da Virgem", "ano": "1634"}
+{"id": "Diego Velázquez#22", "artista": "Diego Velázquez", "titulo": "Retrato Equestre do Príncipe Baltasar Carlos", "ano": "1634"}
+{"id": "Diego Velázquez#38", "artista": "Diego Velázquez", "titulo": "Retrato de Francisco Lezcano", "ano": "1634"}
+{"id": "Diego Velázquez#40", "artista": "Diego Velázquez", "titulo": "Equestrian Portrait of Philip IV", "ano": "1634"}
+{"id": "Diego Velázquez#59", "artista": "Diego Velázquez", "titulo": "Retrato Equestre de Margarita da Áustria", "ano": "1634"}
+{"id": "Diego Velázquez#60", "artista": "Diego Velázquez", "titulo": "Equestrian Portrait of Philip III", "ano": "1634"}
+{"id": "Diego Velázquez#64", "artista": "Diego Velázquez", "titulo": "Saint Anthony Abbot and St. Paul, the first hermit", "ano": "1634"}
+{"id": "Diego Velázquez#23", "artista": "Diego Velázquez", "titulo": "Filipe IV em Marrom e Prata", "ano": "1635"}
+{"id": "Diego Velázquez#26", "artista": "Diego Velázquez", "titulo": "The Needlewoman", "ano": "1635"}
+{"id": "Diego Velázquez#27", "artista": "Diego Velázquez", "titulo": "Prince Balthasar Charles as a Hunter", "ano": "1635"}
+{"id": "Diego Velázquez#42", "artista": "Diego Velázquez", "titulo": "O Bobo Calabacillas", "ano": "1635"}
+{"id": "Diego Velázquez#49", "artista": "Diego Velázquez", "titulo": "Retrato de Juan Martínez Montañés", "ano": "1635"}
+{"id": "Diego Velázquez#35", "artista": "Diego Velázquez", "titulo": "Equestrian Portrait of the Count-Duke of Olivares", "ano": "1636"}
+{"id": "Diego Velázquez#19", "artista": "Diego Velázquez", "titulo": "The Lady with a Fan", "ano": "1637"}
+{"id": "Diego Velázquez#46", "artista": "Diego Velázquez", "titulo": "Retrato do Count-Duke de Olivares", "ano": "1638"}
+{"id": "Diego Velázquez#69", "artista": "Diego Velázquez", "titulo": "Aesop", "ano": "1638"}
+{"id": "Diego Velázquez#73", "artista": "Diego Velázquez", "titulo": "Menippus", "ano": "1638"}
+{"id": "Diego Velázquez#75", "artista": "Diego Velázquez", "titulo": "Portrait of Duke Francesco I d'Este", "ano": "1638"}
+{"id": "Diego Velázquez#28", "artista": "Diego Velázquez", "titulo": "Mars Resting", "ano": "1640"}
+{"id": "Diego Velázquez#29", "artista": "Diego Velázquez", "titulo": "Bufão com Livros", "ano": "1640"}
+{"id": "Diego Velázquez#31", "artista": "Diego Velázquez", "titulo": "O bobo Sebastián de Morra", "ano": "1644"}
+{"id": "Diego Velázquez#47", "artista": "Diego Velázquez", "titulo": "Retrato de Philip IV em Fraga", "ano": "1644"}
+{"id": "Diego Velázquez#51", "artista": "Diego Velázquez", "titulo": "Female Figure (Sibyl with Tabula Rasa)", "ano": "1648"}
+{"id": "Diego Velázquez#68", "artista": "Diego Velázquez", "titulo": "Autorretrato", "ano": "1650"}
+{"id": "Diego Velázquez#72", "artista": "Diego Velázquez", "titulo": "Retrato de Ferdinando Brandani", "ano": "1650"}
+{"id": "Diego Velázquez#24", "artista": "Diego Velázquez", "titulo": "Retrato de Mariana de Austria", "ano": "1652"}
+{"id": "Diego Velázquez#25", "artista": "Diego Velázquez", "titulo": "Infanta Maria Teresa da Espanha", "ano": "1652"}
+{"id": "Diego Velázquez#45", "artista": "Diego Velázquez", "titulo": "Infanta Margarida Teresa em vestido rosa", "ano": "1653"}
+{"id": "Diego Velázquez#76", "artista": "Diego Velázquez", "titulo": "Philip IV in old age", "ano": "1653"}
+{"id": "Diego Velázquez#66", "artista": "Diego Velázquez", "titulo": "Infanta Margarida em vestido branco", "ano": "1656"}
+{"id": "Diego Velázquez#33", "artista": "Diego Velázquez", "titulo": "Retrato de Filipe, o Próspero", "ano": "1659"}

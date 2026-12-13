@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 60 de 162):
+{"id": "Gustav Klimt#12", "artista": "Gustav Klimt", "titulo": "Esperança", "ano": "1903"}
+{"id": "Gustav Klimt#19", "artista": "Gustav Klimt", "titulo": "Pereira", "ano": "1903"}
+{"id": "Gustav Klimt#72", "artista": "Gustav Klimt", "titulo": "Floresta de Bétulas", "ano": "1903"}
+{"id": "Gustav Klimt#76", "artista": "Gustav Klimt", "titulo": "O Cavaleiro de Ouro", "ano": "1903"}
+{"id": "Gustav Klimt#17", "artista": "Gustav Klimt", "titulo": "Serpentes de Água II", "ano": "1904"}
+{"id": "Gustav Klimt#69", "artista": "Gustav Klimt", "titulo": "Retrato de Hermine Gallia", "ano": "1904"}
+{"id": "Gustav Klimt#21", "artista": "Gustav Klimt", "titulo": "Retrato de Margaret Stonborough-Wittgenstein", "ano": "1905"}
+{"id": "Gustav Klimt#35", "artista": "Gustav Klimt", "titulo": "Roseiras sob as árvores", "ano": "1905"}
+{"id": "Gustav Klimt#53", "artista": "Gustav Klimt", "titulo": "Jardim da casa de campo", "ano": "1905"}
+{"id": "Gustav Klimt#24", "artista": "Gustav Klimt", "titulo": "Fritza Riedler", "ano": "1906"}
+{"id": "Gustav Klimt#25", "artista": "Gustav Klimt", "titulo": "A Hidra", "ano": "1906"}
+{"id": "Gustav Klimt#34", "artista": "Gustav Klimt", "titulo": "Jardim da quinta com girassóis", "ano": "1906"}
+{"id": "Gustav Klimt#13", "artista": "Gustav Klimt", "titulo": "Esperança II", "ano": "1907"}
+{"id": "Gustav Klimt#38", "artista": "Gustav Klimt", "titulo": "Girassol", "ano": "1907"}
+{"id": "Gustav Klimt#47", "artista": "Gustav Klimt", "titulo": "Realização", "ano": "1907"}
+{"id": "Gustav Klimt#52", "artista": "Gustav Klimt", "titulo": "Campo de Papoilas", "ano": "1907"}
+{"id": "Gustav Klimt#67", "artista": "Gustav Klimt", "titulo": "Medicina", "ano": "1907"}
+{"id": "Gustav Klimt#41", "artista": "Gustav Klimt", "titulo": "Castelo de Água", "ano": "1908"}
+{"id": "Gustav Klimt#45", "artista": "Gustav Klimt", "titulo": "Prado Florido", "ano": "1908"}
+{"id": "Gustav Klimt#14", "artista": "Gustav Klimt", "titulo": "Salomé II", "ano": "1909"}
+{"id": "Gustav Klimt#16", "artista": "Gustav Klimt", "titulo": "A Árvore da Vida", "ano": "1909"}
+{"id": "Gustav Klimt#49", "artista": "Gustav Klimt", "titulo": "O Parque", "ano": "1909"}
+{"id": "Gustav Klimt#75", "artista": "Gustav Klimt", "titulo": "Parque no Castelo de Kammer", "ano": "1909"}
+{"id": "Gustav Klimt#44", "artista": "Gustav Klimt", "titulo": "Senhora com chapéu e estola de penas", "ano": "1910"}
+{"id": "Gustav Klimt#54", "artista": "Gustav Klimt", "titulo": "A Dançarina", "ano": "1910"}
+{"id": "Gustav Klimt#8", "artista": "Gustav Klimt", "titulo": "Retrato de Adele Bloch-Bauer II", "ano": "1912"}
+{"id": "Gustav Klimt#28", "artista": "Gustav Klimt", "titulo": "Mäda Primavesi (1903–2000)", "ano": "1912"}
+{"id": "Gustav Klimt#31", "artista": "Gustav Klimt", "titulo": "Macieira I", "ano": "1912"}
+{"id": "Gustav Klimt#51", "artista": "Gustav Klimt", "titulo": "Avenida no Parque do Castelo de Kammer", "ano": "1912"}
+{"id": "Gustav Klimt#60", "artista": "Gustav Klimt", "titulo": "Ria Munk no seu leito de morte", "ano": "1912"}
+{"id": "Gustav Klimt#26", "artista": "Gustav Klimt", "titulo": "Retrato de Eugenia Primavesi", "ano": "1913"}
+{"id": "Gustav Klimt#63", "artista": "Gustav Klimt", "titulo": "Malcesine no Lago de Garda", "ano": "1913"}
+{"id": "Gustav Klimt#11", "artista": "Gustav Klimt", "titulo": "Retrato de Elisabeth Lederer", "ano": "1914"}
+{"id": "Gustav Klimt#46", "artista": "Gustav Klimt", "titulo": "Litzlberg no Lago Attersee", "ano": "1914"}
+{"id": "Gustav Klimt#59", "artista": "Gustav Klimt", "titulo": "Casa do guarda florestal em Weissenbach II (Jardim)", "ano": "1914"}
+{"id": "Gustav Klimt#10", "artista": "Gustav Klimt", "titulo": "Retrato de uma Dama", "ano": "1916"}
+{"id": "Gustav Klimt#36", "artista": "Gustav Klimt", "titulo": "Casas em Unterach no Lago Attersee", "ano": "1916"}
+{"id": "Gustav Klimt#40", "artista": "Gustav Klimt", "titulo": "Macieira II", "ano": "1916"}
+{"id": "Gustav Klimt#42", "artista": "Gustav Klimt", "titulo": "Senhora com um Manguito", "ano": "1916"}
+{"id": "Gustav Klimt#57", "artista": "Gustav Klimt", "titulo": "Adega de Litzlberg", "ano": "1916"}

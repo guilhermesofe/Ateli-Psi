@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 102 de 162):
+{"id": "Paul Gauguin#22", "artista": "Paul Gauguin", "titulo": "A sesta", "ano": "1893"}
+{"id": "Paul Gauguin#23", "artista": "Paul Gauguin", "titulo": "Merahi metua no Tehamana", "ano": "1893"}
+{"id": "Paul Gauguin#33", "artista": "Paul Gauguin", "titulo": "Eu haere ia oe", "ano": "1893"}
+{"id": "Paul Gauguin#50", "artista": "Paul Gauguin", "titulo": "The Moon and the Earth", "ano": "1893"}
+{"id": "Paul Gauguin#64", "artista": "Paul Gauguin", "titulo": "Alone", "ano": "1893"}
+{"id": "Paul Gauguin#26", "artista": "Paul Gauguin", "titulo": "Day of the God (Mahana no Atua)", "ano": "1894"}
+{"id": "Paul Gauguin#28", "artista": "Paul Gauguin", "titulo": "Sacred Spring: Sweet Dreams (Nave nave moe)", "ano": "1894"}
+{"id": "Paul Gauguin#32", "artista": "Paul Gauguin", "titulo": "Paysannes bretonnes", "ano": "1894"}
+{"id": "Paul Gauguin#34", "artista": "Paul Gauguin", "titulo": "Arearea no varua ino", "ano": "1894"}
+{"id": "Paul Gauguin#47", "artista": "Paul Gauguin", "titulo": "O Violoncelista", "ano": "1894"}
+{"id": "Paul Gauguin#59", "artista": "Paul Gauguin", "titulo": "Village breton sous la neige", "ano": "1894"}
+{"id": "Paul Gauguin#72", "artista": "Paul Gauguin", "titulo": "Annah the Javanese, or The Child-woman Judith Is Not Yet Breached", "ano": "1894"}
+{"id": "Paul Gauguin#29", "artista": "Paul Gauguin", "titulo": "Te tamari no atua", "ano": "1896"}
+{"id": "Paul Gauguin#30", "artista": "Paul Gauguin", "titulo": "The King's Wife", "ano": "1896"}
+{"id": "Paul Gauguin#52", "artista": "Paul Gauguin", "titulo": "Nave Nave Mahana", "ano": "1896"}
+{"id": "Paul Gauguin#56", "artista": "Paul Gauguin", "titulo": "Not to work", "ano": "1896"}
+{"id": "Paul Gauguin#61", "artista": "Paul Gauguin", "titulo": "Autorretrato (perto do Gólgota)", "ano": "1896"}
+{"id": "Paul Gauguin#15", "artista": "Paul Gauguin", "titulo": "Nunca mais", "ano": "1897"}
+{"id": "Paul Gauguin#20", "artista": "Paul Gauguin", "titulo": "Vairumati", "ano": "1897"}
+{"id": "Paul Gauguin#60", "artista": "Paul Gauguin", "titulo": "The White Horse", "ano": "1898"}
+{"id": "Paul Gauguin#11", "artista": "Paul Gauguin", "titulo": "Duas taitianas com flores de manga", "ano": "1899"}
+{"id": "Paul Gauguin#58", "artista": "Paul Gauguin", "titulo": "Landscape, Horse on the Road", "ano": "1899"}
+{"id": "Paul Gauguin#69", "artista": "Paul Gauguin", "titulo": "Tahitian Woman and Boy", "ano": "1899"}
+{"id": "Paul Gauguin#70", "artista": "Paul Gauguin", "titulo": "The Great Buddah", "ano": "1899"}
+{"id": "Paul Gauguin#78", "artista": "Paul Gauguin", "titulo": "Three Tahitian Women Against a Yellow Background", "ano": "1899"}
+{"id": "Paul Gauguin#25", "artista": "Paul Gauguin", "titulo": "The Call", "ano": "1902"}
+{"id": "Paul Gauguin#46", "artista": "Paul Gauguin", "titulo": "Still Life with Parrots", "ano": "1902"}
+{"id": "Paul Gauguin#66", "artista": "Paul Gauguin", "titulo": "Barbarian Tales", "ano": "1902"}
+{"id": "Paul Gauguin#39", "artista": "Paul Gauguin", "titulo": "Hiva Oa", "ano": "1903"}
+{"id": "Paul Klee#26", "artista": "Paul Klee", "titulo": "Comedian (Invention 4)", "ano": "1904"}
+{"id": "Paul Klee#68", "artista": "Paul Klee", "titulo": "Young Woman in the Armchair", "ano": "1912"}
+{"id": "Paul Klee#66", "artista": "Paul Klee", "titulo": "St. Germain near Tunis (Inland)", "ano": "1914"}
+{"id": "Paul Klee#50", "artista": "Paul Klee", "titulo": "Woman Knitting", "ano": "1915"}
+{"id": "Paul Klee#61", "artista": "Paul Klee", "titulo": "Naturalistic Sketch of a Young Girl", "ano": "1916"}
+{"id": "Paul Klee#14", "artista": "Paul Klee", "titulo": "Ab ovo", "ano": "1917"}
+{"id": "Paul Klee#25", "artista": "Paul Klee", "titulo": "Hafenbild Nachts", "ano": "1917"}
+{"id": "Paul Klee#45", "artista": "Paul Klee", "titulo": "Above mountain summit", "ano": "1917"}
+{"id": "Paul Klee#62", "artista": "Paul Klee", "titulo": "Fitzlibutzli", "ano": "1918"}
+{"id": "Paul Klee#64", "artista": "Paul Klee", "titulo": "Flower Myth", "ano": "1918"}
+{"id": "Paul Klee#70", "artista": "Paul Klee", "titulo": "Childlike dream on architecture", "ano": "1918"}

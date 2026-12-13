@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 61 de 162):
+{"id": "Gustav Klimt#62", "artista": "Gustav Klimt", "titulo": "Amigas", "ano": "1916"}
+{"id": "Gustav Klimt#65", "artista": "Gustav Klimt", "titulo": "Encosta da Floresta em Unterach am Attersee", "ano": "1916"}
+{"id": "Gustav Klimt#73", "artista": "Gustav Klimt", "titulo": "Paisagem de Schönbrunn", "ano": "1916"}
+{"id": "Gustav Klimt#18", "artista": "Gustav Klimt", "titulo": "Retrato da menina S. Lieser", "ano": "1917"}
+{"id": "Gustav Klimt#22", "artista": "Gustav Klimt", "titulo": "Retrato de Amalie Zuckerkandl", "ano": "1917"}
+{"id": "Gustav Klimt#32", "artista": "Gustav Klimt", "titulo": "Bebé (berço)", "ano": "1917"}
+{"id": "Gustav Klimt#37", "artista": "Gustav Klimt", "titulo": "Adão e Eva", "ano": "1917"}
+{"id": "Gustav Klimt#39", "artista": "Gustav Klimt", "titulo": "Retrato de Ria Munch III", "ano": "1917"}
+{"id": "Gustav Klimt#64", "artista": "Gustav Klimt", "titulo": "Retrato de Johanna Staude", "ano": "1917"}
+{"id": "Gustav Klimt#70", "artista": "Gustav Klimt", "titulo": "Senhora de Branco", "ano": "1917"}
+{"id": "Gustave Caillebotte#18", "artista": "Gustave Caillebotte", "titulo": "On the Pont de l’Europe", "ano": "1870"}
+{"id": "Gustave Caillebotte#46", "artista": "Gustave Caillebotte", "titulo": "Banks of a Canal, near Naples", "ano": "1872"}
+{"id": "Gustave Caillebotte#55", "artista": "Gustave Caillebotte", "titulo": "self-portrait with  straw hat", "ano": "1873"}
+{"id": "Gustave Caillebotte#60", "artista": "Gustave Caillebotte", "titulo": "Studio Interior with a Stove", "ano": "1873"}
+{"id": "Gustave Caillebotte#10", "artista": "Gustave Caillebotte", "titulo": "The Yerres, Effect of Rain", "ano": "1875"}
+{"id": "Gustave Caillebotte#53", "artista": "Gustave Caillebotte", "titulo": "Nude on a Couch", "ano": "1875"}
+{"id": "Gustave Caillebotte#3", "artista": "Gustave Caillebotte", "titulo": "Le Pont de l'Europe", "ano": "1876"}
+{"id": "Gustave Caillebotte#5", "artista": "Gustave Caillebotte", "titulo": "Young Man at His Window", "ano": "1876"}
+{"id": "Gustave Caillebotte#15", "artista": "Gustave Caillebotte", "titulo": "Young Man Playing the Piano (Martial Caillebotte)", "ano": "1876"}
+{"id": "Gustave Caillebotte#21", "artista": "Gustave Caillebotte", "titulo": "Le Déjeuner", "ano": "1876"}
+{"id": "Gustave Caillebotte#30", "artista": "Gustave Caillebotte", "titulo": "Portraits in the Countryside", "ano": "1876"}
+{"id": "Gustave Caillebotte#9", "artista": "Gustave Caillebotte", "titulo": "Boating on the Yerres", "ano": "1877"}
+{"id": "Gustave Caillebotte#25", "artista": "Gustave Caillebotte", "titulo": "Skiffs", "ano": "1877"}
+{"id": "Gustave Caillebotte#37", "artista": "Gustave Caillebotte", "titulo": "Oarsmen Rowing on the Yerres", "ano": "1877"}
+{"id": "Gustave Caillebotte#38", "artista": "Gustave Caillebotte", "titulo": "Gardeners", "ano": "1877"}
+{"id": "Gustave Caillebotte#41", "artista": "Gustave Caillebotte", "titulo": "The Swimmer", "ano": "1877"}
+{"id": "Gustave Caillebotte#44", "artista": "Gustave Caillebotte", "titulo": "Mademoiselle Boissière Knitting", "ano": "1877"}
+{"id": "Gustave Caillebotte#2", "artista": "Gustave Caillebotte", "titulo": "Vue de toits", "ano": "1878"}
+{"id": "Gustave Caillebotte#4", "artista": "Gustave Caillebotte", "titulo": "Les orangers", "ano": "1878"}
+{"id": "Gustave Caillebotte#7", "artista": "Gustave Caillebotte", "titulo": "Boating Party", "ano": "1878"}
+{"id": "Gustave Caillebotte#13", "artista": "Gustave Caillebotte", "titulo": "Bathers", "ano": "1878"}
+{"id": "Gustave Caillebotte#16", "artista": "Gustave Caillebotte", "titulo": "Les Périssoires", "ano": "1878"}
+{"id": "Gustave Caillebotte#29", "artista": "Gustave Caillebotte", "titulo": "Halévy Street, View from the Seventh Floor", "ano": "1878"}
+{"id": "Gustave Caillebotte#47", "artista": "Gustave Caillebotte", "titulo": "A Man Docking His Skiff", "ano": "1878"}
+{"id": "Gustave Caillebotte#50", "artista": "Gustave Caillebotte", "titulo": "Angling", "ano": "1878"}
+{"id": "Gustave Caillebotte#58", "artista": "Gustave Caillebotte", "titulo": "Canoe on the Yerres River", "ano": "1878"}
+{"id": "Gustave Caillebotte#64", "artista": "Gustave Caillebotte", "titulo": "Banks of the Yerres", "ano": "1878"}
+{"id": "Gustave Caillebotte#66", "artista": "Gustave Caillebotte", "titulo": "La Place Saint-Augustin in the fog", "ano": "1878"}
+{"id": "Gustave Caillebotte#22", "artista": "Gustave Caillebotte", "titulo": "The Piano Lesson", "ano": "1879"}
+{"id": "Gustave Caillebotte#14", "artista": "Gustave Caillebotte", "titulo": "A Balcony in Paris", "ano": "1880"}

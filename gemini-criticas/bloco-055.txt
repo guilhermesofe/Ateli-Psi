@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 55 de 162):
+{"id": "Georges Seurat#18", "artista": "Georges Seurat", "titulo": "Peasant Woman Seated in the Grass", "ano": "1883"}
+{"id": "Georges Seurat#39", "artista": "Georges Seurat", "titulo": "Winter", "ano": "1883"}
+{"id": "Georges Seurat#40", "artista": "Georges Seurat", "titulo": "Clothes on the Grass", "ano": "1883"}
+{"id": "Georges Seurat#50", "artista": "Georges Seurat", "titulo": "Campos com Árvores em Barbizon", "ano": "1883"}
+{"id": "Georges Seurat#52", "artista": "Georges Seurat", "titulo": "Path in the woods, Barbizon", "ano": "1883"}
+{"id": "Georges Seurat#56", "artista": "Georges Seurat", "titulo": "A Summer Landscape", "ano": "1883"}
+{"id": "Georges Seurat#57", "artista": "Georges Seurat", "titulo": "A River Bank (The Seine at Asnières)", "ano": "1883"}
+{"id": "Georges Seurat#66", "artista": "Georges Seurat", "titulo": "Study for \"Bathers at Asnières\"", "ano": "1883"}
+{"id": "Georges Seurat#67", "artista": "Georges Seurat", "titulo": "The Mower", "ano": "1883"}
+{"id": "Georges Seurat#78", "artista": "Georges Seurat", "titulo": "Figures in a Landscape", "ano": "1883"}
+{"id": "Georges Seurat#79", "artista": "Georges Seurat", "titulo": "Horse and Boats (Study for  Bathers at Asnieres )", "ano": "1883"}
+{"id": "Georges Seurat#28", "artista": "Georges Seurat", "titulo": "Final study for \"La Grande Jatte\"", "ano": "1884"}
+{"id": "Georges Seurat#36", "artista": "Georges Seurat", "titulo": "The Morning Walk", "ano": "1884"}
+{"id": "Georges Seurat#49", "artista": "Georges Seurat", "titulo": "Woman with a Monkey", "ano": "1884"}
+{"id": "Georges Seurat#60", "artista": "Georges Seurat", "titulo": "La Grande Jatte (Study II)", "ano": "1884"}
+{"id": "Georges Seurat#69", "artista": "Georges Seurat", "titulo": "Group of characters", "ano": "1884"}
+{"id": "Georges Seurat#71", "artista": "Georges Seurat", "titulo": "À droite. Moyenne distance. Étude pour la Grande-Jatte", "ano": "1884"}
+{"id": "Georges Seurat#72", "artista": "Georges Seurat", "titulo": "Moyenne distance, gauche, deux personnages. Étude pour la Grande-Jatte", "ano": "1884"}
+{"id": "Georges Seurat#26", "artista": "Georges Seurat", "titulo": "The Seine at Courbevoie", "ano": "1885"}
+{"id": "Georges Seurat#27", "artista": "Georges Seurat", "titulo": "Landscape at Grandcamp", "ano": "1885"}
+{"id": "Georges Seurat#43", "artista": "Georges Seurat", "titulo": "Ruines à Grandcamp", "ano": "1885"}
+{"id": "Georges Seurat#47", "artista": "Georges Seurat", "titulo": "Grandcamp, Evening", "ano": "1885"}
+{"id": "Georges Seurat#16", "artista": "Georges Seurat", "titulo": "The beach \"Le Bas Butin\", Honfleur", "ano": "1886"}
+{"id": "Georges Seurat#17", "artista": "Georges Seurat", "titulo": "Corner of the harbour, Honfleur", "ano": "1886"}
+{"id": "Georges Seurat#32", "artista": "Georges Seurat", "titulo": "Poseuse debout, de face, étude pour Les Poseuses", "ano": "1886"}
+{"id": "Georges Seurat#33", "artista": "Georges Seurat", "titulo": "Evening, Honfleur", "ano": "1886"}
+{"id": "Georges Seurat#34", "artista": "Georges Seurat", "titulo": "The Lighthouse at Honfleur", "ano": "1886"}
+{"id": "Georges Seurat#51", "artista": "Georges Seurat", "titulo": "End of the pier, Honfleur", "ano": "1886"}
+{"id": "Georges Seurat#61", "artista": "Georges Seurat", "titulo": "Study for \"Poseuses\"", "ano": "1886"}
+{"id": "Georges Seurat#62", "artista": "Georges Seurat", "titulo": "Gray Weather, Grande Jatte", "ano": "1886"}
+{"id": "Georges Seurat#63", "artista": "Georges Seurat", "titulo": "Entrance of The Port of Honfleur (Entrée du port d’Honfleur)", "ano": "1886"}
+{"id": "Georges Seurat#6", "artista": "Georges Seurat", "titulo": "O Desfile do Circo", "ano": "1887"}
+{"id": "Georges Seurat#21", "artista": "Georges Seurat", "titulo": "Poseuse assise, de profil", "ano": "1887"}
+{"id": "Georges Seurat#22", "artista": "Georges Seurat", "titulo": "Poseuse de dos", "ano": "1887"}
+{"id": "Georges Seurat#23", "artista": "Georges Seurat", "titulo": "Poseuse debout", "ano": "1887"}
+{"id": "Georges Seurat#64", "artista": "Georges Seurat", "titulo": "Les Poseuses, small version", "ano": "1887"}
+{"id": "Georges Seurat#12", "artista": "Georges Seurat", "titulo": "Domingo em Port-en-Bessin", "ano": "1888"}
+{"id": "Georges Seurat#25", "artista": "Georges Seurat", "titulo": "Port-en-Bessin, outer harbour, high tide", "ano": "1888"}
+{"id": "Georges Seurat#48", "artista": "Georges Seurat", "titulo": "Port-en-Bessin, Entrance to the Harbor", "ano": "1888"}
+{"id": "Georges Seurat#54", "artista": "Georges Seurat", "titulo": "Port-en-Bessin: The Outer Harbor (Low Tide)", "ano": "1888"}

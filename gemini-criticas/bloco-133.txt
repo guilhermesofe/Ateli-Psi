@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 133 de 162):
+{"id": "William Turner#71", "artista": "William Turner", "titulo": "Eneias e a Sibila, Lago Averno", "ano": "1798"}
+{"id": "William Turner#35", "artista": "William Turner", "titulo": "Autorretrato", "ano": "1799"}
+{"id": "William Turner#9", "artista": "William Turner", "titulo": "Castelo de Dolbadarn", "ano": "1800"}
+{"id": "William Turner#19", "artista": "William Turner", "titulo": "A Quinta Praga do Egito", "ano": "1800"}
+{"id": "William Turner#32", "artista": "William Turner", "titulo": "Embarcações holandesas numa tempestade", "ano": "1801"}
+{"id": "William Turner#57", "artista": "William Turner", "titulo": "A Décima Praga do Egito", "ano": "1802"}
+{"id": "William Turner#23", "artista": "William Turner", "titulo": "Cais de Calais", "ano": "1803"}
+{"id": "William Turner#61", "artista": "William Turner", "titulo": "Bonneville, Saboia", "ano": "1803"}
+{"id": "William Turner#59", "artista": "William Turner", "titulo": "Barcos a transportar âncoras para navios de guerra holandeses", "ano": "1804"}
+{"id": "William Turner#39", "artista": "William Turner", "titulo": "O Naufrágio", "ano": "1805"}
+{"id": "William Turner#42", "artista": "William Turner", "titulo": "O Dilúvio", "ano": "1805"}
+{"id": "William Turner#72", "artista": "William Turner", "titulo": "O Castelo de Windsor a partir do Tamisa", "ano": "1805"}
+{"id": "William Turner#58", "artista": "William Turner", "titulo": "Palácio de Linlithgow", "ano": "1806"}
+{"id": "William Turner#66", "artista": "William Turner", "titulo": "O sol a nascer através da neblina", "ano": "1806"}
+{"id": "William Turner#21", "artista": "William Turner", "titulo": "Liber Studiorum", "ano": "1807"}
+{"id": "William Turner#56", "artista": "William Turner", "titulo": "A Batalha de Trafalgar, vista do mastro de mezena a estibordo do Victory", "ano": "1807"}
+{"id": "William Turner#76", "artista": "William Turner", "titulo": "Cliveden, no Tamisa", "ano": "1807"}
+{"id": "William Turner#60", "artista": "William Turner", "titulo": "Vista de Richmond Hill e da ponte", "ano": "1808"}
+{"id": "William Turner#53", "artista": "William Turner", "titulo": "Londres vista de Greenwich Park", "ano": "1809"}
+{"id": "William Turner#28", "artista": "William Turner", "titulo": "Naufrágio de um Cargueiro", "ano": "1810"}
+{"id": "William Turner#26", "artista": "William Turner", "titulo": "Apolo e Píton", "ano": "1811"}
+{"id": "William Turner#7", "artista": "William Turner", "titulo": "Tempestade de Neve: Aníbal e o seu Exército a Atravessar os Alpes", "ano": "1812"}
+{"id": "William Turner#50", "artista": "William Turner", "titulo": "Frosty morning", "ano": "1813"}
+{"id": "William Turner#37", "artista": "William Turner", "titulo": "Crossing the Brook", "ano": "1815"}
+{"id": "William Turner#34", "artista": "William Turner", "titulo": "The Decline of the Carthaginian Empire ...", "ano": "1817"}
+{"id": "William Turner#33", "artista": "William Turner", "titulo": "Paquete Dort de Roterdã em Calmaria", "ano": "1818"}
+{"id": "William Turner#55", "artista": "William Turner", "titulo": "The Field of Waterloo", "ano": "1818"}
+{"id": "William Turner#75", "artista": "William Turner", "titulo": "England: Richmond Hill, on the Prince Regent's Birthday", "ano": "1819"}
+{"id": "William Turner#17", "artista": "William Turner", "titulo": "Rome, from the Vatican. Raffaelle, Accompanied by La Fornarina, Preparing his Pictures for the Decoration of the Loggia", "ano": "1820"}
+{"id": "William Turner#4", "artista": "William Turner", "titulo": "The Battle of Trafalgar", "ano": "1823"}
+{"id": "William Turner#70", "artista": "William Turner", "titulo": "The Bay of Baiae, with Apollo and the Sibyl", "ano": "1823"}
+{"id": "William Turner#48", "artista": "William Turner", "titulo": "The Harbor of Dieppe", "ano": "1825"}
+{"id": "William Turner#46", "artista": "William Turner", "titulo": "Forum Romanum, for Mr Soane's Museum", "ano": "1826"}
+{"id": "William Turner#63", "artista": "William Turner", "titulo": "Port Ruysdael", "ano": "1827"}
+{"id": "William Turner#10", "artista": "William Turner", "titulo": "Regulus", "ano": "1828"}
+{"id": "William Turner#14", "artista": "William Turner", "titulo": "Chichester Canal", "ano": "1828"}
+{"id": "William Turner#45", "artista": "William Turner", "titulo": "Vision of Medea", "ano": "1828"}
+{"id": "William Turner#8", "artista": "William Turner", "titulo": "Ulysses deriding Polyphemus", "ano": "1829"}
+{"id": "William Turner#40", "artista": "William Turner", "titulo": "The Evening Star", "ano": "1830"}
+{"id": "William Turner#68", "artista": "William Turner", "titulo": "Pilate Washing his Hands", "ano": "1830"}

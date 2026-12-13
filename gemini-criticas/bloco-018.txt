@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 18 de 162):
+{"id": "Camille Pissarro#43", "artista": "Camille Pissarro", "titulo": "Barges at Pontoise", "ano": "1876"}
+{"id": "Camille Pissarro#63", "artista": "Camille Pissarro", "titulo": "The Garden of Les Mathurins at Pontoise", "ano": "1876"}
+{"id": "Camille Pissarro#2", "artista": "Camille Pissarro", "titulo": "The Red Roofs, Côte Saint-Denis at Pontoise, Winter Effect", "ano": "1877"}
+{"id": "Camille Pissarro#9", "artista": "Camille Pissarro", "titulo": "The Côte des Bœufs, Pontoise", "ano": "1877"}
+{"id": "Camille Pissarro#39", "artista": "Camille Pissarro", "titulo": "A Corner of The Garden at Les Mathurins, Pontoise", "ano": "1877"}
+{"id": "Camille Pissarro#53", "artista": "Camille Pissarro", "titulo": "Orchard with Flowering Trees, Spring, Pontoise", "ano": "1877"}
+{"id": "Camille Pissarro#69", "artista": "Camille Pissarro", "titulo": "The Path to Le Chou, Pontoise", "ano": "1878"}
+{"id": "Camille Pissarro#79", "artista": "Camille Pissarro", "titulo": "Côte des Grouettes, near Pontoise", "ano": "1878"}
+{"id": "Camille Pissarro#42", "artista": "Camille Pissarro", "titulo": "Chestnut Trees at Louveciennes", "ano": "1879"}
+{"id": "Camille Pissarro#10", "artista": "Camille Pissarro", "titulo": "The Harvest, Pontoise (La Récolte, Pontoise)", "ano": "1881"}
+{"id": "Camille Pissarro#32", "artista": "Camille Pissarro", "titulo": "Felix Pissarro Wearing a Red Beret", "ano": "1881"}
+{"id": "Camille Pissarro#17", "artista": "Camille Pissarro", "titulo": "The Nap, Peasant Woman Lying in the Grass, Pontoise", "ano": "1882"}
+{"id": "Camille Pissarro#60", "artista": "Camille Pissarro", "titulo": "Peasant Woman Digging", "ano": "1882"}
+{"id": "Camille Pissarro#75", "artista": "Camille Pissarro", "titulo": "Quai du Pothuis, bords de l'Oise", "ano": "1882"}
+{"id": "Camille Pissarro#45", "artista": "Camille Pissarro", "titulo": "Place Lafayette, Rouen", "ano": "1883"}
+{"id": "Camille Pissarro#49", "artista": "Camille Pissarro", "titulo": "The Pork Butcher", "ano": "1883"}
+{"id": "Camille Pissarro#4", "artista": "Camille Pissarro", "titulo": "The House of the Deaf Woman and the Belfry at Eragny", "ano": "1886"}
+{"id": "Camille Pissarro#13", "artista": "Camille Pissarro", "titulo": "Shepherdess bringing sheep in", "ano": "1886"}
+{"id": "Camille Pissarro#61", "artista": "Camille Pissarro", "titulo": "Haymaking, Éragny", "ano": "1887"}
+{"id": "Camille Pissarro#51", "artista": "Camille Pissarro", "titulo": "Apple Harvest", "ano": "1888"}
+{"id": "Camille Pissarro#38", "artista": "Camille Pissarro", "titulo": "Kew Green", "ano": "1892"}
+{"id": "Camille Pissarro#76", "artista": "Camille Pissarro", "titulo": "À Eragny, dans mon pré, soleil couchant", "ano": "1894"}
+{"id": "Camille Pissarro#77", "artista": "Camille Pissarro", "titulo": "The Marguerite Church, Knocke", "ano": "1894"}
+{"id": "Camille Pissarro#1", "artista": "Camille Pissarro", "titulo": "Pont Boieldieu in Rouen, Rainy Weather", "ano": "1896"}
+{"id": "Camille Pissarro#3", "artista": "Camille Pissarro", "titulo": "Barcos a vapor no porto de Rouen", "ano": "1896"}
+{"id": "Camille Pissarro#7", "artista": "Camille Pissarro", "titulo": "Morning, An Overcast Day, Rouen", "ano": "1896"}
+{"id": "Camille Pissarro#40", "artista": "Camille Pissarro", "titulo": "Pont Boieldieu, Rouen, Sunset, Smoke", "ano": "1896"}
+{"id": "Camille Pissarro#5", "artista": "Camille Pissarro", "titulo": "Boulevard Montmartre, Mardi Gras", "ano": "1897"}
+{"id": "Camille Pissarro#8", "artista": "Camille Pissarro", "titulo": "Rue Saint-Honoré in the Afternoon. Effect of Rain", "ano": "1897"}
+{"id": "Camille Pissarro#11", "artista": "Camille Pissarro", "titulo": "Boulevard Montmartre, Spring", "ano": "1897"}
+{"id": "Camille Pissarro#14", "artista": "Camille Pissarro", "titulo": "Boulevard Montmartre de noite", "ano": "1897"}
+{"id": "Camille Pissarro#15", "artista": "Camille Pissarro", "titulo": "The Boulevard Montmartre on a Winter Morning", "ano": "1897"}
+{"id": "Camille Pissarro#24", "artista": "Camille Pissarro", "titulo": "The Big Walnut Tree, Autumn Morning, Éragny", "ano": "1897"}
+{"id": "Camille Pissarro#48", "artista": "Camille Pissarro", "titulo": "Boulevard Montmartre, sunny afternoon", "ano": "1897"}
+{"id": "Camille Pissarro#20", "artista": "Camille Pissarro", "titulo": "Place du Theatre-Francais in Spring", "ano": "1898"}
+{"id": "Camille Pissarro#22", "artista": "Camille Pissarro", "titulo": "Rue de l'Épicerie, Rouen (Effect of Sunlight)", "ano": "1898"}
+{"id": "Camille Pissarro#58", "artista": "Camille Pissarro", "titulo": "La Place du Théâtre Français", "ano": "1898"}
+{"id": "Camille Pissarro#66", "artista": "Camille Pissarro", "titulo": "Place du Théâtre-Francais and the Avenue de l'Opéra, Sunlight, Winter Morning", "ano": "1898"}
+{"id": "Camille Pissarro#19", "artista": "Camille Pissarro", "titulo": "The Garden of the Tuileries on a Winter Afternoon", "ano": "1899"}
+{"id": "Camille Pissarro#47", "artista": "Camille Pissarro", "titulo": "The Garden of the Tuileries on a Spring Morning", "ano": "1899"}

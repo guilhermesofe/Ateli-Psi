@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 123 de 162):
+{"id": "Umberto Boccioni#20", "artista": "Umberto Boccioni", "titulo": "Borgo di Milano", "ano": "1910"}
+{"id": "Umberto Boccioni#27", "artista": "Umberto Boccioni", "titulo": "Donna in Giardino", "ano": "1910"}
+{"id": "Umberto Boccioni#29", "artista": "Umberto Boccioni", "titulo": "Boats in Venice", "ano": "1910"}
+{"id": "Umberto Boccioni#30", "artista": "Umberto Boccioni", "titulo": "Portrait of the mother", "ano": "1910"}
+{"id": "Umberto Boccioni#40", "artista": "Umberto Boccioni", "titulo": "Landscape with Leafless Tree (Boccioni)", "ano": "1910"}
+{"id": "Umberto Boccioni#42", "artista": "Umberto Boccioni", "titulo": "Hills with trees", "ano": "1910"}
+{"id": "Umberto Boccioni#44", "artista": "Umberto Boccioni", "titulo": "Study for 'The City Rises'", "ano": "1910"}
+{"id": "Umberto Boccioni#67", "artista": "Umberto Boccioni", "titulo": "Studi di paesaggio (Boccioni)", "ano": "1910"}
+{"id": "Umberto Boccioni#2", "artista": "Umberto Boccioni", "titulo": "The Street Enters the House", "ano": "1911"}
+{"id": "Umberto Boccioni#11", "artista": "Umberto Boccioni", "titulo": "States of Mind I: The Farewells", "ano": "1911"}
+{"id": "Umberto Boccioni#13", "artista": "Umberto Boccioni", "titulo": "States of Mind", "ano": "1911"}
+{"id": "Umberto Boccioni#23", "artista": "Umberto Boccioni", "titulo": "States of Mind II: Those Who Go", "ano": "1911"}
+{"id": "Umberto Boccioni#24", "artista": "Umberto Boccioni", "titulo": "Laugh", "ano": "1911"}
+{"id": "Umberto Boccioni#25", "artista": "Umberto Boccioni", "titulo": "States of Mind III: Those Who Stay", "ano": "1911"}
+{"id": "Umberto Boccioni#31", "artista": "Umberto Boccioni", "titulo": "The Forces of a Street", "ano": "1911"}
+{"id": "Umberto Boccioni#36", "artista": "Umberto Boccioni", "titulo": "Analytical Study of a Woman's Head Against Buildings", "ano": "1911"}
+{"id": "Umberto Boccioni#45", "artista": "Umberto Boccioni", "titulo": "Modern Idol", "ano": "1911"}
+{"id": "Umberto Boccioni#55", "artista": "Umberto Boccioni", "titulo": "Female Portrait", "ano": "1911"}
+{"id": "Umberto Boccioni#58", "artista": "Umberto Boccioni", "titulo": "Retrato de Mrs. Casanova", "ano": "1911"}
+{"id": "Umberto Boccioni#60", "artista": "Umberto Boccioni", "titulo": "States of Mind – Those Who Leave", "ano": "1911"}
+{"id": "Umberto Boccioni#66", "artista": "Umberto Boccioni", "titulo": "Stati d'animo - Quelli che vanno 2", "ano": "1911"}
+{"id": "Umberto Boccioni#7", "artista": "Umberto Boccioni", "titulo": "Development of a Bottle in Space", "ano": "1912"}
+{"id": "Umberto Boccioni#8", "artista": "Umberto Boccioni", "titulo": "Visioni simultanee, 1912", "ano": "1912"}
+{"id": "Umberto Boccioni#10", "artista": "Umberto Boccioni", "titulo": "Antigrazioso", "ano": "1912"}
+{"id": "Umberto Boccioni#12", "artista": "Umberto Boccioni", "titulo": "Materia", "ano": "1912"}
+{"id": "Umberto Boccioni#26", "artista": "Umberto Boccioni", "titulo": "Elastic", "ano": "1912"}
+{"id": "Umberto Boccioni#34", "artista": "Umberto Boccioni", "titulo": "Construção Horizontal", "ano": "1912"}
+{"id": "Umberto Boccioni#46", "artista": "Umberto Boccioni", "titulo": "Nature morte à la bouteille", "ano": "1912"}
+{"id": "Umberto Boccioni#53", "artista": "Umberto Boccioni", "titulo": "study-for-sculpture-empty-and-full-abstracts-of-a-head", "ano": "1912"}
+{"id": "Umberto Boccioni#69", "artista": "Umberto Boccioni", "titulo": "Portrait of the mother II (Boccioni)", "ano": "1912"}
+{"id": "Umberto Boccioni#3", "artista": "Umberto Boccioni", "titulo": "Dynamism of a Cyclist", "ano": "1913"}
+{"id": "Umberto Boccioni#4", "artista": "Umberto Boccioni", "titulo": "Dynamism of a Soccer Player", "ano": "1913"}
+{"id": "Umberto Boccioni#33", "artista": "Umberto Boccioni", "titulo": "Dynamism of the Human Body: Boxer", "ano": "1913"}
+{"id": "Umberto Boccioni#54", "artista": "Umberto Boccioni", "titulo": "Still Life - Watermelon", "ano": "1913"}
+{"id": "Umberto Boccioni#62", "artista": "Umberto Boccioni", "titulo": "horse  rider group of buildings", "ano": "1913"}
+{"id": "Umberto Boccioni#68", "artista": "Umberto Boccioni", "titulo": "Dynamism of a Man's Head", "ano": "1913"}
+{"id": "Umberto Boccioni#22", "artista": "Umberto Boccioni", "titulo": "The Drinker of Via Ripamonti", "ano": "1914"}
+{"id": "Umberto Boccioni#35", "artista": "Umberto Boccioni", "titulo": "Unique Forms of Continuity in Space", "ano": "1914"}
+{"id": "Umberto Boccioni#50", "artista": "Umberto Boccioni", "titulo": "plastic-dynamism-horse-house", "ano": "1914"}
+{"id": "Umberto Boccioni#16", "artista": "Umberto Boccioni", "titulo": "Dynamism of a Speeding Horse + Houses", "ano": "1915"}

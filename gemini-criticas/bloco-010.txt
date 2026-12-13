@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 10 de 162):
+{"id": "Almeida Júnior#2", "artista": "Almeida Júnior", "titulo": "Amolação Interrompida", "ano": "1894"}
+{"id": "Almeida Júnior#66", "artista": "Almeida Júnior", "titulo": "Menino", "ano": "1894"}
+{"id": "Almeida Júnior#74", "artista": "Almeida Júnior", "titulo": "No ateliê", "ano": "1894"}
+{"id": "Almeida Júnior#6", "artista": "Almeida Júnior", "titulo": "Nhá Chica", "ano": "1895"}
+{"id": "Almeida Júnior#14", "artista": "Almeida Júnior", "titulo": "Retrato de Dona Tereza Correia de Camargo Leite", "ano": "1895"}
+{"id": "Almeida Júnior#20", "artista": "Almeida Júnior", "titulo": "Recado difícil", "ano": "1895"}
+{"id": "Almeida Júnior#21", "artista": "Almeida Júnior", "titulo": "Batismo de Jesus", "ano": "1895"}
+{"id": "Almeida Júnior#36", "artista": "Almeida Júnior", "titulo": "Caipira Pitando", "ano": "1895"}
+{"id": "Almeida Júnior#55", "artista": "Almeida Júnior", "titulo": "Jóquei e cavalo", "ano": "1895"}
+{"id": "Almeida Júnior#71", "artista": "Almeida Júnior", "titulo": "Apertando o Lombilho", "ano": "1895"}
+{"id": "Almeida Júnior#47", "artista": "Almeida Júnior", "titulo": "Retrato do Dr. Bernardino de Campos", "ano": "1896"}
+{"id": "Almeida Júnior#54", "artista": "Almeida Júnior", "titulo": "Joaquim Egídio de Souza Aranha", "ano": "1896"}
+{"id": "Almeida Júnior#0", "artista": "Almeida Júnior", "titulo": "Partida da monção", "ano": "1897"}
+{"id": "Almeida Júnior#72", "artista": "Almeida Júnior", "titulo": "O Modelo", "ano": "1897"}
+{"id": "Almeida Júnior#76", "artista": "Almeida Júnior", "titulo": "Estudo da Partida da Monção", "ano": "1897"}
+{"id": "Almeida Júnior#10", "artista": "Almeida Júnior", "titulo": "Retrato do Dr. Fernando Prestes de Albuquerque", "ano": "1898"}
+{"id": "Almeida Júnior#49", "artista": "Almeida Júnior", "titulo": "Francisco de Assis Peixoto Gomide", "ano": "1898"}
+{"id": "Almeida Júnior#70", "artista": "Almeida Júnior", "titulo": "O Inoportuno", "ano": "1898"}
+{"id": "Almeida Júnior#7", "artista": "Almeida Júnior", "titulo": "Saudade", "ano": "1899"}
+{"id": "Almeida Júnior#27", "artista": "Almeida Júnior", "titulo": "Piquenique no Rio das Pedras", "ano": "1899"}
+{"id": "Almeida Júnior#30", "artista": "Almeida Júnior", "titulo": "O Violeiro", "ano": "1899"}
+{"id": "Almeida Júnior#61", "artista": "Almeida Júnior", "titulo": "Paisagem do Sítio Rio das Pedras", "ano": "1899"}
+{"id": "Almeida Júnior#69", "artista": "Almeida Júnior", "titulo": "Paisagem Fluvial", "ano": "1899"}
+{"id": "Almeida Júnior#73", "artista": "Almeida Júnior", "titulo": "A mendiga", "ano": "1899"}
+{"id": "Almeida Júnior#4", "artista": "Almeida Júnior", "titulo": "Retrato Póstumo de Dona Ana Eufrosina Vasconcelos", "ano": "1901"}
+{"id": "Almeida Júnior#9", "artista": "Almeida Júnior", "titulo": "Retrato do Dr. Prudente José de Mores Barros", "ano": "1901"}
+{"id": "Almeida Júnior#12", "artista": "Almeida Júnior", "titulo": "Estudo de Nu", "ano": "1901"}
+{"id": "Almeida Júnior#32", "artista": "Almeida Júnior", "titulo": "Retrato do Dr. Elias Chaves, 1879", "ano": "1901"}
+{"id": "Almeida Júnior#18", "artista": "Almeida Júnior", "titulo": "Senhora Cubana", "ano": "1944"}
+{"id": "Amedeo Modigliani#31", "artista": "Amedeo Modigliani", "titulo": "Jewess", "ano": "1900"}
+{"id": "Amedeo Modigliani#17", "artista": "Amedeo Modigliani", "titulo": "The Amazon (Woman in Yellow Jacket)", "ano": "1909"}
+{"id": "Amedeo Modigliani#61", "artista": "Amedeo Modigliani", "titulo": "Retrato de Paul Alexanders", "ano": "1913"}
+{"id": "Amedeo Modigliani#23", "artista": "Amedeo Modigliani", "titulo": "Retrato de Frank Burty Haviland", "ano": "1914"}
+{"id": "Amedeo Modigliani#38", "artista": "Amedeo Modigliani", "titulo": "Retrato de Rivera", "ano": "1914"}
+{"id": "Amedeo Modigliani#10", "artista": "Amedeo Modigliani", "titulo": "Antonia", "ano": "1915"}
+{"id": "Amedeo Modigliani#13", "artista": "Amedeo Modigliani", "titulo": "Retrato de Paul Guillaume", "ano": "1915"}
+{"id": "Amedeo Modigliani#14", "artista": "Amedeo Modigliani", "titulo": "Retrato de Moise Kiesling", "ano": "1915"}
+{"id": "Amedeo Modigliani#22", "artista": "Amedeo Modigliani", "titulo": "Portrait of Beatrice Hastings before a door", "ano": "1915"}
+{"id": "Amedeo Modigliani#29", "artista": "Amedeo Modigliani", "titulo": "Woman with Velvet Ribbon", "ano": "1915"}
+{"id": "Amedeo Modigliani#30", "artista": "Amedeo Modigliani", "titulo": "Red-Haired Girl", "ano": "1915"}

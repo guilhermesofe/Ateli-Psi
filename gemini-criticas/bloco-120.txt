@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 120 de 162):
+{"id": "Théodore Géricault#34", "artista": "Théodore Géricault", "titulo": "Alexandre Colin", "ano": "1815"}
+{"id": "Théodore Géricault#41", "artista": "Théodore Géricault", "titulo": "Horse Market: Five Horses at the Stake", "ano": "1816"}
+{"id": "Théodore Géricault#12", "artista": "Théodore Géricault", "titulo": "Riderless Horse Race", "ano": "1817"}
+{"id": "Théodore Géricault#24", "artista": "Théodore Géricault", "titulo": "Riderless Racers at Rome", "ano": "1817"}
+{"id": "Théodore Géricault#40", "artista": "Théodore Géricault", "titulo": "Course de chevaux libres à Rome", "ano": "1817"}
+{"id": "Théodore Géricault#8", "artista": "Théodore Géricault", "titulo": "Cabeças cortadas", "ano": "1818"}
+{"id": "Théodore Géricault#16", "artista": "Théodore Géricault", "titulo": "Entardecer: paisagem com um aqueduto", "ano": "1818"}
+{"id": "Théodore Géricault#21", "artista": "Théodore Géricault", "titulo": "Cheval brun à l'écurie", "ano": "1818"}
+{"id": "Théodore Géricault#29", "artista": "Théodore Géricault", "titulo": "Study of Feet and Hands", "ano": "1818"}
+{"id": "Théodore Géricault#32", "artista": "Théodore Géricault", "titulo": "Study of a Model", "ano": "1818"}
+{"id": "Théodore Géricault#36", "artista": "Théodore Géricault", "titulo": "Étude de bras et de main", "ano": "1818"}
+{"id": "Théodore Géricault#39", "artista": "Théodore Géricault", "titulo": "Head of a Guillotined Man", "ano": "1818"}
+{"id": "Théodore Géricault#45", "artista": "Théodore Géricault", "titulo": "Lions in a Mountainous Landscape", "ano": "1818"}
+{"id": "Théodore Géricault#6", "artista": "Théodore Géricault", "titulo": "Insane Woman", "ano": "1819"}
+{"id": "Théodore Géricault#17", "artista": "Théodore Géricault", "titulo": "Head of a lion", "ano": "1819"}
+{"id": "Théodore Géricault#23", "artista": "Théodore Géricault", "titulo": "Scène du déluge", "ano": "1819"}
+{"id": "Théodore Géricault#30", "artista": "Théodore Géricault", "titulo": "Alfred Dedreux (1810–1860) as a Child", "ano": "1819"}
+{"id": "Théodore Géricault#2", "artista": "Théodore Géricault", "titulo": "Retrato de Kleptomaniac", "ano": "1820"}
+{"id": "Théodore Géricault#4", "artista": "Théodore Géricault", "titulo": "The Woman with a Gambling Mania", "ano": "1820"}
+{"id": "Théodore Géricault#19", "artista": "Théodore Géricault", "titulo": "A Horse frightened by Lightning", "ano": "1820"}
+{"id": "Théodore Géricault#1", "artista": "Théodore Géricault", "titulo": "The 1821 Derby at Epsom", "ano": "1821"}
+{"id": "Théodore Géricault#7", "artista": "Théodore Géricault", "titulo": "The Plaster Kiln", "ano": "1821"}
+{"id": "Théodore Géricault#14", "artista": "Théodore Géricault", "titulo": "Deux chevaux de poste à la porte d'une écurie", "ano": "1821"}
+{"id": "Théodore Géricault#26", "artista": "Théodore Géricault", "titulo": "Cinq chevaux vus par la croupe", "ano": "1821"}
+{"id": "Théodore Géricault#46", "artista": "Théodore Géricault", "titulo": "Retrato de Zoë Elmore", "ano": "1821"}
+{"id": "Théodore Géricault#50", "artista": "Théodore Géricault", "titulo": "Un cheval attelé à un chariot", "ano": "1821"}
+{"id": "Théodore Géricault#61", "artista": "Théodore Géricault", "titulo": "Horses Going to a Fair", "ano": "1821"}
+{"id": "Théodore Géricault#25", "artista": "Théodore Géricault", "titulo": "Course de Chevaux montés allant à gauche, au moment du départ", "ano": "1822"}
+{"id": "Théodore Géricault#33", "artista": "Théodore Géricault", "titulo": "Retrato de um homem", "ano": "1822"}
+{"id": "Théodore Géricault#48", "artista": "Théodore Géricault", "titulo": "Horsewoman", "ano": "1822"}
+{"id": "Théodore Géricault#51", "artista": "Théodore Géricault", "titulo": "Le Cheval du Plâtrier", "ano": "1822"}
+{"id": "Théodore Géricault#53", "artista": "Théodore Géricault", "titulo": "Chevaux conduits à la foire", "ano": "1822"}
+{"id": "Théodore Géricault#54", "artista": "Théodore Géricault", "titulo": "Deux Chevaux promenés par un Jockey", "ano": "1822"}
+{"id": "Théodore Géricault#55", "artista": "Théodore Géricault", "titulo": "Cheval Anglais", "ano": "1822"}
+{"id": "Théodore Géricault#57", "artista": "Théodore Géricault", "titulo": "Cheval noir attaché dans une écurie", "ano": "1822"}
+{"id": "Théodore Géricault#59", "artista": "Théodore Géricault", "titulo": "Vieux cheval à la porte d'une auberge", "ano": "1822"}
+{"id": "Théodore Géricault#60", "artista": "Théodore Géricault", "titulo": "Cheval de Mecklembourg", "ano": "1822"}
+{"id": "Théodore Géricault#42", "artista": "Théodore Géricault", "titulo": "A Charge of Cuirassiers", "ano": "1823"}
+{"id": "Théodore Géricault#52", "artista": "Théodore Géricault", "titulo": "Chevaux de ferme", "ano": "1823"}
+{"id": "Théodore Géricault#56", "artista": "Théodore Géricault", "titulo": "Cheval anglais monté par un Jockey", "ano": "1823"}

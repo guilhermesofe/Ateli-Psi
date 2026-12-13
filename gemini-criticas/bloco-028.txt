@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 28 de 162):
+{"id": "Edgar Degas#20", "artista": "Edgar Degas", "titulo": "O café-concerto d'Os Embaixadores", "ano": "1876"}
+{"id": "Edgar Degas#37", "artista": "Edgar Degas", "titulo": "Fin d'arabesque", "ano": "1876"}
+{"id": "Edgar Degas#27", "artista": "Edgar Degas", "titulo": "Les Choristes", "ano": "1877"}
+{"id": "Edgar Degas#68", "artista": "Edgar Degas", "titulo": "Ballet at the Paris Opéra", "ano": "1877"}
+{"id": "Edgar Degas#73", "artista": "Edgar Degas", "titulo": "Swaying Dancer", "ano": "1877"}
+{"id": "Edgar Degas#77", "artista": "Edgar Degas", "titulo": "Dancers Practicing at the Barre", "ano": "1877"}
+{"id": "Edgar Degas#49", "artista": "Edgar Degas", "titulo": "Singer with a Glove", "ano": "1878"}
+{"id": "Edgar Degas#6", "artista": "Edgar Degas", "titulo": "Miss La La at the Cirque Fernando", "ano": "1879"}
+{"id": "Edgar Degas#7", "artista": "Edgar Degas", "titulo": "The Millinery Shop by Edgar Degas", "ano": "1879"}
+{"id": "Edgar Degas#22", "artista": "Edgar Degas", "titulo": "Portraits at the Stock Exchange", "ano": "1879"}
+{"id": "Edgar Degas#29", "artista": "Edgar Degas", "titulo": "The Dance Lesson", "ano": "1879"}
+{"id": "Edgar Degas#42", "artista": "Edgar Degas", "titulo": "Ludovic Halevy y Albert Boulanger-Cavé tras el escenario de la Ópera", "ano": "1879"}
+{"id": "Edgar Degas#43", "artista": "Edgar Degas", "titulo": "Retrato de Diego Martelli", "ano": "1879"}
+{"id": "Edgar Degas#67", "artista": "Edgar Degas", "titulo": "Retrato de Edmond Duranty", "ano": "1879"}
+{"id": "Edgar Degas#74", "artista": "Edgar Degas", "titulo": "Jockeys Before the Race", "ano": "1879"}
+{"id": "Edgar Degas#66", "artista": "Edgar Degas", "titulo": "Two Dancers", "ano": "1880"}
+{"id": "Edgar Degas#25", "artista": "Edgar Degas", "titulo": "Espera", "ano": "1882"}
+{"id": "Edgar Degas#26", "artista": "Edgar Degas", "titulo": "Before the Race", "ano": "1882"}
+{"id": "Edgar Degas#52", "artista": "Edgar Degas", "titulo": "At the Milliner's", "ano": "1882"}
+{"id": "Edgar Degas#75", "artista": "Edgar Degas", "titulo": "Woman in her Bath Sponging her Leg", "ano": "1883"}
+{"id": "Edgar Degas#54", "artista": "Edgar Degas", "titulo": "Women Ironing", "ano": "1884"}
+{"id": "Edgar Degas#60", "artista": "Edgar Degas", "titulo": "Retrato de Mary Cassatt", "ano": "1884"}
+{"id": "Edgar Degas#62", "artista": "Edgar Degas", "titulo": "Young Woman in Blue", "ano": "1884"}
+{"id": "Edgar Degas#59", "artista": "Edgar Degas", "titulo": "A Woman Combing Her Hair", "ano": "1885"}
+{"id": "Edgar Degas#72", "artista": "Edgar Degas", "titulo": "Girl Drying Herself", "ano": "1885"}
+{"id": "Edgar Degas#8", "artista": "Edgar Degas", "titulo": "A Banheira", "ano": "1886"}
+{"id": "Edgar Degas#39", "artista": "Edgar Degas", "titulo": "Woman in a Tub", "ano": "1886"}
+{"id": "Edgar Degas#46", "artista": "Edgar Degas", "titulo": "Woman wiping her left foot", "ano": "1886"}
+{"id": "Edgar Degas#71", "artista": "Edgar Degas", "titulo": "Hélène Rouart in her Father's Study", "ano": "1886"}
+{"id": "Edgar Degas#31", "artista": "Edgar Degas", "titulo": "Danseuses sur la scène", "ano": "1889"}
+{"id": "Edgar Degas#15", "artista": "Edgar Degas", "titulo": "After the Bath, Woman Drying Herself", "ano": "1890"}
+{"id": "Edgar Degas#76", "artista": "Edgar Degas", "titulo": "After a Bath. Woman Drying the Back of her Neck.", "ano": "1895"}
+{"id": "Edgar Degas#50", "artista": "Edgar Degas", "titulo": "Combing the Hair", "ano": "1896"}
+{"id": "Edgar Degas#51", "artista": "Edgar Degas", "titulo": "Four dancers", "ano": "1899"}
+{"id": "Edgar Degas#58", "artista": "Edgar Degas", "titulo": "Dancers at the Barre", "ano": "1900"}
+{"id": "Edvard Munch#18", "artista": "Edvard Munch", "titulo": "The Frieze of Life", "ano": ""}
+{"id": "Edvard Munch#31", "artista": "Edvard Munch", "titulo": "Two Human Beings. The Lonely Ones", "ano": ""}
+{"id": "Edvard Munch#27", "artista": "Edvard Munch", "titulo": "Death in the Sickroom", "ano": "1850"}
+{"id": "Edvard Munch#71", "artista": "Edvard Munch", "titulo": "Andreas Munch Studying Anatomy", "ano": "1886"}
+{"id": "Edvard Munch#11", "artista": "Edvard Munch", "titulo": "Inger na praia", "ano": "1889"}

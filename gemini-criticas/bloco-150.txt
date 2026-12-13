@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 150 de 162):
+{"id": "Mandalas · Japão#35", "artista": "Mandalas · Japão", "titulo": "Daishōjin Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas”", "ano": "12th century"}
+{"id": "Mandalas · Japão#3", "artista": "Mandalas · Japão", "titulo": "Mandala de Three Shrines at Kumano", "ano": "1300s"}
+{"id": "Mandalas · Japão#19", "artista": "Mandalas · Japão", "titulo": "Kasuga Shrine Mandala · nº 2", "ano": "13th century"}
+{"id": "Mandalas · Japão#30", "artista": "Mandalas · Japão", "titulo": "Mandala de Bodhisattva Monju (Manjushri) of the Eight Syllables", "ano": "13th century"}
+{"id": "Mandalas · Japão#17", "artista": "Mandalas · Japão", "titulo": "Star Mandala", "ano": "13th–14th century"}
+{"id": "Mandalas · Japão#22", "artista": "Mandalas · Japão", "titulo": "Mandala in Sanskrit with Buddhas, Bodhisattvas, and Eight Patriarchs of the Shingon Sect", "ano": "13th–14th century"}
+{"id": "Mandalas · Japão#15", "artista": "Mandalas · Japão", "titulo": "Taima Mandala · nº 4", "ano": "14th century"}
+{"id": "Mandalas · Japão#23", "artista": "Mandalas · Japão", "titulo": "Mandala de Bodhisattva Hannya (Prajnaparamita)", "ano": "14th century"}
+{"id": "Mandalas · Japão#40", "artista": "Mandalas · Japão", "titulo": "One of the Twelve Celestial Guardians · nº 1", "ano": "14th century"}
+{"id": "Mandalas · Japão#41", "artista": "Mandalas · Japão", "titulo": "One of the Twelve Celestial Guardians · nº 2", "ano": "14th century"}
+{"id": "Mandalas · Japão#5", "artista": "Mandalas · Japão", "titulo": "Mandala de Four Deities of Mt. Kōya", "ano": "1500s"}
+{"id": "Mandalas · Japão#6", "artista": "Mandalas · Japão", "titulo": "Kasuga Deer Mandala · nº 2", "ano": "15th century"}
+{"id": "Mandalas · Japão#34", "artista": "Mandalas · Japão", "titulo": "Mount Kurama Mandala: Bishamonten Triad", "ano": "15th–16th century"}
+{"id": "Mandalas · Japão#21", "artista": "Mandalas · Japão", "titulo": "Hossō Mandala", "ano": "16th century"}
+{"id": "Mandalas · Japão#33", "artista": "Mandalas · Japão", "titulo": "Mandala de Thirteen Buddhas (Jūsan butsu mandara zu)", "ano": "16th or 17th century"}
+{"id": "Mandalas · Japão#16", "artista": "Mandalas · Japão", "titulo": "Taima Mandala · nº 5", "ano": "1750"}
+{"id": "Mandalas · Japão#25", "artista": "Mandalas · Japão", "titulo": "Mandala de Sannō Shrine Deities", "ano": "17th century"}
+{"id": "Mandalas · Japão#13", "artista": "Mandalas · Japão", "titulo": "Celestial Globe, Cover of the set of eight Pictures of Foreign Ships", "ano": "1840s–1850s"}
+{"id": "Mandalas · Japão#7", "artista": "Mandalas · Japão", "titulo": "Zodiac Surimono", "ano": "1866"}
+{"id": "Mandalas · Japão#29", "artista": "Mandalas · Japão", "titulo": "Mandala de One-Syllable Golden Wheel ((Ichiji kinrin mandara zu)", "ano": "18th century"}
+{"id": "Mandalas · Japão#8", "artista": "Mandalas · Japão", "titulo": "Inro Decorated with the Animals of the Zodiac", "ano": "19th century"}
+{"id": "Mandalas · Japão#37", "artista": "Mandalas · Japão", "titulo": "Craftsman by the Twelve Sign of Zodiac · nº 1", "ano": "19th century"}
+{"id": "Mandalas · Japão#38", "artista": "Mandalas · Japão", "titulo": "Craftsman by the Twelve Sign of Zodiac · nº 2", "ano": "19th century"}
+{"id": "Mandalas · Japão#10", "artista": "Mandalas · Japão", "titulo": "Monkey (Saru), from the series \"Fashionable Twelve Signs of the Zodiac (Furyu juni shi)\"", "ano": "c. 1773/75"}
+{"id": "Mandalas · Japão#12", "artista": "Mandalas · Japão", "titulo": "Dog (Inu), from the series \"Fashionable Twelve Signs of the Zodiac (Furyu juni shi)\"", "ano": "c. 1782"}
+{"id": "Mandalas · Japão#9", "artista": "Mandalas · Japão", "titulo": "Snake (Mi): Nitan Shiro, from the series \"Heroes for the Twelve Animals of the Zodiac (Buyu mitate junishi)\"", "ano": "c. 1840"}
+{"id": "Mandalas · Japão#2", "artista": "Mandalas · Japão", "titulo": "Taima Mandala · nº 1", "ano": "early 1300s"}
+{"id": "Mandalas · Japão#4", "artista": "Mandalas · Japão", "titulo": "Kasuga Shrine Mandala · nº 1", "ano": "early 1300s"}
+{"id": "Mandalas · Japão#18", "artista": "Mandalas · Japão", "titulo": "Kumano Mandala", "ano": "early 14th century"}
+{"id": "Mandalas · Japão#20", "artista": "Mandalas · Japão", "titulo": "Kasuga Shrine Mandala (Kasuga miya mandara)", "ano": "early 14th century"}
+{"id": "Mandalas · Japão#32", "artista": "Mandalas · Japão", "titulo": "Mandala de Wakamiya of Kasuga Shrine (Kasuga wakamiya mandara)", "ano": "early 14th century"}
+{"id": "Mandalas · Japão#11", "artista": "Mandalas · Japão", "titulo": "Snake (Mi), from the series \"Parody of the Twelve Signs of the Zodiac (Mitate juni shi)\"", "ano": "early 19th century"}
+{"id": "Mandalas · Japão#31", "artista": "Mandalas · Japão", "titulo": "Kasuga Deer Mandala (Kasuga shika mandara zu)", "ano": "late 14th century"}
+{"id": "Mandalas · Japão#36", "artista": "Mandalas · Japão", "titulo": "Gakkō Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas” (“Kontai butsugajō”)", "ano": "mid-12th century"}
+{"id": "Mandalas · Japão#0", "artista": "Mandalas · Japão", "titulo": "Kasuga Deer Mandala · nº 1", "ano": "mid-1300s–1400s"}
+{"id": "Mandalas · Japão#14", "artista": "Mandalas · Japão", "titulo": "Taima Mandala · nº 3", "ano": "probably late 14th century"}
+{"id": "Mandalas · Japão#42", "artista": "Mandalas · Japão", "titulo": "One of the Twelve Celestial Guardians · nº 3", "ano": "second half 14th century"}
+{"id": "Mandalas · Japão#43", "artista": "Mandalas · Japão", "titulo": "One of the Twelve Celestial Guardians · nº 4", "ano": "second half 14th century"}
+{"id": "Mandalas · Japão#44", "artista": "Mandalas · Japão", "titulo": "One of the Twelve Celestial Guardians · nº 5", "ano": "second half 14th century"}
+{"id": "Mandalas · Japão#27", "artista": "Mandalas · Japão", "titulo": "Chōmeiji Temple Pilgrimage Mandala", "ano": "second quarter 16th century"}

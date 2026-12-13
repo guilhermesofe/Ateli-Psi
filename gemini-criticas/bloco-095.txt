@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 95 de 162):
+{"id": "Nicolas Poussin#41", "artista": "Nicolas Poussin", "titulo": "A Clemência de Cipião", "ano": "1640"}
+{"id": "Nicolas Poussin#76", "artista": "Nicolas Poussin", "titulo": "Tempo defendendo a Verdade contra os ataques da Inveja e da Discórdia", "ano": "1641"}
+{"id": "Nicolas Poussin#65", "artista": "Nicolas Poussin", "titulo": "O Testamento de Eudamidas", "ano": "1644"}
+{"id": "Nicolas Poussin#9", "artista": "Nicolas Poussin", "titulo": "O Funeral de Phocion", "ano": "1648"}
+{"id": "Nicolas Poussin#29", "artista": "Nicolas Poussin", "titulo": "Paisagem ideal", "ano": "1648"}
+{"id": "Nicolas Poussin#33", "artista": "Nicolas Poussin", "titulo": "Eliézer e Rebeca", "ano": "1648"}
+{"id": "Nicolas Poussin#44", "artista": "Nicolas Poussin", "titulo": "Paisagem com as cinzas de Phocion", "ano": "1648"}
+{"id": "Nicolas Poussin#75", "artista": "Nicolas Poussin", "titulo": "O Baptismo de Cristo", "ano": "1648"}
+{"id": "Nicolas Poussin#7", "artista": "Nicolas Poussin", "titulo": "Paisagem com Polifemo", "ano": "1649"}
+{"id": "Nicolas Poussin#11", "artista": "Nicolas Poussin", "titulo": "The Judgment of Solomon", "ano": "1649"}
+{"id": "Nicolas Poussin#36", "artista": "Nicolas Poussin", "titulo": "Tancredo e Herminia", "ano": "1649"}
+{"id": "Nicolas Poussin#35", "artista": "Nicolas Poussin", "titulo": "Paisagem com Orfeu e Eurídice", "ano": "1650"}
+{"id": "Nicolas Poussin#42", "artista": "Nicolas Poussin", "titulo": "Auto-retrato", "ano": "1650"}
+{"id": "Nicolas Poussin#61", "artista": "Nicolas Poussin", "titulo": "O Cego de Jericó", "ano": "1650"}
+{"id": "Nicolas Poussin#60", "artista": "Nicolas Poussin", "titulo": "Cristo e a mulher apanhada em adultério", "ano": "1653"}
+{"id": "Nicolas Poussin#48", "artista": "Nicolas Poussin", "titulo": "Paisagem com Diógenes", "ano": "1654"}
+{"id": "Nicolas Poussin#56", "artista": "Nicolas Poussin", "titulo": "Moisés aparecido no rio", "ano": "1654"}
+{"id": "Nicolas Poussin#43", "artista": "Nicolas Poussin", "titulo": "Ester perante Assuero", "ano": "1655"}
+{"id": "Nicolas Poussin#49", "artista": "Nicolas Poussin", "titulo": "Anunciação", "ano": "1655"}
+{"id": "Nicolas Poussin#67", "artista": "Nicolas Poussin", "titulo": "Descanso na fuga para o Egito", "ano": "1656"}
+{"id": "Nicolas Poussin#59", "artista": "Nicolas Poussin", "titulo": "Santa Francisca Anunciando o Fim da Peste em Roma", "ano": "1657"}
+{"id": "Nicolas Poussin#68", "artista": "Nicolas Poussin", "titulo": "O nascimento de Baco e a morte de Narciso", "ano": "1657"}
+{"id": "Nicolas Poussin#74", "artista": "Nicolas Poussin", "titulo": "Lamentação", "ano": "1657"}
+{"id": "Nicolas Poussin#0", "artista": "Nicolas Poussin", "titulo": "A fuga para o Egito", "ano": "1658"}
+{"id": "Nicolas Poussin#8", "artista": "Nicolas Poussin", "titulo": "Órion cego procurando pelo raio de sol", "ano": "1658"}
+{"id": "Nicolas Poussin#24", "artista": "Nicolas Poussin", "titulo": "Paisagem com duas ninfas", "ano": "1659"}
+{"id": "Nicolas Poussin#23", "artista": "Nicolas Poussin", "titulo": "As Quatro Estações", "ano": "1660"}
+{"id": "Nicolas Poussin#53", "artista": "Nicolas Poussin", "titulo": "Verão", "ano": "1660"}
+{"id": "Nicolas Poussin#69", "artista": "Nicolas Poussin", "titulo": "Paisagem com Hércules e Cacus", "ano": "1660"}
+{"id": "Nicolas Poussin#38", "artista": "Nicolas Poussin", "titulo": "O Inverno", "ano": "1662"}
+{"id": "Nicolas Poussin#54", "artista": "Nicolas Poussin", "titulo": "Primavera", "ano": "1662"}
+{"id": "Nicolas Poussin#40", "artista": "Nicolas Poussin", "titulo": "Apolo apaixonado por Dafne", "ano": "1664"}
+{"id": "Odilon Redon#2", "artista": "Odilon Redon", "titulo": "The Chariot of Apollo series", "ano": ""}
+{"id": "Odilon Redon#13", "artista": "Odilon Redon", "titulo": "Escape to Egypt", "ano": ""}
+{"id": "Odilon Redon#25", "artista": "Odilon Redon", "titulo": "La palme", "ano": ""}
+{"id": "Odilon Redon#30", "artista": "Odilon Redon", "titulo": "Composition: Flowers", "ano": ""}
+{"id": "Odilon Redon#33", "artista": "Odilon Redon", "titulo": "Ofélia", "ano": ""}
+{"id": "Odilon Redon#38", "artista": "Odilon Redon", "titulo": "The Fisherwoman", "ano": ""}
+{"id": "Odilon Redon#45", "artista": "Odilon Redon", "titulo": "Nocturne", "ano": ""}
+{"id": "Odilon Redon#6", "artista": "Odilon Redon", "titulo": "Old Man With Wings and Beard or Winged Old Man with a Long White Beard", "ano": "1870"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 8 de 162):
+{"id": "Alfred Sisley#69", "artista": "Alfred Sisley", "titulo": "In Winter, Snow Effect", "ano": "1876"}
+{"id": "Alfred Sisley#70", "artista": "Alfred Sisley", "titulo": "Neighbourhood of Louveciennes", "ano": "1876"}
+{"id": "Alfred Sisley#5", "artista": "Alfred Sisley", "titulo": "The Banks of the Oise", "ano": "1877"}
+{"id": "Alfred Sisley#28", "artista": "Alfred Sisley", "titulo": "Barges at Billancourt", "ano": "1877"}
+{"id": "Alfred Sisley#55", "artista": "Alfred Sisley", "titulo": "The Cote du Coeur-Volant at Marly-le-Roi, under Snow", "ano": "1877"}
+{"id": "Alfred Sisley#72", "artista": "Alfred Sisley", "titulo": "Saint-Cloud", "ano": "1877"}
+{"id": "Alfred Sisley#19", "artista": "Alfred Sisley", "titulo": "Le Repos au bord d'un ruisseau. Lisière de bois", "ano": "1878"}
+{"id": "Alfred Sisley#10", "artista": "Alfred Sisley", "titulo": "Small Meadows in Spring - By", "ano": "1880"}
+{"id": "Alfred Sisley#37", "artista": "Alfred Sisley", "titulo": "The Chemin des Petits-Prés in By. Thunderstorm weather", "ano": "1880"}
+{"id": "Alfred Sisley#71", "artista": "Alfred Sisley", "titulo": "Le bois des Roches, Veneux-Nadon", "ano": "1880"}
+{"id": "Alfred Sisley#65", "artista": "Alfred Sisley", "titulo": "Banks of the Loing, Autumn Effect", "ano": "1881"}
+{"id": "Alfred Sisley#49", "artista": "Alfred Sisley", "titulo": "Windy Day at Veneux", "ano": "1882"}
+{"id": "Alfred Sisley#53", "artista": "Alfred Sisley", "titulo": "Les bords du Loing vers Moret", "ano": "1883"}
+{"id": "Alfred Sisley#44", "artista": "Alfred Sisley", "titulo": "Riverbank at Saint-Mammès", "ano": "1884"}
+{"id": "Alfred Sisley#36", "artista": "Alfred Sisley", "titulo": "The Outskirts of the Fontainebleau Forest", "ano": "1885"}
+{"id": "Alfred Sisley#40", "artista": "Alfred Sisley", "titulo": "September Morning", "ano": "1888"}
+{"id": "Alfred Sisley#15", "artista": "Alfred Sisley", "titulo": "Avenue of Poplars near Moret-sur-Loing", "ano": "1890"}
+{"id": "Alfred Sisley#39", "artista": "Alfred Sisley", "titulo": "The Canal du Loing in Winter", "ano": "1891"}
+{"id": "Alfred Sisley#48", "artista": "Alfred Sisley", "titulo": "Haystack on the Banks of the Loing", "ano": "1891"}
+{"id": "Alfred Sisley#8", "artista": "Alfred Sisley", "titulo": "The Canal du Loing at Moret", "ano": "1892"}
+{"id": "Alfred Sisley#61", "artista": "Alfred Sisley", "titulo": "Saint-Mammès. June Sunshine", "ano": "1892"}
+{"id": "Alfred Sisley#56", "artista": "Alfred Sisley", "titulo": "The Church in Moret (full sunlight)", "ano": "1893"}
+{"id": "Alfred Sisley#58", "artista": "Alfred Sisley", "titulo": "The Bridge at Moret", "ano": "1893"}
+{"id": "Alfred Sisley#66", "artista": "Alfred Sisley", "titulo": "The Church in Moret under the Morning Rain", "ano": "1893"}
+{"id": "Alfred Sisley#45", "artista": "Alfred Sisley", "titulo": "The Church in Moret", "ano": "1894"}
+{"id": "Alfred Sisley#64", "artista": "Alfred Sisley", "titulo": "The Church in Moret, Evening", "ano": "1894"}
+{"id": "Alfred Sisley#67", "artista": "Alfred Sisley", "titulo": "The Church in Moret after the Rain", "ano": "1894"}
+{"id": "Alfred Sisley#74", "artista": "Alfred Sisley", "titulo": "Langland Bay", "ano": "1897"}
+{"id": "Alfred Sisley#59", "artista": "Alfred Sisley", "titulo": "Landscape, fields of Veneux-Nadon", "ano": "1900"}
+{"id": "Almeida Júnior#28", "artista": "Almeida Júnior", "titulo": "Retrato da Baronesa de Araraquara", "ano": ""}
+{"id": "Almeida Júnior#37", "artista": "Almeida Júnior", "titulo": "Mosqueteiro", "ano": ""}
+{"id": "Almeida Júnior#45", "artista": "Almeida Júnior", "titulo": "O Pintor Belmiro de Almeida", "ano": ""}
+{"id": "Almeida Júnior#52", "artista": "Almeida Júnior", "titulo": "Paisagem de Itu", "ano": ""}
+{"id": "Almeida Júnior#53", "artista": "Almeida Júnior", "titulo": "Paisagem do Rio Piracicaba", "ano": ""}
+{"id": "Almeida Júnior#59", "artista": "Almeida Júnior", "titulo": "Prontos para o domingo", "ano": ""}
+{"id": "Almeida Júnior#60", "artista": "Almeida Júnior", "titulo": "Velho pensador", "ano": ""}
+{"id": "Almeida Júnior#63", "artista": "Almeida Júnior", "titulo": "Retrato de Prudente de Moraes", "ano": ""}
+{"id": "Almeida Júnior#64", "artista": "Almeida Júnior", "titulo": "Pedro Magalhães", "ano": ""}
+{"id": "Almeida Júnior#67", "artista": "Almeida Júnior", "titulo": "Natureza morta", "ano": ""}
+{"id": "Almeida Júnior#77", "artista": "Almeida Júnior", "titulo": "Paisagem rústica com ponte e casa", "ano": ""}

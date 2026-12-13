@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 45 de 162):
+{"id": "Fra Angelico#22", "artista": "Fra Angelico", "titulo": "Adoração dos Reis Magos", "ano": "1500"}
+{"id": "Fra Angelico#24", "artista": "Fra Angelico", "titulo": "Mocking of Christ", "ano": "1500"}
+{"id": "Fra Angelico#26", "artista": "Fra Angelico", "titulo": "Madonna and child with saints", "ano": "1500"}
+{"id": "Fra Angelico#33", "artista": "Fra Angelico", "titulo": "Transfiguration of Christ", "ano": "1500"}
+{"id": "Fra Angelico#34", "artista": "Fra Angelico", "titulo": "Madonna with child", "ano": "1500"}
+{"id": "Fra Angelico#35", "artista": "Fra Angelico", "titulo": "Anunciação com São Domingos", "ano": "1500"}
+{"id": "Fra Angelico#46", "artista": "Fra Angelico", "titulo": "Burial of Christ", "ano": "1500"}
+{"id": "Fra Angelico#61", "artista": "Fra Angelico", "titulo": "Adoration of the Child", "ano": "1500"}
+{"id": "Fra Angelico#63", "artista": "Fra Angelico", "titulo": "Women at the Empty Tomb", "ano": "1500"}
+{"id": "Francisco de Goya#60", "artista": "Francisco de Goya", "titulo": "The Holy Family with Saint Joachim and Saint Anne Before the Eternal Glory", "ano": "1769"}
+{"id": "Francisco de Goya#55", "artista": "Francisco de Goya", "titulo": "The Victorious Hannibal Seeing Italy from the Alps for the First Time", "ano": "1770"}
+{"id": "Francisco de Goya#42", "artista": "Francisco de Goya", "titulo": "Adoração do Nome de Deus", "ano": "1772"}
+{"id": "Francisco de Goya#78", "artista": "Francisco de Goya", "titulo": "Life of the Virgin", "ano": "1774"}
+{"id": "Francisco de Goya#25", "artista": "Francisco de Goya", "titulo": "O guarda-sol", "ano": "1777"}
+{"id": "Francisco de Goya#62", "artista": "Francisco de Goya", "titulo": "El paseo por Andalucía", "ano": "1777"}
+{"id": "Francisco de Goya#18", "artista": "Francisco de Goya", "titulo": "Boys playing soldiers", "ano": "1778"}
+{"id": "Francisco de Goya#29", "artista": "Francisco de Goya", "titulo": "Cristo na Cruz", "ano": "1780"}
+{"id": "Francisco de Goya#33", "artista": "Francisco de Goya", "titulo": "Família do Pequeno Don Luis", "ano": "1783"}
+{"id": "Francisco de Goya#56", "artista": "Francisco de Goya", "titulo": "La vendimia", "ano": "1786"}
+{"id": "Francisco de Goya#75", "artista": "Francisco de Goya", "titulo": "The Flower Girls or Spring", "ano": "1786"}
+{"id": "Francisco de Goya#76", "artista": "Francisco de Goya", "titulo": "Cat fight", "ano": "1786"}
+{"id": "Francisco de Goya#77", "artista": "Francisco de Goya", "titulo": "Summer", "ano": "1786"}
+{"id": "Francisco de Goya#44", "artista": "Francisco de Goya", "titulo": "The Duke and Duchess of Osuna and their Children", "ano": "1787"}
+{"id": "Francisco de Goya#66", "artista": "Francisco de Goya", "titulo": "La nevada", "ano": "1787"}
+{"id": "Francisco de Goya#19", "artista": "Francisco de Goya", "titulo": "Blind Man's Bluff", "ano": "1788"}
+{"id": "Francisco de Goya#68", "artista": "Francisco de Goya", "titulo": "The Meadow of San Isidro", "ano": "1788"}
+{"id": "Francisco de Goya#74", "artista": "Francisco de Goya", "titulo": "St. Francis Borgia Helping a Dying Impenitent", "ano": "1788"}
+{"id": "Francisco de Goya#37", "artista": "Francisco de Goya", "titulo": "O Homem Enfeitiçado", "ano": "1790"}
+{"id": "Francisco de Goya#65", "artista": "Francisco de Goya", "titulo": "Autorretrato na Oficina", "ano": "1790"}
+{"id": "Francisco de Goya#41", "artista": "Francisco de Goya", "titulo": "The Straw Manikin", "ano": "1791"}
+{"id": "Francisco de Goya#70", "artista": "Francisco de Goya", "titulo": "The stilts", "ano": "1791"}
+{"id": "Francisco de Goya#67", "artista": "Francisco de Goya", "titulo": "Assault of Thieves", "ano": "1793"}
+{"id": "Francisco de Goya#49", "artista": "Francisco de Goya", "titulo": "Pátio com Lunáticos", "ano": "1794"}
+{"id": "Francisco de Goya#47", "artista": "Francisco de Goya", "titulo": "Retrato do Duchess de Alba", "ano": "1795"}
+{"id": "Francisco de Goya#26", "artista": "Francisco de Goya", "titulo": "Witches' Flight", "ano": "1797"}
+{"id": "Francisco de Goya#27", "artista": "Francisco de Goya", "titulo": "Truth, Time and History", "ano": "1797"}
+{"id": "Francisco de Goya#36", "artista": "Francisco de Goya", "titulo": "The Black Duchess", "ano": "1797"}
+{"id": "Francisco de Goya#43", "artista": "Francisco de Goya", "titulo": "Ferdinand Guillemardet", "ano": "1798"}
+{"id": "Francisco de Goya#71", "artista": "Francisco de Goya", "titulo": "Retrato de Gaspar Melchor de Jovellanos", "ano": "1798"}
+{"id": "Francisco de Goya#40", "artista": "Francisco de Goya", "titulo": "La Tirana", "ano": "1799"}

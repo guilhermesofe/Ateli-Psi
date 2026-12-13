@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 74 de 162):
+{"id": "James Ensor#48", "artista": "James Ensor", "titulo": "The gendarmes", "ano": "1892"}
+{"id": "James Ensor#12", "artista": "James Ensor", "titulo": "Icône - Portrait of Eugène Demolder", "ano": "1893"}
+{"id": "James Ensor#30", "artista": "James Ensor", "titulo": "Pierrot and Skeleton in a Yellow Robe", "ano": "1893"}
+{"id": "James Ensor#18", "artista": "James Ensor", "titulo": "Flowers and Vegetables", "ano": "1896"}
+{"id": "James Ensor#23", "artista": "James Ensor", "titulo": "The Dangerous Cooks", "ano": "1896"}
+{"id": "James Ensor#29", "artista": "James Ensor", "titulo": "Skeleton Painter in his Studio", "ano": "1896"}
+{"id": "James Ensor#3", "artista": "James Ensor", "titulo": "Death and the Masks", "ano": "1897"}
+{"id": "James Ensor#28", "artista": "James Ensor", "titulo": "Ostend Harbour", "ano": "1900"}
+{"id": "James Ensor#11", "artista": "James Ensor", "titulo": "View of Mariakerke", "ano": "1901"}
+{"id": "James Ensor#63", "artista": "James Ensor", "titulo": "Sloth", "ano": "1902"}
+{"id": "James Ensor#42", "artista": "James Ensor", "titulo": "Still Life with Chinoiseries", "ano": "1906"}
+{"id": "James Ensor#72", "artista": "James Ensor", "titulo": "View of the Van Iseghemlaan", "ano": "1906"}
+{"id": "James Ensor#54", "artista": "James Ensor", "titulo": "Theatre of Masks (1908)", "ano": "1908"}
+{"id": "James Ensor#41", "artista": "James Ensor", "titulo": "The Intrigue", "ano": "1911"}
+{"id": "James Ensor#76", "artista": "James Ensor", "titulo": "The Artist's Mother in Death", "ano": "1915"}
+{"id": "James Ensor#45", "artista": "James Ensor", "titulo": "Azaleas", "ano": "1925"}
+{"id": "James Ensor#55", "artista": "James Ensor", "titulo": "Under the Shadow of Masks", "ano": "1925"}
+{"id": "James Ensor#62", "artista": "James Ensor", "titulo": "\"La Gamme d'Amour\" by James Ensor", "ano": "1929"}
+{"id": "James Ensor#37", "artista": "James Ensor", "titulo": "Baron James Ensor, his bad angel, his coat of arms", "ano": "1934"}
+{"id": "James Ensor#79", "artista": "James Ensor", "titulo": "Autorretrato com Máscaras", "ano": "1937"}
+{"id": "James Ensor#78", "artista": "James Ensor", "titulo": "Un bon coin chez moi", "ano": "1938"}
+{"id": "Jan van Eyck#41", "artista": "Jan van Eyck", "titulo": "Angel of Annunciation", "ano": ""}
+{"id": "Jan van Eyck#48", "artista": "Jan van Eyck", "titulo": "The Virgin and Child at the Fountain", "ano": ""}
+{"id": "Jan van Eyck#51", "artista": "Jan van Eyck", "titulo": "Sts. Julian and Martha in an Sailboat", "ano": ""}
+{"id": "Jan van Eyck#52", "artista": "Jan van Eyck", "titulo": "Virgin with Female Saints", "ano": ""}
+{"id": "Jan van Eyck#55", "artista": "Jan van Eyck", "titulo": "Virgin Mary from the Ghent Altarpiece", "ano": ""}
+{"id": "Jan van Eyck#34", "artista": "Jan van Eyck", "titulo": "Birth of John the Baptist", "ano": "1420"}
+{"id": "Jan van Eyck#26", "artista": "Jan van Eyck", "titulo": "Retrato de Isabel de Portugal", "ano": "1428"}
+{"id": "Jan van Eyck#13", "artista": "Jan van Eyck", "titulo": "São Francisco Recebendo os Estigmas", "ano": "1430"}
+{"id": "Jan van Eyck#24", "artista": "Jan van Eyck", "titulo": "The three Marys at the Tomb", "ano": "1430"}
+{"id": "Jan van Eyck#30", "artista": "Jan van Eyck", "titulo": "Crucificação", "ano": "1430"}
+{"id": "Jan van Eyck#39", "artista": "Jan van Eyck", "titulo": "Portrait of a man", "ano": "1430"}
+{"id": "Jan van Eyck#25", "artista": "Jan van Eyck", "titulo": "Study for Cardinal Niccolò Albergati", "ano": "1431"}
+{"id": "Jan van Eyck#12", "artista": "Jan van Eyck", "titulo": "Os Juízes Justos", "ano": "1432"}
+{"id": "Jan van Eyck#28", "artista": "Jan van Eyck", "titulo": "Adam", "ano": "1432"}
+{"id": "Jan van Eyck#29", "artista": "Jan van Eyck", "titulo": "Adoration of the Lamb from the Ghent Altarpiece", "ano": "1432"}
+{"id": "Jan van Eyck#31", "artista": "Jan van Eyck", "titulo": "Eve", "ano": "1432"}
+{"id": "Jan van Eyck#32", "artista": "Jan van Eyck", "titulo": "Singing Angels", "ano": "1432"}
+{"id": "Jan van Eyck#33", "artista": "Jan van Eyck", "titulo": "Music-making Angels", "ano": "1432"}
+{"id": "Jan van Eyck#36", "artista": "Jan van Eyck", "titulo": "The Ghent Altarpiece (wings closed)", "ano": "1432"}

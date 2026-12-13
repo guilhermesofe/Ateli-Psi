@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 67 de 162):
+{"id": "Henri Matisse#45", "artista": "Henri Matisse", "titulo": "Decorative Figure on an Ornamental Background", "ano": "1925"}
+{"id": "Henri Matisse#33", "artista": "Henri Matisse", "titulo": "The Dance", "ano": "1932"}
+{"id": "Henri Matisse#59", "artista": "Henri Matisse", "titulo": "Pink Nude", "ano": "1935"}
+{"id": "Henri Matisse#60", "artista": "Henri Matisse", "titulo": "Draped Nude", "ano": "1936"}
+{"id": "Henri Matisse#52", "artista": "Henri Matisse", "titulo": "Woman in a Purple Coat", "ano": "1937"}
+{"id": "Henri Matisse#63", "artista": "Henri Matisse", "titulo": "Purple Robe and Anemones", "ano": "1937"}
+{"id": "Henri Matisse#58", "artista": "Henri Matisse", "titulo": "La Musique", "ano": "1939"}
+{"id": "Henri Matisse#12", "artista": "Henri Matisse", "titulo": "A blusa romena", "ano": "1940"}
+{"id": "Henri Matisse#51", "artista": "Henri Matisse", "titulo": "Annelies, White Tulips and Anemones", "ano": "1944"}
+{"id": "Henri Matisse#26", "artista": "Henri Matisse", "titulo": "Église Notre-Dame de Toute Grâce du Plateau d'Assy", "ano": "1946"}
+{"id": "Henri Matisse#28", "artista": "Henri Matisse", "titulo": "L'Asie", "ano": "1946"}
+{"id": "Henri Matisse#10", "artista": "Henri Matisse", "titulo": "Chapelle du Rosaire de Vence", "ano": "1949"}
+{"id": "Henri Matisse#16", "artista": "Henri Matisse", "titulo": "Blues Nudes", "ano": "1952"}
+{"id": "Henri Matisse#19", "artista": "Henri Matisse", "titulo": "The Sorrows of the King", "ano": "1952"}
+{"id": "Henri Matisse#36", "artista": "Henri Matisse", "titulo": "La Négresse", "ano": "1952"}
+{"id": "Henri Matisse#17", "artista": "Henri Matisse", "titulo": "The Snail", "ano": "1953"}
+{"id": "Henri de Toulouse-Lautrec#14", "artista": "Henri de Toulouse-Lautrec", "titulo": "La Goulue at the Moulin Rouge", "ano": ""}
+{"id": "Henri de Toulouse-Lautrec#3", "artista": "Henri de Toulouse-Lautrec", "titulo": "A Lavadeira", "ano": "1880"}
+{"id": "Henri de Toulouse-Lautrec#10", "artista": "Henri de Toulouse-Lautrec", "titulo": "Alphonse de Toulouse-Lautrec-Monfa Driving his Mail-Coach in Nice", "ano": "1880"}
+{"id": "Henri de Toulouse-Lautrec#52", "artista": "Henri de Toulouse-Lautrec", "titulo": "Touc, Seated on a Table", "ano": "1880"}
+{"id": "Henri de Toulouse-Lautrec#65", "artista": "Henri de Toulouse-Lautrec", "titulo": "A condessa Adèle de Toulouse-Lautrec", "ano": "1880"}
+{"id": "Henri de Toulouse-Lautrec#42", "artista": "Henri de Toulouse-Lautrec", "titulo": "White horse GAZELLE", "ano": "1881"}
+{"id": "Henri de Toulouse-Lautrec#4", "artista": "Henri de Toulouse-Lautrec", "titulo": "Autorretrato diante de um espelho", "ano": "1882"}
+{"id": "Henri de Toulouse-Lautrec#51", "artista": "Henri de Toulouse-Lautrec", "titulo": "Nude study. Woman sitting on a couch", "ano": "1882"}
+{"id": "Henri de Toulouse-Lautrec#60", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Jockeys", "ano": "1882"}
+{"id": "Henri de Toulouse-Lautrec#21", "artista": "Henri de Toulouse-Lautrec", "titulo": "Adéle de Toulouse-Lautrec in the salon at Malromé", "ano": "1883"}
+{"id": "Henri de Toulouse-Lautrec#48", "artista": "Henri de Toulouse-Lautrec", "titulo": "Oxen under the yoke", "ano": "1883"}
+{"id": "Henri de Toulouse-Lautrec#49", "artista": "Henri de Toulouse-Lautrec", "titulo": "Allegory - The spring of life", "ano": "1883"}
+{"id": "Henri de Toulouse-Lautrec#63", "artista": "Henri de Toulouse-Lautrec", "titulo": "Sacred Grove", "ano": "1884"}
+{"id": "Henri de Toulouse-Lautrec#13", "artista": "Henri de Toulouse-Lautrec", "titulo": "Retrato de Suzanne Valadon", "ano": "1885"}
+{"id": "Henri de Toulouse-Lautrec#31", "artista": "Henri de Toulouse-Lautrec", "titulo": "Émile Bernard", "ano": "1885"}
+{"id": "Henri de Toulouse-Lautrec#55", "artista": "Henri de Toulouse-Lautrec", "titulo": "Carmen Gaudin", "ano": "1885"}
+{"id": "Henri de Toulouse-Lautrec#40", "artista": "Henri de Toulouse-Lautrec", "titulo": "At Grenelle, Absinthe Drinker", "ano": "1886"}
+{"id": "Henri de Toulouse-Lautrec#66", "artista": "Henri de Toulouse-Lautrec", "titulo": "Clown", "ano": "1886"}
+{"id": "Henri de Toulouse-Lautrec#29", "artista": "Henri de Toulouse-Lautrec", "titulo": "Portrait of Vincent van Gogh", "ano": "1887"}
+{"id": "Henri de Toulouse-Lautrec#7", "artista": "Henri de Toulouse-Lautrec", "titulo": "Equestrienne (At the Cirque Fernando)", "ano": "1888"}
+{"id": "Henri de Toulouse-Lautrec#59", "artista": "Henri de Toulouse-Lautrec", "titulo": "Carmen Gaudin in the Artist's Studio", "ano": "1888"}
+{"id": "Henri de Toulouse-Lautrec#2", "artista": "Henri de Toulouse-Lautrec", "titulo": "La Toilette", "ano": "1889"}
+{"id": "Henri de Toulouse-Lautrec#5", "artista": "Henri de Toulouse-Lautrec", "titulo": "The Hangover (Suzanne Valadon)", "ano": "1889"}
+{"id": "Henri de Toulouse-Lautrec#15", "artista": "Henri de Toulouse-Lautrec", "titulo": "Monsieur Fourcade", "ano": "1889"}

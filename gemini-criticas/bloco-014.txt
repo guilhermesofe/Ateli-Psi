@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 14 de 162):
+{"id": "Arnold Böcklin#19", "artista": "Arnold Böcklin", "titulo": "The hunt of Diana", "ano": "1896"}
+{"id": "Arnold Böcklin#2", "artista": "Arnold Böcklin", "titulo": "The Plague", "ano": "1898"}
+{"id": "Arnold Böcklin#63", "artista": "Arnold Böcklin", "titulo": "The Chapel", "ano": "1898"}
+{"id": "Artemisia Gentileschi#52", "artista": "Artemisia Gentileschi", "titulo": "Virgem e criança", "ano": "1610"}
+{"id": "Artemisia Gentileschi#5", "artista": "Artemisia Gentileschi", "titulo": "Danae", "ano": "1612"}
+{"id": "Artemisia Gentileschi#9", "artista": "Artemisia Gentileschi", "titulo": "A Virgem e criança", "ano": "1612"}
+{"id": "Artemisia Gentileschi#12", "artista": "Artemisia Gentileschi", "titulo": "Autorretrato como mártir feminino", "ano": "1615"}
+{"id": "Artemisia Gentileschi#14", "artista": "Artemisia Gentileschi", "titulo": "Santa Catarina de Alexandria", "ano": "1615"}
+{"id": "Artemisia Gentileschi#67", "artista": "Artemisia Gentileschi", "titulo": "Salomé com a cabeça de São João Batista", "ano": "1615"}
+{"id": "Artemisia Gentileschi#10", "artista": "Artemisia Gentileschi", "titulo": "Autorretrato como música de alaúde", "ano": "1616"}
+{"id": "Artemisia Gentileschi#15", "artista": "Artemisia Gentileschi", "titulo": "Autorretrato como Santa Catarina de Alexandria", "ano": "1616"}
+{"id": "Artemisia Gentileschi#38", "artista": "Artemisia Gentileschi", "titulo": "Retrato de uma freira", "ano": "1618"}
+{"id": "Artemisia Gentileschi#7", "artista": "Artemisia Gentileschi", "titulo": "Yael e Sísera", "ano": "1620"}
+{"id": "Artemisia Gentileschi#8", "artista": "Artemisia Gentileschi", "titulo": "Conversão de Madalena", "ano": "1620"}
+{"id": "Artemisia Gentileschi#11", "artista": "Artemisia Gentileschi", "titulo": "Cleópatra", "ano": "1620"}
+{"id": "Artemisia Gentileschi#16", "artista": "Artemisia Gentileschi", "titulo": "Santa Cecília", "ano": "1620"}
+{"id": "Artemisia Gentileschi#24", "artista": "Artemisia Gentileschi", "titulo": "Maria Madalena melancólica", "ano": "1620"}
+{"id": "Artemisia Gentileschi#45", "artista": "Artemisia Gentileschi", "titulo": "Portrait of a Lady Holding a Fan", "ano": "1620"}
+{"id": "Artemisia Gentileschi#56", "artista": "Artemisia Gentileschi", "titulo": "Medeia", "ano": "1620"}
+{"id": "Artemisia Gentileschi#61", "artista": "Artemisia Gentileschi", "titulo": "Santa Cecilia", "ano": "1620"}
+{"id": "Artemisia Gentileschi#13", "artista": "Artemisia Gentileschi", "titulo": "Susana e os idosos", "ano": "1622"}
+{"id": "Artemisia Gentileschi#21", "artista": "Artemisia Gentileschi", "titulo": "Retrato de Gonfaloneiro", "ano": "1622"}
+{"id": "Artemisia Gentileschi#22", "artista": "Artemisia Gentileschi", "titulo": "Judite e suas criadas", "ano": "1623"}
+{"id": "Artemisia Gentileschi#28", "artista": "Artemisia Gentileschi", "titulo": "Maria Madalena em êxtase", "ano": "1625"}
+{"id": "Artemisia Gentileschi#30", "artista": "Artemisia Gentileschi", "titulo": "Maria Madalena arrependida", "ano": "1625"}
+{"id": "Artemisia Gentileschi#31", "artista": "Artemisia Gentileschi", "titulo": "Lucrécia", "ano": "1625"}
+{"id": "Artemisia Gentileschi#41", "artista": "Artemisia Gentileschi", "titulo": "Portrait of a seated lady (possibly Caterina Savelli)", "ano": "1625"}
+{"id": "Artemisia Gentileschi#20", "artista": "Artemisia Gentileschi", "titulo": "Lucrécia (1645-50)", "ano": "1626"}
+{"id": "Artemisia Gentileschi#50", "artista": "Artemisia Gentileschi", "titulo": "Portrait of a Gentleman, probably Antoine de Ville", "ano": "1626"}
+{"id": "Artemisia Gentileschi#59", "artista": "Artemisia Gentileschi", "titulo": "Cristo abençoando as crianças", "ano": "1626"}
+{"id": "Artemisia Gentileschi#27", "artista": "Artemisia Gentileschi", "titulo": "Vênus e Cupido", "ano": "1627"}
+{"id": "Artemisia Gentileschi#46", "artista": "Artemisia Gentileschi", "titulo": "Aurora", "ano": "1627"}
+{"id": "Artemisia Gentileschi#6", "artista": "Artemisia Gentileschi", "titulo": "Ester e Assuero", "ano": "1629"}
+{"id": "Artemisia Gentileschi#66", "artista": "Artemisia Gentileschi", "titulo": "Madalena penitente", "ano": "1629"}
+{"id": "Artemisia Gentileschi#17", "artista": "Artemisia Gentileschi", "titulo": "Ló e suas filhas", "ano": "1630"}
+{"id": "Artemisia Gentileschi#23", "artista": "Artemisia Gentileschi", "titulo": "Anunciação", "ano": "1630"}
+{"id": "Artemisia Gentileschi#33", "artista": "Artemisia Gentileschi", "titulo": "Uma mulher pintando um homem", "ano": "1630"}
+{"id": "Artemisia Gentileschi#34", "artista": "Artemisia Gentileschi", "titulo": "Lucretia", "ano": "1630"}
+{"id": "Artemisia Gentileschi#47", "artista": "Artemisia Gentileschi", "titulo": "Corisca e Sátiro", "ano": "1630"}
+{"id": "Artemisia Gentileschi#55", "artista": "Artemisia Gentileschi", "titulo": "Davi e Golias", "ano": "1630"}

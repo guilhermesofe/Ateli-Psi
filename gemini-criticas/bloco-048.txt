@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 48 de 162):
+{"id": "Francisco de Zurbarán#35", "artista": "Francisco de Zurbarán", "titulo": "The Battle between Christians and Moors at El Sotillo", "ano": "1637"}
+{"id": "Francisco de Zurbarán#37", "artista": "Francisco de Zurbarán", "titulo": "Saint Lucia (Chartres)", "ano": "1637"}
+{"id": "Francisco de Zurbarán#47", "artista": "Francisco de Zurbarán", "titulo": "The Infant Christ", "ano": "1637"}
+{"id": "Francisco de Zurbarán#31", "artista": "Francisco de Zurbarán", "titulo": "Adoração dos Magos", "ano": "1638"}
+{"id": "Francisco de Zurbarán#38", "artista": "Francisco de Zurbarán", "titulo": "St. Francis of Assisi in ecstasy", "ano": "1638"}
+{"id": "Francisco de Zurbarán#39", "artista": "Francisco de Zurbarán", "titulo": "A Adoração dos Pastores", "ano": "1638"}
+{"id": "Francisco de Zurbarán#49", "artista": "Francisco de Zurbarán", "titulo": "A Circuncisão de Cristo", "ano": "1638"}
+{"id": "Francisco de Zurbarán#50", "artista": "Francisco de Zurbarán", "titulo": "The Virgin of the Rosary venerated by Carthusians", "ano": "1638"}
+{"id": "Francisco de Zurbarán#26", "artista": "Francisco de Zurbarán", "titulo": "A Anunciação", "ano": "1639"}
+{"id": "Francisco de Zurbarán#52", "artista": "Francisco de Zurbarán", "titulo": "Blessed Henry Suso", "ano": "1639"}
+{"id": "Francisco de Zurbarán#54", "artista": "Francisco de Zurbarán", "titulo": "Saint Francis in Meditation", "ano": "1639"}
+{"id": "Francisco de Zurbarán#63", "artista": "Francisco de Zurbarán", "titulo": "The Immaculate Conception with Saint Joachim and Saint Anne", "ano": "1639"}
+{"id": "Francisco de Zurbarán#73", "artista": "Francisco de Zurbarán", "titulo": "Fuga para o Egito", "ano": "1639"}
+{"id": "Francisco de Zurbarán#25", "artista": "Francisco de Zurbarán", "titulo": "Saint Francis of Assisi", "ano": "1640"}
+{"id": "Francisco de Zurbarán#51", "artista": "Francisco de Zurbarán", "titulo": "Temptation of Saint Jerome", "ano": "1640"}
+{"id": "Francisco de Zurbarán#59", "artista": "Francisco de Zurbarán", "titulo": "The Martyrdom of Saint James", "ano": "1640"}
+{"id": "Francisco de Zurbarán#28", "artista": "Francisco de Zurbarán", "titulo": "Still Life with Pots", "ano": "1650"}
+{"id": "Francisco de Zurbarán#58", "artista": "Francisco de Zurbarán", "titulo": "Virgen de las Cuevas", "ano": "1650"}
+{"id": "Francisco de Zurbarán#16", "artista": "Francisco de Zurbarán", "titulo": "Saint Hugh in the Carthusian Refectory", "ano": "1655"}
+{"id": "Francisco de Zurbarán#19", "artista": "Francisco de Zurbarán", "titulo": "Childhood of the Virgin", "ano": "1658"}
+{"id": "Francisco de Zurbarán#65", "artista": "Francisco de Zurbarán", "titulo": "Madona e o Menino", "ano": "1658"}
+{"id": "Francisco de Zurbarán#48", "artista": "Francisco de Zurbarán", "titulo": "O Sagrada Família", "ano": "1659"}
+{"id": "Francisco de Zurbarán#56", "artista": "Francisco de Zurbarán", "titulo": "Saint Francis at Prayer", "ano": "1659"}
+{"id": "Francisco de Zurbarán#20", "artista": "Francisco de Zurbarán", "titulo": "Saint Francis in Ecstasy", "ano": "1660"}
+{"id": "Francisco de Zurbarán#40", "artista": "Francisco de Zurbarán", "titulo": "Christ at the Column", "ano": "1661"}
+{"id": "Francisco de Zurbarán#41", "artista": "Francisco de Zurbarán", "titulo": "Christ gathering his robes", "ano": "1661"}
+{"id": "Francisco de Zurbarán#64", "artista": "Francisco de Zurbarán", "titulo": "The Virgin and Child with the Infant St John the Baptist", "ano": "1662"}
+{"id": "Franz Marc#9", "artista": "Franz Marc", "titulo": "Moor huts in the Dachau moss", "ano": "1902"}
+{"id": "Franz Marc#14", "artista": "Franz Marc", "titulo": "Portrait of the Father", "ano": "1902"}
+{"id": "Franz Marc#22", "artista": "Franz Marc", "titulo": "Portrait of the Mother", "ano": "1902"}
+{"id": "Franz Marc#44", "artista": "Franz Marc", "titulo": "Rising Fog", "ano": "1903"}
+{"id": "Franz Marc#13", "artista": "Franz Marc", "titulo": "Indersdorf", "ano": "1904"}
+{"id": "Franz Marc#63", "artista": "Franz Marc", "titulo": "Self-portrait in Breton costume", "ano": "1904"}
+{"id": "Franz Marc#12", "artista": "Franz Marc", "titulo": "The dead sparrow", "ano": "1905"}
+{"id": "Franz Marc#46", "artista": "Franz Marc", "titulo": "Small Horse Study II", "ano": "1905"}
+{"id": "Franz Marc#10", "artista": "Franz Marc", "titulo": "Two Women on the Hillside", "ano": "1906"}
+{"id": "Franz Marc#43", "artista": "Franz Marc", "titulo": "Retrato Maria Marc", "ano": "1906"}
+{"id": "Franz Marc#32", "artista": "Franz Marc", "titulo": "Woman in the Wind by the Sea", "ano": "1907"}
+{"id": "Franz Marc#45", "artista": "Franz Marc", "titulo": "Horses by the sea", "ano": "1907"}
+{"id": "Franz Marc#33", "artista": "Franz Marc", "titulo": "Little larch tree", "ano": "1908"}

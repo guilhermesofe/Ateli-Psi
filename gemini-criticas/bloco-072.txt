@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 72 de 162):
+{"id": "Hilma af Klint#4", "artista": "Hilma af Klint", "titulo": "Retrato", "ano": ""}
+{"id": "Hilma af Klint#3", "artista": "Hilma af Klint", "titulo": "Primordial Chaos", "ano": "1900"}
+{"id": "Hilma af Klint#15", "artista": "Hilma af Klint", "titulo": "Late Summer", "ano": "1903"}
+{"id": "Hilma af Klint#0", "artista": "Hilma af Klint", "titulo": "The Ten Largest", "ano": "1907"}
+{"id": "Hilma af Klint#5", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 9, Old Age", "ano": "1907"}
+{"id": "Hilma af Klint#6", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 2, Childhood", "ano": "1907"}
+{"id": "Hilma af Klint#7", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 1, Childhood", "ano": "1907"}
+{"id": "Hilma af Klint#8", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 3, Youth", "ano": "1907"}
+{"id": "Hilma af Klint#9", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 4, Youth", "ano": "1907"}
+{"id": "Hilma af Klint#10", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 5, Adulthood", "ano": "1907"}
+{"id": "Hilma af Klint#11", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 6", "ano": "1907"}
+{"id": "Hilma af Klint#12", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 7, Adulthood", "ano": "1907"}
+{"id": "Hilma af Klint#13", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 8, Adulthood", "ano": "1907"}
+{"id": "Hilma af Klint#14", "artista": "Hilma af Klint", "titulo": "The Ten Largest, No. 10, Old Age", "ano": "1907"}
+{"id": "Hilma af Klint#18", "artista": "Hilma af Klint", "titulo": "The Eros Series", "ano": "1907"}
+{"id": "Hilma af Klint#19", "artista": "Hilma af Klint", "titulo": "Evolution", "ano": "1908"}
+{"id": "Hilma af Klint#1", "artista": "Hilma af Klint", "titulo": "The Swan", "ano": "1910"}
+{"id": "Hilma af Klint#2", "artista": "Hilma af Klint", "titulo": "The Dove", "ano": "1915"}
+{"id": "Hilma af Klint#16", "artista": "Hilma af Klint", "titulo": "Tree of Knowledge, No. 1", "ano": "1915"}
+{"id": "Hilma af Klint#17", "artista": "Hilma af Klint", "titulo": "Tree of Knowledge, No. 2", "ano": "1915"}
+{"id": "James Ensor#80", "artista": "James Ensor", "titulo": "Prazeres das valquírias", "ano": ""}
+{"id": "James Ensor#40", "artista": "James Ensor", "titulo": "Afternoon in Ostend", "ano": "1852"}
+{"id": "James Ensor#74", "artista": "James Ensor", "titulo": "Fisher couple", "ano": "1874"}
+{"id": "James Ensor#51", "artista": "James Ensor", "titulo": "Bathing-hut", "ano": "1876"}
+{"id": "James Ensor#66", "artista": "James Ensor", "titulo": "Fort Wellington", "ano": "1876"}
+{"id": "James Ensor#73", "artista": "James Ensor", "titulo": "Fort Napoleon", "ano": "1876"}
+{"id": "James Ensor#65", "artista": "James Ensor", "titulo": "Return of the prodigal son", "ano": "1877"}
+{"id": "James Ensor#67", "artista": "James Ensor", "titulo": "Biblical Scene", "ano": "1877"}
+{"id": "James Ensor#68", "artista": "James Ensor", "titulo": "Return from Calvary", "ano": "1877"}
+{"id": "James Ensor#69", "artista": "James Ensor", "titulo": "Dunes", "ano": "1877"}
+{"id": "James Ensor#36", "artista": "James Ensor", "titulo": "The Breakwater", "ano": "1878"}
+{"id": "James Ensor#75", "artista": "James Ensor", "titulo": "Old man", "ano": "1878"}
+{"id": "James Ensor#59", "artista": "James Ensor", "titulo": "Girl with upturned Nose", "ano": "1879"}
+{"id": "James Ensor#24", "artista": "James Ensor", "titulo": "The Lamplighter", "ano": "1880"}
+{"id": "James Ensor#35", "artista": "James Ensor", "titulo": "The Painter Alfred William Finch", "ano": "1880"}
+{"id": "James Ensor#38", "artista": "James Ensor", "titulo": "The Lady with Fan", "ano": "1880"}
+{"id": "James Ensor#47", "artista": "James Ensor", "titulo": "The Lady with Red Parasol", "ano": "1880"}
+{"id": "James Ensor#49", "artista": "James Ensor", "titulo": "Woman on a Breakwater", "ano": "1880"}
+{"id": "James Ensor#52", "artista": "James Ensor", "titulo": "Willy Finch in the Studio", "ano": "1880"}
+{"id": "James Ensor#56", "artista": "James Ensor", "titulo": "Grey Seascape", "ano": "1880"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 64 de 162):
+{"id": "Gustave Courbet#27", "artista": "Gustave Courbet", "titulo": "The Calm Sea", "ano": "1869"}
+{"id": "Gustave Courbet#39", "artista": "Gustave Courbet", "titulo": "Retrato de Paul Chenavard", "ano": "1869"}
+{"id": "Gustave Courbet#63", "artista": "Gustave Courbet", "titulo": "Les rochers d'Ornans ou Les rochers de Mouthier", "ano": "1869"}
+{"id": "Gustave Courbet#40", "artista": "Gustave Courbet", "titulo": "The Cliff at Étretat after a Storm", "ano": "1870"}
+{"id": "Gustave Courbet#43", "artista": "Gustave Courbet", "titulo": "Trout", "ano": "1872"}
+{"id": "Gustave Courbet#64", "artista": "Gustave Courbet", "titulo": "landscape: Near Ornans", "ano": "1872"}
+{"id": "Gustave Courbet#58", "artista": "Gustave Courbet", "titulo": "Self-Portrait at Sainte-Pélagie", "ano": "1873"}
+{"id": "Gustave Moreau#55", "artista": "Gustave Moreau", "titulo": "The Crowning with Thorns", "ano": "1846"}
+{"id": "Gustave Moreau#54", "artista": "Gustave Moreau", "titulo": "Helen", "ano": "1850"}
+{"id": "Gustave Moreau#58", "artista": "Gustave Moreau", "titulo": "Lucretia and Tarquin", "ano": "1850"}
+{"id": "Gustave Moreau#59", "artista": "Gustave Moreau", "titulo": "Helen on the Walls of Troy", "ano": "1850"}
+{"id": "Gustave Moreau#13", "artista": "Gustave Moreau", "titulo": "Le Cantique des cantiques", "ano": "1853"}
+{"id": "Gustave Moreau#24", "artista": "Gustave Moreau", "titulo": "The childhood of Sixtus V.", "ano": "1853"}
+{"id": "Gustave Moreau#33", "artista": "Gustave Moreau", "titulo": "The Daughters of Thespius", "ano": "1853"}
+{"id": "Gustave Moreau#57", "artista": "Gustave Moreau", "titulo": "Darius, Fleeing after the battle of Arbela, Stops, Exhausted, to Drink from a Pond", "ano": "1853"}
+{"id": "Gustave Moreau#19", "artista": "Gustave Moreau", "titulo": "Athenians being Delivered to the Minotaur in the Cretan Labyrinth", "ano": "1855"}
+{"id": "Gustave Moreau#25", "artista": "Gustave Moreau", "titulo": "The Young Man and Death", "ano": "1856"}
+{"id": "Gustave Moreau#41", "artista": "Gustave Moreau", "titulo": "Apollo and The Nine Muses", "ano": "1856"}
+{"id": "Gustave Moreau#43", "artista": "Gustave Moreau", "titulo": "Achilles the Centaur Chiron", "ano": "1859"}
+{"id": "Gustave Moreau#44", "artista": "Gustave Moreau", "titulo": "Briseis Departure", "ano": "1859"}
+{"id": "Gustave Moreau#49", "artista": "Gustave Moreau", "titulo": "The Suitors", "ano": "1862"}
+{"id": "Gustave Moreau#0", "artista": "Gustave Moreau", "titulo": "Oedipus and the Sphinx", "ano": "1864"}
+{"id": "Gustave Moreau#2", "artista": "Gustave Moreau", "titulo": "Jason", "ano": "1865"}
+{"id": "Gustave Moreau#3", "artista": "Gustave Moreau", "titulo": "Orphés", "ano": "1865"}
+{"id": "Gustave Moreau#14", "artista": "Gustave Moreau", "titulo": "Diomedes devorado por seus cavalos", "ano": "1865"}
+{"id": "Gustave Moreau#26", "artista": "Gustave Moreau", "titulo": "Venus Rising from the Sea", "ano": "1866"}
+{"id": "Gustave Moreau#21", "artista": "Gustave Moreau", "titulo": "The Chimera", "ano": "1867"}
+{"id": "Gustave Moreau#47", "artista": "Gustave Moreau", "titulo": "The Voices", "ano": "1867"}
+{"id": "Gustave Moreau#51", "artista": "Gustave Moreau", "titulo": "The calvary", "ano": "1867"}
+{"id": "Gustave Moreau#31", "artista": "Gustave Moreau", "titulo": "Prometeu", "ano": "1868"}
+{"id": "Gustave Moreau#32", "artista": "Gustave Moreau", "titulo": "The Rape of Europe", "ano": "1868"}
+{"id": "Gustave Moreau#37", "artista": "Gustave Moreau", "titulo": "The Muses Leaving Their Father Apollo to Go and Light the World", "ano": "1868"}
+{"id": "Gustave Moreau#15", "artista": "Gustave Moreau", "titulo": "Poney", "ano": "1870"}
+{"id": "Gustave Moreau#34", "artista": "Gustave Moreau", "titulo": "Horse Rider", "ano": "1870"}
+{"id": "Gustave Moreau#38", "artista": "Gustave Moreau", "titulo": "Prometheus, Variant", "ano": "1870"}
+{"id": "Gustave Moreau#39", "artista": "Gustave Moreau", "titulo": "Perseu e Andrômeda", "ano": "1870"}
+{"id": "Gustave Moreau#60", "artista": "Gustave Moreau", "titulo": "Leda", "ano": "1870"}
+{"id": "Gustave Moreau#63", "artista": "Gustave Moreau", "titulo": "Diomedes Devoured by His Own Horses", "ano": "1870"}
+{"id": "Gustave Moreau#18", "artista": "Gustave Moreau", "titulo": "Dejanira (Autumn)", "ano": "1872"}
+{"id": "Gustave Moreau#29", "artista": "Gustave Moreau", "titulo": "Death of Sapho", "ano": "1872"}

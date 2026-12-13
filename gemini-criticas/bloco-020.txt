@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 20 de 162):
+{"id": "Caravaggio#53", "artista": "Caravaggio", "titulo": "Salomé com a Cabeça de João Batista", "ano": "1609"}
+{"id": "Caravaggio#54", "artista": "Caravaggio", "titulo": "Martírio de Santa Úrsula", "ano": "1610"}
+{"id": "Caravaggio#59", "artista": "Caravaggio", "titulo": "A negação de São Pedro", "ano": "1610"}
+{"id": "Caspar David Friedrich#62", "artista": "Caspar David Friedrich", "titulo": "Landscape with Temple in Ruin", "ano": "1797"}
+{"id": "Caspar David Friedrich#47", "artista": "Caspar David Friedrich", "titulo": "Wreck in the Sea of Ice", "ano": "1798"}
+{"id": "Caspar David Friedrich#44", "artista": "Caspar David Friedrich", "titulo": "Woman with a Raven at an Abyss", "ano": "1803"}
+{"id": "Caspar David Friedrich#65", "artista": "Caspar David Friedrich", "titulo": "West facade of the Eldena ruins", "ano": "1806"}
+{"id": "Caspar David Friedrich#16", "artista": "Caspar David Friedrich", "titulo": "Dólmem na neve", "ano": "1807"}
+{"id": "Caspar David Friedrich#29", "artista": "Caspar David Friedrich", "titulo": "The Summer (Landscape with couple)", "ano": "1807"}
+{"id": "Caspar David Friedrich#36", "artista": "Caspar David Friedrich", "titulo": "View of the Elbe Valley", "ano": "1807"}
+{"id": "Caspar David Friedrich#50", "artista": "Caspar David Friedrich", "titulo": "Seashore with fisherman", "ano": "1807"}
+{"id": "Caspar David Friedrich#56", "artista": "Caspar David Friedrich", "titulo": "‘‘Nevoeiro’‘", "ano": "1807"}
+{"id": "Caspar David Friedrich#46", "artista": "Caspar David Friedrich", "titulo": "Bohemian Landscape with Mount Milleschauer", "ano": "1808"}
+{"id": "Caspar David Friedrich#48", "artista": "Caspar David Friedrich", "titulo": "Morning mist in the mountains", "ano": "1808"}
+{"id": "Caspar David Friedrich#58", "artista": "Caspar David Friedrich", "titulo": "Monk in the Snow", "ano": "1808"}
+{"id": "Caspar David Friedrich#74", "artista": "Caspar David Friedrich", "titulo": "Bohemian Landscape", "ano": "1808"}
+{"id": "Caspar David Friedrich#55", "artista": "Caspar David Friedrich", "titulo": "Portrait of an older man", "ano": "1809"}
+{"id": "Caspar David Friedrich#63", "artista": "Caspar David Friedrich", "titulo": "Landscape On Rügen With Rainbow", "ano": "1809"}
+{"id": "Caspar David Friedrich#22", "artista": "Caspar David Friedrich", "titulo": "Morning in the Riesengebirge", "ano": "1810"}
+{"id": "Caspar David Friedrich#24", "artista": "Caspar David Friedrich", "titulo": "Neubrandenburg", "ano": "1810"}
+{"id": "Caspar David Friedrich#43", "artista": "Caspar David Friedrich", "titulo": "Winter landscape", "ano": "1811"}
+{"id": "Caspar David Friedrich#52", "artista": "Caspar David Friedrich", "titulo": "Rock Canyon in the Harz", "ano": "1811"}
+{"id": "Caspar David Friedrich#61", "artista": "Caspar David Friedrich", "titulo": "Rocks", "ano": "1811"}
+{"id": "Caspar David Friedrich#66", "artista": "Caspar David Friedrich", "titulo": "Winter Landscape with church", "ano": "1811"}
+{"id": "Caspar David Friedrich#34", "artista": "Caspar David Friedrich", "titulo": "Tombs of the Fallen in the Fight for Independence", "ano": "1812"}
+{"id": "Caspar David Friedrich#60", "artista": "Caspar David Friedrich", "titulo": "Cross and cathedral in the mountains", "ano": "1812"}
+{"id": "Caspar David Friedrich#37", "artista": "Caspar David Friedrich", "titulo": "The Chasseur in the forest", "ano": "1813"}
+{"id": "Caspar David Friedrich#75", "artista": "Caspar David Friedrich", "titulo": "The Cross Beside The Baltic", "ano": "1813"}
+{"id": "Caspar David Friedrich#72", "artista": "Caspar David Friedrich", "titulo": "View of a harbour", "ano": "1814"}
+{"id": "Caspar David Friedrich#35", "artista": "Caspar David Friedrich", "titulo": "Segelschiff", "ano": "1815"}
+{"id": "Caspar David Friedrich#19", "artista": "Caspar David Friedrich", "titulo": "Dois Homens à Beira-Mar", "ano": "1817"}
+{"id": "Caspar David Friedrich#54", "artista": "Caspar David Friedrich", "titulo": "Greifswald in moonlight", "ano": "1817"}
+{"id": "Caspar David Friedrich#25", "artista": "Caspar David Friedrich", "titulo": "On a Sailing Ship", "ano": "1818"}
+{"id": "Caspar David Friedrich#26", "artista": "Caspar David Friedrich", "titulo": "Woman in Front of the Setting Sun", "ano": "1818"}
+{"id": "Caspar David Friedrich#30", "artista": "Caspar David Friedrich", "titulo": "Gazebo", "ano": "1818"}
+{"id": "Caspar David Friedrich#31", "artista": "Caspar David Friedrich", "titulo": "Night in a Harbour", "ano": "1818"}
+{"id": "Caspar David Friedrich#45", "artista": "Caspar David Friedrich", "titulo": "Seaside moonlight", "ano": "1818"}
+{"id": "Caspar David Friedrich#64", "artista": "Caspar David Friedrich", "titulo": "The marketplace of Greifswald with the family Friedrich", "ano": "1818"}
+{"id": "Caspar David Friedrich#67", "artista": "Caspar David Friedrich", "titulo": "The Cathedral", "ano": "1818"}
+{"id": "Caspar David Friedrich#14", "artista": "Caspar David Friedrich", "titulo": "The Port of Greifswald", "ano": "1819"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 87 de 162):
+{"id": "Katsushika Hokusai#40", "artista": "Katsushika Hokusai", "titulo": "Fuji from Ushibori, Province of Hitachi", "ano": "1831"}
+{"id": "Katsushika Hokusai#41", "artista": "Katsushika Hokusai", "titulo": "The Kazusa sea route", "ano": "1831"}
+{"id": "Katsushika Hokusai#42", "artista": "Katsushika Hokusai", "titulo": "Nihonbashi bridge in Edo", "ano": "1831"}
+{"id": "Katsushika Hokusai#43", "artista": "Katsushika Hokusai", "titulo": "The Lake at Hakone in Sagami Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#44", "artista": "Katsushika Hokusai", "titulo": "Reflection in Lake at Misaka in Kai Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#45", "artista": "Katsushika Hokusai", "titulo": "Pleasure District at Senju", "ano": "1831"}
+{"id": "Katsushika Hokusai#46", "artista": "Katsushika Hokusai", "titulo": "Fuji from Gotenyama on the Tōkaidō at Shinagawa", "ano": "1831"}
+{"id": "Katsushika Hokusai#47", "artista": "Katsushika Hokusai", "titulo": "A Sketch of the Mitsui Shop in Suruga in Edo", "ano": "1831"}
+{"id": "Katsushika Hokusai#48", "artista": "Katsushika Hokusai", "titulo": "Sunset Across Ryōgoku Bridge from Ommayagashi", "ano": "1831"}
+{"id": "Katsushika Hokusai#49", "artista": "Katsushika Hokusai", "titulo": "Sketch of Tago Bay, Ejiri Along the Tōkaidō", "ano": "1831"}
+{"id": "Katsushika Hokusai#50", "artista": "Katsushika Hokusai", "titulo": "Cushion Pine at Aoyama", "ano": "1831"}
+{"id": "Katsushika Hokusai#51", "artista": "Katsushika Hokusai", "titulo": "Tsukudajima in Musashi Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#52", "artista": "Katsushika Hokusai", "titulo": "Shichirigahama in Sagami Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#53", "artista": "Katsushika Hokusai", "titulo": "The Fuji from Kanaya on the Tokaido", "ano": "1831"}
+{"id": "Katsushika Hokusai#54", "artista": "Katsushika Hokusai", "titulo": "Groups of Mountain Climbers", "ano": "1831"}
+{"id": "Katsushika Hokusai#65", "artista": "Katsushika Hokusai", "titulo": "Pilgrims at Kirifuri Waterfall on Mount Kurokami in Shimotsuke Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#57", "artista": "Katsushika Hokusai", "titulo": "The Yoshitsune Horse-Washing Falls at Yoshino, Izumi Province", "ano": "1832"}
+{"id": "Katsushika Hokusai#68", "artista": "Katsushika Hokusai", "titulo": "Yōrō Waterfall in Mino Province (Mino no Yōrō no taki), from the series A Tour of Waterfalls in Various Provinces (Shokoku taki meguri)", "ano": "1832"}
+{"id": "Katsushika Hokusai#73", "artista": "Katsushika Hokusai", "titulo": "The Amida Falls in the Far Reaches of the Kisokaidō Road", "ano": "1833"}
+{"id": "Katsushika Hokusai#77", "artista": "Katsushika Hokusai", "titulo": "Rōben Waterfall at Ōyama in Sagami Province", "ano": "1833"}
+{"id": "Katsushika Hokusai#78", "artista": "Katsushika Hokusai", "titulo": "Aoigaoka Falls in the Eastern Capital", "ano": "1833"}
+{"id": "Katsushika Hokusai#11", "artista": "Katsushika Hokusai", "titulo": "Oceans of Wisdom", "ano": "1834"}
+{"id": "Katsushika Hokusai#69", "artista": "Katsushika Hokusai", "titulo": "Kiyotaki Kannon Waterfall at Sakanoshita on the Tōkaidō", "ano": "1835"}
+{"id": "Katsushika Hokusai#74", "artista": "Katsushika Hokusai", "titulo": "Ono Waterfall on the Kisokaidō", "ano": "1835"}
+{"id": "Katsushika Hokusai#70", "artista": "Katsushika Hokusai", "titulo": "Watermelon", "ano": "1839"}
+{"id": "Katsushika Hokusai#58", "artista": "Katsushika Hokusai", "titulo": "Old Manji’s Cursive Picture Album (Manji-ō sōhitsu gafu)", "ano": "1843"}
+{"id": "Katsushika Hokusai#72", "artista": "Katsushika Hokusai", "titulo": "Matsuri Yatai Dragon", "ano": "1844"}
+{"id": "Katsushika Hokusai#79", "artista": "Katsushika Hokusai", "titulo": "Matsuri Yatai Phoenix", "ano": "1844"}
+{"id": "Katsushika Hokusai#59", "artista": "Katsushika Hokusai", "titulo": "The Life of Shakyamuni Illustrated (Shaka goichidaiki zue)", "ano": "1845"}
+{"id": "Katsushika Hokusai#66", "artista": "Katsushika Hokusai", "titulo": "Picture Book on the Use of Coloring (Ehon saishikitsū)", "ano": "1848"}
+{"id": "Katsushika Hokusai#27", "artista": "Katsushika Hokusai", "titulo": "Tiger in the Snow", "ano": "1849"}
+{"id": "Katsushika Hokusai#56", "artista": "Katsushika Hokusai", "titulo": "Dragon flying over Mount Fuji", "ano": "1849"}
+{"id": "Katsushika Hokusai#67", "artista": "Katsushika Hokusai", "titulo": "Picture Book of The Kōkyō (Ehon kōkyō)", "ano": "1850"}
+{"id": "Kazimir Malevich#25", "artista": "Kazimir Malevich", "titulo": "Black Square (Plaster, 1920/30)", "ano": "1900"}
+{"id": "Kazimir Malevich#44", "artista": "Kazimir Malevich", "titulo": "Moonlit Night", "ano": "1900"}
+{"id": "Kazimir Malevich#42", "artista": "Kazimir Malevich", "titulo": "Portrait of the Artist’s Father", "ano": "1902"}
+{"id": "Kazimir Malevich#39", "artista": "Kazimir Malevich", "titulo": "Woman reading newspaper", "ano": "1905"}
+{"id": "Kazimir Malevich#54", "artista": "Kazimir Malevich", "titulo": "Farmhouse", "ano": "1905"}
+{"id": "Kazimir Malevich#47", "artista": "Kazimir Malevich", "titulo": "Houses in the Country", "ano": "1906"}
+{"id": "Kazimir Malevich#65", "artista": "Kazimir Malevich", "titulo": "Village", "ano": "1906"}

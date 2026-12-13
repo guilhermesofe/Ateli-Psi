@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 70 de 162):
+{"id": "Henry Füssli#20", "artista": "Henry Füssli", "titulo": "Milton Dictating to His Daughter", "ano": "1793"}
+{"id": "Henry Füssli#30", "artista": "Henry Füssli", "titulo": "Macbeth, Banquo and the Witches (from William Shakespeare's 'Macbeth', Act I, sc.iii)", "ano": "1793"}
+{"id": "Henry Füssli#19", "artista": "Henry Füssli", "titulo": "Lycidas", "ano": "1795"}
+{"id": "Henry Füssli#9", "artista": "Henry Füssli", "titulo": "The Night-Hag Visiting Lapland Witches", "ano": "1796"}
+{"id": "Henry Füssli#44", "artista": "Henry Füssli", "titulo": "The Macklin Bible -- St. John's Vision", "ano": "1797"}
+{"id": "Henry Füssli#35", "artista": "Henry Füssli", "titulo": "The Return of Milton's Wife", "ano": "1798"}
+{"id": "Henry Füssli#26", "artista": "Henry Füssli", "titulo": "Laying Nude and piano player", "ano": "1799"}
+{"id": "Henry Füssli#11", "artista": "Henry Füssli", "titulo": "The Artist's Despair Before the Grandeur of Ancient Ruins", "ano": "1800"}
+{"id": "Henry Füssli#13", "artista": "Henry Füssli", "titulo": "Silence", "ano": "1800"}
+{"id": "Henry Füssli#36", "artista": "Henry Füssli", "titulo": "Milton When a Boy Instructed by His Mother", "ano": "1800"}
+{"id": "Henry Füssli#46", "artista": "Henry Füssli", "titulo": "Ariel", "ano": "1800"}
+{"id": "Henry Füssli#37", "artista": "Henry Füssli", "titulo": "The Infant Shakespeare between Tragedy and Comedy", "ano": "1805"}
+{"id": "Henry Füssli#38", "artista": "Henry Füssli", "titulo": "The Fire King", "ano": "1805"}
+{"id": "Henry Füssli#50", "artista": "Henry Füssli", "titulo": "Tekemessa and Eurysake", "ano": "1805"}
+{"id": "Henry Füssli#5", "artista": "Henry Füssli", "titulo": "Lady Macbeth Seizing the Daggers", "ano": "1812"}
+{"id": "Henry Füssli#25", "artista": "Henry Füssli", "titulo": "A Scene from 'The Wife of Bath's Tale' (from Geoffrey Chaucer's, 'Canterbury Tales') (recto); Falstaff in the Laundry Basket mocked by Five Women (?) (verso)", "ano": "1812"}
+{"id": "Henry Füssli#22", "artista": "Henry Füssli", "titulo": "Britomart Delivering Amoretta from the Enchantment of Busirane", "ano": "1824"}
+{"id": "Hermann Hendrich#1", "artista": "Hermann Hendrich", "titulo": "As Nornas", "ano": "1906"}
+{"id": "Hermann Hendrich#2", "artista": "Hermann Hendrich", "titulo": "O Despertar de Brünnhilde", "ano": "1906"}
+{"id": "Hermann Hendrich#3", "artista": "Hermann Hendrich", "titulo": "O Ouro do Reno", "ano": "1906"}
+{"id": "Hermann Hendrich#4", "artista": "Hermann Hendrich", "titulo": "Caverna Escura", "ano": "1906"}
+{"id": "Hermann Hendrich#5", "artista": "Hermann Hendrich", "titulo": "Wotan espera pelo fim no Valhala com a sua lança partida", "ano": "1906"}
+{"id": "Hermann Hendrich#0", "artista": "Hermann Hendrich", "titulo": "A Cavalgada das Valquírias", "ano": "1908"}
+{"id": "Hieronymus Bosch#47", "artista": "Hieronymus Bosch", "titulo": "The Haywain Tryptich", "ano": ""}
+{"id": "Hieronymus Bosch#61", "artista": "Hieronymus Bosch", "titulo": "Hell scene and monsters", "ano": ""}
+{"id": "Hieronymus Bosch#62", "artista": "Hieronymus Bosch", "titulo": "Man in basket, old woman with pliers and children", "ano": ""}
+{"id": "Hieronymus Bosch#63", "artista": "Hieronymus Bosch", "titulo": "Two monsters", "ano": ""}
+{"id": "Hieronymus Bosch#66", "artista": "Hieronymus Bosch", "titulo": "Christ before Pilate, Set within Grisailles of the Forces of Evil (outsides of two wings)", "ano": ""}
+{"id": "Hieronymus Bosch#45", "artista": "Hieronymus Bosch", "titulo": "The Trees have Ears and the Field has Eyes", "ano": "1470"}
+{"id": "Hieronymus Bosch#52", "artista": "Hieronymus Bosch", "titulo": "A Woman Spinning and an Old Woman", "ano": "1470"}
+{"id": "Hieronymus Bosch#20", "artista": "Hieronymus Bosch", "titulo": "Adoração dos Magos", "ano": "1475"}
+{"id": "Hieronymus Bosch#30", "artista": "Hieronymus Bosch", "titulo": "Last Judgement", "ano": "1475"}
+{"id": "Hieronymus Bosch#58", "artista": "Hieronymus Bosch", "titulo": "Fools' kitchen", "ano": "1477"}
+{"id": "Hieronymus Bosch#33", "artista": "Hieronymus Bosch", "titulo": "Two Male Heads", "ano": "1480"}
+{"id": "Hieronymus Bosch#41", "artista": "Hieronymus Bosch", "titulo": "Christ Child with a Walking Frame", "ano": "1480"}
+{"id": "Hieronymus Bosch#17", "artista": "Hieronymus Bosch", "titulo": "Crucificação com doador", "ano": "1485"}
+{"id": "Hieronymus Bosch#18", "artista": "Hieronymus Bosch", "titulo": "St. John  on Patmos", "ano": "1489"}
+{"id": "Hieronymus Bosch#23", "artista": "Hieronymus Bosch", "titulo": "São João Batista no deserto", "ano": "1489"}
+{"id": "Hieronymus Bosch#65", "artista": "Hieronymus Bosch", "titulo": "The Passion of Christ", "ano": "1489"}
+{"id": "Hieronymus Bosch#24", "artista": "Hieronymus Bosch", "titulo": "São Jerónimo", "ano": "1490"}

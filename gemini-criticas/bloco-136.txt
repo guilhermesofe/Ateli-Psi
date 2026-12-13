@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 136 de 162):
+{"id": "Édouard Manet#60", "artista": "Édouard Manet", "titulo": "No Café-Concerto", "ano": "1880"}
+{"id": "Édouard Manet#78", "artista": "Édouard Manet", "titulo": "Retrato da Condessa Albazzi", "ano": "1880"}
+{"id": "Édouard Manet#29", "artista": "Édouard Manet", "titulo": "Outono, Méry Laurent", "ano": "1881"}
+{"id": "Édouard Manet#39", "artista": "Édouard Manet", "titulo": "Coruja morta", "ano": "1881"}
+{"id": "Édouard Manet#41", "artista": "Édouard Manet", "titulo": "O coelho", "ano": "1881"}
+{"id": "Édouard Manet#53", "artista": "Édouard Manet", "titulo": "O senhor Eugène Pertuiset, caçador de leões", "ano": "1881"}
+{"id": "Édouard Manet#67", "artista": "Édouard Manet", "titulo": "Cravos e clematis em vaso de cristal", "ano": "1882"}
+{"id": "Édouard Manet#69", "artista": "Édouard Manet", "titulo": "Lilases brancos em vaso de vidro", "ano": "1882"}
+{"id": "Élisabeth Vigée Le Brun#58", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Countess Urszula Potocka, née Zamoyska", "ano": ""}
+{"id": "Élisabeth Vigée Le Brun#71", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of a Young Woman", "ano": ""}
+{"id": "Élisabeth Vigée Le Brun#50", "artista": "Élisabeth Vigée Le Brun", "titulo": "Autorretrato", "ano": "1771"}
+{"id": "Élisabeth Vigée Le Brun#29", "artista": "Élisabeth Vigée Le Brun", "titulo": "Allegory of Poetry", "ano": "1774"}
+{"id": "Élisabeth Vigée Le Brun#62", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Marie-Louise-Adélaïde-Jacquette de Robien", "ano": "1774"}
+{"id": "Élisabeth Vigée Le Brun#60", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Madame d'Aguesseau", "ano": "1775"}
+{"id": "Élisabeth Vigée Le Brun#20", "artista": "Élisabeth Vigée Le Brun", "titulo": "Joseph Vernet", "ano": "1778"}
+{"id": "Élisabeth Vigée Le Brun#32", "artista": "Élisabeth Vigée Le Brun", "titulo": "Marie Antoinette in Court Dress", "ano": "1778"}
+{"id": "Élisabeth Vigée Le Brun#8", "artista": "Élisabeth Vigée Le Brun", "titulo": "Peace bringing back Prosperity", "ano": "1780"}
+{"id": "Élisabeth Vigée Le Brun#42", "artista": "Élisabeth Vigée Le Brun", "titulo": "Louise-Marie-Adélaïde de Bourbon-Penthièvre, Duchess of Orléans", "ano": "1780"}
+{"id": "Élisabeth Vigée Le Brun#46", "artista": "Élisabeth Vigée Le Brun", "titulo": "Juno Borrowing the Belt of Venus", "ano": "1781"}
+{"id": "Élisabeth Vigée Le Brun#47", "artista": "Élisabeth Vigée Le Brun", "titulo": "Autorretrato", "ano": "1781"}
+{"id": "Élisabeth Vigée Le Brun#49", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Madame Du Barry", "ano": "1781"}
+{"id": "Élisabeth Vigée Le Brun#3", "artista": "Élisabeth Vigée Le Brun", "titulo": "Autorretrato com chapéu de palha", "ano": "1782"}
+{"id": "Élisabeth Vigée Le Brun#23", "artista": "Élisabeth Vigée Le Brun", "titulo": "Yolande-Martine-Gabrielle de Polastron, Duchess de Polignac", "ano": "1782"}
+{"id": "Élisabeth Vigée Le Brun#1", "artista": "Élisabeth Vigée Le Brun", "titulo": "Maria Antonieta com uma Rosa", "ano": "1783"}
+{"id": "Élisabeth Vigée Le Brun#7", "artista": "Élisabeth Vigée Le Brun", "titulo": "Madame Grand (Noël Catherine Verlée, 1761–1835)", "ano": "1783"}
+{"id": "Élisabeth Vigée Le Brun#33", "artista": "Élisabeth Vigée Le Brun", "titulo": "Marie Antoinette in a Muslin dress", "ano": "1783"}
+{"id": "Élisabeth Vigée Le Brun#59", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of La maréchale-comtesse de Mailly, née Blanche Charlotte Marie Félicité de Narbonne Pelet", "ano": "1783"}
+{"id": "Élisabeth Vigée Le Brun#72", "artista": "Élisabeth Vigée Le Brun", "titulo": "Martine-Gabrielle-Yoland de Polastron (1745–1793), duchesse de Polignac", "ano": "1783"}
+{"id": "Élisabeth Vigée Le Brun#12", "artista": "Élisabeth Vigée Le Brun", "titulo": "Charles-Alexandre de Calonne (1734-1802)", "ano": "1784"}
+{"id": "Élisabeth Vigée Le Brun#43", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Joseph Hyacinthe François de Paule de Rigaud, Comte de Vaudreuil", "ano": "1784"}
+{"id": "Élisabeth Vigée Le Brun#44", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Madame Royale e Louis Joseph, Dauphin de France", "ano": "1784"}
+{"id": "Élisabeth Vigée Le Brun#48", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato do Comte de Vaudreuil", "ano": "1784"}
+{"id": "Élisabeth Vigée Le Brun#26", "artista": "Élisabeth Vigée Le Brun", "titulo": "Baronne de Crussol", "ano": "1785"}
+{"id": "Élisabeth Vigée Le Brun#57", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Luísa Todi", "ano": "1785"}
+{"id": "Élisabeth Vigée Le Brun#63", "artista": "Élisabeth Vigée Le Brun", "titulo": "Sophie de Tott as Bacchante", "ano": "1785"}
+{"id": "Élisabeth Vigée Le Brun#10", "artista": "Élisabeth Vigée Le Brun", "titulo": "Auto-retrato", "ano": "1786"}
+{"id": "Élisabeth Vigée Le Brun#27", "artista": "Élisabeth Vigée Le Brun", "titulo": "Madame Molé-Reymond with Muff", "ano": "1786"}
+{"id": "Élisabeth Vigée Le Brun#0", "artista": "Élisabeth Vigée Le Brun", "titulo": "Maria Antonieta com seus filhos", "ano": "1787"}
+{"id": "Élisabeth Vigée Le Brun#34", "artista": "Élisabeth Vigée Le Brun", "titulo": "A Marquesa de Pezay e a Marquesa de Rougé com os seus dois filhos", "ano": "1787"}
+{"id": "Élisabeth Vigée Le Brun#38", "artista": "Élisabeth Vigée Le Brun", "titulo": "Heinrich Lubomirski as the Genius of Fame", "ano": "1787"}

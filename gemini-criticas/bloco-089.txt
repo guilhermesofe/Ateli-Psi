@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 89 de 162):
+{"id": "Kazimir Malevich#58", "artista": "Kazimir Malevich", "titulo": "Suprematist Painting", "ano": "1917"}
+{"id": "Kazimir Malevich#71", "artista": "Kazimir Malevich", "titulo": "Construction in Dissolution (three arches on a diagonal element in white)", "ano": "1917"}
+{"id": "Kazimir Malevich#59", "artista": "Kazimir Malevich", "titulo": "Untitled (Suprematist Composition)", "ano": "1919"}
+{"id": "Kazimir Malevich#60", "artista": "Kazimir Malevich", "titulo": "Suprematist Drawings", "ano": "1919"}
+{"id": "Kazimir Malevich#10", "artista": "Kazimir Malevich", "titulo": "White Cross", "ano": "1920"}
+{"id": "Kazimir Malevich#30", "artista": "Kazimir Malevich", "titulo": "Flower Girl III", "ano": "1920"}
+{"id": "Kazimir Malevich#35", "artista": "Kazimir Malevich", "titulo": "Young Unemployed Girl (Redheaded Girl)", "ano": "1920"}
+{"id": "Kazimir Malevich#36", "artista": "Kazimir Malevich", "titulo": "Portrait of a Woman with a Yellow Hat", "ano": "1920"}
+{"id": "Kazimir Malevich#41", "artista": "Kazimir Malevich", "titulo": "Jeannot", "ano": "1920"}
+{"id": "Kazimir Malevich#72", "artista": "Kazimir Malevich", "titulo": "Hieratic Suprematist Cross (large cross in black over red on white)", "ano": "1920"}
+{"id": "Kazimir Malevich#34", "artista": "Kazimir Malevich", "titulo": "Two Squares", "ano": "1923"}
+{"id": "Kazimir Malevich#5", "artista": "Kazimir Malevich", "titulo": "Black Circle", "ano": "1924"}
+{"id": "Kazimir Malevich#33", "artista": "Kazimir Malevich", "titulo": "Black Square (1924)", "ano": "1924"}
+{"id": "Kazimir Malevich#37", "artista": "Kazimir Malevich", "titulo": "Woman Reaper II", "ano": "1928"}
+{"id": "Kazimir Malevich#53", "artista": "Kazimir Malevich", "titulo": "Laundress", "ano": "1928"}
+{"id": "Kazimir Malevich#13", "artista": "Kazimir Malevich", "titulo": "To the Field II (Marthe and Jeannot)", "ano": "1929"}
+{"id": "Kazimir Malevich#24", "artista": "Kazimir Malevich", "titulo": "Haymaking", "ano": "1929"}
+{"id": "Kazimir Malevich#19", "artista": "Kazimir Malevich", "titulo": "Sensation of danger", "ano": "1930"}
+{"id": "Kazimir Malevich#21", "artista": "Kazimir Malevich", "titulo": "The white horse", "ano": "1930"}
+{"id": "Kazimir Malevich#26", "artista": "Kazimir Malevich", "titulo": "Black Square (1930)", "ano": "1930"}
+{"id": "Kazimir Malevich#49", "artista": "Kazimir Malevich", "titulo": "Peasant on the field", "ano": "1930"}
+{"id": "Kazimir Malevich#4", "artista": "Kazimir Malevich", "titulo": "Red Cavalry Riding", "ano": "1932"}
+{"id": "Kazimir Malevich#12", "artista": "Kazimir Malevich", "titulo": "Auto-retrato", "ano": "1933"}
+{"id": "Konrad Witz#0", "artista": "Konrad Witz", "titulo": "São Cristóvão", "ano": "1440"}
+{"id": "Leonardo da Vinci#31", "artista": "Leonardo da Vinci", "titulo": "Studies of the Fetus in the Womb", "ano": ""}
+{"id": "Leonardo da Vinci#43", "artista": "Leonardo da Vinci", "titulo": "Rearing Horse and Mounted Warrior", "ano": ""}
+{"id": "Leonardo da Vinci#44", "artista": "Leonardo da Vinci", "titulo": "Study for the Head of Saint Anne", "ano": ""}
+{"id": "Leonardo da Vinci#50", "artista": "Leonardo da Vinci", "titulo": "Study for the Virgin's Right Arm", "ano": ""}
+{"id": "Leonardo da Vinci#55", "artista": "Leonardo da Vinci", "titulo": "grotesque drawings by Leonardo da Vinci", "ano": ""}
+{"id": "Leonardo da Vinci#57", "artista": "Leonardo da Vinci", "titulo": "Allegory of Joy and Sorrow", "ano": ""}
+{"id": "Leonardo da Vinci#61", "artista": "Leonardo da Vinci", "titulo": "studies of horses", "ano": ""}
+{"id": "Leonardo da Vinci#54", "artista": "Leonardo da Vinci", "titulo": "Madonna with the Laughing Child", "ano": "1460"}
+{"id": "Leonardo da Vinci#33", "artista": "Leonardo da Vinci", "titulo": "Paisagem do Arno", "ano": "1473"}
+{"id": "Leonardo da Vinci#34", "artista": "Leonardo da Vinci", "titulo": "Anunciação", "ano": "1475"}
+{"id": "Leonardo da Vinci#32", "artista": "Leonardo da Vinci", "titulo": "Study for the Madonna of the Cat", "ano": "1480"}
+{"id": "Leonardo da Vinci#38", "artista": "Leonardo da Vinci", "titulo": "The Martyrdom of Saint Sebastian", "ano": "1480"}
+{"id": "Leonardo da Vinci#51", "artista": "Leonardo da Vinci", "titulo": "Cabeça de a Bear", "ano": "1480"}
+{"id": "Leonardo da Vinci#58", "artista": "Leonardo da Vinci", "titulo": "Study of the Hanged Bernardo di Bandino Baroncelli", "ano": "1480"}
+{"id": "Leonardo da Vinci#35", "artista": "Leonardo da Vinci", "titulo": "Virgem dos Rochedos", "ano": "1482"}
+{"id": "Leonardo da Vinci#52", "artista": "Leonardo da Vinci", "titulo": "Compositional Sketches for the Virgin Adoring the Christ Child, with and without the Infant St. John the Baptist", "ano": "1482"}

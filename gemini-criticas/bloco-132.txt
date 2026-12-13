@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 132 de 162):
+{"id": "William Blake#71", "artista": "William Blake", "titulo": "The Spiritual Form of Nelson guiding Leviathan", "ano": "1800"}
+{"id": "William Blake#72", "artista": "William Blake", "titulo": "Thomas Alphonso Hayley (1780–1800)", "ano": "1800"}
+{"id": "William Blake#74", "artista": "William Blake", "titulo": "Ezekiel's Wheels", "ano": "1800"}
+{"id": "William Blake#49", "artista": "William Blake", "titulo": "A Woody Landscape", "ano": "1801"}
+{"id": "William Blake#48", "artista": "William Blake", "titulo": "Satan calling up his Legions (from John Milton's 'Paradise Lost')", "ano": "1802"}
+{"id": "William Blake#55", "artista": "William Blake", "titulo": "Friedrich Gottlieb Klopstock (1724–1803)", "ano": "1802"}
+{"id": "William Blake#75", "artista": "William Blake", "titulo": "Joseph and Potiphar's Wife", "ano": "1803"}
+{"id": "William Blake#17", "artista": "William Blake", "titulo": "The Creation of Eve: 'And She shall be called Woman'", "ano": "1804"}
+{"id": "William Blake#3", "artista": "William Blake", "titulo": "The Great Red Dragon paintings", "ano": "1805"}
+{"id": "William Blake#13", "artista": "William Blake", "titulo": "Jacob's Ladder", "ano": "1805"}
+{"id": "William Blake#23", "artista": "William Blake", "titulo": "The Four and Twenty Elders Casting their Crowns before the Divine Throne", "ano": "1805"}
+{"id": "William Blake#41", "artista": "William Blake", "titulo": "The number of the beast is 666", "ano": "1805"}
+{"id": "William Blake#63", "artista": "William Blake", "titulo": "The Spiritual Form of Pitt guiding Behemoth", "ano": "1805"}
+{"id": "William Blake#73", "artista": "William Blake", "titulo": "The Great Red Dragon and the Woman Clothed with the Sun", "ano": "1805"}
+{"id": "William Blake#11", "artista": "William Blake", "titulo": "A Vision of the Last Judgment", "ano": "1808"}
+{"id": "William Blake#21", "artista": "William Blake", "titulo": "The Canterbury Pilgrims", "ano": "1808"}
+{"id": "William Blake#22", "artista": "William Blake", "titulo": "Satan calling up his legions", "ano": "1809"}
+{"id": "William Blake#62", "artista": "William Blake", "titulo": "The Whore of Babylon", "ano": "1809"}
+{"id": "William Blake#27", "artista": "William Blake", "titulo": "Christ Blessing", "ano": "1810"}
+{"id": "William Blake#35", "artista": "William Blake", "titulo": "An Allegory of the Spiritual Condition of Man", "ano": "1811"}
+{"id": "William Blake#4", "artista": "William Blake", "titulo": "O Fantasma de uma Pulga", "ano": "1819"}
+{"id": "William Blake#18", "artista": "William Blake", "titulo": "Beatrice Addressing Dante from the Car", "ano": "1820"}
+{"id": "William Blake#20", "artista": "William Blake", "titulo": "Reverend Robert Hawker, D.D.", "ano": "1820"}
+{"id": "William Blake#33", "artista": "William Blake", "titulo": "Winter", "ano": "1820"}
+{"id": "William Blake#24", "artista": "William Blake", "titulo": "The Wood of the Self-Murderers: The Harpies and the Suicides", "ano": "1824"}
+{"id": "William Blake#69", "artista": "William Blake", "titulo": "St Peter and St James with Dante and Beatrice", "ano": "1824"}
+{"id": "William Blake#8", "artista": "William Blake", "titulo": "The Body of Abel Found by Adam and Eve", "ano": "1826"}
+{"id": "William Blake#16", "artista": "William Blake", "titulo": "Satan Smiting Job with Sore Boils", "ano": "1826"}
+{"id": "William Blake#66", "artista": "William Blake", "titulo": "Count Ugolino and his Sons in Prison", "ano": "1826"}
+{"id": "William Blake#30", "artista": "William Blake", "titulo": "Christ in the House of Mary and Martha", "ano": "1827"}
+{"id": "William Blake#10", "artista": "William Blake", "titulo": "Agonia no Jardim", "ano": "2000"}
+{"id": "William Turner#15", "artista": "William Turner", "titulo": "A Queima das Casas dos Lordes e dos Comuns", "ano": ""}
+{"id": "William Turner#38", "artista": "William Turner", "titulo": "The Blue Rigi", "ano": ""}
+{"id": "William Turner#51", "artista": "William Turner", "titulo": "Vista do Palácio do Arcebispo, Lambeth", "ano": "1790"}
+{"id": "William Turner#73", "artista": "William Turner", "titulo": "A Tempestade Crescente, Hot Wells a partir da Rocha de São Vicente, Bristol", "ano": "1792"}
+{"id": "William Turner#6", "artista": "William Turner", "titulo": "Pescadores no Mar", "ano": "1796"}
+{"id": "William Turner#64", "artista": "William Turner", "titulo": "Um Forno de Cal, Possivelmente em Briton Ferry, no Sul do País de Gales", "ano": "1797"}
+{"id": "William Turner#49", "artista": "William Turner", "titulo": "Castelo de Dunstanburgh, na costa nordeste de Northumberland – nascer do sol após uma noite de rajadas", "ano": "1798"}
+{"id": "William Turner#52", "artista": "William Turner", "titulo": "Manhã entre os Coniston Fells, Cumberland", "ano": "1798"}
+{"id": "William Turner#69", "artista": "William Turner", "titulo": "Castelo de Caernarvon", "ano": "1798"}

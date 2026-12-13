@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 119 de 162):
+{"id": "Sandro Botticelli#51", "artista": "Sandro Botticelli", "titulo": "San Barnaba Altarpiece", "ano": "1487"}
+{"id": "Sandro Botticelli#30", "artista": "Sandro Botticelli", "titulo": "Retábulo de São Marcos", "ano": "1488"}
+{"id": "Sandro Botticelli#13", "artista": "Sandro Botticelli", "titulo": "A Anunciação de Cestello", "ano": "1489"}
+{"id": "Sandro Botticelli#24", "artista": "Sandro Botticelli", "titulo": "Lamentação Sobre o Corpo de Cristo", "ano": "1490"}
+{"id": "Sandro Botticelli#29", "artista": "Sandro Botticelli", "titulo": "Lamentação Sobre o Corpo de Cristo com Santos", "ano": "1490"}
+{"id": "Sandro Botticelli#37", "artista": "Sandro Botticelli", "titulo": "Virgem com o Menino e São João Batista Criança", "ano": "1490"}
+{"id": "Sandro Botticelli#38", "artista": "Sandro Botticelli", "titulo": "Saint Augustine in His Cell", "ano": "1490"}
+{"id": "Sandro Botticelli#42", "artista": "Sandro Botticelli", "titulo": "Madonna del Padiglione", "ano": "1490"}
+{"id": "Sandro Botticelli#44", "artista": "Sandro Botticelli", "titulo": "Anunciação", "ano": "1490"}
+{"id": "Sandro Botticelli#70", "artista": "Sandro Botticelli", "titulo": "Virgin and Child with the Young Saint John the Baptist", "ano": "1490"}
+{"id": "Sandro Botticelli#68", "artista": "Sandro Botticelli", "titulo": "Noli Me Tangere", "ano": "1491"}
+{"id": "Sandro Botticelli#31", "artista": "Sandro Botticelli", "titulo": "Santa Trindade", "ano": "1492"}
+{"id": "Sandro Botticelli#39", "artista": "Sandro Botticelli", "titulo": "A Última Comunhão de São Jerônimo", "ano": "1495"}
+{"id": "Sandro Botticelli#54", "artista": "Sandro Botticelli", "titulo": "Retrato de Dante", "ano": "1495"}
+{"id": "Sandro Botticelli#69", "artista": "Sandro Botticelli", "titulo": "Agony in the Garden", "ano": "1499"}
+{"id": "Sandro Botticelli#15", "artista": "Sandro Botticelli", "titulo": "The Story of Lucretia", "ano": "1500"}
+{"id": "Sandro Botticelli#17", "artista": "Sandro Botticelli", "titulo": "Madona de Bardi", "ano": "1500"}
+{"id": "Sandro Botticelli#41", "artista": "Sandro Botticelli", "titulo": "Mystic Crucifixion", "ano": "1500"}
+{"id": "Sandro Botticelli#47", "artista": "Sandro Botticelli", "titulo": "Last Miracle and the Death of Saint Zenobius", "ano": "1500"}
+{"id": "Sandro Botticelli#50", "artista": "Sandro Botticelli", "titulo": "Baptism of Saint Zenobius", "ano": "1500"}
+{"id": "Sandro Botticelli#59", "artista": "Sandro Botticelli", "titulo": "Retrato do perfil de jovem (Simonetta Vespucci ?)", "ano": "1500"}
+{"id": "Sandro Botticelli#60", "artista": "Sandro Botticelli", "titulo": "The Man of Sorrows", "ano": "1500"}
+{"id": "Sandro Botticelli#71", "artista": "Sandro Botticelli", "titulo": "A Madonna e Criança com o Menino São João Batista", "ano": "1500"}
+{"id": "Sandro Botticelli#28", "artista": "Sandro Botticelli", "titulo": "The Story of Virginia", "ano": "1505"}
+{"id": "Théodore Géricault#18", "artista": "Théodore Géricault", "titulo": "The Melancholic Man", "ano": ""}
+{"id": "Théodore Géricault#49", "artista": "Théodore Géricault", "titulo": "Roman farmer holding a child in his arms", "ano": ""}
+{"id": "Théodore Géricault#9", "artista": "Théodore Géricault", "titulo": "Head of a white horse", "ano": "1811"}
+{"id": "Théodore Géricault#15", "artista": "Théodore Géricault", "titulo": "Cheval turc dans une écurie", "ano": "1811"}
+{"id": "Théodore Géricault#27", "artista": "Théodore Géricault", "titulo": "Cheval gris au râtelier", "ano": "1811"}
+{"id": "Théodore Géricault#28", "artista": "Théodore Géricault", "titulo": "Spanish horse in a stable", "ano": "1811"}
+{"id": "Théodore Géricault#3", "artista": "Théodore Géricault", "titulo": "The Charging Chasseur", "ano": "1812"}
+{"id": "Théodore Géricault#10", "artista": "Théodore Géricault", "titulo": "Gray Horse", "ano": "1812"}
+{"id": "Théodore Géricault#11", "artista": "Théodore Géricault", "titulo": "Cheval attaqué par un lion", "ano": "1812"}
+{"id": "Théodore Géricault#13", "artista": "Théodore Géricault", "titulo": "Cheval Cabré au Tapis de Selle Rouge", "ano": "1812"}
+{"id": "Théodore Géricault#22", "artista": "Théodore Géricault", "titulo": "Retrato de Louise Vernet", "ano": "1812"}
+{"id": "Théodore Géricault#31", "artista": "Théodore Géricault", "titulo": "Portrait of an artist in his studio", "ano": "1812"}
+{"id": "Théodore Géricault#38", "artista": "Théodore Géricault", "titulo": "Cuirassier blessé", "ano": "1813"}
+{"id": "Théodore Géricault#5", "artista": "Théodore Géricault", "titulo": "The Wounded Cuirassier", "ano": "1814"}
+{"id": "Théodore Géricault#35", "artista": "Théodore Géricault", "titulo": "Un carabinier, vu à mi-corps", "ano": "1814"}
+{"id": "Théodore Géricault#37", "artista": "Théodore Géricault", "titulo": "La tempête ou L'épave", "ano": "1814"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 34 de 162):
+{"id": "El Greco#12", "artista": "El Greco", "titulo": "Dormição da Virgem", "ano": "1565"}
+{"id": "El Greco#56", "artista": "El Greco", "titulo": "Adoração dos Reis Magos", "ano": "1566"}
+{"id": "El Greco#23", "artista": "El Greco", "titulo": "Tríptico de Modena", "ano": "1568"}
+{"id": "El Greco#28", "artista": "El Greco", "titulo": "A Última Ceia", "ano": "1568"}
+{"id": "El Greco#16", "artista": "El Greco", "titulo": "The Penitent Mary Magdalene", "ano": "1570"}
+{"id": "El Greco#26", "artista": "El Greco", "titulo": "El Soplón", "ano": "1570"}
+{"id": "El Greco#35", "artista": "El Greco", "titulo": "Enterro de Cristo", "ano": "1570"}
+{"id": "El Greco#44", "artista": "El Greco", "titulo": "Christ Driving the Money Changers from the Temple (1571)", "ano": "1570"}
+{"id": "El Greco#54", "artista": "El Greco", "titulo": "Fuga para o Egito", "ano": "1570"}
+{"id": "El Greco#70", "artista": "El Greco", "titulo": "Healing of the Man Born Blind", "ano": "1570"}
+{"id": "El Greco#19", "artista": "El Greco", "titulo": "Retrato de Giulio Clovio", "ano": "1571"}
+{"id": "El Greco#34", "artista": "El Greco", "titulo": "A lamentação sobre o Cristo morto", "ano": "1571"}
+{"id": "El Greco#33", "artista": "El Greco", "titulo": "Cura do Homem Cego de Nascença", "ano": "1572"}
+{"id": "El Greco#71", "artista": "El Greco", "titulo": "Retrato de Vincenzo Anastagi", "ano": "1575"}
+{"id": "El Greco#69", "artista": "El Greco", "titulo": "A Anunciação", "ano": "1576"}
+{"id": "El Greco#22", "artista": "El Greco", "titulo": "The Holy Trinity", "ano": "1577"}
+{"id": "El Greco#29", "artista": "El Greco", "titulo": "The Martyrdom of Saint Sebastian", "ano": "1577"}
+{"id": "El Greco#53", "artista": "El Greco", "titulo": "Apparition of the Virgin to Saint Lawrence", "ano": "1577"}
+{"id": "El Greco#55", "artista": "El Greco", "titulo": "Ascensão da Virgem", "ano": "1577"}
+{"id": "El Greco#58", "artista": "El Greco", "titulo": "Adoration of the name of Jesus", "ano": "1577"}
+{"id": "El Greco#64", "artista": "El Greco", "titulo": "Saint Benedict", "ano": "1577"}
+{"id": "El Greco#25", "artista": "El Greco", "titulo": "La fábula", "ano": "1580"}
+{"id": "El Greco#39", "artista": "El Greco", "titulo": "The Martyrdom of St. Maurice", "ano": "1580"}
+{"id": "El Greco#61", "artista": "El Greco", "titulo": "Cristo carregando a cruz", "ano": "1580"}
+{"id": "El Greco#65", "artista": "El Greco", "titulo": "Santo António de Lisboa", "ano": "1580"}
+{"id": "El Greco#36", "artista": "El Greco", "titulo": "A Sagrada Família.", "ano": "1586"}
+{"id": "El Greco#74", "artista": "El Greco", "titulo": "Portrait of a gentleman", "ano": "1586"}
+{"id": "El Greco#17", "artista": "El Greco", "titulo": "Saints Peter and Paul", "ano": "1587"}
+{"id": "El Greco#49", "artista": "El Greco", "titulo": "O cavaleiro com a mão no peito", "ano": "1587"}
+{"id": "El Greco#18", "artista": "El Greco", "titulo": "Retrato de Antonio de Covarrubias", "ano": "1590"}
+{"id": "El Greco#30", "artista": "El Greco", "titulo": "Agonia no Getsêmani.", "ano": "1590"}
+{"id": "El Greco#45", "artista": "El Greco", "titulo": "Cristo na Cruz adorado por dois doadores", "ano": "1590"}
+{"id": "El Greco#73", "artista": "El Greco", "titulo": "Christ with the cross", "ano": "1590"}
+{"id": "El Greco#48", "artista": "El Greco", "titulo": "Saint Louis, King of France", "ano": "1592"}
+{"id": "El Greco#14", "artista": "El Greco", "titulo": "São Pedro e São Paulo", "ano": "1595"}
+{"id": "El Greco#15", "artista": "El Greco", "titulo": "Retrato de um homem", "ano": "1595"}
+{"id": "El Greco#51", "artista": "El Greco", "titulo": "St. Andrew and St. Francis", "ano": "1595"}
+{"id": "El Greco#11", "artista": "El Greco", "titulo": "Coroação de Maria.", "ano": "1597"}
+{"id": "El Greco#20", "artista": "El Greco", "titulo": "Virgem da Caridade", "ano": "1597"}
+{"id": "El Greco#27", "artista": "El Greco", "titulo": "Nascimento de Jesus", "ano": "1597"}

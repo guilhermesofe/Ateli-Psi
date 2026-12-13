@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 46 de 162):
+{"id": "Francisco de Goya#63", "artista": "Francisco de Goya", "titulo": "Charles IV in his Hunting Clothes", "ano": "1799"}
+{"id": "Francisco de Goya#23", "artista": "Francisco de Goya", "titulo": "Countess of Chinchon", "ano": "1800"}
+{"id": "Francisco de Goya#48", "artista": "Francisco de Goya", "titulo": "Retrato de Manuel Godoy", "ano": "1801"}
+{"id": "Francisco de Goya#61", "artista": "Francisco de Goya", "titulo": "Allegory of Industry", "ano": "1804"}
+{"id": "Francisco de Goya#20", "artista": "Francisco de Goya", "titulo": "Retrato do Marchioness de Santa Cruz", "ano": "1805"}
+{"id": "Francisco de Goya#53", "artista": "Francisco de Goya", "titulo": "Retrato de Doña Antonia Zárate", "ano": "1805"}
+{"id": "Francisco de Goya#38", "artista": "Francisco de Goya", "titulo": "The Water Bearer", "ano": "1808"}
+{"id": "Francisco de Goya#50", "artista": "Francisco de Goya", "titulo": "The Knifegrinder", "ano": "1808"}
+{"id": "Francisco de Goya#72", "artista": "Francisco de Goya", "titulo": "Still-Life: A Butcher's Counter", "ano": "1808"}
+{"id": "Francisco de Goya#59", "artista": "Francisco de Goya", "titulo": "Allegory of the City of Madrid", "ano": "1809"}
+{"id": "Francisco de Goya#45", "artista": "Francisco de Goya", "titulo": "Retrato do Actress Antonia Zarate", "ano": "1810"}
+{"id": "Francisco de Goya#31", "artista": "Francisco de Goya", "titulo": "The Inquisition Tribunal", "ano": "1812"}
+{"id": "Francisco de Goya#51", "artista": "Francisco de Goya", "titulo": "Retrato do Duke de Wellington", "ano": "1813"}
+{"id": "Francisco de Goya#32", "artista": "Francisco de Goya", "titulo": "The Madhouse", "ano": "1814"}
+{"id": "Francisco de Goya#34", "artista": "Francisco de Goya", "titulo": "Los Disparates", "ano": "1815"}
+{"id": "Francisco de Goya#64", "artista": "Francisco de Goya", "titulo": "A Procession of Flagellants", "ano": "1815"}
+{"id": "Francisco de Goya#16", "artista": "Francisco de Goya", "titulo": "Atropos", "ano": "1819"}
+{"id": "Francisco de Goya#22", "artista": "Francisco de Goya", "titulo": "A romaria de Santo Isidro", "ano": "1819"}
+{"id": "Francisco de Goya#28", "artista": "Francisco de Goya", "titulo": "Judite e Holofernes", "ano": "1819"}
+{"id": "Francisco de Goya#30", "artista": "Francisco de Goya", "titulo": "Asmodea", "ano": "1819"}
+{"id": "Francisco de Goya#35", "artista": "Francisco de Goya", "titulo": "La Leocadia", "ano": "1819"}
+{"id": "Francisco de Goya#39", "artista": "Francisco de Goya", "titulo": "Dois velhos comendo sopa", "ano": "1819"}
+{"id": "Francisco de Goya#54", "artista": "Francisco de Goya", "titulo": "Homens lendo", "ano": "1819"}
+{"id": "Francisco de Goya#57", "artista": "Francisco de Goya", "titulo": "Pilgrimage to the Fountain of San Isidro", "ano": "1819"}
+{"id": "Francisco de Goya#58", "artista": "Francisco de Goya", "titulo": "Man Mocked by Two Women", "ano": "1819"}
+{"id": "Francisco de Goya#69", "artista": "Francisco de Goya", "titulo": "The Forge", "ano": "1819"}
+{"id": "Francisco de Goya#17", "artista": "Francisco de Goya", "titulo": "Duelo com mocas", "ano": "1820"}
+{"id": "Francisco de Goya#21", "artista": "Francisco de Goya", "titulo": "Self-portrait with Dr Arrieta", "ano": "1820"}
+{"id": "Francisco de Goya#52", "artista": "Francisco de Goya", "titulo": "Retrato de Don Ramón Satué", "ano": "1823"}
+{"id": "Francisco de Goya#73", "artista": "Francisco de Goya", "titulo": "The Bulls of Bordeaux", "ano": "1824"}
+{"id": "Francisco de Goya#46", "artista": "Francisco de Goya", "titulo": "Majas on the Balcony", "ano": "1850"}
+{"id": "Francisco de Goya#24", "artista": "Francisco de Goya", "titulo": "The Burial of the Sardine", "ano": "1900"}
+{"id": "Francisco de Zurbarán#66", "artista": "Francisco de Zurbarán", "titulo": "Virgin of the Clouds", "ano": "1600"}
+{"id": "Francisco de Zurbarán#67", "artista": "Francisco de Zurbarán", "titulo": "Miraculous Healing of the Blessed Reginald of Orleans", "ano": "1626"}
+{"id": "Francisco de Zurbarán#68", "artista": "Francisco de Zurbarán", "titulo": "Saint Dominic in Soriano", "ano": "1626"}
+{"id": "Francisco de Zurbarán#2", "artista": "Francisco de Zurbarán", "titulo": "Cristo na Cruz.", "ano": "1627"}
+{"id": "Francisco de Zurbarán#18", "artista": "Francisco de Zurbarán", "titulo": "Saint Serapion", "ano": "1628"}
+{"id": "Francisco de Zurbarán#45", "artista": "Francisco de Zurbarán", "titulo": "The Prayer of St. Bonaventura about the Selection of the New Pope", "ano": "1628"}
+{"id": "Francisco de Zurbarán#46", "artista": "Francisco de Zurbarán", "titulo": "The Immaculate Conception", "ano": "1628"}
+{"id": "Francisco de Zurbarán#12", "artista": "Francisco de Zurbarán", "titulo": "Saint Bonaventure's Body Lying in State", "ano": "1629"}

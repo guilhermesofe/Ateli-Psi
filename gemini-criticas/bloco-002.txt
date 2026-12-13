@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 2 de 162):
+{"id": "Agnolo Bronzino#42", "artista": "Agnolo Bronzino", "titulo": "The Madonna and Child with Saints", "ano": "1545"}
+{"id": "Agnolo Bronzino#43", "artista": "Agnolo Bronzino", "titulo": "A Sagrada Família", "ano": "1545"}
+{"id": "Agnolo Bronzino#49", "artista": "Agnolo Bronzino", "titulo": "Portrait of Cosimo I de' Medici in armour", "ano": "1545"}
+{"id": "Agnolo Bronzino#54", "artista": "Agnolo Bronzino", "titulo": "Eleonora of Toledo and Her Son", "ano": "1545"}
+{"id": "Agnolo Bronzino#14", "artista": "Agnolo Bronzino", "titulo": "Retrato de Stefano Colonna", "ano": "1546"}
+{"id": "Agnolo Bronzino#53", "artista": "Agnolo Bronzino", "titulo": "Eleonora di Toledo with her son Francesco", "ano": "1549"}
+{"id": "Agnolo Bronzino#71", "artista": "Agnolo Bronzino", "titulo": "Portrait of Eleonora of Toledo and Her Son, Francesco de'Medici", "ano": "1549"}
+{"id": "Agnolo Bronzino#21", "artista": "Agnolo Bronzino", "titulo": "The Holy Family with St. Anna and the Infant St. John the Baptist", "ano": "1550"}
+{"id": "Agnolo Bronzino#23", "artista": "Agnolo Bronzino", "titulo": "Retrato de um homem", "ano": "1550"}
+{"id": "Agnolo Bronzino#55", "artista": "Agnolo Bronzino", "titulo": "Garzia de' Medici", "ano": "1550"}
+{"id": "Agnolo Bronzino#60", "artista": "Agnolo Bronzino", "titulo": "Lodovico Capponi", "ano": "1550"}
+{"id": "Agnolo Bronzino#67", "artista": "Agnolo Bronzino", "titulo": "Allegorical Portrait of Dante", "ano": "1550"}
+{"id": "Agnolo Bronzino#18", "artista": "Agnolo Bronzino", "titulo": "Maria (di Cosimo I) de' Medici", "ano": "1551"}
+{"id": "Agnolo Bronzino#52", "artista": "Agnolo Bronzino", "titulo": "Portrait of Francesco I de' Medici as a Child", "ano": "1551"}
+{"id": "Agnolo Bronzino#20", "artista": "Agnolo Bronzino", "titulo": "Isabella de Medici (1542-1576)", "ano": "1552"}
+{"id": "Agnolo Bronzino#28", "artista": "Agnolo Bronzino", "titulo": "Retrato de Laura Battiferri", "ano": "1552"}
+{"id": "Agnolo Bronzino#32", "artista": "Agnolo Bronzino", "titulo": "Descent to Limbo", "ano": "1552"}
+{"id": "Agnolo Bronzino#16", "artista": "Agnolo Bronzino", "titulo": "Retrato do Dwarf Nano Morgante", "ano": "1553"}
+{"id": "Agnolo Bronzino#56", "artista": "Agnolo Bronzino", "titulo": "The Deposition of Christ", "ano": "1553"}
+{"id": "Agnolo Bronzino#57", "artista": "Agnolo Bronzino", "titulo": "Retrato de Luca Martini", "ano": "1555"}
+{"id": "Agnolo Bronzino#37", "artista": "Agnolo Bronzino", "titulo": "Martyrdom of Saint Lawrence", "ano": "1560"}
+{"id": "Agnolo Bronzino#45", "artista": "Agnolo Bronzino", "titulo": "Retrato de um menino", "ano": "1560"}
+{"id": "Agnolo Bronzino#47", "artista": "Agnolo Bronzino", "titulo": "São João Batista", "ano": "1560"}
+{"id": "Agnolo Bronzino#50", "artista": "Agnolo Bronzino", "titulo": "Eleonora di Toledo", "ano": "1560"}
+{"id": "Agnolo Bronzino#26", "artista": "Agnolo Bronzino", "titulo": "Noli me tangere", "ano": "1561"}
+{"id": "Agnolo Bronzino#13", "artista": "Agnolo Bronzino", "titulo": "Allegory of fortune", "ano": "1567"}
+{"id": "Agnolo Bronzino#31", "artista": "Agnolo Bronzino", "titulo": "Pietà", "ano": "1569"}
+{"id": "Agnolo Bronzino#59", "artista": "Agnolo Bronzino", "titulo": "Raising of Jairus' daughter", "ano": "1570"}
+{"id": "Agnolo Bronzino#30", "artista": "Agnolo Bronzino", "titulo": "The Story of Joseph", "ano": "1600"}
+{"id": "Albert Gleizes#32", "artista": "Albert Gleizes", "titulo": "View of Budapest", "ano": "1904"}
+{"id": "Albert Gleizes#12", "artista": "Albert Gleizes", "titulo": "The Banks of the Marne", "ano": "1909"}
+{"id": "Albert Gleizes#24", "artista": "Albert Gleizes", "titulo": "Man in a Hammock", "ano": "1909"}
+{"id": "Albert Gleizes#1", "artista": "Albert Gleizes", "titulo": "Woman with Phlox", "ano": "1910"}
+{"id": "Albert Gleizes#11", "artista": "Albert Gleizes", "titulo": "The Tree", "ano": "1910"}
+{"id": "Albert Gleizes#3", "artista": "Albert Gleizes", "titulo": "Le Chemin, Paysage à Meudon", "ano": "1911"}
+{"id": "Albert Gleizes#7", "artista": "Albert Gleizes", "titulo": "Retrato de Jacques Nayral", "ano": "1911"}
+{"id": "Albert Gleizes#16", "artista": "Albert Gleizes", "titulo": "La Chasse", "ano": "1911"}
+{"id": "Albert Gleizes#2", "artista": "Albert Gleizes", "titulo": "The Bathers", "ano": "1912"}
+{"id": "Albert Gleizes#4", "artista": "Albert Gleizes", "titulo": "Man on a Balcony", "ano": "1912"}
+{"id": "Albert Gleizes#8", "artista": "Albert Gleizes", "titulo": "Football Players", "ano": "1912"}

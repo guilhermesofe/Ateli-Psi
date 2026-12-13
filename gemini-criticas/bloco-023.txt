@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 23 de 162):
+{"id": "Claude Monet#54", "artista": "Claude Monet", "titulo": "Haystack near Giverny", "ano": "1884"}
+{"id": "Claude Monet#68", "artista": "Claude Monet", "titulo": "Garden at Bordighera, Impression of Morning", "ano": "1884"}
+{"id": "Claude Monet#36", "artista": "Claude Monet", "titulo": "Woman with a Parasol, facing left", "ano": "1886"}
+{"id": "Claude Monet#50", "artista": "Claude Monet", "titulo": "Belle-Île Rocks", "ano": "1886"}
+{"id": "Claude Monet#71", "artista": "Claude Monet", "titulo": "Tulip Field in Holland", "ano": "1886"}
+{"id": "Claude Monet#78", "artista": "Claude Monet", "titulo": "Haystack at Giverny", "ano": "1886"}
+{"id": "Claude Monet#62", "artista": "Claude Monet", "titulo": "Study of rocks, Creuse", "ano": "1889"}
+{"id": "Claude Monet#22", "artista": "Claude Monet", "titulo": "A canoa sobre o Epte", "ano": "1890"}
+{"id": "Claude Monet#48", "artista": "Claude Monet", "titulo": "Papaver field", "ano": "1890"}
+{"id": "Claude Monet#17", "artista": "Claude Monet", "titulo": "Populus", "ano": "1891"}
+{"id": "Claude Monet#74", "artista": "Claude Monet", "titulo": "The Water Lily Pond: Green Harmony", "ano": "1899"}
+{"id": "Claude Monet#79", "artista": "Claude Monet", "titulo": "Ponte sobre um Lago de Ninfeias", "ano": "1899"}
+{"id": "Claude Monet#13", "artista": "Claude Monet", "titulo": "O Jardim do Artista em Giverny", "ano": "1900"}
+{"id": "Claude Monet#24", "artista": "Claude Monet", "titulo": "Waterloo Bridge series", "ano": "1900"}
+{"id": "Claude Monet#33", "artista": "Claude Monet", "titulo": "Charing Cross Bridge", "ano": "1900"}
+{"id": "Claude Monet#19", "artista": "Claude Monet", "titulo": "San Giorgio Maggiore ao Entardecer", "ano": "1908"}
+{"id": "Claude Monet#29", "artista": "Claude Monet", "titulo": "The Grand Canal", "ano": "1908"}
+{"id": "Claude Monet#41", "artista": "Claude Monet", "titulo": "The Doge's Palace Seen from San Giorgio Maggiore", "ano": "1908"}
+{"id": "Claude Monet#63", "artista": "Claude Monet", "titulo": "Weeping Willow", "ano": "1918"}
+{"id": "Claude Monet#43", "artista": "Claude Monet", "titulo": "Le Bassin aux Nymphéas", "ano": "1919"}
+{"id": "Claude Monet#59", "artista": "Claude Monet", "titulo": "Ninfeias", "ano": "1919"}
+{"id": "Dante Gabriel Rossetti#5", "artista": "Dante Gabriel Rossetti", "titulo": "The Girlhood of Mary Virgin", "ano": "1848"}
+{"id": "Dante Gabriel Rossetti#65", "artista": "Dante Gabriel Rossetti", "titulo": "Bottles", "ano": "1848"}
+{"id": "Dante Gabriel Rossetti#3", "artista": "Dante Gabriel Rossetti", "titulo": "Ecce Ancilla Domini", "ano": "1850"}
+{"id": "Dante Gabriel Rossetti#71", "artista": "Dante Gabriel Rossetti", "titulo": "The Two Mothers", "ano": "1852"}
+{"id": "Dante Gabriel Rossetti#75", "artista": "Dante Gabriel Rossetti", "titulo": "Charlotte Polidori", "ano": "1853"}
+{"id": "Dante Gabriel Rossetti#61", "artista": "Dante Gabriel Rossetti", "titulo": "Elizabeth Siddal", "ano": "1854"}
+{"id": "Dante Gabriel Rossetti#26", "artista": "Dante Gabriel Rossetti", "titulo": "Paolo and Francesca da Rimini", "ano": "1855"}
+{"id": "Dante Gabriel Rossetti#58", "artista": "Dante Gabriel Rossetti", "titulo": "St Catherine", "ano": "1857"}
+{"id": "Dante Gabriel Rossetti#70", "artista": "Dante Gabriel Rossetti", "titulo": "The Damsel of Sanct Grael", "ano": "1857"}
+{"id": "Dante Gabriel Rossetti#56", "artista": "Dante Gabriel Rossetti", "titulo": "Mary in the House of St. John", "ano": "1858"}
+{"id": "Dante Gabriel Rossetti#69", "artista": "Dante Gabriel Rossetti", "titulo": "Golden Water", "ano": "1858"}
+{"id": "Dante Gabriel Rossetti#2", "artista": "Dante Gabriel Rossetti", "titulo": "Bocca Baciata", "ano": "1859"}
+{"id": "Dante Gabriel Rossetti#17", "artista": "Dante Gabriel Rossetti", "titulo": "Found", "ano": "1859"}
+{"id": "Dante Gabriel Rossetti#31", "artista": "Dante Gabriel Rossetti", "titulo": "Oxford Union murals", "ano": "1859"}
+{"id": "Dante Gabriel Rossetti#32", "artista": "Dante Gabriel Rossetti", "titulo": "Dantis Amor", "ano": "1860"}
+{"id": "Dante Gabriel Rossetti#39", "artista": "Dante Gabriel Rossetti", "titulo": "Lucrezia Borgia", "ano": "1860"}
+{"id": "Dante Gabriel Rossetti#50", "artista": "Dante Gabriel Rossetti", "titulo": "Regina Cordium", "ano": "1860"}
+{"id": "Dante Gabriel Rossetti#53", "artista": "Dante Gabriel Rossetti", "titulo": "Hanging the Mistletoe", "ano": "1860"}
+{"id": "Dante Gabriel Rossetti#42", "artista": "Dante Gabriel Rossetti", "titulo": "Fair Rosamund", "ano": "1861"}

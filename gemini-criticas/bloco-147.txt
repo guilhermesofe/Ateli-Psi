@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 147 de 162):
+{"id": "Mandalas · Europa#395", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 192", "ano": ""}
+{"id": "Mandalas · Europa#396", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 193", "ano": ""}
+{"id": "Mandalas · Europa#397", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 194", "ano": ""}
+{"id": "Mandalas · Europa#398", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 195", "ano": ""}
+{"id": "Mandalas · Europa#399", "artista": "Mandalas · Europa", "titulo": "Gefäße der Alchemie, Schmelzöfen · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#400", "artista": "Mandalas · Europa", "titulo": "Darstellung zur theosophischen Alchemie · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#401", "artista": "Mandalas · Europa", "titulo": "Presentation on theosophical alchemy", "ano": ""}
+{"id": "Mandalas · Europa#402", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 196", "ano": ""}
+{"id": "Mandalas · Europa#403", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 197", "ano": ""}
+{"id": "Mandalas · Europa#404", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 198", "ano": ""}
+{"id": "Mandalas · Europa#405", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 25", "ano": ""}
+{"id": "Mandalas · Europa#406", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 199", "ano": ""}
+{"id": "Mandalas · Europa#407", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 200", "ano": ""}
+{"id": "Mandalas · Europa#408", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 201", "ano": ""}
+{"id": "Mandalas · Europa#409", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 202", "ano": ""}
+{"id": "Mandalas · Europa#410", "artista": "Mandalas · Europa", "titulo": "Alchemistisches Gefäß, Kanne mit Sieb", "ano": ""}
+{"id": "Mandalas · Europa#411", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 203", "ano": ""}
+{"id": "Mandalas · Europa#412", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 204", "ano": ""}
+{"id": "Mandalas · Europa#413", "artista": "Mandalas · Europa", "titulo": "Pyramiden, Medum, Sakkara und Dahschur: Perspektivische Ansichten von Medum (Nach- oder Durchzeichnung nach M. Weidenbach), von der Lage der Pyramide von Dahsch", "ano": ""}
+{"id": "Mandalas · Europa#414", "artista": "Mandalas · Europa", "titulo": "Het Labyrinth , ontworpen door Klaus v.d. Locht en Jaap van Hunen in 1982", "ano": ""}
+{"id": "Mandalas · Europa#415", "artista": "Mandalas · Europa", "titulo": "Twee vazen voor het labyrinth van Zorgvliet", "ano": ""}
+{"id": "Mandalas · Europa#416", "artista": "Mandalas · Europa", "titulo": "Das historische Labyrinth in der Eilenriede Hannover", "ano": ""}
+{"id": "Mandalas · Europa#419", "artista": "Mandalas · Europa", "titulo": "Gebäudegrundriss, Labyrinth, Kartuschen, Rocaille und Putten", "ano": ""}
+{"id": "Mandalas · Europa#420", "artista": "Mandalas · Europa", "titulo": "Labirinto-Parkanlage", "ano": ""}
+{"id": "Mandalas · Europa#424", "artista": "Mandalas · Europa", "titulo": "Porphyrius sending a letter to Anebo, an Egyptian priest, asking about the demons, gods, and celestial bodies; Anebo receiving the letter; Egyptian performing p", "ano": ""}
+{"id": "Mandalas · Europa#425", "artista": "Mandalas · Europa", "titulo": "Janus on his throne (the celestial god or sky) and Tellus (terrestrial goddess or earth) between animals", "ano": ""}
+{"id": "Mandalas · Europa#426", "artista": "Mandalas · Europa", "titulo": "The celestial spheres, the orbits of the planets, the four elements and hell", "ano": ""}
+{"id": "Mandalas · Europa#429", "artista": "Mandalas · Europa", "titulo": "Die Astrologie (Beham, Die sieben freien Künste, 7)", "ano": ""}
+{"id": "Mandalas · Europa#430", "artista": "Mandalas · Europa", "titulo": "Groep figuren onder ster", "ano": ""}
+{"id": "Mandalas · Europa#431", "artista": "Mandalas · Europa", "titulo": "Astrologers in the production of a birth chart", "ano": ""}
+{"id": "Mandalas · Europa#432", "artista": "Mandalas · Europa", "titulo": "Die Astrologie aus der Folge der sieben freien Künste", "ano": ""}
+{"id": "Mandalas · Europa#433", "artista": "Mandalas · Europa", "titulo": "Astrological constellation", "ano": ""}
+{"id": "Mandalas · Europa#438", "artista": "Mandalas · Europa", "titulo": "Planisfério", "ano": ""}
+{"id": "Mandalas · Europa#439", "artista": "Mandalas · Europa", "titulo": "Mapemonde Planisphere ou Carte Generale du Monde", "ano": ""}
+{"id": "Mandalas · Europa#440", "artista": "Mandalas · Europa", "titulo": "Planisphère indiquant les principaux voyages autour du Monde et les grandes découvertes géographiques depuis le XVe siècle: bassins géneraus du globe / par M.Mr", "ano": ""}
+{"id": "Mandalas · Europa#441", "artista": "Mandalas · Europa", "titulo": "Planisfério cêleste contenant les principales étoiles visibles à l'oeil nu", "ano": ""}
+{"id": "Mandalas · Europa#421", "artista": "Mandalas · Europa", "titulo": "God enthroned in heaven with the river of life and the tree of life", "ano": "1430"}
+{"id": "Mandalas · Europa#24", "artista": "Mandalas · Europa", "titulo": "Four-color Velvet with Medici Armorial in Rosettes", "ano": "1450–1500"}
+{"id": "Mandalas · Europa#99", "artista": "Mandalas · Europa", "titulo": "Scheme of the world, celestial spheres, orbits of  planets, sun, moon and zodiac", "ano": "1460"}
+{"id": "Mandalas · Europa#100", "artista": "Mandalas · Europa", "titulo": "Scheme of the world, planets, sun, moon and zodiac · nº 3", "ano": "1460"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 58 de 162):
+{"id": "Giotto#8", "artista": "Giotto", "titulo": "Políptico de Badia", "ano": "1300"}
+{"id": "Giotto#14", "artista": "Giotto", "titulo": "The Raising of Lazarus", "ano": "1300"}
+{"id": "Giotto#25", "artista": "Giotto", "titulo": "Casamento da Virgem", "ano": "1300"}
+{"id": "Giotto#28", "artista": "Giotto", "titulo": "Presentation of the Virgin in the Temple", "ano": "1300"}
+{"id": "Giotto#29", "artista": "Giotto", "titulo": "Joachim's Dream", "ano": "1300"}
+{"id": "Giotto#37", "artista": "Giotto", "titulo": "Crucificação", "ano": "1300"}
+{"id": "Giotto#39", "artista": "Giotto", "titulo": "Meeting at the Golden Gate", "ano": "1300"}
+{"id": "Giotto#40", "artista": "Giotto", "titulo": "Joachim among the Shepherds", "ano": "1300"}
+{"id": "Giotto#46", "artista": "Giotto", "titulo": "Natividade de Nossa Senhora", "ano": "1300"}
+{"id": "Giotto#52", "artista": "Giotto", "titulo": "A Anunciação", "ano": "1300"}
+{"id": "Giotto#56", "artista": "Giotto", "titulo": "Joachim's Sacrificial Offering", "ano": "1300"}
+{"id": "Giotto#58", "artista": "Giotto", "titulo": "Annunciation to Saint Anne", "ano": "1300"}
+{"id": "Giotto#60", "artista": "Giotto", "titulo": "The Bringing of the Rods to the Temple", "ano": "1300"}
+{"id": "Giotto#62", "artista": "Giotto", "titulo": "The Suitors Praying", "ano": "1300"}
+{"id": "Giotto#70", "artista": "Giotto", "titulo": "Wedding procession", "ano": "1300"}
+{"id": "Giotto#73", "artista": "Giotto", "titulo": "God Sends Gabriel to the Virgin", "ano": "1300"}
+{"id": "Giotto#68", "artista": "Giotto", "titulo": "Tempio Malatestiano Crucifix by Giotto", "ano": "1301"}
+{"id": "Giotto#3", "artista": "Giotto", "titulo": "O Beijo de Judas", "ano": "1303"}
+{"id": "Giotto#19", "artista": "Giotto", "titulo": "Expulsion of the Money-changers from the Temple", "ano": "1303"}
+{"id": "Giotto#20", "artista": "Giotto", "titulo": "Flagellation", "ano": "1303"}
+{"id": "Giotto#22", "artista": "Giotto", "titulo": "Massacre dos Inocentes", "ano": "1303"}
+{"id": "Giotto#24", "artista": "Giotto", "titulo": "Ressurreição", "ano": "1303"}
+{"id": "Giotto#34", "artista": "Giotto", "titulo": "Ascension", "ano": "1303"}
+{"id": "Giotto#35", "artista": "Giotto", "titulo": "O Batismo de Cristo", "ano": "1303"}
+{"id": "Giotto#36", "artista": "Giotto", "titulo": "Christ before Caiaphas", "ano": "1303"}
+{"id": "Giotto#38", "artista": "Giotto", "titulo": "Last Supper", "ano": "1303"}
+{"id": "Giotto#41", "artista": "Giotto", "titulo": "Marriage at Cana", "ano": "1303"}
+{"id": "Giotto#42", "artista": "Giotto", "titulo": "Washing of the Feet", "ano": "1303"}
+{"id": "Giotto#47", "artista": "Giotto", "titulo": "Pentecost", "ano": "1303"}
+{"id": "Giotto#49", "artista": "Giotto", "titulo": "Presentation at the Temple", "ano": "1303"}
+{"id": "Giotto#55", "artista": "Giotto", "titulo": "Christ among the Doctors", "ano": "1303"}
+{"id": "Giotto#57", "artista": "Giotto", "titulo": "Expulsion of Joachim from the Temple", "ano": "1303"}
+{"id": "Giotto#65", "artista": "Giotto", "titulo": "Road to Calvary", "ano": "1303"}
+{"id": "Giotto#7", "artista": "Giotto", "titulo": "Scrovegni Crucifix by Giotto", "ano": "1304"}
+{"id": "Giotto#1", "artista": "Giotto", "titulo": "A lamentação sobre o Cristo morto", "ano": "1305"}
+{"id": "Giotto#2", "artista": "Giotto", "titulo": "A fuga para o Egito", "ano": "1305"}
+{"id": "Giotto#15", "artista": "Giotto", "titulo": "Entry into Jerusalem", "ano": "1305"}
+{"id": "Giotto#26", "artista": "Giotto", "titulo": "Adoração dos Magos", "ano": "1305"}
+{"id": "Giotto#17", "artista": "Giotto", "titulo": "O Juízo Final", "ano": "1306"}
+{"id": "Giotto#27", "artista": "Giotto", "titulo": "Visitação", "ano": "1306"}

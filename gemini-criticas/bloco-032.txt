@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 32 de 162):
+{"id": "Edward Burne-Jones#9", "artista": "Edward Burne-Jones", "titulo": "Hope", "ano": "1896"}
+{"id": "Edward Burne-Jones#30", "artista": "Edward Burne-Jones", "titulo": "The Wizard", "ano": "1896"}
+{"id": "Edward Burne-Jones#32", "artista": "Edward Burne-Jones", "titulo": "Flamma Vestalis", "ano": "1896"}
+{"id": "Edward Burne-Jones#19", "artista": "Edward Burne-Jones", "titulo": "The Wine of Circe", "ano": "1900"}
+{"id": "Edward Burne-Jones#55", "artista": "Edward Burne-Jones", "titulo": "Hero", "ano": "1900"}
+{"id": "Edward Burne-Jones#38", "artista": "Edward Burne-Jones", "titulo": "Adoração dos Magos", "ano": "1904"}
+{"id": "Egon Schiele#10", "artista": "Egon Schiele", "titulo": "Dämmernde Stadt", "ano": ""}
+{"id": "Egon Schiele#41", "artista": "Egon Schiele", "titulo": "Female Nude", "ano": ""}
+{"id": "Egon Schiele#50", "artista": "Egon Schiele", "titulo": "Couple lesbien", "ano": ""}
+{"id": "Egon Schiele#7", "artista": "Egon Schiele", "titulo": "The Port of Trieste", "ano": "1907"}
+{"id": "Egon Schiele#19", "artista": "Egon Schiele", "titulo": "Crucifixion with Darkened Sun", "ano": "1907"}
+{"id": "Egon Schiele#64", "artista": "Egon Schiele", "titulo": "Standing Girl, Back View", "ano": "1908"}
+{"id": "Egon Schiele#36", "artista": "Egon Schiele", "titulo": "Retrato de Gerti Schiele", "ano": "1909"}
+{"id": "Egon Schiele#9", "artista": "Egon Schiele", "titulo": "Eduard Kosmack", "ano": "1910"}
+{"id": "Egon Schiele#16", "artista": "Egon Schiele", "titulo": "Schiele with Nude Model before the Mirror", "ano": "1910"}
+{"id": "Egon Schiele#21", "artista": "Egon Schiele", "titulo": "Nude Self-Portrait, Grimacing", "ano": "1910"}
+{"id": "Egon Schiele#22", "artista": "Egon Schiele", "titulo": "Seated Male Nude (Self-Portrait)", "ano": "1910"}
+{"id": "Egon Schiele#27", "artista": "Egon Schiele", "titulo": "Self-Portrait with Eyelid Pulled Down", "ano": "1910"}
+{"id": "Egon Schiele#30", "artista": "Egon Schiele", "titulo": "Sun Flower", "ano": "1910"}
+{"id": "Egon Schiele#38", "artista": "Egon Schiele", "titulo": "Retrato de Herbert Reiner", "ano": "1910"}
+{"id": "Egon Schiele#42", "artista": "Egon Schiele", "titulo": "Standing female nude with crossed arms", "ano": "1910"}
+{"id": "Egon Schiele#43", "artista": "Egon Schiele", "titulo": "Seated female nude with spreaded right arm", "ano": "1910"}
+{"id": "Egon Schiele#53", "artista": "Egon Schiele", "titulo": "Girl Nude with Folded Arms", "ano": "1910"}
+{"id": "Egon Schiele#63", "artista": "Egon Schiele", "titulo": "Retrato de Arthur Roessler", "ano": "1910"}
+{"id": "Egon Schiele#65", "artista": "Egon Schiele", "titulo": "Retrato de Poldi Lodzinsky", "ano": "1910"}
+{"id": "Egon Schiele#73", "artista": "Egon Schiele", "titulo": "Auto-retrato", "ano": "1910"}
+{"id": "Egon Schiele#2", "artista": "Egon Schiele", "titulo": "Dead City III", "ano": "1911"}
+{"id": "Egon Schiele#20", "artista": "Egon Schiele", "titulo": "Revelation", "ano": "1911"}
+{"id": "Egon Schiele#23", "artista": "Egon Schiele", "titulo": "Prophets (Double Self-Portrait)", "ano": "1911"}
+{"id": "Egon Schiele#24", "artista": "Egon Schiele", "titulo": "The Artist's Room in Neulengbach (My Living Room)", "ano": "1911"}
+{"id": "Egon Schiele#25", "artista": "Egon Schiele", "titulo": "Small Tree in Late Autumn", "ano": "1911"}
+{"id": "Egon Schiele#29", "artista": "Egon Schiele", "titulo": "Composition by Portrait of Three Men (Self-Portrait)", "ano": "1911"}
+{"id": "Egon Schiele#32", "artista": "Egon Schiele", "titulo": "Two women embracing", "ano": "1911"}
+{"id": "Egon Schiele#35", "artista": "Egon Schiele", "titulo": "Autorretrato", "ano": "1911"}
+{"id": "Egon Schiele#47", "artista": "Egon Schiele", "titulo": "Self-Seer II (Death and Man)", "ano": "1911"}
+{"id": "Egon Schiele#48", "artista": "Egon Schiele", "titulo": "The Lyricist", "ano": "1911"}
+{"id": "Egon Schiele#52", "artista": "Egon Schiele", "titulo": "Pregnant woman and the death (Mother and Death)", "ano": "1911"}
+{"id": "Egon Schiele#66", "artista": "Egon Schiele", "titulo": "Autorretrato", "ano": "1911"}
+{"id": "Egon Schiele#5", "artista": "Egon Schiele", "titulo": "The Hermits", "ano": "1912"}
+{"id": "Egon Schiele#8", "artista": "Egon Schiele", "titulo": "Self-Portrait with Physalis", "ano": "1912"}

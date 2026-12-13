@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 17 de 162):
+{"id": "Berthe Morisot#17", "artista": "Berthe Morisot", "titulo": "Julie Daydreaming", "ano": "1893"}
+{"id": "Berthe Morisot#19", "artista": "Berthe Morisot", "titulo": "Young girl on the couch", "ano": "1893"}
+{"id": "Berthe Morisot#20", "artista": "Berthe Morisot", "titulo": "Julie Manet and her Greyhound, Laertes", "ano": "1893"}
+{"id": "Berthe Morisot#57", "artista": "Berthe Morisot", "titulo": "Young Girl Braiding her Hair", "ano": "1893"}
+{"id": "Berthe Morisot#23", "artista": "Berthe Morisot", "titulo": "The Children of Gabriel Thomas", "ano": "1894"}
+{"id": "Berthe Morisot#32", "artista": "Berthe Morisot", "titulo": "The Hydrangea", "ano": "1894"}
+{"id": "Berthe Morisot#34", "artista": "Berthe Morisot", "titulo": "Two Girls", "ano": "1894"}
+{"id": "Berthe Morisot#35", "artista": "Berthe Morisot", "titulo": "The Coiffure", "ano": "1894"}
+{"id": "Berthe Morisot#55", "artista": "Berthe Morisot", "titulo": "Retrato de Jeanne Pontillon", "ano": "1894"}
+{"id": "Berthe Morisot#56", "artista": "Berthe Morisot", "titulo": "Study for \"Young Girl in a Green Coat\"", "ano": "1894"}
+{"id": "Camille Pissarro#29", "artista": "Camille Pissarro", "titulo": "Retrato de um rapaz", "ano": "1853"}
+{"id": "Camille Pissarro#33", "artista": "Camille Pissarro", "titulo": "Duas mulheres à conversa junto ao mar, St. Thomas", "ano": "1856"}
+{"id": "Camille Pissarro#44", "artista": "Camille Pissarro", "titulo": "Um riacho em St. Thomas (Ilhas Virgens)", "ano": "1856"}
+{"id": "Camille Pissarro#55", "artista": "Camille Pissarro", "titulo": "O Marne em Chennevières", "ano": "1865"}
+{"id": "Camille Pissarro#34", "artista": "Camille Pissarro", "titulo": "Colina de Jalais, Pontoise", "ano": "1867"}
+{"id": "Camille Pissarro#68", "artista": "Camille Pissarro", "titulo": "L'Hermitage em Pontoise", "ano": "1867"}
+{"id": "Camille Pissarro#12", "artista": "Camille Pissarro", "titulo": "A Pequena Fábrica", "ano": "1868"}
+{"id": "Camille Pissarro#36", "artista": "Camille Pissarro", "titulo": "Landscape at Louveciennes (Autumn)", "ano": "1870"}
+{"id": "Camille Pissarro#41", "artista": "Camille Pissarro", "titulo": "Fox Hill, Upper Norwood", "ano": "1870"}
+{"id": "Camille Pissarro#72", "artista": "Camille Pissarro", "titulo": "Chestnut Trees at Louveciennes, Spring", "ano": "1870"}
+{"id": "Camille Pissarro#23", "artista": "Camille Pissarro", "titulo": "Lordship Lane Station, Dulwich", "ano": "1871"}
+{"id": "Camille Pissarro#28", "artista": "Camille Pissarro", "titulo": "The Avenue, Sydenham", "ano": "1871"}
+{"id": "Camille Pissarro#30", "artista": "Camille Pissarro", "titulo": "Dulwich College, London", "ano": "1871"}
+{"id": "Camille Pissarro#50", "artista": "Camille Pissarro", "titulo": "The Crystal Palace", "ano": "1871"}
+{"id": "Camille Pissarro#52", "artista": "Camille Pissarro", "titulo": "A Village Street. Louveciennes", "ano": "1871"}
+{"id": "Camille Pissarro#54", "artista": "Camille Pissarro", "titulo": "Near Sydenham Hill", "ano": "1871"}
+{"id": "Camille Pissarro#21", "artista": "Camille Pissarro", "titulo": "Entrance to Voisins", "ano": "1872"}
+{"id": "Camille Pissarro#26", "artista": "Camille Pissarro", "titulo": "The Seine at Port-Marly, the Wash-House", "ano": "1872"}
+{"id": "Camille Pissarro#59", "artista": "Camille Pissarro", "titulo": "'Ghâtaignier' Apples and Glazed Earthenware on a Table", "ano": "1872"}
+{"id": "Camille Pissarro#70", "artista": "Camille Pissarro", "titulo": "Le Village de Voisins, Pissaro", "ano": "1872"}
+{"id": "Camille Pissarro#78", "artista": "Camille Pissarro", "titulo": "Still Life: Apples and Pears in a Round Basket", "ano": "1872"}
+{"id": "Camille Pissarro#6", "artista": "Camille Pissarro", "titulo": "The Banks of the Oise near Pontoise", "ano": "1873"}
+{"id": "Camille Pissarro#27", "artista": "Camille Pissarro", "titulo": "Hoar-Frost at Ennery", "ano": "1873"}
+{"id": "Camille Pissarro#62", "artista": "Camille Pissarro", "titulo": "The Railway Bridge, Pontoise", "ano": "1873"}
+{"id": "Camille Pissarro#67", "artista": "Camille Pissarro", "titulo": "The Factory at Pontoise", "ano": "1873"}
+{"id": "Camille Pissarro#71", "artista": "Camille Pissarro", "titulo": "The Municipal Garden, Pontoise", "ano": "1873"}
+{"id": "Camille Pissarro#16", "artista": "Camille Pissarro", "titulo": "Ploughed Fields", "ano": "1874"}
+{"id": "Camille Pissarro#18", "artista": "Camille Pissarro", "titulo": "A Cowherd at Valhermeil, Auvers-sur-Oise", "ano": "1874"}
+{"id": "Camille Pissarro#31", "artista": "Camille Pissarro", "titulo": "Retrato de Paul Cézanne", "ano": "1874"}
+{"id": "Camille Pissarro#37", "artista": "Camille Pissarro", "titulo": "Harvest", "ano": "1876"}

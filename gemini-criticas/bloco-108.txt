@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 108 de 162):
+{"id": "Piero della Francesca#33", "artista": "Piero della Francesca", "titulo": "The Battle of Constantine", "ano": "1458"}
+{"id": "Piero della Francesca#36", "artista": "Piero della Francesca", "titulo": "The Prophet Jeremiah", "ano": "1458"}
+{"id": "Piero della Francesca#39", "artista": "Piero della Francesca", "titulo": "The Prophet Ezekiel", "ano": "1458"}
+{"id": "Piero della Francesca#8", "artista": "Piero della Francesca", "titulo": "Políptico da Misericórdia", "ano": "1460"}
+{"id": "Piero della Francesca#12", "artista": "Piero della Francesca", "titulo": "Maria Madalena", "ano": "1460"}
+{"id": "Piero della Francesca#24", "artista": "Piero della Francesca", "titulo": "Saint Louis of Toulouse", "ano": "1460"}
+{"id": "Piero della Francesca#46", "artista": "Piero della Francesca", "titulo": "Anunciação (S. António)", "ano": "1460"}
+{"id": "Piero della Francesca#34", "artista": "Piero della Francesca", "titulo": "A Crucificação", "ano": "1461"}
+{"id": "Piero della Francesca#15", "artista": "Piero della Francesca", "titulo": "Hércules", "ano": "1465"}
+{"id": "Piero della Francesca#11", "artista": "Piero della Francesca", "titulo": "Políptico de Santo António", "ano": "1469"}
+{"id": "Piero della Francesca#35", "artista": "Piero della Francesca", "titulo": "The Virgin and Child and Three Angels", "ano": "1470"}
+{"id": "Piero della Francesca#41", "artista": "Piero della Francesca", "titulo": "Retrato de Federico da Montefeltro", "ano": "1474"}
+{"id": "Piero della Francesca#44", "artista": "Piero della Francesca", "titulo": "Retrato de Battista Sforza", "ano": "1474"}
+{"id": "Piero della Francesca#20", "artista": "Piero della Francesca", "titulo": "Virgin and Child Enthroned with Four Angels", "ano": "1475"}
+{"id": "Piero della Francesca#10", "artista": "Piero della Francesca", "titulo": "Madonna di Senigallia", "ano": "1476"}
+{"id": "Piero della Francesca#6", "artista": "Piero della Francesca", "titulo": "A Natividade", "ano": "1480"}
+{"id": "Piero della Francesca#47", "artista": "Piero della Francesca", "titulo": "Retrato de um menino", "ano": "1483"}
+{"id": "Pierre Puvis de Chavannes#59", "artista": "Pierre Puvis de Chavannes", "titulo": "Retrato de Baroness Lefèvre", "ano": ""}
+{"id": "Pierre Puvis de Chavannes#8", "artista": "Pierre Puvis de Chavannes", "titulo": "Young black boy with a sword", "ano": "1850"}
+{"id": "Pierre Puvis de Chavannes#3", "artista": "Pierre Puvis de Chavannes", "titulo": "The turtle seller", "ano": "1854"}
+{"id": "Pierre Puvis de Chavannes#33", "artista": "Pierre Puvis de Chavannes", "titulo": "The beheading of John the Baptist", "ano": "1856"}
+{"id": "Pierre Puvis de Chavannes#46", "artista": "Pierre Puvis de Chavannes", "titulo": "Rest", "ano": "1863"}
+{"id": "Pierre Puvis de Chavannes#47", "artista": "Pierre Puvis de Chavannes", "titulo": "Work", "ano": "1863"}
+{"id": "Pierre Puvis de Chavannes#21", "artista": "Pierre Puvis de Chavannes", "titulo": "Cider", "ano": "1864"}
+{"id": "Pierre Puvis de Chavannes#34", "artista": "Pierre Puvis de Chavannes", "titulo": "L' Automne", "ano": "1864"}
+{"id": "Pierre Puvis de Chavannes#36", "artista": "Pierre Puvis de Chavannes", "titulo": "The River", "ano": "1864"}
+{"id": "Pierre Puvis de Chavannes#55", "artista": "Pierre Puvis de Chavannes", "titulo": "The Wine Press", "ano": "1865"}
+{"id": "Pierre Puvis de Chavannes#26", "artista": "Pierre Puvis de Chavannes", "titulo": "Vigilence", "ano": "1866"}
+{"id": "Pierre Puvis de Chavannes#27", "artista": "Pierre Puvis de Chavannes", "titulo": "Moorning", "ano": "1866"}
+{"id": "Pierre Puvis de Chavannes#28", "artista": "Pierre Puvis de Chavannes", "titulo": "History", "ano": "1866"}
+{"id": "Pierre Puvis de Chavannes#2", "artista": "Pierre Puvis de Chavannes", "titulo": "The Sleep", "ano": "1867"}
+{"id": "Pierre Puvis de Chavannes#29", "artista": "Pierre Puvis de Chavannes", "titulo": "Sleep", "ano": "1867"}
+{"id": "Pierre Puvis de Chavannes#44", "artista": "Pierre Puvis de Chavannes", "titulo": "War", "ano": "1867"}
+{"id": "Pierre Puvis de Chavannes#45", "artista": "Pierre Puvis de Chavannes", "titulo": "Peace", "ano": "1867"}
+{"id": "Pierre Puvis de Chavannes#61", "artista": "Pierre Puvis de Chavannes", "titulo": "Vigilance", "ano": "1867"}
+{"id": "Pierre Puvis de Chavannes#18", "artista": "Pierre Puvis de Chavannes", "titulo": "Concordia", "ano": "1868"}
+{"id": "Pierre Puvis de Chavannes#19", "artista": "Pierre Puvis de Chavannes", "titulo": "Bellum", "ano": "1868"}
+{"id": "Pierre Puvis de Chavannes#20", "artista": "Pierre Puvis de Chavannes", "titulo": "Ave Picardia Nutrix", "ano": "1868"}
+{"id": "Pierre Puvis de Chavannes#30", "artista": "Pierre Puvis de Chavannes", "titulo": "La Contemplation", "ano": "1868"}
+{"id": "Pierre Puvis de Chavannes#31", "artista": "Pierre Puvis de Chavannes", "titulo": "L'Etude", "ano": "1868"}

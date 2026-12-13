@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 53 de 162):
+{"id": "George Frederic Watts#11", "artista": "George Frederic Watts", "titulo": "Sir Galahad", "ano": "1862"}
+{"id": "George Frederic Watts#65", "artista": "George Frederic Watts", "titulo": "Alfred, Lord Tennyson", "ano": "1863"}
+{"id": "George Frederic Watts#25", "artista": "George Frederic Watts", "titulo": "Giuseppe Garibaldi (1807–1882)", "ano": "1864"}
+{"id": "George Frederic Watts#30", "artista": "George Frederic Watts", "titulo": "Auto-retrato", "ano": "1864"}
+{"id": "George Frederic Watts#61", "artista": "George Frederic Watts", "titulo": "Ellen Terry ('Choosing')", "ano": "1864"}
+{"id": "George Frederic Watts#62", "artista": "George Frederic Watts", "titulo": "Ellen Terry", "ano": "1864"}
+{"id": "George Frederic Watts#15", "artista": "George Frederic Watts", "titulo": "Robert Browning", "ano": "1866"}
+{"id": "George Frederic Watts#21", "artista": "George Frederic Watts", "titulo": "Thetis", "ano": "1866"}
+{"id": "George Frederic Watts#74", "artista": "George Frederic Watts", "titulo": "Algernon Charles Swinburne", "ano": "1867"}
+{"id": "George Frederic Watts#29", "artista": "George Frederic Watts", "titulo": "Time and Death", "ano": "1868"}
+{"id": "George Frederic Watts#35", "artista": "George Frederic Watts", "titulo": "Adelbert Wellington Brownlow Cust, 3rd Earl Brownlow, GCVO, PC, MP (1844-1921)", "ano": "1868"}
+{"id": "George Frederic Watts#57", "artista": "George Frederic Watts", "titulo": "Thomas Carlyle (1795–1881)", "ano": "1868"}
+{"id": "George Frederic Watts#59", "artista": "George Frederic Watts", "titulo": "Florence Nightingale (1820–1910)", "ano": "1868"}
+{"id": "George Frederic Watts#67", "artista": "George Frederic Watts", "titulo": "Thomas Carlyle", "ano": "1868"}
+{"id": "George Frederic Watts#31", "artista": "George Frederic Watts", "titulo": "Portrait of Sir Edward Burne-Jones (1833-1898 )", "ano": "1869"}
+{"id": "George Frederic Watts#36", "artista": "George Frederic Watts", "titulo": "Sir Richard Charles Francis Christian Meade, 3rd Earl of Clanwilliam (1795-1879)", "ano": "1870"}
+{"id": "George Frederic Watts#54", "artista": "George Frederic Watts", "titulo": "Sir Charles Hallé (né Carl Halle)", "ano": "1870"}
+{"id": "George Frederic Watts#66", "artista": "George Frederic Watts", "titulo": "William Morris", "ano": "1870"}
+{"id": "George Frederic Watts#45", "artista": "George Frederic Watts", "titulo": "Dante Gabriel Rossetti", "ano": "1871"}
+{"id": "George Frederic Watts#58", "artista": "George Frederic Watts", "titulo": "Frederic Leighton (1830–1896)", "ano": "1871"}
+{"id": "George Frederic Watts#64", "artista": "George Frederic Watts", "titulo": "Philip Hermogenes Calderon (1833–1898)", "ano": "1871"}
+{"id": "George Frederic Watts#9", "artista": "George Frederic Watts", "titulo": "Statue of Henry Vassall-Fox, 3rd Baron Holland", "ano": "1872"}
+{"id": "George Frederic Watts#39", "artista": "George Frederic Watts", "titulo": "King Edward VII (1841–1910)", "ano": "1874"}
+{"id": "George Frederic Watts#51", "artista": "George Frederic Watts", "titulo": "Henry George Liddell (1811–1898)", "ano": "1875"}
+{"id": "George Frederic Watts#69", "artista": "George Frederic Watts", "titulo": "Henry Octavius Coxe (1811–1881)", "ano": "1876"}
+{"id": "George Frederic Watts#24", "artista": "George Frederic Watts", "titulo": "Sir William George Armstrong, 1st Baron Armstrong of Cragside (1810-1900)", "ano": "1878"}
+{"id": "George Frederic Watts#40", "artista": "George Frederic Watts", "titulo": "Sir Richard Burton", "ano": "1879"}
+{"id": "George Frederic Watts#19", "artista": "George Frederic Watts", "titulo": "Eve Created", "ano": "1880"}
+{"id": "George Frederic Watts#37", "artista": "George Frederic Watts", "titulo": "Laura Gurney (later Lady Troubridge)", "ano": "1880"}
+{"id": "George Frederic Watts#47", "artista": "George Frederic Watts", "titulo": "Sir William Roberts (1830–1899)", "ano": "1880"}
+{"id": "George Frederic Watts#48", "artista": "George Frederic Watts", "titulo": "Constantine Alexander Ionides (1833–1900)", "ano": "1880"}
+{"id": "George Frederic Watts#52", "artista": "George Frederic Watts", "titulo": "Mrs Lillie Langtry (1853–1929)", "ano": "1880"}
+{"id": "George Frederic Watts#70", "artista": "George Frederic Watts", "titulo": "William Spottiswoode (1825–1883)", "ano": "1880"}
+{"id": "George Frederic Watts#75", "artista": "George Frederic Watts", "titulo": "Matthew Arnold", "ano": "1880"}
+{"id": "George Frederic Watts#20", "artista": "George Frederic Watts", "titulo": "Portrait of a Man", "ano": "1881"}
+{"id": "George Frederic Watts#32", "artista": "George Frederic Watts", "titulo": "Autorretrato", "ano": "1882"}
+{"id": "George Frederic Watts#23", "artista": "George Frederic Watts", "titulo": "William Cavendish, 7th Duke of Devonshire", "ano": "1883"}
+{"id": "George Frederic Watts#3", "artista": "George Frederic Watts", "titulo": "The Minotaur", "ano": "1885"}
+{"id": "George Frederic Watts#5", "artista": "George Frederic Watts", "titulo": "Mammon", "ano": "1885"}
+{"id": "George Frederic Watts#71", "artista": "George Frederic Watts", "titulo": "Sir James Fitzjames Stephen, Bt (1829–1894), Judge", "ano": "1886"}

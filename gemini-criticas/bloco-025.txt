@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 25 de 162):
+{"id": "Dante Gabriel Rossetti#36", "artista": "Dante Gabriel Rossetti", "titulo": "Sancta Lilias", "ano": "1874"}
+{"id": "Dante Gabriel Rossetti#45", "artista": "Dante Gabriel Rossetti", "titulo": "Madonna Pietra", "ano": "1874"}
+{"id": "Dante Gabriel Rossetti#51", "artista": "Dante Gabriel Rossetti", "titulo": "Rosa Triplex", "ano": "1874"}
+{"id": "Dante Gabriel Rossetti#14", "artista": "Dante Gabriel Rossetti", "titulo": "Mnemosyne", "ano": "1875"}
+{"id": "Dante Gabriel Rossetti#44", "artista": "Dante Gabriel Rossetti", "titulo": "La Bella Mano", "ano": "1875"}
+{"id": "Dante Gabriel Rossetti#16", "artista": "Dante Gabriel Rossetti", "titulo": "A Sea-Spell", "ano": "1877"}
+{"id": "Dante Gabriel Rossetti#29", "artista": "Dante Gabriel Rossetti", "titulo": "Astarte Syriaca", "ano": "1877"}
+{"id": "Dante Gabriel Rossetti#57", "artista": "Dante Gabriel Rossetti", "titulo": "Maria Madalena", "ano": "1877"}
+{"id": "Dante Gabriel Rossetti#15", "artista": "Dante Gabriel Rossetti", "titulo": "A Vision of Fiammetta", "ano": "1878"}
+{"id": "Dante Gabriel Rossetti#52", "artista": "Dante Gabriel Rossetti", "titulo": "Bruna Brunelleschi", "ano": "1878"}
+{"id": "Dante Gabriel Rossetti#46", "artista": "Dante Gabriel Rossetti", "titulo": "La Donna della Finestra", "ano": "1879"}
+{"id": "Dante Gabriel Rossetti#68", "artista": "Dante Gabriel Rossetti", "titulo": "Beatrice", "ano": "1879"}
+{"id": "Dante Gabriel Rossetti#77", "artista": "Dante Gabriel Rossetti", "titulo": "The Blessed Damozel (Lady Lever Art Gallery)", "ano": "1879"}
+{"id": "Dante Gabriel Rossetti#12", "artista": "Dante Gabriel Rossetti", "titulo": "The Day Dream", "ano": "1880"}
+{"id": "Dante Gabriel Rossetti#40", "artista": "Dante Gabriel Rossetti", "titulo": "The Salutation of Beatrice", "ano": "1880"}
+{"id": "Dante Gabriel Rossetti#24", "artista": "Dante Gabriel Rossetti", "titulo": "Joan of Arc", "ano": "1882"}
+{"id": "Dante Gabriel Rossetti#7", "artista": "Dante Gabriel Rossetti", "titulo": "Dante's Dream", "ano": "1900"}
+{"id": "Diego Velázquez#58", "artista": "Diego Velázquez", "titulo": "Kitchen Scene with the Supper in Emmaus", "ano": "1617"}
+{"id": "Diego Velázquez#16", "artista": "Diego Velázquez", "titulo": "Christ in the House of Martha and Mary", "ano": "1618"}
+{"id": "Diego Velázquez#30", "artista": "Diego Velázquez", "titulo": "São Paulo", "ano": "1618"}
+{"id": "Diego Velázquez#50", "artista": "Diego Velázquez", "titulo": "Kitchen Scene", "ano": "1618"}
+{"id": "Diego Velázquez#57", "artista": "Diego Velázquez", "titulo": "The Immaculate Conception", "ano": "1618"}
+{"id": "Diego Velázquez#67", "artista": "Diego Velázquez", "titulo": "Saint John the Evangelist on the Island of Patmos", "ano": "1618"}
+{"id": "Diego Velázquez#71", "artista": "Diego Velázquez", "titulo": "Head of a Man in Profile", "ano": "1618"}
+{"id": "Diego Velázquez#74", "artista": "Diego Velázquez", "titulo": "Two Young Men Eating at a Humble Table", "ano": "1619"}
+{"id": "Diego Velázquez#63", "artista": "Diego Velázquez", "titulo": "Retrato da Freira Jerónima de la Fuente", "ano": "1620"}
+{"id": "Diego Velázquez#41", "artista": "Diego Velázquez", "titulo": "Retrato do Conde-Duque de Olivares", "ano": "1624"}
+{"id": "Diego Velázquez#65", "artista": "Diego Velázquez", "titulo": "Philip IV in black suit", "ano": "1625"}
+{"id": "Diego Velázquez#43", "artista": "Diego Velázquez", "titulo": "Retrato de Philip IV em Armour", "ano": "1626"}
+{"id": "Diego Velázquez#55", "artista": "Diego Velázquez", "titulo": "Retrato do Infante Don Carlos", "ano": "1626"}
+{"id": "Diego Velázquez#77", "artista": "Diego Velázquez", "titulo": "Christ contemplated by the Christian Soul", "ano": "1626"}
+{"id": "Diego Velázquez#79", "artista": "Diego Velázquez", "titulo": "Cabeça de a Stag", "ano": "1627"}
+{"id": "Diego Velázquez#39", "artista": "Diego Velázquez", "titulo": "Democritus", "ano": "1628"}
+{"id": "Diego Velázquez#18", "artista": "Diego Velázquez", "titulo": "Joseph's Tunic", "ano": "1630"}
+{"id": "Diego Velázquez#34", "artista": "Diego Velázquez", "titulo": "View of the Garden of the Villa Medici", "ano": "1630"}
+{"id": "Diego Velázquez#48", "artista": "Diego Velázquez", "titulo": "Portrait of Maria Anna of Spain, Queen of Hungary (1606-1646)", "ano": "1630"}
+{"id": "Diego Velázquez#53", "artista": "Diego Velázquez", "titulo": "Retrato do Jester Calabazas", "ano": "1630"}
+{"id": "Diego Velázquez#61", "artista": "Diego Velázquez", "titulo": "Portrait of a Man", "ano": "1630"}
+{"id": "Diego Velázquez#17", "artista": "Diego Velázquez", "titulo": "Prince Balthasar Charles With a Dwarf", "ano": "1631"}
+{"id": "Diego Velázquez#52", "artista": "Diego Velázquez", "titulo": "Equestrian Portrait of Elisabeth of France", "ano": "1631"}

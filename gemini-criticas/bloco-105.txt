@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 105 de 162):
+{"id": "Pedro Américo#26", "artista": "Pedro Américo", "titulo": "Retrato do Visconde de Santo Amaro", "ano": "1878"}
+{"id": "Pedro Américo#24", "artista": "Pedro Américo", "titulo": "Dom João IV infante", "ano": "1879"}
+{"id": "Pedro Américo#9", "artista": "Pedro Américo", "titulo": "O Voto de Heloísa", "ano": "1880"}
+{"id": "Pedro Américo#11", "artista": "Pedro Américo", "titulo": "Judite e Holofernes", "ano": "1880"}
+{"id": "Pedro Américo#7", "artista": "Pedro Américo", "titulo": "A Carioca", "ano": "1882"}
+{"id": "Pedro Américo#19", "artista": "Pedro Américo", "titulo": "Retrato do Conselheiro Filipe Lopes Neto", "ano": "1882"}
+{"id": "Pedro Américo#25", "artista": "Pedro Américo", "titulo": "Conselheiro lopes netto", "ano": "1882"}
+{"id": "Pedro Américo#8", "artista": "Pedro Américo", "titulo": "Joana d’Arc", "ano": "1883"}
+{"id": "Pedro Américo#15", "artista": "Pedro Américo", "titulo": "A noite acompanhada dos gênios do estudo e do amor", "ano": "1883"}
+{"id": "Pedro Américo#10", "artista": "Pedro Américo", "titulo": "Moisés e Jocabed", "ano": "1884"}
+{"id": "Pedro Américo#13", "artista": "Pedro Américo", "titulo": "Rabequista Árabe", "ano": "1884"}
+{"id": "Pedro Américo#33", "artista": "Pedro Américo", "titulo": "Cabul - Cavalo Inglês - Estudo", "ano": "1886"}
+{"id": "Pedro Américo#41", "artista": "Pedro Américo", "titulo": "\"Silfide\" - Estudo", "ano": "1886"}
+{"id": "Pedro Américo#0", "artista": "Pedro Américo", "titulo": "Independência ou Morte", "ano": "1888"}
+{"id": "Pedro Américo#14", "artista": "Pedro Américo", "titulo": "Retrato do poeta Luís Nicolau Fagundes Varela", "ano": "1888"}
+{"id": "Pedro Américo#4", "artista": "Pedro Américo", "titulo": "A Libertação dos Escravos", "ano": "1889"}
+{"id": "Pedro Américo#31", "artista": "Pedro Américo", "titulo": "Caio da Silva Prado", "ano": "1889"}
+{"id": "Pedro Américo#2", "artista": "Pedro Américo", "titulo": "Tiradentes Esquartejado", "ano": "1893"}
+{"id": "Pedro Américo#12", "artista": "Pedro Américo", "titulo": "Visão de Hamlet", "ano": "1893"}
+{"id": "Pedro Américo#22", "artista": "Pedro Américo", "titulo": "Autorretrato de Pedro Américo", "ano": "1893"}
+{"id": "Pedro Américo#23", "artista": "Pedro Américo", "titulo": "Autorretrato", "ano": "1895"}
+{"id": "Pedro Américo#30", "artista": "Pedro Américo", "titulo": "Paz e concórdia", "ano": "1895"}
+{"id": "Peter Nicolai Arbo#1", "artista": "Peter Nicolai Arbo", "titulo": "Valquíria", "ano": "1865"}
+{"id": "Peter Nicolai Arbo#0", "artista": "Peter Nicolai Arbo", "titulo": "A Valquíria", "ano": "1869"}
+{"id": "Peter Paul Rubens#21", "artista": "Peter Paul Rubens", "titulo": "Assunção de Maria", "ano": "1501"}
+{"id": "Peter Paul Rubens#47", "artista": "Peter Paul Rubens", "titulo": "Hercules and Omphale", "ano": "1602"}
+{"id": "Peter Paul Rubens#48", "artista": "Peter Paul Rubens", "titulo": "Self-Portrait in a Circle of Friends in Mantua", "ano": "1602"}
+{"id": "Peter Paul Rubens#58", "artista": "Peter Paul Rubens", "titulo": "A Deposição", "ano": "1602"}
+{"id": "Peter Paul Rubens#51", "artista": "Peter Paul Rubens", "titulo": "Equestrian Portrait of the Duke of Lerma", "ano": "1603"}
+{"id": "Peter Paul Rubens#66", "artista": "Peter Paul Rubens", "titulo": "Heraclitus and Democritus", "ano": "1603"}
+{"id": "Peter Paul Rubens#37", "artista": "Peter Paul Rubens", "titulo": "The Fall of Phaeton", "ano": "1605"}
+{"id": "Peter Paul Rubens#45", "artista": "Peter Paul Rubens", "titulo": "A Transfiguração de Cristo", "ano": "1605"}
+{"id": "Peter Paul Rubens#24", "artista": "Peter Paul Rubens", "titulo": "Susanna and the Elders", "ano": "1606"}
+{"id": "Peter Paul Rubens#34", "artista": "Peter Paul Rubens", "titulo": "Retrato de Marchesa Brigida Spinola-Doria", "ano": "1606"}
+{"id": "Peter Paul Rubens#50", "artista": "Peter Paul Rubens", "titulo": "São Jorge e o dragão", "ano": "1606"}
+{"id": "Peter Paul Rubens#60", "artista": "Peter Paul Rubens", "titulo": "Madonna della Vallicella", "ano": "1606"}
+{"id": "Peter Paul Rubens#36", "artista": "Peter Paul Rubens", "titulo": "Adoração dos Reis Magos", "ano": "1609"}
+{"id": "Peter Paul Rubens#40", "artista": "Peter Paul Rubens", "titulo": "Juno and Argus", "ano": "1610"}
+{"id": "Peter Paul Rubens#44", "artista": "Peter Paul Rubens", "titulo": "Prometheus Bound", "ano": "1610"}
+{"id": "Peter Paul Rubens#54", "artista": "Peter Paul Rubens", "titulo": "Adoração dos Reis Magos", "ano": "1610"}

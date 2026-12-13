@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 148 de 162):
+{"id": "Mandalas · Europa#111", "artista": "Mandalas · Europa", "titulo": "Scheme of the world, planets, sun, moon and zodiac · nº 4", "ano": "1460"}
+{"id": "Mandalas · Europa#418", "artista": "Mandalas · Europa", "titulo": "The Minotaur in the labyrinth", "ano": "1460"}
+{"id": "Mandalas · Europa#428", "artista": "Mandalas · Europa", "titulo": "The five celestial zones · nº 2", "ano": "1460"}
+{"id": "Mandalas · Europa#95", "artista": "Mandalas · Europa", "titulo": "Scheme of the world, planets, sun, moon and zodiac · nº 1", "ano": "1512"}
+{"id": "Mandalas · Europa#96", "artista": "Mandalas · Europa", "titulo": "Scheme of the world, celestial spheres, orbits of planets, sun, moon and zodiac", "ano": "1512"}
+{"id": "Mandalas · Europa#97", "artista": "Mandalas · Europa", "titulo": "Scheme of world: four elements, four seasons, twelve months and zodiac", "ano": "1512"}
+{"id": "Mandalas · Europa#98", "artista": "Mandalas · Europa", "titulo": "Scheme of the world, planets, sun, moon and zodiac · nº 2", "ano": "1512"}
+{"id": "Mandalas · Europa#417", "artista": "Mandalas · Europa", "titulo": "The minotaur in the labyrinth", "ano": "1512"}
+{"id": "Mandalas · Europa#427", "artista": "Mandalas · Europa", "titulo": "The five celestial zones · nº 1", "ano": "1512"}
+{"id": "Mandalas · Europa#31", "artista": "Mandalas · Europa", "titulo": "Mapa celeste of the Northern Sky with the Twelve Zodiac Signs", "ano": "1515"}
+{"id": "Mandalas · Europa#34", "artista": "Mandalas · Europa", "titulo": "Mapa celeste of the Southern Sky (Imagines coeli meridionales)", "ano": "1515"}
+{"id": "Mandalas · Europa#436", "artista": "Mandalas · Europa", "titulo": "Die Weltkarte des Johannes Stabius (Mappa Mundi): Östliche Halbkugel (rechte Seite)", "ano": "1515"}
+{"id": "Mandalas · Europa#437", "artista": "Mandalas · Europa", "titulo": "Die Weltkarte des Johannes Stabius (Mappa Mundi): Östliche Halbkugel (rechte Seite, Südpol)", "ano": "1515"}
+{"id": "Mandalas · Europa#21", "artista": "Mandalas · Europa", "titulo": "The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave", "ano": "1530s"}
+{"id": "Mandalas · Europa#32", "artista": "Mandalas · Europa", "titulo": "Title Page, from The Seven Planets with the Zodiacs", "ano": "1539"}
+{"id": "Mandalas · Europa#50", "artista": "Mandalas · Europa", "titulo": "The Cretan Labyrinth, from Landscapes with Biblical and Mythological Scenes", "ano": "1558"}
+{"id": "Mandalas · Europa#81", "artista": "Mandalas · Europa", "titulo": "Apen, planten en vruchten rond de tekens van de zodiac", "ano": "1592"}
+{"id": "Mandalas · Europa#120", "artista": "Mandalas · Europa", "titulo": "De Alchemie", "ano": "1606"}
+{"id": "Mandalas · Europa#28", "artista": "Mandalas · Europa", "titulo": "Labirinto with Floral and Cornucopia Border, folio 16 (recto), from Florilegium (A Book of Flower Studies)", "ano": "1608"}
+{"id": "Mandalas · Europa#423", "artista": "Mandalas · Europa", "titulo": "Gerechtigheid", "ano": "1656"}
+{"id": "Mandalas · Europa#115", "artista": "Mandalas · Europa", "titulo": "De geallieerde Europese vorsten slaan het Fornuis van de Oorlog aan stukken, 1706", "ano": "1674"}
+{"id": "Mandalas · Europa#117", "artista": "Mandalas · Europa", "titulo": "Spotprent op Franse pogingen om de vredesonderhandelingen te saboteren, 1674", "ano": "1674"}
+{"id": "Mandalas · Europa#51", "artista": "Mandalas · Europa", "titulo": "Drawings of the Zodiac", "ano": "16th century"}
+{"id": "Mandalas · Europa#434", "artista": "Mandalas · Europa", "titulo": "Planisphaerium Ptolemaicum, sive, Machina orbium mundi ex hypothesi Ptolemaica in plano disposita", "ano": "1708"}
+{"id": "Mandalas · Europa#435", "artista": "Mandalas · Europa", "titulo": "Planisphaerium Braheum, sive, Structura mundi totius ex hypothesi Tychonis Brahei in plano delineata", "ano": "1708"}
+{"id": "Mandalas · Europa#47", "artista": "Mandalas · Europa", "titulo": "Two Astrologers and a Boy, from Scherzi", "ano": "1735–40"}
+{"id": "Mandalas · Europa#46", "artista": "Mandalas · Europa", "titulo": "The Astrologer and the Young Soldier, from Capricci", "ano": "1740/50"}
+{"id": "Mandalas · Europa#26", "artista": "Mandalas · Europa", "titulo": "Sketch of the Labyrinth of the Villa Pisani", "ano": "1773–1778(?)"}
+{"id": "Mandalas · Europa#27", "artista": "Mandalas · Europa", "titulo": "Pair of Drawings: Sketch of the Labyrinth of the Villa Pisani  and Piazza San Marco with Doges' Palace", "ano": "1773–1778(?)"}
+{"id": "Mandalas · Europa#23", "artista": "Mandalas · Europa", "titulo": "A Man Playing a Harp with other Figures beside a Lake", "ano": "1820"}
+{"id": "Mandalas · Europa#101", "artista": "Mandalas · Europa", "titulo": "Thangka · nº 285", "ano": "1840"}
+{"id": "Mandalas · Europa#422", "artista": "Mandalas · Europa", "titulo": "The celestial country", "ano": "1885"}
+{"id": "Mandalas · Europa#40", "artista": "Mandalas · Europa", "titulo": "L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 1", "ano": "1893/94"}
+{"id": "Mandalas · Europa#43", "artista": "Mandalas · Europa", "titulo": "L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 4", "ano": "1893/94"}
+{"id": "Mandalas · Europa#22", "artista": "Mandalas · Europa", "titulo": "Noa Noa: L'Univers est créé (The Universe is Created)", "ano": "1893–94"}
+{"id": "Mandalas · Europa#42", "artista": "Mandalas · Europa", "titulo": "L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 3", "ano": "1893–94"}
+{"id": "Mandalas · Europa#41", "artista": "Mandalas · Europa", "titulo": "L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 2", "ano": "1893–94, printed and published 1921"}
+{"id": "Mandalas · Europa#33", "artista": "Mandalas · Europa", "titulo": "The Celestial Art · nº 1", "ano": "1894"}
+{"id": "Mandalas · Europa#35", "artista": "Mandalas · Europa", "titulo": "The Celestial Art · nº 2", "ano": "1894"}
+{"id": "Mandalas · Europa#36", "artista": "Mandalas · Europa", "titulo": "The Celestial Art · nº 3", "ano": "1894"}

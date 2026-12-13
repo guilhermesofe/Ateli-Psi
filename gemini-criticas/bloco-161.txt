@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 161 de 162):
+{"id": "Mandalas · Outras tradições#16", "artista": "Mandalas · Outras tradições", "titulo": "Two women of the zodiac standing beneath the signs of Libra and Scorpio · nº 2", "ano": "ca. 1517–20"}
+{"id": "Mandalas · Outras tradições#20", "artista": "Mandalas · Outras tradições", "titulo": "The forger standing by an anvil pulling a man in chains, from \"The various operations of alchemy\"", "ano": "ca. 1540–50"}
+{"id": "Mandalas · Outras tradições#10", "artista": "Mandalas · Outras tradições", "titulo": "Palampore Tree of Life Quilt", "ano": "ca. 1815"}
+{"id": "Mandalas · Outras tradições#9", "artista": "Mandalas · Outras tradições", "titulo": "Árvore da vida pitcher", "ano": "ca. 1865–85"}
+{"id": "Mandalas · Outras tradições#23", "artista": "Mandalas · Outras tradições", "titulo": "Micrographic Design in the Shape of a Labyrinth", "ano": "early 17th century"}
+{"id": "Mandalas · Outras tradições#40", "artista": "Mandalas · Outras tradições", "titulo": "Astrologia, from \"The Seven Liberal Arts\"", "ano": "first half 16th century"}
+{"id": "Mandalas · Outras tradições#21", "artista": "Mandalas · Outras tradições", "titulo": "The Alchemist's Laboratory from Heinrich Khunrath, Amphiteatrum sapientiae aeternae", "ano": "n.d."}
+{"id": "Mandalas · Tibete#34", "artista": "Mandalas · Tibete", "titulo": "Transcendent Buddha Vairocana as a Chakravartin", "ano": "12th century"}
+{"id": "Mandalas · Tibete#33", "artista": "Mandalas · Tibete", "titulo": "Chakrasamvara and His Consort Vajravarahi", "ano": "1450–1500"}
+{"id": "Mandalas · Tibete#7", "artista": "Mandalas · Tibete", "titulo": "The Medicine Buddha Bhaishajyaguru With His Mandala Retinue", "ano": "14th century"}
+{"id": "Mandalas · Tibete#32", "artista": "Mandalas · Tibete", "titulo": "Thousand-Armed Chenresi, a Cosmic Form of the Bodhisattva Avalokiteshvara", "ano": "14th century"}
+{"id": "Mandalas · Tibete#17", "artista": "Mandalas · Tibete", "titulo": "The Wheel of Law (Dharmachakra), from a Set of Initiation Cards (Tsakali)", "ano": "14th/15th century"}
+{"id": "Mandalas · Tibete#8", "artista": "Mandalas · Tibete", "titulo": "Vajrapani Chitta Mandala (Sarvadurgati Parishodhana Tantra)", "ano": "15th century"}
+{"id": "Mandalas · Tibete#19", "artista": "Mandalas · Tibete", "titulo": "Hevajra Mandala · nº 1", "ano": "15th century"}
+{"id": "Mandalas · Tibete#6", "artista": "Mandalas · Tibete", "titulo": "Hevajra and Consort", "ano": "1600s"}
+{"id": "Mandalas · Tibete#20", "artista": "Mandalas · Tibete", "titulo": "Hevajra Mandala · nº 2", "ano": "16th century"}
+{"id": "Mandalas · Tibete#24", "artista": "Mandalas · Tibete", "titulo": "Four Mandalas of the Guhyasamaja Cycle", "ano": "16th century"}
+{"id": "Mandalas · Tibete#4", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 3", "ano": "1700s"}
+{"id": "Mandalas · Tibete#5", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 4", "ano": "1700s"}
+{"id": "Mandalas · Tibete#22", "artista": "Mandalas · Tibete", "titulo": "Lamaist Mandala", "ano": "17th century"}
+{"id": "Mandalas · Tibete#11", "artista": "Mandalas · Tibete", "titulo": "Guru Rinpoche (Padmasambhava) in Multiple Forms, with Peaceful and Wrathful Meditational Deities and Protectors", "ano": "18th century"}
+{"id": "Mandalas · Tibete#31", "artista": "Mandalas · Tibete", "titulo": "Guru Dragpo, Padmasambhava’s Fierce Emanation", "ano": "18th century"}
+{"id": "Mandalas · Tibete#9", "artista": "Mandalas · Tibete", "titulo": "Altar Table with Mandala of Female Tantric Enlightened Being (Vajrayogini)", "ano": "18th/19th century"}
+{"id": "Mandalas · Tibete#10", "artista": "Mandalas · Tibete", "titulo": "Altar Table with Mandala of Amitayus, the Buddha of Infinite Life", "ano": "18th/19th century"}
+{"id": "Mandalas · Tibete#12", "artista": "Mandalas · Tibete", "titulo": "Arhats (Elders) Ajita, Kalika, Kanaka Bharadvaja, and Shri Bhadra, from a Seven-Part Set Portraying the Sixteen Arhats", "ano": "19th century"}
+{"id": "Mandalas · Tibete#14", "artista": "Mandalas · Tibete", "titulo": "Arhats (Elders) Rahula, Pindola Bharadvaja, Nagasena, and Abheda, from a Seven-Part Set Portraying the Sixteen Arhats", "ano": "19th century"}
+{"id": "Mandalas · Tibete#15", "artista": "Mandalas · Tibete", "titulo": "Arhats (Elders) Angaja, Vanavasin, Vajriputra, and Kanakavatsa, from a Seven-Part Set Portraying the Sixteen Arhats", "ano": "19th century"}
+{"id": "Mandalas · Tibete#16", "artista": "Mandalas · Tibete", "titulo": "Arhats (Elders) Bakula, Chudapantaka, Pantaka, and Gopala, from a Seven-Part Set Portraying the Sixteen Arhats", "ano": "19th century"}
+{"id": "Mandalas · Tibete#27", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 6", "ano": "19th century"}
+{"id": "Mandalas · Tibete#28", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 7", "ano": "19th century"}
+{"id": "Mandalas · Tibete#29", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 8", "ano": "19th century"}
+{"id": "Mandalas · Tibete#30", "artista": "Mandalas · Tibete", "titulo": "Thangka · nº 9", "ano": "19th century"}
+{"id": "Mandalas · Tibete#0", "artista": "Mandalas · Tibete", "titulo": "Twenty-three Deity Nairatma Mandala", "ano": "c. 1375"}
+{"id": "Mandalas · Tibete#1", "artista": "Mandalas · Tibete", "titulo": "Sadaksari-Lokesvara Mandala", "ano": "c. 1475–1525"}
+{"id": "Mandalas · Tibete#13", "artista": "Mandalas · Tibete", "titulo": "Hevajra Kapaladhara and Nairatmya in Ritual Embrace (Yab-Yum)", "ano": "c. 1604"}
+{"id": "Mandalas · Tibete#3", "artista": "Mandalas · Tibete", "titulo": "Bodhisattva Vajraraksha", "ano": "c. 900s"}
+{"id": "Mandalas · Tibete#25", "artista": "Mandalas · Tibete", "titulo": "Initiation Card (Tsakalis): Ratnasambhava", "ano": "early 15th century"}
+{"id": "Mandalas · Tibete#2", "artista": "Mandalas · Tibete", "titulo": "Mandala · nº 1", "ano": "early 1700s"}
+{"id": "Mandalas · Tibete#18", "artista": "Mandalas · Tibete", "titulo": "Mandala de Jnanadakini", "ano": "late 14th century"}
+{"id": "Mandalas · Tibete#21", "artista": "Mandalas · Tibete", "titulo": "Mandala de Raktayamari", "ano": "late 14th century"}

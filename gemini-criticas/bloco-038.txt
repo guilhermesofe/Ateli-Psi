@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 38 de 162):
+{"id": "Ernst Ludwig Kirchner#2", "artista": "Ernst Ludwig Kirchner", "titulo": "Cinco mulheres na rua", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#4", "artista": "Ernst Ludwig Kirchner", "titulo": "Street, Berlin", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#5", "artista": "Ernst Ludwig Kirchner", "titulo": "Retrato de Erna Schilling", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#20", "artista": "Ernst Ludwig Kirchner", "titulo": "Cena de rua", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#39", "artista": "Ernst Ludwig Kirchner", "titulo": "Colinas de areia em Engadine", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#40", "artista": "Ernst Ludwig Kirchner", "titulo": "Paisagem com castanheiro", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#66", "artista": "Ernst Ludwig Kirchner", "titulo": "Toilet – Women in Front of the Mirror", "ano": "1913"}
+{"id": "Ernst Ludwig Kirchner#7", "artista": "Ernst Ludwig Kirchner", "titulo": "Praça Potsdam, Berlim", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#15", "artista": "Ernst Ludwig Kirchner", "titulo": "Retrato de Gerda", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#16", "artista": "Ernst Ludwig Kirchner", "titulo": "Ponte sobre o Reno em Colónia", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#31", "artista": "Ernst Ludwig Kirchner", "titulo": "Autorretrato como bebedor", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#35", "artista": "Ernst Ludwig Kirchner", "titulo": "The Railroad Viaduct", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#50", "artista": "Ernst Ludwig Kirchner", "titulo": "In the cafe garden", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#55", "artista": "Ernst Ludwig Kirchner", "titulo": "Two Women on the Street", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#60", "artista": "Ernst Ludwig Kirchner", "titulo": "Women on the Street", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#62", "artista": "Ernst Ludwig Kirchner", "titulo": "Escola de dança", "ano": "1914"}
+{"id": "Ernst Ludwig Kirchner#1", "artista": "Ernst Ludwig Kirchner", "titulo": "Auto-retrato como soldado", "ano": "1915"}
+{"id": "Ernst Ludwig Kirchner#13", "artista": "Ernst Ludwig Kirchner", "titulo": "A Torre Vermelha em Halle", "ano": "1915"}
+{"id": "Ernst Ludwig Kirchner#23", "artista": "Ernst Ludwig Kirchner", "titulo": "Nu de pé com chapéu", "ano": "1915"}
+{"id": "Ernst Ludwig Kirchner#38", "artista": "Ernst Ludwig Kirchner", "titulo": "Banho de soldados", "ano": "1915"}
+{"id": "Ernst Ludwig Kirchner#67", "artista": "Ernst Ludwig Kirchner", "titulo": "Two Nudes on a Blue Sofa", "ano": "1915"}
+{"id": "Ernst Ludwig Kirchner#54", "artista": "Ernst Ludwig Kirchner", "titulo": "Taunus Road", "ano": "1916"}
+{"id": "Ernst Ludwig Kirchner#8", "artista": "Ernst Ludwig Kirchner", "titulo": "Cozinha alpina", "ano": "1918"}
+{"id": "Ernst Ludwig Kirchner#19", "artista": "Ernst Ludwig Kirchner", "titulo": "Tinzenhorn - Desfiladeiro de Zügen perto de Monstein", "ano": "1919"}
+{"id": "Ernst Ludwig Kirchner#72", "artista": "Ernst Ludwig Kirchner", "titulo": "Paisagem de inverno com luar", "ano": "1919"}
+{"id": "Ernst Ludwig Kirchner#25", "artista": "Ernst Ludwig Kirchner", "titulo": "Sad Woman; Standing Female Nude; Nude Girl", "ano": "1921"}
+{"id": "Ernst Ludwig Kirchner#52", "artista": "Ernst Ludwig Kirchner", "titulo": "Interior with painter", "ano": "1921"}
+{"id": "Ernst Ludwig Kirchner#65", "artista": "Ernst Ludwig Kirchner", "titulo": "Mother and Child; Woman and Girl", "ano": "1924"}
+{"id": "Ernst Ludwig Kirchner#30", "artista": "Ernst Ludwig Kirchner", "titulo": "Cabeça do pintor (Auto-retrato)", "ano": "1925"}
+{"id": "Ernst Ludwig Kirchner#42", "artista": "Ernst Ludwig Kirchner", "titulo": "Sertigtal no outono", "ano": "1925"}
+{"id": "Ernst Ludwig Kirchner#48", "artista": "Ernst Ludwig Kirchner", "titulo": "Forest in Winter", "ano": "1925"}
+{"id": "Ernst Ludwig Kirchner#14", "artista": "Ernst Ludwig Kirchner", "titulo": "Ponte de Wiesen", "ano": "1926"}
+{"id": "Ernst Ludwig Kirchner#27", "artista": "Ernst Ludwig Kirchner", "titulo": "Banhistas em Moritzburg", "ano": "1926"}
+{"id": "Ernst Ludwig Kirchner#36", "artista": "Ernst Ludwig Kirchner", "titulo": "Grupo de artistas", "ano": "1926"}
+{"id": "Ernst Ludwig Kirchner#47", "artista": "Ernst Ludwig Kirchner", "titulo": "Street Scene with Hairdresser Salon", "ano": "1926"}
+{"id": "Ernst Ludwig Kirchner#68", "artista": "Ernst Ludwig Kirchner", "titulo": "Straße mit Passanten bei Nachtbeleuchtung", "ano": "1927"}
+{"id": "Ernst Ludwig Kirchner#29", "artista": "Ernst Ludwig Kirchner", "titulo": "Brown Figures in a Café", "ano": "1928"}
+{"id": "Ernst Ludwig Kirchner#10", "artista": "Ernst Ludwig Kirchner", "titulo": "Mulher deitada nua", "ano": "1931"}
+{"id": "Ernst Ludwig Kirchner#18", "artista": "Ernst Ludwig Kirchner", "titulo": "Amazona", "ano": "1931"}
+{"id": "Ernst Ludwig Kirchner#9", "artista": "Ernst Ludwig Kirchner", "titulo": "Arqueiros", "ano": "1935"}

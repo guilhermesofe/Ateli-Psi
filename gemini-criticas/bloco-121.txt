@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 121 de 162):
+{"id": "Théodore Géricault#58", "artista": "Théodore Géricault", "titulo": "Chevaux conduits à l'écorcheur", "ano": "1823"}
+{"id": "Théodore Géricault#20", "artista": "Théodore Géricault", "titulo": "Man with Delusions of Military Command", "ano": "1850"}
+{"id": "Théodore Géricault#43", "artista": "Théodore Géricault", "titulo": "Chat mort", "ano": "1850"}
+{"id": "Théodore Géricault#44", "artista": "Théodore Géricault", "titulo": "Lion in Repose", "ano": "1850"}
+{"id": "Théodore Géricault#47", "artista": "Théodore Géricault", "titulo": "The Old Italian Woman", "ano": "1900"}
+{"id": "Ticiano#52", "artista": "Ticiano", "titulo": "Jacopo Pesaro, Bishop of Paphos, being presented by Pope Alexander VI to Saint Peter", "ano": "1504"}
+{"id": "Ticiano#69", "artista": "Ticiano", "titulo": "Madona com Menino", "ano": "1508"}
+{"id": "Ticiano#35", "artista": "Ticiano", "titulo": "The Gypsy Madonna", "ano": "1510"}
+{"id": "Ticiano#39", "artista": "Ticiano", "titulo": "Retrato de Gerolamo (?) Barbarigo", "ano": "1510"}
+{"id": "Ticiano#70", "artista": "Ticiano", "titulo": "The Virgin and Child between Saint Anthony of Padua and Saint Roch", "ano": "1510"}
+{"id": "Ticiano#57", "artista": "Ticiano", "titulo": "Miracle of the Jealous Husband", "ano": "1511"}
+{"id": "Ticiano#61", "artista": "Ticiano", "titulo": "Descanso na fuga para o Egito", "ano": "1512"}
+{"id": "Ticiano#50", "artista": "Ticiano", "titulo": "As Três Idades do Homem", "ano": "1513"}
+{"id": "Ticiano#30", "artista": "Ticiano", "titulo": "Noli me tangere", "ano": "1514"}
+{"id": "Ticiano#25", "artista": "Ticiano", "titulo": "Salomé", "ano": "1515"}
+{"id": "Ticiano#29", "artista": "Ticiano", "titulo": "Violante", "ano": "1515"}
+{"id": "Ticiano#41", "artista": "Ticiano", "titulo": "Vanity", "ano": "1515"}
+{"id": "Ticiano#48", "artista": "Ticiano", "titulo": "Retrato de um Homem", "ano": "1515"}
+{"id": "Ticiano#62", "artista": "Ticiano", "titulo": "Lucretia and her Husband Lucius Tarquinius Collatinus", "ano": "1515"}
+{"id": "Ticiano#44", "artista": "Ticiano", "titulo": "The Bravo", "ano": "1517"}
+{"id": "Ticiano#27", "artista": "Ticiano", "titulo": "The Worship of Venus", "ano": "1518"}
+{"id": "Ticiano#24", "artista": "Ticiano", "titulo": "Venus Anadyomene", "ano": "1520"}
+{"id": "Ticiano#34", "artista": "Ticiano", "titulo": "Man with a Glove", "ano": "1520"}
+{"id": "Ticiano#55", "artista": "Ticiano", "titulo": "Madonna of the Rabbit", "ano": "1530"}
+{"id": "Ticiano#58", "artista": "Ticiano", "titulo": "Aldobrandini Madonna", "ano": "1532"}
+{"id": "Ticiano#26", "artista": "Ticiano", "titulo": "Portrait of Charles V with a Dog", "ano": "1533"}
+{"id": "Ticiano#66", "artista": "Ticiano", "titulo": "Portrait of Alfonso d'Avalos, Marchese del Vasto, in Armor with a Page", "ano": "1533"}
+{"id": "Ticiano#31", "artista": "Ticiano", "titulo": "Portrait of Isabella d'Este", "ano": "1535"}
+{"id": "Ticiano#54", "artista": "Ticiano", "titulo": "A Apresentação da Virgem Maria", "ano": "1536"}
+{"id": "Ticiano#65", "artista": "Ticiano", "titulo": "Portrait of Eleonora Gonzaga della Rovere", "ano": "1537"}
+{"id": "Ticiano#59", "artista": "Ticiano", "titulo": "Retrato de Cardinal Pietro Bembo", "ano": "1539"}
+{"id": "Ticiano#47", "artista": "Ticiano", "titulo": "São João Batista", "ano": "1540"}
+{"id": "Ticiano#56", "artista": "Ticiano", "titulo": "Portrait of the Vendramin Family", "ano": "1540"}
+{"id": "Ticiano#32", "artista": "Ticiano", "titulo": "Retrato de Clarissa Strozzi", "ano": "1542"}
+{"id": "Ticiano#40", "artista": "Ticiano", "titulo": "Coroação de Cristo com espinhos", "ano": "1542"}
+{"id": "Ticiano#46", "artista": "Ticiano", "titulo": "Retrato de Pope Paul III", "ano": "1543"}
+{"id": "Ticiano#71", "artista": "Ticiano", "titulo": "Ecce Homo", "ano": "1543"}
+{"id": "Ticiano#75", "artista": "Ticiano", "titulo": "Retrato de Pietro Aretino", "ano": "1545"}
+{"id": "Ticiano#43", "artista": "Ticiano", "titulo": "Retrato de Charles V", "ano": "1548"}
+{"id": "Ticiano#64", "artista": "Ticiano", "titulo": "Retrato de Isabel de Portugal", "ano": "1548"}
