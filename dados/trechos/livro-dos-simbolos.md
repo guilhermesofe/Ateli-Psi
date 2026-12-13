@@ -4285,3 +4285,703 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "A própria abertura da concha evoca as maravilhas da revelação e da encarnação. E o fecho da concha: processo oculto, reticência e isolamento; «fechar na concha», um desenhar de fronteiras, uma reunião interna; ser «secreto e contido em si, e solitário como uma ostra» (Dickens, «A Christmas Carol», 260)."
 
+
+## Bloco 10 — (Aracnídeos e Insectos: ESCORPIÃO a ESCARAVELHO | Livro pp. pp. 218–237)
+
+- Total do Bloco 10: 32 trechos (24 legenda / 8 base) — Trechos 347–378
+- Total acumulado (O Livro dos Símbolos): 378 trechos
+
+### Trecho 347 — A ponte entre as profundezas e a terra firme
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCORPIÃO (p. 218)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O escorpião, vindo do mar para a terra, figura a capacidade de atravessar transições fundamentais.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** escorpião, mar, terra, transição, evolução, Selket; acervo: Mandalas · Europa, Saint Simon with the zodiac sign scorpion
+- **Imagens do livro:** 1. Guardiã da entrada, a deusa-escorpião Selket, bronze, 1539–1295 a. C., Egipto [fora do acervo]; 2. Escorpião, o oitavo signo do zodíaco, ilustração de manuscrito, século XVIII, EUA [fora do acervo]
+- **Citação completa:**
+
+> "Desde os tempos mais remotos que o escorpião tem representado a ponte entre as profundezas fluidas e a terra firme."
+
+### Trecho 348 — Selket recebe o sol poente
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCORPIÃO (p. 218)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A deusa-escorpião egípcia acompanha o sol na descida ao submundo e no renascer do dia.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** escorpião, Selket, sol poente, submundo, renascimento, jarros canópicos, Ísis
+- **Citação completa:**
+
+> "Os seus braços humanos estão estendidos para receberem o sol poente, mediando a sua descida ao submundo do qual emergirá renovada ao nascer do dia."
+
+### Trecho 349 — Cheia de escorpiões está a minha mente
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCORPIÃO (p. 218)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** Na tradição cristã e em Shakespeare, o escorpião figura as subversões compulsivas da consciência.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** escorpião, diabo, Macbeth, ambição, compulsão, morte espiritual
+- **Citação completa:**
+
+> "Macbeth, de Shakespeare, envenenado por ambições assassinas, lamenta, «Oh, cheia de escorpiões está a minha mente, querida esposa» (3.2.43)."
+
+### Trecho 350 — Mata-se com o seu próprio dardo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCORPIÃO (p. 218)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Veneno, antídoto e panaceia: o escorpião figura a psique que se destrói e se regenera.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** escorpião, veneno, antídoto, Grande Mãe, alquimia, auto-regeneração
+- **Citação completa:**
+
+> "Como a psique, ao transformar a sua matéria-prima – veneno, antídoto e panaceia; auto-destruíndo-se e auto-regenerando-se – miticamente, o escorpião «mata-se com o seu próprio dardo», e ressuscita-se de novo."
+
+### Trecho 351 — O tempo do escorpião
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCORPIÃO (p. 218)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O escorpião penetra as profundezas plutonianas da psique, ricas e perigosas, até à transmutação.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** escorpião, Escorpião (zodíaco), profundezas plutonianas, alquimia, ouro; acervo: Mandalas · Europa, Game Piece with Zodiac Sign of Cancer or Scorpio
+- **Citação completa:**
+
+> "Ao buscar a escuridão, o escorpião significa a penetração das profundezas plutonianas da psique, plenas de riquezas e perigos. [...] Por isso se diz que os alquimistas celebraram o «tempo do escorpião», quando os metais base se transformaram em ouro."
+
+### Trecho 352 — A aranha no centro da sua teia
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 220)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A teia evoca todas as matrizes intrincadas e efémeras da vida visível e invisível.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** aranha, teia, magia, matriz, efemeridade
+- **Imagens do livro:** 1. Aranha, de Louise Bourgeois, aguarela e tinta sobre papel, 1994 [fora do acervo]; 2. Hokusai, aranha monstruosa, ilustração de livro [fora do acervo]; 3. Tatuagem de aranha, pintura de George Burchett, princípio do século XX [fora do acervo]; 4. Amuleto em gargantilha com aranha e teia, concha, Período Woodland (1300–1500 d. C.) [fora do acervo]; 5. Odilon Redon, The Smiling Spider (1881) [fora do acervo]
+- **Citação completa:**
+
+> "Todas as intrincadas e efémeras matrizes da vida visível e invisível são evocadas pela aranha e pela sua cativante teia."
+
+### Trecho 353 — Uma tecelã, subtil e indispensável
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 220)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Louise Bourgeois viu na aranha a mãe tecelã.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** aranha, mãe, tecelã, Louise Bourgeois [fora do acervo], criatividade e predação
+- **Citação completa:**
+
+> "A artista Louise Bourgeois comparou a aranha à sua mãe, «uma tecelã», e chamou-lhe «subtil, indispensável, asseada e útil» (Sischy)."
+
+### Trecho 354 — Aracne e Atena
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 220)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** A tecelã que desafiou a deusa foi transformada em aranha.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** aranha, Aracne, Atena, tecelagem, hybris, metamorfose; acervo: Peter Paul Rubens, Pallas and Arachne (1637)
+- **Citação completa:**
+
+> "Aracne, de quem as aranhas herdaram o nome aracnídeo, era uma criada que tinha tal dom para tecer que desafiou de forma altiva a deusa Atena para uma competição em que as suas tapeçarias foram julgadas iguais."
+
+### Trecho 355 — Mistérios macabros da Mãe Terrível
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 220)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A aranha personifica a morte e a dissolução da Mãe Terrível.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** aranha, Mãe Terrível, morte, dissolução, teia
+- **Citação completa:**
+
+> "De facto, a aranha personifica os mistérios macabros da morte e da dissolução da Mãe Terrível, em que a sua teia suporta tal tensão e recuo que é à prova da luta das suas vítimas."
+
+### Trecho 356 — Tecendo os fios da vitalidade e da devastação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 222)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A aranha é a natureza que tece sem cessar vida e destruição; os fios dos sonhos alimentam a alma.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** aranha, natureza, sonhos, fios, teia, transformação
+- **Citação completa:**
+
+> "Sem rogar perdões, a aranha é a natureza, tecendo eternamente os fios da vitalidade e da devastação. [...] De igual modo, os fios que representam sinais em sonhos ou em visões, vibram com significados que podem ser compreendidos, alimentando a alma e as suas transformações."
+
+### Trecho 357 — Um poder elemental profundamente arcaico
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARATA (p. 224)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A barata escorrega pelas paredes das nossas defesas e reaparece sempre.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** barata, ctónico, primitivo, repressão, defesas
+- **Imagens do livro:** 1. Barata antiga engastada em âmbar, cerca de 90 milhões de anos, Novo México [fora do acervo]; 2. Catherine Chalmers, Enforcamento, Série Execuções (2000) [fora do acervo]
+- **Citação completa:**
+
+> "A barata representa um poder elemental profundamente arcaico, enraizado e adaptável que, escorregando pelas paredes das nossas defesas, prolifera no ctónico e no primário, ilude as nossas tentativas calculadas de o reprimir e que, desaparecendo de uma sala da nossa existência aparece inevitavelmente noutra."
+
+### Trecho 358 — Antecessor venerável
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARATA (p. 224)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** Muitos reconhecem na barata um espírito protector ligado aos primórdios ancestrais.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** barata, ancestralidade, espírito protector, sobrevivência, continuidade
+- **Citação completa:**
+
+> "No entanto, muitos há que reconhecem na barata um antecessor venerável que está ligado aos primórdios ancestrais, a um espírito protector dos lares, sendo augúrio de boa sorte, e mentor de adaptações a tudo."
+
+### Trecho 359 — Visitante do submundo dos sonhos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARATA (p. 224)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, a barata pode assinalar a activação de um complexo antigo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** barata, sonhos, submundo, complexo, regressão, arquétipo
+- **Citação completa:**
+
+> "A barata é também um visitante frequente do submundo dos nossos sonhos, muitas vezes assinalando a activação de um complexo antigo ou de uma regressão iminente pela sua presença antiga."
+
+### Trecho 360 — As formigas ajudam Psique
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FORMIGA (p. 226)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** No mito de Psique e Eros, as formigas fazem o trabalho meticuloso da alma.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** formiga, Psique, Eros, trabalho, sementes; acervo: John William Waterhouse, Psyche Opening the Golden Box (1904)
+- **Imagens do livro:** 1. Formigas aos pés da Sagrada Família, iluminura de manuscrito, 1461–1500, Espanha [fora do acervo]; 2. Formigueiros sagrados adornados por devotos na Índia [fora do acervo]
+- **Citação completa:**
+
+> "Por exemplo, no mito grego de Psique e Eros, as formigas minúsculas representam o trabalho meticuloso que ajuda Psique, ou a alma, a resolver as sementes da sua relação ao princípio divino do Amor (von Franz, 116ss)."
+
+### Trecho 361 — Olhai para a formiga, ó preguiçoso
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FORMIGA (p. 226)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A diligência da formiga inspirou Salomão e a ética do trabalho.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** formiga, Salomão, trabalho, sabedoria, diligência, Esopo
+- **Citação completa:**
+
+> "Essa diligência inspirou Salomão nas escrituras hebraicas em que urgia, «Olhai para a formiga, seu preguiçoso, e aprendei com os seus modos, ganhando sabedoria.»"
+
+### Trecho 362 — Reunir pedaço a pedaço
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FORMIGA (p. 226)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Entre os navajos, a formiga recolhe os fragmentos do corpo do herói.
+- **Uso:** base
+- **Tipo:** mito
+- **Cruzamentos:** formiga, navajo, herói, fragmentação, integração, dissociação
+- **Citação completa:**
+
+> "Na demanda pelo herói dos navajos, é a formiga que ajuda a recolher os fragmentos despedaçados do corpo do herói (ibid., 23), sugerindo a capacidade que a psique tem de, pedaço a pedaço, reunir substância dissociada em matéria coesa."
+
+### Trecho 363 — A porta para o mundo debaixo da terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FORMIGA (p. 226)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Calasso: nada é mais perigoso e delicado do que um formigueiro.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** formiga, formigueiro, serpente, submundo, sacrifício, Calasso
+- **Citação completa:**
+
+> "«Nada é mais perigoso e delicado do que um formigueiro. Está no ouvido da terra. É o sítio onde ficam os restos e os sacrifícios. É o lar da serpente. É a porta de entrada para o mundo debaixo da terra» (Calasso, 207)."
+
+### Trecho 364 — Um processo de aquecimento alquímico
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ABELHA-DO-MEL (p. 228)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Fazer mel é uma arte criativa que nasce entre o sol e a flor.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** abelha, mel, sol, flor, alquimia, criação; acervo: Pieter Bruegel, The Beekeepers and the Birdnester (1568)
+- **Imagens do livro:** 1. Hieróglifo de «Nesu-bit» («O da junça e da abelha»), pedra, XII dinastia [fora do acervo]; 2. Apanhador de mel, pintura em gruta em La Araña, Espanha [fora do acervo]; 3. Pieter Bruegel, Os Apicultores (pormenor) = no acervo: Pieter Bruegel, The Beekeepers and the Birdnester (1568); 4. Enxame de abelhas ataca ladrões de mel numa gruta díctea, ânfora grega, ca. 550 a. C. [fora do acervo]
+- **Citação completa:**
+
+> "A criação de mel, é uma arte criativa que gera mundos, é essencialmente um «processo de aquecimento» alquímico que se inicia profundamente, algures na interacção entre o sol e a flor, onde se formam néctar e pólen."
+
+### Trecho 365 — A grande colmeia no centro da terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ABELHA-DO-MEL (p. 228)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Os antigos ligavam as abelhas à Grande Mãe e a uma colmeia universal que gera deuses.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** abelha, colmeia, Grande Mãe, Zeus, Dioniso, caverna
+- **Citação completa:**
+
+> "Os nossos antepassados associavam abelhas e cavernas à nutrição de jovens deuses ambivalentes, como Zeus e Dioniso, ou à criação da terra; ou imaginavam uma colmeia universal no centro da terra; ou tinham visões de uma grande colmeia produzindo deuses, deusas e humanos (Andrews, 116)."
+
+### Trecho 366 — Mel na pedra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ABELHA-DO-MEL (p. 228)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Como o mel no favo, a alma é a essência divina num recipiente terrestre.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** abelha, mel, favo, Cristo, alma, corpo
+- **Citação completa:**
+
+> "É assim que surge a referência a Cristo como «mel na pedra», porque a alma está para o corpo como o mel está para o favo – a essência divina alojada num recipiente terrestre (Salmo 81:16)."
+
+### Trecho 367 — Eros, mel amargo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ABELHA-DO-MEL (p. 230)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Cupido, ladrão de mel, fere com doçura e agonia.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** abelha, mel, Eros, Cupido, desejo, alquimia, Paracelso
+- **Citação completa:**
+
+> "Os poetas primitivos, descreviam eros como «mel amargo» porque Cupido, o ladrão de mel, feria com flechas que intoxicavam tanto com a doçura como com a agonia do desejo sexual, cujo resultado último é a geração de vida."
+
+### Trecho 368 — Onde há pessoas há Budas
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOSCA/MOSQUITO (p. 232)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Os haikus de Issa abrem o verbete com humor e compaixão.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** mosca, mosquito, Issa, haiku, Buda
+- **Imagens do livro:** 1. A mosca como zelo militar, ornamentos dourados, XVIII dinastia, Egipto [fora do acervo]; 2. A mosca como diabo, Dictionnaire Infernal de Colin de Plancy, 1863 [fora do acervo]; 3. Máscara de mosquito de um xamã tlingit, ca. 1830–50, Alasca [fora do acervo]
+- **Citação completa:**
+
+> "Onde há pessoas / Há moscas, e também / Há Budas / Issa"
+
+### Trecho 369 — Como uma mosca à porta do coração
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOSCA/MOSQUITO (p. 232)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** A mosca tornou-se criatura do diabo; Baal-Zebub, Senhor das Moscas, virou Satanás.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** mosca, diabo, Baal-Zebub, Talmude, Satanás, mal; acervo: Georges de La Tour, The Hurdy-gurdy Player With A Fly (1625)
+- **Citação completa:**
+
+> "Os comportamentos de sobrevivência que convergem com o seu papel na transmissão de doenças fatais, fez com que a mosca fosse miticamente considerada como uma criatura do diabo e por ele possuída: «O espírito maligno está como uma mosca à porta do coração humano», diz o Talmude (ERE, 2:299)."
+
+### Trecho 370 — Uma mosca zumbiu quando eu morri
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOSCA/MOSQUITO (p. 232)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Ao contrário da borboleta, a mosca lembra a nossa redução a carcaças.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** mosca, morte, borboleta, alma, Emily Dickinson, carcaça
+- **Citação completa:**
+
+> "Enquanto a beleza angelical da borboleta significa a alma que transcende o corpo na morte, a mosca recorda-nos a nossa redução a carcaças: «Uma mosca zumbiu quando eu morri», diz o início de um poema de Emily Dickinson."
+
+### Trecho 371 — O zumbido da matéria reprimida
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOSCA/MOSQUITO (p. 232)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Na alquimia, a mosca pertence ao nigredo e ao que apodrece reprimido.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** mosca, nigredo, alquimia, putrefacção, repressão, sombra
+- **Citação completa:**
+
+> "Na alquimia, a mosca seria um aspecto do nigredo, relativa a coisas de pestilência, desordem e sujidade, e com o «zumbido» que se sente perto de matéria podre ou reprimida há muito."
+
+### Trecho 372 — Psique, as mutações da alma
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BORBOLETA/TRAÇA (p. 234)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** A borboleta, Psique, significa a metamorfose física e as mutações da alma.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** borboleta, Psique, alma, metamorfose, amor; acervo: Albrecht Dürer, The Holy Family with the Butterfly (1495)
+- **Imagens do livro:** 1. William Blake, For Children: The Gates of Paradise (1793), «pupa» humana [fora do acervo]; 2. Borboleta como o espírito do amor jovem, Bahram-e Sofrekesh, persa, ca. 1640 [fora do acervo]; 3. Borboleta dourada de Micenas, ca. 1600 a. C. [fora do acervo]
+- **Citação completa:**
+
+> "Desde tempos antigos que a borboleta, Psique, tem significado, não apenas os mistérios da metamorfose física, como as mais enternecedoras mutações da alma."
+
+### Trecho 373 — O renascimento da alma saindo da crisálida
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BORBOLETA/TRAÇA (p. 234)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A crisálida é vaso alquímico: recipiente e objecto da transformação.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** borboleta, crisálida, vaso alquímico, renascimento, transformação; acervo: Odilon Redon, Butterflies (1910)
+- **Citação completa:**
+
+> "Como um vaso alquímico, a crisálida é simultaneamente o recipiente «dourado» (chryseos) da transformação e o objecto transformado; agitando-se suavemente ao vento, não dá qualquer sinal exterior do desenvolvimento escondido no interior, enquanto as suas antigas formas se dissolvem e o tecido embrionário é restruturado."
+
+### Trecho 374 — A sombra da borboleta
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BORBOLETA/TRAÇA (p. 234)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** O voo oscilante sugere o cintilar do fogo e a inconstância do desejo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** borboleta, traça, desejo, ansiedade, fogo, estrelas; acervo: Paul Klee, Dance of the Moth (1923)
+- **Citação completa:**
+
+> "A sombra da borboleta e da traça está no seu movimento oscilante que tem sugerido não apenas o cintilar do fogo e das estrelas, como o errático, a ansiedade ou a inconstância do desejo."
+
+### Trecho 375 — A atracção fatal da traça pela luz
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BORBOLETA/TRAÇA (p. 234)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** A fragilidade da borboleta e a atracção da traça pela luz tornaram-nas imagem do desejo ardente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** traça, borboleta, luz, desejo ardente, Eros e Psique, fragilidade
+- **Citação completa:**
+
+> "No entanto, a fragilidade e o carácter transiente da traça e da borboleta, que pode viver de algumas horas a alguns meses; o brilho floral das cores da borboleta, o facto de beber néctares fragrantes e a maneira como os grãos amanteigados de pólen aderem ao seu corpo; a atracção fatal da traça pela luz, têm feito destas criaturas uma imagem refinadamente potente do desejo ardente."
+
+### Trecho 376 — Khepri impulsiona o sol
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCARAVELHO (p. 236)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O escaravelho sagrado personifica Khepri, que tira o sol da escuridão do submundo.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** escaravelho, Khepri, sol, submundo, Livro dos Mortos, Nut
+- **Imagens do livro:** 1. Khepri emerge com o sol nascente, O Livro dos Mortos de Anhai, XX dinastia [fora do acervo]; 2. Khepri no túmulo de Nefertari, XIX dinastia, Vale das Rainhas [fora do acervo]
+- **Citação completa:**
+
+> "Este «escaravelho sagrado» personifica o deus egípcio Khepri que impulsiona o sol para fora da escuridão do submundo e através do céu na sua jornada diurna (Quirke, 35–6)."
+
+### Trecho 377 — Dar forma, passar a existir
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCARAVELHO (p. 236)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Khepri sugere um inconsciente que impele o consciente para os seus despertares.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** escaravelho, Khepri, consciência solar, inconsciente, criatividade
+- **Citação completa:**
+
+> "Mas a escuridão de Khepri sugere também que há uma força invisível que sustenta as energias solares, um inconsciente que impele o consciente para os seus despertares e formas discriminadas, para a criatividade e para o movimento perpétuo."
+
+### Trecho 378 — O coração na balança de Maet
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCARAVELHO (p. 236)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** Os corações-escaravelho protegiam o morto na pesagem do coração.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** escaravelho, coração, Maet, balança, juízo, amuleto; acervo: Mandalas · Mundo islâmico, Scaraboid: Cow Head with Rosette
+- **Citação completa:**
+
+> "Há textos funerários que esclarecem a noção de que na morte, o coração, considerado o centro da vida, dos sentimentos, da acção e da memória, seria posto numa balança contra uma pena da deusa Maet, deusa da ordem e da proporção."
+
+
+## Bloco 11 — (Pássaros: PÁSSARO a PAVÃO | Livro pp. 238–261)
+
+- Total do Bloco 11: 24 trechos (20 legenda / 4 base) — Trechos 379–402
+- Total acumulado (O Livro dos Símbolos): 402 trechos
+
+### Trecho 379 — Um elo entre céu e terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÁSSARO (p. 238)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O pássaro como mediador entre consciente e inconsciente: chave para todo o bestiário alado do acervo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pássaro, voo, alma, anima, mediação; acervo: Franz Marc, Birds (1914)
+- **Imagens do livro:** 1. Escultura em marfim de mamute de uma ave aquática, 30 000 anos, Hohle Fels, vale do rio Ach, Alemanha [fora do acervo]; 2. Habib Allah, pormenor de A Linguagem dos Pássaros (Mantiq al-Tayr), de Farid al-Din Attar, ca. 1600, Irão [fora do acervo]
+- **Citação completa:**
+
+> "Os pássaros formam um elo entre céu e terra, entre consciente e inconsciente,"
+
+### Trecho 380 — A imaginação tem asas
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÁSSARO (p. 240)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Tudo o que é alado nos liga ao além; a imaginação é ela própria alada.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** asas, anjo, Espírito Santo, Mercúrio, xamã, imaginação; acervo: Paul Klee, Bird Wandering Off (1926)
+- **Citação completa:**
+
+> "Todo o género de coisa alada nos une com o mundo do além"
+
+### Trecho 381 — A nossa alma de pássaro
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÁSSARO (p. 240)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O canto e a migração como imagem da alma que nos orienta na viagem da vida.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** canto, migração, instinto, viagem, Rilke; acervo: Giotto, Sermon to the Birds (fresco) (1295)
+- **Citação completa:**
+
+> "Neste diálogo de ascender e descer, de escutar e expressar, encontramos a nossa alma de pássaro que nos guia na nossa viagem."
+
+### Trecho 382 — Leve como uma pena
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PENA (p. 242)
+- **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
+- **Âncora editorial (Ateliê Psi):** A pena de Maet e a pesagem do coração: a medida da vida equilibrada.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pena, Maet, pesagem do coração, juízo, ordem cósmica, Egipto
+- **Imagens do livro:** 1. Pena de animal voador em fóssil de calcário, Baviera [fora do acervo]; 2. Chapéu de guerra do Chefe Vitelo Amarelo, arapaho [fora do acervo]; 3. Maet com a pena de avestruz, relevo egípcio, XIX dinastia [fora do acervo]
+- **Citação completa:**
+
+> "No antigo Egipto, as penas de avestruz eram o hieróglifo de Maet, a deusa da ordem."
+
+### Trecho 383 — Correntes invisíveis e perceptíveis
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PENA (p. 242)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A pena como sensor das energias psíquicas e da inspiração (von Franz).
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pena, brisa, intuição, inspiração, contos de fadas, von Franz; acervo: Ernst Ludwig Kirchner, Dodo com um chapéu de plumas (1911)
+- **Citação completa:**
+
+> "As penas são sensíveis à mais leve brisa e são portanto emblemas da capacidade que a psique tem de captar as «correntes invisíveis e perceptíveis» (von Franz, 49)."
+
+### Trecho 384 — As cores das penas no opus
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PENA (p. 242)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Nigredo, albedo e rubedo lidos na plumagem da ave do espírito.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** pena, alquimia, nigredo, albedo, rubedo, ave do espírito
+- **Citação completa:**
+
+> "Na alquimia, o estado do opus era dado pela coloração das penas da ave do espírito:"
+
+### Trecho 385 — Sinal de renovação depois da inundação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete POMBA (p. 244)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A pomba do dilúvio como imagem da renovação após o caos.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** pomba, dilúvio, ramo de oliveira, renovação, Noé; acervo: John Everett Millais, The Return of the Dove to the Ark (1851)
+- **Imagens do livro:** 1. Ferdinand von Wright, pomba branca (pormenor) [fora do acervo]; 2. Purgatio, De sapientia veterum philosophorum, séc. XVIII [fora do acervo]; 3. Pomba do Espírito Santo, Santíssima Trindade, séc. XIV, Itália [fora do acervo]; 4. Relevo grego de sepultura com pombas, séc. V a. C. [fora do acervo]
+- **Citação completa:**
+
+> "Nos mitos da Babilónia e do judaísmo, uma pomba sobrevoa as águas que descem do dilúvio e regressa com um ramo de oliveira, sinal de renovação depois da inundação."
+
+### Trecho 386 — A mediadora do casamento
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete POMBA (p. 244)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** A pomba alquímica une as aspirações elevadas à vida afectiva profunda: coniunctio.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pomba, alquimia, alma, nigredo, coniunctio, Espírito Santo; acervo: Hilma af Klint, The Dove (1915)
+- **Citação completa:**
+
+> "Desde sempre, a pomba prolífica foi associada à atracção e à devoção mística e erótica que une as coisas em união fértil."
+
+### Trecho 387 — A alma luminosa que parte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete POMBA (p. 246)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** A pomba como emissário sobrenatural e alma que parte para a eternidade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pomba, alma, morte, eternidade, inspiração; acervo: Pierre Puvis de Chavannes, The pigeon (1871)
+- **Citação completa:**
+
+> "No entanto, durante milhares de anos, o som efusivo do rápido bater de asa dos pombos, tem significado o advento de um emissário sobrenatural, a inspiração salvadora que se acende do nada em alturas de crise ou como a alma luminosa que parte, batendo asas para a eternidade."
+
+### Trecho 388 — Pastores de mistérios velados
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CORVO/GRALHA (p. 248)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O corvo como trickster e voz da sombra que responde à nossa evocação.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** corvo, trickster, sombra, demónio, mistério; acervo: Caspar David Friedrich, Woman with a Raven at an Abyss (1803)
+- **Imagens do livro:** 1. Joseph Cornell, Sem Título, colagem, 1970 [fora do acervo]; 2. Corvos, biombo, período Edo, Japão [fora do acervo]
+- **Citação completa:**
+
+> "Eles despertam em nós um espírito dos elementos de plumagem negra – um demónio – que responde à nossa evocação com um grasnar rouco de reconhecimento."
+
+### Trecho 389 — Pensamento e Memória
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CORVO/GRALHA (p. 248)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Hugin e Munin, os corvos de Odin, como xamãs que sondam sob a superfície.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** corvo, Odin, Hugin, Munin, pensamento, memória, xamã; acervo: Caspar David Friedrich, Árvore de Corvos (1822)
+- **Citação completa:**
+
+> "Os famosos corvos do deus nórdico Odin, Hugin e Munin («Pensamento» e «Memória») vagueiam como xamãs pelos «nove mundos»,"
+
+### Trecho 390 — Reduzido aos ossos da veracidade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CORVO/GRALHA (p. 250)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O corvo do nigredo evoca a mortificação psicológica.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** corvo, nigredo, caput corvi, sol negro, mortificação, alquimia; acervo: Vincent van Gogh, Campo de Trigo com Corvos (1890)
+- **Citação completa:**
+
+> "Representados por imagens de um corvo empoleirado no ombro de um esqueleto que está sobre um sol negro ou imagens dos pássaros a rapinar um campo de cadáveres humanos, eles evocam a mortificação, no sentido mais profundo, de ser reduzido aos ossos da veracidade psicológica."
+
+### Trecho 391 — O que voa longe e vê longe
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FALCÃO (p. 252)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** O falcão como imagem da realeza divina e do olhar soberano.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** falcão, Hórus, faraó, realeza, sol, visão
+- **Imagens do livro:** Imagens de falcão do verbete (Egipto, Hórus) [fora do acervo]
+- **Citação completa:**
+
+> "Um dos símbolos mais antigos da monarquia no Egipto e na cultura humana, foi o falcão que voa longe e vê longe."
+
+### Trecho 392 — O voo da intuição
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FALCÃO (p. 252)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O peregrino como espírito da peregrinação e da intuição que revela o caminho.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** falcão peregrino, peregrinação, intuição, barca-solar, inconsciente
+- **Citação completa:**
+
+> "O peregrino representaria o voo da intuição que revela o caminho para locais distantes de experiências,"
+
+### Trecho 393 — O espírito a tomar o coração
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FALCÃO (p. 252)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Subida espiralada e mergulho: ascese contemplativa e captura do coração pelo espírito.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** falcão, ascese, espírito, coração, soma, Hórus, ba
+- **Citação completa:**
+
+> "os místicos têm comparado o voo espiralado em subida do falcão à ascese contemplativa e têm considerado o seu mergulho sobre as presas como o espírito a tomar o coração humano."
+
+### Trecho 394 — O ser invisível que vê na escuridão
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOCHO (p. 254)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O mocho como consciência apurada e terror nocturno.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** mocho, escuridão, visão, Atena, morte; acervo: Caspar David Friedrich, An owl on a bare tree (1834)
+- **Imagens do livro:** Imagens de mocho do verbete (gruta Chauvet e outras) [fora do acervo]; = no acervo: Hieronymus Bosch, The Owls' Nest
+- **Citação completa:**
+
+> "Não é portanto surpresa que os mochos se tenham tornado símbolos de consciência apurada – o ser invisível que vê na escuridão,"
+
+### Trecho 395 — Os poderes da transformação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOCHO (p. 254)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Mocho e Grande Deusa: morte e regeneração no mesmo ciclo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** mocho, Grande Deusa, Gimbutas, morte, regeneração; acervo: Édouard Manet, Coruja morta (1881)
+- **Citação completa:**
+
+> "Mas muitas vezes, os poderes da morte são também os poderes da transformação, e o mocho é simbolicamente associado à renovação da vida que está miticamente implícita na morte."
+
+### Trecho 396 — Para lá do véu da escuridão
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOCHO (p. 254)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A sabedoria do mocho inclui a capacidade de viver na escuridão.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** mocho, sabedoria, Atena, bruxas, xamãs, escuridão; acervo: Hieronymus Bosch, The Owls' Nest (1600)
+- **Citação completa:**
+
+> "No folclore, na tradição tribal e na mitologia, a história natural do mocho convida-nos a imaginar o que estará para lá do véu da escuridão."
+
+### Trecho 397 — A luta heróica contra a dissolução
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁGUIA (p. 256)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Águia e sol nascente: ascensão soberana contra os poderes da dissolução.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** águia, sol, alvorada, ascensão, herói, águas escuras
+- **Imagens do livro:** 1. Chong Hong-Nae, A Grande Águia Solar, 1720, Coreia [fora do acervo]; 2. Águia de cauda branca em voo, Noruega [fora do acervo]; 3. Águia Guerreira Asteca, Templo Mayor, 1480 [fora do acervo]
+- **Citação completa:**
+
+> "A ave magnífica e o círculo majestoso são parceiros, cada um evocativo de uma ascensão soberana, da ferocidade da natureza e da luta heróica e solitária contra os poderes da dissolução."
+
+### Trecho 398 — Perspectiva sublimada
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁGUIA (p. 256)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O ninho da águia como emblema do espírito e da vista dominante.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** águia, ninho, espírito, altura, Grande Espírito, Oglala
+- **Citação completa:**
+
+> "O ninho da águia, enorme e feito de grandes ramos, galhos e erva, no cimo de uma árvore ou de um penhasco, é o emblema da qualidade aérea do espírito, perspectiva sublimada e vista dominante."
+
+### Trecho 399 — Como uma Fénix
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁGUIA (p. 258)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na alquimia, a ascensão tem de descer de novo: subir ao sol e mergulhar nas águas profundas.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** águia, alquimia, prima materia, ascensão, descida, Fénix
+- **Citação completa:**
+
+> "Os alquimistas acreditavam que a ascensão tem de ter resposta do seu oposto, o que significa que as iluminações mais elevadas têm de descer à incorporação integral e serem aplicadas."
+
+### Trecho 400 — Pássaro da imortalidade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PAVÃO (p. 260)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O pavão como ave solar e símbolo cristão da ressurreição.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pavão, imortalidade, olhos, ressurreição, Fénix; acervo: Paul Gauguin, Matamoe (Death), Landscape with Peacocks (1892)
+- **Imagens do livro:** 1. O Rei Pavão, rolo, dinastia Song do Norte [fora do acervo]; 2. Ustad Mansur, Pavão, 1610, Índia [fora do acervo]; 3. O Pavão, Splendor Solis, ca. 1531-2 [fora do acervo]
+- **Citação completa:**
+
+> "O pavão, pássaro da imortalidade, entroniza os mortais, com os seus múltiplos «olhos» a sugerir a sua visão inigualável e o omnividente eterno."
+
+### Trecho 401 — Exemplo de orgulho e desgraça
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PAVÃO (p. 260)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** A cauda como cortejo e vaidade: o pavão dos moralizadores.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pavão, cauda, vaidade, orgulho, ambivalência; acervo: Rembrandt, Natureza Morta com Pavões (1636)
+- **Citação completa:**
+
+> "A sua cauda impressionante é uma demonstração para cortejar as fêmeas, mas é também assaz conspícua, tornando o pavão vulnerável a predadores e a moralizadores que vêem nela um exemplo de orgulho e desgraça."
+
+### Trecho 402 — Cauda pavonis
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PAVÃO (p. 260)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** As cores iridescentes da cauda como sinal da síntese alquímica.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** pavão, cauda pavonis, Íris, arco-íris, opus, alquimia, veneno e remédio
+- **Citação completa:**
+
+> "Íris, o mensageiro dos deuses, o arco-íris, partilha as mesmas cores iridescentes com a cauda do pavão, a cauda pavonis, sinal da síntese iminente do céu e da terra, objectivo final do opus."
+
