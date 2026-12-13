@@ -95,7 +95,7 @@ fetch('acervo-ampliado.json').then(r => r.json()).then(d => {
     }
   }
   CUR = d.curadas || {}; ampEstado = 'ok';
-  if (['acervo', 'artistas'].includes(view)) render();
+  if (['acervo', 'artistas', 'inicio'].includes(view)) render();
 }).catch(() => { ampEstado = 'erro'; });
 
 function urlCommons(o, w) {
