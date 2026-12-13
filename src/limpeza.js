@@ -14,7 +14,7 @@ async function limpImgs() {
       <div class="linha" style="gap:6px;flex-wrap:wrap;margin-top:4px">${l.map(k => `<span style="position:relative;display:inline-block"><img data-limpk="${esc(k)}" style="width:72px;height:90px;object-fit:cover;border-radius:6px;background:#222"><button class="mini sec" data-limp="uma" data-k="${esc(k)}" title="Apagar esta imagem" style="position:absolute;top:2px;right:2px;padding:0 5px">✕</button></span>`).join('')}</div></div>`).join('')}`;
   for (const im of box.querySelectorAll('img[data-limpk]')) kvGet(im.dataset.limpk).then(u => { if (u) im.src = u; });
 }
-const _apaga = async l => { for (const k of l) { await kvSet(k, undefined); IMG.delete(k); } };
+const _apaga = async l => { await kvLote(l.map(k => [k, undefined]), false); l.forEach(k => IMG.delete(k)); };
 const _perfilLimp = V.perfil;
 V.perfil = () => _perfilLimp() + `<section class="pan" style="margin-top:14px"><h2>Imagens guardadas</h2><p class="peq mut">Elas ficam guardadas mesmo quando você instala uma versão nova. Apague aqui as que não quer mais.</p><div id="limpImgs"><p class="peq mut">Carregando…</p></div></section>`;
 const _renderLimp = render;
@@ -40,8 +40,9 @@ window.addEventListener('click', async e => {
   const p = b.dataset.id ? S.posts.find(x => String(x.id) === b.dataset.id) : P(); if (!p) return; const nome = (frase1(p) || 'este post').slice(0, 60);
   if (!confirm(`Excluir o post “${nome}”?\n\nO texto, a arte e as imagens dele serão apagados. Isso não pode ser desfeito.`)) return;
   const i = S.posts.findIndex(x => x.id === p.id); S.posts.splice(i, 1);
-  if (S.atual === p.id || !S.posts.some(x => x.id === S.atual)) S.atual = (S.posts[i] || S.posts[i - 1] || {}).id; save();
-  _apaga((await kvKeys()).filter(k => _imgPost(k) === String(p.id)).concat((await kvKeys()).filter(k => String(k).startsWith(`arte:${p.id}:`))));
+  if (S.atual === p.id || !S.posts.some(x => x.id === S.atual)) S.atual = (S.posts[i] || S.posts[i - 1] || {}).id;
+  const ks = (await kvKeys()).filter(k => _imgPost(k) === String(p.id) || String(k).startsWith(`arte:${p.id}:`));
+  await kvLote(ks.map(k => [k, undefined])); ks.forEach(k => IMG.delete(k));
   toast('Post excluído'); render();
 }, true);
 

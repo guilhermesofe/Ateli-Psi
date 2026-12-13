@@ -181,8 +181,8 @@ async function refazArte(post, slot) {
     d.camadas.forEach(c => { c.aj ||= {}; if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
     ED = { post, slot, doc: d, cache: new Map(), imgs: new Map(), hist: [], fut: [], guias: [], sel: -1, zoom: 1 };
     const cv = await renderDoc(document.createElement('canvas'), 1); ED = null;
-    await kvSet(`arte:${post.id}:${slot}`, d); await kvSet(`img:${post.id}:${slot}:arte`, cv.toDataURL('image/jpeg', .94)); IMG.delete(`img:${post.id}:${slot}:arte`);
-    post.sigArte = { ...(post.sigArte || {}), [slot]: sigLam(post, slot) }; save();
+    post.sigArte = { ...(post.sigArte || {}), [slot]: sigLam(post, slot) };
+    await kvLote([[`arte:${post.id}:${slot}`, d], [`img:${post.id}:${slot}:arte`, cv.toDataURL('image/jpeg', .94)]]); IMG.delete(`img:${post.id}:${slot}:arte`);
     if (['montagem', 'atelie'].includes(view)) render();
   } catch (e) { ED = null; } finally { REFAZ.delete(k); }
 }

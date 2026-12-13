@@ -548,8 +548,8 @@ document.addEventListener('drop', async e => {
 /* ---------- salvar no post ---------- */
 async function salvarArte() {
   const cv = await renderDoc(document.createElement('canvas'), 1), url = cv.toDataURL('image/jpeg', .94);
-  await kvSet(`arte:${ED.post.id}:${ED.slot}`, ED.doc); await kvSet(`img:${ED.post.id}:${ED.slot}:arte`, url); IMG.delete(`img:${ED.post.id}:${ED.slot}:arte`);
-  ED.post.editadas = [...new Set([...(ED.post.editadas || []), String(ED.slot)])]; save();
+  ED.post.editadas = [...new Set([...(ED.post.editadas || []), String(ED.slot)])];
+  await kvLote([[`arte:${ED.post.id}:${ED.slot}`, ED.doc], [`img:${ED.post.id}:${ED.slot}:arte`, url]]); IMG.delete(`img:${ED.post.id}:${ED.slot}:arte`);
   fecharEditor(); toast('Arte salva no post'); render();
 }
 /* o post usa a arte editada quando ela existe */
@@ -572,7 +572,7 @@ V.montagem = () => {
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   if (b.dataset.act === 'abrirEditor') return abrirEditor(P(), mSlot);
-  if (b.dataset.act === 'descartarArte') { const p = P(); if (!confirm('Descartar a edição manual desta arte?')) return; p.editadas = (p.editadas || []).filter(x => x !== String(mSlot)); await kvSet(`arte:${p.id}:${mSlot}`, undefined); save(); render(); }
+  if (b.dataset.act === 'descartarArte') { const p = P(); if (!confirm('Descartar a edição manual desta arte?')) return; p.editadas = (p.editadas || []).filter(x => x !== String(mSlot)); await kvLote([[`arte:${p.id}:${mSlot}`, undefined]]); render(); }
 });
 
 /* ============================================================

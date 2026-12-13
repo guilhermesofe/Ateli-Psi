@@ -21,6 +21,17 @@ const mem = new Map();
 const idbOpen = () => new Promise(res => { try { const r = indexedDB.open('ateliepsi', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } });
 const kvGet = k => new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } });
 const kvSet = (k, v) => new Promise(res => { mem.set(k, v); if (!db) return res(); try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(); tx.onerror = () => res(); } catch (e) { res(); } });
+/* gravação junta: o estado do post e as imagens dele entram numa transação só (ou tudo, ou nada) */
+const kvLote = (pares, comEstado = true) => new Promise(res => {
+  if (comEstado && typeof S !== 'undefined' && S) { clearTimeout(tSave); pares = [...pares, ['state', JSON.stringify(S)]]; }
+  if (!db) { for (const [k, v] of pares) v === undefined ? mem.delete(k) : mem.set(k, v); return res(true); }
+  try {
+    const tx = db.transaction('kv', 'readwrite'), st = tx.objectStore('kv');
+    for (const [k, v] of pares) v === undefined ? st.delete(k) : st.put(v, k);
+    tx.oncomplete = () => { for (const [k, v] of pares) v === undefined ? mem.delete(k) : mem.set(k, v); res(true); };
+    tx.onerror = tx.onabort = () => { try { toast('Não foi possível gravar agora. Nada foi perdido: tente de novo.'); } catch (e) { } res(false); };
+  } catch (e) { res(false); }
+});
 const kvKeys = () => new Promise(res => { if (!db) return res([...mem.keys()]); const q = db.transaction('kv').objectStore('kv').getAllKeys(); q.onsuccess = () => res(q.result); q.onerror = () => res([]); });
 const IMG = new Map();
 async function getImg(key) {
@@ -38,7 +49,7 @@ async function setImg(key, file) {
   const c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
   c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
   const out = c.toDataURL('image/jpeg', .92);
-  await kvSet(key, out); IMG.delete(key);
+  await kvLote([[key, out]]); IMG.delete(key);
 }
 
 /* ============ ponte com o Tauri (janelas internas e arquivos) ============ */
@@ -895,7 +906,7 @@ document.addEventListener('click', async e => {
   if (a === 'irMont') { mSlot = 0; return ir('montagem'); }
   if (a === 'slot') { mSlot = isNaN(+b.dataset.k) ? b.dataset.k : +b.dataset.k; rAt = 0; return render(); }
   if (a === 'lay') { slotInfo(p, mSlot).layout[b.dataset.f] = b.dataset.v; save(); $$(`[data-act=lay][data-f=${b.dataset.f}]`).forEach(x => x.classList.toggle('on', x === b)); return redesenhar(); }
-  if (a === 'tiraImg') { const kk = `img:${p.id}:${slotImg(p, mSlot)}`; await kvSet(kk, undefined); IMG.delete(kk); return render(); }
+  if (a === 'tiraImg') { const kk = `img:${p.id}:${slotImg(p, mSlot)}`; await kvLote([[kk, undefined]]); IMG.delete(kk); return render(); }
   if (a === 'expUm') return exportar(p, [mSlot]);
   if (a === 'expTodos') return exportar(p, [...p.slides.map((_, i) => i), 'story', 'reels']);
   if (a === 'pasta') { try { await inv('abrir_pasta'); } catch (er) { toast(String(er)); } return; }
