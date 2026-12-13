@@ -31,7 +31,9 @@ jobs:
             src/miniaturas
             src/criticas.json
           key: dados-obras-${{ github.run_id }}
-          restore-keys: dados-obras-
+          restore-keys: |
+            dados-obras-diario-
+            dados-obras-
       - name: Baixar miniaturas que faltam
         shell: bash
         env:
