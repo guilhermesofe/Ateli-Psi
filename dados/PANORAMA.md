@@ -30,7 +30,7 @@ Em 13/12 os branches `inspiring-ramanujan` e `funny-ride` foram juntados neste (
 | *Dicionário de Símbolos* (Chevalier & Gheerbrant) | 2.076 (2.065 legenda / 11 base), Blocos 01–220, ABELHA a ZODÍACO + Blocos 215–220 de recuperação | concluído | este branch (Docs de 13/12) |
 | OC 9/1 — *Os Arquétipos e o Inconsciente Coletivo* | 370 (225 / 145) | concluído e conferido (370/370) | este branch |
 | OC 12 — *Psicologia e Alquimia* | 544 | concluído | este branch |
-| *O Livro dos Símbolos* (Taschen/ARAS) | 1134 | completo (Blocos 01–28; grafia do Brasil; Doc 122X87gTty4EityFDOawiDncm0Faqv7TUYKuj_TlQhUE) | este branch |
+| *O Livro dos Símbolos* (Taschen/ARAS) | 1134 | completo (Blocos 01–28; Doc 18246GmIGEV5Vxme9ffPqQxv0-9Gttxv19LYAsk8gBUU) | este branch |
 | *A Psicologia das Cores* (Eva Heller, não junguiana) | 154 | completo; acordes em `cores/acordes-heller.json` (194); Doc 13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps | este branch |
 
 Conferência de 13/12 (`parse_trechos.py` nos Docs exportados): numeração contínua, sem duplicatas nem campos vazios nos três Docs do Dicionário e de *O Homem*.
