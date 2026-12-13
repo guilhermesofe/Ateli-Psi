@@ -273,7 +273,7 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .edbarra{display:flex;justify-content:center;gap:4px;border-top:1px solid #26231f;background:#121110}
 .edbarra button{background:none;border:0;color:#a59c8e;display:grid;justify-items:center;gap:3px;padding:10px 16px;font-size:12px;cursor:pointer;border-radius:12px;min-width:76px}
 .edbarra button i{font-style:normal;font-size:21px;line-height:1}.edbarra button.on{color:#fff}.edbarra button.on i{color:#d9a441}.edbarra button:hover{color:#fff;background:#1d1b18}
-.edentrada{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px;margin-bottom:12px;border-radius:12px;background:linear-gradient(135deg,rgba(217,164,65,.14),rgba(184,69,47,.1));border:1px solid rgba(184,69,47,.25)}
+.edentrada{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px;margin-bottom:10px;border-radius:10px;background:linear-gradient(135deg,rgba(217,164,65,.14),rgba(184,69,47,.1));border:1px solid rgba(184,69,47,.25)}
 @media (max-width:1000px){.edcorpo{grid-template-columns:1fr 300px}.edbarra button{min-width:60px;padding:8px}}
 .edpainel>*{flex-shrink:0}.edpainel textarea{min-height:96px}
 .eddica{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:rgba(20,18,16,.88);border:1px solid #3a352e;border-radius:999px;padding:8px 16px;font-size:13px;color:#e8e1d5;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis;z-index:2;pointer-events:none}
@@ -583,3 +583,5 @@ label.btn{display:inline-flex;align-items:center;cursor:pointer;padding:8px 14px
 .dirs.est8>.dir{flex:0 0 170px;scroll-snap-align:start}
 .edfiltros.linha1{flex-wrap:wrap!important;overflow:visible}
 .etsug{display:table;font:600 10px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#15120f;background:#d9a441;border-radius:4px;padding:3px 6px;margin-bottom:5px}
+
+.edentrada button{padding:5px 12px;font-size:13px;min-height:0}
