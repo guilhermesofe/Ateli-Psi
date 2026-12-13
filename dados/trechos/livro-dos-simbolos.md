@@ -2478,3 +2478,437 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Ou pode exprimir o espaço imprevisto e inviolável onde o tesouro do self se encontra."
 
+
+## Bloco 06 — (Árvores: ÁRVORE a YAKSHI | Livro pp. 128–145)
+
+- Total do Bloco 06: 35 trechos (30 legenda / 5 base) — Trechos 201–235
+- Total acumulado (O Livro dos Símbolos): 235 trechos
+
+### Trecho 201 — Ansiamos pelo crescimento da árvore
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE (p. 128)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A árvore é modelo de crescimento, equilíbrio entre raiz e copa e acolhimento de cada estação.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** árvore, crescimento, raízes, estações, abrigo maternal; Klimt, A Árvore da Vida
+- **Imagens do livro:** 1. Georgia O'Keeffe, The Lawrence Tree, 1929 [fora do acervo]; 2. Ísis como sicómoro amamentando o faraó, túmulo de Tutmés III [fora do acervo]; 3. A Árvore Filosófica numa retorta, gravura, ca. 1470 [fora do acervo]; 4. «Árvore da Bem-Aventurança» invertida, livro de orações turco, séc. XVIII [fora do acervo]
+- **Citação completa:**
+
+> "Ansiamos por atingir o crescimento da árvore, a sua altura e as suas raízes, a solidez e o equilíbrio entre as suas extremidades, o modo como recebe cada estação"
+
+### Trecho 202 — Da semente, o self
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE (p. 128)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** A árvore tem espírito como nós temos alma; mostra como o self se manifesta a partir de uma semente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** árvore, self, semente, espírito, génio na garrafa, metamorfose; Poussin, Apolo apaixonado por Dafne
+- **Citação completa:**
+
+> "Do mesmo modo que temos uma alma, parece haver um espírito animado na árvore, que imaginámos como sendo uma cobra, uma ave ou um génio numa garrafa enterrada nas raízes. A árvore mostra-nos como, a partir de uma mera e minúscula semente, o self se pode manifestar na existência, centrado e contido"
+
+### Trecho 203 — A árvore como cosmo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE (p. 130)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A árvore liga céus e submundo: regeneração, repouso, criatividade e iniciação.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** árvore, cosmo, axis mundi, regeneração, morte, eternidade; Klimt, A Árvore da Vida
+- **Citação completa:**
+
+> "Deixámos os corpos dos nossos mortos em árvores, embalados nos seus galhos à espera do renascimento ou enrolados como um embrião no tronco escavado porque a árvore significa regeneração e atinge os céus e o submundo, domínios da eternidade. E, portanto, a árvore também é um cosmo abarcando esferas psíquicas de repouso, criatividade e iniciação que transcendem o espaço e o tempo."
+
+### Trecho 204 — Yggdrasil: a tensão dos opostos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE (p. 130)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A águia no topo e a serpente nas raízes de Yggdrasil, ligadas pelo esquilo mensageiro.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** árvore do mundo, Yggdrasil, águia, serpente, opostos, Nornas
+- **Citação completa:**
+
+> "Uma águia magnificente poisa no seu galho mais alto e o esquilo Ratatosk sobe e desce pelo tronco levando insultos entre os pássaros, em cima, e a serpente, em baixo, numa tensão e equilíbrio de opostos que nunca terminam"
+
+### Trecho 205 — O tesouro guardado nas raízes
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE (p. 130)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na alquimia a árvore é tomada de consciência e sofrimento; extrair o self do emaranhado inconsciente.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** árvore, alquimia, arbor philosophica, tesouro, dragão, self, sofrimento
+- **Citação completa:**
+
+> "Os alquimistas não esqueceram que a árvore pode representar não só um lugar de tomada de consciência para uma vida nova mas também de sofrimento – suspensões míticas de sacrifício, provação, suicídio, execução e retrocesso. Um tesouro guardado por cobras ou dragões nas raízes retorcidas da árvore aludia à dificuldade de atingir o objectivo, a extracção do self do emaranhado de factores inconscientes"
+
+### Trecho 206 — A coroa e os novos ciclos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE (p. 130)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A coroa simétrica é a união dos opostos, mas a psique, como a árvore, recomeça sempre.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** árvore, coroa, união dos opostos, ciclo, crescimento
+- **Citação completa:**
+
+> "No topo está a bela simetria da coroa da árvore, significando a união de opostos. Mas enquanto os alquimistas viam esta como a consumação do trabalho, a realidade da árvore – e da psique – é de que tais momentos de aquisição são geralmente seguidos de novos ciclos de desidratação e crescimento."
+
+### Trecho 207 — O Rei Carvalho e os ciclos do ano
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARVALHO (p. 132)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** O carvalho associa-se aos ciclos de nascimento e morte e aos reis do ano.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** carvalho, ciclo, nascimento, morte, druidas, solstício, rei do ano
+- **Imagens do livro:** 1. Ansel Adams, Carvalho, Sunset City, Sierra Foothills, 1962 [fora do acervo]; 2. Leonardo da Vinci, Rebentos de Folhas de Carvalho e Giesta, ca. 1503-4 [fora do acervo]
+- **Citação completa:**
+
+> "Evocando o que é real, sólido e eterno, os carvalhos são tradicionalmente associados aos ciclos de nascimento e morte, sobretudo nos rituais sazonais em redor dos míticos reis do ano."
+
+### Trecho 208 — O carvalho oco: vaso maternal do renascimento
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARVALHO (p. 132)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A árvore viril guarda uma dimensão feminina: o rei alquímico renasce no seu oco.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** carvalho, árvore filosófica, vaso maternal, renascimento, alquimia, anima
+- **Citação completa:**
+
+> "De modo semelhante, a «árvore filosófica» do alquimista era muitas vezes um carvalho oco, um vaso maternal em cuja racha o rei alquímico instalava o seu banho de simbólico renascimento"
+
+### Trecho 209 — O oráculo das folhas de Dodona
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARVALHO (p. 132)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Em Dodona, o murmúrio das folhas do carvalho era voz do oráculo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** carvalho, oráculo, Dodona, Zeus, Argonautas, Tosão de Ouro
+- **Citação completa:**
+
+> "Mas o mais antigo culto ao carvalho que se conhece ocorria no nordeste da Grécia, em Dodona, onde as folhas sussurrantes dos carvalhos se escutavam como comunicações de um oráculo."
+
+### Trecho 210 — O génio escondido nas raízes
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARVALHO (p. 132)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para Jung, o carvalho que guarda um tesouro é imagem do self, figura régia do inconsciente.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** carvalho, self, Génio da Garrafa, Mercúrio, tesouro, Jung
+- **Citação completa:**
+
+> "No conto de fadas alquímico «O Génio da Garrafa», o génio sombrio e mercurial da transformação está escondido nas raízes de um carvalho. Para Jung, esta imagem do carvalho contendo um tesouro era uma bela evocação do self, o núcleo inconsciente da personalidade, uma «figura régia» entre todos os conteúdos do inconsciente"
+
+### Trecho 211 — Da bolota à individualidade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARVALHO (p. 132)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Como o carvalho nasce da bolota, a individualidade nasce de uma pequena sugestão do self.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** carvalho, bolota, individuação, self, solidez, crescimento
+- **Citação completa:**
+
+> "Do mesmo modo que um carvalho adulto se desenvolveu a partir de uma bolota, também a individualidade psíquica se desenvolve de uma pequena sugestão do self, que, trazida à consciência, cresce e dá folhas, ao longo do tempo, numa multiplicidade de imagens. Espelhando a solidez do carvalho, o self é o centro duradouro que consegue resistir aos acessos de fúria das torrentes emotivas e psíquicas."
+
+### Trecho 212 — Resistência, regeneração e fertilidade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLIVEIRA (p. 134)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A oliveira mediterrânica funda civilizações e renova-se a partir das raízes.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** oliveira, resistência, regeneração, fertilidade, Mediterrâneo; Van Gogh, Oliveiras
+- **Imagens do livro:** Van Gogh, Oliveiras, 1889 [no acervo há «Oliveiras» de Van Gogh, 1889; a série tem várias telas, por isso pode não ser a mesma]
+- **Citação completa:**
+
+> "Capaz de criar raízes, crescer, carregar frutos e manter-se no solo seco e pedregoso da paisagem mediterrânica, de onde é originária, a oliveira evoca a resistência, a regeneração e a fertilidade que fundam, e desenvolvem, civilizações inteiras."
+
+### Trecho 213 — Coroados com a grinalda da oliveira pura
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLIVEIRA (p. 134)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A coroa de oliveira em Epidauro significava a vitória sobre as forças destrutivas e o renascimento.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** oliveira, coroa, cura, Asclépio, Epidauro, renascimento
+- **Citação completa:**
+
+> "Aqueles que se aproximavam do santuário asclepiano em Epidauro para se curarem eram «coroados com a grinalda da oliveira pura», o que significava a transcendência das forças destrutivas e o renascimento."
+
+### Trecho 214 — A oferta de Atena
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLIVEIRA (p. 134)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Atena vence Posídon com a oliveira e dá nome a Atenas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** oliveira, Atena, Posídon, Acrópole, Atenas; Rembrandt, Palas Atena
+- **Citação completa:**
+
+> "Atena plantou uma oliveira ao lado do rochedo e a sua oferta foi considerada mais valiosa; ela ficou com a região da Ática e Atenas foi baptizada em sua honra."
+
+### Trecho 215 — O ramo que a pomba trouxe a Noé
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLIVEIRA (p. 134)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A oliveira é a quintessência que sobrevive à dissolução e se renova.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** oliveira, pomba, Noé, dilúvio, paz, quintessência; Millais, The Return of the Dove to the Ark
+- **Citação completa:**
+
+> "No episódio bíblico que consta no Génesis, foi um ramo de oliveira que a pomba trouxe a Noé, significando a descida das águas do dilúvio e a restauração da harmonia entre o humano e o divino. A oliveira é, pois, símbolo da quintessência que sobrevive à dissolução das velhas formas e que se renova a partir das raízes."
+
+### Trecho 216 — Força na adversidade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PINHEIRO (p. 136)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Sempre verde, o pinheiro é vida longa, constância e sabedoria ancestral.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pinheiro, perseverança, imortalidade, sabedoria, velhice, Inverno; Hokusai, Lake Suwa in Shinano province
+- **Imagens do livro:** Hasegawa Tohaku, Pinheiros, séc. XVI [fora do acervo]
+- **Citação completa:**
+
+> "Pela sua dureza e pelo facto de as suas folhas se manterem verdes mesmo no Inverno, o pinheiro tornou-se símbolo de vida longa, imortalidade, constância, coragem, força na adversidade e perseverança não afectada pelos sopros da natureza. Os pinheiros desgastados pelo tempo são vistos como imagens do espírito e da sabedoria ancestrais."
+
+### Trecho 217 — O eterno retorno dos filhos-amantes
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PINHEIRO (p. 136)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O pinheiro evoca a morte e a ressurreição dos deuses da vegetação, como Átis.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pinheiro, Átis, Cibele, morte, renovação, Dioniso, tirso, eterno retorno
+- **Citação completa:**
+
+> "No entanto, o pinheiro também evoca sofrimento, morte e ressurreição das divindades da vegetação e dos jovens filhos-amantes do eterno retorno. [...] No festival de Átis, um pinheiro sagrado era cortado e levado em procissão, com os ramos cheios de violetas, simbolizando os ciclos infinitos de morte e renovação na natureza."
+
+### Trecho 218 — A pinha no topo da Árvore da Vida
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PINHEIRO (p. 136)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A pinha coroa a Árvore da Vida, morada da Grande Mãe.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pinheiro, pinha, Árvore da Vida, Grande Mãe, cura, árvore de Natal
+- **Citação completa:**
+
+> "Como na árvore de Natal, a pinha coroava frequentemente a mítica Árvore da Vida, morada da Grande Mãe, fonte fecunda e vaso de nutrição, cura e transformação."
+
+### Trecho 219 — A Fénix nas frondes da palmeira
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PALMEIRA (p. 138)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A névoa do pólen da tamareira deu origem à lenda da Fénix renascida.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** palmeira, Fénix, renascimento, fogo, cinzas, Egipto
+- **Imagens do livro:** 1. Pashedu bebe à sombra da palmeira, túmulo em Deir el-Medina [fora do acervo]; 2. A saudade de uma jovem pelo amante morto num tronco de palmeira, Punjab, séc. XIX [fora do acervo]
+- **Citação completa:**
+
+> "A variedade egípcia poliniza ao despontar do dia, criando uma névoa que deu origem à lenda da Fénix, a ave mítica renascida numa nuvem de fogo, fumo e cinzas nas frondes da palmeira."
+
+### Trecho 220 — A deusa da tamareira alimenta os mortos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PALMEIRA (p. 138)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Nut e Hator dão de comer e de beber aos mortos a partir da palmeira.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** palmeira, Hator, Nut, seios, leite, alma, além
+- **Citação completa:**
+
+> "A tamareira era consagrada às deusas do céu Nut e Hator, que a partir das suas frondes distribuíam comida e bebida aos mortos."
+
+### Trecho 221 — A palmeira que se dobra na fuga para o Egipto
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PALMEIRA (p. 138)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Na lenda apócrifa, a palmeira dobra-se para alimentar Maria e revela uma nascente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** palmeira, fuga para o Egipto, Sagrada Família, Maria, nascente, paraíso; Ticiano, Descanso na fuga para o Egito; Caravaggio, Descanso na Fuga para o Egito
+- **Citação completa:**
+
+> "Uma lenda apócrifa refere que, quando a Família Sagrada fugiu para o Egipto atravessando o Sinai, descansou sob uma palmeira. Não conseguindo Maria alcançar os frutos da árvore, Cristo ordenou a esta que se dobrasse, na sequência do que a palmeira exibiu uma nascente de água escondida e deu-lhes de beber."
+
+### Trecho 222 — A árvore do oásis
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PALMEIRA (p. 138)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** A palmeira oferece repouso, união erótica, redenção na solidão e compaixão.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** palmeira, oásis, repouso, união erótica, lingam, yoni, compaixão
+- **Citação completa:**
+
+> "Árvore do oásis no deserto, a palmeira oferece uma visão de repouso, de prazer sexual e dos frutos da união erótica, de redenção na solidão, de compaixão pelo sofrimento e de felicidade"
+
+### Trecho 223 — Fundação, origem e fonte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RAÍZES (p. 140)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** A raiz é o fundamento; as raízes culturais ligam-nos às origens ancestrais.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** raízes, origem, ancestralidade, raiz de Jessé, tempo sagrado; Frida Kahlo, Raízes
+- **Imagens do livro:** 1. Eugène Atget, fotografia sem título, ca. 1924-5 [fora do acervo]; 2. Van Gogh, Raízes de Árvore, 1890 [fora do acervo]; 3. Helen Mayer Harrison e Newton Harrison, Mangue, Ciclo da Laguna [fora do acervo]
+- **Citação completa:**
+
+> "A matéria da raiz é fundação, origem e fonte."
+
+### Trecho 224 — A matriz psíquica no tempo sagrado
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RAÍZES (p. 140)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** As raízes ligam-nos aos estratos profundos do processo evolutivo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** raízes, ancestralidade, matriz psíquica, árvore genealógica, Jessé; Frida Kahlo, Raízes
+- **Citação completa:**
+
+> "As raízes culturais, étnicas e geográficas ligam-nos às origens ancestrais e aos estratos profundos do processo evolutivo e da sua matriz psíquica no «tempo sagrado»."
+
+### Trecho 225 — O poder das raízes é encontrar caminho
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RAÍZES (p. 140)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Mesmo em solo rochoso, a raiz persiste.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** raízes, enraizamento, resiliência, crescimento criativo
+- **Citação completa:**
+
+> "As raízes que encontram uma subsistência mínima em solo rochoso podem debater-se contra circunstâncias tão desfavoráveis que aparentemente nem suportariam a vida. O poder das raízes é que elas encontram um caminho."
+
+### Trecho 226 — Criar raízes
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RAÍZES (p. 140)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** A ausência de raízes é errância; criar raízes é pertencer.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** raízes, desenraizamento, exílio, pertença, identidade
+- **Citação completa:**
+
+> "«Criar raízes» significa assentar nalguma coisa ou nalgum lugar, materializar o potencial ou reconhecer um lugar a que se pertence."
+
+### Trecho 227 — Arbor Philosophorum
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RAÍZES (p. 140)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A árvore filosófica enraíza-se nos céus ou no mar: a consciência cresce a partir do inconsciente.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** raízes, Arbor Philosophorum, alquimia, inconsciente, Génio da Garrafa, transformação
+- **Citação completa:**
+
+> "Simbolicamente, transmite a ideia de que um processo de crescimento similar ao de uma árvore, em que a consciência é transformada, tem origem na dimensão inconsciente da psique, cujas energias dinâmicas são projectadas nas formas arquetípicas"
+
+### Trecho 228 — Um sistema de classificação dos arquétipos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE CABALÍSTICA (p. 142)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para o cabalista, a Árvore da Vida ordena todos os arquétipos.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Cabala, Árvore da Vida, sefirot, arquétipos, Kircher; Klimt, A Árvore da Vida
+- **Imagens do livro:** Athanasius Kircher, Árvore Cabalística da Vida com dez círculos, 1652 [fora do acervo]
+- **Citação completa:**
+
+> "Para o cabalista, a Árvore da Vida serve, entre outras coisas, como um tipo de sistema de classificação de todos os arquétipos."
+
+### Trecho 229 — Kether: algo nasce do nada
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE CABALÍSTICA (p. 142)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** No topo, a Coroa; no fundo, o Reino; entre eles, as forças que criam todas as coisas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Cabala, Kether, Malkuth, sefirot, criação do nada
+- **Citação completa:**
+
+> "No topo está Kether, ou «Coroa», o ponto adimensional onde algo inicia o seu aparecimento a partir do nada."
+
+### Trecho 230 — Uma ferramenta para expandir a consciência
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE CABALÍSTICA (p. 142)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A Árvore é método de meditação, não só sistema intelectual.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Cabala, meditação, consciência, nomes de Deus, ascensão
+- **Citação completa:**
+
+> "A Árvore Cabalística é muito mais do que um sistema intelectual. É uma ferramenta profunda para expandir os horizontes da consciência."
+
+### Trecho 231 — O Pilar da Consciência
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE CABALÍSTICA (p. 142)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Equilibrar misericórdia e rigor é o trabalho da coluna central.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Cabala, pilares, misericórdia, rigor, equilíbrio, consciência
+- **Citação completa:**
+
+> "É a consciência a todos os níveis que nos permite escolher entre a misericórdia e o rigor, entre a expansão e a contracção, em cada momento das nossas vidas."
+
+### Trecho 232 — Uma única estrutura sustenta todas as coisas
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE CABALÍSTICA (p. 142)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A Árvore mostra o aspecto imanente de Deus, que podemos conhecer.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** Cabala, imanência, Deus, unidade, harmonia
+- **Citação completa:**
+
+> "Talvez a lição central deste símbolo profundo seja a de haver uma única estrutura que sustenta todas as coisas. Essa é o aspecto imanente de Deus: o lado do absoluto que podemos conhecer e experimentar."
+
+### Trecho 233 — A força vital da árvore em forma de mulher
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete YAKSHI (p. 144)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A Yakshi encarna a vida vegetal que cresce e floresce.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Yakshi, árvore, força vital, fertilidade, Sanchi, feminino
+- **Imagens do livro:** Yakshi da entrada leste da Grande Estupa de Sanchi, ca. 50 a. C. [fora do acervo]
+- **Citação completa:**
+
+> "A sensual ninfa é uma Yakshi, expressão da força vital divina que surge em todos os seres vivos, manifestando-se especialmente no crescimento e no florescimento da vida vegetal."
+
+### Trecho 234 — Ogra que enreda os viajantes
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete YAKSHI (p. 144)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O outro rosto da Yakshi: ilusão, desejo e roda da samsara.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Yakshi, ogra, maya, desejo, ilusão, samsara, floresta
+- **Citação completa:**
+
+> "Inicialmente, nas literaturas hindu, budista e jainista, ela é representada mais como uma ogra do que como uma ninfa. [...] Furtivamente, aborda os viajantes e transeuntes, confundindo-os com a sua maya, enredando-os nos seus próprios desejos e delírios, a consumidora «roda da samsara»."
+
+### Trecho 235 — Entrada e destino
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete YAKSHI (p. 144)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A mesma força que faz florir as árvores conduz ao despertar da consciência.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** Yakshi, estupa, transcendência, despertar, energia vital
+- **Citação completa:**
+
+> "Esta mesma energia vital, no entanto, a mesma força que leva as árvores a florescerem, também conduz ao despertar da consciência. [...] A Yakshi e a estupa surgem juntas, entrada e destino, aspectos do mesmo conjunto sagrado."
+
