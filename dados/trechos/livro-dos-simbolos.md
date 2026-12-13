@@ -3603,3 +3603,376 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Diferentes épocas representaram estas forças de diferentes modos: como a sinistra Hécate dos gregos, como os demónios do mundo muçulmano, como o imprevisível inconsciente da moderna psicologia do profundo (Edinger, Whitmont), como o misterioso mundo, sombrio e luminoso, da sexualidade. Para conhecer estes poderes temos de ser sensatos e lúcidos. E não podemos temer a escuridão."
 
+
+## Bloco 08 — (Criaturas Primordiais: CARACOL a COBRA | Livro pp. 184–201)
+
+- Total do Bloco 08: 30 trechos (29 legenda / 1 base) — Trechos 292–321
+- Total acumulado (O Livro dos Símbolos): 321 trechos
+
+### Trecho 292 — A vida avança nos movimentos imperceptíveis
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARACOL (p. 184)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Ao lado da rosa que murcha, o caracol lembra que a vida segue, lenta, mesmo no mínimo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** caracol, natureza-morta, efemeridade, tempo, vanitas; acervo: Henri Matisse, The Snail (1953)
+- **Imagens do livro:** Jan van Huysum, Ramalhete, pormenor, óleo sobre tela, séc. XVII, Países Baixos [fora do acervo]
+- **Citação completa:**
+
+> "Enquanto as flores têm o suposto significado de imortalidade, o caracol decreta que a vida avança, mesmo nos mínimos ímpetos e nos movimentos imperceptíveis dos tempos."
+
+### Trecho 293 — A espiral e os ciclos da lua
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARACOL (p. 184)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** A espiral da casca liga o caracol aos ciclos de renascimento da lua e ao ritmo da eternidade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** caracol, espiral, lua, renascimento, Tecciztecatl, eternidade; acervo: Henri Matisse, The Snail (1953)
+- **Citação completa:**
+
+> "As estrias em espiral da casca prateada do caracol, associam-no aos ciclos recorrentes de renascimento e evolução da lua; no antigo México, o deus-lua Tecciztecatl era representado dentro de uma casca de caracol (DoS, 890). Nada apressa a progressão do caracol, que acontece com cadência, como a lua ou como o desenvolvimento da eternidade."
+
+### Trecho 294 — O mísero caracol une os opostos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARACOL (p. 184)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Reservado e noturno, o caracol carrega algo vital e oculto e une masculino e feminino, tempo e eternidade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** caracol, opostos, hermafrodita, masculino e feminino, oculto, noite, orvalho
+- **Citação completa:**
+
+> "Isto suscita as nossas projecções da natureza reservada que desdenha da luz, mas também de algo vital e oculto. De facto, o mísero caracol unifica opostos como masculino e feminino, tempo e eternidade e pequeno e grande."
+
+### Trecho 295 — Agricultora de debaixo da terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O poema faz da minhoca uma trabalhadora calma e imortal da terra.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** minhoca, verme, terra, Mãe Terra, fertilidade, subsolo
+- **Imagens do livro:** William Blake, The Worm in Her Winding Sheet, gravura de For Children: The Gates of Paradise, 1793 [fora do acervo; o acervo tem outras obras de Blake]
+- **Citação completa:**
+
+> "Quem a respeita verdadeiramente, esta profunda e calma trabalhadora da terra, a imortal, parda e minúscula agricultora da terra deste planeta."
+
+### Trecho 296 — Como em cima, assim em baixo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Para Blake, a minhoca, a forma mais modesta de matéria, é também campo para o divino.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** verme, minhoca, Blake, como em cima assim em baixo, Mãe Terra, mortalha; acervo: William Blake (outras obras)
+- **Citação completa:**
+
+> "No entanto, seguindo o princípio alquímico de «como em cima, assim em baixo», a imaginação de Blake vê na minhoca tanto um campo para o divino como os aspectos mais elevados dos céus (Raine, 1968, 1:122)."
+
+### Trecho 297 — Destruição insidiosa
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** O trabalho discreto do verme que decompõe faz dele metáfora da morte e do medo do enterramento.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** verme, morte, decomposição, enterramento, inferno, Edda
+- **Citação completa:**
+
+> "O trabalho discreto que faz ao decompor a matéria, transformou-o numa metáfora de destruição insidiosa. O verme tem sido associado à morte e à decomposição, à consumição dos corpos e ao medo do enterramento."
+
+### Trecho 298 — Putrefactio: a coisa desprezada
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na alquimia o verme é a putrefação de atitudes gastas; da cinza da Fénix nasce primeiro um verme.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** verme, alquimia, putrefactio, Fénix, renovação, cinzas, potencial luminoso
+- **Citação completa:**
+
+> "A alquimia associou o verme ao estádio de putrefactio, evocando a decadência de atitudes disfuncionais que estavam «demasiado maduras» preparando assim o plano psíquico individual para a renovação orgânica. [...] Do mesmo modo, no mito da Fénix, o que primeiro emerge das cinzas é um pequeno verme, sugerindo a «coisa desprezada» que paradoxalmente é a fonte do potencial luminoso da personalidade (CW 14:472)."
+
+### Trecho 299 — O verme e o chão do renascimento
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Tudo o que é da terra muda e se desfaz; mas o verme regenera seus segmentos e a terra se torna renascimento.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** verme, minhoca, mutabilidade, decadência, regeneração, renascimento
+- **Citação completa:**
+
+> "A beleza, a própria vida, a psique, tudo está sujeito a mudanças, decadência e desintegração. Mas tal como o verme da terra consegue regenerar os seus segmentos perdidos, também a terra do verme se torna no chão do renascimento."
+
+### Trecho 300 — Deusa lunar de transformação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAPO (p. 188)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Redondo como a lua cheia, o sapo chinês é deusa de transformação e imortalidade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sapo, lua, transformação, imortalidade, Liu Haichan, China, alquimia interior
+- **Imagens do livro:** Yan Hui, Haichan, rolo pendente (esquerdo de um par), cor sobre seda, dinastia Yuan, China [fora do acervo]
+- **Citação completa:**
+
+> "Os mitos chineses apresentam o sapo como uma deusa lunar de transformação e imortalidade. O sapo sentado, assemelha-se à forma redonda e grávida da lua cheia e os seus grandes olhos e a pele sarapintada às manchas da lua."
+
+### Trecho 301 — O sapo que engole o sol
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAPO (p. 188)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Devorador que eclipsa o sol, o sapo é ventre de destruição e renascimento cíclicos.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** sapo, devorador, eclipse, Tlaltecuhtli, ventre, destruição e renascimento
+- **Citação completa:**
+
+> "De boca grande, com a língua ligada à sua parte frontal e não à parte recuada, para que se distenda na direcção do insecto sua presa, o sapo tem sido representado como um devorador, eclipsando o sol como o faz a lua escura. A deusa-sapo asteca Tlaltecuhtli, por exemplo, engolia o sol na sua «pança infernal», o ventre da destruição e renascimento cíclicos (DeGraaff, 82)."
+
+### Trecho 302 — O peso da terra para o que é volátil
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAPO (p. 188)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Para a alquimia, o sapo é a realidade a que o espírito volátil precisa de se ligar para encarnar.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sapo, terra, alquimia, águia, espírito, encarnação, mortalidade, terra-mãe
+- **Citação completa:**
+
+> "Para a alquimia ocidental, o sapo é uma imagem da realidade a que as coisas voláteis, do espírito (a águia) têm de estar ligadas sob pena de voarem errantes, sem nunca encarnarem. E nos aspectos de engolidor e de camuflagem, o sapo representa o outro lado da realidade, que é a mortalidade."
+
+### Trecho 303 — Feio ou jóia
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAPO (p. 188)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Uns veem no sapo o arquétipo do banal e do feio; outros, uma jóia de sabedoria e magia.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sapo, feiura, beleza, sabedoria, magia, olhos
+- **Citação completa:**
+
+> "Há aqueles que entendem que o sapo é o arquétipo do animal banal, até feio, mas outros há que consideram as convoluções rugosas da sua pele e os seus olhos plenos de alma como uma jóia, assim como o seu carácter de sabedoria e magia."
+
+### Trecho 304 — Heqet, parteira das águas embrionárias
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RÃ (p. 190)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A rã era sagrada para Heqet, protetora das grávidas e dos recém-nascidos.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** rã, Heqet, Khnum, parto, gravidez, águas embrionárias, Egipto
+- **Imagens do livro:** 1. Rã de faiança, reino de Amenhotep III, ca. 1390-53 a. C., Egipto [fora do acervo]; 2. Sengai, Rã em Meditação, tinta sobre papel, séc. XVIII, Japão [fora do acervo]; 3. Rãs no Charco, cópia de pintura de areia navajo, de Wilito Wilson, 1942, EUA [fora do acervo]
+- **Citação completa:**
+
+> "As rãs eram sagradas para Heqet, deusa das águas embrionárias. Ela era esposa de Khnum, que moldava o material da vida humana na sua roda de oleiro. Heqet ajudava a definir as suas formas dentro do ventre, como parteira e protectora das grávidas e dos recém-nascidos."
+
+### Trecho 305 — Ventre, águas e vida nova
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RÃ (p. 190)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A riqueza simbólica da rã está na ligação entre ventre, águas, fertilidade e desenvolvimento da vida.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** rã, ventre, águas, fertilidade, chuva, Nilo, geração
+- **Citação completa:**
+
+> "A riqueza do simbolismo da rã reside nesta ligação entre ventre, águas, fertilidade e desenvolvimento de vida."
+
+### Trecho 306 — «Eu sou a ressurreição»
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RÃ (p. 190)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A rã que «morre» no inverno e ressurge na Primavera foi tomada pelos cristãos coptas como sinal de ressurreição.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** rã, ressurreição, Primavera, hibernação, cristãos coptas, renascimento
+- **Citação completa:**
+
+> "Uma espécie de rã que vive nos climas temperados, «morre» numa animação suspensa em que se coloca e da qual ressurge na Primavera, voltado à vida (Goodeve, 41). «Eu sou a ressurreição» é uma afirmação inscrita em antigas lamparinas de azeite cristãs cópticas que ostentam uma imagem de uma rã carregando uma cruz (Andrews, 63)."
+
+### Trecho 307 — O príncipe que emerge das águas do inconsciente
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RÃ (p. 190)
+- **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
+- **Âncora editorial (Ateliê Psi):** Nos contos de fadas, a rã é o aspecto ainda sem forma que sobe do inconsciente e, aceite, vira príncipe.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** rã, príncipe sapo, contos de fadas, inconsciente, transformação, aceitação
+- **Citação completa:**
+
+> "Em sonhos e em contos de fadas, a rã surge subitamente, saindo de dentro de água, exactamente como um aspecto de realidade (muitas vezes principesca) que emerge das águas do inconsciente mas que ainda não tem plena consciência nem forma reconhecível. Em muitos desses contos de fadas, esse pequeno ser fértil oriundo das regiões aquáticas, tem de ser aceite e tratado na sua forma de rã, por feio ou estranho que possa parecer, e que se transforma inevitavelmente no afável príncipe ou princesa."
+
+### Trecho 308 — A totalidade do cosmo numa carapaça
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TARTARUGA/CÁGADO (p. 192)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A tartaruga encarna antiguidade, solidez e sabedoria da terra; convexa e lisa, é a totalidade do cosmo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** tartaruga, cosmo, sabedoria, terra, Hermes, lira, Apolo; acervo: Eugène Delacroix, Tiger with a Tortoise (1862)
+- **Imagens do livro:** 1. Tartaruga gigante dos Galápagos, fotografia de Guido Rossi [fora do acervo]; 2. Vixnu como Kurma segura o Monte Mandara, guache sobre papel, séc. XVIII, Índia [fora do acervo]; 3. A deusa maia do milho e a carapaça do cágado, cerâmica, Período Maia Clássico Tardio, 600-750 [fora do acervo]
+- **Citação completa:**
+
+> "Os mitos e as lendas representam-na como a imensa antiguidade, solidez, continuidade e sabedoria da terra, ou, na sua forma superior convexa e inferior lisa, a totalidade do cosmo. Até os ritmos que estão subjacentes à natureza musical do universo têm a sua origem mítica na tartaruga, uma vez que o deus grego Hermes fabricou a primeira de todas a liras a partir de uma carapaça de tartaruga e a ofereceu a Apolo."
+
+### Trecho 309 — O mundo assente na carapaça
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TARTARUGA/CÁGADO (p. 192)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Iroqueses e hindus imaginam o mundo apoiado num cágado, força central da criação.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** cágado, criação, iroqueses, Vixnu, Kurma, Kashyapa, terra
+- **Citação completa:**
+
+> "Um mito da tribo iroquois relata como os pássaros aquáticos primordiais traziam do fundo pedaços de terra que colocavam no dorso de um cágado que flutuava na superfície do mar e como a terra cresce e se expande tendo como força central o cágado (von Franz, 37). No hinduísmo, o mundo está assente na carapaça de um cágado que assume a forma ctónica do criador e guardião Vixnu."
+
+### Trecho 310 — A libido voltada para o interior
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TARTARUGA/CÁGADO (p. 192)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O cágado recolhido evoca a meditação e a introspeção em que a libido se volta para dentro.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** cágado, introversão, meditação, libido, recolhimento, alquimia, matéria primária
+- **Citação completa:**
+
+> "No entanto, o cágado também evoca os estados meditativos e introspectivos nos quais, como um processo ou como uma protecção, a libido é afastada do mundo para que o seu calor e humidade possam ser devotados ao interior."
+
+### Trecho 311 — Descer às profundezas do mar
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TARTARUGA/CÁGADO (p. 192)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A tartaruga marinha que mergulha fundo inspira o medo e o desejo de descer ao abismo do mistério.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** tartaruga marinha, profundezas, mar, regeneração, abismo, loucura, Fausto, Cabiri
+- **Citação completa:**
+
+> "A capacidade que a tartaruga tem de descer às profundezas escuras e frias dos oceanos, inspirou fantasias ambivalentes como de se servir deste espírito do mar para ir, ou ser arrastado, às regiões mais profundas do mistério e da regeneração e a de ser apresado e puxado para as profundezas de um abismo devorador de morte ou de loucura."
+
+### Trecho 312 — Criadora, destruidora e ser sagrado
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 194)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Emergindo das águas primordiais em espiral, a serpente entra nos mitos como criadora cósmica e destruidora.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** serpente, águas primordiais, espiral, ADN, criação, destruição, sagrado; acervo: Gustav Klimt, Serpentes de Água II (1904)
+- **Imagens do livro:** 1. Homem e Serpente, escultura em pedra, Idade do Bronze, Suécia [fora do acervo]; 2. Zeus Meilichios venerado como serpente, relevo em mármore, ca. 400-375 a. C., Grécia [fora do acervo]; 3. Montanha Enrolada, cópia de pintura do Cântico dos Navajo, de Franc J. Newcomb [fora do acervo]; 4. Asclépio e a serpente do santuário, relevo em pedra, ca. 380-370 a. C., Grécia [fora do acervo]; 5. Par de serpentes entrelaçadas em yantra, guache, séc. XVIII, Punjab [fora do acervo]
+- **Citação completa:**
+
+> "A serpente, emergindo das águas primordiais com movimentos em «S», espiralando ou enrolando-se sobre si mesma (como o ADN em todas as células vivas) (Narby, 60ss), atacando com a velocidade de um relâmpago ou afastando-se rastejando silenciosamente sobre a sua barriga desprovida de membros e desaparecendo num instante, entra nas nossas mitologias como uma criadora cósmica, progenitora, destruidora e ser sagrado."
+
+### Trecho 313 — O olho da psique inconsciente
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 194)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Sem pálpebras, a serpente vê onde a consciência não alcança: vigília sobrenatural, olhar hipnótico, olho da morte.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** serpente, olho, vigilância, psique inconsciente, uraeus, faraó, morte
+- **Citação completa:**
+
+> "A serpente vê através de olhos sem pálpebras, cobertos por uma escama transparente, sem nunca pestanejar, evocando uma vigilância sobrenatural, como a cobra que envolve de forma protectora a fronte do faraó egípcio, o olho da psique inconsciente que vê onde a consciência não é capaz, o olhar hipnotizante do herói lendário, ou o olho implacável da morte."
+
+### Trecho 314 — Mudar de pele
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 194)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A serpente que se recolhe para mudar de pele significa renovação, renascimento e imortalidade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** serpente, muda de pele, renovação, renascimento, imortalidade, meditação
+- **Citação completa:**
+
+> "Quando a serpente se recolhe para mudar de pele, significando a renovação, o renascimento e a imortalidade, a escama ocular torna-se leitosa, assumindo por vezes um tom azulado quase etéreo, como se a serpente entrasse num estado meditativo e tivesse acesso a sabedoria além da nossa."
+
+### Trecho 315 — Manifestações súbitas e inesperadas
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 194)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** A serpente liga-se à psique instintiva, com suas intervenções súbitas, dolorosas e perigosas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** serpente, instinto, morte, psique instintiva, perigo, sombra; acervo: William Blake, Eve Tempted by the Serpent (1790)
+- **Citação completa:**
+
+> "Estes feitos assombrosos, associam a serpente aos aspectos da natureza relativos à morte ou à psique instintiva com «as suas manifestações súbitas e inesperadas, as suas intervenções dolorosas e perigosas nos nossos assuntos e os seus efeitos assustadores» (CW 5:580)."
+
+### Trecho 316 — Kundalini: a serpente enrolada na base da espinha
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 196)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Na tradição tântrica, a energia cósmica feminina dorme enrolada e, desperta, sobe até unir-se a Shiva.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** serpente, kundalini, Shakti, Shiva, chacras, yoga, êxtase, transcendência
+- **Citação completa:**
+
+> "Nas tradições tântricas indianas, a energia cósmica feminina da kundalini está adormecida como uma serpente enrolada na base da espinha. Despertada pelo processo da meditação yogi, essa serpente, Shakti, ergue-se através do corpo subtil, as duas correntes nervosas que correm dos dois lados da medula espinal, passa através dos centros de energia ou chacras, que abre, para se unir em êxtase e transcendência com Shiva na coroa (ARAS, 1:351-2)."
+
+### Trecho 317 — A serpente de Esculápio e o milagre da cura
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 196)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** No santuário de Esculápio, a serpente era a força oculta que, no sonho de incubação, realizava a cura.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** serpente, Esculápio, Asclépio, incubação, sonho, cura, bordão; acervo: Peter Paul Rubens, The Brazen Serpent (1638)
+- **Citação completa:**
+
+> "Como analogia disso seria a visita de facto da serpente do santuário, emblema de uma «força oculta, escura e fria mas ao mesmo tempo quente e radiante que se move sob a superfície do mundo que desperta e realiza o milagre da cura» (Kerényi, 34)."
+
+### Trecho 318 — Poder sobre a vida e a morte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 196)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Veneno que cura ou mata, a serpente é guia para a Terra dos Mortos e mediadora da transformação.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** serpente, veneno, remédio, vida e morte, psicopompo, transformação, regresso; acervo: Agnolo Bronzino, The adoration of the bronze snake (1540)
+- **Citação completa:**
+
+> "Assim, a serpente foi sempre uma representação do poder sobre a vida e sobre a morte tornando-a, em toda a parte, numa forma do espírito ancestral, guia para a Terra dos Mortos e mediadora do processo oculto da transformação e do regresso."
+
+### Trecho 319 — A deusa que se ergue na fronte do faraó
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COBRA (p. 198)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** A cobra dourada e empinada na fronte dos faraós era o olho ardente do deus e o poder divino de atacar.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** cobra, uraeus, faraó, olho de Ré, realeza, Tutankhamon, protecção
+- **Imagens do livro:** Netjer-Ankh, cobra de madeira dourada do túmulo de Tutankhamon, ca. 1332-23 a. C., Egipto [fora do acervo]
+- **Citação completa:**
+
+> "Chamada de «a deusa que se erguia» ou «a deusa ardente», uma cobra dourada e empinada era adorno em torno da fronte dos faraós como sinal do seu reinado santificado e do poder divino de atacar em todas as suas manifestações, incluindo a de um rei coroado."
+
+### Trecho 320 — Emblema da imortalidade e da morte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COBRA (p. 198)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Aterradora e hipnótica, a cobra é emblema tanto da imortalidade como da morte, porque o tempo se desenrola na eternidade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** cobra, imortalidade, morte, tempo, eternidade, naga, Vritra; acervo: Paul Gauguin, Autorretrato com Aréola e Cobra (1889)
+- **Citação completa:**
+
+> "Facilmente mitificada como a imagem da aniquilação – aterradora, hipnótica, auto-suficiente e com a velocidade de um relâmpago – a cobra é, ainda assim, tanto um emblema da imortalidade como é da morte, porque o tempo se desenrola pela eternidade que, mais uma vez, dá à luz o próprio tempo."
+
+### Trecho 321 — Apopis e os enlaces da ansiedade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COBRA (p. 198)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Na nossa era psicológica, a serpente do caos materializa-se na ansiedade que lembra ao ego seu domínio frágil.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** cobra, Apopis, caos, ansiedade, ego, inconsciente, instinto, sombra
+- **Citação completa:**
+
+> "Na nossa era psicológica, Apopis materializa-se nos enlaces sufocantes da ansiedade, a forma pela qual o ego é lembrado do ténue domínio que exerce sobre ela. Jung observou que o medo do inconsciente resultará na emergência das forças instintivas, se ignoradas de forma persistente, transformando-se numa serpente venenosa; e quanto mais negativa for a atitude, mais perigoso se torna o inconsciente (CW 5:450). E se for a cobra, dará aviso prévio."
+
