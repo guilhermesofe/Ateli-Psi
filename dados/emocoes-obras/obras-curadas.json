@@ -1,0 +1,1355 @@
+{
+ "fonte": "obras-curadas",
+ "nota": "Chave = índice em window.OBRAS (base 0). Com 'acervo_ampliado', a obra foi achada no acervo ampliado pelo artista e pelo título, e usa as emoções de lá (se lá estiver vazia, fica a marcação própria). Sem esse campo, a marcação é própria. Algumas que ficaram sem casar podem estar no ampliado com outro título.",
+ "emocoes": {
+  "0": {
+   "chave": "Sandro Botticelli|O Nascimento de Vênus",
+   "emocoes": [
+    "Encantamento",
+    "Admiração",
+    "Amor"
+   ],
+   "acervo_ampliado": 1
+  },
+  "1": {
+   "chave": "Sandro Botticelli|Primavera",
+   "emocoes": [
+    "Alegria",
+    "Encantamento",
+    "Amor"
+   ],
+   "acervo_ampliado": 2
+  },
+  "2": {
+   "chave": "Sandro Botticelli|Vênus e Marte",
+   "emocoes": [
+    "Paz",
+    "Amor"
+   ],
+   "acervo_ampliado": 3
+  },
+  "3": {
+   "chave": "Sandro Botticelli|A Calúnia de Apeles",
+   "emocoes": [
+    "Indignação",
+    "Desconfiança",
+    "Ressentimento"
+   ],
+   "acervo_ampliado": 6
+  },
+  "4": {
+   "chave": "Sandro Botticelli|Madonna do Magnificat",
+   "emocoes": [
+    "Ternura",
+    "Amor",
+    "Paz"
+   ],
+   "acervo_ampliado": 5
+  },
+  "5": {
+   "chave": "Michelangelo|A Criação de Adão",
+   "emocoes": [
+    "Encantamento",
+    "Admiração",
+    "Esperança"
+   ],
+   "acervo_ampliado": 79
+  },
+  "6": {
+   "chave": "Michelangelo|O Juízo Final",
+   "emocoes": [
+    "Medo",
+    "Culpa",
+    "Angústia"
+   ]
+  },
+  "7": {
+   "chave": "Michelangelo|Sibila Délfica",
+   "emocoes": [
+    "Curiosidade",
+    "Surpresa"
+   ],
+   "acervo_ampliado": 129
+  },
+  "8": {
+   "chave": "Michelangelo|Pecado Original e Expulsão",
+   "emocoes": [
+    "Culpa",
+    "Vergonha",
+    "Desejo"
+   ]
+  },
+  "9": {
+   "chave": "Leonardo da Vinci|Mona Lisa",
+   "emocoes": [
+    "Curiosidade",
+    "Ambivalência",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 156
+  },
+  "10": {
+   "chave": "Leonardo da Vinci|A Última Ceia",
+   "emocoes": [
+    "Angústia",
+    "Surpresa",
+    "Desconfiança"
+   ],
+   "acervo_ampliado": 157
+  },
+  "11": {
+   "chave": "Leonardo da Vinci|A Virgem das Rochas",
+   "emocoes": [
+    "Encantamento",
+    "Ternura",
+    "Paz"
+   ],
+   "acervo_ampliado": 161
+  },
+  "12": {
+   "chave": "Leonardo da Vinci|Dama com Arminho",
+   "emocoes": [
+    "Encantamento",
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 160
+  },
+  "13": {
+   "chave": "Leonardo da Vinci|São João Batista",
+   "emocoes": [
+    "Encantamento",
+    "Ambivalência",
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 166
+  },
+  "14": {
+   "chave": "Rafael|Escola de Atenas",
+   "emocoes": [
+    "Admiração",
+    "Curiosidade",
+    "Pertencimento"
+   ],
+   "acervo_ampliado": 222
+  },
+  "15": {
+   "chave": "Rafael|Transfiguração",
+   "emocoes": [
+    "Encantamento",
+    "Angústia",
+    "Esperança"
+   ],
+   "acervo_ampliado": 234
+  },
+  "16": {
+   "chave": "Rafael|O Sonho do Cavaleiro",
+   "emocoes": [
+    "Ambivalência",
+    "Curiosidade"
+   ]
+  },
+  "17": {
+   "chave": "Ticiano|Amor Sacro e Amor Profano",
+   "emocoes": [
+    "Amor",
+    "Desejo",
+    "Ambivalência"
+   ],
+   "acervo_ampliado": 302
+  },
+  "18": {
+   "chave": "Ticiano|Alegoria da Prudência",
+   "emocoes": [
+    "Melancolia",
+    "Aceitação"
+   ]
+  },
+  "19": {
+   "chave": "Ticiano|Baco e Ariadne",
+   "emocoes": [
+    "Amor",
+    "Encantamento",
+    "Desejo"
+   ],
+   "acervo_ampliado": 307
+  },
+  "20": {
+   "chave": "Hieronymus Bosch|O Jardim das Delícias",
+   "emocoes": [
+    "Desejo",
+    "Curiosidade",
+    "Confusão"
+   ]
+  },
+  "21": {
+   "chave": "Hieronymus Bosch|As Tentações de Santo Antão",
+   "emocoes": [
+    "Medo",
+    "Angústia",
+    "Confusão"
+   ],
+   "acervo_ampliado": 378
+  },
+  "22": {
+   "chave": "Hieronymus Bosch|A Nau dos Loucos",
+   "emocoes": [
+    "Indignação",
+    "Confusão"
+   ]
+  },
+  "23": {
+   "chave": "Hieronymus Bosch|Os Sete Pecados Capitais",
+   "emocoes": [
+    "Culpa",
+    "Medo"
+   ],
+   "acervo_ampliado": 377
+  },
+  "24": {
+   "chave": "Hieronymus Bosch|Ascensão ao Empíreo",
+   "emocoes": [
+    "Esperança",
+    "Encantamento",
+    "Alívio"
+   ]
+  },
+  "25": {
+   "chave": "Hieronymus Bosch|A Extração da Pedra da Loucura",
+   "emocoes": [
+    "Confusão",
+    "Desconfiança"
+   ],
+   "acervo_ampliado": 385
+  },
+  "26": {
+   "chave": "Pieter Bruegel|A Torre de Babel",
+   "emocoes": [
+    "Ambivalência",
+    "Frustração"
+   ],
+   "acervo_ampliado": 487
+  },
+  "27": {
+   "chave": "Pieter Bruegel|Paisagem com a Queda de Ícaro",
+   "emocoes": [
+    "Impotência",
+    "Tristeza",
+    "Solidão"
+   ],
+   "acervo_ampliado": 518
+  },
+  "28": {
+   "chave": "Pieter Bruegel|O Triunfo da Morte",
+   "emocoes": [
+    "Medo",
+    "Pânico",
+    "Impotência"
+   ],
+   "acervo_ampliado": 448
+  },
+  "29": {
+   "chave": "Pieter Bruegel|Caçadores na Neve",
+   "emocoes": [
+    "Cansaço",
+    "Pertencimento",
+    "Melancolia"
+   ],
+   "acervo_ampliado": 445
+  },
+  "30": {
+   "chave": "Pieter Bruegel|Margarida, a Louca",
+   "emocoes": [
+    "Raiva",
+    "Medo",
+    "Confusão"
+   ]
+  },
+  "31": {
+   "chave": "Albrecht Dürer|Melancolia I",
+   "emocoes": [
+    "Melancolia",
+    "Frustração",
+    "Impotência"
+   ],
+   "acervo_ampliado": 521
+  },
+  "32": {
+   "chave": "Albrecht Dürer|O Cavaleiro, a Morte e o Diabo",
+   "emocoes": [
+    "Coragem",
+    "Medo"
+   ],
+   "acervo_ampliado": 525
+  },
+  "33": {
+   "chave": "Albrecht Dürer|Autorretrato com casaco de pele",
+   "emocoes": [
+    "Orgulho saudável",
+    "Confiança"
+   ]
+  },
+  "34": {
+   "chave": "Caravaggio|Narciso",
+   "emocoes": [
+    "Desejo",
+    "Solidão",
+    "Melancolia"
+   ],
+   "acervo_ampliado": 625
+  },
+  "35": {
+   "chave": "Caravaggio|Medusa",
+   "emocoes": [
+    "Medo",
+    "Pânico"
+   ],
+   "acervo_ampliado": 599
+  },
+  "36": {
+   "chave": "Caravaggio|Judite e Holofernes",
+   "emocoes": [
+    "Coragem",
+    "Nojo",
+    "Medo"
+   ],
+   "acervo_ampliado": 598
+  },
+  "37": {
+   "chave": "Caravaggio|A Vocação de São Mateus",
+   "emocoes": [
+    "Surpresa",
+    "Esperança",
+    "Curiosidade"
+   ]
+  },
+  "38": {
+   "chave": "Caravaggio|A Incredulidade de São Tomé",
+   "emocoes": [
+    "Desconfiança",
+    "Curiosidade",
+    "Surpresa"
+   ],
+   "acervo_ampliado": 619
+  },
+  "39": {
+   "chave": "Caravaggio|Davi com a Cabeça de Golias",
+   "emocoes": [
+    "Culpa",
+    "Compaixão",
+    "Melancolia"
+   ],
+   "acervo_ampliado": 605
+  },
+  "40": {
+   "chave": "Caravaggio|Baco Doente",
+   "emocoes": [
+    "Melancolia",
+    "Cansaço"
+   ]
+  },
+  "41": {
+   "chave": "Caravaggio|Ceia em Emaús",
+   "emocoes": [
+    "Encantamento",
+    "Surpresa"
+   ],
+   "acervo_ampliado": 627
+  },
+  "42": {
+   "chave": "Caravaggio|A Conversão de São Paulo",
+   "emocoes": [
+    "Surpresa",
+    "Encantamento",
+    "Confusão"
+   ],
+   "acervo_ampliado": 617
+  },
+  "43": {
+   "chave": "Caravaggio|O Sacrifício de Isaque",
+   "emocoes": [
+    "Medo",
+    "Angústia",
+    "Pânico"
+   ],
+   "acervo_ampliado": 656
+  },
+  "44": {
+   "chave": "Caravaggio|São Jerônimo Escrevendo",
+   "emocoes": [
+    "Melancolia",
+    "Aceitação"
+   ],
+   "acervo_ampliado": 626
+  },
+  "45": {
+   "chave": "Caravaggio|Menino Mordido por um Lagarto",
+   "emocoes": [
+    "Surpresa",
+    "Medo"
+   ],
+   "acervo_ampliado": 614
+  },
+  "46": {
+   "chave": "Caravaggio|Os Trapaceiros",
+   "emocoes": [
+    "Desconfiança",
+    "Indignação"
+   ],
+   "acervo_ampliado": 606
+  },
+  "47": {
+   "chave": "Caravaggio|O Sepultamento de Cristo",
+   "emocoes": [
+    "Luto",
+    "Tristeza",
+    "Compaixão"
+   ],
+   "acervo_ampliado": 615
+  },
+  "48": {
+   "chave": "Artemisia Gentileschi|Judite Decapitando Holofernes",
+   "emocoes": [
+    "Raiva",
+    "Coragem",
+    "Indignação"
+   ],
+   "acervo_ampliado": 671
+  },
+  "49": {
+   "chave": "Rembrandt|Filósofo em Meditação",
+   "emocoes": [
+    "Melancolia",
+    "Paz",
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 777
+  },
+  "50": {
+   "chave": "Rembrandt|O Retorno do Filho Pródigo",
+   "emocoes": [
+    "Compaixão",
+    "Arrependimento",
+    "Aceitação"
+   ],
+   "acervo_ampliado": 743
+  },
+  "51": {
+   "chave": "Rembrandt|Autorretrato com Dois Círculos",
+   "emocoes": [
+    "Aceitação",
+    "Orgulho saudável",
+    "Melancolia"
+   ],
+   "acervo_ampliado": 768
+  },
+  "52": {
+   "chave": "Rembrandt|A Lição de Anatomia",
+   "emocoes": [
+    "Curiosidade",
+    "Nojo"
+   ]
+  },
+  "53": {
+   "chave": "Johannes Vermeer|Moça com Brinco de Pérola",
+   "emocoes": [
+    "Encantamento",
+    "Curiosidade",
+    "Desejo"
+   ],
+   "acervo_ampliado": 818
+  },
+  "54": {
+   "chave": "Johannes Vermeer|Mulher Lendo Carta à Janela",
+   "emocoes": [
+    "Desejo",
+    "Saudade"
+   ],
+   "acervo_ampliado": 825
+  },
+  "55": {
+   "chave": "Diego Velázquez|As Meninas",
+   "emocoes": [
+    "Curiosidade",
+    "Encantamento",
+    "Confusão"
+   ],
+   "acervo_ampliado": 854
+  },
+  "56": {
+   "chave": "Diego Velázquez|Vênus ao Espelho",
+   "emocoes": [
+    "Desejo",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 856
+  },
+  "57": {
+   "chave": "Georges de La Tour|Madalena Penitente",
+   "emocoes": [
+    "Arrependimento",
+    "Melancolia",
+    "Paz"
+   ],
+   "acervo_ampliado": 938
+  },
+  "58": {
+   "chave": "Peter Paul Rubens|Saturno",
+   "emocoes": [
+    "Medo",
+    "Nojo"
+   ],
+   "acervo_ampliado": 1005
+  },
+  "59": {
+   "chave": "Francisco de Goya|Saturno Devorando seu Filho",
+   "emocoes": [
+    "Medo",
+    "Nojo",
+    "Angústia"
+   ],
+   "acervo_ampliado": 1065
+  },
+  "60": {
+   "chave": "Francisco de Goya|O Sabá das Bruxas",
+   "emocoes": [
+    "Medo",
+    "Nojo",
+    "Indignação"
+   ],
+   "acervo_ampliado": 1142
+  },
+  "61": {
+   "chave": "Francisco de Goya|O Sono da Razão Produz Monstros",
+   "emocoes": [
+    "Angústia",
+    "Medo",
+    "Impotência"
+   ]
+  },
+  "62": {
+   "chave": "Francisco de Goya|O Cão",
+   "emocoes": [
+    "Desamparo",
+    "Solidão",
+    "Angústia"
+   ],
+   "acervo_ampliado": 1072
+  },
+  "63": {
+   "chave": "Francisco de Goya|Duelo a Garrotadas",
+   "emocoes": [
+    "Raiva",
+    "Impotência"
+   ],
+   "acervo_ampliado": 1080
+  },
+  "64": {
+   "chave": "Francisco de Goya|O Colosso",
+   "emocoes": [
+    "Medo",
+    "Pânico",
+    "Angústia"
+   ]
+  },
+  "65": {
+   "chave": "Francisco de Goya|O Três de Maio de 1808",
+   "emocoes": [
+    "Indignação",
+    "Medo",
+    "Desamparo"
+   ]
+  },
+  "66": {
+   "chave": "Francisco de Goya|O Grande Bode",
+   "emocoes": [
+    "Medo",
+    "Nojo",
+    "Desconfiança"
+   ]
+  },
+  "67": {
+   "chave": "Henry Füssli|O Pesadelo",
+   "emocoes": [
+    "Medo",
+    "Pânico",
+    "Desejo"
+   ],
+   "acervo_ampliado": 1143
+  },
+  "68": {
+   "chave": "Henry Füssli|Titânia e Bottom",
+   "emocoes": [
+    "Encantamento",
+    "Confusão"
+   ],
+   "acervo_ampliado": 1145
+  },
+  "69": {
+   "chave": "Henry Füssli|O Silêncio",
+   "emocoes": [
+    "Solidão",
+    "Angústia",
+    "Vazio"
+   ]
+  },
+  "70": {
+   "chave": "William Blake|O Grande Dragão Vermelho",
+   "emocoes": [
+    "Medo",
+    "Admiração"
+   ]
+  },
+  "71": {
+   "chave": "William Blake|Newton",
+   "emocoes": [
+    "Curiosidade",
+    "Solidão"
+   ],
+   "acervo_ampliado": 1197
+  },
+  "72": {
+   "chave": "William Blake|O Ancião dos Dias",
+   "emocoes": [
+    "Admiração",
+    "Encantamento"
+   ]
+  },
+  "73": {
+   "chave": "Caspar David Friedrich|Viajante sobre o Mar de Névoa",
+   "emocoes": [
+    "Coragem",
+    "Solidão",
+    "Encantamento"
+   ]
+  },
+  "74": {
+   "chave": "Caspar David Friedrich|O Monge à Beira-Mar",
+   "emocoes": [
+    "Solidão",
+    "Vazio",
+    "Melancolia"
+   ]
+  },
+  "75": {
+   "chave": "Caspar David Friedrich|O Mar de Gelo",
+   "emocoes": [
+    "Desamparo",
+    "Vazio",
+    "Impotência"
+   ]
+  },
+  "76": {
+   "chave": "Caspar David Friedrich|Abadia no Carvalhal",
+   "emocoes": [
+    "Luto",
+    "Melancolia",
+    "Solidão"
+   ],
+   "acervo_ampliado": 1272
+  },
+  "77": {
+   "chave": "William Turner|Chuva, Vapor e Velocidade",
+   "emocoes": [
+    "Admiração",
+    "Surpresa",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 1350
+  },
+  "78": {
+   "chave": "William Turner|Tempestade de Neve",
+   "emocoes": [
+    "Medo",
+    "Impotência",
+    "Encantamento"
+   ]
+  },
+  "79": {
+   "chave": "Eugène Delacroix|A Liberdade Guiando o Povo",
+   "emocoes": [
+    "Coragem",
+    "Esperança",
+    "Indignação"
+   ],
+   "acervo_ampliado": 1429
+  },
+  "80": {
+   "chave": "Théodore Géricault|A Jangada da Medusa",
+   "emocoes": [
+    "Desamparo",
+    "Angústia",
+    "Esperança"
+   ]
+  },
+  "81": {
+   "chave": "John Everett Millais|Ofélia",
+   "emocoes": [
+    "Luto",
+    "Melancolia",
+    "Tristeza"
+   ],
+   "acervo_ampliado": 1567
+  },
+  "82": {
+   "chave": "John William Waterhouse|A Dama de Shalott",
+   "emocoes": [
+    "Solidão",
+    "Desejo",
+    "Melancolia"
+   ]
+  },
+  "83": {
+   "chave": "John William Waterhouse|Hilas e as Ninfas",
+   "emocoes": [
+    "Desejo",
+    "Encantamento",
+    "Medo"
+   ],
+   "acervo_ampliado": 1645
+  },
+  "84": {
+   "chave": "John William Waterhouse|Eco e Narciso",
+   "emocoes": [
+    "Desejo",
+    "Solidão",
+    "Melancolia"
+   ],
+   "acervo_ampliado": 1646
+  },
+  "85": {
+   "chave": "John William Waterhouse|O Círculo Mágico",
+   "emocoes": [
+    "Encantamento",
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 1657
+  },
+  "86": {
+   "chave": "John William Waterhouse|Psiquê Abrindo a Caixa Dourada",
+   "emocoes": [
+    "Curiosidade",
+    "Desejo"
+   ],
+   "acervo_ampliado": 1688
+  },
+  "87": {
+   "chave": "Arnold Böcklin|A Ilha dos Mortos",
+   "emocoes": [
+    "Luto",
+    "Melancolia",
+    "Solidão"
+   ],
+   "acervo_ampliado": 1723
+  },
+  "88": {
+   "chave": "Arnold Böcklin|Autorretrato com a Morte Tocando Violino",
+   "emocoes": [
+    "Angústia",
+    "Curiosidade",
+    "Melancolia"
+   ],
+   "acervo_ampliado": 1724
+  },
+  "89": {
+   "chave": "Gustave Moreau|Édipo e a Esfinge",
+   "emocoes": [
+    "Curiosidade",
+    "Medo",
+    "Coragem"
+   ]
+  },
+  "90": {
+   "chave": "Gustave Moreau|A Aparição",
+   "emocoes": [
+    "Desejo",
+    "Medo",
+    "Culpa"
+   ]
+  },
+  "91": {
+   "chave": "Gustave Moreau|Júpiter e Sêmele",
+   "emocoes": [
+    "Medo",
+    "Desejo",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 1793
+  },
+  "92": {
+   "chave": "Odilon Redon|O Ciclope",
+   "emocoes": [
+    "Desejo",
+    "Solidão",
+    "Rejeição"
+   ]
+  },
+  "93": {
+   "chave": "Odilon Redon|O Olho como Balão Bizarro",
+   "emocoes": [
+    "Confusão",
+    "Curiosidade",
+    "Surpresa"
+   ]
+  },
+  "94": {
+   "chave": "Odilon Redon|Ofélia entre as Flores",
+   "emocoes": [
+    "Melancolia",
+    "Paz",
+    "Luto"
+   ]
+  },
+  "95": {
+   "chave": "Gustav Klimt|O Beijo",
+   "emocoes": [
+    "Amor",
+    "Ternura",
+    "Plenitude"
+   ],
+   "acervo_ampliado": 1913
+  },
+  "96": {
+   "chave": "Gustav Klimt|Morte e Vida",
+   "emocoes": [
+    "Medo",
+    "Aceitação",
+    "Amor"
+   ],
+   "acervo_ampliado": 1920
+  },
+  "97": {
+   "chave": "Gustav Klimt|A Árvore da Vida",
+   "emocoes": [
+    "Encantamento",
+    "Esperança",
+    "Pertencimento"
+   ],
+   "acervo_ampliado": 1929
+  },
+  "98": {
+   "chave": "Gustav Klimt|Judite I",
+   "emocoes": [
+    "Desejo",
+    "Medo",
+    "Ambivalência"
+   ],
+   "acervo_ampliado": 1916
+  },
+  "99": {
+   "chave": "Gustav Klimt|As Três Idades da Mulher",
+   "emocoes": [
+    "Ternura",
+    "Melancolia",
+    "Aceitação"
+   ],
+   "acervo_ampliado": 1918
+  },
+  "100": {
+   "chave": "Hilma af Klint|Os Dez Maiores",
+   "emocoes": [
+    "Admiração",
+    "Encantamento",
+    "Pertencimento"
+   ],
+   "acervo_ampliado": 1993
+  },
+  "101": {
+   "chave": "Claude Monet|Impressão, Nascer do Sol",
+   "emocoes": [
+    "Paz",
+    "Encantamento",
+    "Esperança"
+   ],
+   "acervo_ampliado": 2013
+  },
+  "102": {
+   "chave": "Claude Monet|Ninfeias",
+   "emocoes": [
+    "Paz",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 2072
+  },
+  "103": {
+   "chave": "Claude Monet|Catedral de Rouen",
+   "emocoes": [
+    "Encantamento",
+    "Paz"
+   ]
+  },
+  "104": {
+   "chave": "Claude Monet|Mulher com Sombrinha",
+   "emocoes": [
+    "Alegria",
+    "Paz",
+    "Ternura"
+   ]
+  },
+  "105": {
+   "chave": "Claude Monet|A Estação Saint-Lazare",
+   "emocoes": [
+    "Encantamento",
+    "Curiosidade"
+   ]
+  },
+  "106": {
+   "chave": "Claude Monet|A Ponte Japonesa",
+   "emocoes": [
+    "Paz",
+    "Encantamento"
+   ]
+  },
+  "107": {
+   "chave": "Claude Monet|O Parlamento de Londres",
+   "emocoes": [
+    "Melancolia",
+    "Encantamento"
+   ]
+  },
+  "108": {
+   "chave": "Claude Monet|Camille Monet no Leito de Morte",
+   "emocoes": [
+    "Luto",
+    "Amor",
+    "Tristeza"
+   ],
+   "acervo_ampliado": 2050
+  },
+  "109": {
+   "chave": "Pierre-Auguste Renoir|Baile no Moulin de la Galette",
+   "emocoes": [
+    "Alegria",
+    "Pertencimento",
+    "Amor"
+   ],
+   "acervo_ampliado": 2093
+  },
+  "110": {
+   "chave": "Pierre-Auguste Renoir|O Almoço dos Remadores",
+   "emocoes": [
+    "Alegria",
+    "Pertencimento",
+    "Plenitude"
+   ],
+   "acervo_ampliado": 2094
+  },
+  "111": {
+   "chave": "Pierre-Auguste Renoir|Menina com Regador",
+   "emocoes": [
+    "Ternura",
+    "Alegria"
+   ],
+   "acervo_ampliado": 2116
+  },
+  "112": {
+   "chave": "Pierre-Auguste Renoir|Dança em Bougival",
+   "emocoes": [
+    "Alegria",
+    "Amor",
+    "Desejo"
+   ],
+   "acervo_ampliado": 2105
+  },
+  "113": {
+   "chave": "Edgar Degas|O Absinto",
+   "emocoes": [
+    "Solidão",
+    "Vazio",
+    "Melancolia"
+   ]
+  },
+  "114": {
+   "chave": "Edgar Degas|A Aula de Dança",
+   "emocoes": [
+    "Cansaço",
+    "Tédio"
+   ],
+   "acervo_ampliado": 2194
+  },
+  "115": {
+   "chave": "Berthe Morisot|O Berço",
+   "emocoes": [
+    "Ternura",
+    "Amor",
+    "Paz"
+   ]
+  },
+  "116": {
+   "chave": "Mary Cassatt|O Banho da Criança",
+   "emocoes": [
+    "Ternura",
+    "Amor",
+    "Confiança"
+   ],
+   "acervo_ampliado": 2315
+  },
+  "117": {
+   "chave": "Vincent van Gogh|A Noite Estrelada",
+   "emocoes": [
+    "Encantamento",
+    "Angústia",
+    "Esperança"
+   ],
+   "acervo_ampliado": 2391
+  },
+  "118": {
+   "chave": "Vincent van Gogh|Campo de Trigo com Corvos",
+   "emocoes": [
+    "Angústia",
+    "Solidão",
+    "Ansiedade"
+   ],
+   "acervo_ampliado": 2395
+  },
+  "119": {
+   "chave": "Vincent van Gogh|O Quarto em Arles",
+   "emocoes": [
+    "Solidão",
+    "Paz",
+    "Cansaço"
+   ],
+   "acervo_ampliado": 2397
+  },
+  "120": {
+   "chave": "Vincent van Gogh|Autorretrato com a Orelha Enfaixada",
+   "emocoes": [
+    "Angústia",
+    "Solidão",
+    "Desamparo"
+   ],
+   "acervo_ampliado": 2435
+  },
+  "121": {
+   "chave": "Vincent van Gogh|Ramos de Amendoeira em Flor",
+   "emocoes": [
+    "Esperança",
+    "Ternura",
+    "Alegria"
+   ]
+  },
+  "122": {
+   "chave": "Vincent van Gogh|No Portal da Eternidade",
+   "emocoes": [
+    "Desamparo",
+    "Tristeza",
+    "Angústia"
+   ],
+   "acervo_ampliado": 2405
+  },
+  "123": {
+   "chave": "Vincent van Gogh|O Café Noturno",
+   "emocoes": [
+    "Angústia",
+    "Solidão",
+    "Vazio"
+   ],
+   "acervo_ampliado": 2399
+  },
+  "124": {
+   "chave": "Paul Cézanne|Monte Sainte-Victoire",
+   "emocoes": [
+    "Admiração",
+    "Paz"
+   ]
+  },
+  "125": {
+   "chave": "Paul Cézanne|Os Jogadores de Cartas",
+   "emocoes": [
+    "Paz",
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 2470
+  },
+  "126": {
+   "chave": "Paul Gauguin|De Onde Viemos? Quem Somos? Para Onde Vamos?",
+   "emocoes": [
+    "Curiosidade",
+    "Angústia",
+    "Melancolia"
+   ]
+  },
+  "127": {
+   "chave": "Paul Gauguin|A Visão Após o Sermão",
+   "emocoes": [
+    "Encantamento",
+    "Surpresa"
+   ],
+   "acervo_ampliado": 2554
+  },
+  "128": {
+   "chave": "Georges Seurat|Uma Tarde de Domingo na Ilha de Grande Jatte",
+   "emocoes": [
+    "Solidão",
+    "Paz",
+    "Tédio"
+   ]
+  },
+  "129": {
+   "chave": "Edvard Munch|O Grito",
+   "emocoes": [
+    "Angústia",
+    "Pânico",
+    "Medo"
+   ],
+   "acervo_ampliado": 2710
+  },
+  "130": {
+   "chave": "Edvard Munch|Ansiedade",
+   "emocoes": [
+    "Ansiedade",
+    "Angústia",
+    "Medo"
+   ],
+   "acervo_ampliado": 2717
+  },
+  "131": {
+   "chave": "Edvard Munch|Melancolia",
+   "emocoes": [
+    "Melancolia",
+    "Ciúme",
+    "Solidão"
+   ],
+   "acervo_ampliado": 2713
+  },
+  "132": {
+   "chave": "Edvard Munch|A Criança Doente",
+   "emocoes": [
+    "Luto",
+    "Compaixão",
+    "Desamparo"
+   ]
+  },
+  "133": {
+   "chave": "Edvard Munch|Madonna",
+   "emocoes": [
+    "Desejo",
+    "Ambivalência"
+   ],
+   "acervo_ampliado": 2711
+  },
+  "134": {
+   "chave": "Edvard Munch|Vampiro (Amor e Dor)",
+   "emocoes": [
+    "Ambivalência",
+    "Amor",
+    "Ciúme"
+   ]
+  },
+  "135": {
+   "chave": "Edvard Munch|Separação",
+   "emocoes": [
+    "Tristeza",
+    "Solidão",
+    "Saudade"
+   ]
+  },
+  "136": {
+   "chave": "Edvard Munch|A Dança da Vida",
+   "emocoes": [
+    "Ciúme",
+    "Saudade",
+    "Ambivalência"
+   ]
+  },
+  "137": {
+   "chave": "Edvard Munch|Puberdade",
+   "emocoes": [
+    "Insegurança",
+    "Medo",
+    "Vergonha"
+   ],
+   "acervo_ampliado": 2718
+  },
+  "138": {
+   "chave": "Egon Schiele|Autorretrato com Dedos Abertos",
+   "emocoes": [
+    "Ansiedade",
+    "Insegurança"
+   ]
+  },
+  "139": {
+   "chave": "Egon Schiele|A Morte e a Donzela",
+   "emocoes": [
+    "Luto",
+    "Amor",
+    "Desamparo"
+   ]
+  },
+  "140": {
+   "chave": "Egon Schiele|A Família",
+   "emocoes": [
+    "Ternura",
+    "Amor",
+    "Esperança"
+   ]
+  },
+  "141": {
+   "chave": "Egon Schiele|Os Eremitas",
+   "emocoes": [
+    "Solidão",
+    "Melancolia"
+   ]
+  },
+  "142": {
+   "chave": "Ernst Ludwig Kirchner|Rua, Berlim",
+   "emocoes": [
+    "Ansiedade",
+    "Desconfiança",
+    "Solidão"
+   ]
+  },
+  "143": {
+   "chave": "Ernst Ludwig Kirchner|Autorretrato como Soldado",
+   "emocoes": [
+    "Impotência",
+    "Angústia",
+    "Desamparo"
+   ],
+   "acervo_ampliado": 2861
+  },
+  "144": {
+   "chave": "Franz Marc|O Cavalo Azul I",
+   "emocoes": [
+    "Encantamento",
+    "Paz"
+   ],
+   "acervo_ampliado": 2935
+  },
+  "145": {
+   "chave": "Franz Marc|O Destino dos Animais",
+   "emocoes": [
+    "Medo",
+    "Pânico",
+    "Angústia"
+   ]
+  },
+  "146": {
+   "chave": "Wassily Kandinsky|Composição VII",
+   "emocoes": [
+    "Angústia",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 3014
+  },
+  "147": {
+   "chave": "Wassily Kandinsky|O Cavaleiro Azul",
+   "emocoes": [
+    "Coragem",
+    "Encantamento"
+   ],
+   "acervo_ampliado": 3015
+  },
+  "148": {
+   "chave": "James Ensor|Autorretrato com Máscaras",
+   "emocoes": [
+    "Desconfiança",
+    "Solidão"
+   ],
+   "acervo_ampliado": 3173
+  },
+  "149": {
+   "chave": "James Ensor|A Entrada de Cristo em Bruxelas",
+   "emocoes": [
+    "Indignação",
+    "Confusão"
+   ]
+  },
+  "150": {
+   "chave": "Juan Gris|Retrato de Picasso",
+   "emocoes": [
+    "Admiração"
+   ],
+   "acervo_ampliado": 3176
+  },
+  "151": {
+   "chave": "Juan Gris|Natureza-Morta com Toalha Xadrez",
+   "emocoes": [
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 3181
+  },
+  "152": {
+   "chave": "Juan Gris|Arlequim com Violão",
+   "emocoes": [
+    "Curiosidade",
+    "Melancolia"
+   ]
+  },
+  "153": {
+   "chave": "Juan Gris|Violino e Tabuleiro",
+   "emocoes": [
+    "Curiosidade"
+   ],
+   "acervo_ampliado": 3245
+  },
+  "154": {
+   "chave": "Robert Delaunay|A Torre Eiffel",
+   "emocoes": [
+    "Surpresa",
+    "Confusão"
+   ]
+  },
+  "155": {
+   "chave": "Robert Delaunay|Formas Circulares",
+   "emocoes": [
+    "Encantamento",
+    "Alegria"
+   ],
+   "acervo_ampliado": 3304
+  },
+  "156": {
+   "chave": "Albert Gleizes|Homem na Rede",
+   "emocoes": [
+    "Paz",
+    "Cansaço"
+   ]
+  },
+  "157": {
+   "chave": "Fernand Léger|Nus na Floresta",
+   "emocoes": [
+    "Confusão",
+    "Curiosidade"
+   ]
+  },
+  "158": {
+   "chave": "Fernand Léger|A Cidade",
+   "emocoes": [
+    "Curiosidade",
+    "Surpresa"
+   ]
+  },
+  "159": {
+   "chave": "Kazimir Malevich|O Amolador",
+   "emocoes": [
+    "Curiosidade"
+   ]
+  },
+  "160": {
+   "chave": "Frida Kahlo|As Duas Fridas",
+   "emocoes": [
+    "Solidão",
+    "Tristeza",
+    "Rejeição"
+   ],
+   "acervo_ampliado": 3477
+  },
+  "161": {
+   "chave": "Frida Kahlo|A Coluna Partida",
+   "emocoes": [
+    "Impotência",
+    "Angústia",
+    "Coragem"
+   ],
+   "acervo_ampliado": 3478
+  },
+  "162": {
+   "chave": "Frida Kahlo|Raízes",
+   "emocoes": [
+    "Pertencimento",
+    "Esperança",
+    "Solidão"
+   ],
+   "acervo_ampliado": 3479
+  }
+ }
+}

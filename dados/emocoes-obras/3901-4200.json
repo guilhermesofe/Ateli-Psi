@@ -1,0 +1,1475 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  3901,
+  4200
+ ],
+ "emocoes": {
+  "El Greco|São Pedro e São Paulo": [
+   "Confiança",
+   "Pertencimento"
+  ],
+  "El Greco|Retrato de um homem": [
+   "Melancolia"
+  ],
+  "El Greco|The Penitent Mary Magdalene": [
+   "Arrependimento",
+   "Culpa",
+   "Aceitação"
+  ],
+  "El Greco|Saints Peter and Paul": [
+   "Confiança",
+   "Pertencimento"
+  ],
+  "El Greco|Retrato de Antonio de Covarrubias": [],
+  "El Greco|Retrato de Giulio Clovio": [],
+  "El Greco|Virgem da Caridade": [
+   "Compaixão",
+   "Confiança"
+  ],
+  "El Greco|Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "El Greco|The Holy Trinity": [
+   "Luto",
+   "Compaixão"
+  ],
+  "El Greco|Tríptico de Modena": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "El Greco|Panorama de Toledo": [
+   "Ansiedade",
+   "Encantamento"
+  ],
+  "El Greco|La fábula": [
+   "Curiosidade"
+  ],
+  "El Greco|El Soplón": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "El Greco|Nascimento de Jesus": [
+   "Ternura",
+   "Encantamento",
+   "Alegria"
+  ],
+  "El Greco|A Última Ceia": [
+   "Desconfiança",
+   "Angústia"
+  ],
+  "El Greco|The Martyrdom of Saint Sebastian": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "El Greco|Agonia no Getsêmani.": [
+   "Angústia",
+   "Aceitação"
+  ],
+  "El Greco|Casamento da Virgem": [
+   "Esperança",
+   "Amor"
+  ],
+  "El Greco|Christ Driving the Money Changers from the Temple": [
+   "Indignação",
+   "Raiva"
+  ],
+  "El Greco|Cura do Homem Cego de Nascença": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "El Greco|A lamentação sobre o Cristo morto": [
+   "Luto",
+   "Compaixão"
+  ],
+  "El Greco|Enterro de Cristo": [
+   "Luto",
+   "Compaixão"
+  ],
+  "El Greco|A Sagrada Família.": [
+   "Ternura",
+   "Amor",
+   "Paz"
+  ],
+  "El Greco|San Pedro": [
+   "Confiança"
+  ],
+  "El Greco|Retrato de um cardeal, provavelmente Don Fernando Niño de Guevara (1541–1609)": [
+   "Desconfiança"
+  ],
+  "El Greco|The Martyrdom of St. Maurice": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "El Greco|Retrato de Cardinal Tavera": [
+   "Melancolia"
+  ],
+  "El Greco|Portrait of Diego de Covarrubias y Leiva": [],
+  "El Greco|Retrato de Dr. Francisco de Pisa": [],
+  "El Greco|Retrato de Jerónimo de Cevallos": [],
+  "El Greco|Christ Driving the Money Changers from the Temple (1571)": [
+   "Indignação",
+   "Raiva"
+  ],
+  "El Greco|Cristo na Cruz adorado por dois doadores": [
+   "Compaixão",
+   "Luto"
+  ],
+  "El Greco|O Batismo de Cristo": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "El Greco|San Bernardino de Siena": [
+   "Paz"
+  ],
+  "El Greco|Saint Louis, King of France": [
+   "Orgulho saudável"
+  ],
+  "El Greco|O cavaleiro com a mão no peito": [
+   "Confiança",
+   "Orgulho saudável"
+  ],
+  "El Greco|Portrait of a Young Gentleman": [],
+  "El Greco|St. Andrew and St. Francis": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "El Greco|São João Evangelista": [
+   "Paz",
+   "Encantamento"
+  ],
+  "El Greco|Apparition of the Virgin to Saint Lawrence": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "El Greco|Fuga para o Egito": [
+   "Medo",
+   "Esperança"
+  ],
+  "El Greco|Ascensão da Virgem": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "El Greco|Adoração dos Reis Magos": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "El Greco|Martyrdom of Saint Sebastian": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "El Greco|Adoration of the name of Jesus": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "El Greco|Batismo de Cristo": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "El Greco|Cristo Carregando a Cruz": [
+   "Aceitação",
+   "Compaixão"
+  ],
+  "El Greco|Cristo carregando a cruz": [
+   "Aceitação",
+   "Compaixão"
+  ],
+  "El Greco|Immaculate Conception": [
+   "Encantamento",
+   "Paz"
+  ],
+  "El Greco|Saint Ildefonso of Toledo": [
+   "Paz"
+  ],
+  "El Greco|Saint Benedict": [
+   "Paz"
+  ],
+  "El Greco|Santo António de Lisboa": [
+   "Ternura",
+   "Paz"
+  ],
+  "El Greco|Christ the Saviour": [
+   "Confiança",
+   "Paz"
+  ],
+  "El Greco|Saint Ildefonso": [
+   "Paz",
+   "Encantamento"
+  ],
+  "El Greco|The Pentecost": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "El Greco|A Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "El Greco|Healing of the Man Born Blind": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "El Greco|Retrato de Vincenzo Anastagi": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "El Greco|A Crucificação": [
+   "Luto",
+   "Compaixão"
+  ],
+  "El Greco|Christ with the cross": [
+   "Aceitação",
+   "Compaixão"
+  ],
+  "El Greco|Portrait of a gentleman": [],
+  "El Greco|Retrato de un caballero desconocido": [],
+  "Francisco de Zurbarán|Agnus Dei": [
+   "Aceitação",
+   "Compaixão",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Hercules Fighting the Nemean Lion": [
+   "Coragem"
+  ],
+  "Francisco de Zurbarán|Cristo na Cruz.": [
+   "Luto",
+   "Compaixão",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Hercules and the Hydra": [
+   "Coragem",
+   "Medo"
+  ],
+  "Francisco de Zurbarán|Saint Margaret of Antioch": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Francisco de Zurbarán|Hercules Separates Mounts Calpe and Abylla": [
+   "Coragem",
+   "Admiração"
+  ],
+  "Francisco de Zurbarán|The Defense of Cadiz Against the English": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Francisco de Zurbarán|Rainha Santa Isabel": [
+   "Compaixão",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Saint Agatha": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Still Life with Lemons, Oranges and a Rose": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Francisco de Zurbarán|The Young Virgin": [
+   "Ternura",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Saint Apollonia": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Saint Bonaventure's Body Lying in State": [
+   "Luto",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Apparition of the Apostle Peter to Saint Peter Nolasco": [
+   "Encantamento",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|The Death of Hercules": [
+   "Angústia",
+   "Impotência"
+  ],
+  "Francisco de Zurbarán|Apoteose de São Tomás de Aquino": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Francisco de Zurbarán|Saint Hugh in the Carthusian Refectory": [
+   "Paz",
+   "Surpresa"
+  ],
+  "Francisco de Zurbarán|The Archangel Gabriel": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Francisco de Zurbarán|Saint Serapion": [
+   "Compaixão",
+   "Aceitação",
+   "Luto"
+  ],
+  "Francisco de Zurbarán|Childhood of the Virgin": [
+   "Ternura",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Saint Francis in Ecstasy": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|São Lucas como pintor, diante de Cristo na Cruz": [
+   "Compaixão",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|The Vision of Saint Peter Nolasco": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Saint Lawrence": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Christ and the Virgin in the House at Nazareth": [
+   "Melancolia",
+   "Ternura"
+  ],
+  "Francisco de Zurbarán|Saint Francis of Assisi": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "Francisco de Zurbarán|A Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Francisco de Zurbarán|Saint Andrew": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Still Life with Pots": [
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Immaculate Conception": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|A Cup of Water and a Rose in a Plate of Silver": [
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Adoração dos Magos": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Francisco de Zurbarán|Saint Casilda": [
+   "Compaixão",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|The Vision of Saint Alphonsus Rodriguez": [
+   "Encantamento"
+  ],
+  "Francisco de Zurbarán|Saint Bonaventure at the Council of Lyon": [
+   "Paz",
+   "Admiração"
+  ],
+  "Francisco de Zurbarán|The Battle between Christians and Moors at El Sotillo": [
+   "Coragem",
+   "Medo"
+  ],
+  "Francisco de Zurbarán|São Francisco": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "Francisco de Zurbarán|Saint Lucia (Chartres)": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|St. Francis of Assisi in ecstasy": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|A Adoração dos Pastores": [
+   "Ternura",
+   "Encantamento",
+   "Alegria"
+  ],
+  "Francisco de Zurbarán|Christ at the Column": [
+   "Compaixão",
+   "Impotência"
+  ],
+  "Francisco de Zurbarán|Christ gathering his robes": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "Francisco de Zurbarán|Os Doze Apóstolos": [
+   "Confiança"
+  ],
+  "Francisco de Zurbarán|Still Life with Dish of Quince": [
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Hercules and Cerberus": [
+   "Coragem",
+   "Medo"
+  ],
+  "Francisco de Zurbarán|The Prayer of St. Bonaventura about the Selection of the New Pope": [
+   "Esperança",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|The Immaculate Conception": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|The Infant Christ": [
+   "Ternura",
+   "Melancolia"
+  ],
+  "Francisco de Zurbarán|O Sagrada Família": [
+   "Ternura",
+   "Amor",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|A Circuncisão de Cristo": [
+   "Ternura",
+   "Compaixão"
+  ],
+  "Francisco de Zurbarán|The Virgin of the Rosary venerated by Carthusians": [
+   "Pertencimento",
+   "Confiança",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Temptation of Saint Jerome": [
+   "Desejo",
+   "Coragem"
+  ],
+  "Francisco de Zurbarán|Blessed Henry Suso": [
+   "Aceitação",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Bruno di Segni with Urban II": [
+   "Confiança"
+  ],
+  "Francisco de Zurbarán|Saint Francis in Meditation": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Hercules and the Cretan Bull": [
+   "Coragem"
+  ],
+  "Francisco de Zurbarán|Saint Francis at Prayer": [
+   "Paz",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|St. Francis Contemplating a Skull": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Francisco de Zurbarán|Virgen de las Cuevas": [
+   "Pertencimento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|The Martyrdom of Saint James": [
+   "Coragem",
+   "Medo"
+  ],
+  "Francisco de Zurbarán|The Veil of Saint Veronica, The Holy Face": [
+   "Compaixão",
+   "Luto"
+  ],
+  "Francisco de Zurbarán|Basket of Apples and Peaches": [
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Crucified Christ": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Francisco de Zurbarán|The Immaculate Conception with Saint Joachim and Saint Anne": [
+   "Encantamento",
+   "Ternura"
+  ],
+  "Francisco de Zurbarán|The Virgin and Child with the Infant St John the Baptist": [
+   "Ternura",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Madona e o Menino": [
+   "Ternura",
+   "Amor"
+  ],
+  "Francisco de Zurbarán|Virgin of the Clouds": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Francisco de Zurbarán|Miraculous Healing of the Blessed Reginald of Orleans": [
+   "Esperança",
+   "Alívio"
+  ],
+  "Francisco de Zurbarán|Saint Dominic in Soriano": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "Francisco de Zurbarán|Appearance of the Virgin to Saint Peter Nolasco": [
+   "Encantamento",
+   "Confiança"
+  ],
+  "Francisco de Zurbarán|Family of the Virgin": [
+   "Ternura",
+   "Pertencimento"
+  ],
+  "Francisco de Zurbarán|Pentecost": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "Francisco de Zurbarán|Saint Bonaventure and Saint Thomas Aquinas in Front of the Crucifix": [
+   "Paz",
+   "Admiração"
+  ],
+  "Francisco de Zurbarán|Fuga para o Egito": [
+   "Medo",
+   "Esperança"
+  ],
+  "Francisco de Zurbarán|São Pedro em Lágrimas": [
+   "Arrependimento",
+   "Culpa"
+  ],
+  "Jusepe de Ribera|Jacob’s Dream": [
+   "Esperança",
+   "Encantamento",
+   "Paz"
+  ],
+  "Jusepe de Ribera|Women Gladiators": [
+   "Raiva",
+   "Ciúme",
+   "Coragem"
+  ],
+  "Jusepe de Ribera|Magdalena Ventura with Her Husband and Son": [
+   "Surpresa",
+   "Curiosidade",
+   "Ternura"
+  ],
+  "Jusepe de Ribera|O Pé Boto": [
+   "Alegria",
+   "Coragem",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|The Martyrdom of Saint Philip": [
+   "Angústia",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|Pietà": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|Apollo Flaying Marsyas": [
+   "Angústia",
+   "Medo"
+  ],
+  "Jusepe de Ribera|Demócrito": [
+   "Alegria",
+   "Curiosidade"
+  ],
+  "Jusepe de Ribera|Aristotle": [
+   "Curiosidade"
+  ],
+  "Jusepe de Ribera|Saint Andrew": [
+   "Aceitação",
+   "Coragem"
+  ],
+  "Jusepe de Ribera|Drunken Silenus": [
+   "Nojo",
+   "Tédio"
+  ],
+  "Jusepe de Ribera|Isaac and Jacob": [
+   "Desconfiança",
+   "Culpa"
+  ],
+  "Jusepe de Ribera|Lamentation over the dead Christ": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|St. Jerome and the Angel of Judgment": [
+   "Medo",
+   "Surpresa"
+  ],
+  "Jusepe de Ribera|Saint Mary of Egypt": [
+   "Arrependimento",
+   "Aceitação"
+  ],
+  "Jusepe de Ribera|Saint Januarius leaves the furnace": [
+   "Coragem",
+   "Encantamento"
+  ],
+  "Jusepe de Ribera|Martyrdom of Saint Andrew": [
+   "Angústia",
+   "Aceitação"
+  ],
+  "Jusepe de Ribera|Ixion": [
+   "Angústia",
+   "Impotência"
+  ],
+  "Jusepe de Ribera|Martyrdom of Saint Bartholomew": [
+   "Angústia",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|The Blind Sculptor": [
+   "Curiosidade",
+   "Ternura"
+  ],
+  "Jusepe de Ribera|Tityos": [
+   "Angústia",
+   "Impotência"
+  ],
+  "Jusepe de Ribera|São Sebastião": [
+   "Aceitação",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|Saint Bruno Receiving the Rule": [
+   "Paz",
+   "Confiança"
+  ],
+  "Jusepe de Ribera|Prophets and Patriarchs": [],
+  "Jusepe de Ribera|São Pedro e São Paulo": [
+   "Confiança",
+   "Pertencimento"
+  ],
+  "Jusepe de Ribera|The Penitent St. Peter": [
+   "Arrependimento",
+   "Culpa"
+  ],
+  "Jusepe de Ribera|Trinitas terrestris con santi e l'Eterno Padre": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Jusepe de Ribera|Saint Agnes": [
+   "Vergonha",
+   "Esperança",
+   "Confiança"
+  ],
+  "Jusepe de Ribera|The Assumption of Mary Magdalene": [
+   "Encantamento",
+   "Alívio"
+  ],
+  "Jusepe de Ribera|Communion of the Apostle": [
+   "Encantamento",
+   "Pertencimento"
+  ],
+  "Jusepe de Ribera|São Jerônimo": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Jusepe de Ribera|Deposition of Christ": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|Batismo de Cristo": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Jusepe de Ribera|The Flagellation of Christ": [
+   "Compaixão",
+   "Impotência"
+  ],
+  "Jusepe de Ribera|Saint Paul the Hermit": [
+   "Aceitação",
+   "Solidão"
+  ],
+  "Jusepe de Ribera|Penitent Magdalene": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Jusepe de Ribera|David with the Head of Goliath": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Jusepe de Ribera|The Martyrdom of Saint Bartholomew": [
+   "Angústia",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|Philosopher Crates": [
+   "Aceitação"
+  ],
+  "Jusepe de Ribera|Samson and Delilah": [
+   "Desconfiança",
+   "Desejo"
+  ],
+  "Jusepe de Ribera|Adoração dos Pastores": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "Jusepe de Ribera|Mary of Egypt": [
+   "Arrependimento",
+   "Solidão"
+  ],
+  "Jusepe de Ribera|The Trinity": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|A Sagrada Família com Santa Ana e Santa Catarina de Alexandria": [
+   "Ternura",
+   "Paz"
+  ],
+  "Jusepe de Ribera|A Adoração dos Pastores": [
+   "Ternura",
+   "Encantamento",
+   "Alegria"
+  ],
+  "Jusepe de Ribera|Magdalene in meditation of the skull": [
+   "Melancolia",
+   "Arrependimento"
+  ],
+  "Jusepe de Ribera|Euclid": [
+   "Curiosidade"
+  ],
+  "Jusepe de Ribera|The Old Usurer": [
+   "Desconfiança"
+  ],
+  "Jusepe de Ribera|Saint Joseph with the Flowering Rod": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "Jusepe de Ribera|Diogenes": [
+   "Desconfiança",
+   "Aceitação"
+  ],
+  "Jusepe de Ribera|Le Miracle de saint Donat": [
+   "Esperança",
+   "Alívio"
+  ],
+  "Jusepe de Ribera|Main altarpiece of the church of La Purísima, Salamanca": [
+   "Encantamento"
+  ],
+  "Jusepe de Ribera|Heraclitus": [
+   "Tristeza",
+   "Melancolia"
+  ],
+  "Jusepe de Ribera|Plato": [
+   "Curiosidade"
+  ],
+  "Jusepe de Ribera|Virgem e o Menino": [
+   "Ternura",
+   "Amor"
+  ],
+  "Jusepe de Ribera|Saint Bartholomew": [
+   "Aceitação",
+   "Coragem"
+  ],
+  "Jusepe de Ribera|Saint Jerome writing": [
+   "Curiosidade",
+   "Paz"
+  ],
+  "Jusepe de Ribera|Saint Simon": [
+   "Aceitação"
+  ],
+  "Jusepe de Ribera|O Arrependimento de São Pedro": [
+   "Arrependimento",
+   "Culpa"
+  ],
+  "Jusepe de Ribera|Martyrdom of St. Bartholomew": [
+   "Angústia",
+   "Compaixão"
+  ],
+  "Jusepe de Ribera|Saint James the Greater": [
+   "Confiança"
+  ],
+  "Jusepe de Ribera|São João Evangelista": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Jusepe de Ribera|St. Andrew": [
+   "Aceitação"
+  ],
+  "Nicolas Poussin|A fuga para o Egito": [
+   "Medo",
+   "Esperança"
+  ],
+  "Nicolas Poussin|A adoração do Bezerro de Ouro": [
+   "Indignação",
+   "Desejo"
+  ],
+  "Nicolas Poussin|Massacre dos Inocentes": [
+   "Pânico",
+   "Desamparo",
+   "Luto"
+  ],
+  "Nicolas Poussin|Uma Dança ao som da Música do Tempo": [
+   "Melancolia",
+   "Alegria"
+  ],
+  "Nicolas Poussin|The Abduction of the Sabine Women": [
+   "Medo",
+   "Pânico",
+   "Raiva"
+  ],
+  "Nicolas Poussin|Eco e Narciso": [
+   "Desejo",
+   "Solidão",
+   "Melancolia"
+  ],
+  "Nicolas Poussin|A Peste em Ashdod": [
+   "Medo",
+   "Nojo",
+   "Desamparo"
+  ],
+  "Nicolas Poussin|Paisagem com Polifemo": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Nicolas Poussin|Órion cego procurando pelo raio de sol": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Nicolas Poussin|O Funeral de Phocion": [
+   "Luto",
+   "Indignação",
+   "Melancolia"
+  ],
+  "Nicolas Poussin|Et in Arcadia ego": [
+   "Melancolia",
+   "Curiosidade"
+  ],
+  "Nicolas Poussin|The Judgment of Solomon": [
+   "Angústia",
+   "Medo",
+   "Admiração"
+  ],
+  "Nicolas Poussin|Parnaso": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Nicolas Poussin|Santa Cecília": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Nicolas Poussin|A vitória de Josué sobre os amoritas": [
+   "Coragem",
+   "Medo"
+  ],
+  "Nicolas Poussin|O Império da Flora": [
+   "Encantamento",
+   "Melancolia"
+  ],
+  "Nicolas Poussin|Vénus e Adónis": [
+   "Desejo",
+   "Amor"
+  ],
+  "Nicolas Poussin|A inspiração do poeta": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Nicolas Poussin|Os israelitas recolhendo maná no deserto": [
+   "Gratidão",
+   "Alívio",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|A Aparição da Virgem a São Tiago Magno": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Nicolas Poussin|O Martírio de São Erasmo": [
+   "Angústia",
+   "Compaixão"
+  ],
+  "Nicolas Poussin|A Travessia do Mar Vermelho": [
+   "Medo",
+   "Alívio",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|A Morte de Germânico": [
+   "Luto",
+   "Pertencimento"
+  ],
+  "Nicolas Poussin|As Quatro Estações": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Nicolas Poussin|Paisagem com duas ninfas": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|Midas e Baco": [
+   "Arrependimento",
+   "Desejo"
+  ],
+  "Nicolas Poussin|Adoração dos Pastores": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|A Morte de Chione": [
+   "Raiva",
+   "Luto"
+  ],
+  "Nicolas Poussin|Paisagem com São João em Patmos": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|Paisagem ideal": [
+   "Paz"
+  ],
+  "Nicolas Poussin|Bacanal diante de uma estátua de Pã": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Nicolas Poussin|A conquista de Jerusalém pelo imperador Tito": [
+   "Medo",
+   "Luto"
+  ],
+  "Nicolas Poussin|Vitória de Josué sobre os amalequitas": [
+   "Coragem",
+   "Medo"
+  ],
+  "Nicolas Poussin|Eliézer e Rebeca": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Nicolas Poussin|Teseu encontra a espada de seu pai": [
+   "Surpresa",
+   "Orgulho saudável"
+  ],
+  "Nicolas Poussin|Paisagem com Orfeu e Eurídice": [
+   "Medo",
+   "Surpresa"
+  ],
+  "Nicolas Poussin|Tancredo e Herminia": [
+   "Compaixão",
+   "Amor"
+  ],
+  "Nicolas Poussin|O triunfo de Flora": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|O Inverno": [
+   "Desamparo",
+   "Medo",
+   "Angústia"
+  ],
+  "Nicolas Poussin|Camille entrega o mestre-escola de Falerii aos seus alunos": [
+   "Indignação",
+   "Confiança"
+  ],
+  "Nicolas Poussin|Apolo apaixonado por Dafne": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "Nicolas Poussin|A Clemência de Cipião": [
+   "Admiração",
+   "Compaixão"
+  ],
+  "Nicolas Poussin|Auto-retrato": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Nicolas Poussin|Ester perante Assuero": [
+   "Coragem",
+   "Medo"
+  ],
+  "Nicolas Poussin|Paisagem com as cinzas de Phocion": [
+   "Luto",
+   "Coragem"
+  ],
+  "Nicolas Poussin|O Nascimento de Vénus": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Nicolas Poussin|Venus Weeping for Adonis": [
+   "Luto",
+   "Tristeza"
+  ],
+  "Nicolas Poussin|O Casamento Místico de Santa Catarina": [
+   "Encantamento",
+   "Ternura"
+  ],
+  "Nicolas Poussin|Paisagem com Diógenes": [
+   "Aceitação",
+   "Paz"
+  ],
+  "Nicolas Poussin|Anunciação": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Nicolas Poussin|Lamentação sobre o Corpo de Cristo": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Nicolas Poussin|Bacanal com um tocador de alaúde": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Nicolas Poussin|São João Batizando o Povo": [
+   "Esperança",
+   "Pertencimento"
+  ],
+  "Nicolas Poussin|Verão": [
+   "Gratidão",
+   "Plenitude",
+   "Paz"
+  ],
+  "Nicolas Poussin|Primavera": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Nicolas Poussin|Midas na fonte de Pactolus": [
+   "Arrependimento",
+   "Alívio"
+  ],
+  "Nicolas Poussin|Moisés aparecido no rio": [
+   "Esperança",
+   "Ternura"
+  ],
+  "Nicolas Poussin|Baco-Apolo": [
+   "Encantamento"
+  ],
+  "Nicolas Poussin|Céfalo e Aurora": [
+   "Desejo",
+   "Saudade"
+  ],
+  "Nicolas Poussin|Santa Francisca Anunciando o Fim da Peste em Roma": [
+   "Alívio",
+   "Esperança"
+  ],
+  "Nicolas Poussin|Cristo e a mulher apanhada em adultério": [
+   "Compaixão",
+   "Vergonha"
+  ],
+  "Nicolas Poussin|O Cego de Jericó": [
+   "Esperança",
+   "Compaixão"
+  ],
+  "Nicolas Poussin|Midas lavando-se na fonte de Pactolus": [
+   "Arrependimento",
+   "Alívio"
+  ],
+  "Nicolas Poussin|Pã e Siringe": [
+   "Desejo",
+   "Medo"
+  ],
+  "Nicolas Poussin|A inspiração de Anacreon": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Nicolas Poussin|O Testamento de Eudamidas": [
+   "Aceitação",
+   "Confiança"
+  ],
+  "Nicolas Poussin|A Caçada de Meleagro": [
+   "Coragem"
+  ],
+  "Nicolas Poussin|Descanso na fuga para o Egito": [
+   "Paz",
+   "Ternura"
+  ],
+  "Nicolas Poussin|O nascimento de Baco e a morte de Narciso": [
+   "Luto",
+   "Melancolia"
+  ],
+  "Nicolas Poussin|Paisagem com Hércules e Cacus": [
+   "Coragem"
+  ],
+  "Nicolas Poussin|O Rapto das Sabinas": [
+   "Medo",
+   "Pânico",
+   "Raiva"
+  ],
+  "Nicolas Poussin|Eucaristia": [
+   "Pertencimento",
+   "Paz"
+  ],
+  "Nicolas Poussin|Tancredo e Erminia": [
+   "Compaixão",
+   "Amor"
+  ],
+  "Nicolas Poussin|Resgate do jovem rei Pirro": [
+   "Medo",
+   "Esperança"
+  ],
+  "Nicolas Poussin|Lamentação": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Nicolas Poussin|O Baptismo de Cristo": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Nicolas Poussin|Tempo defendendo a Verdade contra os ataques da Inveja e da Discórdia": [
+   "Confiança",
+   "Inveja"
+  ],
+  "Nicolas Poussin|Sagrada Família com São João": [
+   "Ternura",
+   "Paz"
+  ],
+  "Jean-Honoré Fragonard|Os Acidentes Felizes do Balanço": [
+   "Desejo",
+   "Alegria"
+  ],
+  "Jean-Honoré Fragonard|A Leitora": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Jean-Honoré Fragonard|O beijo roubado": [
+   "Desejo",
+   "Medo"
+  ],
+  "Jean-Honoré Fragonard|The Lock": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Jean-Honoré Fragonard|Blind Man's Bluff": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Jean-Honoré Fragonard|The Birth of Venus": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Jean-Honoré Fragonard|The See-Saw": [
+   "Alegria"
+  ],
+  "Jean-Honoré Fragonard|The Music Lesson": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Jean-Honoré Fragonard|The Bathers": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Jean-Honoré Fragonard|The Chemise Withdrawn": [
+   "Desejo"
+  ],
+  "Jean-Honoré Fragonard|Jeroboam Sacrificing to Idols": [
+   "Indignação"
+  ],
+  "Jean-Honoré Fragonard|The Model's First Sitting": [
+   "Vergonha",
+   "Insegurança"
+  ],
+  "Jean-Honoré Fragonard|La Gimblette": [
+   "Desejo"
+  ],
+  "Jean-Honoré Fragonard|A carta de amor": [
+   "Amor",
+   "Desejo"
+  ],
+  "Jean-Honoré Fragonard|Coresus Sacrificing Himself to Save Callirhoe": [
+   "Amor",
+   "Luto",
+   "Compaixão"
+  ],
+  "Jean-Honoré Fragonard|A Visit to the Nursery": [
+   "Ternura",
+   "Amor"
+  ],
+  "Jean-Honoré Fragonard|Psyche showing her Sisters her Gifts from Cupid": [
+   "Inveja",
+   "Orgulho saudável"
+  ],
+  "Jean-Honoré Fragonard|A Woman with a Dog": [
+   "Ternura"
+  ],
+  "Jean-Honoré Fragonard|The Progress of Love: The Meeting": [
+   "Desejo",
+   "Amor",
+   "Ansiedade"
+  ],
+  "Jean-Honoré Fragonard|The Fountain of Love": [
+   "Desejo",
+   "Amor"
+  ],
+  "Jean-Honoré Fragonard|The Angora Cat": [
+   "Ternura"
+  ],
+  "Jean-Honoré Fragonard|The Little Park": [
+   "Encantamento",
+   "Paz"
+  ]
+ },
+ "indice": {
+  "El Greco|São Pedro e São Paulo": 3901,
+  "El Greco|Retrato de um homem": 3902,
+  "El Greco|The Penitent Mary Magdalene": 3903,
+  "El Greco|Saints Peter and Paul": 3904,
+  "El Greco|Retrato de Antonio de Covarrubias": 3905,
+  "El Greco|Retrato de Giulio Clovio": 3906,
+  "El Greco|Virgem da Caridade": 3907,
+  "El Greco|Anunciação": 3908,
+  "El Greco|The Holy Trinity": 3909,
+  "El Greco|Tríptico de Modena": 3910,
+  "El Greco|Panorama de Toledo": 3911,
+  "El Greco|La fábula": 3912,
+  "El Greco|El Soplón": 3913,
+  "El Greco|Nascimento de Jesus": 3914,
+  "El Greco|A Última Ceia": 3915,
+  "El Greco|The Martyrdom of Saint Sebastian": 3916,
+  "El Greco|Agonia no Getsêmani.": 3917,
+  "El Greco|Casamento da Virgem": 3918,
+  "El Greco|Christ Driving the Money Changers from the Temple": 3919,
+  "El Greco|Cura do Homem Cego de Nascença": 3920,
+  "El Greco|A lamentação sobre o Cristo morto": 3921,
+  "El Greco|Enterro de Cristo": 3922,
+  "El Greco|A Sagrada Família.": 3923,
+  "El Greco|San Pedro": 3924,
+  "El Greco|Retrato de um cardeal, provavelmente Don Fernando Niño de Guevara (1541–1609)": 3925,
+  "El Greco|The Martyrdom of St. Maurice": 3926,
+  "El Greco|Retrato de Cardinal Tavera": 3927,
+  "El Greco|Portrait of Diego de Covarrubias y Leiva": 3928,
+  "El Greco|Retrato de Dr. Francisco de Pisa": 3929,
+  "El Greco|Retrato de Jerónimo de Cevallos": 3930,
+  "El Greco|Christ Driving the Money Changers from the Temple (1571)": 3931,
+  "El Greco|Cristo na Cruz adorado por dois doadores": 3932,
+  "El Greco|O Batismo de Cristo": 3933,
+  "El Greco|San Bernardino de Siena": 3934,
+  "El Greco|Saint Louis, King of France": 3935,
+  "El Greco|O cavaleiro com a mão no peito": 3936,
+  "El Greco|Portrait of a Young Gentleman": 3937,
+  "El Greco|St. Andrew and St. Francis": 3938,
+  "El Greco|São João Evangelista": 3939,
+  "El Greco|Apparition of the Virgin to Saint Lawrence": 3940,
+  "El Greco|Fuga para o Egito": 3941,
+  "El Greco|Ascensão da Virgem": 3942,
+  "El Greco|Adoração dos Reis Magos": 3943,
+  "El Greco|Martyrdom of Saint Sebastian": 3944,
+  "El Greco|Adoration of the name of Jesus": 3945,
+  "El Greco|Batismo de Cristo": 3946,
+  "El Greco|Cristo Carregando a Cruz": 3947,
+  "El Greco|Cristo carregando a cruz": 3948,
+  "El Greco|Immaculate Conception": 3949,
+  "El Greco|Saint Ildefonso of Toledo": 3950,
+  "El Greco|Saint Benedict": 3951,
+  "El Greco|Santo António de Lisboa": 3952,
+  "El Greco|Christ the Saviour": 3953,
+  "El Greco|Saint Ildefonso": 3954,
+  "El Greco|The Pentecost": 3955,
+  "El Greco|A Anunciação": 3956,
+  "El Greco|Healing of the Man Born Blind": 3957,
+  "El Greco|Retrato de Vincenzo Anastagi": 3958,
+  "El Greco|A Crucificação": 3959,
+  "El Greco|Christ with the cross": 3960,
+  "El Greco|Portrait of a gentleman": 3961,
+  "El Greco|Retrato de un caballero desconocido": 3962,
+  "Francisco de Zurbarán|Agnus Dei": 3963,
+  "Francisco de Zurbarán|Hercules Fighting the Nemean Lion": 3964,
+  "Francisco de Zurbarán|Cristo na Cruz.": 3965,
+  "Francisco de Zurbarán|Hercules and the Hydra": 3966,
+  "Francisco de Zurbarán|Saint Margaret of Antioch": 3967,
+  "Francisco de Zurbarán|Hercules Separates Mounts Calpe and Abylla": 3968,
+  "Francisco de Zurbarán|The Defense of Cadiz Against the English": 3969,
+  "Francisco de Zurbarán|Rainha Santa Isabel": 3970,
+  "Francisco de Zurbarán|Saint Agatha": 3971,
+  "Francisco de Zurbarán|Still Life with Lemons, Oranges and a Rose": 3972,
+  "Francisco de Zurbarán|The Young Virgin": 3973,
+  "Francisco de Zurbarán|Saint Apollonia": 3974,
+  "Francisco de Zurbarán|Saint Bonaventure's Body Lying in State": 3975,
+  "Francisco de Zurbarán|Apparition of the Apostle Peter to Saint Peter Nolasco": 3976,
+  "Francisco de Zurbarán|The Death of Hercules": 3977,
+  "Francisco de Zurbarán|Apoteose de São Tomás de Aquino": 3978,
+  "Francisco de Zurbarán|Saint Hugh in the Carthusian Refectory": 3979,
+  "Francisco de Zurbarán|The Archangel Gabriel": 3980,
+  "Francisco de Zurbarán|Saint Serapion": 3981,
+  "Francisco de Zurbarán|Childhood of the Virgin": 3982,
+  "Francisco de Zurbarán|Saint Francis in Ecstasy": 3983,
+  "Francisco de Zurbarán|São Lucas como pintor, diante de Cristo na Cruz": 3984,
+  "Francisco de Zurbarán|The Vision of Saint Peter Nolasco": 3985,
+  "Francisco de Zurbarán|Saint Lawrence": 3986,
+  "Francisco de Zurbarán|Christ and the Virgin in the House at Nazareth": 3987,
+  "Francisco de Zurbarán|Saint Francis of Assisi": 3988,
+  "Francisco de Zurbarán|A Anunciação": 3989,
+  "Francisco de Zurbarán|Saint Andrew": 3990,
+  "Francisco de Zurbarán|Still Life with Pots": 3991,
+  "Francisco de Zurbarán|Immaculate Conception": 3992,
+  "Francisco de Zurbarán|A Cup of Water and a Rose in a Plate of Silver": 3993,
+  "Francisco de Zurbarán|Adoração dos Magos": 3994,
+  "Francisco de Zurbarán|Saint Casilda": 3995,
+  "Francisco de Zurbarán|The Vision of Saint Alphonsus Rodriguez": 3996,
+  "Francisco de Zurbarán|Saint Bonaventure at the Council of Lyon": 3997,
+  "Francisco de Zurbarán|The Battle between Christians and Moors at El Sotillo": 3998,
+  "Francisco de Zurbarán|São Francisco": 3999,
+  "Francisco de Zurbarán|Saint Lucia (Chartres)": 4000,
+  "Francisco de Zurbarán|St. Francis of Assisi in ecstasy": 4001,
+  "Francisco de Zurbarán|A Adoração dos Pastores": 4002,
+  "Francisco de Zurbarán|Christ at the Column": 4003,
+  "Francisco de Zurbarán|Christ gathering his robes": 4004,
+  "Francisco de Zurbarán|Os Doze Apóstolos": 4005,
+  "Francisco de Zurbarán|Still Life with Dish of Quince": 4006,
+  "Francisco de Zurbarán|Hercules and Cerberus": 4007,
+  "Francisco de Zurbarán|The Prayer of St. Bonaventura about the Selection of the New Pope": 4008,
+  "Francisco de Zurbarán|The Immaculate Conception": 4009,
+  "Francisco de Zurbarán|The Infant Christ": 4010,
+  "Francisco de Zurbarán|O Sagrada Família": 4011,
+  "Francisco de Zurbarán|A Circuncisão de Cristo": 4012,
+  "Francisco de Zurbarán|The Virgin of the Rosary venerated by Carthusians": 4013,
+  "Francisco de Zurbarán|Temptation of Saint Jerome": 4014,
+  "Francisco de Zurbarán|Blessed Henry Suso": 4015,
+  "Francisco de Zurbarán|Bruno di Segni with Urban II": 4016,
+  "Francisco de Zurbarán|Saint Francis in Meditation": 4017,
+  "Francisco de Zurbarán|Hercules and the Cretan Bull": 4018,
+  "Francisco de Zurbarán|Saint Francis at Prayer": 4019,
+  "Francisco de Zurbarán|St. Francis Contemplating a Skull": 4020,
+  "Francisco de Zurbarán|Virgen de las Cuevas": 4021,
+  "Francisco de Zurbarán|The Martyrdom of Saint James": 4022,
+  "Francisco de Zurbarán|The Veil of Saint Veronica, The Holy Face": 4023,
+  "Francisco de Zurbarán|Basket of Apples and Peaches": 4024,
+  "Francisco de Zurbarán|Crucified Christ": 4025,
+  "Francisco de Zurbarán|The Immaculate Conception with Saint Joachim and Saint Anne": 4026,
+  "Francisco de Zurbarán|The Virgin and Child with the Infant St John the Baptist": 4027,
+  "Francisco de Zurbarán|Madona e o Menino": 4028,
+  "Francisco de Zurbarán|Virgin of the Clouds": 4029,
+  "Francisco de Zurbarán|Miraculous Healing of the Blessed Reginald of Orleans": 4030,
+  "Francisco de Zurbarán|Saint Dominic in Soriano": 4031,
+  "Francisco de Zurbarán|Appearance of the Virgin to Saint Peter Nolasco": 4032,
+  "Francisco de Zurbarán|Family of the Virgin": 4033,
+  "Francisco de Zurbarán|Pentecost": 4034,
+  "Francisco de Zurbarán|Saint Bonaventure and Saint Thomas Aquinas in Front of the Crucifix": 4035,
+  "Francisco de Zurbarán|Fuga para o Egito": 4036,
+  "Francisco de Zurbarán|São Pedro em Lágrimas": 4037,
+  "Jusepe de Ribera|Jacob’s Dream": 4038,
+  "Jusepe de Ribera|Women Gladiators": 4039,
+  "Jusepe de Ribera|Magdalena Ventura with Her Husband and Son": 4040,
+  "Jusepe de Ribera|O Pé Boto": 4041,
+  "Jusepe de Ribera|The Martyrdom of Saint Philip": 4042,
+  "Jusepe de Ribera|Pietà": 4043,
+  "Jusepe de Ribera|Apollo Flaying Marsyas": 4044,
+  "Jusepe de Ribera|Demócrito": 4045,
+  "Jusepe de Ribera|Aristotle": 4046,
+  "Jusepe de Ribera|Saint Andrew": 4047,
+  "Jusepe de Ribera|Drunken Silenus": 4048,
+  "Jusepe de Ribera|Isaac and Jacob": 4049,
+  "Jusepe de Ribera|Lamentation over the dead Christ": 4050,
+  "Jusepe de Ribera|St. Jerome and the Angel of Judgment": 4051,
+  "Jusepe de Ribera|Saint Mary of Egypt": 4052,
+  "Jusepe de Ribera|Saint Januarius leaves the furnace": 4053,
+  "Jusepe de Ribera|Martyrdom of Saint Andrew": 4054,
+  "Jusepe de Ribera|Ixion": 4055,
+  "Jusepe de Ribera|Martyrdom of Saint Bartholomew": 4056,
+  "Jusepe de Ribera|The Blind Sculptor": 4057,
+  "Jusepe de Ribera|Tityos": 4058,
+  "Jusepe de Ribera|São Sebastião": 4059,
+  "Jusepe de Ribera|Saint Bruno Receiving the Rule": 4060,
+  "Jusepe de Ribera|Prophets and Patriarchs": 4061,
+  "Jusepe de Ribera|São Pedro e São Paulo": 4062,
+  "Jusepe de Ribera|The Penitent St. Peter": 4063,
+  "Jusepe de Ribera|Trinitas terrestris con santi e l'Eterno Padre": 4064,
+  "Jusepe de Ribera|Saint Agnes": 4065,
+  "Jusepe de Ribera|The Assumption of Mary Magdalene": 4066,
+  "Jusepe de Ribera|Communion of the Apostle": 4067,
+  "Jusepe de Ribera|São Jerônimo": 4068,
+  "Jusepe de Ribera|Deposition of Christ": 4069,
+  "Jusepe de Ribera|Batismo de Cristo": 4070,
+  "Jusepe de Ribera|The Flagellation of Christ": 4071,
+  "Jusepe de Ribera|Saint Paul the Hermit": 4072,
+  "Jusepe de Ribera|Penitent Magdalene": 4073,
+  "Jusepe de Ribera|David with the Head of Goliath": 4074,
+  "Jusepe de Ribera|The Martyrdom of Saint Bartholomew": 4075,
+  "Jusepe de Ribera|Philosopher Crates": 4076,
+  "Jusepe de Ribera|Samson and Delilah": 4077,
+  "Jusepe de Ribera|Adoração dos Pastores": 4078,
+  "Jusepe de Ribera|Mary of Egypt": 4079,
+  "Jusepe de Ribera|The Trinity": 4080,
+  "Jusepe de Ribera|A Sagrada Família com Santa Ana e Santa Catarina de Alexandria": 4081,
+  "Jusepe de Ribera|A Adoração dos Pastores": 4082,
+  "Jusepe de Ribera|Magdalene in meditation of the skull": 4083,
+  "Jusepe de Ribera|Euclid": 4084,
+  "Jusepe de Ribera|The Old Usurer": 4085,
+  "Jusepe de Ribera|Saint Joseph with the Flowering Rod": 4086,
+  "Jusepe de Ribera|Diogenes": 4087,
+  "Jusepe de Ribera|Le Miracle de saint Donat": 4088,
+  "Jusepe de Ribera|Main altarpiece of the church of La Purísima, Salamanca": 4089,
+  "Jusepe de Ribera|Heraclitus": 4090,
+  "Jusepe de Ribera|Plato": 4091,
+  "Jusepe de Ribera|Virgem e o Menino": 4092,
+  "Jusepe de Ribera|Saint Bartholomew": 4093,
+  "Jusepe de Ribera|Saint Jerome writing": 4094,
+  "Jusepe de Ribera|Saint Simon": 4095,
+  "Jusepe de Ribera|O Arrependimento de São Pedro": 4096,
+  "Jusepe de Ribera|Martyrdom of St. Bartholomew": 4097,
+  "Jusepe de Ribera|Saint James the Greater": 4098,
+  "Jusepe de Ribera|São João Evangelista": 4099,
+  "Jusepe de Ribera|St. Andrew": 4100,
+  "Nicolas Poussin|A fuga para o Egito": 4101,
+  "Nicolas Poussin|A adoração do Bezerro de Ouro": 4102,
+  "Nicolas Poussin|Massacre dos Inocentes": 4103,
+  "Nicolas Poussin|Uma Dança ao som da Música do Tempo": 4104,
+  "Nicolas Poussin|The Abduction of the Sabine Women": 4105,
+  "Nicolas Poussin|Eco e Narciso": 4106,
+  "Nicolas Poussin|A Peste em Ashdod": 4107,
+  "Nicolas Poussin|Paisagem com Polifemo": 4108,
+  "Nicolas Poussin|Órion cego procurando pelo raio de sol": 4109,
+  "Nicolas Poussin|O Funeral de Phocion": 4110,
+  "Nicolas Poussin|Et in Arcadia ego": 4111,
+  "Nicolas Poussin|The Judgment of Solomon": 4112,
+  "Nicolas Poussin|Parnaso": 4113,
+  "Nicolas Poussin|Santa Cecília": 4114,
+  "Nicolas Poussin|A vitória de Josué sobre os amoritas": 4115,
+  "Nicolas Poussin|O Império da Flora": 4116,
+  "Nicolas Poussin|Vénus e Adónis": 4117,
+  "Nicolas Poussin|A inspiração do poeta": 4118,
+  "Nicolas Poussin|Os israelitas recolhendo maná no deserto": 4119,
+  "Nicolas Poussin|A Aparição da Virgem a São Tiago Magno": 4120,
+  "Nicolas Poussin|O Martírio de São Erasmo": 4121,
+  "Nicolas Poussin|A Travessia do Mar Vermelho": 4122,
+  "Nicolas Poussin|A Morte de Germânico": 4123,
+  "Nicolas Poussin|As Quatro Estações": 4124,
+  "Nicolas Poussin|Paisagem com duas ninfas": 4125,
+  "Nicolas Poussin|Midas e Baco": 4126,
+  "Nicolas Poussin|Adoração dos Pastores": 4127,
+  "Nicolas Poussin|A Morte de Chione": 4128,
+  "Nicolas Poussin|Paisagem com São João em Patmos": 4129,
+  "Nicolas Poussin|Paisagem ideal": 4130,
+  "Nicolas Poussin|Bacanal diante de uma estátua de Pã": 4131,
+  "Nicolas Poussin|A conquista de Jerusalém pelo imperador Tito": 4132,
+  "Nicolas Poussin|Vitória de Josué sobre os amalequitas": 4133,
+  "Nicolas Poussin|Eliézer e Rebeca": 4134,
+  "Nicolas Poussin|Teseu encontra a espada de seu pai": 4135,
+  "Nicolas Poussin|Paisagem com Orfeu e Eurídice": 4136,
+  "Nicolas Poussin|Tancredo e Herminia": 4137,
+  "Nicolas Poussin|O triunfo de Flora": 4138,
+  "Nicolas Poussin|O Inverno": 4139,
+  "Nicolas Poussin|Camille entrega o mestre-escola de Falerii aos seus alunos": 4140,
+  "Nicolas Poussin|Apolo apaixonado por Dafne": 4141,
+  "Nicolas Poussin|A Clemência de Cipião": 4142,
+  "Nicolas Poussin|Auto-retrato": 4143,
+  "Nicolas Poussin|Ester perante Assuero": 4144,
+  "Nicolas Poussin|Paisagem com as cinzas de Phocion": 4145,
+  "Nicolas Poussin|O Nascimento de Vénus": 4146,
+  "Nicolas Poussin|Venus Weeping for Adonis": 4147,
+  "Nicolas Poussin|O Casamento Místico de Santa Catarina": 4148,
+  "Nicolas Poussin|Paisagem com Diógenes": 4149,
+  "Nicolas Poussin|Anunciação": 4150,
+  "Nicolas Poussin|Lamentação sobre o Corpo de Cristo": 4151,
+  "Nicolas Poussin|Bacanal com um tocador de alaúde": 4152,
+  "Nicolas Poussin|São João Batizando o Povo": 4153,
+  "Nicolas Poussin|Verão": 4154,
+  "Nicolas Poussin|Primavera": 4155,
+  "Nicolas Poussin|Midas na fonte de Pactolus": 4156,
+  "Nicolas Poussin|Moisés aparecido no rio": 4157,
+  "Nicolas Poussin|Baco-Apolo": 4158,
+  "Nicolas Poussin|Céfalo e Aurora": 4159,
+  "Nicolas Poussin|Santa Francisca Anunciando o Fim da Peste em Roma": 4160,
+  "Nicolas Poussin|Cristo e a mulher apanhada em adultério": 4161,
+  "Nicolas Poussin|O Cego de Jericó": 4162,
+  "Nicolas Poussin|Midas lavando-se na fonte de Pactolus": 4163,
+  "Nicolas Poussin|Pã e Siringe": 4164,
+  "Nicolas Poussin|A inspiração de Anacreon": 4165,
+  "Nicolas Poussin|O Testamento de Eudamidas": 4166,
+  "Nicolas Poussin|A Caçada de Meleagro": 4167,
+  "Nicolas Poussin|Descanso na fuga para o Egito": 4168,
+  "Nicolas Poussin|O nascimento de Baco e a morte de Narciso": 4169,
+  "Nicolas Poussin|Paisagem com Hércules e Cacus": 4170,
+  "Nicolas Poussin|O Rapto das Sabinas": 4171,
+  "Nicolas Poussin|Eucaristia": 4172,
+  "Nicolas Poussin|Tancredo e Erminia": 4173,
+  "Nicolas Poussin|Resgate do jovem rei Pirro": 4174,
+  "Nicolas Poussin|Lamentação": 4175,
+  "Nicolas Poussin|O Baptismo de Cristo": 4176,
+  "Nicolas Poussin|Tempo defendendo a Verdade contra os ataques da Inveja e da Discórdia": 4177,
+  "Nicolas Poussin|Sagrada Família com São João": 4178,
+  "Jean-Honoré Fragonard|Os Acidentes Felizes do Balanço": 4179,
+  "Jean-Honoré Fragonard|A Leitora": 4180,
+  "Jean-Honoré Fragonard|O beijo roubado": 4181,
+  "Jean-Honoré Fragonard|The Lock": 4182,
+  "Jean-Honoré Fragonard|Blind Man's Bluff": 4183,
+  "Jean-Honoré Fragonard|The Birth of Venus": 4184,
+  "Jean-Honoré Fragonard|The See-Saw": 4185,
+  "Jean-Honoré Fragonard|The Music Lesson": 4186,
+  "Jean-Honoré Fragonard|The Bathers": 4187,
+  "Jean-Honoré Fragonard|The Chemise Withdrawn": 4188,
+  "Jean-Honoré Fragonard|Jeroboam Sacrificing to Idols": 4189,
+  "Jean-Honoré Fragonard|The Model's First Sitting": 4190,
+  "Jean-Honoré Fragonard|La Gimblette": 4191,
+  "Jean-Honoré Fragonard|A carta de amor": 4192,
+  "Jean-Honoré Fragonard|Coresus Sacrificing Himself to Save Callirhoe": 4193,
+  "Jean-Honoré Fragonard|A Visit to the Nursery": 4194,
+  "Jean-Honoré Fragonard|Psyche showing her Sisters her Gifts from Cupid": 4195,
+  "Jean-Honoré Fragonard|A Woman with a Dog": 4196,
+  "Jean-Honoré Fragonard|The Progress of Love: The Meeting": 4197,
+  "Jean-Honoré Fragonard|The Fountain of Love": 4198,
+  "Jean-Honoré Fragonard|The Angora Cat": 4199,
+  "Jean-Honoré Fragonard|The Little Park": 4200
+ }
+}

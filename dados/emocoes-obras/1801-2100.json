@@ -1,0 +1,1535 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  1801,
+  2100
+ ],
+ "emocoes": {
+  "Gustave Moreau|Le Cantique des cantiques": [
+   "Amor",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Gustave Moreau|Diomedes devorado por seus cavalos": [
+   "Medo",
+   "Nojo"
+  ],
+  "Gustave Moreau|Poney": [],
+  "Gustave Moreau|Hesiod and the Muse": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Gustave Moreau|Galatea": [
+   "Desejo",
+   "Solidão",
+   "Encantamento"
+  ],
+  "Gustave Moreau|Dejanira (Autumn)": [
+   "Melancolia",
+   "Medo"
+  ],
+  "Gustave Moreau|Athenians being Delivered to the Minotaur in the Cretan Labyrinth": [
+   "Medo",
+   "Desamparo",
+   "Angústia"
+  ],
+  "Gustave Moreau|La mort de Sapho": [
+   "Luto",
+   "Desamparo",
+   "Melancolia"
+  ],
+  "Gustave Moreau|The Chimera": [
+   "Desejo",
+   "Medo",
+   "Encantamento"
+  ],
+  "Gustave Moreau|Saint Sebastian and the Angel": [
+   "Compaixão",
+   "Aceitação",
+   "Esperança"
+  ],
+  "Gustave Moreau|Orpheus on Eurydice's Tomb": [
+   "Luto",
+   "Saudade",
+   "Solidão"
+  ],
+  "Gustave Moreau|The childhood of Sixtus V.": [
+   "Esperança"
+  ],
+  "Gustave Moreau|The Young Man and Death": [
+   "Melancolia",
+   "Aceitação",
+   "Luto"
+  ],
+  "Gustave Moreau|Venus Rising from the Sea": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Gustave Moreau|Les Chimères": [
+   "Desejo",
+   "Confusão",
+   "Encantamento"
+  ],
+  "Gustave Moreau|The Mermaid and the Poet": [
+   "Encantamento",
+   "Desejo",
+   "Melancolia"
+  ],
+  "Gustave Moreau|Death of Sapho": [
+   "Luto",
+   "Solidão",
+   "Desamparo"
+  ],
+  "Gustave Moreau|Helen at the Scaean Gate": [
+   "Angústia",
+   "Melancolia",
+   "Ambivalência"
+  ],
+  "Gustave Moreau|Prometeu": [
+   "Coragem",
+   "Impotência",
+   "Angústia"
+  ],
+  "Gustave Moreau|The Rape of Europe": [
+   "Medo",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Gustave Moreau|The Daughters of Thespius": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "Gustave Moreau|Horse Rider": [],
+  "Gustave Moreau|Study for Jupiter and Semele": [
+   "Admiração",
+   "Medo",
+   "Desejo"
+  ],
+  "Gustave Moreau|The Travelling Poet": [
+   "Solidão",
+   "Melancolia",
+   "Encantamento"
+  ],
+  "Gustave Moreau|The Muses Leaving Their Father Apollo to Go and Light the World": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Gustave Moreau|Prometheus, Variant": [
+   "Coragem",
+   "Angústia"
+  ],
+  "Gustave Moreau|Perseu e Andrômeda": [
+   "Coragem",
+   "Medo",
+   "Alívio"
+  ],
+  "Gustave Moreau|Œdipus the Wayfarer": [
+   "Medo",
+   "Coragem",
+   "Curiosidade"
+  ],
+  "Gustave Moreau|Apollo and The Nine Muses": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Gustave Moreau|Jacob and the Angel": [
+   "Coragem",
+   "Angústia"
+  ],
+  "Gustave Moreau|Achilles the Centaur Chiron": [
+   "Confiança",
+   "Admiração"
+  ],
+  "Gustave Moreau|Briseis Departure": [
+   "Tristeza",
+   "Ressentimento",
+   "Impotência"
+  ],
+  "Gustave Moreau|Cleopatra": [
+   "Desejo",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Gustave Moreau|Orestes and the Erinyes": [
+   "Culpa",
+   "Medo",
+   "Angústia"
+  ],
+  "Gustave Moreau|The Voices": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Gustave Moreau|Angels following the Three Magi": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Gustave Moreau|The Suitors": [
+   "Raiva",
+   "Medo",
+   "Indignação"
+  ],
+  "Gustave Moreau|Messalina": [
+   "Desejo",
+   "Nojo",
+   "Medo"
+  ],
+  "Gustave Moreau|The calvary": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Gustave Moreau|Rape of Deianira": [
+   "Medo",
+   "Raiva",
+   "Desejo"
+  ],
+  "Gustave Moreau|Pasiphaë": [
+   "Desejo",
+   "Vergonha",
+   "Ansiedade"
+  ],
+  "Gustave Moreau|Helen": [
+   "Melancolia",
+   "Culpa",
+   "Luto"
+  ],
+  "Gustave Moreau|The Crowning with Thorns": [
+   "Compaixão",
+   "Impotência",
+   "Tristeza"
+  ],
+  "Gustave Moreau|The Toilette": [
+   "Desejo"
+  ],
+  "Gustave Moreau|Darius, Fleeing after the battle of Arbela, Stops, Exhausted, to Drink from a Pond": [
+   "Cansaço",
+   "Desamparo",
+   "Tristeza"
+  ],
+  "Gustave Moreau|Lucretia and Tarquin": [
+   "Medo",
+   "Indignação",
+   "Desamparo"
+  ],
+  "Gustave Moreau|Helen on the Walls of Troy": [
+   "Melancolia",
+   "Luto",
+   "Solidão"
+  ],
+  "Gustave Moreau|Leda": [
+   "Desejo",
+   "Encantamento",
+   "Medo"
+  ],
+  "Gustave Moreau|Magdalene on Golgotha": [
+   "Luto",
+   "Tristeza",
+   "Solidão"
+  ],
+  "Gustave Moreau|Return of the Argonauts": [
+   "Alegria",
+   "Orgulho saudável",
+   "Alívio"
+  ],
+  "Gustave Moreau|Diomedes Devoured by His Own Horses": [
+   "Medo",
+   "Raiva"
+  ],
+  "Odilon Redon|The Cyclops": [
+   "Desejo",
+   "Solidão",
+   "Ternura"
+  ],
+  "Odilon Redon|The Birth of Venus": [
+   "Encantamento",
+   "Admiração",
+   "Paz"
+  ],
+  "Odilon Redon|The Chariot of Apollo series": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Odilon Redon|The Buddha": [
+   "Paz",
+   "Aceitação",
+   "Plenitude"
+  ],
+  "Odilon Redon|Les Yeux clos": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Odilon Redon|Pegasus and the Hydra": [
+   "Coragem",
+   "Medo"
+  ],
+  "Odilon Redon|Old Man With Wings and Beard or Winged Old Man with a Long White Beard": [
+   "Melancolia",
+   "Curiosidade"
+  ],
+  "Odilon Redon|São Sebastião": [
+   "Compaixão",
+   "Aceitação",
+   "Luto"
+  ],
+  "Odilon Redon|Pandora": [
+   "Curiosidade",
+   "Ansiedade",
+   "Encantamento"
+  ],
+  "Odilon Redon|The Chariot of Apollo": [
+   "Admiração",
+   "Encantamento",
+   "Esperança"
+  ],
+  "Odilon Redon|Vase of Flowers": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|The Winged Man": [
+   "Esperança",
+   "Solidão",
+   "Encantamento"
+  ],
+  "Odilon Redon|Christ and the Samaritan Woman (The White Flower Bouquet)": [
+   "Compaixão",
+   "Paz",
+   "Confiança"
+  ],
+  "Odilon Redon|Escape to Egypt": [
+   "Medo",
+   "Esperança",
+   "Confiança"
+  ],
+  "Odilon Redon|Butterflies": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Chariot of Apollo": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Odilon Redon|Ophelia with a Blue Wimple in the Water": [
+   "Melancolia",
+   "Luto",
+   "Paz"
+  ],
+  "Odilon Redon|Baronne Robert de Domecy": [
+   "Paz"
+  ],
+  "Odilon Redon|Fantasmagorie": [
+   "Confusão",
+   "Medo",
+   "Curiosidade"
+  ],
+  "Odilon Redon|The Prayer": [
+   "Paz",
+   "Esperança",
+   "Aceitação"
+  ],
+  "Odilon Redon|The Red Tree": [
+   "Encantamento"
+  ],
+  "Odilon Redon|Closed Eyes": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Odilon Redon|Apparition": [
+   "Encantamento",
+   "Surpresa",
+   "Medo"
+  ],
+  "Odilon Redon|Evocation of Roussel": [
+   "Saudade",
+   "Encantamento"
+  ],
+  "Odilon Redon|Mystery": [
+   "Curiosidade",
+   "Paz",
+   "Encantamento"
+  ],
+  "Odilon Redon|La palme": [
+   "Paz"
+  ],
+  "Odilon Redon|Ophelia Among the Flowers": [
+   "Melancolia",
+   "Luto",
+   "Encantamento"
+  ],
+  "Odilon Redon|The Gothic Window": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Odilon Redon|Two Young Girls among Flowers": [
+   "Ternura",
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Woman in a gothic arcade- woman with flowers": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Odilon Redon|Composition: Flowers": [
+   "Encantamento"
+  ],
+  "Odilon Redon|Panneau décoratif": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Odilon Redon|Jacob Wrestling with the Angel": [
+   "Coragem",
+   "Angústia"
+  ],
+  "Odilon Redon|Ofélia": [
+   "Melancolia",
+   "Luto"
+  ],
+  "Odilon Redon|Battle with the dragon": [
+   "Coragem",
+   "Medo"
+  ],
+  "Odilon Redon|Fishing Boats: Memory of Venice": [
+   "Nostalgia",
+   "Saudade",
+   "Paz"
+  ],
+  "Odilon Redon|At the Bottom of the Sea": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Odilon Redon|The Mount of Calvary": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Odilon Redon|The Fisherwoman": [
+   "Paz"
+  ],
+  "Odilon Redon|Siren": [
+   "Desejo",
+   "Encantamento",
+   "Medo"
+  ],
+  "Odilon Redon|Madame Arthur Fontaine (Marie Escudier, born 1865)": [
+   "Paz"
+  ],
+  "Odilon Redon|A Crucificação": [
+   "Luto",
+   "Compaixão",
+   "Aceitação"
+  ],
+  "Odilon Redon|Profile on Red Meanders (formery known as Jeanne d'Arc) (see Google Books)": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Odilon Redon|Spring": [
+   "Esperança",
+   "Alegria"
+  ],
+  "Odilon Redon|Triumph of Truth": [
+   "Esperança",
+   "Coragem"
+  ],
+  "Odilon Redon|Nocturne": [
+   "Paz",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Odilon Redon|Eve": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Odilon Redon|Figure": [
+   "Paz",
+   "Ternura"
+  ],
+  "Odilon Redon|Figure, yellow flower": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Odilon Redon|Etruscan Vase with Flowers": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Bouquet in a Chinese Vase": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Bouquet of Flowers": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Flowers in a Vase": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Bouquet of Flowers in a Green Vase": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Andrômeda": [
+   "Desamparo",
+   "Medo",
+   "Esperança"
+  ],
+  "Odilon Redon|Large Vase with Flowers": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Still Life with Flowers": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Flower Clouds": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Odilon Redon|Vision- vase of flowers": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Odilon Redon|Dante and Beatrice": [
+   "Amor",
+   "Saudade",
+   "Encantamento"
+  ],
+  "Odilon Redon|O Olho, como um Balão Bizarro, Dirige-se ao Infinito": [
+   "Confusão",
+   "Curiosidade",
+   "Angústia"
+  ],
+  "Gustav Klimt|O beijo": [
+   "Amor",
+   "Ternura",
+   "Plenitude"
+  ],
+  "Gustav Klimt|Retrato de Adele Bloch-Bauer I": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Dânae": [
+   "Desejo",
+   "Plenitude",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Judite I": [
+   "Desejo",
+   "Medo",
+   "Ambivalência"
+  ],
+  "Gustav Klimt|Senhora com um Leque": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Gustav Klimt|As Três Idades da Mulher": [
+   "Ternura",
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Gustav Klimt|A Virgem": [
+   "Paz",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Morte e Vida": [
+   "Medo",
+   "Aceitação",
+   "Amor"
+  ],
+  "Gustav Klimt|Retrato de Adele Bloch-Bauer II": [
+   "Melancolia",
+   "Admiração"
+  ],
+  "Gustav Klimt|Beethoven Frieze": [
+   "Coragem",
+   "Medo",
+   "Alegria"
+  ],
+  "Gustav Klimt|Retrato de uma Dama": [
+   "Melancolia"
+  ],
+  "Gustav Klimt|Retrato de Elisabeth Lederer": [],
+  "Gustav Klimt|Esperança": [
+   "Esperança",
+   "Medo",
+   "Ternura"
+  ],
+  "Gustav Klimt|Esperança II": [
+   "Esperança",
+   "Ansiedade",
+   "Ternura"
+  ],
+  "Gustav Klimt|Salomé II": [
+   "Desejo",
+   "Medo"
+  ],
+  "Gustav Klimt|Klimt University of Vienna Ceiling Paintings": [
+   "Angústia",
+   "Impotência",
+   "Confusão"
+  ],
+  "Gustav Klimt|A Árvore da Vida": [
+   "Encantamento",
+   "Esperança",
+   "Pertencimento"
+  ],
+  "Gustav Klimt|Serpentes de Água II": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Retrato da menina S. Lieser": [
+   "Ternura"
+  ],
+  "Gustav Klimt|Pereira": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Stoclet Frieze": [
+   "Encantamento",
+   "Amor"
+  ],
+  "Gustav Klimt|Retrato de Margaret Stonborough-Wittgenstein": [
+   "Admiração"
+  ],
+  "Gustav Klimt|Retrato de Amalie Zuckerkandl": [
+   "Melancolia"
+  ],
+  "Gustav Klimt|Schubert ao Piano II": [
+   "Nostalgia",
+   "Encantamento",
+   "Pertencimento"
+  ],
+  "Gustav Klimt|Fritza Riedler": [
+   "Admiração"
+  ],
+  "Gustav Klimt|A Hidra": [
+   "Desejo",
+   "Medo"
+  ],
+  "Gustav Klimt|Retrato de Eugenia Primavesi": [
+   "Alegria"
+  ],
+  "Gustav Klimt|Retrato de Emilie Flöge": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Mäda Primavesi (1903–2000)": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Gustav Klimt|Peixe dourado": [
+   "Desejo",
+   "Surpresa"
+  ],
+  "Gustav Klimt|Palas Atena": [
+   "Coragem",
+   "Confiança",
+   "Admiração"
+  ],
+  "Gustav Klimt|Macieira I": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Gustav Klimt|Bebé (berço)": [
+   "Ternura",
+   "Esperança",
+   "Paz"
+  ],
+  "Gustav Klimt|Nuda Veritas": [
+   "Coragem",
+   "Desejo"
+  ],
+  "Gustav Klimt|Jardim da quinta com girassóis": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Gustav Klimt|Roseiras sob as árvores": [
+   "Paz"
+  ],
+  "Gustav Klimt|Casas em Unterach no Lago Attersee": [
+   "Paz"
+  ],
+  "Gustav Klimt|Adão e Eva": [
+   "Amor",
+   "Desejo",
+   "Ternura"
+  ],
+  "Gustav Klimt|Girassol": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Retrato de Ria Munch III": [
+   "Luto",
+   "Saudade"
+  ],
+  "Gustav Klimt|Macieira II": [
+   "Paz"
+  ],
+  "Gustav Klimt|Castelo de Água": [
+   "Paz"
+  ],
+  "Gustav Klimt|Senhora com um Manguito": [],
+  "Gustav Klimt|Serena Pulitzer Lederer (1867–1943)": [],
+  "Gustav Klimt|Senhora com chapéu e estola de penas": [
+   "Melancolia"
+  ],
+  "Gustav Klimt|Prado Florido": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Gustav Klimt|Litzlberg no Lago Attersee": [
+   "Paz"
+  ],
+  "Gustav Klimt|Realização": [
+   "Amor",
+   "Plenitude"
+  ],
+  "Gustav Klimt|O Século XV em Roma e Veneza": [
+   "Admiração"
+  ],
+  "Gustav Klimt|O Parque": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Gustav Klimt|No Lago Attersee": [
+   "Paz"
+  ],
+  "Gustav Klimt|Avenida no Parque do Castelo de Kammer": [
+   "Paz"
+  ],
+  "Gustav Klimt|Campo de Papoilas": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Gustav Klimt|Jardim da casa de campo": [
+   "Alegria",
+   "Paz"
+  ],
+  "Gustav Klimt|A Dançarina": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Auditório do antigo Burgtheater": [
+   "Nostalgia",
+   "Pertencimento"
+  ],
+  "Gustav Klimt|Príncipe William Nii Nortey Dowuona": [],
+  "Gustav Klimt|Adega de Litzlberg": [
+   "Paz"
+  ],
+  "Gustav Klimt|Traças (Nixen, Sereias)": [
+   "Encantamento",
+   "Desejo",
+   "Medo"
+  ],
+  "Gustav Klimt|Casa do guarda florestal em Weissenbach II (Jardim)": [
+   "Paz"
+  ],
+  "Gustav Klimt|Ria Munk no seu leito de morte": [
+   "Luto",
+   "Tristeza",
+   "Paz"
+  ],
+  "Gustav Klimt|Água em movimento": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Amigas": [
+   "Ternura",
+   "Amor",
+   "Desejo"
+  ],
+  "Gustav Klimt|Malcesine no Lago de Garda": [
+   "Paz"
+  ],
+  "Gustav Klimt|Retrato de Johanna Staude": [
+   "Admiração"
+  ],
+  "Gustav Klimt|Encosta da Floresta em Unterach am Attersee": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Grécia Antiga e Egito Antigo": [
+   "Admiração"
+  ],
+  "Gustav Klimt|Medicina": [
+   "Angústia",
+   "Impotência",
+   "Medo"
+  ],
+  "Gustav Klimt|Arte Italiana Antiga": [
+   "Admiração"
+  ],
+  "Gustav Klimt|Retrato de Hermine Gallia": [],
+  "Gustav Klimt|Senhora de Branco": [
+   "Melancolia"
+  ],
+  "Gustav Klimt|Florença dos séculos XV e XVI": [
+   "Admiração"
+  ],
+  "Gustav Klimt|Floresta de Bétulas": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Gustav Klimt|Paisagem de Schönbrunn": [
+   "Paz"
+  ],
+  "Gustav Klimt|Insel em Attersee": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Parque no Castelo de Kammer": [
+   "Paz"
+  ],
+  "Gustav Klimt|O Cavaleiro de Ouro": [
+   "Coragem",
+   "Medo",
+   "Confiança"
+  ],
+  "Gustav Klimt|Os Poderes Hostis, o Titã Tífon, as Três Górgonas": [
+   "Medo",
+   "Nojo",
+   "Desejo"
+  ],
+  "Gustav Klimt|Fábula": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Gustav Klimt|Allegory of Sculpture": [
+   "Admiração"
+  ],
+  "Hilma af Klint|The Ten Largest": [
+   "Admiração",
+   "Encantamento",
+   "Pertencimento"
+  ],
+  "Hilma af Klint|The Swan": [
+   "Ambivalência",
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Dove": [
+   "Amor",
+   "Paz"
+  ],
+  "Hilma af Klint|Primordial Chaos": [
+   "Confusão",
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Hilma af Klint|Retrato": [],
+  "Hilma af Klint|The Ten Largest, No. 9, Old Age": [
+   "Aceitação",
+   "Paz",
+   "Melancolia"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 2, Childhood": [
+   "Alegria",
+   "Encantamento",
+   "Esperança"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 1, Childhood": [
+   "Alegria",
+   "Encantamento",
+   "Esperança"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 3, Youth": [
+   "Desejo",
+   "Alegria",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 4, Youth": [
+   "Desejo",
+   "Alegria",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 5, Adulthood": [
+   "Plenitude",
+   "Amor"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 6": [
+   "Plenitude",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 7, Adulthood": [
+   "Plenitude",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 8, Adulthood": [
+   "Plenitude",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Ten Largest, No. 10, Old Age": [
+   "Aceitação",
+   "Paz",
+   "Plenitude"
+  ],
+  "Hilma af Klint|Late Summer": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Hilma af Klint|Tree of Knowledge, No. 1": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Hilma af Klint|Tree of Knowledge, No. 2": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Hilma af Klint|The Eros Series": [
+   "Amor",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Hilma af Klint|Evolution": [
+   "Curiosidade",
+   "Esperança"
+  ],
+  "Claude Monet|Impressão, nascer do sol": [
+   "Paz",
+   "Encantamento",
+   "Esperança"
+  ],
+  "Claude Monet|Nenúfares": [
+   "Paz",
+   "Encantamento",
+   "Plenitude"
+  ],
+  "Claude Monet|Jardim em Sainte-Adresse": [
+   "Alegria",
+   "Paz"
+  ],
+  "Claude Monet|Woman with a Parasol – Madame Monet and Her Son": [
+   "Alegria",
+   "Ternura",
+   "Paz"
+  ],
+  "Claude Monet|Catedral de Ruão": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Claude Monet|Mulheres no Jardim": [
+   "Alegria",
+   "Paz"
+  ],
+  "Claude Monet|Palheiros": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Claude Monet|A Pega": [
+   "Paz",
+   "Solidão"
+  ],
+  "Claude Monet|Mulher de Branco no Jardim": [
+   "Paz"
+  ],
+  "Claude Monet|Almoço na Grama": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Claude Monet|Banhistas na Grenouillière": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Claude Monet|Regatta at Sainte-Adresse": [
+   "Alegria"
+  ],
+  "Claude Monet|Madame Monet Usando um Kimono": [
+   "Alegria",
+   "Surpresa"
+  ],
+  "Claude Monet|O Jardim do Artista em Giverny": [
+   "Alegria",
+   "Paz",
+   "Plenitude"
+  ],
+  "Claude Monet|Regata em Argenteuil": [
+   "Alegria"
+  ],
+  "Claude Monet|Houses of Parliament series": [
+   "Melancolia",
+   "Encantamento"
+  ],
+  "Claude Monet|Beach in Pourville": [
+   "Paz"
+  ],
+  "Claude Monet|Populus": [
+   "Paz"
+  ],
+  "Claude Monet|Gare Saint-Lazare (Monet series)": [
+   "Curiosidade",
+   "Admiração"
+  ],
+  "Claude Monet|San Giorgio Maggiore ao Entardecer": [
+   "Melancolia",
+   "Encantamento",
+   "Paz"
+  ],
+  "Claude Monet|The Poppy Field near Argenteuil": [
+   "Alegria",
+   "Ternura",
+   "Paz"
+  ],
+  "Claude Monet|Springtime": [
+   "Paz",
+   "Alegria"
+  ],
+  "Claude Monet|A canoa sobre o Epte": [
+   "Paz",
+   "Alegria"
+  ],
+  "Claude Monet|monet boulevard": [
+   "Curiosidade",
+   "Alegria"
+  ],
+  "Claude Monet|Waterloo Bridge series": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Claude Monet|Capa Vermelha": [
+   "Solidão",
+   "Melancolia",
+   "Saudade"
+  ],
+  "Claude Monet|Um carrinho na estrada nevada em Honfleur": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Claude Monet|Camille": [
+   "Admiração",
+   "Amor"
+  ],
+  "Claude Monet|O almoço": [
+   "Paz",
+   "Ternura",
+   "Alegria"
+  ],
+  "Claude Monet|The Grand Canal": [
+   "Encantamento",
+   "Melancolia"
+  ],
+  "Claude Monet|Houses on the Achterzaan": [
+   "Paz"
+  ],
+  "Claude Monet|The Beach at Sainte-Adresse": [
+   "Paz"
+  ],
+  "Claude Monet|Neve em Argenteuil": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Claude Monet|Charing Cross Bridge": [
+   "Melancolia",
+   "Encantamento"
+  ],
+  "Claude Monet|La Seine à Asnières": [
+   "Paz"
+  ],
+  "Claude Monet|La Rue Montorgueil": [
+   "Alegria",
+   "Pertencimento",
+   "Orgulho saudável"
+  ],
+  "Claude Monet|Woman with a Parasol, facing left": [
+   "Encantamento",
+   "Melancolia",
+   "Paz"
+  ],
+  "Claude Monet|Camille Monet on her deathbed": [
+   "Luto",
+   "Amor",
+   "Tristeza"
+  ],
+  "Claude Monet|The Railway Bridge at Argenteuil": [
+   "Paz",
+   "Curiosidade"
+  ],
+  "Claude Monet|Fishermen in Poissy": [
+   "Paz"
+  ],
+  "Claude Monet|The Valley of the Nervia": [
+   "Paz",
+   "Admiração"
+  ],
+  "Claude Monet|The Doge's Palace Seen from San Giorgio Maggiore": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Claude Monet|Etretat, Rough Seas": [
+   "Medo",
+   "Admiração"
+  ],
+  "Claude Monet|Le Bassin aux Nymphéas": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Claude Monet|Retrato de Père Paul": [],
+  "Claude Monet|Hôtel des Roches Noires": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Claude Monet|L'Enfant a la tasse": [
+   "Ternura"
+  ],
+  "Claude Monet|Corner of the Garden at Montgeron": [
+   "Paz"
+  ],
+  "Claude Monet|Papaver field": [
+   "Alegria",
+   "Paz"
+  ],
+  "Claude Monet|Arrival of the Normandy Train, Gare Saint-Lazare": [
+   "Curiosidade",
+   "Surpresa"
+  ],
+  "Claude Monet|Belle-Île Rocks": [
+   "Admiração",
+   "Medo"
+  ],
+  "Claude Monet|The Cliff Walk at Pourville": [
+   "Paz",
+   "Alegria"
+  ],
+  "Claude Monet|Les bateaux rouges": [
+   "Paz"
+  ],
+  "Claude Monet|Pont de l'Europe, gare Saint-Lazare": [
+   "Curiosidade"
+  ],
+  "Claude Monet|Haystack near Giverny": [
+   "Paz"
+  ],
+  "Claude Monet|Seine at Rouen": [
+   "Paz"
+  ],
+  "Claude Monet|The Seine in Argenteuil": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Claude Monet|On the Bank of the Seine, Bennecourt": [
+   "Paz"
+  ],
+  "Claude Monet|Lilac in the Sun": [
+   "Paz",
+   "Alegria"
+  ],
+  "Claude Monet|Ninfeias": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Claude Monet|Pond at Montgeron": [
+   "Paz"
+  ],
+  "Claude Monet|Bacia do Argenteuil com um Único Veleiro": [
+   "Paz",
+   "Solidão"
+  ],
+  "Claude Monet|Study of rocks, Creuse": [
+   "Admiração"
+  ],
+  "Claude Monet|Weeping Willow": [
+   "Luto",
+   "Melancolia",
+   "Tristeza"
+  ],
+  "Claude Monet|Windmill and Boats near Zaandam": [
+   "Paz"
+  ],
+  "Claude Monet|Boulevard des Capucines": [
+   "Curiosidade",
+   "Alegria"
+  ],
+  "Claude Monet|Poppy Field near Vétheuil": [
+   "Alegria",
+   "Paz"
+  ],
+  "Claude Monet|The Road in Front of Saint-Simeon Farm in Winter": [
+   "Solidão",
+   "Paz"
+  ],
+  "Claude Monet|Garden at Bordighera, Impression of Morning": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Claude Monet|Embankment in Le Havre": [
+   "Paz"
+  ],
+  "Claude Monet|Train in the Snow": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Claude Monet|Tulip Field in Holland": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Claude Monet|The Luncheon": [
+   "Ternura",
+   "Pertencimento",
+   "Paz"
+  ],
+  "Claude Monet|Camille Monet on a Garden Bench": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Claude Monet|The Water Lily Pond: Green Harmony": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Claude Monet|Le boulevard des Capucines": [
+   "Alegria",
+   "Curiosidade"
+  ],
+  "Claude Monet|The Turkeys": [
+   "Surpresa",
+   "Curiosidade"
+  ],
+  "Claude Monet|Le Bassin d'Argenteuil": [
+   "Paz"
+  ],
+  "Claude Monet|Haystack at Giverny": [
+   "Paz"
+  ],
+  "Claude Monet|Ponte sobre um Lago de Ninfeias": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Pierre-Auguste Renoir|O Baile no Moulin de la Galette": [
+   "Alegria",
+   "Pertencimento",
+   "Amor"
+  ],
+  "Pierre-Auguste Renoir|O Almoço dos Barqueiros": [
+   "Alegria",
+   "Pertencimento",
+   "Plenitude"
+  ],
+  "Pierre-Auguste Renoir|O Baloiço": [
+   "Alegria",
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Pierre-Auguste Renoir|As Grandes Banhistas": [
+   "Alegria",
+   "Desejo",
+   "Plenitude"
+  ],
+  "Pierre-Auguste Renoir|Meninas ao Piano": [
+   "Ternura",
+   "Paz",
+   "Pertencimento"
+  ],
+  "Pierre-Auguste Renoir|Os Guarda-chuvas": [
+   "Curiosidade",
+   "Pertencimento"
+  ],
+  "Pierre-Auguste Renoir|As Duas Irmãs": [
+   "Ternura",
+   "Alegria",
+   "Paz"
+  ],
+  "Pierre-Auguste Renoir|O Camarote": [
+   "Desejo",
+   "Curiosidade",
+   "Ambivalência"
+  ]
+ },
+ "indice": {
+  "Gustave Moreau|Le Cantique des cantiques": 1801,
+  "Gustave Moreau|Diomedes devorado por seus cavalos": 1802,
+  "Gustave Moreau|Poney": 1803,
+  "Gustave Moreau|Hesiod and the Muse": 1804,
+  "Gustave Moreau|Galatea": 1805,
+  "Gustave Moreau|Dejanira (Autumn)": 1806,
+  "Gustave Moreau|Athenians being Delivered to the Minotaur in the Cretan Labyrinth": 1807,
+  "Gustave Moreau|La mort de Sapho": 1808,
+  "Gustave Moreau|The Chimera": 1809,
+  "Gustave Moreau|Saint Sebastian and the Angel": 1810,
+  "Gustave Moreau|Orpheus on Eurydice's Tomb": 1811,
+  "Gustave Moreau|The childhood of Sixtus V.": 1812,
+  "Gustave Moreau|The Young Man and Death": 1813,
+  "Gustave Moreau|Venus Rising from the Sea": 1814,
+  "Gustave Moreau|Les Chimères": 1815,
+  "Gustave Moreau|The Mermaid and the Poet": 1816,
+  "Gustave Moreau|Death of Sapho": 1817,
+  "Gustave Moreau|Helen at the Scaean Gate": 1818,
+  "Gustave Moreau|Prometeu": 1819,
+  "Gustave Moreau|The Rape of Europe": 1820,
+  "Gustave Moreau|The Daughters of Thespius": 1821,
+  "Gustave Moreau|Horse Rider": 1822,
+  "Gustave Moreau|Study for Jupiter and Semele": 1823,
+  "Gustave Moreau|The Travelling Poet": 1824,
+  "Gustave Moreau|The Muses Leaving Their Father Apollo to Go and Light the World": 1825,
+  "Gustave Moreau|Prometheus, Variant": 1826,
+  "Gustave Moreau|Perseu e Andrômeda": 1827,
+  "Gustave Moreau|Œdipus the Wayfarer": 1828,
+  "Gustave Moreau|Apollo and The Nine Muses": 1829,
+  "Gustave Moreau|Jacob and the Angel": 1830,
+  "Gustave Moreau|Achilles the Centaur Chiron": 1831,
+  "Gustave Moreau|Briseis Departure": 1832,
+  "Gustave Moreau|Cleopatra": 1833,
+  "Gustave Moreau|Orestes and the Erinyes": 1834,
+  "Gustave Moreau|The Voices": 1835,
+  "Gustave Moreau|Angels following the Three Magi": 1836,
+  "Gustave Moreau|The Suitors": 1837,
+  "Gustave Moreau|Messalina": 1838,
+  "Gustave Moreau|The calvary": 1839,
+  "Gustave Moreau|Rape of Deianira": 1840,
+  "Gustave Moreau|Pasiphaë": 1841,
+  "Gustave Moreau|Helen": 1842,
+  "Gustave Moreau|The Crowning with Thorns": 1843,
+  "Gustave Moreau|The Toilette": 1844,
+  "Gustave Moreau|Darius, Fleeing after the battle of Arbela, Stops, Exhausted, to Drink from a Pond": 1845,
+  "Gustave Moreau|Lucretia and Tarquin": 1846,
+  "Gustave Moreau|Helen on the Walls of Troy": 1847,
+  "Gustave Moreau|Leda": 1848,
+  "Gustave Moreau|Magdalene on Golgotha": 1849,
+  "Gustave Moreau|Return of the Argonauts": 1850,
+  "Gustave Moreau|Diomedes Devoured by His Own Horses": 1851,
+  "Odilon Redon|The Cyclops": 1852,
+  "Odilon Redon|The Birth of Venus": 1853,
+  "Odilon Redon|The Chariot of Apollo series": 1854,
+  "Odilon Redon|The Buddha": 1855,
+  "Odilon Redon|Les Yeux clos": 1856,
+  "Odilon Redon|Pegasus and the Hydra": 1857,
+  "Odilon Redon|Old Man With Wings and Beard or Winged Old Man with a Long White Beard": 1858,
+  "Odilon Redon|São Sebastião": 1859,
+  "Odilon Redon|Pandora": 1860,
+  "Odilon Redon|The Chariot of Apollo": 1861,
+  "Odilon Redon|Vase of Flowers": 1862,
+  "Odilon Redon|The Winged Man": 1863,
+  "Odilon Redon|Christ and the Samaritan Woman (The White Flower Bouquet)": 1864,
+  "Odilon Redon|Escape to Egypt": 1865,
+  "Odilon Redon|Butterflies": 1866,
+  "Odilon Redon|Chariot of Apollo": 1867,
+  "Odilon Redon|Ophelia with a Blue Wimple in the Water": 1868,
+  "Odilon Redon|Baronne Robert de Domecy": 1869,
+  "Odilon Redon|Fantasmagorie": 1870,
+  "Odilon Redon|The Prayer": 1871,
+  "Odilon Redon|The Red Tree": 1872,
+  "Odilon Redon|Closed Eyes": 1873,
+  "Odilon Redon|Apparition": 1874,
+  "Odilon Redon|Evocation of Roussel": 1875,
+  "Odilon Redon|Mystery": 1876,
+  "Odilon Redon|La palme": 1877,
+  "Odilon Redon|Ophelia Among the Flowers": 1878,
+  "Odilon Redon|The Gothic Window": 1879,
+  "Odilon Redon|Two Young Girls among Flowers": 1880,
+  "Odilon Redon|Woman in a gothic arcade- woman with flowers": 1881,
+  "Odilon Redon|Composition: Flowers": 1882,
+  "Odilon Redon|Panneau décoratif": 1883,
+  "Odilon Redon|Jacob Wrestling with the Angel": 1884,
+  "Odilon Redon|Ofélia": 1885,
+  "Odilon Redon|Battle with the dragon": 1886,
+  "Odilon Redon|Fishing Boats: Memory of Venice": 1887,
+  "Odilon Redon|At the Bottom of the Sea": 1888,
+  "Odilon Redon|The Mount of Calvary": 1889,
+  "Odilon Redon|The Fisherwoman": 1890,
+  "Odilon Redon|Siren": 1891,
+  "Odilon Redon|Madame Arthur Fontaine (Marie Escudier, born 1865)": 1892,
+  "Odilon Redon|A Crucificação": 1893,
+  "Odilon Redon|Profile on Red Meanders (formery known as Jeanne d'Arc) (see Google Books)": 1894,
+  "Odilon Redon|Spring": 1895,
+  "Odilon Redon|Triumph of Truth": 1896,
+  "Odilon Redon|Nocturne": 1897,
+  "Odilon Redon|Eve": 1898,
+  "Odilon Redon|Figure": 1899,
+  "Odilon Redon|Figure, yellow flower": 1900,
+  "Odilon Redon|Etruscan Vase with Flowers": 1901,
+  "Odilon Redon|Bouquet in a Chinese Vase": 1902,
+  "Odilon Redon|Bouquet of Flowers": 1903,
+  "Odilon Redon|Flowers in a Vase": 1904,
+  "Odilon Redon|Bouquet of Flowers in a Green Vase": 1905,
+  "Odilon Redon|Andrômeda": 1906,
+  "Odilon Redon|Large Vase with Flowers": 1907,
+  "Odilon Redon|Still Life with Flowers": 1908,
+  "Odilon Redon|Flower Clouds": 1909,
+  "Odilon Redon|Vision- vase of flowers": 1910,
+  "Odilon Redon|Dante and Beatrice": 1911,
+  "Odilon Redon|O Olho, como um Balão Bizarro, Dirige-se ao Infinito": 1912,
+  "Gustav Klimt|O beijo": 1913,
+  "Gustav Klimt|Retrato de Adele Bloch-Bauer I": 1914,
+  "Gustav Klimt|Dânae": 1915,
+  "Gustav Klimt|Judite I": 1916,
+  "Gustav Klimt|Senhora com um Leque": 1917,
+  "Gustav Klimt|As Três Idades da Mulher": 1918,
+  "Gustav Klimt|A Virgem": 1919,
+  "Gustav Klimt|Morte e Vida": 1920,
+  "Gustav Klimt|Retrato de Adele Bloch-Bauer II": 1921,
+  "Gustav Klimt|Beethoven Frieze": 1922,
+  "Gustav Klimt|Retrato de uma Dama": 1923,
+  "Gustav Klimt|Retrato de Elisabeth Lederer": 1924,
+  "Gustav Klimt|Esperança": 1925,
+  "Gustav Klimt|Esperança II": 1926,
+  "Gustav Klimt|Salomé II": 1927,
+  "Gustav Klimt|Klimt University of Vienna Ceiling Paintings": 1928,
+  "Gustav Klimt|A Árvore da Vida": 1929,
+  "Gustav Klimt|Serpentes de Água II": 1930,
+  "Gustav Klimt|Retrato da menina S. Lieser": 1931,
+  "Gustav Klimt|Pereira": 1932,
+  "Gustav Klimt|Stoclet Frieze": 1933,
+  "Gustav Klimt|Retrato de Margaret Stonborough-Wittgenstein": 1934,
+  "Gustav Klimt|Retrato de Amalie Zuckerkandl": 1935,
+  "Gustav Klimt|Schubert ao Piano II": 1936,
+  "Gustav Klimt|Fritza Riedler": 1937,
+  "Gustav Klimt|A Hidra": 1938,
+  "Gustav Klimt|Retrato de Eugenia Primavesi": 1939,
+  "Gustav Klimt|Retrato de Emilie Flöge": 1940,
+  "Gustav Klimt|Mäda Primavesi (1903–2000)": 1941,
+  "Gustav Klimt|Peixe dourado": 1942,
+  "Gustav Klimt|Palas Atena": 1943,
+  "Gustav Klimt|Macieira I": 1944,
+  "Gustav Klimt|Bebé (berço)": 1945,
+  "Gustav Klimt|Nuda Veritas": 1946,
+  "Gustav Klimt|Jardim da quinta com girassóis": 1947,
+  "Gustav Klimt|Roseiras sob as árvores": 1948,
+  "Gustav Klimt|Casas em Unterach no Lago Attersee": 1949,
+  "Gustav Klimt|Adão e Eva": 1950,
+  "Gustav Klimt|Girassol": 1951,
+  "Gustav Klimt|Retrato de Ria Munch III": 1952,
+  "Gustav Klimt|Macieira II": 1953,
+  "Gustav Klimt|Castelo de Água": 1954,
+  "Gustav Klimt|Senhora com um Manguito": 1955,
+  "Gustav Klimt|Serena Pulitzer Lederer (1867–1943)": 1956,
+  "Gustav Klimt|Senhora com chapéu e estola de penas": 1957,
+  "Gustav Klimt|Prado Florido": 1958,
+  "Gustav Klimt|Litzlberg no Lago Attersee": 1959,
+  "Gustav Klimt|Realização": 1960,
+  "Gustav Klimt|O Século XV em Roma e Veneza": 1961,
+  "Gustav Klimt|O Parque": 1962,
+  "Gustav Klimt|No Lago Attersee": 1963,
+  "Gustav Klimt|Avenida no Parque do Castelo de Kammer": 1964,
+  "Gustav Klimt|Campo de Papoilas": 1965,
+  "Gustav Klimt|Jardim da casa de campo": 1966,
+  "Gustav Klimt|A Dançarina": 1967,
+  "Gustav Klimt|Auditório do antigo Burgtheater": 1968,
+  "Gustav Klimt|Príncipe William Nii Nortey Dowuona": 1969,
+  "Gustav Klimt|Adega de Litzlberg": 1970,
+  "Gustav Klimt|Traças (Nixen, Sereias)": 1971,
+  "Gustav Klimt|Casa do guarda florestal em Weissenbach II (Jardim)": 1972,
+  "Gustav Klimt|Ria Munk no seu leito de morte": 1973,
+  "Gustav Klimt|Água em movimento": 1974,
+  "Gustav Klimt|Amigas": 1975,
+  "Gustav Klimt|Malcesine no Lago de Garda": 1976,
+  "Gustav Klimt|Retrato de Johanna Staude": 1977,
+  "Gustav Klimt|Encosta da Floresta em Unterach am Attersee": 1978,
+  "Gustav Klimt|Grécia Antiga e Egito Antigo": 1979,
+  "Gustav Klimt|Medicina": 1980,
+  "Gustav Klimt|Arte Italiana Antiga": 1981,
+  "Gustav Klimt|Retrato de Hermine Gallia": 1982,
+  "Gustav Klimt|Senhora de Branco": 1983,
+  "Gustav Klimt|Florença dos séculos XV e XVI": 1984,
+  "Gustav Klimt|Floresta de Bétulas": 1985,
+  "Gustav Klimt|Paisagem de Schönbrunn": 1986,
+  "Gustav Klimt|Insel em Attersee": 1987,
+  "Gustav Klimt|Parque no Castelo de Kammer": 1988,
+  "Gustav Klimt|O Cavaleiro de Ouro": 1989,
+  "Gustav Klimt|Os Poderes Hostis, o Titã Tífon, as Três Górgonas": 1990,
+  "Gustav Klimt|Fábula": 1991,
+  "Gustav Klimt|Allegory of Sculpture": 1992,
+  "Hilma af Klint|The Ten Largest": 1993,
+  "Hilma af Klint|The Swan": 1994,
+  "Hilma af Klint|The Dove": 1995,
+  "Hilma af Klint|Primordial Chaos": 1996,
+  "Hilma af Klint|Retrato": 1997,
+  "Hilma af Klint|The Ten Largest, No. 9, Old Age": 1998,
+  "Hilma af Klint|The Ten Largest, No. 2, Childhood": 1999,
+  "Hilma af Klint|The Ten Largest, No. 1, Childhood": 2000,
+  "Hilma af Klint|The Ten Largest, No. 3, Youth": 2001,
+  "Hilma af Klint|The Ten Largest, No. 4, Youth": 2002,
+  "Hilma af Klint|The Ten Largest, No. 5, Adulthood": 2003,
+  "Hilma af Klint|The Ten Largest, No. 6": 2004,
+  "Hilma af Klint|The Ten Largest, No. 7, Adulthood": 2005,
+  "Hilma af Klint|The Ten Largest, No. 8, Adulthood": 2006,
+  "Hilma af Klint|The Ten Largest, No. 10, Old Age": 2007,
+  "Hilma af Klint|Late Summer": 2008,
+  "Hilma af Klint|Tree of Knowledge, No. 1": 2009,
+  "Hilma af Klint|Tree of Knowledge, No. 2": 2010,
+  "Hilma af Klint|The Eros Series": 2011,
+  "Hilma af Klint|Evolution": 2012,
+  "Claude Monet|Impressão, nascer do sol": 2013,
+  "Claude Monet|Nenúfares": 2014,
+  "Claude Monet|Jardim em Sainte-Adresse": 2015,
+  "Claude Monet|Woman with a Parasol – Madame Monet and Her Son": 2016,
+  "Claude Monet|Catedral de Ruão": 2017,
+  "Claude Monet|Mulheres no Jardim": 2018,
+  "Claude Monet|Palheiros": 2019,
+  "Claude Monet|A Pega": 2020,
+  "Claude Monet|Mulher de Branco no Jardim": 2021,
+  "Claude Monet|Almoço na Grama": 2022,
+  "Claude Monet|Banhistas na Grenouillière": 2023,
+  "Claude Monet|Regatta at Sainte-Adresse": 2024,
+  "Claude Monet|Madame Monet Usando um Kimono": 2025,
+  "Claude Monet|O Jardim do Artista em Giverny": 2026,
+  "Claude Monet|Regata em Argenteuil": 2027,
+  "Claude Monet|Houses of Parliament series": 2028,
+  "Claude Monet|Beach in Pourville": 2029,
+  "Claude Monet|Populus": 2030,
+  "Claude Monet|Gare Saint-Lazare (Monet series)": 2031,
+  "Claude Monet|San Giorgio Maggiore ao Entardecer": 2032,
+  "Claude Monet|The Poppy Field near Argenteuil": 2033,
+  "Claude Monet|Springtime": 2034,
+  "Claude Monet|A canoa sobre o Epte": 2035,
+  "Claude Monet|monet boulevard": 2036,
+  "Claude Monet|Waterloo Bridge series": 2037,
+  "Claude Monet|Capa Vermelha": 2038,
+  "Claude Monet|Um carrinho na estrada nevada em Honfleur": 2039,
+  "Claude Monet|Camille": 2040,
+  "Claude Monet|O almoço": 2041,
+  "Claude Monet|The Grand Canal": 2042,
+  "Claude Monet|Houses on the Achterzaan": 2043,
+  "Claude Monet|The Beach at Sainte-Adresse": 2044,
+  "Claude Monet|Neve em Argenteuil": 2045,
+  "Claude Monet|Charing Cross Bridge": 2046,
+  "Claude Monet|La Seine à Asnières": 2047,
+  "Claude Monet|La Rue Montorgueil": 2048,
+  "Claude Monet|Woman with a Parasol, facing left": 2049,
+  "Claude Monet|Camille Monet on her deathbed": 2050,
+  "Claude Monet|The Railway Bridge at Argenteuil": 2051,
+  "Claude Monet|Fishermen in Poissy": 2052,
+  "Claude Monet|The Valley of the Nervia": 2053,
+  "Claude Monet|The Doge's Palace Seen from San Giorgio Maggiore": 2054,
+  "Claude Monet|Etretat, Rough Seas": 2055,
+  "Claude Monet|Le Bassin aux Nymphéas": 2056,
+  "Claude Monet|Retrato de Père Paul": 2057,
+  "Claude Monet|Hôtel des Roches Noires": 2058,
+  "Claude Monet|L'Enfant a la tasse": 2059,
+  "Claude Monet|Corner of the Garden at Montgeron": 2060,
+  "Claude Monet|Papaver field": 2061,
+  "Claude Monet|Arrival of the Normandy Train, Gare Saint-Lazare": 2062,
+  "Claude Monet|Belle-Île Rocks": 2063,
+  "Claude Monet|The Cliff Walk at Pourville": 2064,
+  "Claude Monet|Les bateaux rouges": 2065,
+  "Claude Monet|Pont de l'Europe, gare Saint-Lazare": 2066,
+  "Claude Monet|Haystack near Giverny": 2067,
+  "Claude Monet|Seine at Rouen": 2068,
+  "Claude Monet|The Seine in Argenteuil": 2069,
+  "Claude Monet|On the Bank of the Seine, Bennecourt": 2070,
+  "Claude Monet|Lilac in the Sun": 2071,
+  "Claude Monet|Ninfeias": 2072,
+  "Claude Monet|Pond at Montgeron": 2073,
+  "Claude Monet|Bacia do Argenteuil com um Único Veleiro": 2074,
+  "Claude Monet|Study of rocks, Creuse": 2075,
+  "Claude Monet|Weeping Willow": 2076,
+  "Claude Monet|Windmill and Boats near Zaandam": 2077,
+  "Claude Monet|Boulevard des Capucines": 2078,
+  "Claude Monet|Poppy Field near Vétheuil": 2079,
+  "Claude Monet|The Road in Front of Saint-Simeon Farm in Winter": 2080,
+  "Claude Monet|Garden at Bordighera, Impression of Morning": 2081,
+  "Claude Monet|Embankment in Le Havre": 2082,
+  "Claude Monet|Train in the Snow": 2083,
+  "Claude Monet|Tulip Field in Holland": 2084,
+  "Claude Monet|The Luncheon": 2085,
+  "Claude Monet|Camille Monet on a Garden Bench": 2086,
+  "Claude Monet|The Water Lily Pond: Green Harmony": 2087,
+  "Claude Monet|Le boulevard des Capucines": 2088,
+  "Claude Monet|The Turkeys": 2089,
+  "Claude Monet|Le Bassin d'Argenteuil": 2090,
+  "Claude Monet|Haystack at Giverny": 2091,
+  "Claude Monet|Ponte sobre um Lago de Ninfeias": 2092,
+  "Pierre-Auguste Renoir|O Baile no Moulin de la Galette": 2093,
+  "Pierre-Auguste Renoir|O Almoço dos Barqueiros": 2094,
+  "Pierre-Auguste Renoir|O Baloiço": 2095,
+  "Pierre-Auguste Renoir|As Grandes Banhistas": 2096,
+  "Pierre-Auguste Renoir|Meninas ao Piano": 2097,
+  "Pierre-Auguste Renoir|Os Guarda-chuvas": 2098,
+  "Pierre-Auguste Renoir|As Duas Irmãs": 2099,
+  "Pierre-Auguste Renoir|O Camarote": 2100
+ }
+}

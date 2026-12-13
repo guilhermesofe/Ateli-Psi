@@ -1,0 +1,1529 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  601,
+  900
+ ],
+ "emocoes": {
+  "Caravaggio|Pequeno Baco Doente": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Caravaggio|Morte da Virgem": [
+   "Luto",
+   "Tristeza",
+   "Compaixão"
+  ],
+  "Caravaggio|A Adivinha": [
+   "Desconfiança",
+   "Curiosidade"
+  ],
+  "Caravaggio|Baco": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Caravaggio|Davi com a Cabeça de Golias": [
+   "Culpa",
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Caravaggio|Os Trapaceiros": [
+   "Desconfiança",
+   "Indignação"
+  ],
+  "Caravaggio|Crucificação de São Pedro": [
+   "Coragem",
+   "Angústia",
+   "Impotência"
+  ],
+  "Caravaggio|Rapaz com Cesto de Frutas": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "Caravaggio|A Captura de Cristo": [
+   "Medo",
+   "Desamparo",
+   "Ressentimento"
+  ],
+  "Caravaggio|O Martírio de São Mateus": [
+   "Medo",
+   "Coragem",
+   "Pânico"
+  ],
+  "Caravaggio|Os Músicos": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "Caravaggio|Descanso na Fuga para o Egito": [
+   "Paz",
+   "Ternura",
+   "Cansaço"
+  ],
+  "Caravaggio|A Inspiração de São Mateus": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Caravaggio|Rapaz Mordido por um Lagarto": [
+   "Surpresa",
+   "Medo"
+  ],
+  "Caravaggio|O Sepultamento de Cristo": [
+   "Luto",
+   "Tristeza",
+   "Compaixão"
+  ],
+  "Caravaggio|Madalena Arrependida": [
+   "Arrependimento",
+   "Melancolia",
+   "Tristeza"
+  ],
+  "Caravaggio|Conversão de São Paulo": [
+   "Surpresa",
+   "Encantamento",
+   "Confusão"
+  ],
+  "Caravaggio|The Lute Player series": [
+   "Melancolia",
+   "Amor",
+   "Desejo"
+  ],
+  "Caravaggio|A Incredulidade de São Tomé": [
+   "Desconfiança",
+   "Curiosidade",
+   "Surpresa"
+  ],
+  "Caravaggio|Madona de Loreto": [
+   "Ternura",
+   "Compaixão",
+   "Esperança"
+  ],
+  "Caravaggio|Santa Catarina de Alexandria": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Caravaggio|Madona do Rosário": [
+   "Esperança",
+   "Pertencimento"
+  ],
+  "Caravaggio|As sete obras de Misericórdia": [
+   "Compaixão",
+   "Esperança"
+  ],
+  "Caravaggio|Saint Jerome Writing": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Caravaggio|Narciso": [
+   "Desejo",
+   "Solidão",
+   "Melancolia"
+  ],
+  "Caravaggio|São Jerônimo Escrevendo": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Caravaggio|Ceia em Emaús": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "Caravaggio|Davi e Golias": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Caravaggio|Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Caravaggio|Jupiter, Neptune and Pluto": [
+   "Admiração",
+   "Curiosidade"
+  ],
+  "Caravaggio|São Francisco de Assis em Êxtase": [
+   "Encantamento",
+   "Paz",
+   "Amor"
+  ],
+  "Caravaggio|Flagelação de Cristo (Nápoles)": [
+   "Compaixão",
+   "Angústia",
+   "Impotência"
+  ],
+  "Caravaggio|Cesto de Frutas": [
+   "Melancolia"
+  ],
+  "Caravaggio|Marta e Maria Madalena": [
+   "Ambivalência",
+   "Arrependimento"
+  ],
+  "Caravaggio|David with the Head of Goliath": [
+   "Melancolia",
+   "Culpa"
+  ],
+  "Caravaggio|Sleeping Cupid": [
+   "Melancolia",
+   "Vazio",
+   "Desamparo"
+  ],
+  "Caravaggio|Retrato de Maffeo Barberini": [
+   "Confiança"
+  ],
+  "Caravaggio|The Raising of Lazarus": [
+   "Esperança",
+   "Surpresa",
+   "Luto"
+  ],
+  "Caravaggio|Madona e o Menino com Santa Ana": [
+   "Coragem",
+   "Ternura"
+  ],
+  "Caravaggio|Rapaz Descascando Fruta": [
+   "Curiosidade"
+  ],
+  "Caravaggio|Natividade com São Francisco e São Lourenço": [
+   "Ternura",
+   "Esperança"
+  ],
+  "Caravaggio|Salome with the Head of John the Baptist": [
+   "Nojo",
+   "Desejo",
+   "Melancolia"
+  ],
+  "Caravaggio|The Burial of Saint Lucy": [
+   "Luto",
+   "Tristeza"
+  ],
+  "Caravaggio|Saint Jerome penitent": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Caravaggio|Ecce Homo": [
+   "Compaixão",
+   "Angústia",
+   "Impotência"
+  ],
+  "Caravaggio|Flagelação de Cristo (Ruão)": [
+   "Compaixão",
+   "Angústia",
+   "Impotência"
+  ],
+  "Caravaggio|A Adoração dos Pastores": [
+   "Ternura",
+   "Esperança",
+   "Compaixão"
+  ],
+  "Caravaggio|Salomé com a Cabeça de João Batista": [
+   "Nojo",
+   "Melancolia"
+  ],
+  "Caravaggio|Martírio de Santa Úrsula": [
+   "Medo",
+   "Luto",
+   "Surpresa"
+  ],
+  "Caravaggio|Coroação de Cristo com espinhos": [
+   "Compaixão",
+   "Angústia",
+   "Impotência"
+  ],
+  "Caravaggio|Retrato do Papa Paulo V": [
+   "Confiança"
+  ],
+  "Caravaggio|João Batista": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Caravaggio|Maria Madalena em Êxtase": [
+   "Encantamento",
+   "Angústia"
+  ],
+  "Caravaggio|A negação de São Pedro": [
+   "Culpa",
+   "Medo",
+   "Vergonha"
+  ],
+  "Caravaggio|Retrato de uma Cortesã": [
+   "Desejo",
+   "Confiança"
+  ],
+  "Caravaggio|Sacrifice of Isaac": [
+   "Medo",
+   "Angústia",
+   "Pânico"
+  ],
+  "Caravaggio|Saint Francis in Meditation": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Caravaggio|Sacrifício de Isaac": [
+   "Medo",
+   "Angústia"
+  ],
+  "Caravaggio|São Mateus e o Anjo": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Caravaggio|Portrait of Alof de Wignacourt and his Page": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Caravaggio|The Conversion of Saint Paul": [
+   "Surpresa",
+   "Confusão",
+   "Encantamento"
+  ],
+  "Caravaggio|Contarelli Chapel": [
+   "Admiração"
+  ],
+  "Caravaggio|Christ on the Mount of Olives": [
+   "Angústia",
+   "Solidão",
+   "Aceitação"
+  ],
+  "Caravaggio|Young Saint John the Baptist with ram": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Caravaggio|The Crucifixion of Saint Andrew": [
+   "Coragem",
+   "Angústia",
+   "Compaixão"
+  ],
+  "Caravaggio|Retrato de Fra Antonio Martelli": [
+   "Confiança",
+   "Orgulho saudável"
+  ],
+  "Caravaggio|Still Life with Fruit": [
+   "Paz"
+  ],
+  "Caravaggio|The Calling of Saints Peter and Andrew": [
+   "Curiosidade",
+   "Confiança"
+  ],
+  "Caravaggio|São João Batista": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Caravaggio|Saint John the Baptist in the Wilderness": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Artemisia Gentileschi|Judite decapitando Holofernes": [
+   "Raiva",
+   "Coragem",
+   "Indignação"
+  ],
+  "Artemisia Gentileschi|Judite e sua criada": [
+   "Medo",
+   "Coragem",
+   "Confiança"
+  ],
+  "Artemisia Gentileschi|Suzana e os anciões": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Artemisia Gentileschi|Autorretrato como alegoria da pintura": [
+   "Orgulho saudável",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Alegoria da inclinação": [
+   "Curiosidade",
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Danae": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Artemisia Gentileschi|Ester e Assuero": [
+   "Medo",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Yael e Sísera": [
+   "Coragem",
+   "Raiva"
+  ],
+  "Artemisia Gentileschi|Conversão de Madalena": [
+   "Ambivalência",
+   "Arrependimento"
+  ],
+  "Artemisia Gentileschi|A Virgem e criança": [
+   "Ternura",
+   "Amor"
+  ],
+  "Artemisia Gentileschi|Autorretrato como música de alaúde": [
+   "Orgulho saudável",
+   "Paz"
+  ],
+  "Artemisia Gentileschi|Cleópatra": [
+   "Desamparo",
+   "Luto",
+   "Desejo"
+  ],
+  "Artemisia Gentileschi|Autorretrato como mártir feminino": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Susana e os idosos": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Artemisia Gentileschi|Santa Catarina de Alexandria": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Autorretrato como Santa Catarina de Alexandria": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Santa Cecília": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Artemisia Gentileschi|Ló e suas filhas": [
+   "Nojo",
+   "Vergonha",
+   "Desejo"
+  ],
+  "Artemisia Gentileschi|Adoração dos magos": [
+   "Admiração",
+   "Esperança"
+  ],
+  "Artemisia Gentileschi|Suzana e os idosos (Brno)": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Artemisia Gentileschi|Lucrécia (1645-50)": [
+   "Desamparo",
+   "Vergonha",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Retrato de Gonfaloneiro": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Artemisia Gentileschi|Judite e suas criadas": [
+   "Medo",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Artemisia Gentileschi|Maria Madalena melancólica": [
+   "Melancolia",
+   "Tristeza",
+   "Arrependimento"
+  ],
+  "Artemisia Gentileschi|Alegoria da pintura": [
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Betsabá": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Artemisia Gentileschi|Vênus e Cupido": [
+   "Desejo",
+   "Amor"
+  ],
+  "Artemisia Gentileschi|Maria Madalena em êxtase": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Artemisia Gentileschi|O martírio de São Januário no Anfiteatro de Pozzuoli": [
+   "Coragem",
+   "Encantamento"
+  ],
+  "Artemisia Gentileschi|Maria Madalena arrependida": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Artemisia Gentileschi|Lucrécia": [
+   "Desamparo",
+   "Vergonha",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Cleópatra descoberta por seus amos": [
+   "Luto",
+   "Desamparo"
+  ],
+  "Artemisia Gentileschi|Uma mulher pintando um homem": [
+   "Orgulho saudável",
+   "Curiosidade"
+  ],
+  "Artemisia Gentileschi|Lucretia": [
+   "Desamparo",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Nascimento de São João Batista": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Artemisia Gentileschi|Santa Apolônia": [
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Virgem e criança com rosário": [
+   "Ternura",
+   "Amor"
+  ],
+  "Artemisia Gentileschi|Retrato de uma freira": [
+   "Paz",
+   "Aceitação"
+  ],
+  "Artemisia Gentileschi|Judite e criadas com a cabeça de Holofernes": [
+   "Coragem",
+   "Medo"
+  ],
+  "Artemisia Gentileschi|Judite e criada com a cabeça de Holofernes": [
+   "Coragem",
+   "Medo"
+  ],
+  "Artemisia Gentileschi|Portrait of a seated lady (possibly Caterina Savelli)": [],
+  "Artemisia Gentileschi|Saint Catherine of Alexandria": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Judith and her Maidservant with the Head of Holofernes": [
+   "Medo",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Cristo e a mulher samaritana": [
+   "Compaixão",
+   "Aceitação"
+  ],
+  "Artemisia Gentileschi|Portrait of a Lady Holding a Fan": [],
+  "Artemisia Gentileschi|Aurora": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "Artemisia Gentileschi|Corisca e Sátiro": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "Artemisia Gentileschi|Santa Lúcia": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Artemisia Gentileschi|Minerva": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Artemisia Gentileschi|Portrait of a Gentleman, probably Antoine de Ville": [
+   "Confiança"
+  ],
+  "Artemisia Gentileschi|São Próculo de Pozzuoli e sua mãe Santa Nicea": [
+   "Ternura",
+   "Amor"
+  ],
+  "Artemisia Gentileschi|Virgem e criança": [
+   "Ternura",
+   "Amor"
+  ],
+  "Artemisia Gentileschi|Lucrécia (1643)": [
+   "Desamparo",
+   "Coragem"
+  ],
+  "Artemisia Gentileschi|Sansão e Dalila": [
+   "Desconfiança",
+   "Ambivalência"
+  ],
+  "Artemisia Gentileschi|Davi e Golias": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Artemisia Gentileschi|Medeia": [
+   "Raiva",
+   "Ciúme"
+  ],
+  "Artemisia Gentileschi|Susanna and the Elders": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Artemisia Gentileschi|Ulysses finding Achilles at the Court of King Lycomedes": [
+   "Surpresa",
+   "Curiosidade"
+  ],
+  "Artemisia Gentileschi|Cristo abençoando as crianças": [
+   "Ternura",
+   "Compaixão"
+  ],
+  "Artemisia Gentileschi|The Sleeping Christ Child": [
+   "Ternura",
+   "Paz"
+  ],
+  "Artemisia Gentileschi|Santa Cecilia": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Artemisia Gentileschi|Davi e Betsabá": [
+   "Desejo",
+   "Culpa"
+  ],
+  "Artemisia Gentileschi|Betsabá no banho": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Artemisia Gentileschi|Maria Madalena segurando um crânio": [
+   "Melancolia",
+   "Arrependimento"
+  ],
+  "Artemisia Gentileschi|Suzana e os idosos (versão autografada)": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Artemisia Gentileschi|Madalena penitente": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Artemisia Gentileschi|Salomé com a cabeça de São João Batista": [
+   "Nojo",
+   "Melancolia"
+  ],
+  "Rembrandt|A Ronda Noturna": [
+   "Orgulho saudável",
+   "Pertencimento",
+   "Coragem"
+  ],
+  "Rembrandt|A Lição de Anatomia do Dr. Tulp": [
+   "Curiosidade",
+   "Admiração"
+  ],
+  "Rembrandt|A Noiva Judia": [
+   "Ternura",
+   "Amor"
+  ],
+  "Rembrandt|A Tempestade no Mar da Galiléia": [
+   "Medo",
+   "Pânico",
+   "Desamparo"
+  ],
+  "Rembrandt|O Retorno do Filho Pródigo": [
+   "Compaixão",
+   "Arrependimento",
+   "Aceitação"
+  ],
+  "Rembrandt|Dânae": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Rembrandt|Festa de Belsazar": [
+   "Medo",
+   "Surpresa"
+  ],
+  "Rembrandt|Aristóteles com um busto de Homero": [
+   "Melancolia",
+   "Admiração",
+   "Ambivalência"
+  ],
+  "Rembrandt|Os Síndicos da Guilda dos Fabricantes de Tecidos": [
+   "Confiança",
+   "Pertencimento"
+  ],
+  "Rembrandt|Moses Breaking the Tablets of the Law": [
+   "Indignação",
+   "Raiva",
+   "Frustração"
+  ],
+  "Rembrandt|Betsabé no Banho": [
+   "Ambivalência",
+   "Melancolia",
+   "Desejo"
+  ],
+  "Rembrandt|Rembrandt and Saskia in the parable of the Prodigal Son": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Rembrandt|O Apedrejamento de Santo Estêvão": [
+   "Coragem",
+   "Compaixão",
+   "Medo"
+  ],
+  "Rembrandt|O Rapto de Europa": [
+   "Medo",
+   "Surpresa",
+   "Desejo"
+  ],
+  "Rembrandt|Flora": [
+   "Amor",
+   "Ternura",
+   "Esperança"
+  ],
+  "Rembrandt|Judith at the Banquet of Holofernes": [
+   "Desconfiança",
+   "Ambivalência"
+  ],
+  "Rembrandt|Retrato de Jacob de Gheyn III": [
+   "Confiança"
+  ],
+  "Rembrandt|Autorretrato aos 34 anos": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Rembrandt|Balaão e a Jumenta": [
+   "Raiva",
+   "Surpresa"
+  ],
+  "Rembrandt|Andromeda Chained to the Rocks": [
+   "Desamparo",
+   "Medo",
+   "Impotência"
+  ],
+  "Rembrandt|The Blinding of Samson": [
+   "Pânico",
+   "Medo",
+   "Raiva"
+  ],
+  "Rembrandt|Negação de Pedro": [
+   "Culpa",
+   "Medo",
+   "Vergonha"
+  ],
+  "Rembrandt|The Conspiracy of Claudius Civilis": [
+   "Coragem",
+   "Pertencimento"
+  ],
+  "Rembrandt|Boi Dissecado": [
+   "Nojo",
+   "Melancolia"
+  ],
+  "Rembrandt|Jacob Blessing the Sons of Joseph": [
+   "Amor",
+   "Ternura"
+  ],
+  "Rembrandt|Sacrifício de Isaac": [
+   "Medo",
+   "Alívio",
+   "Angústia"
+  ],
+  "Rembrandt|Cristo crucificado entre os dois ladrões: as três cruzes": [
+   "Luto",
+   "Compaixão",
+   "Angústia"
+  ],
+  "Rembrandt|The Woman Taken in Adultery": [
+   "Compaixão",
+   "Vergonha"
+  ],
+  "Rembrandt|O Cavaleiro Polonês": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Rembrandt|Autorretrato com Dois Círculos": [
+   "Aceitação",
+   "Orgulho saudável",
+   "Melancolia"
+  ],
+  "Rembrandt|The anatomy lesson of Dr. Joan Deijman": [
+   "Curiosidade",
+   "Nojo"
+  ],
+  "Rembrandt|Jeremiah Lamenting the Destruction of Jerusalem": [
+   "Luto",
+   "Melancolia",
+   "Desamparo"
+  ],
+  "Rembrandt|Ahasuerus and Haman at the Feast of Esther": [
+   "Medo",
+   "Desconfiança"
+  ],
+  "Rembrandt|Artista em Seu Estúdio": [
+   "Curiosidade",
+   "Insegurança"
+  ],
+  "Rembrandt|Titus as a Monk": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Rembrandt|Girl in a Picture Frame": [
+   "Curiosidade",
+   "Ternura"
+  ],
+  "Rembrandt|Gravura dos Cem Florins": [
+   "Compaixão",
+   "Esperança"
+  ],
+  "Rembrandt|Fuga para o Egito": [
+   "Medo",
+   "Esperança"
+  ],
+  "Rembrandt|Philosopher in Meditation": [
+   "Melancolia",
+   "Paz",
+   "Curiosidade"
+  ],
+  "Rembrandt|Diana Bathing with her Nymphs with Actaeon and Callisto": [
+   "Surpresa",
+   "Vergonha",
+   "Raiva"
+  ],
+  "Rembrandt|O Moinho": [
+   "Melancolia",
+   "Encantamento"
+  ],
+  "Rembrandt|Self-Portrait at the Age of 63": [
+   "Aceitação",
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Rembrandt|Mulher se Banhando em um Rio": [
+   "Ternura",
+   "Paz"
+  ],
+  "Rembrandt|A Polish Nobleman": [
+   "Orgulho saudável"
+  ],
+  "Rembrandt|Ponte de Pedra": [
+   "Paz"
+  ],
+  "Rembrandt|Santa Família com Anjos": [
+   "Ternura",
+   "Paz",
+   "Amor"
+  ],
+  "Rembrandt|Retrato de Maria Trip": [
+   "Confiança"
+  ],
+  "Rembrandt|Saul and David": [
+   "Melancolia",
+   "Inveja",
+   "Desconfiança"
+  ],
+  "Rembrandt|Autorretrato com Gorjeira": [
+   "Confiança"
+  ],
+  "Rembrandt|A Deposição": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Rembrandt|Self-portrait as Zeuxis Laughing": [
+   "Ambivalência",
+   "Alegria",
+   "Melancolia"
+  ],
+  "Rembrandt|Auto-retrato como o apóstolo Paulo": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Rembrandt|Self-portrait with dishevelled hair": [
+   "Curiosidade"
+  ],
+  "Rembrandt|Separation of David and Jonathan": [
+   "Saudade",
+   "Tristeza",
+   "Amor"
+  ],
+  "Rembrandt|O Rapto de Ganimedes": [
+   "Medo",
+   "Pânico"
+  ],
+  "Rembrandt|Retrato de Jan Six": [
+   "Confiança",
+   "Paz"
+  ],
+  "Rembrandt|Cena Histórica": [
+   "Confusão"
+  ],
+  "Rembrandt|O Batismo do Eunuco": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Rembrandt|The Raising of Lazarus": [
+   "Surpresa",
+   "Esperança"
+  ],
+  "Rembrandt|Saint Matthew and the Angel": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Rembrandt|Scholar at his desk": [
+   "Curiosidade"
+  ],
+  "Rembrandt|Susana e os anciãos": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Rembrandt|A Doméstica": [
+   "Curiosidade"
+  ],
+  "Rembrandt|Head of Christ": [
+   "Compaixão",
+   "Paz"
+  ],
+  "Rembrandt|Lucretia": [
+   "Desamparo",
+   "Luto"
+  ],
+  "Rembrandt|Auto-retrato": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "Rembrandt|Natureza Morta com Pavões": [
+   "Melancolia"
+  ],
+  "Rembrandt|Palas Atena": [
+   "Orgulho saudável",
+   "Coragem"
+  ],
+  "Rembrandt|Tobias Acusando Ana de Roubar o Cabrito": [
+   "Desconfiança",
+   "Culpa"
+  ],
+  "Rembrandt|Autorretrato de 1652": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Rembrandt|Haman recognizes his fate": [
+   "Medo",
+   "Desamparo",
+   "Arrependimento"
+  ],
+  "Rembrandt|Minerva em Seu Escritório": [
+   "Curiosidade",
+   "Paz"
+  ],
+  "Rembrandt|The Supper at Emmaus": [
+   "Surpresa",
+   "Encantamento"
+  ],
+  "Rembrandt|Portrait of a family": [
+   "Pertencimento",
+   "Ternura"
+  ],
+  "Rembrandt|Autorretrato com Boina e Colarinho Levantado": [
+   "Confiança"
+  ],
+  "Rembrandt|Portrait of a Man": [],
+  "Rembrandt|Homer": [
+   "Melancolia",
+   "Admiração"
+  ],
+  "Rembrandt|Samson threatens his father-in-law": [
+   "Raiva",
+   "Indignação"
+  ],
+  "Rembrandt|Landscape with the Good Samaritan": [
+   "Compaixão"
+  ],
+  "Johannes Vermeer|Moça com o Brinco de Pérola": [
+   "Encantamento",
+   "Curiosidade",
+   "Desejo"
+  ],
+  "Johannes Vermeer|A Leiteira": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Johannes Vermeer|Vista de Delft": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Johannes Vermeer|O Astrónomo": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Johannes Vermeer|A Arte da Pintura": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Johannes Vermeer|A Ruela": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Johannes Vermeer|Mulher Segurando uma Balança": [
+   "Paz",
+   "Aceitação"
+  ],
+  "Johannes Vermeer|Moça lendo uma carta à janela": [
+   "Desejo",
+   "Saudade"
+  ],
+  "Johannes Vermeer|Mulher de azul lendo uma carta": [
+   "Saudade",
+   "Paz"
+  ],
+  "Johannes Vermeer|O concerto": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Johannes Vermeer|A lição de música": [
+   "Desejo",
+   "Paz"
+  ],
+  "Johannes Vermeer|O Geógrafo": [
+   "Curiosidade"
+  ],
+  "Johannes Vermeer|A Alcoviteira": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "Johannes Vermeer|Militar e Moça rindo": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Johannes Vermeer|A Rendeira": [
+   "Paz"
+  ],
+  "Johannes Vermeer|Cristo na Casa de Marta e Maria": [
+   "Paz",
+   "Confiança"
+  ],
+  "Johannes Vermeer|Jovem com uma jarra de água": [
+   "Paz",
+   "Esperança"
+  ],
+  "Johannes Vermeer|Moça com Copo de Vinho": [
+   "Desconfiança",
+   "Desejo"
+  ],
+  "Johannes Vermeer|Moça dormindo": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Johannes Vermeer|Senhora escrevendo uma carta com a Criada": [
+   "Paz",
+   "Saudade"
+  ],
+  "Johannes Vermeer|A carta de amor": [
+   "Surpresa",
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Johannes Vermeer|O Copo de Vinho": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "Johannes Vermeer|A Alegoria da Fé": [
+   "Esperança",
+   "Confiança"
+  ],
+  "Johannes Vermeer|Diana e as Ninfas": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Johannes Vermeer|Mulher com colar de pérolas": [
+   "Desejo",
+   "Paz"
+  ],
+  "Johannes Vermeer|Moça com chapéu vermelho": [
+   "Curiosidade",
+   "Surpresa"
+  ],
+  "Johannes Vermeer|Senhora de pé tocando virginal": [
+   "Amor",
+   "Confiança"
+  ],
+  "Johannes Vermeer|Senhora tocando virginal": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Johannes Vermeer|Jovem sentada ao virginal": [
+   "Paz"
+  ],
+  "Johannes Vermeer|Retrato de uma jovem": [
+   "Curiosidade",
+   "Ternura"
+  ],
+  "Johannes Vermeer|A Senhora e a Criada": [
+   "Surpresa",
+   "Curiosidade"
+  ],
+  "Johannes Vermeer|Lição de música interrompida": [
+   "Curiosidade",
+   "Desejo"
+  ],
+  "Johannes Vermeer|A Guitarrista": [
+   "Alegria"
+  ],
+  "Johannes Vermeer|Mulher com alaúde": [
+   "Saudade",
+   "Desejo"
+  ],
+  "Johannes Vermeer|Santa Praxedes": [
+   "Compaixão",
+   "Luto"
+  ],
+  "Johannes Vermeer|Uma senhora escrevendo uma carta": [
+   "Curiosidade",
+   "Confiança"
+  ],
+  "Diego Velázquez|As Meninas": [
+   "Curiosidade",
+   "Encantamento",
+   "Confusão"
+  ],
+  "Diego Velázquez|A Rendição de Breda": [
+   "Compaixão",
+   "Aceitação",
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Vênus ao Espelho": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Diego Velázquez|As Fiandeiras": [
+   "Admiração",
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|The Lunch": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Diego Velázquez|Idosa Cozinhando Ovos": [
+   "Paz",
+   "Curiosidade"
+  ],
+  "Diego Velázquez|Retrato do Papa Inocêncio X": [
+   "Desconfiança",
+   "Medo"
+  ],
+  "Diego Velázquez|O Triunfo de Baco": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Diego Velázquez|Apollo in the Forge of Vulcan": [
+   "Surpresa",
+   "Ciúme",
+   "Raiva"
+  ],
+  "Diego Velázquez|The Waterseller of Seville": [
+   "Paz",
+   "Compaixão"
+  ],
+  "Diego Velázquez|Cristo na cruz": [
+   "Compaixão",
+   "Paz",
+   "Luto"
+  ],
+  "Diego Velázquez|The Farmers' Lunch": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Diego Velázquez|Retrato de Juan de Pareja": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Diego Velázquez|Três músicos": [
+   "Alegria"
+  ],
+  "Diego Velázquez|Adoração dos Reis Magos": [
+   "Ternura",
+   "Esperança"
+  ],
+  "Diego Velázquez|Infanta Margarida Teresa em um Vestido Azul": [
+   "Ternura"
+  ],
+  "Diego Velázquez|Christ in the House of Martha and Mary": [
+   "Ressentimento",
+   "Cansaço"
+  ],
+  "Diego Velázquez|Prince Balthasar Charles With a Dwarf": [
+   "Ternura"
+  ],
+  "Diego Velázquez|Joseph's Tunic": [
+   "Luto",
+   "Desconfiança",
+   "Tristeza"
+  ],
+  "Diego Velázquez|The Lady with a Fan": [
+   "Confiança"
+  ],
+  "Diego Velázquez|Coroação da Virgem": [
+   "Encantamento",
+   "Plenitude"
+  ],
+  "Diego Velázquez|Retrato de Pablo de Valladolid": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Retrato Equestre do Príncipe Baltasar Carlos": [
+   "Orgulho saudável",
+   "Alegria"
+  ],
+  "Diego Velázquez|Filipe IV em Marrom e Prata": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Retrato de Mariana de Austria": [
+   "Insegurança",
+   "Tédio"
+  ],
+  "Diego Velázquez|Infanta Maria Teresa da Espanha": [],
+  "Diego Velázquez|The Needlewoman": [
+   "Paz"
+  ],
+  "Diego Velázquez|Prince Balthasar Charles as a Hunter": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Mars Resting": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Diego Velázquez|Bufão com Livros": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Diego Velázquez|São Paulo": [
+   "Confiança"
+  ],
+  "Diego Velázquez|O bobo Sebastián de Morra": [
+   "Compaixão",
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|O Bobo Chamado Dom João da Áustria": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Diego Velázquez|Retrato de Filipe, o Próspero": [
+   "Ternura",
+   "Melancolia"
+  ],
+  "Diego Velázquez|View of the Garden of the Villa Medici": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Diego Velázquez|Equestrian Portrait of the Count-Duke of Olivares": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Temptation of St. Thomas": [
+   "Coragem",
+   "Desejo"
+  ],
+  "Diego Velázquez|Doña Antonia de Ipeñarrieta y Galdós and Her Son Don Luis": [
+   "Ternura"
+  ],
+  "Diego Velázquez|Retrato de Francisco Lezcano": [
+   "Compaixão"
+  ],
+  "Diego Velázquez|Democritus": [
+   "Alegria",
+   "Ambivalência"
+  ],
+  "Diego Velázquez|Equestrian Portrait of Philip IV": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Retrato do Conde-Duque de Olivares": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Diego Velázquez|O Bobo Calabacillas": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Diego Velázquez|Retrato de Philip IV em Armour": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|The Jester Barbarroja": [
+   "Raiva"
+  ],
+  "Diego Velázquez|Infanta Margarida Teresa em vestido rosa": [
+   "Ternura"
+  ],
+  "Diego Velázquez|Retrato do Count-Duke de Olivares": [
+   "Orgulho saudável"
+  ]
+ },
+ "indice": {
+  "Caravaggio|Pequeno Baco Doente": 601,
+  "Caravaggio|Morte da Virgem": 602,
+  "Caravaggio|A Adivinha": 603,
+  "Caravaggio|Baco": 604,
+  "Caravaggio|Davi com a Cabeça de Golias": 605,
+  "Caravaggio|Os Trapaceiros": 606,
+  "Caravaggio|Crucificação de São Pedro": 607,
+  "Caravaggio|Rapaz com Cesto de Frutas": 608,
+  "Caravaggio|A Captura de Cristo": 609,
+  "Caravaggio|O Martírio de São Mateus": 610,
+  "Caravaggio|Os Músicos": 611,
+  "Caravaggio|Descanso na Fuga para o Egito": 612,
+  "Caravaggio|A Inspiração de São Mateus": 613,
+  "Caravaggio|Rapaz Mordido por um Lagarto": 614,
+  "Caravaggio|O Sepultamento de Cristo": 615,
+  "Caravaggio|Madalena Arrependida": 616,
+  "Caravaggio|Conversão de São Paulo": 617,
+  "Caravaggio|The Lute Player series": 618,
+  "Caravaggio|A Incredulidade de São Tomé": 619,
+  "Caravaggio|Madona de Loreto": 620,
+  "Caravaggio|Santa Catarina de Alexandria": 621,
+  "Caravaggio|Madona do Rosário": 622,
+  "Caravaggio|As sete obras de Misericórdia": 623,
+  "Caravaggio|Saint Jerome Writing": 624,
+  "Caravaggio|Narciso": 625,
+  "Caravaggio|São Jerônimo Escrevendo": 626,
+  "Caravaggio|Ceia em Emaús": 627,
+  "Caravaggio|Davi e Golias": 628,
+  "Caravaggio|Anunciação": 629,
+  "Caravaggio|Jupiter, Neptune and Pluto": 630,
+  "Caravaggio|São Francisco de Assis em Êxtase": 631,
+  "Caravaggio|Flagelação de Cristo (Nápoles)": 632,
+  "Caravaggio|Cesto de Frutas": 633,
+  "Caravaggio|Marta e Maria Madalena": 634,
+  "Caravaggio|David with the Head of Goliath": 635,
+  "Caravaggio|Sleeping Cupid": 636,
+  "Caravaggio|Retrato de Maffeo Barberini": 637,
+  "Caravaggio|The Raising of Lazarus": 638,
+  "Caravaggio|Madona e o Menino com Santa Ana": 639,
+  "Caravaggio|Rapaz Descascando Fruta": 640,
+  "Caravaggio|Natividade com São Francisco e São Lourenço": 641,
+  "Caravaggio|Salome with the Head of John the Baptist": 642,
+  "Caravaggio|The Burial of Saint Lucy": 643,
+  "Caravaggio|Saint Jerome penitent": 644,
+  "Caravaggio|Ecce Homo": 645,
+  "Caravaggio|Flagelação de Cristo (Ruão)": 646,
+  "Caravaggio|A Adoração dos Pastores": 647,
+  "Caravaggio|Salomé com a Cabeça de João Batista": 648,
+  "Caravaggio|Martírio de Santa Úrsula": 649,
+  "Caravaggio|Coroação de Cristo com espinhos": 650,
+  "Caravaggio|Retrato do Papa Paulo V": 651,
+  "Caravaggio|João Batista": 652,
+  "Caravaggio|Maria Madalena em Êxtase": 653,
+  "Caravaggio|A negação de São Pedro": 654,
+  "Caravaggio|Retrato de uma Cortesã": 655,
+  "Caravaggio|Sacrifice of Isaac": 656,
+  "Caravaggio|Saint Francis in Meditation": 657,
+  "Caravaggio|Sacrifício de Isaac": 658,
+  "Caravaggio|São Mateus e o Anjo": 659,
+  "Caravaggio|Portrait of Alof de Wignacourt and his Page": 660,
+  "Caravaggio|The Conversion of Saint Paul": 661,
+  "Caravaggio|Contarelli Chapel": 662,
+  "Caravaggio|Christ on the Mount of Olives": 663,
+  "Caravaggio|Young Saint John the Baptist with ram": 664,
+  "Caravaggio|The Crucifixion of Saint Andrew": 665,
+  "Caravaggio|Retrato de Fra Antonio Martelli": 666,
+  "Caravaggio|Still Life with Fruit": 667,
+  "Caravaggio|The Calling of Saints Peter and Andrew": 668,
+  "Caravaggio|São João Batista": 669,
+  "Caravaggio|Saint John the Baptist in the Wilderness": 670,
+  "Artemisia Gentileschi|Judite decapitando Holofernes": 671,
+  "Artemisia Gentileschi|Judite e sua criada": 672,
+  "Artemisia Gentileschi|Suzana e os anciões": 673,
+  "Artemisia Gentileschi|Autorretrato como alegoria da pintura": 674,
+  "Artemisia Gentileschi|Alegoria da inclinação": 675,
+  "Artemisia Gentileschi|Danae": 676,
+  "Artemisia Gentileschi|Ester e Assuero": 677,
+  "Artemisia Gentileschi|Yael e Sísera": 678,
+  "Artemisia Gentileschi|Conversão de Madalena": 679,
+  "Artemisia Gentileschi|A Virgem e criança": 680,
+  "Artemisia Gentileschi|Autorretrato como música de alaúde": 681,
+  "Artemisia Gentileschi|Cleópatra": 682,
+  "Artemisia Gentileschi|Autorretrato como mártir feminino": 683,
+  "Artemisia Gentileschi|Susana e os idosos": 684,
+  "Artemisia Gentileschi|Santa Catarina de Alexandria": 685,
+  "Artemisia Gentileschi|Autorretrato como Santa Catarina de Alexandria": 686,
+  "Artemisia Gentileschi|Santa Cecília": 687,
+  "Artemisia Gentileschi|Ló e suas filhas": 688,
+  "Artemisia Gentileschi|Adoração dos magos": 689,
+  "Artemisia Gentileschi|Suzana e os idosos (Brno)": 690,
+  "Artemisia Gentileschi|Lucrécia (1645-50)": 691,
+  "Artemisia Gentileschi|Retrato de Gonfaloneiro": 692,
+  "Artemisia Gentileschi|Judite e suas criadas": 693,
+  "Artemisia Gentileschi|Anunciação": 694,
+  "Artemisia Gentileschi|Maria Madalena melancólica": 695,
+  "Artemisia Gentileschi|Alegoria da pintura": 696,
+  "Artemisia Gentileschi|Betsabá": 697,
+  "Artemisia Gentileschi|Vênus e Cupido": 698,
+  "Artemisia Gentileschi|Maria Madalena em êxtase": 699,
+  "Artemisia Gentileschi|O martírio de São Januário no Anfiteatro de Pozzuoli": 700,
+  "Artemisia Gentileschi|Maria Madalena arrependida": 701,
+  "Artemisia Gentileschi|Lucrécia": 702,
+  "Artemisia Gentileschi|Cleópatra descoberta por seus amos": 703,
+  "Artemisia Gentileschi|Uma mulher pintando um homem": 704,
+  "Artemisia Gentileschi|Lucretia": 705,
+  "Artemisia Gentileschi|Nascimento de São João Batista": 706,
+  "Artemisia Gentileschi|Santa Apolônia": 707,
+  "Artemisia Gentileschi|Virgem e criança com rosário": 708,
+  "Artemisia Gentileschi|Retrato de uma freira": 709,
+  "Artemisia Gentileschi|Judite e criadas com a cabeça de Holofernes": 710,
+  "Artemisia Gentileschi|Judite e criada com a cabeça de Holofernes": 711,
+  "Artemisia Gentileschi|Portrait of a seated lady (possibly Caterina Savelli)": 712,
+  "Artemisia Gentileschi|Saint Catherine of Alexandria": 713,
+  "Artemisia Gentileschi|Judith and her Maidservant with the Head of Holofernes": 714,
+  "Artemisia Gentileschi|Cristo e a mulher samaritana": 715,
+  "Artemisia Gentileschi|Portrait of a Lady Holding a Fan": 716,
+  "Artemisia Gentileschi|Aurora": 717,
+  "Artemisia Gentileschi|Corisca e Sátiro": 718,
+  "Artemisia Gentileschi|Santa Lúcia": 719,
+  "Artemisia Gentileschi|Minerva": 720,
+  "Artemisia Gentileschi|Portrait of a Gentleman, probably Antoine de Ville": 721,
+  "Artemisia Gentileschi|São Próculo de Pozzuoli e sua mãe Santa Nicea": 722,
+  "Artemisia Gentileschi|Virgem e criança": 723,
+  "Artemisia Gentileschi|Lucrécia (1643)": 724,
+  "Artemisia Gentileschi|Sansão e Dalila": 725,
+  "Artemisia Gentileschi|Davi e Golias": 726,
+  "Artemisia Gentileschi|Medeia": 727,
+  "Artemisia Gentileschi|Susanna and the Elders": 728,
+  "Artemisia Gentileschi|Ulysses finding Achilles at the Court of King Lycomedes": 729,
+  "Artemisia Gentileschi|Cristo abençoando as crianças": 730,
+  "Artemisia Gentileschi|The Sleeping Christ Child": 731,
+  "Artemisia Gentileschi|Santa Cecilia": 732,
+  "Artemisia Gentileschi|Davi e Betsabá": 733,
+  "Artemisia Gentileschi|Betsabá no banho": 734,
+  "Artemisia Gentileschi|Maria Madalena segurando um crânio": 735,
+  "Artemisia Gentileschi|Suzana e os idosos (versão autografada)": 736,
+  "Artemisia Gentileschi|Madalena penitente": 737,
+  "Artemisia Gentileschi|Salomé com a cabeça de São João Batista": 738,
+  "Rembrandt|A Ronda Noturna": 739,
+  "Rembrandt|A Lição de Anatomia do Dr. Tulp": 740,
+  "Rembrandt|A Noiva Judia": 741,
+  "Rembrandt|A Tempestade no Mar da Galiléia": 742,
+  "Rembrandt|O Retorno do Filho Pródigo": 743,
+  "Rembrandt|Dânae": 744,
+  "Rembrandt|Festa de Belsazar": 745,
+  "Rembrandt|Aristóteles com um busto de Homero": 746,
+  "Rembrandt|Os Síndicos da Guilda dos Fabricantes de Tecidos": 747,
+  "Rembrandt|Moses Breaking the Tablets of the Law": 748,
+  "Rembrandt|Betsabé no Banho": 749,
+  "Rembrandt|Rembrandt and Saskia in the parable of the Prodigal Son": 750,
+  "Rembrandt|O Apedrejamento de Santo Estêvão": 751,
+  "Rembrandt|O Rapto de Europa": 752,
+  "Rembrandt|Flora": 753,
+  "Rembrandt|Judith at the Banquet of Holofernes": 754,
+  "Rembrandt|Retrato de Jacob de Gheyn III": 755,
+  "Rembrandt|Autorretrato aos 34 anos": 756,
+  "Rembrandt|Balaão e a Jumenta": 757,
+  "Rembrandt|Andromeda Chained to the Rocks": 758,
+  "Rembrandt|The Blinding of Samson": 759,
+  "Rembrandt|Negação de Pedro": 760,
+  "Rembrandt|The Conspiracy of Claudius Civilis": 761,
+  "Rembrandt|Boi Dissecado": 762,
+  "Rembrandt|Jacob Blessing the Sons of Joseph": 763,
+  "Rembrandt|Sacrifício de Isaac": 764,
+  "Rembrandt|Cristo crucificado entre os dois ladrões: as três cruzes": 765,
+  "Rembrandt|The Woman Taken in Adultery": 766,
+  "Rembrandt|O Cavaleiro Polonês": 767,
+  "Rembrandt|Autorretrato com Dois Círculos": 768,
+  "Rembrandt|The anatomy lesson of Dr. Joan Deijman": 769,
+  "Rembrandt|Jeremiah Lamenting the Destruction of Jerusalem": 770,
+  "Rembrandt|Ahasuerus and Haman at the Feast of Esther": 771,
+  "Rembrandt|Artista em Seu Estúdio": 772,
+  "Rembrandt|Titus as a Monk": 773,
+  "Rembrandt|Girl in a Picture Frame": 774,
+  "Rembrandt|Gravura dos Cem Florins": 775,
+  "Rembrandt|Fuga para o Egito": 776,
+  "Rembrandt|Philosopher in Meditation": 777,
+  "Rembrandt|Diana Bathing with her Nymphs with Actaeon and Callisto": 778,
+  "Rembrandt|O Moinho": 779,
+  "Rembrandt|Self-Portrait at the Age of 63": 780,
+  "Rembrandt|Mulher se Banhando em um Rio": 781,
+  "Rembrandt|A Polish Nobleman": 782,
+  "Rembrandt|Ponte de Pedra": 783,
+  "Rembrandt|Santa Família com Anjos": 784,
+  "Rembrandt|Retrato de Maria Trip": 785,
+  "Rembrandt|Saul and David": 786,
+  "Rembrandt|Autorretrato com Gorjeira": 787,
+  "Rembrandt|A Deposição": 788,
+  "Rembrandt|Self-portrait as Zeuxis Laughing": 789,
+  "Rembrandt|Auto-retrato como o apóstolo Paulo": 790,
+  "Rembrandt|Self-portrait with dishevelled hair": 791,
+  "Rembrandt|Separation of David and Jonathan": 792,
+  "Rembrandt|O Rapto de Ganimedes": 793,
+  "Rembrandt|Retrato de Jan Six": 794,
+  "Rembrandt|Cena Histórica": 795,
+  "Rembrandt|O Batismo do Eunuco": 796,
+  "Rembrandt|The Raising of Lazarus": 797,
+  "Rembrandt|Saint Matthew and the Angel": 798,
+  "Rembrandt|Scholar at his desk": 799,
+  "Rembrandt|Susana e os anciãos": 800,
+  "Rembrandt|A Doméstica": 801,
+  "Rembrandt|Head of Christ": 802,
+  "Rembrandt|Lucretia": 803,
+  "Rembrandt|Auto-retrato": 804,
+  "Rembrandt|Natureza Morta com Pavões": 805,
+  "Rembrandt|Palas Atena": 806,
+  "Rembrandt|Tobias Acusando Ana de Roubar o Cabrito": 807,
+  "Rembrandt|Autorretrato de 1652": 808,
+  "Rembrandt|Haman recognizes his fate": 809,
+  "Rembrandt|Minerva em Seu Escritório": 810,
+  "Rembrandt|The Supper at Emmaus": 811,
+  "Rembrandt|Portrait of a family": 812,
+  "Rembrandt|Autorretrato com Boina e Colarinho Levantado": 813,
+  "Rembrandt|Portrait of a Man": 814,
+  "Rembrandt|Homer": 815,
+  "Rembrandt|Samson threatens his father-in-law": 816,
+  "Rembrandt|Landscape with the Good Samaritan": 817,
+  "Johannes Vermeer|Moça com o Brinco de Pérola": 818,
+  "Johannes Vermeer|A Leiteira": 819,
+  "Johannes Vermeer|Vista de Delft": 820,
+  "Johannes Vermeer|O Astrónomo": 821,
+  "Johannes Vermeer|A Arte da Pintura": 822,
+  "Johannes Vermeer|A Ruela": 823,
+  "Johannes Vermeer|Mulher Segurando uma Balança": 824,
+  "Johannes Vermeer|Moça lendo uma carta à janela": 825,
+  "Johannes Vermeer|Mulher de azul lendo uma carta": 826,
+  "Johannes Vermeer|O concerto": 827,
+  "Johannes Vermeer|A lição de música": 828,
+  "Johannes Vermeer|O Geógrafo": 829,
+  "Johannes Vermeer|A Alcoviteira": 830,
+  "Johannes Vermeer|Militar e Moça rindo": 831,
+  "Johannes Vermeer|A Rendeira": 832,
+  "Johannes Vermeer|Cristo na Casa de Marta e Maria": 833,
+  "Johannes Vermeer|Jovem com uma jarra de água": 834,
+  "Johannes Vermeer|Moça com Copo de Vinho": 835,
+  "Johannes Vermeer|Moça dormindo": 836,
+  "Johannes Vermeer|Senhora escrevendo uma carta com a Criada": 837,
+  "Johannes Vermeer|A carta de amor": 838,
+  "Johannes Vermeer|O Copo de Vinho": 839,
+  "Johannes Vermeer|A Alegoria da Fé": 840,
+  "Johannes Vermeer|Diana e as Ninfas": 841,
+  "Johannes Vermeer|Mulher com colar de pérolas": 842,
+  "Johannes Vermeer|Moça com chapéu vermelho": 843,
+  "Johannes Vermeer|Senhora de pé tocando virginal": 844,
+  "Johannes Vermeer|Senhora tocando virginal": 845,
+  "Johannes Vermeer|Jovem sentada ao virginal": 846,
+  "Johannes Vermeer|Retrato de uma jovem": 847,
+  "Johannes Vermeer|A Senhora e a Criada": 848,
+  "Johannes Vermeer|Lição de música interrompida": 849,
+  "Johannes Vermeer|A Guitarrista": 850,
+  "Johannes Vermeer|Mulher com alaúde": 851,
+  "Johannes Vermeer|Santa Praxedes": 852,
+  "Johannes Vermeer|Uma senhora escrevendo uma carta": 853,
+  "Diego Velázquez|As Meninas": 854,
+  "Diego Velázquez|A Rendição de Breda": 855,
+  "Diego Velázquez|Vênus ao Espelho": 856,
+  "Diego Velázquez|As Fiandeiras": 857,
+  "Diego Velázquez|The Lunch": 858,
+  "Diego Velázquez|Idosa Cozinhando Ovos": 859,
+  "Diego Velázquez|Retrato do Papa Inocêncio X": 860,
+  "Diego Velázquez|O Triunfo de Baco": 861,
+  "Diego Velázquez|Apollo in the Forge of Vulcan": 862,
+  "Diego Velázquez|The Waterseller of Seville": 863,
+  "Diego Velázquez|Cristo na cruz": 864,
+  "Diego Velázquez|The Farmers' Lunch": 865,
+  "Diego Velázquez|Retrato de Juan de Pareja": 866,
+  "Diego Velázquez|Três músicos": 867,
+  "Diego Velázquez|Adoração dos Reis Magos": 868,
+  "Diego Velázquez|Infanta Margarida Teresa em um Vestido Azul": 869,
+  "Diego Velázquez|Christ in the House of Martha and Mary": 870,
+  "Diego Velázquez|Prince Balthasar Charles With a Dwarf": 871,
+  "Diego Velázquez|Joseph's Tunic": 872,
+  "Diego Velázquez|The Lady with a Fan": 873,
+  "Diego Velázquez|Coroação da Virgem": 874,
+  "Diego Velázquez|Retrato de Pablo de Valladolid": 875,
+  "Diego Velázquez|Retrato Equestre do Príncipe Baltasar Carlos": 876,
+  "Diego Velázquez|Filipe IV em Marrom e Prata": 877,
+  "Diego Velázquez|Retrato de Mariana de Austria": 878,
+  "Diego Velázquez|Infanta Maria Teresa da Espanha": 879,
+  "Diego Velázquez|The Needlewoman": 880,
+  "Diego Velázquez|Prince Balthasar Charles as a Hunter": 881,
+  "Diego Velázquez|Mars Resting": 882,
+  "Diego Velázquez|Bufão com Livros": 883,
+  "Diego Velázquez|São Paulo": 884,
+  "Diego Velázquez|O bobo Sebastián de Morra": 885,
+  "Diego Velázquez|O Bobo Chamado Dom João da Áustria": 886,
+  "Diego Velázquez|Retrato de Filipe, o Próspero": 887,
+  "Diego Velázquez|View of the Garden of the Villa Medici": 888,
+  "Diego Velázquez|Equestrian Portrait of the Count-Duke of Olivares": 889,
+  "Diego Velázquez|Temptation of St. Thomas": 890,
+  "Diego Velázquez|Doña Antonia de Ipeñarrieta y Galdós and Her Son Don Luis": 891,
+  "Diego Velázquez|Retrato de Francisco Lezcano": 892,
+  "Diego Velázquez|Democritus": 893,
+  "Diego Velázquez|Equestrian Portrait of Philip IV": 894,
+  "Diego Velázquez|Retrato do Conde-Duque de Olivares": 895,
+  "Diego Velázquez|O Bobo Calabacillas": 896,
+  "Diego Velázquez|Retrato de Philip IV em Armour": 897,
+  "Diego Velázquez|The Jester Barbarroja": 898,
+  "Diego Velázquez|Infanta Margarida Teresa em vestido rosa": 899,
+  "Diego Velázquez|Retrato do Count-Duke de Olivares": 900
+ }
+}

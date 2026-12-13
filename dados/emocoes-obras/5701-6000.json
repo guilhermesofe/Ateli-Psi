@@ -1,0 +1,1012 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  5701,
+  6000
+ ],
+ "emocoes": {
+  "Pedro Américo|Rabequista Árabe": [],
+  "Pedro Américo|Retrato do poeta Luís Nicolau Fagundes Varela": [],
+  "Pedro Américo|A noite acompanhada dos gênios do estudo e do amor": [
+   "Encantamento",
+   "Amor"
+  ],
+  "Pedro Américo|Fausto e Margarida": [
+   "Desejo",
+   "Culpa",
+   "Medo"
+  ],
+  "Pedro Américo|Retrato de Maria Custódia Guimarães de Almeida": [],
+  "Pedro Américo|Retrato de Silvino de Almeida Brito": [],
+  "Pedro Américo|Retrato do Conselheiro Filipe Lopes Neto": [],
+  "Pedro Américo|São Jerônimo": [
+   "Angústia",
+   "Aceitação"
+  ],
+  "Pedro Américo|Fala do trono": [
+   "Orgulho saudável"
+  ],
+  "Pedro Américo|Autorretrato de Pedro Américo": [],
+  "Pedro Américo|Autorretrato": [],
+  "Pedro Américo|Dom João IV infante": [],
+  "Pedro Américo|Conselheiro lopes netto": [],
+  "Pedro Américo|Retrato do Visconde de Santo Amaro": [],
+  "Pedro Américo|Cavalo Árabe - Estudo": [],
+  "Pedro Américo|Chapéu de D. Pedro I - Estudo": [],
+  "Pedro Américo|Capacetes - Estudo": [],
+  "Pedro Américo|Paz e concórdia": [
+   "Paz",
+   "Esperança"
+  ],
+  "Pedro Américo|Caio da Silva Prado": [],
+  "Pedro Américo|Homem e Chapéis - Estudo": [],
+  "Pedro Américo|Cabul - Cavalo Inglês - Estudo": [],
+  "Pedro Américo|Homem a Cavalo - Estudo 1/6": [],
+  "Pedro Américo|Homem a Cavalo - Estudo 2/6": [],
+  "Pedro Américo|Homem a Cavalo - Estudo 3/6": [],
+  "Pedro Américo|Mãos - Estudo": [],
+  "Pedro Américo|Homem a Cavalo - Estudo 4/6": [],
+  "Pedro Américo|Homem a Cavalo - Estudo 5/6": [],
+  "Pedro Américo|Homem a Cavalo - Estudo 6/6": [],
+  "Pedro Américo|\"Silfide\" - Estudo": [
+   "Encantamento"
+  ],
+  "Victor Meirelles|Moema": [
+   "Luto",
+   "Amor",
+   "Desamparo"
+  ],
+  "Victor Meirelles|Primeira Missa no Brasil": [
+   "Encantamento",
+   "Pertencimento",
+   "Esperança"
+  ],
+  "Victor Meirelles|Batalha dos Mobiles": [
+   "Coragem",
+   "Orgulho saudável",
+   "Medo"
+  ],
+  "Victor Meirelles|São João Batista no Cárcere": [
+   "Solidão",
+   "Coragem",
+   "Angústia"
+  ],
+  "Victor Meirelles|Batalha Naval do Riachuelo": [
+   "Coragem",
+   "Medo",
+   "Orgulho saudável"
+  ],
+  "Victor Meirelles|Passagem de Humaitá": [
+   "Coragem",
+   "Medo"
+  ],
+  "Victor Meirelles|Abolição da Escravatura": [
+   "Alívio",
+   "Alegria",
+   "Esperança"
+  ],
+  "Victor Meirelles|O Barão de Porto Alegre liderando as tropas em Curuzu": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Victor Meirelles|Uma Visão de Nossa Senhora do Desterro": [
+   "Encantamento",
+   "Nostalgia"
+  ],
+  "Victor Meirelles|Panorama of Rio de Janeiro": [
+   "Encantamento"
+  ],
+  "Victor Meirelles|Dom Pedro II": [
+   "Orgulho saudável"
+  ],
+  "Victor Meirelles|Dona Tereza Cristina": [],
+  "Victor Meirelles|Retrato de Senhora": [],
+  "Victor Meirelles|Estrada para os Guararapes": [],
+  "Victor Meirelles|Vista Parcial da Cidade de Nossa Senhora do Desterro": [
+   "Nostalgia",
+   "Paz"
+  ],
+  "Victor Meirelles|Cabeça de guerreiro holandês (estudo)": [
+   "Medo"
+  ],
+  "Victor Meirelles|Estudo para \"Primeira Missa no Brasil\"": [
+   "Encantamento"
+  ],
+  "Victor Meirelles|Estudo para retrato": [],
+  "Victor Meirelles|Estudo para \"Invocação à Virgem\"": [
+   "Esperança"
+  ],
+  "Victor Meirelles|Estudo para \"Passagem do Humaitá\"": [],
+  "Victor Meirelles|Estudo de Panejamento 25": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 02": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 03": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 04": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 05": [],
+  "Victor Meirelles|Estudo para retrato 11": [],
+  "Victor Meirelles|Sem título 05": [],
+  "Victor Meirelles|Sem título 08": [],
+  "Victor Meirelles|Cabeça de velho": [],
+  "Victor Meirelles|Estudo para \"Combate Naval do Riachuelo\"": [],
+  "Victor Meirelles|Estudo de traje italiano": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\"": [],
+  "Victor Meirelles|Passagem de Humaytá": [
+   "Coragem",
+   "Medo"
+  ],
+  "Victor Meirelles|O Dr. José Maria Chaves": [],
+  "Victor Meirelles|Batalha do Riachuelo": [
+   "Coragem",
+   "Medo"
+  ],
+  "Victor Meirelles|Cabeça de homem": [],
+  "Victor Meirelles|Cabeça de mulher": [],
+  "Victor Meirelles|Estudo de cabeça de menina": [],
+  "Victor Meirelles|A morta": [
+   "Luto",
+   "Tristeza"
+  ],
+  "Victor Meirelles|Cristo sobre as ondas": [
+   "Confiança",
+   "Medo"
+  ],
+  "Victor Meirelles|Degolação de São João Batista": [
+   "Luto",
+   "Indignação",
+   "Compaixão"
+  ],
+  "Victor Meirelles|Esboceto para \"Batalha dos Guararapes\"": [
+   "Coragem"
+  ],
+  "Victor Meirelles|Esboço de paisagem para \"Passagem do Humaitá\"": [],
+  "Victor Meirelles|Esboço para \"Batalha dos Guararapes\"": [
+   "Coragem"
+  ],
+  "Victor Meirelles|Estudo de paisagem": [],
+  "Victor Meirelles|Estudo de Panejamento": [],
+  "Victor Meirelles|Estudo de traje": [],
+  "Victor Meirelles|Estudo dos tipos populares": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" (Felipe Camarão)": [],
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" (guerreiro holandês caído)": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Victor Meirelles|Estudo para \"Batalha Naval do Riachuelo\"": [],
+  "Victor Meirelles|Estudo para \"Casamento da Princesa Isabel\"": [
+   "Alegria"
+  ],
+  "Victor Meirelles|Estudo para \"Primeira missa no Brasil\" (mãos)": [],
+  "Victor Meirelles|Le Radeau de la Meduse (O Naufrágio da Medusa)": [
+   "Desamparo",
+   "Pânico",
+   "Esperança"
+  ],
+  "Victor Meirelles|Mulheres suliotas": [
+   "Coragem",
+   "Desamparo"
+  ],
+  "Victor Meirelles|Vista de Ronciglione": [
+   "Paz"
+  ],
+  "Victor Meirelles|Vista parcial da cidade de Nossa Senhora do Desterro (atual Q132997)": [
+   "Nostalgia",
+   "Paz"
+  ],
+  "Victor Meirelles|Estudo de Panejamento 02": [],
+  "Victor Meirelles|Estudo de Panejamento 03": [],
+  "Victor Meirelles|Estudo de Panejamento 07": [],
+  "Victor Meirelles|Estudo de Panejamento 08": [],
+  "Victor Meirelles|Estudo de Panejamento 09": [],
+  "Victor Meirelles|Estudo de Panejamento 10": [],
+  "Victor Meirelles|Estudo de Panejamento 11": [],
+  "Victor Meirelles|Estudo de Panejamento 12": [],
+  "Victor Meirelles|Estudo de Panejamento 13": [],
+  "Victor Meirelles|Estudo de Panejamento 14": [],
+  "Victor Meirelles|Estudo de Panejamento 15": [],
+  "Victor Meirelles|Estudo de Panejamento 16": [],
+  "Victor Meirelles|Estudo de Panejamento 17": [],
+  "Victor Meirelles|Estudo de Panejamento 18": [],
+  "Victor Meirelles|Estudo de Panejamento 19": [],
+  "Victor Meirelles|Estudo de Panejamento 20": [],
+  "Eliseu Visconti|Gioventù": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Moça no trigal": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Flores": [
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Autorretrato c.1910": [
+   "Melancolia"
+  ],
+  "Eliseu Visconti|Assinatura da Constituição de 189": [
+   "Orgulho saudável",
+   "Esperança"
+  ],
+  "Eliseu Visconti|Colheita do trigo": [
+   "Plenitude",
+   "Gratidão"
+  ],
+  "Eliseu Visconti|A leiteira": [
+   "Paz"
+  ],
+  "Eliseu Visconti|Dorso de mulher": [],
+  "Eliseu Visconti|Casebre no fim da Praia do Flamengo": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Eliseu Visconti|Paisagem tropical": [
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Meditando": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Eliseu Visconti|Mamoeiro": [],
+  "Eliseu Visconti|Retrato de Gonzaga Duque": [],
+  "Eliseu Visconti|Volta às trincheiras": [
+   "Cansaço",
+   "Medo",
+   "Coragem"
+  ],
+  "Eliseu Visconti|Retrato da escultora Nicolina Vaz de Assis": [],
+  "Eliseu Visconti|Céu de Teresópolis": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Busto de mulher": [],
+  "Eliseu Visconti|Morro do Castelo": [
+   "Nostalgia"
+  ],
+  "Eliseu Visconti|Nu": [
+   "Desejo"
+  ],
+  "Eliseu Visconti|A convalescente": [
+   "Cansaço",
+   "Esperança",
+   "Ternura"
+  ],
+  "Eliseu Visconti|Retratos de família": [
+   "Pertencimento",
+   "Amor"
+  ],
+  "Eliseu Visconti|Pintando com a família": [
+   "Pertencimento",
+   "Ternura",
+   "Alegria"
+  ],
+  "Eliseu Visconti|Jardim tropical": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Eliseu Visconti|A Casa de Louise em Saint Hubert": [
+   "Paz"
+  ],
+  "Eliseu Visconti|Tobias no jardim de Saint Hubert": [
+   "Paz"
+  ],
+  "Eliseu Visconti|Autorretrato 1901": [],
+  "Eliseu Visconti|Autorretrato 1928": [],
+  "Eliseu Visconti|Autorretrato c.1921": [],
+  "Eliseu Visconti|Autorretrato 1934": [],
+  "Eliseu Visconti|Autorretrato c.1912": [],
+  "Eliseu Visconti|Sob a folhagem": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Jovem parisiense": [
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Nu masculino de punhos cerrados": [
+   "Raiva",
+   "Angústia"
+  ],
+  "Eliseu Visconti|Cabeça de mulher": [],
+  "Eliseu Visconti|Mãe e filho": [
+   "Ternura",
+   "Amor"
+  ],
+  "Eliseu Visconti|Um ninho": [
+   "Ternura",
+   "Paz",
+   "Amor"
+  ],
+  "Eliseu Visconti|Nu feminino": [
+   "Melancolia"
+  ],
+  "Eliseu Visconti|Autorretrato": [],
+  "Eliseu Visconti|Cabeça de menino": [],
+  "Eliseu Visconti|Autorretrato c.1935": [],
+  "Eliseu Visconti|Autorretrato c.1890": [],
+  "Eliseu Visconti|A leitura": [
+   "Paz",
+   "Curiosidade"
+  ],
+  "Eliseu Visconti|Nu feminino recostado": [
+   "Desejo"
+  ],
+  "Eliseu Visconti|Autorretrato c.1900": [],
+  "Eliseu Visconti|Autorretrato c.1915": [],
+  "Eliseu Visconti|Autorretrato 1942": [],
+  "Eliseu Visconti|Autorretrato c.1940": [],
+  "Eliseu Visconti|Autorretrato c.1938": [],
+  "Eliseu Visconti|Autorretrato c.1905": [],
+  "Eliseu Visconti|Autorretrato em três posições": [],
+  "Eliseu Visconti|Autorretrato 1902": [],
+  "Eliseu Visconti|Autorretrato 1914": [],
+  "Eliseu Visconti|Autorretrato em azul 1934": [],
+  "Eliseu Visconti|No verão ou Menina com ventarola": [
+   "Paz",
+   "Cansaço"
+  ],
+  "Eliseu Visconti|As duas irmãs ou No verão": [
+   "Paz",
+   "Ternura"
+  ],
+  "Eliseu Visconti|Recompensa de São Sebastião": [
+   "Compaixão",
+   "Encantamento"
+  ],
+  "Eliseu Visconti|Autorretrato c.1925": [],
+  "Eliseu Visconti|Maternidade": [
+   "Ternura",
+   "Amor"
+  ],
+  "Alfons Mucha|The Slav Epic": [
+   "Pertencimento",
+   "Orgulho saudável",
+   "Esperança"
+  ],
+  "Alfons Mucha|Nature": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|Song of Bohemia": [
+   "Saudade",
+   "Melancolia",
+   "Pertencimento"
+  ],
+  "Alfons Mucha|Zodiac": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|Madonna of the Lilies": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Alfons Mucha|Médée": [
+   "Raiva",
+   "Angústia",
+   "Culpa"
+  ],
+  "Alfons Mucha|Byzantine Heads": [],
+  "Alfons Mucha|Rêveur": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|Maude Adams (1872–1953) as Joan of Arc": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Alfons Mucha|Woman in the Wilderness": [
+   "Solidão",
+   "Medo"
+  ],
+  "Alfons Mucha|Woman With a Burning Candle": [
+   "Melancolia",
+   "Esperança"
+  ],
+  "Alfons Mucha|Study for Woman in the Wilderness": [],
+  "Alfons Mucha|Girl with loose hair and tulips": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "Alfons Mucha|La Dame aux Camélias": [
+   "Melancolia",
+   "Amor",
+   "Tristeza"
+  ],
+  "Alfons Mucha|The Abolition of Serfdom in Russia": [
+   "Esperança",
+   "Desamparo"
+  ],
+  "Alfons Mucha|Cycles Perfecta": [
+   "Alegria"
+  ],
+  "Alfons Mucha|The Introduction of Slavonic Liturgy": [
+   "Pertencimento",
+   "Esperança",
+   "Encantamento"
+  ],
+  "Alfons Mucha|Autorretrato (1899)": [],
+  "Alfons Mucha|Self-portrait, sketching in his apartment, Paris": [],
+  "Alfons Mucha|Portrait of Mucha's Daughter, Jaroslava": [
+   "Ternura"
+  ],
+  "Alfons Mucha|France Embraces Bohemia": [
+   "Pertencimento",
+   "Alegria",
+   "Alívio"
+  ],
+  "Alfons Mucha|Salon des cent": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|JOB": [],
+  "Alfons Mucha|Byzantine Heads: Brunette": [],
+  "Alfons Mucha|Byzantine Head: Blonde": [],
+  "Alfons Mucha|Chocolat Ideal": [],
+  "Alfons Mucha|Bières de la Meuse (1897)": [],
+  "Alfons Mucha|Portrait of Josephine Crane-Bradley as Slavia": [
+   "Orgulho saudável",
+   "Pertencimento"
+  ],
+  "Alfons Mucha|Slavs in their Original Homeland": [
+   "Medo",
+   "Desamparo",
+   "Angústia"
+  ],
+  "Alfons Mucha|The Celebration of Svantovit in Rujana": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Alfons Mucha|The Bulgarian Tsar Simeon": [
+   "Admiração"
+  ],
+  "Alfons Mucha|Jan Milíč of Kroměříž": [
+   "Compaixão",
+   "Esperança"
+  ],
+  "Alfons Mucha|Master Jan Hus Preaching at the Bethlehem Chapel": [
+   "Coragem",
+   "Indignação"
+  ],
+  "Alfons Mucha|The Meeting at Křížky": [
+   "Indignação",
+   "Coragem",
+   "Pertencimento"
+  ],
+  "Alfons Mucha|Poster design for Moët et Chandon champagne.": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|Biscuits Lefèvre-Utile": [],
+  "Alfons Mucha|Retrato de Hanna Vitousek": [],
+  "Alfons Mucha|Portrait of Mucha's Son, Jiří": [
+   "Ternura"
+  ],
+  "Alfons Mucha|The Bohemian King Přemysl Otakar II": [
+   "Orgulho saudável"
+  ],
+  "Alfons Mucha|After the Battle of Vítkov Hill": [
+   "Luto",
+   "Tristeza",
+   "Aceitação"
+  ],
+  "Alfons Mucha|Hussite 80 (H)": [],
+  "Alfons Mucha|Hussite 90 (H)": [],
+  "Alfons Mucha|Autorretrato (1907)": [],
+  "Alfons Mucha|After the Battle of Grunwald": [
+   "Luto",
+   "Arrependimento",
+   "Tristeza"
+  ],
+  "Alfons Mucha|Fate": [
+   "Medo",
+   "Curiosidade"
+  ],
+  "Alfons Mucha|Advertisement for Job cigarettes.": [],
+  "Alfons Mucha|Biscuits Champagne-Lefèvre-Utile": [],
+  "Alfons Mucha|Waverley Cycles": [],
+  "Alfons Mucha|Benedictine": [],
+  "Alfons Mucha|Study for Woman in the Wilderness 2": [],
+  "Alfons Mucha|Fruit": [
+   "Plenitude"
+  ],
+  "Alfons Mucha|The Light of Hope": [
+   "Esperança",
+   "Medo"
+  ],
+  "Alfons Mucha|Looking into the Future": [
+   "Esperança",
+   "Ansiedade"
+  ],
+  "Alfons Mucha|Three Seasons": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|Peonies": [
+   "Encantamento"
+  ],
+  "Alfons Mucha|Bénédictine": [],
+  "Alfons Mucha|The coronation of the Serbian Tsar Stefan Dušan as East Roman Emperor": [
+   "Orgulho saudável"
+  ],
+  "Alfons Mucha|Petr Chelčický at Vodňany": [
+   "Luto",
+   "Compaixão",
+   "Indignação"
+  ],
+  "Alfons Mucha|The Hussite King Jiří of Poděbrady": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Alfons Mucha|Defense of Sziget Against the Turks": [
+   "Coragem",
+   "Desamparo"
+  ],
+  "Alfons Mucha|The Printing of the Bible of Kralice in Ivančice": [
+   "Esperança",
+   "Pertencimento"
+  ],
+  "Alfons Mucha|The Last days of Jan Amos Komenský in Naarden": [
+   "Solidão",
+   "Saudade",
+   "Melancolia"
+  ],
+  "Alfons Mucha|Holy Mount Athos": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Alfons Mucha|The Oath of Omladina Under the Slavic Linden Tree": [
+   "Coragem",
+   "Pertencimento",
+   "Esperança"
+  ],
+  "Alfons Mucha|Apotheosis of the Slavs": [
+   "Alegria",
+   "Esperança",
+   "Pertencimento"
+  ],
+  "Alfons Mucha|The Enchantress": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Alfons Mucha|Czech Heart": [
+   "Pertencimento",
+   "Amor"
+  ],
+  "Alfons Mucha|Portrait of Mucha's wife Maruska": [
+   "Ternura"
+  ],
+  "Alfons Mucha|Justice - Master Jan Hus": [
+   "Indignação",
+   "Coragem"
+  ],
+  "Alfons Mucha|As Estações": [
+   "Encantamento"
+  ],
+  "Élisabeth Vigée Le Brun|Maria Antonieta com seus filhos": [
+   "Ternura",
+   "Luto"
+  ],
+  "Élisabeth Vigée Le Brun|Maria Antonieta com uma Rosa": [
+   "Encantamento"
+  ],
+  "Élisabeth Vigée Le Brun|Autorretrato com Julie": [
+   "Ternura",
+   "Amor"
+  ],
+  "Élisabeth Vigée Le Brun|Autorretrato com chapéu de palha": [
+   "Alegria",
+   "Confiança"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of Princess Maria Christina": [],
+  "Élisabeth Vigée Le Brun|Autorretrato pintando Maria Antonieta": [
+   "Orgulho saudável"
+  ],
+  "Élisabeth Vigée Le Brun|Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)": [],
+  "Élisabeth Vigée Le Brun|Madame Grand (Noël Catherine Verlée, 1761–1835)": [],
+  "Élisabeth Vigée Le Brun|Peace bringing back Prosperity": [
+   "Esperança",
+   "Paz"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of countess Yekaterina Skavronskaya": [],
+  "Élisabeth Vigée Le Brun|Auto-retrato": [
+   "Ternura",
+   "Amor",
+   "Plenitude"
+  ],
+  "Élisabeth Vigée Le Brun|Countess Ekaterina Vassilievna Skavronskaia": [],
+  "Élisabeth Vigée Le Brun|Charles-Alexandre de Calonne (1734-1802)": [],
+  "Élisabeth Vigée Le Brun|Marie-Antoinette seated, in blue coat and white dress, holding a book in her hand": [
+   "Paz"
+  ],
+  "Élisabeth Vigée Le Brun|Retrato de Muhammad Dervish Khan": [],
+  "Élisabeth Vigée Le Brun|Princess Karoline von Liechtenstein (1768–1831), née Countess von Manderscheidt-Blankenheim as Iris": [],
+  "Élisabeth Vigée Le Brun|Hubert Robert": [],
+  "Élisabeth Vigée Le Brun|Retrato do Duchess de Orleans": [],
+  "Élisabeth Vigée Le Brun|Varvara Ivanovna Ladomirsky": [],
+  "Élisabeth Vigée Le Brun|Retrato de Madame Perregaux": [],
+  "Élisabeth Vigée Le Brun|Joseph Vernet": [],
+  "Élisabeth Vigée Le Brun|Portrait of Madame de Staël as Corinne on Cape Misenum": [
+   "Encantamento",
+   "Melancolia"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of Anna Pitt as Hebe": [
+   "Encantamento"
+  ],
+  "Élisabeth Vigée Le Brun|Yolande-Martine-Gabrielle de Polastron, Duchess de Polignac": [],
+  "Élisabeth Vigée Le Brun|Portrait of Countess Kagenek as Flora": [],
+  "Élisabeth Vigée Le Brun|Lady Hamilton as a Sibyl": [
+   "Encantamento"
+  ],
+  "Élisabeth Vigée Le Brun|Baronne de Crussol": [],
+  "Élisabeth Vigée Le Brun|Madame Molé-Reymond with Muff": [
+   "Alegria"
+  ],
+  "Élisabeth Vigée Le Brun|Madame Rousseau and her Daughter": [
+   "Ternura",
+   "Amor"
+  ],
+  "Élisabeth Vigée Le Brun|Allegory of Poetry": [
+   "Encantamento"
+  ],
+  "Élisabeth Vigée Le Brun|The Duchesse de Berry in a Blue Velvet Dress": [],
+  "Élisabeth Vigée Le Brun|Portrait of Stanislaus Augustus Poniatowski, king of Poland": [],
+  "Élisabeth Vigée Le Brun|Marie Antoinette in Court Dress": [],
+  "Élisabeth Vigée Le Brun|Marie Antoinette in a Muslin dress": [],
+  "Élisabeth Vigée Le Brun|A Marquesa de Pezay e a Marquesa de Rougé com os seus dois filhos": [
+   "Ternura",
+   "Amor"
+  ],
+  "Élisabeth Vigée Le Brun|Lady Hamilton (1761–1815), as a Bacchante": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of Hyacinthe Gabrielle Roland by Élisabeth Vigée-Lebrun": [],
+  "Élisabeth Vigée Le Brun|Retrato de Countess Golovina": [],
+  "Élisabeth Vigée Le Brun|Heinrich Lubomirski as the Genius of Fame": [
+   "Orgulho saudável"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of Princess Belozersky": [],
+  "Élisabeth Vigée Le Brun|Caroline Murat with her daughter Letizia": [
+   "Ternura"
+  ],
+  "Élisabeth Vigée Le Brun|Luise von Mecklenburg-Strelitz, Queen of Prussia": [],
+  "Élisabeth Vigée Le Brun|Louise-Marie-Adélaïde de Bourbon-Penthièvre, Duchess of Orléans": [],
+  "Élisabeth Vigée Le Brun|Retrato de Joseph Hyacinthe François de Paule de Rigaud, Comte de Vaudreuil": [],
+  "Élisabeth Vigée Le Brun|Retrato de Madame Royale e Louis Joseph, Dauphin de France": [
+   "Ternura"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of Countess Anna Stroganova with Her Son": [
+   "Ternura",
+   "Amor"
+  ],
+  "Élisabeth Vigée Le Brun|Juno Borrowing the Belt of Venus": [
+   "Desejo",
+   "Ciúme"
+  ],
+  "Élisabeth Vigée Le Brun|Autorretrato [5978]": [],
+  "Élisabeth Vigée Le Brun|Retrato do Comte de Vaudreuil": [],
+  "Élisabeth Vigée Le Brun|Retrato de Madame Du Barry": [],
+  "Élisabeth Vigée Le Brun|Autorretrato [5981]": [],
+  "Élisabeth Vigée Le Brun|Stanisław Augustus with masonic emblem on his breast": [],
+  "Élisabeth Vigée Le Brun|Portrait of Stanislaus Augustus Poniatowski (1732–1798) Dressed as Henry IV": [],
+  "Élisabeth Vigée Le Brun|Maria Luisa of Naples and Sicily": [],
+  "Élisabeth Vigée Le Brun|Portrait of Helena Radziwiłł née Przeździecka.": [],
+  "Élisabeth Vigée Le Brun|Portrait of Pélagie Sapieżyna née Potocka": [],
+  "Élisabeth Vigée Le Brun|Giuseppina Grassini Playing Zaire": [
+   "Tristeza"
+  ],
+  "Élisabeth Vigée Le Brun|Retrato de Luísa Todi": [],
+  "Élisabeth Vigée Le Brun|Portrait of Countess Urszula Potocka, née Zamoyska": [],
+  "Élisabeth Vigée Le Brun|Portrait of La maréchale-comtesse de Mailly, née Blanche Charlotte Marie Félicité de Narbonne Pelet": [],
+  "Élisabeth Vigée Le Brun|Portrait of Madame d'Aguesseau": [],
+  "Élisabeth Vigée Le Brun|Portrait of Princess Anna Alexandrovna Galitzin": [],
+  "Élisabeth Vigée Le Brun|Retrato de Marie-Louise-Adélaïde-Jacquette de Robien": [],
+  "Élisabeth Vigée Le Brun|Sophie de Tott as Bacchante": [
+   "Alegria"
+  ],
+  "Élisabeth Vigée Le Brun|Countess Anna Potocka": [],
+  "Élisabeth Vigée Le Brun|The Countess von Schoenfeld with Her Daughter": [
+   "Ternura",
+   "Amor"
+  ],
+  "Élisabeth Vigée Le Brun|Portrait of Countess Maria Theresia Bucquoi, ne Parr (1746-1818)": [],
+  "Élisabeth Vigée Le Brun|Portrait of Aniela Czartoryska nee Radziwiłł.": [],
+  "Élisabeth Vigée Le Brun|Portrait of Helena Apolonia Potocka née Massalska.": [],
+  "Élisabeth Vigée Le Brun|Portrait of princess Alexandra Golitsyna and her son Piotr": [
+   "Ternura",
+   "Amor"
+  ]
+ },
+ "indice": {
+  "Pedro Américo|Rabequista Árabe": 5701,
+  "Pedro Américo|Retrato do poeta Luís Nicolau Fagundes Varela": 5702,
+  "Pedro Américo|A noite acompanhada dos gênios do estudo e do amor": 5703,
+  "Pedro Américo|Fausto e Margarida": 5704,
+  "Pedro Américo|Retrato de Maria Custódia Guimarães de Almeida": 5705,
+  "Pedro Américo|Retrato de Silvino de Almeida Brito": 5706,
+  "Pedro Américo|Retrato do Conselheiro Filipe Lopes Neto": 5707,
+  "Pedro Américo|São Jerônimo": 5708,
+  "Pedro Américo|Fala do trono": 5709,
+  "Pedro Américo|Autorretrato de Pedro Américo": 5710,
+  "Pedro Américo|Autorretrato": 5711,
+  "Pedro Américo|Dom João IV infante": 5712,
+  "Pedro Américo|Conselheiro lopes netto": 5713,
+  "Pedro Américo|Retrato do Visconde de Santo Amaro": 5714,
+  "Pedro Américo|Cavalo Árabe - Estudo": 5715,
+  "Pedro Américo|Chapéu de D. Pedro I - Estudo": 5716,
+  "Pedro Américo|Capacetes - Estudo": 5717,
+  "Pedro Américo|Paz e concórdia": 5718,
+  "Pedro Américo|Caio da Silva Prado": 5719,
+  "Pedro Américo|Homem e Chapéis - Estudo": 5720,
+  "Pedro Américo|Cabul - Cavalo Inglês - Estudo": 5721,
+  "Pedro Américo|Homem a Cavalo - Estudo 1/6": 5722,
+  "Pedro Américo|Homem a Cavalo - Estudo 2/6": 5723,
+  "Pedro Américo|Homem a Cavalo - Estudo 3/6": 5724,
+  "Pedro Américo|Mãos - Estudo": 5725,
+  "Pedro Américo|Homem a Cavalo - Estudo 4/6": 5726,
+  "Pedro Américo|Homem a Cavalo - Estudo 5/6": 5727,
+  "Pedro Américo|Homem a Cavalo - Estudo 6/6": 5728,
+  "Pedro Américo|\"Silfide\" - Estudo": 5729,
+  "Victor Meirelles|Moema": 5730,
+  "Victor Meirelles|Primeira Missa no Brasil": 5731,
+  "Victor Meirelles|Batalha dos Mobiles": 5732,
+  "Victor Meirelles|São João Batista no Cárcere": 5733,
+  "Victor Meirelles|Batalha Naval do Riachuelo": 5734,
+  "Victor Meirelles|Passagem de Humaitá": 5735,
+  "Victor Meirelles|Abolição da Escravatura": 5736,
+  "Victor Meirelles|O Barão de Porto Alegre liderando as tropas em Curuzu": 5737,
+  "Victor Meirelles|Uma Visão de Nossa Senhora do Desterro": 5738,
+  "Victor Meirelles|Panorama of Rio de Janeiro": 5739,
+  "Victor Meirelles|Dom Pedro II": 5740,
+  "Victor Meirelles|Dona Tereza Cristina": 5741,
+  "Victor Meirelles|Retrato de Senhora": 5742,
+  "Victor Meirelles|Estrada para os Guararapes": 5743,
+  "Victor Meirelles|Vista Parcial da Cidade de Nossa Senhora do Desterro": 5744,
+  "Victor Meirelles|Cabeça de guerreiro holandês (estudo)": 5745,
+  "Victor Meirelles|Estudo para \"Primeira Missa no Brasil\"": 5746,
+  "Victor Meirelles|Estudo para retrato": 5747,
+  "Victor Meirelles|Estudo para \"Invocação à Virgem\"": 5748,
+  "Victor Meirelles|Estudo para \"Passagem do Humaitá\"": 5749,
+  "Victor Meirelles|Estudo de Panejamento 25": 5750,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 02": 5751,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 03": 5752,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 04": 5753,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" 05": 5754,
+  "Victor Meirelles|Estudo para retrato 11": 5755,
+  "Victor Meirelles|Sem título 05": 5756,
+  "Victor Meirelles|Sem título 08": 5757,
+  "Victor Meirelles|Cabeça de velho": 5758,
+  "Victor Meirelles|Estudo para \"Combate Naval do Riachuelo\"": 5759,
+  "Victor Meirelles|Estudo de traje italiano": 5760,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\"": 5761,
+  "Victor Meirelles|Passagem de Humaytá": 5762,
+  "Victor Meirelles|O Dr. José Maria Chaves": 5763,
+  "Victor Meirelles|Batalha do Riachuelo": 5764,
+  "Victor Meirelles|Cabeça de homem": 5765,
+  "Victor Meirelles|Cabeça de mulher": 5766,
+  "Victor Meirelles|Estudo de cabeça de menina": 5767,
+  "Victor Meirelles|A morta": 5768,
+  "Victor Meirelles|Cristo sobre as ondas": 5769,
+  "Victor Meirelles|Degolação de São João Batista": 5770,
+  "Victor Meirelles|Esboceto para \"Batalha dos Guararapes\"": 5771,
+  "Victor Meirelles|Esboço de paisagem para \"Passagem do Humaitá\"": 5772,
+  "Victor Meirelles|Esboço para \"Batalha dos Guararapes\"": 5773,
+  "Victor Meirelles|Estudo de paisagem": 5774,
+  "Victor Meirelles|Estudo de Panejamento": 5775,
+  "Victor Meirelles|Estudo de traje": 5776,
+  "Victor Meirelles|Estudo dos tipos populares": 5777,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" (Felipe Camarão)": 5778,
+  "Victor Meirelles|Estudo para \"Batalha dos Guararapes\" (guerreiro holandês caído)": 5779,
+  "Victor Meirelles|Estudo para \"Batalha Naval do Riachuelo\"": 5780,
+  "Victor Meirelles|Estudo para \"Casamento da Princesa Isabel\"": 5781,
+  "Victor Meirelles|Estudo para \"Primeira missa no Brasil\" (mãos)": 5782,
+  "Victor Meirelles|Le Radeau de la Meduse (O Naufrágio da Medusa)": 5783,
+  "Victor Meirelles|Mulheres suliotas": 5784,
+  "Victor Meirelles|Vista de Ronciglione": 5785,
+  "Victor Meirelles|Vista parcial da cidade de Nossa Senhora do Desterro (atual Q132997)": 5786,
+  "Victor Meirelles|Estudo de Panejamento 02": 5787,
+  "Victor Meirelles|Estudo de Panejamento 03": 5788,
+  "Victor Meirelles|Estudo de Panejamento 07": 5789,
+  "Victor Meirelles|Estudo de Panejamento 08": 5790,
+  "Victor Meirelles|Estudo de Panejamento 09": 5791,
+  "Victor Meirelles|Estudo de Panejamento 10": 5792,
+  "Victor Meirelles|Estudo de Panejamento 11": 5793,
+  "Victor Meirelles|Estudo de Panejamento 12": 5794,
+  "Victor Meirelles|Estudo de Panejamento 13": 5795,
+  "Victor Meirelles|Estudo de Panejamento 14": 5796,
+  "Victor Meirelles|Estudo de Panejamento 15": 5797,
+  "Victor Meirelles|Estudo de Panejamento 16": 5798,
+  "Victor Meirelles|Estudo de Panejamento 17": 5799,
+  "Victor Meirelles|Estudo de Panejamento 18": 5800,
+  "Victor Meirelles|Estudo de Panejamento 19": 5801,
+  "Victor Meirelles|Estudo de Panejamento 20": 5802,
+  "Eliseu Visconti|Gioventù": 5803,
+  "Eliseu Visconti|Moça no trigal": 5804,
+  "Eliseu Visconti|Flores": 5805,
+  "Eliseu Visconti|Autorretrato c.1910": 5806,
+  "Eliseu Visconti|Assinatura da Constituição de 189": 5807,
+  "Eliseu Visconti|Colheita do trigo": 5808,
+  "Eliseu Visconti|A leiteira": 5809,
+  "Eliseu Visconti|Dorso de mulher": 5810,
+  "Eliseu Visconti|Casebre no fim da Praia do Flamengo": 5811,
+  "Eliseu Visconti|Paisagem tropical": 5812,
+  "Eliseu Visconti|Meditando": 5813,
+  "Eliseu Visconti|Mamoeiro": 5814,
+  "Eliseu Visconti|Retrato de Gonzaga Duque": 5815,
+  "Eliseu Visconti|Volta às trincheiras": 5816,
+  "Eliseu Visconti|Retrato da escultora Nicolina Vaz de Assis": 5817,
+  "Eliseu Visconti|Céu de Teresópolis": 5818,
+  "Eliseu Visconti|Busto de mulher": 5819,
+  "Eliseu Visconti|Morro do Castelo": 5820,
+  "Eliseu Visconti|Nu": 5821,
+  "Eliseu Visconti|A convalescente": 5822,
+  "Eliseu Visconti|Retratos de família": 5823,
+  "Eliseu Visconti|Pintando com a família": 5824,
+  "Eliseu Visconti|Jardim tropical": 5825,
+  "Eliseu Visconti|A Casa de Louise em Saint Hubert": 5826,
+  "Eliseu Visconti|Tobias no jardim de Saint Hubert": 5827,
+  "Eliseu Visconti|Autorretrato 1901": 5828,
+  "Eliseu Visconti|Autorretrato 1928": 5829,
+  "Eliseu Visconti|Autorretrato c.1921": 5830,
+  "Eliseu Visconti|Autorretrato 1934": 5831,
+  "Eliseu Visconti|Autorretrato c.1912": 5832,
+  "Eliseu Visconti|Sob a folhagem": 5833,
+  "Eliseu Visconti|Jovem parisiense": 5834,
+  "Eliseu Visconti|Nu masculino de punhos cerrados": 5835,
+  "Eliseu Visconti|Cabeça de mulher": 5836,
+  "Eliseu Visconti|Mãe e filho": 5837,
+  "Eliseu Visconti|Um ninho": 5838,
+  "Eliseu Visconti|Nu feminino": 5839,
+  "Eliseu Visconti|Autorretrato": 5840,
+  "Eliseu Visconti|Cabeça de menino": 5841,
+  "Eliseu Visconti|Autorretrato c.1935": 5842,
+  "Eliseu Visconti|Autorretrato c.1890": 5843,
+  "Eliseu Visconti|A leitura": 5844,
+  "Eliseu Visconti|Nu feminino recostado": 5845,
+  "Eliseu Visconti|Autorretrato c.1900": 5846,
+  "Eliseu Visconti|Autorretrato c.1915": 5847,
+  "Eliseu Visconti|Autorretrato 1942": 5848,
+  "Eliseu Visconti|Autorretrato c.1940": 5849,
+  "Eliseu Visconti|Autorretrato c.1938": 5850,
+  "Eliseu Visconti|Autorretrato c.1905": 5851,
+  "Eliseu Visconti|Autorretrato em três posições": 5852,
+  "Eliseu Visconti|Autorretrato 1902": 5853,
+  "Eliseu Visconti|Autorretrato 1914": 5854,
+  "Eliseu Visconti|Autorretrato em azul 1934": 5855,
+  "Eliseu Visconti|No verão ou Menina com ventarola": 5856,
+  "Eliseu Visconti|As duas irmãs ou No verão": 5857,
+  "Eliseu Visconti|Recompensa de São Sebastião": 5858,
+  "Eliseu Visconti|Autorretrato c.1925": 5859,
+  "Eliseu Visconti|Maternidade": 5860,
+  "Alfons Mucha|The Slav Epic": 5861,
+  "Alfons Mucha|Nature": 5862,
+  "Alfons Mucha|Song of Bohemia": 5863,
+  "Alfons Mucha|Zodiac": 5864,
+  "Alfons Mucha|Madonna of the Lilies": 5865,
+  "Alfons Mucha|Médée": 5866,
+  "Alfons Mucha|Byzantine Heads": 5867,
+  "Alfons Mucha|Rêveur": 5868,
+  "Alfons Mucha|Maude Adams (1872–1953) as Joan of Arc": 5869,
+  "Alfons Mucha|Woman in the Wilderness": 5870,
+  "Alfons Mucha|Woman With a Burning Candle": 5871,
+  "Alfons Mucha|Study for Woman in the Wilderness": 5872,
+  "Alfons Mucha|Girl with loose hair and tulips": 5873,
+  "Alfons Mucha|La Dame aux Camélias": 5874,
+  "Alfons Mucha|The Abolition of Serfdom in Russia": 5875,
+  "Alfons Mucha|Cycles Perfecta": 5876,
+  "Alfons Mucha|The Introduction of Slavonic Liturgy": 5877,
+  "Alfons Mucha|Autorretrato (1899)": 5878,
+  "Alfons Mucha|Self-portrait, sketching in his apartment, Paris": 5879,
+  "Alfons Mucha|Portrait of Mucha's Daughter, Jaroslava": 5880,
+  "Alfons Mucha|France Embraces Bohemia": 5881,
+  "Alfons Mucha|Salon des cent": 5882,
+  "Alfons Mucha|JOB": 5883,
+  "Alfons Mucha|Byzantine Heads: Brunette": 5884,
+  "Alfons Mucha|Byzantine Head: Blonde": 5885,
+  "Alfons Mucha|Chocolat Ideal": 5886,
+  "Alfons Mucha|Bières de la Meuse (1897)": 5887,
+  "Alfons Mucha|Portrait of Josephine Crane-Bradley as Slavia": 5888,
+  "Alfons Mucha|Slavs in their Original Homeland": 5889,
+  "Alfons Mucha|The Celebration of Svantovit in Rujana": 5890,
+  "Alfons Mucha|The Bulgarian Tsar Simeon": 5891,
+  "Alfons Mucha|Jan Milíč of Kroměříž": 5892,
+  "Alfons Mucha|Master Jan Hus Preaching at the Bethlehem Chapel": 5893,
+  "Alfons Mucha|The Meeting at Křížky": 5894,
+  "Alfons Mucha|Poster design for Moët et Chandon champagne.": 5895,
+  "Alfons Mucha|Biscuits Lefèvre-Utile": 5896,
+  "Alfons Mucha|Retrato de Hanna Vitousek": 5897,
+  "Alfons Mucha|Portrait of Mucha's Son, Jiří": 5898,
+  "Alfons Mucha|The Bohemian King Přemysl Otakar II": 5899,
+  "Alfons Mucha|After the Battle of Vítkov Hill": 5900,
+  "Alfons Mucha|Hussite 80 (H)": 5901,
+  "Alfons Mucha|Hussite 90 (H)": 5902,
+  "Alfons Mucha|Autorretrato (1907)": 5903,
+  "Alfons Mucha|After the Battle of Grunwald": 5904,
+  "Alfons Mucha|Fate": 5905,
+  "Alfons Mucha|Advertisement for Job cigarettes.": 5906,
+  "Alfons Mucha|Biscuits Champagne-Lefèvre-Utile": 5907,
+  "Alfons Mucha|Waverley Cycles": 5908,
+  "Alfons Mucha|Benedictine": 5909,
+  "Alfons Mucha|Study for Woman in the Wilderness 2": 5910,
+  "Alfons Mucha|Fruit": 5911,
+  "Alfons Mucha|The Light of Hope": 5912,
+  "Alfons Mucha|Looking into the Future": 5913,
+  "Alfons Mucha|Three Seasons": 5914,
+  "Alfons Mucha|Peonies": 5915,
+  "Alfons Mucha|Bénédictine": 5916,
+  "Alfons Mucha|The coronation of the Serbian Tsar Stefan Dušan as East Roman Emperor": 5917,
+  "Alfons Mucha|Petr Chelčický at Vodňany": 5918,
+  "Alfons Mucha|The Hussite King Jiří of Poděbrady": 5919,
+  "Alfons Mucha|Defense of Sziget Against the Turks": 5920,
+  "Alfons Mucha|The Printing of the Bible of Kralice in Ivančice": 5921,
+  "Alfons Mucha|The Last days of Jan Amos Komenský in Naarden": 5922,
+  "Alfons Mucha|Holy Mount Athos": 5923,
+  "Alfons Mucha|The Oath of Omladina Under the Slavic Linden Tree": 5924,
+  "Alfons Mucha|Apotheosis of the Slavs": 5925,
+  "Alfons Mucha|The Enchantress": 5926,
+  "Alfons Mucha|Czech Heart": 5927,
+  "Alfons Mucha|Portrait of Mucha's wife Maruska": 5928,
+  "Alfons Mucha|Justice - Master Jan Hus": 5929,
+  "Alfons Mucha|As Estações": 5930,
+  "Élisabeth Vigée Le Brun|Maria Antonieta com seus filhos": 5931,
+  "Élisabeth Vigée Le Brun|Maria Antonieta com uma Rosa": 5932,
+  "Élisabeth Vigée Le Brun|Autorretrato com Julie": 5933,
+  "Élisabeth Vigée Le Brun|Autorretrato com chapéu de palha": 5934,
+  "Élisabeth Vigée Le Brun|Portrait of Princess Maria Christina": 5935,
+  "Élisabeth Vigée Le Brun|Autorretrato pintando Maria Antonieta": 5936,
+  "Élisabeth Vigée Le Brun|Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)": 5937,
+  "Élisabeth Vigée Le Brun|Madame Grand (Noël Catherine Verlée, 1761–1835)": 5938,
+  "Élisabeth Vigée Le Brun|Peace bringing back Prosperity": 5939,
+  "Élisabeth Vigée Le Brun|Portrait of countess Yekaterina Skavronskaya": 5940,
+  "Élisabeth Vigée Le Brun|Auto-retrato": 5941,
+  "Élisabeth Vigée Le Brun|Countess Ekaterina Vassilievna Skavronskaia": 5942,
+  "Élisabeth Vigée Le Brun|Charles-Alexandre de Calonne (1734-1802)": 5943,
+  "Élisabeth Vigée Le Brun|Marie-Antoinette seated, in blue coat and white dress, holding a book in her hand": 5944,
+  "Élisabeth Vigée Le Brun|Retrato de Muhammad Dervish Khan": 5945,
+  "Élisabeth Vigée Le Brun|Princess Karoline von Liechtenstein (1768–1831), née Countess von Manderscheidt-Blankenheim as Iris": 5946,
+  "Élisabeth Vigée Le Brun|Hubert Robert": 5947,
+  "Élisabeth Vigée Le Brun|Retrato do Duchess de Orleans": 5948,
+  "Élisabeth Vigée Le Brun|Varvara Ivanovna Ladomirsky": 5949,
+  "Élisabeth Vigée Le Brun|Retrato de Madame Perregaux": 5950,
+  "Élisabeth Vigée Le Brun|Joseph Vernet": 5951,
+  "Élisabeth Vigée Le Brun|Portrait of Madame de Staël as Corinne on Cape Misenum": 5952,
+  "Élisabeth Vigée Le Brun|Portrait of Anna Pitt as Hebe": 5953,
+  "Élisabeth Vigée Le Brun|Yolande-Martine-Gabrielle de Polastron, Duchess de Polignac": 5954,
+  "Élisabeth Vigée Le Brun|Portrait of Countess Kagenek as Flora": 5955,
+  "Élisabeth Vigée Le Brun|Lady Hamilton as a Sibyl": 5956,
+  "Élisabeth Vigée Le Brun|Baronne de Crussol": 5957,
+  "Élisabeth Vigée Le Brun|Madame Molé-Reymond with Muff": 5958,
+  "Élisabeth Vigée Le Brun|Madame Rousseau and her Daughter": 5959,
+  "Élisabeth Vigée Le Brun|Allegory of Poetry": 5960,
+  "Élisabeth Vigée Le Brun|The Duchesse de Berry in a Blue Velvet Dress": 5961,
+  "Élisabeth Vigée Le Brun|Portrait of Stanislaus Augustus Poniatowski, king of Poland": 5962,
+  "Élisabeth Vigée Le Brun|Marie Antoinette in Court Dress": 5963,
+  "Élisabeth Vigée Le Brun|Marie Antoinette in a Muslin dress": 5964,
+  "Élisabeth Vigée Le Brun|A Marquesa de Pezay e a Marquesa de Rougé com os seus dois filhos": 5965,
+  "Élisabeth Vigée Le Brun|Lady Hamilton (1761–1815), as a Bacchante": 5966,
+  "Élisabeth Vigée Le Brun|Portrait of Hyacinthe Gabrielle Roland by Élisabeth Vigée-Lebrun": 5967,
+  "Élisabeth Vigée Le Brun|Retrato de Countess Golovina": 5968,
+  "Élisabeth Vigée Le Brun|Heinrich Lubomirski as the Genius of Fame": 5969,
+  "Élisabeth Vigée Le Brun|Portrait of Princess Belozersky": 5970,
+  "Élisabeth Vigée Le Brun|Caroline Murat with her daughter Letizia": 5971,
+  "Élisabeth Vigée Le Brun|Luise von Mecklenburg-Strelitz, Queen of Prussia": 5972,
+  "Élisabeth Vigée Le Brun|Louise-Marie-Adélaïde de Bourbon-Penthièvre, Duchess of Orléans": 5973,
+  "Élisabeth Vigée Le Brun|Retrato de Joseph Hyacinthe François de Paule de Rigaud, Comte de Vaudreuil": 5974,
+  "Élisabeth Vigée Le Brun|Retrato de Madame Royale e Louis Joseph, Dauphin de France": 5975,
+  "Élisabeth Vigée Le Brun|Portrait of Countess Anna Stroganova with Her Son": 5976,
+  "Élisabeth Vigée Le Brun|Juno Borrowing the Belt of Venus": 5977,
+  "Élisabeth Vigée Le Brun|Autorretrato [5978]": 5978,
+  "Élisabeth Vigée Le Brun|Retrato do Comte de Vaudreuil": 5979,
+  "Élisabeth Vigée Le Brun|Retrato de Madame Du Barry": 5980,
+  "Élisabeth Vigée Le Brun|Autorretrato [5981]": 5981,
+  "Élisabeth Vigée Le Brun|Stanisław Augustus with masonic emblem on his breast": 5982,
+  "Élisabeth Vigée Le Brun|Portrait of Stanislaus Augustus Poniatowski (1732–1798) Dressed as Henry IV": 5983,
+  "Élisabeth Vigée Le Brun|Maria Luisa of Naples and Sicily": 5984,
+  "Élisabeth Vigée Le Brun|Portrait of Helena Radziwiłł née Przeździecka.": 5985,
+  "Élisabeth Vigée Le Brun|Portrait of Pélagie Sapieżyna née Potocka": 5986,
+  "Élisabeth Vigée Le Brun|Giuseppina Grassini Playing Zaire": 5987,
+  "Élisabeth Vigée Le Brun|Retrato de Luísa Todi": 5988,
+  "Élisabeth Vigée Le Brun|Portrait of Countess Urszula Potocka, née Zamoyska": 5989,
+  "Élisabeth Vigée Le Brun|Portrait of La maréchale-comtesse de Mailly, née Blanche Charlotte Marie Félicité de Narbonne Pelet": 5990,
+  "Élisabeth Vigée Le Brun|Portrait of Madame d'Aguesseau": 5991,
+  "Élisabeth Vigée Le Brun|Portrait of Princess Anna Alexandrovna Galitzin": 5992,
+  "Élisabeth Vigée Le Brun|Retrato de Marie-Louise-Adélaïde-Jacquette de Robien": 5993,
+  "Élisabeth Vigée Le Brun|Sophie de Tott as Bacchante": 5994,
+  "Élisabeth Vigée Le Brun|Countess Anna Potocka": 5995,
+  "Élisabeth Vigée Le Brun|The Countess von Schoenfeld with Her Daughter": 5996,
+  "Élisabeth Vigée Le Brun|Portrait of Countess Maria Theresia Bucquoi, ne Parr (1746-1818)": 5997,
+  "Élisabeth Vigée Le Brun|Portrait of Aniela Czartoryska nee Radziwiłł.": 5998,
+  "Élisabeth Vigée Le Brun|Portrait of Helena Apolonia Potocka née Massalska.": 5999,
+  "Élisabeth Vigée Le Brun|Portrait of princess Alexandra Golitsyna and her son Piotr": 6000
+ }
+}

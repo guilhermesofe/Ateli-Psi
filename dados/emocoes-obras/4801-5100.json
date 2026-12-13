@@ -1,0 +1,1388 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  4801,
+  5100
+ ],
+ "emocoes": {
+  "Alfred Sisley|The forge in Marly-le-Roi": [
+   "Cansaço",
+   "Pertencimento"
+  ],
+  "Alfred Sisley|Port-Marly, Frost": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|The Outskirts of the Fontainebleau Forest": [
+   "Paz"
+  ],
+  "Alfred Sisley|The Chemin des Petits-Prés in By. Thunderstorm weather": [
+   "Ansiedade",
+   "Melancolia"
+  ],
+  "Alfred Sisley|The Bell Tower at Noisy-le-Roi, Autumn": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|The Canal du Loing in Winter": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Alfred Sisley|September Morning": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Alfred Sisley|Louveciennes. Sentier de la Mi-côte": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|Boat in the Flood at Port-Marly": [
+   "Desamparo",
+   "Melancolia"
+  ],
+  "Alfred Sisley|Autumn: Banks of the Seine near Bougival": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|Riverbank at Saint-Mammès": [
+   "Paz"
+  ],
+  "Alfred Sisley|The Church in Moret": [
+   "Paz"
+  ],
+  "Alfred Sisley|The Route from Saint-Germain to Marly": [
+   "Paz"
+  ],
+  "Alfred Sisley|Snow landscape in Louveciennes": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Alfred Sisley|Haystack on the Banks of the Loing": [
+   "Paz"
+  ],
+  "Alfred Sisley|Windy Day at Veneux": [
+   "Surpresa"
+  ],
+  "Alfred Sisley|Women Going to the Woods": [
+   "Melancolia"
+  ],
+  "Alfred Sisley|The Road to Hampton Court": [
+   "Paz"
+  ],
+  "Alfred Sisley|The Flood at Port Marly": [
+   "Desamparo",
+   "Melancolia"
+  ],
+  "Alfred Sisley|Les bords du Loing vers Moret": [
+   "Paz"
+  ],
+  "Alfred Sisley|Avenue of Chestnut Trees at La Celle-Saint-Cloud": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Alfred Sisley|The Cote du Coeur-Volant at Marly-le-Roi, under Snow": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|The Church in Moret (full sunlight)": [
+   "Alegria"
+  ],
+  "Alfred Sisley|Fog, Voisins": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|The Bridge at Moret": [
+   "Alegria"
+  ],
+  "Alfred Sisley|Landscape, fields of Veneux-Nadon": [
+   "Paz"
+  ],
+  "Alfred Sisley|Bateaux à l'écluse de Bougival": [
+   "Paz"
+  ],
+  "Alfred Sisley|Saint-Mammès. June Sunshine": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Alfred Sisley|Passerelle d'Argenteuil": [
+   "Paz"
+  ],
+  "Alfred Sisley|The Seine near Bougival, Winter Morning": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|The Church in Moret, Evening": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Alfred Sisley|Banks of the Loing, Autumn Effect": [
+   "Melancolia"
+  ],
+  "Alfred Sisley|The Church in Moret under the Morning Rain": [
+   "Melancolia"
+  ],
+  "Alfred Sisley|The Church in Moret after the Rain": [
+   "Alívio",
+   "Paz"
+  ],
+  "Alfred Sisley|Barges on the Canal Saint-Martin": [
+   "Paz"
+  ],
+  "Alfred Sisley|In Winter, Snow Effect": [
+   "Pertencimento",
+   "Paz"
+  ],
+  "Alfred Sisley|Neighbourhood of Louveciennes": [
+   "Paz"
+  ],
+  "Alfred Sisley|Le bois des Roches, Veneux-Nadon": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Alfred Sisley|Saint-Cloud": [
+   "Paz"
+  ],
+  "Alfred Sisley|The Road to Mantes": [
+   "Paz"
+  ],
+  "Alfred Sisley|Langland Bay": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Camille Pissarro|Colheita do feno em Éragny": [
+   "Cansaço",
+   "Pertencimento"
+  ],
+  "Camille Pissarro|Pont Boieldieu in Rouen, Rainy Weather": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|The Red Roofs, Côte Saint-Denis at Pontoise, Winter Effect": [
+   "Paz"
+  ],
+  "Camille Pissarro|Barcos a vapor no porto de Rouen": [
+   "Curiosidade"
+  ],
+  "Camille Pissarro|The House of the Deaf Woman and the Belfry at Eragny": [
+   "Paz"
+  ],
+  "Camille Pissarro|Boulevard Montmartre, Mardi Gras": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Camille Pissarro|The Banks of the Oise near Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|Morning, An Overcast Day, Rouen": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|Rue Saint-Honoré in the Afternoon. Effect of Rain": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|The Côte des Bœufs, Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Harvest, Pontoise (La Récolte, Pontoise)": [
+   "Cansaço",
+   "Pertencimento"
+  ],
+  "Camille Pissarro|Boulevard Montmartre, Spring": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Camille Pissarro|A Pequena Fábrica": [],
+  "Camille Pissarro|Shepherdess bringing sheep in": [
+   "Paz"
+  ],
+  "Camille Pissarro|Boulevard Montmartre de noite": [
+   "Encantamento",
+   "Melancolia"
+  ],
+  "Camille Pissarro|The Boulevard Montmartre on a Winter Morning": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|Ploughed Fields": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Nap, Peasant Woman Lying in the Grass, Pontoise": [
+   "Cansaço",
+   "Paz"
+  ],
+  "Camille Pissarro|A Cowherd at Valhermeil, Auvers-sur-Oise": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Garden of the Tuileries on a Winter Afternoon": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|Place du Theatre-Francais in Spring": [
+   "Alegria"
+  ],
+  "Camille Pissarro|Entrance to Voisins": [
+   "Paz"
+  ],
+  "Camille Pissarro|Rue de l'Épicerie, Rouen (Effect of Sunlight)": [
+   "Alegria"
+  ],
+  "Camille Pissarro|Lordship Lane Station, Dulwich": [
+   "Curiosidade"
+  ],
+  "Camille Pissarro|The Big Walnut Tree, Autumn Morning, Éragny": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Camille Pissarro|The Quai Malaquais and the Institute": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Seine at Port-Marly, the Wash-House": [
+   "Paz"
+  ],
+  "Camille Pissarro|Hoar-Frost at Ennery": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Camille Pissarro|The Avenue, Sydenham": [
+   "Paz"
+  ],
+  "Camille Pissarro|Retrato de um rapaz": [],
+  "Camille Pissarro|Dulwich College, London": [
+   "Paz"
+  ],
+  "Camille Pissarro|Retrato de Paul Cézanne": [
+   "Admiração"
+  ],
+  "Camille Pissarro|Felix Pissarro Wearing a Red Beret": [
+   "Ternura"
+  ],
+  "Camille Pissarro|Duas mulheres à conversa junto ao mar, St. Thomas": [
+   "Pertencimento",
+   "Paz"
+  ],
+  "Camille Pissarro|Colina de Jalais, Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Pont-Neuf, Sunlight (Second Series)": [
+   "Alegria"
+  ],
+  "Camille Pissarro|Landscape at Louveciennes (Autumn)": [
+   "Paz",
+   "Ternura"
+  ],
+  "Camille Pissarro|Harvest": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Camille Pissarro|Kew Green": [
+   "Paz"
+  ],
+  "Camille Pissarro|A Corner of The Garden at Les Mathurins, Pontoise": [
+   "Paz",
+   "Ternura"
+  ],
+  "Camille Pissarro|Pont Boieldieu, Rouen, Sunset, Smoke": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|Fox Hill, Upper Norwood": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|Chestnut Trees at Louveciennes": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|Barges at Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|Um riacho em St. Thomas (Ilhas Virgens)": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Camille Pissarro|Place Lafayette, Rouen": [
+   "Paz"
+  ],
+  "Camille Pissarro|Afternoon Sunshine, Pont Neuf": [
+   "Alegria"
+  ],
+  "Camille Pissarro|The Garden of the Tuileries on a Spring Morning": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Camille Pissarro|Boulevard Montmartre, sunny afternoon": [
+   "Alegria"
+  ],
+  "Camille Pissarro|The Pork Butcher": [],
+  "Camille Pissarro|The Crystal Palace": [
+   "Admiração"
+  ],
+  "Camille Pissarro|Apple Harvest": [
+   "Plenitude",
+   "Pertencimento"
+  ],
+  "Camille Pissarro|A Village Street. Louveciennes": [
+   "Paz"
+  ],
+  "Camille Pissarro|Orchard with Flowering Trees, Spring, Pontoise": [
+   "Esperança",
+   "Alegria"
+  ],
+  "Camille Pissarro|Near Sydenham Hill": [
+   "Melancolia"
+  ],
+  "Camille Pissarro|O Marne em Chennevières": [
+   "Paz"
+  ],
+  "Camille Pissarro|L'anse des pilotes au Havre. Haute mer. Après-midi. Soleil": [
+   "Paz"
+  ],
+  "Camille Pissarro|View from the Harbour in Dieppe": [
+   "Paz"
+  ],
+  "Camille Pissarro|La Place du Théâtre Français": [
+   "Alegria"
+  ],
+  "Camille Pissarro|'Ghâtaignier' Apples and Glazed Earthenware on a Table": [
+   "Paz"
+  ],
+  "Camille Pissarro|Peasant Woman Digging": [
+   "Cansaço"
+  ],
+  "Camille Pissarro|Haymaking, Éragny": [
+   "Pertencimento",
+   "Plenitude"
+  ],
+  "Camille Pissarro|The Railway Bridge, Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Garden of Les Mathurins at Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|Apple Trees and Poplars, Éragny, Sunset": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Camille Pissarro|The Town Fair by the Church of Saint-Jacques in Dieppe, Morning, Sunlight": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Camille Pissarro|Place du Théâtre-Francais and the Avenue de l'Opéra, Sunlight, Winter Morning": [
+   "Alegria"
+  ],
+  "Camille Pissarro|The Factory at Pontoise": [],
+  "Camille Pissarro|L'Hermitage em Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Path to Le Chou, Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|Le Village de Voisins, Pissaro": [
+   "Paz"
+  ],
+  "Camille Pissarro|The Municipal Garden, Pontoise": [
+   "Paz"
+  ],
+  "Camille Pissarro|Chestnut Trees at Louveciennes, Spring": [
+   "Esperança",
+   "Paz"
+  ],
+  "Camille Pissarro|Still Life with a Coffeepot": [
+   "Paz"
+  ],
+  "Camille Pissarro|Statue d’Henry IV et hôtel de la Monnaie, matin, soleil": [
+   "Paz"
+  ],
+  "Camille Pissarro|Quai du Pothuis, bords de l'Oise": [
+   "Paz"
+  ],
+  "Camille Pissarro|À Eragny, dans mon pré, soleil couchant": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Camille Pissarro|The Marguerite Church, Knocke": [
+   "Paz"
+  ],
+  "Camille Pissarro|Still Life: Apples and Pears in a Round Basket": [
+   "Paz"
+  ],
+  "Camille Pissarro|Côte des Grouettes, near Pontoise": [
+   "Paz"
+  ],
+  "Dante Gabriel Rossetti|Beata Beatrix": [
+   "Luto",
+   "Amor",
+   "Saudade"
+  ],
+  "Dante Gabriel Rossetti|Proserpina": [
+   "Melancolia",
+   "Saudade",
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Bocca Baciata": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Ecce Ancilla Domini": [
+   "Medo",
+   "Insegurança",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Lady Lilith": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "Dante Gabriel Rossetti|The Girlhood of Mary Virgin": [
+   "Paz",
+   "Ternura"
+  ],
+  "Dante Gabriel Rossetti|Monna Rosa": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Dante's Dream": [
+   "Luto",
+   "Amor"
+  ],
+  "Dante Gabriel Rossetti|Veronica Veronese": [
+   "Melancolia",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|The Beloved": [
+   "Amor",
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Venus Verticordia": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Dante Gabriel Rossetti|The Blessed Damozel": [
+   "Saudade",
+   "Esperança",
+   "Amor"
+  ],
+  "Dante Gabriel Rossetti|The Day Dream": [
+   "Melancolia",
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Roman Widow": [
+   "Luto",
+   "Saudade",
+   "Solidão"
+  ],
+  "Dante Gabriel Rossetti|Mnemosyne": [
+   "Saudade",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|A Vision of Fiammetta": [
+   "Encantamento",
+   "Amor"
+  ],
+  "Dante Gabriel Rossetti|A Sea-Spell": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Found": [
+   "Vergonha",
+   "Compaixão",
+   "Culpa"
+  ],
+  "Dante Gabriel Rossetti|Pia de' Tolomei": [
+   "Solidão",
+   "Melancolia",
+   "Desamparo"
+  ],
+  "Dante Gabriel Rossetti|Monna Vanna": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|La Ghirlandata": [
+   "Encantamento",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|Ligeia Siren": [
+   "Desejo",
+   "Medo"
+  ],
+  "Dante Gabriel Rossetti|Joan of Arc Kissing the Sword of Deliverance": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Dante Gabriel Rossetti|Water Willow": [
+   "Saudade",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|Joan of Arc": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Dante Gabriel Rossetti|Helen of Troy": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Dante Gabriel Rossetti|Paolo and Francesca da Rimini": [
+   "Desejo",
+   "Amor",
+   "Culpa"
+  ],
+  "Dante Gabriel Rossetti|The Loving Cup": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Mariana": [
+   "Solidão",
+   "Melancolia",
+   "Saudade"
+  ],
+  "Dante Gabriel Rossetti|Astarte Syriaca": [
+   "Admiração",
+   "Medo"
+  ],
+  "Dante Gabriel Rossetti|Sibylla Palmifera": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Oxford Union murals": [
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Dantis Amor": [
+   "Amor",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|The Damsel of the Sanct Grael": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Dante Gabriel Rossetti|The Blue Bower": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|The Bower Meadow": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Sancta Lilias": [
+   "Saudade",
+   "Paz"
+  ],
+  "Dante Gabriel Rossetti|Joli Coeur": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Pandora": [
+   "Angústia",
+   "Medo",
+   "Curiosidade"
+  ],
+  "Dante Gabriel Rossetti|Lucrezia Borgia": [
+   "Desconfiança",
+   "Medo"
+  ],
+  "Dante Gabriel Rossetti|The Salutation of Beatrice": [
+   "Amor",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Mrs. William Morris": [
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|Fair Rosamund": [
+   "Solidão",
+   "Saudade"
+  ],
+  "Dante Gabriel Rossetti|Algernon Charles Swinburne": [],
+  "Dante Gabriel Rossetti|La Bella Mano": [
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Madonna Pietra": [
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|La Donna della Finestra": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|Marigolds": [
+   "Paz"
+  ],
+  "Dante Gabriel Rossetti|My Lady Greensleeves": [
+   "Saudade",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|Fazio's Mistress": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Regina Cordium": [
+   "Amor"
+  ],
+  "Dante Gabriel Rossetti|Rosa Triplex": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Bruna Brunelleschi": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Hanging the Mistletoe": [
+   "Desejo",
+   "Alegria"
+  ],
+  "Dante Gabriel Rossetti|Monna Pomona": [
+   "Melancolia",
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|A Christmas Carol": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Mary in the House of St. John": [
+   "Compaixão",
+   "Pertencimento"
+  ],
+  "Dante Gabriel Rossetti|Maria Madalena": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|St Catherine": [
+   "Coragem",
+   "Aceitação"
+  ],
+  "Dante Gabriel Rossetti|La Donna della Fiamma": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|Maria Zambaco": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|Elizabeth Siddal": [
+   "Ternura",
+   "Melancolia"
+  ],
+  "Dante Gabriel Rossetti|May Morris": [
+   "Ternura"
+  ],
+  "Dante Gabriel Rossetti|Blanzifiore": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Silence": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Dante Gabriel Rossetti|Bottles": [],
+  "Dante Gabriel Rossetti|Hesterna Rosa": [
+   "Arrependimento",
+   "Melancolia",
+   "Culpa"
+  ],
+  "Dante Gabriel Rossetti|Woman in Yellow": [],
+  "Dante Gabriel Rossetti|Beatrice": [
+   "Amor",
+   "Saudade"
+  ],
+  "Dante Gabriel Rossetti|Golden Water": [
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|The Damsel of Sanct Grael": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Dante Gabriel Rossetti|The Two Mothers": [
+   "Ternura",
+   "Amor"
+  ],
+  "Dante Gabriel Rossetti|Mrs. James Leathart": [],
+  "Dante Gabriel Rossetti|Belcolore": [
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|La Castagnetta": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Dante Gabriel Rossetti|Charlotte Polidori": [],
+  "Dante Gabriel Rossetti|Il Ramoscello": [
+   "Encantamento"
+  ],
+  "Dante Gabriel Rossetti|The Blessed Damozel (Lady Lever Art Gallery)": [
+   "Saudade",
+   "Esperança",
+   "Amor"
+  ],
+  "Edward Burne-Jones|The Beguiling of Merlin": [
+   "Impotência",
+   "Desejo",
+   "Medo"
+  ],
+  "Edward Burne-Jones|O rei Cophetua e a pedinte": [
+   "Admiração",
+   "Amor",
+   "Desejo"
+  ],
+  "Edward Burne-Jones|The Golden Stairs": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Edward Burne-Jones|The Merciful Knight": [
+   "Compaixão",
+   "Alívio",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|Estrela de Belém": [
+   "Encantamento",
+   "Esperança",
+   "Admiração"
+  ],
+  "Edward Burne-Jones|The Wheel of Fortune": [
+   "Impotência",
+   "Angústia"
+  ],
+  "Edward Burne-Jones|Pigmaleão e a Imagem": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|The Last Sleep of Arthur in Avalon": [
+   "Luto",
+   "Paz",
+   "Esperança"
+  ],
+  "Edward Burne-Jones|The Garden of Pan": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Edward Burne-Jones|Hope": [
+   "Esperança",
+   "Coragem"
+  ],
+  "Edward Burne-Jones|The Tree of Forgiveness": [
+   "Amor",
+   "Arrependimento",
+   "Alívio"
+  ],
+  "Edward Burne-Jones|Love Among the Ruins": [
+   "Amor",
+   "Melancolia",
+   "Saudade"
+  ],
+  "Edward Burne-Jones|O Espelho de Vénus": [
+   "Encantamento",
+   "Melancolia"
+  ],
+  "Edward Burne-Jones|Oxford Union murals": [
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|O Mito de Perseu": [
+   "Coragem",
+   "Medo"
+  ],
+  "Edward Burne-Jones|A Natividade": [
+   "Encantamento",
+   "Ternura",
+   "Paz"
+  ],
+  "Edward Burne-Jones|Vespertina Quies": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Edward Burne-Jones|The Sleeping Beauty": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Edward Burne-Jones|The Mill": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Edward Burne-Jones|The Wine of Circe": [
+   "Desejo",
+   "Desconfiança",
+   "Medo"
+  ],
+  "Edward Burne-Jones|A canção de amor": [
+   "Amor",
+   "Melancolia",
+   "Desejo"
+  ],
+  "Edward Burne-Jones|The Baleful Head": [
+   "Amor",
+   "Medo",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|Pan and Psyche by Edward Burne-Jones": [
+   "Compaixão",
+   "Ternura"
+  ],
+  "Edward Burne-Jones|Phyllis and Demophoon": [
+   "Arrependimento",
+   "Amor",
+   "Luto"
+  ],
+  "Edward Burne-Jones|Sponsa de Libano": [
+   "Amor",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|Tomb Of Frederick R Leyland, Brompton Cemetery": [
+   "Luto"
+  ],
+  "Edward Burne-Jones|Garden Hesperides": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Edward Burne-Jones|Psyche's wedding": [
+   "Alegria",
+   "Encantamento",
+   "Amor"
+  ],
+  "Edward Burne-Jones|Sidonia von Bork": [
+   "Desconfiança",
+   "Medo"
+  ],
+  "Edward Burne-Jones|The Depths of the Sea": [
+   "Desejo",
+   "Medo",
+   "Impotência"
+  ],
+  "Edward Burne-Jones|The Wizard": [
+   "Curiosidade",
+   "Medo"
+  ],
+  "Edward Burne-Jones|The Feast of Peleus": [
+   "Alegria",
+   "Pertencimento",
+   "Surpresa"
+  ],
+  "Edward Burne-Jones|Flamma Vestalis": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Edward Burne-Jones|The Doom Fulfilled": [
+   "Coragem",
+   "Medo",
+   "Alívio"
+  ],
+  "Edward Burne-Jones|The Call of Perseus": [
+   "Surpresa",
+   "Esperança",
+   "Coragem"
+  ],
+  "Edward Burne-Jones|Katie Lewis reading a book": [
+   "Ternura",
+   "Curiosidade"
+  ],
+  "Edward Burne-Jones|The Prince Enters the Wood": [
+   "Encantamento",
+   "Coragem",
+   "Curiosidade"
+  ],
+  "Edward Burne-Jones|The King and His Court": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Edward Burne-Jones|Adoração dos Magos": [
+   "Encantamento",
+   "Admiração",
+   "Esperança"
+  ],
+  "Edward Burne-Jones|Perseus and the Graiae": [
+   "Coragem",
+   "Medo"
+  ],
+  "Edward Burne-Jones|Cupid's Hunting Fields": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|Cupid and Psyche - Palace Green Murals": [
+   "Amor",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|The Rock of Doom": [
+   "Desamparo",
+   "Medo",
+   "Esperança"
+  ],
+  "Edward Burne-Jones|Ignacy Jan Paderewski (1860–1941)": [
+   "Admiração"
+  ],
+  "Edward Burne-Jones|The Death of Medusa II": [
+   "Medo",
+   "Coragem"
+  ],
+  "Edward Burne-Jones|Perseu e Andrômeda": [
+   "Coragem",
+   "Medo",
+   "Amor"
+  ],
+  "Edward Burne-Jones|O Combate: São Jorge mata o dragão": [
+   "Coragem",
+   "Medo"
+  ],
+  "Edward Burne-Jones|Study of Perseus in Armour for The Finding of Medusa": [
+   "Coragem"
+  ],
+  "Edward Burne-Jones|The Death of Medusa I": [
+   "Medo",
+   "Coragem"
+  ],
+  "Edward Burne-Jones|The Finding of Medusa": [
+   "Medo",
+   "Coragem"
+  ],
+  "Edward Burne-Jones|Perseus and the Sea Nymphs": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|The Arming of Perseus": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Edward Burne-Jones|The Death of Medusa": [
+   "Medo",
+   "Coragem"
+  ],
+  "Edward Burne-Jones|Alfred, Lord Tennyson": [
+   "Admiração"
+  ],
+  "Edward Burne-Jones|Atlas Turned to Stone": [
+   "Impotência",
+   "Medo"
+  ],
+  "Edward Burne-Jones|Hero": [
+   "Saudade",
+   "Esperança",
+   "Ansiedade"
+  ],
+  "Edward Burne-Jones|Pygmalion and the Image - The Soul Attains": [
+   "Alegria",
+   "Amor",
+   "Encantamento"
+  ],
+  "Edward Burne-Jones|Pygmalion and the Image - The Godhead Fires": [
+   "Encantamento",
+   "Surpresa",
+   "Desejo"
+  ],
+  "Edward Burne-Jones|Pygmalion and the Image - The Hand Refrains": [
+   "Desejo",
+   "Insegurança"
+  ],
+  "Edward Burne-Jones|Pygmalion and the Image - The Heart Desires": [
+   "Desejo",
+   "Saudade"
+  ],
+  "Edward Burne-Jones|Cinderella": [
+   "Melancolia",
+   "Esperança"
+  ],
+  "Edward Burne-Jones|A Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "George Frederic Watts|Depois do Dilúvio": [
+   "Esperança",
+   "Alívio",
+   "Encantamento"
+  ],
+  "George Frederic Watts|Hope": [
+   "Esperança",
+   "Desamparo",
+   "Solidão"
+  ],
+  "George Frederic Watts|Memorial to Heroic Self-Sacrifice": [
+   "Admiração",
+   "Luto",
+   "Compaixão"
+  ],
+  "George Frederic Watts|The Minotaur": [
+   "Solidão",
+   "Desejo",
+   "Medo"
+  ],
+  "George Frederic Watts|Found Drowned": [
+   "Compaixão",
+   "Luto",
+   "Desamparo"
+  ],
+  "George Frederic Watts|Mammon": [
+   "Indignação",
+   "Nojo"
+  ],
+  "George Frederic Watts|The All-Pervading": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "George Frederic Watts|Physical Energy": [
+   "Coragem",
+   "Admiração"
+  ],
+  "George Frederic Watts|The Wounded Heron": [
+   "Compaixão",
+   "Tristeza"
+  ],
+  "George Frederic Watts|Statue of Henry Vassall-Fox, 3rd Baron Holland": [
+   "Admiração"
+  ],
+  "George Frederic Watts|Mary Augusta, Lady Holland (1812-89)": [],
+  "George Frederic Watts|Sir Galahad": [
+   "Coragem",
+   "Encantamento"
+  ],
+  "George Frederic Watts|Orlando Pursuing the Fata Morgana": [
+   "Desejo",
+   "Frustração"
+  ],
+  "George Frederic Watts|A Sea Ghost": [
+   "Melancolia",
+   "Medo",
+   "Solidão"
+  ],
+  "George Frederic Watts|Equestrian statue of Hugh Lupus, 1st Earl of Chester": [
+   "Orgulho saudável"
+  ],
+  "George Frederic Watts|Robert Browning": [
+   "Admiração"
+  ],
+  "George Frederic Watts|Statue of Alfred, Lord Tennyson": [
+   "Admiração"
+  ],
+  "George Frederic Watts|Alexander Constantine Ionides and His Wife Euterpe, with Their Children Constantine, Alexander, Aglaia and Alecco": [
+   "Ternura"
+  ],
+  "George Frederic Watts|Alfred Inciting the Saxons to Prevent the Landing of the Danes": [
+   "Coragem",
+   "Pertencimento"
+  ],
+  "George Frederic Watts|Eve Created": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "George Frederic Watts|Portrait of a Man": [],
+  "George Frederic Watts|Thetis": [
+   "Paz",
+   "Encantamento"
+  ],
+  "George Frederic Watts|Prince de Joinville (1818–1900)": [],
+  "George Frederic Watts|William Cavendish, 7th Duke of Devonshire": [],
+  "George Frederic Watts|Sir William George Armstrong, 1st Baron Armstrong of Cragside (1810-1900)": [],
+  "George Frederic Watts|Giuseppe Garibaldi (1807–1882)": [
+   "Admiração",
+   "Coragem"
+  ],
+  "George Frederic Watts|Self Portrait in Old Age": [
+   "Aceitação",
+   "Melancolia",
+   "Cansaço"
+  ],
+  "George Frederic Watts|John Stuart Mill (1806–1873) (?)": [],
+  "George Frederic Watts|Ganymede": [
+   "Encantamento",
+   "Desamparo"
+  ],
+  "George Frederic Watts|Time and Death": [
+   "Aceitação",
+   "Medo",
+   "Luto"
+  ],
+  "George Frederic Watts|Auto-retrato": [],
+  "George Frederic Watts|Portrait of Sir Edward Burne-Jones (1833-1898 )": [
+   "Admiração"
+  ],
+  "George Frederic Watts|Autorretrato": [
+   "Aceitação"
+  ],
+  "George Frederic Watts|Self Portrait, Aged 17": [
+   "Curiosidade"
+  ],
+  "George Frederic Watts|Sir John Walrond (1818–1889), President of the Royal Devon and Exeter Hospital (1874), and Benefactor": [],
+  "George Frederic Watts|Adelbert Wellington Brownlow Cust, 3rd Earl Brownlow, GCVO, PC, MP (1844-1921)": [],
+  "George Frederic Watts|Sir Richard Charles Francis Christian Meade, 3rd Earl of Clanwilliam (1795-1879)": [],
+  "George Frederic Watts|Laura Gurney (later Lady Troubridge)": [],
+  "George Frederic Watts|Nassau William Senior": []
+ },
+ "indice": {
+  "Alfred Sisley|The forge in Marly-le-Roi": 4801,
+  "Alfred Sisley|Port-Marly, Frost": 4802,
+  "Alfred Sisley|The Outskirts of the Fontainebleau Forest": 4803,
+  "Alfred Sisley|The Chemin des Petits-Prés in By. Thunderstorm weather": 4804,
+  "Alfred Sisley|The Bell Tower at Noisy-le-Roi, Autumn": 4805,
+  "Alfred Sisley|The Canal du Loing in Winter": 4806,
+  "Alfred Sisley|September Morning": 4807,
+  "Alfred Sisley|Louveciennes. Sentier de la Mi-côte": 4808,
+  "Alfred Sisley|Boat in the Flood at Port-Marly": 4809,
+  "Alfred Sisley|Autumn: Banks of the Seine near Bougival": 4810,
+  "Alfred Sisley|Riverbank at Saint-Mammès": 4811,
+  "Alfred Sisley|The Church in Moret": 4812,
+  "Alfred Sisley|The Route from Saint-Germain to Marly": 4813,
+  "Alfred Sisley|Snow landscape in Louveciennes": 4814,
+  "Alfred Sisley|Haystack on the Banks of the Loing": 4815,
+  "Alfred Sisley|Windy Day at Veneux": 4816,
+  "Alfred Sisley|Women Going to the Woods": 4817,
+  "Alfred Sisley|The Road to Hampton Court": 4818,
+  "Alfred Sisley|The Flood at Port Marly": 4819,
+  "Alfred Sisley|Les bords du Loing vers Moret": 4820,
+  "Alfred Sisley|Avenue of Chestnut Trees at La Celle-Saint-Cloud": 4821,
+  "Alfred Sisley|The Cote du Coeur-Volant at Marly-le-Roi, under Snow": 4822,
+  "Alfred Sisley|The Church in Moret (full sunlight)": 4823,
+  "Alfred Sisley|Fog, Voisins": 4824,
+  "Alfred Sisley|The Bridge at Moret": 4825,
+  "Alfred Sisley|Landscape, fields of Veneux-Nadon": 4826,
+  "Alfred Sisley|Bateaux à l'écluse de Bougival": 4827,
+  "Alfred Sisley|Saint-Mammès. June Sunshine": 4828,
+  "Alfred Sisley|Passerelle d'Argenteuil": 4829,
+  "Alfred Sisley|The Seine near Bougival, Winter Morning": 4830,
+  "Alfred Sisley|The Church in Moret, Evening": 4831,
+  "Alfred Sisley|Banks of the Loing, Autumn Effect": 4832,
+  "Alfred Sisley|The Church in Moret under the Morning Rain": 4833,
+  "Alfred Sisley|The Church in Moret after the Rain": 4834,
+  "Alfred Sisley|Barges on the Canal Saint-Martin": 4835,
+  "Alfred Sisley|In Winter, Snow Effect": 4836,
+  "Alfred Sisley|Neighbourhood of Louveciennes": 4837,
+  "Alfred Sisley|Le bois des Roches, Veneux-Nadon": 4838,
+  "Alfred Sisley|Saint-Cloud": 4839,
+  "Alfred Sisley|The Road to Mantes": 4840,
+  "Alfred Sisley|Langland Bay": 4841,
+  "Camille Pissarro|Colheita do feno em Éragny": 4842,
+  "Camille Pissarro|Pont Boieldieu in Rouen, Rainy Weather": 4843,
+  "Camille Pissarro|The Red Roofs, Côte Saint-Denis at Pontoise, Winter Effect": 4844,
+  "Camille Pissarro|Barcos a vapor no porto de Rouen": 4845,
+  "Camille Pissarro|The House of the Deaf Woman and the Belfry at Eragny": 4846,
+  "Camille Pissarro|Boulevard Montmartre, Mardi Gras": 4847,
+  "Camille Pissarro|The Banks of the Oise near Pontoise": 4848,
+  "Camille Pissarro|Morning, An Overcast Day, Rouen": 4849,
+  "Camille Pissarro|Rue Saint-Honoré in the Afternoon. Effect of Rain": 4850,
+  "Camille Pissarro|The Côte des Bœufs, Pontoise": 4851,
+  "Camille Pissarro|The Harvest, Pontoise (La Récolte, Pontoise)": 4852,
+  "Camille Pissarro|Boulevard Montmartre, Spring": 4853,
+  "Camille Pissarro|A Pequena Fábrica": 4854,
+  "Camille Pissarro|Shepherdess bringing sheep in": 4855,
+  "Camille Pissarro|Boulevard Montmartre de noite": 4856,
+  "Camille Pissarro|The Boulevard Montmartre on a Winter Morning": 4857,
+  "Camille Pissarro|Ploughed Fields": 4858,
+  "Camille Pissarro|The Nap, Peasant Woman Lying in the Grass, Pontoise": 4859,
+  "Camille Pissarro|A Cowherd at Valhermeil, Auvers-sur-Oise": 4860,
+  "Camille Pissarro|The Garden of the Tuileries on a Winter Afternoon": 4861,
+  "Camille Pissarro|Place du Theatre-Francais in Spring": 4862,
+  "Camille Pissarro|Entrance to Voisins": 4863,
+  "Camille Pissarro|Rue de l'Épicerie, Rouen (Effect of Sunlight)": 4864,
+  "Camille Pissarro|Lordship Lane Station, Dulwich": 4865,
+  "Camille Pissarro|The Big Walnut Tree, Autumn Morning, Éragny": 4866,
+  "Camille Pissarro|The Quai Malaquais and the Institute": 4867,
+  "Camille Pissarro|The Seine at Port-Marly, the Wash-House": 4868,
+  "Camille Pissarro|Hoar-Frost at Ennery": 4869,
+  "Camille Pissarro|The Avenue, Sydenham": 4870,
+  "Camille Pissarro|Retrato de um rapaz": 4871,
+  "Camille Pissarro|Dulwich College, London": 4872,
+  "Camille Pissarro|Retrato de Paul Cézanne": 4873,
+  "Camille Pissarro|Felix Pissarro Wearing a Red Beret": 4874,
+  "Camille Pissarro|Duas mulheres à conversa junto ao mar, St. Thomas": 4875,
+  "Camille Pissarro|Colina de Jalais, Pontoise": 4876,
+  "Camille Pissarro|The Pont-Neuf, Sunlight (Second Series)": 4877,
+  "Camille Pissarro|Landscape at Louveciennes (Autumn)": 4878,
+  "Camille Pissarro|Harvest": 4879,
+  "Camille Pissarro|Kew Green": 4880,
+  "Camille Pissarro|A Corner of The Garden at Les Mathurins, Pontoise": 4881,
+  "Camille Pissarro|Pont Boieldieu, Rouen, Sunset, Smoke": 4882,
+  "Camille Pissarro|Fox Hill, Upper Norwood": 4883,
+  "Camille Pissarro|Chestnut Trees at Louveciennes": 4884,
+  "Camille Pissarro|Barges at Pontoise": 4885,
+  "Camille Pissarro|Um riacho em St. Thomas (Ilhas Virgens)": 4886,
+  "Camille Pissarro|Place Lafayette, Rouen": 4887,
+  "Camille Pissarro|Afternoon Sunshine, Pont Neuf": 4888,
+  "Camille Pissarro|The Garden of the Tuileries on a Spring Morning": 4889,
+  "Camille Pissarro|Boulevard Montmartre, sunny afternoon": 4890,
+  "Camille Pissarro|The Pork Butcher": 4891,
+  "Camille Pissarro|The Crystal Palace": 4892,
+  "Camille Pissarro|Apple Harvest": 4893,
+  "Camille Pissarro|A Village Street. Louveciennes": 4894,
+  "Camille Pissarro|Orchard with Flowering Trees, Spring, Pontoise": 4895,
+  "Camille Pissarro|Near Sydenham Hill": 4896,
+  "Camille Pissarro|O Marne em Chennevières": 4897,
+  "Camille Pissarro|L'anse des pilotes au Havre. Haute mer. Après-midi. Soleil": 4898,
+  "Camille Pissarro|View from the Harbour in Dieppe": 4899,
+  "Camille Pissarro|La Place du Théâtre Français": 4900,
+  "Camille Pissarro|'Ghâtaignier' Apples and Glazed Earthenware on a Table": 4901,
+  "Camille Pissarro|Peasant Woman Digging": 4902,
+  "Camille Pissarro|Haymaking, Éragny": 4903,
+  "Camille Pissarro|The Railway Bridge, Pontoise": 4904,
+  "Camille Pissarro|The Garden of Les Mathurins at Pontoise": 4905,
+  "Camille Pissarro|Apple Trees and Poplars, Éragny, Sunset": 4906,
+  "Camille Pissarro|The Town Fair by the Church of Saint-Jacques in Dieppe, Morning, Sunlight": 4907,
+  "Camille Pissarro|Place du Théâtre-Francais and the Avenue de l'Opéra, Sunlight, Winter Morning": 4908,
+  "Camille Pissarro|The Factory at Pontoise": 4909,
+  "Camille Pissarro|L'Hermitage em Pontoise": 4910,
+  "Camille Pissarro|The Path to Le Chou, Pontoise": 4911,
+  "Camille Pissarro|Le Village de Voisins, Pissaro": 4912,
+  "Camille Pissarro|The Municipal Garden, Pontoise": 4913,
+  "Camille Pissarro|Chestnut Trees at Louveciennes, Spring": 4914,
+  "Camille Pissarro|Still Life with a Coffeepot": 4915,
+  "Camille Pissarro|Statue d’Henry IV et hôtel de la Monnaie, matin, soleil": 4916,
+  "Camille Pissarro|Quai du Pothuis, bords de l'Oise": 4917,
+  "Camille Pissarro|À Eragny, dans mon pré, soleil couchant": 4918,
+  "Camille Pissarro|The Marguerite Church, Knocke": 4919,
+  "Camille Pissarro|Still Life: Apples and Pears in a Round Basket": 4920,
+  "Camille Pissarro|Côte des Grouettes, near Pontoise": 4921,
+  "Dante Gabriel Rossetti|Beata Beatrix": 4922,
+  "Dante Gabriel Rossetti|Proserpina": 4923,
+  "Dante Gabriel Rossetti|Bocca Baciata": 4924,
+  "Dante Gabriel Rossetti|Ecce Ancilla Domini": 4925,
+  "Dante Gabriel Rossetti|Lady Lilith": 4926,
+  "Dante Gabriel Rossetti|The Girlhood of Mary Virgin": 4927,
+  "Dante Gabriel Rossetti|Monna Rosa": 4928,
+  "Dante Gabriel Rossetti|Dante's Dream": 4929,
+  "Dante Gabriel Rossetti|Veronica Veronese": 4930,
+  "Dante Gabriel Rossetti|The Beloved": 4931,
+  "Dante Gabriel Rossetti|Venus Verticordia": 4932,
+  "Dante Gabriel Rossetti|The Blessed Damozel": 4933,
+  "Dante Gabriel Rossetti|The Day Dream": 4934,
+  "Dante Gabriel Rossetti|Roman Widow": 4935,
+  "Dante Gabriel Rossetti|Mnemosyne": 4936,
+  "Dante Gabriel Rossetti|A Vision of Fiammetta": 4937,
+  "Dante Gabriel Rossetti|A Sea-Spell": 4938,
+  "Dante Gabriel Rossetti|Found": 4939,
+  "Dante Gabriel Rossetti|Pia de' Tolomei": 4940,
+  "Dante Gabriel Rossetti|Monna Vanna": 4941,
+  "Dante Gabriel Rossetti|La Ghirlandata": 4942,
+  "Dante Gabriel Rossetti|Ligeia Siren": 4943,
+  "Dante Gabriel Rossetti|Joan of Arc Kissing the Sword of Deliverance": 4944,
+  "Dante Gabriel Rossetti|Water Willow": 4945,
+  "Dante Gabriel Rossetti|Joan of Arc": 4946,
+  "Dante Gabriel Rossetti|Helen of Troy": 4947,
+  "Dante Gabriel Rossetti|Paolo and Francesca da Rimini": 4948,
+  "Dante Gabriel Rossetti|The Loving Cup": 4949,
+  "Dante Gabriel Rossetti|Mariana": 4950,
+  "Dante Gabriel Rossetti|Astarte Syriaca": 4951,
+  "Dante Gabriel Rossetti|Sibylla Palmifera": 4952,
+  "Dante Gabriel Rossetti|Oxford Union murals": 4953,
+  "Dante Gabriel Rossetti|Dantis Amor": 4954,
+  "Dante Gabriel Rossetti|The Damsel of the Sanct Grael": 4955,
+  "Dante Gabriel Rossetti|The Blue Bower": 4956,
+  "Dante Gabriel Rossetti|The Bower Meadow": 4957,
+  "Dante Gabriel Rossetti|Sancta Lilias": 4958,
+  "Dante Gabriel Rossetti|Joli Coeur": 4959,
+  "Dante Gabriel Rossetti|Pandora": 4960,
+  "Dante Gabriel Rossetti|Lucrezia Borgia": 4961,
+  "Dante Gabriel Rossetti|The Salutation of Beatrice": 4962,
+  "Dante Gabriel Rossetti|Mrs. William Morris": 4963,
+  "Dante Gabriel Rossetti|Fair Rosamund": 4964,
+  "Dante Gabriel Rossetti|Algernon Charles Swinburne": 4965,
+  "Dante Gabriel Rossetti|La Bella Mano": 4966,
+  "Dante Gabriel Rossetti|Madonna Pietra": 4967,
+  "Dante Gabriel Rossetti|La Donna della Finestra": 4968,
+  "Dante Gabriel Rossetti|Marigolds": 4969,
+  "Dante Gabriel Rossetti|My Lady Greensleeves": 4970,
+  "Dante Gabriel Rossetti|Fazio's Mistress": 4971,
+  "Dante Gabriel Rossetti|Regina Cordium": 4972,
+  "Dante Gabriel Rossetti|Rosa Triplex": 4973,
+  "Dante Gabriel Rossetti|Bruna Brunelleschi": 4974,
+  "Dante Gabriel Rossetti|Hanging the Mistletoe": 4975,
+  "Dante Gabriel Rossetti|Monna Pomona": 4976,
+  "Dante Gabriel Rossetti|A Christmas Carol": 4977,
+  "Dante Gabriel Rossetti|Mary in the House of St. John": 4978,
+  "Dante Gabriel Rossetti|Maria Madalena": 4979,
+  "Dante Gabriel Rossetti|St Catherine": 4980,
+  "Dante Gabriel Rossetti|La Donna della Fiamma": 4981,
+  "Dante Gabriel Rossetti|Maria Zambaco": 4982,
+  "Dante Gabriel Rossetti|Elizabeth Siddal": 4983,
+  "Dante Gabriel Rossetti|May Morris": 4984,
+  "Dante Gabriel Rossetti|Blanzifiore": 4985,
+  "Dante Gabriel Rossetti|Silence": 4986,
+  "Dante Gabriel Rossetti|Bottles": 4987,
+  "Dante Gabriel Rossetti|Hesterna Rosa": 4988,
+  "Dante Gabriel Rossetti|Woman in Yellow": 4989,
+  "Dante Gabriel Rossetti|Beatrice": 4990,
+  "Dante Gabriel Rossetti|Golden Water": 4991,
+  "Dante Gabriel Rossetti|The Damsel of Sanct Grael": 4992,
+  "Dante Gabriel Rossetti|The Two Mothers": 4993,
+  "Dante Gabriel Rossetti|Mrs. James Leathart": 4994,
+  "Dante Gabriel Rossetti|Belcolore": 4995,
+  "Dante Gabriel Rossetti|La Castagnetta": 4996,
+  "Dante Gabriel Rossetti|Charlotte Polidori": 4997,
+  "Dante Gabriel Rossetti|Il Ramoscello": 4998,
+  "Dante Gabriel Rossetti|The Blessed Damozel (Lady Lever Art Gallery)": 4999,
+  "Edward Burne-Jones|The Beguiling of Merlin": 5000,
+  "Edward Burne-Jones|O rei Cophetua e a pedinte": 5001,
+  "Edward Burne-Jones|The Golden Stairs": 5002,
+  "Edward Burne-Jones|The Merciful Knight": 5003,
+  "Edward Burne-Jones|Estrela de Belém": 5004,
+  "Edward Burne-Jones|The Wheel of Fortune": 5005,
+  "Edward Burne-Jones|Pigmaleão e a Imagem": 5006,
+  "Edward Burne-Jones|The Last Sleep of Arthur in Avalon": 5007,
+  "Edward Burne-Jones|The Garden of Pan": 5008,
+  "Edward Burne-Jones|Hope": 5009,
+  "Edward Burne-Jones|The Tree of Forgiveness": 5010,
+  "Edward Burne-Jones|Love Among the Ruins": 5011,
+  "Edward Burne-Jones|O Espelho de Vénus": 5012,
+  "Edward Burne-Jones|Oxford Union murals": 5013,
+  "Edward Burne-Jones|O Mito de Perseu": 5014,
+  "Edward Burne-Jones|A Natividade": 5015,
+  "Edward Burne-Jones|Vespertina Quies": 5016,
+  "Edward Burne-Jones|The Sleeping Beauty": 5017,
+  "Edward Burne-Jones|The Mill": 5018,
+  "Edward Burne-Jones|The Wine of Circe": 5019,
+  "Edward Burne-Jones|A canção de amor": 5020,
+  "Edward Burne-Jones|The Baleful Head": 5021,
+  "Edward Burne-Jones|Pan and Psyche by Edward Burne-Jones": 5022,
+  "Edward Burne-Jones|Phyllis and Demophoon": 5023,
+  "Edward Burne-Jones|Sponsa de Libano": 5024,
+  "Edward Burne-Jones|Tomb Of Frederick R Leyland, Brompton Cemetery": 5025,
+  "Edward Burne-Jones|Garden Hesperides": 5026,
+  "Edward Burne-Jones|Psyche's wedding": 5027,
+  "Edward Burne-Jones|Sidonia von Bork": 5028,
+  "Edward Burne-Jones|The Depths of the Sea": 5029,
+  "Edward Burne-Jones|The Wizard": 5030,
+  "Edward Burne-Jones|The Feast of Peleus": 5031,
+  "Edward Burne-Jones|Flamma Vestalis": 5032,
+  "Edward Burne-Jones|The Doom Fulfilled": 5033,
+  "Edward Burne-Jones|The Call of Perseus": 5034,
+  "Edward Burne-Jones|Katie Lewis reading a book": 5035,
+  "Edward Burne-Jones|The Prince Enters the Wood": 5036,
+  "Edward Burne-Jones|The King and His Court": 5037,
+  "Edward Burne-Jones|Adoração dos Magos": 5038,
+  "Edward Burne-Jones|Perseus and the Graiae": 5039,
+  "Edward Burne-Jones|Cupid's Hunting Fields": 5040,
+  "Edward Burne-Jones|Cupid and Psyche - Palace Green Murals": 5041,
+  "Edward Burne-Jones|The Rock of Doom": 5042,
+  "Edward Burne-Jones|Ignacy Jan Paderewski (1860–1941)": 5043,
+  "Edward Burne-Jones|The Death of Medusa II": 5044,
+  "Edward Burne-Jones|Perseu e Andrômeda": 5045,
+  "Edward Burne-Jones|O Combate: São Jorge mata o dragão": 5046,
+  "Edward Burne-Jones|Study of Perseus in Armour for The Finding of Medusa": 5047,
+  "Edward Burne-Jones|The Death of Medusa I": 5048,
+  "Edward Burne-Jones|The Finding of Medusa": 5049,
+  "Edward Burne-Jones|Perseus and the Sea Nymphs": 5050,
+  "Edward Burne-Jones|The Arming of Perseus": 5051,
+  "Edward Burne-Jones|The Death of Medusa": 5052,
+  "Edward Burne-Jones|Alfred, Lord Tennyson": 5053,
+  "Edward Burne-Jones|Atlas Turned to Stone": 5054,
+  "Edward Burne-Jones|Hero": 5055,
+  "Edward Burne-Jones|Pygmalion and the Image - The Soul Attains": 5056,
+  "Edward Burne-Jones|Pygmalion and the Image - The Godhead Fires": 5057,
+  "Edward Burne-Jones|Pygmalion and the Image - The Hand Refrains": 5058,
+  "Edward Burne-Jones|Pygmalion and the Image - The Heart Desires": 5059,
+  "Edward Burne-Jones|Cinderella": 5060,
+  "Edward Burne-Jones|A Anunciação": 5061,
+  "George Frederic Watts|Depois do Dilúvio": 5062,
+  "George Frederic Watts|Hope": 5063,
+  "George Frederic Watts|Memorial to Heroic Self-Sacrifice": 5064,
+  "George Frederic Watts|The Minotaur": 5065,
+  "George Frederic Watts|Found Drowned": 5066,
+  "George Frederic Watts|Mammon": 5067,
+  "George Frederic Watts|The All-Pervading": 5068,
+  "George Frederic Watts|Physical Energy": 5069,
+  "George Frederic Watts|The Wounded Heron": 5070,
+  "George Frederic Watts|Statue of Henry Vassall-Fox, 3rd Baron Holland": 5071,
+  "George Frederic Watts|Mary Augusta, Lady Holland (1812-89)": 5072,
+  "George Frederic Watts|Sir Galahad": 5073,
+  "George Frederic Watts|Orlando Pursuing the Fata Morgana": 5074,
+  "George Frederic Watts|A Sea Ghost": 5075,
+  "George Frederic Watts|Equestrian statue of Hugh Lupus, 1st Earl of Chester": 5076,
+  "George Frederic Watts|Robert Browning": 5077,
+  "George Frederic Watts|Statue of Alfred, Lord Tennyson": 5078,
+  "George Frederic Watts|Alexander Constantine Ionides and His Wife Euterpe, with Their Children Constantine, Alexander, Aglaia and Alecco": 5079,
+  "George Frederic Watts|Alfred Inciting the Saxons to Prevent the Landing of the Danes": 5080,
+  "George Frederic Watts|Eve Created": 5081,
+  "George Frederic Watts|Portrait of a Man": 5082,
+  "George Frederic Watts|Thetis": 5083,
+  "George Frederic Watts|Prince de Joinville (1818–1900)": 5084,
+  "George Frederic Watts|William Cavendish, 7th Duke of Devonshire": 5085,
+  "George Frederic Watts|Sir William George Armstrong, 1st Baron Armstrong of Cragside (1810-1900)": 5086,
+  "George Frederic Watts|Giuseppe Garibaldi (1807–1882)": 5087,
+  "George Frederic Watts|Self Portrait in Old Age": 5088,
+  "George Frederic Watts|John Stuart Mill (1806–1873) (?)": 5089,
+  "George Frederic Watts|Ganymede": 5090,
+  "George Frederic Watts|Time and Death": 5091,
+  "George Frederic Watts|Auto-retrato": 5092,
+  "George Frederic Watts|Portrait of Sir Edward Burne-Jones (1833-1898 )": 5093,
+  "George Frederic Watts|Autorretrato": 5094,
+  "George Frederic Watts|Self Portrait, Aged 17": 5095,
+  "George Frederic Watts|Sir John Walrond (1818–1889), President of the Royal Devon and Exeter Hospital (1874), and Benefactor": 5096,
+  "George Frederic Watts|Adelbert Wellington Brownlow Cust, 3rd Earl Brownlow, GCVO, PC, MP (1844-1921)": 5097,
+  "George Frederic Watts|Sir Richard Charles Francis Christian Meade, 3rd Earl of Clanwilliam (1795-1879)": 5098,
+  "George Frederic Watts|Laura Gurney (later Lady Troubridge)": 5099,
+  "George Frederic Watts|Nassau William Senior": 5100
+ }
+}

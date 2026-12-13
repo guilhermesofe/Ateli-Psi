@@ -1,0 +1,1429 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  2701,
+  3000
+ ],
+ "emocoes": {
+  "Georges Seurat|À droite. Moyenne distance. Étude pour la Grande-Jatte": [
+   "Paz"
+  ],
+  "Georges Seurat|Moyenne distance, gauche, deux personnages. Étude pour la Grande-Jatte": [
+   "Paz"
+  ],
+  "Georges Seurat|Gravelines Channel": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Georges Seurat|Landscape at Saint-Ouen": [
+   "Paz"
+  ],
+  "Georges Seurat|Haymakers at Montfermeil": [
+   "Cansaço"
+  ],
+  "Georges Seurat|Peasant with Hoe II": [
+   "Cansaço"
+  ],
+  "Georges Seurat|Farm Women at Work": [
+   "Cansaço"
+  ],
+  "Georges Seurat|Figures in a Landscape": [
+   "Paz"
+  ],
+  "Georges Seurat|Horse and Boats (Study for  Bathers at Asnieres )": [
+   "Paz"
+  ],
+  "Edvard Munch|O Grito": [
+   "Angústia",
+   "Pânico",
+   "Medo"
+  ],
+  "Edvard Munch|Madonna": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Edvard Munch|Amor e Dor": [
+   "Ambivalência",
+   "Desejo",
+   "Amor"
+  ],
+  "Edvard Munch|Melancolia": [
+   "Melancolia",
+   "Ciúme",
+   "Solidão"
+  ],
+  "Edvard Munch|A Menina Doente": [
+   "Luto",
+   "Compaixão",
+   "Tristeza"
+  ],
+  "Edvard Munch|Dança da Vida": [
+   "Desejo",
+   "Ambivalência",
+   "Melancolia"
+  ],
+  "Edvard Munch|O Beijo": [
+   "Amor",
+   "Desejo"
+  ],
+  "Edvard Munch|Ansiedade": [
+   "Ansiedade",
+   "Angústia",
+   "Medo"
+  ],
+  "Edvard Munch|Puberdade": [
+   "Insegurança",
+   "Medo",
+   "Vergonha"
+  ],
+  "Edvard Munch|Ciúmes": [
+   "Ciúme",
+   "Ressentimento",
+   "Angústia"
+  ],
+  "Edvard Munch|The Girls on the Bridge": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Edvard Munch|Inger na praia": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Edvard Munch|Noite Estrelada": [
+   "Melancolia",
+   "Encantamento",
+   "Solidão"
+  ],
+  "Edvard Munch|Natal no Bordel": [
+   "Solidão",
+   "Melancolia",
+   "Vazio"
+  ],
+  "Edvard Munch|Evening on Karl Johan": [
+   "Ansiedade",
+   "Solidão",
+   "Angústia"
+  ],
+  "Edvard Munch|Autorretrato entre o relógio e a cama": [
+   "Luto",
+   "Solidão",
+   "Aceitação"
+  ],
+  "Edvard Munch|Cinzas": [
+   "Vazio",
+   "Arrependimento",
+   "Tristeza"
+  ],
+  "Edvard Munch|Retrato em Caricatura de Tulla Larsen": [
+   "Ressentimento",
+   "Raiva"
+  ],
+  "Edvard Munch|The Frieze of Life": [
+   "Ambivalência",
+   "Angústia",
+   "Amor"
+  ],
+  "Edvard Munch|Night in Saint-Cloud": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Edvard Munch|Death and the Child": [
+   "Luto",
+   "Desamparo",
+   "Angústia"
+  ],
+  "Edvard Munch|Bocejo Matinal": [
+   "Cansaço",
+   "Tédio"
+  ],
+  "Edvard Munch|Self-Portrait with Cigarette": [
+   "Ansiedade",
+   "Melancolia"
+  ],
+  "Edvard Munch|The Death of Marat": [
+   "Raiva",
+   "Ressentimento",
+   "Angústia"
+  ],
+  "Edvard Munch|Beijo na Janela": [
+   "Amor",
+   "Desejo"
+  ],
+  "Edvard Munch|Separation": [
+   "Tristeza",
+   "Saudade",
+   "Rejeição"
+  ],
+  "Edvard Munch|Friedrich Nietzsche": [
+   "Admiração",
+   "Melancolia"
+  ],
+  "Edvard Munch|Death in the Sickroom": [
+   "Luto",
+   "Angústia",
+   "Solidão"
+  ],
+  "Edvard Munch|Bathing Men": [
+   "Paz",
+   "Coragem"
+  ],
+  "Edvard Munch|Modelo ao Lado de uma Cadeira de Vime": [
+   "Melancolia"
+  ],
+  "Edvard Munch|Woman in Three Stages": [
+   "Ambivalência",
+   "Desejo",
+   "Melancolia"
+  ],
+  "Edvard Munch|Two Human Beings. The Lonely Ones": [
+   "Solidão",
+   "Melancolia",
+   "Saudade"
+  ],
+  "Edvard Munch|Despair (Sick Mood at Sunset)": [
+   "Angústia",
+   "Desamparo"
+  ],
+  "Edvard Munch|Galloping Horse": [
+   "Medo",
+   "Surpresa"
+  ],
+  "Edvard Munch|Golgotha": [
+   "Compaixão",
+   "Luto",
+   "Rejeição"
+  ],
+  "Edvard Munch|Weeping Woman": [
+   "Tristeza",
+   "Desamparo"
+  ],
+  "Edvard Munch|Rue Lafayette": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Edvard Munch|Self-Portrait with the Spanish Flu": [
+   "Cansaço",
+   "Medo",
+   "Aceitação"
+  ],
+  "Edvard Munch|The Storm": [
+   "Medo",
+   "Ansiedade",
+   "Angústia"
+  ],
+  "Edvard Munch|Inheritance": [
+   "Compaixão",
+   "Luto",
+   "Indignação"
+  ],
+  "Edvard Munch|Spring": [
+   "Luto",
+   "Esperança",
+   "Tristeza"
+  ],
+  "Edvard Munch|Woman. Sphinx": [
+   "Ambivalência",
+   "Desejo"
+  ],
+  "Edvard Munch|August Strindberg": [],
+  "Edvard Munch|Hans Jæger": [],
+  "Edvard Munch|Jealousy": [
+   "Ciúme",
+   "Ressentimento"
+  ],
+  "Edvard Munch|Trees and Garden Wall in Åsgårdstrand": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Edvard Munch|Felix Auerbach": [],
+  "Edvard Munch|Despair": [
+   "Angústia",
+   "Desamparo"
+  ],
+  "Edvard Munch|Dr. Linde's Sons": [
+   "Ternura"
+  ],
+  "Edvard Munch|Paul Herrmann and Paul Contard": [],
+  "Edvard Munch|Four Girls on the Bridge": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Edvard Munch|Self-Portrait With a Bottle of Wine": [
+   "Solidão",
+   "Melancolia",
+   "Vazio"
+  ],
+  "Edvard Munch|Street in Åsgårdstrand and a Woman in Red Dress": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Edvard Munch|The Scream": [
+   "Angústia",
+   "Pânico",
+   "Medo"
+  ],
+  "Edvard Munch|At the Deathbed": [
+   "Luto",
+   "Angústia"
+  ],
+  "Edvard Munch|Beach": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Edvard Munch|Retrato de Elsa Glaser": [],
+  "Edvard Munch|Eye in Eye": [
+   "Ambivalência",
+   "Desconfiança",
+   "Desejo"
+  ],
+  "Edvard Munch|Inger in Black and Violet": [],
+  "Edvard Munch|Red Virginia Creeper": [
+   "Ansiedade",
+   "Angústia",
+   "Ciúme"
+  ],
+  "Edvard Munch|Rodin's \"Le Penseur\" in Dr. Linde's Garden": [
+   "Admiração"
+  ],
+  "Edvard Munch|Spring Day on Karl Johan": [
+   "Alegria",
+   "Paz"
+  ],
+  "Edvard Munch|The Angel of Death": [
+   "Medo",
+   "Luto",
+   "Angústia"
+  ],
+  "Edvard Munch|The Researchers": [
+   "Curiosidade",
+   "Alegria"
+  ],
+  "Edvard Munch|Two Human Beings. The Lonely Ones (1906-08)": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Edvard Munch|The Sun": [
+   "Esperança",
+   "Alegria",
+   "Plenitude"
+  ],
+  "Edvard Munch|Winter Night": [
+   "Melancolia",
+   "Solidão",
+   "Paz"
+  ],
+  "Edvard Munch|Bending and upright Nude": [],
+  "Edvard Munch|Hanni Esche": [],
+  "Edvard Munch|Moonlight": [
+   "Melancolia",
+   "Encantamento",
+   "Paz"
+  ],
+  "Edvard Munch|Garden in Lübeck": [
+   "Paz"
+  ],
+  "Edvard Munch|Andreas Munch Studying Anatomy": [
+   "Curiosidade"
+  ],
+  "Edvard Munch|Bathing Children": [
+   "Alegria",
+   "Paz"
+  ],
+  "Edvard Munch|Summer Night in Studenterlunden": [
+   "Amor",
+   "Melancolia"
+  ],
+  "Edvard Munch|Autorretrato no Inferno": [
+   "Angústia",
+   "Medo"
+  ],
+  "Egon Schiele|Retrato de Wally": [
+   "Ternura",
+   "Desejo"
+  ],
+  "Egon Schiele|Death and the Maiden": [
+   "Luto",
+   "Saudade",
+   "Desamparo"
+  ],
+  "Egon Schiele|Dead City III": [
+   "Melancolia",
+   "Vazio",
+   "Solidão"
+  ],
+  "Egon Schiele|The Family": [
+   "Amor",
+   "Ternura",
+   "Pertencimento"
+  ],
+  "Egon Schiele|The embrace": [
+   "Amor",
+   "Desejo",
+   "Ternura"
+  ],
+  "Egon Schiele|The Hermits": [
+   "Solidão",
+   "Melancolia",
+   "Angústia"
+  ],
+  "Egon Schiele|Seated Woman with Bent Knees": [
+   "Desejo"
+  ],
+  "Egon Schiele|The Port of Trieste": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Egon Schiele|Self-Portrait with Physalis": [
+   "Orgulho saudável",
+   "Insegurança"
+  ],
+  "Egon Schiele|Eduard Kosmack": [
+   "Insegurança",
+   "Angústia"
+  ],
+  "Egon Schiele|Dämmernde Stadt": [
+   "Melancolia",
+   "Vazio"
+  ],
+  "Egon Schiele|Four trees": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Egon Schiele|Stein on the Danube, Seen from the South (Large)": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Egon Schiele|Houses on the River (The Old Town)": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Egon Schiele|Portrait of Edith (the artist's wife)": [
+   "Ternura",
+   "Insegurança"
+  ],
+  "Egon Schiele|Retrato do Artist's Sister-in-Law, Adele Harms": [],
+  "Egon Schiele|Schiele with Nude Model before the Mirror": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Egon Schiele|Reclining Woman": [
+   "Desejo"
+  ],
+  "Egon Schiele|Mother and Child": [
+   "Ternura",
+   "Desamparo"
+  ],
+  "Egon Schiele|Crucifixion with Darkened Sun": [
+   "Luto",
+   "Angústia",
+   "Compaixão"
+  ],
+  "Egon Schiele|Revelation": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "Egon Schiele|Nude Self-Portrait, Grimacing": [
+   "Angústia",
+   "Vergonha"
+  ],
+  "Egon Schiele|Seated Male Nude (Self-Portrait)": [
+   "Angústia",
+   "Vergonha"
+  ],
+  "Egon Schiele|Prophets (Double Self-Portrait)": [
+   "Angústia",
+   "Melancolia"
+  ],
+  "Egon Schiele|The Artist's Room in Neulengbach (My Living Room)": [
+   "Solidão",
+   "Paz"
+  ],
+  "Egon Schiele|Small Tree in Late Autumn": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Egon Schiele|Cardinal and Nun (Caress)": [
+   "Desejo",
+   "Culpa",
+   "Vergonha"
+  ],
+  "Egon Schiele|Self-Portrait with Eyelid Pulled Down": [
+   "Angústia",
+   "Insegurança"
+  ],
+  "Egon Schiele|Self-Portrait with Bare Shoulder": [
+   "Orgulho saudável",
+   "Insegurança"
+  ],
+  "Egon Schiele|Composition by Portrait of Three Men (Self-Portrait)": [
+   "Angústia",
+   "Confusão"
+  ],
+  "Egon Schiele|Sun Flower": [
+   "Melancolia",
+   "Tristeza"
+  ],
+  "Egon Schiele|Female Lovers": [
+   "Desejo",
+   "Amor"
+  ],
+  "Egon Schiele|Two women embracing": [
+   "Desejo",
+   "Ternura"
+  ],
+  "Egon Schiele|Lesbian lovers": [
+   "Desejo",
+   "Amor"
+  ],
+  "Egon Schiele|Still life with crockery": [
+   "Paz"
+  ],
+  "Egon Schiele|Autorretrato [2820]": [
+   "Angústia"
+  ],
+  "Egon Schiele|Retrato de Gerti Schiele": [],
+  "Egon Schiele|Portrait of Paris von Gütersloh": [],
+  "Egon Schiele|Retrato de Herbert Reiner": [],
+  "Egon Schiele|Setting Sun": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Egon Schiele|Autumn Tree in Stirred Air (Winter Tree)": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Egon Schiele|Female Nude": [
+   "Desejo"
+  ],
+  "Egon Schiele|Standing female nude with crossed arms": [
+   "Insegurança"
+  ],
+  "Egon Schiele|Seated female nude with spreaded right arm": [],
+  "Egon Schiele|Blind Mother, or The Mother": [
+   "Desamparo",
+   "Ternura",
+   "Tristeza"
+  ],
+  "Egon Schiele|Levitation (The Blind II)": [
+   "Angústia",
+   "Desamparo"
+  ],
+  "Egon Schiele|Mourning Woman": [
+   "Luto",
+   "Tristeza"
+  ],
+  "Egon Schiele|Self-Seer II (Death and Man)": [
+   "Angústia",
+   "Medo",
+   "Ambivalência"
+  ],
+  "Egon Schiele|The Lyricist": [
+   "Melancolia"
+  ],
+  "Egon Schiele|Agony (The Death Struggle)": [
+   "Angústia",
+   "Desamparo",
+   "Medo"
+  ],
+  "Egon Schiele|Couple lesbien": [
+   "Desejo",
+   "Amor"
+  ],
+  "Egon Schiele|House with shingle roof": [
+   "Paz"
+  ],
+  "Egon Schiele|Pregnant woman and the death (Mother and Death)": [
+   "Angústia",
+   "Medo",
+   "Luto"
+  ],
+  "Egon Schiele|Girl Nude with Folded Arms": [
+   "Insegurança",
+   "Vergonha"
+  ],
+  "Egon Schiele|Seated Woman, Back View": [],
+  "Egon Schiele|Standing Nude with Orange Drapery": [
+   "Desejo"
+  ],
+  "Egon Schiele|Two Squatting Women": [],
+  "Egon Schiele|Three Standing Women": [],
+  "Egon Schiele|Young Mother": [
+   "Ternura",
+   "Amor"
+  ],
+  "Egon Schiele|Double Portrait of Heinrich and Otto Benesch": [
+   "Pertencimento"
+  ],
+  "Egon Schiele|Retrato de Trude Engel": [],
+  "Egon Schiele|Old Houses in Krumau": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Egon Schiele|Houses with Laundry (Suburb II)": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Egon Schiele|Retrato de Arthur Roessler": [],
+  "Egon Schiele|Standing Girl, Back View": [
+   "Insegurança"
+  ],
+  "Egon Schiele|Retrato de Poldi Lodzinsky": [],
+  "Egon Schiele|Autorretrato [2851]": [
+   "Angústia",
+   "Vergonha"
+  ],
+  "Egon Schiele|Calvary": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Egon Schiele|Retrato de Dr. Franz Martin Haberditzl": [],
+  "Egon Schiele|Street Cart": [
+   "Melancolia"
+  ],
+  "Egon Schiele|Crouching Nude in Shoes and Black Stockings, Back View": [
+   "Desejo"
+  ],
+  "Egon Schiele|Female Nude from Behind": [
+   "Desejo"
+  ],
+  "Egon Schiele|Self-Portrait in Yellow Vest": [
+   "Orgulho saudável"
+  ],
+  "Egon Schiele|Auto-retrato": [
+   "Angústia"
+  ],
+  "Egon Schiele|Self-Portrait with Lowered Head": [
+   "Melancolia",
+   "Vergonha"
+  ],
+  "Ernst Ludwig Kirchner|Cena de rua de Berlim": [
+   "Ansiedade",
+   "Desejo",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Auto-retrato como soldado": [
+   "Impotência",
+   "Angústia",
+   "Desamparo"
+  ],
+  "Ernst Ludwig Kirchner|Cinco mulheres na rua": [
+   "Desejo",
+   "Desconfiança",
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Nu feminino com chapéu": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Street, Berlin": [
+   "Ansiedade",
+   "Solidão",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Retrato de Erna Schilling": [
+   "Melancolia"
+  ],
+  "Ernst Ludwig Kirchner|Cenas de rua": [
+   "Ansiedade",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Praça Potsdam, Berlim": [
+   "Ansiedade",
+   "Solidão",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Cozinha alpina": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Ernst Ludwig Kirchner|Arqueiros": [
+   "Coragem"
+  ],
+  "Ernst Ludwig Kirchner|Mulher deitada nua": [
+   "Desejo",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Marzella": [
+   "Insegurança",
+   "Ambivalência"
+  ],
+  "Ernst Ludwig Kirchner|Cinco banhistas num lago": [
+   "Alegria",
+   "Paz",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|A Torre Vermelha em Halle": [
+   "Melancolia",
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Ponte de Wiesen": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Retrato de Gerda": [],
+  "Ernst Ludwig Kirchner|Ponte sobre o Reno em Colónia": [
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Lehrer Florian Bätschi mit Schulkindern": [
+   "Pertencimento",
+   "Ternura"
+  ],
+  "Ernst Ludwig Kirchner|Amazona": [
+   "Coragem"
+  ],
+  "Ernst Ludwig Kirchner|Tinzenhorn - Desfiladeiro de Zügen perto de Monstein": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Ernst Ludwig Kirchner|Cena de rua": [
+   "Ansiedade",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Quatro esculturas de madeira": [
+   "Curiosidade"
+  ],
+  "Ernst Ludwig Kirchner|Mulher reclinada (?) com camisa branca": [
+   "Paz",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Nu de pé com chapéu": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Retrato de uma mulher": [],
+  "Ernst Ludwig Kirchner|Sad Woman; Standing Female Nude; Nude Girl": [
+   "Tristeza",
+   "Melancolia"
+  ],
+  "Ernst Ludwig Kirchner|Nuas de pé junto ao fogão": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Banhistas em Moritzburg": [
+   "Alegria",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Variedades; Par de dançarinos ingleses": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Brown Figures in a Café": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Ernst Ludwig Kirchner|Cabeça do pintor (Auto-retrato)": [
+   "Melancolia",
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Autorretrato como bebedor": [
+   "Vazio",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Two Bathers (Fehmarn)": [
+   "Alegria",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Villa em Dresden": [
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Rückenakt mit Spiegel und Mann": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Ernst Ludwig Kirchner|The Railroad Viaduct": [
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Grupo de artistas": [
+   "Pertencimento",
+   "Ambivalência"
+  ],
+  "Ernst Ludwig Kirchner|Fränzi em frente duma cadeira esculpida": [
+   "Ternura"
+  ],
+  "Ernst Ludwig Kirchner|Banho de soldados": [
+   "Cansaço",
+   "Angústia"
+  ],
+  "Ernst Ludwig Kirchner|Colinas de areia em Engadine": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Paisagem com castanheiro": [
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Czardas Dancers": [
+   "Alegria"
+  ],
+  "Ernst Ludwig Kirchner|Sertigtal no outono": [
+   "Melancolia",
+   "Encantamento"
+  ],
+  "Ernst Ludwig Kirchner|Nollendorfplatz": [
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Rebanho de ovelhas": [
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Nus no estúdio": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Dodo com um chapéu de plumas": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Street Scene with Hairdresser Salon": [
+   "Ansiedade",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Forest in Winter": [
+   "Melancolia",
+   "Solidão",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|The Russian Woman": [],
+  "Ernst Ludwig Kirchner|In the cafe garden": [
+   "Alegria",
+   "Paz"
+  ],
+  "Ernst Ludwig Kirchner|Nude on a Blue Ground": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Interior with painter": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Ernst Ludwig Kirchner|Painter and Model": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Ernst Ludwig Kirchner|Taunus Road": [
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Two Women on the Street": [
+   "Ansiedade",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Girl under a Japanese umbrella": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Ernst Ludwig Kirchner|Judgement of Paris (recto) / Bathers at Fehmarn (verso)": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Ernst Ludwig Kirchner|Women drinking Coffee": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Ernst Ludwig Kirchner|On Fehmarn": [
+   "Paz",
+   "Alegria"
+  ],
+  "Ernst Ludwig Kirchner|Women on the Street": [
+   "Ansiedade",
+   "Desejo",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Street at Schöneberg City Park": [
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Escola de dança": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Seis dançarinas": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Portrait of a Woman": [],
+  "Ernst Ludwig Kirchner|Mother and Child; Woman and Girl": [
+   "Ternura",
+   "Amor"
+  ],
+  "Ernst Ludwig Kirchner|Toilet – Women in Front of the Mirror": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Ernst Ludwig Kirchner|Two Nudes on a Blue Sofa": [
+   "Desejo"
+  ],
+  "Ernst Ludwig Kirchner|Straße mit Passanten bei Nachtbeleuchtung": [
+   "Ansiedade",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Frauenkopf vor Sonnenblumen": [
+   "Encantamento"
+  ],
+  "Ernst Ludwig Kirchner|Grüne Dame im Gartencafé": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Ernst Ludwig Kirchner|Tightrope Walk": [
+   "Medo",
+   "Coragem",
+   "Ansiedade"
+  ],
+  "Ernst Ludwig Kirchner|Paisagem de inverno com luar": [
+   "Encantamento",
+   "Paz",
+   "Solidão"
+  ],
+  "Ernst Ludwig Kirchner|Head of a Woman": [],
+  "Franz Marc|The Tower of Blue Horses": [
+   "Encantamento",
+   "Admiração",
+   "Esperança"
+  ],
+  "Franz Marc|Blue Horse I": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|Horses in landscape": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|Yellow Cow": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Franz Marc|The fate of the animals": [
+   "Medo",
+   "Angústia",
+   "Pânico"
+  ],
+  "Franz Marc|The Large Blue Horses": [
+   "Encantamento",
+   "Paz",
+   "Admiração"
+  ],
+  "Franz Marc|Cavalo azul": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|Fox": [
+   "Paz"
+  ],
+  "Franz Marc|The Foxes": [
+   "Encantamento"
+  ],
+  "Franz Marc|Moor huts in the Dachau moss": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Franz Marc|Two Women on the Hillside": [
+   "Paz"
+  ],
+  "Franz Marc|The Dream": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|The dead sparrow": [
+   "Luto",
+   "Tristeza",
+   "Compaixão"
+  ],
+  "Franz Marc|Indersdorf": [
+   "Paz"
+  ],
+  "Franz Marc|Portrait of the Father": [
+   "Ternura"
+  ],
+  "Franz Marc|horse in a landscape": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|The Little Yellow Horses": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Franz Marc|Tiger": [
+   "Admiração",
+   "Medo"
+  ],
+  "Franz Marc|The Unfortunate Land of Tyrol": [
+   "Melancolia",
+   "Tristeza",
+   "Angústia"
+  ],
+  "Franz Marc|Fighting forms": [
+   "Raiva",
+   "Angústia"
+  ],
+  "Franz Marc|Tyrol": [
+   "Angústia",
+   "Encantamento"
+  ],
+  "Franz Marc|Wild boars": [
+   "Raiva"
+  ],
+  "Franz Marc|Portrait of the Mother": [
+   "Ternura"
+  ],
+  "Franz Marc|Deer in the forest II": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Dog Lying in the snow": [
+   "Paz",
+   "Ternura"
+  ],
+  "Franz Marc|Cat behind a tree": [
+   "Curiosidade",
+   "Paz"
+  ],
+  "Franz Marc|The Little Monkey": [
+   "Alegria",
+   "Curiosidade"
+  ],
+  "Franz Marc|Retrato de Henri Rousseau": [
+   "Admiração"
+  ],
+  "Franz Marc|Deer in the woods II": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Deer in a Monastery Garden": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Cows Red Green Yellow": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Franz Marc|Deer in the Forest I": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Woman in the Wind by the Sea": [
+   "Melancolia"
+  ],
+  "Franz Marc|Little larch tree": [
+   "Paz"
+  ],
+  "Franz Marc|Landscape with house, dog and cattle": [
+   "Paz"
+  ],
+  "Franz Marc|Three Animals": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Franz Marc|nude with Cat": [
+   "Ternura",
+   "Paz"
+  ],
+  "Franz Marc|Grazing Horses III": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Cats on a red cloth": [
+   "Paz",
+   "Ternura"
+  ],
+  "Franz Marc|Girl with Cat II": [
+   "Ternura",
+   "Paz"
+  ],
+  "Franz Marc|Two Cats, Blue and Yellow": [
+   "Paz",
+   "Ternura"
+  ],
+  "Franz Marc|Two Cats": [
+   "Paz",
+   "Ternura"
+  ],
+  "Franz Marc|Three Cats": [
+   "Paz",
+   "Curiosidade"
+  ],
+  "Franz Marc|Retrato Maria Marc": [
+   "Ternura"
+  ],
+  "Franz Marc|Rising Fog": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Franz Marc|Horses by the sea": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|Small Horse Study II": [],
+  "Franz Marc|Red and Blue Horses": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Franz Marc|Grazing Horses I": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Small Blue Horses": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Franz Marc|Grazing Horses IV": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Blue Horse II": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Franz Marc|The green horse": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Franz Marc|Elephant, Horse, Cattle, Winter": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Three horses at the watering place": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Hay stacks in the snow": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Franz Marc|Deer in the snow": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|World Cow": [
+   "Ternura",
+   "Paz",
+   "Encantamento"
+  ],
+  "Franz Marc|Birds": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Franz Marc|The Sheep": [
+   "Paz"
+  ],
+  "Franz Marc|In the rain": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "Franz Marc|Little oak tree": [
+   "Paz"
+  ],
+  "Franz Marc|Foxes": [
+   "Encantamento",
+   "Medo"
+  ],
+  "Franz Marc|Self-portrait in Breton costume": [
+   "Orgulho saudável"
+  ],
+  "Franz Marc|Mountains": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Franz Marc|The Wolves (Balkan War)": [
+   "Medo",
+   "Raiva",
+   "Angústia"
+  ],
+  "Franz Marc|The Bewitched Mill": [
+   "Encantamento",
+   "Paz"
+  ]
+ },
+ "indice": {
+  "Georges Seurat|À droite. Moyenne distance. Étude pour la Grande-Jatte": 2701,
+  "Georges Seurat|Moyenne distance, gauche, deux personnages. Étude pour la Grande-Jatte": 2702,
+  "Georges Seurat|Gravelines Channel": 2703,
+  "Georges Seurat|Landscape at Saint-Ouen": 2704,
+  "Georges Seurat|Haymakers at Montfermeil": 2705,
+  "Georges Seurat|Peasant with Hoe II": 2706,
+  "Georges Seurat|Farm Women at Work": 2707,
+  "Georges Seurat|Figures in a Landscape": 2708,
+  "Georges Seurat|Horse and Boats (Study for  Bathers at Asnieres )": 2709,
+  "Edvard Munch|O Grito": 2710,
+  "Edvard Munch|Madonna": 2711,
+  "Edvard Munch|Amor e Dor": 2712,
+  "Edvard Munch|Melancolia": 2713,
+  "Edvard Munch|A Menina Doente": 2714,
+  "Edvard Munch|Dança da Vida": 2715,
+  "Edvard Munch|O Beijo": 2716,
+  "Edvard Munch|Ansiedade": 2717,
+  "Edvard Munch|Puberdade": 2718,
+  "Edvard Munch|Ciúmes": 2719,
+  "Edvard Munch|The Girls on the Bridge": 2720,
+  "Edvard Munch|Inger na praia": 2721,
+  "Edvard Munch|Noite Estrelada": 2722,
+  "Edvard Munch|Natal no Bordel": 2723,
+  "Edvard Munch|Evening on Karl Johan": 2724,
+  "Edvard Munch|Autorretrato entre o relógio e a cama": 2725,
+  "Edvard Munch|Cinzas": 2726,
+  "Edvard Munch|Retrato em Caricatura de Tulla Larsen": 2727,
+  "Edvard Munch|The Frieze of Life": 2728,
+  "Edvard Munch|Night in Saint-Cloud": 2729,
+  "Edvard Munch|Death and the Child": 2730,
+  "Edvard Munch|Bocejo Matinal": 2731,
+  "Edvard Munch|Self-Portrait with Cigarette": 2732,
+  "Edvard Munch|The Death of Marat": 2733,
+  "Edvard Munch|Beijo na Janela": 2734,
+  "Edvard Munch|Separation": 2735,
+  "Edvard Munch|Friedrich Nietzsche": 2736,
+  "Edvard Munch|Death in the Sickroom": 2737,
+  "Edvard Munch|Bathing Men": 2738,
+  "Edvard Munch|Modelo ao Lado de uma Cadeira de Vime": 2739,
+  "Edvard Munch|Woman in Three Stages": 2740,
+  "Edvard Munch|Two Human Beings. The Lonely Ones": 2741,
+  "Edvard Munch|Despair (Sick Mood at Sunset)": 2742,
+  "Edvard Munch|Galloping Horse": 2743,
+  "Edvard Munch|Golgotha": 2744,
+  "Edvard Munch|Weeping Woman": 2745,
+  "Edvard Munch|Rue Lafayette": 2746,
+  "Edvard Munch|Self-Portrait with the Spanish Flu": 2747,
+  "Edvard Munch|The Storm": 2748,
+  "Edvard Munch|Inheritance": 2749,
+  "Edvard Munch|Spring": 2750,
+  "Edvard Munch|Woman. Sphinx": 2751,
+  "Edvard Munch|August Strindberg": 2752,
+  "Edvard Munch|Hans Jæger": 2753,
+  "Edvard Munch|Jealousy": 2754,
+  "Edvard Munch|Trees and Garden Wall in Åsgårdstrand": 2755,
+  "Edvard Munch|Felix Auerbach": 2756,
+  "Edvard Munch|Despair": 2757,
+  "Edvard Munch|Dr. Linde's Sons": 2758,
+  "Edvard Munch|Paul Herrmann and Paul Contard": 2759,
+  "Edvard Munch|Four Girls on the Bridge": 2760,
+  "Edvard Munch|Self-Portrait With a Bottle of Wine": 2761,
+  "Edvard Munch|Street in Åsgårdstrand and a Woman in Red Dress": 2762,
+  "Edvard Munch|The Scream": 2763,
+  "Edvard Munch|At the Deathbed": 2764,
+  "Edvard Munch|Beach": 2765,
+  "Edvard Munch|Retrato de Elsa Glaser": 2766,
+  "Edvard Munch|Eye in Eye": 2767,
+  "Edvard Munch|Inger in Black and Violet": 2768,
+  "Edvard Munch|Red Virginia Creeper": 2769,
+  "Edvard Munch|Rodin's \"Le Penseur\" in Dr. Linde's Garden": 2770,
+  "Edvard Munch|Spring Day on Karl Johan": 2771,
+  "Edvard Munch|The Angel of Death": 2772,
+  "Edvard Munch|The Researchers": 2773,
+  "Edvard Munch|Two Human Beings. The Lonely Ones (1906-08)": 2774,
+  "Edvard Munch|The Sun": 2775,
+  "Edvard Munch|Winter Night": 2776,
+  "Edvard Munch|Bending and upright Nude": 2777,
+  "Edvard Munch|Hanni Esche": 2778,
+  "Edvard Munch|Moonlight": 2779,
+  "Edvard Munch|Garden in Lübeck": 2780,
+  "Edvard Munch|Andreas Munch Studying Anatomy": 2781,
+  "Edvard Munch|Bathing Children": 2782,
+  "Edvard Munch|Summer Night in Studenterlunden": 2783,
+  "Edvard Munch|Autorretrato no Inferno": 2784,
+  "Egon Schiele|Retrato de Wally": 2785,
+  "Egon Schiele|Death and the Maiden": 2786,
+  "Egon Schiele|Dead City III": 2787,
+  "Egon Schiele|The Family": 2788,
+  "Egon Schiele|The embrace": 2789,
+  "Egon Schiele|The Hermits": 2790,
+  "Egon Schiele|Seated Woman with Bent Knees": 2791,
+  "Egon Schiele|The Port of Trieste": 2792,
+  "Egon Schiele|Self-Portrait with Physalis": 2793,
+  "Egon Schiele|Eduard Kosmack": 2794,
+  "Egon Schiele|Dämmernde Stadt": 2795,
+  "Egon Schiele|Four trees": 2796,
+  "Egon Schiele|Stein on the Danube, Seen from the South (Large)": 2797,
+  "Egon Schiele|Houses on the River (The Old Town)": 2798,
+  "Egon Schiele|Portrait of Edith (the artist's wife)": 2799,
+  "Egon Schiele|Retrato do Artist's Sister-in-Law, Adele Harms": 2800,
+  "Egon Schiele|Schiele with Nude Model before the Mirror": 2801,
+  "Egon Schiele|Reclining Woman": 2802,
+  "Egon Schiele|Mother and Child": 2803,
+  "Egon Schiele|Crucifixion with Darkened Sun": 2804,
+  "Egon Schiele|Revelation": 2805,
+  "Egon Schiele|Nude Self-Portrait, Grimacing": 2806,
+  "Egon Schiele|Seated Male Nude (Self-Portrait)": 2807,
+  "Egon Schiele|Prophets (Double Self-Portrait)": 2808,
+  "Egon Schiele|The Artist's Room in Neulengbach (My Living Room)": 2809,
+  "Egon Schiele|Small Tree in Late Autumn": 2810,
+  "Egon Schiele|Cardinal and Nun (Caress)": 2811,
+  "Egon Schiele|Self-Portrait with Eyelid Pulled Down": 2812,
+  "Egon Schiele|Self-Portrait with Bare Shoulder": 2813,
+  "Egon Schiele|Composition by Portrait of Three Men (Self-Portrait)": 2814,
+  "Egon Schiele|Sun Flower": 2815,
+  "Egon Schiele|Female Lovers": 2816,
+  "Egon Schiele|Two women embracing": 2817,
+  "Egon Schiele|Lesbian lovers": 2818,
+  "Egon Schiele|Still life with crockery": 2819,
+  "Egon Schiele|Autorretrato [2820]": 2820,
+  "Egon Schiele|Retrato de Gerti Schiele": 2821,
+  "Egon Schiele|Portrait of Paris von Gütersloh": 2822,
+  "Egon Schiele|Retrato de Herbert Reiner": 2823,
+  "Egon Schiele|Setting Sun": 2824,
+  "Egon Schiele|Autumn Tree in Stirred Air (Winter Tree)": 2825,
+  "Egon Schiele|Female Nude": 2826,
+  "Egon Schiele|Standing female nude with crossed arms": 2827,
+  "Egon Schiele|Seated female nude with spreaded right arm": 2828,
+  "Egon Schiele|Blind Mother, or The Mother": 2829,
+  "Egon Schiele|Levitation (The Blind II)": 2830,
+  "Egon Schiele|Mourning Woman": 2831,
+  "Egon Schiele|Self-Seer II (Death and Man)": 2832,
+  "Egon Schiele|The Lyricist": 2833,
+  "Egon Schiele|Agony (The Death Struggle)": 2834,
+  "Egon Schiele|Couple lesbien": 2835,
+  "Egon Schiele|House with shingle roof": 2836,
+  "Egon Schiele|Pregnant woman and the death (Mother and Death)": 2837,
+  "Egon Schiele|Girl Nude with Folded Arms": 2838,
+  "Egon Schiele|Seated Woman, Back View": 2839,
+  "Egon Schiele|Standing Nude with Orange Drapery": 2840,
+  "Egon Schiele|Two Squatting Women": 2841,
+  "Egon Schiele|Three Standing Women": 2842,
+  "Egon Schiele|Young Mother": 2843,
+  "Egon Schiele|Double Portrait of Heinrich and Otto Benesch": 2844,
+  "Egon Schiele|Retrato de Trude Engel": 2845,
+  "Egon Schiele|Old Houses in Krumau": 2846,
+  "Egon Schiele|Houses with Laundry (Suburb II)": 2847,
+  "Egon Schiele|Retrato de Arthur Roessler": 2848,
+  "Egon Schiele|Standing Girl, Back View": 2849,
+  "Egon Schiele|Retrato de Poldi Lodzinsky": 2850,
+  "Egon Schiele|Autorretrato [2851]": 2851,
+  "Egon Schiele|Calvary": 2852,
+  "Egon Schiele|Retrato de Dr. Franz Martin Haberditzl": 2853,
+  "Egon Schiele|Street Cart": 2854,
+  "Egon Schiele|Crouching Nude in Shoes and Black Stockings, Back View": 2855,
+  "Egon Schiele|Female Nude from Behind": 2856,
+  "Egon Schiele|Self-Portrait in Yellow Vest": 2857,
+  "Egon Schiele|Auto-retrato": 2858,
+  "Egon Schiele|Self-Portrait with Lowered Head": 2859,
+  "Ernst Ludwig Kirchner|Cena de rua de Berlim": 2860,
+  "Ernst Ludwig Kirchner|Auto-retrato como soldado": 2861,
+  "Ernst Ludwig Kirchner|Cinco mulheres na rua": 2862,
+  "Ernst Ludwig Kirchner|Nu feminino com chapéu": 2863,
+  "Ernst Ludwig Kirchner|Street, Berlin": 2864,
+  "Ernst Ludwig Kirchner|Retrato de Erna Schilling": 2865,
+  "Ernst Ludwig Kirchner|Cenas de rua": 2866,
+  "Ernst Ludwig Kirchner|Praça Potsdam, Berlim": 2867,
+  "Ernst Ludwig Kirchner|Cozinha alpina": 2868,
+  "Ernst Ludwig Kirchner|Arqueiros": 2869,
+  "Ernst Ludwig Kirchner|Mulher deitada nua": 2870,
+  "Ernst Ludwig Kirchner|Marzella": 2871,
+  "Ernst Ludwig Kirchner|Cinco banhistas num lago": 2872,
+  "Ernst Ludwig Kirchner|A Torre Vermelha em Halle": 2873,
+  "Ernst Ludwig Kirchner|Ponte de Wiesen": 2874,
+  "Ernst Ludwig Kirchner|Retrato de Gerda": 2875,
+  "Ernst Ludwig Kirchner|Ponte sobre o Reno em Colónia": 2876,
+  "Ernst Ludwig Kirchner|Lehrer Florian Bätschi mit Schulkindern": 2877,
+  "Ernst Ludwig Kirchner|Amazona": 2878,
+  "Ernst Ludwig Kirchner|Tinzenhorn - Desfiladeiro de Zügen perto de Monstein": 2879,
+  "Ernst Ludwig Kirchner|Cena de rua": 2880,
+  "Ernst Ludwig Kirchner|Quatro esculturas de madeira": 2881,
+  "Ernst Ludwig Kirchner|Mulher reclinada (?) com camisa branca": 2882,
+  "Ernst Ludwig Kirchner|Nu de pé com chapéu": 2883,
+  "Ernst Ludwig Kirchner|Retrato de uma mulher": 2884,
+  "Ernst Ludwig Kirchner|Sad Woman; Standing Female Nude; Nude Girl": 2885,
+  "Ernst Ludwig Kirchner|Nuas de pé junto ao fogão": 2886,
+  "Ernst Ludwig Kirchner|Banhistas em Moritzburg": 2887,
+  "Ernst Ludwig Kirchner|Variedades; Par de dançarinos ingleses": 2888,
+  "Ernst Ludwig Kirchner|Brown Figures in a Café": 2889,
+  "Ernst Ludwig Kirchner|Cabeça do pintor (Auto-retrato)": 2890,
+  "Ernst Ludwig Kirchner|Autorretrato como bebedor": 2891,
+  "Ernst Ludwig Kirchner|Two Bathers (Fehmarn)": 2892,
+  "Ernst Ludwig Kirchner|Villa em Dresden": 2893,
+  "Ernst Ludwig Kirchner|Rückenakt mit Spiegel und Mann": 2894,
+  "Ernst Ludwig Kirchner|The Railroad Viaduct": 2895,
+  "Ernst Ludwig Kirchner|Grupo de artistas": 2896,
+  "Ernst Ludwig Kirchner|Fränzi em frente duma cadeira esculpida": 2897,
+  "Ernst Ludwig Kirchner|Banho de soldados": 2898,
+  "Ernst Ludwig Kirchner|Colinas de areia em Engadine": 2899,
+  "Ernst Ludwig Kirchner|Paisagem com castanheiro": 2900,
+  "Ernst Ludwig Kirchner|Czardas Dancers": 2901,
+  "Ernst Ludwig Kirchner|Sertigtal no outono": 2902,
+  "Ernst Ludwig Kirchner|Nollendorfplatz": 2903,
+  "Ernst Ludwig Kirchner|Rebanho de ovelhas": 2904,
+  "Ernst Ludwig Kirchner|Nus no estúdio": 2905,
+  "Ernst Ludwig Kirchner|Dodo com um chapéu de plumas": 2906,
+  "Ernst Ludwig Kirchner|Street Scene with Hairdresser Salon": 2907,
+  "Ernst Ludwig Kirchner|Forest in Winter": 2908,
+  "Ernst Ludwig Kirchner|The Russian Woman": 2909,
+  "Ernst Ludwig Kirchner|In the cafe garden": 2910,
+  "Ernst Ludwig Kirchner|Nude on a Blue Ground": 2911,
+  "Ernst Ludwig Kirchner|Interior with painter": 2912,
+  "Ernst Ludwig Kirchner|Painter and Model": 2913,
+  "Ernst Ludwig Kirchner|Taunus Road": 2914,
+  "Ernst Ludwig Kirchner|Two Women on the Street": 2915,
+  "Ernst Ludwig Kirchner|Girl under a Japanese umbrella": 2916,
+  "Ernst Ludwig Kirchner|Judgement of Paris (recto) / Bathers at Fehmarn (verso)": 2917,
+  "Ernst Ludwig Kirchner|Women drinking Coffee": 2918,
+  "Ernst Ludwig Kirchner|On Fehmarn": 2919,
+  "Ernst Ludwig Kirchner|Women on the Street": 2920,
+  "Ernst Ludwig Kirchner|Street at Schöneberg City Park": 2921,
+  "Ernst Ludwig Kirchner|Escola de dança": 2922,
+  "Ernst Ludwig Kirchner|Seis dançarinas": 2923,
+  "Ernst Ludwig Kirchner|Portrait of a Woman": 2924,
+  "Ernst Ludwig Kirchner|Mother and Child; Woman and Girl": 2925,
+  "Ernst Ludwig Kirchner|Toilet – Women in Front of the Mirror": 2926,
+  "Ernst Ludwig Kirchner|Two Nudes on a Blue Sofa": 2927,
+  "Ernst Ludwig Kirchner|Straße mit Passanten bei Nachtbeleuchtung": 2928,
+  "Ernst Ludwig Kirchner|Frauenkopf vor Sonnenblumen": 2929,
+  "Ernst Ludwig Kirchner|Grüne Dame im Gartencafé": 2930,
+  "Ernst Ludwig Kirchner|Tightrope Walk": 2931,
+  "Ernst Ludwig Kirchner|Paisagem de inverno com luar": 2932,
+  "Ernst Ludwig Kirchner|Head of a Woman": 2933,
+  "Franz Marc|The Tower of Blue Horses": 2934,
+  "Franz Marc|Blue Horse I": 2935,
+  "Franz Marc|Horses in landscape": 2936,
+  "Franz Marc|Yellow Cow": 2937,
+  "Franz Marc|The fate of the animals": 2938,
+  "Franz Marc|The Large Blue Horses": 2939,
+  "Franz Marc|Cavalo azul": 2940,
+  "Franz Marc|Fox": 2941,
+  "Franz Marc|The Foxes": 2942,
+  "Franz Marc|Moor huts in the Dachau moss": 2943,
+  "Franz Marc|Two Women on the Hillside": 2944,
+  "Franz Marc|The Dream": 2945,
+  "Franz Marc|The dead sparrow": 2946,
+  "Franz Marc|Indersdorf": 2947,
+  "Franz Marc|Portrait of the Father": 2948,
+  "Franz Marc|horse in a landscape": 2949,
+  "Franz Marc|The Little Yellow Horses": 2950,
+  "Franz Marc|Tiger": 2951,
+  "Franz Marc|The Unfortunate Land of Tyrol": 2952,
+  "Franz Marc|Fighting forms": 2953,
+  "Franz Marc|Tyrol": 2954,
+  "Franz Marc|Wild boars": 2955,
+  "Franz Marc|Portrait of the Mother": 2956,
+  "Franz Marc|Deer in the forest II": 2957,
+  "Franz Marc|Dog Lying in the snow": 2958,
+  "Franz Marc|Cat behind a tree": 2959,
+  "Franz Marc|The Little Monkey": 2960,
+  "Franz Marc|Retrato de Henri Rousseau": 2961,
+  "Franz Marc|Deer in the woods II": 2962,
+  "Franz Marc|Deer in a Monastery Garden": 2963,
+  "Franz Marc|Cows Red Green Yellow": 2964,
+  "Franz Marc|Deer in the Forest I": 2965,
+  "Franz Marc|Woman in the Wind by the Sea": 2966,
+  "Franz Marc|Little larch tree": 2967,
+  "Franz Marc|Landscape with house, dog and cattle": 2968,
+  "Franz Marc|Three Animals": 2969,
+  "Franz Marc|nude with Cat": 2970,
+  "Franz Marc|Grazing Horses III": 2971,
+  "Franz Marc|Cats on a red cloth": 2972,
+  "Franz Marc|Girl with Cat II": 2973,
+  "Franz Marc|Two Cats, Blue and Yellow": 2974,
+  "Franz Marc|Two Cats": 2975,
+  "Franz Marc|Three Cats": 2976,
+  "Franz Marc|Retrato Maria Marc": 2977,
+  "Franz Marc|Rising Fog": 2978,
+  "Franz Marc|Horses by the sea": 2979,
+  "Franz Marc|Small Horse Study II": 2980,
+  "Franz Marc|Red and Blue Horses": 2981,
+  "Franz Marc|Grazing Horses I": 2982,
+  "Franz Marc|Small Blue Horses": 2983,
+  "Franz Marc|Grazing Horses IV": 2984,
+  "Franz Marc|Blue Horse II": 2985,
+  "Franz Marc|The green horse": 2986,
+  "Franz Marc|Elephant, Horse, Cattle, Winter": 2987,
+  "Franz Marc|Three horses at the watering place": 2988,
+  "Franz Marc|Hay stacks in the snow": 2989,
+  "Franz Marc|Deer in the snow": 2990,
+  "Franz Marc|World Cow": 2991,
+  "Franz Marc|Birds": 2992,
+  "Franz Marc|The Sheep": 2993,
+  "Franz Marc|In the rain": 2994,
+  "Franz Marc|Little oak tree": 2995,
+  "Franz Marc|Foxes": 2996,
+  "Franz Marc|Self-portrait in Breton costume": 2997,
+  "Franz Marc|Mountains": 2998,
+  "Franz Marc|The Wolves (Balkan War)": 2999,
+  "Franz Marc|The Bewitched Mill": 3000
+ }
+}

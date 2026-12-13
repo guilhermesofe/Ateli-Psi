@@ -1,0 +1,1467 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  901,
+  1200
+ ],
+ "emocoes": {
+  "Diego Velázquez|Retrato de Philip IV em Fraga": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Portrait of Maria Anna of Spain, Queen of Hungary (1606-1646)": [],
+  "Diego Velázquez|Retrato de Juan Martínez Montañés": [
+   "Admiração"
+  ],
+  "Diego Velázquez|Kitchen Scene": [
+   "Paz"
+  ],
+  "Diego Velázquez|Female Figure (Sibyl with Tabula Rasa)": [
+   "Curiosidade"
+  ],
+  "Diego Velázquez|Equestrian Portrait of Elisabeth of France": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Retrato do Jester Calabazas": [
+   "Compaixão",
+   "Ambivalência"
+  ],
+  "Diego Velázquez|Felipe IV, caçador": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Retrato do Infante Don Carlos": [],
+  "Diego Velázquez|Cardinal-Infante Ferdinand of Austria, in Hunting Dress": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|The Immaculate Conception": [
+   "Encantamento",
+   "Paz",
+   "Esperança"
+  ],
+  "Diego Velázquez|Kitchen Scene with the Supper in Emmaus": [
+   "Surpresa",
+   "Curiosidade"
+  ],
+  "Diego Velázquez|Retrato Equestre de Margarita da Áustria": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Equestrian Portrait of Philip III": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Portrait of a Man": [],
+  "Diego Velázquez|Retrato de Don Pedro de Barberana": [],
+  "Diego Velázquez|Retrato da Freira Jerónima de la Fuente": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Diego Velázquez|Saint Anthony Abbot and St. Paul, the first hermit": [
+   "Paz",
+   "Gratidão",
+   "Encantamento"
+  ],
+  "Diego Velázquez|Philip IV in black suit": [
+   "Melancolia"
+  ],
+  "Diego Velázquez|Infanta Margarida em vestido branco": [
+   "Ternura"
+  ],
+  "Diego Velázquez|Saint John the Evangelist on the Island of Patmos": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Diego Velázquez|Autorretrato": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Aesop": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "Diego Velázquez|Mercury and Argus": [
+   "Medo",
+   "Desconfiança"
+  ],
+  "Diego Velázquez|Head of a Man in Profile": [],
+  "Diego Velázquez|Retrato de Ferdinando Brandani": [],
+  "Diego Velázquez|Menippus": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "Diego Velázquez|Two Young Men Eating at a Humble Table": [
+   "Paz"
+  ],
+  "Diego Velázquez|Portrait of Duke Francesco I d'Este": [
+   "Orgulho saudável"
+  ],
+  "Diego Velázquez|Philip IV in old age": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Diego Velázquez|Christ contemplated by the Christian Soul": [
+   "Compaixão",
+   "Culpa",
+   "Luto"
+  ],
+  "Diego Velázquez|Crucifixion of Christ": [
+   "Luto",
+   "Compaixão",
+   "Aceitação"
+  ],
+  "Diego Velázquez|Cabeça de a Stag": [
+   "Melancolia"
+  ],
+  "Georges de La Tour|Magdalene with the Smoking Flame": [
+   "Melancolia",
+   "Paz",
+   "Arrependimento"
+  ],
+  "Georges de La Tour|Joseph the Carpenter": [
+   "Ternura",
+   "Paz"
+  ],
+  "Georges de La Tour|The Cheat with the Ace of Diamonds": [
+   "Desconfiança",
+   "Curiosidade"
+  ],
+  "Georges de La Tour|A advinha": [
+   "Desconfiança",
+   "Curiosidade"
+  ],
+  "Georges de La Tour|Madalena penitente": [
+   "Arrependimento",
+   "Melancolia",
+   "Paz"
+  ],
+  "Georges de La Tour|The Repentant Magdalen": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Georges de La Tour|Saint Sebastian Attended by Saint Irene": [
+   "Compaixão",
+   "Luto",
+   "Ternura"
+  ],
+  "Georges de La Tour|The Newborn": [
+   "Ternura",
+   "Paz",
+   "Encantamento"
+  ],
+  "Georges de La Tour|The Dream of Saint Joseph": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Georges de La Tour|A adoração dos pastores": [
+   "Encantamento",
+   "Ternura",
+   "Paz"
+  ],
+  "Georges de La Tour|Woman Catching Fleas": [
+   "Paz"
+  ],
+  "Georges de La Tour|The Musicians' Brawl": [
+   "Raiva",
+   "Confusão"
+  ],
+  "Georges de La Tour|Job Mocked by his Wife": [
+   "Impotência",
+   "Desamparo",
+   "Compaixão"
+  ],
+  "Georges de La Tour|The Hurdy-gurdy Player or The Hurdy-gurdy Player With A Fly": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Georges de La Tour|Magdalen with the Smoking Flame": [
+   "Melancolia",
+   "Arrependimento",
+   "Paz"
+  ],
+  "Georges de La Tour|Peasant couple eating peas": [
+   "Cansaço",
+   "Aceitação"
+  ],
+  "Georges de La Tour|St Thomas": [
+   "Coragem"
+  ],
+  "Georges de La Tour|The Penitent St Jerome": [
+   "Arrependimento",
+   "Culpa"
+  ],
+  "Georges de La Tour|The Denial of Saint Peter": [
+   "Culpa",
+   "Vergonha",
+   "Arrependimento"
+  ],
+  "Georges de La Tour|The Apostles of Albi": [
+   "Admiração"
+  ],
+  "Georges de La Tour|The Hurdy-Gurdy Player with a Dog": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Georges de La Tour|The Dice Players": [
+   "Desconfiança",
+   "Ambivalência"
+  ],
+  "Georges de La Tour|Smoker": [],
+  "Georges de La Tour|A Girl Blowing on a Brazier": [
+   "Paz"
+  ],
+  "Georges de La Tour|The Cheat with the Ace of Clubs": [
+   "Desconfiança",
+   "Curiosidade"
+  ],
+  "Georges de La Tour|Saint Peter Repentant": [
+   "Arrependimento",
+   "Culpa",
+   "Tristeza"
+  ],
+  "Georges de La Tour|Saint John the Baptist in the Desert": [
+   "Solidão",
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Georges de La Tour|Saint Philip": [
+   "Admiração"
+  ],
+  "Georges de La Tour|Saint Jude the Apostle": [
+   "Admiração"
+  ],
+  "Georges de La Tour|Jacob": [
+   "Admiração"
+  ],
+  "Georges de La Tour|The Blind Hurdy-Gurdy Player": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Georges de La Tour|The money paid": [
+   "Desconfiança",
+   "Ansiedade"
+  ],
+  "Georges de La Tour|Paintings of penitent Magdalene by La Tour": [
+   "Arrependimento",
+   "Melancolia",
+   "Paz"
+  ],
+  "Georges de La Tour|Boy blowing into a lamp": [
+   "Paz",
+   "Curiosidade"
+  ],
+  "Georges de La Tour|Old Woman": [
+   "Melancolia"
+  ],
+  "Georges de La Tour|Saint Jerome reading a letter": [
+   "Curiosidade",
+   "Paz"
+  ],
+  "Georges de La Tour|The Hurdy-gurdy Player": [
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Georges de La Tour|Old Man": [
+   "Melancolia"
+  ],
+  "Georges de La Tour|The Education of the Virgin": [
+   "Ternura",
+   "Paz",
+   "Curiosidade"
+  ],
+  "Georges de La Tour|Diogenes": [
+   "Solidão",
+   "Indignação"
+  ],
+  "Georges de La Tour|The Repentant Magdalene": [
+   "Arrependimento",
+   "Melancolia"
+  ],
+  "Georges de La Tour|São Jerônimo": [
+   "Arrependimento",
+   "Solidão"
+  ],
+  "Georges de La Tour|Saint Sebastian Nursed by Saint Irene": [
+   "Compaixão",
+   "Ternura",
+   "Luto"
+  ],
+  "Georges de La Tour|Saint Sebastian Tended by Irene": [
+   "Compaixão",
+   "Ternura"
+  ],
+  "Georges de La Tour|Young Virgin Mary": [
+   "Ternura",
+   "Paz"
+  ],
+  "Georges de La Tour|The Image of Saint Alexis": [
+   "Compaixão"
+  ],
+  "Georges de La Tour|The Young Singer": [
+   "Alegria"
+  ],
+  "Georges de La Tour|Philip the Apostle": [
+   "Admiração"
+  ],
+  "Georges de La Tour|Saint Anne with the Infant Jesus": [
+   "Ternura",
+   "Amor"
+  ],
+  "Peter Paul Rubens|A Elevação da Cruz": [
+   "Angústia",
+   "Coragem",
+   "Compaixão"
+  ],
+  "Peter Paul Rubens|The Rape of the Daughters of Leucippus": [
+   "Desejo",
+   "Medo",
+   "Confusão"
+  ],
+  "Peter Paul Rubens|A descida da luz": [
+   "Luto",
+   "Compaixão",
+   "Ternura"
+  ],
+  "Peter Paul Rubens|As três Graças": [
+   "Alegria",
+   "Desejo",
+   "Plenitude"
+  ],
+  "Peter Paul Rubens|Rubens e Isabella Brant no caramanchão de madressilva": [
+   "Amor",
+   "Ternura",
+   "Confiança"
+  ],
+  "Peter Paul Rubens|Sansão e Dalila": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "Peter Paul Rubens|Massacre dos Inocentes": [
+   "Pânico",
+   "Luto",
+   "Desamparo"
+  ],
+  "Peter Paul Rubens|Histórias da fundação de Roma": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "Peter Paul Rubens|The Judgement of Paris": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Peter Paul Rubens|Cabeça de Medusa": [
+   "Medo",
+   "Nojo"
+  ],
+  "Peter Paul Rubens|Adão e Eva": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Peter Paul Rubens|Helena Fourment in a Fur Robe": [
+   "Desejo",
+   "Ternura"
+  ],
+  "Peter Paul Rubens|The Garden of Love": [
+   "Amor",
+   "Alegria",
+   "Desejo"
+  ],
+  "Peter Paul Rubens|A Queda dos Condenados": [
+   "Medo",
+   "Pânico",
+   "Angústia"
+  ],
+  "Peter Paul Rubens|O Jardim do Éden e a Queda do Homem": [
+   "Paz",
+   "Encantamento",
+   "Desejo"
+  ],
+  "Peter Paul Rubens|The Origin of the Milky Way": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|O Rapto de Ganímedes": [
+   "Medo",
+   "Desejo"
+  ],
+  "Peter Paul Rubens|Maria de Médici - série": [
+   "Orgulho saudável",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|Retrato de Susanna Lunden": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "Peter Paul Rubens|The Battle of the Amazons": [
+   "Pânico",
+   "Raiva",
+   "Medo"
+  ],
+  "Peter Paul Rubens|The Hippopotamus and Crocodile Hunt": [
+   "Medo",
+   "Coragem"
+  ],
+  "Peter Paul Rubens|Assunção de Maria": [
+   "Encantamento",
+   "Alegria",
+   "Esperança"
+  ],
+  "Peter Paul Rubens|Saturno": [
+   "Medo",
+   "Nojo"
+  ],
+  "Peter Paul Rubens|As consequências da guerra": [
+   "Angústia",
+   "Luto",
+   "Desamparo"
+  ],
+  "Peter Paul Rubens|Susanna and the Elders": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Peter Paul Rubens|The Four Philosophers": [
+   "Luto",
+   "Admiração",
+   "Pertencimento"
+  ],
+  "Peter Paul Rubens|A View of Het Steen in the Early Morning": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Peter Paul Rubens|The Tiger Hunt": [
+   "Medo",
+   "Coragem"
+  ],
+  "Peter Paul Rubens|Minerva Protects Pax from Mars": [
+   "Esperança",
+   "Alívio"
+  ],
+  "Peter Paul Rubens|Perseus Freeing Andromeda": [
+   "Coragem",
+   "Alívio"
+  ],
+  "Peter Paul Rubens|Perseu e Andrômeda": [
+   "Coragem",
+   "Alívio"
+  ],
+  "Peter Paul Rubens|The Disembarkation at Marseilles": [
+   "Orgulho saudável",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|Auto-retrato": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Peter Paul Rubens|O Grande Juízo Final": [
+   "Medo",
+   "Angústia",
+   "Esperança"
+  ],
+  "Peter Paul Rubens|Retrato de Marchesa Brigida Spinola-Doria": [
+   "Admiração"
+  ],
+  "Peter Paul Rubens|The Death of Adonis": [
+   "Luto",
+   "Tristeza"
+  ],
+  "Peter Paul Rubens|Adoração dos Reis Magos [1019]": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|The Fall of Phaeton": [
+   "Pânico",
+   "Medo"
+  ],
+  "Peter Paul Rubens|A Última Ceia": [
+   "Desconfiança",
+   "Angústia",
+   "Tristeza"
+  ],
+  "Peter Paul Rubens|Diana and Callisto": [
+   "Vergonha",
+   "Medo"
+  ],
+  "Peter Paul Rubens|Juno and Argus": [
+   "Luto",
+   "Raiva"
+  ],
+  "Peter Paul Rubens|Daniel in the Lions' Den": [
+   "Medo",
+   "Confiança"
+  ],
+  "Peter Paul Rubens|Os Quatro Continentes": [
+   "Plenitude",
+   "Pertencimento"
+  ],
+  "Peter Paul Rubens|The Union of Earth and Water (Antwerp and the Scheldt)": [
+   "Plenitude",
+   "Esperança"
+  ],
+  "Peter Paul Rubens|Prometheus Bound": [
+   "Angústia",
+   "Impotência",
+   "Desamparo"
+  ],
+  "Peter Paul Rubens|A Transfiguração de Cristo": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "Peter Paul Rubens|Rockox Triptych": [
+   "Esperança",
+   "Confiança"
+  ],
+  "Peter Paul Rubens|Hercules and Omphale": [
+   "Desejo",
+   "Vergonha"
+  ],
+  "Peter Paul Rubens|Self-Portrait in a Circle of Friends in Mantua": [
+   "Pertencimento",
+   "Orgulho saudável"
+  ],
+  "Peter Paul Rubens|Portrait of Helena Fourment with Two of Her Children": [
+   "Ternura",
+   "Amor"
+  ],
+  "Peter Paul Rubens|São Jorge e o dragão": [
+   "Coragem"
+  ],
+  "Peter Paul Rubens|Equestrian Portrait of the Duke of Lerma": [
+   "Orgulho saudável"
+  ],
+  "Peter Paul Rubens|The Lion Hunt": [
+   "Medo",
+   "Coragem"
+  ],
+  "Peter Paul Rubens|Santa Maria Madalena em Êxtase": [
+   "Encantamento",
+   "Alívio"
+  ],
+  "Peter Paul Rubens|Adoração dos Reis Magos [1037]": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|Adoração dos Reis Magos [1038]": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|Ecce Homo": [
+   "Compaixão",
+   "Tristeza"
+  ],
+  "Peter Paul Rubens|A Ressurreição de Cristo": [
+   "Esperança",
+   "Coragem"
+  ],
+  "Peter Paul Rubens|A Deposição": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Peter Paul Rubens|The Peasants Returning From The Fields": [
+   "Paz",
+   "Cansaço"
+  ],
+  "Peter Paul Rubens|Madonna della Vallicella": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Peter Paul Rubens|Feasting and dancing peasants": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Peter Paul Rubens|Landscape with a Rainbow": [
+   "Paz",
+   "Encantamento",
+   "Esperança"
+  ],
+  "Peter Paul Rubens|Two Satyrs": [
+   "Desejo",
+   "Alegria"
+  ],
+  "Peter Paul Rubens|Angelica and the Hermit": [
+   "Desejo",
+   "Vergonha"
+  ],
+  "Peter Paul Rubens|The Feast of Venus": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Peter Paul Rubens|Heraclitus and Democritus": [
+   "Ambivalência",
+   "Melancolia"
+  ],
+  "Peter Paul Rubens|Odysseus on the island of the Phaecians": [
+   "Esperança",
+   "Alívio"
+  ],
+  "Peter Paul Rubens|Landscape with Philemon and Baucis": [
+   "Paz",
+   "Gratidão"
+  ],
+  "Peter Paul Rubens|Helena Fourment with a Carriage": [
+   "Amor",
+   "Alegria"
+  ],
+  "Peter Paul Rubens|Venus and Adonis (Rubens, 1614)": [
+   "Amor",
+   "Ansiedade",
+   "Saudade"
+  ],
+  "Peter Paul Rubens|Baco": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Peter Paul Rubens|Bathsheba at Her Toilet": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Peter Paul Rubens|São Sebastião": [
+   "Coragem",
+   "Compaixão"
+  ],
+  "Peter Paul Rubens|Pallas and Arachne": [
+   "Raiva",
+   "Inveja"
+  ],
+  "Peter Paul Rubens|Santos Domingos e Francisco Salvando o Mundo da Ira de Cristo": [
+   "Medo",
+   "Esperança",
+   "Compaixão"
+  ],
+  "Peter Paul Rubens|Venus Frigida": [
+   "Solidão",
+   "Melancolia"
+  ],
+  "Peter Paul Rubens|São Francisco Recebendo os Estigmas": [
+   "Encantamento",
+   "Compaixão"
+  ],
+  "Peter Paul Rubens|The Brazen Serpent": [
+   "Medo",
+   "Esperança"
+  ],
+  "Peter Paul Rubens|The Dance of the Villagers": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Francisco de Goya|Três de Maio de 1808 em Madrid": [
+   "Medo",
+   "Indignação",
+   "Desamparo"
+  ],
+  "Francisco de Goya|A Maja Nua": [
+   "Desejo"
+  ],
+  "Francisco de Goya|Saturno devorando um filho": [
+   "Medo",
+   "Nojo",
+   "Angústia"
+  ],
+  "Francisco de Goya|Carlos IV e Sua Família": [
+   "Desconfiança",
+   "Ambivalência"
+  ],
+  "Francisco de Goya|A Maja Vestida": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Francisco de Goya|Los Desastres de la Guerra": [
+   "Indignação",
+   "Luto",
+   "Angústia"
+  ],
+  "Francisco de Goya|Los Caprichos": [
+   "Indignação",
+   "Medo"
+  ],
+  "Francisco de Goya|Dois de Maio de 1808 em Madrid": [
+   "Raiva",
+   "Pânico",
+   "Coragem"
+  ],
+  "Francisco de Goya|O Sonho da Razão Produz Monstros": [
+   "Ansiedade",
+   "Medo",
+   "Angústia"
+  ],
+  "Francisco de Goya|O Cão": [
+   "Desamparo",
+   "Solidão",
+   "Angústia"
+  ],
+  "Francisco de Goya|El Aquelarre": [
+   "Medo",
+   "Nojo",
+   "Confusão"
+  ],
+  "Francisco de Goya|La Tauromaquia": [
+   "Medo",
+   "Coragem"
+  ],
+  "Francisco de Goya|El coloso": [
+   "Medo",
+   "Pânico"
+  ],
+  "Francisco de Goya|Manuel Osorio Manrique de Zuñiga (1784–1792)": [
+   "Ternura",
+   "Ansiedade"
+  ],
+  "Francisco de Goya|Retrato de Doña Isabel de Porcel": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|Leiteira de Bordeaux": [
+   "Ternura",
+   "Paz"
+  ],
+  "Francisco de Goya|Atropos": [
+   "Medo",
+   "Angústia"
+  ],
+  "Francisco de Goya|Duelo com mocas": [
+   "Raiva",
+   "Impotência"
+  ],
+  "Francisco de Goya|Boys playing soldiers": [
+   "Alegria"
+  ],
+  "Francisco de Goya|Blind Man's Bluff": [
+   "Alegria"
+  ],
+  "Francisco de Goya|Retrato do Marchioness de Santa Cruz": [
+   "Encantamento"
+  ],
+  "Francisco de Goya|Self-portrait with Dr Arrieta": [
+   "Gratidão",
+   "Compaixão",
+   "Cansaço"
+  ],
+  "Francisco de Goya|A romaria de Santo Isidro": [
+   "Angústia",
+   "Confusão"
+  ],
+  "Francisco de Goya|Countess of Chinchon": [
+   "Melancolia",
+   "Insegurança"
+  ],
+  "Francisco de Goya|The Burial of the Sardine": [
+   "Alegria",
+   "Confusão"
+  ],
+  "Francisco de Goya|O guarda-sol": [
+   "Alegria",
+   "Ternura"
+  ],
+  "Francisco de Goya|Witches' Flight": [
+   "Medo",
+   "Confusão"
+  ],
+  "Francisco de Goya|Truth, Time and History": [
+   "Esperança"
+  ],
+  "Francisco de Goya|Judite e Holofernes": [
+   "Medo",
+   "Coragem"
+  ],
+  "Francisco de Goya|Cristo na Cruz": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Francisco de Goya|Asmodea": [
+   "Medo",
+   "Confusão"
+  ],
+  "Francisco de Goya|The Inquisition Tribunal": [
+   "Medo",
+   "Vergonha",
+   "Indignação"
+  ],
+  "Francisco de Goya|The Madhouse": [
+   "Desamparo",
+   "Angústia",
+   "Compaixão"
+  ],
+  "Francisco de Goya|Família do Pequeno Don Luis": [
+   "Pertencimento"
+  ],
+  "Francisco de Goya|Los Disparates": [
+   "Confusão",
+   "Medo"
+  ],
+  "Francisco de Goya|La Leocadia": [
+   "Melancolia",
+   "Luto"
+  ],
+  "Francisco de Goya|The Black Duchess": [
+   "Orgulho saudável",
+   "Desejo"
+  ],
+  "Francisco de Goya|O Homem Enfeitiçado": [
+   "Medo",
+   "Ansiedade"
+  ],
+  "Francisco de Goya|The Water Bearer": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|Dois velhos comendo sopa": [
+   "Nojo",
+   "Medo"
+  ],
+  "Francisco de Goya|La Tirana": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|The Straw Manikin": [
+   "Alegria"
+  ],
+  "Francisco de Goya|Adoração do Nome de Deus": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Francisco de Goya|Ferdinand Guillemardet": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|The Duke and Duchess of Osuna and their Children": [
+   "Pertencimento",
+   "Ternura"
+  ],
+  "Francisco de Goya|Retrato do Actress Antonia Zarate": [
+   "Admiração"
+  ],
+  "Francisco de Goya|Majas on the Balcony": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "Francisco de Goya|Retrato do Duchess de Alba": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|Retrato de Manuel Godoy": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|Pátio com Lunáticos": [
+   "Desamparo",
+   "Angústia"
+  ],
+  "Francisco de Goya|The Knifegrinder": [
+   "Cansaço"
+  ],
+  "Francisco de Goya|Retrato do Duke de Wellington": [
+   "Cansaço"
+  ],
+  "Francisco de Goya|Retrato de Don Ramón Satué": [
+   "Confiança"
+  ],
+  "Francisco de Goya|Retrato de Doña Antonia Zárate": [
+   "Melancolia"
+  ],
+  "Francisco de Goya|Homens lendo": [
+   "Curiosidade"
+  ],
+  "Francisco de Goya|The Victorious Hannibal Seeing Italy from the Alps for the First Time": [
+   "Admiração",
+   "Coragem"
+  ],
+  "Francisco de Goya|La vendimia": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Francisco de Goya|Pilgrimage to the Fountain of San Isidro": [
+   "Angústia",
+   "Confusão"
+  ],
+  "Francisco de Goya|Man Mocked by Two Women": [
+   "Vergonha",
+   "Rejeição"
+  ],
+  "Francisco de Goya|Allegory of the City of Madrid": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|The Holy Family with Saint Joachim and Saint Anne Before the Eternal Glory": [
+   "Ternura",
+   "Paz"
+  ],
+  "Francisco de Goya|Allegory of Industry": [
+   "Cansaço"
+  ],
+  "Francisco de Goya|El paseo por Andalucía": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Francisco de Goya|Charles IV in his Hunting Clothes": [
+   "Orgulho saudável"
+  ],
+  "Francisco de Goya|A Procession of Flagellants": [
+   "Angústia",
+   "Culpa"
+  ],
+  "Francisco de Goya|Autorretrato na Oficina": [
+   "Orgulho saudável",
+   "Curiosidade"
+  ],
+  "Francisco de Goya|La nevada": [
+   "Cansaço",
+   "Desamparo"
+  ],
+  "Francisco de Goya|Assault of Thieves": [
+   "Medo",
+   "Pânico",
+   "Desamparo"
+  ],
+  "Francisco de Goya|The Meadow of San Isidro": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Francisco de Goya|The Forge": [
+   "Coragem",
+   "Cansaço"
+  ],
+  "Francisco de Goya|The stilts": [
+   "Alegria"
+  ],
+  "Francisco de Goya|Retrato de Gaspar Melchor de Jovellanos": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Francisco de Goya|Still-Life: A Butcher's Counter": [
+   "Nojo",
+   "Melancolia"
+  ],
+  "Francisco de Goya|The Bulls of Bordeaux": [
+   "Medo",
+   "Coragem"
+  ],
+  "Francisco de Goya|St. Francis Borgia Helping a Dying Impenitent": [
+   "Medo",
+   "Compaixão",
+   "Esperança"
+  ],
+  "Francisco de Goya|The Flower Girls or Spring": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Francisco de Goya|Cat fight": [
+   "Raiva"
+  ],
+  "Francisco de Goya|Summer": [
+   "Alegria",
+   "Cansaço"
+  ],
+  "Francisco de Goya|Life of the Virgin": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "Francisco de Goya|O Sabá das Bruxas": [
+   "Medo",
+   "Nojo",
+   "Indignação"
+  ],
+  "Henry Füssli|O Pesadelo": [
+   "Medo",
+   "Pânico",
+   "Desejo"
+  ],
+  "Henry Füssli|Thor Battering the Midgard Serpent": [
+   "Coragem",
+   "Raiva"
+  ],
+  "Henry Füssli|Titania and Bottom": [
+   "Encantamento",
+   "Confusão"
+  ],
+  "Henry Füssli|The Vision of Catherine of Aragon": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Henry Füssli|Dido": [
+   "Luto",
+   "Desamparo",
+   "Rejeição"
+  ],
+  "Henry Füssli|Lady Macbeth Seizing the Daggers": [
+   "Culpa",
+   "Medo",
+   "Angústia"
+  ],
+  "Henry Füssli|The sleepwalking Lady Macbeth": [
+   "Culpa",
+   "Angústia",
+   "Arrependimento"
+  ],
+  "Henry Füssli|Bodmer und Füssli vor der Büste Homers": [
+   "Admiração"
+  ],
+  "Henry Füssli|The Oath on the Rütli": [
+   "Coragem",
+   "Pertencimento",
+   "Confiança"
+  ],
+  "Henry Füssli|The Night-Hag Visiting Lapland Witches": [
+   "Medo",
+   "Nojo"
+  ],
+  "Henry Füssli|Falstaff in the Laundry Basket": [
+   "Vergonha",
+   "Alegria"
+  ],
+  "Henry Füssli|The Artist's Despair Before the Grandeur of Ancient Ruins": [
+   "Impotência",
+   "Melancolia",
+   "Angústia"
+  ],
+  "Henry Füssli|The Nightmare": [
+   "Medo",
+   "Pânico"
+  ],
+  "Henry Füssli|Silence": [
+   "Vazio",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Henry Füssli|Titania, Bottom and the Fairies": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Henry Füssli|Portrait of a Lady": [],
+  "Henry Füssli|The Dream of Belinda": [
+   "Encantamento"
+  ],
+  "Henry Füssli|The Shepherd's Dream": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Henry Füssli|Percival Delivering Belisane from the Enchantment of Urma": [
+   "Coragem",
+   "Alívio"
+  ],
+  "Henry Füssli|Lycidas": [
+   "Luto",
+   "Melancolia"
+  ],
+  "Henry Füssli|Milton Dictating to His Daughter": [
+   "Admiração"
+  ],
+  "Henry Füssli|Theodore Meets in the Wood the Spectre of His Ancestor Guido Cavalcanti": [
+   "Medo",
+   "Pânico"
+  ],
+  "Henry Füssli|Britomart Delivering Amoretta from the Enchantment of Busirane": [
+   "Coragem",
+   "Alívio"
+  ],
+  "Henry Füssli|Christ Disappearing at Emmaus": [
+   "Surpresa",
+   "Saudade"
+  ],
+  "Henry Füssli|Psyche, Unperturbed, Passing the Fates": [
+   "Coragem"
+  ],
+  "Henry Füssli|A Scene from 'The Wife of Bath's Tale' (from Geoffrey Chaucer's, 'Canterbury Tales') (recto); Falstaff in the Laundry Basket mocked by Five Women (?) (verso)": [
+   "Curiosidade"
+  ],
+  "Henry Füssli|Laying Nude and piano player": [
+   "Desejo"
+  ],
+  "Henry Füssli|Portrait of Magdalena Hess from Zurich": [],
+  "Henry Füssli|Julia Appearing to Pompey in a Dream": [
+   "Medo",
+   "Luto"
+  ],
+  "Henry Füssli|Danaë and Perseus on Seriphos (?)": [
+   "Desamparo",
+   "Medo"
+  ],
+  "Henry Füssli|Macbeth, Banquo and the Witches (from William Shakespeare's 'Macbeth', Act I, sc.iii)": [
+   "Medo",
+   "Desconfiança"
+  ],
+  "Henry Füssli|Oedipus Cursing His Son, Polynices": [
+   "Raiva",
+   "Ressentimento",
+   "Rejeição"
+  ],
+  "Henry Füssli|Hero, Ursula and Beatrice": [
+   "Curiosidade",
+   "Alegria"
+  ],
+  "Henry Füssli|Teiresias Foretells the Future to Odysseus": [
+   "Curiosidade",
+   "Medo"
+  ],
+  "Henry Füssli|Tiresias appears to Ulysses during the sacrifice": [
+   "Medo",
+   "Curiosidade"
+  ],
+  "Henry Füssli|The Return of Milton's Wife": [
+   "Alívio",
+   "Arrependimento"
+  ],
+  "Henry Füssli|Milton When a Boy Instructed by His Mother": [
+   "Ternura"
+  ],
+  "Henry Füssli|The Infant Shakespeare between Tragedy and Comedy": [
+   "Ambivalência"
+  ],
+  "Henry Füssli|The Fire King": [
+   "Medo"
+  ],
+  "Henry Füssli|Friar Puck": [
+   "Alegria"
+  ],
+  "Henry Füssli|Albemarle Street, London": [],
+  "Henry Füssli|The Dream of Queen Katherine (from William Shakespeare's 'Henry VIII', Act IV, Scene 2) (fragment)": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Henry Füssli|The Tempest": [
+   "Medo",
+   "Encantamento"
+  ],
+  "Henry Füssli|Retrato de Maria Hess": [],
+  "Henry Füssli|The Macklin Bible -- St. John's Vision": [
+   "Encantamento",
+   "Medo"
+  ],
+  "Henry Füssli|An Old Man Murdered by Three Younger Men": [
+   "Medo",
+   "Indignação"
+  ],
+  "Henry Füssli|Ariel": [
+   "Encantamento"
+  ],
+  "Henry Füssli|Satan and Death with Sin Intervening": [
+   "Medo",
+   "Raiva"
+  ],
+  "Henry Füssli|Sketch for \"Oath on the Rütli,\" Female Figure (verso)": [],
+  "Henry Füssli|Head of a Damned Soul from Dante's \"Inferno,\" (verso)": [
+   "Angústia",
+   "Medo"
+  ],
+  "Henry Füssli|Tekemessa and Eurysake": [
+   "Luto",
+   "Medo"
+  ],
+  "Henry Füssli|The Mandrake: a Charm": [
+   "Medo"
+  ],
+  "William Blake|O ancião de dias": [
+   "Admiração",
+   "Desconfiança"
+  ],
+  "William Blake|Canções de Inocência e de Experiência": [
+   "Ambivalência",
+   "Encantamento"
+  ],
+  "William Blake|Newton": [
+   "Curiosidade",
+   "Solidão"
+  ],
+  "William Blake|The Great Red Dragon paintings": [
+   "Medo"
+  ],
+  "William Blake|O Fantasma de uma Pulga": [
+   "Nojo",
+   "Medo"
+  ],
+  "William Blake|Pity": [
+   "Compaixão",
+   "Tristeza",
+   "Desamparo"
+  ]
+ },
+ "indice": {
+  "Diego Velázquez|Retrato de Philip IV em Fraga": 901,
+  "Diego Velázquez|Portrait of Maria Anna of Spain, Queen of Hungary (1606-1646)": 902,
+  "Diego Velázquez|Retrato de Juan Martínez Montañés": 903,
+  "Diego Velázquez|Kitchen Scene": 904,
+  "Diego Velázquez|Female Figure (Sibyl with Tabula Rasa)": 905,
+  "Diego Velázquez|Equestrian Portrait of Elisabeth of France": 906,
+  "Diego Velázquez|Retrato do Jester Calabazas": 907,
+  "Diego Velázquez|Felipe IV, caçador": 908,
+  "Diego Velázquez|Retrato do Infante Don Carlos": 909,
+  "Diego Velázquez|Cardinal-Infante Ferdinand of Austria, in Hunting Dress": 910,
+  "Diego Velázquez|The Immaculate Conception": 911,
+  "Diego Velázquez|Kitchen Scene with the Supper in Emmaus": 912,
+  "Diego Velázquez|Retrato Equestre de Margarita da Áustria": 913,
+  "Diego Velázquez|Equestrian Portrait of Philip III": 914,
+  "Diego Velázquez|Portrait of a Man": 915,
+  "Diego Velázquez|Retrato de Don Pedro de Barberana": 916,
+  "Diego Velázquez|Retrato da Freira Jerónima de la Fuente": 917,
+  "Diego Velázquez|Saint Anthony Abbot and St. Paul, the first hermit": 918,
+  "Diego Velázquez|Philip IV in black suit": 919,
+  "Diego Velázquez|Infanta Margarida em vestido branco": 920,
+  "Diego Velázquez|Saint John the Evangelist on the Island of Patmos": 921,
+  "Diego Velázquez|Autorretrato": 922,
+  "Diego Velázquez|Aesop": 923,
+  "Diego Velázquez|Mercury and Argus": 924,
+  "Diego Velázquez|Head of a Man in Profile": 925,
+  "Diego Velázquez|Retrato de Ferdinando Brandani": 926,
+  "Diego Velázquez|Menippus": 927,
+  "Diego Velázquez|Two Young Men Eating at a Humble Table": 928,
+  "Diego Velázquez|Portrait of Duke Francesco I d'Este": 929,
+  "Diego Velázquez|Philip IV in old age": 930,
+  "Diego Velázquez|Christ contemplated by the Christian Soul": 931,
+  "Diego Velázquez|Crucifixion of Christ": 932,
+  "Diego Velázquez|Cabeça de a Stag": 933,
+  "Georges de La Tour|Magdalene with the Smoking Flame": 934,
+  "Georges de La Tour|Joseph the Carpenter": 935,
+  "Georges de La Tour|The Cheat with the Ace of Diamonds": 936,
+  "Georges de La Tour|A advinha": 937,
+  "Georges de La Tour|Madalena penitente": 938,
+  "Georges de La Tour|The Repentant Magdalen": 939,
+  "Georges de La Tour|Saint Sebastian Attended by Saint Irene": 940,
+  "Georges de La Tour|The Newborn": 941,
+  "Georges de La Tour|The Dream of Saint Joseph": 942,
+  "Georges de La Tour|A adoração dos pastores": 943,
+  "Georges de La Tour|Woman Catching Fleas": 944,
+  "Georges de La Tour|The Musicians' Brawl": 945,
+  "Georges de La Tour|Job Mocked by his Wife": 946,
+  "Georges de La Tour|The Hurdy-gurdy Player or The Hurdy-gurdy Player With A Fly": 947,
+  "Georges de La Tour|Magdalen with the Smoking Flame": 948,
+  "Georges de La Tour|Peasant couple eating peas": 949,
+  "Georges de La Tour|St Thomas": 950,
+  "Georges de La Tour|The Penitent St Jerome": 951,
+  "Georges de La Tour|The Denial of Saint Peter": 952,
+  "Georges de La Tour|The Apostles of Albi": 953,
+  "Georges de La Tour|The Hurdy-Gurdy Player with a Dog": 954,
+  "Georges de La Tour|The Dice Players": 955,
+  "Georges de La Tour|Smoker": 956,
+  "Georges de La Tour|A Girl Blowing on a Brazier": 957,
+  "Georges de La Tour|The Cheat with the Ace of Clubs": 958,
+  "Georges de La Tour|Saint Peter Repentant": 959,
+  "Georges de La Tour|Saint John the Baptist in the Desert": 960,
+  "Georges de La Tour|Saint Philip": 961,
+  "Georges de La Tour|Saint Jude the Apostle": 962,
+  "Georges de La Tour|Jacob": 963,
+  "Georges de La Tour|The Blind Hurdy-Gurdy Player": 964,
+  "Georges de La Tour|The money paid": 965,
+  "Georges de La Tour|Paintings of penitent Magdalene by La Tour": 966,
+  "Georges de La Tour|Boy blowing into a lamp": 967,
+  "Georges de La Tour|Old Woman": 968,
+  "Georges de La Tour|Saint Jerome reading a letter": 969,
+  "Georges de La Tour|The Hurdy-gurdy Player": 970,
+  "Georges de La Tour|Old Man": 971,
+  "Georges de La Tour|The Education of the Virgin": 972,
+  "Georges de La Tour|Diogenes": 973,
+  "Georges de La Tour|The Repentant Magdalene": 974,
+  "Georges de La Tour|São Jerônimo": 975,
+  "Georges de La Tour|Saint Sebastian Nursed by Saint Irene": 976,
+  "Georges de La Tour|Saint Sebastian Tended by Irene": 977,
+  "Georges de La Tour|Young Virgin Mary": 978,
+  "Georges de La Tour|The Image of Saint Alexis": 979,
+  "Georges de La Tour|The Young Singer": 980,
+  "Georges de La Tour|Philip the Apostle": 981,
+  "Georges de La Tour|Saint Anne with the Infant Jesus": 982,
+  "Peter Paul Rubens|A Elevação da Cruz": 983,
+  "Peter Paul Rubens|The Rape of the Daughters of Leucippus": 984,
+  "Peter Paul Rubens|A descida da luz": 985,
+  "Peter Paul Rubens|As três Graças": 986,
+  "Peter Paul Rubens|Rubens e Isabella Brant no caramanchão de madressilva": 987,
+  "Peter Paul Rubens|Sansão e Dalila": 988,
+  "Peter Paul Rubens|Massacre dos Inocentes": 989,
+  "Peter Paul Rubens|Histórias da fundação de Roma": 990,
+  "Peter Paul Rubens|The Judgement of Paris": 991,
+  "Peter Paul Rubens|Cabeça de Medusa": 992,
+  "Peter Paul Rubens|Adão e Eva": 993,
+  "Peter Paul Rubens|Helena Fourment in a Fur Robe": 994,
+  "Peter Paul Rubens|The Garden of Love": 995,
+  "Peter Paul Rubens|A Queda dos Condenados": 996,
+  "Peter Paul Rubens|O Jardim do Éden e a Queda do Homem": 997,
+  "Peter Paul Rubens|The Origin of the Milky Way": 998,
+  "Peter Paul Rubens|O Rapto de Ganímedes": 999,
+  "Peter Paul Rubens|Maria de Médici - série": 1000,
+  "Peter Paul Rubens|Retrato de Susanna Lunden": 1001,
+  "Peter Paul Rubens|The Battle of the Amazons": 1002,
+  "Peter Paul Rubens|The Hippopotamus and Crocodile Hunt": 1003,
+  "Peter Paul Rubens|Assunção de Maria": 1004,
+  "Peter Paul Rubens|Saturno": 1005,
+  "Peter Paul Rubens|As consequências da guerra": 1006,
+  "Peter Paul Rubens|Susanna and the Elders": 1007,
+  "Peter Paul Rubens|The Four Philosophers": 1008,
+  "Peter Paul Rubens|A View of Het Steen in the Early Morning": 1009,
+  "Peter Paul Rubens|The Tiger Hunt": 1010,
+  "Peter Paul Rubens|Minerva Protects Pax from Mars": 1011,
+  "Peter Paul Rubens|Perseus Freeing Andromeda": 1012,
+  "Peter Paul Rubens|Perseu e Andrômeda": 1013,
+  "Peter Paul Rubens|The Disembarkation at Marseilles": 1014,
+  "Peter Paul Rubens|Auto-retrato": 1015,
+  "Peter Paul Rubens|O Grande Juízo Final": 1016,
+  "Peter Paul Rubens|Retrato de Marchesa Brigida Spinola-Doria": 1017,
+  "Peter Paul Rubens|The Death of Adonis": 1018,
+  "Peter Paul Rubens|Adoração dos Reis Magos [1019]": 1019,
+  "Peter Paul Rubens|The Fall of Phaeton": 1020,
+  "Peter Paul Rubens|A Última Ceia": 1021,
+  "Peter Paul Rubens|Diana and Callisto": 1022,
+  "Peter Paul Rubens|Juno and Argus": 1023,
+  "Peter Paul Rubens|Daniel in the Lions' Den": 1024,
+  "Peter Paul Rubens|Os Quatro Continentes": 1025,
+  "Peter Paul Rubens|The Union of Earth and Water (Antwerp and the Scheldt)": 1026,
+  "Peter Paul Rubens|Prometheus Bound": 1027,
+  "Peter Paul Rubens|A Transfiguração de Cristo": 1028,
+  "Peter Paul Rubens|Rockox Triptych": 1029,
+  "Peter Paul Rubens|Hercules and Omphale": 1030,
+  "Peter Paul Rubens|Self-Portrait in a Circle of Friends in Mantua": 1031,
+  "Peter Paul Rubens|Portrait of Helena Fourment with Two of Her Children": 1032,
+  "Peter Paul Rubens|São Jorge e o dragão": 1033,
+  "Peter Paul Rubens|Equestrian Portrait of the Duke of Lerma": 1034,
+  "Peter Paul Rubens|The Lion Hunt": 1035,
+  "Peter Paul Rubens|Santa Maria Madalena em Êxtase": 1036,
+  "Peter Paul Rubens|Adoração dos Reis Magos [1037]": 1037,
+  "Peter Paul Rubens|Adoração dos Reis Magos [1038]": 1038,
+  "Peter Paul Rubens|Ecce Homo": 1039,
+  "Peter Paul Rubens|A Ressurreição de Cristo": 1040,
+  "Peter Paul Rubens|A Deposição": 1041,
+  "Peter Paul Rubens|The Peasants Returning From The Fields": 1042,
+  "Peter Paul Rubens|Madonna della Vallicella": 1043,
+  "Peter Paul Rubens|Feasting and dancing peasants": 1044,
+  "Peter Paul Rubens|Landscape with a Rainbow": 1045,
+  "Peter Paul Rubens|Two Satyrs": 1046,
+  "Peter Paul Rubens|Angelica and the Hermit": 1047,
+  "Peter Paul Rubens|The Feast of Venus": 1048,
+  "Peter Paul Rubens|Heraclitus and Democritus": 1049,
+  "Peter Paul Rubens|Odysseus on the island of the Phaecians": 1050,
+  "Peter Paul Rubens|Landscape with Philemon and Baucis": 1051,
+  "Peter Paul Rubens|Helena Fourment with a Carriage": 1052,
+  "Peter Paul Rubens|Venus and Adonis (Rubens, 1614)": 1053,
+  "Peter Paul Rubens|Baco": 1054,
+  "Peter Paul Rubens|Bathsheba at Her Toilet": 1055,
+  "Peter Paul Rubens|São Sebastião": 1056,
+  "Peter Paul Rubens|Pallas and Arachne": 1057,
+  "Peter Paul Rubens|Santos Domingos e Francisco Salvando o Mundo da Ira de Cristo": 1058,
+  "Peter Paul Rubens|Venus Frigida": 1059,
+  "Peter Paul Rubens|São Francisco Recebendo os Estigmas": 1060,
+  "Peter Paul Rubens|The Brazen Serpent": 1061,
+  "Peter Paul Rubens|The Dance of the Villagers": 1062,
+  "Francisco de Goya|Três de Maio de 1808 em Madrid": 1063,
+  "Francisco de Goya|A Maja Nua": 1064,
+  "Francisco de Goya|Saturno devorando um filho": 1065,
+  "Francisco de Goya|Carlos IV e Sua Família": 1066,
+  "Francisco de Goya|A Maja Vestida": 1067,
+  "Francisco de Goya|Los Desastres de la Guerra": 1068,
+  "Francisco de Goya|Los Caprichos": 1069,
+  "Francisco de Goya|Dois de Maio de 1808 em Madrid": 1070,
+  "Francisco de Goya|O Sonho da Razão Produz Monstros": 1071,
+  "Francisco de Goya|O Cão": 1072,
+  "Francisco de Goya|El Aquelarre": 1073,
+  "Francisco de Goya|La Tauromaquia": 1074,
+  "Francisco de Goya|El coloso": 1075,
+  "Francisco de Goya|Manuel Osorio Manrique de Zuñiga (1784–1792)": 1076,
+  "Francisco de Goya|Retrato de Doña Isabel de Porcel": 1077,
+  "Francisco de Goya|Leiteira de Bordeaux": 1078,
+  "Francisco de Goya|Atropos": 1079,
+  "Francisco de Goya|Duelo com mocas": 1080,
+  "Francisco de Goya|Boys playing soldiers": 1081,
+  "Francisco de Goya|Blind Man's Bluff": 1082,
+  "Francisco de Goya|Retrato do Marchioness de Santa Cruz": 1083,
+  "Francisco de Goya|Self-portrait with Dr Arrieta": 1084,
+  "Francisco de Goya|A romaria de Santo Isidro": 1085,
+  "Francisco de Goya|Countess of Chinchon": 1086,
+  "Francisco de Goya|The Burial of the Sardine": 1087,
+  "Francisco de Goya|O guarda-sol": 1088,
+  "Francisco de Goya|Witches' Flight": 1089,
+  "Francisco de Goya|Truth, Time and History": 1090,
+  "Francisco de Goya|Judite e Holofernes": 1091,
+  "Francisco de Goya|Cristo na Cruz": 1092,
+  "Francisco de Goya|Asmodea": 1093,
+  "Francisco de Goya|The Inquisition Tribunal": 1094,
+  "Francisco de Goya|The Madhouse": 1095,
+  "Francisco de Goya|Família do Pequeno Don Luis": 1096,
+  "Francisco de Goya|Los Disparates": 1097,
+  "Francisco de Goya|La Leocadia": 1098,
+  "Francisco de Goya|The Black Duchess": 1099,
+  "Francisco de Goya|O Homem Enfeitiçado": 1100,
+  "Francisco de Goya|The Water Bearer": 1101,
+  "Francisco de Goya|Dois velhos comendo sopa": 1102,
+  "Francisco de Goya|La Tirana": 1103,
+  "Francisco de Goya|The Straw Manikin": 1104,
+  "Francisco de Goya|Adoração do Nome de Deus": 1105,
+  "Francisco de Goya|Ferdinand Guillemardet": 1106,
+  "Francisco de Goya|The Duke and Duchess of Osuna and their Children": 1107,
+  "Francisco de Goya|Retrato do Actress Antonia Zarate": 1108,
+  "Francisco de Goya|Majas on the Balcony": 1109,
+  "Francisco de Goya|Retrato do Duchess de Alba": 1110,
+  "Francisco de Goya|Retrato de Manuel Godoy": 1111,
+  "Francisco de Goya|Pátio com Lunáticos": 1112,
+  "Francisco de Goya|The Knifegrinder": 1113,
+  "Francisco de Goya|Retrato do Duke de Wellington": 1114,
+  "Francisco de Goya|Retrato de Don Ramón Satué": 1115,
+  "Francisco de Goya|Retrato de Doña Antonia Zárate": 1116,
+  "Francisco de Goya|Homens lendo": 1117,
+  "Francisco de Goya|The Victorious Hannibal Seeing Italy from the Alps for the First Time": 1118,
+  "Francisco de Goya|La vendimia": 1119,
+  "Francisco de Goya|Pilgrimage to the Fountain of San Isidro": 1120,
+  "Francisco de Goya|Man Mocked by Two Women": 1121,
+  "Francisco de Goya|Allegory of the City of Madrid": 1122,
+  "Francisco de Goya|The Holy Family with Saint Joachim and Saint Anne Before the Eternal Glory": 1123,
+  "Francisco de Goya|Allegory of Industry": 1124,
+  "Francisco de Goya|El paseo por Andalucía": 1125,
+  "Francisco de Goya|Charles IV in his Hunting Clothes": 1126,
+  "Francisco de Goya|A Procession of Flagellants": 1127,
+  "Francisco de Goya|Autorretrato na Oficina": 1128,
+  "Francisco de Goya|La nevada": 1129,
+  "Francisco de Goya|Assault of Thieves": 1130,
+  "Francisco de Goya|The Meadow of San Isidro": 1131,
+  "Francisco de Goya|The Forge": 1132,
+  "Francisco de Goya|The stilts": 1133,
+  "Francisco de Goya|Retrato de Gaspar Melchor de Jovellanos": 1134,
+  "Francisco de Goya|Still-Life: A Butcher's Counter": 1135,
+  "Francisco de Goya|The Bulls of Bordeaux": 1136,
+  "Francisco de Goya|St. Francis Borgia Helping a Dying Impenitent": 1137,
+  "Francisco de Goya|The Flower Girls or Spring": 1138,
+  "Francisco de Goya|Cat fight": 1139,
+  "Francisco de Goya|Summer": 1140,
+  "Francisco de Goya|Life of the Virgin": 1141,
+  "Francisco de Goya|O Sabá das Bruxas": 1142,
+  "Henry Füssli|O Pesadelo": 1143,
+  "Henry Füssli|Thor Battering the Midgard Serpent": 1144,
+  "Henry Füssli|Titania and Bottom": 1145,
+  "Henry Füssli|The Vision of Catherine of Aragon": 1146,
+  "Henry Füssli|Dido": 1147,
+  "Henry Füssli|Lady Macbeth Seizing the Daggers": 1148,
+  "Henry Füssli|The sleepwalking Lady Macbeth": 1149,
+  "Henry Füssli|Bodmer und Füssli vor der Büste Homers": 1150,
+  "Henry Füssli|The Oath on the Rütli": 1151,
+  "Henry Füssli|The Night-Hag Visiting Lapland Witches": 1152,
+  "Henry Füssli|Falstaff in the Laundry Basket": 1153,
+  "Henry Füssli|The Artist's Despair Before the Grandeur of Ancient Ruins": 1154,
+  "Henry Füssli|The Nightmare": 1155,
+  "Henry Füssli|Silence": 1156,
+  "Henry Füssli|Titania, Bottom and the Fairies": 1157,
+  "Henry Füssli|Portrait of a Lady": 1158,
+  "Henry Füssli|The Dream of Belinda": 1159,
+  "Henry Füssli|The Shepherd's Dream": 1160,
+  "Henry Füssli|Percival Delivering Belisane from the Enchantment of Urma": 1161,
+  "Henry Füssli|Lycidas": 1162,
+  "Henry Füssli|Milton Dictating to His Daughter": 1163,
+  "Henry Füssli|Theodore Meets in the Wood the Spectre of His Ancestor Guido Cavalcanti": 1164,
+  "Henry Füssli|Britomart Delivering Amoretta from the Enchantment of Busirane": 1165,
+  "Henry Füssli|Christ Disappearing at Emmaus": 1166,
+  "Henry Füssli|Psyche, Unperturbed, Passing the Fates": 1167,
+  "Henry Füssli|A Scene from 'The Wife of Bath's Tale' (from Geoffrey Chaucer's, 'Canterbury Tales') (recto); Falstaff in the Laundry Basket mocked by Five Women (?) (verso)": 1168,
+  "Henry Füssli|Laying Nude and piano player": 1169,
+  "Henry Füssli|Portrait of Magdalena Hess from Zurich": 1170,
+  "Henry Füssli|Julia Appearing to Pompey in a Dream": 1171,
+  "Henry Füssli|Danaë and Perseus on Seriphos (?)": 1172,
+  "Henry Füssli|Macbeth, Banquo and the Witches (from William Shakespeare's 'Macbeth', Act I, sc.iii)": 1173,
+  "Henry Füssli|Oedipus Cursing His Son, Polynices": 1174,
+  "Henry Füssli|Hero, Ursula and Beatrice": 1175,
+  "Henry Füssli|Teiresias Foretells the Future to Odysseus": 1176,
+  "Henry Füssli|Tiresias appears to Ulysses during the sacrifice": 1177,
+  "Henry Füssli|The Return of Milton's Wife": 1178,
+  "Henry Füssli|Milton When a Boy Instructed by His Mother": 1179,
+  "Henry Füssli|The Infant Shakespeare between Tragedy and Comedy": 1180,
+  "Henry Füssli|The Fire King": 1181,
+  "Henry Füssli|Friar Puck": 1182,
+  "Henry Füssli|Albemarle Street, London": 1183,
+  "Henry Füssli|The Dream of Queen Katherine (from William Shakespeare's 'Henry VIII', Act IV, Scene 2) (fragment)": 1184,
+  "Henry Füssli|The Tempest": 1185,
+  "Henry Füssli|Retrato de Maria Hess": 1186,
+  "Henry Füssli|The Macklin Bible -- St. John's Vision": 1187,
+  "Henry Füssli|An Old Man Murdered by Three Younger Men": 1188,
+  "Henry Füssli|Ariel": 1189,
+  "Henry Füssli|Satan and Death with Sin Intervening": 1190,
+  "Henry Füssli|Sketch for \"Oath on the Rütli,\" Female Figure (verso)": 1191,
+  "Henry Füssli|Head of a Damned Soul from Dante's \"Inferno,\" (verso)": 1192,
+  "Henry Füssli|Tekemessa and Eurysake": 1193,
+  "Henry Füssli|The Mandrake: a Charm": 1194,
+  "William Blake|O ancião de dias": 1195,
+  "William Blake|Canções de Inocência e de Experiência": 1196,
+  "William Blake|Newton": 1197,
+  "William Blake|The Great Red Dragon paintings": 1198,
+  "William Blake|O Fantasma de uma Pulga": 1199,
+  "William Blake|Pity": 1200
+ }
+}

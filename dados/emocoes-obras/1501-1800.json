@@ -1,0 +1,1380 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  1501,
+  1800
+ ],
+ "emocoes": {
+  "Eugène Delacroix|Heliodorus Driven from the Temple": [
+   "Indignação",
+   "Medo",
+   "Surpresa"
+  ],
+  "Eugène Delacroix|Shipwreck on the Coast": [
+   "Medo",
+   "Desamparo",
+   "Angústia"
+  ],
+  "Eugène Delacroix|Étude d'après le modèle Aspasie": [],
+  "Eugène Delacroix|Tigre attaquant un cheval sauvage": [
+   "Medo",
+   "Pânico"
+  ],
+  "Théodore Géricault|A Balsa da Medusa": [
+   "Desamparo",
+   "Angústia",
+   "Esperança"
+  ],
+  "Théodore Géricault|The 1821 Derby at Epsom": [
+   "Admiração",
+   "Alegria"
+  ],
+  "Théodore Géricault|Retrato de Kleptomaniac": [
+   "Melancolia",
+   "Compaixão"
+  ],
+  "Théodore Géricault|The Charging Chasseur": [
+   "Coragem",
+   "Orgulho saudável"
+  ],
+  "Théodore Géricault|The Woman with a Gambling Mania": [
+   "Melancolia",
+   "Compaixão",
+   "Solidão"
+  ],
+  "Théodore Géricault|The Wounded Cuirassier": [
+   "Cansaço",
+   "Melancolia",
+   "Impotência"
+  ],
+  "Théodore Géricault|Insane Woman": [
+   "Compaixão",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Théodore Géricault|The Plaster Kiln": [
+   "Cansaço",
+   "Melancolia"
+  ],
+  "Théodore Géricault|Cabeças cortadas": [
+   "Medo",
+   "Nojo",
+   "Luto"
+  ],
+  "Théodore Géricault|Head of a white horse": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Gray Horse": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Cheval attaqué par un lion": [
+   "Medo",
+   "Pânico"
+  ],
+  "Théodore Géricault|Riderless Horse Race": [
+   "Coragem",
+   "Admiração"
+  ],
+  "Théodore Géricault|Cheval Cabré au Tapis de Selle Rouge": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Deux chevaux de poste à la porte d'une écurie": [
+   "Cansaço",
+   "Paz"
+  ],
+  "Théodore Géricault|Cheval turc dans une écurie": [
+   "Paz"
+  ],
+  "Théodore Géricault|Entardecer: paisagem com um aqueduto": [
+   "Paz",
+   "Melancolia"
+  ],
+  "Théodore Géricault|Head of a lion": [
+   "Admiração"
+  ],
+  "Théodore Géricault|The Melancholic Man": [
+   "Melancolia",
+   "Tristeza"
+  ],
+  "Théodore Géricault|A Horse frightened by Lightning": [
+   "Medo",
+   "Pânico"
+  ],
+  "Théodore Géricault|Man with Delusions of Military Command": [
+   "Compaixão",
+   "Confusão",
+   "Melancolia"
+  ],
+  "Théodore Géricault|Cheval brun à l'écurie": [
+   "Paz"
+  ],
+  "Théodore Géricault|Retrato de Louise Vernet": [
+   "Ternura"
+  ],
+  "Théodore Géricault|Scène du déluge": [
+   "Pânico",
+   "Desamparo",
+   "Medo"
+  ],
+  "Théodore Géricault|Riderless Racers at Rome": [
+   "Admiração",
+   "Coragem"
+  ],
+  "Théodore Géricault|Course de Chevaux montés allant à gauche, au moment du départ": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Cinq chevaux vus par la croupe": [
+   "Paz"
+  ],
+  "Théodore Géricault|Cheval gris au râtelier": [
+   "Paz"
+  ],
+  "Théodore Géricault|Spanish horse in a stable": [
+   "Paz"
+  ],
+  "Théodore Géricault|Study of Feet and Hands": [],
+  "Théodore Géricault|Alfred Dedreux (1810–1860) as a Child": [
+   "Ternura"
+  ],
+  "Théodore Géricault|Portrait of an artist in his studio": [
+   "Melancolia",
+   "Curiosidade"
+  ],
+  "Théodore Géricault|Study of a Model": [],
+  "Théodore Géricault|Retrato de um homem": [],
+  "Théodore Géricault|Alexandre Colin": [],
+  "Théodore Géricault|Un carabinier, vu à mi-corps": [
+   "Orgulho saudável"
+  ],
+  "Théodore Géricault|Étude de bras et de main": [],
+  "Théodore Géricault|La tempête ou L'épave": [
+   "Medo",
+   "Desamparo"
+  ],
+  "Théodore Géricault|Cuirassier blessé": [
+   "Impotência",
+   "Cansaço",
+   "Melancolia"
+  ],
+  "Théodore Géricault|Head of a Guillotined Man": [
+   "Luto",
+   "Medo",
+   "Nojo"
+  ],
+  "Théodore Géricault|Course de chevaux libres à Rome": [
+   "Admiração",
+   "Coragem"
+  ],
+  "Théodore Géricault|Horse Market: Five Horses at the Stake": [],
+  "Théodore Géricault|A Charge of Cuirassiers": [
+   "Coragem",
+   "Medo"
+  ],
+  "Théodore Géricault|Chat mort": [
+   "Luto",
+   "Tristeza"
+  ],
+  "Théodore Géricault|Lion in Repose": [
+   "Paz"
+  ],
+  "Théodore Géricault|Lions in a Mountainous Landscape": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Retrato de Zoë Elmore": [],
+  "Théodore Géricault|The Old Italian Woman": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "Théodore Géricault|Horsewoman": [
+   "Orgulho saudável"
+  ],
+  "Théodore Géricault|Roman farmer holding a child in his arms": [
+   "Ternura",
+   "Amor"
+  ],
+  "Théodore Géricault|Un cheval attelé à un chariot": [
+   "Cansaço"
+  ],
+  "Théodore Géricault|Le Cheval du Plâtrier": [
+   "Cansaço"
+  ],
+  "Théodore Géricault|Chevaux de ferme": [
+   "Paz"
+  ],
+  "Théodore Géricault|Chevaux conduits à la foire": [],
+  "Théodore Géricault|Deux Chevaux promenés par un Jockey": [],
+  "Théodore Géricault|Cheval Anglais": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Cheval anglais monté par un Jockey": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Cheval noir attaché dans une écurie": [
+   "Paz"
+  ],
+  "Théodore Géricault|Chevaux conduits à l'écorcheur": [
+   "Tristeza",
+   "Compaixão",
+   "Cansaço"
+  ],
+  "Théodore Géricault|Vieux cheval à la porte d'une auberge": [
+   "Cansaço",
+   "Melancolia"
+  ],
+  "Théodore Géricault|Cheval de Mecklembourg": [
+   "Admiração"
+  ],
+  "Théodore Géricault|Horses Going to a Fair": [],
+  "John Everett Millais|Ofélia": [
+   "Luto",
+   "Melancolia",
+   "Tristeza"
+  ],
+  "John Everett Millais|The Blind Girl": [
+   "Compaixão",
+   "Encantamento",
+   "Esperança"
+  ],
+  "John Everett Millais|Christ in the House of His Parents": [
+   "Ternura",
+   "Compaixão",
+   "Amor"
+  ],
+  "John Everett Millais|Isabella": [
+   "Desejo",
+   "Amor",
+   "Ressentimento"
+  ],
+  "John Everett Millais|Autumn Leaves": [
+   "Melancolia",
+   "Nostalgia"
+  ],
+  "John Everett Millais|Mariana": [
+   "Solidão",
+   "Tédio",
+   "Desejo"
+  ],
+  "John Everett Millais|The Order of Release": [
+   "Alívio",
+   "Amor",
+   "Confiança"
+  ],
+  "John Everett Millais|The Black Brunswicker": [
+   "Amor",
+   "Angústia",
+   "Saudade"
+  ],
+  "John Everett Millais|The Vale of Rest": [
+   "Melancolia",
+   "Luto"
+  ],
+  "John Everett Millais|Bubbles": [
+   "Ternura",
+   "Nostalgia"
+  ],
+  "John Everett Millais|A Huguenot": [
+   "Amor",
+   "Angústia",
+   "Coragem"
+  ],
+  "John Everett Millais|Peace Concluded": [
+   "Alívio",
+   "Paz",
+   "Ternura"
+  ],
+  "John Everett Millais|The Return of the Dove to the Ark": [
+   "Ternura",
+   "Esperança"
+  ],
+  "John Everett Millais|The Rescue": [
+   "Coragem",
+   "Alívio",
+   "Medo"
+  ],
+  "John Everett Millais|Victory O Lord!": [
+   "Esperança",
+   "Coragem",
+   "Cansaço"
+  ],
+  "John Everett Millais|Esther": [
+   "Coragem",
+   "Ansiedade"
+  ],
+  "John Everett Millais|The Knight Errant": [
+   "Compaixão",
+   "Coragem"
+  ],
+  "John Everett Millais|The Proscribed Royalist, 1651": [
+   "Medo",
+   "Amor",
+   "Ansiedade"
+  ],
+  "John Everett Millais|John Ruskin": [
+   "Admiração"
+  ],
+  "John Everett Millais|The North-West Passage": [
+   "Nostalgia",
+   "Coragem"
+  ],
+  "John Everett Millais|A Dream of the Past: Sir Isumbras at the Ford": [
+   "Compaixão",
+   "Ternura"
+  ],
+  "John Everett Millais|The Boyhood of Raleigh": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "John Everett Millais|Ferdinand Lured by Ariel": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "John Everett Millais|Vanessa": [
+   "Melancolia",
+   "Desejo"
+  ],
+  "John Everett Millais|The Martyr of the Solway": [
+   "Coragem",
+   "Desamparo",
+   "Medo"
+  ],
+  "John Everett Millais|The Princes in the Tower": [
+   "Medo",
+   "Desamparo"
+  ],
+  "John Everett Millais|Chill October": [
+   "Melancolia"
+  ],
+  "John Everett Millais|The Ruling Passion": [
+   "Nostalgia",
+   "Melancolia"
+  ],
+  "John Everett Millais|Hearts are Trumps": [
+   "Alegria"
+  ],
+  "John Everett Millais|The Bridesmaid": [
+   "Desejo",
+   "Esperança"
+  ],
+  "John Everett Millais|The Twins, Kate and Grace Hoare": [
+   "Ternura"
+  ],
+  "John Everett Millais|The Woodman's Daughter": [
+   "Ternura",
+   "Amor"
+  ],
+  "John Everett Millais|The Escape of a Heretic, 1559": [
+   "Coragem",
+   "Medo",
+   "Alívio"
+  ],
+  "John Everett Millais|Pot Pourri": [
+   "Paz"
+  ],
+  "John Everett Millais|My First Sermon": [
+   "Ternura"
+  ],
+  "John Everett Millais|The Sound of Many Waters": [
+   "Paz"
+  ],
+  "John Everett Millais|Princess Elizabeth in Prison at St James’s": [
+   "Solidão",
+   "Melancolia",
+   "Medo"
+  ],
+  "John Everett Millais|An Idyll of 1745": [
+   "Ternura"
+  ],
+  "John Everett Millais|L'Enfant du Regiment": [
+   "Ternura",
+   "Paz"
+  ],
+  "John Everett Millais|Portia": [
+   "Orgulho saudável"
+  ],
+  "John Everett Millais|Eve of St Agnes": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "John Everett Millais|Juana of Arco": [
+   "Coragem",
+   "Esperança"
+  ],
+  "John Everett Millais|Thomas Carlyle": [
+   "Melancolia"
+  ],
+  "John Everett Millais|Pizarro Seizing the Inca of Peru": [
+   "Indignação",
+   "Medo"
+  ],
+  "John Everett Millais|Spring (Apple Blossoms)": [
+   "Alegria",
+   "Paz",
+   "Melancolia"
+  ],
+  "John Everett Millais|Winter Fuel": [
+   "Cansaço",
+   "Melancolia"
+  ],
+  "John Everett Millais|The Yeoman of the Guard": [
+   "Orgulho saudável",
+   "Cansaço"
+  ],
+  "John Everett Millais|The Ransom": [
+   "Ansiedade",
+   "Esperança"
+  ],
+  "John Everett Millais|Blow Blow Thou Winter Wind": [
+   "Desamparo",
+   "Solidão"
+  ],
+  "John Everett Millais|Cymon and Iphigenia": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "John Everett Millais|The Wolf’s Den": [
+   "Alegria",
+   "Curiosidade"
+  ],
+  "John Everett Millais|Effie Millais, née Gray (1828–1897)": [],
+  "John Everett Millais|Alfred Tennyson (1809–1892), 1st Baron Tennyson, FRS": [],
+  "John Everett Millais|Thomas Combe (1796–1872)": [],
+  "John Everett Millais|Sir Arthur Seymour Sullivan": [],
+  "John Everett Millais|Benjamin Disraeli, Earl of Beaconsfield": [],
+  "John Everett Millais|Miss Eveleen Tennant": [],
+  "John Everett Millais|Thomas Oldham Barlow (1824–1889)": [],
+  "John Everett Millais|Robert Gascoyne-Cecil, 3rd Marquess of Salisbury": [],
+  "John Everett Millais|Euphemia 'Effie' Chalmers Gray, Mrs John Ruskin (1828-1898), later Lady Millais, with Foxgloves in her Hair (The Foxglove)": [],
+  "John Everett Millais|Louise Jane Jopling (née Goode, later Rowe)": [],
+  "John Everett Millais|Mrs Coventry Patmore": [],
+  "John Everett Millais|Sir John Hare": [],
+  "John Everett Millais|William Ewart Gladstone": [],
+  "John Everett Millais|Wilkie Collins": [],
+  "John Everett Millais|Leisure Hours": [
+   "Paz",
+   "Ternura"
+  ],
+  "John Everett Millais|Serjeant Ralph Thomas": [],
+  "John Everett Millais|Mercy: St Bartholomew’s Day, 1572": [
+   "Compaixão",
+   "Medo"
+  ],
+  "John Everett Millais|Retrato de Hugh Fenn": [],
+  "John Everett Millais|James Wyatt and his Granddaughter Mary": [
+   "Ternura"
+  ],
+  "John Everett Millais|Memory": [
+   "Nostalgia",
+   "Melancolia"
+  ],
+  "John Everett Millais|The Waterfall": [
+   "Paz"
+  ],
+  "John Everett Millais|The Violet's Message": [
+   "Desejo",
+   "Saudade"
+  ],
+  "John Everett Millais|Annie Miller": [],
+  "John Everett Millais|The Wedding Cards": [
+   "Alegria"
+  ],
+  "John Everett Millais|Sophie Gray": [],
+  "John Everett Millais|Alice Gray": [],
+  "John Everett Millais|The Love of James the First, of Scotland": [
+   "Amor",
+   "Desejo"
+  ],
+  "John William Waterhouse|Hilas e as Ninfas": [
+   "Desejo",
+   "Encantamento",
+   "Medo"
+  ],
+  "John William Waterhouse|Eco e Narciso": [
+   "Desejo",
+   "Solidão",
+   "Melancolia"
+  ],
+  "John William Waterhouse|A Senhora de Shalott": [
+   "Melancolia",
+   "Solidão",
+   "Luto"
+  ],
+  "John William Waterhouse|Circe oferecendo a taça para Ulisses": [
+   "Desejo",
+   "Desconfiança",
+   "Medo"
+  ],
+  "John William Waterhouse|Santa Eulália": [
+   "Luto",
+   "Compaixão",
+   "Paz"
+  ],
+  "John William Waterhouse|Circe Invidiosa": [
+   "Inveja",
+   "Ciúme",
+   "Raiva"
+  ],
+  "John William Waterhouse|Os Favoritos do Imperador Honorius": [
+   "Indignação",
+   "Vazio"
+  ],
+  "John William Waterhouse|Ulisses e as sirenas": [
+   "Desejo",
+   "Medo",
+   "Coragem"
+  ],
+  "John William Waterhouse|Bóreas": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "John William Waterhouse|Sono e o seu Meio-irmão, Morte": [
+   "Paz",
+   "Melancolia"
+  ],
+  "John William Waterhouse|Jasão e Medeia": [
+   "Desejo",
+   "Ambivalência"
+  ],
+  "John William Waterhouse|Pandora": [
+   "Curiosidade",
+   "Desejo",
+   "Ansiedade"
+  ],
+  "John William Waterhouse|O Círculo Mágico": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "John William Waterhouse|A Feiticeira": [
+   "Encantamento"
+  ],
+  "John William Waterhouse|A Bola de Cristal": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "John William Waterhouse|Gather Ye Rosebuds While Ye May (Waterhouse painting 1909)": [
+   "Alegria",
+   "Nostalgia"
+  ],
+  "John William Waterhouse|Consultando o Oráculo": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "John William Waterhouse|A Sereia": [
+   "Melancolia",
+   "Desejo",
+   "Solidão"
+  ],
+  "John William Waterhouse|A Sirena": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "John William Waterhouse|Ophelia": [
+   "Melancolia",
+   "Tristeza",
+   "Solidão"
+  ],
+  "John William Waterhouse|\"Estou cansada de sombras\", disse a Senhora de Shalott": [
+   "Tédio",
+   "Desejo",
+   "Solidão"
+  ],
+  "John William Waterhouse|Gather Ye Rosebuds While Ye May": [
+   "Alegria",
+   "Nostalgia"
+  ],
+  "John William Waterhouse|Mariana no Sul": [
+   "Solidão",
+   "Saudade",
+   "Melancolia"
+  ],
+  "John William Waterhouse|A Senhora de Shalott Olhando para Lancelot": [
+   "Desejo",
+   "Angústia",
+   "Melancolia"
+  ],
+  "John William Waterhouse|Um Conto de Decamerão": [
+   "Paz",
+   "Alegria",
+   "Pertencimento"
+  ],
+  "John William Waterhouse|Uma indesejável companhia: Uma cena de rua no Cairo": [
+   "Desconfiança",
+   "Medo"
+  ],
+  "John William Waterhouse|Cleópatra - 1888 (John Willian Waterhouse)": [
+   "Desejo",
+   "Orgulho saudável"
+  ],
+  "John William Waterhouse|Remorso de Nero": [
+   "Arrependimento",
+   "Culpa"
+  ],
+  "John William Waterhouse|Destino": [
+   "Ansiedade",
+   "Esperança"
+  ],
+  "John William Waterhouse|The Soul of the Rose": [
+   "Saudade",
+   "Melancolia"
+  ],
+  "John William Waterhouse|Miranda [1675]": [
+   "Ansiedade",
+   "Solidão"
+  ],
+  "John William Waterhouse|O Jardim Encantado": [
+   "Encantamento",
+   "Paz"
+  ],
+  "John William Waterhouse|After The Dance": [
+   "Cansaço"
+  ],
+  "John William Waterhouse|The Spinner": [
+   "Paz"
+  ],
+  "John William Waterhouse|Miranda [1679]": [
+   "Angústia",
+   "Medo"
+  ],
+  "John William Waterhouse|In the Peristyle": [
+   "Alegria",
+   "Paz"
+  ],
+  "John William Waterhouse|A Sick Child brought into the Temple of Aesculapius": [
+   "Esperança",
+   "Ansiedade",
+   "Compaixão"
+  ],
+  "John William Waterhouse|Mariamne Leaving the Judgement Seat of Herod": [
+   "Coragem",
+   "Rejeição",
+   "Indignação"
+  ],
+  "John William Waterhouse|La Belle Dame sans Merci (Pintura 1893)": [
+   "Desejo",
+   "Encantamento",
+   "Desconfiança"
+  ],
+  "John William Waterhouse|Gone, But Not Forgotten": [
+   "Luto",
+   "Saudade"
+  ],
+  "John William Waterhouse|Two Little Italian Girls by a Village": [
+   "Paz"
+  ],
+  "John William Waterhouse|Ariadne": [
+   "Solidão",
+   "Rejeição"
+  ],
+  "John William Waterhouse|Undine": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "John William Waterhouse|Psyche Opening the Golden Box": [
+   "Curiosidade",
+   "Desejo"
+  ],
+  "John William Waterhouse|Diogenes": [
+   "Curiosidade",
+   "Aceitação"
+  ],
+  "John William Waterhouse|The Charmer": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "John William Waterhouse|Miss Claire Kenworthy": [],
+  "John William Waterhouse|A Grecian Flower Market": [
+   "Alegria"
+  ],
+  "John William Waterhouse|Gathering Summer Flowers in a Devonshire Garden": [
+   "Alegria",
+   "Paz"
+  ],
+  "John William Waterhouse|The Danaides": [
+   "Frustração",
+   "Cansaço",
+   "Impotência"
+  ],
+  "John William Waterhouse|Penelope and the Suitors": [
+   "Saudade",
+   "Desconfiança",
+   "Esperança"
+  ],
+  "John William Waterhouse|Psyche Opening the Door into Cupid's Garden": [
+   "Curiosidade",
+   "Esperança"
+  ],
+  "John William Waterhouse|Lamia": [
+   "Desejo",
+   "Desconfiança"
+  ],
+  "John William Waterhouse|Juliet": [
+   "Desejo",
+   "Ansiedade",
+   "Amor"
+  ],
+  "John William Waterhouse|Nymphs Finding the Head of Orpheus": [
+   "Luto",
+   "Compaixão"
+  ],
+  "John William Waterhouse|Thisbe": [
+   "Desejo",
+   "Saudade"
+  ],
+  "John William Waterhouse|Apollo and Daphne": [
+   "Medo",
+   "Desejo"
+  ],
+  "John William Waterhouse|Phyllis and Demophoon": [
+   "Amor",
+   "Arrependimento",
+   "Luto"
+  ],
+  "John William Waterhouse|A Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "John William Waterhouse|Sketch for A Mermaid": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "John William Waterhouse|Spring Spreads One Green Lap of Flowers": [
+   "Alegria",
+   "Paz"
+  ],
+  "John William Waterhouse|Study for The Magic Circle": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "John William Waterhouse|The Mystic Wood": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "John William Waterhouse|The Shrine": [
+   "Paz"
+  ],
+  "John William Waterhouse|Sketch for Maidens picking Flowers by a Stream": [
+   "Alegria"
+  ],
+  "John William Waterhouse|The Bouquet": [
+   "Esperança",
+   "Ternura"
+  ],
+  "John William Waterhouse|The Lady Clare": [
+   "Coragem",
+   "Amor"
+  ],
+  "John William Waterhouse|The Magic Circle": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "John William Waterhouse|Gathering Almond Blossoms": [
+   "Alegria",
+   "Paz"
+  ],
+  "John William Waterhouse|Miss Betty Pollock": [],
+  "John William Waterhouse|Narciso": [
+   "Desejo",
+   "Solidão"
+  ],
+  "John William Waterhouse|Mrs. Charles Schreiber": [],
+  "John William Waterhouse|Sweet Summer": [
+   "Paz",
+   "Plenitude"
+  ],
+  "John William Waterhouse|The Flower Picker": [
+   "Alegria"
+  ],
+  "John William Waterhouse|The Rose Bower": [
+   "Paz"
+  ],
+  "John William Waterhouse|Windflowers": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "John William Waterhouse|Fair Rosamund": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "John William Waterhouse|Head study for 'The Enchanted Garden'": [],
+  "Arnold Böcklin|A Ilha dos Mortos": [
+   "Luto",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Arnold Böcklin|Auto-retrato": [
+   "Angústia",
+   "Curiosidade",
+   "Melancolia"
+  ],
+  "Arnold Böcklin|The Plague": [
+   "Pânico",
+   "Medo",
+   "Desamparo"
+  ],
+  "Arnold Böcklin|The War": [
+   "Medo",
+   "Pânico",
+   "Desamparo"
+  ],
+  "Arnold Böcklin|Villa by the Sea": [
+   "Melancolia",
+   "Solidão",
+   "Saudade"
+  ],
+  "Arnold Böcklin|Roger freeing Angelica": [
+   "Coragem",
+   "Alívio"
+  ],
+  "Arnold Böcklin|The Sanctuary of Hercules": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Arnold Böcklin|Odysseus and Polyphemus": [
+   "Medo",
+   "Raiva",
+   "Coragem"
+  ],
+  "Arnold Böcklin|Playing in the Waves": [
+   "Alegria"
+  ],
+  "Arnold Böcklin|Spring Evening": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Arnold Böcklin|The Homecoming": [
+   "Saudade",
+   "Nostalgia",
+   "Solidão"
+  ],
+  "Arnold Böcklin|Venus Anadyomene": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Arnold Böcklin|Odysseus and Calypso": [
+   "Saudade",
+   "Solidão",
+   "Melancolia"
+  ],
+  "Arnold Böcklin|Sleeping Diana Watched by Two Fauns": [
+   "Desejo",
+   "Curiosidade"
+  ],
+  "Arnold Böcklin|Faun whistling to a Blackbird": [
+   "Alegria",
+   "Paz"
+  ],
+  "Arnold Böcklin|The complaint of the shepherd": [
+   "Saudade",
+   "Tristeza"
+  ],
+  "Arnold Böcklin|A Deposição": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Arnold Böcklin|Villa by the Sea III": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Arnold Böcklin|Autorretrato": [],
+  "Arnold Böcklin|The hunt of Diana": [
+   "Coragem"
+  ],
+  "Arnold Böcklin|Villa by the Sea, version II": [
+   "Luto",
+   "Melancolia",
+   "Solidão"
+  ],
+  "Arnold Böcklin|Battle of the Centaurs": [
+   "Raiva"
+  ],
+  "Arnold Böcklin|Paolo and Francesca": [
+   "Desejo",
+   "Amor",
+   "Culpa"
+  ],
+  "Arnold Böcklin|Ruins by the Sea": [
+   "Melancolia",
+   "Nostalgia"
+  ],
+  "Arnold Böcklin|Ruin by the Sea": [
+   "Melancolia",
+   "Nostalgia"
+  ],
+  "Arnold Böcklin|The Artist and his Wife": [
+   "Amor",
+   "Pertencimento"
+  ],
+  "Arnold Böcklin|Self-portrait with a Wine Glass": [
+   "Alegria"
+  ],
+  "Arnold Böcklin|The sculptor Joseph von Kopf": [],
+  "Arnold Böcklin|Angela Böcklin with a red hairnet": [],
+  "Arnold Böcklin|Campagna Landscape": [
+   "Paz"
+  ],
+  "Arnold Böcklin|Landscape with castle ruins": [
+   "Melancolia",
+   "Nostalgia"
+  ],
+  "Arnold Böcklin|Sea Surf (the Sound)": [
+   "Encantamento"
+  ],
+  "Arnold Böcklin|Sirens": [
+   "Desejo",
+   "Medo"
+  ],
+  "Arnold Böcklin|The Honeymoon": [
+   "Amor",
+   "Ternura"
+  ],
+  "Arnold Böcklin|Farmland in Early Spring /": [
+   "Esperança",
+   "Paz"
+  ],
+  "Arnold Böcklin|Play of the Nereides": [
+   "Alegria"
+  ],
+  "Arnold Böcklin|Retrato de Jakob Mähly": [],
+  "Arnold Böcklin|Cabeça de a Roman": [],
+  "Arnold Böcklin|Retrato de Augusto Fratelli": [],
+  "Arnold Böcklin|In the Sea": [
+   "Alegria"
+  ],
+  "Arnold Böcklin|Villa by the Sea, version I": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Arnold Böcklin|Triton and Nereid": [
+   "Desejo"
+  ],
+  "Arnold Böcklin|Roman Landscape": [
+   "Paz"
+  ],
+  "Arnold Böcklin|A Sacred Grove": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Arnold Böcklin|Centaurus and Nymph": [
+   "Desejo"
+  ],
+  "Arnold Böcklin|Rocky hill country with bridge": [
+   "Paz"
+  ],
+  "Arnold Böcklin|God father leading Adam into paradise": [
+   "Esperança",
+   "Encantamento"
+  ],
+  "Arnold Böcklin|Vita somnium breve": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Arnold Böcklin|Attack by Pirates": [
+   "Medo",
+   "Pânico"
+  ],
+  "Arnold Böcklin|Petrarch at the Spring of Vaucluse": [
+   "Saudade",
+   "Melancolia"
+  ],
+  "Arnold Böcklin|The Death of Cleopatra": [
+   "Luto",
+   "Aceitação"
+  ],
+  "Arnold Böcklin|King David": [
+   "Melancolia"
+  ],
+  "Arnold Böcklin|Magdalene Grieving over the Body of Christ": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Arnold Böcklin|The March of the Goths": [
+   "Medo"
+  ],
+  "Arnold Böcklin|Self-Portrait in the Studio": [],
+  "Arnold Böcklin|Zelfportret": [],
+  "Arnold Böcklin|Retrato de Gottfried Keller": [],
+  "Arnold Böcklin|Anacreon's muse": [
+   "Encantamento"
+  ],
+  "Arnold Böcklin|The Muse Euterpe": [
+   "Encantamento"
+  ],
+  "Arnold Böcklin|Landscape with Castle": [
+   "Paz"
+  ],
+  "Arnold Böcklin|Nymphe with Horn of Plenty": [
+   "Plenitude",
+   "Gratidão"
+  ],
+  "Arnold Böcklin|Forest Landscape with Reclining Pan": [
+   "Paz"
+  ],
+  "Arnold Böcklin|Vestal Virgin": [
+   "Paz"
+  ],
+  "Arnold Böcklin|The Chapel": [
+   "Melancolia"
+  ],
+  "Arnold Böcklin|Moonlit Landscape": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Gustave Moreau|Oedipus and the Sphinx": [
+   "Medo",
+   "Coragem",
+   "Curiosidade"
+  ],
+  "Gustave Moreau|The Apparition": [
+   "Medo",
+   "Surpresa",
+   "Desejo"
+  ],
+  "Gustave Moreau|Jason": [
+   "Orgulho saudável",
+   "Desejo"
+  ],
+  "Gustave Moreau|Orphés": [
+   "Luto",
+   "Melancolia",
+   "Compaixão"
+  ],
+  "Gustave Moreau|Salomé Dancing before Herod": [
+   "Desejo",
+   "Medo"
+  ],
+  "Gustave Moreau|Jupiter and Semele": [
+   "Medo",
+   "Desejo",
+   "Encantamento"
+  ],
+  "Gustave Moreau|Hercules and the Lernaean Hydra": [
+   "Coragem",
+   "Medo"
+  ],
+  "Gustave Moreau|São Jorge e o Dragão": [
+   "Coragem"
+  ],
+  "Gustave Moreau|Mystic Flower": [
+   "Encantamento",
+   "Compaixão"
+  ],
+  "Gustave Moreau|The Unicorns": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Gustave Moreau|Salomé": [
+   "Desejo",
+   "Medo"
+  ],
+  "Gustave Moreau|The Parca and the Angel of Death": [
+   "Medo",
+   "Aceitação",
+   "Luto"
+  ],
+  "Gustave Moreau|Dead Poet Carried by a Centaur": [
+   "Luto",
+   "Melancolia"
+  ]
+ },
+ "indice": {
+  "Eugène Delacroix|Heliodorus Driven from the Temple": 1501,
+  "Eugène Delacroix|Shipwreck on the Coast": 1502,
+  "Eugène Delacroix|Étude d'après le modèle Aspasie": 1503,
+  "Eugène Delacroix|Tigre attaquant un cheval sauvage": 1504,
+  "Théodore Géricault|A Balsa da Medusa": 1505,
+  "Théodore Géricault|The 1821 Derby at Epsom": 1506,
+  "Théodore Géricault|Retrato de Kleptomaniac": 1507,
+  "Théodore Géricault|The Charging Chasseur": 1508,
+  "Théodore Géricault|The Woman with a Gambling Mania": 1509,
+  "Théodore Géricault|The Wounded Cuirassier": 1510,
+  "Théodore Géricault|Insane Woman": 1511,
+  "Théodore Géricault|The Plaster Kiln": 1512,
+  "Théodore Géricault|Cabeças cortadas": 1513,
+  "Théodore Géricault|Head of a white horse": 1514,
+  "Théodore Géricault|Gray Horse": 1515,
+  "Théodore Géricault|Cheval attaqué par un lion": 1516,
+  "Théodore Géricault|Riderless Horse Race": 1517,
+  "Théodore Géricault|Cheval Cabré au Tapis de Selle Rouge": 1518,
+  "Théodore Géricault|Deux chevaux de poste à la porte d'une écurie": 1519,
+  "Théodore Géricault|Cheval turc dans une écurie": 1520,
+  "Théodore Géricault|Entardecer: paisagem com um aqueduto": 1521,
+  "Théodore Géricault|Head of a lion": 1522,
+  "Théodore Géricault|The Melancholic Man": 1523,
+  "Théodore Géricault|A Horse frightened by Lightning": 1524,
+  "Théodore Géricault|Man with Delusions of Military Command": 1525,
+  "Théodore Géricault|Cheval brun à l'écurie": 1526,
+  "Théodore Géricault|Retrato de Louise Vernet": 1527,
+  "Théodore Géricault|Scène du déluge": 1528,
+  "Théodore Géricault|Riderless Racers at Rome": 1529,
+  "Théodore Géricault|Course de Chevaux montés allant à gauche, au moment du départ": 1530,
+  "Théodore Géricault|Cinq chevaux vus par la croupe": 1531,
+  "Théodore Géricault|Cheval gris au râtelier": 1532,
+  "Théodore Géricault|Spanish horse in a stable": 1533,
+  "Théodore Géricault|Study of Feet and Hands": 1534,
+  "Théodore Géricault|Alfred Dedreux (1810–1860) as a Child": 1535,
+  "Théodore Géricault|Portrait of an artist in his studio": 1536,
+  "Théodore Géricault|Study of a Model": 1537,
+  "Théodore Géricault|Retrato de um homem": 1538,
+  "Théodore Géricault|Alexandre Colin": 1539,
+  "Théodore Géricault|Un carabinier, vu à mi-corps": 1540,
+  "Théodore Géricault|Étude de bras et de main": 1541,
+  "Théodore Géricault|La tempête ou L'épave": 1542,
+  "Théodore Géricault|Cuirassier blessé": 1543,
+  "Théodore Géricault|Head of a Guillotined Man": 1544,
+  "Théodore Géricault|Course de chevaux libres à Rome": 1545,
+  "Théodore Géricault|Horse Market: Five Horses at the Stake": 1546,
+  "Théodore Géricault|A Charge of Cuirassiers": 1547,
+  "Théodore Géricault|Chat mort": 1548,
+  "Théodore Géricault|Lion in Repose": 1549,
+  "Théodore Géricault|Lions in a Mountainous Landscape": 1550,
+  "Théodore Géricault|Retrato de Zoë Elmore": 1551,
+  "Théodore Géricault|The Old Italian Woman": 1552,
+  "Théodore Géricault|Horsewoman": 1553,
+  "Théodore Géricault|Roman farmer holding a child in his arms": 1554,
+  "Théodore Géricault|Un cheval attelé à un chariot": 1555,
+  "Théodore Géricault|Le Cheval du Plâtrier": 1556,
+  "Théodore Géricault|Chevaux de ferme": 1557,
+  "Théodore Géricault|Chevaux conduits à la foire": 1558,
+  "Théodore Géricault|Deux Chevaux promenés par un Jockey": 1559,
+  "Théodore Géricault|Cheval Anglais": 1560,
+  "Théodore Géricault|Cheval anglais monté par un Jockey": 1561,
+  "Théodore Géricault|Cheval noir attaché dans une écurie": 1562,
+  "Théodore Géricault|Chevaux conduits à l'écorcheur": 1563,
+  "Théodore Géricault|Vieux cheval à la porte d'une auberge": 1564,
+  "Théodore Géricault|Cheval de Mecklembourg": 1565,
+  "Théodore Géricault|Horses Going to a Fair": 1566,
+  "John Everett Millais|Ofélia": 1567,
+  "John Everett Millais|The Blind Girl": 1568,
+  "John Everett Millais|Christ in the House of His Parents": 1569,
+  "John Everett Millais|Isabella": 1570,
+  "John Everett Millais|Autumn Leaves": 1571,
+  "John Everett Millais|Mariana": 1572,
+  "John Everett Millais|The Order of Release": 1573,
+  "John Everett Millais|The Black Brunswicker": 1574,
+  "John Everett Millais|The Vale of Rest": 1575,
+  "John Everett Millais|Bubbles": 1576,
+  "John Everett Millais|A Huguenot": 1577,
+  "John Everett Millais|Peace Concluded": 1578,
+  "John Everett Millais|The Return of the Dove to the Ark": 1579,
+  "John Everett Millais|The Rescue": 1580,
+  "John Everett Millais|Victory O Lord!": 1581,
+  "John Everett Millais|Esther": 1582,
+  "John Everett Millais|The Knight Errant": 1583,
+  "John Everett Millais|The Proscribed Royalist, 1651": 1584,
+  "John Everett Millais|John Ruskin": 1585,
+  "John Everett Millais|The North-West Passage": 1586,
+  "John Everett Millais|A Dream of the Past: Sir Isumbras at the Ford": 1587,
+  "John Everett Millais|The Boyhood of Raleigh": 1588,
+  "John Everett Millais|Ferdinand Lured by Ariel": 1589,
+  "John Everett Millais|Vanessa": 1590,
+  "John Everett Millais|The Martyr of the Solway": 1591,
+  "John Everett Millais|The Princes in the Tower": 1592,
+  "John Everett Millais|Chill October": 1593,
+  "John Everett Millais|The Ruling Passion": 1594,
+  "John Everett Millais|Hearts are Trumps": 1595,
+  "John Everett Millais|The Bridesmaid": 1596,
+  "John Everett Millais|The Twins, Kate and Grace Hoare": 1597,
+  "John Everett Millais|The Woodman's Daughter": 1598,
+  "John Everett Millais|The Escape of a Heretic, 1559": 1599,
+  "John Everett Millais|Pot Pourri": 1600,
+  "John Everett Millais|My First Sermon": 1601,
+  "John Everett Millais|The Sound of Many Waters": 1602,
+  "John Everett Millais|Princess Elizabeth in Prison at St James’s": 1603,
+  "John Everett Millais|An Idyll of 1745": 1604,
+  "John Everett Millais|L'Enfant du Regiment": 1605,
+  "John Everett Millais|Portia": 1606,
+  "John Everett Millais|Eve of St Agnes": 1607,
+  "John Everett Millais|Juana of Arco": 1608,
+  "John Everett Millais|Thomas Carlyle": 1609,
+  "John Everett Millais|Pizarro Seizing the Inca of Peru": 1610,
+  "John Everett Millais|Spring (Apple Blossoms)": 1611,
+  "John Everett Millais|Winter Fuel": 1612,
+  "John Everett Millais|The Yeoman of the Guard": 1613,
+  "John Everett Millais|The Ransom": 1614,
+  "John Everett Millais|Blow Blow Thou Winter Wind": 1615,
+  "John Everett Millais|Cymon and Iphigenia": 1616,
+  "John Everett Millais|The Wolf’s Den": 1617,
+  "John Everett Millais|Effie Millais, née Gray (1828–1897)": 1618,
+  "John Everett Millais|Alfred Tennyson (1809–1892), 1st Baron Tennyson, FRS": 1619,
+  "John Everett Millais|Thomas Combe (1796–1872)": 1620,
+  "John Everett Millais|Sir Arthur Seymour Sullivan": 1621,
+  "John Everett Millais|Benjamin Disraeli, Earl of Beaconsfield": 1622,
+  "John Everett Millais|Miss Eveleen Tennant": 1623,
+  "John Everett Millais|Thomas Oldham Barlow (1824–1889)": 1624,
+  "John Everett Millais|Robert Gascoyne-Cecil, 3rd Marquess of Salisbury": 1625,
+  "John Everett Millais|Euphemia 'Effie' Chalmers Gray, Mrs John Ruskin (1828-1898), later Lady Millais, with Foxgloves in her Hair (The Foxglove)": 1626,
+  "John Everett Millais|Louise Jane Jopling (née Goode, later Rowe)": 1627,
+  "John Everett Millais|Mrs Coventry Patmore": 1628,
+  "John Everett Millais|Sir John Hare": 1629,
+  "John Everett Millais|William Ewart Gladstone": 1630,
+  "John Everett Millais|Wilkie Collins": 1631,
+  "John Everett Millais|Leisure Hours": 1632,
+  "John Everett Millais|Serjeant Ralph Thomas": 1633,
+  "John Everett Millais|Mercy: St Bartholomew’s Day, 1572": 1634,
+  "John Everett Millais|Retrato de Hugh Fenn": 1635,
+  "John Everett Millais|James Wyatt and his Granddaughter Mary": 1636,
+  "John Everett Millais|Memory": 1637,
+  "John Everett Millais|The Waterfall": 1638,
+  "John Everett Millais|The Violet's Message": 1639,
+  "John Everett Millais|Annie Miller": 1640,
+  "John Everett Millais|The Wedding Cards": 1641,
+  "John Everett Millais|Sophie Gray": 1642,
+  "John Everett Millais|Alice Gray": 1643,
+  "John Everett Millais|The Love of James the First, of Scotland": 1644,
+  "John William Waterhouse|Hilas e as Ninfas": 1645,
+  "John William Waterhouse|Eco e Narciso": 1646,
+  "John William Waterhouse|A Senhora de Shalott": 1647,
+  "John William Waterhouse|Circe oferecendo a taça para Ulisses": 1648,
+  "John William Waterhouse|Santa Eulália": 1649,
+  "John William Waterhouse|Circe Invidiosa": 1650,
+  "John William Waterhouse|Os Favoritos do Imperador Honorius": 1651,
+  "John William Waterhouse|Ulisses e as sirenas": 1652,
+  "John William Waterhouse|Bóreas": 1653,
+  "John William Waterhouse|Sono e o seu Meio-irmão, Morte": 1654,
+  "John William Waterhouse|Jasão e Medeia": 1655,
+  "John William Waterhouse|Pandora": 1656,
+  "John William Waterhouse|O Círculo Mágico": 1657,
+  "John William Waterhouse|A Feiticeira": 1658,
+  "John William Waterhouse|A Bola de Cristal": 1659,
+  "John William Waterhouse|Gather Ye Rosebuds While Ye May (Waterhouse painting 1909)": 1660,
+  "John William Waterhouse|Consultando o Oráculo": 1661,
+  "John William Waterhouse|A Sereia": 1662,
+  "John William Waterhouse|A Sirena": 1663,
+  "John William Waterhouse|Ophelia": 1664,
+  "John William Waterhouse|\"Estou cansada de sombras\", disse a Senhora de Shalott": 1665,
+  "John William Waterhouse|Gather Ye Rosebuds While Ye May": 1666,
+  "John William Waterhouse|Mariana no Sul": 1667,
+  "John William Waterhouse|A Senhora de Shalott Olhando para Lancelot": 1668,
+  "John William Waterhouse|Um Conto de Decamerão": 1669,
+  "John William Waterhouse|Uma indesejável companhia: Uma cena de rua no Cairo": 1670,
+  "John William Waterhouse|Cleópatra - 1888 (John Willian Waterhouse)": 1671,
+  "John William Waterhouse|Remorso de Nero": 1672,
+  "John William Waterhouse|Destino": 1673,
+  "John William Waterhouse|The Soul of the Rose": 1674,
+  "John William Waterhouse|Miranda [1675]": 1675,
+  "John William Waterhouse|O Jardim Encantado": 1676,
+  "John William Waterhouse|After The Dance": 1677,
+  "John William Waterhouse|The Spinner": 1678,
+  "John William Waterhouse|Miranda [1679]": 1679,
+  "John William Waterhouse|In the Peristyle": 1680,
+  "John William Waterhouse|A Sick Child brought into the Temple of Aesculapius": 1681,
+  "John William Waterhouse|Mariamne Leaving the Judgement Seat of Herod": 1682,
+  "John William Waterhouse|La Belle Dame sans Merci (Pintura 1893)": 1683,
+  "John William Waterhouse|Gone, But Not Forgotten": 1684,
+  "John William Waterhouse|Two Little Italian Girls by a Village": 1685,
+  "John William Waterhouse|Ariadne": 1686,
+  "John William Waterhouse|Undine": 1687,
+  "John William Waterhouse|Psyche Opening the Golden Box": 1688,
+  "John William Waterhouse|Diogenes": 1689,
+  "John William Waterhouse|The Charmer": 1690,
+  "John William Waterhouse|Miss Claire Kenworthy": 1691,
+  "John William Waterhouse|A Grecian Flower Market": 1692,
+  "John William Waterhouse|Gathering Summer Flowers in a Devonshire Garden": 1693,
+  "John William Waterhouse|The Danaides": 1694,
+  "John William Waterhouse|Penelope and the Suitors": 1695,
+  "John William Waterhouse|Psyche Opening the Door into Cupid's Garden": 1696,
+  "John William Waterhouse|Lamia": 1697,
+  "John William Waterhouse|Juliet": 1698,
+  "John William Waterhouse|Nymphs Finding the Head of Orpheus": 1699,
+  "John William Waterhouse|Thisbe": 1700,
+  "John William Waterhouse|Apollo and Daphne": 1701,
+  "John William Waterhouse|Phyllis and Demophoon": 1702,
+  "John William Waterhouse|A Anunciação": 1703,
+  "John William Waterhouse|Sketch for A Mermaid": 1704,
+  "John William Waterhouse|Spring Spreads One Green Lap of Flowers": 1705,
+  "John William Waterhouse|Study for The Magic Circle": 1706,
+  "John William Waterhouse|The Mystic Wood": 1707,
+  "John William Waterhouse|The Shrine": 1708,
+  "John William Waterhouse|Sketch for Maidens picking Flowers by a Stream": 1709,
+  "John William Waterhouse|The Bouquet": 1710,
+  "John William Waterhouse|The Lady Clare": 1711,
+  "John William Waterhouse|The Magic Circle": 1712,
+  "John William Waterhouse|Gathering Almond Blossoms": 1713,
+  "John William Waterhouse|Miss Betty Pollock": 1714,
+  "John William Waterhouse|Narciso": 1715,
+  "John William Waterhouse|Mrs. Charles Schreiber": 1716,
+  "John William Waterhouse|Sweet Summer": 1717,
+  "John William Waterhouse|The Flower Picker": 1718,
+  "John William Waterhouse|The Rose Bower": 1719,
+  "John William Waterhouse|Windflowers": 1720,
+  "John William Waterhouse|Fair Rosamund": 1721,
+  "John William Waterhouse|Head study for 'The Enchanted Garden'": 1722,
+  "Arnold Böcklin|A Ilha dos Mortos": 1723,
+  "Arnold Böcklin|Auto-retrato": 1724,
+  "Arnold Böcklin|The Plague": 1725,
+  "Arnold Böcklin|The War": 1726,
+  "Arnold Böcklin|Villa by the Sea": 1727,
+  "Arnold Böcklin|Roger freeing Angelica": 1728,
+  "Arnold Böcklin|The Sanctuary of Hercules": 1729,
+  "Arnold Böcklin|Odysseus and Polyphemus": 1730,
+  "Arnold Böcklin|Playing in the Waves": 1731,
+  "Arnold Böcklin|Spring Evening": 1732,
+  "Arnold Böcklin|The Homecoming": 1733,
+  "Arnold Böcklin|Venus Anadyomene": 1734,
+  "Arnold Böcklin|Odysseus and Calypso": 1735,
+  "Arnold Böcklin|Sleeping Diana Watched by Two Fauns": 1736,
+  "Arnold Böcklin|Faun whistling to a Blackbird": 1737,
+  "Arnold Böcklin|The complaint of the shepherd": 1738,
+  "Arnold Böcklin|A Deposição": 1739,
+  "Arnold Böcklin|Villa by the Sea III": 1740,
+  "Arnold Böcklin|Autorretrato": 1741,
+  "Arnold Böcklin|The hunt of Diana": 1742,
+  "Arnold Böcklin|Villa by the Sea, version II": 1743,
+  "Arnold Böcklin|Battle of the Centaurs": 1744,
+  "Arnold Böcklin|Paolo and Francesca": 1745,
+  "Arnold Böcklin|Ruins by the Sea": 1746,
+  "Arnold Böcklin|Ruin by the Sea": 1747,
+  "Arnold Böcklin|The Artist and his Wife": 1748,
+  "Arnold Böcklin|Self-portrait with a Wine Glass": 1749,
+  "Arnold Böcklin|The sculptor Joseph von Kopf": 1750,
+  "Arnold Böcklin|Angela Böcklin with a red hairnet": 1751,
+  "Arnold Böcklin|Campagna Landscape": 1752,
+  "Arnold Böcklin|Landscape with castle ruins": 1753,
+  "Arnold Böcklin|Sea Surf (the Sound)": 1754,
+  "Arnold Böcklin|Sirens": 1755,
+  "Arnold Böcklin|The Honeymoon": 1756,
+  "Arnold Böcklin|Farmland in Early Spring /": 1757,
+  "Arnold Böcklin|Play of the Nereides": 1758,
+  "Arnold Böcklin|Retrato de Jakob Mähly": 1759,
+  "Arnold Böcklin|Cabeça de a Roman": 1760,
+  "Arnold Böcklin|Retrato de Augusto Fratelli": 1761,
+  "Arnold Böcklin|In the Sea": 1762,
+  "Arnold Böcklin|Villa by the Sea, version I": 1763,
+  "Arnold Böcklin|Triton and Nereid": 1764,
+  "Arnold Böcklin|Roman Landscape": 1765,
+  "Arnold Böcklin|A Sacred Grove": 1766,
+  "Arnold Böcklin|Centaurus and Nymph": 1767,
+  "Arnold Böcklin|Rocky hill country with bridge": 1768,
+  "Arnold Böcklin|God father leading Adam into paradise": 1769,
+  "Arnold Böcklin|Vita somnium breve": 1770,
+  "Arnold Böcklin|Attack by Pirates": 1771,
+  "Arnold Böcklin|Petrarch at the Spring of Vaucluse": 1772,
+  "Arnold Böcklin|The Death of Cleopatra": 1773,
+  "Arnold Böcklin|King David": 1774,
+  "Arnold Böcklin|Magdalene Grieving over the Body of Christ": 1775,
+  "Arnold Böcklin|The March of the Goths": 1776,
+  "Arnold Böcklin|Self-Portrait in the Studio": 1777,
+  "Arnold Böcklin|Zelfportret": 1778,
+  "Arnold Böcklin|Retrato de Gottfried Keller": 1779,
+  "Arnold Böcklin|Anacreon's muse": 1780,
+  "Arnold Böcklin|The Muse Euterpe": 1781,
+  "Arnold Böcklin|Landscape with Castle": 1782,
+  "Arnold Böcklin|Nymphe with Horn of Plenty": 1783,
+  "Arnold Böcklin|Forest Landscape with Reclining Pan": 1784,
+  "Arnold Böcklin|Vestal Virgin": 1785,
+  "Arnold Böcklin|The Chapel": 1786,
+  "Arnold Böcklin|Moonlit Landscape": 1787,
+  "Gustave Moreau|Oedipus and the Sphinx": 1788,
+  "Gustave Moreau|The Apparition": 1789,
+  "Gustave Moreau|Jason": 1790,
+  "Gustave Moreau|Orphés": 1791,
+  "Gustave Moreau|Salomé Dancing before Herod": 1792,
+  "Gustave Moreau|Jupiter and Semele": 1793,
+  "Gustave Moreau|Hercules and the Lernaean Hydra": 1794,
+  "Gustave Moreau|São Jorge e o Dragão": 1795,
+  "Gustave Moreau|Mystic Flower": 1796,
+  "Gustave Moreau|The Unicorns": 1797,
+  "Gustave Moreau|Salomé": 1798,
+  "Gustave Moreau|The Parca and the Angel of Death": 1799,
+  "Gustave Moreau|Dead Poet Carried by a Centaur": 1800
+ }
+}

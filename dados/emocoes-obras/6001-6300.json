@@ -1,0 +1,1381 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  6001,
+  6300
+ ],
+ "emocoes": {
+  "Élisabeth Vigée Le Brun|Retrato de uma jovem mulher": [],
+  "Élisabeth Vigée Le Brun|Portrait of a Young Woman": [],
+  "Élisabeth Vigée Le Brun|Martine-Gabrielle-Yoland de Polastron (1745–1793), duchesse de Polignac": [],
+  "Henri Matisse|La Danse": [
+   "Alegria",
+   "Pertencimento",
+   "Plenitude"
+  ],
+  "Henri Matisse|Mulher com chapéu": [
+   "Surpresa"
+  ],
+  "Henri Matisse|A alegria de viver": [
+   "Alegria",
+   "Plenitude",
+   "Paz"
+  ],
+  "Henri Matisse|The Dessert: Harmony in Red (The Red Room)": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Henri Matisse|Woman Reading": [
+   "Paz",
+   "Solidão"
+  ],
+  "Henri Matisse|The Green Stripe": [
+   "Curiosidade"
+  ],
+  "Henri Matisse|The Open Window": [
+   "Alegria",
+   "Encantamento",
+   "Paz"
+  ],
+  "Henri Matisse|Music": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Henri Matisse|Blue Nude": [
+   "Desejo"
+  ],
+  "Henri Matisse|Luxe, Calme et Volupté": [
+   "Paz",
+   "Plenitude",
+   "Desejo"
+  ],
+  "Henri Matisse|Chapelle du Rosaire de Vence": [
+   "Paz",
+   "Encantamento",
+   "Gratidão"
+  ],
+  "Henri Matisse|L’Atelier Rouge": [
+   "Curiosidade",
+   "Plenitude"
+  ],
+  "Henri Matisse|A blusa romena": [
+   "Paz",
+   "Ternura"
+  ],
+  "Henri Matisse|The Roofs of Collioure": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Henri Matisse|Goldfish": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Henri Matisse|Bathers with a Turtle": [
+   "Melancolia",
+   "Confusão"
+  ],
+  "Henri Matisse|Blues Nudes": [
+   "Alegria",
+   "Desejo"
+  ],
+  "Henri Matisse|The Snail": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Henri Matisse|Game of Bowls": [
+   "Paz"
+  ],
+  "Henri Matisse|The Sorrows of the King": [
+   "Melancolia",
+   "Aceitação",
+   "Alegria"
+  ],
+  "Henri Matisse|Painter’s Family": [
+   "Pertencimento",
+   "Paz"
+  ],
+  "Henri Matisse|Self-Portrait in a Striped T-shirt": [
+   "Orgulho saudável"
+  ],
+  "Henri Matisse|The Conversation": [
+   "Ansiedade",
+   "Ambivalência"
+  ],
+  "Henri Matisse|Interior with Aubergines": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Henri Matisse|Madras Rouge": [
+   "Paz"
+  ],
+  "Henri Matisse|Arab Coffeehouse": [
+   "Paz"
+  ],
+  "Henri Matisse|Église Notre-Dame de Toute Grâce du Plateau d'Assy": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Henri Matisse|Odalisque with Raised Arms": [
+   "Desejo"
+  ],
+  "Henri Matisse|L'Asie": [
+   "Desejo"
+  ],
+  "Henri Matisse|The Music Lesson": [
+   "Paz",
+   "Tédio"
+  ],
+  "Henri Matisse|Notre-Dame, one late afternoon": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Henri Matisse|The Young Sailor II": [
+   "Orgulho saudável"
+  ],
+  "Henri Matisse|Bathers by a River": [
+   "Confusão",
+   "Paz"
+  ],
+  "Henri Matisse|The Dance": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Henri Matisse|André Derain": [],
+  "Henri Matisse|Le Luxe II": [
+   "Paz",
+   "Ternura"
+  ],
+  "Henri Matisse|La Négresse": [
+   "Alegria"
+  ],
+  "Henri Matisse|View from a Window. Tangier": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Henri Matisse|Retrato de Greta Moll": [],
+  "Henri Matisse|Zorah on the Terrace": [
+   "Paz"
+  ],
+  "Henri Matisse|Blue Window": [
+   "Paz"
+  ],
+  "Henri Matisse|Academy Study of a Man": [],
+  "Henri Matisse|The Red Carpets": [],
+  "Henri Matisse|The Painter and His Model": [
+   "Curiosidade"
+  ],
+  "Henri Matisse|The Girl with Green Eyes": [
+   "Curiosidade"
+  ],
+  "Henri Matisse|Decorative Figure on an Ornamental Background": [
+   "Desejo"
+  ],
+  "Henri Matisse|Odalisque in Red Culottes": [
+   "Desejo",
+   "Paz"
+  ],
+  "Henri Matisse|Autorretrato": [
+   "Orgulho saudável"
+  ],
+  "Henri Matisse|Interior with a Violin": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Henri Matisse|The Pink Studio": [
+   "Paz"
+  ],
+  "Henri Matisse|Piano Lesson": [
+   "Tédio",
+   "Solidão",
+   "Melancolia"
+  ],
+  "Henri Matisse|Annelies, White Tulips and Anemones": [
+   "Paz",
+   "Ternura"
+  ],
+  "Henri Matisse|Woman in a Purple Coat": [
+   "Paz"
+  ],
+  "Henri Matisse|Odalisque in red trousers": [
+   "Desejo"
+  ],
+  "Henri Matisse|Marguerite": [
+   "Ternura"
+  ],
+  "Henri Matisse|Le rideau jaune": [
+   "Paz"
+  ],
+  "Henri Matisse|Nu drapé étendu": [
+   "Desejo",
+   "Paz"
+  ],
+  "Henri Matisse|Blue Odalisque": [
+   "Desejo",
+   "Paz"
+  ],
+  "Henri Matisse|La Musique": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Henri Matisse|Pink Nude": [
+   "Desejo",
+   "Paz"
+  ],
+  "Henri Matisse|Draped Nude": [
+   "Desejo"
+  ],
+  "Henri Matisse|Luxury I": [
+   "Ternura",
+   "Paz"
+  ],
+  "Henri Matisse|Bronze Figure": [
+   "Paz"
+  ],
+  "Henri Matisse|Purple Robe and Anemones": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Henri Matisse|Still Life with Blue Tablecloth": [
+   "Plenitude"
+  ],
+  "Henri Matisse|View of Notre-Dame": [
+   "Melancolia",
+   "Paz"
+  ],
+  "Henri Matisse|Apples": [
+   "Paz"
+  ],
+  "Henri Matisse|Woman Before an Aquarium": [
+   "Curiosidade",
+   "Paz"
+  ],
+  "Henri Matisse|Seated Riffian": [
+   "Orgulho saudável"
+  ],
+  "Henri Matisse|Still life with African statuette": [
+   "Curiosidade"
+  ],
+  "Henri Matisse|Boy with Butterfly Net": [
+   "Alegria",
+   "Curiosidade"
+  ],
+  "Mandalas · Tibete|Twenty-three Deity Nairatma Mandala": [
+   "Coragem",
+   "Aceitação",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Sadaksari-Lokesvara Mandala": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Mandala · nº 1": [
+   "Paz",
+   "Plenitude",
+   "Esperança"
+  ],
+  "Mandalas · Tibete|Bodhisattva Vajraraksha": [
+   "Confiança",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Thangka · nº 3": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Thangka · nº 4": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Hevajra and Consort": [
+   "Coragem",
+   "Plenitude",
+   "Admiração"
+  ],
+  "Mandalas · Tibete|The Medicine Buddha Bhaishajyaguru With His Mandala Retinue": [
+   "Esperança",
+   "Compaixão",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Vajrapani Chitta Mandala (Sarvadurgati Parishodhana Tantra)": [
+   "Esperança",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Altar Table with Mandala of Female Tantric Enlightened Being (Vajrayogini)": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Altar Table with Mandala of Amitayus, the Buddha of Infinite Life": [
+   "Esperança",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Guru Rinpoche (Padmasambhava) in Multiple Forms, with Peaceful and Wrathful Meditational Deities and Protectors": [
+   "Admiração",
+   "Confiança"
+  ],
+  "Mandalas · Tibete|Arhats (Elders) Ajita, Kalika, Kanaka Bharadvaja, and Shri Bhadra, from a Seven-Part Set Portraying the Sixteen Arhats": [
+   "Paz",
+   "Admiração"
+  ],
+  "Mandalas · Tibete|Hevajra Kapaladhara and Nairatmya in Ritual Embrace (Yab-Yum)": [
+   "Desejo",
+   "Plenitude",
+   "Medo"
+  ],
+  "Mandalas · Tibete|Arhats (Elders) Rahula, Pindola Bharadvaja, Nagasena, and Abheda, from a Seven-Part Set Portraying the Sixteen Arhats": [
+   "Paz",
+   "Admiração"
+  ],
+  "Mandalas · Tibete|Arhats (Elders) Angaja, Vanavasin, Vajriputra, and Kanakavatsa, from a Seven-Part Set Portraying the Sixteen Arhats": [
+   "Paz",
+   "Admiração"
+  ],
+  "Mandalas · Tibete|Arhats (Elders) Bakula, Chudapantaka, Pantaka, and Gopala, from a Seven-Part Set Portraying the Sixteen Arhats": [
+   "Paz",
+   "Admiração"
+  ],
+  "Mandalas · Tibete|The Wheel of Law (Dharmachakra), from a Set of Initiation Cards (Tsakali)": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Mandala de Jnanadakini": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Hevajra Mandala · nº 1": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Hevajra Mandala · nº 2": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Mandala de Raktayamari": [
+   "Coragem",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Lamaist Mandala": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Mandala de Manjuvajra, Tantric Form of the Bodhisattva Manjushri": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Four Mandalas of the Guhyasamaja Cycle": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Tibete|Initiation Card (Tsakalis): Ratnasambhava": [
+   "Paz",
+   "Gratidão"
+  ],
+  "Mandalas · Tibete|Thangka · nº 5": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Thangka · nº 6": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Thangka · nº 7": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Thangka · nº 8": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Thangka · nº 9": [
+   "Paz"
+  ],
+  "Mandalas · Tibete|Guru Dragpo, Padmasambhava’s Fierce Emanation": [
+   "Coragem",
+   "Medo"
+  ],
+  "Mandalas · Tibete|Thousand-Armed Chenresi, a Cosmic Form of the Bodhisattva Avalokiteshvara": [
+   "Compaixão",
+   "Encantamento"
+  ],
+  "Mandalas · Tibete|Chakrasamvara and His Consort Vajravarahi": [
+   "Desejo",
+   "Plenitude"
+  ],
+  "Mandalas · Tibete|Transcendent Buddha Vairocana as a Chakravartin": [
+   "Admiração",
+   "Paz"
+  ],
+  "Mandalas · Nepal|Mandala de Chakrasamvara and Vajravarahi": [
+   "Plenitude",
+   "Coragem",
+   "Encantamento"
+  ],
+  "Mandalas · Nepal|Thangka · nº 2": [
+   "Gratidão",
+   "Pertencimento"
+  ],
+  "Mandalas · Nepal|Ratnasambhava, Akshobhya, Vairochana with attendants, Amitabha, and Amoghasiddhi, Top cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Mandalas · Nepal|Tiered Offering Mandala of the Goddess of Wealth (Vasudhara)": [
+   "Gratidão",
+   "Esperança",
+   "Plenitude"
+  ],
+  "Mandalas · Nepal|Vasudhara Mandala": [
+   "Gratidão",
+   "Esperança"
+  ],
+  "Mandalas · Nepal|Chakrasamvara Mandala": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Nepal|Three-Dimensional Mandala": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Nepal|Mandala de Sun God Surya": [
+   "Encantamento",
+   "Plenitude"
+  ],
+  "Mandalas · Nepal|Mandala de Chandra, God of the Moon": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Mandalas · Nepal|Chakrasamvara and Vajravarahi": [
+   "Desejo",
+   "Plenitude"
+  ],
+  "Mandalas · Japão|Kasuga Deer Mandala · nº 1": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Iconographical Sketch (Zuzō) for the \"Benevolent Kings Sutra Mandala\"": [
+   "Esperança",
+   "Confiança",
+   "Paz"
+  ],
+  "Mandalas · Japão|Taima Mandala · nº 1": [
+   "Esperança",
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala de Three Shrines at Kumano": [
+   "Pertencimento",
+   "Encantamento"
+  ],
+  "Mandalas · Japão|Kasuga Shrine Mandala · nº 1": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala de Four Deities of Mt. Kōya": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Mandalas · Japão|Kasuga Deer Mandala · nº 2": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Zodiac Surimono": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Mandalas · Japão|Inro Decorated with the Animals of the Zodiac": [
+   "Curiosidade"
+  ],
+  "Mandalas · Japão|Snake (Mi): Nitan Shiro, from the series \"Heroes for the Twelve Animals of the Zodiac (Buyu mitate junishi)\"": [
+   "Coragem"
+  ],
+  "Mandalas · Japão|Monkey (Saru), from the series \"Fashionable Twelve Signs of the Zodiac (Furyu juni shi)\"": [
+   "Alegria"
+  ],
+  "Mandalas · Japão|Snake (Mi), from the series \"Parody of the Twelve Signs of the Zodiac (Mitate juni shi)\"": [
+   "Curiosidade"
+  ],
+  "Mandalas · Japão|Dog (Inu), from the series \"Fashionable Twelve Signs of the Zodiac (Furyu juni shi)\"": [
+   "Alegria"
+  ],
+  "Mandalas · Japão|Celestial Globe, Cover of the set of eight Pictures of Foreign Ships": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Mandalas · Japão|Taima Mandala · nº 3": [
+   "Esperança",
+   "Paz"
+  ],
+  "Mandalas · Japão|Taima Mandala · nº 4": [
+   "Esperança",
+   "Paz"
+  ],
+  "Mandalas · Japão|Taima Mandala · nº 5": [
+   "Esperança",
+   "Paz"
+  ],
+  "Mandalas · Japão|Star Mandala": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Kumano Mandala": [
+   "Encantamento",
+   "Pertencimento"
+  ],
+  "Mandalas · Japão|Kasuga Shrine Mandala · nº 2": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Mandalas · Japão|Kasuga Shrine Mandala (Kasuga miya mandara)": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Mandalas · Japão|Hossō Mandala": [
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala in Sanskrit with Buddhas, Bodhisattvas, and Eight Patriarchs of the Shingon Sect": [
+   "Paz",
+   "Admiração"
+  ],
+  "Mandalas · Japão|Mandala de Bodhisattva Hannya (Prajnaparamita)": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Japão|Iconographic Drawing of a Rainmaking Mandala": [
+   "Esperança"
+  ],
+  "Mandalas · Japão|Mandala de Sannō Shrine Deities": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Mandalas · Japão|Iconographical Drawing of the Mandala of the Wisdom King Aizen": [
+   "Desejo",
+   "Coragem"
+  ],
+  "Mandalas · Japão|Chōmeiji Temple Pilgrimage Mandala": [
+   "Esperança",
+   "Pertencimento"
+  ],
+  "Mandalas · Japão|Scroll of Deities of the Diamond World Mandala": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala de One-Syllable Golden Wheel ((Ichiji kinrin mandara zu)": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala de Bodhisattva Monju (Manjushri) of the Eight Syllables": [
+   "Paz",
+   "Curiosidade"
+  ],
+  "Mandalas · Japão|Kasuga Deer Mandala (Kasuga shika mandara zu)": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala de Wakamiya of Kasuga Shrine (Kasuga wakamiya mandara)": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Japão|Mandala de Thirteen Buddhas (Jūsan butsu mandara zu)": [
+   "Paz",
+   "Aceitação"
+  ],
+  "Mandalas · Japão|Mount Kurama Mandala: Bishamonten Triad": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Mandalas · Japão|Daishōjin Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas”": [
+   "Paz"
+  ],
+  "Mandalas · Japão|Gakkō Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas” (“Kontai butsugajō”)": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Mandalas · Japão|Craftsman by the Twelve Sign of Zodiac · nº 1": [
+   "Curiosidade"
+  ],
+  "Mandalas · Japão|Craftsman by the Twelve Sign of Zodiac · nº 2": [
+   "Curiosidade"
+  ],
+  "Mandalas · Japão|Case (Inrō) with Design of Zodiac Animals beside Chinese Sages and Scrolls": [
+   "Curiosidade"
+  ],
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 1": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 2": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 3": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 4": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 5": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Mandalas · China|Thangka · nº 1": [
+   "Paz",
+   "Compaixão"
+  ],
+  "Mandalas · China|Eight Immortals and Twelve Zodiac Animals · nº 1": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Mandalas · China|Zhang Qian Chances upon Douniu Celestial Palace": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · China|Square Urn with Celestial Guardians": [
+   "Confiança"
+  ],
+  "Mandalas · China|Three prints: Zhang Qian Chances upon Douniu Celestial Palace; The Twenty Four Paragons of Filial Piety; A Scene of Early Spring": [
+   "Encantamento",
+   "Ternura"
+  ],
+  "Mandalas · China|Taima Mandala · nº 2": [
+   "Esperança",
+   "Paz"
+  ],
+  "Mandalas · China|Snuff Bottle with Zodiac Animals": [
+   "Curiosidade"
+  ],
+  "Mandalas · China|One of the Five Celestial Buddhas, Seated with Hands in Gestures of Meditation (Dhyanamudra) and Reassurance (Abhaymudra)": [
+   "Paz",
+   "Confiança"
+  ],
+  "Mandalas · China|Head of a Celestial Official": [],
+  "Mandalas · China|Base for a mandala": [
+   "Paz"
+  ],
+  "Mandalas · China|Mandala de Vajradhara, Manjushri and Sadakshari -Lokeshvara": [
+   "Paz",
+   "Compaixão"
+  ],
+  "Mandalas · China|Zodiac figure: dragon": [
+   "Admiração"
+  ],
+  "Mandalas · China|Chinese zodiac figure, tiger": [
+   "Coragem"
+  ],
+  "Mandalas · China|Chinese zodiac figure, pig": [],
+  "Mandalas · China|Chinese zodiac figure, snake": [],
+  "Mandalas · China|Zodiac figure: tiger": [
+   "Coragem"
+  ],
+  "Mandalas · China|Set of twelve zodiac animals": [
+   "Curiosidade"
+  ],
+  "Mandalas · China|Zodiac figure: dog": [],
+  "Mandalas · China|Twelve animals of the Chinese zodiac": [
+   "Curiosidade"
+  ],
+  "Mandalas · China|Zodiac figure: monkey": [],
+  "Mandalas · China|Zodiac figure: pig": [],
+  "Mandalas · China|Chinese zodiac figure, mouse": [],
+  "Mandalas · China|Zodiac figure: rooster": [],
+  "Mandalas · China|Zodiac figure: snake": [],
+  "Mandalas · China|Zodiac figure: rat": [],
+  "Mandalas · China|Eight Immortals and Twelve Zodiac Animals · nº 2": [
+   "Alegria",
+   "Esperança"
+  ],
+  "Mandalas · China|Zodiac figure: goat": [],
+  "Mandalas · China|Zodiac figure: rabbit": [
+   "Ternura"
+  ],
+  "Mandalas · China|Three Celestial Attendants": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · China|Daoist priest’s ritual robe with celestial palace · nº 1": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Mandalas · China|Daoist priest’s ritual robe with celestial palace · nº 2": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Mandalas · China|Daoist priest’s ritual robe with celestial palace · nº 3": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Mandalas · Índia|Markandeya Viewing Krishna in the Cosmic Ocean": [
+   "Solidão",
+   "Encantamento",
+   "Cansaço"
+  ],
+  "Mandalas · Índia|Diagrams of the Universe: The Two-and-a-Half Continents, the Universe in the Shape of a Person, and the Seven Levels of Hell": [
+   "Medo",
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Mercury (Budha), from a Mandi Astrology Series": [
+   "Coragem",
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Nine Celestial Bodies (Navagraha)": [
+   "Curiosidade",
+   "Ansiedade"
+  ],
+  "Mandalas · Índia|Durga Destroying the Buffalo Demon": [
+   "Coragem",
+   "Confiança",
+   "Alívio"
+  ],
+  "Mandalas · Índia|Taurus, from a \"Mandi Astrology Series\"": [
+   "Admiração",
+   "Paz"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 1": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 2": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 3": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 4": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 5": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 6": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 7": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 8": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 9": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 10": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|The parrot brings a fruit from the Tree of Life to the king of Syria, from a Tuti-nama (Tales of a Parrot): Ninth Night": [
+   "Gratidão",
+   "Desconfiança",
+   "Ambivalência"
+  ],
+  "Mandalas · Índia|The king plucks fruit from the Tree of Life with his own hands and feeds it to a lady, from a Tuti-nama (Tales of a Parrot): Ninth Night": [
+   "Alívio",
+   "Alegria",
+   "Confiança"
+  ],
+  "Mandalas · Índia|The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night": [
+   "Surpresa",
+   "Desconfiança",
+   "Indignação"
+  ],
+  "Mandalas · Índia|Cosmic form of Shiva (Sadashiva)": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Mandalas · Índia|Cosmic Form of Shiva (Sadashiva)": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Mandalas · Índia|Celestial Beauty (Apsara) · nº 1": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Mandalas · Índia|Celestial Beauty (Apsara) · nº 2": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Mandalas · Índia|Celestial Beauty (Apsara) · nº 3": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Mandalas · Índia|Mystical Diagram (Yantra)": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Mandalas · Índia|God Vishnu Measures the Universe in Three Strides (Trivikrama)": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Mandalas · Índia|Celestial Performers: Folios from a Kalpasutra Manuscript · nº 1": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Mandalas · Índia|Celestial Performers: Folios from a Kalpasutra Manuscript · nº 2": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Mandalas · Índia|Jain cosmological map of adhaidvipa": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Mandalas · Índia|Pisces (Mina), from a Mandi Astrology Series": [
+   "Curiosidade"
+  ],
+  "Mandalas · Índia|Mahavira Sitting at the Top of the Universe: Folio from a Kalpasutra Manuscript": [
+   "Plenitude",
+   "Paz"
+  ],
+  "Mandalas · Índia|Quoit (<i>Chakra</i>)": [
+   "Coragem"
+  ],
+  "Mandalas · Índia|King Siddharta Listens to an Astrologer Forecast the Conception and Birth of His Son, the Jina Mahavira: Folio from a Kalpasutra Manuscript": [
+   "Esperança",
+   "Alegria"
+  ],
+  "Mandalas · Europa|Temperance (from the Tarocchi, Series B: Cosmic Principles & Virtues, #34)": [
+   "Paz",
+   "Aceitação"
+  ],
+  "Mandalas · Europa|Genius of the Sun (from the Tarocchi, series B: Cosmic Principles & Virtues, #31)": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Mandalas · Europa|Forteza (from the Tarocchi, series B: Cosmic Principles & Virtues, #36)": [
+   "Coragem"
+  ],
+  "Mandalas · Europa|Faith (from the Tarocchi, series B: Cosmic Principles & Virtues, #40)": [
+   "Confiança",
+   "Esperança"
+  ],
+  "Mandalas · Europa|Prudence (from the Tarocchi, series B: Cosmic Principles & Virtues, #35)": [
+   "Paz",
+   "Confiança"
+  ],
+  "Mandalas · Europa|Hope (from the Tarocchi, series B: Cosmic Principles & Virtues, #39)": [
+   "Esperança"
+  ],
+  "Mandalas · Europa|Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37)": [
+   "Confiança",
+   "Indignação"
+  ],
+  "Mandalas · Europa|Genius of the World (from the Tarocchi, series B: Cosmic Principles & Virtues, #33)": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Charity (from the Tarocchi, series B: Cosmic Principles & Virtues, #38)": [
+   "Amor",
+   "Compaixão"
+  ],
+  "Mandalas · Europa|Genius of Time (from the Tarocchi, series B: Cosmic Principles & Virtues, #32)": [
+   "Angústia",
+   "Aceitação"
+  ],
+  "Mandalas · Europa|Allegorical Figure Holding a Sphere": [
+   "Curiosidade",
+   "Confusão"
+  ],
+  "Mandalas · Europa|Jupiter (from the Tarocchi, series A:  Firmaments of the Universe, #46)": [
+   "Admiração",
+   "Medo"
+  ],
+  "Mandalas · Europa|Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Europa|The Empyrean Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #50)": [
+   "Encantamento",
+   "Admiração",
+   "Plenitude"
+  ],
+  "Mandalas · Europa|Mars (from the Tarocchi, series A:  Firmaments of the Universe, #45)": [
+   "Raiva",
+   "Coragem"
+  ],
+  "Mandalas · Europa|The Angel of the Eighth Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #48)": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Europa|Venus (from the Tarocchi, series A:  Firmaments of the Universe, #43)": [
+   "Desejo",
+   "Amor",
+   "Encantamento"
+  ],
+  "Mandalas · Europa|Saturn (from the Tarocchi, series A:  Firmaments of the Universe, #47)": [
+   "Medo",
+   "Angústia"
+  ],
+  "Mandalas · Europa|Mercury (from the Tarocchi, series A:  Firmaments of the Universe, #42)": [
+   "Curiosidade",
+   "Alegria"
+  ],
+  "Mandalas · Europa|Sun (from the Tarocchi, series A:  Firmaments of the Universe, #44)": [
+   "Admiração",
+   "Medo"
+  ],
+  "Mandalas · Europa|The Angel of the Ninth Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #49)": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Mandalas · Europa|The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Noa Noa: L'Univers est créé (The Universe is Created)": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|A Man Playing a Harp with other Figures beside a Lake": [
+   "Paz",
+   "Melancolia",
+   "Impotência"
+  ],
+  "Mandalas · Europa|Four-color Velvet with Medici Armorial in Rosettes": [
+   "Orgulho saudável"
+  ],
+  "Mandalas · Europa|Astrology (from the Tarocchi, series C:  Liberal Arts, #29)": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Mandalas · Europa|Sketch of the Labyrinth of the Villa Pisani": [
+   "Curiosidade",
+   "Confusão"
+  ],
+  "Mandalas · Europa|Pair of Drawings: Sketch of the Labyrinth of the Villa Pisani  and Piazza San Marco with Doges' Palace": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Labirinto with Floral and Cornucopia Border, folio 16 (recto), from Florilegium (A Book of Flower Studies)": [
+   "Encantamento"
+  ],
+  "Mandalas · Europa|The Crucified Christ as the Tree of Life with Monks and Nuns": [
+   "Compaixão",
+   "Luto",
+   "Esperança"
+  ],
+  "Mandalas · Europa|Draped Female Figure with Urn and Wheel of Zodiac": [
+   "Melancolia"
+  ],
+  "Mandalas · Europa|Mapa celeste of the Northern Sky with the Twelve Zodiac Signs": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Mandalas · Europa|Title Page, from The Seven Planets with the Zodiacs": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|The Celestial Art · nº 1": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Mapa celeste of the Southern Sky (Imagines coeli meridionales)": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "Mandalas · Europa|The Celestial Art · nº 2": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|The Celestial Art · nº 3": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Celestial Venus (recto); Main Hall, Baths of Diocletian (verso)": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Mandalas · Europa|Celestial Scene with Angels": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Europa|The Celestial Art · nº 4": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 1": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 2": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 3": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 4": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Little Rosette": [],
+  "Mandalas · Europa|Astrology · nº 1": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|The Astrologer and the Young Soldier, from Capricci": [
+   "Curiosidade",
+   "Ansiedade"
+  ],
+  "Mandalas · Europa|Two Astrologers and a Boy, from Scherzi": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|The Labyrinth of Animals; Including Mammals, Birds, Reptiles, & Amphibians - Vol. I": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|The Labyrinth of Animals; Including Mammals, Birds, Reptiles, & Amphibians - Vol. II": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|The Cretan Labyrinth, from Landscapes with Biblical and Mythological Scenes": [
+   "Confusão",
+   "Medo",
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Drawings of the Zodiac": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Game Piece with Zodiac Sign of Cancer or Scorpio": [],
+  "Mandalas · Europa|Design for the Decoration of a Ceiling with the Allegories of the Four Continents and the Signs of the Zodiac": [
+   "Encantamento"
+  ],
+  "Mandalas · Europa|Astrology · nº 5": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Astrology · nº 6": [
+   "Curiosidade"
+  ],
+  "Mandalas · Europa|Thangka · nº 15": [
+   "Paz"
+  ],
+  "Mandalas · Europa|Sakyamuni": [
+   "Paz",
+   "Esperança"
+  ],
+  "Mandalas · Europa|MODELE POUR TAPIS - EMBRASEMENT DE FENETRE": [],
+  "Mandalas · Europa|Amiens. Catedral. Nave Esteva Marata, J.": [
+   "Admiração",
+   "Encantamento",
+   "Paz"
+  ],
+  "Mandalas · Europa|Chartres. Catedral Esteva Marata, J.": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Mandalas · Europa|Amiens. Cathedral. General view Esteva Marata, J.": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Mandalas · Europa|Rouen Cathedral, South Transept Door (reversed) · nº 1": [
+   "Admiração"
+  ],
+  "Mandalas · Europa|San Zeno, Verona, Front Portal, from the side": [
+   "Admiração"
+  ],
+  "Mandalas · Europa|Rouen Cathedral, South Transept Door (reversed) · nº 2": [
+   "Admiração"
+  ],
+  "Mandalas · Europa|San Zeno, Verona": [
+   "Admiração"
+  ],
+  "Mandalas · Europa|Saint Bartholomew with the zodiac sign virgin": [
+   "Paz"
+  ],
+  "Mandalas · Europa|Peter with the zodiac sign Aquarius": [
+   "Paz"
+  ],
+  "Mandalas · Europa|Heiliger Philippus mit dem Tierkreiszeichen Zwillinge": [
+   "Paz"
+  ],
+  "Mandalas · Europa|Saint Simon with the zodiac sign scorpion": [
+   "Paz"
+  ],
+  "Mandalas · Europa|James the Elder with the zodiac sign Lion": [
+   "Paz"
+  ]
+ },
+ "indice": {
+  "Élisabeth Vigée Le Brun|Retrato de uma jovem mulher": 6001,
+  "Élisabeth Vigée Le Brun|Portrait of a Young Woman": 6002,
+  "Élisabeth Vigée Le Brun|Martine-Gabrielle-Yoland de Polastron (1745–1793), duchesse de Polignac": 6003,
+  "Henri Matisse|La Danse": 6004,
+  "Henri Matisse|Mulher com chapéu": 6005,
+  "Henri Matisse|A alegria de viver": 6006,
+  "Henri Matisse|The Dessert: Harmony in Red (The Red Room)": 6007,
+  "Henri Matisse|Woman Reading": 6008,
+  "Henri Matisse|The Green Stripe": 6009,
+  "Henri Matisse|The Open Window": 6010,
+  "Henri Matisse|Music": 6011,
+  "Henri Matisse|Blue Nude": 6012,
+  "Henri Matisse|Luxe, Calme et Volupté": 6013,
+  "Henri Matisse|Chapelle du Rosaire de Vence": 6014,
+  "Henri Matisse|L’Atelier Rouge": 6015,
+  "Henri Matisse|A blusa romena": 6016,
+  "Henri Matisse|The Roofs of Collioure": 6017,
+  "Henri Matisse|Goldfish": 6018,
+  "Henri Matisse|Bathers with a Turtle": 6019,
+  "Henri Matisse|Blues Nudes": 6020,
+  "Henri Matisse|The Snail": 6021,
+  "Henri Matisse|Game of Bowls": 6022,
+  "Henri Matisse|The Sorrows of the King": 6023,
+  "Henri Matisse|Painter’s Family": 6024,
+  "Henri Matisse|Self-Portrait in a Striped T-shirt": 6025,
+  "Henri Matisse|The Conversation": 6026,
+  "Henri Matisse|Interior with Aubergines": 6027,
+  "Henri Matisse|Madras Rouge": 6028,
+  "Henri Matisse|Arab Coffeehouse": 6029,
+  "Henri Matisse|Église Notre-Dame de Toute Grâce du Plateau d'Assy": 6030,
+  "Henri Matisse|Odalisque with Raised Arms": 6031,
+  "Henri Matisse|L'Asie": 6032,
+  "Henri Matisse|The Music Lesson": 6033,
+  "Henri Matisse|Notre-Dame, one late afternoon": 6034,
+  "Henri Matisse|The Young Sailor II": 6035,
+  "Henri Matisse|Bathers by a River": 6036,
+  "Henri Matisse|The Dance": 6037,
+  "Henri Matisse|André Derain": 6038,
+  "Henri Matisse|Le Luxe II": 6039,
+  "Henri Matisse|La Négresse": 6040,
+  "Henri Matisse|View from a Window. Tangier": 6041,
+  "Henri Matisse|Retrato de Greta Moll": 6042,
+  "Henri Matisse|Zorah on the Terrace": 6043,
+  "Henri Matisse|Blue Window": 6044,
+  "Henri Matisse|Academy Study of a Man": 6045,
+  "Henri Matisse|The Red Carpets": 6046,
+  "Henri Matisse|The Painter and His Model": 6047,
+  "Henri Matisse|The Girl with Green Eyes": 6048,
+  "Henri Matisse|Decorative Figure on an Ornamental Background": 6049,
+  "Henri Matisse|Odalisque in Red Culottes": 6050,
+  "Henri Matisse|Autorretrato": 6051,
+  "Henri Matisse|Interior with a Violin": 6052,
+  "Henri Matisse|The Pink Studio": 6053,
+  "Henri Matisse|Piano Lesson": 6054,
+  "Henri Matisse|Annelies, White Tulips and Anemones": 6055,
+  "Henri Matisse|Woman in a Purple Coat": 6056,
+  "Henri Matisse|Odalisque in red trousers": 6057,
+  "Henri Matisse|Marguerite": 6058,
+  "Henri Matisse|Le rideau jaune": 6059,
+  "Henri Matisse|Nu drapé étendu": 6060,
+  "Henri Matisse|Blue Odalisque": 6061,
+  "Henri Matisse|La Musique": 6062,
+  "Henri Matisse|Pink Nude": 6063,
+  "Henri Matisse|Draped Nude": 6064,
+  "Henri Matisse|Luxury I": 6065,
+  "Henri Matisse|Bronze Figure": 6066,
+  "Henri Matisse|Purple Robe and Anemones": 6067,
+  "Henri Matisse|Still Life with Blue Tablecloth": 6068,
+  "Henri Matisse|View of Notre-Dame": 6069,
+  "Henri Matisse|Apples": 6070,
+  "Henri Matisse|Woman Before an Aquarium": 6071,
+  "Henri Matisse|Seated Riffian": 6072,
+  "Henri Matisse|Still life with African statuette": 6073,
+  "Henri Matisse|Boy with Butterfly Net": 6074,
+  "Mandalas · Tibete|Twenty-three Deity Nairatma Mandala": 6075,
+  "Mandalas · Tibete|Sadaksari-Lokesvara Mandala": 6076,
+  "Mandalas · Tibete|Mandala · nº 1": 6077,
+  "Mandalas · Tibete|Bodhisattva Vajraraksha": 6078,
+  "Mandalas · Tibete|Thangka · nº 3": 6079,
+  "Mandalas · Tibete|Thangka · nº 4": 6080,
+  "Mandalas · Tibete|Hevajra and Consort": 6081,
+  "Mandalas · Tibete|The Medicine Buddha Bhaishajyaguru With His Mandala Retinue": 6082,
+  "Mandalas · Tibete|Vajrapani Chitta Mandala (Sarvadurgati Parishodhana Tantra)": 6083,
+  "Mandalas · Tibete|Altar Table with Mandala of Female Tantric Enlightened Being (Vajrayogini)": 6084,
+  "Mandalas · Tibete|Altar Table with Mandala of Amitayus, the Buddha of Infinite Life": 6085,
+  "Mandalas · Tibete|Guru Rinpoche (Padmasambhava) in Multiple Forms, with Peaceful and Wrathful Meditational Deities and Protectors": 6086,
+  "Mandalas · Tibete|Arhats (Elders) Ajita, Kalika, Kanaka Bharadvaja, and Shri Bhadra, from a Seven-Part Set Portraying the Sixteen Arhats": 6087,
+  "Mandalas · Tibete|Hevajra Kapaladhara and Nairatmya in Ritual Embrace (Yab-Yum)": 6088,
+  "Mandalas · Tibete|Arhats (Elders) Rahula, Pindola Bharadvaja, Nagasena, and Abheda, from a Seven-Part Set Portraying the Sixteen Arhats": 6089,
+  "Mandalas · Tibete|Arhats (Elders) Angaja, Vanavasin, Vajriputra, and Kanakavatsa, from a Seven-Part Set Portraying the Sixteen Arhats": 6090,
+  "Mandalas · Tibete|Arhats (Elders) Bakula, Chudapantaka, Pantaka, and Gopala, from a Seven-Part Set Portraying the Sixteen Arhats": 6091,
+  "Mandalas · Tibete|The Wheel of Law (Dharmachakra), from a Set of Initiation Cards (Tsakali)": 6092,
+  "Mandalas · Tibete|Mandala de Jnanadakini": 6093,
+  "Mandalas · Tibete|Hevajra Mandala · nº 1": 6094,
+  "Mandalas · Tibete|Hevajra Mandala · nº 2": 6095,
+  "Mandalas · Tibete|Mandala de Raktayamari": 6096,
+  "Mandalas · Tibete|Lamaist Mandala": 6097,
+  "Mandalas · Tibete|Mandala de Manjuvajra, Tantric Form of the Bodhisattva Manjushri": 6098,
+  "Mandalas · Tibete|Four Mandalas of the Guhyasamaja Cycle": 6099,
+  "Mandalas · Tibete|Initiation Card (Tsakalis): Ratnasambhava": 6100,
+  "Mandalas · Tibete|Thangka · nº 5": 6101,
+  "Mandalas · Tibete|Thangka · nº 6": 6102,
+  "Mandalas · Tibete|Thangka · nº 7": 6103,
+  "Mandalas · Tibete|Thangka · nº 8": 6104,
+  "Mandalas · Tibete|Thangka · nº 9": 6105,
+  "Mandalas · Tibete|Guru Dragpo, Padmasambhava’s Fierce Emanation": 6106,
+  "Mandalas · Tibete|Thousand-Armed Chenresi, a Cosmic Form of the Bodhisattva Avalokiteshvara": 6107,
+  "Mandalas · Tibete|Chakrasamvara and His Consort Vajravarahi": 6108,
+  "Mandalas · Tibete|Transcendent Buddha Vairocana as a Chakravartin": 6109,
+  "Mandalas · Nepal|Mandala de Chakrasamvara and Vajravarahi": 6110,
+  "Mandalas · Nepal|Thangka · nº 2": 6111,
+  "Mandalas · Nepal|Ratnasambhava, Akshobhya, Vairochana with attendants, Amitabha, and Amoghasiddhi, Top cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)": 6112,
+  "Mandalas · Nepal|Tiered Offering Mandala of the Goddess of Wealth (Vasudhara)": 6113,
+  "Mandalas · Nepal|Vasudhara Mandala": 6114,
+  "Mandalas · Nepal|Chakrasamvara Mandala": 6115,
+  "Mandalas · Nepal|Three-Dimensional Mandala": 6116,
+  "Mandalas · Nepal|Mandala de Sun God Surya": 6117,
+  "Mandalas · Nepal|Mandala de Chandra, God of the Moon": 6118,
+  "Mandalas · Nepal|Chakrasamvara and Vajravarahi": 6119,
+  "Mandalas · Japão|Kasuga Deer Mandala · nº 1": 6120,
+  "Mandalas · Japão|Iconographical Sketch (Zuzō) for the \"Benevolent Kings Sutra Mandala\"": 6121,
+  "Mandalas · Japão|Taima Mandala · nº 1": 6122,
+  "Mandalas · Japão|Mandala de Three Shrines at Kumano": 6123,
+  "Mandalas · Japão|Kasuga Shrine Mandala · nº 1": 6124,
+  "Mandalas · Japão|Mandala de Four Deities of Mt. Kōya": 6125,
+  "Mandalas · Japão|Kasuga Deer Mandala · nº 2": 6126,
+  "Mandalas · Japão|Zodiac Surimono": 6127,
+  "Mandalas · Japão|Inro Decorated with the Animals of the Zodiac": 6128,
+  "Mandalas · Japão|Snake (Mi): Nitan Shiro, from the series \"Heroes for the Twelve Animals of the Zodiac (Buyu mitate junishi)\"": 6129,
+  "Mandalas · Japão|Monkey (Saru), from the series \"Fashionable Twelve Signs of the Zodiac (Furyu juni shi)\"": 6130,
+  "Mandalas · Japão|Snake (Mi), from the series \"Parody of the Twelve Signs of the Zodiac (Mitate juni shi)\"": 6131,
+  "Mandalas · Japão|Dog (Inu), from the series \"Fashionable Twelve Signs of the Zodiac (Furyu juni shi)\"": 6132,
+  "Mandalas · Japão|Celestial Globe, Cover of the set of eight Pictures of Foreign Ships": 6133,
+  "Mandalas · Japão|Taima Mandala · nº 3": 6134,
+  "Mandalas · Japão|Taima Mandala · nº 4": 6135,
+  "Mandalas · Japão|Taima Mandala · nº 5": 6136,
+  "Mandalas · Japão|Star Mandala": 6137,
+  "Mandalas · Japão|Kumano Mandala": 6138,
+  "Mandalas · Japão|Kasuga Shrine Mandala · nº 2": 6139,
+  "Mandalas · Japão|Kasuga Shrine Mandala (Kasuga miya mandara)": 6140,
+  "Mandalas · Japão|Hossō Mandala": 6141,
+  "Mandalas · Japão|Mandala in Sanskrit with Buddhas, Bodhisattvas, and Eight Patriarchs of the Shingon Sect": 6142,
+  "Mandalas · Japão|Mandala de Bodhisattva Hannya (Prajnaparamita)": 6143,
+  "Mandalas · Japão|Iconographic Drawing of a Rainmaking Mandala": 6144,
+  "Mandalas · Japão|Mandala de Sannō Shrine Deities": 6145,
+  "Mandalas · Japão|Iconographical Drawing of the Mandala of the Wisdom King Aizen": 6146,
+  "Mandalas · Japão|Chōmeiji Temple Pilgrimage Mandala": 6147,
+  "Mandalas · Japão|Scroll of Deities of the Diamond World Mandala": 6148,
+  "Mandalas · Japão|Mandala de One-Syllable Golden Wheel ((Ichiji kinrin mandara zu)": 6149,
+  "Mandalas · Japão|Mandala de Bodhisattva Monju (Manjushri) of the Eight Syllables": 6150,
+  "Mandalas · Japão|Kasuga Deer Mandala (Kasuga shika mandara zu)": 6151,
+  "Mandalas · Japão|Mandala de Wakamiya of Kasuga Shrine (Kasuga wakamiya mandara)": 6152,
+  "Mandalas · Japão|Mandala de Thirteen Buddhas (Jūsan butsu mandara zu)": 6153,
+  "Mandalas · Japão|Mount Kurama Mandala: Bishamonten Triad": 6154,
+  "Mandalas · Japão|Daishōjin Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas”": 6155,
+  "Mandalas · Japão|Gakkō Bosatsu, from “Album of Buddhist Deities from the Diamond World and Womb World Mandalas” (“Kontai butsugajō”)": 6156,
+  "Mandalas · Japão|Craftsman by the Twelve Sign of Zodiac · nº 1": 6157,
+  "Mandalas · Japão|Craftsman by the Twelve Sign of Zodiac · nº 2": 6158,
+  "Mandalas · Japão|Case (Inrō) with Design of Zodiac Animals beside Chinese Sages and Scrolls": 6159,
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 1": 6160,
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 2": 6161,
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 3": 6162,
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 4": 6163,
+  "Mandalas · Japão|One of the Twelve Celestial Guardians · nº 5": 6164,
+  "Mandalas · China|Thangka · nº 1": 6165,
+  "Mandalas · China|Eight Immortals and Twelve Zodiac Animals · nº 1": 6166,
+  "Mandalas · China|Zhang Qian Chances upon Douniu Celestial Palace": 6167,
+  "Mandalas · China|Square Urn with Celestial Guardians": 6168,
+  "Mandalas · China|Three prints: Zhang Qian Chances upon Douniu Celestial Palace; The Twenty Four Paragons of Filial Piety; A Scene of Early Spring": 6169,
+  "Mandalas · China|Taima Mandala · nº 2": 6170,
+  "Mandalas · China|Snuff Bottle with Zodiac Animals": 6171,
+  "Mandalas · China|One of the Five Celestial Buddhas, Seated with Hands in Gestures of Meditation (Dhyanamudra) and Reassurance (Abhaymudra)": 6172,
+  "Mandalas · China|Head of a Celestial Official": 6173,
+  "Mandalas · China|Base for a mandala": 6174,
+  "Mandalas · China|Mandala de Vajradhara, Manjushri and Sadakshari -Lokeshvara": 6175,
+  "Mandalas · China|Zodiac figure: dragon": 6176,
+  "Mandalas · China|Chinese zodiac figure, tiger": 6177,
+  "Mandalas · China|Chinese zodiac figure, pig": 6178,
+  "Mandalas · China|Chinese zodiac figure, snake": 6179,
+  "Mandalas · China|Zodiac figure: tiger": 6180,
+  "Mandalas · China|Set of twelve zodiac animals": 6181,
+  "Mandalas · China|Zodiac figure: dog": 6182,
+  "Mandalas · China|Twelve animals of the Chinese zodiac": 6183,
+  "Mandalas · China|Zodiac figure: monkey": 6184,
+  "Mandalas · China|Zodiac figure: pig": 6185,
+  "Mandalas · China|Chinese zodiac figure, mouse": 6186,
+  "Mandalas · China|Zodiac figure: rooster": 6187,
+  "Mandalas · China|Zodiac figure: snake": 6188,
+  "Mandalas · China|Zodiac figure: rat": 6189,
+  "Mandalas · China|Eight Immortals and Twelve Zodiac Animals · nº 2": 6190,
+  "Mandalas · China|Zodiac figure: goat": 6191,
+  "Mandalas · China|Zodiac figure: rabbit": 6192,
+  "Mandalas · China|Three Celestial Attendants": 6193,
+  "Mandalas · China|Daoist priest’s ritual robe with celestial palace · nº 1": 6194,
+  "Mandalas · China|Daoist priest’s ritual robe with celestial palace · nº 2": 6195,
+  "Mandalas · China|Daoist priest’s ritual robe with celestial palace · nº 3": 6196,
+  "Mandalas · Índia|Markandeya Viewing Krishna in the Cosmic Ocean": 6197,
+  "Mandalas · Índia|Diagrams of the Universe: The Two-and-a-Half Continents, the Universe in the Shape of a Person, and the Seven Levels of Hell": 6198,
+  "Mandalas · Índia|Mercury (Budha), from a Mandi Astrology Series": 6199,
+  "Mandalas · Índia|Nine Celestial Bodies (Navagraha)": 6200,
+  "Mandalas · Índia|Durga Destroying the Buffalo Demon": 6201,
+  "Mandalas · Índia|Taurus, from a \"Mandi Astrology Series\"": 6202,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 1": 6203,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 2": 6204,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 3": 6205,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 4": 6206,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 5": 6207,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 6": 6208,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 7": 6209,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 8": 6210,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 9": 6211,
+  "Mandalas · Índia|Page from the Prasnapradipa, a Hindu Astrology Text · nº 10": 6212,
+  "Mandalas · Índia|The parrot brings a fruit from the Tree of Life to the king of Syria, from a Tuti-nama (Tales of a Parrot): Ninth Night": 6213,
+  "Mandalas · Índia|The king plucks fruit from the Tree of Life with his own hands and feeds it to a lady, from a Tuti-nama (Tales of a Parrot): Ninth Night": 6214,
+  "Mandalas · Índia|The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night": 6215,
+  "Mandalas · Índia|Cosmic form of Shiva (Sadashiva)": 6216,
+  "Mandalas · Índia|Cosmic Form of Shiva (Sadashiva)": 6217,
+  "Mandalas · Índia|Celestial Beauty (Apsara) · nº 1": 6218,
+  "Mandalas · Índia|Celestial Beauty (Apsara) · nº 2": 6219,
+  "Mandalas · Índia|Celestial Beauty (Apsara) · nº 3": 6220,
+  "Mandalas · Índia|Mystical Diagram (Yantra)": 6221,
+  "Mandalas · Índia|God Vishnu Measures the Universe in Three Strides (Trivikrama)": 6222,
+  "Mandalas · Índia|Celestial Performers: Folios from a Kalpasutra Manuscript · nº 1": 6223,
+  "Mandalas · Índia|Celestial Performers: Folios from a Kalpasutra Manuscript · nº 2": 6224,
+  "Mandalas · Índia|Jain cosmological map of adhaidvipa": 6225,
+  "Mandalas · Índia|Pisces (Mina), from a Mandi Astrology Series": 6226,
+  "Mandalas · Índia|Mahavira Sitting at the Top of the Universe: Folio from a Kalpasutra Manuscript": 6227,
+  "Mandalas · Índia|Quoit (<i>Chakra</i>)": 6228,
+  "Mandalas · Índia|King Siddharta Listens to an Astrologer Forecast the Conception and Birth of His Son, the Jina Mahavira: Folio from a Kalpasutra Manuscript": 6229,
+  "Mandalas · Europa|Temperance (from the Tarocchi, Series B: Cosmic Principles & Virtues, #34)": 6230,
+  "Mandalas · Europa|Genius of the Sun (from the Tarocchi, series B: Cosmic Principles & Virtues, #31)": 6231,
+  "Mandalas · Europa|Forteza (from the Tarocchi, series B: Cosmic Principles & Virtues, #36)": 6232,
+  "Mandalas · Europa|Faith (from the Tarocchi, series B: Cosmic Principles & Virtues, #40)": 6233,
+  "Mandalas · Europa|Prudence (from the Tarocchi, series B: Cosmic Principles & Virtues, #35)": 6234,
+  "Mandalas · Europa|Hope (from the Tarocchi, series B: Cosmic Principles & Virtues, #39)": 6235,
+  "Mandalas · Europa|Justice (from the Tarocchi, series B: Cosmic Principles & Virtues, #37)": 6236,
+  "Mandalas · Europa|Genius of the World (from the Tarocchi, series B: Cosmic Principles & Virtues, #33)": 6237,
+  "Mandalas · Europa|Charity (from the Tarocchi, series B: Cosmic Principles & Virtues, #38)": 6238,
+  "Mandalas · Europa|Genius of Time (from the Tarocchi, series B: Cosmic Principles & Virtues, #32)": 6239,
+  "Mandalas · Europa|Allegorical Figure Holding a Sphere": 6240,
+  "Mandalas · Europa|Jupiter (from the Tarocchi, series A:  Firmaments of the Universe, #46)": 6241,
+  "Mandalas · Europa|Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)": 6242,
+  "Mandalas · Europa|The Empyrean Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #50)": 6243,
+  "Mandalas · Europa|Mars (from the Tarocchi, series A:  Firmaments of the Universe, #45)": 6244,
+  "Mandalas · Europa|The Angel of the Eighth Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #48)": 6245,
+  "Mandalas · Europa|Venus (from the Tarocchi, series A:  Firmaments of the Universe, #43)": 6246,
+  "Mandalas · Europa|Saturn (from the Tarocchi, series A:  Firmaments of the Universe, #47)": 6247,
+  "Mandalas · Europa|Mercury (from the Tarocchi, series A:  Firmaments of the Universe, #42)": 6248,
+  "Mandalas · Europa|Sun (from the Tarocchi, series A:  Firmaments of the Universe, #44)": 6249,
+  "Mandalas · Europa|The Angel of the Ninth Sphere (from the Tarocchi, series A:  Firmaments of the Universe, #49)": 6250,
+  "Mandalas · Europa|The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave": 6251,
+  "Mandalas · Europa|Noa Noa: L'Univers est créé (The Universe is Created)": 6252,
+  "Mandalas · Europa|A Man Playing a Harp with other Figures beside a Lake": 6253,
+  "Mandalas · Europa|Four-color Velvet with Medici Armorial in Rosettes": 6254,
+  "Mandalas · Europa|Astrology (from the Tarocchi, series C:  Liberal Arts, #29)": 6255,
+  "Mandalas · Europa|Sketch of the Labyrinth of the Villa Pisani": 6256,
+  "Mandalas · Europa|Pair of Drawings: Sketch of the Labyrinth of the Villa Pisani  and Piazza San Marco with Doges' Palace": 6257,
+  "Mandalas · Europa|Labirinto with Floral and Cornucopia Border, folio 16 (recto), from Florilegium (A Book of Flower Studies)": 6258,
+  "Mandalas · Europa|The Crucified Christ as the Tree of Life with Monks and Nuns": 6259,
+  "Mandalas · Europa|Draped Female Figure with Urn and Wheel of Zodiac": 6260,
+  "Mandalas · Europa|Mapa celeste of the Northern Sky with the Twelve Zodiac Signs": 6261,
+  "Mandalas · Europa|Title Page, from The Seven Planets with the Zodiacs": 6262,
+  "Mandalas · Europa|The Celestial Art · nº 1": 6263,
+  "Mandalas · Europa|Mapa celeste of the Southern Sky (Imagines coeli meridionales)": 6264,
+  "Mandalas · Europa|The Celestial Art · nº 2": 6265,
+  "Mandalas · Europa|The Celestial Art · nº 3": 6266,
+  "Mandalas · Europa|Celestial Venus (recto); Main Hall, Baths of Diocletian (verso)": 6267,
+  "Mandalas · Europa|Celestial Scene with Angels": 6268,
+  "Mandalas · Europa|The Celestial Art · nº 4": 6269,
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 1": 6270,
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 2": 6271,
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 3": 6272,
+  "Mandalas · Europa|L’univers est créé (The Universe Is Being Created), from the Noa Noa Suite · nº 4": 6273,
+  "Mandalas · Europa|Little Rosette": 6274,
+  "Mandalas · Europa|Astrology · nº 1": 6275,
+  "Mandalas · Europa|The Astrologer and the Young Soldier, from Capricci": 6276,
+  "Mandalas · Europa|Two Astrologers and a Boy, from Scherzi": 6277,
+  "Mandalas · Europa|The Labyrinth of Animals; Including Mammals, Birds, Reptiles, & Amphibians - Vol. I": 6278,
+  "Mandalas · Europa|The Labyrinth of Animals; Including Mammals, Birds, Reptiles, & Amphibians - Vol. II": 6279,
+  "Mandalas · Europa|The Cretan Labyrinth, from Landscapes with Biblical and Mythological Scenes": 6280,
+  "Mandalas · Europa|Drawings of the Zodiac": 6281,
+  "Mandalas · Europa|Game Piece with Zodiac Sign of Cancer or Scorpio": 6282,
+  "Mandalas · Europa|Design for the Decoration of a Ceiling with the Allegories of the Four Continents and the Signs of the Zodiac": 6283,
+  "Mandalas · Europa|Astrology · nº 5": 6284,
+  "Mandalas · Europa|Astrology · nº 6": 6285,
+  "Mandalas · Europa|Thangka · nº 15": 6286,
+  "Mandalas · Europa|Sakyamuni": 6287,
+  "Mandalas · Europa|MODELE POUR TAPIS - EMBRASEMENT DE FENETRE": 6288,
+  "Mandalas · Europa|Amiens. Catedral. Nave Esteva Marata, J.": 6289,
+  "Mandalas · Europa|Chartres. Catedral Esteva Marata, J.": 6290,
+  "Mandalas · Europa|Amiens. Cathedral. General view Esteva Marata, J.": 6291,
+  "Mandalas · Europa|Rouen Cathedral, South Transept Door (reversed) · nº 1": 6292,
+  "Mandalas · Europa|San Zeno, Verona, Front Portal, from the side": 6293,
+  "Mandalas · Europa|Rouen Cathedral, South Transept Door (reversed) · nº 2": 6294,
+  "Mandalas · Europa|San Zeno, Verona": 6295,
+  "Mandalas · Europa|Saint Bartholomew with the zodiac sign virgin": 6296,
+  "Mandalas · Europa|Peter with the zodiac sign Aquarius": 6297,
+  "Mandalas · Europa|Heiliger Philippus mit dem Tierkreiszeichen Zwillinge": 6298,
+  "Mandalas · Europa|Saint Simon with the zodiac sign scorpion": 6299,
+  "Mandalas · Europa|James the Elder with the zodiac sign Lion": 6300
+ }
+}

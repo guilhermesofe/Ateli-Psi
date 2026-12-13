@@ -1,0 +1,1498 @@
+{
+ "fonte": "acervo-ampliado",
+ "faixa": [
+  301,
+  600
+ ],
+ "emocoes": {
+  "Ticiano|Assunção de Maria": [
+   "Encantamento",
+   "Esperança",
+   "Admiração"
+  ],
+  "Ticiano|Amor sacro e amor profano": [
+   "Amor",
+   "Desejo",
+   "Ambivalência"
+  ],
+  "Ticiano|Flora": [
+   "Ternura",
+   "Desejo"
+  ],
+  "Ticiano|Equestrian Portrait of Charles V": [
+   "Orgulho saudável",
+   "Coragem"
+  ],
+  "Ticiano|The Feast of the Gods": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Ticiano|Allegory of Prudence": [
+   "Ansiedade",
+   "Aceitação"
+  ],
+  "Ticiano|Baco e Ariadne": [
+   "Amor",
+   "Encantamento",
+   "Desejo"
+  ],
+  "Ticiano|Diana e Actéon": [
+   "Surpresa",
+   "Medo",
+   "Vergonha"
+  ],
+  "Ticiano|Madona de Pesaro": [
+   "Admiração",
+   "Paz"
+  ],
+  "Ticiano|The Rape of Europa": [
+   "Medo",
+   "Desejo",
+   "Desamparo"
+  ],
+  "Ticiano|Pietà": [
+   "Luto",
+   "Angústia",
+   "Compaixão"
+  ],
+  "Ticiano|Woman with a Mirror": [
+   "Desejo",
+   "Ternura"
+  ],
+  "Ticiano|Pope Paul III and His Grandsons": [
+   "Desconfiança",
+   "Ambivalência"
+  ],
+  "Ticiano|La Bella": [
+   "Admiração"
+  ],
+  "Ticiano|The Bacchanal of the Andrians": [
+   "Alegria",
+   "Plenitude",
+   "Desejo"
+  ],
+  "Ticiano|Tarquin and Lucretia": [
+   "Medo",
+   "Raiva",
+   "Desamparo"
+  ],
+  "Ticiano|Madalena Penitente": [
+   "Arrependimento",
+   "Tristeza",
+   "Esperança"
+  ],
+  "Ticiano|Venus with a Mirror": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Ticiano|Danaë": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Ticiano|The Tribute Money": [
+   "Confiança",
+   "Desconfiança"
+  ],
+  "Ticiano|La Schiavona": [
+   "Confiança",
+   "Orgulho saudável"
+  ],
+  "Ticiano|Pastoral Concert": [
+   "Paz",
+   "Encantamento",
+   "Plenitude"
+  ],
+  "Ticiano|Venus Anadyomene": [
+   "Encantamento",
+   "Desejo"
+  ],
+  "Ticiano|Salomé": [
+   "Desejo",
+   "Nojo"
+  ],
+  "Ticiano|Portrait of Charles V with a Dog": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|The Worship of Venus": [
+   "Alegria",
+   "Encantamento"
+  ],
+  "Ticiano|Diana and Callisto": [
+   "Vergonha",
+   "Raiva",
+   "Rejeição"
+  ],
+  "Ticiano|Violante": [
+   "Encantamento"
+  ],
+  "Ticiano|Noli me tangere": [
+   "Encantamento",
+   "Amor",
+   "Surpresa"
+  ],
+  "Ticiano|Portrait of Isabella d'Este": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|Retrato de Clarissa Strozzi": [
+   "Ternura"
+  ],
+  "Ticiano|Vênus e Adônis": [
+   "Amor",
+   "Saudade",
+   "Ansiedade"
+  ],
+  "Ticiano|Man with a Glove": [
+   "Melancolia"
+  ],
+  "Ticiano|The Gypsy Madonna": [
+   "Ternura",
+   "Paz"
+  ],
+  "Ticiano|The Flaying of Marsyas": [
+   "Medo",
+   "Angústia",
+   "Impotência"
+  ],
+  "Ticiano|Anunciação": [
+   "Encantamento",
+   "Esperança"
+  ],
+  "Ticiano|Retrato de Jacopo Strada": [
+   "Orgulho saudável",
+   "Curiosidade"
+  ],
+  "Ticiano|Retrato de Gerolamo (?) Barbarigo": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|Coroação de Cristo com espinhos": [
+   "Angústia",
+   "Compaixão",
+   "Impotência"
+  ],
+  "Ticiano|Vanity": [
+   "Melancolia",
+   "Ambivalência"
+  ],
+  "Ticiano|A Morte de Acteon": [
+   "Medo",
+   "Raiva",
+   "Desamparo"
+  ],
+  "Ticiano|Retrato de Charles V": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|The Bravo": [
+   "Medo",
+   "Raiva"
+  ],
+  "Ticiano|Philip II in Armour": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|Retrato de Pope Paul III": [
+   "Desconfiança"
+  ],
+  "Ticiano|São João Batista": [
+   "Coragem",
+   "Solidão"
+  ],
+  "Ticiano|Retrato de um Homem": [
+   "Melancolia"
+  ],
+  "Ticiano|A Queda do Homem": [
+   "Desejo",
+   "Culpa",
+   "Arrependimento"
+  ],
+  "Ticiano|As Três Idades do Homem": [
+   "Nostalgia",
+   "Melancolia",
+   "Amor"
+  ],
+  "Ticiano|O Sepultamento": [
+   "Luto",
+   "Compaixão",
+   "Tristeza"
+  ],
+  "Ticiano|Jacopo Pesaro, Bishop of Paphos, being presented by Pope Alexander VI to Saint Peter": [
+   "Orgulho saudável",
+   "Coragem"
+  ],
+  "Ticiano|Perseu e Andrômeda": [
+   "Coragem",
+   "Medo",
+   "Alívio"
+  ],
+  "Ticiano|A Apresentação da Virgem Maria": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "Ticiano|Madonna of the Rabbit": [
+   "Paz",
+   "Ternura"
+  ],
+  "Ticiano|Portrait of the Vendramin Family": [
+   "Pertencimento",
+   "Orgulho saudável"
+  ],
+  "Ticiano|Miracle of the Jealous Husband": [
+   "Ciúme",
+   "Raiva",
+   "Medo"
+  ],
+  "Ticiano|Aldobrandini Madonna": [
+   "Paz",
+   "Ternura"
+  ],
+  "Ticiano|Retrato de Cardinal Pietro Bembo": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|Políptico de Averoldi": [
+   "Angústia",
+   "Esperança"
+  ],
+  "Ticiano|Descanso na fuga para o Egito": [
+   "Paz",
+   "Ternura",
+   "Alívio"
+  ],
+  "Ticiano|Lucretia and her Husband Lucius Tarquinius Collatinus": [
+   "Raiva",
+   "Medo"
+  ],
+  "Ticiano|Venus and Music": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Ticiano|Retrato de Isabel de Portugal": [
+   "Saudade",
+   "Melancolia"
+  ],
+  "Ticiano|Portrait of Eleonora Gonzaga della Rovere": [
+   "Orgulho saudável"
+  ],
+  "Ticiano|Portrait of Alfonso d'Avalos, Marchese del Vasto, in Armor with a Page": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Ticiano|Jupiter and Antiope": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Ticiano|Religion saved by Spain": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Ticiano|Madona com Menino": [
+   "Ternura",
+   "Paz"
+  ],
+  "Ticiano|The Virgin and Child between Saint Anthony of Padua and Saint Roch": [
+   "Paz",
+   "Confiança"
+  ],
+  "Ticiano|Ecce Homo": [
+   "Compaixão",
+   "Indignação"
+  ],
+  "Ticiano|La Gloria": [
+   "Esperança",
+   "Admiração",
+   "Aceitação"
+  ],
+  "Ticiano|The Martyrdom of Saint Lawrence": [
+   "Coragem",
+   "Angústia"
+  ],
+  "Ticiano|São Sebastião": [
+   "Coragem",
+   "Aceitação",
+   "Compaixão"
+  ],
+  "Ticiano|Retrato de Pietro Aretino": [
+   "Orgulho saudável"
+  ],
+  "Hieronymus Bosch|O Jardim das Delícias Terrenas": [
+   "Desejo",
+   "Medo",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|Navio dos Loucos": [
+   "Confusão",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|Os sete pecados capitais": [
+   "Culpa",
+   "Medo"
+  ],
+  "Hieronymus Bosch|As Tentações de Santo Antão": [
+   "Medo",
+   "Angústia",
+   "Confusão"
+  ],
+  "Hieronymus Bosch|Cristo Carregando a Cruz [379]": [
+   "Compaixão",
+   "Indignação",
+   "Aceitação"
+  ],
+  "Hieronymus Bosch|O carro de feno": [
+   "Indignação",
+   "Medo"
+  ],
+  "Hieronymus Bosch|O hobo": [
+   "Solidão",
+   "Ambivalência"
+  ],
+  "Hieronymus Bosch|Morte do Avarento": [
+   "Medo",
+   "Culpa",
+   "Ansiedade"
+  ],
+  "Hieronymus Bosch|Ecce Homo": [
+   "Indignação",
+   "Compaixão"
+  ],
+  "Hieronymus Bosch|Adoração dos Magos [384]": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|A Extração da Pedra da Loucura": [
+   "Confusão",
+   "Desconfiança"
+  ],
+  "Hieronymus Bosch|O Juízo Final": [
+   "Medo",
+   "Pânico",
+   "Culpa"
+  ],
+  "Hieronymus Bosch|Cristo Carregando a Cruz [387]": [
+   "Compaixão",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|Coroação de Cristo com espinhos": [
+   "Compaixão",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|Cristo Carregando a Cruz [389]": [
+   "Indignação",
+   "Compaixão",
+   "Nojo"
+  ],
+  "Hieronymus Bosch|An Allegory of Intemperance": [
+   "Nojo",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|The Hermit Saint": [
+   "Solidão",
+   "Paz"
+  ],
+  "Hieronymus Bosch|Crucificação com doador": [
+   "Compaixão",
+   "Luto"
+  ],
+  "Hieronymus Bosch|St. John  on Patmos": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Hieronymus Bosch|São Cristóvão": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Hieronymus Bosch|Adoração dos Magos [395]": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|O Concerto no Ovo": [
+   "Confusão",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|Tríptico do mártir crucificado": [
+   "Coragem",
+   "Compaixão"
+  ],
+  "Hieronymus Bosch|São João Batista no deserto": [
+   "Melancolia",
+   "Solidão"
+  ],
+  "Hieronymus Bosch|São Jerónimo": [
+   "Arrependimento",
+   "Solidão"
+  ],
+  "Hieronymus Bosch|As Visões do Além": [
+   "Esperança",
+   "Medo",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|Adoração dos Magos [401]": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|The Hell and the Flood": [
+   "Medo",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|Ascensão do Abençoado": [
+   "Esperança",
+   "Encantamento",
+   "Alívio"
+  ],
+  "Hieronymus Bosch|O Último Julgamento": [
+   "Medo",
+   "Culpa"
+  ],
+  "Hieronymus Bosch|Last Judgement": [
+   "Medo",
+   "Culpa",
+   "Pânico"
+  ],
+  "Hieronymus Bosch|A Tentação de Santo Antão": [
+   "Medo",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|The Owls' Nest": [
+   "Desconfiança",
+   "Curiosidade"
+  ],
+  "Hieronymus Bosch|Two Male Heads": [],
+  "Hieronymus Bosch|Ecce Homo Triptych": [
+   "Indignação",
+   "Compaixão"
+  ],
+  "Hieronymus Bosch|Cabeça de a Halberdier": [],
+  "Hieronymus Bosch|Head of an old woman": [],
+  "Hieronymus Bosch|Paraíso Terrestre": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Hieronymus Bosch|The Tree-Man": [
+   "Confusão",
+   "Melancolia"
+  ],
+  "Hieronymus Bosch|Inferno": [
+   "Medo",
+   "Pânico",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|Queda do Maldito ao Inferno": [
+   "Medo",
+   "Desamparo",
+   "Pânico"
+  ],
+  "Hieronymus Bosch|Christ Child with a Walking Frame": [
+   "Ternura"
+  ],
+  "Hieronymus Bosch|Paradise and Hell": [
+   "Medo",
+   "Esperança"
+  ],
+  "Hieronymus Bosch|Santiago e o mágico Hermógenes": [
+   "Coragem",
+   "Confiança"
+  ],
+  "Hieronymus Bosch|The Adoration of the Kings": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|The Trees have Ears and the Field has Eyes": [
+   "Desconfiança",
+   "Ansiedade"
+  ],
+  "Hieronymus Bosch|Morte do Reprovado": [
+   "Medo",
+   "Culpa"
+  ],
+  "Hieronymus Bosch|The Haywain Tryptich": [
+   "Indignação",
+   "Medo"
+  ],
+  "Hieronymus Bosch|The Pilgrimage of Life Triptych": [
+   "Indignação",
+   "Ambivalência"
+  ],
+  "Hieronymus Bosch|Adoração dos Magos [424]": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|Christ Mocked": [
+   "Compaixão",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|A Tavern Quarrel": [
+   "Raiva"
+  ],
+  "Hieronymus Bosch|A Woman Spinning and an Old Woman": [],
+  "Hieronymus Bosch|The Deadly Sins": [
+   "Culpa",
+   "Medo"
+  ],
+  "Hieronymus Bosch|The Marriage Feast at Cana": [
+   "Alegria",
+   "Surpresa"
+  ],
+  "Hieronymus Bosch|The Temptations of Saint Anthony": [
+   "Medo",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|The Temptation of St Anthony": [
+   "Medo",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|Christ in Limbo": [
+   "Esperança",
+   "Alívio"
+  ],
+  "Hieronymus Bosch|Fools' kitchen": [
+   "Confusão"
+  ],
+  "Hieronymus Bosch|Cutting the Stone": [
+   "Confusão",
+   "Desconfiança"
+  ],
+  "Hieronymus Bosch|Ship of Fools": [
+   "Confusão",
+   "Indignação"
+  ],
+  "Hieronymus Bosch|Hell scene and monsters": [
+   "Medo",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|Man in basket, old woman with pliers and children": [
+   "Confusão"
+  ],
+  "Hieronymus Bosch|Two monsters": [
+   "Medo",
+   "Curiosidade"
+  ],
+  "Hieronymus Bosch|Tondal's Vision": [
+   "Medo",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|The Passion of Christ": [
+   "Compaixão",
+   "Angústia"
+  ],
+  "Hieronymus Bosch|Christ before Pilate, Set within Grisailles of the Forces of Evil (outsides of two wings)": [
+   "Indignação",
+   "Compaixão"
+  ],
+  "Hieronymus Bosch|Saint Joseph Gathering Firewood (triptych, inside of left wing)": [
+   "Paz"
+  ],
+  "Hieronymus Bosch|A Adoração dos Magos": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Hieronymus Bosch|Franco van Langhel and His Sons with Saint John the Evangelist (outer face); Pieter van Os with Saint Peter (inner face)": [
+   "Confiança"
+  ],
+  "Pieter Bruegel|Caçadores na Neve": [
+   "Cansaço",
+   "Pertencimento",
+   "Melancolia"
+  ],
+  "Pieter Bruegel|Provérbios Neerlandeses": [
+   "Curiosidade",
+   "Confusão"
+  ],
+  "Pieter Bruegel|Torre de Babel": [
+   "Ambivalência",
+   "Frustração",
+   "Admiração"
+  ],
+  "Pieter Bruegel|O Triunfo da Morte": [
+   "Medo",
+   "Pânico",
+   "Impotência"
+  ],
+  "Pieter Bruegel|A Parábola dos Cegos": [
+   "Desamparo",
+   "Medo",
+   "Compaixão"
+  ],
+  "Pieter Bruegel|A Boda Camponesa": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Pieter Bruegel|The Magpie on the Gallows": [
+   "Alegria",
+   "Ambivalência",
+   "Desconfiança"
+  ],
+  "Pieter Bruegel|Os Ceifadores": [
+   "Plenitude",
+   "Cansaço",
+   "Paz"
+  ],
+  "Pieter Bruegel|Children's Games": [
+   "Alegria",
+   "Nostalgia"
+  ],
+  "Pieter Bruegel|Dull Gret": [
+   "Medo",
+   "Raiva",
+   "Confusão"
+  ],
+  "Pieter Bruegel|Massacre dos Inocentes": [
+   "Luto",
+   "Desamparo",
+   "Indignação"
+  ],
+  "Pieter Bruegel|O Combate entre o Carnaval e a Quaresma": [
+   "Ambivalência",
+   "Alegria"
+  ],
+  "Pieter Bruegel|O regresso da manada": [
+   "Melancolia",
+   "Pertencimento"
+  ],
+  "Pieter Bruegel|Caminho do Calvário": [
+   "Compaixão",
+   "Aceitação"
+  ],
+  "Pieter Bruegel|Dia sombrio": [
+   "Medo",
+   "Melancolia"
+  ],
+  "Pieter Bruegel|A ceifa do feno": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "Pieter Bruegel|The Fall of the Rebel Angels": [
+   "Medo",
+   "Coragem"
+  ],
+  "Pieter Bruegel|The Land of Cockaigne": [
+   "Tédio",
+   "Nojo"
+  ],
+  "Pieter Bruegel|The Misanthrope": [
+   "Desconfiança",
+   "Solidão",
+   "Ressentimento"
+  ],
+  "Pieter Bruegel|Adoração dos Reis": [
+   "Admiração",
+   "Desconfiança"
+  ],
+  "Pieter Bruegel|The People's Census at Bethlehem": [
+   "Pertencimento",
+   "Paz"
+  ],
+  "Pieter Bruegel|Cristo e a Acusada de Adultério": [
+   "Compaixão",
+   "Vergonha",
+   "Alívio"
+  ],
+  "Pieter Bruegel|A Dança de Casamento": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Pieter Bruegel|The Wine of Saint Martin's Day": [
+   "Desejo",
+   "Alegria"
+  ],
+  "Pieter Bruegel|Winter Landscape with a Bird Trap": [
+   "Paz",
+   "Alegria",
+   "Ansiedade"
+  ],
+  "Pieter Bruegel|The Beggars": [
+   "Compaixão",
+   "Desamparo"
+  ],
+  "Pieter Bruegel|The Peasant Dance": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Pieter Bruegel|The Peasant and the Nest Robber": [
+   "Ambivalência"
+  ],
+  "Pieter Bruegel|O Suicídio de Saul": [
+   "Desamparo",
+   "Angústia"
+  ],
+  "Pieter Bruegel|Fuga para o Egito": [
+   "Esperança",
+   "Paz"
+  ],
+  "Pieter Bruegel|Paisagem com a Parábola do Semeador": [
+   "Esperança",
+   "Paz"
+  ],
+  "Pieter Bruegel|Naval Battle in the Gulf of Naples": [
+   "Medo",
+   "Coragem"
+  ],
+  "Pieter Bruegel|Two Chained Monkeys": [
+   "Tristeza",
+   "Impotência",
+   "Solidão"
+  ],
+  "Pieter Bruegel|The Sermon of Saint John the Baptist": [
+   "Curiosidade",
+   "Esperança"
+  ],
+  "Pieter Bruegel|Conversão de S. Paulo": [
+   "Surpresa",
+   "Encantamento"
+  ],
+  "Pieter Bruegel|Adoration of the Magi in a Winter Landscape": [
+   "Paz",
+   "Encantamento"
+  ],
+  "Pieter Bruegel|Big Fish Eat Little Fish": [
+   "Indignação",
+   "Impotência"
+  ],
+  "Pieter Bruegel|Retrato de mulher idosa": [
+   "Melancolia"
+  ],
+  "Pieter Bruegel|Twelve Flemish proverbs": [
+   "Curiosidade"
+  ],
+  "Pieter Bruegel|Death of the Virgin": [
+   "Luto",
+   "Paz",
+   "Aceitação"
+  ],
+  "Pieter Bruegel|Adoração dos Magos": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Pieter Bruegel|O torre de Babel": [
+   "Admiração",
+   "Ambivalência"
+  ],
+  "Pieter Bruegel|A Torre de Babel": [
+   "Ambivalência",
+   "Frustração"
+  ],
+  "Pieter Bruegel|The Painter and The Buyer": [
+   "Desconfiança"
+  ],
+  "Pieter Bruegel|Os Meses (série)": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "Pieter Bruegel|The Three Soldiers": [
+   "Desconfiança"
+  ],
+  "Pieter Bruegel|The Drunkard pushed into the Pigsty": [
+   "Nojo",
+   "Vergonha"
+  ],
+  "Pieter Bruegel|Sloth": [
+   "Tédio",
+   "Cansaço"
+  ],
+  "Pieter Bruegel|Christ and Apostles at the Sea of Galilee": [
+   "Confiança",
+   "Esperança"
+  ],
+  "Pieter Bruegel|Spring": [
+   "Esperança",
+   "Alegria"
+  ],
+  "Pieter Bruegel|Ice Skating before the St. George's Gate, Antwerp": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "Pieter Bruegel|Temperance": [
+   "Paz"
+  ],
+  "Pieter Bruegel|Charity": [
+   "Compaixão"
+  ],
+  "Pieter Bruegel|The Beekeepers and the Birdnester": [
+   "Ambivalência"
+  ],
+  "Pieter Bruegel|Faith": [
+   "Confiança",
+   "Esperança"
+  ],
+  "Pieter Bruegel|The Four Seasons": [
+   "Plenitude"
+  ],
+  "Pieter Bruegel|Wrath": [
+   "Raiva"
+  ],
+  "Pieter Bruegel|Pride": [
+   "Orgulho saudável",
+   "Indignação"
+  ],
+  "Pieter Bruegel|Gluttony": [
+   "Desejo",
+   "Nojo"
+  ],
+  "Pieter Bruegel|Envy": [
+   "Inveja"
+  ],
+  "Pieter Bruegel|Hope": [
+   "Esperança",
+   "Ansiedade"
+  ],
+  "Pieter Bruegel|O Juízo Final": [
+   "Medo",
+   "Culpa"
+  ],
+  "Pieter Bruegel|The Fair at Hoboken": [
+   "Alegria"
+  ],
+  "Pieter Bruegel|Justice": [
+   "Medo",
+   "Indignação"
+  ],
+  "Pieter Bruegel|Luxuria": [
+   "Desejo"
+  ],
+  "Pieter Bruegel|Avarice": [
+   "Desejo",
+   "Ansiedade"
+  ],
+  "Pieter Bruegel|Lust": [
+   "Desejo"
+  ],
+  "Pieter Bruegel|John the Baptist preaching": [
+   "Curiosidade",
+   "Esperança"
+  ],
+  "Pieter Bruegel|Peasants fighting over cards": [
+   "Raiva"
+  ],
+  "Pieter Bruegel|Landscape with Rabbit Hunt": [
+   "Paz"
+  ],
+  "Pieter Bruegel|Landscape with Pilgrims": [
+   "Paz",
+   "Esperança"
+  ],
+  "Pieter Bruegel|View of Reggio Calabria on the Strait of Messina": [
+   "Paz"
+  ],
+  "Pieter Bruegel|Fortitude": [
+   "Coragem"
+  ],
+  "Pieter Bruegel|Paisagem com a Queda de Ícaro": [
+   "Impotência",
+   "Tristeza",
+   "Solidão"
+  ],
+  "Albrecht Dürer|Rinoceronte": [
+   "Curiosidade",
+   "Surpresa"
+  ],
+  "Albrecht Dürer|Autorretrato": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Albrecht Dürer|Melancolia I": [
+   "Melancolia",
+   "Frustração",
+   "Impotência"
+  ],
+  "Albrecht Dürer|Quatro Apóstolos": [
+   "Confiança",
+   "Coragem"
+  ],
+  "Albrecht Dürer|Adão e Eva": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "Albrecht Dürer|Adoração dos Reis Magos": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "Albrecht Dürer|O Cavaleiro, a Morte e o Diabo": [
+   "Coragem",
+   "Medo"
+  ],
+  "Albrecht Dürer|São Jerônimo no estúdio": [
+   "Paz",
+   "Plenitude"
+  ],
+  "Albrecht Dürer|Festa do Rosário": [
+   "Alegria",
+   "Admiração"
+  ],
+  "Albrecht Dürer|Young Hare": [
+   "Encantamento",
+   "Ternura",
+   "Curiosidade"
+  ],
+  "Albrecht Dürer|Auto-retrato": [
+   "Orgulho saudável",
+   "Confiança"
+  ],
+  "Albrecht Dürer|Mãos que Oram": [
+   "Esperança",
+   "Confiança",
+   "Gratidão"
+  ],
+  "Albrecht Dürer|Retrato do artista segurando um cardo": [
+   "Amor",
+   "Esperança"
+  ],
+  "Albrecht Dürer|Retábulo de Heller": [
+   "Esperança",
+   "Admiração"
+  ],
+  "Albrecht Dürer|Apocalipse": [
+   "Medo",
+   "Pânico",
+   "Angústia"
+  ],
+  "Albrecht Dürer|Retábulo Paumgartner": [
+   "Encantamento",
+   "Ternura"
+  ],
+  "Albrecht Dürer|Martyrdom of the Ten Thousand": [
+   "Angústia",
+   "Coragem"
+  ],
+  "Albrecht Dürer|Pintura de Dürer, intitulada Adoração da Santíssima Trindade.": [
+   "Admiração",
+   "Pertencimento"
+  ],
+  "Albrecht Dürer|Christ Among the Doctors": [
+   "Curiosidade",
+   "Admiração"
+  ],
+  "Albrecht Dürer|Great Piece of Turf": [
+   "Encantamento",
+   "Paz"
+  ],
+  "Albrecht Dürer|Retrato de Hieronymus Holzschuher": [
+   "Confiança"
+  ],
+  "Albrecht Dürer|São Jerónimo.": [
+   "Paz",
+   "Solidão"
+  ],
+  "Albrecht Dürer|Autorretrato aos 13 anos": [
+   "Curiosidade"
+  ],
+  "Albrecht Dürer|Políptico das Sete Dores": [
+   "Luto",
+   "Angústia",
+   "Compaixão"
+  ],
+  "Albrecht Dürer|Madona com Menino.": [
+   "Ternura",
+   "Amor"
+  ],
+  "Albrecht Dürer|Emperor Maximilian I": [
+   "Orgulho saudável"
+  ],
+  "Albrecht Dürer|A lamentação sobre o Cristo morto.": [
+   "Luto",
+   "Compaixão"
+  ],
+  "Albrecht Dürer|Madona de Haller": [
+   "Ternura",
+   "Amor"
+  ],
+  "Albrecht Dürer|Avarice": [
+   "Nojo",
+   "Desejo"
+  ],
+  "Albrecht Dürer|Triumphal Arch": [
+   "Orgulho saudável",
+   "Admiração"
+  ],
+  "Albrecht Dürer|Wing of a European Roller": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "Albrecht Dürer|As quatro feiticeiras": [
+   "Desconfiança",
+   "Curiosidade"
+  ],
+  "Albrecht Dürer|A Virgem e o Menino com Santa Ana": [
+   "Ternura",
+   "Paz"
+  ],
+  "Albrecht Dürer|Portrait of a Venetian Woman": [
+   "Encantamento"
+  ],
+  "Albrecht Dürer|Retrato de Jakob Fugger o Rich": [
+   "Orgulho saudável"
+  ],
+  "Albrecht Dürer|Retrato de Johann Kleberger": [
+   "Confiança"
+  ],
+  "Albrecht Dürer|Portrait Diptych of Dürer's Parents": [
+   "Amor",
+   "Nostalgia"
+  ],
+  "Albrecht Dürer|Retrato de Jakob Muffel": [],
+  "Albrecht Dürer|Jabach Altarpiece": [
+   "Aceitação",
+   "Compaixão"
+  ],
+  "Albrecht Dürer|Holy Family with the Three Hares": [
+   "Ternura",
+   "Paz"
+  ],
+  "Albrecht Dürer|The Holy Family with the Butterfly": [
+   "Ternura",
+   "Paz"
+  ],
+  "Albrecht Dürer|Madonna degli Animali": [
+   "Ternura",
+   "Encantamento",
+   "Paz"
+  ],
+  "Albrecht Dürer|Madona de Bagnacavallo": [
+   "Ternura",
+   "Amor"
+  ],
+  "Albrecht Dürer|The Suicide of Lucretia": [
+   "Desamparo",
+   "Angústia",
+   "Coragem"
+  ],
+  "Albrecht Dürer|Portrait of Bernhart von Reesen": [],
+  "Albrecht Dürer|Grande Paixão": [
+   "Compaixão",
+   "Angústia",
+   "Luto"
+  ],
+  "Albrecht Dürer|Madonna with the Siskin": [
+   "Ternura",
+   "Amor"
+  ],
+  "Albrecht Dürer|The Sea Monster": [
+   "Medo",
+   "Desejo"
+  ],
+  "Albrecht Dürer|Dresden Altarpiece": [
+   "Paz",
+   "Ternura"
+  ],
+  "Albrecht Dürer|Portrait of the Nuremberg Painter Michael Wolgemut": [
+   "Melancolia",
+   "Aceitação"
+  ],
+  "Albrecht Dürer|Joaquim e Ana se encontram na Porta Dourada": [
+   "Amor",
+   "Alegria",
+   "Esperança"
+  ],
+  "Albrecht Dürer|Retrato de Frederick III de Saxony": [
+   "Orgulho saudável"
+  ],
+  "Albrecht Dürer|Retrato de Oswolt Krel": [
+   "Desconfiança",
+   "Ansiedade"
+  ],
+  "Albrecht Dürer|Self-Portrait in the Nude": [
+   "Vergonha",
+   "Insegurança"
+  ],
+  "Albrecht Dürer|The Men’s Bath": [
+   "Pertencimento",
+   "Desejo"
+  ],
+  "Albrecht Dürer|Hercules Killing the Stymphalian Birds": [
+   "Coragem"
+  ],
+  "Albrecht Dürer|Visitação": [
+   "Alegria",
+   "Ternura"
+  ],
+  "Albrecht Dürer|The Life of the Virgin": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "Albrecht Dürer|Pequena Paixão": [
+   "Compaixão",
+   "Angústia"
+  ],
+  "Albrecht Dürer|Nemesis": [
+   "Medo",
+   "Aceitação"
+  ],
+  "Albrecht Dürer|Portrait of the artist's father": [
+   "Amor",
+   "Ternura"
+  ],
+  "Albrecht Dürer|Erasmus of Rotterdam": [
+   "Admiração"
+  ],
+  "Albrecht Dürer|Saint Sebastian at the Column": [
+   "Coragem",
+   "Compaixão"
+  ],
+  "Albrecht Dürer|The Madonna of the Carnation": [
+   "Ternura",
+   "Amor"
+  ],
+  "Albrecht Dürer|Combate de São Miguel contra o dragão": [
+   "Coragem"
+  ],
+  "Albrecht Dürer|The Deformed Landser Sow": [
+   "Curiosidade",
+   "Nojo"
+  ],
+  "Albrecht Dürer|A Virgem e o Menino com o macaco": [
+   "Ternura",
+   "Paz"
+  ],
+  "Albrecht Dürer|A penitência de São Cristóvão": [
+   "Arrependimento",
+   "Vergonha"
+  ],
+  "Albrecht Dürer|Saint Eustace": [
+   "Encantamento",
+   "Surpresa"
+  ],
+  "Albrecht Dürer|Retrato de Hans Tucher": [],
+  "Albrecht Dürer|Retrato de Barbara Holper": [
+   "Amor"
+  ],
+  "Albrecht Dürer|L'Homme de douleurs": [
+   "Compaixão",
+   "Angústia"
+  ],
+  "Albrecht Dürer|Cabeça de a Walrus": [
+   "Curiosidade"
+  ],
+  "Albrecht Dürer|Retrato de um jovem": [],
+  "Albrecht Dürer|Portrait of the Artist's Mother at the Age of 63": [
+   "Amor",
+   "Compaixão",
+   "Melancolia"
+  ],
+  "Albrecht Dürer|Madona e o Menino": [
+   "Ternura",
+   "Amor"
+  ],
+  "Caravaggio|Vocação de São Mateus": [
+   "Surpresa",
+   "Esperança"
+  ],
+  "Caravaggio|Decapitação de João Batista": [
+   "Medo",
+   "Angústia",
+   "Impotência"
+  ],
+  "Caravaggio|A Ceia em Emaús": [
+   "Surpresa",
+   "Encantamento"
+  ],
+  "Caravaggio|Judite decapitando Holofernes": [
+   "Coragem",
+   "Nojo",
+   "Medo"
+  ],
+  "Caravaggio|Medusa": [
+   "Medo",
+   "Pânico"
+  ],
+  "Caravaggio|O Amor Conquista Tudo": [
+   "Desejo",
+   "Alegria"
+  ]
+ },
+ "indice": {
+  "Ticiano|Assunção de Maria": 301,
+  "Ticiano|Amor sacro e amor profano": 302,
+  "Ticiano|Flora": 303,
+  "Ticiano|Equestrian Portrait of Charles V": 304,
+  "Ticiano|The Feast of the Gods": 305,
+  "Ticiano|Allegory of Prudence": 306,
+  "Ticiano|Baco e Ariadne": 307,
+  "Ticiano|Diana e Actéon": 308,
+  "Ticiano|Madona de Pesaro": 309,
+  "Ticiano|The Rape of Europa": 310,
+  "Ticiano|Pietà": 311,
+  "Ticiano|Woman with a Mirror": 312,
+  "Ticiano|Pope Paul III and His Grandsons": 313,
+  "Ticiano|La Bella": 314,
+  "Ticiano|The Bacchanal of the Andrians": 315,
+  "Ticiano|Tarquin and Lucretia": 316,
+  "Ticiano|Madalena Penitente": 317,
+  "Ticiano|Venus with a Mirror": 318,
+  "Ticiano|Danaë": 319,
+  "Ticiano|The Tribute Money": 320,
+  "Ticiano|La Schiavona": 321,
+  "Ticiano|Pastoral Concert": 322,
+  "Ticiano|Venus Anadyomene": 323,
+  "Ticiano|Salomé": 324,
+  "Ticiano|Portrait of Charles V with a Dog": 325,
+  "Ticiano|The Worship of Venus": 326,
+  "Ticiano|Diana and Callisto": 327,
+  "Ticiano|Violante": 328,
+  "Ticiano|Noli me tangere": 329,
+  "Ticiano|Portrait of Isabella d'Este": 330,
+  "Ticiano|Retrato de Clarissa Strozzi": 331,
+  "Ticiano|Vênus e Adônis": 332,
+  "Ticiano|Man with a Glove": 333,
+  "Ticiano|The Gypsy Madonna": 334,
+  "Ticiano|The Flaying of Marsyas": 335,
+  "Ticiano|Anunciação": 336,
+  "Ticiano|Retrato de Jacopo Strada": 337,
+  "Ticiano|Retrato de Gerolamo (?) Barbarigo": 338,
+  "Ticiano|Coroação de Cristo com espinhos": 339,
+  "Ticiano|Vanity": 340,
+  "Ticiano|A Morte de Acteon": 341,
+  "Ticiano|Retrato de Charles V": 342,
+  "Ticiano|The Bravo": 343,
+  "Ticiano|Philip II in Armour": 344,
+  "Ticiano|Retrato de Pope Paul III": 345,
+  "Ticiano|São João Batista": 346,
+  "Ticiano|Retrato de um Homem": 347,
+  "Ticiano|A Queda do Homem": 348,
+  "Ticiano|As Três Idades do Homem": 349,
+  "Ticiano|O Sepultamento": 350,
+  "Ticiano|Jacopo Pesaro, Bishop of Paphos, being presented by Pope Alexander VI to Saint Peter": 351,
+  "Ticiano|Perseu e Andrômeda": 352,
+  "Ticiano|A Apresentação da Virgem Maria": 353,
+  "Ticiano|Madonna of the Rabbit": 354,
+  "Ticiano|Portrait of the Vendramin Family": 355,
+  "Ticiano|Miracle of the Jealous Husband": 356,
+  "Ticiano|Aldobrandini Madonna": 357,
+  "Ticiano|Retrato de Cardinal Pietro Bembo": 358,
+  "Ticiano|Políptico de Averoldi": 359,
+  "Ticiano|Descanso na fuga para o Egito": 360,
+  "Ticiano|Lucretia and her Husband Lucius Tarquinius Collatinus": 361,
+  "Ticiano|Venus and Music": 362,
+  "Ticiano|Retrato de Isabel de Portugal": 363,
+  "Ticiano|Portrait of Eleonora Gonzaga della Rovere": 364,
+  "Ticiano|Portrait of Alfonso d'Avalos, Marchese del Vasto, in Armor with a Page": 365,
+  "Ticiano|Jupiter and Antiope": 366,
+  "Ticiano|Religion saved by Spain": 367,
+  "Ticiano|Madona com Menino": 368,
+  "Ticiano|The Virgin and Child between Saint Anthony of Padua and Saint Roch": 369,
+  "Ticiano|Ecce Homo": 370,
+  "Ticiano|La Gloria": 371,
+  "Ticiano|The Martyrdom of Saint Lawrence": 372,
+  "Ticiano|São Sebastião": 373,
+  "Ticiano|Retrato de Pietro Aretino": 374,
+  "Hieronymus Bosch|O Jardim das Delícias Terrenas": 375,
+  "Hieronymus Bosch|Navio dos Loucos": 376,
+  "Hieronymus Bosch|Os sete pecados capitais": 377,
+  "Hieronymus Bosch|As Tentações de Santo Antão": 378,
+  "Hieronymus Bosch|Cristo Carregando a Cruz [379]": 379,
+  "Hieronymus Bosch|O carro de feno": 380,
+  "Hieronymus Bosch|O hobo": 381,
+  "Hieronymus Bosch|Morte do Avarento": 382,
+  "Hieronymus Bosch|Ecce Homo": 383,
+  "Hieronymus Bosch|Adoração dos Magos [384]": 384,
+  "Hieronymus Bosch|A Extração da Pedra da Loucura": 385,
+  "Hieronymus Bosch|O Juízo Final": 386,
+  "Hieronymus Bosch|Cristo Carregando a Cruz [387]": 387,
+  "Hieronymus Bosch|Coroação de Cristo com espinhos": 388,
+  "Hieronymus Bosch|Cristo Carregando a Cruz [389]": 389,
+  "Hieronymus Bosch|An Allegory of Intemperance": 390,
+  "Hieronymus Bosch|The Hermit Saint": 391,
+  "Hieronymus Bosch|Crucificação com doador": 392,
+  "Hieronymus Bosch|St. John  on Patmos": 393,
+  "Hieronymus Bosch|São Cristóvão": 394,
+  "Hieronymus Bosch|Adoração dos Magos [395]": 395,
+  "Hieronymus Bosch|O Concerto no Ovo": 396,
+  "Hieronymus Bosch|Tríptico do mártir crucificado": 397,
+  "Hieronymus Bosch|São João Batista no deserto": 398,
+  "Hieronymus Bosch|São Jerónimo": 399,
+  "Hieronymus Bosch|As Visões do Além": 400,
+  "Hieronymus Bosch|Adoração dos Magos [401]": 401,
+  "Hieronymus Bosch|The Hell and the Flood": 402,
+  "Hieronymus Bosch|Ascensão do Abençoado": 403,
+  "Hieronymus Bosch|O Último Julgamento": 404,
+  "Hieronymus Bosch|Last Judgement": 405,
+  "Hieronymus Bosch|A Tentação de Santo Antão": 406,
+  "Hieronymus Bosch|The Owls' Nest": 407,
+  "Hieronymus Bosch|Two Male Heads": 408,
+  "Hieronymus Bosch|Ecce Homo Triptych": 409,
+  "Hieronymus Bosch|Cabeça de a Halberdier": 410,
+  "Hieronymus Bosch|Head of an old woman": 411,
+  "Hieronymus Bosch|Paraíso Terrestre": 412,
+  "Hieronymus Bosch|The Tree-Man": 413,
+  "Hieronymus Bosch|Inferno": 414,
+  "Hieronymus Bosch|Queda do Maldito ao Inferno": 415,
+  "Hieronymus Bosch|Christ Child with a Walking Frame": 416,
+  "Hieronymus Bosch|Paradise and Hell": 417,
+  "Hieronymus Bosch|Santiago e o mágico Hermógenes": 418,
+  "Hieronymus Bosch|The Adoration of the Kings": 419,
+  "Hieronymus Bosch|The Trees have Ears and the Field has Eyes": 420,
+  "Hieronymus Bosch|Morte do Reprovado": 421,
+  "Hieronymus Bosch|The Haywain Tryptich": 422,
+  "Hieronymus Bosch|The Pilgrimage of Life Triptych": 423,
+  "Hieronymus Bosch|Adoração dos Magos [424]": 424,
+  "Hieronymus Bosch|Christ Mocked": 425,
+  "Hieronymus Bosch|A Tavern Quarrel": 426,
+  "Hieronymus Bosch|A Woman Spinning and an Old Woman": 427,
+  "Hieronymus Bosch|The Deadly Sins": 428,
+  "Hieronymus Bosch|The Marriage Feast at Cana": 429,
+  "Hieronymus Bosch|The Temptations of Saint Anthony": 430,
+  "Hieronymus Bosch|The Temptation of St Anthony": 431,
+  "Hieronymus Bosch|Christ in Limbo": 432,
+  "Hieronymus Bosch|Fools' kitchen": 433,
+  "Hieronymus Bosch|Cutting the Stone": 434,
+  "Hieronymus Bosch|Ship of Fools": 435,
+  "Hieronymus Bosch|Hell scene and monsters": 436,
+  "Hieronymus Bosch|Man in basket, old woman with pliers and children": 437,
+  "Hieronymus Bosch|Two monsters": 438,
+  "Hieronymus Bosch|Tondal's Vision": 439,
+  "Hieronymus Bosch|The Passion of Christ": 440,
+  "Hieronymus Bosch|Christ before Pilate, Set within Grisailles of the Forces of Evil (outsides of two wings)": 441,
+  "Hieronymus Bosch|Saint Joseph Gathering Firewood (triptych, inside of left wing)": 442,
+  "Hieronymus Bosch|A Adoração dos Magos": 443,
+  "Hieronymus Bosch|Franco van Langhel and His Sons with Saint John the Evangelist (outer face); Pieter van Os with Saint Peter (inner face)": 444,
+  "Pieter Bruegel|Caçadores na Neve": 445,
+  "Pieter Bruegel|Provérbios Neerlandeses": 446,
+  "Pieter Bruegel|Torre de Babel": 447,
+  "Pieter Bruegel|O Triunfo da Morte": 448,
+  "Pieter Bruegel|A Parábola dos Cegos": 449,
+  "Pieter Bruegel|A Boda Camponesa": 450,
+  "Pieter Bruegel|The Magpie on the Gallows": 451,
+  "Pieter Bruegel|Os Ceifadores": 452,
+  "Pieter Bruegel|Children's Games": 453,
+  "Pieter Bruegel|Dull Gret": 454,
+  "Pieter Bruegel|Massacre dos Inocentes": 455,
+  "Pieter Bruegel|O Combate entre o Carnaval e a Quaresma": 456,
+  "Pieter Bruegel|O regresso da manada": 457,
+  "Pieter Bruegel|Caminho do Calvário": 458,
+  "Pieter Bruegel|Dia sombrio": 459,
+  "Pieter Bruegel|A ceifa do feno": 460,
+  "Pieter Bruegel|The Fall of the Rebel Angels": 461,
+  "Pieter Bruegel|The Land of Cockaigne": 462,
+  "Pieter Bruegel|The Misanthrope": 463,
+  "Pieter Bruegel|Adoração dos Reis": 464,
+  "Pieter Bruegel|The People's Census at Bethlehem": 465,
+  "Pieter Bruegel|Cristo e a Acusada de Adultério": 466,
+  "Pieter Bruegel|A Dança de Casamento": 467,
+  "Pieter Bruegel|The Wine of Saint Martin's Day": 468,
+  "Pieter Bruegel|Winter Landscape with a Bird Trap": 469,
+  "Pieter Bruegel|The Beggars": 470,
+  "Pieter Bruegel|The Peasant Dance": 471,
+  "Pieter Bruegel|The Peasant and the Nest Robber": 472,
+  "Pieter Bruegel|O Suicídio de Saul": 473,
+  "Pieter Bruegel|Fuga para o Egito": 474,
+  "Pieter Bruegel|Paisagem com a Parábola do Semeador": 475,
+  "Pieter Bruegel|Naval Battle in the Gulf of Naples": 476,
+  "Pieter Bruegel|Two Chained Monkeys": 477,
+  "Pieter Bruegel|The Sermon of Saint John the Baptist": 478,
+  "Pieter Bruegel|Conversão de S. Paulo": 479,
+  "Pieter Bruegel|Adoration of the Magi in a Winter Landscape": 480,
+  "Pieter Bruegel|Big Fish Eat Little Fish": 481,
+  "Pieter Bruegel|Retrato de mulher idosa": 482,
+  "Pieter Bruegel|Twelve Flemish proverbs": 483,
+  "Pieter Bruegel|Death of the Virgin": 484,
+  "Pieter Bruegel|Adoração dos Magos": 485,
+  "Pieter Bruegel|O torre de Babel": 486,
+  "Pieter Bruegel|A Torre de Babel": 487,
+  "Pieter Bruegel|The Painter and The Buyer": 488,
+  "Pieter Bruegel|Os Meses (série)": 489,
+  "Pieter Bruegel|The Three Soldiers": 490,
+  "Pieter Bruegel|The Drunkard pushed into the Pigsty": 491,
+  "Pieter Bruegel|Sloth": 492,
+  "Pieter Bruegel|Christ and Apostles at the Sea of Galilee": 493,
+  "Pieter Bruegel|Spring": 494,
+  "Pieter Bruegel|Ice Skating before the St. George's Gate, Antwerp": 495,
+  "Pieter Bruegel|Temperance": 496,
+  "Pieter Bruegel|Charity": 497,
+  "Pieter Bruegel|The Beekeepers and the Birdnester": 498,
+  "Pieter Bruegel|Faith": 499,
+  "Pieter Bruegel|The Four Seasons": 500,
+  "Pieter Bruegel|Wrath": 501,
+  "Pieter Bruegel|Pride": 502,
+  "Pieter Bruegel|Gluttony": 503,
+  "Pieter Bruegel|Envy": 504,
+  "Pieter Bruegel|Hope": 505,
+  "Pieter Bruegel|O Juízo Final": 506,
+  "Pieter Bruegel|The Fair at Hoboken": 507,
+  "Pieter Bruegel|Justice": 508,
+  "Pieter Bruegel|Luxuria": 509,
+  "Pieter Bruegel|Avarice": 510,
+  "Pieter Bruegel|Lust": 511,
+  "Pieter Bruegel|John the Baptist preaching": 512,
+  "Pieter Bruegel|Peasants fighting over cards": 513,
+  "Pieter Bruegel|Landscape with Rabbit Hunt": 514,
+  "Pieter Bruegel|Landscape with Pilgrims": 515,
+  "Pieter Bruegel|View of Reggio Calabria on the Strait of Messina": 516,
+  "Pieter Bruegel|Fortitude": 517,
+  "Pieter Bruegel|Paisagem com a Queda de Ícaro": 518,
+  "Albrecht Dürer|Rinoceronte": 519,
+  "Albrecht Dürer|Autorretrato": 520,
+  "Albrecht Dürer|Melancolia I": 521,
+  "Albrecht Dürer|Quatro Apóstolos": 522,
+  "Albrecht Dürer|Adão e Eva": 523,
+  "Albrecht Dürer|Adoração dos Reis Magos": 524,
+  "Albrecht Dürer|O Cavaleiro, a Morte e o Diabo": 525,
+  "Albrecht Dürer|São Jerônimo no estúdio": 526,
+  "Albrecht Dürer|Festa do Rosário": 527,
+  "Albrecht Dürer|Young Hare": 528,
+  "Albrecht Dürer|Auto-retrato": 529,
+  "Albrecht Dürer|Mãos que Oram": 530,
+  "Albrecht Dürer|Retrato do artista segurando um cardo": 531,
+  "Albrecht Dürer|Retábulo de Heller": 532,
+  "Albrecht Dürer|Apocalipse": 533,
+  "Albrecht Dürer|Retábulo Paumgartner": 534,
+  "Albrecht Dürer|Martyrdom of the Ten Thousand": 535,
+  "Albrecht Dürer|Pintura de Dürer, intitulada Adoração da Santíssima Trindade.": 536,
+  "Albrecht Dürer|Christ Among the Doctors": 537,
+  "Albrecht Dürer|Great Piece of Turf": 538,
+  "Albrecht Dürer|Retrato de Hieronymus Holzschuher": 539,
+  "Albrecht Dürer|São Jerónimo.": 540,
+  "Albrecht Dürer|Autorretrato aos 13 anos": 541,
+  "Albrecht Dürer|Políptico das Sete Dores": 542,
+  "Albrecht Dürer|Madona com Menino.": 543,
+  "Albrecht Dürer|Emperor Maximilian I": 544,
+  "Albrecht Dürer|A lamentação sobre o Cristo morto.": 545,
+  "Albrecht Dürer|Madona de Haller": 546,
+  "Albrecht Dürer|Avarice": 547,
+  "Albrecht Dürer|Triumphal Arch": 548,
+  "Albrecht Dürer|Wing of a European Roller": 549,
+  "Albrecht Dürer|As quatro feiticeiras": 550,
+  "Albrecht Dürer|A Virgem e o Menino com Santa Ana": 551,
+  "Albrecht Dürer|Portrait of a Venetian Woman": 552,
+  "Albrecht Dürer|Retrato de Jakob Fugger o Rich": 553,
+  "Albrecht Dürer|Retrato de Johann Kleberger": 554,
+  "Albrecht Dürer|Portrait Diptych of Dürer's Parents": 555,
+  "Albrecht Dürer|Retrato de Jakob Muffel": 556,
+  "Albrecht Dürer|Jabach Altarpiece": 557,
+  "Albrecht Dürer|Holy Family with the Three Hares": 558,
+  "Albrecht Dürer|The Holy Family with the Butterfly": 559,
+  "Albrecht Dürer|Madonna degli Animali": 560,
+  "Albrecht Dürer|Madona de Bagnacavallo": 561,
+  "Albrecht Dürer|The Suicide of Lucretia": 562,
+  "Albrecht Dürer|Portrait of Bernhart von Reesen": 563,
+  "Albrecht Dürer|Grande Paixão": 564,
+  "Albrecht Dürer|Madonna with the Siskin": 565,
+  "Albrecht Dürer|The Sea Monster": 566,
+  "Albrecht Dürer|Dresden Altarpiece": 567,
+  "Albrecht Dürer|Portrait of the Nuremberg Painter Michael Wolgemut": 568,
+  "Albrecht Dürer|Joaquim e Ana se encontram na Porta Dourada": 569,
+  "Albrecht Dürer|Retrato de Frederick III de Saxony": 570,
+  "Albrecht Dürer|Retrato de Oswolt Krel": 571,
+  "Albrecht Dürer|Self-Portrait in the Nude": 572,
+  "Albrecht Dürer|The Men’s Bath": 573,
+  "Albrecht Dürer|Hercules Killing the Stymphalian Birds": 574,
+  "Albrecht Dürer|Visitação": 575,
+  "Albrecht Dürer|The Life of the Virgin": 576,
+  "Albrecht Dürer|Pequena Paixão": 577,
+  "Albrecht Dürer|Nemesis": 578,
+  "Albrecht Dürer|Portrait of the artist's father": 579,
+  "Albrecht Dürer|Erasmus of Rotterdam": 580,
+  "Albrecht Dürer|Saint Sebastian at the Column": 581,
+  "Albrecht Dürer|The Madonna of the Carnation": 582,
+  "Albrecht Dürer|Combate de São Miguel contra o dragão": 583,
+  "Albrecht Dürer|The Deformed Landser Sow": 584,
+  "Albrecht Dürer|A Virgem e o Menino com o macaco": 585,
+  "Albrecht Dürer|A penitência de São Cristóvão": 586,
+  "Albrecht Dürer|Saint Eustace": 587,
+  "Albrecht Dürer|Retrato de Hans Tucher": 588,
+  "Albrecht Dürer|Retrato de Barbara Holper": 589,
+  "Albrecht Dürer|L'Homme de douleurs": 590,
+  "Albrecht Dürer|Cabeça de a Walrus": 591,
+  "Albrecht Dürer|Retrato de um jovem": 592,
+  "Albrecht Dürer|Portrait of the Artist's Mother at the Age of 63": 593,
+  "Albrecht Dürer|Madona e o Menino": 594,
+  "Caravaggio|Vocação de São Mateus": 595,
+  "Caravaggio|Decapitação de João Batista": 596,
+  "Caravaggio|A Ceia em Emaús": 597,
+  "Caravaggio|Judite decapitando Holofernes": 598,
+  "Caravaggio|Medusa": 599,
+  "Caravaggio|O Amor Conquista Tudo": 600
+ }
+}
