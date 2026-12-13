@@ -1,4 +1,4 @@
-From a8e6f1e046eb353822e44c540fde7e711ab7fbd0 Mon Sep 17 00:00:00 2001
+From b968938ee69af289a488a0d2d10aa009caeb8f76 Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 13 Dec 2026 21:04:40 +0000
 Subject: [PATCH] =?UTF-8?q?Escrever=20enxuto,=20motor=20de=20sugest=C3=B5e?=
@@ -21,12 +21,12 @@ Content-Transfer-Encoding: 8bit
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
 ---
- src/escrever-unico.js |  78 +++++++++++++++++
+ src/escrever-unico.js |  78 ++++++++++++++++
  src/index.html        |   2 +
  src/simples.js        |   3 +
  src/style.css         |  28 ++++++
- src/sugestoes.js      | 199 ++++++++++++++++++++++++++++++++++++++++++
- 5 files changed, 310 insertions(+)
+ src/sugestoes.js      | 202 ++++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 313 insertions(+)
  create mode 100644 src/escrever-unico.js
  create mode 100644 src/sugestoes.js
 
@@ -175,10 +175,10 @@ index f9affab..ac80170 100644
 +.lmbot{margin-left:6px;font-size:11px;padding:2px 8px}
 diff --git a/src/sugestoes.js b/src/sugestoes.js
 new file mode 100644
-index 0000000..3c03851
+index 0000000..6d3cc0b
 --- /dev/null
 +++ b/src/sugestoes.js
-@@ -0,0 +1,199 @@
+@@ -0,0 +1,202 @@
 +/* Ateliê Psi · Sugestões que tocam no ponto
 +   1. Texto curto (uma palavra, um tema): o motor amplia a busca com o tema, o conceito, a emoção,
 +      o símbolo, o mito e a situação que a palavra nomeia. Antes, abaixo de 8 letras, não vinha nada.
@@ -251,14 +251,14 @@ index 0000000..3c03851
 +  const _ha = (t, w) => w.length <= 4 ? (t.includes(' ' + w + ' ') || t.includes(' ' + w + 's ')) : t.includes(' ' + w);
 +  const forte = o => { const t = ' ' + normT(o.f).replace(/[^a-z0-9 ]+/g, ' ') + ' '; let n = 0;
 +    pal.forEach((v, w) => { if (v >= 1 && _ha(t, w)) n += Math.min(v, 3); }); t0Ter.forEach(w => { if (_ha(t, w)) n += .5; }); return n; };
-+  const curado = o => /^(Banco|Mito|Fase|Desenvolvimento ·|Fechamento|Convite)/.test(o.ref || '') || ['ban', 'mito', 'fase', 'fim', 'cta'].includes(o.k);
++  const curado = o => /^(Banco|Mito|Fase|Desenvolvimento ·|Texto do Ateliê|Fechamento|Convite)/.test(o.ref || '') || ['ban', 'mito', 'fase', 'fim', 'cta'].includes(o.k);
 +  const nota = o => {
 +    const t = ' ' + normT(o.f + ' ' + (o.ref || '')).replace(/[^a-z0-9 ]+/g, ' ') + ' ';
 +    let s = forte(o) * 2.5; pal.forEach((v, w) => { if (t.includes(' ' + w)) s += 3 * Math.min(v, 3); });
 +    tTer.forEach(([w, v]) => { if (t.includes(' ' + w)) s += v; });
 +    emo.forEach(w => { if (t.includes(' ' + w)) s += 1.2; });
 +    obW.forEach(w => { if (t.includes(' ' + w)) s += 1; });
-+    if (/^(Banco|Mito|Fase|Desenvolvimento ·|Fechamento|Convite)/.test(o.ref || '') || ['ban', 'mito', 'fase', 'fim', 'cta'].includes(o.k)) s += 2.5; /* curadoria do banco: já foi escolhida pela situação do texto */
++    if (/^(Banco|Mito|Fase|Desenvolvimento ·|Texto do Ateliê|Fechamento|Convite)/.test(o.ref || '') || ['ban', 'mito', 'fase', 'fim', 'cta'].includes(o.k)) s += 2.5; /* curadoria do banco: já foi escolhida pela situação do texto */
 +    if (o.c?.n) s += o.c.n * .6;
 +    return s;
 +  };
@@ -273,6 +273,9 @@ index 0000000..3c03851
 +    if (bons.length < 4) bons = [...bons, ...base.filter(x => !bons.includes(x) && x.s > 0).sort((a, b) => b.s - a.s)].slice(0, Math.max(bons.length, 4));
 +    D[tipo] = [...bons, ...fixos].map(x => (x.o._s = Math.round(x.s * 10) / 10, x.o));
 +  }
++  /* deixa claro de onde vem: o que não é citação de livro é texto escrito para o Ateliê (sem autor) */
++  const rot = { 'Banco · ': 'Texto do Ateliê (sem fonte) · ', 'Mito · ': 'Texto do Ateliê sobre o mito · ', 'Fase · ': 'Texto do Ateliê sobre a fase · ', 'Desenvolvimento · ': 'Texto do Ateliê (legenda) · ' };
++  for (const tipo of ['frases', 'trechos', 'leg']) (D[tipo] || []).forEach(o => { for (const [a, b] of Object.entries(rot)) if ((o.ref || '').startsWith(a)) { o.ref = b + o.ref.slice(a.length); break; } if (o.ref === 'Desenvolvimento') o.ref = 'Texto do Ateliê (legenda)'; });
 +}
 +
 +/* ===== janela de sugestões para o texto de uma lâmina ===== */
@@ -293,7 +296,7 @@ index 0000000..3c03851
 +    const fr = (f.match(/[^.!?;]+[.!?;]+["”»)]?/g) || [f]).map(x => x.trim().replace(/;$/, '.')).filter(x => _np(x) >= 5 && _np(x) <= 28);
 +    return fr.sort((a, b) => pts(b) - pts(a) || _np(a) - _np(b))[0] || ''; };
 +  const vistos = new Set();
-+  LM.itens = Object.entries(grupos).flatMap(([g, a]) => a.map(o => { const f = g === 'sua' ? o.f : curta(o.f); return { ...o, f, g, longo: o.f, _p: pts(f) + (/^(Banco|Mito|Fase)/.test(o.ref || '') ? 1.5 : 0) }; }))
++  LM.itens = Object.entries(grupos).flatMap(([g, a]) => a.map(o => { const f = g === 'sua' ? o.f : curta(o.f); return { ...o, f, g, longo: o.f, _p: pts(f) + (/^(Banco|Mito|Fase|Texto do Ateliê)/.test(o.ref || '') ? 1.5 : 0) }; }))
 +    .filter(o => { const k = normT(o.f).slice(0, 50); if (!o.f || vistos.has(k)) return false; vistos.add(k); return true; });
 +  /* busca assertiva: só o que toca na palavra buscada (ou no tema dela), do mais forte ao mais fraco, no máximo 14 */
 +  if (q) { const ok = LM.itens.filter(o => o._p >= 1); LM.itens = (ok.length >= 3 ? ok : LM.itens).sort((a, b) => b._p - a._p).slice(0, 14); }
