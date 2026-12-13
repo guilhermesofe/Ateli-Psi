@@ -1,5 +1,5 @@
 {
- "nota": "Lista única de obras: as 7081 do acervo ampliado e as 163 curadas do app, sem repetição. 'indice_ampliado' = número da obra no acervo ampliado (artistas→obras, a partir de 1). 'indice_obras' = posição em window.OBRAS (base 0). Obra curada que também está no ampliado aparece uma vez só, com os dois índices.",
+ "nota": "Lista única de obras: as 7081 do acervo ampliado e as 221 curadas do app, sem repetição. 'indice_ampliado' = número da obra no acervo ampliado (artistas→obras, a partir de 1). 'indice_obras' = posição em window.OBRAS (base 0). Obra curada que também está no ampliado aparece uma vez só, com os dois índices.",
  "emocoes": {
   "Sandro Botticelli|O Nascimento de Vênus": [
    "Encantamento",
@@ -23369,26 +23369,13 @@
   "Charles-François Daubigny|O Vau": [
    "Paz"
   ],
-  "Pieter Bruegel|Margarida, a Louca": [
-   "Raiva",
-   "Medo",
-   "Confusão"
-  ],
-  "Albrecht Dürer|Autorretrato com casaco de pele": [
-   "Orgulho saudável",
-   "Confiança"
-  ],
-  "Paul Cézanne|Monte Sainte-Victoire": [
-   "Admiração",
-   "Paz"
-  ],
   "Egon Schiele|Autorretrato com Dedos Abertos": [
    "Ansiedade",
    "Insegurança"
   ],
-  "Robert Delaunay|A Torre Eiffel": [
-   "Surpresa",
-   "Confusão"
+  "Gustave Courbet|O Desesperado": [
+   "Angústia",
+   "Desamparo"
   ]
  },
  "indice_ampliado": {
@@ -30505,10 +30492,8 @@
   "Pieter Bruegel|Paisagem com a Queda de Ícaro": 27,
   "Pieter Bruegel|O Triunfo da Morte": 28,
   "Pieter Bruegel|Caçadores na Neve": 29,
-  "Pieter Bruegel|Margarida, a Louca": 30,
   "Albrecht Dürer|Melancolia I": 31,
   "Albrecht Dürer|O Cavaleiro, a Morte e o Diabo": 32,
-  "Albrecht Dürer|Autorretrato com casaco de pele": 33,
   "Caravaggio|Narciso": 34,
   "Caravaggio|Medusa": 35,
   "Caravaggio|Judite decapitando Holofernes": 36,
@@ -30599,7 +30584,6 @@
   "Vincent van Gogh|Amendoeira em Flor": 121,
   "Vincent van Gogh|At Eternity's Gate": 122,
   "Vincent van Gogh|O Café à Noite na Place Lamartine": 123,
-  "Paul Cézanne|Monte Sainte-Victoire": 124,
   "Paul Cézanne|Os Jogadores de Cartas": 125,
   "Paul Gauguin|De onde viemos? O que somos? Onde estamos indo?": 126,
   "Paul Gauguin|Visão Após o Sermão": 127,
@@ -30629,7 +30613,6 @@
   "Juan Gris|Still Life with Checked Tablecloth": 151,
   "Juan Gris|Harlequin with a Guitar": 152,
   "Juan Gris|Violino e Tabuleiro": 153,
-  "Robert Delaunay|A Torre Eiffel": 154,
   "Robert Delaunay|Formas Circulares": 155,
   "Albert Gleizes|Man in a Hammock": 156,
   "Fernand Léger|Nudes in the forest": 157,
@@ -30637,6 +30620,68 @@
   "Kazimir Malevich|The Knife Grinder": 159,
   "Frida Kahlo|As duas Fridas": 160,
   "Frida Kahlo|A Coluna Partida": 161,
-  "Frida Kahlo|Raízes": 162
+  "Frida Kahlo|Raízes": 162,
+  "Giotto|A lamentação sobre o Cristo morto": 163,
+  "Fra Angelico|A Anunciação": 164,
+  "Piero della Francesca|A Flagelação de Cristo": 165,
+  "Jan van Eyck|O Casal Arnolfini": 166,
+  "Agnolo Bronzino|Venus, Cupid, Folly and Time": 167,
+  "El Greco|O Enterro do Conde de Orgaz": 169,
+  "El Greco|Vista de Toledo": 170,
+  "El Greco|Opening of the Fifth Seal": 171,
+  "Tintoretto|A Última Ceia": 172,
+  "Peter Paul Rubens|Cabeça de Medusa": 173,
+  "Francisco de Zurbarán|Agnus Dei": 174,
+  "Jusepe de Ribera|O Pé Boto": 175,
+  "Nicolas Poussin|Et in Arcadia ego": 176,
+  "Jean-Honoré Fragonard|Os Acidentes Felizes do Balanço": 177,
+  "Katsushika Hokusai|A Grande Onda de Kanagawa": 178,
+  "Utagawa Hiroshige|Sudden Shower over Shin-Ōhashi Bridge and Atake": 179,
+  "Jean-Auguste-Dominique Ingres|Édipo e a Esfinge": 180,
+  "Gustave Courbet|O Desesperado": 181,
+  "Édouard Manet|Um Bar em Folies-Bergère": 182,
+  "Édouard Manet|Olympia": 183,
+  "Gustave Caillebotte|Paris Street; Rainy Day": 184,
+  "Gustave Caillebotte|Young Man at His Window": 185,
+  "Alfred Sisley|The Flood at Port Marly": 187,
+  "Camille Pissarro|Boulevard Montmartre de noite": 188,
+  "Dante Gabriel Rossetti|Beata Beatrix": 189,
+  "Edward Burne-Jones|The Last Sleep of Arthur in Avalon": 190,
+  "Edward Burne-Jones|The Golden Stairs": 191,
+  "George Frederic Watts|Hope": 192,
+  "Pierre Puvis de Chavannes|The Poor Fisherman": 193,
+  "Ferdinand Hodler|The Night": 194,
+  "Ferdinand Hodler|O Eleito": 195,
+  "Félix Vallotton|The Ball": 196,
+  "Amedeo Modigliani|Retrato de Jeanne Hébuterne": 197,
+  "Paul Klee|Senecio": 198,
+  "Paul Klee|Angelus Novus": 199,
+  "Paul Klee|Ad Parnassum": 200,
+  "Piet Mondrian|A Árvore Cinzenta": 202,
+  "Umberto Boccioni|States of Mind I: The Farewells": 203,
+  "Umberto Boccioni|The City Rises": 204,
+  "Almeida Júnior|Caipira picando fumo": 205,
+  "Almeida Júnior|Saudade": 206,
+  "Almeida Júnior|Leitura": 207,
+  "Pedro Américo|Independência ou Morte": 208,
+  "Pedro Américo|A Carioca": 209,
+  "Victor Meirelles|Moema": 210,
+  "Victor Meirelles|Primeira Missa no Brasil": 211,
+  "Eliseu Visconti|Gioventù": 212,
+  "Eliseu Visconti|Maternidade": 213,
+  "Alfons Mucha|As Estações": 214,
+  "Élisabeth Vigée Le Brun|Autorretrato com chapéu de palha": 215,
+  "Paul Gauguin|Nunca mais": 216,
+  "Edvard Munch|Autorretrato no Inferno": 217,
+  "Edvard Munch|The Sun": 218,
+  "Paul Cézanne|Natureza-Morta com Crânio": 219,
+  "Pieter Bruegel|Dull Gret": 30,
+  "Albrecht Dürer|Autorretrato": 33,
+  "Paul Cézanne|Mont Sainte-Victoire": 124,
+  "Robert Delaunay|Eiffel Tower": 154,
+  "Parmigianino|Auto-retrato": 168,
+  "Henri de Toulouse-Lautrec|At the Moulin Rouge": 186,
+  "Piet Mondrian|Composition with Red, Yellow and Blue": 201,
+  "Henri Matisse|The Dessert: Harmony in Red (The Red Room)": 220
  }
 }

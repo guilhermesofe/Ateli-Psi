@@ -1,0 +1,42 @@
+From 87302b24a85be5ee11c7bad51deb298568bcaf8e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 15:28:09 +0000
+Subject: [PATCH 10/10] =?UTF-8?q?Faixa=20Cores=20das=20emo=C3=A7=C3=B5es:?=
+ =?UTF-8?q?=20uma=20paleta=20por=20emo=C3=A7=C3=A3o;=20origem=20e=20acorde?=
+ =?UTF-8?q?=20de=20Heller=20no=20i?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ src/acordes-heller.js | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+diff --git a/src/acordes-heller.js b/src/acordes-heller.js
+index 11b70e4..9085ba5 100644
+--- a/src/acordes-heller.js
++++ b/src/acordes-heller.js
+@@ -56,13 +56,15 @@ function faixaAcordes(p, compacta) {
+   const ems = emocoesDoPost(p).slice(0, 3); if (!ems.length) return '';
+   const auto = !p.emocoesSel?.length, aberta = localStorage.getItem('faixaAcordes') !== '0';
+   const grupo = (cores, nome, expl) => `<span style="display:inline-flex;align-items:center;gap:2px;white-space:nowrap">${cores.map(c => `<span data-acor="${esc(c)}" title="${esc(c)} — clique para copiar" style="display:inline-block;width:12px;height:12px;border-radius:2px;box-sizing:border-box;cursor:pointer;border:1px solid ${_lum(c) < .2 ? 'rgba(255,255,255,.35)' : 'rgba(0,0,0,.2)'};background:${c}"></span>`).join('')}${compacta ? '' : `<span style="font-size:11px;opacity:.65;margin-left:5px">${esc(nome)}</span>`}${_hi(expl)}</span>`;
++  /* uma paleta por emoção (a do Ateliê; sem ela, a de Heller); a origem e o acorde de Heller ficam no i */
+   const cartoes = ems.map(e => {
+-    const ap = acordesApp(e).slice(0, 1).map(a => grupo(a[2], a[0], 'Acorde do próprio Ateliê Psi (não vem de livro): ' + a[3]));
+-    const hs = acordesHeller(e[0]).filter(a => !a.f).slice(0, 1).map(a => grupo(a.k.map(([c]) => HELLER_HEX[c] || '#999'), a.c.replace(/^(A|O) /, '').replace(/ \/.*/, '') + ' (Heller)', explicaHeller(a)));
+-    return `<div style="display:flex;${compacta ? 'flex-direction:column;align-items:flex-start' : 'align-items:center'};gap:6px 12px;padding:6px 10px;border:1px solid rgba(200,164,93,.22);border-radius:8px;background:rgba(0,0,0,.18)"><b style="font-size:12px;color:#e9dfcc">${esc(e[0])}</b>${[...ap, ...hs].join('')}</div>`; }).join('');
++    const ap = acordesApp(e)[0], hs = acordesHeller(e[0]).filter(a => !a.f)[0];
++    const cores = ap ? ap[2] : hs ? hs.k.map(([c]) => HELLER_HEX[c] || '#999') : []; if (!cores.length) return '';
++    const expl = [ap ? `${ap[0]} (acorde do Ateliê Psi): ${ap[3]}` : '', hs ? (ap ? 'Para comparar, ' : '') + explicaHeller(hs) : ''].filter(Boolean).join(' ');
++    return `<div style="display:flex;align-items:center;gap:8px;padding:5px 10px;border:1px solid rgba(200,164,93,.22);border-radius:8px;background:rgba(0,0,0,.18)"><b style="font-size:12px;color:#e9dfcc">${esc(e[0])}</b><span style="display:inline-flex;gap:3px">${cores.map(c => `<span data-acor="${esc(c)}" title="${esc(c)} — clique para copiar" style="display:inline-block;width:${compacta ? 14 : 18}px;height:${compacta ? 14 : 18}px;border-radius:3px;box-sizing:border-box;cursor:pointer;border:1px solid ${_lum(c) < .2 ? 'rgba(255,255,255,.35)' : 'rgba(0,0,0,.2)'};background:${c}"></span>`).join('')}</span>${_hi(expl)}</div>`; }).join('');
+   const orig = auto ? 'emoções sugeridas pelo texto (troque no Ateliê, em Emoções e sentimentos)' : 'emoções que você escolheu no Ateliê';
+   return `<div class="faixa-acordes" style="padding:6px 10px;margin:${compacta ? '0 0 12px' : '0 0 10px'};border-radius:8px;background:rgba(200,164,93,.07)">
+-    <button data-act="faixaAcTog" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;width:100%;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#c8a45d"><span style="white-space:nowrap">Acordes cromáticos</span>${compacta ? _hi('Acordes das ' + orig + '.') : `<span style="text-transform:none;letter-spacing:0;opacity:.7;color:inherit">· ${orig}</span>`}<span style="margin-left:auto;font-size:11px;text-transform:none;letter-spacing:0;white-space:nowrap">${aberta ? '▴ esconder' : '▾ mostrar'}</span></button>
++    <button data-act="faixaAcTog" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;width:100%;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#c8a45d"><span style="white-space:nowrap">Cores das emoções</span>${_hi('Para cada emoção do post, uma combinação de cores que a expressa (acorde cromático). São as ' + orig + '. Clique numa cor para copiar o código; no i de cada emoção está de onde vem o acorde.')}<span style="margin-left:auto;font-size:11px;text-transform:none;letter-spacing:0;white-space:nowrap">${aberta ? '▴ esconder' : '▾ mostrar'}</span></button>
+     ${aberta ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px">${cartoes}</div>` : ''}</div>`;
+ }
+ document.addEventListener('click', e => { if (!e.target.closest('[data-act="faixaAcTog"]')) return;
+-- 
+2.43.0
+
