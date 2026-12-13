@@ -8,12 +8,21 @@ const emoDaObra = (o, i) => {
   if (o.cur != null && EMO_OBRAS.obras[o.cur]) return EMO_OBRAS.obras[o.cur];
   return EMO_OBRAS.amp[i] || [];
 };
+/* trechos dos livros (com emoções e classes), Índice cruzado (obra → verbetes e trechos) e sinônimos de grafia */
+let TL = null, TL_ID = new Map(), SINON = new Map();
+fetch('trechos-livros.json').then(r => r.json()).then(d => { TL = d; for (const t of d.trechos) TL_ID.set(t.id, t);
+  for (const g of d.sinonimos.grupos || []) { const c = normT(g[0]).trim(); for (const v of g.slice(1)) SINON.set(normT(v).trim(), c); }
+  if (typeof ED_SUG !== 'undefined') ED_SUG.chave = ''; if (['atelie', 'acervo'].includes(view)) render(); }).catch(() => {});
+/* troca cada grafia variante pela canônica (Ganesha → ganeça); o texto mostrado não muda */
+const canon = s => { const n = normT(s); if (!SINON.size) return n; return n.replace(/[a-z0-9-]+/g, w => SINON.get(w) || w); };
+const idxDaObra = o => (TL && o.q && TL.indice[o.q]) || null;
 const _raizSimb = q => { const n = normT(q); return SIMB_N.filter(([s, r]) => r.length > 2 && n.includes(' ' + r)).map(([s]) => s[0]); };
 const _emoDoTexto = q => { const n = normT(q); return EMOCOES.filter(e => n.includes(' ' + normT(e[0]).trim()) || e[3].some(w => { const ww = normT(w).trim(); return ww.length > 2 && n.includes(' ' + ww); })).map(e => e[0]); };
 
 /* contexto de uma busca: o que o texto traz em cada critério */
 function ctxCruz({ texto = '', temas = [], emocoes = [] } = {}) {
-  return { pals: texto ? palavrasDoTexto(texto) : [], temas: [...new Set([...temas, ...(texto ? expandeBusca(texto).temas : [])])],
+  texto = texto ? canon(texto) : '';
+  return { tn: texto, pals: texto ? palavrasDoTexto(texto) : [], temas: [...new Set([...temas, ...(texto ? expandeBusca(texto).temas : [])])],
     emocoes: [...new Set([...emocoes, ...(texto ? _emoDoTexto(texto) : [])])], simbolos: texto ? _raizSimb(texto) : [] };
 }
 const ctxVazio = c => !c.pals.length && !c.temas.length && !c.emocoes.length && !c.simbolos.length;
@@ -21,10 +30,13 @@ const ctxVazio = c => !c.pals.length && !c.temas.length && !c.emocoes.length && 
 /* uma obra contra o contexto: n = critérios que batem (0 a 4); s = força (desempate) */
 function cruzaObra(o, i, c) {
   let n = 0, s = 0;
-  const a = c.pals.length ? afinidade(o, 'x' + i, o.t + ' ' + (o.en || ''), [o.r, o.d, o.g].join(' '), c.pals) : 0; if (a) { n++; s += a; }
+  const a = c.pals.length ? afinidade(o, 'x' + i, canon(o.t + ' ' + (o.en || '')), canon([o.r, o.d, o.g].join(' ')), c.pals) : 0; if (a) { n++; s += a; }
   const t = (o.temas || []).filter(k => c.temas.includes(k)).length; if (t) { n++; s += t * 2; }
   const e = emoDaObra(o, i).filter(x => c.emocoes.includes(x)).length; if (e) { n++; s += e * 3; }
-  const y = c.simbolos.length ? simbolosDaObra(o).filter(x => c.simbolos.includes(x)).length : 0; if (y) { n++; s += y * 2; }
+  let y = c.simbolos.length ? simbolosDaObra(o).filter(x => c.simbolos.includes(x)).length : 0;
+  /* Índice cruzado: os verbetes ligados à obra também contam como símbolo */
+  const ix = idxDaObra(o); if (ix && c.tn) y += ix.v.filter(v => { const w = canon(v).trim(); return w.length > 2 && c.tn.includes(' ' + w); }).length;
+  if (y) { n++; s += y * 2; }
   return { n, s, crit: [a && 'palavras', t && 'temas', e && 'emoções', y && 'símbolos'].filter(Boolean) };
 }
 const ordemCruz = (a, b) => b.c.n - a.c.n || b.c.s - a.c.s;
@@ -76,3 +88,37 @@ relacionar = function (opt = {}) {
   if (!ctxVazio(c)) R.citacoes = todasCitacoes().map(x => ({ x, c: cruzaTrecho(x, c) })).filter(y => y.c.n).sort(ordemCruz).slice(0, 3).map(y => y.x);
   return R;
 };
+
+/* 4) trechos dos livros: palavras, temas, emoções marcadas, símbolos e Índice cruzado (ligação com as obras do post) */
+function cruzaTrechoLivro(t, c, obrasQ) {
+  let n = 0, s = 0;
+  if (!t._n) t._n = canon(t.tit + ' ' + t.anc + ' ' + t.cit);
+  const a = c.pals.length ? afinidade(t, 't' + t.id, canon(t.tit), canon(t.anc + ' ' + t.cit), c.pals) : 0; if (a) { n++; s += a; }
+  if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(t._n, k) > 1);
+  const tm = t._tm.filter(k => c.temas.includes(k)).length; if (tm) { n++; s += tm * 2; }
+  const e = (t.emo || []).filter(x => c.emocoes.includes(x)).length; if (e) { n++; s += e * 3; }
+  const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && canon(t.tit).includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
+  const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
+  return { n, s, crit: [a && 'palavras', tm && 'temas', e && 'emoções', y && 'símbolos', ix && 'obra do post'].filter(Boolean) };
+}
+function trechosDoTexto(p, n = 6) {
+  if (!TL) return [];
+  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) }); if (ctxVazio(c)) return [];
+  /* trechos que o Índice liga às obras escolhidas para o post */
+  const qs = [...(p.obras || []).map(i => { const j = OBRAS_AMP[i]; return j != null && AMP[j]?.q; }), ...(p.ampRefs || []).map(r => AMP[r?.i ?? r]?.q), p.fundoObra?.q].filter(Boolean);
+  const obrasQ = new Set(qs.flatMap(q => (TL.indice[q] || {}).t || []));
+  return TL.trechos.map(t => ({ t, c: cruzaTrechoLivro(t, c, obrasQ) })).filter(x => x.c.n >= 2).sort(ordemCruz).slice(0, n);
+}
+/* os "Trechos dos livros" do Ateliê passam a juntar os trechos dos livros e as citações, do que mais cruza para o que menos cruza */
+const _edMotorCru = edMotor;
+edMotor = async function (p) {
+  const D = await _edMotorCru(p); if (!D || !p) return D;
+  if (D._cruz === (TL ? 2 : 1)) return D;
+  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || D.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) });
+  const tl = TL ? trechosDoTexto(p, 10).map(({ t, c: x }) => ({ f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', c: x })) : [];
+  const outros = (D.trechos || []).filter(o => o.k !== 'tl').map(o => ({ ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }));
+  D.trechos = [...tl, ...outros].sort(ordemCruz).slice(0, 14); D._cruz = TL ? 2 : 1;
+  return D;
+};
+document.addEventListener('click', e => { const b = e.target.closest('[data-tl-copia]'); if (!b) return; const t = TL_ID.get(b.dataset.tlCopia); if (!t) return;
+  navigator.clipboard?.writeText(t.cit + '\n— ' + t.f); b.textContent = 'Copiado'; setTimeout(() => (b.textContent = 'Copiar trecho'), 1500); });
