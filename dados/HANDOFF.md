@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 12/12/2026 (Bloco 70). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
@@ -8,7 +8,7 @@ Atualizado em 12/12/2026. Este arquivo diz onde o trabalho parou, o formato exat
 |---|---|
 | `trechos/o-homem-e-seus-simbolos.md` / `.json` | 355 trechos de *O Homem e seus Símbolos* (concluído) |
 | `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (Doc Parte 1, encerrado) |
-| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–944 (Doc Parte 2, em andamento) |
+| `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–1031 (Doc Parte 2, em andamento) |
 | `planilhas/piloto-*.csv` | Planilha "Índice Cruzado — Piloto Elementos das Obras" (aba principal e aba "Grupos 9-11"); `piloto-inicial-11-12.csv` é a primeira versão do piloto |
 | `planilhas/indice-cruzado-*.csv` | Planilha "Índice Cruzado — Acervo completo" (abas Resumo, Ligações, Sem verbete, Obras mais citadas) |
 | `indice-cruzado/` | Script `indice_cruzado.py`, `LEIA-ME.md` e a cópia `.xlsx` da planilha do acervo completo |
@@ -51,11 +51,219 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 | 10 | 334–371 | DEZESSETE a ENFORCADO | 771–842 | 72/0 | Parte 2 |
 | 11 | 372–401 | ENGOLE-VENTO a ESQUELETO | 843–894 | 52/0 | Parte 2 |
 | 12 | 400–429 | ESPIRRO (p. 400, que faltou no Bloco 11) e ESTAÇÕES a FILHA DO REI | 895–944 | 50/0 | Parte 2 |
+| 13 | 429–468 | FÍMBRIA a GÊNIO | 945–1031 | 87/0 | Parte 2 |
+| 14 | 468–499 | GEOMANCIA a ÍCARO | 1032–1078 | 47/0 | Parte 2 |
+| 15 | 499–524 | ÍCONE a JUNO | 1079–1124 | 46/0 | Parte 2 |
+| 16 | 525–541 | JÚPITER a LEBRE-COELHO | 1125–1168 | 44/0 | Parte 2 |
+| 17 | 541–555 | LEBRE-COELHO (cont.) a LIVRO | 1169–1213 | 45/0 | Parte 2 |
+| 18 | 555–566 | LOBO, LOBA a LUA NEGRA | 1214–1251 | 38/0 | Parte 2 |
+| 19 | 566–572 | LUA NEGRA (cont.) a MAÇÃ, MACIEIRA | 1252–1277 | 26/0 | Parte 2 |
+| 20 | 573–582 | MAÇÃ, MACIEIRA (cont.) a MÃE | 1278–1311 | 34/0 | Parte 2 |
+| 21 | 582–586 | MAGO, O a MANDORLA | 1312–1331 | 20/0 | Parte 2 |
+| 22 | 586–592 | MANDRÁGORA a MÃO | 1332–1356 | 25/0 | Parte 2 |
+| 23 | 592–598 | MAR a MÁSCARA | 1357–1379 | 23/0 | Parte 2 |
+| 24 | 598–602 | MASCULINO-FEMININO a MEFISTÓFELES | 1380–1396 | 17/0 | Parte 2 |
+| 25 | 602–606 | MEIO-DIA — MEIA-NOITE a MERCADO | 1397–1409 | 13/0 | Parte 2 |
+| 26 | 606–610 | MERCÚRIO a MILHAFRE | 1410–1427 | 18/0 | Parte 2 |
+| 27 | 610–614 | MILHO a MOLOC ou MOLOCH | 1428–1442 | 15/0 | Parte 2 |
+| 28 | 615–617 | MONOGRAMA DO CRISTO a MONTANHA | 1443–1452 | 10/0 | Parte 2 |
+| 29 | 618–619 | MONTANHA (continuação) | 1453–1461 | 9/0 | Parte 2 |
+| 30 | 620–623 | MORANGO a MOSQUITO | 1462–1474 | 13/0 | Parte 2 |
+| 31 | 623–627 | MULETA a MÚSICA | 1475–1487 | 13/0 | Parte 2 |
+| 32 | 628–631 | MUTILAÇÃO a NAUSEABUNDO | 1488–1497 | 10/0 | Parte 2 |
+| 50 | 321–360 (37) | 662 | ORELHA–ORFEU | 1613–1616 | 4 |
+| 51 | 321–360 (37) | 663 | ORFEU–ORIENTE-OCIDENTE | 1617–1621 | 5 |
+| 52 | 321–360 (38) | 664 | ORIENTE-OCIDENTE–ORVALHO | 1622–1624 | 3 |
+| 53 | 321–360 (38) | 665 | ORVALHO–OSÍRIS | 1625–1628 | 4 |
+| 54 | 321–360 (39) | 666–667 | OSÍRIS–OSSO | 1629–1633 | 5 |
+| 55 | 321–360 (40) | 668–669 | OSSO–OURO | 1634–1638 | 5 |
+| 56 | 361–400 (1) | 670 | OURO | 1639–1641 | 3 |
+| 57 | 361–400 (1) | 671 | OURO–OUTRO MUNDO | 1642–1645 | 4 |
+| 58 | 361–400 (2) | 672 | OVELHA–OVO | 1646–1649 | 4 |
+| 59 | 361–400 (2) | 673 | OVO | 1650–1651 | 2 |
+| 60 | 361–400 (3) | 674–675 | OVO | 1652–1656 | 5 |
+| 61 | 361–400 (4) | 676–677 | PÃ–PACTOLO | 1657–1660 | 4 |
+| 62 | 361–400 (5) | 678–679 | PACTOLO–PALAVRA | 1661–1665 | 5 |
+| 63 | 361–400 (6) | 680 | PALAVRA–PALMA | 1666–1669 | 4 |
+| 64 | 361–400 (6) | 681 | PANDORA–PÃO | 1670–1673 | 4 |
+| 65 | 361–400 (7) | 682 | PÃO–PAPA | 1674–1676 | 3 |
+| 66 | 361–400 (7–8) | 683–684 | PAPISA–PARAÍSO | 1677–1681 | 5 |
+| 67 | 361–400 (8) | 685 | PARAÍSO | 1682–1685 | 4 |
+| 68 | 361–400 (9) | 686 | PÁRA-SOL–PARTO | 1686–1688 | 3 |
+| 69 | 361–400 (9) | 687 | PÁSSARO | 1689–1692 | 4 |
+| 70 | 361–400 (10) | 688–689 | PÁSSARO | 1693–1696 | 4 |
+| 71 | 361–400 (11) | 690 | PÁSSARO (fim) | 1697–1699 | 3 |
+| 72 | 361–400 (11) | 691 | PASTOR | 1700–1702 | 3 |
+| 73 | 361–400 (11) | 692 | PASTOR (fim) | 1703–1705 | 3 |
+| 74 | 361–400 (12) | 692–693 | PAVÃO | 1706–1708 | 3 |
+| 75 | 361–400 (12) | 693 | PAVÃO (fim) | 1709–1711 | 3 |
+| 76 | 361–400 (13) | 694 | PAZ | 1712–1714 | 3 |
+| 77 | 361–400 (13) | 694–695 | PÉ (PASSO) | 1715–1717 | 3 |
+| 78 | 361–400 (13) | 695 | PÉ (PASSO) | 1718–1720 | 3 |
+| 79 | 361–400 (14) | 696 | PÉ (fim) / PEDRA | 1721–1723 | 3 |
+| 80 | 361–400 (14) | 697 + 683 | PEDRA / PAPAGAIO (pipa, revisão) | 1724–1727 | 4 |
+| 81 | 361–400 (15) | 698 | PEDRA | 1728–1730 | 3 |
+| 82 | 361–400 (15) | 699 | PEDRA | 1731–1733 | 3 |
+| 83 | 361–400 (16) | 700 | PEDRA | 1734–1736 | 3 |
+| 84 | 361–400 (16) | 701 + 681 + 683 | PEDRA / PÂNTANO e PAPEL (revisão) | 1737–1740 | 4 |
+| 85 | 361–400 (17) | 702 | PEDRA (fim) / PEGA | 1741–1743 | 3 |
+| 86 | 361–400 (17) | 703 | PEGA / PÉGASO | 1744–1746 | 3 |
+| 87 | 361–400 (17) | 703 | PÉGASO / PEIXE | 1747–1749 | 3 |
+| 88 | 361–400 (17–18) | 703–704 | PEIXE | 1750–1752 | 3 |
+| 89 | 361–400 (18) | 704–705 | PEIXE | 1753–1755 | 3 |
+| 90 | 361–400 (18) | 705 | PEIXE (fim) / PÊLO | 1756–1758 | 3 |
+| 91 | 361–400 (19) | 707 | PENTE / PENTEADO | 1759–1761 | 3 |
+| 92 | 361–400 (20) | 708–709 | PENTEADO (tonsura) / PERDIZ / PEREGRINO | 1762–1764 | 3 |
+| 93 | 361–400 (20) | 709 | PEREGRINO / PEREIRA | 1765–1767 | 3 |
+| 94 | 361–400 (20) | 709 | PERFUME | 1768–1770 | 3 |
+| 95 | 361–400 (21) | 710–711 | PERNETA | 1771–1773 | 3 |
+| 96 | 361–400 (21) | 711 | PÉROLA | 1774–1776 | 3 |
+| 97 | 361–400 (22) | 712 | PÉROLA | 1777–1779 | 3 |
+| 98 | 361–400 (22) | 712–713 | PÉROLA (fim) | 1780–1782 | 3 |
+| 99 | 361–400 (22–23) | 713–714 | PERSÉFONE / PERSEU | 1783–1785 | 3 |
+| 100 | 361–400 (23) | 714 | PERSEU (fim) / PERU / PESCA | 1786–1789 | 4 |
+| 101 | 361–400 (23) | 715 | PESCOÇO / PÊSSEGO / PETRIFICAÇÃO | 1790–1792 | 3 |
+| 102 | 361–400 (24) | 716 | PETRIFICAÇÃO / PIA BATISMAL | 1793–1795 | 3 |
+| 103 | 361–400 (24–25) | 716–718 | PIA BATISMAL / PILAR | 1796–1798 | 3 |
+| 104 | 361–400 (25) | 718 | PILAR / PINHEIRO | 1799–1801 | 3 |
+| 105 | 361–400 (25) | 719 | PINHEIRO / PIRÂMIDES | 1802–1804 | 3 |
+| 106 | 361–400 (26) | 720 | PIRÂMIDES | 1805–1807 | 3 |
+| 107 | 361–400 (26–27) | 721–722 | PÍTON / PLANÍCIE | 1808–1810 | 3 |
+| 108 | 361–400 (27) | 723 | PLANÍCIE / PLANTA | 1811–1813 | 3 |
+| 109 | 361–400 (28) | 725 | PLUMA / PLUTÃO | 1814–1816 | 3 |
+| 110 | 361–400 (29) | 726 | PLUTÃO / POBREZA / POÇO | 1817–1819 | 3 |
+| 111 | 361–400 (29–30) | 727–728 | POÇO / POMBA | 1820–1822 | 3 |
+| 112 | 361–400 (30) | 728 | POMBA / POLVO | 1823–1825 | 3 |
+| 113 | 361–400 (30) | 729 | PONTE | 1826–1828 | 3 |
+| 114 | 361–400 (31) | 730 | PONTE / PONTO | 1829–1831 | 3 |
+| 115 | 361–400 (31–32) | 730–733 | PONTO / PONTOS CARDEAIS | 1832–1834 | 3 |
+| 116 | 361–400 (33) | 734 | PORCA / PORCO | 1835–1837 | 3 |
+| 117 | 361–400 (33) | 734–735 | PORCO / PORTA | 1838–1840 | 3 |
+| 118 | 361–400 (33) | 735 | PORTA | 1841–1843 | 3 |
+| 119 | 361–400 (34) | 736 | PORTA | 1844–1846 | 3 |
+| 120 | 361–400 (34) | 736–737 | PORTA | 1847–1849 | 3 |
+| 121 | 361–400 (17–20) | 703–708 | PEITO / PENEIRA / PEÔNIA (revisão, Gemini conferido) | 1850–1854 | 5 |
+| 122 | 361–400 (34–35) | 737–739 | POSEIDON / POTE | 1855–1857 | 3 |
+| 123 | 361–400 (35–36) | 739–740 | PRATA / PRETO | 1858–1860 | 3 |
+| 124 | 361–400 (36–37) | 741–742 | PRETO | 1861–1864 | 4 |
+| 125 | 361–400 (38) | 744–745 | PRÍNCIPE, PRINCESA / PROMETEU | 1865–1867 | 3 |
+| 126 | 361–400 (38–40) | 745–748 | PROMETEU / PURIFICAÇÃO | 1868–1870 | 3 |
+| 127 | 361–400 (40) | 748–749 | PUTREFAÇÃO | 1871–1873 | 3 |
+| 128 | 361–400 (18–19, 27, 30) | 705–729 | PENACHO / PLANETA / POMBO (revisão, Gemini conferido) | 1874–1877 | 4 |
+| 129 | 401–440 (1–2) | 750–753 | QUADRADO | 1878–1880 | 3 |
+| 130 | 401–440 (3–5) | 754–759 | QUADRADO MÁGICO / QUARENTA / QUATRO | 1881–1883 | 3 |
+| 131 | 401–440 (7–8) | 763–764 | QUIMERA / RÃ | 1884–1886 | 3 |
+| 132 | 401–440 (8–9) | 764–767 | RÃ / RAIO | 1887–1889 | 3 |
+| 133 | 401–440 (10) | 768–769 | RAMO / RAMO DE OURO | 1890–1892 | 3 |
+| 134 | 401–440 (10–11) | 769–770 | RAPOSA / RATO | 1893–1895 | 3 |
+| 135 | 401–440 (11) | 770–771 | RATO / REBANHO | 1896–1898 | 3 |
+| 136 | 401–440 (12–13) | 772–775 | REDE / REI | 1899–1901 | 3 |
+| 137 | 401–440 (13–14) | 775–776 | REI / RELÂMPAGO | 1902–1904 | 3 |
+| 138 | 401–440 (15) | 778–779 | RESSURREIÇÃO | 1905–1907 | 3 |
+| 139 | 401–440 (16–18) | 780–784 | RIO / RODA | 1908–1910 | 3 |
+| 140 | 401–440 (18) | 785 | RODA | 1911–1912 | 2 |
+| 141 | 401–440 (19–20) | 787–788 | ROMÃ | 1913–1915 | 3 |
+| 142 | 401–440 (20) | 788 | ROSA | 1916–1917 | 2 |
+| 143 | 401–440 (20) | 789 | ROSA | 1918–1919 | 2 |
+| 144 | 401–440 (21) | 790 | ROSÁRIO | 1920–1921 | 2 |
+| 145 | 401–440 (21–23) | 791–794 | ROSTO / SABÁ | 1922–1924 | 3 |
+| 146 | 401–440 (23) | 794–795 | SACRIFÍCIO | 1925–1927 | 3 |
+| 147 | 401–440 (26) | 801 | SAPATO | 1928–1929 | 2 |
+| 148 | 401–440 (28–33) | 804–814 | SARÇA / SERAFIM | 1930–1931 | 2 |
+| 149 | 401–440 (33) | 814 | SEREIAS | 1932–1933 | 2 |
+| 150 | 401–440 (33) | 815 | SERPENTE | 1934–1935 | 2 |
+| 151 | 361–400 (36); 401–440 (11, 12, 15) | 740–779 | PRESENTES, REBIS, RECINTO, RETORNO (revisão) | 1936–1939 | 4 |
+| 152 | 401–440 (34) | 816 | SERPENTE | 1940–1941 | 2 |
+| 153 | 401–440 (35) | 818–819 | SERPENTE | 1942–1943 | 2 |
+| 154 | 401–440 (35) | 819 | SERPENTE | 1944–1945 | 2 |
+| 155 | 401–440 (35–37) | 819–822 | SERPENTE | 1946–1947 | 2 |
+| 156 | 401–440 (37) | 823 | SERPENTE | 1948–1949 | 2 |
+| 157 | 401–440 (37–38) | 823–824 | SERPENTE | 1950–1951 | 2 |
+| 158 | 401–440 (38) | 824 | SERPENTE | 1952–1953 | 2 |
+| 159 | 401–440 (38) | 824–825 | SERPENTE | 1954–1955 | 2 |
+| 160 | 401–440 (39) | 826–827 | SETE | 1956–1957 | 2 |
+| 161 | 401–440 (40) | 828 | SETE | 1958–1959 | 2 |
+| 162 | 441–480 (2) | 832 | SEXO / SIBILA | 1960–1961 | 2 |
+| 163 | 441–480 (2, 3) | 832–835 | SIBILA / SINO | 1962–1963 | 2 |
+| 164 | 441–480 (4) | 836 | SOL | 1964–1965 | 2 |
+| 165 | 441–480 (4) | 836–837 | SOL | 1966–1967 | 2 |
+| 166 | 441–480 (4) | 837 | SOL | 1968–1969 | 2 |
+| 167 | 441–480 (6) | 840 | SOL | 1970–1971 | 2 |
+| 168 | 441–480 (6) | 841 | SOL / SOLSTÍCIO | 1972–1973 | 2 |
+| 169 | 441–480 (7) | 842–843 | SOMBRA | 1974–1975 | 2 |
+| 170 | 441–480 (7, 8) | 843–844 | SOMBRINHA / SONHO | 1976–1977 | 2 |
+| 171 | 441–480 (8) | 844 | SONHO | 1978–1979 | 2 |
+| 172 | 441–480 (8) | 845 | SONHO | 1980–1981 | 2 |
+| 173 | 441–480 (10) | 848–849 | SONHO | 1982–1983 | 2 |
+| 174 | 441–480 (18, 21) | 864–871 | TARÔ / TEATRO | 1984–1985 | 2 |
+| 175 | 441–480 (22) | 872 | TEATRO / TECELAGEM | 1986–1987 | 2 |
+| 176 | 441–480 (22) | 872–873 | TECELAGEM / TEMPERANÇA | 1988–1989 | 2 |
+| 177 | 441–480 (23) | 874 | TEMPERANÇA / TEMPESTADE | 1990–1991 | 2 |
+| 178 | 441–480 (23, 24) | 874–876 | TEMPLO / TEMPO | 1992–1993 | 2 |
+| 179 | 441–480 (24, 26) | 876–881 | TEMPO / TETRAMORFO | 1994–1995 | 2 |
+| 180 | 441–480 (27, 28) | 883–884 | TIGRE | 1996–1997 | 2 |
+| 181 | 441–480 (29, 30) | 887–888 | TONEL / TORRE | 1998–1999 | 2 |
+| 182 | 441–480 (30, 31) | 889–890 | TORRE / TOURO | 2000–2001 | 2 |
+| 183 | 441–480 (31) | 891 | TOURO | 2002–2003 | 2 |
+| 184 | 441–480 (34) | 897 | TREM | 2004–2005 | 2 |
+| 185 | 441–480 (37, 38) | 902–905 | TREZE / TRIDENTE | 2006–2007 | 2 |
+| 186 | 441–480 (39) | 906 | TRIGO | 2008–2009 | 2 |
+| 187 | 441–480 (40) | 908 | TRINDADE | 2010–2011 | 2 |
+| 188 | 441–480 e 481–520 (1, 40) | 909–910 | TRÍPODE / TROMBETA | 2012–2013 | 2 |
+| 189 | 481–520 (3, 4) | 915–916 | TÚMULO / TÚNICA | 2014–2015 | 2 |
+| 190 | 481–520 (5) | 919 | UNICÓRNIO | 2016–2017 | 2 |
+| 191 | 481–520 (6) | 920 | UNICÓRNIO | 2018–2019 | 2 |
+| 192 | 481–520 (6) | 921 | URANO | 2020–2021 | 2 |
+| 193 | 481–520 (7) | 922 | URANO / URNA | 2022–2023 | 2 |
+| 194 | 481–520 (8, 11) | 925–930 | URSO / VAMPIRO | 2024–2025 | 2 |
+| 195 | 481–520 (11) | 930 | VAMPIRO / VARA | 2026–2027 | 2 |
+| 196 | 481–520 (11, 12) | 930–932 | VARA / VASO | 2028–2029 | 2 |
+| 197 | 481–520 (12, 13) | 932–934 | VASSOURA / VELA | 2030–2031 | 2 |
+| 198 | 481–520 (13) | 934 | VELA | 2032–2033 | 2 |
+| 199 | 481–520 (13) | 934 | VELHICE | 2034–2035 | 2 |
+| 200 | 481–520 (13) | 934 | VELO DE OURO | 2036–2037 | 2 |
+| 201 | 481–520 (13) | 935 | VENDA | 2038–2039 | 2 |
+| 202 | 481–520 (13) | 935 | VENTO | 2040–2041 | 2 |
+| 203 | 481–520 (13, 14) | 935–937 | VENTO / VENTRE | 2042–2043 | 2 |
+| 204 | 481–520 (15, 18) | 939–944 | VERDE / VERMELHO | 2044–2045 | 2 |
+| 205 | 481–520 (18, 21) | 944–950 | VERMELHO / VÉU | 2046–2047 | 2 |
+| 206 | 481–520 (21) | 950–951 | VÉU / VIAGEM | 2048–2049 | 2 |
+| 207 | 481–520 (21, 22) | 951–953 | VIAGEM / VIA-LÁCTEA | 2050–2051 | 2 |
+| 208 | 481–520 (23, 24) | 955–956 | VIDEIRA / VINHO | 2052–2053 | 2 |
+| 209 | 481–520 (24, 26) | 956–960 | VINHO / VIOLETA | 2054–2055 | 2 |
+| 210 | 481–520 (26) | 961 | VIRGEM / VULVA | 2056–2057 | 2 |
+| 211 | 481–520 (30) | 968–969 | YIN-YANG | 2058–2059 | 2 |
+| 212 | 481–520 (30–31) | 969, 971 | YOGINI / ZEUS | 2060–2061 | 2 |
+| 213 | 481–520 (31–32) | 971–972 | ZEUS / ZIGURATES | 2062–2063 | 2 |
+| 214 | 481–520 (32) | 973 | ZIGURATES / ZODÍACO | 2064–2065 | 2 |
+| 215 | 481–520 / 401–440 (32, 5) | 973, 759 | ZODÍACO / QUATRO (Gemini) | 2066–2067 | 2 |
+| 216 | 401–440 (18–19) | 785, 787 | RODA (Gemini) | 2068–2069 | 2 |
+| 217 | 401–440 (22, 34) | 792, 816 | RUIVO / SERPENTE-Uróboro (Gemini) | 2070–2071 | 2 |
+| 218 | 441–480 (13–14) | 855, 857 | TABACO / TÁBUA (Gemini) | 2072–2073 | 2 |
+| 219 | 441–480 (15, 27) | 858, 883 | TABULEIRO / TIFÃO (Gemini) | 2074–2075 | 2 |
+| 220 | 441–480 (35) | 899 | TRÊS (Gemini) | 2076 | 1 |
+| 49 | 321–360 (36) | 660–661 | ONZE–ORELHA | 1608–1612 | 5 |
+| 48 | 321–360 (35–36) | 659–660 | ÔNFALO | 1604–1607 | 4 |
+| 47 | 321–360 (35) | 658–659 | ONDAS–ÔNFALO | 1598–1603 | 6 |
+| 46 | 321–360 (34–35) | 657–658 | OLIVEIRA–ONAGRO | 1593–1597 | 5 |
+| 45 | 321–360 (33–34) | 654–656 | OLHO–OLIVEIRA | 1585–1592 | 8 |
+| 44 | 321–360 (32–33) | 653–654 | OLHAR–OLHO | 1578–1584 | 7 |
+| 43 | 321–360 (31–32) | 651–653 | OITO | 1572–1577 | 6 |
+| 42 | 321–360 (31) | 650–651 | OCO–OGRE | 1566–1571 | 6 |
+| 41 | 321–360 (30–31) | 649–650 | O–OCEANO | 1560–1565 | 6 |
+| 40 | 321–360 (30) | 648 | NUVEM | 1555–1559 | 5 |
+| 39 | 321–360 (29) | 646–647 | NUDEZ–NÚMERO | 1549–1554 | 6 |
+| 38 | 321–360 (28) | 645 | NUDEZ | 1541–1548 | 8 |
+| 37 | 321–360 (28) | 644 | NOVE (cont.) | 1536–1540 | 5 |
+| 36 | 321–360 (26–27) | 640–643 | NOME–NOVE | 1526–1535 | 10 |
+| 35 | 321–360 (25–26) | 639–640 | NÓ–NOITE | 1518–1525 | 8 |
+| 34 | 321–360 (23–25) | 635–638 | NINFAS–NÓ | 1509–1517 | 9 |
+| 33 | 321–360 (22–23) | 632–635 | NAVE–NIMBO | 1498–1508 | 11 |
 
-**Acumulado do Dicionário:** 944 trechos (933 legenda / 11 base).
+**Acumulado do Dicionário:** 2076 trechos (2065 legenda / 11 base).
 
-**Último trecho gravado:** Trecho 944, verbete FILHA DO REI (p. 429), no Doc Parte 2.
-**Próximo:** Bloco 13, a partir do verbete FÍMBRIA, que começa na p. 429 do livro (arquivo `…-201-240.pdf`, pág. 40; a p. 430 em diante está no `…-241-280.pdf`, cujo OCR por coluna já foi feito).
+**Último trecho gravado:** Trecho 2076 TRÊS (p. 899). Dicionário de Símbolos concluído (XÁCTI, XEOL, ZARABATANA, ZÊNITE, ZERO, ZUNIDOR sem obra no acervo).
+**Próximo:** Dicionário concluído (Trechos 674–2076). Pendências: RAIO/Poussin rejeitado (o verbete é o raio-fulgor, a obra é o raio de sol); RUPTURA/Moisés a conferir. Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), RECIFES, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO (Gemini: Malevich rejeitado, o verbete é o quadrado longo maçônico), RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN, SERPENTE (Uróboro, Quetzalcoatl, Dioniso, caduceu, Temperança: sem obra), SÉSAMO, SESSENTA E QUATRO, SET, SETENTA, SETENTA E DOIS, SHALA, SICÔMORO, SID, SIEGFRIED, SIMETRIA, SIMORGH, SOBRANCELHAS, SOMA, SOPRO, STUPA, SUÁSTICA, SUBSTITUIÇÃO, SUDAÇÃO, TABACO, TABERNÁCULO, TABU, TÁBUA, TÁBULA, TABULEIRO, TACHO, TAMANDUÁ, TAMAREIRA, TAMBOR, TAMBORIL, TANCHAGEM, TÂNTALO, TAO, TAPETE, TAPIR, TARTARUGA, TEIXO, TELHA, TENDA, TEOGONIA, TESOURO, TETRAKTYS, TETRAZ, TEXUGO, TIARA, TIFÃO, TIJOLO, TÍLIA, TIRSO, TITÃS, TOMATE, TONSURA, TORI, TORNOZELO, TOTEM, TOUPEIRA, TRANÇA, TRAPÉZIO, TRÊS, TREVO, TRIÂNGULO, TRICÉFALO, TRIFORME, TRIGRAMA, TRIQUETRAQUE, TROLHA, VALQUÍRIAS, VAU, VERME, VERTICALIDADE, VESTES, VÍBORA, VIÚVA. Gemini 3ª tabela (títulos conferidos no acervo): aceitas e gravadas nos Blocos 215–220 QUATRO (Dürer, Quatro Apóstolos), RAIO (Poussin, Órion cego procurando pelo raio de sol), RODA (Burne-Jones, The Wheel of Fortune; Blake, Ezekiel's Wheels), RUIVO (Modigliani, Red-Haired Girl), SERPENTE/Uróboro (Füssli, Thor Battering the Midgard Serpent), TABACO (Almeida Júnior, Caipira picando fumo), TÁBULA (Mandalas · Europa, Representação teosófica da alquimia), TABULEIRO (Mondrian, Composition Checkerboard, Dark Colors), TIFÃO (Klimt, Os Poderes Hostis), TRÊS (Rafael e Rubens, As três Graças); rejeitadas SABÁ (o verbete é o sabá-descanso, não o das bruxas), QUATRO/As quatro feiticeiras, SERPENTE/Eve Tempted (não é Uróboro), RUPTURA/Moisés (a conferir no texto do verbete). Gemini 2ª tabela: aceitas PRESENTES (Botticelli, Graças), REBIS (Leonardo, Allegory of Joy and Sorrow), RECINTO (Böcklin, Sanctuary of Hercules), RETORNO (Rembrandt, Filho Pródigo); rejeitadas ORQUÍDEA, PERDA, QUERUBIM (putti/Cupido, não o querubim guardião), REPOUSO (o verbete é o repouso criador de Deus), RETÂNGULO, demais RETORNO; QUATRO já tinha obra. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
 
@@ -177,3 +385,22 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Plano de cruzamentos do Dicionário como eixo entre os livros (fichas de verbete, linha "Símbolos-chave", séries de posts): aguardando aprovação do usuário.
 - Dürer, "Melancolia I": está no ramo 8.2 do Lote 02 com âncora genérica; o provável é 6.1 (não alterado).
 - O acervo traz o Juízo Final de Michelangelo com ano 1600 (o certo é 1536–1541).
+
+## Pendente para o app (enviar junto com a próxima leva, quando o usuário pedir o instalador)
+- `dados/pendente-app/*.patch`: prefixos e sufixos na busca e na análise (novo `src/afixos.js`; ganchos em `app.js`, `sentidos.js`, `index.html`). Ex.: sincericídio = sinceridade desmedida. Aplicar no branch do app (`claude/modest-bohr-vdkif5`) com `git am dados/pendente-app/*.patch`. Não enviado antes porque todo push no app dispara o instalador.
+
+## O Livro dos Símbolos (Taschen/ARAS) — trechos
+
+- Fonte: `fontes/livro-dos-simbolos.txt` (pp. 1–46 transcritas pelo usuário; pp. 47–808 OCR, não revisado: conferir na imagem da página antes de gravar).
+- Gerador: `python3 ferramentas/gen_taschen.py N primeiroTrecho acumuladoAntes saida.txt` (dados em `ferramentas/taschen_blocos.py`; ERROS deve ser []). Depois juntar em `fontes/doc-trechos-livro-dos-simbolos.txt` e rodar `parse_trechos.py` → `trechos/livro-dos-simbolos.{json,md}`.
+- Google Doc: 1F0H16QmGNuRxTp9bTjRyePgC7HfVUKm6Otp6OHeWXd8
+- Feito: Bloco 01 (Criação e Cosmo, OVO a COMETA, pp. 14–35), Trechos 1–29; Bloco 02 (Água, OCEANO a BOLHA, pp. 36–55), Trechos 30–50; Bloco 03 (Ar, Vento e Tempo Meteorológico, CÉU a NEVE, pp. 56–79), Trechos 51–104; Bloco 04 (Fogo, Luz e Escuridão, FOGO a ESCURIDÃO, pp. 82–103), Trechos 105–155; Bloco 05 (Terra, PEDRA a ILHA, pp. 104–125), Trechos 156–200; Bloco 06 (Árvores, ÁRVORE a YAKSHI, pp. 128–145), Trechos 201–235; Bloco 07 (Plantas e Flores Mágicas, JARDIM a MANDRÁGORA, pp. 146–182), Trechos 236–291. Citações dos Blocos 03 a 07 conferidas nas imagens das páginas; ~80 erros de OCR corrigidos em fontes/livro-dos-simbolos.txt (inclui a legenda 2 da p. 64, que faltava); no Bloco 04, blocos ilegíveis do OCR reescritos a partir da imagem (Fogo, Centelha, Solstício, Crepúsculo, Pôr-do-sol, Noite, Escuridão).
+- Próximo: Bloco 08 — CRIATURAS PRIMORDIAIS (OCR p. 185…), a partir do Trecho 292.
+- Atenção: nos ficheiros do OCR (`=== p. N ===`) o número N está 2 acima da página impressa nesta zona do livro (o Remoinho impresso p. 46 está em `=== p. 48 ===`). Use sempre a página impressa na Fonte. Conferir cada citação do OCR na imagem da página; os erros achados (acento, travessão) são corrigidos na fonte.
+- Edição inglesa (The Book of Symbols, PDF com texto, numeração impressa igual): usar para conferir legendas e leitura, nunca para citar.
+
+## Árvore mestre — Eixo XI (13/12/2026)
+- Acrescentado o EIXO XI — NATUREZA VIVA (11.1 Jardim/Temenos, 11.2 Plantas de Poder, 11.3 Flor e Fruto, 11.4 Animais-Guia), a pedido do usuário; pode ser revisto.
+- Livro dos Símbolos, Bloco 07: 11 trechos reclassificados (Jardim → 11.1; Cogumelo e Mandrágora → 11.2; cálice do lírio, lótus da lama e pêssego → 11.3). Não há mais SEM ENCAIXE nesse livro.
+- Dicionário parte 1 (Doc e json/md): Trechos 1 abelha, 145 animais → 11.4; 66 alho, 207 artemísia → 11.2; 18 acanto, 116 amor-perfeito → 11.3.
+- O app (`src/taxonomia.json`, branch do app) ainda não tem o Eixo XI. Não foi alterado: precisa de pedido do usuário.

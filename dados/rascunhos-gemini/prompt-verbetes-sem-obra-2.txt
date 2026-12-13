@@ -1,0 +1,31 @@
+PROMPT PARA O GEMINI — verbetes do Dicionário de Símbolos ainda sem obra no acervo
+
+Contexto: tenho uma planilha (acervo do app Ateliê Psi) com obras de arte, com artista, título, ano e tags (campos "r" e descrição). Estou cruzando verbetes do Dicionário de Símbolos (Chevalier & Gheerbrant) com essas obras.
+
+Tarefa: para cada verbete abaixo, procure NA MINHA PLANILHA (só nela, não na internet) uma obra em que o símbolo apareça de forma VISÍVEL e CENTRAL — não basta uma tag solta nem uma associação vaga de tema.
+
+Regras:
+1. Use só obras que existem na planilha. Copie o título EXATAMENTE como está escrito lá (mesma grafia, mesmo idioma, inclusive pontuação).
+2. Informe a aba e a linha onde a obra está.
+3. Se nada servir de verdade, escreva "nenhuma". Prefiro "nenhuma" a um palpite.
+4. No máximo 2 obras por verbete, a mais forte primeiro.
+5. Não repita estas sugestões já recusadas: lamentações/Saudade/Separation para PERDA; Malevich para RETÂNGULO; putti/Cupido para QUERUBIM; Millais, The Return of the Dove to the Ark para POMBO; Poussin, Órion cego (raio de sol) para RAIO.
+6. Não invente obra, ano, aba ou linha. Tudo será conferido na planilha antes de usar.
+
+Responda numa tabela com estas colunas:
+Verbete | Artista | Título exato como está na planilha | Ano | Aba/linha | Por que a obra mostra o símbolo (1 frase)
+
+Verbetes (13):
+VALQUÍRIAS
+VAU
+VERME
+VERTICALIDADE
+VESTES
+VÍBORA
+VIÚVA
+XÁCTI (Shakti, energia feminina divina)
+XEOL (Sheol, morada dos mortos)
+ZARABATANA
+ZÊNITE
+ZERO
+ZUNIDOR (rombo, bull-roarer)
