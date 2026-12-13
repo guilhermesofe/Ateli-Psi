@@ -38,7 +38,7 @@ Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (
 
 ### OC 9/1 — CONCLUÍDO
 Trechos 1–370 (Partes 01–18, §§ 1–718, incluindo o Anexo: Mandalas). 225 legenda / 145 base.
-Pendente: conferir à mão 34 trechos antigos (Partes 01–10) que a busca automática não achou no PDF.
+Conferência concluída (13/12): as 370 citações batem com `fontes/oc9-1.txt`; as 16 diferenças são correções de erros do PDF ou transliterações do grego, todas com Obs. editorial (`python3 -I ferramentas/conferir_oc91.py`).
 Para converter o Doc: trocar `PARTE n`/`Parte n` por `Bloco n —` e `Citação:` por `Citação completa:` antes de rodar `parse_trechos.py`.
 
 ### O Homem e seus Símbolos — CONCLUÍDO

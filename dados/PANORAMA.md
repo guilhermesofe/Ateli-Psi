@@ -20,7 +20,7 @@ Dados que o app já embute: `src/acervo-ampliado.json` (7.081 obras, ~96 artista
 | `claude/funny-ride-kjqthh` | OC 9/1 (370 trechos) e OC 12 (544 trechos) concluídos, Índice Cruzado final (Dicionário 2.076 + O Homem 355 + OC 9/1 + OC 12), mandalas × OC 12, sinônimos de grafia, teste de cruzamento. PR #3 aberto | 13/12 01:10 |
 | `claude/hopeful-mccarthy-to3kx3` | Este: trechos sincronizados com os Docs em 13/12 e este panorama | 13/12 |
 
-Antes de gerar o instalador, juntar tudo num só lugar (merge de `inspiring-ramanujan` e `funny-ride` no `main`, resolvendo `HANDOFF.md`, `parse_trechos.py` e os JSON dos trechos, que mudaram nos dois).
+Em 13/12 os branches `inspiring-ramanujan` e `funny-ride` foram juntados neste (`hopeful-mccarthy`), que passa a ser o branch de dados com tudo.
 
 ## 3. Livros de trechos
 
@@ -28,9 +28,9 @@ Antes de gerar o instalador, juntar tudo num só lugar (merge de `inspiring-rama
 |---|---|---|---|
 | *O Homem e seus Símbolos* | 355 (260 legenda / 95 base) | concluído | este branch |
 | *Dicionário de Símbolos* (Chevalier & Gheerbrant) | 2.076 (2.065 legenda / 11 base), Blocos 01–220, ABELHA a ZODÍACO + Blocos 215–220 de recuperação | concluído | este branch (Docs de 13/12) |
-| OC 9/1 — *Os Arquétipos e o Inconsciente Coletivo* | 370 (225 / 145) | concluído; 34 trechos antigos a conferir à mão | `funny-ride` |
-| OC 12 — *Psicologia e Alquimia* | 544 | concluído | `funny-ride` |
-| *O Livro dos Símbolos* (Taschen/ARAS) | 291 | em andamento; próximo: Bloco 08 (Criaturas Primordiais), Trecho 292 | `inspiring-ramanujan` |
+| OC 9/1 — *Os Arquétipos e o Inconsciente Coletivo* | 370 (225 / 145) | concluído e conferido (370/370) | este branch |
+| OC 12 — *Psicologia e Alquimia* | 544 | concluído | este branch |
+| *O Livro dos Símbolos* (Taschen/ARAS) | 291 | em andamento; próximo: Bloco 08 (Criaturas Primordiais), Trecho 292 | este branch |
 
 Conferência de 13/12 (`parse_trechos.py` nos Docs exportados): numeração contínua, sem duplicatas nem campos vazios nos três Docs do Dicionário e de *O Homem*.
 
@@ -41,7 +41,7 @@ Observações:
 ## 4. Pendências
 
 1. *O Livro dos Símbolos*: Blocos 08 em diante.
-2. OC 9/1: conferir 34 trechos antigos no PDF.
+2. ~~OC 9/1: conferir 34 trechos~~ — feito em 13/12.
 3. Piloto Gemini + Arts & Culture: Grupos 12–14.
 4. Índice Cruzado: rodar de novo quando *O Livro dos Símbolos* avançar; conferir ligações falsas dos trechos 387–544 do OC 12.
 5. App (só no final): Eixo XI em `src/taxonomia.json`; patches de prefixos e sufixos; integrar trechos, Cruzamentos e Índice Cruzado; Juízo Final com ano 1600 (certo: 1536–1541); Dürer, "Melancolia I" provavelmente em 6.1.
