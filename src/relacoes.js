@@ -190,10 +190,11 @@ V.atelie = () => {
 function emocoesDoPost(p, n = 3) {
   if (p.emocoesSel?.length) return p.emocoesSel.map(x => EMOCOES.find(e => e[0] === x)).filter(Boolean);
   const tx = textoDoPost(p), nt = normT(tx), tm = p.temas || [], quer = p.intencao?.emo;
-  return EMOCOES.map(e => { let s = 0;
-    for (const w of e[3]) { const ww = normT(w).trim(); if (ww.length > 2 && nt.includes(' ' + ww)) s += 2; }
-    e[2].split(' ').forEach(k => { const j = tm.indexOf(k); if (j >= 0) s += 1.2 - j * .3; });
-    if (quer === e[0]) s += 10; return [e, s]; }).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
+  /* só entra emoção com prova no texto (uma palavra dela) ou pedida na intenção; o tema apenas desempata */
+  return EMOCOES.map(e => { let s = 0, prova = quer === e[0] || nt.includes(' ' + normT(e[0]).trim());
+    for (const w of e[3]) { const ww = normT(w).trim(); if (ww.length > 2 && nt.includes(' ' + ww)) { s += 2; prova = true; } }
+    e[2].split(' ').forEach(k => { const j = tm.indexOf(k); if (j >= 0) s += .5 - j * .1; });
+    if (quer === e[0]) s += 10; return [e, prova ? s + 1 : 0]; }).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
 }
 const _leituraEmo = leituraTexto;
 leituraTexto = function (p) { const L = _leituraEmo({ ...p, texto: p.texto }); const em = emocoesDoPost(p); if (em.length) { for (const k in L.cores) L.cores[k] *= .6; for (const e of em) for (const h of e[5] || []) { const c = corMaisProxima(h); if (c) L.cores[c[0]] = (L.cores[c[0]] || 0) + 1.5; } } return L; };

@@ -20,7 +20,8 @@ emocoesDoPost = function (p, n = 3) {
         while (i >= 0) { if (_negada(o, i)) { s -= 1; neg++; } else s += 2; i = o.indexOf(' ' + ww, i + 1); } } }
     if (neg && s <= 0) e[2].split(' ').concat(e[1]).forEach(k => negFam.add(k));
     pontos.set(e, s); }
-  return EMOCOES.map(e => { let s = pontos.get(e);
-    e[2].split(' ').forEach(k => { const j = tm.indexOf(k); if (j >= 0 && !negFam.has(k)) s += 1.2 - j * .3; });
-    if (quer === e[0]) s += 10; return [e, s]; }).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
+  /* só entra emoção com prova no texto (palavra dela, não negada) ou pedida na intenção; o tema apenas desempata */
+  return EMOCOES.map(e => { let s = pontos.get(e); const prova = s > 0 || quer === e[0];
+    e[2].split(' ').forEach(k => { const j = tm.indexOf(k); if (j >= 0 && !negFam.has(k)) s += .5 - j * .1; });
+    if (quer === e[0]) s += 10; return [e, prova ? s : 0]; }).filter(x => x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
 };

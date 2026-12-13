@@ -405,7 +405,7 @@ const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''
 V.jung = () => {
   if (jAba === 'citacoes') jAba = 'buscar';
   if (jAba === 'naodisse') jAba = 'buscar';
-  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Livros (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções e sentidos (${EMOCOES.length})`]];
+  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Livros (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções (${EMOCOES.length})`]];
   const q = norm(jFiltro), xq = q ? expandeBusca(jFiltro) : null;
   const ok = (txt, temas) => !q || norm(txt).includes(q) || (temas || '').split(' ').some(k => xq.temas.includes(k));
   const p = P();
@@ -443,8 +443,7 @@ V.jung = () => {
     corpo = `<h2 style="margin:4px 0 10px">C. G. Jung</h2><div class="simbs">${JUNG_OBRAS.filter(o => ok(o.join(' '), o[3])).map(o => `<div class="obra"><b>${esc(o[1])}</b><span class="peq mut">${esc(o[0])} · ${esc(o[2])}</span><p class="peq">${esc(o[4])}</p><p class="peq"><span class="mut">Conceitos:</span> ${esc(o[5])}</p>${chips(o[3])}</div>`).join('')}</div>` +
       AUTORES.slice(1).map(a => { const l = AUTORES_OBRAS.filter(o => o[0] === a && ok(o.join(' '), o[3])); return l.length ? `<h2 style="margin:22px 0 10px">${esc(a)}</h2><div class="simbs">${l.map(o => `<div class="obra"><b>${esc(o[1])}</b><span class="peq mut">${esc(o[2])}</span><p class="peq">${esc(o[4])}</p>${chips(o[3])}<div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(o[1])}">Procurar nos meus livros</button></div></div>`).join('')}</div>` : ''; }).join('');
   } else if (jAba === 'emocoes') {
-    corpo = `<div class="simbs">${EMOCOES.filter(e => ok(e[0] + ' ' + e[1] + ' ' + e[3].join(' '), e[2])).map(e => `<div class="obra">${sw(e[5])}<b>${esc(e[0])}</b><span class="peq mut">família: ${esc(e[1])}</span><p class="peq"><span class="mut">No corpo:</span> ${esc(e[4])}</p><p class="peq"><span class="mut">Palavras que a revelam:</span> ${esc(e[3].slice(0, 10).join(', '))}…</p><p class="peq mut"><i>${esc(e[6])}</i></p><div class="linha">${e[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div></div>`).join('')}</div>
-    <h2 style="margin:20px 0 10px">Sentidos</h2><div class="simbs">${SENTIDOS.map(s => `<div class="obra"><b>${esc(s[0])}</b><p class="peq">${esc(s[1].join(', '))}</p><p class="peq mut"><i>${esc(s[2])}</i></p></div>`).join('')}</div>`;
+    corpo = `<div class="simbs">${EMOCOES.filter(e => ok(e[0] + ' ' + e[1] + ' ' + e[3].join(' '), e[2])).map(e => `<div class="obra">${sw(e[5])}<b>${esc(e[0])}</b><span class="peq mut">família: ${esc(e[1])}</span><p class="peq"><span class="mut">No corpo:</span> ${esc(e[4])}</p><p class="peq"><span class="mut">Palavras que a revelam:</span> ${esc(e[3].slice(0, 10).join(', '))}…</p><p class="peq mut"><i>${esc(e[6])}</i></p><div class="linha">${e[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div></div>`).join('')}</div>`;
 
   } else {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Frases que circulam como de Jung, mas não aparecem assim na obra. Evite usar sem fonte: um psicólogo citando errado perde credibilidade.</p><div class="simbs">${NAO_DISSE.map(x => `<div class="obra"><b>${esc(x[0])}</b><p class="peq">${esc(x[1])}</p></div>`).join('')}</div>`;
@@ -474,7 +473,6 @@ V.atelie = () => {
   const cits = todasCitacoes().filter(c => c[6].split(' ').some(k => p.temas.slice(0, 3).includes(k))).slice(0, 3);
   const painel = `<details class="jungbox" ${S.jungAberto ? 'open' : ''}><summary>Jung para este texto${em.length ? ' · ' + em.map(e => esc(e[0])).join(', ') : ''}</summary>
     ${em.length ? `<label>Emoções percebidas</label><div class="linha">${em.map(e => `<span class="chip">${esc(e[0])}</span>${sw(e[5])}`).join('')}</div>` : ''}
-    ${se.length ? `<label>Sentidos no texto</label><div class="linha">${se.map(s => `<span class="chip">${esc(s[0])}</span>`).join('')}</div>` : ''}
     <label>Conceitos ligados</label>${J.conceitos.slice(0, 4).map(c => `<p class="peq"><b>${esc(c[0])}</b>: ${esc(c[2])} <span class="mut">(${esc(c[3])})</span></p>`).join('')}
     <label>Para aprofundar</label><p class="peq">${J.obras.slice(0, 3).map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`).join(' · ')}${(() => { const l = AUTORES_OBRAS.filter(o => o[3].split(' ').some(k => p.temas.slice(0, 3).includes(k))).slice(0, 3); return l.length ? ' · ' + l.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`).join(' · ') : ''; })()}</p>
     ${cits.length ? `<label>Trechos</label>${cits.map(c => `<div class="dica"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))}</span><br><button class="mini ${p.citacao?.texto === c[0] ? 'pri' : ''}" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">${p.citacao?.texto === c[0] ? 'Na legenda' : 'Usar na legenda'}</button></div>`).join('')}` : ''}

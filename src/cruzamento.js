@@ -47,8 +47,9 @@ const _emoDoTexto = q => { const n = normT(q); return EMOCOES.filter(e => n.incl
 function ctxCruz({ texto = '', temas = [], emocoes = [], obras = [] } = {}) {
   texto = texto ? canon(texto) : '';
   /* conceitos de Jung citados no texto (o nome do conceito) e sentidos do corpo (ver, ouvir, tocar…) */
-  const conceitos = texto ? JUNG_CONCEITOS.filter(c => { const w = canon(c[0].replace(/\s*\(.*\)/, '')).trim(); return w.length > 3 && (texto.includes(' ' + w + ' ') || texto.includes(' ' + w + 's ')); }) : [];
-  const sentidos = texto && typeof SENTIDOS !== 'undefined' ? SENTIDOS.filter(x => x[1].some(w => _tem(texto, normT(w).trim()))) : [];
+  /* o nome do conceito ou o outro nome entre parênteses: "Si-mesmo (Self)" vale por "si-mesmo" e por "self" */
+  const conceitos = texto ? JUNG_CONCEITOS.filter(c => [c[0].replace(/\s*\(.*\)/, ''), ...((c[0].match(/\(([^)]+)\)/) || [])[1] || '').split(/\s*[,;]\s*/)].map(x => canon(x).trim()).some(w => w.length > 3 && (texto.includes(' ' + w + ' ') || texto.includes(' ' + w + 's ')))) : [];
+  const sentidos = []; /* os sentidos do corpo saíram do cruzamento: puxavam obras sem relação */
   /* obras escolhidas: os verbetes do Índice e os símbolos delas também entram na busca */
   const verbObras = new Set(obras.flatMap(o => [...((idxDaObra(o) || {}).v || []).map(v => canon(v).trim()), ...simbolosDaObra(o).map(k => canon((SIMB_N.find(([x]) => x[0] === k) || [[, k]])[0][1] || k).trim())]));
   return { tn: texto, conceitos: conceitos.map(c => canon(c[0].replace(/\s*\(.*\)/, '')).trim()), sentidos: sentidos.map(x => x[1].map(w => normT(w).trim())), verbObras, idObras: new Set(obras.map(o => o.q).filter(Boolean)),

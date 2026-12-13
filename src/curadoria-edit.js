@@ -69,23 +69,3 @@ function selectsBuscaveis() {
   });
 }
 new MutationObserver(selectsBuscaveis).observe(document.documentElement, { childList: true, subtree: true });
-
-/* sentidos do corpo (visão, audição, tato…) também na Curadoria do post: tirar ou acrescentar, e entram no cruzamento */
-const _atelieSent = V.atelie;
-V.atelie = () => {
-  const h = _atelieSent(); const p = P(); if (!p || (p.passo && p.passo !== 'escrever') || typeof SENTIDOS === 'undefined' || !h.includes('data-curadd="conc"')) return h;
-  const C = curDe(p); C.tira.sent ||= []; C.add.sent ||= [];
-  const lidos = (typeof sentidosDoTexto === 'function' ? sentidosDoTexto(textoDoPost?.(p) || p.legenda || p.texto || '') : []).map(s => s[0]).filter(n => !C.tira.sent.includes(n));
-  const todos = [...new Set([...lidos, ...C.add.sent])];
-  const bloco = `<div><span class="rot">Sentidos</span><div class="linha">${todos.map(n => _par(`<button class="mini sec" data-act="jProcuraTema" data-q="${esc(n)}">${esc(n)}</button>`, lidos.includes(n) ? 'sent' : 'sentAdd', n)).join('')}`
-    + `<select class="curadd" data-curadd="sent" style="width:auto"><option value="">+ sentido</option>${SENTIDOS.map(s => s[0]).filter(n => !todos.includes(n)).map(n => `<option>${esc(n)}</option>`).join('')}</select></div></div>`;
-  const i = h.indexOf('data-curadd="conc"'), fim = h.indexOf('</div></div>', i);
-  return fim < 0 ? h : h.slice(0, fim + 12) + bloco + h.slice(fim + 12);
-};
-document.addEventListener('click', e => {
-  const b = e.target.closest('[data-curtira="sentAdd"]'); if (!b) return; e.stopImmediatePropagation(); const C = curDe(P()); C.add.sent = (C.add.sent || []).filter(x => x !== b.dataset.v); save(); render();
-}, true);
-const _ctxSent = ctxCruz;
-ctxCruz = function (o = {}) { const c = _ctxSent(o), p = typeof P === 'function' ? P() : null; if (!p?.cur || !o.texto || typeof SENTIDOS === 'undefined') return c;
-  const pal = n => (SENTIDOS.find(s => s[0] === n)?.[1] || []).map(w => normT(w).trim()), fora = (p.cur.tira?.sent || []).map(pal).map(String);
-  c.sentidos = [...c.sentidos.filter(ws => !fora.includes(String(ws))), ...(p.cur.add?.sent || []).map(pal)]; return c; };
