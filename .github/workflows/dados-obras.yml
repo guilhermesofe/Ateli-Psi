@@ -1,0 +1,50 @@
+name: Dados das obras (diário)
+
+# Roda sozinha todo dia: baixa com calma as miniaturas e as críticas que ainda faltam
+# e deixa tudo guardado para o instalador já sair completo.
+# Rodar todo dia também impede o GitHub de apagar o que está guardado (ele apaga após 7 dias sem uso).
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dados:
+    runs-on: windows-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/modest-bohr-vdkif5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Miniaturas e crítica das obras (o que já foi baixado)
+        uses: actions/cache@v4
+        with:
+          path: |
+            src/miniaturas
+            src/criticas.json
+          key: dados-obras-${{ github.run_id }}
+          restore-keys: dados-obras-
+      - name: Baixar miniaturas que faltam
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"
+        run: |
+          pip install pillow
+          python ferramentas/resolver_curadas.py || echo "::warning::resolver_curadas falhou"
+          python ferramentas/baixar_miniaturas.py 0.6 150 || echo "::warning::baixar_miniaturas.py falhou"
+          echo "Miniaturas: $(ls src/miniaturas 2>/dev/null | wc -l)"
+      - name: Buscar a crítica das obras que falta (Wikipédia)
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"
+        run: |
+          python ferramentas/criticas.py 90 || echo "::warning::criticas.py falhou"
+          python -c "import json;print('Criticas:',len(json.load(open('src/criticas.json',encoding='utf-8'))))" || true
