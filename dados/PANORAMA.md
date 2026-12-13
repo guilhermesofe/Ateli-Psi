@@ -30,7 +30,7 @@ Em 13/12 os branches `inspiring-ramanujan` e `funny-ride` foram juntados neste (
 | *Dicionário de Símbolos* (Chevalier & Gheerbrant) | 2.076 (2.065 legenda / 11 base), Blocos 01–220, ABELHA a ZODÍACO + Blocos 215–220 de recuperação | concluído | este branch (Docs de 13/12) |
 | OC 9/1 — *Os Arquétipos e o Inconsciente Coletivo* | 370 (225 / 145) | concluído e conferido (370/370) | este branch |
 | OC 12 — *Psicologia e Alquimia* | 544 | concluído | este branch |
-| *O Livro dos Símbolos* (Taschen/ARAS) | 1134 | completo (Blocos 01–28; Doc 18246GmIGEV5Vxme9ffPqQxv0-9Gttxv19LYAsk8gBUU) | este branch |
+| *O Livro dos Símbolos* (Taschen/ARAS) | 1134 | completo (Blocos 01–28; Doc 1FQxjmfzyNEPMwYgIchxcAT9ESxpFNtBAlrn01qON1QM) | este branch |
 | *A Psicologia das Cores* (Eva Heller, não junguiana) | 154 | completo; acordes em `cores/acordes-heller.json` (194); Doc 13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps | este branch |
 
 Conferência de 13/12 (`parse_trechos.py` nos Docs exportados): numeração contínua, sem duplicatas nem campos vazios nos três Docs do Dicionário e de *O Homem*.
@@ -44,6 +44,6 @@ Observações:
 1. *O Livro dos Símbolos*: completo. Joelho entrou (Bloco 28); ano da Intriga de Ensor no acervo (1880 × 1890 no livro).
 2. ~~OC 9/1: conferir 34 trechos~~ — feito em 13/12.
 3. Piloto Gemini + Arts & Culture: Grupos 12–14.
-4. Índice Cruzado: já inclui *O Livro dos Símbolos* (planilha 15iMUB7iHJ1Ix26JfwSfcoTn3vvXxzal7LWs86QfOrP0; liga só verbetes que também existem no Dicionário); conferir ligações falsas dos trechos 387–544 do OC 12.
+4. Índice Cruzado: já inclui *O Livro dos Símbolos* (planilha 14sKYX5d1kepDrGtvrZlPGyKJT0HOm1N8IUfFCDvqvE0; inclui os 160 verbetes que só existem no Livro dos Símbolos); conferir ligações falsas dos trechos 387–544 do OC 12.
 5. App (só no final): Eixo XI em `src/taxonomia.json`; patches de prefixos e sufixos; integrar trechos, Cruzamentos e Índice Cruzado; Juízo Final com ano 1600 (certo: 1536–1541); Dürer, "Melancolia I" provavelmente em 6.1.
 6. Decisão do usuário: plano de cruzamentos do Dicionário como eixo entre os livros.
