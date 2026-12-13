@@ -584,4 +584,5 @@ label.btn{display:inline-flex;align-items:center;cursor:pointer;padding:8px 14px
 .edfiltros.linha1{flex-wrap:wrap!important;overflow:visible}
 .etsug{display:table;font:600 10px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#15120f;background:#d9a441;border-radius:4px;padding:3px 6px;margin-bottom:5px}
 
+.edentrada{justify-content:center}
 .edentrada button{padding:5px 12px;font-size:13px;min-height:0}
