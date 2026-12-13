@@ -210,10 +210,24 @@ async fn baixar_url(url: String) -> Result<String, String> {
         return Err("endereço inválido".into());
     }
     tauri::async_runtime::spawn_blocking(move || {
-        let resp = ureq::get(&url)
-            .set("User-Agent", "AtelierPsi/1.0 (aplicativo desktop educativo)")
-            .call()
-            .map_err(|e| e.to_string())?;
+        // o Wikimedia limita pedidos seguidos (429): espera e tenta de novo, sem desistir na primeira recusa
+        let mut espera = 1u64;
+        let mut tentativa = 0;
+        let resp = loop {
+            tentativa += 1;
+            match ureq::get(&url)
+                .set("User-Agent", "AteliePsi/1.0 (aplicativo desktop educativo; https://github.com/guilhermesofe/Ateli-Psi)")
+                .call()
+            {
+                Ok(r) => break r,
+                Err(ureq::Error::Status(code, r)) if (code == 429 || code == 503) && tentativa < 6 => {
+                    let ra = r.header("Retry-After").and_then(|v| v.trim().parse::<u64>().ok()).unwrap_or(espera);
+                    std::thread::sleep(std::time::Duration::from_secs(ra.clamp(1, 20)));
+                    espera = (espera * 2).min(20);
+                }
+                Err(e) => return Err(e.to_string()),
+            }
+        };
         let mut bytes = Vec::new();
         resp.into_reader()
             .take(60_000_000)
