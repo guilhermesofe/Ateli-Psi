@@ -21,7 +21,7 @@ IMG_ESPIRAL = ('1. Galáxia espiral em Antlia (NGC 2997), Observatório Anglo-Au
                'no acervo: William Blake, Ezekiel\'s Wheels (1800)')
 IMG_MASCARA = ('1. Edward S. Curtis, Homem navajo com uma máscara de Haschebaad (ca. 1905) [fora do acervo]; '
                '2. «Ko-omote», máscara de Noh, Escola Kongo, Quioto [fora do acervo]; '
-               '3. James Ensor, Intriga (1890) = no acervo: James Ensor, The Intrigue (Ensor) (1880); '
+               '3. James Ensor, Intriga (1890) = no acervo: James Ensor, The Intrigue (Ensor) (1890); '
                '4. Máscara-capacete de iniciação, cultura makonde, Moçambique [fora do acervo]')
 IMG_INCENSO = ('1. Fumo subindo de um pau de incenso a arder, fotografia de Karen Arm (1999) [fora do acervo]; '
                'no acervo: Albrecht Dürer, Adoração dos Reis Magos (1504)')
@@ -175,7 +175,7 @@ L = [
  # MÁSCARA
  T('MÁSCARA', 'p. 722', 'O rosto de antes do nascimento', 'poesia', C81,
    'Epígrafe zen do verbete: a pergunta pelo rosto original por trás de toda máscara.',
-   'máscara, koan, rosto original, self, persona; acervo: James Ensor, The Intrigue (Ensor) (1880)',
+   'máscara, koan, rosto original, self, persona; acervo: James Ensor, The Intrigue (Ensor) (1890)',
    'Com que se parecia a tua cara antes de os teus pais terem nascido?',
    img=IMG_MASCARA),
  T('MÁSCARA', 'p. 722', 'O rosto que a imaginação dá a um deus', 'explicação', C81,
@@ -188,7 +188,7 @@ L = [
    'Uma máscara pode disfarçar, cobrir, velar, mentir, capturar, libertar, revelar, projectar, proteger, renegar, recordar, enganar, dissociar, encarnar e transformar.'),
  T('MÁSCARA', 'p. 724', 'Identificação e possessão', 'explicação', C81,
    'A persona inflada: identificação com a máscara arquetípica como possessão.',
-   'máscara, persona, possessão, individuação; acervo: James Ensor, The Intrigue (Ensor) (1880)',
+   'máscara, persona, possessão, individuação; acervo: James Ensor, The Intrigue (Ensor) (1890)',
    'Se uma persona-máscara é o rosto de uma imagem arquetípica, então a sua identificação é o equivalente à possessão.', uso='base'),
  T('MÁSCARA', 'p. 724', 'Dá-lhe uma máscara', 'explicação', C81,
    'O paradoxo de Wilde: a máscara que liberta a verdade.',

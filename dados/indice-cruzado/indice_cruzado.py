@@ -279,13 +279,22 @@ tas = {}; tas_v = collections.defaultdict(list)
 if tas_p:
     for n, corpo in blocos(open(tas_p, encoding="utf-8-sig").read().replace("\r", ""), r"\n\s*Trecho (\d+) — "):
         mv = re.search(r"verbete (.+?) \(pp?\.", corpo)
-        tas[n] = {"titulo": corpo.split("\n", 1)[0].strip(), "texto": corpo}
+        cit_t = re.search(r'Citação completa:\s*"?(.*?)"?\s*(?:\n\s*\n|\Z)', corpo, re.S)
+        tas[n] = {"titulo": corpo.split("\n", 1)[0].strip(), "texto": corpo, "cit": cit_t.group(1).strip() if cit_t else "",
+                  "verbete": mv.group(1).strip() if mv else ""}
         if mv:
             for parte in re.split(r"/|,| e | ou ", mv.group(1)):
                 nk = norm(parte)
                 for forma in {nk, *singular(nk)}:
                     if forma and n not in tas_v[forma]:
                         tas_v[forma].append(n)
+
+# Verbetes que só existem no Livro dos Símbolos passam a valer para ligar obras.
+so_tas = set()
+for forma, ns_t in list(tas_v.items()):
+    if forma not in verbetes and len(forma) >= 3 and forma not in AMBIGUAS:
+        verbetes[forma] = []; so_tas.add(forma)
+        nome_verbete[forma] = tas[ns_t[0]]["verbete"].title()
 
 def tas_para(chave):
     return sorted(tas_v.get(chave, []))
@@ -335,11 +344,12 @@ for artista, o in obras:
             continue
         ns = verbetes[k]
         hs = homem_para(k)
-        d0 = dic[ns[0]]
+        d0 = dic[ns[0]] if ns else {"titulo": tas[tas_para(k)[0]]["titulo"] + " (O Livro dos Símbolos)", "cit": tas[tas_para(k)[0]]["cit"]}
+        n0 = ns[0] if ns else "T" + str(tas_para(k)[0])
         ja.add(nome_verbete[k])
         lig.append([o.get("q", ""), o.get("t", ""), artista, o.get("a", ""), o.get("m", ""), "Wikidata (retrata)", it, nome_verbete[k],
                     "; ".join(f"{n} — {dic[n]['titulo']}" for n in ns),
-                    f"{ns[0]} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
+                    f"{n0} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
                     "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
         obras_ligadas.add(o.get("q") or o.get("t"))
     # Remissões pelo título da obra (mesmo critério estrito)
@@ -347,10 +357,10 @@ for artista, o in obras:
         if nome_verbete[k] in ja:
             continue
         ja.add(nome_verbete[k])
-        ns = verbetes[k]; hs = homem_para(k); d0 = dic[ns[0]]
+        ns = verbetes[k]; hs = homem_para(k); d0 = dic[ns[0]] if ns else {"titulo": tas[tas_para(k)[0]]["titulo"] + " (O Livro dos Símbolos)", "cit": tas[tas_para(k)[0]]["cit"]}; n0 = ns[0] if ns else "T" + str(tas_para(k)[0])
         lig.append([o.get("q", ""), o.get("t", ""), artista, o.get("a", ""), o.get("m", ""), "Título da obra", termo, nome_verbete[k],
                     "; ".join(f"{n} — {dic[n]['titulo']}" for n in ns),
-                    f"{ns[0]} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
+                    f"{n0} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
                     "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
         titulo_lig += 1
         obras_tit.add(o.get("q") or o.get("t"))
@@ -383,6 +393,7 @@ res = [["Índice Cruzado — Acervo completo", ""], ["Gerado em", hoje],
        ["Trechos do OC 9/1 (Os Arquétipos e o Inconsciente Coletivo) lidos", len(oc)],
        ["Trechos do OC 12 (Psicologia e Alquimia) lidos", len(oc12)],
        ["Trechos de O Livro dos Símbolos (Taschen/ARAS) lidos", len(tas)],
+       ["Verbetes que só existem no Livro dos Símbolos (ligam obras também)", len(so_tas)],
        ["Obras no acervo", len(obras)], ["Obras com lista do que retratam (Wikidata)", obras_com_r],
        ["Obras com ao menos 1 elemento ligado (total)", len(obras_ligadas | obras_tit)],
        ["  … pelo Wikidata (retrata)", len(obras_ligadas)],
@@ -407,4 +418,4 @@ for i, r in enumerate(cit[:200], 1): w4.append([i] + r)
 wb.save(out)
 print(json.dumps({"trechos_dic": len(dic), "max": max(dic), "verbetes": len(verbetes), "homem": len(homem), "oc91": len(oc), "oc12": len(oc12), "taschen": len(tas), "obras_com_r": obras_com_r,
                   "obras_ligadas": len(obras_ligadas), "elementos": elementos_total, "ligados": len(lig), "sem_distintos": len(sem),
-                  "obras_citadas": len(cit), "titulo_lig": titulo_lig, "obras_tit": len(obras_tit), "obras_sem_r_tit": len(obras_sem_r_tit)}, ensure_ascii=False))
+                  "obras_citadas": len(cit), "titulo_lig": titulo_lig, "verbetes_so_taschen": len(so_tas), "lig_so_taschen": sum(1 for r in lig if not r[8]), "obras_tit": len(obras_tit), "obras_sem_r_tit": len(obras_sem_r_tit)}, ensure_ascii=False))

@@ -12560,8 +12560,8 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Epígrafe zen do verbete: a pergunta pelo rosto original por trás de toda máscara.
 - **Uso:** legenda
 - **Tipo:** poesia
-- **Cruzamentos:** máscara, koan, rosto original, self, persona; acervo: James Ensor, The Intrigue (Ensor) (1880)
-- **Imagens do livro:** 1. Edward S. Curtis, Homem navajo com uma máscara de Haschebaad (ca. 1905) [fora do acervo]; 2. «Ko-omote», máscara de Noh, Escola Kongo, Quioto [fora do acervo]; 3. James Ensor, Intriga (1890) = no acervo: James Ensor, The Intrigue (Ensor) (1880); 4. Máscara-capacete de iniciação, cultura makonde, Moçambique [fora do acervo]
+- **Cruzamentos:** máscara, koan, rosto original, self, persona; acervo: James Ensor, The Intrigue (Ensor) (1890)
+- **Imagens do livro:** 1. Edward S. Curtis, Homem navajo com uma máscara de Haschebaad (ca. 1905) [fora do acervo]; 2. «Ko-omote», máscara de Noh, Escola Kongo, Quioto [fora do acervo]; 3. James Ensor, Intriga (1890) = no acervo: James Ensor, The Intrigue (Ensor) (1890); 4. Máscara-capacete de iniciação, cultura makonde, Moçambique [fora do acervo]
 - **Citação completa:**
 
 > "Com que se parecia a tua cara antes de os teus pais terem nascido?"
@@ -12597,7 +12597,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A persona inflada: identificação com a máscara arquetípica como possessão.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** máscara, persona, possessão, individuação; acervo: James Ensor, The Intrigue (Ensor) (1880)
+- **Cruzamentos:** máscara, persona, possessão, individuação; acervo: James Ensor, The Intrigue (Ensor) (1890)
 - **Citação completa:**
 
 > "Se uma persona-máscara é o rosto de uma imagem arquetípica, então a sua identificação é o equivalente à possessão."
