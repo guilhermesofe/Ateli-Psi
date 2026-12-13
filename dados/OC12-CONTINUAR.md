@@ -5,7 +5,7 @@ Este guia é para a próxima sessão do Claude que for continuar o trabalho. Lei
 ## Onde estamos (12/12/2026)
 - **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
 - **Feito:** Partes 01–09, que cobrem os §§ 1–531, com 474 trechos (o último é o 474, § 531). Próximo: Parte 10 (§§ 532–566: e) O unicórnio nos Vedas até o Epílogo), começando no Trecho 475. Constantes III1–III6 já criadas no gerador. Omitidos na Parte 09: §§ 494–495 (lembrança familiar do autor) e a frase política do § 503.
-- **Doc no Google:** `1bD5CM49Rg2aNOmAa14q-8EtKBpOhOw3fsilc0XUbQXs`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
+- **Doc no Google:** `1JFVOic8XOMAQ_AP6iS9OJ4Y_LJf54HgdBxaZw-WyBps`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
 - **Faltam os §§ 532–566** (Parte 10, a última).
 
 | Parte | §§ | Conteúdo |
