@@ -75,7 +75,7 @@ function painelSeries() {
         <select data-serie-tipo="${i}" style="width:auto">${Object.entries(SERIE_TIPOS).map(([k, t]) => `<option value="${k}" ${c.tipo === k ? 'selected' : ''}>${esc(t[0])}</option>`).join('')}</select>
         ${vs ? `<select data-serie-valor="${i}" style="width:auto;max-width:220px">${vs.map(([k, n]) => `<option value="${esc(k)}" ${c.valor === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>`
           : c.tipo === 'colagem' ? `<input type="color" data-serie-valor="${i}" value="${esc(c.valor || '#1f3a5f')}" style="width:44px;height:34px;padding:2px">`
-          : c.tipo === 'fundo' ? `<span class="peq">${c.fundo ? `<span class="bolinha" style="background:${esc(c.fundo.bg)}"></span> ${esc(c.fundo.titulo)}` : 'Escolha uma obra no Acervo ampliado e toque em “Fundo para a série”.'}</span>`
+          : c.tipo === 'fundo' ? `<span class="peq">${c.fundo ? `<span class="bolinha" style="background:${esc(c.fundo.bg)}"></span> ${esc(c.fundo.titulo)}` : 'Escolha uma obra no Acervo e toque em “Fundo para a série”.'}</span>`
           : c.tipo === 'formato' ? `<input data-serie-valor="${i}" value="${esc(c.valor || '')}" placeholder="Descreva o formato fixo" style="flex:1;width:auto">` : ''}
         ${c.trava ? `<button class="mini sec" data-act="destravaSerie" data-i="${i}">Soltar estilo</button>` : ''}
         <button class="mini sec" data-act="rmSerie" data-i="${i}" aria-label="Remover">×</button></div>`; }).join('')}</div>
@@ -185,10 +185,10 @@ function vistaAmp() {
     <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
     <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
     <div class="linha">${o.cur != null ? `<button class="mini pri" data-act="ficha" data-i="${o.cur}">Ver detalhes</button>` : `<button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>`}${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`;
-  if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
+  if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo.' : 'Carregando o acervo…'}</p>`;
   const l = filtraAmp(), n = 60 * ampPag;
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
-  return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
+  return `<div class="topo"><div><h1>Acervo</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
   <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
   ${!ampQ && !ampArt && !ampTema ? (() => { const G = new Map(); l.forEach(x => { const k = x[0].artista; if (!G.has(k)) G.set(k, []); G.get(k).push(x); }); const gs = [...G], ng = 12 * ampPag;

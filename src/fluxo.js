@@ -14,7 +14,7 @@ V.atelie = () => {
     .replace(/<button class="pri" data-act="passo" data-v="publicar">Próximo: Publicar →<\/button>/, '<button class="pri" data-act="passo" data-v="montar">Próximo: Montar →</button>')
     .replace(/<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">↻ Refazer<\/button>/, '<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">Refazer</button>');
   if (at === 'arte') {
-    const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo ampliado|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
+    const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo:|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
     const soDirs = (x, prog) => x.replace(/<button class="dir[^"]*"[^>]*>[\s\S]*?<\/button>/g, bt => { const k = (bt.match(/data-pint="([^|"]*)/) || [])[1]; return (k === 'col' || k === 'man') === prog ? bt : ''; });
     h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => {
       if (cam === 'gemini' && ehObra(x)) return '';
