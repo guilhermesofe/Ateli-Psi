@@ -402,5 +402,5 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 ## Árvore mestre — Eixo XI (13/12/2026)
 - Acrescentado o EIXO XI — NATUREZA VIVA (11.1 Jardim/Temenos, 11.2 Plantas de Poder, 11.3 Flor e Fruto, 11.4 Animais-Guia), a pedido do usuário; pode ser revisto.
 - Livro dos Símbolos, Bloco 07: 11 trechos reclassificados (Jardim → 11.1; Cogumelo e Mandrágora → 11.2; cálice do lírio, lótus da lama e pêssego → 11.3). Não há mais SEM ENCAIXE nesse livro.
-- Ainda não reclassificados (as fontes estão nos Google Docs): Dicionário parte 1 — Trechos 1 abelha, 145 animais (11.4); 66 alho, 207 artemísia (11.2); 18 acanto, 116 amor-perfeito (11.3).
+- Dicionário parte 1 (Doc e json/md): Trechos 1 abelha, 145 animais → 11.4; 66 alho, 207 artemísia → 11.2; 18 acanto, 116 amor-perfeito → 11.3.
 - O app (`src/taxonomia.json`, branch do app) ainda não tem o Eixo XI. Não foi alterado: precisa de pedido do usuário.
