@@ -12,6 +12,7 @@ const emoDaObra = (o, i) => {
 let TL = null, TL_ID = new Map(), SINON = new Map();
 fetch('trechos-livros.json').then(r => r.json()).then(d => { TL = d; for (const t of d.trechos) TL_ID.set(t.id, t);
   for (const g of d.sinonimos.grupos || []) { const c = normT(g[0]).trim(); for (const v of g.slice(1)) SINON.set(normT(v).trim(), c); }
+  unificaCitacoes();
   if (typeof ED_SUG !== 'undefined') ED_SUG.chave = ''; if (['atelie', 'acervo'].includes(view)) render(); }).catch(() => {});
 /* troca cada grafia variante pela canônica (Ganesha → ganeça); o texto mostrado não muda */
 const canon = s => { const n = normT(s); if (!SINON.size) return n; return n.replace(/[a-z0-9-]+/g, w => SINON.get(w) || w); };
@@ -22,6 +23,20 @@ function trechoQueContem(f) {
   const ps = q.length > 70 ? [q.slice(0, 70), q.slice(-70)] : [q];
   for (const t of TL.trechos) { if (!t._c) t._c = _nCit(t.cit); if (ps.some(x => t._c.includes(x))) return t; }
   return null;
+}
+/* os trechos dos livros entram na mesma lista de citações do app (Ateliê, ligações, Biblioteca, lâminas):
+   formato [texto, título, obra, referência, edição, conferência, temas]; a fonte completa vai em .ref.
+   Citação do app que já está num trecho sai, e fica o trecho (citação inteira, fonte, emoções). */
+function unificaCitacoes() {
+  if (!TL || typeof CITACOES0 === 'undefined' || CITACOES0._tl) return;
+  const tira = new Set(); CITACOES0.forEach((c, i) => { if (trechoQueContem(c[0])) tira.add(i); });
+  for (const i of [...tira].sort((a, b) => b - a)) CITACOES0.splice(i, 1);
+  for (const t of TL.trechos) {
+    if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(canon(t.tit + ' ' + t.anc + ' ' + t.cit), k) > 1);
+    const c = [t.cit.replace(/^\s*["“]|["”]\s*$/g, ''), t.tit, TL.livros[t.l] || '', '', '', 'alta', t._tm.join(' ')];
+    c.ref = t.f; c.tl = t; CITACOES0.push(c);
+  }
+  CITACOES0._tl = true;
 }
 const idxDaObra = o => (TL && o.q && TL.indice[o.q]) || null;
 const _raizSimb = q => { const n = normT(q); return SIMB_N.filter(([s, r]) => r.length > 2 && n.includes(' ' + r)).map(([s]) => s[0]); };
@@ -93,7 +108,7 @@ const _relacionarCru = relacionar;
 relacionar = function (opt = {}) {
   const R = _relacionarCru(opt);
   const c = ctxCruz({ texto: opt.texto || '', temas: (opt.temas || []).slice(0, 3), emocoes: (R.emocoes || []).map(e => e[0]) });
-  if (!ctxVazio(c)) R.citacoes = todasCitacoes().map(x => ({ x, c: cruzaTrecho(x, c) })).filter(y => y.c.n).sort(ordemCruz).slice(0, 3).map(y => y.x);
+  if (!ctxVazio(c)) R.citacoes = todasCitacoes().map(x => ({ x, c: x.tl ? cruzaTrechoLivro(x.tl, c, null) : cruzaTrecho(x, c) })).filter(y => y.c.n).sort(ordemCruz).slice(0, 3).map(y => y.x);
   return R;
 };
 
@@ -129,7 +144,9 @@ edMotor = async function (p) {
     return t ? { f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', id: t.id, c: cruzaTrechoLivro(t, c, null) }
       : { ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }; });
   const vistos = new Set();
-  D.trechos = [...tl, ...outros].filter(o => { const k = o.id || normT(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemCruz).slice(0, 14); D._cruz = TL ? 2 : 1;
+  D.trechos = [...tl, ...outros].filter(o => { const k = _nCit(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemCruz).slice(0, 14); D._cruz = TL ? 2 : 1;
+  const tf = f => { const t = trechoQueContem(f); return t ? cruzaTrechoLivro(t, c, null) : cruzaTrecho([f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(f), k) > 0).join(' ')], c); };
+  if (D.frases) { const vf = new Set(); D.frases = D.frases.map(o => { const t = trechoQueContem(o.f); return { ...o, ref: t ? t.f : o.ref, c: tf(o.f) }; }).filter(o => { const k = _nCit(o.f).slice(0, 80); if (vf.has(k)) return false; vf.add(k); return true; }).sort(ordemCruz); }
   return D;
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-tl-copia]'); if (!b) return; const t = TL_ID.get(b.dataset.tlCopia); if (!t) return;

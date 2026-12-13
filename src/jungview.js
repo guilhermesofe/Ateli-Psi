@@ -399,7 +399,7 @@ const refLivro = (l, r) => {
 /* volume das Obras Completas a partir do título */
 const VOL_OC = Object.fromEntries(JUNG_OBRAS.filter(o => o[0].startsWith('OC')).map(o => [norm(o[1]), o[0]]));
 const todasCitacoes = () => [...CITACOES0, ...(S.perfil.citacoes || [])];
-const refCit = c => `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''}, ${c[3]}${c[4] ? '. ' + c[4] : ''}`;
+const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''}, ${c[3]}${c[4] ? '. ' + c[4] : ''}`;
 
 /* ============ tela ============ */
 V.jung = () => {
