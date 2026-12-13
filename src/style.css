@@ -614,3 +614,9 @@ html,body,#view,main{overflow-x:hidden}
 .edcard p{cursor:help}
 .curit{display:inline-flex;align-items:center;gap:0}.curit>button:first-child{border-top-right-radius:0;border-bottom-right-radius:0}.curit .curx{border-top-left-radius:0;border-bottom-left-radius:0;padding:2px 6px;opacity:.6}.curit .curx:hover{opacity:1;color:#e05a4a}
 .edcard [data-dest="gem"]{display:none}body.cam-gemini .edcard [data-dest="gem"]{display:inline-flex}
+/* cabeçalho do editor: não confundir com o painel do Escrever (mesma classe) */
+#editor .edtopo{display:flex!important;align-items:center;justify-content:space-between;padding:0 16px;margin:0;border:0;border-bottom:1px solid #26231f;border-radius:0;background:none}
+#editor .edtopo>*{width:auto!important}
+.gota{padding:3px 6px!important;display:inline-flex;align-items:center;vertical-align:middle;margin-left:4px}
+.edcamtopo{display:flex;flex-direction:column;gap:2px;padding:8px 10px;margin-bottom:10px;border:1px solid #3a352e;border-radius:9px;background:#1d1a17}
+#edFlut[hidden],.edflut[hidden]{display:none!important}
