@@ -52,13 +52,13 @@ const _painelBorda = painelCasa;
 painelCasa = function (p) {
   const h = _painelBorda(p), si = slotInfo(p, mSlot) || {}, b = si.borda ?? '';
   const ctl = `<div style="margin-top:8px"><span class="rot">Borda</span><div class="linha" style="gap:6px">${BORDAS.map(([v, n]) => `<button class="mini ${b === v ? 'pri' : 'sec'}" data-borda="${v}">${n}</button>`).join('')}${b ? `<input type="color" data-corborda value="${esc(si.corBorda || '#f4ecdd')}" title="Cor da borda" style="width:44px;padding:2px">` : ''}</div></div>`;
-  return h.replace('<div class="linha" style="margin-top:4px"><button', ctl + '<div class="linha" style="margin-top:4px"><button');
+  return h.replace('<div class="linha" style="margin-top:4px">', ctl + '<div class="linha" style="margin-top:4px">');
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-borda]'); if (!b) return; const si = slotInfo(P(), mSlot); si.borda = b.dataset.borda || undefined; save(); render(); });
 document.addEventListener('input', e => { if (!e.target.matches?.('[data-corborda]')) return; slotInfo(P(), mSlot).corBorda = e.target.value; save(); redesenhar(); });
 
 /* ---------- 3. a mesma lâmina em toda parte ---------- */
-const sigLam = (p, slot) => { const s = slotInfo(p, slot) || {}; return JSON.stringify([s.texto, s.rotulo, s.autor, s.casa, s.corCasa, s.fonte, s.obraI, s.quadro, s.layout, s.borda, s.corBorda, s.pb, p.casa, p.corCasa, p.obraFixa, p.base, p.corFundo, p.carModo, p.panQ, p.slides.map(x => (x.fonte || '') + (x.obraI ?? '')).join(), p.slides.length]); };
+const sigLam = (p, slot) => { const s = slotInfo(p, slot) || {}; return JSON.stringify([s.usa || p.usa, s.corSolida || p.corSolida, s.fpos || p.fpos, s.texto, s.rotulo, s.autor, s.casa, s.corCasa, s.fonte, s.obraI, s.quadro, s.layout, s.borda, s.corBorda, s.pb, p.casa, p.corCasa, p.obraFixa, p.base, p.corFundo, p.carModo, p.panQ, p.slides.map(x => (x.fonte || '') + (x.obraI ?? '')).join(), p.slides.length]); };
 /* Ateliê → Montagem: a lâmina que ele está editando é a que a Montagem mostra */
 document.addEventListener('focusin', e => { const t = e.target.closest?.('.slide')?.querySelector('[data-sl]'); if (t && view === 'atelie') mSlot = +t.dataset.sl; });
 /* a prévia nunca mostra uma arte velha: se a lâmina mudou depois da edição, mostra a lâmina atual */

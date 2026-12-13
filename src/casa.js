@@ -4,9 +4,9 @@
    rótulo pequeno em versalete e citação com autor embaixo. */
 const CASA_CURTO = { auto: 'Auto ✦', solido: 'Recorte', faixa: 'Faixa', cartao: 'Cartão', cor: 'Só cor', citacao: 'Trecho', recortes: 'Poema', titulo: 'Título', moldura: 'Moldura', mosaico: 'Mosaico', manchete: 'Chamada', lista: 'Lista', galeria: 'Galeria', ornada: 'Ornada', plaqueta: 'Plaqueta', cena: 'Cena', datilo: 'Máquina', fita: 'Fita', mandala: 'Mandala', arco: 'Arco', circulo: 'Círculo', diptico: 'Díptico', polaroide: 'Polaroide', margem: 'Obra + rodapé', horizontal: 'Faixa horiz.', dourada: 'Moldura dourada', dupla: 'Duas obras', '': 'Obra + texto' };
 const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Trecho (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['datilo', 'Datilografado (fundo escuro, máquina de escrever)'], ['fita', 'Fita (tira vertical da obra sobre cor)'], ['mandala', 'Mandala junguiana (desenhada pelo programa)'], ['arco', 'Arco (obra numa janela em arco sobre cor)'], ['circulo', 'Círculo (obra num medalhão sobre cor)'], ['diptico', 'Díptico (dois recortes da obra lado a lado)'], ['polaroide', 'Polaroide (foto com moldura branca inclinada)'], ['margem', 'Obra em cima + rodapé de cor com o texto'], ['horizontal', 'Faixa horizontal da obra sobre cor'], ['dourada', 'Moldura dourada (parede de museu)'], ['dupla', 'Duas obras lado a lado'], ['', 'Obra inteira + texto']];
-const CASA_GRUPOS = [['Obra em destaque', ['', 'faixa', 'titulo', 'manchete', 'cena', 'plaqueta', 'lista', 'margem', 'horizontal', 'fita']], ['Composições', ['arco', 'circulo', 'mosaico', 'diptico', 'dupla', 'recortes', 'mandala', 'solido']], ['Texto e cor', ['cor', 'citacao', 'cartao', 'datilo']]];
+const CASA_GRUPOS = [['Obra em destaque', ['', 'faixa', 'titulo', 'manchete', 'cena', 'plaqueta', 'lista', 'margem', 'horizontal', 'fita']], ['Composições', ['arco', 'circulo', 'mosaico', 'diptico', 'dupla', 'recortes', 'solido']], ['Texto e cor', ['cor', 'citacao', 'cartao', 'datilo']]];
 /* sem moldura nunca: modelos de moldura antigos viram a obra livre */
-const CASA_SEM_MOLDURA = new Set(['moldura', 'dourada', 'galeria', 'polaroide', 'ornada', 'auto']);
+const CASA_SEM_MOLDURA = new Set(['moldura', 'dourada', 'galeria', 'polaroide', 'ornada', 'auto', 'mandala']); /* a mandala saiu dos modelos */
 const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
 const CASA_FONTE = 'Figtree';
 const MAND_TIPOS = [['flor', 'Flor no escuro'], ['olhos', 'Lentes e olhos'], ['vitral', 'Vitral com a obra'], ['quaternidade', 'Quaternidade'], ['rosa', 'Rosa dos ventos']];
@@ -421,7 +421,7 @@ render = function (...a) {
 const CASA_MINI = {};
 let casaMiniFila = Promise.resolve();
 function casaMiniaturas(p) {
-  const si = slotInfo(p, mSlot) || {}, base = JSON.stringify([p.id, mSlot, si.texto, si.rotulo, si.autor, si.corCasa || p.corCasa, si.pb, si.fpos || p.fpos, si.mtipo || p.mtipo, p.slides.length]);
+  const si = slotInfo(p, mSlot) || {}, base = JSON.stringify([p.id, mSlot, si.texto, si.rotulo, si.autor, si.corCasa || p.corCasa, si.pb, si.fpos || p.fpos, si.mtipo || p.mtipo, p.slides.length, si.usa || p.usa, si.corSolida || p.corSolida]);
   document.querySelectorAll('.casa-pan [data-casa="modelo"]').forEach(b => {
     const v = b.dataset.v; if (b.querySelector('img.cmini')) return;
     const n = b.textContent; b.innerHTML = `<img class="cmini" alt=""><span>${esc(n)}</span>`; const im = b.querySelector('img'), k = base + v;
