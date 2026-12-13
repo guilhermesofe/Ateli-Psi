@@ -1,4 +1,4 @@
-From ef2ec80d6e65d301ed2e9a37c7d27517af31759d Mon Sep 17 00:00:00 2001
+From 37d876105dd43ede9ca30daa1cd444d2b92b989c Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 13 Dec 2026 14:52:32 +0000
 Subject: [PATCH] =?UTF-8?q?Ateli=C3=AA:=20Acordes=20crom=C3=A1ticos=20(do?=
@@ -18,7 +18,7 @@ Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
 
 diff --git a/src/acordes-heller.js b/src/acordes-heller.js
 new file mode 100644
-index 0000000..c8f69c7
+index 0000000..0e2cfd1
 --- /dev/null
 +++ b/src/acordes-heller.js
 @@ -0,0 +1,49 @@
@@ -40,7 +40,7 @@ index 0000000..c8f69c7
 +  const tm = (e[2] || '').split(' ').filter(Boolean);
 +  return (window.ACORDES || []).filter(a => (a[1] || '').split(' ').some(k => tm.includes(k)));
 +}
-+const _hi = t => `<span class="hinfo" data-t="${esc(t)}" style="display:inline-flex;flex:none;margin-left:6px;opacity:.6;cursor:help;vertical-align:middle"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="7.3" y="7" width="1.4" height="5" rx=".7" fill="currentColor"/><circle cx="8" cy="4.6" r=".9" fill="currentColor"/></svg></span>`;
++const _hi = t => `<span class="hinfo" data-t="${esc(t)}" style="display:inline-flex;flex:none;margin-left:4px;opacity:.55;cursor:help;vertical-align:middle"><svg width="10" height="10" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.2" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="7.1" y="6.8" width="1.8" height="5.4" rx=".9" fill="currentColor"/><circle cx="8" cy="4.3" r="1.1" fill="currentColor"/></svg></span>`;
 +(() => { let tip;
 +  document.addEventListener('mouseover', e => { const h = e.target.closest('.hinfo'); if (!h) return;
 +    tip = tip || Object.assign(document.body.appendChild(document.createElement('div')), { className: 'hinfo-tip' });
