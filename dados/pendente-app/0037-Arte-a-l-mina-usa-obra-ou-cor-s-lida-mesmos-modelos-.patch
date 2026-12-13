@@ -1,11 +1,11 @@
-From eaa17532efed7146092232a1efdea8c17c98a9f3 Mon Sep 17 00:00:00 2001
+From bfb92348d514a1782bb49b4bf4383d7ccee05ecc Mon Sep 17 00:00:00 2001
 From: Claude <noreply@anthropic.com>
 Date: Sun, 13 Dec 2026 22:22:25 +0000
-Subject: [PATCH 37/37] =?UTF-8?q?Arte:=20a=20l=C3=A2mina=20usa=20obra=20ou?=
- =?UTF-8?q?=20cor=20s=C3=B3lida=20(mesmos=20modelos),=20cada=20parte=20pod?=
- =?UTF-8?q?e=20ser=20cor,=20obra=20ou=20imagem=20sua,=20uma=20caixa=20s?=
- =?UTF-8?q?=C3=B3=20para=20o=20texto=20da=20l=C3=A2mina,=20sem=20mandala?=
- =?UTF-8?q?=20nos=20modelos?=
+Subject: [PATCH] =?UTF-8?q?Arte:=20a=20l=C3=A2mina=20usa=20obra=20ou=20cor?=
+ =?UTF-8?q?=20s=C3=B3lida=20(mesmos=20modelos),=20cada=20parte=20pode=20se?=
+ =?UTF-8?q?r=20cor,=20obra=20ou=20imagem=20sua,=20uma=20caixa=20s=C3=B3=20?=
+ =?UTF-8?q?para=20o=20texto=20da=20l=C3=A2mina,=20sem=20mandala=20nos=20mo?=
+ =?UTF-8?q?delos?=
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
@@ -16,8 +16,8 @@ Claude-Session: https://claude.ai/code/session_01FHGSUi1faDoxGyjYNrcXAi
  src/arte.js    |   4 +-
  src/casa.js    |   6 +--
  src/index.html |   1 +
- src/regioes.js | 141 +++++++++++++++++++++++++++++++++++++++++++++++++
- 4 files changed, 147 insertions(+), 5 deletions(-)
+ src/regioes.js | 135 +++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 141 insertions(+), 5 deletions(-)
  create mode 100644 src/regioes.js
 
 diff --git a/src/arte.js b/src/arte.js
@@ -79,10 +79,10 @@ index 372abe4..46cf51c 100644
  </body>
 diff --git a/src/regioes.js b/src/regioes.js
 new file mode 100644
-index 0000000..d3e7702
+index 0000000..f77b71f
 --- /dev/null
 +++ b/src/regioes.js
-@@ -0,0 +1,141 @@
+@@ -0,0 +1,135 @@
 +/* Ateliê Psi · cada parte da lâmina pode ser cor, a obra ou outra obra
 +   Em qualquer modelo, a parte escolhida no editor (fundo, faixa, cartão, a área da obra) pode virar:
 +   uma cor sólida, a obra do post (se houver), uma obra do acervo ou uma imagem do computador
@@ -197,25 +197,19 @@ index 0000000..d3e7702
 +  si.corSolida = e.target.value; if (mSlot === 0) p.corSolida = e.target.value; _refazUsa();
 +});
 +
-+/* Montar: uma caixa só para o texto da lâmina.
-+   1ª linha em MAIÚSCULAS e curta = rótulo (opcional) · última linha começando com "—" = autor (opcional). */
-+const juntaLamina = si => [si.rotulo ? si.rotulo.toUpperCase() : '', si.texto || '', si.autor ? '— ' + si.autor.replace(/^[—-]\s*/, '') : ''].filter(Boolean).join('\n\n');
-+function separaLamina(v) {
-+  const ls = String(v || '').split('\n'); let rot = '', aut = '';
-+  const i0 = ls.findIndex(l => l.trim()); if (i0 >= 0) { const l = ls[i0].trim(); if (l.length <= 30 && l.split(/\s+/).length <= 4 && l === l.toUpperCase() && /\p{Lu}/u.test(l) && ls.slice(i0 + 1).some(x => x.trim())) { rot = l; ls.splice(i0, 1); } }
-+  for (let i = ls.length - 1; i >= 0; i--) { if (!ls[i].trim()) continue; if (/^\s*[—–-]\s*\S/.test(ls[i])) { aut = ls[i].replace(/^\s*[—–-]\s*/, '').trim(); ls.splice(i, 1); } break; }
-+  return { rotulo: rot, texto: ls.join('\n').trim(), autor: aut };
-+}
++/* Montar: uma caixa só para o texto da lâmina. O texto vai inteiro como foi escrito;
++   destaque de uma linha (rótulo, autor) se faz mudando a fonte no editor. Rótulo e autor antigos entram no texto. */
++const juntaLamina = si => [si.rotulo ? si.rotulo : '', si.texto || '', si.autor ? '— ' + si.autor.replace(/^[—-]\s*/, '') : ''].filter(Boolean).join('\n\n');
 +const _painelCasaTx = painelCasa;
 +painelCasa = function (p) {
 +  const h = _painelCasaTx(p), si = slotInfo(p, mSlot) || {};
-+  const caixa = `<div class="linha" style="margin-top:6px"><label class="peq mut" style="margin:0 0 4px;width:100%">Texto da lâmina <span class="mut" style="font-weight:400">· rótulo em MAIÚSCULAS na 1ª linha e “— Autor” na última, se quiser</span></label><textarea data-lamtexto rows="5" style="flex:1 1 100%;min-height:96px;resize:vertical" placeholder="Escreva o texto desta lâmina">${esc(juntaLamina(si))}</textarea></div>`;
++  const caixa = `<div class="linha" style="margin-top:6px"><label class="peq mut" style="margin:0 0 4px;width:100%">Texto da lâmina</label><textarea data-lamtexto rows="5" style="flex:1 1 100%;min-height:96px;resize:vertical" placeholder="Escreva o texto desta lâmina">${esc(juntaLamina(si))}</textarea></div>`;
 +  return h.replace(/<div class="linha" style="margin-top:6px"><input data-casa-in="rotulo"[\s\S]*?<\/textarea><\/div>/, caixa);
 +};
 +let _lamTxT = null;
 +document.addEventListener('input', e => {
-+  if (!e.target.matches?.('[data-lamtexto]')) return; const p = P(); if (!p) return; const si = slotInfo(p, mSlot), v = separaLamina(e.target.value);
-+  Object.assign(si, v); if (Array.isArray(p.edLams) && typeof mSlot === 'number') p.edLams[mSlot] = v.texto;
++  if (!e.target.matches?.('[data-lamtexto]')) return; const p = P(); if (!p) return; const si = slotInfo(p, mSlot);
++  si.texto = e.target.value; si.rotulo = ''; si.autor = ''; if (Array.isArray(p.edLams) && typeof mSlot === 'number') p.edLams[mSlot] = si.texto;
 +  clearTimeout(_lamTxT); _lamTxT = setTimeout(() => { save(); try { redesenhar(); } catch (er) { } }, 250);
 +});
 +
