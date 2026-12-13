@@ -13,7 +13,7 @@ STOP = set('entre sobre como contra diante mesmo outra outro pelo pela pelos pel
 import unicodedata
 def pal(x): x = unicodedata.normalize('NFD', (x or '').lower()); x = ''.join(ch for ch in x if not unicodedata.combining(ch)); return {w[:6] for w in re.findall(r'[a-z]{5,}', x) if w not in STOP}
 ANC = {q: pal(' '.join(r[1] for r in v)) for q, v in TXO.items()}
-USO = collections.Counter()
+USO = collections.Counter(); SOLO = collections.Counter()
 COL = {'Psicologia e Alquimia (OC 12)': 'Trechos do OC 12', 'Os Arquétipos e o Inconsciente Coletivo (OC 9/1)': 'Trechos do OC 9/1', 'O Homem e seus Símbolos': 'Trechos de O Homem e seus Símbolos'}
 wb = openpyxl.load_workbook(idx, read_only=True); ws = wb['Ligações']; rows = ws.iter_rows(values_only=True); H = list(next(rows))
 SIM = collections.defaultdict(lambda: collections.defaultdict(set))  # (col,num) -> q -> {verbete}
@@ -22,15 +22,24 @@ for r in rows:
     for col in COL.values():
         for m in re.finditer(r'(?:^|; )(\d+) — ', d.get(col) or ''):
             SIM[(col, int(m.group(1)))][d['Q']].add(d['Verbete do Dicionário'] or d['Elemento'])
+FREQ = collections.Counter()
+for k, d in SIM.items():
+    pass
+QV = collections.defaultdict(set)
+for k, d in SIM.items():
+    for q, vs in d.items():
+        for v in vs: QV[v].add(q)
+ABST = {'ALMA', 'SONHO', 'MUNDO', 'MORTE', 'VIDA', 'AMOR', 'ESPÍRITO', 'TEMPO', 'DEUS', 'CRIAÇÃO', 'HOMEM', 'MULHER', 'NOITE', 'DIA'}
+peso = lambda v: 1 if v in ABST else 3 if len(QV[v]) <= 60 else 2 if len(QV[v]) <= 250 else 1
 sub = lambda c: (re.match(r'(\d+\.\d+)', c or '') or [None, None])[1] if c and not c.startswith('SEM') else None
-P = []; RES = []
+P = []; RES = []; BUS = []
 for f in tj:
     L = json.load(open(f)); col = COL.get(L['livro'])
     for t in L['trechos']:
         s = sub(t['classificacao']); e = s.split('.')[0] if s else None
         cand = collections.defaultdict(lambda: [0, [], 0, 0])
         for q, vs in SIM.get((col, t['numero']), {}).items():
-            c = cand[q]; c[1] = sorted(vs); c[2] = 3 * min(len(vs), 2)
+            c = cand[q]; c[1] = sorted(vs); c[2] = sum(sorted((peso(v) for v in vs), reverse=True)[:2])
         tp = pal(t['titulo'] + ' ' + t['ancora'] + ' ' + t['citacao'])
         if s:
             for q, rs in RAM.items():
@@ -42,12 +51,15 @@ for f in tj:
         for q, c in cand.items():
             if q not in OB: continue
             c[0] = c[2] + c[3]
+            ov = c[4] if len(c) > 4 else 0
+            if not c[1] and ov < 1: continue          # só subitem, sem nada concreto: fora
+            fraco = (not c[1]) or (len(c[1]) == 1 and c[3] == 0 and ov < 2)
+            if fraco and SOLO[q] >= 8: continue   # obra coringa: até 8 trechos por elo fraco
             if c[0] < 2: continue
             mot = []
             if c[1]: mot.append('símbolo: ' + ', '.join(c[1]))
             if c[3] == 2: mot.append('subitem ' + s)
             elif c[3] == 1: mot.append('eixo ' + e)
-            ov = c[4] if len(c) > 4 else 0
             if ov >= 2: c[0] += 1; mot.append('âncora: %d palavras em comum' % ov)
             lst.append((c[0], bool(c[1]), q, ' + '.join(mot), ov))
         lst.sort(key=lambda x: (-x[0], -x[1], -x[4], USO[x[2]], x[2]))
@@ -57,16 +69,34 @@ for f in tj:
             if k in vis: continue
             vis.add(k); top.append(x)
             if len(top) == 5: break
-        for x in top: USO[x[2]] += 1
+        if not top:   # sem símbolo e sem subitem útil: tenta só pela âncora (fraca, mín. 3 palavras)
+            alt = sorted(((len(tp & ANC.get(q, set())), q) for q in OB if len(tp & ANC.get(q, set())) >= 3), key=lambda x: (-x[0], USO[x[1]]))
+            for ov, q in alt[:3]: top.append((1, False, q, 'só âncora: %d palavras em comum' % ov, ov))
+        for x in top:
+            USO[x[2]] += 1
+            if ' + ' not in x[3]: SOLO[x[2]] += 1
         for i, (n, b, q, m, _) in enumerate(top, 1):
             P.append([L['livro'], t['numero'], t['titulo'], t['classificacao'], i, n, OB[q][0], OB[q][1], OB[q][2], q, m,
                       'forte' if n >= 5 else 'média' if n >= 3 else 'fraca'])
-        RES.append([L['livro'], t['numero'], t['titulo'], t['classificacao'], len(lst), sum(x[1] for x in lst), top[0][0] if top else 0])
+            BUS.append((n, L['livro'], t['numero'], t['titulo'], OB[q][0], OB[q][1], m))
+        RES.append([L['livro'], t['numero'], t['titulo'], t['classificacao'], len(top), sum(x[1] for x in lst), top[0][0] if top else 0])
 o = openpyxl.Workbook(); w = o.active; w.title = 'Pares'
 w.append(['Livro', 'Trecho', 'Título', 'Classificação', 'Posição', 'Nota', 'Obra', 'Artista', 'Ano', 'Q', 'Motivo da ligação', 'Força'])
 for p in P: w.append(p)
 w2 = o.create_sheet('Por trecho'); w2.append(['Livro', 'Trecho', 'Título', 'Classificação', 'Candidatas', 'Com símbolo', 'Melhor nota'])
 for r in RES: w2.append(r)
+B = o.create_sheet('Busca por símbolo'); B.append(['Símbolo', 'Posição', 'Nota', 'Livro', 'Trecho', 'Título', 'Obra', 'Artista', 'Motivo'])
+G = collections.defaultdict(list)
+for b in BUS:
+    m = re.search(r'símbolo: ([^+]*)', b[6])
+    if m:
+        for v in m.group(1).strip().split(', '): G[v].append(b)
+for v in sorted(G):
+    vt, vo, i = set(), set(), 0
+    for b in sorted(G[v], key=lambda x: -x[0]):   # na busca: 1 par por trecho e 1 por obra
+        if (b[1], b[2]) in vt or (b[4], b[5]) in vo: continue
+        vt.add((b[1], b[2])); vo.add((b[4], b[5])); i += 1; B.append([v, i, b[0], *b[1:]])
+        if i == 10: break
 # testes
 T = o.create_sheet('Testes'); T.append(['Teste', 'Resultado', 'Detalhe'])
 tot = len(RES); semp = [r for r in RES if r[4] == 0]
@@ -78,7 +108,8 @@ pri = [p for p in P if p[4] == 1]; T.append(['1º lugar ligado por símbolo', f'
 # mandalas: trechos 7.6 devem trazer obras 7.6
 m = [p for p in pri if p[3].startswith('7.6')]; T.append(['Trechos 7.6 → obra 7.6 no 1º lugar', f'{sum("7.6" in RAM.get(p[9], []) for p in m)}/{len(m)}', ''])
 # coerência: obra no 1º lugar fora do eixo do trecho e sem símbolo (não deveria existir)
-bad = [p for p in pri if 'símbolo' not in p[10] and sub(p[3]) not in RAM.get(p[9], [])]
+T.append(['1º lugar só por âncora (fallback)', sum('só âncora' in p[10] for p in pri), ''])
+bad = [p for p in pri if 'símbolo' not in p[10] and 'só âncora' not in p[10] and sub(p[3]) not in RAM.get(p[9], [])]
 T.append(['1º lugar sem símbolo e fora do subitem (erro)', len(bad), ''])
 # concentração: mesma obra repetida demais
 cnt = collections.Counter(p[9] for p in P); T.append(['Obras mais repetidas', '; '.join(f'{OB[q][0]} ({n})' for q, n in cnt.most_common(8)), 'repetição alta = obra "coringa"'])

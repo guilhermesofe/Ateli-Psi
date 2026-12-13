@@ -220,7 +220,7 @@ EXCLUIR = {
               340: {"braco", "bracos"}, 341: {"forca", "forcas"}, 354: {"chave", "chaves"}, 73: {"cinza"}, 80: {"forca"}},
     "oc": {11: {"martelo"}, 23: {"face", "faces"}, 71: {"estrela"}, 72: {"ascensao"}, 100: {"casa"}, 132: {"faca"},
            143: {"face", "faces"}, 164: {"esfera"}, 235: {"deus"}, 279: {"fonte"}, 360: {"amor"}},
-    "oc12": {10: {"casa"}, 21: {"arvore", "folha", "folhas"}, 25: {"pelo"}, 41: {"iris"}, 65: {"virgem"}, 83: {"pelo"}, 96: {"igreja"}, 110: {"olhar"}, 112: {"animals", "animal"}, 116: {"leite"}, 132: {"pontos", "ponto"}, 159: {"animals", "animal"}, 168: {"montes", "monte"}, 176: {"mundo"}, 191: {"cristal"}, 194: {"pelo"}, 208: {"nome", "nomes"}, 236: {"presente"}, 275: {"pelo"}, 278: {"virgem"}, 292: {"nome", "nomes"}, 304: {"pelo"}, 317: {"saba"}},
+    "oc12": {10: {"casa"}, 21: {"arvore", "folha", "folhas"}, 25: {"pelo"}, 41: {"iris"}, 65: {"virgem"}, 83: {"pelo"}, 96: {"igreja"}, 110: {"olhar"}, 112: {"animals", "animal"}, 116: {"leite"}, 132: {"pontos", "ponto"}, 159: {"animals", "animal"}, 168: {"montes", "monte"}, 176: {"mundo"}, 191: {"cristal"}, 194: {"pelo"}, 208: {"nome", "nomes"}, 236: {"presente"}, 275: {"pelo"}, 278: {"virgem"}, 292: {"nome", "nomes"}, 304: {"pelo"}, 317: {"saba"}, 328: {"presente"}, 343: {"virgem", "virgem maria", "madona e o menino"}, 348: {"leda"}, 352: {"leda"}, 353: {"pelo"}, 358: {"criacao", "historia da criacao no genesis"}, 369: {"pelo"}, 373: {"corda"}, 380: {"virgem", "virgem maria", "madona e o menino"}},
 }
 
 def _ok(livro, n, chave):
