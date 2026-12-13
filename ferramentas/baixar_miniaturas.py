@@ -4,7 +4,7 @@ grava em src/miniaturas/<QID>.webp (largura 220 px) e mede a cor de fundo e a pa
 (src/miniaturas/cores.json). Roda no GitHub Actions antes de compilar o instalador, com cache
 entre os builds: argumentos = pausa em segundos e minutos de trabalho por rodada.
 Ritmo educado: uma requisição por vez, com pausa; respeita 429 esperando mais."""
-import io, json, os, sys, time, statistics, hashlib, urllib.parse, urllib.request
+import io, json, os, re, sys, time, statistics, hashlib, urllib.parse, urllib.request
 from PIL import Image
 sys.path.insert(0, 'ferramentas')
 from gerar_acervo import thumb, hexc
@@ -14,6 +14,23 @@ P, DIR = 'src/acervo-ampliado.json', 'src/miniaturas'
 PAUSA = float(sys.argv[1]) if len(sys.argv) > 1 else 1.0
 LIMITE = float(sys.argv[2]) * 60 if len(sys.argv) > 2 else 1e9   # minutos de trabalho por rodada (no CI)
 CORES = os.path.join(DIR, 'cores.json')
+SEM = os.path.join(DIR, 'sem-imagem.json')   # obras que nenhuma fonte entrega: o app não as mostra
+
+
+def candidatos(o):
+    """Fontes, na ordem: miniatura do museu/Commons; se falhar, outros tamanhos e o redirecionador do Commons
+    (que acha arquivos renomeados e gera miniaturas de imagens enormes)."""
+    u = []
+    if o.get('imgm') or o.get('img'):
+        for x in (o.get('imgm'), o.get('img')):
+            if x and 'artic.edu/iiif' in x:
+                for w in ('843', '400', '1686'): u.append(re.sub(r'/full/[^/]+/', '/full/%s,/' % w, x))
+                u.append(re.sub(r'/full/[^/]+/', '/full/!400,400/', x))
+            elif x: u.append(x)
+    if o.get('f'):
+        u += [thumb(o['f'], 250), thumb(o['f'], 330), thumb(o['f'], 500),
+              'https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=330' % urllib.parse.quote(o['f'])]
+    return list(dict.fromkeys(u))
 
 
 def cores(im):
@@ -34,6 +51,8 @@ def main():
     obras = sorted((o for o in obras if o.get('q') and (o.get('f') or o.get('imgm'))), key=lambda o: not o.get('imgm'))   # museus (mandalas) primeiro
     try: cor = json.load(open(CORES, encoding='utf-8'))
     except Exception: cor = {}
+    try: sem = set(json.load(open(SEM, encoding='utf-8')))
+    except Exception: sem = set()
     feitas = erros = 0; espera = PAUSA
     for k, o in enumerate(obras):
         arq = os.path.join(DIR, o['q'] + '.webp')
@@ -41,23 +60,35 @@ def main():
             continue
         if time.time() - t0 > LIMITE:
             print('tempo da rodada esgotado; continua no próximo build', flush=True); break
-        for tent in range(6):
-            try:
-                raw = urllib.request.urlopen(urllib.request.Request(o.get('imgm') or thumb(o['f'], 250), headers=UA), timeout=40).read()
-                im = Image.open(io.BytesIO(raw)).convert('RGB')
-                bg, pal = cores(im); cor[o['q']] = [bg, pal]
-                im.thumbnail((220, 330)); im.save(arq, 'WEBP', quality=72, method=6)
-                feitas += 1; espera = max(PAUSA, espera * .9); break
-            except Exception as e:
-                s = str(e)
-                if '429' in s or 'timed out' in s:
-                    espera = min(60, espera * 2 + 5); time.sleep(espera); continue
-                erros += 1; print('erro', o['q'], s[:60], flush=True); break
+        ok = False; definitivo = True
+        for url in candidatos(o):
+            for tent in range(6):
+                try:
+                    raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
+                    im = Image.open(io.BytesIO(raw)).convert('RGB')
+                    bg, pal = cores(im); cor[o['q']] = [bg, pal]
+                    im.thumbnail((220, 330)); im.save(arq, 'WEBP', quality=72, method=6)
+                    feitas += 1; espera = max(PAUSA, espera * .9); ok = True; break
+                except Exception as e:
+                    s = str(e)
+                    if '429' in s or 'timed out' in s:
+                        espera = min(60, espera * 2 + 5); time.sleep(espera); continue
+                    if not any(c in s for c in ('400', '403', '404', '410', '422', 'cannot identify')): definitivo = False
+                    print('falhou', o['q'], url[:70], s[:50], flush=True); break
+            if ok: break
+            time.sleep(PAUSA)
+        if ok: sem.discard(o['q'])
+        else:
+            erros += 1; print('erro', o['q'], 'sem imagem em nenhuma fonte' if definitivo else 'falha de rede', flush=True)
+            if definitivo: sem.add(o['q'])
         time.sleep(espera)
         if k % 100 == 0:
             json.dump(cor, open(CORES, 'w', encoding='utf-8'), separators=(',', ':'))
+            json.dump(sorted(sem), open(SEM, 'w', encoding='utf-8'))
             print(k, '/', len(obras), 'feitas', feitas, 'erros', erros, 'pausa', round(espera, 1), flush=True)
     json.dump(cor, open(CORES, 'w', encoding='utf-8'), separators=(',', ':'))
+    json.dump(sorted(sem), open(SEM, 'w', encoding='utf-8'))
+    print('sem imagem em nenhuma fonte (o app esconde):', len(sem), flush=True)
     print('FIM', feitas, 'miniaturas;', erros, 'erros')
 
 

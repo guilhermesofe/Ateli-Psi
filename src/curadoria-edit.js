@@ -23,13 +23,9 @@ V.atelie = () => {
   h = curSecao(h, 'Conceitos', mid => mid.replace(/<button class="mini sec" data-act="jProcuraTema" data-q="([^"]+)"[^>]*>[^<]*<\/button>/g, (b, k) => C.tira.conc.includes(k) ? '' : _par(b, 'conc', k))
     + C.add.conc.map(k => _par(`<button class="mini sec" data-act="jProcuraTema" data-q="${esc(k)}">${esc(k)}</button>`, 'concAdd', k)).join('')
     + `<select class="curadd" data-curadd="conc" style="width:auto"><option value="">+ conceito</option>${[...new Set(JUNG_CONCEITOS.map(c => c[0].replace(/\s*\(.*\)/, '')))].sort((a, b) => a.localeCompare(b, 'pt')).map(c => `<option>${esc(c)}</option>`).join('')}</select>`);
-  /* obras: curadas e do acervo numa linha só */
-  h = curSecao(h, 'Obras do acervo', mid => mid.replace(/<button class="mini sec" data-act="ficha" data-i="(\d+)">[^<]*<\/button>/g, (b, i) => C.tira.obra.includes(+i) ? '' : _par(b, 'obra', i)));
-  h = h.replace(/<div><span class="rot">Mais obras<\/span><div class="linha">([\s\S]*?)<\/div><\/div>/, (m, mid) => {
-    const l = mid.replace(/<button class="mini sec" data-act="ampVer" data-i="(\d+)">[^<]*<\/button>/g, (b, i) => C.tira.amp.includes(+i) ? '' : _par(b, 'amp', i));
-    return h.includes('<span class="rot">Obras do acervo</span>') ? `<!--amp-->${l}` : `<div><span class="rot">Obras</span><div class="linha">${l}</div></div>`; });
-  h = h.replace(/(<span class="rot">Obras do acervo<\/span><div class="linha">[\s\S]*?)(<\/div>)([\s\S]*?)<!--amp-->([\s\S]*?)(?=<\/div>|$)/, (m, a, z, meio, l) => a + l + z + meio);
-  return h.replace('<span class="rot">Obras do acervo</span>', '<span class="rot">Obras</span>');
+  /* obras não aparecem no Escrever: escolher e ver obras é na Arte */
+  h = h.replace(/<div><span class="rot">(Obras do acervo|Mais obras)<\/span><div class="linha">[\s\S]*?<\/div><\/div>/g, '');
+  return h;
 };
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-curtira]'); if (!b) return; e.stopPropagation(); const p = P(), C = curDe(p), k = b.dataset.curtira, v = b.dataset.v;
@@ -54,3 +50,22 @@ const _ampCurEd = obrasAmpDoTexto;
 obrasAmpDoTexto = function (p, n = 6) { const t = p?.cur?.tira?.amp || []; return _ampCurEd(p, n + t.length).filter(x => !t.includes(x.i)).slice(0, n); };
 const _sugCurEd = sugerirObras;
 sugerirObras = function (...a) { const t = P()?.cur?.tira?.obra || []; return _sugCurEd(...a).filter(i => !t.includes(i)); };
+
+/* "+ símbolo", "+ conceito", "+ emoção": escrever para achar na lista */
+const _semAc = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+function selectsBuscaveis() {
+  document.querySelectorAll('select.curadd:not([data-busca]), select#relEmoAdd:not([data-busca])').forEach((sel, n) => {
+    sel.dataset.busca = 1; sel.style.display = 'none';
+    const ops = [...sel.options].filter(o => o.value), id = 'dlBusca' + Date.now() + n;
+    const rot = (sel.options[0]?.textContent || '+').replace(/^\+\s*(escolher\s*)?/, '');
+    const inp = document.createElement('input'); inp.type = 'search'; inp.className = 'curbusca'; inp.setAttribute('list', id);
+    inp.placeholder = '+ buscar ' + rot + '…'; inp.style.width = '230px';
+    const dl = document.createElement('datalist'); dl.id = id; dl.innerHTML = ops.map(o => `<option value="${esc(o.textContent)}"></option>`).join('');
+    const escolhe = () => { const t = _semAc(inp.value); if (!t) return; const o = ops.find(o => _semAc(o.textContent) === t); if (!o) return;
+      sel.value = o.value; sel.dispatchEvent(new Event('change', { bubbles: true })); };
+    inp.addEventListener('input', escolhe); inp.addEventListener('keydown', e => { if (e.key !== 'Enter') return; e.preventDefault();
+      const t = _semAc(inp.value), o = ops.find(o => _semAc(o.textContent).startsWith(t)) || ops.find(o => _semAc(o.textContent).includes(t)); if (o) { inp.value = o.textContent; escolhe(); } });
+    sel.after(inp, dl);
+  });
+}
+new MutationObserver(selectsBuscaveis).observe(document.documentElement, { childList: true, subtree: true });

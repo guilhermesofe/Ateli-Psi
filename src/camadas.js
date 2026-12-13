@@ -157,3 +157,8 @@ document.addEventListener('click', e => {
 // Fechar o editor logo após uma mudança não pode deixar o histórico pendente
 { const _h = edHist; edHist = function () { if (!ED) return; return _h.apply(this, arguments); };
   const _f = fecharEditor; fecharEditor = function () { clearTimeout(edT); return _f.apply(this, arguments); }; }
+
+/* "Datilografado" era só cor sólida + letra de máquina: sai da lista de modelos (posts antigos continuam iguais)
+   e a letra de máquina de escrever passa a ser uma fonte do texto, em qualquer modelo */
+if (!ED_FONTES.some(f => f[1] === 'Courier Prime')) ED_FONTES.push(['Máquina de escrever', 'Courier Prime', 400, false]);
+CASA_GRUPOS.forEach(g => { const i = g[1].indexOf('datilo'); if (i >= 0) g[1].splice(i, 1); });
