@@ -15,6 +15,14 @@ fetch('trechos-livros.json').then(r => r.json()).then(d => { TL = d; for (const 
   if (typeof ED_SUG !== 'undefined') ED_SUG.chave = ''; if (['atelie', 'acervo'].includes(view)) render(); }).catch(() => {});
 /* troca cada grafia variante pela canônica (Ganesha → ganeça); o texto mostrado não muda */
 const canon = s => { const n = normT(s); if (!SINON.size) return n; return n.replace(/[a-z0-9-]+/g, w => SINON.get(w) || w); };
+/* o trecho dos livros que contém esta citação (pelo começo ou pelo fim, sem acento e sem pontuação) */
+const _nCit = x => normT(x).replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+function trechoQueContem(f) {
+  if (!TL || !f) return null; const q = _nCit(f.replace(/^[“"]|[”"]$/g, '')); if (q.length < 30) return null;
+  const ps = q.length > 70 ? [q.slice(0, 70), q.slice(-70)] : [q];
+  for (const t of TL.trechos) { if (!t._c) t._c = _nCit(t.cit); if (ps.some(x => t._c.includes(x))) return t; }
+  return null;
+}
 const idxDaObra = o => (TL && o.q && TL.indice[o.q]) || null;
 const _raizSimb = q => { const n = normT(q); return SIMB_N.filter(([s, r]) => r.length > 2 && n.includes(' ' + r)).map(([s]) => s[0]); };
 const _emoDoTexto = q => { const n = normT(q); return EMOCOES.filter(e => n.includes(' ' + normT(e[0]).trim()) || e[3].some(w => { const ww = normT(w).trim(); return ww.length > 2 && n.includes(' ' + ww); })).map(e => e[0]); };
@@ -115,9 +123,13 @@ edMotor = async function (p) {
   const D = await _edMotorCru(p); if (!D || !p) return D;
   if (D._cruz === (TL ? 2 : 1)) return D;
   const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || D.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) });
-  const tl = TL ? trechosDoTexto(p, 10).map(({ t, c: x }) => ({ f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', c: x })) : [];
-  const outros = (D.trechos || []).filter(o => o.k !== 'tl').map(o => ({ ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }));
-  D.trechos = [...tl, ...outros].sort(ordemCruz).slice(0, 14); D._cruz = TL ? 2 : 1;
+  const tl = TL ? trechosDoTexto(p, 10).map(({ t, c: x }) => ({ id: t.id, f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', c: x })) : [];
+  /* unifica: citação do app que já está num trecho dos livros vira esse trecho (citação inteira, fonte e emoções); nada aparece duas vezes */
+  const outros = (D.trechos || []).filter(o => o.k !== 'tl').map(o => { const t = trechoQueContem(o.f);
+    return t ? { f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', id: t.id, c: cruzaTrechoLivro(t, c, null) }
+      : { ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }; });
+  const vistos = new Set();
+  D.trechos = [...tl, ...outros].filter(o => { const k = o.id || normT(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemCruz).slice(0, 14); D._cruz = TL ? 2 : 1;
   return D;
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-tl-copia]'); if (!b) return; const t = TL_ID.get(b.dataset.tlCopia); if (!t) return;
