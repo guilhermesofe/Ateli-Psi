@@ -13,8 +13,14 @@ let _vivIdx = null;
 function _vivPrep() { if (_vivIdx?.n === VIV.length) return _vivIdx.l; _vivIdx = { n: VIV.length, l: VIV.map(v => ({ v, ex: v.ex.map(_vivRaizes).filter(r => r.length)})) }; return _vivIdx.l; }
 function vivenciasDoTexto(texto, max = 3) {
   if (!VIV.length || !texto) return [];
-  const frases = String(texto).split(/[.!?;\n]+/).map(f => normT(f)).filter(f => f.trim());
-  const casa = r => frases.some(f => r.every(w => w.length <= 3 ? f.includes(' ' + w + ' ') : f.includes(' ' + w)));
+  /* as palavras da expressão vêm na mesma ordem, perto umas das outras (no máximo 2 palavras entre elas);
+     palavra curta (até 4 letras) só vale inteira: "casa" não casa com "casamento" */
+  const frases = String(texto).split(/[.!?;\n,]+/).map(f => normT(f).trim().split(' ')).filter(f => f[0]);
+  const bate = (w, t) => w.length <= 4 ? t === w || t === w + 's' : t.startsWith(w);
+  const naFrase = (r, ws) => { for (let i = 0; i < ws.length; i++) { if (!bate(r[0], ws[i])) continue; let j = i, ok = true;
+      for (const w of r.slice(1)) { let k = j + 1; while (k < ws.length && k - j <= 3 && !bate(w, ws[k])) k++; if (k >= ws.length || k - j > 3) { ok = false; break; } j = k; }
+      if (ok) return true; } return false; };
+  const casa = r => frases.some(ws => naFrase(r, ws));
   return _vivPrep().map(({ v, ex }) => ({ v, h: Math.min(6, ex.filter(casa).reduce((s, r) => s + Math.min(r.filter(w => w.length >= 4).length, 3), 0)) }))
     .filter(r => r.h >= 2).sort((a, b) => b.h - a.h).slice(0, max);
 }
