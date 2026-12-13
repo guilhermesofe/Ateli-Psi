@@ -35,7 +35,7 @@ function corDaObra(img, m0) {
   const m = m0 ?? .55, cr = [239, 230, 220]; /* mistura com creme = pastel */
   return '#' + best.map((v, i) => Math.round(v * (1 - m) + cr[i] * m).toString(16).padStart(2, '0')).join('');
 }
-const escuraOuClara = hex => { const n = parseInt(hex.slice(1), 16); const l = (.2126 * (n >> 16) + .7152 * (n >> 8 & 255) + .0722 * (n & 255)) / 255; return l > .55 ? '#2e2a27' : '#f7f2ea'; };
+const escuraOuClara = hex => { if (typeof tintaPara === 'function') { const t = tintaPara(hex, _pintaTxt()); if (t) return t; } const n = parseInt(hex.slice(1), 16); const l = (.2126 * (n >> 16) + .7152 * (n >> 8 & 255) + .0722 * (n & 255)) / 255; return l > .55 ? '#2e2a27' : '#f7f2ea'; };
 
 function capa(ctx, img, x, y, w, h) {
   if (!img) return;
