@@ -56,13 +56,14 @@ for f in tj:
             fraco = (not c[1]) or (len(c[1]) == 1 and c[3] == 0 and ov < 2)
             if fraco and SOLO[q] >= 8: continue   # obra coringa: até 8 trechos por elo fraco
             if c[0] < 2: continue
+            if USO[q] >= 12 and c[0] < 5: continue   # obra coringa: depois de 12 usos, só elos fortes
             mot = []
             if c[1]: mot.append('símbolo: ' + ', '.join(c[1]))
             if c[3] == 2: mot.append('subitem ' + s)
             elif c[3] == 1: mot.append('eixo ' + e)
             if ov >= 2: c[0] += 1; mot.append('âncora: %d palavras em comum' % ov)
             lst.append((c[0], bool(c[1]), q, ' + '.join(mot), ov))
-        lst.sort(key=lambda x: (-x[0], -x[1], -x[4], USO[x[2]], x[2]))
+        lst.sort(key=lambda x: (-(x[0] - (USO[x[2]] >= 6)), -x[1], -x[4], USO[x[2]], x[2]))   # uso alto custa 1 ponto
         top, vis = [], set()
         for x in lst:
             k = (OB[x[2]][0].split(' · nº')[0], OB[x[2]][1])
@@ -70,7 +71,8 @@ for f in tj:
             vis.add(k); top.append(x)
             if len(top) == 5: break
         if not top:   # sem símbolo e sem subitem útil: tenta só pela âncora (fraca, mín. 3 palavras)
-            alt = sorted(((len(tp & ANC.get(q, set())), q) for q in OB if len(tp & ANC.get(q, set())) >= 3), key=lambda x: (-x[0], USO[x[1]]))
+            mesmo = lambda q: e and any(r.split('.')[0] == e for r in RAM.get(q, ()))
+            alt = sorted(((len(tp & ANC.get(q, set())), q) for q in OB if USO[q] < 12 and len(tp & ANC.get(q, set())) >= (2 if mesmo(q) else 3)), key=lambda x: (-x[0], -bool(mesmo(x[1])), USO[x[1]]))
             for ov, q in alt[:3]: top.append((1, False, q, 'só âncora: %d palavras em comum' % ov, ov))
         for x in top:
             USO[x[2]] += 1
