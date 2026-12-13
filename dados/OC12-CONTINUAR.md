@@ -4,9 +4,9 @@ Este guia é para a próxima sessão do Claude que for continuar o trabalho. Lei
 
 ## Onde estamos (12/12/2026)
 - **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
-- **Feito:** Partes 01–09, que cobrem os §§ 1–531, com 474 trechos (o último é o 474, § 531). Próximo: Parte 10 (§§ 532–566: e) O unicórnio nos Vedas até o Epílogo), começando no Trecho 475. Constantes III1–III6 já criadas no gerador. Omitidos na Parte 09: §§ 494–495 (lembrança familiar do autor) e a frase política do § 503.
+- **Feito: OC 12 COMPLETA.** Partes 01–10, §§ 1–566, 544 trechos (último: 544, § 565). Omitidos por regra: §§ 494–495 (lembrança familiar), § 539 (boato sobre o Templo de Jerusalém), trechos políticos dos §§ 503, 557, 559, 562–563 e o colapso de Nietzsche (§ 559, dado de saúde).
 - **Doc no Google:** `1JFVOic8XOMAQ_AP6iS9OJ4Y_LJf54HgdBxaZw-WyBps`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
-- **Faltam os §§ 532–566** (Parte 10, a última).
+- **Faltam:** nada. Próximos passos: rodar o Índice Cruzado com as Partes 09–10, conferir ligações falsas dos trechos 387–544 e atualizar a planilha de teste do cruzamento.
 
 | Parte | §§ | Conteúdo |
 |---|---|---|
@@ -68,7 +68,7 @@ Cada Parte começa com "Parte NN (§§ a–b — tema)" e "Total da Parte NN: X 
    ```
    - A saída precisa ser `ERROS: []`. O conferidor normaliza o texto e compara cada pedaço entre `[...]` com `fontes/oc12.txt`.
    - Confira também se todas as classes estão em `classes-arvore-mestre.txt`.
-4. **Montar o Doc completo:** as 8 primeiras linhas de `fontes/doc-trechos-oc12.txt` (o cabeçalho) e depois as Partes 1..N, cada uma gerada com o gerador. Os primeiros números são 1, 29, 67, 102, 152, 201, 253, 323, 387, 475… O resultado substitui `fontes/doc-trechos-oc12.txt`.
+4. **Montar o Doc completo:** as 8 primeiras linhas de `fontes/doc-trechos-oc12.txt` (o cabeçalho) e depois as Partes 1..N, cada uma gerada com o gerador. Os primeiros números são 1, 29, 67, 102, 152, 201, 253, 323, 387, 475. O resultado substitui `fontes/doc-trechos-oc12.txt`.
 5. **Google Doc:**
    - Crie um Doc novo com o Drive `create_file` (`contentMimeType: text/plain`, `base64Content: sha256:<hash>:<caminho>`) e o mesmo título.
    - Mande o Doc antigo para a lixeira com `trash_file`.

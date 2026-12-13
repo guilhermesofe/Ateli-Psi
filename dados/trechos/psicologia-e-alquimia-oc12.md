@@ -4790,3 +4790,708 @@ Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 
 > "(Nenhuma água torna-se elixir, exceto aquela que vem dos escaravelhos da nossa água)"
 
+
+## Bloco 10 — (§§ 532–566 — III. 6. O simbolismo alquímico no contexto da história das religiões (B e–i); Epílogo)
+
+- Total da Parte 10: 70 trechos — 49 legenda e 21 base.
+
+### Trecho 475 — O chifre do antílope expulsa a doença
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 532)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Atharva-Veda.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(1. Sobre a cabeça do ágil antílope cresce um remédio! Ele espalhou em todas as direções a kshetryia [doença hereditária], através de seu chifre."
+
+### Trecho 476 — O chifre que reluz como um telhado
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 532)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Atharva-Veda.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "3. [O chifre] que reluz adiante como um telhado de quatro águas [lados], com ele expulsamos qualquer kshetryia dos teus membros.)"
+
+### Trecho 477 — O peixe de Manu
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 533)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O dilúvio e o chifre.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Segundo uma lenda relatada no Shatapatha- -Brâhmana, Manu criou um peixe, que foi crescendo cada vez mais, rebocou-o sobre as águas do dilúvio, conduzindo-o até a terra firme. Manu havia amarrado o barco em seu chifre."
+
+### Trecho 478 — Manu, o homem-Deus
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 533)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Anthropos indiano.
+- **Uso:** base
+- **Citação completa:**
+
+> "É o homem-Deus, identificado com Prajapati, o Senhor de todos os seres criados, como também com o próprio Brahman, a alma suprema."
+
+### Trecho 479 — O unicórnio marinho
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 533)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 254.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O “unicórnio marinho” (monodon, monoceros), cujo canino serve de modelo para as antigas representações do unicórnio."
+
+### Trecho 480 — O eremita chifre de gazela
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 534)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Ramajana e Mahabharata.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Um eremita, chamado Rischjasringa (chifre de gazela), filho de Wibhandaka, ou Ekasringa (unicórnio), é tirado de seu isolamento e desposado pela filha do rei Santa"
+
+### Trecho 481 — O asno de três pernas no oceano
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 535)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Bundahis.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(Diz-se que o asno de três pernas se encontra no meio do extenso oceano; tem três patas, seis olhos, nove bocas, duas orelhas, um chifre e um corpo branco; seu alimento é espiritual e ele é íntegro."
+
+### Trecho 482 — O chifre de ouro com mil ramificações
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 535)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Bundahis.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O único chifre é semelhante ao ouro, é oco e dele crescem mil ramificações grandes ou pequenas"
+
+### Trecho 483 — O grito que fecunda as águas
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 535)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Bundahis.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Ao soltar um grito, todas as fêmeas das criaturas aquáticas, dentre as criaturas de Aûharmazd, engravidam"
+
+### Trecho 484 — Vishnu como peixe
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 535)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 255.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Vishnu em sua encarnação em forma de peixe."
+
+### Trecho 485 — O monstro que dá a chave do tesouro
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 536)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Livro de Ostanes.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "No livro de Ostanes, por exemplo, encontra-se um monstro desse tipo, com asas de abutre, cabeça de elefante e cauda de dragão, que dá ao adepto a chave da câmara do tesouro"
+
+### Trecho 486 — A árvore Gôkard
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 536)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Renovação do universo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "(Ela é necessária enquanto causadora da renovação do universo, e dela eles preparam a sua imortalidade. Alguns dizem que é a verdadeira cura, outros, a cura energética, e outros ainda, a panaceia.)"
+
+### Trecho 487 — O monstro da massa confusa
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 536)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 256.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Monstro fabuloso que contém a “massa confusa” da qual surge o pelicano (símbolo de Cristo e do “lapis”)."
+
+### Trecho 488 — O asno e a árvore
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 537)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Força vital da procriação e da cura.
+- **Uso:** base
+- **Citação completa:**
+
+> "O asno e a árvore são evidentemente análogos, pelo fato de ambos significarem a força vital da procriação e da cura."
+
+### Trecho 489 — A árvore das regiões ocidentais
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 537)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Abu’l-Qasim.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Esta árvore cresce na superfície do oceano tal como as plantas crescem na superfície da terra."
+
+### Trecho 490 — O fruto proibido de Adão
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 537)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Abu’l-Qasim.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "ela é também a árvore de cujos frutos Adão (a paz esteja com ele!) fora proibido de comer; depois de comer (de seu fruto), sua forma angélica tornou-se humana. E esta árvore pode ser transformada em qualquer forma animal”."
+
+### Trecho 491 — Mercurius capaz de tomar qualquer forma
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 538)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O elixir. Obs. editorial: grego omitido; fica a tradução do livro.
+- **Uso:** base
+- **Citação completa:**
+
+> "A propriedade da árvore de poder transformar-se em qualquer ser vivo também é atribuída ao Mercurius, capaz de tomar qualquer forma (fig. 257)."
+
+### Trecho 492 — A melusina na árvore
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 538)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 257.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "As transformações do Mercurius durante o processo. A melusina (Ulith) na árvore é a Sapientia."
+
+### Trecho 493 — O unicórnio fora da arca
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 540)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Talmud.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O Talmud relata o modo pelo qual o unicórnio escapou, no dilúvio: do lado de fora da arca, uma vez que não coubera dentro dela devido ao seu porte colossal."
+
+### Trecho 494 — Ataram-se os chifres na arca
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 540)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Talmud.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Res Laqis retrucou: ‘Ataram-se os chifres na arca.’"
+
+### Trecho 495 — Og no telhado da arca
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 542)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Targum Pseudo-Jonathan.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O Targum Pseudo-Jonathan, comentando a Gênese 14,13, diz que Og se encontrava no telhado da arca"
+
+### Trecho 496 — O fêmur de Og
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 544)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Tratado Niddá.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "‘Eu era coveiro. Certo dia corri atrás de uma corça e fui parar dentro do fêmur de um defunto; corri três parasangas, mas não alcancei a corça e não alcançara o fim da extensão do fêmur."
+
+### Trecho 497 — Davi sobre o unicórnio adormecido
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 545)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** Midrash.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "No tempo em que Davi ainda era pastor de rebanhos, encontrou o unicórnio (Re’em) dormindo no deserto e pensou que era uma montanha; escalou-o para apascentar (o rebanho) . Mas o unicórnio, sacudindo-se, pôs-se de pé. Davi, montando-o, chegou até o céu."
+
+### Trecho 498 — O unicórnio ajoelha-se diante do leão
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 545)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Midrash.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Fez com que aparecesse um leão e o unicórnio, ao vê-lo, teve medo e se ajoelhou diante dele, por ser seu rei; Davi desceu à terra."
+
+### Trecho 499 — O chifre preso na árvore
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 546)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Unicórnio e leão em luta.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Quando o unicórnio vê o leão empurra-o confra uma árvore para subjugá-lo. O leão se desvia e o chifre do unicórnio bate contra a árvore e nela penetra de tal modo que ele não consegue mais retirá-lo"
+
+### Trecho 500 — Leão e unicórnio lado a lado
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 547)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Tensão dos opostos no Mercurius.
+- **Uso:** base
+- **Citação completa:**
+
+> "O leão e o unicórnio indicam a tensão interna dos opostos no Mercurius."
+
+### Trecho 501 — O unicórnio também deve ser domado
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 547)
+- **Classificação Taxonômica:** 3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão
+- **Âncora editorial (Ateliê Psi):** Dragão, leão e unicórnio.
+- **Uso:** base
+- **Citação completa:**
+
+> "O leão, sendo um animal perigoso, é semelhante ao dragão. Este tem que ser morto; quanto ao leão, tem pelo menos que ter as patas cortadas. O unicórnio também deve ser domado"
+
+### Trecho 502 — A divindade no aspecto selvagem da natureza
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 547)
+- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Âncora editorial (Ateliê Psi):** Behemoth e Leviatã.
+- **Uso:** base
+- **Citação completa:**
+
+> "O poder da divindade manifesta-se não só no espírito, mas também no aspecto animalesco e selvagem da natureza, tanto no interior como no exterior do homem. A divindade é ambivalente, enquanto o homem permanece conectado com a natureza."
+
+### Trecho 503 — La dame à la licorne
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 547)
+- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 258.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Unicórnio e leão."
+
+### Trecho 504 — Os quatro animais espirituais
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 548)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Li-ki.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Segundo o Li-ki há quatro animais benévolos ou espirituais: o unicórnio (K’i-lin), a Fênix, a tartaruga e o dragão."
+
+### Trecho 505 — O K’i-lin e a mãe de Confúcio
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 548)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Nascimento do sábio.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Dizem que aparece por ocasião do nascimento dos bons imperadores ou dos grandes sábios. Se é ferido, isto significa maus presságios."
+
+### Trecho 506 — K’i e Lin, macho e fêmea
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 548)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Unicórnio andrógino.
+- **Uso:** base
+- **Citação completa:**
+
+> "É importante assinalar que o nome do unicórnio macho é K’i, e o da fêmea. Lin; os dois caracteres juntos formam o nome genérico (K’i-lin). Isto confere uma qualidade de certo modo andrógina ao unicórnio."
+
+### Trecho 507 — O unicórnio que anula o veneno
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 549)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** Physiologus Graecus. Obs. editorial: grego omitido; fica a tradução do livro.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "quando uma serpente envenenava a água de um bebedouro, os animais, disso se apercebendo, esperavam que o unicórnio entrasse na água e dela bebesse, pois desse modo anulava o poder do veneno"
+
+### Trecho 508 — O laço bordado no chifre
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 549)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 259.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A mãe Yen admirou-se e amarrou um laço bordado no chifre do K’i-lin. O animal permaneceu lá duas noites e depois partiu."
+
+### Trecho 509 — Meu Tao esgotou-se
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 550)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 260.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Chorou e disse: “É um K’i-lin! O K’i-lin!, animal benévolo, aparece e morre. Meu Tao esgotou-se!”"
+
+### Trecho 510 — O chifre preserva dos sortilégios
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 550)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** A taça de unicórnio.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“La corne de licorne préserve des sortilèges” (o chifre de unicórnio preserva dos sortilégios)"
+
+### Trecho 511 — A taça me diz o que devo tornar-me
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 550)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Anacreonte.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A taça me diz/ O que devo tornar-me/ Falando sua linguagem silenciosa."
+
+### Trecho 512 — O fermento em três medidas de farinha
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 550)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** O reino interior.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Este (começo) é o reino do céu que habita dentro de nós como um tesouro, tal como o fermento oculto em três medidas de farinha”"
+
+### Trecho 513 — O unicórnio lunar
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 550)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 262.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O unicórnio lunar."
+
+### Trecho 514 — O cálice cor de fogo
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 551)
+- **Classificação Taxonômica:** 5.1. Agonia no Horto, Traição e Comunhão Sacrificial
+- **Âncora editorial (Ateliê Psi):** 4º Livro de Esdras.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Então eu abri a boca e eis que um cálice cheio me foi oferecido; ele parecia cheio de água, cuja cor, no entanto, era a do fogo."
+
+### Trecho 515 — Meu coração transbordou de compreensão
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 551)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** 4º Livro de Esdras.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "meu coração transbordou de compreensão,/ meu peito ficou repleto de sabedoria/ e minha alma guardou a lembrança”"
+
+### Trecho 516 — O unicórnio no mandala
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 551)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 264.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O unicórnio no mandala, com a Árvore da Vida."
+
+### Trecho 517 — Força, saúde e vida
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 552)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O segredo da taça.
+- **Uso:** base
+- **Citação completa:**
+
+> "O segredo da taça é também o mistério do chifre e este, por sua vez, a essência do unicórnio que significa força, saúde e vida (fig. 263)."
+
+### Trecho 518 — O carbúnculo sob o chifre
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 552)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Wolfram von Eschenbach.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "é um animal chamado monicirus/ que reconhece as donzelas puras/ e em seu regaço calmo ele adormece;"
+
+### Trecho 519 — O chifre, símbolo unificador
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 553)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Masculino e feminino.
+- **Uso:** base
+- **Citação completa:**
+
+> "O chifre como sinal de poder e de força tem caráter masculino. Ao mesmo tempo é uma taça que, em sua qualidade de receptáculo, significa o feminino. Trata-se, portanto, de um “símbolo unificador” que exprime a bipolaridade do arquétipo (fig. 264)."
+
+### Trecho 520 — Eu me assusto comigo mesmo
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 554)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 265.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O unicórnio com seu reflexo, representando a máxima “De moy je m’épouvante” (eu me assusto comigo mesmo)."
+
+### Trecho 521 — A águia recoberta de olhos
+
+- **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 6. O simbolismo alquímico no contexto da história das religiões (§ 554)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 266.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Águia bicéfala com coroa do papa e do imperador, como símbolo do reino dos dois mundos. A águia é recoberta de olhos (iluminação!)."
+
+### Trecho 522 — O dragão fecundado pela ave de Hermes
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 555)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 267.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A “materia prima” como dragão é fecundada pelo “Espírito Santo”, isto é, pela “avis Hermetis” (ave de Hermes)."
+
+### Trecho 523 — O enigma do lapis
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 555)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Só a Psicologia do Inconsciente o resolve.
+- **Uso:** base
+- **Citação completa:**
+
+> "Nunca ficou muito claro o que os antigos filósofos entendiam por “lapis”. Esta questão só será respondida satisfatoriamente depois de sabermos que conteúdos eles projetavam de seu inconsciente."
+
+### Trecho 524 — Uma verdade de dois mil anos
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 556)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** Obs. editorial: o livro numera este parágrafo como [566]; pela sequência é o § 556.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Lá deparamos com a alma humana que, ao contrário da consciência, não se alterou de modo perceptível no decorrer dos séculos e onde uma verdade de dois mil anos ainda é a verdade de hoje, viva e atuante."
+
+### Trecho 525 — Aurora consurgens
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 556)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O nascimento da consciência. Obs. editorial: o livro numera este parágrafo como [566]; pela sequência é o § 556.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Deste ponto de vista, os tempos modernos e o presente parecem episódios de um drama cujo início se perde nas brumas do passado, estendendo-se até um futuro longínquo, através de todos os séculos. Este drama é uma “aurora consurgens”, o nascimento da consciência da humanidade."
+
+### Trecho 526 — O espírito aprisionado na escuridão do mundo
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 557)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Projeção na matéria.
+- **Uso:** base
+- **Citação completa:**
+
+> "trata-se principalmente da imagem do espírito aprisionado na escuridão do mundo, isto é, de um estado irredento, doloroso de uma inconsciência relativa, reconhecida no espelho da matéria e por isso trabalhada na matéria."
+
+### Trecho 527 — Redimir a alma divina adormecida na matéria
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 557)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Opus cristão e opus alquímico.
+- **Uso:** base
+- **Citação completa:**
+
+> "ao passo que o “opus” alquímico é o esforço do homem redentor no sentido de redimir a alma divina do mundo adormecida na matéria, à espera dessa redenção."
+
+### Trecho 528 — Páris e Helena, Sol e Luna
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 558)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Fausto.
+- **Uso:** base
+- **Citação completa:**
+
+> "Esta cena teria significado para o alquimista medieval a misteriosa “coniunctio” (união) de Sol e Luna na retorta (fig. 268); mas o homem moderno, sob o disfarce de Fausto, reconhece a projeção e se coloca no lugar de Páris ou do Sol e se apodera de Helena ou da Luna, sua polaridade interna feminina."
+
+### Trecho 529 — Euphorion consome-se na própria chama
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 558)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** O filius que não se torna incorruptível.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Euphorion, que deveria ser o “filius philosophorum”, incorruptível e incombustibile, consome-se na própria chama"
+
+### Trecho 530 — O arquétipo apodera-se do homem
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 558)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** Viver o papel correspondente.
+- **Uso:** base
+- **Citação completa:**
+
+> "Cada arquétipo, ao manifestar-se, e enquanto permanece inconsciente, apodera-se por completo do homem, levando-o a viver o papel correspondente."
+
+### Trecho 531 — O perigo da inflação
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 559)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Todo acréscimo de consciência.
+- **Uso:** base
+- **Citação completa:**
+
+> "Este passo decisivo significa nada mais nada menos do que a solução do enigma alquímico, e também o resgate de uma parte da personalidade até então inconsciente. Todo acréscimo de consciência, porém, traz consigo o perigo da inflação."
+
+### Trecho 532 — Fermentatio
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 559)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 268.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "“Fermentatio”: representação simbólica da “coniunctio spirituum”."
+
+### Trecho 533 — O pecado de Fausto
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 560)
+- **Classificação Taxonômica:** 3.2. Hybris Artística e Esfolamento do Ego
+- **Âncora editorial (Ateliê Psi):** Identificação com o que devia ser transformado.
+- **Uso:** base
+- **Citação completa:**
+
+> "O pecado de Fausto era a identificação com aquilo que devia ser transformado."
+
+### Trecho 534 — Filêmon e Baucis
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 561)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A cabana que se torna templo.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Filêmon e Baucis acolheram os hóspedes sobre-humanos; e no momento em que Baucis se dispunha a sacrificar-lhes o último ganso que possuíam, deu-se a metamorfose: os deuses se manifestaram, a cabana humilde transformou-se num templo e os velhos tornaram-se os servidores imortais do santuário."
+
+### Trecho 535 — O mistério no seio da natureza
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 562)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Os velhos alquimistas.
+- **Uso:** base
+- **Citação completa:**
+
+> "Em certo sentido, os velhos alquimistas estavam mais próximos da verdade anímica ao tentarem resgatar o espírito dos elementos químicos, tratando o mistério como se ele estivesse no seio da natureza obscura e silenciosa."
+
+### Trecho 536 — O fogo esfriou em ar
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 562)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** O vento de Zarathustra.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O fogo esfriou, transformando-se em ar, o ar tornou-se o vento de Zarathustra e causou uma inflação de consciência."
+
+### Trecho 537 — O gesto do segredo
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 562)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 269.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "O Artifex e sua “soror mystica” fazendo o gesto do segredo ao final do “opus”."
+
+### Trecho 538 — A inflação, um tornar-se inconsciente
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 563)
+- **Classificação Taxonômica:** 1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima
+- **Âncora editorial (Ateliê Psi):** Consciência egocêntrica. Obs. editorial: o restante do parágrafo, sobre a guerra e as massas, foi omitido.
+- **Uso:** base
+- **Citação completa:**
+
+> "Uma consciência inflacionada é sempre egocêntrica e só tem consciência de sua própria presença. [...] Paradoxalmente, a inflação é um tornar-se inconsciente da consciência."
+
+### Trecho 539 — Remédios para os homens e os tempos
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 563)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Os arquétipos como modelos.
+- **Uso:** base
+- **Citação completa:**
+
+> "Dispomos neste sentido dos modelos úteis e edificantes propostos pelos poetas e filósofos, paradigmas ou “archetypi” (arquétipos), que podemos considerar como remédios para os homens e os tempos."
+
+### Trecho 540 — Quem admite sua ignorância
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 564)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Contra a pretensão da consciência.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Não considero o homem que admite sua ignorância como obscurantista. Obscurantista é muito mais aquele cuja consciência não evoluiu suficientemente para reconhecer a sua ignorância."
+
+### Trecho 541 — O processo de individuação projetado
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 564)
+- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Âncora editorial (Ateliê Psi):** A personalidade atinge seu centro.
+- **Uso:** base
+- **Citação completa:**
+
+> "Ele apenas designa um domínio obscuro de pesquisa ainda em curso dos processos psíquicos através dos quais a personalidade em formação atinge seu centro no inconsciente."
+
+### Trecho 542 — Rasgai os livros
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 564)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A arte só se compreende pela vivência.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "Os próprios alquimistas diziam: “Rumpite libros, ne corda vestra rumpantur” (Rasgai os livros para que não se rompam vossos corações). Mas por outro lado insistiam justamente no estudo dos livros. São as vivências e não os livros que nos aproximam da compreensão (fig. 269)."
+
+### Trecho 543 — A Fênix, símbolo da ressurreição
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 564)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Legenda da fig. 270.
+- **Uso:** legenda
+- **Citação completa:**
+
+> "A Fênix como símbolo da ressurreição."
+
+### Trecho 544 — As imagens primordiais
+
+- **Fonte:** C. G. Jung, OC 12 — Epílogo (§ 565)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** De onde as religiões recebem sua verdade.
+- **Uso:** base
+- **Citação completa:**
+
+> "Apesar da multiplicidade infinita das formas individuais da experiência, elas variam em torno de certos tipos centrais, que ocorrem universalmente, conforme o simbolismo alquímico também mostra. São as imagens primordiais, de onde as religiões recebem, cada qual, sua verdade absoluta."
+
