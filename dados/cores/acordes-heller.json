@@ -4527,5 +4527,653 @@
     "secao": "15. A mediocridade desejada: a moda cinzenta dos homens"
    }
   ]
- }
+ },
+ "acordes_em_prosa": [
+  {
+   "conceito": "união do céu e da terra",
+   "cores": [
+    "azul",
+    "verde"
+   ],
+   "capitulo": "AZUL",
+   "secao": "2. A cor da simpatia e da harmonia",
+   "citacao": "No acorde azul-verde, o céu e a terra se unem."
+  },
+  {
+   "conceito": "a fantasia",
+   "cores": [
+    "azul",
+    "violeta",
+    "laranja"
+   ],
+   "capitulo": "AZUL",
+   "secao": "5. A maravilha azul da fantasia",
+   "citacao": "Azul-violeta-laranja, é esse o acorde da fantasia."
+  },
+  {
+   "conceito": "o gélido e o frio",
+   "cores": [
+    "azul",
+    "branco",
+    "prata"
+   ],
+   "capitulo": "AZUL",
+   "secao": "7. A cor mais fria",
+   "citacao": "Azul-branco-prata, o acorde cromático do gélido e do frio; é o acorde ideal para a embalagem de todos os alimentos que devem ser conservados frios e frescos."
+  },
+  {
+   "conceito": "as virtudes intelectuais; a esportividade",
+   "cores": [
+    "azul",
+    "branco"
+   ],
+   "capitulo": "AZUL",
+   "secao": "10. A cor das virtudes intelectuais e masculinas",
+   "citacao": "Seu acorde típico é azul e branco."
+  },
+  {
+   "conceito": "a recreação",
+   "cores": [
+    "azul",
+    "verde",
+    "branco"
+   ],
+   "capitulo": "AZUL",
+   "secao": "20. A descontração das blue hours",
+   "citacao": "Azul-verde-branco é o acorde cromático da recreação: o azul é recreação passiva, o verde o ócio ativo e o branco simboliza a ausência de todas as cores, de toda excitação."
+  },
+  {
+   "conceito": "o mérito",
+   "cores": [
+    "azul",
+    "ouro"
+   ],
+   "capitulo": "AZUL",
+   "secao": "23. A faixa azul: honra ao mérito",
+   "citacao": "O azul fica ao lado do ouro no acorde cromático referente ao mérito – mas antes do ouro; portanto, mais importante do que a recompensa, é a honra."
+  },
+  {
+   "conceito": "a pureza e o tranquilizador",
+   "cores": [
+    "azul",
+    "branco"
+   ],
+   "capitulo": "AZUL",
+   "secao": "25. A humanidade é azul, internacionalmente",
+   "citacao": "8 + 9 Produtos famosos em azul e branco: acorde da pureza e do tranquilizador."
+  },
+  {
+   "conceito": "as forças do corpo e do espírito",
+   "cores": [
+    "vermelho",
+    "azul"
+   ],
+   "capitulo": "VERMELHO",
+   "secao": "3. A cor do sangue e da vida",
+   "citacao": "No acorde cromático vermelho-azul unem-se as forças do corpo e do espírito."
+  },
+  {
+   "conceito": "o charme; a coragem; a conquista",
+   "cores": [
+    "vermelho",
+    "azul",
+    "ouro"
+   ],
+   "capitulo": "VERMELHO",
+   "secao": "3. A cor do sangue e da vida",
+   "citacao": "Vermelho-azul-ouro é o acorde → do charme, do poder de atração → da coragem → da conquista, todas elas qualidades ideais resultantes da supremacia física e mental."
+  },
+  {
+   "conceito": "a excitação",
+   "cores": [
+    "vermelho",
+    "laranja",
+    "violeta"
+   ],
+   "capitulo": "VERMELHO",
+   "secao": "11. A cor da agressividade, da guerra, de Áries e de Escorpião",
+   "citacao": "Vermelho-laranja-violeta é o acorde da excitação."
+  },
+  {
+   "conceito": "a ira",
+   "cores": [
+    "vermelho",
+    "preto",
+    "laranja"
+   ],
+   "capitulo": "VERMELHO",
+   "secao": "11. A cor da agressividade, da guerra, de Áries e de Escorpião",
+   "citacao": "vermelho-preto-laranja é o acorde da ira, o máximo em agressividade."
+  },
+  {
+   "conceito": "a sedução; a sexualidade",
+   "cores": [
+    "vermelho",
+    "violeta",
+    "rosa"
+   ],
+   "capitulo": "VERMELHO",
+   "secao": "13. Vermelho com violeta e rosa: vermelho com sexo",
+   "citacao": "Vermelho-violeta-rosa, esse é o acorde típico da sedução, da sexualidade."
+  },
+  {
+   "conceito": "o prazer; a alegria de viver; a atividade; a energia; a animação clamorosa",
+   "cores": [
+    "amarelo",
+    "laranja",
+    "vermelho"
+   ],
+   "capitulo": "AMARELO",
+   "secao": "2. A cor da recreação, da jovialidade e do otimismo",
+   "citacao": "Amarelo-laranja-vermelho é o tríplice acorde típico do prazer e de tudo que o cerca: ele é o acorde → da alegria de viver, → da atividade, → da energia → da animação clamorosa."
+  },
+  {
+   "conceito": "a leveza; a pequenez; a delicadeza",
+   "cores": [
+    "amarelo",
+    "rosa",
+    "branco"
+   ],
+   "capitulo": "AMARELO",
+   "secao": "3. A luz e a iluminação – a cor da inteligência",
+   "citacao": "O amarelo, combinado ao rosa e ao branco, pertence aos acordes → da leveza, → da pequenez, → da delicadeza."
+  },
+  {
+   "conceito": "o calor; a energia",
+   "cores": [
+    "vermelho",
+    "laranja",
+    "amarelo"
+   ],
+   "capitulo": "AMARELO",
+   "secao": "3. A luz e a iluminação – a cor da inteligência",
+   "citacao": "Vermelho-laranja-amarelo é o acorde → do calor, → da energia."
+  },
+  {
+   "conceito": "o perigo; a advertência",
+   "cores": [
+    "preto",
+    "amarelo"
+   ],
+   "capitulo": "AMARELO",
+   "secao": "17. O amarelo criativo",
+   "citacao": "Preto-amarelo, acorde do perigo, é ideal para o slogan sempiterno desse produto"
+  },
+  {
+   "conceito": "a alta vitalidade",
+   "cores": [
+    "verde",
+    "vermelho"
+   ],
+   "capitulo": "VERDE",
+   "secao": "4. A cor da vida e da saúde",
+   "citacao": "O acorde verde-vermelho simboliza uma alta vitalidade."
+  },
+  {
+   "conceito": "a felicidade",
+   "cores": [
+    "ouro",
+    "vermelho",
+    "verde"
+   ],
+   "capitulo": "VERDE",
+   "secao": "4. A cor da vida e da saúde",
+   "citacao": "O verde faz parte também do acorde da felicidade: ouro-vermelho-verde – o ouro representa a riqueza, o vermelho o amor e o verde a saúde."
+  },
+  {
+   "conceito": "a primavera",
+   "cores": [
+    "verde",
+    "amarelo",
+    "azul",
+    "rosa"
+   ],
+   "capitulo": "VERDE",
+   "secao": "5. A cor da primavera, dos negócios que florescem e da fertilidade",
+   "citacao": "Verde-amarelo-azul-rosa; o acorde da primavera é único, não aparece sob nenhum outro conceito"
+  },
+  {
+   "conceito": "o principiar",
+   "cores": [
+    "branco",
+    "verde"
+   ],
+   "capitulo": "VERDE",
+   "secao": "5. A cor da primavera, dos negócios que florescem e da fertilidade",
+   "citacao": "A primavera significa crescimento, branco-verde é o acorde → do principiar."
+  },
+  {
+   "conceito": "o ácido e o amargo",
+   "cores": [
+    "verde",
+    "marrom"
+   ],
+   "capitulo": "VERDE",
+   "secao": "6. A cor do frescor",
+   "citacao": "O verde, perto do marrom, é o acorde → do ácido e do amargo."
+  },
+  {
+   "conceito": "o ácido",
+   "cores": [
+    "verde",
+    "amarelo"
+   ],
+   "capitulo": "VERDE",
+   "secao": "6. A cor do frescor",
+   "citacao": "O verde ao lado do amarelo é o acorde → do ácido."
+  },
+  {
+   "conceito": "o aromático",
+   "cores": [
+    "verde",
+    "laranja"
+   ],
+   "capitulo": "VERDE",
+   "secao": "6. A cor do frescor",
+   "citacao": "Combinado com laranja, o verde é o acorde → do aromático."
+  },
+  {
+   "conceito": "a aniquilação",
+   "cores": [
+    "verde",
+    "preto"
+   ],
+   "capitulo": "VERDE",
+   "secao": "14. O verde horripilante",
+   "citacao": "Verde, a cor da vida, quando se combina com o preto, forma o acorde da aniquilação."
+  },
+  {
+   "conceito": "a descontração",
+   "cores": [
+    "azul",
+    "verde"
+   ],
+   "capitulo": "VERDE",
+   "secao": "18. A cor que acalma",
+   "citacao": "Azul-verde é também o acorde → da descontração."
+  },
+  {
+   "conceito": "a brutalidade; a selvageria",
+   "cores": [
+    "preto",
+    "vermelho",
+    "marrom"
+   ],
+   "capitulo": "PRETO",
+   "secao": "5. A cor da negação: o preto transforma amor em ódio",
+   "citacao": "A potencialização do ódio é brutalidade, selvageria, características que pertencem ao acorde cromático preto-vermelho-marrom"
+  },
+  {
+   "conceito": "o egoísmo",
+   "cores": [
+    "amarelo",
+    "vermelho",
+    "preto"
+   ],
+   "capitulo": "PRETO",
+   "secao": "5. A cor da negação: o preto transforma amor em ódio",
+   "citacao": "amarelo-vermelho são as cores da alegria de viver – mas se a esse acorde for acrescentado o preto, obteremos o acorde do egoísmo."
+  },
+  {
+   "conceito": "egoísmo e culpa",
+   "cores": [
+    "amarelo",
+    "preto"
+   ],
+   "capitulo": "PRETO",
+   "secao": "6. Preto com amarelo: egoísmo e culpa",
+   "citacao": "Amarelo-preto é um dos acordes mais negativos."
+  },
+  {
+   "conceito": "o misterioso; as forças ocultas da natureza",
+   "cores": [
+    "preto",
+    "violeta"
+   ],
+   "capitulo": "PRETO",
+   "secao": "7. Preto com violeta: misterioso e introvertido. Os signos zodiacais negros",
+   "citacao": "Preto-violeta é um acorde cromático de ação menos negativa, pois é um acorde mais natural: o violeta se liga ao preto no céu noturno."
+  },
+  {
+   "conceito": "a violência e a brutalidade",
+   "cores": [
+    "preto",
+    "vermelho",
+    "marrom"
+   ],
+   "capitulo": "PRETO",
+   "secao": "21. O preto dos fascistas e da brutalidade",
+   "citacao": "Preto-vermelho-marrom é o acorde da violência e da brutalidade."
+  },
+  {
+   "conceito": "o poder",
+   "cores": [
+    "preto",
+    "vermelho",
+    "ouro"
+   ],
+   "capitulo": "PRETO",
+   "secao": "22. Preto-vermelho-ouro: por que a bandeira da Alemanha está errada?",
+   "citacao": "O acorde do poder parece ser “tipicamente alemão”."
+  },
+  {
+   "conceito": "o ideal; o bem e a perfeição",
+   "cores": [
+    "branco",
+    "ouro",
+    "azul"
+   ],
+   "capitulo": "BRANCO",
+   "secao": "3. A cor do bem e da perfeição",
+   "citacao": "O branco ao lado do dourado e do azul: um acorde mais ideal não se pode imaginar."
+  },
+  {
+   "conceito": "o unívoco",
+   "cores": [
+    "branco",
+    "preto",
+    "azul"
+   ],
+   "capitulo": "BRANCO",
+   "secao": "4. A cor unívoca",
+   "citacao": "De ambos esses conceitos resulta o acorde branco-preto-azul."
+  },
+  {
+   "conceito": "o silencioso; o caráter reservado",
+   "cores": [
+    "branco",
+    "rosa",
+    "cinza"
+   ],
+   "capitulo": "BRANCO",
+   "secao": "5. O branco feminino",
+   "citacao": "O branco é a cor do silencioso; o acorde branco-rosa-cinza contém todas as cores de caráter reservado."
+  },
+  {
+   "conceito": "o inverno",
+   "cores": [
+    "branco",
+    "cinza",
+    "prata",
+    "azul"
+   ],
+   "capitulo": "BRANCO",
+   "secao": "13. O branco dos esquimós e a Bíblia",
+   "citacao": "Pertence ao inverno – não no mundo inteiro, mas na Alemanha sim – o frio acorde branco-cinza-prata-azul."
+  },
+  {
+   "conceito": "a intensificação",
+   "cores": [
+    "amarelo",
+    "laranja",
+    "vermelho"
+   ],
+   "capitulo": "LARANJA",
+   "secao": "9. A intensificação do amarelo",
+   "citacao": "Amarelo-laranja-vermelho é o acorde cromático de uma intensificação."
+  },
+  {
+   "conceito": "os opostos",
+   "cores": [
+    "vermelho",
+    "azul"
+   ],
+   "capitulo": "LARANJA",
+   "secao": "10. A cor da transformação e do budismo",
+   "citacao": "Vermelho-azul é nosso acorde cromático com as significações mais diversificadas, capaz de descrever todos os opostos."
+  },
+  {
+   "conceito": "a alegria e o divertimento",
+   "cores": [
+    "laranja",
+    "vermelho",
+    "amarelo"
+   ],
+   "capitulo": "LARANJA",
+   "secao": "12. A cor dos Orange e dos protestantes",
+   "citacao": "65 Quadro de Matisse A alegria de viver, no acorde da alegria e do divertimento: laranja-vermelho-amarelo."
+  },
+  {
+   "conceito": "a devoção",
+   "cores": [
+    "branco",
+    "preto",
+    "violeta"
+   ],
+   "capitulo": "VIOLETA",
+   "secao": "5. A cor da teologia",
+   "citacao": "No acorde da devoção, o branco é a cor divina; o preto é a cor política; o violeta é a cor da teologia."
+  },
+  {
+   "conceito": "a elegância não convencional",
+   "cores": [
+    "violeta",
+    "prata",
+    "ouro"
+   ],
+   "capitulo": "VIOLETA",
+   "secao": "7. A mais singular e extravagante das cores",
+   "citacao": "Violeta-prata-ouro é o acorde da elegância não convencional, ao contrário do preto-prata-ouro, que é o acorde da elegância tradicional."
+  },
+  {
+   "conceito": "a elegância tradicional",
+   "cores": [
+    "preto",
+    "prata",
+    "ouro"
+   ],
+   "capitulo": "VIOLETA",
+   "secao": "7. A mais singular e extravagante das cores",
+   "citacao": "Violeta-prata-ouro é o acorde da elegância não convencional, ao contrário do preto-prata-ouro, que é o acorde da elegância tradicional."
+  },
+  {
+   "conceito": "a vaidade",
+   "cores": [
+    "violeta",
+    "rosa",
+    "ouro"
+   ],
+   "capitulo": "VIOLETA",
+   "secao": "8. A cor da vaidade e de todos os pecados ligados à beleza",
+   "citacao": "Como a vaidade hoje em dia é pouco vista como pecado, isso se demonstra no acorde da vaidade, violeta-rosa-ouro – falta aí a própria cor do pecado, que é o preto."
+  },
+  {
+   "conceito": "a imoralidade; a sedução; a sexualidade",
+   "cores": [
+    "vermelho",
+    "violeta",
+    "preto",
+    "rosa"
+   ],
+   "capitulo": "VIOLETA",
+   "secao": "11. A cor da sexualidade pecaminosa",
+   "citacao": "Vermelho-violeta-preto-rosa, não importa em que sequência, é o acorde → da imoralidade, → da sedução, → da sexualidade."
+  },
+  {
+   "conceito": "o suave e o terno",
+   "cores": [
+    "rosa",
+    "branco",
+    "amarelo"
+   ],
+   "capitulo": "ROSA",
+   "secao": "4. O rosa infantil: gentil, suave, pequeno",
+   "citacao": "O acorde cromático mais suave, mais terno de todos é o composto por rosa-branco-amarelo."
+  },
+  {
+   "conceito": "a felicidade",
+   "cores": [
+    "ouro",
+    "vermelho",
+    "verde"
+   ],
+   "capitulo": "OURO",
+   "secao": "4. Símbolo da felicidade, da sorte, da bem-aventurança",
+   "citacao": "Dourado com vermelho e verde é o acorde da felicidade."
+  },
+  {
+   "conceito": "o deleite",
+   "cores": [
+    "laranja",
+    "ouro",
+    "vermelho"
+   ],
+   "capitulo": "OURO",
+   "secao": "10. A cor do luxo",
+   "citacao": "Laranja-ouro-vermelho é o acorde do deleite, e o deleite também pertence ao luxo."
+  },
+  {
+   "conceito": "a ostentação",
+   "cores": [
+    "ouro",
+    "amarelo"
+   ],
+   "capitulo": "OURO",
+   "secao": "15. O dourado na publicidade: a cor da ostentação",
+   "citacao": "O ouro, combinado com amarelo, o ouro falso, é o acorde da ostentação."
+  },
+  {
+   "conceito": "o ideal; a bondade; a verdade",
+   "cores": [
+    "ouro",
+    "branco",
+    "azul"
+   ],
+   "capitulo": "OURO",
+   "secao": "16. As regras de ouro",
+   "citacao": "Dourado com branco e azul é o acorde → do ideal, da bondade, da verdade."
+  },
+  {
+   "conceito": "a passividade",
+   "cores": [
+    "azul",
+    "branco",
+    "prata"
+   ],
+   "capitulo": "PRATA",
+   "secao": "9. Distante e fria",
+   "citacao": "Azul-branco-prata é o acorde da passividade."
+  },
+  {
+   "conceito": "a gentileza",
+   "cores": [
+    "rosa",
+    "prata",
+    "branco"
+   ],
+   "capitulo": "PRATA",
+   "secao": "9. Distante e fria",
+   "citacao": "o prata pertence também ao acorde da gentileza – rosa-prata-branco –, que é a mais fria forma de afeto."
+  },
+  {
+   "conceito": "a perspicácia",
+   "cores": [
+    "azul",
+    "branco",
+    "cinza"
+   ],
+   "capitulo": "PRATA",
+   "secao": "10. Límpida, clara e intelectual",
+   "citacao": "Azul-branco-cinza é o acorde da perspicácia."
+  },
+  {
+   "conceito": "a tecnologia e a funcionalidade",
+   "cores": [
+    "azul",
+    "prata",
+    "cinza"
+   ],
+   "capitulo": "PRATA",
+   "secao": "11. O brilho moderno",
+   "citacao": "Azul-prata-cinza é o acorde da tecnologia e da funcionalidade."
+  },
+  {
+   "conceito": "a burrice",
+   "cores": [
+    "marrom",
+    "cinza",
+    "rosa",
+    "preto"
+   ],
+   "capitulo": "MARROM",
+   "secao": "3. A cor da preguiça e da burrice",
+   "citacao": "No acorde da burrice, o marrom simboliza a burrice em si, o cinza a idiotice, o rosa a ingenuidade e o preto a ignorância."
+  },
+  {
+   "conceito": "o estreito e o pesado",
+   "cores": [
+    "marrom",
+    "preto"
+   ],
+   "capitulo": "MARROM",
+   "secao": "4. A cor do aconchego",
+   "citacao": "O marrom ao lado do preto é o acorde → do estreito e → do pesado."
+  },
+  {
+   "conceito": "a insegurança",
+   "cores": [
+    "cinza",
+    "amarelo"
+   ],
+   "capitulo": "CINZA",
+   "secao": "1. A cor sem caráter",
+   "citacao": "O cinza acompanhado de amarelo – colorido da insegurança"
+  },
+  {
+   "conceito": "o tedioso, o aborrecido",
+   "cores": [
+    "cinza",
+    "marrom"
+   ],
+   "capitulo": "CINZA",
+   "secao": "1. A cor sem caráter",
+   "citacao": "do cinza ao lado do marrom – acorde do tedioso, do aborrecido"
+  },
+  {
+   "conceito": "a reflexão",
+   "cores": [
+    "cinza",
+    "azul"
+   ],
+   "capitulo": "CINZA",
+   "secao": "1. A cor sem caráter",
+   "citacao": "ou do cinza acompanhado de azul – acorde da reflexão."
+  },
+  {
+   "conceito": "o feio; o repelente; o hostil; o antipático; o mau",
+   "cores": [
+    "cinza",
+    "preto",
+    "marrom"
+   ],
+   "capitulo": "CINZA",
+   "secao": "3. A cor do inamistoso",
+   "citacao": "Cinza-preto-marrom é o acorde do feio, do repelente, do hostil, → do antipático, do mau – tudo o que é ruim se agrupa aqui."
+  },
+  {
+   "conceito": "a ciência e a objetividade",
+   "cores": [
+    "azul",
+    "branco",
+    "cinza"
+   ],
+   "capitulo": "CINZA",
+   "secao": "4. A cor da teoria",
+   "citacao": "O acorde azul-branco-cinza encontra-se também → na ciência e → na objetividade, e essa é a atuação mais positiva do cinza."
+  },
+  {
+   "conceito": "a insegurança",
+   "cores": [
+    "cinza",
+    "amarelo",
+    "rosa",
+    "marrom"
+   ],
+   "capitulo": "CINZA",
+   "secao": "4. A cor da teoria",
+   "citacao": "No acorde da insegurança, o cinza aparece ao lado do amarelo da falsidade, do rosa da ingenuidade e do marrom da burrice."
+  }
+ ],
+ "nota_prosa": "Acordes que a autora descreve só no texto, sem porcentagens: cores na ordem em que aparecem na frase; \"citacao\" é a frase literal do livro.",
+ "total_prosa": 60
 }
