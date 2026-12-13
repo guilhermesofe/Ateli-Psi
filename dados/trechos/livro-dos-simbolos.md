@@ -1922,3 +1922,559 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Mas se entrarmos conscientemente na escuridão e suportarmos o seu envolvimento; se, como o gato, aprendermos a ver e a ouvir com astúcia nos seus recessos, a escuridão revelará gradualmente os tesouros que oculta. Neste processo, a escuridão tornar-se-á a misteriosa e familiar fonte de transformação e inspiração, crescimento e lenitivo a que, gratamente, regressamos"
 
+
+## Bloco 05 — (Terra: PEDRA a ILHA | Livro pp. 104–125)
+
+- Total do Bloco 05: 45 trechos (39 legenda / 6 base) — Trechos 156–200
+- Total acumulado (O Livro dos Símbolos): 200 trechos
+
+### Trecho 156 — Transformar a pedra em símbolo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDRA (p. 104)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Dar sentido à pedra foi o gesto que nos tornou humanos.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pedra, símbolo, menir, origem, humanidade; Rembrandt, Ponte de Pedra
+- **Imagens do livro:** 1. As Pedras de Stenness, Escócia, ca. 2400 a. C. [fora do acervo]; 2. Machados de pedra do tempo de Stonehenge [fora do acervo]; 3. Akwanshi, monólito dos Ekoi, Nigéria [fora do acervo]; 4. A Rocha Dourada de Shwe Pyi Daw, Birmânia [fora do acervo]
+- **Citação completa:**
+
+> "De facto, foi esse acto de dar significado ao seu mundo – de transformar a pedra em símbolo – que fez dos nossos antepassados seres completamente humanos."
+
+### Trecho 157 — Paralisados como uma pedra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDRA (p. 104)
+- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Âncora editorial (Ateliê Psi):** Ser transformado em pedra pela Medusa é regressar a um estado menos consciente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pedra, Medusa, petrificação, medo, paralisia; Caravaggio, Medusa; Rubens, Cabeça de Medusa
+- **Citação completa:**
+
+> "Quando Medusa, no mito grego, transforma alguém em pedra, o seu significado psicológico é que ele ou ela regressa a um estado menos consciente. O nosso pior receio faz-nos ficar paralisados como uma pedra, roubando-nos a capacidade de agir."
+
+### Trecho 158 — A pedra hermafrodita reúne os opostos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDRA (p. 104)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Na alquimia a pedra une macho e fêmea, criança e velho, início e fim.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** pedra, alquimia, hermafrodita, opostos, coniunctio, pedra filosofal
+- **Citação completa:**
+
+> "Por outro lado, a pedra enquanto hermafrodita dos antigos alquimistas combinava todos os opostos: o macho e a fêmea, a criança e o velho, o início e o fim ou a ignorância e a sabedoria."
+
+### Trecho 159 — Tu és o seu mineral
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDRA (p. 106)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A pedra filosofal está em nós: Morienus diz que é extraída de ti.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pedra filosofal, alquimia, self, transformação interior, Morienus
+- **Citação completa:**
+
+> "O alquimista árabe Morienus exprimia o mesmo de um modo ainda mais directo: «Esta coisa [a pedra filosofal] é extraída de ti: tu és o seu mineral e ela pode-se encontrar em ti»"
+
+### Trecho 160 — Com amor e aprovação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDRA (p. 106)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** O trabalho de uma vida: transformar o que desprezamos em nós na pedra verdadeira.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pedra, transformação, sombra, paciência, opus, self; Bosch, A Extração da Pedra da Loucura
+- **Citação completa:**
+
+> "É-nos dito assim que devemos trabalhar pacientemente ao longo da vida, como os antigos alquimistas, «com amor e aprovação» para transformar aquilo que valorizamos menos – os aspectos mortos, ignorantes ou falsos de nós próprios – na verdadeira pedra, sensata e eterna"
+
+### Trecho 161 — A montanha como trono da deusa-mãe
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MONTANHA (p. 108)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A montanha mais antiga é a deusa-mãe sentada, imóvel e eterna, que fertiliza tudo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** montanha, deusa-mãe, trono, fertilidade, Grande Mãe
+- **Imagens do livro:** 1. Kano Motonobu, Mandala da Peregrinação ao Monte Fuji [fora do acervo; no acervo, Fuji em Hokusai, Trinta e seis vistas do monte Fuji]; 2. O Monte Purgatório de Dante, manuscrito, ca. 1500 [fora do acervo]
+- **Citação completa:**
+
+> "Ainda mais antiga será, talvez, a montanha como deusa-mãe da Ásia Menor e da Índia. A montanha é o trono a partir do qual ela governa e protege, sentada, imóvel, eterna."
+
+### Trecho 162 — Os metais preciosos no ventre da montanha
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MONTANHA (p. 108)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A alquimia viu nos metais do interior da montanha a materia prima das nossas profundezas.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** montanha, materia prima, alquimia, metais, profundezas, útero
+- **Citação completa:**
+
+> "Desenvolvendo-se no interior cavernoso e uterino da montanha estão os metais preciosos, uma imagem que a alquimia adoptou para descrever a misteriosa materia prima, a substância indiferenciada por onde começamos quando escavamos as nossas profundezas, que gradualmente revela as suas formas e os seus valores potenciais"
+
+### Trecho 163 — Adormecidos dentro da montanha
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MONTANHA (p. 108)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Reis e mártires dormem no interior da montanha à espera de renascer.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** montanha, sono, renascimento, Barbarossa, Sete Adormecidos
+- **Citação completa:**
+
+> "Diz-se que reis épicos como Frederico Barbarossa ou os lendários mártires islâmicos, os Sete Jovens Santos de Éfeso, adormeceram fechados no interior de montanhas, à espera de renascer."
+
+### Trecho 164 — Revelação e transfiguração no cume
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MONTANHA (p. 108)
+- **Classificação Taxonômica:** 10.3. Eros Juvenil, Voo e Ímpeto Ascensional
+- **Âncora editorial (Ateliê Psi):** No topo da montanha Moisés encontra Deus e Jesus é transfigurado: ascensão e experiência culminante.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** montanha, cume, Moisés, Transfiguração, ascensão, sublimação; Rafael, Transfiguração; Fra Angelico, Sermon on the Mount
+- **Citação completa:**
+
+> "As montanhas são associadas à revelação e à transição; o topo da montanha é onde Moisés encontra Deus, onde Jesus é transfigurado. A montanha sugere a ascensão e a sublimação árduas e trabalhosas, a perspectiva alargada, a experiência culminante, o ar rarefeito do arrebatamento e da grandeza."
+
+### Trecho 165 — Toda a vida vem da montanha
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MONTANHA (p. 108)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A pergunta do sábio Pueblo a Jung.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** montanha, Jung, Pueblo, origem da vida, sabedoria
+- **Citação completa:**
+
+> "Nas suas viagens, Jung encontrou o sábio dos Pueblo, Lago da Montanha, que lhe perguntou: «Não crês que toda a vida vem da montanha?»"
+
+### Trecho 166 — A mão em concha
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VALE (p. 110)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** O vale é o oposto do pico: plenitude, água e terra fértil.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vale, plenitude, fertilidade, água, concavidade
+- **Imagens do livro:** Hiroshige, Ashida, Estação 27: Um Vale Verde com Árvores, das Sessenta e Nove Estações do Kisokaidō, 1834-42 [a folha está fora do acervo; o acervo tem a série: Hiroshige, The Sixty-nine Stations of the Kiso Kaidō, 1834]
+- **Citação completa:**
+
+> "Um vale é o oposto de um pico; é o ponto mais baixo numa paisagem de elevações. Abrindo-se como uma mão em concha, o vale cria um fosso entre montanhas e colinas."
+
+### Trecho 167 — Como a água, aceitar o lugar mais baixo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VALE (p. 110)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** O vale liga-nos ao humilde, ao ventre e ao Tao.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vale, humildade, Tao, água, origem, ventre
+- **Citação completa:**
+
+> "O vale é associado aos pés no chão, ao humilde e também ao ventre como origem, ligando-nos à Via e a unicidade: «Os que vão pela Via do Tao, como a água / Precisam de aceitar o lugar onde se encontram; / E esse lugar pode ser frequentemente o lugar para onde a água corre / Para os lugares mais baixos, e assim é que está bem»"
+
+### Trecho 168 — O vale da sombra da morte
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VALE (p. 110)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Os vales do abatimento podem tornar-se lugar de consolo e esperança.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** vale, sombra da morte, lágrimas, Ezequiel, ossos, esperança; Millais, The Vale of Rest
+- **Citação completa:**
+
+> "Ao mesmo tempo, o «vale da sombra da morte» é onde o salmista sente a presença imanente da divindade e é confortado; a visão do vale de ossos mirrados de Ezequiel, entendida com sentido profético, passa a um lugar de esperança e novo ânimo."
+
+### Trecho 169 — A alma está em casa nos vales
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VALE (p. 110)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Contra a experiência culminante dos picos, o vale guarda a experiência não transcendida.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** vale, alma, pico, Hillman, sombra, profundidade
+- **Citação completa:**
+
+> "Sobrepujado pelas majestosas alturas das montanhas imponentes e espirituais e pela «experiência culminante» da transcendência que elas sugerem, o vale comunica uma sensação de experiência não transcendida mas também transmite um profundo e prolongado efeito. «A alma está em casa nos vales fundos e à sombra», disse um Dalai Lama do Tibete"
+
+### Trecho 170 — Ventre e sepultura da mãe-terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GRUTA (p. 112)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A gruta é passagem entre vida e morte, útero e túmulo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** gruta, caverna, ventre, sepultura, mãe-terra, submundo; Hendrich, Caverna Escura
+- **Imagens do livro:** 1. Seio de pedra com ocre, Le Combel, Pech-Merle [fora do acervo]; 2. «Monstro da terra» olmeca, Chalcatzingo [fora do acervo]; 3. Louisa Chase, Gruta Rosa, 1983 [fora do acervo]
+- **Citação completa:**
+
+> "Ao fornecer uma passagem entre este mundo e o submundo, ou entre a vida e a terra dos mortos, as grutas evocam as funções primordiais da mãe-terra como ventre e como sepultura."
+
+### Trecho 171 — Morte, regresso, iniciação e renascimento
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GRUTA (p. 112)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A entrada no Hades foi imaginada como uma gruta materna.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** gruta, Hades, Inferno, catábase, iniciação, renascimento
+- **Citação completa:**
+
+> "Os poetas antigos e medievais representavam a entrada no Hades ou Inferno como uma cave a pique, recorrendo a essas associações maternais para retratar um lugar de morte, regresso, iniciação e renascimento."
+
+### Trecho 172 — Introversão, incubação, regresso à origem
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GRUTA (p. 112)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Entrar na caverna é introversão; mas a gruta também pode ser visão restrita (Platão).
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** gruta, caverna de Platão, introversão, incubação, sombras, retiro
+- **Citação completa:**
+
+> "Platão ensinava que o mundo em si é uma caverna para os ignorantes, que observam as sombras nas suas paredes produzidas por uma luz celestial que o iluminado percebe directamente. Em termos psicológicos, entrar numa caverna pode ter a característica de introversão, incubação, regresso à origem, retiro psíquico ou hibernação. A gruta pode representar um refúgio, mas também uma perspectiva restrita e arcaica."
+
+### Trecho 173 — O deus nascido no interior secreto da terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GRUTA (p. 112)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A gruta é vaso alquímico e lugar de conversão; nos ícones ortodoxos, Jesus nasce numa gruta.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** gruta, vas alquímico, conversão, Natividade, Estrela de Belém, Maomé
+- **Citação completa:**
+
+> "A alquimia representava a gruta como uma forma do vas alquímico, e a tradição religiosa viu a gruta como um espaço de conversão e o clímax da demanda espiritual. Maomé ouviu a voz de Alá ecoando numa caverna, assim como nos ícones cristãos ortodoxos Jesus não nasceu num estábulo mas numa gruta."
+
+### Trecho 174 — O mar salgado foi o nosso início
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAL (p. 114)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** A salinidade do mar primitivo repete-se no sangue, nas lágrimas e no líquido amniótico.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sal, mar, origem da vida, sangue, lágrimas
+- **Imagens do livro:** 1. Cristais de sal, ampliação fotográfica [fora do acervo]; 2. A mulher de Lot transformada num pilar de sal, Haggadah de Sarajevo, séc. XIV [fora do acervo; no acervo, Artemisia Gentileschi, Ló e suas filhas]
+- **Citação completa:**
+
+> "O mar salgado foi o nosso início. [...] é essa menor concentração salina que se repete no nosso sangue de mamíferos, no líquido amnniótico, no suor, nas lágrimas e no sémen."
+
+### Trecho 175 — Uma metáfora de inteligência e sabedoria
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAL (p. 114)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O sal do tempero tornou-se sinal de pacto, hospitalidade e sabedoria.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sal, tempero, hospitalidade, pacto, sabedoria
+- **Citação completa:**
+
+> "A função de sal no tempero fez dele uma metáfora de inteligência, sabedoria, truculência ou graciosidade que juntamos à nossa assimilação e à nossa expressão da experiência."
+
+### Trecho 176 — Lágrimas salgadas até ao sal da sabedoria
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAL (p. 114)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O sal alquímico dissolve a amargura até a transmutar em sabedoria.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** sal, alquimia, lágrimas, amargura, albedo, sabedoria
+- **Citação completa:**
+
+> "O sal era associado às águas baptismais; à humidade e ao frio lunar enquanto sentimento; à «marinada» nos corrosivos desapontamento, tristeza e amargura; ao albedo, ou purificação, na «solução» de lágrimas salgadas até que a amargura se dissolva e transmute no sal da sabedoria."
+
+### Trecho 177 — A mulher de Lot olha para trás
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAL (p. 114)
+- **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
+- **Âncora editorial (Ateliê Psi):** Quem não consegue renunciar ao que já não existe fica petrificado em sal.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sal, mulher de Lot, olhar para trás, luto, apego; Artemisia Gentileschi, Ló e suas filhas
+- **Citação completa:**
+
+> "A mulher de Lot, no episódio bíblico de Sodoma e Gomorra, é transformada num pilar de sal porque volta o olhar para a destruída cidade de Sodoma; ela não consegue renunciar ao que já não existe"
+
+### Trecho 178 — Onde há sabedoria não pode haver amargura
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SAL (p. 114)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** Jung: a sabedoria é o consolo em todo o sofrimento psíquico.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** sal, sabedoria, amargura, sofrimento psíquico, Jung
+- **Citação completa:**
+
+> "Jung escreveu que «a sabedoria é o consolo em todo o sofrimento psíquico ... onde há amargura falta sabedoria, e onde há sabedoria não pode haver amargura»"
+
+### Trecho 179 — Perder-se ou encontrar-se
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DESERTO (p. 116)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Vai-se ao deserto para confrontar vida, morte e espírito.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** deserto, retiro, solidão, ermida, êxodo; Leonardo, São Jerónimo no deserto; Bosch, São João Batista no deserto
+- **Imagens do livro:** 1. Georgia O'Keeffe, Bear Lake (Abstracção no Deserto), 1931 [fora do acervo]; 2. Fotografia aérea do Saara [fora do acervo]
+- **Citação completa:**
+
+> "Podemos entrar no deserto tanto para nos perdermos como para nos encontrarmos."
+
+### Trecho 180 — O deserto como paisagem psíquica
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DESERTO (p. 116)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** Alienação, sede espiritual, tentação e espera pela promessa.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** deserto, tentação, alienação, iniciação, exílio, Satanás; Botticelli, As Tentações de Cristo; Bosch, As Tentações de Santo Antão
+- **Citação completa:**
+
+> "Como paisagem psíquica, o deserto exemplifica, frequentemente, prolongados períodos de alienação, sede espiritual e tédio criativo, desorientação e esgotamento, bem como mortificação, purificação, redenção e iniciação. [...] Ou o deserto era um espaço de transição da errância, exílio, tentação e espera para a promessa."
+
+### Trecho 181 — Lugar de provação e de encontro
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DESERTO (p. 116)
+- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Âncora editorial (Ateliê Psi):** No deserto encontram-se anjos ou demónios; Santo Antão é alimentado por um corvo.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** deserto, provação, anjos, demónios, Santo Antão, corvo; Michelangelo, Os Tormentos de Santo Antão
+- **Citação completa:**
+
+> "Mas se é um lugar de provação, também o é de encontro – com anjos, ou com demónios e abismos. [...] Muito antes, quando Santo Antão morria à fome no deserto, diz-se que foi alimentado por um corvo, emblema do sustento imprevisto da psique activada pelas situações extremas."
+
+### Trecho 182 — A água dorme no coração de uma planta
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DESERTO (p. 116)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Nos lugares desertos da alma há fontes escondidas, reveladas em sonhos.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** deserto, fonte escondida, sonhos, estrelas, noite, vitalidade
+- **Citação completa:**
+
+> "Assim como no deserto a água dorme no coração de uma planta (Ondaatje), também se encontram fontes de vitalidade escondidas nos lugares desertos da alma. E estas são, por vezes, previstas em sonhos, que, como estrelas invisíveis na cidade iluminada, se revelam na negra aspereza da noite no deserto."
+
+### Trecho 183 — Pequenos ante a grande floresta
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FLORESTA/SELVA (p. 118)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Diante da floresta antiga, todo o ser humano se torna pequeno e jovem.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** floresta, pequenez, contos de fadas, crianças perdidas, noite
+- **Imagens do livro:** 1. Edvard Bergh, Na Floresta, 1868 [fora do acervo]; 2. Gustave Doré, A Floresta Negra (Inferno I), 1868 [fora do acervo]; 3. Tonie Roos, Selva, 1977 [fora do acervo]
+- **Citação completa:**
+
+> "Qualquer ser humano torna-se pequeno e jovem ante uma grandiosa floresta, aparentemente infinita e eterna."
+
+### Trecho 184 — Fora dos recintos da consciência
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FLORESTA/SELVA (p. 118)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A floresta está fora da aldeia e do castelo: ali surgem presenças mágicas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** floresta, inconsciente, fronteira, aldeia, castelo, animal mágico
+- **Citação completa:**
+
+> "A floresta, com as suas forças exóticas, está «fora» dos recintos desabitados da consciência, como a aldeia, a cidade, o lar ou o castelo."
+
+### Trecho 185 — Bruxa, sátiro, anjo e fada moram na floresta
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FLORESTA/SELVA (p. 118)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A floresta é lugar de solidão, regressão e crescimento, habitado por figuras ambíguas.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** floresta, bruxa, sátiro, fada, elfos, regressão; Rubens, The Death of Adonis; Rembrandt, Diana Bathing with her Nymphs with Actaeon and Callisto
+- **Citação completa:**
+
+> "A floresta é um lugar de solidão, complicação, recuperação, regressão, imponência e dissuasão, crescimento espontâneo e decadência contínua. Elfos simpáticos ou perversos materializam-se a partir de raízes envolventes ou silvas picantes. A magnânima e ávida bruxa, o libidinoso sátiro, o demónio, o mágico, a feiticeiro, o anjo e a fada moram na floresta."
+
+### Trecho 186 — O bosque escuro de Dante
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FLORESTA/SELVA (p. 118)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Muitas viagens da alma começam pela entrada numa floresta escura onde tudo é possível.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** floresta, Dante, bosque escuro, iniciação, xamã, visão
+- **Citação completa:**
+
+> "Muitas viagens espirituais e psicológicas começam, como a viagem de Dante na Divina Comédia, pela entrada num «bosque escuro» de solidão psíquica. E como a floresta tem uma «misteriosa impenetrabilidade ... as coisas aparecem e desaparecem subitamente, e não há itinerários, tudo é possível»"
+
+### Trecho 187 — O ancestral em nós
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FLORESTA/SELVA (p. 118)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A floresta antiga anima o que em nós é ancestral.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** floresta, ancestral, natureza, santuário, sequoias
+- **Citação completa:**
+
+> "O que é ancestral em nós é animado pela floresta ancestral. Podemos atrever-nos a perdê-lo?"
+
+### Trecho 188 — Um estado de escondido devir
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÂNTANO (p. 120)
+- **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
+- **Âncora editorial (Ateliê Psi):** Para os egípcios a morte era como o pântano: lama fértil, devir e renovação.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pântano, morte, devir, renovação, Egipto, Campo dos Juncos
+- **Imagens do livro:** Baixo-relevo do túmulo de Ti no Campo dos Juncos, V dinastia [fora do acervo]
+- **Citação completa:**
+
+> "A lama fértil do pântano e a realidade intermédia da água opaca e do chão seco e insular são emblemáticas do que, para os antigos egípcios, a morte representava: um estado de escondido «devir», uma fonte de vida nova, purificação e constante renovação"
+
+### Trecho 189 — Energias aquáticas de dissolução
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÂNTANO (p. 120)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** O pântano revela a dissolução subjacente à substância do ser.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pântano, dissolução, água, inundação, Nilo, vaca das águas
+- **Citação completa:**
+
+> "Deste modo, o encharcamento do pântano anunciava as energias aquáticas de dissolução que estão subjacentes à substância do ser."
+
+### Trecho 190 — Começos ao lado da aniquilação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÂNTANO (p. 120)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** No pântano, ovos e recém-nascidos convivem com forças predatórias.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** pântano, nascimento, predador, crocodilo, lótus, vida e morte; Dürer, Great Piece of Turf
+- **Citação completa:**
+
+> "Conjuntos de ovos e peixes ou aves recém-nascidos, sinais de começos, aparecem lado a lado com forças predatórias de aniquilação."
+
+### Trecho 191 — Entre o dissolvido e o ainda não
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÂNTANO (p. 120)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** O pântano como metáfora das transições do desenvolvimento.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** pântano, transição, individuação, lama, vulnerabilidade, emergência
+- **Citação completa:**
+
+> "O pântano continua a ser uma metáfora apropriada para as transições do desenvolvimento ou passagens temporárias no contexto de um processo maior onde a consciência se percepciona na lama entre o permanentemente dissolvido e o ainda não, um espaço de potencial extremo e vulnerabilidade extrema, vital, escorregadio, imprevisível e emergente."
+
+### Trecho 192 — Na orla do mundo conhecido
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRAIA (p. 122)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** A praia junta céu, mar e terra diante do desconhecido.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** praia, limite, horizonte, desconhecido, reverência; Friedrich, Monge à Beira-Mar
+- **Imagens do livro:** Whistler, Harmonia em Azul e Prata: Trouville, 1865 [fora do acervo; no acervo, praias de Trouville por Monet e Caillebotte]
+- **Citação completa:**
+
+> "Representa a convergência de três vastos mundos: céu, mar e terra. Na praia, estamos como que na orla do mundo conhecido, fixando a água na direcção do desconhecido."
+
+### Trecho 193 — A faixa entre consciente e inconsciente
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRAIA (p. 122)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A praia é a linha sempre redesenhada entre vigília e sono.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** praia, consciente, inconsciente, marés, sono, vigília; Monet, Beach in Pourville
+- **Citação completa:**
+
+> "Em termos psicológicos, a praia evoca para nós a experiência diária da delgada faixa entre o consciente e o inconsciente a ser lambida e esbofeteada, deslocada e alterada, temporariamente submersa e de novo delineada aos ritmos da vigília e do sono, qual marés."
+
+### Trecho 194 — Como a medusa, apenas sentido
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRAIA (p. 122)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** Nem tudo o que a psique lança à costa pode ser absorvido.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** praia, medusa, psique, depósitos, sentir
+- **Citação completa:**
+
+> "Às vezes, o que a psique lança para a costa pode, como a medusa, apenas ser sentido, não absorvido."
+
+### Trecho 195 — Inundados por afectos tempestuosos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRAIA (p. 122)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** Como a maré e o terramoto de Posídon, os afectos podem invadir a consciência.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** praia, maré, Posídon, afectos, choque psíquico, inundação; Géricault, A Balsa da Medusa
+- **Citação completa:**
+
+> "De modo análogo, pode haver deslocamentos sísmicos no nosso estado consciente; podemos ser inundados por afectos tempestuosos, esmagados por choques psíquicos."
+
+### Trecho 196 — Evasão, solidão, refúgio e encanto
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** As ilhas abrigam fantasias conscientes e projecções inconscientes.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** ilha, refúgio, solidão, exílio, Avalon, Calipso; Böcklin, A Ilha dos Mortos
+- **Imagens do livro:** Suzanne Nessim, Ilha, 1990 [fora do acervo]
+- **Citação completa:**
+
+> "As ilhas sempre abrigaram as nossas fantasias conscientes e projecções inconscientes. Evocam evasão, solidão, refúgio e encanto."
+
+### Trecho 197 — Porções separadas da consciência
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)
+- **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
+- **Âncora editorial (Ateliê Psi):** A ilha é segredo que isola, memória remota, desejo tabu, trauma dissociado.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** ilha, dissociação, complexo, segredo, memória, autonomia
+- **Citação completa:**
+
+> "Intensamente fascinantes para a imaginação, as ilhas evocam porções separadas da consciência animadas pelas profundezas aquáticas da psique. Representam segredos que isolam, o acumulado sedimento de memórias remotas, desejos que são tabus, traumas dissociados."
+
+### Trecho 198 — Os começos da consciência
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Nos mitos da criação, a ilha é a primeira terra que emerge do mar.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** ilha, criação, consciência, mar primordial, emergência
+- **Citação completa:**
+
+> "Nos mitos da criação, as ilhas representam os começos da consciência, pequenos, vulneráveis pedaços de terra recém-surgidos do fundo do mar cósmico que são de novo submersos com facilidade."
+
+### Trecho 199 — A capacidade para ficar só
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A ilha é alienação, mas também introversão e retiro abençoado.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** ilha, introversão, solidão, retiro, insularidade
+- **Citação completa:**
+
+> "A ilha pode exprimir insularidade no sentido de alienação, auto-absorção ou inacessibilidade, mas também um estado de introversão, uma retirada abençoada de estímulos inundantes, ou a capacidade para ficar só."
+
+### Trecho 200 — Onde o tesouro do self se encontra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** A ilha pode ser o espaço inviolável do tesouro do self.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** ilha, tesouro, self, inviolável
+- **Citação completa:**
+
+> "Ou pode exprimir o espaço imprevisto e inviolável onde o tesouro do self se encontra."
+
