@@ -302,7 +302,7 @@ const RATIO_CAR = n => n <= 1 ? '4:5' : n === 2 ? '16:9' : '21:9';
 async function imagemDaLamina(post, slot) {
   if (typeof slot !== 'number' || !unica(post)) return getImg(`img:${post.id}:${slot}`);
   if (seq(post)) { const o = await getImg(`img:${post.id}:${slot}`); if (o || slot === 0) return o; }
-  const m = await getImg(`img:${post.id}:0`); if (!m) return null;
+  const m = (await getImg(`img:${post.id}:0`)) || (await getImg(`img:${post.id}:obra`)); /* a obra escolhida também é a imagem do panorama */ if (!m) return null;
   const n = post.slides.length, s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama';
   const W = m.width, H = m.height, ar = 1080 / 1350; let sx, sy, sw, sh;
   if (modo === 'panorama' && !q.modo) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */

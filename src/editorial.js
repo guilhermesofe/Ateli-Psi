@@ -60,9 +60,9 @@ async function edMotor(p) {
   return (ED_SUG = { chave, dados: { frases: un(frases).slice(0, 14), trechos: un(trechos).slice(0, 12), leg: un(leg).slice(0, 10), temas } }).dados;
 }
 
-const cartaoEd = (o, i, tipo) => `<div class="edcard"><p>${esc(o.f)}</p><span class="peq mut">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
+const cartaoEd = (o, i, tipo) => `<div class="edcard"><p title="${esc(o.f)}">${esc(o.f)}</p><span class="peq mut" title="${esc(o.ref)}">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
 const edUsos = o => { const p = P(), u = []; if (!p || !o?.f) return ''; const f = o.f.slice(0, 40); lamsDe(p).forEach((t, i) => t.includes(f) && u.push('Lâmina ' + (i + 1))); if ((p.legenda || '').includes(f)) u.push('Legenda'); if ((p.conceitoGem || '').includes(f)) u.push('Gemini'); return u.length ? `<span class="edusos">✓ ${u.join(' · ')}</span>` : ''; };
-const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b><span class="linha"><button class="mini sec" data-edrola="-1">‹</button><button class="mini sec" data-edrola="1">›</button></span></div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
+const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b>${arr.length > 6 ? `<button class="mini sec" data-edrola="1">Ver todos (${arr.length})</button>` : ''}</div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
 async function edPinta() {
   const box = document.getElementById('edTrilhos'), p = P(); if (!box || !p) return;
   const temLivros = typeof LIVROS !== 'undefined' && LIVROS?.length;
@@ -143,7 +143,7 @@ document.addEventListener('change', e => {
 });
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-edlam],[data-edins],[data-edrola],[data-edpil],[data-edleg]'); if (!b) return; const p = P(); if (!p) return;
-  if (b.dataset.edrola) { const f = b.closest('.edtrilho').querySelector('.edfaixa'); return f.scrollBy({ left: +b.dataset.edrola * f.clientWidth * .85, behavior: 'smooth' }); }
+  if (b.dataset.edrola) { const f = b.closest('.edtrilho').querySelector('.edfaixa'), t = f.classList.toggle('todos'); b.textContent = t ? 'Ver menos' : 'Ver todos (' + f.children.length + ')'; return; }
   if (b.dataset.edpil) { const I = intDe(p); I.desc = (I.desc ? I.desc.replace(/[.\s]+$/, '') + ', ' : '') + b.dataset.edpil.toLowerCase(); save(); const i = $('#edIdeia'); if (i) i.value = I.desc; return edPinta(); }
   if (b.dataset.edleg === 'refaz') { delete p.legendaManual; if (p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
   if (b.dataset.edins) {
