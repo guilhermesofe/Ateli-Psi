@@ -404,7 +404,8 @@ const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''
 /* ============ tela ============ */
 V.jung = () => {
   if (jAba === 'citacoes') jAba = 'buscar';
-  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Livros (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções e sentidos (${EMOCOES.length})`], ['naodisse', 'Jung não disse']];
+  if (jAba === 'naodisse') jAba = 'buscar';
+  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Livros (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções e sentidos (${EMOCOES.length})`]];
   const q = norm(jFiltro), xq = q ? expandeBusca(jFiltro) : null;
   const ok = (txt, temas) => !q || norm(txt).includes(q) || (temas || '').split(' ').some(k => xq.temas.includes(k));
   const p = P();

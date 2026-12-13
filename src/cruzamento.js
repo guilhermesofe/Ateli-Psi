@@ -38,29 +38,66 @@ function unificaCitacoes() {
   }
   CITACOES0._tl = true;
 }
+const obrasDoPost = p => !p || typeof AMP === 'undefined' ? [] : [...(p.obras || []).map(i => AMP[OBRAS_AMP[i]]), ...(p.ampRefs || []).map(r => AMP[r?.i ?? r])].filter(Boolean);
 const idxDaObra = o => (TL && o.q && TL.indice[o.q]) || null;
 const _raizSimb = q => { const n = normT(q); return SIMB_N.filter(([s, r]) => r.length > 2 && n.includes(' ' + r)).map(([s]) => s[0]); };
 const _emoDoTexto = q => { const n = normT(q); return EMOCOES.filter(e => n.includes(' ' + normT(e[0]).trim()) || e[3].some(w => { const ww = normT(w).trim(); return ww.length > 2 && n.includes(' ' + ww); })).map(e => e[0]); };
 
 /* contexto de uma busca: o que o texto traz em cada critério */
-function ctxCruz({ texto = '', temas = [], emocoes = [] } = {}) {
+function ctxCruz({ texto = '', temas = [], emocoes = [], obras = [] } = {}) {
   texto = texto ? canon(texto) : '';
-  return { tn: texto, pals: texto ? palavrasDoTexto(texto) : [], temas: [...new Set([...temas, ...(texto ? expandeBusca(texto).temas : [])])],
+  /* conceitos de Jung citados no texto (o nome do conceito) e sentidos do corpo (ver, ouvir, tocar…) */
+  const conceitos = texto ? JUNG_CONCEITOS.filter(c => { const w = canon(c[0].replace(/\s*\(.*\)/, '')).trim(); return w.length > 3 && (texto.includes(' ' + w + ' ') || texto.includes(' ' + w + 's ')); }) : [];
+  const sentidos = texto && typeof SENTIDOS !== 'undefined' ? SENTIDOS.filter(x => x[1].some(w => _tem(texto, normT(w).trim()))) : [];
+  /* obras escolhidas: os verbetes do Índice e os símbolos delas também entram na busca */
+  const verbObras = new Set(obras.flatMap(o => [...((idxDaObra(o) || {}).v || []).map(v => canon(v).trim()), ...simbolosDaObra(o).map(k => canon((SIMB_N.find(([x]) => x[0] === k) || [[, k]])[0][1] || k).trim())]));
+  return { tn: texto, conceitos: conceitos.map(c => canon(c[0].replace(/\s*\(.*\)/, '')).trim()), sentidos: sentidos.map(x => x[1].map(w => normT(w).trim())), verbObras, idObras: new Set(obras.map(o => o.q).filter(Boolean)),
+    pals: texto ? palavrasDoTexto(texto) : [], temas: [...new Set([...temas, ...conceitos.flatMap(c => c[1].split(' ')), ...(texto ? expandeBusca(texto).temas : [])])],
     emocoes: [...new Set([...emocoes, ...(texto ? _emoDoTexto(texto) : [])])], simbolos: texto ? _raizSimb(texto) : [] };
 }
-const ctxVazio = c => !c.pals.length && !c.temas.length && !c.emocoes.length && !c.simbolos.length;
+/* critérios extras, comuns a obras e trechos: conceito, sentido e obra escolhida */
+function cruzaExtra(n, c, nc = n) {
+  const r = { n: 0, s: 0, crit: [] };
+  const k = c.conceitos.filter(w => nc.includes(' ' + w + ' ') || nc.includes(' ' + w + 's ')).length; if (k) { r.n++; r.s += k * 3; r.crit.push('conceitos'); }
+  const se = c.sentidos.filter(ws => ws.some(w => _tem(n, w))).length; if (se) { r.n++; r.s += se; r.crit.push('sentidos'); }
+  const ob = c.verbObras.size ? [...c.verbObras].filter(w => w.length > 2 && n.includes(' ' + w)).length : 0; if (ob) { r.n++; r.s += ob * 2; r.crit.push('obra escolhida'); }
+  return r;
+}
+/* palavra inteira (com plural) para nomes curtos; começo de palavra só para radicais longos: evita sombra ~ sombrinha, som ~ sombra, cor ~ coração */
+const _tem = (n, w) => w.length <= 4 || /[aeiou]$/.test(w) ? (n.includes(' ' + w + ' ') || n.includes(' ' + w + 's ')) : n.includes(' ' + w);
+const _junta = (a, b) => ({ n: a.n + b.n, s: a.s + b.s, crit: [...(a.crit || []), ...b.crit] });
+const ctxVazio = c => !c.pals.length && !c.temas.length && !c.emocoes.length && !c.simbolos.length && !c.verbObras.size;
 
 /* uma obra contra o contexto: n = critérios que batem (0 a 4); s = força (desempate) */
+/* no "o que retrata" (Wikidata), "sombra" é a sombra da luz: não vira o tema nem o símbolo Sombra, a não ser que o título ou o texto falem dela */
+const LITERAL_R = ['sombra'];
+/* palavras que começam como um tema mas são outra coisa (sombrinha = guarda-sol) */
+const FALSO_RADICAL = { sombra: /\bsombrinhas?\b/g };
+function _limpaLiteral(o) {
+  if (o._lit) return; o._lit = 1; const nt = normT([o.t, o.en, o.d].join(' '));
+  for (const w of LITERAL_R) if (normT(o.r || '').includes(' ' + w) && !nt.includes(' ' + w)) {
+    o.r = String(o.r).split(/,\s*/).filter(x => normT(x).trim() !== w).join(', ');
+    if (o.temas) o.temas = o.temas.filter(k => k !== w); if (o.simb) delete o.simb;
+  }
+  for (const [k, re] of Object.entries(FALSO_RADICAL)) { const tx = normT([o.t, o.en, o.d, o.r].join(' ')); if (re.test(tx) && !tx.replace(re, ' ').includes(' ' + k.slice(0, 5))) { if (o.temas) o.temas = o.temas.filter(x => x !== k); if (o.simb) delete o.simb; o._semRad = re; } re.lastIndex = 0; }
+}
 function cruzaObra(o, i, c) {
+  _limpaLiteral(o);
   let n = 0, s = 0;
-  const a = c.pals.length ? afinidade(o, 'x' + i, canon(o.t + ' ' + (o.en || '')), canon([o.r, o.d, o.g].join(' ')), c.pals) : 0; if (a) { n++; s += a; }
+  const _sr = x => o._semRad ? canon(x).replace(o._semRad, ' ') : canon(x);
+  const a = c.pals.length ? afinidade(o, 'x' + i, _sr(o.t + ' ' + (o.en || '')), _sr([o.r, o.d, o.g].join(' ')), c.pals) : 0; if (a) { n++; s += a; }
   const t = (o.temas || []).filter(k => c.temas.includes(k)).length; if (t) { n++; s += t * 2; }
   const e = emoDaObra(o, i).filter(x => c.emocoes.includes(x)).length; if (e) { n++; s += e * 3; }
   let y = c.simbolos.length ? simbolosDaObra(o).filter(x => c.simbolos.includes(x)).length : 0;
   /* Índice cruzado: os verbetes ligados à obra também contam como símbolo */
   const ix = idxDaObra(o); if (ix && c.tn) y += ix.v.filter(v => { const w = canon(v).trim(); return w.length > 2 && c.tn.includes(' ' + w); }).length;
   if (y) { n++; s += y * 2; }
-  return { n, s, crit: [a && 'palavras', t && 'temas', e && 'emoções', y && 'símbolos'].filter(Boolean) };
+  const base = { n, s, crit: [a && 'palavras', t && 'temas', e && 'emoções', y && 'símbolos'].filter(Boolean) };
+  if (c.idObras.has(o.q)) return base;
+  if (!o._cn) o._cn = canon([o.t, o.en, o.r, o.d, o.g, ...((idxDaObra(o) || {}).v || [])].join(' '));
+  /* conceito só pelo título e pelo texto sobre a obra: no "o que retrata" (Wikidata), sombra é a sombra da luz */
+  if (!o._cnc) o._cnc = canon([o.t, o.en, o.d].join(' '));
+  return _junta(base, cruzaExtra(o._cn, c, o._cnc));
 }
 const ordemCruz = (a, b) => b.c.n - a.c.n || b.c.s - a.c.s;
 
@@ -71,7 +108,7 @@ function cruzaTrecho(cit, c) {
   const t = String(cit[6] || '').split(' ').filter(k => c.temas.includes(k)).length; if (t) { n++; s += t * 2; }
   const e = EMOCOES.filter(x => c.emocoes.includes(x[0]) && x[3].some(w => { const ww = normT(w).trim(); return ww.length > 2 && nt.includes(' ' + ww); })).length; if (e) { n++; s += e * 3; }
   const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && nt.includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
-  return { n, s };
+  return _junta({ n, s, crit: [] }, cruzaExtra(canon(cit[0]), c));
 }
 
 /* 1) Acervo: a busca passa a vir ordenada, e há filtro de emoção */
@@ -97,7 +134,7 @@ const _obrasAmpCru = obrasAmpDoTexto;
 obrasAmpDoTexto = function (p, n = 6) {
   if (typeof AMP === 'undefined' || !AMP.length) return [];
   const base = new Map(_obrasAmpCru(p, 400).map(x => [x.i, x.l]));
-  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) });
+  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]), obras: obrasDoPost(p) });
   return AMP.map((o, i) => ({ i, o, c: cruzaObra(o, i, c) })).filter(x => x.o.livre && (x.c.n >= 2 || base.has(x.i)))
     .map(x => { const l = base.get(x.i) || { s: 0, simb: [], leit: [], pal: [], cor: [] }; x.c.s += l.s; return { i: x.i, l, c: x.c }; })
     .sort(ordemCruz).slice(0, n);
@@ -107,7 +144,7 @@ obrasAmpDoTexto = function (p, n = 6) {
 const _relacionarCru = relacionar;
 relacionar = function (opt = {}) {
   const R = _relacionarCru(opt);
-  const c = ctxCruz({ texto: opt.texto || '', temas: (opt.temas || []).slice(0, 3), emocoes: (R.emocoes || []).map(e => e[0]) });
+  const c = ctxCruz({ texto: opt.texto || '', temas: (opt.temas || []).slice(0, 3), emocoes: (R.emocoes || []).map(e => e[0]), obras: obrasDoPost(P()) });
   if (!ctxVazio(c)) R.citacoes = todasCitacoes().map(x => ({ x, c: x.tl ? cruzaTrechoLivro(x.tl, c, null) : cruzaTrecho(x, c) })).filter(y => y.c.n).sort(ordemCruz).slice(0, 3).map(y => y.x);
   return R;
 };
@@ -122,11 +159,11 @@ function cruzaTrechoLivro(t, c, obrasQ) {
   const e = (t.emo || []).filter(x => c.emocoes.includes(x)).length; if (e) { n++; s += e * 3; }
   const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && canon(t.tit).includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
   const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
-  return { n, s, crit: [a && 'palavras', tm && 'temas', e && 'emoções', y && 'símbolos', ix && 'obra do post'].filter(Boolean) };
+  return _junta({ n, s, crit: [a && 'palavras', tm && 'temas', e && 'emoções', y && 'símbolos', ix && 'obra do post'].filter(Boolean) }, ix ? { n: 0, s: 0, crit: [] } : cruzaExtra(t._n, c));
 }
 function trechosDoTexto(p, n = 6) {
   if (!TL) return [];
-  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) }); if (ctxVazio(c)) return [];
+  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]), obras: obrasDoPost(p) }); if (ctxVazio(c)) return [];
   /* trechos que o Índice liga às obras escolhidas para o post */
   const qs = [...(p.obras || []).map(i => { const j = OBRAS_AMP[i]; return j != null && AMP[j]?.q; }), ...(p.ampRefs || []).map(r => AMP[r?.i ?? r]?.q), p.fundoObra?.q].filter(Boolean);
   const obrasQ = new Set(qs.flatMap(q => (TL.indice[q] || {}).t || []));
@@ -137,7 +174,7 @@ const _edMotorCru = edMotor;
 edMotor = async function (p) {
   const D = await _edMotorCru(p); if (!D || !p) return D;
   if (D._cruz === (TL ? 2 : 1)) return D;
-  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || D.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) });
+  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || D.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]), obras: obrasDoPost(p) });
   const tl = TL ? trechosDoTexto(p, 10).map(({ t, c: x }) => ({ id: t.id, f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', c: x })) : [];
   /* unifica: citação do app que já está num trecho dos livros vira esse trecho (citação inteira, fonte e emoções); nada aparece duas vezes */
   const outros = (D.trechos || []).filter(o => o.k !== 'tl').map(o => { const t = trechoQueContem(o.f);
