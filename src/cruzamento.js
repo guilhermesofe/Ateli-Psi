@@ -33,7 +33,7 @@ function unificaCitacoes() {
   for (const i of [...tira].sort((a, b) => b - a)) CITACOES0.splice(i, 1);
   for (const t of TL.trechos) {
     if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(canon(t.tit + ' ' + t.anc + ' ' + t.cit), k) > 1);
-    const c = [t.cit.replace(/^\s*["“]|["”]\s*$/g, ''), t.tit, TL.livros[t.l] || '', '', '', 'alta', t._tm.join(' ')];
+    const c = [t.cit.replace(/^\s*["“]|["”]\s*$/g, ''), t.tit, TL.livros[t.l] || '', t.f.split(' — ').slice(1).join(' — ') || t.f, '', 'alta', t._tm.join(' ')];
     c.ref = t.f; c.tl = t; CITACOES0.push(c);
   }
   CITACOES0._tl = true;
@@ -99,7 +99,7 @@ obrasAmpDoTexto = function (p, n = 6) {
   const base = new Map(_obrasAmpCru(p, 400).map(x => [x.i, x.l]));
   const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]) });
   return AMP.map((o, i) => ({ i, o, c: cruzaObra(o, i, c) })).filter(x => x.o.livre && (x.c.n >= 2 || base.has(x.i)))
-    .map(x => { const l = base.get(x.i) || { s: 0, simb: [], leit: [] }; x.c.s += l.s; return { i: x.i, l, c: x.c }; })
+    .map(x => { const l = base.get(x.i) || { s: 0, simb: [], leit: [], pal: [], cor: [] }; x.c.s += l.s; return { i: x.i, l, c: x.c }; })
     .sort(ordemCruz).slice(0, n);
 };
 
@@ -151,3 +151,13 @@ edMotor = async function (p) {
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-tl-copia]'); if (!b) return; const t = TL_ID.get(b.dataset.tlCopia); if (!t) return;
   navigator.clipboard?.writeText(t.cit + '\n— ' + t.f); b.textContent = 'Copiado'; setTimeout(() => (b.textContent = 'Copiar trecho'), 1500); });
+
+/* Biblioteca: uma aba só de trechos (busca + lista); com busca, do que mais cruza; sem busca, os primeiros */
+let jMaxCit = 60;
+function jListaCit() {
+  const todas = todasCitacoes().map((c, i) => [c, i]);
+  let l = todas;
+  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); l = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).filter(y => y.c.n).sort(ordemCruz).map(y => y.x); }
+  jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
+}
+document.addEventListener('click', e => { if (!e.target.closest('[data-act="jMaisCit"]')) return; jMaxCit += 60; render(); });
