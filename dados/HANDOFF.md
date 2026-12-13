@@ -398,3 +398,9 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Próximo: Bloco 08 — CRIATURAS PRIMORDIAIS (OCR p. 185…), a partir do Trecho 292.
 - Atenção: nos ficheiros do OCR (`=== p. N ===`) o número N está 2 acima da página impressa nesta zona do livro (o Remoinho impresso p. 46 está em `=== p. 48 ===`). Use sempre a página impressa na Fonte. Conferir cada citação do OCR na imagem da página; os erros achados (acento, travessão) são corrigidos na fonte.
 - Edição inglesa (The Book of Symbols, PDF com texto, numeração impressa igual): usar para conferir legendas e leitura, nunca para citar.
+
+## Árvore mestre — Eixo XI (13/12/2026)
+- Acrescentado o EIXO XI — NATUREZA VIVA (11.1 Jardim/Temenos, 11.2 Plantas de Poder, 11.3 Flor e Fruto, 11.4 Animais-Guia), a pedido do usuário; pode ser revisto.
+- Livro dos Símbolos, Bloco 07: 11 trechos reclassificados (Jardim → 11.1; Cogumelo e Mandrágora → 11.2; cálice do lírio, lótus da lama e pêssego → 11.3). Não há mais SEM ENCAIXE nesse livro.
+- Ainda não reclassificados (as fontes estão nos Google Docs): Dicionário parte 1 — Trechos 1 abelha, 145 animais (11.4); 66 alho, 207 artemísia (11.2); 18 acanto, 116 amor-perfeito (11.3).
+- O app (`src/taxonomia.json`, branch do app) ainda não tem o Eixo XI. Não foi alterado: precisa de pedido do usuário.

@@ -1197,6 +1197,10 @@ C22 = '2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo'
 C101 = '10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital'
 C104 = '10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico'
 C53 = '5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal'
+C111 = '11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)'
+C112 = '11.2. Plantas de Poder: Visão, Veneno e Remédio'
+C113 = '11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade'
+C114 = '11.4. Animais-Guia e Bestiário Instintivo'
 C84 = '8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza'
 
 IMG_JARD = ('1. Artista de Kota, Rana Jagat Singh II entronado num jardim, ca. 1750-1800 [fora do acervo]; '
@@ -1224,20 +1228,20 @@ IMG_COGU = 'Pedra-cogumelo cerimonial, El Salvador [fora do acervo]'
 IMG_MAND = 'Theatrum Sanitatis, arrancar da mandrágora, finais do séc. XIV [fora do acervo]'
 
 B7 = [
- T('JARDIM', 'p. 146', 'Jardins murados e secretos', 'explicação', C74,
+ T('JARDIM', 'p. 146', 'Jardins murados e secretos', 'explicação', C111,
    'O jardim como espaço delimitado e oculto, fora do tempo e da desordem.',
    'jardim, recinto, temenos, jardim secreto, delimitação; Monet, O Jardim do Artista em Giverny',
    'Em muitas linguagens, a palavra para jardim significa delimitação, lembrando os jardins murados, os jardins secretos ou os jardins mitológicos – mundos escondidos e sobrenaturais que transcendem o tempo e a desordem.',
    img=IMG_JARD),
- T('JARDIM', 'p. 146', 'O paraíso, mandala da vida', 'explicação', C76,
+ T('JARDIM', 'p. 146', 'O paraíso, mandala da vida', 'explicação', C111,
    'O paraíso imaginado como início e fim, matriz original e mandala.',
    'paraíso, jardim do Éden, mandala, águas vivas; Rubens, O Jardim do Éden e a Queda do Homem; Burne-Jones, Garden Hesperides',
    'O paraíso é um lugar que se imagina como nosso início e nosso fim, a matriz original e a mandala da vida, alimentado por fontes subterrâneas de águas vivas.'),
- T('JARDIM', 'p. 146', 'Rodear o muro do jardim', 'explicação', C76,
+ T('JARDIM', 'p. 146', 'Rodear o muro do jardim', 'explicação', C111,
    'Na individuação, como nos sonhos, circula-se em volta do jardim antes de achar a entrada.',
    'jardim, individuação, circumambulação, centro, porta secreta, sonho',
    'Como nos processos de individuação rodeamos repetidamente os aspectos mais acessíveis da personalidade, apenas gradualmente movimentando-nos para mais perto do centro, também nos sonhos ou nos mitos podemos ter de andar à volta do muro exterior do jardim, muitas vezes antes de nos ser revelada a entrada para o seu interior.'),
- T('JARDIM', 'p. 146', 'O jardim como espaço sagrado', 'explicação', C93,
+ T('JARDIM', 'p. 146', 'O jardim como espaço sagrado', 'explicação', C111,
    'O jardim une o self consciente à sua origem inconsciente.',
    'jardim, espaço sagrado, self, inconsciente, unificação',
    'Em quase todas as culturas e religiões, o jardim representa um espaço sagrado, uma unificação do self consciente com a sua origem inconsciente.',
@@ -1290,7 +1294,7 @@ B7 = [
    'O lírio das Anunciações exprime receptividade ao outro, sem desejo pessoal.',
    'lírio, Anunciação, Virgem Maria, receptividade, pureza; Rossetti, Ecce Ancilla Domini; Botticelli, A Anunciação; Leonardo, A Anunciação',
    'O lírio representado em muitas imagens da Anunciação evoca uma atitude receptiva ao «outro», não contaminada por meros desejos ou aspirações pessoais (Edinger, 26ss).'),
- T('LÍRIO', 'p. 156', 'O cálice: vaso do divino', 'explicação', C91,
+ T('LÍRIO', 'p. 156', 'O cálice: vaso do divino', 'explicação', C113,
    'O cálice do lírio e do lótus como vaso em que nasce o divino.',
    'lírio, lótus, cálice, vaso, centro, coração, nascimento do divino',
    'O cálice do lírio é bastante característico; por conseguinte, o lótus encarnou a manifestação, o centro, o coração ou o vaso espiritual em cujo interior nasce o divino.'),
@@ -1304,7 +1308,7 @@ B7 = [
    'lótus, Egipto, águas primordiais, Ré, criança divina, ventre da deusa; Monet, Nenúfares',
    'Na mitologia egípcia, um lótus emerge das águas escuras do mar primordial como emblema do espírito da vida, luminoso e perfumado, revelando, às vezes como criança divina, o deus-solar Ré; na forma do belo lótus azul do vale do Nilo, é consagrado à deusa, o ventre do qual nasce a vida dourada.',
    img=IMG_LOTUS),
- T('LÓTUS', 'p. 158', 'Nascido da lama', 'explicação', C45,
+ T('LÓTUS', 'p. 158', 'Nascido da lama', 'explicação', C113,
    'O lótus enraizado na lama abre-se à luz: toda a vida nasce do que se decompõe.',
    'lótus, pankaja, lama, luz, matéria e espírito, transformação',
    '«Nascido da lama» (pankaja) é um termo poético do sânscrito para o lótus indiano. Como imagem poética e ícone, o lótus evoca a constatação de que toda a vida, enraizada na lama e alimentada por matéria decomposta, crescendo num meio fluido e sempre em mudança abre-se radiosa ao espaço e à luz.'),
@@ -1396,7 +1400,7 @@ B7 = [
    'Mitos chineses do renascimento: uma gruta que dá acesso a um mundo para lá da morte.',
    'pêssego, renascimento, gruta, além, Momotaro',
    'A evocação que o pêssego faz do renascimento da vida funde-se poeticamente em dois mitos chineses. Num deles, a Fonte das Flores de Pessegueiro, surgindo das profundezas de uma gruta, dá acesso a um mundo feliz para lá da vida mortal (Eberhard, 228).'),
- T('PÊSSEGO', 'p. 172', 'O sabor do paraíso no presente', 'explicação', C104,
+ T('PÊSSEGO', 'p. 172', 'O sabor do paraíso no presente', 'explicação', C113,
    'Morder um pêssego entrega-nos ao presente, sem precisar de eternidade.',
    'pêssego, sensualidade, presente, paraíso',
    'Assim que esmagamos a superfície aveludada e somos inundados pelo abundante sabor do pêssego, somos entregues ao presente com o nosso próprio doce sabor do paraíso.'),
@@ -1436,7 +1440,7 @@ B7 = [
    'romã, Grande Deusa, inconsciente, self, sementes',
    'Como oferta votiva à faceta subterrânea da Grande Deusa em particular, a romã sugere, num sentido psicológico, as profundidades amargas e as forças majestosas do inconsciente, que se encontram nos logros das assustadoras e férteis sementes do self.',
    uso='base'),
- T('COGUMELO', 'p. 178', 'Demoníacos ou divinos', 'explicação', 'SEM ENCAIXE (planta mágica e visionária, sem ramo próprio na árvore)',
+ T('COGUMELO', 'p. 178', 'Demoníacos ou divinos', 'explicação', C112,
    'Os cogumelos foram vistos como mágicos, demoníacos ou divinos.',
    'cogumelo, magia, visões, veneno',
    'Pouco admira que estas pequenas plantas, as maiores do grupo dos fungos, tenham sido (e ainda sejam, nalguns lugares) vistas como mágicas – demoníacas ou divinas.',
@@ -1445,7 +1449,7 @@ B7 = [
    'Alice cresce e encolhe com o cogumelo, como nas alucinações.',
    'cogumelo, Alice no País das Maravilhas, lagarta, alucinação, percepção [fora do acervo]',
    'Alice ficou mais alta quando deu uma pequena dentada num pedaço de um dos lados do cogumelo e mais baixa quando provou o outro lado – experiências que estão de acordo com o que sabemos actualmente sobre as alucinações induzidas por cogumelos, em que se altera a nossa percepção sobre o tamanho do corpo.'),
- T('COGUMELO', 'p. 178', 'O que já prolifera no invisível', 'explicação', 'SEM ENCAIXE (manifestação inesperada do inconsciente vegetativo, sem ramo próprio)',
+ T('COGUMELO', 'p. 178', 'O que já prolifera no invisível', 'explicação', C112,
    'O cogumelo evoca manifestações inesperadas do que cresce no invisível.',
    'cogumelo, inconsciente, manifestação, veneno, encantamento',
    'Simbolicamente, o cogumelo evoca manifestações inesperadas daquilo que já está a proliferar em dimensões vegetativas invisíveis. Quanto à vida consciente, os «cogumelos» podem encantar, expandir, alterar, alimentar mas também envenenar.',
@@ -1459,7 +1463,7 @@ B7 = [
    'mandrágora, fertilidade, Raquel, Circe, afrodisíaco',
    'Não é de estranhar que a mandrágora tenha sido associada à fertilidade desde os primeiros tempos',
    img=IMG_MAND),
- T('MANDRÁGORA', 'p. 180', 'Os homúnculos', 'explicação', C84,
+ T('MANDRÁGORA', 'p. 180', 'Os homúnculos', 'explicação', C112,
    'Na Alemanha medieval, a raiz era esculpida em homúnculos.',
    'mandrágora, homúnculo, raiz, magia',
    'Na Alemanha medieval, a raiz era esculpida na forma de homúnculos preciosos com propriedades misteriosas.'),
@@ -1468,7 +1472,7 @@ B7 = [
    'mandrágora, inconsciente, escuridão, sacrifício, cão negro; Edinger',
    'Poderia entender-se esta fórmula como significando que são necessárias ferozes energias negras para extrair o conteúdo mágico das profundezas inconscientes e que elas apenas conseguem fazer o seu trabalho na escuridão e não em qualquer estado de espírito. No entanto, essas energias têm de ser sacrificadas assim que o trabalho estiver feito para que não tomem o lugar da vida consciente (Edinger, 117ss).',
    uso='base'),
- T('MANDRÁGORA', 'p. 180', 'Ambígua: dá a vida e traz a morte', 'explicação', C41,
+ T('MANDRÁGORA', 'p. 180', 'Ambígua: dá a vida e traz a morte', 'explicação', C112,
    'A mandrágora cura e envenena; não se pode temer a escuridão.',
    'mandrágora, ambiguidade, Hécate, inconsciente, sexualidade, escuridão',
    'Diferentes épocas representaram estas forças de diferentes modos: como a sinistra Hécate dos gregos, como os demónios do mundo muçulmano, como o imprevisível inconsciente da moderna psicologia do profundo (Edinger, Whitmont), como o misterioso mundo, sombrio e luminoso, da sexualidade. Para conhecer estes poderes temos de ser sensatos e lúcidos. E não podemos temer a escuridão.'),

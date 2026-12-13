@@ -2200,7 +2200,7 @@ Total acumulado (O Livro dos Símbolos): 291 trechos
 Trecho 236 — Jardins murados e secretos
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
 Tipo: explicação
-Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+Classificação Taxonômica: 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 Âncora editorial (Ateliê Psi): O jardim como espaço delimitado e oculto, fora do tempo e da desordem.
 Uso: legenda
 Cruzamentos: jardim, recinto, temenos, jardim secreto, delimitação; Monet, O Jardim do Artista em Giverny
@@ -2210,7 +2210,7 @@ Citação completa: "Em muitas linguagens, a palavra para jardim significa delim
 Trecho 237 — O paraíso, mandala da vida
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
 Tipo: explicação
-Classificação Taxonômica: 7.6. Mandalas e Simetria Circular Sagrada
+Classificação Taxonômica: 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 Âncora editorial (Ateliê Psi): O paraíso imaginado como início e fim, matriz original e mandala.
 Uso: legenda
 Cruzamentos: paraíso, jardim do Éden, mandala, águas vivas; Rubens, O Jardim do Éden e a Queda do Homem; Burne-Jones, Garden Hesperides
@@ -2219,7 +2219,7 @@ Citação completa: "O paraíso é um lugar que se imagina como nosso início e 
 Trecho 238 — Rodear o muro do jardim
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
 Tipo: explicação
-Classificação Taxonômica: 7.6. Mandalas e Simetria Circular Sagrada
+Classificação Taxonômica: 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 Âncora editorial (Ateliê Psi): Na individuação, como nos sonhos, circula-se em volta do jardim antes de achar a entrada.
 Uso: legenda
 Cruzamentos: jardim, individuação, circumambulação, centro, porta secreta, sonho
@@ -2228,7 +2228,7 @@ Citação completa: "Como nos processos de individuação rodeamos repetidamente
 Trecho 239 — O jardim como espaço sagrado
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
 Tipo: explicação
-Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+Classificação Taxonômica: 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 Âncora editorial (Ateliê Psi): O jardim une o self consciente à sua origem inconsciente.
 Uso: base
 Cruzamentos: jardim, espaço sagrado, self, inconsciente, unificação
@@ -2339,7 +2339,7 @@ Citação completa: "O lírio representado em muitas imagens da Anunciação evo
 Trecho 251 — O cálice: vaso do divino
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÍRIO (p. 156)
 Tipo: explicação
-Classificação Taxonômica: 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+Classificação Taxonômica: 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 Âncora editorial (Ateliê Psi): O cálice do lírio e do lótus como vaso em que nasce o divino.
 Uso: legenda
 Cruzamentos: lírio, lótus, cálice, vaso, centro, coração, nascimento do divino
@@ -2367,7 +2367,7 @@ Citação completa: "Na mitologia egípcia, um lótus emerge das águas escuras 
 Trecho 254 — Nascido da lama
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÓTUS (p. 158)
 Tipo: explicação
-Classificação Taxonômica: 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+Classificação Taxonômica: 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 Âncora editorial (Ateliê Psi): O lótus enraizado na lama abre-se à luz: toda a vida nasce do que se decompõe.
 Uso: legenda
 Cruzamentos: lótus, pankaja, lama, luz, matéria e espírito, transformação
@@ -2560,7 +2560,7 @@ Citação completa: "A evocação que o pêssego faz do renascimento da vida fun
 Trecho 275 — O sabor do paraíso no presente
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÊSSEGO (p. 172)
 Tipo: explicação
-Classificação Taxonômica: 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+Classificação Taxonômica: 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 Âncora editorial (Ateliê Psi): Morder um pêssego entrega-nos ao presente, sem precisar de eternidade.
 Uso: legenda
 Cruzamentos: pêssego, sensualidade, presente, paraíso
@@ -2643,7 +2643,7 @@ Citação completa: "Como oferta votiva à faceta subterrânea da Grande Deusa e
 Trecho 284 — Demoníacos ou divinos
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COGUMELO (p. 178)
 Tipo: explicação
-Classificação Taxonômica: SEM ENCAIXE (planta mágica e visionária, sem ramo próprio na árvore)
+Classificação Taxonômica: 11.2. Plantas de Poder: Visão, Veneno e Remédio
 Âncora editorial (Ateliê Psi): Os cogumelos foram vistos como mágicos, demoníacos ou divinos.
 Uso: legenda
 Cruzamentos: cogumelo, magia, visões, veneno
@@ -2662,7 +2662,7 @@ Citação completa: "Alice ficou mais alta quando deu uma pequena dentada num pe
 Trecho 286 — O que já prolifera no invisível
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COGUMELO (p. 178)
 Tipo: explicação
-Classificação Taxonômica: SEM ENCAIXE (manifestação inesperada do inconsciente vegetativo, sem ramo próprio)
+Classificação Taxonômica: 11.2. Plantas de Poder: Visão, Veneno e Remédio
 Âncora editorial (Ateliê Psi): O cogumelo evoca manifestações inesperadas do que cresce no invisível.
 Uso: base
 Cruzamentos: cogumelo, inconsciente, manifestação, veneno, encantamento
@@ -2690,7 +2690,7 @@ Citação completa: "Não é de estranhar que a mandrágora tenha sido associada
 Trecho 289 — Os homúnculos
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MANDRÁGORA (p. 180)
 Tipo: explicação
-Classificação Taxonômica: 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+Classificação Taxonômica: 11.2. Plantas de Poder: Visão, Veneno e Remédio
 Âncora editorial (Ateliê Psi): Na Alemanha medieval, a raiz era esculpida em homúnculos.
 Uso: legenda
 Cruzamentos: mandrágora, homúnculo, raiz, magia
@@ -2708,7 +2708,7 @@ Citação completa: "Poderia entender-se esta fórmula como significando que sã
 Trecho 291 — Ambígua: dá a vida e traz a morte
 Fonte: Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MANDRÁGORA (p. 180)
 Tipo: explicação
-Classificação Taxonômica: 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+Classificação Taxonômica: 11.2. Plantas de Poder: Visão, Veneno e Remédio
 Âncora editorial (Ateliê Psi): A mandrágora cura e envenena; não se pode temer a escuridão.
 Uso: legenda
 Cruzamentos: mandrágora, ambiguidade, Hécate, inconsciente, sexualidade, escuridão

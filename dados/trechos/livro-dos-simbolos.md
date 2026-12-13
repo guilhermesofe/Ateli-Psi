@@ -2921,7 +2921,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 236 — Jardins murados e secretos
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
-- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Classificação Taxonômica:** 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 - **Âncora editorial (Ateliê Psi):** O jardim como espaço delimitado e oculto, fora do tempo e da desordem.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -2934,7 +2934,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 237 — O paraíso, mandala da vida
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
-- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Classificação Taxonômica:** 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 - **Âncora editorial (Ateliê Psi):** O paraíso imaginado como início e fim, matriz original e mandala.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -2946,7 +2946,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 238 — Rodear o muro do jardim
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
-- **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
+- **Classificação Taxonômica:** 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 - **Âncora editorial (Ateliê Psi):** Na individuação, como nos sonhos, circula-se em volta do jardim antes de achar a entrada.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -2958,7 +2958,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 239 — O jardim como espaço sagrado
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JARDIM (p. 146)
-- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Classificação Taxonômica:** 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
 - **Âncora editorial (Ateliê Psi):** O jardim une o self consciente à sua origem inconsciente.
 - **Uso:** base
 - **Tipo:** explicação
@@ -3105,7 +3105,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 251 — O cálice: vaso do divino
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÍRIO (p. 156)
-- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** O cálice do lírio e do lótus como vaso em que nasce o divino.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -3142,7 +3142,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 254 — Nascido da lama
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÓTUS (p. 158)
-- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** O lótus enraizado na lama abre-se à luz: toda a vida nasce do que se decompõe.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -3398,7 +3398,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 275 — O sabor do paraíso no presente
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÊSSEGO (p. 172)
-- **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
+- **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** Morder um pêssego entrega-nos ao presente, sem precisar de eternidade.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -3508,7 +3508,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 284 — Demoníacos ou divinos
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COGUMELO (p. 178)
-- **Classificação Taxonômica:** SEM ENCAIXE (planta mágica e visionária, sem ramo próprio na árvore)
+- **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** Os cogumelos foram vistos como mágicos, demoníacos ou divinos.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -3533,7 +3533,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 286 — O que já prolifera no invisível
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COGUMELO (p. 178)
-- **Classificação Taxonômica:** SEM ENCAIXE (manifestação inesperada do inconsciente vegetativo, sem ramo próprio)
+- **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** O cogumelo evoca manifestações inesperadas do que cresce no invisível.
 - **Uso:** base
 - **Tipo:** explicação
@@ -3570,7 +3570,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 289 — Os homúnculos
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MANDRÁGORA (p. 180)
-- **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
+- **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** Na Alemanha medieval, a raiz era esculpida em homúnculos.
 - **Uso:** legenda
 - **Tipo:** explicação
@@ -3594,7 +3594,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 291 — Ambígua: dá a vida e traz a morte
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MANDRÁGORA (p. 180)
-- **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
+- **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** A mandrágora cura e envenena; não se pode temer a escuridão.
 - **Uso:** legenda
 - **Tipo:** explicação
