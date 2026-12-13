@@ -17,3 +17,6 @@ V.montagem = () => {
 };
 const _renderMenos = render;
 render = function (...a) { const r = _renderMenos.apply(this, a); document.body.classList.toggle('cam-gemini', P()?.caminho === 'gemini'); return r; };
+
+/* Montagem: sem "Como fica no feed" e sem "Diretor de arte" (o Feed já mostra a grade) */
+painelHarmonia = async () => {};

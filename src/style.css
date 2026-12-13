@@ -656,3 +656,31 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
 .tira.pan figure canvas{width:100%!important;height:auto!important;border-radius:0!important;cursor:grab;display:block}
 .tira.pan figure.forapan{margin:0 4px}.tira.pan figure.forapan canvas{cursor:pointer;outline:1px dashed var(--ouro)}
 #cv{touch-action:none}
+.harm-box,details.harmonia,[data-casa="diretor"]{display:none!important}
+/* Escrever: faixa única de sugestões */
+.edunico .edtt{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.edunico .sugfil{display:inline-flex;gap:4px;margin:0}
+.edunico .sugfil button{font-size:11px;padding:3px 9px}
+.edunico .sugfil button.on{background:var(--acc,#6b7cff);color:#fff;border-color:transparent}
+.edunico [data-edrola]{margin-left:auto}
+.edcard .edtipo,.lmcard .edtipo{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ouro);opacity:.85}
+.edcard[hidden]{display:none!important}
+.edunico .edfaixa>.edcard:nth-child(n+7){display:flex}
+.edunico .edfaixa>.edcard.alem{display:none}
+/* janela de sugestões da lâmina */
+.lmodal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9000;display:flex;align-items:flex-start;justify-content:center;padding:5vh 16px;overflow:auto}
+.lmcaixa{background:var(--pan,#1c1c20);border:1px solid var(--lin,#333);border-radius:12px;width:min(860px,100%);padding:16px 18px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lmtopo{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.lmtopo b{font-family:var(--serif,Georgia,serif);font-size:18px}
+.lmcaixa .lmatual{margin-top:10px}
+.lmcaixa .lmatual{width:100%}
+.lmctx{margin:2px 0 8px}
+.lmctx .chip.on{outline:1px solid var(--ouro)}
+.lmfil{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px}
+.lmfil button.on{background:var(--acc,#6b7cff);color:#fff;border-color:transparent}
+.lmlista{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;max-height:52vh;overflow:auto;padding-right:4px}
+.lmcard{background:var(--pan2,#232328);border:1px solid var(--lin,#333);border-radius:9px;padding:9px;display:flex;flex-direction:column;gap:6px}
+.lmcard p{margin:0;font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
+.lmcard .peq{font-size:11px}
+.lmcard .linha{margin-top:auto}
+.lmbot{margin-left:6px;font-size:11px;padding:2px 8px}
