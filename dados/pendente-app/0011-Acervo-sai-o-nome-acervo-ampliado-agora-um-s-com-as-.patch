@@ -1,0 +1,85 @@
+From c32456c3f1de02769af66a8df1f7779cad666a0c Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 15:28:41 +0000
+Subject: [PATCH] =?UTF-8?q?Acervo:=20sai=20o=20nome=20"acervo=20ampliado"?=
+ =?UTF-8?q?=20(agora=20=C3=A9=20um=20s=C3=B3,=20com=20as=20curadas)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ src/ampliado.js   | 6 +++---
+ src/fluxo.js      | 2 +-
+ src/relacoes.js   | 2 +-
+ src/simplifica.js | 2 +-
+ 4 files changed, 6 insertions(+), 6 deletions(-)
+
+diff --git a/src/ampliado.js b/src/ampliado.js
+index 0726a46..1beb3a7 100644
+--- a/src/ampliado.js
++++ b/src/ampliado.js
+@@ -75,7 +75,7 @@ function painelSeries() {
+         <select data-serie-tipo="${i}" style="width:auto">${Object.entries(SERIE_TIPOS).map(([k, t]) => `<option value="${k}" ${c.tipo === k ? 'selected' : ''}>${esc(t[0])}</option>`).join('')}</select>
+         ${vs ? `<select data-serie-valor="${i}" style="width:auto;max-width:220px">${vs.map(([k, n]) => `<option value="${esc(k)}" ${c.valor === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>`
+           : c.tipo === 'colagem' ? `<input type="color" data-serie-valor="${i}" value="${esc(c.valor || '#1f3a5f')}" style="width:44px;height:34px;padding:2px">`
+-          : c.tipo === 'fundo' ? `<span class="peq">${c.fundo ? `<span class="bolinha" style="background:${esc(c.fundo.bg)}"></span> ${esc(c.fundo.titulo)}` : 'Escolha uma obra no Acervo ampliado e toque em “Fundo para a série”.'}</span>`
++          : c.tipo === 'fundo' ? `<span class="peq">${c.fundo ? `<span class="bolinha" style="background:${esc(c.fundo.bg)}"></span> ${esc(c.fundo.titulo)}` : 'Escolha uma obra no Acervo e toque em “Fundo para a série”.'}</span>`
+           : c.tipo === 'formato' ? `<input data-serie-valor="${i}" value="${esc(c.valor || '')}" placeholder="Descreva o formato fixo" style="flex:1;width:auto">` : ''}
+         ${c.trava ? `<button class="mini sec" data-act="destravaSerie" data-i="${i}">Soltar estilo</button>` : ''}
+         <button class="mini sec" data-act="rmSerie" data-i="${i}" aria-label="Remover">×</button></div>`; }).join('')}</div>
+@@ -185,10 +185,10 @@ function vistaAmp() {
+     <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
+     <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
+     <div class="linha">${o.cur != null ? `<button class="mini pri" data-act="ficha" data-i="${o.cur}">Ver detalhes</button>` : `<button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>`}${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`;
+-  if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
++  if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo.' : 'Carregando o acervo…'}</p>`;
+   const l = filtraAmp(), n = 60 * ampPag;
+   const arts = [...new Set(AMP.map(o => o.artista))].sort();
+-  return `<div class="topo"><div><h1>Acervo ampliado</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
++  return `<div class="topo"><div><h1>Acervo</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
+   <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
+   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
+   ${!ampQ && !ampArt && !ampTema ? (() => { const G = new Map(); l.forEach(x => { const k = x[0].artista; if (!G.has(k)) G.set(k, []); G.get(k).push(x); }); const gs = [...G], ng = 12 * ampPag;
+diff --git a/src/fluxo.js b/src/fluxo.js
+index 79745df..b1f24ab 100644
+--- a/src/fluxo.js
++++ b/src/fluxo.js
+@@ -14,7 +14,7 @@ V.atelie = () => {
+     .replace(/<button class="pri" data-act="passo" data-v="publicar">Próximo: Publicar →<\/button>/, '<button class="pri" data-act="passo" data-v="montar">Próximo: Montar →</button>')
+     .replace(/<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">↻ Refazer<\/button>/, '<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">Refazer</button>');
+   if (at === 'arte') {
+-    const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo ampliado|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
++    const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo:|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
+     const soDirs = (x, prog) => x.replace(/<button class="dir[^"]*"[^>]*>[\s\S]*?<\/button>/g, bt => { const k = (bt.match(/data-pint="([^|"]*)/) || [])[1]; return (k === 'col' || k === 'man') === prog ? bt : ''; });
+     h = h.replace(/<section class="pan">[\s\S]*?<\/section>/g, x => {
+       if (cam === 'gemini' && ehObra(x)) return '';
+diff --git a/src/relacoes.js b/src/relacoes.js
+index 60686bd..32651e8 100644
+--- a/src/relacoes.js
++++ b/src/relacoes.js
+@@ -182,7 +182,7 @@ V.atelie = () => {
+   const L = leituraTexto(p);
+   h = h.replace(/<div class="obra ?( on|on)?"><b>([^<]*)<\/b>/g, (m, on, t) => { const i = OBRAS.findIndex(o => esc(o[0]) === t); if (i < 0) return m; const c = CUR[OBRAS[i][0]] || {}; const l = ligaObra('o' + i, OBRAS[i][0] + ' ' + OBRAS[i][5], [c.r, c.g, c.d].join(' '), c.pal, L); const q = porQueObra(l); return m + (q ? `<span class="peq" style="color:var(--ouro)">${esc(q)}</span>` : ''); });
+   const amp = obrasAmpDoTexto(p, 4);
+-  if (amp.length) h = h.replace('<section class="pan"><div class="passo"><i>4.</i>', `<section class="pan"><h3 style="margin-bottom:8px">Do acervo ampliado: obras cujos símbolos e cores falam do seu texto</h3><div class="obras">${amp.map(({ i, l }) => { const o = AMP[i]; return `<div class="obra"><b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}</span><span class="peq" style="color:var(--ouro)">${esc(porQueObra(l))}</span><div class="linha"><button class="mini" data-act="ampInsp" data-i="${i}">Usar esta obra</button><button class="mini sec" data-act="ampVer" data-i="${i}">Ver detalhes</button></div></div>`; }).join('')}</div></section><section class="pan"><div class="passo"><i>4.</i>`);
++  if (amp.length) h = h.replace('<section class="pan"><div class="passo"><i>4.</i>', `<section class="pan"><h3 style="margin-bottom:8px">Do acervo: obras cujos símbolos e cores falam do seu texto</h3><div class="obras">${amp.map(({ i, l }) => { const o = AMP[i]; return `<div class="obra"><b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}</span><span class="peq" style="color:var(--ouro)">${esc(porQueObra(l))}</span><div class="linha"><button class="mini" data-act="ampInsp" data-i="${i}">Usar esta obra</button><button class="mini sec" data-act="ampVer" data-i="${i}">Ver detalhes</button></div></div>`; }).join('')}</div></section><section class="pan"><div class="passo"><i>4.</i>`);
+   return h;
+ };
+ 
+diff --git a/src/simplifica.js b/src/simplifica.js
+index 39dd36c..5100c30 100644
+--- a/src/simplifica.js
++++ b/src/simplifica.js
+@@ -2,7 +2,7 @@
+    ajustes finos recolhidos e avisos só quando pedem ação. Carregado por último: reorganiza a tela montada pelos outros módulos. */
+ 
+ const PASSOS = [['escrever', 'Escrever'], ['arte', 'Arte'], ['publicar', 'Publicar']];
+-const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|Roteiro|Prompt pronto|Trazer a imagem|Enquadrar)/.test(h) || /Do acervo ampliado|Eixo arquetípico do texto/.test(h) ? 'arte' : /<h2>(Legenda|Dicas e ética)/.test(h) ? 'publicar' : 'escrever';
++const DO_PASSO = h => /<h2>(Direção artística|Obras de referência|Lâminas|Roteiro|Prompt pronto|Trazer a imagem|Enquadrar)/.test(h) || /Do acervo:|Eixo arquetípico do texto/.test(h) ? 'arte' : /<h2>(Legenda|Dicas e ética)/.test(h) ? 'publicar' : 'escrever';
+ 
+ function enxuga(s) {
+   return s
+-- 
+2.43.0
+
