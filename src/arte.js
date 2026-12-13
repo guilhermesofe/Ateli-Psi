@@ -58,7 +58,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-bord
 document.addEventListener('input', e => { if (!e.target.matches?.('[data-corborda]')) return; slotInfo(P(), mSlot).corBorda = e.target.value; save(); redesenhar(); });
 
 /* ---------- 3. a mesma lâmina em toda parte ---------- */
-const sigLam = (p, slot) => { const s = slotInfo(p, slot) || {}; return JSON.stringify([s.texto, s.rotulo, s.autor, s.casa, s.corCasa, s.fonte, s.obraI, s.quadro, s.layout, s.borda, s.corBorda, s.pb, p.casa, p.corCasa, p.obraFixa, p.base, p.corFundo]); };
+const sigLam = (p, slot) => { const s = slotInfo(p, slot) || {}; return JSON.stringify([s.texto, s.rotulo, s.autor, s.casa, s.corCasa, s.fonte, s.obraI, s.quadro, s.layout, s.borda, s.corBorda, s.pb, p.casa, p.corCasa, p.obraFixa, p.base, p.corFundo, p.carModo, p.panQ, p.slides.map(x => (x.fonte || '') + (x.obraI ?? '')).join(), p.slides.length]); };
 /* Ateliê → Montagem: a lâmina que ele está editando é a que a Montagem mostra */
 document.addEventListener('focusin', e => { const t = e.target.closest?.('.slide')?.querySelector('[data-sl]'); if (t && view === 'atelie') mSlot = +t.dataset.sl; });
 /* a prévia nunca mostra uma arte velha: se a lâmina mudou depois da edição, mostra a lâmina atual */

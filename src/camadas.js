@@ -162,3 +162,11 @@ document.addEventListener('click', e => {
    e a letra de máquina de escrever passa a ser uma fonte do texto, em qualquer modelo */
 if (!ED_FONTES.some(f => f[1] === 'Courier Prime')) ED_FONTES.push(['Máquina de escrever', 'Courier Prime', 400, false]);
 CASA_GRUPOS.forEach(g => { const i = g[1].indexOf('datilo'); if (i >= 0) g[1].splice(i, 1); });
+
+/* panorama contínuo: no editor da lâmina a obra vem travada (mover aqui quebraria a emenda com as vizinhas);
+   o enquadramento do panorama se ajusta arrastando a lâmina na Montagem ou na faixa da Arte */
+{ const _ab = abrirEditor; abrirEditor = async function (post, slot, ...r) { const out = await _ab.call(this, post, slot, ...r);
+  try { if (ED && typeof panAtivo === 'function' && panAtivo(post) && typeof slot === 'number' && naPanL(post.slides[slot])) {
+    const ob = ED.doc.camadas.find(c => c.t === 'img' && /^Obra/.test(c.nome)); if (ob && !ob.trav) { ob.trav = true; ob.nome = 'Obra (panorama)'; }
+    toast('Panorama contínuo: a obra está travada aqui. Para enquadrar, arraste a lâmina na Montagem; todas mudam juntas.'); painelEd(); } } catch (e) {}
+  return out; }; }

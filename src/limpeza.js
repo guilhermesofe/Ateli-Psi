@@ -50,7 +50,7 @@ const LIXO_SVG = '<svg class="ic-lixo" width="15" height="15" viewBox="0 0 24 24
 const LIXO_SO = ['[data-act="rmSerie"]', '[data-act="carTira"]', '[data-curtira]', '[data-ed="rmSel"]', '[data-ed="rmCam"]', '[data-edlam="del"]', '[data-act="jRmLivro"]', '[data-limp="uma"]', '[data-act="relEmoTira"]', '[data-act="temaTira"]', '[data-act="jTiraCit"]'].join(',');
 const LIXO_TXT = ['[data-act="rmSl"]', '[data-act="tiraImg"]', '[data-act="rDel"]', '[data-act="limparEx"]', '[data-act="fxExcluir"]', '[data-act="jRmCit"]', '[data-limp="orfas"]', '[data-limp="tudo"]', '[data-limp="post"]'].join(',');
 function poeLixeiras(raiz = document) {
-  raiz.querySelectorAll?.(LIXO_SO).forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1;
+  raiz.querySelectorAll?.(LIXO_SO).forEach(b => { if (b.dataset.lixo || /^[−-]$/.test(b.textContent.trim())) return; b.dataset.lixo = 1;
     const t = (b.textContent || '').trim(), sem = t.replace(/\s*[✕×🗑]\s*$/u, '').trim();
     if (sem && sem !== t) { b.textContent = sem; b.insertAdjacentHTML('beforeend', LIXO_SVG); b.classList.add('com-lixo'); return; }
     if (sem.length > 2) { b.insertAdjacentHTML('afterbegin', LIXO_SVG); b.classList.add('com-lixo'); return; }

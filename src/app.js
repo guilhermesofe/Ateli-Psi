@@ -303,13 +303,15 @@ async function imagemDaLamina(post, slot) {
   if (typeof slot !== 'number' || !unica(post)) return getImg(`img:${post.id}:${slot}`);
   if (seq(post)) { const o = await getImg(`img:${post.id}:${slot}`); if (o || slot === 0) return o; }
   const m = (await getImg(`img:${post.id}:0`)) || (await getImg(`img:${post.id}:obra`)); /* a obra escolhida também é a imagem do panorama */ if (!m) return null;
-  const n = post.slides.length, s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama';
+  /* o panorama atravessa só as lâminas que usam a obra principal; uma lâmina com outra obra, detalhe, cor ou imagem própria fica fora e o panorama continua nas outras */
+  const naPan = x => !x?.fonte && (x?.obraI ?? '') === '', pan = post.slides.map((x, i) => naPan(x) ? i : -1).filter(i => i >= 0);
+  const n = Math.max(1, pan.length), s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama', pos = pan.indexOf(slot);
   const W = m.width, H = m.height, ar = 1080 / 1350; let sx, sy, sw, sh;
-  if (modo === 'panorama' && !q.modo) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */
+  if (modo === 'panorama' && !q.modo && pos >= 0) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */
     const pq = post.panQ || {}, R0 = Math.min(W, H * ar * n), z = pq.z || 1, Rw = R0 / z, Rh = Rw / (ar * n);
     let cx = (pq.x ?? .5) * W, cy = (pq.y ?? .5) * H;
     cx = Rw <= W ? Math.max(Rw / 2, Math.min(W - Rw / 2, cx)) : W / 2; cy = Rh <= H ? Math.max(Rh / 2, Math.min(H - Rh / 2, cy)) : H / 2;
-    sw = Rw / n; sh = Rh; sx = cx - Rw / 2 + slot * sw; sy = cy - Rh / 2;
+    sw = Rw / n; sh = Rh; sx = cx - Rw / 2 + pos * sw; sy = cy - Rh / 2;
     if (sx < -0.01 || sy < -0.01 || sx + sw > W + 0.01 || sy + sh > H + 0.01) { /* afastado além da obra: completa com a cor de fundo */
       const k = Math.min(1, 1600 / sh), c = document.createElement('canvas'); c.width = Math.round(sw * k); c.height = Math.round(sh * k); const x = c.getContext('2d');
       x.fillStyle = post.corFundo || post.pal?.[0] || '#1c1a18'; x.fillRect(0, 0, c.width, c.height); x.drawImage(m, -sx * k, -sy * k, W * k, H * k); return c; } }
@@ -661,8 +663,8 @@ const ANO_PD = new Date().getFullYear() - 71;
 
 /* ============ imagens reais das obras do acervo curado (Wikimedia Commons) ============ */
 async function imagemObra(o) {
-  const ck = 'wm:' + o[0]; const c = await kvGet(ck); if (c) return c;
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=1&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url&iiurlwidth=1200`;
+  const ck = 'wm3:' + o[0]; const c = await kvGet(ck); if (c) return c;
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=1&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url|size&iiurlwidth=3840`;
   const j = await (await fetch(u)).json();
   const pg = Object.values(j.query?.pages || {})[0]; const url = pg?.imageinfo?.[0]?.thumburl || pg?.imageinfo?.[0]?.url;
   if (!url || !/^https:\/\//.test(url)) throw new Error('sem imagem');

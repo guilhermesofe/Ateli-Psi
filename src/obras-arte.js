@@ -44,11 +44,37 @@ function juntaObras() {
   [...sec.children].forEach(c => { if (c !== h2 && c !== refadd) c.remove(); });
   sAcervo?.remove(); sEixo?.remove();
   h2.insertAdjacentHTML('afterend', `<p class="peq mut" style="margin:-4px 0 10px">A principal vira a imagem do post. As referências ficam guardadas para usar em outras lâminas.</p>
-    <span class="rot">No post</span>${uso.length ? `<div class="obras oa-uso">${uso.map(k => oaCard(k, '', p)).join('')}</div>` : '<p class="peq mut" style="margin:4px 0 12px">Nenhuma obra ainda: escolha uma das sugestões abaixo.</p>'}
+    <span class="rot">No post</span>${uso.length ? `<div class="obras oa-uso oa-sug">${uso.map(k => oaCard(k, '', p)).join('')}</div>` : '<p class="peq mut" style="margin:4px 0 12px">Nenhuma obra ainda: escolha uma das sugestões abaixo.</p>'}
     <span class="rot">Sugestões para o seu texto</span>
-    ${sug.length ? `<div class="obras oa-sug${oaTodos ? ' todos' : ''}">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div>${sug.length > OA_MAX ? `<button class="mini sec" data-oamais style="margin:6px 0 12px">${oaTodos ? 'Ver menos' : `Ver mais (${sug.length - OA_MAX})`}</button>` : ''}`
+    ${sug.length ? `<div class="oa-fila"><button class="oa-seta e" data-oaseta="-1" aria-label="Anteriores">‹</button><div class="obras oa-sug">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div><button class="oa-seta d" data-oaseta="1" aria-label="Próximas">›</button></div>`
       : '<p class="peq mut">Escreva a legenda para receber sugestões.</p>'}`);
   if (refadd) { refadd.querySelectorAll(':scope > p, :scope > .obras').forEach(x => x.remove()); [...refadd.querySelectorAll(':scope > .rot')].filter(x => !/Adicionar outra/.test(x.textContent)).forEach(x => x.remove()); }
 }
 document.addEventListener('click', e => { if (!e.target.closest('[data-oamais]')) return; oaTodos = !oaTodos; render(); });
 { const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => { if (view === 'atelie') juntaObras(); }); return r; }; }
+
+/* fileira de obras: arrastar com o mouse (como nos catálogos de filmes) e setas nas pontas */
+{ let arr = null;
+  document.addEventListener('pointerdown', e => { const f = e.target.closest('.oa-sug'); if (!f || e.button !== 0 || e.target.closest('button,a,input,select')) return;
+    arr = { f, x: e.clientX, s: f.scrollLeft, mov: false }; });
+  document.addEventListener('pointermove', e => { if (!arr) return; const dx = e.clientX - arr.x; if (Math.abs(dx) > 5) { arr.mov = true; arr.f.classList.add('arrastando'); } if (arr.mov) arr.f.scrollLeft = arr.s - dx; });
+  document.addEventListener('pointerup', () => { if (!arr) return; const a = arr; arr = null; a.f.classList.remove('arrastando'); if (a.mov) { const bloq = ev => { ev.stopPropagation(); ev.preventDefault(); }; window.addEventListener('click', bloq, { capture: true, once: true }); setTimeout(() => window.removeEventListener('click', bloq, true), 50); } });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-oaseta]'); if (!b) return; const f = b.parentElement.querySelector('.oa-sug'); f?.scrollBy({ left: +b.dataset.oaseta * f.clientWidth * .8, behavior: 'smooth' }); });
+  document.addEventListener('dragstart', e => { if (e.target.closest?.('.oa-sug')) e.preventDefault(); }); }
+/* setas só aparecem (e só pegam o clique) quando há o que rolar para aquele lado */
+function oaSetas() { document.querySelectorAll('.oa-fila').forEach(fl => { const f = fl.querySelector('.oa-sug'); if (!f) return;
+  fl.querySelector('.oa-seta.e')?.classList.toggle('ativa', f.scrollLeft > 4); fl.querySelector('.oa-seta.d')?.classList.toggle('ativa', f.scrollLeft + f.clientWidth < f.scrollWidth - 4); }); }
+document.addEventListener('scroll', e => { if (e.target.classList?.contains('oa-sug')) oaSetas(); }, true);
+{ const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => setTimeout(oaSetas, 50)); return r; }; }
+
+/* panorama com muitas lâminas: avisa quando cada lâmina fica com pouca resolução da obra */
+async function avisoPanorama() {
+  const p = P(), box = document.querySelector('.panq'); if (!p || !box || view !== 'atelie') return;
+  document.querySelector('.aviso-pan')?.remove();
+  const m = (await getImg(`img:${p.id}:0`)) || (await getImg(`img:${p.id}:obra`)); if (!m) return;
+  const n = p.slides.filter(x => !x.fonte && (x.obraI ?? '') === '').length; if (n < 2) return;
+  const z = p.panQ?.z || 1, w = Math.round(Math.min(m.width, m.height * .8 * n) / z / n);
+  if (w >= 900) return;
+  box.insertAdjacentHTML('afterend', `<p class="peq aviso-pan" style="color:var(--ouro);margin:-4px 0 10px">Atenção: com ${n} lâminas no panorama, cada uma recebe só ${w} px da obra (o Instagram usa 1080). Pode ficar borrado: use menos lâminas, menos aproximação ou uma obra mais larga.</p>`);
+}
+{ const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => setTimeout(avisoPanorama, 60)); return r; }; }

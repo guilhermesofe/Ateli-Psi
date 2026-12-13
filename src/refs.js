@@ -22,7 +22,12 @@ function tiraRef(p, k) {
   for (const s of p.slides || []) if (s.fonte === 'outra' && String(s.obraI) === (k[0] === 'a' ? k : String(i))) { delete s.fonte; delete s.obraI; }
   p.legenda = gerarLegenda(p); save();
 }
-const blobRef = k => { const i = +k.slice(1); return baixarBlob(k[0] === 'c' ? imagemObra(OBRAS[i]) : urlCommons(AMP[i], 1280)); };
+/* a obra vem grande (até 3840 px), para o panorama e as aproximações não ficarem borrados;
+   se o original for menor, o Commons recusa o tamanho e a próxima medida entra */
+const blobRef = async k => { const i = +k.slice(1);
+  if (k[0] === 'c') return baixarBlob(await imagemObra(OBRAS[i]));
+  const o = AMP[i], us = [...new Set([3840, 2560, 1920, 1280].map(w => urlCommons(o, w)).filter(Boolean))];
+  let err; for (const u of us) { try { const b = await baixarBlob(u); if (b && b.size > 2000) return b; } catch (e) { err = e; } } throw err || new Error('sem imagem'); };
 async function principal(p, k) {
   addRef(p, k); toast('Baixando a obra…');
   try { const bl = await blobRef(k); await setImg(`img:${p.id}:obra`, bl); await setImg(`img:${p.id}:0`, bl);
