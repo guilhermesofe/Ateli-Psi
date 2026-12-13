@@ -34,3 +34,29 @@ document.addEventListener('click', e => {
   if (!e.target.closest('[data-act="fxExcluir"]')) return; const id = String(P()?.id || '');
   setTimeout(async () => { if (id && !S.posts.some(p => String(p.id) === id)) _apaga((await kvKeys()).filter(k => _imgPost(k) === id)); }, 400);
 }, true);
+/* lixeirinha ao lado do cartão do post: exclui aqui mesmo, depois de confirmar */
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-act="postExclui"]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
+  const p = P(); if (!p) return; const nome = (frase1(p) || 'este post').slice(0, 60);
+  if (!confirm(`Excluir o post “${nome}”?\n\nO texto, a arte e as imagens dele serão apagados. Isso não pode ser desfeito.`)) return;
+  const i = S.posts.findIndex(x => x.id === p.id); S.posts.splice(i, 1);
+  S.atual = (S.posts[i] || S.posts[i - 1] || {}).id; save();
+  _apaga((await kvKeys()).filter(k => _imgPost(k) === String(p.id)).concat((await kvKeys()).filter(k => String(k).startsWith(`arte:${p.id}:`))));
+  toast('Post excluído'); render();
+}, true);
+
+// Todo botão de exclusão usa o mesmo ícone de lixeira
+const LIXO_SVG = '<svg class="ic-lixo" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></svg>';
+const LIXO_SO = ['[data-act="rmSerie"]', '[data-act="carTira"]', '[data-curtira]', '[data-ed="rmSel"]', '[data-ed="rmCam"]', '[data-edlam="del"]', '[data-act="jRmLivro"]', '[data-limp="uma"]', '[data-act="relEmoTira"]', '[data-act="temaTira"]', '[data-act="jTiraCit"]'].join(',');
+const LIXO_TXT = ['[data-act="rmSl"]', '[data-act="tiraImg"]', '[data-act="rDel"]', '[data-act="limparEx"]', '[data-act="fxExcluir"]', '[data-act="jRmCit"]', '[data-limp="orfas"]', '[data-limp="tudo"]', '[data-limp="post"]'].join(',');
+function poeLixeiras(raiz = document) {
+  raiz.querySelectorAll?.(LIXO_SO).forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1;
+    const t = (b.textContent || '').trim(), sem = t.replace(/\s*[✕×🗑]\s*$/u, '').trim();
+    if (sem && sem !== t) { b.textContent = sem; b.insertAdjacentHTML('beforeend', LIXO_SVG); b.classList.add('com-lixo'); return; }
+    if (sem.length > 2) { b.insertAdjacentHTML('afterbegin', LIXO_SVG); b.classList.add('com-lixo'); return; }
+    if (!b.title) b.title = b.getAttribute('aria-label') || 'Excluir'; b.innerHTML = LIXO_SVG; b.classList.add('so-lixo'); });
+  raiz.querySelectorAll?.(LIXO_TXT).forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1; b.insertAdjacentHTML('afterbegin', LIXO_SVG); b.classList.add('com-lixo'); });
+  raiz.querySelectorAll?.('[data-ed="usaSel"][data-v="apagar"] b').forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1; b.innerHTML = LIXO_SVG + ' ' + b.textContent.replace(/^⌫\s*/, ''); });
+}
+new MutationObserver(() => poeLixeiras()).observe(document.documentElement, { childList: true, subtree: true });
+poeLixeiras();

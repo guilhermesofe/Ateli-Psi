@@ -7,7 +7,7 @@ function curSecao(h, rot, fn) { return h.replace(new RegExp(`(<span class="rot">
 const _atelieCur = V.atelie;
 V.atelie = () => {
   let h = _atelieCur(); const p = P(); if (!p || (p.passo && p.passo !== 'escrever')) return h; const C = curDe(p);
-  h = h.replace(/<details class="relbox">\s*<summary>[\s\S]*?<\/summary>/, '<section class="pan relbox curbox"><h3 style="margin-bottom:6px">Curadoria do post <span class="peq mut" style="font-weight:400">tudo o que entrou na leitura do texto: tire (✕) ou acrescente (+)</span></h3>');
+  h = h.replace(/<details class="relbox">\s*<summary>[\s\S]*?<\/summary>/, '<section class="pan relbox curbox"><h3 style="margin-bottom:6px">Curadoria do post <span class="peq mut" style="font-weight:400">tudo o que entrou na leitura do texto: tire (lixeira) ou acrescente (+)</span></h3>');
   /* o que se repete ou complica sai */
   h = h.replace(/<div><span class="rot">O que as cores exprimem<\/span>[\s\S]*?Usar esta paleta no post<\/button><\/div>/, '')
     .replace(/<div><span class="rot">Para ler<\/span>[\s\S]*?<\/div>/, '')

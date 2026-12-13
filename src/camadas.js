@@ -59,13 +59,22 @@ const _baseLamCam = baseDaLamina;
 baseDaLamina = async function (post, slot) {
   const m = casaModelo(post, slot) ?? '';
   if (SIMPLES.has(m) && post.base !== 'col') { try { const d = await docSimples(post, slot, m); if (d) return d; } catch (e) { console.warn(e); } }
-  const d = await _baseLamCam(post, slot), si = slotInfo(post, slot) || {};
+  /* sem texto, alguns modelos (mosaico) mudam o arranjo: então a base é montada com o arranjo do texto */
+  let sem = null, vaz = null, mk = null, mudaArranjo = false;
+  try { sem = await semTextoNenhum(post, slot); vaz = await variante(post, slot, s => { s.texto = ''; s.rotulo = ''; s.autor = ''; }); mk = mascara(sem, vaz, 30);
+    let n = 0; for (let i = 0; i < mk.length; i += 7) if (mk[i]) n++; mudaArranjo = n / (mk.length / 7) > .25; } catch (e) { console.warn(e); }
+  let d;
+  if (mudaArranjo) { const _v = variante, P0 = CanvasRenderingContext2D.prototype, ft = P0.fillText;
+    variante = async (p, sl, mudar) => { const t = { texto: 'a', rotulo: 'a', autor: 'a' }; mudar(t); if (t.texto || t.rotulo || t.autor) return _v(p, sl, mudar);
+      P0.fillText = function () {}; try { return await _v(p, sl, () => {}); } finally { P0.fillText = ft; } };
+    try { d = await _baseLamCam(post, slot); } finally { variante = _v; } }
+  else d = await _baseLamCam(post, slot);
+  const si = slotInfo(post, slot) || {};
   const ehTx = c => c.t === 'img' && /^(Rótulo|Texto( \d+)?|Autor)$/.test(c.nome);
   let calls = []; try { calls = await capturaTextos(post, slot); } catch (e) { console.warn(e); }
   if (!calls.length) return d;
   /* placas, faixas e véus que só aparecem junto do texto: uma camada própria */
-  try { const sem = await semTextoNenhum(post, slot), vaz = await variante(post, slot, s => { s.texto = ''; s.rotulo = ''; s.autor = ''; });
-    const el = recortaMasc(sem, mascara(sem, vaz, 30), 'Elementos do texto'); if (el) { el.base = true; d.camadas.splice(d.camadas.findIndex(ehTx) >= 0 ? d.camadas.findIndex(ehTx) : d.camadas.length, 0, el); } } catch (e) { console.warn(e); }
+  if (sem && !mudaArranjo) try { const el = recortaMasc(sem, mk, 'Elementos do texto'); if (el) { el.base = true; d.camadas.splice(d.camadas.findIndex(ehTx) >= 0 ? d.camadas.findIndex(ehTx) : d.camadas.length, 0, el); } } catch (e) { console.warn(e); }
   d.camadas = d.camadas.filter(c => !ehTx(c)).concat(blocosDeTexto(calls, si));
   return d;
 };
@@ -112,3 +121,39 @@ document.addEventListener('pointerdown', e => { if (e.target.id === 'edSobre') _
 /* o editor abre sem nada selecionado (nada de barrinha no meio da arte) */
 const _abrirEdSel = abrirEditor;
 abrirEditor = async function (...a) { const r = await _abrirEdSel.apply(this, a); if (ED) { ED.sel = -1; try { painelEd(); desenhaSobre(); } catch (e) {} } return r; };
+
+/* ===== montagem passo a passo: o modelo começa pela camada de trás; as outras entram uma de cada vez ===== */
+const ATRAS = new Set(['Fundo', 'Fundo (faixa)', 'Obra']);
+const nomePasso = c => c.t === 'txt' ? (c.nome === 'Texto' ? 'Texto: “' + (c.texto || '').slice(0, 28) + ((c.texto || '').length > 28 ? '…”' : '”') : (c.nome === 'Rótulo' ? 'Rótulo (palavra-tema acima do texto): ' : c.nome === 'Autor' ? 'Autor: ' : '') + (c.texto || c.nome).slice(0, 30)) : c.t === 'forma' ? (c.nome === 'Cartão' ? 'Retângulo (cartão)' : c.nome) : c.nome;
+const _abrirEdPasso = abrirEditor;
+abrirEditor = async function (post, slot) {
+  const r = await _abrirEdPasso.apply(this, arguments);
+  if (!ED || (post.editadas || []).includes(String(slot)) || ED.doc.passos) return r;
+  const L = ED.doc.camadas, k = L.findIndex(c => !ATRAS.has(c.nome)); /* as de trás: tudo até a primeira que não é fundo/obra */
+  const atras = k < 0 ? L : L.slice(0, Math.max(1, k)), resto = k < 0 ? [] : L.slice(Math.max(1, k));
+  if (!resto.length) return r;
+  ED.doc.camadas = atras; ED.doc.passos = resto.map(c => ({ c, feito: false })); ED.doc.passoBase = atras.map(c => c.nome);
+  ED.sel = -1; edHist(); desenhaEd(); painelEd(); return r;
+};
+function blocoPassos() {
+  const P0 = ED?.doc.passos; if (!P0?.length) return '';
+  const falta = P0.filter(x => !x.feito).length;
+  return `<div class="edpassos2"><b>Montar passo a passo</b><p class="edsub">Começa pela camada de trás. Acrescente as outras na ordem, só as que quiser.</p>
+    <ol><li class="feito"><span>${esc((ED.doc.passoBase || []).join(' + ') || 'Fundo')}</span><i>✓ na arte</i></li>
+    ${P0.map((x, i) => `<li class="${x.feito ? 'feito' : ''}"><span>${esc(nomePasso(x.c))}</span>${x.feito ? '<i>✓ na arte</i>' : `<button class="mini" data-passo="${i}">+ acrescentar</button>`}</li>`).join('')}</ol>
+    ${falta ? `<div class="edlinha"><button data-passo="todos">+ Acrescentar todas (${falta})</button></div>` : '<p class="edsub">Todas as camadas do modelo estão na arte.</p>'}</div>`;
+}
+const _painelEdPasso = painelEd;
+painelEd = function () { _painelEdPasso(); const el = $('#edPainel'); if (!el || !ED?.doc.passos?.length || ED.sel >= 0 || ED.aba !== 'mover') return;
+  const h3 = [...el.querySelectorAll('h3')].find(x => /Montar a arte/.test(x.textContent)); el.querySelector('.edpassos')?.remove();
+  (h3 || el.firstElementChild || el).insertAdjacentHTML(h3 ? 'afterend' : 'beforebegin', blocoPassos()); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-passo]'); if (!b || !ED?.doc.passos) return; e.stopPropagation();
+  const add = x => { if (x.feito) return; x.feito = true; ED.doc.camadas.push(x.c); };
+  if (b.dataset.passo === 'todos') ED.doc.passos.forEach(add); else add(ED.doc.passos[+b.dataset.passo]);
+  ED.sel = b.dataset.passo === 'todos' ? -1 : ED.doc.camadas.length - 1; edHist(); edMudou(true);
+}, true);
+
+// Fechar o editor logo após uma mudança não pode deixar o histórico pendente
+{ const _h = edHist; edHist = function () { if (!ED) return; return _h.apply(this, arguments); };
+  const _f = fecharEditor; fecharEditor = function () { clearTimeout(edT); return _f.apply(this, arguments); }; }
