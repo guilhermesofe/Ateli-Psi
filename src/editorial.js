@@ -69,7 +69,7 @@ async function edPinta() {
   if (!ED_SUG.dados || ED_SUG.chave.split('|')[0] !== [intDe(p).desc, intDe(p).pens, p.texto].filter(Boolean).join('. ').trim()) box.innerHTML = `<p class="peq mut">${(intDe(p).desc || p.texto) ? 'Lendo seus livros…' : 'Escreva a ideia acima ou clique num tema: as sugestões aparecem aqui sozinhas.'}</p>`;
   const D = await edMotor(p); if (document.getElementById('edTrilhos') !== box) return;
   if (!D) return;
-  box.innerHTML = trilhoEd('Frases para as lâminas', D.frases, 'frases') + trilhoEd('Trechos dos livros', D.trechos, 'trechos') + trilhoEd('Para a legenda', D.leg, 'leg')
+  box.innerHTML = trilhoEd('Frases para as lâminas', D.frases, 'frases') + trilhoEd('Trechos', D.trechos, 'trechos') + trilhoEd('Para a legenda', D.leg, 'leg')
     + (temLivros ? '' : '<p class="peq mut">Dica: com os livros na Biblioteca, os trechos trazem autor, obra e página.</p>');
 }
 const edAgenda = () => { clearTimeout(edTimer); edTimer = setTimeout(edPinta, 900); };

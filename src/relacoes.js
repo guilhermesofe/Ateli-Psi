@@ -72,7 +72,7 @@ function blocoLigacoes(R, opt = {}) {
     ${R.amp.length && !opt.semObras ? `<div><span class="rot">Mais obras</span>${chips(R.amp.slice(0, 6).map(([o, i]) => `<button class="mini sec" data-act="ampVer" data-i="${i}">${esc(o.t.slice(0, 34))}</button>`))}</div>` : ''}
     ${R.obrasJung.length || R.autores.length ? `<div><span class="rot">Para ler</span><p class="peq">${[...R.obrasJung.map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`), ...R.autores.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`)].join(' · ')}</p></div>` : ''}
     ${R.series.length ? `<div><span class="rot">Combina com a série</span>${chips(R.series.map(s => `<span class="chip">${esc(s)}</span>`))}</div>` : ''}
-    <div class="linha"><button class="mini" data-act="relTrechos" data-q="${esc(R.temas.map(k => TEMAS[k].n).join(' '))}">Trechos dos livros sobre isso</button></div></div>`;
+    <div class="linha"><button class="mini" data-act="relTrechos" data-q="${esc(R.temas.map(k => TEMAS[k].n).join(' '))}">Trechos sobre isso</button></div></div>`;
 }
 
 /* ---------- fichas de obra: crítica + o que o artista quis exprimir + ligações ---------- */

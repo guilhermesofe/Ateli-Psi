@@ -137,7 +137,7 @@ function saidaAssistente(p) {
     <div class="linha" style="margin:10px 0"><span class="peq mut">Temas:</span>${AL.temas.slice(0, 4).map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`).join('')}<span class="peq mut">Tom:</span><span class="chip">${esc(TONS[AL.tom]?.[0] || '')}</span>${AL.emo ? `<span class="peq mut">Emoção:</span><span class="chip">${esc(AL.emo[0])}</span>${sw(AL.emo[5])}` : ''}</div>
     ${bloco('abertura', '1. Abertura', 'vira o slide 1: curta e forte', B.abertura)}
     ${bloco('desenvolvimento', '2. Desenvolvimento', 'a ideia ligada ao dia a dia', B.desenvolvimento)}
-    ${bloco('citacao', '3. Citação com fonte', 'opcional: sai dos seus livros, com a referência', B.citacao, true)}
+    ${bloco('citacao', '3. Trecho com fonte', 'opcional: sai dos seus livros, com a referência', B.citacao, true)}
     ${bloco('pergunta', '4. Pergunta', 'para a pessoa levar consigo', B.pergunta)}
     ${bloco('convite', '5. Convite', 'dentro do Código de Ética', B.convite)}
     <label for="alRasc">Rascunho da legenda (escreva com a sua voz; os blocos escolhidos entram aqui)</label>
@@ -189,7 +189,7 @@ O que ele quer dizer: ${I.desc}
 Pensamento central: ${I.pens || '(livre)'}
 Intenção: ${INTENCOES[I.int][0]}. Tom: ${TONS[tomDe(I)][0]} — ${TONS[tomDe(I)][2]} Emoção a despertar: ${I.emo || AL.emo?.[0] || 'livre'}. Público: ${PUBLICOS[I.pub]}.
 Temas junguianos: ${AL.temas.map(k => TEMAS[k].n).join(', ')}.
-${p.citacao ? `Inclua esta citação exatamente como está, com a referência: "${p.citacao.texto}" (${p.citacao.ref}).` : 'Não invente citações de Jung.'}
+${p.citacao ? `Inclua este trecho exatamente como está, com a referência: "${p.citacao.texto}" (${p.citacao.ref}).` : 'Não invente citações de Jung.'}
 Estrutura (adapte ao tom): 1 frase de abertura curta e forte; 2 parágrafos curtos ligando a ideia ao dia a dia; 1 pergunta final; 1 convite discreto. Entre 120 e 220 palavras. Responda só com a legenda.`;
     toast('Pedindo ao Gemini…');
     try { I.rasc = await geminiTexto(pr); save(); render(); } catch (er) { toast('Gemini: ' + er.message); }

@@ -57,7 +57,7 @@ const GRUPOS = [
   ['inicio', 'Início', 'semana e agenda', [['inicio', 'Semana'], ['agenda', 'Agenda']]],
   ['criar', 'Criar', 'texto, arte e montagem', [['atelie', 'Ateliê'], ['montagem', 'Montagem']]],
   ['feed', 'Feed', 'como fica o perfil', [['feed', 'Feed']]],
-  ['biblioteca', 'Biblioteca', 'livros, Jung e citações', [['jung', 'Biblioteca']]],
+  ['biblioteca', 'Biblioteca', 'livros, Jung e trechos', [['jung', 'Biblioteca']]],
   ['acervo', 'Acervo', 'obras, artistas e símbolos', [['acervo', 'Obras'], ['artistas', 'Artistas'], ['simbolos', 'Símbolos']]]
 ];
 const grupoDe = v => GRUPOS.find(g => g[3].some(([x]) => x === v)) || (v === 'perfil' ? ['perfil'] : GRUPOS[0]);

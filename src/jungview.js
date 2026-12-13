@@ -403,14 +403,14 @@ const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''
 
 /* ============ tela ============ */
 V.jung = () => {
-  const abas = [['buscar', 'Onde Jung disse isso?'], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Obras (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções e sentidos (${EMOCOES.length})`], ['citacoes', `Citações com fonte (${todasCitacoes().length})`], ['naodisse', 'Jung não disse']];
+  const abas = [['buscar', 'Onde Jung disse isso?'], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Obras (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções e sentidos (${EMOCOES.length})`], ['citacoes', `Trechos (${todasCitacoes().length})`], ['naodisse', 'Jung não disse']];
   const q = norm(jFiltro), xq = q ? expandeBusca(jFiltro) : null;
   const ok = (txt, temas) => !q || norm(txt).includes(q) || (temas || '').split(' ').some(k => xq.temas.includes(k));
   const p = P();
   let corpo = '';
   if (jAba === 'buscar') {
     const L = LIVROS || [];
-    corpo = `<section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nas citações com fonte. Funciona com a frase exata ou parecida.</p>
+    corpo = `<section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nos trechos com fonte. Funciona com a frase exata ou parecida.</p>
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Trechos sobre este tema</button><button data-act="jBusca">Onde está esta frase</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section>
@@ -424,7 +424,7 @@ V.jung = () => {
         <input data-liv="${i}" data-campo="ano" value="${esc(l.ano)}" placeholder="Ano" style="width:70px">
         ${l.tipo === 'pdf' || l.tipo === 'img' ? `<label class="peq" style="margin:0">pág. impressa = pág. do arquivo + <input type="number" data-liv="${i}" data-campo="offset" value="${+l.offset || 0}" style="width:70px"></label>` : ''}
  <button class="mini pri" data-act="jLer" data-i="${i}">Ler</button><button class="mini" data-act="jMapa" data-i="${i}">Mapa do livro</button>
-        <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro ainda. Sem livros, a busca usa só as citações com fonte que já vêm no programa.</p>'}</section>`;
+        <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro ainda. Sem livros, a busca usa só os trechos com fonte que já vêm no programa.</p>'}</section>`;
   } else if (jAba === 'conceitos') {
     corpo = `<div class="simbs">${JUNG_CONCEITOS.filter(c => ok(c.join(' '), c[1])).map(c => `<div class="obra"><b>${esc(c[0])}</b><p class="peq">${esc(c[2])}</p><p class="peq"><span class="mut">Onde ler:</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Pergunta para post:</span> ${esc(c[4])}</p><div class="linha">${c[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
       <div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}">Onde aparece nos livros</button>${p?.texto ? `<button class="mini" data-act="jPergunta" data-q="${esc(c[4])}">Usar a pergunta</button>` : ''}</div></div>`).join('')}</div>`;
@@ -439,25 +439,25 @@ V.jung = () => {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Tradução livre, com a fonte. Nas Obras Completas, o parágrafo (§) é o mesmo em qualquer edição; a página muda. "Confiança média": confira a página na sua edição antes de publicar.</p>
     <div class="simbs">${todasCitacoes().map((c, i) => ok(c.join(' '), c[6]) ? `<div class="obra"><b style="font-size:20px">“${esc(c[0])}”</b><p class="peq"><span class="mut">Obra:</span> ${esc(c[1])}${c[2] ? ' · ' + esc(c[2]) : ''}</p><p class="peq"><span class="mut">Onde:</span> ${esc(c[3])} · <span class="mut">Edição:</span> ${esc(c[4] || '—')}</p><p class="peq"><span class="mut">Confiança:</span> ${esc(c[5])}</p>
       <div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar na minha edição</button>${p?.texto ? `<button class="mini pri" data-act="jCitar" data-c="${i}">Usar na legenda</button>` : ''}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></div>` : '').join('')}</div>
-    <section class="pan" style="margin-top:16px"><h2>Registrar uma citação conferida</h2><div class="nums2" style="margin-top:8px">
+    <section class="pan" style="margin-top:16px"><h2>Registrar um trecho conferido</h2><div class="nums2" style="margin-top:8px">
       <textarea id="nc0" rows="3" placeholder="Trecho exato, como está no livro" style="grid-column:1/-1"></textarea><input id="nc1" placeholder="Obra (ex.: Aion)"><input id="nc2" placeholder="Volume (ex.: OC 9/2)"><input id="nc3" placeholder="Página ou § (ex.: p. 45, § 126)"><input id="nc4" placeholder="Edição (ex.: Vozes, 10ª ed., 2015)"></div>
-      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jAddCit">Salvar citação</button></div></section>`;
+      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jAddCit">Salvar trecho</button></div></section>`;
   } else {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Frases que circulam como de Jung, mas não aparecem assim na obra. Evite usar sem fonte: um psicólogo citando errado perde credibilidade.</p><div class="simbs">${NAO_DISSE.map(x => `<div class="obra"><b>${esc(x[0])}</b><p class="peq">${esc(x[1])}</p></div>`).join('')}</div>`;
   }
-  return `<div class="topo"><div><h1>Jung e junguianos</h1><p>Jung, von Franz, Verena Kast, Sylvia B. Perera, Murray Stein, James Hillman e Erich Neumann: obras, conceitos, emoções e citações com fonte. Digite uma frase e veja em que livro, página e edição ela aparece, com o trecho completo.</p></div></div>
+  return `<div class="topo"><div><h1>Jung e junguianos</h1><p>Jung, von Franz, Verena Kast, Sylvia B. Perera, Murray Stein, James Hillman e Erich Neumann: obras, conceitos, emoções e trechos com fonte. Digite uma frase e veja em que livro, página e edição ela aparece, com o trecho completo.</p></div></div>
   <div class="abas" style="margin-bottom:16px">${abas.map(([k, n]) => `<button class="${jAba === k ? 'on' : ''}" data-act="jAba" data-v="${k}">${esc(n)}</button>`).join('')}</div>
   ${jAba !== 'buscar' && jAba !== 'naodisse' ? `<div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="jf" placeholder="Filtrar (entende sinônimos: medo, saudade, casamento, envelhecer...)" value="${esc(jFiltro)}"></div>` : ''}${corpo}`;
 };
 function resultadosJung(R) {
   const p = P(); let h = '';
-  if (R.cit.length) h += `<h3 style="margin:14px 0 8px">Citações com fonte</h3>` + R.cit.map(({ c, sc }) => `<div class="dica ok"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))} · confiança ${esc(c[5])}${sc < 100 ? ' · parecida' : ''}</span>${p?.texto ? `<br><button class="mini pri" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">Usar na legenda</button>` : ''}</div>`).join('');
+  if (R.cit.length) h += `<h3 style="margin:14px 0 8px">Trechos</h3>` + R.cit.map(({ c, sc }) => `<div class="dica ok"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))} · confiança ${esc(c[5])}${sc < 100 ? ' · parecida' : ''}</span>${p?.texto ? `<br><button class="mini pri" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">Usar na legenda</button>` : ''}</div>`).join('');
   if (R.nd.length) h += `<h3 style="margin:14px 0 8px">Atenção</h3>` + R.nd.map(x => `<div class="dica al"><b>${esc(x[0])}</b><br><span class="peq">${esc(x[1])}</span></div>`).join('');
   if (R.livros.length) h += `<h3 style="margin:14px 0 8px">Nos seus livros (${R.livros.length})</h3>` + R.livros.map((r, k) => { const t = trecho(r), ref = refLivro(r.l, r);
     return `<div class="trecho"><div class="linha"><b style="flex:1">${esc(r.l.autor || 'C. G. Jung')} · ${esc(r.l.titulo)}${r.l.vol ? ' · ' + esc(r.l.vol) : ''}</b><span class="chip">${esc(ref.pag)}</span>${ref.par ? `<span class="chip" title="Parágrafo provável, confira no livro">${esc(ref.par)}</span>` : ''}<span class="chip">${r.aprox ? 'parecida ' + r.sc + '%' : 'frase exata'}</span></div>
       <p class="peq mut">${esc(r.l.edicao || 'Edição não informada: preencha na biblioteca')}</p><blockquote>${t.html}</blockquote>
       <div class="linha"><button class="mini pri" data-act="jAbreNoLivro" data-k="${k}">Abrir no livro</button><button class="mini sec" data-act="jPagina" data-k="${k}">Ver a página inteira</button>${p?.texto ? `<button class="mini pri" data-act="jUsarTrecho" data-k="${k}">Usar na legenda</button>` : ''}<button class="mini sec" data-act="jCopiar" data-k="${k}">Copiar com referência</button></div></div>`; }).join('');
-  if (!h) h = `<p class="peq" style="margin-top:12px">${(LIVROS || []).length ? 'Não encontrei essa frase nos seus livros nem nas citações. Tente menos palavras ou outra tradução.' : 'Nada nas citações embutidas. Importe seus livros de Jung para buscar no texto completo.'}</p>`;
+  if (!h) h = `<p class="peq" style="margin-top:12px">${(LIVROS || []).length ? 'Não encontrei essa frase nos seus livros nem nos trechos. Tente menos palavras ou outra tradução.' : 'Nada nos trechos do programa. Importe seus livros de Jung para buscar no texto completo.'}</p>`;
   return h;
 }
 
@@ -473,9 +473,9 @@ V.atelie = () => {
     ${se.length ? `<label>Sentidos no texto</label><div class="linha">${se.map(s => `<span class="chip">${esc(s[0])}</span>`).join('')}</div>` : ''}
     <label>Conceitos ligados</label>${J.conceitos.slice(0, 4).map(c => `<p class="peq"><b>${esc(c[0])}</b>: ${esc(c[2])} <span class="mut">(${esc(c[3])})</span></p>`).join('')}
     <label>Para aprofundar</label><p class="peq">${J.obras.slice(0, 3).map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`).join(' · ')}${(() => { const l = AUTORES_OBRAS.filter(o => o[3].split(' ').some(k => p.temas.slice(0, 3).includes(k))).slice(0, 3); return l.length ? ' · ' + l.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`).join(' · ') : ''; })()}</p>
-    ${cits.length ? `<label>Citações com fonte</label>${cits.map(c => `<div class="dica"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))}</span><br><button class="mini ${p.citacao?.texto === c[0] ? 'pri' : ''}" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">${p.citacao?.texto === c[0] ? 'Na legenda' : 'Usar na legenda'}</button></div>`).join('')}` : ''}
+    ${cits.length ? `<label>Trechos</label>${cits.map(c => `<div class="dica"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))}</span><br><button class="mini ${p.citacao?.texto === c[0] ? 'pri' : ''}" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">${p.citacao?.texto === c[0] ? 'Na legenda' : 'Usar na legenda'}</button></div>`).join('')}` : ''}
     ${p.citacao ? `<p class="peq" style="margin-top:8px">Na legenda: “${esc(p.citacao.texto.slice(0, 90))}${p.citacao.texto.length > 90 ? '…' : ''}” <button class="mini sec" data-act="jTiraCit">Tirar</button></p>` : ''}
-    <div class="linha" style="margin-top:8px"><button class="mini pri" data-act="jTextoTema">Trechos dos livros sobre este texto</button><button class="mini sec" data-act="jMeuTexto">Esta frase aparece nos livros?</button></div></details>`;
+    <div class="linha" style="margin-top:8px"><button class="mini pri" data-act="jTextoTema">Trechos sobre este texto</button><button class="mini sec" data-act="jMeuTexto">Esta frase aparece nos livros?</button></div></details>`;
   return h.replace('<div class="corr" id="corr"></div>', '<div class="corr" id="corr"></div>' + painel);
 };
 /* legenda com a citação e a referência completa */
@@ -526,7 +526,7 @@ document.addEventListener('click', async e => {
   if (a === 'jProcura' || a === 'jMeuTexto') { jQ = a === 'jMeuTexto' ? (p.texto.split(/(?<=[.!?])\s/)[0] || p.texto).slice(0, 160) : b.dataset.q; jAba = 'buscar'; ir('jung'); return fazBusca(); }
   if (a === 'jImport') return $('#jArq').click();
   if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); return render(); }
-  if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; p.citacao = { texto: c[0], ref: refCit(c) }; p.legenda = gerarLegenda(p); save(); toast('Citação e referência adicionadas à legenda'); return render(); }
+  if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; p.citacao = { texto: c[0], ref: refCit(c) }; p.legenda = gerarLegenda(p); save(); toast('Trecho e referência adicionados à legenda'); return render(); }
   if (a === 'jTiraCit') { delete p.citacao; p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'jUsarTrecho' || a === 'jCopiar') {
     const r = jUltimos[+b.dataset.k], t = trecho(r), ref = refLivro(r.l, r).txt;
