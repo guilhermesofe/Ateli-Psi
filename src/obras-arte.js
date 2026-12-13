@@ -23,7 +23,7 @@ function oaCard(k, motivo, p) {
   if (uso) return `<div class="obra on" data-oa="${k}">${oaImg(k)}${quem}${prin ? '<span class="peq" style="color:var(--ouro)">★ Imagem principal do post</span>' : '<span class="peq mut">Referência (para outras lâminas)</span>'}
     <div class="linha">${!prin && f.livre ? `<button class="mini" data-ref-prin="${k}">★ Tornar principal</button>` : ''}<button class="mini sec" data-ref-ficha="${k}">Detalhes</button><button class="mini sec so-lixo" data-ref-tira="${k}" title="Tirar do post">${typeof LIXO_SVG !== 'undefined' ? LIXO_SVG : '✕'}</button></div></div>`;
   return `<div class="obra" data-oa="${k}">${oaImg(k)}${quem}${motivo ? `<span class="peq" style="color:var(--ouro)">${esc(motivo)}</span>` : ''}
-    <div class="linha">${f.livre ? `<button class="mini pri" data-ref-prin="${k}" title="Vira a imagem do post">Usar</button>` : ''}<button class="mini" data-ref-add="${k}" title="Guarda para usar em outra lâmina">+ Referência</button><button class="mini sec" data-ref-ficha="${k}">Detalhes</button></div>
+    <div class="linha">${f.livre ? `<button class="mini pri" data-ref-prin="${k}" title="Vira a imagem do post">Usar</button>` : ''}<button class="mini sec" data-ref-ficha="${k}">Detalhes</button></div>
     ${f.livre ? '' : '<span class="peq mut">Protegida por direito autoral: só como inspiração.</span>'}</div>`;
 }
 function juntaObras() {
@@ -38,6 +38,7 @@ function juntaObras() {
   fontes.forEach((l, f) => l.forEach((card, r) => { const k = oaChave(card); if (!k) return;
     pts.set(k, (pts.get(k) || 0) + 1 / (r + 2) + (f === 2 ? .15 : 0)); const m = oaMotivo(card); if (m && !mot.has(k)) mot.set(k, m); }));
   const uso = refsDo(p), sug = [...pts.entries()].filter(([k]) => !uso.includes(k) && refInfo(k)).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  window.OA_SUG = sug.slice(0, 12);
   const prin = p.obraFixa || (p.obras?.length ? 'c' + p.obras[0] : null);
   uso.sort((a, b) => (b === prin) - (a === prin));
   const refadd = sec.querySelector('.refadd');

@@ -4,7 +4,7 @@
    COLOUR  carvão quente, marfim, lápis-lazúli como apoio, vermelhão como acento
    TYPE    Cormorant Garamond (títulos e arte) + Inter (interface)
    LAYOUT  menu lateral fixo; conteúdo em painéis; a arte sempre em destaque à direita */
-:root{--bg:#121114;--pan:#1a191d;--pan2:#222126;--lin:#302e35;--ink:#ede7da;--mut:#a39d91;--lap:#5b74e0;--verm:#e0492f;--ouro:#c8a45d;color-scheme:dark}
+:root{--bg:#121114;--pan:#1a191d;--pan2:#222126;--lin:#302e35;--ink:#ede7da;--mut:#a39d91;--lap:#5b74e0;--verm:#b8452f;--ouro:#c8a45d;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;display:grid;grid-template-columns:230px minmax(0,1fr);overflow:hidden}
@@ -685,3 +685,11 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
 .lmcard .linha{margin-top:auto}
 .lmbot{margin-left:6px;font-size:11px;padding:2px 8px}
 #molsel{display:none!important}
+.fmtarte{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.fmtarte .seg{margin:0;max-width:340px;flex:1}
+/* sem "usar o fundo da obra" em lugar nenhum; ficha só com os dois botões */
+[data-act="usarFundo"],[data-act="fundoSerie"],#ficha [data-act="relPaleta"]{display:none!important}
+.ftextos{margin:4px 0 14px}.ftextos h3{margin:12px 0 4px}
+[data-act=copLeg],[data-act=copSerie],[data-act=copSl],[data-act=copStory],[data-act=copReels],[data-act=copAtual],[data-act=jTemaCopia],[data-act=jCopiar],[data-ft=cop],[data-tl-copia],[data-versao-cp]{display:none!important}
+/* Montagem sem repetições: obra se troca no passo Arte; baixar é "Salvar esta arte"; cores das emoções só dentro do editor */
+[data-act=fxTrocar],#editor [data-ed=baixar],#view > .faixa-acordes{display:none!important}

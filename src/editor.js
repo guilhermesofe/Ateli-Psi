@@ -202,7 +202,13 @@ function ligaPalco() {
     const c = A.c, { W, H } = ED.doc; ED.guias = [];
     if (A.m === 'move') {
       let nx = x - A.dx, ny = y - A.dy; const t = 10 / ED.z;
-      if (Math.abs(nx - W / 2) < t) { nx = W / 2; ED.guias.push(['x', W / 2]); } if (Math.abs(ny - H / 2) < t) { ny = H / 2; ED.guias.push(['y', H / 2]); }
+      /* encaixe: centro, terços, margens de 8% e bordas/centros das outras camadas; o centro e as bordas da camada se encaixam */
+      const { w: cw, h: ch } = caixa(c), ox = [0, -cw / 2, cw / 2], oy = [0, -ch / 2, ch / 2];
+      const lx = [W / 2, W / 3, 2 * W / 3, W * .08, W * .92], ly = [H / 2, H / 3, 2 * H / 3, H * .08, H * .92];
+      for (const o of ED.doc.camadas) if (o !== c && o.vis !== false && !o.base) { const b = caixa(o); lx.push(o.x, o.x - b.w / 2, o.x + b.w / 2); ly.push(o.y, o.y - b.h / 2, o.y + b.h / 2); }
+      const enc = (v, L, O) => { let m = null; for (const l of L) for (const d of O) { const e = Math.abs(v + d - l); if (e < t && (!m || e < m.e)) m = { e, v: l - d, l }; } return m; };
+      const ex = enc(nx, lx, ox), ey = enc(ny, ly, oy);
+      if (ex) { nx = ex.v; ED.guias.push(['x', ex.l]); } if (ey) { ny = ey.v; ED.guias.push(['y', ey.l]); }
       c.x = nx; c.y = ny;
     } else if (A.m === 'escala') { const [lx, ly] = local(c, x, y); c.s = Math.max(.03, A.s0 * Math.hypot(lx, ly) / A.d0); }
     else if (A.m === 'gira') { let a = Math.atan2(y - c.y, x - c.x) * 180 / Math.PI + 90; for (const s of [0, 90, 180, -90, -180, 270]) if (Math.abs(a - s) < 4) a = s; c.rot = Math.round(a * 10) / 10; }

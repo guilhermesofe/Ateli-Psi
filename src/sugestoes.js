@@ -144,7 +144,7 @@ function lmCartoes() {
   /* busca assertiva: só o que toca na palavra buscada (ou no tema dela), do mais forte ao mais fraco, no máximo 14 */
   if (q) { const ok = LM.itens.filter(o => o._p >= 1); LM.itens = (ok.length >= 3 ? ok : LM.itens).sort((a, b) => b._p - a._p).slice(0, 14); }
   else { const lim = { frases: 8, trechos: 6, perg: 4 }; const c = {}; LM.itens = LM.itens.filter(o => !lim[o.g] || (c[o.g] = (c[o.g] || 0) + 1) <= lim[o.g]); }
-  const nomes = { usadas: 'Escolhidas no Escrever', sua: 'Da sua legenda', frases: 'Frases', trechos: 'Trechos', perg: 'Perguntas' };
+  const nomes = { usadas: 'Escolhidas na Legenda', sua: 'Da sua legenda', frases: 'Frases', trechos: 'Trechos', perg: 'Perguntas' };
   if (LM.fil && !LM.itens.some(x => x.g === LM.fil)) LM.fil = '';
   const vis = LM.itens.map((o, i) => [o, i]).filter(([o]) => !LM.fil || o.g === LM.fil);
   return `${lmContexto(p)}<div class="seg lmfil">${['', ...Object.keys(nomes)].map(g => { const n = g ? LM.itens.filter(x => x.g === g).length : LM.itens.length; return n ? `<button class="mini${LM.fil === g ? ' on' : ''}" data-lmfil="${g}">${g ? nomes[g] : 'Todas'} (${n})</button>` : ''; }).join('')}</div>
@@ -166,7 +166,7 @@ function lmContexto(p) {
   const ob = typeof obrasDoPost === 'function' ? obrasDoPost(p)[0] : null; if (ob?.t) ch.push(['Obra escolhida por você', ob.t, true]);
   ch.sort((x, y) => !!y[2] - !!x[2]);
   if (!ch.length) return '';
-  return `<div class="lmctx"><span class="peq mut">${LM.q.trim() ? 'Buscando por “' + esc(LM.q.trim().slice(0, 50)) + (LM.q.trim().length > 50 ? '…' : '') + '”. ' : (ch.some(c => c[2]) ? 'Pelo que você escolheu (★) e pelo que o programa leu no texto. ' : 'Pelo que o programa leu no seu texto. ')}Clique para buscar só por um deles:</span>
+  return `<div class="lmctx"><span class="peq mut">${LM.q.trim() ? 'Buscando por “' + esc(LM.q.trim().slice(0, 50)) + (LM.q.trim().length > 50 ? '…' : '') + '”. ' : (ch.some(c => c[2]) ? 'Pelo que você escolheu (★) e pelo que o programa leu na legenda. ' : 'Pelo que o programa leu no seu texto. ')}Clique para buscar só por um deles:</span>
     <div class="linha" style="gap:4px;margin-top:4px">${LM.q.trim() ? '<button class="chip x" data-lmq="">↺ O post inteiro</button>' : ''}${ch.map(([t, v, eu]) => `<button class="chip x${normT(LM.q) === normT(v) ? ' on' : ''}" data-lmq="${esc(v)}" title="${t}">${eu ? '★ ' : ''}${esc(v)}</button>`).join('')}</div></div>`;
 }
 function lmPinta() { const b = document.querySelector('.lmodal .lmcorpo'); if (b) b.innerHTML = lmCartoes(); }

@@ -79,3 +79,43 @@ document.addEventListener('click', e => {
 /* miniaturas sem moldura nenhuma, em todas as telas; sem seletor */
 if (typeof aplicaMoldura === 'function') aplicaMoldura = im => [...im.classList].forEach(c => c.startsWith("mold-") && im.classList.remove(c));
 new MutationObserver(() => { document.getElementById('molsel')?.remove(); document.querySelectorAll('img[class*="mold-"]').forEach(im => aplicaMoldura(im)); }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+/* a aba "Escrever" passa a se chamar "Legenda"; o formato (carrossel ou post único) sai dela e vai para a Arte */
+[typeof PASSOS4 !== 'undefined' ? PASSOS4 : [], typeof PASSOS !== 'undefined' ? PASSOS : []].forEach(L => L.forEach(x => { if (x[0] === 'escrever') x[1] = 'Legenda'; }));
+const _atelieFmt = V.atelie;
+V.atelie = () => {
+  let h = _atelieFmt(); const p = P(); if (!p) return h;
+  const at = p.passo === 'arte' ? 'arte' : p.passo === 'publicar' ? 'publicar' : 'escrever';
+  if (at === 'escrever') h = h.replace(/<div class="seg" style="margin-bottom:10px">(?:<button data-act="formato"[^>]*>[^<]*<\/button>)+<\/div>/, '')
+    .replace(/<h2>O texto<\/h2>/, '<h2>Legenda</h2>').replace('<b>Comece pela legenda</b>', '<b>Escreva a legenda</b>');
+  if (at === 'arte') { const seg = `<div class="fmtarte"><span class="peq mut">Formato</span><div class="seg">${['carrossel', 'unico'].map(f => `<button data-act="formato" data-v="${f}" class="${(p.formato || 'carrossel') === f ? 'on' : ''}">${f === 'unico' ? 'Post único' : 'Carrossel'}</button>`).join('')}</div></div>`;
+    h = h.includes('<div class="fxcam">') ? h.replace('<div class="fxcam">', seg + '<div class="fxcam">') : h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + seg);
+    /* post único: o texto da imagem fica aqui (no carrossel, cada lâmina tem o seu em "Lâminas e enquadramento") */
+    if (p.formato === 'unico' && !/data-sl="0" data-f="texto"/.test(h)) { const s0 = (p.slides || [])[0] || {};
+      const box = `<section class="pan fmtunico"><h2>Texto da imagem</h2><p class="peq mut">Opcional: deixe vazio para a imagem só com a obra.</p><label style="margin-top:6px">Texto</label><textarea rows="3" data-sl="0" data-f="texto">${esc(s0.texto || '')}</textarea></section>`;
+      const i = h.lastIndexOf('<div class="linha" style="justify-content:flex-end'); h = i >= 0 ? h.slice(0, i) + box + h.slice(i) : h + box; } }
+  return h;
+};
+/* trocar o formato não apaga nada: a legenda fica; no post único vale a 1ª lâmina, e as outras voltam se ele voltar ao carrossel */
+window.addEventListener('click', e => {
+  const b = e.target.closest('[data-act="formato"]'); if (!b) return; const p = P(); if (!p) return; e.stopImmediatePropagation(); e.preventDefault();
+  const v = b.dataset.v; if (p.formato === v) return; p.formato = v;
+  if (v === 'carrossel' && (p.slides || []).length < 2 && p.texto && typeof gerarSlides === 'function') { const s0 = p.slides?.[0]; const novos = gerarSlides(p); if (s0 && novos[0]) novos[0] = { ...novos[0], ...s0 }; p.slides = novos; }
+  if (Array.isArray(p.edLams)) p.edLams = v === 'unico' ? [p.slides?.[0]?.texto || p.edLams[0] || ''] : (p.slides || []).map(s => s.texto || '');
+  save(); render();
+}, true);
+
+/* Arte: sem "+ Referência". Para pôr outra obra numa lâmina, a lista "Obra desta lâmina" já traz as obras sugeridas; escolher uma a guarda no post */
+function lamObrasSug() {
+  const p = P(); if (!p || !window.OA_SUG?.length) return;
+  document.querySelectorAll('select[data-lamobra]:not([data-sug])').forEach(sel => { sel.dataset.sug = 1;
+    const ops = OA_SUG.filter(k => !temRef(p, k)).map(k => { const f = refInfo(k); return f && f.livre !== false ? `<option value="+${k}">${esc(f.t)} — ${esc(f.ar || '')}</option>` : ''; }).join('');
+    if (ops) sel.insertAdjacentHTML('beforeend', `<optgroup label="Outras obras sugeridas">${ops}</optgroup>`);
+    sel.closest('.fonte-lam')?.querySelectorAll('p.peq.mut').forEach(x => { if (/adicione-a em/.test(x.textContent)) x.remove(); }); });
+}
+window.addEventListener('change', e => {
+  const t = e.target; if (!t.matches?.('select[data-lamobra]') || !t.value.startsWith('+')) return; e.stopImmediatePropagation();
+  const p = P(), k = t.value.slice(1), s = p.slides[+t.dataset.lamobra]; addRef(p, k);
+  s.obraI = k[0] === 'a' ? k : +k.slice(1); if (!s.fonte) s.fonte = ''; save(); render(); toast('Obra guardada no post e usada nesta lâmina');
+}, true);
+const _renderLamSug = render;
+render = function (...a) { const r = _renderLamSug.apply(this, a); Promise.resolve(r).then(() => setTimeout(lamObrasSug, 60)); return r; };
