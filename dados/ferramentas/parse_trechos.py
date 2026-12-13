@@ -35,6 +35,8 @@ for ln in lines:
         if field=='citacao' and k!='cruzamentos' and cur['citacao']:
             pass
         field=k; cur[k]=(cur[k]+'\n'+m.group(2)).strip() if cur[k] else m.group(2); continue
+    if cur is not None and ln.strip().startswith('Obs. editorial'):
+        cur['obs']=(cur.get('obs','')+'\n'+ln.strip()).strip(); field=None; continue
     if field and ln.strip():
         cur[field]=(cur[field]+'\n'+ln.strip()) if cur[field] else ln.strip()
 close()
@@ -51,6 +53,7 @@ with open(out_md,'w',encoding='utf-8') as f:
         if t['cruzamentos']: f.write(f"- **Cruzamentos:** {t['cruzamentos']}\n")
         if t.get('imagens'): f.write(f"- **Imagens do livro:** {t['imagens']}\n")
         f.write('- **Citação completa:**\n\n'+'\n'.join('> '+l for l in t['citacao'].split('\n'))+'\n\n')
+        if t.get('obs'): f.write(t['obs']+'\n\n')
 from collections import Counter
 print(len(trechos), Counter(t['uso'].split()[0].lower() if t['uso'] else '' for t in trechos))
 print('vazios:', {k:sum(1 for t in trechos if not t[k]) for k in ['fonte','classificacao','ancora','uso','citacao']})
