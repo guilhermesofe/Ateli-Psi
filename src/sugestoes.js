@@ -54,7 +54,11 @@ edMotor = async function (p, ...r) {
   focaSugestoes(D, p, foco); D._foco = foco; return D;
 };
 /* pontua e limpa: o que não toca no que foi escrito sai */
+/* só o que tem fonte: citação literal de livro, carta ou dicionário, com autor e obra */
+const COM_FONTE = new Set(['livro', 'cit', 'tl']);
+const temFonte = o => COM_FONTE.has(o?.k) && !!(o.ref || '').trim() && !/^(Banco|Mito|Fase|Desenvolvimento|Fechamento|Convite|Do cotidiano|Para aprofundar|Jung ·|Texto do Ateliê)/.test(o.ref || '');
 function focaSugestoes(D, p, foco) {
+  for (const tipo of ['frases', 'trechos', 'leg']) D[tipo] = (D[tipo] || []).filter(temFonte);
   const pal = palavrasFoco(foco), curto = _curto(foco), a = curto ? ampliaCurto(foco) : null;
   if (curto) palavrasFoco(a.texto.split('. ').slice(1, 4).join(' ')).forEach((v, k) => !pal.has(k) && pal.set(k, .5));
   /* o que ele escolheu na curadoria do Escrever também puxa as sugestões */
@@ -70,10 +74,28 @@ function focaSugestoes(D, p, foco) {
   const _ha = (t, w) => w.length <= 4 ? (t.includes(' ' + w + ' ') || t.includes(' ' + w + 's ')) : t.includes(' ' + w);
   const forte = o => { const t = ' ' + normT(o.f).replace(/[^a-z0-9 ]+/g, ' ') + ' '; let n = 0;
     pal.forEach((v, w) => { if (v >= 1 && _ha(t, w)) n += Math.min(v, 3); }); t0Ter.forEach(w => { if (_ha(t, w)) n += .5; }); return n; };
+  /* busca direta em todo o acervo com fonte (citações, trechos dos livros, citações do banco) pelo que foi escrito */
+  const corpus = [...(typeof todasCitacoes === 'function' ? todasCitacoes() : []).map(c => ({ f: c[0], ref: c.tl ? c.tl.f : refCit(c), k: c.tl ? 'tl' : 'cit', _c: c })),
+    ...(typeof BANCO !== 'undefined' && BANCO?.cit ? BANCO.cit.map(c => ({ f: c[0], ref: `${c[1]}, ${c[2]}${c[3] ? ', ' + c[3] : ''}`, k: 'cit', _c: c })) : [])];
+  corpus.forEach(o => { o._c._nt ??= ' ' + normT(o.f).replace(/[^a-z0-9 ]+/g, ' ') + ' '; });
+  /* peso de cada palavra = quanto ela se repete no texto × quão rara ela é no acervo (palavra comum quase não conta);
+     num texto longo, só as 15 palavras mais características entram */
+  const N = corpus.length || 1, idf = new Map();
+  pal.forEach((v, w) => { if (v < 1) return; let df = 0; for (const o of corpus) if (_ha(o._c._nt, w)) df++; idf.set(w, Math.log((N + 1) / (df + 1))); });
+  const chave = [...idf].map(([w, i]) => [w, Math.min(pal.get(w), 3) * i]).filter(([, x]) => x > .8).sort((a, b) => b[1] - a[1]).slice(0, 15);
+  const achados = corpus.map(o => { const c = o._c;
+      let n = 0; chave.forEach(([w, x]) => { if (_ha(c._nt, w)) n += x; }); t0Ter.forEach(w => { if (_ha(c._nt, w)) n += .5; });
+      const np = _np(o.f); return { o, n: n / (np > 40 ? Math.sqrt(np / 40) : 1), np }; })
+    .filter(x => x.n >= 2 && x.np >= 5).sort((a, b) => b.n - a.n).slice(0, 40);
+  const _k = f => normT(f).replace(/[^a-z0-9]+/g, '').slice(0, 50);
+  ['frases', 'trechos', 'leg'].forEach(t => { const v = new Set(); D[t] = (D[t] || []).filter(o => { const k = _k(o.f); if (v.has(k)) return false; v.add(k); return true; }); });
+  const ja = new Set(['frases', 'trechos', 'leg'].flatMap(t => (D[t] || []).map(o => _k(o.f))));
+  /* texto longo: a busca literal traz ruído (cansaço ~ cansativo); ali valem os cruzamentos por tema, conceito e emoção */
+  if (_np(foco) <= 30) achados.forEach(({ o, np }) => { const k = _k(o.f); if (ja.has(k)) return; ja.add(k); (np <= 30 ? D.frases ||= [] : D.trechos ||= []).push({ f: np > 30 ? `“${o.f}”` : o.f, ref: o.ref, k: o.k }); });
   const curado = o => /^(Banco|Mito|Fase|Desenvolvimento ·|Texto do Ateliê|Fechamento|Convite)/.test(o.ref || '') || ['ban', 'mito', 'fase', 'fim', 'cta'].includes(o.k);
   const nota = o => {
     const t = ' ' + normT(o.f + ' ' + (o.ref || '')).replace(/[^a-z0-9 ]+/g, ' ') + ' ';
-    let s = forte(o) * 2.5; pal.forEach((v, w) => { if (t.includes(' ' + w)) s += 3 * Math.min(v, 3); });
+    let s = forte(o) * 1.5; chave.forEach(([w, x]) => { if (_ha(t, w)) s += 1.5 * x; });
     tTer.forEach(([w, v]) => { if (t.includes(' ' + w)) s += v; });
     emo.forEach(w => { if (t.includes(' ' + w)) s += 1.2; });
     obW.forEach(w => { if (t.includes(' ' + w)) s += 1; });
@@ -105,14 +127,16 @@ const _np = t => (t || '').trim().split(/\s+/).filter(Boolean).length;
 function lmCartoes() {
   const p = P(), D = LM.D || {}, q = LM.q.trim();
   const leg = q ? [] : _frasesDaLegenda(p).map(f => ({ f, ref: 'Da sua legenda', k: 'sua' }));
-  const usadas = q ? [] : (p.sugUsadas || []).slice().reverse();
+  const usadas = q ? [] : (p.sugUsadas || []).filter(temFonte).slice().reverse();
   const grupos = { usadas, sua: leg, frases: D.frases || [], trechos: (D.trechos || []).map(o => ({ ...o, f: o.f.replace(/^["“]|["”]$/g, '') })), perg: (D.leg || []).filter(o => o.k === 'fim' && !/^Nota/.test(o.f)) };
   /* texto de lâmina: curto. De um trecho longo, fica só a frase que mais toca no ponto (até ~25 palavras) */
   const foco = palavrasFoco(q || [p.legenda, p.texto].filter(Boolean).join(' ')), t0 = q ? ampliaCurto(q).temas[0] : (p.temas || [])[0];
   const t0Ter = t0 && typeof termosDoTema === 'function' ? termosDoTema(t0).filter(w => w.length >= 4) : [];
   const pts = f => { const t = ' ' + normT(f).replace(/[^a-z0-9 ]+/g, ' ') + ' '; let n = 0; foco.forEach((v, w) => { if (t.includes(' ' + w)) n += q ? 3 : Math.min(v, 2); }); t0Ter.forEach(w => { if (t.includes(' ' + w)) n += .6; }); return n; };
-  const curta = f => { f = String(f).replace(/^["“]|["”]$/g, '').replace(/\s*\[[^\]]*\]\s*/g, ' ').replace(/\s+/g, ' ').trim(); if (_np(f) <= 25) return f;
-    const fr = (f.match(/[^.!?;]+[.!?;]+["”»)]?/g) || [f]).map(x => x.trim().replace(/;$/, '.')).filter(x => _np(x) >= 5 && _np(x) <= 28);
+  const curta = f => { f = String(f).replace(/^["“]|["”]$/g, '').replace(/\s+/g, ' ').trim(); if (_np(f) <= 25) return f;
+    /* "[...]", "(...)" e abreviações (p., cf., i. e.) não terminam frase: protege antes de cortar e devolve depois (citação literal) */
+    const g = f.replace(/\[\.\.\.\]|\[…\]|\(\.\.\.\)|\b(p|pp|cf|ed|vol|cap|i\. e|e\. g|séc|Sr|Dr|S)\./g, m => m.replace(/\./g, '\u0001'));
+    const fr = (g.match(/[^.!?;]+[.!?;]+["”»)]?/g) || [g]).map(x => x.trim().replace(/;$/, '.').replace(/\u0001/g, '.')).filter(x => _np(x) >= 5 && _np(x) <= 28 && !/^[\]\)]/.test(x));
     return fr.sort((a, b) => pts(b) - pts(a) || _np(a) - _np(b))[0] || ''; };
   const vistos = new Set();
   LM.itens = Object.entries(grupos).flatMap(([g, a]) => a.map(o => { const f = g === 'sua' ? o.f : curta(o.f); return { ...o, f, g, longo: o.f, _p: pts(f) + (/^(Banco|Mito|Fase|Texto do Ateliê)/.test(o.ref || '') ? 1.5 : 0) }; }))
@@ -180,7 +204,10 @@ document.addEventListener('click', e => {
   const u = e.target.closest('[data-lmusa],[data-lmmais]'); if (!u) return; const o = LM.itens[+(u.dataset.lmusa ?? u.dataset.lmmais)]; if (!o) return;
   const atual = (document.querySelector('.lmodal .lmatual')?.value || '').trim();
   lmAplica(u.dataset.lmusa != null ? o.f : (atual ? atual + ' ' + o.f : o.f));
-  if (o.k === 'livro' || o.k === 'cit' || o.k === 'tl') { const p = P(); p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; save(); }
+  if (o.k === 'livro' || o.k === 'cit' || o.k === 'tl') { const p = P(); p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])];
+    const autor = String(o.ref).split(/\s+—\s+|,\s*/)[0].trim(), s = LM.campo.id === 'mtxt' ? (typeof slotInfo === 'function' ? slotInfo(p, mSlot) : null) : p.slides?.[LM.i];
+    if (s && autor && (u.dataset.lmusa != null || !s.autor)) { s.autor = autor; const ai = document.querySelector(`[data-sl="${LM.i}"][data-f="autor"]`); if (ai) ai.value = autor; }
+    save(); if (LM.campo.id === 'mtxt' && typeof redesenhar === 'function') redesenhar(); }
   u.textContent = '✓'; setTimeout(() => { if (document.body.contains(u)) u.textContent = u.dataset.lmusa != null ? 'Usar' : 'Acrescentar'; }, 1200);
   toast(`Texto ${u.dataset.lmusa != null ? 'trocado' : 'acrescentado'} na ${LM.campo.id === 'mtxt' ? 'lâmina' : (P().formato === 'unico' ? 'imagem' : 'Lâmina ' + (LM.i + 1))}`);
 });

@@ -76,3 +76,6 @@ document.addEventListener('click', e => {
     + (p.formato !== 'unico' ? `<button data-edins="${b.dataset.edins}" data-dest="lam" data-lam="nova">+ Nova lâmina</button>` : '');
   const r = b.getBoundingClientRect(); m.style.left = r.left + 'px'; m.style.top = (r.bottom + 4) + 'px'; document.body.appendChild(m);
 }, true);
+/* miniaturas sem moldura nenhuma, em todas as telas; sem seletor */
+if (typeof aplicaMoldura === 'function') aplicaMoldura = im => [...im.classList].forEach(c => c.startsWith("mold-") && im.classList.remove(c));
+new MutationObserver(() => { document.getElementById('molsel')?.remove(); document.querySelectorAll('img[class*="mold-"]').forEach(im => aplicaMoldura(im)); }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
