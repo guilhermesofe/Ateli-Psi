@@ -112,19 +112,28 @@ function cruzaTrecho(cit, c) {
 }
 
 /* 1) Acervo: a busca passa a vir ordenada, e há filtro de emoção */
+let CRUZ_AMP = new Map();
 const _filtraAmpCru = filtraAmp;
 filtraAmp = function () {
   const l = _filtraAmpCru().filter(([o, i]) => !ampEmo || emoDaObra(o, i).includes(ampEmo));
   const c = ctxCruz({ texto: ampQ, temas: ampTema ? [ampTema] : [], emocoes: ampEmo ? [ampEmo] : [] });
+  CRUZ_AMP = new Map();
   if (ctxVazio(c) || (!ampQ && !ampEmo)) return l;
-  return l.map(x => ({ x, c: cruzaObra(x[0], x[1], c) })).sort(ordemCruz).map(y => y.x);
+  /* do que mais cruza para o que menos cruza; no fim, o restante que só casou com a busca */
+  const r = l.map(x => ({ x, c: cruzaObra(x[0], x[1], c) })).sort(ordemCruz);
+  r.forEach(y => CRUZ_AMP.set(y.x[1], y.c));
+  return r.map(y => y.x);
 };
 const _vistaAmpCru = vistaAmp;
 vistaAmp = function () {
   const h = _vistaAmpCru();
   const sel = `<select id="ampemo"><option value="">Todas as emoções</option>${EMOCOES.filter(e => e[3]?.length).map(e => `<option ${ampEmo === e[0] ? 'selected' : ''}>${esc(e[0])}</option>`).join('')}</select>`;
   let r = h.replace('<select id="amptema">', sel + '<select id="amptema">');
-  if (ampQ || ampEmo) r = r.replace(/(<p class="mut peq" style="margin-bottom:10px">[^<]*)/, '$1 · do que mais cruza para o que menos cruza');
+  if (ampQ || ampEmo) {
+    r = r.replace(/(<p class="mut peq" style="margin-bottom:10px">[^<]*)/, '$1 · do que mais cruza para o que menos cruza; no fim, o restante');
+    /* em cada cartão: em quantos critérios cruza e quais */
+    r = r.replace(/data-amp="(\d+)"([\s\S]*?)<div class="linha slotcor">/g, (m, i, meio) => { const c = CRUZ_AMP.get(+i); return `data-amp="${i}"${meio}<span class="peq" style="color:var(--ouro)">${c && c.n ? 'cruza em ' + c.n + ': ' + esc(c.crit.join(', ')) : 'não cruza: só casou com a busca'}</span><div class="linha slotcor">`; });
+  }
   return r;
 };
 document.addEventListener('change', e => { if (e.target.id === 'ampemo') { ampEmo = e.target.value; ampPag = 1; render(); } });
@@ -194,7 +203,9 @@ let jMaxCit = 60;
 function jListaCit() {
   const todas = todasCitacoes().map((c, i) => [c, i]);
   let l = todas;
-  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); l = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).filter(y => y.c.n).sort(ordemCruz).map(y => y.x); }
+  jListaCit.n = 0;
+  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); const r = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).sort(ordemCruz);
+    jListaCit.n = r.filter(y => y.c.n).length; l = r.map(y => y.x); /* os que cruzam primeiro; depois, o restante */ }
   jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
 }
 document.addEventListener('click', e => { if (!e.target.closest('[data-act="jMaisCit"]')) return; jMaxCit += 60; render(); });
