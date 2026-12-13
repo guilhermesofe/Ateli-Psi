@@ -9,9 +9,22 @@ acervo_p, dic1, dic2, homem_p, out = sys.argv[1:6]
 oc91_p = sys.argv[6] if len(sys.argv) > 6 else None
 oc12_p = sys.argv[7] if len(sys.argv) > 7 else None
 
-def norm(s):
+def _base(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+# Sinônimos de grafia (Ganeça = Ganesha etc.): cada variante vira a forma canônica antes de cruzar.
+import os
+_SIN = {}
+_sp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ferramentas", "sinonimos-grafia.json")
+if os.path.exists(_sp):
+    for g in json.load(open(_sp, encoding="utf-8"))["grupos"]:
+        for v in g[1:]:
+            _SIN[_base(v)] = _base(g[0])
+
+def norm(s):
+    s = _base(s)
+    return " ".join(_SIN.get(w, w) for w in s.split()) if _SIN else s
 
 def blocos(txt, rx):
     partes = re.split(rx, txt)
