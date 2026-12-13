@@ -230,3 +230,30 @@ const Escrever = ({ post }) => html`
    - Um painel lateral que explica, em uma linha, por que aquela obra dialoga com aquele texto ("Atlas sustenta o céu: o cuidador que carrega o mundo").
    - Destaca na pintura o símbolo (bounding box do Índice cruzado) e oferece a frase-ponte para a lâmina.
    - É o que nenhum editor genérico faz: a obra não é fundo, é argumento.
+
+---
+
+## 5. Situação em 13/12/2026: o que já foi corrigido
+
+### Feito (patch 0033)
+- **Qualidade da imagem:** toda redução de imagem usa reamostragem de alta qualidade (`imageSmoothingQuality = 'high'`).
+- **Salvamento:** grava na hora ao minimizar ou fechar o programa; pede ao sistema armazenamento persistente.
+- **Cópias de segurança:** uma por dia, com as 7 últimas guardadas e restauração em Perfil e ajustes › Cópias de segurança.
+- **Desfazer/refazer do editor:** não copia mais as imagens a cada passo (cerca de 1,4 KB por passo em vez de cerca de 50 KB).
+- **Desfazer/refazer do post inteiro:** Ctrl+Z e Ctrl+Y fora dos campos, com os botões ↶ ↷ ao lado de "Novo post".
+- **Temas:** acompanham a legenda enquanto ela é escrita, a não ser que tenham sido fixados à mão.
+- **Quebra de linha equilibrada:** linhas de comprimento parecido, sem palavra sozinha na última linha.
+- **Encaixe no editor:** ímã no centro, nos terços, nas margens e nas bordas e centros das outras camadas, com guias.
+- **Miniaturas:** carregam só quando aparecem na tela.
+- **Cor principal:** mais sóbria (#b8452f).
+- **Legenda escrita à mão nunca é sobrescrita:** nem ao acrescentar obra, trocar formato, mexer em temas ou trocar estilo.
+- **Obra escolhida nunca é trocada por sugestão:** nem ao mexer em temas, nem ao trocar estilo; os textos das lâminas também se mantêm ao trocar estilo.
+
+### Não feito (exige reescrever a base; arriscado antes do instalador)
+- Tela por componentes em vez de regex sobre HTML (item 1.1).
+- Uma fonte única do texto, com valores derivados calculados e não guardados (item 1.2).
+- Gravação atômica de estado e imagens juntos (item 1.3, parte).
+- Índice de busca num Web Worker.
+- Paleta em OKLab e contraste APCA.
+- Mapa de saliência para posicionar o texto.
+- Pontuação pendurada.
