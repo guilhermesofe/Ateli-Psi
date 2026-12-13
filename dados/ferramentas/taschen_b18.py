@@ -309,7 +309,7 @@ L = [
    'colar, menat, Hator, fluido divino, renascimento',
    'Ao tocar ou usar o seu colar, passava um fluxo de vida como fluido divino, proporcionando prazer, fertilidade e renascimento.'),
  T('BRINCO', 'p. 544', 'Um rito de passagem', 'explicação', C43,
-   'O brinco como marca de identidade e passagem; Obs. editorial: o verbete aborda sexualidade e iniciação, aqui omitidas.',
+   'O brinco como marca de identidade e passagem.',
    'brinco, iniciação, identidade, woodabe; acervo: Johannes Vermeer, Moça com o Brinco de Pérola (1665)',
    'O brinco é um ornamento de estupenda diversidade que em muitas culturas também significa um rito de passagem ou um aspecto de identidade.',
    img=IMG_BRINCO),
