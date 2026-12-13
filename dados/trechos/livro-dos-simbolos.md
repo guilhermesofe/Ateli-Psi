@@ -7947,3 +7947,570 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Avançar para o desconhecido, onde não há caminho, é a tarefa do herói, do génio, do profeta,"
 
+
+## Bloco 27 — (Fundamentos do Trabalho e da Sociedade (1.ª parte): TECER/FIAR a GUERRA/GUERREIRO | Livro pp. pp. 456-473)
+
+- Total do Bloco 27: 25 trechos (17 legenda / 8 base) — Trechos 643–667
+- Total acumulado (O Livro dos Símbolos): 667 trechos
+
+### Trecho 643 — Tecido no útero
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TECER/FIAR (p. 456)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** A tecelagem como imagem da gestação e do mistério da existência.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** tear, útero, Grande Mãe, Neumann, urdidura e trama; acervo: Diego Velázquez, As Fiandeiras (1655)
+- **Imagens do livro:** 1. Tecelã com tear amarrado a um pássaro, possivelmente a deusa maia Ixchel, estatueta de terracota, ca. 600-800 d. C., Ilha de Jaina, Campeche, México [fora do acervo]; 2. Tecelagem de algodão dogon, África [fora do acervo]; 3. Mestre de Erfurt, Virgem Maria com fuso e fio, painel pintado, séc. XV, Alemanha [fora do acervo]; 4. Mulher com roca e fuso, marfim, Templo de Ártemis em Éfeso, séc. VII a. C. [fora do acervo]; = no acervo (tema): Diego Velázquez, As Fiandeiras (1655)
+- **Citação completa:**
+
+> "É o cruzamento da união sexual, e onde os «tecidos» do corpo da criança são tecidos no útero na mãe"
+
+### Trecho 644 — A teia de Aracne
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TECER/FIAR (p. 456)
+- **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
+- **Âncora editorial (Ateliê Psi):** O castigo de Aracne por rivalizar com Atena.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Aracne, Atena, aranha, hybris; acervo: Peter Paul Rubens, Pallas and Arachne (1637)
+- **Citação completa:**
+
+> "Aracne, uma infeliz e jovem tecelã, aprendeu isso da maneira mais dura quando foi transformada em aranha"
+
+### Trecho 645 — Penélope desfaz à noite
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TECER/FIAR (p. 456)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** As tecelãs da Odisseia: tecer como voz, memória e resistência.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Penélope, Helena, Odisseia, fuso; acervo: John William Waterhouse, Penelope and the Suitors (1912)
+- **Citação completa:**
+
+> "Penélope desafia os seus pretendentes tecendo dissensão ao desfazer durante a noite o que tinha tecido durante o dia."
+
+### Trecho 646 — O fio da vida
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TECER/FIAR (p. 458)
+- **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
+- **Âncora editorial (Ateliê Psi):** As Nornas e as Moiras: fiar, medir e cortar o destino.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** Nornas, Moiras, Klotho, Lachesis, Atropos, lua, tempo; acervo: John William Waterhouse, The Spinner (1874)
+- **Citação completa:**
+
+> "O destino, o fio da vida, é um determinado período de tempo, longo ou curto."
+
+### Trecho 647 — O tecido fissurado da alma
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COSER (p. 460)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** Coser como paciente processo de redenção, ponto por ponto.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** agulha, costureira, alfaiate, contos de fadas, redenção; acervo: Mary Cassatt, Young Mother Sewing (1900)
+- **Imagens do livro:** 1. Agulha, osso, cerca de 18 000 anos de idade, China [fora do acervo]; 2. Alfred Stieglitz, Georgia O'Keeffe, fotografia, 1920, EUA [fora do acervo]; = no acervo (tema): Mary Cassatt, Young Mother Sewing (1900)
+- **Citação completa:**
+
+> "o paciente processo ponto por ponto que conduz à redenção, que repara o tecido fissurado da alma"
+
+### Trecho 648 — Os pontos caídos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COSER (p. 460)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** A costureira e o alfaiate como figuras do humildemente heróico.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** detalhe, repetição, totalidade; acervo: Hieronymus Bosch, A Woman Spinning and an Old Woman (1470)
+- **Citação completa:**
+
+> "aqueles que são suficientemente sábios para pegar nos pontos caídos da potencial totalidade."
+
+### Trecho 649 — O vestuário da alma
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COSER (p. 460)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** A costura que volta à ideia do corpo como veste da alma.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** corpo, veste, fiação, destino, cirurgia
+- **Citação completa:**
+
+> "a costura volta possivelmente a unir-nos à ideia extravagante do próprio corpo como «vestuário» da alma"
+
+### Trecho 650 — Predador e presa
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CAÇAR (p. 462)
+- **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
+- **Âncora editorial (Ateliê Psi):** A afinidade secreta entre caçador e caçado.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Senhor das Bestas, xamã, presa, gravura rupestre; acervo: Peter Paul Rubens, The Lion Hunt (1621)
+- **Imagens do livro:** 1. Caça ao Veado, atribuído a Huang Zongdao, rolo, ca. 1120, China [fora do acervo]; 2. Transcrição de gravura pré-histórica do sul da Argélia: caçador a perseguir uma avestruz [fora do acervo]; = no acervo (tema): Pieter Bruegel, Caçadores na Neve (1565)
+- **Citação completa:**
+
+> "Há uma afinidade, até uma identificação secreta, entre predador e presa, e inversos nos quais um se torna o outro."
+
+### Trecho 651 — A besta rara e esquiva
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CAÇAR (p. 462)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** A caça como demanda heróica nos contos de fadas.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** demanda, veado branco, bosque encantado, Ártemis, Actéon; acervo: Ticiano, Diana e Actéon (1557)
+- **Citação completa:**
+
+> "A perseguição de uma besta rara e esquiva (ou extremamente destrutiva) avistada num bosque encantado conduz o herói ou a heroína para a viagem"
+
+### Trecho 652 — Perseguir e capturar
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CAÇAR (p. 462)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O caçado em nós: factores psíquicos compulsivos.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** compulsão, sombra, caçador e caçado; acervo: Pieter Bruegel, Caçadores na Neve (1565)
+- **Citação completa:**
+
+> "A unidade escondida entre caçador e caçado sugere a nossa vulnerabilidade aos factores psíquicos"
+
+### Trecho 653 — Robusta semeação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SEMEAR (p. 464)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** O Semeador de Millet como personificação da fecundidade.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** Millet, semente, sulco, fertilidade; acervo: Pieter Bruegel, Paisagem com a Parábola do Semeador (1557)
+- **Imagens do livro:** 1. Homem a semear num campo lavrado, Atalanta Fugiens, Michael Maier, 1617, Alemanha [fora do acervo]; 2. Jean-François Millet, O Semeador, óleo sobre tela, ca. 1850, França [fora do acervo]; = no acervo (tema): Pieter Bruegel, Paisagem com a Parábola do Semeador (1557)
+- **Citação completa:**
+
+> "Vital, poderoso, ele podia personificar a própria «robusta semeação»."
+
+### Trecho 654 — O grão que morre
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SEMEAR (p. 464)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A semente na terra escura como imagem de morte e renascimento.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** grão de trigo, João 12:24, alquimia, parte morta, opus; acervo: Pieter Bruegel, Paisagem com a Parábola do Semeador (1557)
+- **Citação completa:**
+
+> "Paradoxalmente, uma vez que a semente incuba invisivelmente na terra escura, tem, desde tempos antigos, captado a projecção do fruto «morto» que renasce"
+
+### Trecho 655 — Uma segunda libertação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SEMEAR (p. 464)
+- **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
+- **Âncora editorial (Ateliê Psi):** Semear exige soltar a ilusão de controlo sobre o resultado.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** acaso, natureza impessoal, colheita
+- **Citação completa:**
+
+> "A semeação requer a libertação da semente e, mesmo no melhor solo, uma segunda libertação"
+
+### Trecho 656 — Ricos filões de potencial
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete EXPLORAÇÃO MINEIRA (p. 466)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Gnomos, cabiros e anões como impulsos criativos do inconsciente.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** gnomos, anões, cabiros, dáctilos, mercúrio; acervo: Diego Velázquez, Apollo in the Forge of Vulcan (1630)
+- **Imagens do livro:** 1. Prima Materia, manuscrito ilustrado do texto alquímico Aurora consurgens, início do séc. XVI, Alemanha [fora do acervo]; 2. Henry Moore, At the Coal Face: Man Fixing Prop, desenho, 1942, Inglaterra [fora do acervo]; 3. Johan Philip Korn, Sala Silvermine, pormenor, pintura, séc. XVIII, Suécia [fora do acervo]
+- **Citação completa:**
+
+> "Estes eram mercuriais por natureza, pequenos, invisíveis e misteriosos como os impulsos criativos do inconsciente"
+
+### Trecho 657 — Útero maternal da terra
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete EXPLORAÇÃO MINEIRA (p. 466)
+- **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
+- **Âncora editorial (Ateliê Psi):** A mina como matriz onde os minérios amadurecem.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Terra-Mãe, embrião mineral, fornalha, Eliade
+- **Citação completa:**
+
+> "A mina era vista como uma matriz vaginal da qual era possível extrair o minério fetal"
+
+### Trecho 658 — Uma descida escura
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete EXPLORAÇÃO MINEIRA (p. 466)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** A exploração mineira como trabalho subterrâneo da mente.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** catábase, ouro, homúnculos, timing
+- **Citação completa:**
+
+> "a exploração mineira ressoa como uma descida escura de cansativo trabalho subterrâneo"
+
+### Trecho 659 — Útero cósmico
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLEIRO (p. 468)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Os vasos de barro como atributos da grande deusa.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** barro, vaso, potes mãe, grande deusa, Neumann
+- **Imagens do livro:** 1. Oleira hopi com os seus materiais e potes, fotografia [fora do acervo]; 2. Khnum, o deus oleiro com cabeça de carneiro, e Hator, desenho de relevo mural, Templo de Amen, Mut e Khonsu, Tebas, XVIII dinastia, Egipto [fora do acervo]
+- **Citação completa:**
+
+> "os vasos de barro dos primeiros oleiros eram representações e atributos dela como útero cósmico"
+
+### Trecho 660 — Sopro divino
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLEIRO (p. 468)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Khnum e os oleiros divinos que modelam seres a partir do barro.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Khnum, roda de oleiro, criação, sopro, Adão
+- **Citação completa:**
+
+> "moldando seres materiais a partir de barro, que era depois infundido por meio de um sopro divino"
+
+### Trecho 661 — Molhado e seco
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLEIRO (p. 468)
+- **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
+- **Âncora editorial (Ateliê Psi):** O oleiro alquímico une os opostos no forno interior.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** alquimia, Michael Maier, forno, opostos, calor afectivo
+- **Citação completa:**
+
+> "«Que o trabalho do oleiro, que consiste em molhado e seco, te ensine», instruiu Maier."
+
+### Trecho 662 — O soberano na mente
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete REI/RAINHA (p. 470)
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
+- **Âncora editorial (Ateliê Psi):** Rei e rainha como o que é soberano na psique e na sociedade.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** coroa, ceptro, orbe, mana, dominante; acervo: Jean-Auguste-Dominique Ingres, Retrato de Caroline Murat, Rainha de Nápoles (1814)
+- **Imagens do livro:** 1. O faraó Menkauré e a sua rainha, escultura de pedra, Egipto [fora do acervo]; 2. Rama e Sita no trono com Lakshman e Hanuman, pintura sobre papel, Índia [fora do acervo]; 3. Casamento alquímico do rei e da rainha, gravura de madeira, Rosarium philosophorum, 1550, Alemanha [fora do acervo]; = no acervo (tema): Edward Burne-Jones, O rei Cophetua e a pedinte (1884)
+- **Citação completa:**
+
+> "Eles reflectem o que é soberano no seio da mente de um indivíduo ou de uma sociedade"
+
+### Trecho 663 — Morte do rei velho
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete REI/RAINHA (p. 470)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** O Rei Pescador e o sacrifício do rei velho pelo novo.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Graal, Rei Pescador, solstício, renovação
+- **Citação completa:**
+
+> "O rei velho parte para o submundo, dissolve-se novamente no elementar"
+
+### Trecho 664 — Rei Sol e Rainha Luna
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete REI/RAINHA (p. 470)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** A conjunção alquímica de consciente e inconsciente.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** coniunctio, Sol e Luna, Rosarium, pedra filosofal; acervo: Edward Burne-Jones, O rei Cophetua e a pedinte (1884)
+- **Citação completa:**
+
+> "Outra imagem da fatalidade e regeneração do rei foi a cópula do Rei Sol com a Rainha Luna"
+
+### Trecho 665 — O pai de tudo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GUERRA/GUERREIRO (p. 472)
+- **Classificação Taxonômica:** 8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento
+- **Âncora editorial (Ateliê Psi):** Heraclito: a guerra como embate universal de opostos.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Heraclito, opostos, mudança, Ares; acervo: Peter Paul Rubens, As consequências da guerra (1637)
+- **Imagens do livro:** 1. Soldado australiano numa cortina de fumo, Batalha de El Alamein, Segunda Guerra Mundial, fotografia [fora do acervo]; 2. Modelo de soldados do túmulo de Mesehty, madeira pintada, XI dinastia, Egipto [fora do acervo]; 3. A deusa Durga com armas emergindo da cabeça, bronze, ca. séc. II a. C., Índia [fora do acervo]; = no acervo (tema): Peter Paul Rubens, As consequências da guerra (1637)
+- **Citação completa:**
+
+> "Quando o filósofo da antiga Grécia Heraclito escreveu que «a guerra é o pai de tudo e o rei de tudo»"
+
+### Trecho 666 — Fobos e Deimos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GUERRA/GUERREIRO (p. 472)
+- **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
+- **Âncora editorial (Ateliê Psi):** Ares e Afrodite e os seus filhos, Medo e Pânico.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Ares, Afrodite, Fobos, Deimos; acervo: Peter Paul Rubens, Minerva Protects Pax from Mars (1700)
+- **Citação completa:**
+
+> "Os seus filhos Fobos (Medo) e Deimos (Pânico) reflectem as terríveis emoções na mente de um guerreiro"
+
+### Trecho 667 — Território psíquico ocupado
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GUERRA/GUERREIRO (p. 472)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A guerra nos sonhos como conflito de tendências interiores.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** sonho, conflito, resistência, Jung, concórdia latente; acervo: Arnold Böcklin, The War (1896)
+- **Citação completa:**
+
+> "Por vezes, vivemos como se o nosso território psíquico estivesse sob ocupação de soldados hostis"
+
+
+## Bloco 17 — (Fundamentos do trabalho e da sociedade: PROSTITUTA a ESTRANHO | Livro pp. 474–487)
+
+- Total do Bloco 17: 20 trechos (11 legenda / 9 base) — Trechos 668–687
+- Total acumulado (O Livro dos Símbolos): 687 trechos
+
+### Trecho 668 — A honrada e a desprezada
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PROSTITUTA (p. 474)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** O paradoxo gnóstico da figura que une o sagrado e o rejeitado.
+- **Uso:** legenda
+- **Tipo:** poesia
+- **Cruzamentos:** deusa do amor, Ishtar, Inanna, Afrodite, Maria Madalena, sombra; acervo: Caravaggio, Retrato de uma Cortesã (1590)
+- **Imagens do livro:** 1. Prostitutas, fotografia, ca. 1900, Paris, França [fora do acervo]; 2. Figura kwakwaka'wakw (kwakiutl), madeira, séc. XIX, Colúmbia Britânica, Canadá [fora do acervo]; 3. Ishtar Kilili (Ela Que Espreita), painel de marfim, fenício, Nimrud [fora do acervo]; = no acervo (tema): Caravaggio, Retrato de uma Cortesã (1590)
+- **Citação completa:**
+
+> "Eu sou a honrada e a desprezada. Eu sou a prostituta e a santa."
+
+### Trecho 669 — Como a lua, nunca possuída
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PROSTITUTA (p. 474)
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
+- **Âncora editorial (Ateliê Psi):** A deusa que se entrega e permanece inviolada (Harding).
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** Ishtar, lua, virgindade psíquica, Esther Harding; acervo: Artemisia Gentileschi, Maria Madalena em êxtase (1625)
+- **Citação completa:**
+
+> "Tal como a lua ela nunca pode ser possuída. Ela é sempre virgem"
+
+### Trecho 670 — Figura obscura, liminar
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PROSTITUTA (p. 474)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** A figura como factor psíquico de limiar, fora dos papéis domésticos.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** limiar, sombra, desejo, candeeiro da rua, janela; acervo: Georges de La Tour, Magdalene with the Smoking Flame (1642)
+- **Citação completa:**
+
+> "A prostituta é uma figura obscura, liminar;"
+
+### Trecho 671 — Um ponto de interrogação
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDINTE (p. 476)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O corpo dobrado do pedinte de Goya como pergunta dirigida a quem olha.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** pedinte, Ulisses disfarçado, Goya, errância; acervo: Gustave Courbet, The Charity of a Beggar at Ornans (1868)
+- **Imagens do livro:** 1. Shiva, O Pedinte Supremo (Bhiksatanamurti), escultura de cobre, séc. XVI, Nepal [fora do acervo]; 2. Francisco Goya, Pedinte com um Cajado na Sua Mão Esquerda, desenho, 1812-20 [fora do acervo]
+- **Citação completa:**
+
+> "Dobrado para formar um ponto de interrogação, a sua forma lastimosa faz-nos questionar:"
+
+### Trecho 672 — O mais valioso escondido no mais baixo
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDINTE (p. 476)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Deuses e heróis disfarçados de pedintes: o valor oculto no desprezado.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** deus disfarçado, Li Tieh-kuai, Shiva Bhiksatana, Rei Lear; acervo: El Greco, Saint Martin and the Beggar (1597)
+- **Citação completa:**
+
+> "Miticamente, os deuses e heróis chegam disfarçados de pedintes, a coisa de maior valor escondida no mais baixo, simultaneamente conspícuo e invisível."
+
+### Trecho 673 — Uma espécie de auto-abandono
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEDINTE (p. 476)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Os pedintes dos sonhos como partes repudiadas da psique.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** sonho, marginal, órfão, auto-abandono; acervo: Almeida Júnior, A mendiga (1899)
+- **Citação completa:**
+
+> "Mais destrutivamente, nós podemos empobrecer aspectos essenciais do nosso ser psíquico, uma espécie de auto-abandono."
+
+### Trecho 674 — Um ferido curandeiro
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ALEIJADO (p. 478)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Hefesto e o ferreiro coxo como poder ctónico.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Hefesto, cabiros, ferido curador, Quasimodo, Ahab; acervo: Diego Velázquez, Apollo in the Forge of Vulcan (1630)
+- **Imagens do livro:** 1. Hefesto, hídria de Caere com figuras negras, grego jónico, ca. 525 a. C. [fora do acervo]; 2. Pieter Bruegel, o Velho, cinco aleijados leprosos, 1568 = no acervo: Pieter Bruegel, The Beggars (1568)
+- **Citação completa:**
+
+> "A literatura retrata o aleijado como irrevogavelmente ferido e também como um ferido curandeiro."
+
+### Trecho 675 — Fontes desconhecidas de mobilidade
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ALEIJADO (p. 478)
+- **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
+- **Âncora editorial (Ateliê Psi):** A limitação numa esfera que conduz energia para outra.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** limitação, compensação, criatividade; acervo: Pieter Bruegel, The Beggars (1568)
+- **Citação completa:**
+
+> "a limitação do aleijado numa esfera pode conduzir energia para outra, despertando fontes desconhecidas de mobilidade."
+
+### Trecho 676 — Forçam e entram
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LADRÃO/GATUNO (p. 480)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** Os ladrões como forças autónomas que invadem a ilusão de segurança.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** Tempo, Doença, Morte, Eros como ladrões; acervo: Rembrandt, Cristo crucificado entre os dois ladrões: as três cruzes (1653)
+- **Imagens do livro:** 1. Georges de La Tour, A Adivinha, ca. 1625 = no acervo: Georges de La Tour, A advinha (1630); 2. Ladrões em fuga com máscaras de esqui, fotografia [fora do acervo]
+- **Citação completa:**
+
+> "Eles personificam as forças autónomas perturbadoras que «forçam e entram» quando nos imaginamos seguros."
+
+### Trecho 677 — O ladrão sagrado
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LADRÃO/GATUNO (p. 480)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Hermes, Loki, Prometeu, Krishna: o roubo mítico como transgressão criadora.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Hermes, Loki, Prometeu, fogo roubado, Krishna, Eva; acervo: Georges de La Tour, The Cheat with the Ace of Diamonds (1635)
+- **Citação completa:**
+
+> "Hermes, o velhaco, insidioso e enganador grego, é o patrono dos ladrões, deus da sorte e da perda"
+
+### Trecho 678 — O próprio carrasco
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LADRÃO/GATUNO (p. 480)
+- **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
+- **Âncora editorial (Ateliê Psi):** O auto-roubo e a perda de alma segundo Jung.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** auto-roubo, perda de alma, melancolia, Jung; acervo: Caravaggio, A Adivinha (1594)
+- **Citação completa:**
+
+> "«O ladrão que a polícia não captura roubou-se, todavia, a si próprio, e o assassino é o seu próprio carrasco», observou Jung"
+
+### Trecho 679 — Intimidade simulada
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BISBILHOTICE (p. 482)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** Daumier e o poder do mexerico de unir quem o partilha.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** mexerico, rumor, Daumier, Molière
+- **Imagens do livro:** 1. Tittle-Tattle: Or, the Several Branches of Gossiping, pormenor, gravura, Inglaterra [fora do acervo]; 2. Honoré Daumier, Crispin et Scapin, óleo, ca. 1864, França [fora do acervo]
+- **Citação completa:**
+
+> "Daumier capta o poder do mexerico unindo os seus participantes numa espécie de intimidade simulada"
+
+### Trecho 680 — As madrinhas do berço
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BISBILHOTICE (p. 482)
+- **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
+- **Âncora editorial (Ateliê Psi):** Godsibb: as «gossips» do nascimento e as fadas que abençoam e amaldiçoam.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** padrinhos, fadas, bruxa excluída, Bela Adormecida, destino
+- **Citação completa:**
+
+> "As suas homólogas míticas são as mulheres sábias, fadas e bruxas dos contos de fadas que se reúnem aquando do nascimento de uma criança da realeza."
+
+### Trecho 681 — Abençoar e amaldiçoar
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BISBILHOTICE (p. 482)
+- **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
+- **Âncora editorial (Ateliê Psi):** A bisbilhotice não é domínio exclusivo das mulheres: desmonte de um estereótipo.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** rumor, notícia, destino, jornalismo, projecção
+- **Citação completa:**
+
+> "Certamente que a bisbilhotice não é do domínio exclusivo das mulheres:"
+
+### Trecho 682 — A rejeição e o sagrado
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÓRFÃO (p. 484)
+- **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
+- **Âncora editorial (Ateliê Psi):** O órfão entre o abandono e a auto-suficiência.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** órfão, abandono, Moisés, Rómulo e Remo, Cinderela; acervo: Eugène Delacroix, Menina Órfã no Cemitério (1824)
+- **Imagens do livro:** Estatueta egípcia que representa pesar, encontrada num túmulo antigo [fora do acervo]
+- **Citação completa:**
+
+> "A imagem do órfão transporta consigo simultaneamente a rejeição e o sagrado."
+
+### Trecho 683 — Separado da origem
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÓRFÃO (p. 484)
+- **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
+- **Âncora editorial (Ateliê Psi):** Ser órfão como imagem da consciência que se separa da origem (Jung).
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** separação, consciência, individuação, Adão e Eva; acervo: Nicolas Poussin, Moisés aparecido no rio (1654)
+- **Citação completa:**
+
+> "Ser-se órfão é ser-se separado da origem,"
+
+### Trecho 684 — O órfão da pedra filosofal
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÓRFÃO (p. 484)
+- **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
+- **Âncora editorial (Ateliê Psi):** Na alquimia, o «órfão» designa a singularidade do self.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** pedra filosofal, self, alquimia, unicidade; acervo: Edward Burne-Jones, Cinderella (1863)
+- **Citação completa:**
+
+> "A alquimia chamou-lhe o «órfão» da pedra filosofal,"
+
+### Trecho 685 — Amigo ou inimigo?
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRANHO (p. 486)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** O estranho à porta suspende o tempo e pede uma escolha.
+- **Uso:** legenda
+- **Tipo:** legenda de imagem
+- **Cruzamentos:** estranho, limiar, porta, Signorelli, hospitalidade
+- **Imagens do livro:** 1. Luca Signorelli, O Nascimento de São João Baptista, pormenor, óleo sobre painel [fora do acervo]; 2. Betsy Imershein, fotografia sobre O Estranho de Camus, 1993 [fora do acervo]; 3. Michal Rovner, Fronteira #8, tinta sobre tela, 1997-8 [fora do acervo]
+- **Citação completa:**
+
+> "Quando o estranho surge à porta na pintura de Signorelli nós somos chamados a perguntar: «Quem entra? Amigo ou inimigo?»"
+
+### Trecho 686 — Deuses disfarçados de estranhos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRANHO (p. 486)
+- **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
+- **Âncora editorial (Ateliê Psi):** Filémon e Baucis e a hospitalidade que salva.
+- **Uso:** legenda
+- **Tipo:** mito
+- **Cruzamentos:** Filémon e Baucis, Júpiter, Mercúrio, Abraão, anjo; acervo: Peter Paul Rubens, Landscape with Philemon and Baucis (1620)
+- **Citação completa:**
+
+> "Nas Metamorfoses de Ovídio, Filémon e Baucis oferecem hospitalidade a Júpiter e Mercúrio disfarçados de estranhos, e são assim salvos da destruição."
+
+### Trecho 687 — O outro desconhecido
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRANHO (p. 486)
+- **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
+- **Âncora editorial (Ateliê Psi):** O estranho dos sonhos como figura da sombra e ecrã das projecções.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** sombra, projecção, imaginação activa, Otto, sagrado
+- **Citação completa:**
+
+> "Nos sonhos, o estranho faz a sua aparição como uma figura sombria, um «outro desconhecido» que atravessa as fronteiras do inconsciente para o consciente."
+
