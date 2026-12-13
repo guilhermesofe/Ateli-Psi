@@ -4,8 +4,8 @@
   const pronto = () => [typeof AMP !== 'undefined' ? AMP.length : 0, typeof TL !== 'undefined' && TL ? 1 : 0, typeof CRIT !== 'undefined' && CRIT ? 1 : 0, typeof EMO_OBRAS !== 'undefined' && EMO_OBRAS ? 1 : 0, typeof TAX !== 'undefined' && TAX ? 1 : 0].join(',');
   /* com a obra já escolhida, as sugestões ficam paradas: só mudam quando ele escolhe à mão outra obra, trecho, emoção ou tema */
   const temObra = p => (p.obras || []).length || (p.ampRefs || []).length || p.fundoObra;
-  const doPost = p => !p ? '' : temObra(p) ? JSON.stringify([p.id, p.obras, p.ampRefs, p.fundoObra?.q, p.emocoesSel, p.ramoSel, (p.slides || []).length])
-    : JSON.stringify([p.texto, p.legendaManual && p.legenda, p.intencao, p.temas, p.emocoesSel, p.ramoSel, p.base, p.toque]);
+  const doPost = p => !p ? '' : temObra(p) ? JSON.stringify([p.id, p.cur, p.obras, p.ampRefs, p.fundoObra?.q, p.emocoesSel, p.ramoSel, (p.slides || []).length])
+    : JSON.stringify([p.cur, p.texto, p.legendaManual && p.legenda, p.intencao, p.temas, p.emocoesSel, p.ramoSel, p.base, p.toque]);
   const memo = (nome, chave, max = 40) => {
     const f = window[nome]; if (typeof f !== 'function') return;
     const C = new Map();

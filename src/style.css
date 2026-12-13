@@ -612,3 +612,5 @@ html,body,#view,main{overflow-x:hidden}
 .tira figure,.edcard,#view .obras.nf>.obra,.casa-pan .seg.crow button{width:auto!important;flex:none}
 .edfaixa:not(.todos)>.edcard:nth-child(n+7){display:none}
 .edcard p{cursor:help}
+.curit{display:inline-flex;align-items:center;gap:0}.curit>button:first-child{border-top-right-radius:0;border-bottom-right-radius:0}.curit .curx{border-top-left-radius:0;border-bottom-left-radius:0;padding:2px 6px;opacity:.6}.curit .curx:hover{opacity:1;color:#e05a4a}
+.edcard [data-dest="gem"]{display:none}body.cam-gemini .edcard [data-dest="gem"]{display:inline-flex}
