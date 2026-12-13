@@ -5,7 +5,7 @@ Este guia é para a próxima sessão do Claude que for continuar o trabalho. Lei
 ## Onde estamos (12/12/2026)
 - **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
 - **Feito: OC 12 COMPLETA.** Partes 01–10, §§ 1–566, 544 trechos (último: 544, § 565). Omitidos por regra: §§ 494–495 (lembrança familiar), § 539 (boato sobre o Templo de Jerusalém), trechos políticos dos §§ 503, 557, 559, 562–563 e o colapso de Nietzsche (§ 559, dado de saúde).
-- **Doc no Google:** `1JFVOic8XOMAQ_AP6iS9OJ4Y_LJf54HgdBxaZw-WyBps`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
+- **Doc no Google:** `1jJvqmbJ45Fz0fLPjjruzisHjcuQxvBz5sb17mkaTIHM`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
 - **Faltam:** nada. Próximos passos: rodar o Índice Cruzado com as Partes 09–10, conferir ligações falsas dos trechos 387–544 e atualizar a planilha de teste do cruzamento.
 
 | Parte | §§ | Conteúdo |
