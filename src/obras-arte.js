@@ -1,0 +1,54 @@
+/* Arte: uma lista só de obras.
+   "No post": a imagem principal e as referências. "Sugestões": curadas, do acervo e do eixo do texto,
+   numa ordem única (o eixo arquetípico só ajuda o motor: não aparece na tela). */
+const OA_MAX = 8;
+let oaTodos = false;
+const _ampParaCur = (() => { let m = null; return i => { if (!m) { m = {}; if (typeof OBRAS_AMP !== 'undefined') for (const [c, a] of Object.entries(OBRAS_AMP)) m[a] = +c; } return m[i]; }; })();
+function oaChave(card) {
+  const b = card.querySelector('[data-act="obra"],[data-act="ficha"],[data-act="ampInsp"],[data-act="ampVer"],[data-act="refAddAmp"]'); if (!b) return null;
+  const i = +b.dataset.i; if (b.dataset.act === 'obra' || b.dataset.act === 'ficha') return 'c' + i;
+  const c = _ampParaCur(i); return c != null && OBRAS[c] ? 'c' + c : 'a' + i;
+}
+const oaMotivo = card => (card.querySelector('span[style*="ouro"]')?.textContent || '').split(' · ').map(s => s.trim())
+  .filter(s => s && !/^(eixo |retrata:|contraponto)/i.test(s)).slice(0, 3).join(' · ');
+function oaImg(k) {
+  const i = +k.slice(1);
+  if (k[0] === 'c') return miniObra(OBRAS[i][0]);
+  const o = AMP[i]; return o ? miniObra(o.t, o) : '';
+}
+function oaCard(k, motivo, p) {
+  const f = refInfo(k); if (!f) return '';
+  const prin = p.obraFixa === k || (k[0] === 'c' && !p.obraFixa && p.obras?.[0] === +k.slice(1)), uso = temRef(p, k);
+  const quem = `<b>${esc(f.t)}</b><span class="peq mut">${esc(f.ar || '')}${f.ano ? ', ' + esc(String(f.ano)) : ''}</span>`;
+  if (uso) return `<div class="obra on" data-oa="${k}">${oaImg(k)}${quem}${prin ? '<span class="peq" style="color:var(--ouro)">★ Imagem principal do post</span>' : '<span class="peq mut">Referência (para outras lâminas)</span>'}
+    <div class="linha">${!prin && f.livre ? `<button class="mini" data-ref-prin="${k}">★ Tornar principal</button>` : ''}<button class="mini sec" data-ref-ficha="${k}">Detalhes</button><button class="mini sec so-lixo" data-ref-tira="${k}" title="Tirar do post">${typeof LIXO_SVG !== 'undefined' ? LIXO_SVG : '✕'}</button></div></div>`;
+  return `<div class="obra" data-oa="${k}">${oaImg(k)}${quem}${motivo ? `<span class="peq" style="color:var(--ouro)">${esc(motivo)}</span>` : ''}
+    <div class="linha">${f.livre ? `<button class="mini pri" data-ref-prin="${k}" title="Vira a imagem do post">Usar</button>` : ''}<button class="mini" data-ref-add="${k}" title="Guarda para usar em outra lâmina">+ Referência</button><button class="mini sec" data-ref-ficha="${k}">Detalhes</button></div>
+    ${f.livre ? '' : '<span class="peq mut">Protegida por direito autoral: só como inspiração.</span>'}</div>`;
+}
+function juntaObras() {
+  const p = P(), main = $('#view'); if (!p || !main) return;
+  const h2 = [...main.querySelectorAll('.pan h2')].find(x => x.textContent.trim() === 'Obras de referência'); if (!h2) return;
+  const sec = h2.closest('.pan'); if (sec.dataset.junto) return; sec.dataset.junto = 1;
+  const secDe = re => [...main.querySelectorAll('.pan h3')].find(x => re.test(x.textContent.trim()))?.closest('.pan');
+  const sAcervo = secDe(/^Do acervo/), sEixo = secDe(/^Eixo arquetípico/);
+  /* as fontes, cada uma na sua ordem; a posição em cada lista soma pontos (quem aparece em várias sobe) */
+  const fontes = [[...sec.querySelectorAll(':scope > .obras .obra')], [...(sAcervo?.querySelectorAll('.obra') || [])], [...(sEixo?.querySelector('.obras')?.querySelectorAll('.obra') || [])]];
+  const pts = new Map(), mot = new Map();
+  fontes.forEach((l, f) => l.forEach((card, r) => { const k = oaChave(card); if (!k) return;
+    pts.set(k, (pts.get(k) || 0) + 1 / (r + 2) + (f === 2 ? .15 : 0)); const m = oaMotivo(card); if (m && !mot.has(k)) mot.set(k, m); }));
+  const uso = refsDo(p), sug = [...pts.entries()].filter(([k]) => !uso.includes(k) && refInfo(k)).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  const prin = p.obraFixa || (p.obras?.length ? 'c' + p.obras[0] : null);
+  uso.sort((a, b) => (b === prin) - (a === prin));
+  const refadd = sec.querySelector('.refadd');
+  [...sec.children].forEach(c => { if (c !== h2 && c !== refadd) c.remove(); });
+  sAcervo?.remove(); sEixo?.remove();
+  h2.insertAdjacentHTML('afterend', `<p class="peq mut" style="margin:-4px 0 10px">A principal vira a imagem do post. As referências ficam guardadas para usar em outras lâminas.</p>
+    <span class="rot">No post</span>${uso.length ? `<div class="obras oa-uso">${uso.map(k => oaCard(k, '', p)).join('')}</div>` : '<p class="peq mut" style="margin:4px 0 12px">Nenhuma obra ainda: escolha uma das sugestões abaixo.</p>'}
+    <span class="rot">Sugestões para o seu texto</span>
+    ${sug.length ? `<div class="obras oa-sug${oaTodos ? ' todos' : ''}">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div>${sug.length > OA_MAX ? `<button class="mini sec" data-oamais style="margin:6px 0 12px">${oaTodos ? 'Ver menos' : `Ver mais (${sug.length - OA_MAX})`}</button>` : ''}`
+      : '<p class="peq mut">Escreva a legenda para receber sugestões.</p>'}`);
+  if (refadd) { refadd.querySelectorAll(':scope > p, :scope > .obras').forEach(x => x.remove()); [...refadd.querySelectorAll(':scope > .rot')].filter(x => !/Adicionar outra/.test(x.textContent)).forEach(x => x.remove()); }
+}
+document.addEventListener('click', e => { if (!e.target.closest('[data-oamais]')) return; oaTodos = !oaTodos; render(); });
+{ const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => { if (view === 'atelie') juntaObras(); }); return r; }; }

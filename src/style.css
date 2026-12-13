@@ -633,3 +633,5 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
 .cel .fxlixo{position:absolute;top:6px;right:6px;width:28px;height:28px;min-height:0;padding:0;border-radius:50%;border:0;background:rgba(20,18,16,.75);color:#fff;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .15s;z-index:3}
 .cel:hover .fxlixo{opacity:1}.cel .fxlixo:hover{background:#c0392b}
 .fxbus{margin-bottom:18px}
+.oa-sug:not(.todos)>.obra:nth-child(n+9){display:none}
+.oa-uso .obra.on{border-color:var(--ouro)}
