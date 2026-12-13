@@ -1,0 +1,30 @@
+From 096a8111104f2a9f277ced2bb0f99e0fea16e8e7 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 20:07:53 +0000
+Subject: [PATCH] =?UTF-8?q?Cart=C3=A3o:=20r=C3=B3tulo,=20texto=20e=20autor?=
+ =?UTF-8?q?=20s=C3=A3o=20textos=20soltos;=20mover=20o=20cart=C3=A3o=20n?=
+ =?UTF-8?q?=C3=A3o=20arrasta=20nenhum=20deles?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ src/camadas.js | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/camadas.js b/src/camadas.js
+index acf5a9c..5c8d496 100644
+--- a/src/camadas.js
++++ b/src/camadas.js
+@@ -11,7 +11,7 @@ function _corMedia(im) { const c = document.createElement('canvas'); c.width = M
+ const _txtCam = (nome, texto, x, y, larg, tam, cor, extra = {}) => ({ id: edId(), t: 'txt', nome, texto, fonte: CASA_FONTE, peso: 300, ital: false, tam, cor, alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: false, esp: 0, lh: 1.32, larg, x, y, s: 1, rot: 0, vis: true, aj: {}, base: true, ...extra });
+ /* modelos simples: tudo vetorial */
+ async function docSimples(post, slot, m) {
+-  if (m !== '') { const d = await docCasa(post, slot); if (d) { d.camadas.forEach(c => { c.base = true; if (m === 'cartao' && (c.nome === 'Cartão' || c.t === 'txt')) c.grupo = 'cartao'; }); return d; } }
++  if (m !== '') { const d = await docCasa(post, slot); if (d) { d.camadas.forEach(c => { c.base = true; }); return d; } }
+   const [W, H] = FMT[typeof slot === 'number' ? 'slide' : slot], si = slotInfo(post, slot) || {}, L = si.layout || {};
+   const img = await imagemDaLamina(post, slot); const cam = [];
+   cam.push({ id: edId(), t: 'forma', nome: 'Fundo', forma: 'retangulo', cor: post.corFundo || '#15120f', w: W, h: H, x: W / 2, y: H / 2, s: 1, rot: 0, aj: {}, vis: true, base: true });
+-- 
+2.43.0
+
