@@ -86,14 +86,22 @@ render = function (...r) {
       else cel.insertAdjacentHTML('beforeend', '<span class="fxset" hidden></span>');
     });
     if (!el.querySelector('.fxbus')) {
-      const ult = [...S.posts].filter(x => x.texto).sort((a, b) => (b.data || '').localeCompare(a.data || '') || b.criado - a.criado).slice(0, 9);
+      const tem = x => x.status === 'publicado' || (x.texto || '').trim() || (x.legenda || '').trim() || x.slides.some(s => (s.texto || '').trim());
+      const ch = x => x.data || (x.status === 'publicado' ? '0000' : '9999');
+      const ord = [...S.posts].filter(tem).sort((a, b) => ch(b).localeCompare(ch(a)) || b.criado - a.criado), ult = ord.slice(0, 9);
       const conta = f => Object.entries(ult.reduce((m, x) => { const k = f(x); if (k) m[k] = (m[k] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]).slice(0, 3);
       const fases = typeof faseDoPost === 'function' ? conta(x => { try { return faseDoPost(x)?.f?.n; } catch { return ''; } }) : [];
-      const ser = conta(x => x.serie), falta = S.perfil.series.filter(s => !ult.some(x => x.serie === s));
-      el.querySelector('.topo')?.insertAdjacentHTML('afterend', `<section class="pan fxbus"><h3>Bússola do feed <span class="peq mut">últimos ${ult.length} posts</span></h3>
-        <p class="peq"><b>Clima visual:</b> ${fases.map(([k, n]) => `${esc(k)} (${n})`).join(' · ') || '—'}</p>
-        <p class="peq"><b>Temas recentes:</b> ${ser.map(([k, n]) => `${esc(k)} (${n})`).join(' · ') || '—'}</p>
-        <p class="peq"><b>Sugestão:</b> ${falta.length ? `a série “${esc(falta[0])}” não aparece há ${ult.length} posts.` : 'o feed está equilibrado entre as séries.'}</p></section>`);
+      const ser = conta(x => x.serie);
+      /* a série esquecida: a que está há mais posts sem aparecer (ou nunca apareceu) */
+      const gap = s => { const i = ord.findIndex(x => x.serie === s); return i < 0 ? Infinity : i; };
+      const esq = S.perfil.series.map(s => [s, gap(s)]).filter(x => x[1] >= 3).sort((a, b) => b[1] - a[1])[0];
+      const sug = !ord.length ? 'crie ou importe posts para ver o equilíbrio do feed.'
+        : esq ? (esq[1] === Infinity ? `a série “${esc(esq[0])}” ainda não apareceu no feed.` : `a série “${esc(esq[0])}” não aparece há ${esq[1]} posts.`)
+        : 'o feed está equilibrado entre as séries.';
+      el.querySelector('.topo')?.insertAdjacentHTML('afterend', `<section class="pan fxbus"><h3>Bússola do feed <span class="peq mut">${ult.length === 1 ? 'último post' : `últimos ${ult.length} posts`}</span></h3>
+        ${ord.length ? `<p class="peq"><b>Clima visual:</b> ${fases.map(([k, n]) => `${esc(k)} (${n})`).join(' · ') || '—'}</p>
+        <p class="peq"><b>Séries recentes:</b> ${ser.map(([k, n]) => `${esc(k)} (${n})`).join(' · ') || 'nenhum post em série'}</p>` : ''}
+        <p class="peq"><b>Sugestão:</b> ${sug}</p></section>`);
     }
   }
   if (view === 'atelie') el.querySelectorAll('.dir').forEach(bt => {

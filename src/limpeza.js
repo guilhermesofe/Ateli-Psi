@@ -35,12 +35,12 @@ document.addEventListener('click', e => {
   setTimeout(async () => { if (id && !S.posts.some(p => String(p.id) === id)) _apaga((await kvKeys()).filter(k => _imgPost(k) === id)); }, 400);
 }, true);
 /* lixeirinha ao lado do cartão do post: exclui aqui mesmo, depois de confirmar */
-document.addEventListener('click', async e => {
-  const b = e.target.closest('[data-act="postExclui"]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
-  const p = P(); if (!p) return; const nome = (frase1(p) || 'este post').slice(0, 60);
+window.addEventListener('click', async e => {
+  const b = e.target.closest?.('[data-act="postExclui"]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
+  const p = b.dataset.id ? S.posts.find(x => String(x.id) === b.dataset.id) : P(); if (!p) return; const nome = (frase1(p) || 'este post').slice(0, 60);
   if (!confirm(`Excluir o post “${nome}”?\n\nO texto, a arte e as imagens dele serão apagados. Isso não pode ser desfeito.`)) return;
   const i = S.posts.findIndex(x => x.id === p.id); S.posts.splice(i, 1);
-  S.atual = (S.posts[i] || S.posts[i - 1] || {}).id; save();
+  if (S.atual === p.id || !S.posts.some(x => x.id === S.atual)) S.atual = (S.posts[i] || S.posts[i - 1] || {}).id; save();
   _apaga((await kvKeys()).filter(k => _imgPost(k) === String(p.id)).concat((await kvKeys()).filter(k => String(k).startsWith(`arte:${p.id}:`))));
   toast('Post excluído'); render();
 }, true);
@@ -60,3 +60,7 @@ function poeLixeiras(raiz = document) {
 }
 new MutationObserver(() => poeLixeiras()).observe(document.documentElement, { childList: true, subtree: true });
 poeLixeiras();
+
+/* Feed: lixeira em cada post da grade (aparece ao passar o mouse) */
+{ const _rf = render; render = function (...a) { const r = _rf.apply(this, a); if (view === 'feed') setTimeout(() => document.querySelectorAll('.grade .cel[data-id]').forEach(c => {
+    if (c.querySelector('.fxlixo')) return; c.insertAdjacentHTML('beforeend', `<button class="fxlixo" data-act="postExclui" data-id="${esc(c.dataset.id)}" title="Excluir este post">${LIXO_SVG}</button>`); }), 0); return r; }; }
