@@ -8,7 +8,7 @@ Cole este arquivo inteiro no começo da nova conversa.
 - Repositório `guilhermesofe/ateli-psi`.
   - Branch de dados: `claude/hopeful-mccarthy-to3kx3`. Faça commit e push aqui.
   - Branch do app: `claude/modest-bohr-vdkif5`. **NÃO faça push** sem o usuário pedir, porque cada push dispara a geração do instalador. O instalador só sai no final.
-  - Mudanças no app ficam como patches em `dados/pendente-app/` (0001–0007), mais `correcoes-acervo.md`.
+  - Mudanças no app ficam como patches em `dados/pendente-app/` (0001–0013), mais `correcoes-acervo.md`.
 - O Google Drive também deve ser atualizado (pasta `1OeKgeUhRRl33OKor2FxLgrMnrIPVK31R`). Arquivos que você mesmo criou e que foram substituídos vão para a lixeira.
 - Citações sempre literais, mantendo a grafia de Portugal (edição Taschen).
 - Obs. editorial só em 4 casos:
@@ -17,6 +17,12 @@ Cole este arquivo inteiro no começo da nova conversa.
   3. erro do livro corrigido;
   4. homossexualidade (nunca como legenda).
 - Trabalhe em blocos paralelos (agentes em segundo plano) quando der.
+- **Toda obra nova que entrar no acervo, a partir de agora, segue a mesma regra das 7.083 que já estão:**
+  1. Entra na lista única do acervo, sem aba nem lista separada. Se já existir, com o mesmo título ou com outro título ou idioma, não se duplica: a obra é casada à mão com a que já está.
+  2. Recebe de 0 a 3 emoções pelo sentido da obra, da lista fechada de `dados/AGENTE-EMOCOES.md`, em `dados/emocoes-obras/emocoes-obras.json`. Nada de marcar por regra de tipo de obra: sem texto que sustente, fica vazia.
+  3. Entra no Índice cruzado (`dados/indice-cruzado/indice_cruzado.py`), com os sinônimos de grafia de `dados/ferramentas/sinonimos-grafia.json`.
+  4. Passa a valer no cruzamento do app (`src/emocoes-obras.json` e `src/trechos-livros.json`, patch 0013): palavras, temas, emoções, símbolos e Índice, do que mais cruza para o que menos cruza.
+  O mesmo vale para trechos novos de livros: emoções em `dados/emocoes/`, classe da árvore mestre e entrada no Índice e em `src/trechos-livros.json`.
 - Mais contexto: `dados/HANDOFF.md` e `dados/PANORAMA.md`.
 
 ## Já feito
