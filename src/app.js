@@ -445,7 +445,7 @@ V.inicio = () => {
       : `<div><h2>Nenhum post agendado</h2><p class="mut" style="margin-top:6px">Crie um post no Ateliê e encaixe-o na Agenda.</p></div>`}</section>
     <section class="pan"><h3>Próximos horários</h3>${sl.map(d => { const x = S.posts.find(y => y.data === d); return `<div class="slot ${x ? '' : 'vazio'}" style="margin-top:8px">${x ? `<canvas data-capa="${x.id}"></canvas>` : ''}<span class="dt">${esc(nomes[parseD(d).getDay()])}, ${esc(parseD(d).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }))}</span><span class="peq mut corta">${x ? esc(x.slides[0]?.texto || x.texto) : 'livre'}</span></div>`; }).join('')}
       <div class="linha" style="margin-top:12px"><button class="mini" data-act="irPara" data-v="agenda">Abrir agenda</button></div></section>
-    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${S.posts.filter(x => x.status === 'pronto').length}</b><span>prontos</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${(OBRAS.length + (typeof AMP !== 'undefined' ? AMP.filter(o => !OBRAS.some(c => c[0] === o.t && c[1] === o.artista)).length : 0)).toLocaleString('pt-BR')}</b><span>obras no acervo</span></div></div>
+    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${S.posts.filter(x => x.status === 'pronto').length}</b><span>prontos</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${(typeof AMP !== 'undefined' && AMP.length ? AMP.length : OBRAS.length).toLocaleString('pt-BR')}</b><span>obras no acervo</span></div></div>
       <p class="peq mut" style="margin-top:12px">Ritmo: ${S.perfil.dias.map(d => nomes[d]).join(' e ')}, às ${esc(S.perfil.hora)}.</p></section>
   </div>`;
 };
@@ -697,7 +697,7 @@ function fecharFicha() { $('#ficha')?.remove(); }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharFicha(); });
 
 /* ============ acervo mundial ao vivo ============ */
-let EXT = [], abaAc = 'curado', mundoQ = '', mundoFonte = 'artic', mundoEstado = '';
+let EXT = [], abaAc = 'ampliado', mundoQ = '', mundoFonte = 'artic', mundoEstado = '';
 function inspirarExt(p, e) {
   p.obrasExt ||= [];
   if (!p.obrasExt.some(x => x.titulo === e.titulo && x.artista === e.artista)) p.obrasExt.push({ titulo: e.titulo, artista: e.artista, ano: e.ano });
@@ -732,7 +732,7 @@ async function buscarMundo() {
 }
 const gradeExt = () => `<div class="obras">${EXT.map((e, i) => `<div class="obra"><img src="${esc(/^https:\/\//.test(e.mini) ? e.mini : '')}" alt="${esc(e.titulo)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:#0a090b"><b>${esc(e.titulo)}</b><span class="peq mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</span><div class="linha"><button class="mini pri" data-act="extVer" data-i="${i}">Ver</button>${P()?.texto ? `<button class="mini sec" data-act="extInsp" data-i="${i}">Inspirar</button>` : ''}</div></div>`).join('')}</div>`;
 const acervoCurado = V.acervo;
-V.acervo = () => `<div class="abas" style="margin-bottom:16px"><button class="${abaAc === 'curado' ? 'on' : ''}" data-act="abaAcervo" data-v="curado">Com ficha completa (${OBRAS.length})</button></div>` +
+V.acervo = () => `<div class="abas" style="margin-bottom:16px"></div>` +
   (abaAc === 'curado' ? acervoCurado() : `<div class="topo"><div><h1>Acervo mundial</h1><p>Busca ao vivo em coleções de acesso aberto. Somente obras em domínio público. Busque por artista, tema ou palavra, de preferência em inglês.</p></div></div>
   <div class="filtros"><input id="mq" placeholder="Ex.: Caravaggio, mandala, melancholy, mother and child..." value="${esc(mundoQ)}"><select id="mfonte"><option value="artic" ${mundoFonte === 'artic' ? 'selected' : ''}>Art Institute of Chicago</option><option value="cma" ${mundoFonte === 'cma' ? 'selected' : ''}>Cleveland Museum of Art</option></select><button class="pri" data-act="mundoBusca">Buscar</button></div>
   <p class="mut peq" style="margin-bottom:10px">${esc(mundoEstado)}</p>${gradeExt()}`);

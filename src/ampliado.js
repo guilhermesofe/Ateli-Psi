@@ -83,6 +83,8 @@ function painelSeries() {
 }
 
 /* ============ acervo ampliado (gerado por ferramentas/gerar_acervo.py) ============ */
+/* posição em OBRAS → posição no acervo ampliado (casadas pelo artista e pelo título, conferidas à mão) */
+const OBRAS_AMP = {"0":0,"1":1,"2":2,"3":5,"4":4,"5":78,"6":80,"7":128,"8":124,"9":155,"10":156,"11":160,"12":159,"13":165,"14":221,"15":233,"16":236,"17":301,"18":305,"19":306,"20":374,"21":377,"22":375,"23":376,"24":402,"25":384,"26":486,"27":517,"28":447,"29":444,"30":453,"31":520,"32":524,"33":519,"34":624,"35":598,"36":597,"37":594,"38":618,"39":604,"40":600,"41":626,"42":616,"43":655,"44":625,"45":613,"46":605,"47":614,"48":670,"49":776,"50":742,"51":767,"52":739,"53":817,"54":824,"55":853,"56":855,"57":937,"58":1004,"59":1064,"60":1141,"61":1070,"62":1071,"63":1079,"64":1074,"65":1062,"66":1072,"67":1142,"68":1144,"69":1155,"70":1197,"71":1196,"72":1194,"73":1270,"74":1274,"75":1272,"76":1271,"77":1349,"78":1354,"79":1428,"80":1504,"81":1566,"82":1646,"83":1644,"84":1645,"85":1656,"86":1687,"87":1722,"88":1723,"89":1787,"90":1788,"91":1792,"92":1851,"93":1911,"94":1877,"95":1912,"96":1919,"97":1928,"98":1915,"99":1917,"100":1992,"101":2012,"102":2071,"103":2016,"104":2015,"105":2030,"106":2091,"107":2027,"108":2049,"109":2092,"110":2093,"111":2115,"112":2104,"113":2172,"114":2193,"115":2250,"116":2314,"117":2390,"118":2394,"119":2396,"120":2434,"121":2412,"122":2404,"123":2398,"124":2471,"125":2469,"126":2549,"127":2553,"128":2629,"129":2709,"130":2716,"131":2712,"132":2713,"133":2710,"134":2711,"135":2734,"136":2714,"137":2717,"139":2785,"140":2787,"141":2789,"142":2859,"143":2860,"144":2934,"145":2937,"146":3013,"147":3014,"148":3172,"149":3093,"150":3175,"151":3180,"152":3182,"153":3244,"154":3249,"155":3303,"156":3328,"157":3350,"158":3342,"159":3409,"160":3476,"161":3477,"162":3478,"163":3480,"164":3560,"165":3632,"166":3682,"167":3741,"168":3814,"169":3886,"170":3887,"171":3889,"172":4242,"173":991,"174":3962,"175":4040,"176":4110,"177":4178,"178":4243,"179":4326,"180":4411,"182":4549,"183":4548,"184":4627,"185":4632,"186":4695,"187":4818,"188":4855,"189":4921,"190":5006,"191":5001,"192":5062,"193":5138,"194":5199,"195":5239,"196":5250,"197":5366,"198":5391,"199":5389,"200":5397,"201":5469,"202":5464,"203":5548,"204":5538,"205":5620,"206":5614,"207":5638,"208":5687,"209":5694,"210":5729,"211":5730,"212":5802,"213":5859,"214":5929,"215":5933,"216":2564,"217":2783,"218":2774,"219":2548,"220":6006};
 let AMP = [], CUR = {}, ampEstado = 'carregando', ampQ = '', ampArt = '', ampTema = '', ampPag = 1;
 const anoMorte = n => { const m = String((ARTISTAS[n] || [])[0] || '').match(/(\d{4})\D*$/); return m ? +m[1] : 0; };
 fetch('acervo-ampliado.json').then(r => r.json()).then(d => {
@@ -94,7 +96,15 @@ fetch('acervo-ampliado.json').then(r => r.json()).then(d => {
       AMP.push({ ...o, artista: nome, mov: (ARTISTAS[nome] || [])[2] || 'ren', livre, temas, busca: norm([o.t, o.en, nome, o.d, o.g, o.r, o.m, o.tec].join(' ')) });
     }
   }
-  CUR = d.curadas || {}; ampEstado = 'ok';
+  CUR = d.curadas || {};
+  /* uma lista só: cada obra curada aponta para a mesma obra no acervo ampliado; as que não estão lá entram no fim */
+  OBRAS.forEach((c, k) => {
+    const j = OBRAS_AMP[k];
+    if (j != null && AMP[j]) { AMP[j].cur = k; return; }
+    const x = CUR[c[0]] || {};
+    AMP.push({ ...x, t: c[0], en: c[5], a: c[2], artista: c[1], mov: c[3], livre: true, cur: k, temas: c[4].split(' ').filter(t => TEMAS[t]).slice(0, 3), busca: norm([c[0], c[5], c[1], c[4], x.d].join(' ')) });
+  });
+  ampEstado = 'ok';
   if (['acervo', 'artistas', 'inicio'].includes(view)) render();
 }).catch(() => { ampEstado = 'erro'; });
 
@@ -174,7 +184,7 @@ function vistaAmp() {
   const p = P(), cardAmp = ([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:6px">
     <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
     <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
-    <div class="linha"><button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`;
+    <div class="linha">${o.cur != null ? `<button class="mini pri" data-act="ficha" data-i="${o.cur}">Ver detalhes</button>` : `<button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>`}${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`;
   if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo ampliado.' : 'Carregando o acervo ampliado…'}</p>`;
   const l = filtraAmp(), n = 60 * ampPag;
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
@@ -190,7 +200,7 @@ function vistaAmp() {
 const _acervoAntigo = V.acervo;
 V.acervo = () => {
   if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length ? AMP.length.toLocaleString("pt-BR") : "…"})</button>`);
-  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length.toLocaleString("pt-BR")})</button><button data-act="fxMand" class="${ampArt === '__mand' ? 'on' : ''}">◎ Mandalas (${AMP.filter(o => o.col === 'mandala').length})</button><button data-act="abaAcervo" data-v="curado">Com ficha completa (${OBRAS.length})</button></div>` + vistaAmp();
+  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length.toLocaleString("pt-BR")})</button><button data-act="fxMand" class="${ampArt === '__mand' ? 'on' : ''}">◎ Mandalas (${AMP.filter(o => o.col === 'mandala').length})</button></div>` + vistaAmp();
 };
 /* artistas: atalho para as obras de cada um no acervo ampliado */
 const _artistasAntigo = V.artistas;
