@@ -14,7 +14,7 @@ import unicodedata
 def pal(x): x = unicodedata.normalize('NFD', (x or '').lower()); x = ''.join(ch for ch in x if not unicodedata.combining(ch)); return {w[:6] for w in re.findall(r'[a-z]{5,}', x) if w not in STOP}
 ANC = {q: pal(' '.join(r[1] for r in v)) for q, v in TXO.items()}
 USO = collections.Counter(); SOLO = collections.Counter()
-COL = {'Psicologia e Alquimia (OC 12)': 'Trechos do OC 12', 'Os Arquétipos e o Inconsciente Coletivo (OC 9/1)': 'Trechos do OC 9/1', 'O Homem e seus Símbolos': 'Trechos de O Homem e seus Símbolos'}
+COL = {'Psicologia e Alquimia (OC 12)': 'Trechos do OC 12', 'Os Arquétipos e o Inconsciente Coletivo (OC 9/1)': 'Trechos do OC 9/1', 'O Homem e seus Símbolos': 'Trechos de O Homem e seus Símbolos', 'O Livro dos Símbolos (Taschen/ARAS)': 'Trechos de O Livro dos Símbolos'}
 wb = openpyxl.load_workbook(idx, read_only=True); ws = wb['Ligações']; rows = ws.iter_rows(values_only=True); H = list(next(rows))
 SIM = collections.defaultdict(lambda: collections.defaultdict(set))  # (col,num) -> q -> {verbete}
 for r in rows:
