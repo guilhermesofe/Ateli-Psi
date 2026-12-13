@@ -11,7 +11,7 @@ function _corMedia(im) { const c = document.createElement('canvas'); c.width = M
 const _txtCam = (nome, texto, x, y, larg, tam, cor, extra = {}) => ({ id: edId(), t: 'txt', nome, texto, fonte: CASA_FONTE, peso: 300, ital: false, tam, cor, alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: false, esp: 0, lh: 1.32, larg, x, y, s: 1, rot: 0, vis: true, aj: {}, base: true, ...extra });
 /* modelos simples: tudo vetorial */
 async function docSimples(post, slot, m) {
-  if (m !== '') { const d = await docCasa(post, slot); if (d) { d.camadas.forEach(c => { c.base = true; if (m === 'cartao' && (c.nome === 'Cartão' || c.t === 'txt')) c.grupo = 'cartao'; }); return d; } }
+  if (m !== '') { const d = await docCasa(post, slot); if (d) { d.camadas.forEach(c => { c.base = true; }); return d; } }
   const [W, H] = FMT[typeof slot === 'number' ? 'slide' : slot], si = slotInfo(post, slot) || {}, L = si.layout || {};
   const img = await imagemDaLamina(post, slot); const cam = [];
   cam.push({ id: edId(), t: 'forma', nome: 'Fundo', forma: 'retangulo', cor: post.corFundo || '#15120f', w: W, h: H, x: W / 2, y: H / 2, s: 1, rot: 0, aj: {}, vis: true, base: true });
