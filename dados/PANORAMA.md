@@ -36,7 +36,7 @@ Conferência de 13/12 (`parse_trechos.py` nos Docs exportados): numeração cont
 
 Observações:
 - O Doc Parte 2 do Dicionário tem ~1,47 milhão de caracteres, o dobro do limite prático de 750 mil (regra 7 do HANDOFF). Não acrescentar mais nada nele.
-- No Doc Parte 2 entrou a grafia "taóístas" (o certo é "taoístas") 7 vezes, nos trechos do verbete MONTANHA (âncoras, cruzamentos e uma citação). Corrigir no Doc.
+- No Doc Parte 2 entrou a grafia "taóístas" (o certo é "taoístas") 7 vezes, nos verbetes MONTANHA e MORCEGO (âncoras, cruzamentos e uma citação). Corrigir no Doc.
 
 ## 4. Pendências
 
