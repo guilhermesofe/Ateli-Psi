@@ -20,7 +20,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. O ovo cósmico, manuscrito de Bhagavata-Purana, ca. 1730, Punjab [fora do acervo]; 2. Tampa de cântaro de alabastro do túmulo de Tutankhamon [fora do acervo]; 3. Homem-pássaro (deus Make?) com o ovo do universo, Orongo, Ilha da Páscoa [fora do acervo]
 - **Citação completa:**
 
-> "A imagem indiana de um ovo cósmico retrocede aos Vedas. Brahmanda, o ovo de Brahma, o Criador, contém o mundo dos fenómenos. Hiranyagarbha é o ventre dourado, germe ou embrião, incubador luminoso. A casca do ovo bifurca, como duas conchas, em terra e céu; a gema é o sol."
+> "A imagem indiana de um ovo cósmico retrocede aos Vedas. Brahmanda, o ovo de Brahma, o Criador, contém o mundo dos fenômenos. Hiranyagarbha é o ventre dourado, germe ou embrião, incubador luminoso. A casca do ovo bifurca, como duas conchas, em terra e céu; a gema é o sol."
 
 ### Trecho 02 — A Noite de asas negras põe o ovo de onde nasce o Amor
 
@@ -32,7 +32,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** ovo, ave, noite, Eros, criação; Bosch, O Concerto no Ovo; [fora do acervo] Orfismo, Fanes
 - **Citação completa:**
 
-> "Em muitos mitos da criação, o universo tem origem num ovo, que contém tudo no seu interior e que apenas necessita de ser incubado (von Franz, 265). Muitas vezes é uma ave, ou divindade com aspecto de ave, combinando o ctónico e o espiritual, a pôr e a chocar o ovo. O orfismo, por exemplo, conta como a Noite, com as suas asas negras, pôs o seu ovo sem casca no abismo do Tártaro e como dele nasceu o brilhante Fanes, ou «Amor ciclónico» (Aristófanes, 51)."
+> "Em muitos mitos da criação, o universo tem origem num ovo, que contém tudo no seu interior e que apenas necessita de ser incubado (von Franz, 265). Muitas vezes é uma ave, ou divindade com aspecto de ave, combinando o ctônico e o espiritual, a pôr e a chocar o ovo. O orfismo, por exemplo, conta como a Noite, com as suas asas negras, pôs o seu ovo sem casca no abismo do Tártaro e como dele nasceu o brilhante Fanes, ou «Amor ciclônico» (Aristófanes, 51)."
 
 ### Trecho 03 — Incubar até que um sonho cure
 
@@ -115,22 +115,22 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Como o navegante se orienta pelas estrelas, a consciência orienta-se pelas cintilações das imagens da psique.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** estrela, orientação, viagem, alma dos mortos, infinito; Van Gogh, A Noite Estrelada; Friedrich, Dois Homens Contemplando a Lua (contemplação do céu nocturno)
+- **Cruzamentos:** estrela, orientação, viagem, alma dos mortos, infinito; Van Gogh, A Noite Estrelada; Friedrich, Dois Homens Contemplando a Lua (contemplação do céu noturno)
 - **Citação completa:**
 
-> "Olhamos as estrelas para fazer um desejo, oramos às estrelas e vemos nelas os fósforos do nosso firmamento psíquico. Durante milhares de anos as estrelas serviram de orientação ao viajante, ao marinheiro e ao peregrino, assim como a consciência, navegando na sua desconhecida escuridão, tira as suas coordenadas a partir das cintilações das formas imagéticas da psique. As estrelas falam-nos do infinito, do visionário, de algo estelar em nós. Quando perdemos alguém, olhamos para cima e encontramos na incandescência atractiva de uma única estrela a ansiada alma dos que partiram."
+> "Olhamos as estrelas para fazer um desejo, oramos às estrelas e vemos nelas os fósforos do nosso firmamento psíquico. Durante milhares de anos as estrelas serviram de orientação ao viajante, ao marinheiro e ao peregrino, assim como a consciência, navegando na sua desconhecida escuridão, tira as suas coordenadas a partir das cintilações das formas imagéticas da psique. As estrelas falam-nos do infinito, do visionário, de algo estelar em nós. Quando perdemos alguém, olhamos para cima e encontramos na incandescência atrativa de uma única estrela a ansiada alma dos que partiram."
 
 ### Trecho 10 — Nut dá à luz as estrelas como o inconsciente dá à luz a consciência
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRELA (p. 18)
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
-- **Âncora editorial (Ateliê Psi):** A deusa do céu nocturno segura as estrelas contra a barriga escura: imagem da consciência nascida da escuridão.
+- **Âncora editorial (Ateliê Psi):** A deusa do céu noturno segura as estrelas contra a barriga escura: imagem da consciência nascida da escuridão.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** estrela, Nut, noite, nascimento, consciência, Egipto, imortalidade
+- **Cruzamentos:** estrela, Nut, noite, nascimento, consciência, Egito, imortalidade
 - **Citação completa:**
 
-> "Nut, a adorável deusa egípcia do céu nocturno, era desenhada a dar à luz as estrelas e a segurá-las contra a sua barriga escura (Clark, 50), do mesmo modo que a inconsciência dá à luz a consciência e circunda de escuridão o esplendor da sua centelha individual. Nos Textos das Pirâmides, o morto era transformado numa «estrela imperecível» e assim vivia para sempre (Quirke, 50)."
+> "Nut, a adorável deusa egípcia do céu noturno, era desenhada a dar à luz as estrelas e a segurá-las contra a sua barriga escura (Clark, 50), do mesmo modo que a inconsciência dá à luz a consciência e circunda de escuridão o esplendor da sua centelha individual. Nos Textos das Pirâmides, o morto era transformado numa «estrela imperecível» e assim vivia para sempre (Quirke, 50)."
 
 ### Trecho 11 — A estrela polar, centro da mandala celeste
 
@@ -142,7 +142,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** estrela polar, centro, mandala, imperador, Mercúrio, alquimia
 - **Citação completa:**
 
-> "Evocando o «centro» magnético e a sua capacidade para organizar e sintetizar, a estrela polar, conhecida no Egipto como «aquele lugar» ou «a grande cidade», era vista como o nó do universo, o centro da sua regulação e o trono do grande deus que preside ao circuito cósmico das estrelas (Clark, 58). Numa solidão imóvel no meio dos céus, como centro de uma mandala, a estrela polar aparecia aos chineses como a quietude de um imperador rodeado da sua corte esplendorosa, e a alquimia descrevia-a como o coração fogoso do seu espírito Mercúrio."
+> "Evocando o «centro» magnético e a sua capacidade para organizar e sintetizar, a estrela polar, conhecida no Egito como «aquele lugar» ou «a grande cidade», era vista como o nó do universo, o centro da sua regulação e o trono do grande deus que preside ao circuito cósmico das estrelas (Clark, 58). Numa solidão imóvel no meio dos céus, como centro de uma mandala, a estrela polar aparecia aos chineses como a quietude de um imperador rodeado da sua corte esplendorosa, e a alquimia descrevia-a como o coração fogoso do seu espírito Mercúrio."
 
 ### Trecho 12 — Heimarmene: a compulsão dos céus
 
@@ -154,7 +154,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** estrela, destino, zodíaco, astrologia, compulsão, cura, tornar consciente
 - **Citação completa:**
 
-> "Contudo, o que aparecia «escrito nos céus» podia parecer destinado. Heimarmene, a «compulsão dos céus», referia-se a padrões inconscientes de comportamento que pareciam inalteráveis e determinados; um dos objectivos dos ritos religiosos e dos processos de cura, mesmo nas suas formas mais antigas, era o de tornar conscientes estes padrões, quebrando assim o seu poder compulsório."
+> "Contudo, o que aparecia «escrito nos céus» podia parecer destinado. Heimarmene, a «compulsão dos céus», referia-se a padrões inconscientes de comportamento que pareciam inalteráveis e determinados; um dos objetivos dos ritos religiosos e dos processos de cura, mesmo nas suas formas mais antigas, era o de tornar conscientes estes padrões, quebrando assim o seu poder compulsório."
 
 ### Trecho 13 — A luz da natureza constrói formas no sono
 
@@ -215,7 +215,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sol, rei, alquimia, ouro, veritas, regeneração, luz e sombra; Schiele, Crucifixion with Darkened Sun (o sol escurecido)
 - **Citação completa:**
 
-> "Enquanto Rei Sol representa a autoridade de princípios específicos que coroam a consciência; enquanto rei «doente», o declínio e a desintegração desses princípios. Mas Sol também era «ouro», o «bálsamo amarelo», a veritas, a verdade, por trás da capacidade de auto-cura e de rejuvenescimento da consciência, através da imersão na humidade, sentimentos lunares, humores e sonhos que reflectem o mágico e o mercurial. O regenerado «Sol dos Filósofos» era a um tempo transparente e opaco, um sol e uma consciência que, paradoxalmente, é luz e sombra."
+> "Enquanto Rei Sol representa a autoridade de princípios específicos que coroam a consciência; enquanto rei «doente», o declínio e a desintegração desses princípios. Mas Sol também era «ouro», o «bálsamo amarelo», a veritas, a verdade, por trás da capacidade de auto-cura e de rejuvenescimento da consciência, através da imersão na humidade, sentimentos lunares, humores e sonhos que refletem o mágico e o mercurial. O regenerado «Sol dos Filósofos» era a um tempo transparente e opaco, um sol e uma consciência que, paradoxalmente, é luz e sombra."
 
 ### Trecho 18 — Três epígrafes da lua: Kunitz, Lorca e Saigyō
 
@@ -234,13 +234,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LUA (p. 26)
 - **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
-- **Âncora editorial (Ateliê Psi):** A lua é a consciência nocturna: muda, oculta e revela, e torna essenciais as coisas comuns do dia.
+- **Âncora editorial (Ateliê Psi):** A lua é a consciência noturna: muda, oculta e revela, e torna essenciais as coisas comuns do dia.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** lua, consciência lunar, ciclo, reflexo, rio, água; Friedrich, Dois Homens Contemplando a Lua; Redon, Nocturne; Kirchner, Paisagem de inverno com luar
 - **Citação completa:**
 
-> "Bendita seja a inconstância da lua – o encanto, o espanto, o portento das suas propositadas dissimulações e revelações; a repartida variabilidade da sua sombra e da sua luz. Como tranquiliza a cadência do tempo lunar, os seus ajustes de aumento e necessária diminuição. Como é poderosa a «predominância nocturna» (James Joyce) da lua e do modo particular de consciência em que pensamos como «lunar». São incontáveis os encantos da lua: o modo como objectos e espaços, comuns durante o dia, assumem uma tranquila essencialidade ao luar; o modo como a lua se reflectirá num rio e as inúmeras liquidezes físicas, emocionais e mentais dos seres vivos."
+> "Bendita seja a inconstância da lua – o encanto, o espanto, o portento das suas propositadas dissimulações e revelações; a repartida variabilidade da sua sombra e da sua luz. Como tranquiliza a cadência do tempo lunar, os seus ajustes de aumento e necessária diminuição. Como é poderosa a «predominância noturna» (James Joyce) da lua e do modo particular de consciência em que pensamos como «lunar». São incontáveis os encantos da lua: o modo como objetos e espaços, comuns durante o dia, assumem uma tranquila essencialidade ao luar; o modo como a lua se refletirá num rio e as inúmeras liquidezes físicas, emocionais e mentais dos seres vivos."
 
 ### Trecho 20 — A lua, dona da humidade e de toda a transformação em ser
 
@@ -252,7 +252,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** lua, Hator, Ísis, gestação, nascimento, colheita, humidade, líquidos; Klimt, Grécia Antiga e Egito Antigo (Ísis)
 - **Citação completa:**
 
-> "Encarnada no reprodutor «Touro do Céu» ou na deusa Hator com cabeça de vaca, cujo leite alimenta o mundo, em Nana-Sin o médico celeste ou na Ísis de manto negro, cuja «radiação enevoada cuida das sementes felizes sob o solo» (Apuleio), a lua preside à concepção, gestação e nascimento, aos ciclos agrícolas da semeadura e da colheita, a toda a transformação em ser. É a dona da humidade; dos líquidos da vida incluindo a seiva, a saliva, o sémen, o sangue menstrual, o néctar e os venenos de plantas e animais."
+> "Encarnada no reprodutor «Touro do Céu» ou na deusa Hator com cabeça de vaca, cujo leite alimenta o mundo, em Nana-Sin o médico celeste ou na Ísis de manto negro, cuja «radiação enevoada cuida das sementes felizes sob o solo» (Apuleio), a lua preside à concepção, gestação e nascimento, aos ciclos agrícolas da semeadura e da colheita, a toda a transformação em ser. É a dona da humidade; dos líquidos da vida incluindo a seiva, a saliva, o sêmen, o sangue menstrual, o néctar e os venenos de plantas e animais."
 
 ### Trecho 21 — Qualquer pessoa é uma lua: o lado escuro
 
@@ -264,7 +264,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** lua, lado escuro, sombra, alquimia, autoconhecimento, perigo; Gauguin, The Moon and the Earth
 - **Citação completa:**
 
-> "«Qualquer pessoa é uma lua», escreveu Mark Twain, «e tem um lado escuro que nunca mostra a ninguém». Para os alquimistas, é tarefa do perito navegar o território da alma sem mapa, e trazê-lo, tanto quanto possível, à consciência. Os perigos da empresa são intrínsecos às atracções e à influência gravitacional da própria Luna. O perito pode emergir do lado distante da psique, iniciado no autoconhecimento, ou ver-se irrecuperavelmente perdido na escuridão."
+> "«Qualquer pessoa é uma lua», escreveu Mark Twain, «e tem um lado escuro que nunca mostra a ninguém». Para os alquimistas, é tarefa do perito navegar o território da alma sem mapa, e trazê-lo, tanto quanto possível, à consciência. Os perigos da empresa são intrínsecos às atrações e à influência gravitacional da própria Luna. O perito pode emergir do lado distante da psique, iniciado no autoconhecimento, ou ver-se irrecuperavelmente perdido na escuridão."
 
 ### Trecho 22 — Sylvia Plath: a lua e o completo desespero
 
@@ -289,7 +289,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** René Magritte, O Desasseis de Setembro (Le seize septembre), 1956 [fora do acervo]
 - **Citação completa:**
 
-> "A forma de barco da lua crescente lembra a Ishtar babilónica, o «Barco da Vida», que transporta as sementes de todas as coisas vivas (Jung, 370). [...] Evoca o aspecto virginal da deusa grega da lua, com as suas três cabeças, a beleza e o poder empolgantes da kore: Atena, Perséfone, Ártemis, «deusa da noite, glória das estrelas», que segura uma lua crescente ou a usa no cabelo. De igual modo, a Madona cristã descansa os pés numa lua crescente, uma imagem paradoxal de virgem casta e vaso de nascimento divino."
+> "A forma de barco da lua crescente lembra a Ishtar babilônica, o «Barco da Vida», que transporta as sementes de todas as coisas vivas (Jung, 370). [...] Evoca o aspecto virginal da deusa grega da lua, com as suas três cabeças, a beleza e o poder empolgantes da kore: Atena, Perséfone, Ártemis, «deusa da noite, glória das estrelas», que segura uma lua crescente ou a usa no cabelo. De igual modo, a Madona cristã descansa os pés numa lua crescente, uma imagem paradoxal de virgem casta e vaso de nascimento divino."
 
 ### Trecho 24 — O crescente tem um gume afiado: começo e fim
 
@@ -311,7 +311,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** eclipse, sol, escuridão, apocalipse, presságio; Malevich, Partial Eclipse; Schiele, Crucifixion with Darkened Sun (o sol escurecido na morte do salvador)
-- **Imagens do livro:** 1. Fotografia do «anel de diamante» num eclipse total, Utah [fora do acervo]; 2. Kala Rauh engolindo o sol, tecto de templo balinês [fora do acervo]
+- **Imagens do livro:** 1. Fotografia do «anel de diamante» num eclipse total, Utah [fora do acervo]; 2. Kala Rauh engolindo o sol, teto de templo balinês [fora do acervo]
 - **Citação completa:**
 
 > "A palavra eclipse, do grego ekleipsis, significa abandono, falha, cessação, omissão ou defeito. [...] Um eclipse solar era sentido como o abandono da terra por «omissão» do seu emblema de criação, vida, calor, luz e consciência. Antes de tempo, a escuridão reina, por breve que seja, associando o eclipse a possibilidades assustadoras – praga, terramoto, apocalipse, morte de um governante ou de um salvador."
@@ -326,19 +326,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** eclipse, dragão, devoramento, coniunctio, Sol e Luna, renascimento
 - **Citação completa:**
 
-> "Muitas pessoas imaginaram um eclipse do sol como um ferimento ou devoramento do princípio solar por uma serpente, um jaguar, um demónio ou um dragão cósmicos, forças da noite, escuras e ctónicas; na China, os ideogramas para eclipse e comer (ch’u) são idênticos. [...] A alquimia representava o eclipse solar como a descida do Sol à «fonte» lunar, ou o macho a ser rodeado pela fêmea – Osíris por Ísis, Cristo pela Virgem Maria. Tais imagens combinavam os temas da união, a dissolução, o casamento mortal ou o «equilíbrio morto» dos opostos cancelando-se um ao outro. Mas também pressagiava a possibilidade de renascimento da matriz psíquica ou, a partir do coito simbólico, a concepção de um novo espírito de natureza dupla, solar e lunar."
+> "Muitas pessoas imaginaram um eclipse do sol como um ferimento ou devoramento do princípio solar por uma serpente, um jaguar, um demônio ou um dragão cósmicos, forças da noite, escuras e ctônicas; na China, os ideogramas para eclipse e comer (ch’u) são idênticos. [...] A alquimia representava o eclipse solar como a descida do Sol à «fonte» lunar, ou o macho a ser rodeado pela fêmea – Osíris por Ísis, Cristo pela Virgem Maria. Tais imagens combinavam os temas da união, a dissolução, o casamento mortal ou o «equilíbrio morto» dos opostos cancelando-se um ao outro. Mas também pressagiava a possibilidade de renascimento da matriz psíquica ou, a partir do coito simbólico, a concepção de um novo espírito de natureza dupla, solar e lunar."
 
 ### Trecho 27 — O ego ofuscado pelo inconsciente, e a luz que volta
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ECLIPSE (p. 32)
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
-- **Âncora editorial (Ateliê Psi):** Afectos, traumas e compulsões eclipsam a luz interior; mas o eclipse é uma extinção provisória seguida do regresso da luz.
+- **Âncora editorial (Ateliê Psi):** Afetos, traumas e compulsões eclipsam a luz interior; mas o eclipse é uma extinção provisória seguida do regresso da luz.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** eclipse, ego, inconsciente, sono, sonho, afecto, regresso da luz
+- **Cruzamentos:** eclipse, ego, inconsciente, sono, sonho, afeto, regresso da luz
 - **Citação completa:**
 
-> "O eclipse significa que as luzes comuns de que dependemos são temporariamente extintas. À noite, o sono eclipsa a nossa consciência desperta, que mergulha, exausta, no domínio líquido dos sonhos. Mais aflitivo é que a luz da natureza dentro de nós possa ser eclipsada pelos afectos, humores, traumas e compulsões. O eclipse transmite a ideia do ego a ser ofuscado pelo inconsciente ou que o próprio ego pode interromper a fonte essencial de iluminação. Mas se a vida pode ser eclipsada de muitos modos, o simbolismo e a ciência do eclipse celestial confirma uma extinção provisória da luz, inevitavelmente seguida do seu bem-vindo reaparecimento."
+> "O eclipse significa que as luzes comuns de que dependemos são temporariamente extintas. À noite, o sono eclipsa a nossa consciência desperta, que mergulha, exausta, no domínio líquido dos sonhos. Mais aflitivo é que a luz da natureza dentro de nós possa ser eclipsada pelos afetos, humores, traumas e compulsões. O eclipse transmite a ideia do ego a ser ofuscado pelo inconsciente ou que o próprio ego pode interromper a fonte essencial de iluminação. Mas se a vida pode ser eclipsada de muitos modos, o simbolismo e a ciência do eclipse celestial confirma uma extinção provisória da luz, inevitavelmente seguida do seu bem-vindo reaparecimento."
 
 ### Trecho 28 — Cometa: o «com cabelo comprido» e a estrela de Belém
 
@@ -357,13 +357,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COMETA (p. 34)
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
-- **Âncora editorial (Ateliê Psi):** Para Jung, o cometa recebe projecções de conteúdos novos que a cultura ainda não consegue integrar; o temido pode ser a semente criativa.
+- **Âncora editorial (Ateliê Psi):** Para Jung, o cometa recebe projeções de conteúdos novos que a cultura ainda não consegue integrar; o temido pode ser a semente criativa.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cometa, projecção, OVNI, mudança, inconsciente coletivo, início criativo; Giotto, Adoração dos Magos
+- **Cruzamentos:** cometa, projeção, OVNI, mudança, inconsciente coletivo, início criativo; Giotto, Adoração dos Magos
 - **Citação completa:**
 
-> "Por causa da sua origem nos céus e da sua subitaneidade e brilho, os cometas, como os meteoros e os OVNI’s, são poderosos anzóis de projecções psíquicas. Jung especulou que eles representam «conteúdos estranhos» ao inconsciente colectivo e que se opõem aos valores conscientes da cultura. Por causa da sua estranheza e da sua insinuação de mudança revolucionária, tais conteúdos não podem ser integrados directamente. [...] Assim, os «conteúdos estranhos» que tantas vezes foram temidos podem ser a essência do início criativo (Broad, C1)."
+> "Por causa da sua origem nos céus e da sua subitaneidade e brilho, os cometas, como os meteoros e os OVNI’s, são poderosos anzóis de projeções psíquicas. Jung especulou que eles representam «conteúdos estranhos» ao inconsciente coletivo e que se opõem aos valores conscientes da cultura. Por causa da sua estranheza e da sua insinuação de mudança revolucionária, tais conteúdos não podem ser integrados diretamente. [...] Assim, os «conteúdos estranhos» que tantas vezes foram temidos podem ser a essência do início criativo (Broad, C1)."
 
 
 ## Bloco 02 — (Água: OCEANO a BOLHA | Livro pp. 36–55)
@@ -382,7 +382,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Karen Arm, Sem título (Oceano n.º 1), 1994 [fora do acervo]; 2. Revolvendo o Oceano Leitoso, guache, final do séc. XIX, Uttar Pradesh [fora do acervo]; 3. Ogata Korin, Hatō Zu («Ondas Furiosas»), 1704–9 [fora do acervo]
 - **Citação completa:**
 
-> "Não era um mar severo – era um mar enlouque- cido! Imagino que o fim do mundo será algo assim... Joseph Conrad, The Secret Sharer Numa encantadora tarde de Outono, vi uma linda gaivota branca planando sobre a espiral de espuma, acompanhada do seu reflexo na onda. Henry Beston, The Outermost House Não havia não-existência nem existência, então; não havia o domínio do espaço nem o céu que está além. O que se agitava? Onde? Sob protecção de quem? Havia água, profundamente sem fundo? Rig Veda, 10.129 Hino da Criação"
+> "Não era um mar severo – era um mar enlouque- cido! Imagino que o fim do mundo será algo assim... Joseph Conrad, The Secret Sharer Numa encantadora tarde de Outono, vi uma linda gaivota branca planando sobre a espiral de espuma, acompanhada do seu reflexo na onda. Henry Beston, The Outermost House Não havia não-existência nem existência, então; não havia o domínio do espaço nem o céu que está além. O que se agitava? Onde? Sob proteção de quem? Havia água, profundamente sem fundo? Rig Veda, 10.129 Hino da Criação"
 
 ### Trecho 31 — O oceano e as profundezas psíquicas: formas da mesma realidade
 
@@ -443,7 +443,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** rio, fluxo, nascente, foz, Orfeu, poesia, música; Waterhouse, Nymphs Finding the Head of Orpheus (a cabeça de Orfeu levada pelo rio)
 - **Citação completa:**
 
-> "O rio fala da vida como fluxo, liberdade, movimento, correntes perigosas, afogamento, partir constantemente, ir até ao fim, inundação, e também restrição, direcção, possessão, transmissão. O rio recorda-nos que nunca podemos escapar à nossa nascente [...] A linguagem é um rio de palavras ... um rio de poesia e de música que transporta a cabeça de Orfeu; os rios cansam-se, são fortes, fluem, cintilam, jorram, são rápidos, suaves, abundantes, brilhantes. Tudo o que vive é como um rio."
+> "O rio fala da vida como fluxo, liberdade, movimento, correntes perigosas, afogamento, partir constantemente, ir até ao fim, inundação, e também restrição, direção, possessão, transmissão. O rio recorda-nos que nunca podemos escapar à nossa nascente [...] A linguagem é um rio de palavras ... um rio de poesia e de música que transporta a cabeça de Orfeu; os rios cansam-se, são fortes, fluem, cintilam, jorram, são rápidos, suaves, abundantes, brilhantes. Tudo o que vive é como um rio."
 
 ### Trecho 36 — O Ganges desce pelo cabelo de Shiva
 
@@ -504,7 +504,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** lago, ninfa, sedução, afogamento, Dama do Lago, Vivienne, Merlin; Burne-Jones, The Beguiling of Merlin (Vivienne aprisiona Merlin); Waterhouse, Ophelia; Millais, Ofélia
 - **Citação completa:**
 
-> "As ninfas e os génios do lago representam, como o próprio lago, um misto de superfície e profundidade, ilusão e realidade. Com as reflexões e fantasias dos anseios do coração, estas criaturas imaginais confundem as suas vítimas, afogando-as nos desejos paradisíacos da mente inconsciente. A Dama do Lago, da lenda arturiana, era benevolente para com os cavalheiros de virtude e compromisso, que respeitavam a sabedoria das águas femininas. Enquanto Vivienne, ela anulava as magias de Merlin, não porque a este lhe faltasse o respeito pela dimensão mágica mas porque a amava demais e acabou por ser aprisionado nela."
+> "As ninfas e os gênios do lago representam, como o próprio lago, um misto de superfície e profundidade, ilusão e realidade. Com as reflexões e fantasias dos anseios do coração, estas criaturas imaginais confundem as suas vítimas, afogando-as nos desejos paradisíacos da mente inconsciente. A Dama do Lago, da lenda arturiana, era benevolente para com os cavalheiros de virtude e compromisso, que respeitavam a sabedoria das águas femininas. Enquanto Vivienne, ela anulava as magias de Merlin, não porque a este lhe faltasse o respeito pela dimensão mágica mas porque a amava demais e acabou por ser aprisionado nela."
 
 ### Trecho 41 — Caríbdis: a goela escancarada do maelstrom
 
@@ -542,7 +542,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Hokusai, Queda de Água Amida na Estrada Kiso, da série Uma Excursão de Quedas de Água em Várias Províncias [fora do acervo; o acervo tem outras quedas de água da mesma série]
 - **Citação completa:**
 
-> "A gravura em madeira de Hokusai representa uma queda de água cujo nome, Amida, reflecte a semelhança entre o desfiladeiro redondo da queda de água e o halo luminoso de Amida, o Buda que preside ao Paraíso Ocidental"
+> "A gravura em madeira de Hokusai representa uma queda de água cujo nome, Amida, reflete a semelhança entre o desfiladeiro redondo da queda de água e o halo luminoso de Amida, o Buda que preside ao Paraíso Ocidental"
 
 ### Trecho 44 — O profundo chama pelo profundo
 
@@ -560,14 +560,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete INUNDAÇÃO/DILÚVIO (p. 50)
 - **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
-- **Âncora editorial (Ateliê Psi):** Os dilúvios assustam porque anunciam forças semelhantes dentro de nós: afectos e ansiedades que submergem o ego.
+- **Âncora editorial (Ateliê Psi):** Os dilúvios assustam porque anunciam forças semelhantes dentro de nós: afetos e ansiedades que submergem o ego.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** dilúvio, inundação, afecto, ansiedade, inconsciente, ego, emoção coletiva; Michelangelo, O Dilúvio Universal; Géricault, Scène du déluge; Turner, O Dilúvio
+- **Cruzamentos:** dilúvio, inundação, afeto, ansiedade, inconsciente, ego, emoção coletiva; Michelangelo, O Dilúvio Universal; Géricault, Scène du déluge; Turner, O Dilúvio
 - **Imagens do livro:** 1. O dilúvio num dos primeiros manuscritos cristãos [fora do acervo]; 2. Carimbo sumério com o barco do sobrevivente do dilúvio [fora do acervo]; 3. Pintura de fios huichol, o mito de Watakami [fora do acervo]
 - **Citação completa:**
 
-> "Os dilúvios são particularmente assustadores porque anunciam forças imprevisíveis, de natureza semelhante, dentro de nós. Tempos de grande tensão ou de mudança, quando a consciência pode ser submersa por ansiedades e afectos que nos inundam."
+> "Os dilúvios são particularmente assustadores porque anunciam forças imprevisíveis, de natureza semelhante, dentro de nós. Tempos de grande tensão ou de mudança, quando a consciência pode ser submersa por ansiedades e afetos que nos inundam."
 
 ### Trecho 46 — Sobreviver ao dilúvio: sonhos, avisos e a arca
 
@@ -644,7 +644,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** céu, cúpula, Deus, Nut, tenda cósmica; Michelangelo, Deus separando a Luz das Trevas
-- **Imagens do livro:** 1. Céu com nuvens, fotografia [fora do acervo]; 2. Nut, a deusa do céu, baixo-relevo num sarcófago, 380-300 a. C., Egipto [fora do acervo]
+- **Imagens do livro:** 1. Céu com nuvens, fotografia [fora do acervo]; 2. Nut, a deusa do céu, baixo-relevo num sarcófago, 380-300 a. C., Egito [fora do acervo]
 - **Citação completa:**
 
 > "Houve um tempo em que vivíamos a uma grande e respeitável distância do céu. O céu era uma grande taça azul invertida, uma ampla tenda, ou, de acordo com a Bíblia, um grande prato metálico arqueado sobre a terra"
@@ -659,7 +659,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** céu, estrelas, pequenez, imensidade, Deus; Van Gogh, Noite Estrelada Sobre o Ródano; Friedrich, Caminhante Sobre o Mar de Névoa
 - **Citação completa:**
 
-> "Olhávamos para cima, para o céu nocturno e estrelado ou para o infinito e radioso azul do dia, e percebíamos a nossa própria pequenez. Não admira que o céu viesse a representar Deus – a imensidade de Deus mas também o seu poder."
+> "Olhávamos para cima, para o céu noturno e estrelado ou para o infinito e radioso azul do dia, e percebíamos a nossa própria pequenez. Não admira que o céu viesse a representar Deus – a imensidade de Deus mas também o seu poder."
 
 ### Trecho 53 — O deus do céu afasta-se
 
@@ -708,7 +708,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** nuvem, coluna de nuvem, êxodo, Moisés, divino oculto
 - **Citação completa:**
 
-> "A imagem das nuvens suspensas entre o céu e a terra transmitia tanto o ocultamento como a manifestação do divino. [...] Nas escrituras hebraicas, Deus apresenta-se a Moisés e aos israelitas numa coluna de nuvens, no seu longo êxodo do Egipto."
+> "A imagem das nuvens suspensas entre o céu e a terra transmitia tanto o ocultamento como a manifestação do divino. [...] Nas escrituras hebraicas, Deus apresenta-se a Moisés e aos israelitas numa coluna de nuvens, no seu longo êxodo do Egito."
 
 ### Trecho 57 — Nas nuvens vemos anjos, dragões e animais
 
@@ -717,7 +717,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A nuvem como tela das imagens psíquicas em mudança.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** nuvem, imaginação, projecção, anjos, dragões, formas
+- **Cruzamentos:** nuvem, imaginação, projeção, anjos, dragões, formas
 - **Citação completa:**
 
 > "Simbolicamente, a nuvem também evoca as imagens mentais sempre em mudança que pairam na natureza intermédia, entre espírito e matéria, da psique. Nas nuvens vemos anjos, dragões e animais, as formas geométricas e os símbolos religiosos que formam o pano de fundo do processo psíquico."
@@ -759,7 +759,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Para os navajos, o vento é a força unificadora da natureza, abarcando nevoeiros primordiais, a luz e a escuridão, a grandeza das montanhas e os quatro pontos cardeais."
 
-### Trecho 61 — A força selvagem e autónoma da psique
+### Trecho 61 — A força selvagem e autônoma da psique
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VENTO (p. 60)
 - **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
@@ -769,7 +769,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** vento, psique, autonomia, inspiração, êxtase, espírito
 - **Citação completa:**
 
-> "A força selvagem e autónoma da psique encontrou uma correspondência ancestral nesta natureza animada do vento e no espectro do seu temperamento. [...] Totalmente independente do nosso comando e do nosso controlo, o vento evoca um espírito invisível mas sentido de produção, inspiração e êxtase religioso."
+> "A força selvagem e autônoma da psique encontrou uma correspondência ancestral nesta natureza animada do vento e no espectro do seu temperamento. [...] Totalmente independente do nosso comando e do nosso controlo, o vento evoca um espírito invisível mas sentido de produção, inspiração e êxtase religioso."
 
 ### Trecho 62 — Pneuma, ruh, ruach
 
@@ -890,7 +890,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** chuva, ponte, travessia, humildade; Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake (no acervo)
 - **Citação completa:**
 
-> "a característica humilde da imagem de Hiroshige, representando as pessoas protegidas sob guarda-chuvas e passando para um e outro lado de uma ponte, numa paisagem aquática, pode ser vista como uma atitude correcta ante a superioridade tanto da chuva como da travessia em si."
+> "a característica humilde da imagem de Hiroshige, representando as pessoas protegidas sob guarda-chuvas e passando para um e outro lado de uma ponte, numa paisagem aquática, pode ser vista como uma atitude correta ante a superioridade tanto da chuva como da travessia em si."
 
 ### Trecho 72 — Turner amarrado ao mastro
 
@@ -982,13 +982,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROVÃO (p. 68)
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
-- **Âncora editorial (Ateliê Psi):** Deuses, homens e demónios ouvem no mesmo trovão o que lhes falta.
+- **Âncora editorial (Ateliê Psi):** Deuses, homens e demônios ouvem no mesmo trovão o que lhes falta.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** trovão, Prajapati, Upanixade, deuses, homens, demónios
+- **Cruzamentos:** trovão, Prajapati, Upanixade, deuses, homens, demônios
 - **Citação completa:**
 
-> "«Contende-vos», ouviam os deuses indisciplinados; «dai», percebiam os homens avarentos no som do trovão; «tende piedade», chegava aos demónios cruéis."
+> "«Contende-vos», ouviam os deuses indisciplinados; «dai», percebiam os homens avarentos no som do trovão; «tende piedade», chegava aos demônios cruéis."
 
 ### Trecho 80 — O primeiro trovão da Primavera
 
@@ -997,10 +997,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Entre os pawnee, o trovão anuncia o regresso dos deuses e pede festa.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** trovão, Primavera, regresso dos deuses, cerimónia, pawnee
+- **Cruzamentos:** trovão, Primavera, regresso dos deuses, cerimônia, pawnee
 - **Citação completa:**
 
-> "O primeiro trovão da Primavera era um anúncio de que os deuses estavam finalmente de regresso, e as pessoas imediatamente preparavam uma cerimónia para lhes dar as boas-vindas."
+> "O primeiro trovão da Primavera era um anúncio de que os deuses estavam finalmente de regresso, e as pessoas imediatamente preparavam uma cerimônia para lhes dar as boas-vindas."
 
 ### Trecho 81 — O estrondo que nos acorda
 
@@ -1012,7 +1012,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** trovão, despertar, choque, consciência, I Ching
 - **Citação completa:**
 
-> "O trovão evoca os portentosos ruídos da psique, um estrondo que nos tira da consciência adormecida e nos torna atentos. [...] O trovão é eléctrico, quente, revelador, cheio de relâmpago, sacode-nos até ao âmago e deixa-nos fulminados."
+> "O trovão evoca os portentosos ruídos da psique, um estrondo que nos tira da consciência adormecida e nos torna atentos. [...] O trovão é elétrico, quente, revelador, cheio de relâmpago, sacode-nos até ao âmago e deixa-nos fulminados."
 
 ### Trecho 82 — O relâmpago revela a semente do milho
 
@@ -1043,13 +1043,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RELÂMPAGO (p. 70)
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
-- **Âncora editorial (Ateliê Psi):** O xamã conhece o relâmpago como contacto com o inconsciente.
+- **Âncora editorial (Ateliê Psi):** O xamã conhece o relâmpago como contato com o inconsciente.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** relâmpago, xamanismo, iluminação, clarividência, inconsciente
 - **Citação completa:**
 
-> "Mas o relâmpago também é iluminação quintessencial. O xamanismo sabe que a experiência mística do qaumaneq («relâmpago») contacta com o inconsciente, abrindo os domínios psíquicos da clarividência"
+> "Mas o relâmpago também é iluminação quintessencial. O xamanismo sabe que a experiência mística do qaumaneq («relâmpago») contata com o inconsciente, abrindo os domínios psíquicos da clarividência"
 
 ### Trecho 85 — Relâmpagos que ligam as nuvens ao chão
 
@@ -1067,11 +1067,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARCO-ÍRIS (p. 72)
 - **Classificação Taxonômica:** 7.3. Juízo Final, Apocalipse e Balança Cósmica
-- **Âncora editorial (Ateliê Psi):** Epígrafe do Génesis: depois do dilúvio, o arco como sinal da aliança.
+- **Âncora editorial (Ateliê Psi):** Epígrafe do Gênesis: depois do dilúvio, o arco como sinal da aliança.
 - **Uso:** legenda
 - **Tipo:** poesia
 - **Cruzamentos:** arco-íris, aliança, dilúvio, Noé, promessa; Rubens, Landscape with a Rainbow; Friedrich, Mountain Landscape with Rainbow
-- **Imagens do livro:** 1. Arco-íris sobre Noé e os filhos, Génesis de Viena, séc. VI [fora do acervo]; 2. Nishikawa Sukenobu, Izanagi e Izanami na ponte do arco-íris celeste, séc. XVIII [fora do acervo]; 3. Robin Jaqua, fotografia de um arco-íris [fora do acervo]
+- **Imagens do livro:** 1. Arco-íris sobre Noé e os filhos, Gênesis de Viena, séc. VI [fora do acervo]; 2. Nishikawa Sukenobu, Izanagi e Izanami na ponte do arco-íris celeste, séc. XVIII [fora do acervo]; 3. Robin Jaqua, fotografia de um arco-íris [fora do acervo]
 - **Citação completa:**
 
 > "Quando cobrir a terra de nuvens e aparecer o arco nas nuvens recordar-me-ei da aliança que firmei convosco e com todos os seres vivos da terra, e as águas do dilúvio não voltarão mais a destruir todas as criaturas."
@@ -1183,7 +1183,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** orvalho, alquimia, aqua sapientiae, Mercurius, alma, regresso
 - **Citação completa:**
 
-> "a alquimia via no orvalho um sinónimo da aqua sapientia, a água mercurial da sabedoria [...] A iluminação destes conteúdos, qual gotas brilhantes de orvalho, representa a «humidade que anuncia o regresso da alma»"
+> "a alquimia via no orvalho um sinônimo da aqua sapientia, a água mercurial da sabedoria [...] A iluminação destes conteúdos, qual gotas brilhantes de orvalho, representa a «humidade que anuncia o regresso da alma»"
 
 ### Trecho 96 — Niflheim, terra de bruma e de mortos
 
@@ -1220,7 +1220,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** nevoeiro, devaneio, ambiguidade, lentidão, Oriente
 - **Citação completa:**
 
-> "O nevoeiro não favorece a acção. [...] Simbolicamente, o mundo do pensamento racional claro dá lugar ao devaneio, à ambiguidade, a um tipo de conhecimento com mais gradações, menos absoluto."
+> "O nevoeiro não favorece a ação. [...] Simbolicamente, o mundo do pensamento racional claro dá lugar ao devaneio, à ambiguidade, a um tipo de conhecimento com mais gradações, menos absoluto."
 
 ### Trecho 99 — A lua enevoada numa noite de Primavera
 
@@ -1269,7 +1269,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** neve, donzela da neve, feminino, frieza, sedução
 - **Citação completa:**
 
-> "Em muitas culturas, a neve torna-se a «donzela da neve», uma forma sumptuosa mas remota do feminino arquetípico que inspira paixão apenas para sugar do amante o sangue da alma do calor emocional."
+> "Em muitas culturas, a neve torna-se a «donzela da neve», uma forma suntuosa mas remota do feminino arquetípico que inspira paixão apenas para sugar do amante o sangue da alma do calor emocional."
 
 ### Trecho 103 — O chão gelado psíquico
 
@@ -1281,7 +1281,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** neve, gelo, sentimentos reprimidos, degelo, fusão
 - **Citação completa:**
 
-> "Por outro lado, a neve pode projectar o «chão gelado» psíquico como sentimentos reprimidos ou dissociados de um modo protector. Talvez só na altura certa esses sentimentos se possam fundir, quando há uma consciência capaz de resistir à fusão."
+> "Por outro lado, a neve pode projetar o «chão gelado» psíquico como sentimentos reprimidos ou dissociados de um modo protetor. Talvez só na altura certa esses sentimentos se possam fundir, quando há uma consciência capaz de resistir à fusão."
 
 ### Trecho 104 — O sublimado branco cai como neve
 
@@ -1357,7 +1357,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O fogo destrói para que da essência purificada nasça um mundo novo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** fogo, destruição, renascimento, cinzas, purificação, fénix; Bosch, Last Judgement (fogo)
+- **Cruzamentos:** fogo, destruição, renascimento, cinzas, purificação, fênix; Bosch, Last Judgement (fogo)
 - **Citação completa:**
 
 > "No mito, como na realidade, às vezes o fogo limita-se a destruir, mas muitas vezes destrói de maneira a criar um novo mundo a partir do resíduo purificado ou da essência em cinzas."
@@ -1366,13 +1366,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FOGO (p. 84)
 - **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
-- **Âncora editorial (Ateliê Psi):** Como a civilização foi forjada pelo fogo, o self é moldado pelo calor das pulsões e dos afectos.
+- **Âncora editorial (Ateliê Psi):** Como a civilização foi forjada pelo fogo, o self é moldado pelo calor das pulsões e dos afetos.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** fogo, libido, pulsões, afectos, self, transformação, alquimia
+- **Cruzamentos:** fogo, libido, pulsões, afetos, self, transformação, alquimia
 - **Citação completa:**
 
-> "Assim como os materiais e as estruturas das civilizações foram construídos e renovados pelo manejo do fogo, também a substância do self é influenciada pelos fogos libidinais de pulsões, instintos, afectos e desejos."
+> "Assim como os materiais e as estruturas das civilizações foram construídos e renovados pelo manejo do fogo, também a substância do self é influenciada pelos fogos libidinais de pulsões, instintos, afetos e desejos."
 
 ### Trecho 111 — É através do fogo que a Natureza muda
 
@@ -1519,7 +1519,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. A deusa «que aniquila» levanta o sol, pintura mural, Vale dos Reis [fora do acervo]; 2. Sakai Hoitsu, Tríptico de Flores e Sol Nascente, após 1824 [fora do acervo]
 - **Citação completa:**
 
-> "A palavra latina para o sol nascente ou da manhã é oriens, o nome que também é dado à direcção da qual ele surge: o leste, ou seja, o Oriente."
+> "A palavra latina para o sol nascente ou da manhã é oriens, o nome que também é dado à direção da qual ele surge: o leste, ou seja, o Oriente."
 
 ### Trecho 123 — O dia da vida psíquica
 
@@ -1543,7 +1543,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** nascer do sol, ressurreição, sono, sonho, herói, catábase; Turner, Nascer do Sol com Monstros Marinhos
 - **Citação completa:**
 
-> "E assim como o nascer do sol é emblemático do deus salvador que desce ao mundo dos mortos só para voltar a subir, também o ressurgimento diário da consciência a partir da «pequena morte» do sono e do sonho é uma repetição da ressurreição. Assim, também o herói que transpõe os perigos nocturnos da alma reaparecerá ao nascer do sol, irradiando a chama do conhecimento recém-adquirido."
+> "E assim como o nascer do sol é emblemático do deus salvador que desce ao mundo dos mortos só para voltar a subir, também o ressurgimento diário da consciência a partir da «pequena morte» do sono e do sonho é uma repetição da ressurreição. Assim, também o herói que transpõe os perigos noturnos da alma reaparecerá ao nascer do sol, irradiando a chama do conhecimento recém-adquirido."
 
 ### Trecho 125 — Primeira luz e fogo vivido
 
@@ -1573,14 +1573,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SOLSTÍCIO (p. 92)
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
-- **Âncora editorial (Ateliê Psi):** O solstício é ponto de viragem: o sol pára no zénite e no nadir.
+- **Âncora editorial (Ateliê Psi):** O solstício é ponto de viragem: o sol pára no zênite e no nadir.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** solstício, viragem, sol, Verão, Inverno, ciclo; Renoir, O Baloiço
 - **Imagens do livro:** 1. Brincar num baloiço, pintura em miniatura, ca. 1760, Índia [fora do acervo; no acervo, o mesmo motivo: Renoir, O Baloiço, 1876]; 2. Stonehenge no solstício de Verão [fora do acervo]
 - **Citação completa:**
 
-> "O solstício é um ponto de viragem. No hemisfério norte, o sol «pára» no seu zénite no solstício de Verão de finais de Junho, e no seu nadir no solstício de Inverno de finais de Dezembro; é essa «curva que forma o baloiço dourado no céu»"
+> "O solstício é um ponto de viragem. No hemisfério norte, o sol «pára» no seu zênite no solstício de Verão de finais de Junho, e no seu nadir no solstício de Inverno de finais de Dezembro; é essa «curva que forma o baloiço dourado no céu»"
 
 ### Trecho 128 — O limite atingido no arco de uma vida
 
@@ -1606,7 +1606,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "A noite relacionada com o solstício de Verão, é uma noite de magia e sonho, de ver a extravagante frescura da terra a ser sorvida pelo sol, é a noite da voluptuosidade e da ternura dos amantes. Desde tempos remotos que as celebrações tradicionais no solstício de Verão – rodas ou danças circulares; banquetes; a luz das fogueiras – marcam o dia mais longo"
 
-### Trecho 130 — Saturno e a inversão de direcção
+### Trecho 130 — Saturno e a inversão de direção
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SOLSTÍCIO (p. 92)
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
@@ -1640,20 +1640,20 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** solstício, opostos, luz, escuridão, rotação, ciclo, união
 - **Citação completa:**
 
-> "Mais do que isso, o solstício reflecte a resplandecente simultaneidade da posição do sol num extremo e da viragem para o extremo oposto, uma rotação divina de subida e descida que unifica a luz e a escuridão."
+> "Mais do que isso, o solstício reflete a resplandecente simultaneidade da posição do sol num extremo e da viragem para o extremo oposto, uma rotação divina de subida e descida que unifica a luz e a escuridão."
 
 ### Trecho 133 — A glória final do sol
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CREPÚSCULO (p. 94)
 - **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
-- **Âncora editorial (Ateliê Psi):** O crepúsculo guarda o último brilho do sol que parte para o mar nocturno.
+- **Âncora editorial (Ateliê Psi):** O crepúsculo guarda o último brilho do sol que parte para o mar noturno.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** crepúsculo, entardecer, sol poente, viagem nocturna, melancolia; Millais, Autumn Leaves
-- **Imagens do livro:** Hiroshige, Visão nocturna de Matsuchiyama e do Canal Sanya, Cem Vistas Famosas de Edo, ca. 1857 [fora do acervo; o acervo tem outra folha da série: Tsukudajima and Eitai Bridge, 1857]
+- **Cruzamentos:** crepúsculo, entardecer, sol poente, viagem noturna, melancolia; Millais, Autumn Leaves
+- **Imagens do livro:** Hiroshige, Visão noturna de Matsuchiyama e do Canal Sanya, Cem Vistas Famosas de Edo, ca. 1857 [fora do acervo; o acervo tem outra folha da série: Tsukudajima and Eitai Bridge, 1857]
 - **Citação completa:**
 
-> "O crepúsculo é o intervalo entre o dia e a noite, um escurecimento que ainda guarda em si a glória final, residual, do sol, agora miticamente embarcado na sua viagem sobre o mar nocturno."
+> "O crepúsculo é o intervalo entre o dia e a noite, um escurecimento que ainda guarda em si a glória final, residual, do sol, agora miticamente embarcado na sua viagem sobre o mar noturno."
 
 ### Trecho 134 — A consciência rende-se ao inconsciente
 
@@ -1677,7 +1677,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** crepúsculo, sombra, espíritos, vampiros, metamorfose, alter ego, coruja, morcego
 - **Citação completa:**
 
-> "As nossas próprias energias crepusculares, reprimidas, vêm à superfície, miticamente representadas como uma activação do mundo dos espíritos e do sobrenatural, por inquietantes aparições e por homens que se transformam em animais, vampiros e nos seus alter egos."
+> "As nossas próprias energias crepusculares, reprimidas, vêm à superfície, miticamente representadas como uma ativação do mundo dos espíritos e do sobrenatural, por inquietantes aparições e por homens que se transformam em animais, vampiros e nos seus alter egos."
 
 ### Trecho 136 — A penumbra dos deuses e o dia cumprido
 
@@ -1714,7 +1714,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pôr-do-sol, ciclo, morte, renascimento, declínio, contemplação; Friedrich, Ruins of the Oybin; Böcklin, A Ilha dos Mortos
 - **Citação completa:**
 
-> "Muitas vezes observamos o pôr-do-sol como observaríamos as últimas cinzas de um fogo a extinguir-se, reflectindo, em paz ou contemplativamente, na inevitável repetição da morte e do renascimento, o declínio de uma vida ou o completamento de um ciclo."
+> "Muitas vezes observamos o pôr-do-sol como observaríamos as últimas cinzas de um fogo a extinguir-se, refletindo, em paz ou contemplativamente, na inevitável repetição da morte e do renascimento, o declínio de uma vida ou o completamento de um ciclo."
 
 ### Trecho 139 — A renovação na centelha latente da psique
 
@@ -1726,19 +1726,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pôr-do-sol, sono, sonho, renovação, fogo criativo, mulher-sol
 - **Citação completa:**
 
-> "Algumas tribos aborígenes australianas representavam o pôr-do-sol como o drama mais íntimo da consciência, descendo nocturnamente sobre o domínio intemporal do sono e do sonho de modo a encontrar a renovação na centelha latente de fogo criativo da psique."
+> "Algumas tribos aborígenes australianas representavam o pôr-do-sol como o drama mais íntimo da consciência, descendo noturnamente sobre o domínio intemporal do sono e do sonho de modo a encontrar a renovação na centelha latente de fogo criativo da psique."
 
-### Trecho 140 — O oeste e a viagem nocturna do herói
+### Trecho 140 — O oeste e a viagem noturna do herói
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÔR-DO-SOL (p. 96)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
 - **Âncora editorial (Ateliê Psi):** O pôr-do-sol é o que em nós é abraçado pela escuridão; o oeste é a terra dos espíritos.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** pôr-do-sol, oeste, terra dos espíritos, viagem nocturna, herói, escuridão; Böcklin, A Ilha dos Mortos
+- **Cruzamentos:** pôr-do-sol, oeste, terra dos espíritos, viagem noturna, herói, escuridão; Böcklin, A Ilha dos Mortos
 - **Citação completa:**
 
-> "No entanto, se o pôr-do-sol se refere simbolicamente a uma conjunção fertilizante no submundo, também é o emblema de tudo que se assemelha ao sol e que dentro de nós é abraçado pela escuridão. Por ser a direcção do pôr-do-sol, o oeste é a terra mítica dos espíritos onde se inicia a jornada pelo mar nocturno do herói."
+> "No entanto, se o pôr-do-sol se refere simbolicamente a uma conjunção fertilizante no submundo, também é o emblema de tudo que se assemelha ao sol e que dentro de nós é abraçado pela escuridão. Por ser a direção do pôr-do-sol, o oeste é a terra mítica dos espíritos onde se inicia a jornada pelo mar noturno do herói."
 
 ### Trecho 141 — Incubação no inconsciente
 
@@ -1772,7 +1772,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** noite, repouso, escuridão, sono, consciência; Friedrich, Dois Homens Contemplando a Lua
-- **Imagens do livro:** 1. Nut, a deusa do céu, como a noite, estela de madeira, XXI dinastia [fora do acervo]; 2. Franc J. Newcomb, Céu Nocturno, pintura com areia navajo, 1936 [fora do acervo]
+- **Imagens do livro:** 1. Nut, a deusa do céu, como a noite, estela de madeira, XXI dinastia [fora do acervo]; 2. Franc J. Newcomb, Céu Noturno, pintura com areia navajo, 1936 [fora do acervo]
 - **Citação completa:**
 
 > "Como um xaile de fino rendado, a Noite envolve o mundo no intervalo entre o crepúsculo e a alvorada."
@@ -1817,13 +1817,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NOITE (p. 98)
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
-- **Âncora editorial (Ateliê Psi):** O céu nocturno de jóias reflecte as pequenas luzes que nascem no inconsciente.
+- **Âncora editorial (Ateliê Psi):** O céu noturno de jóias reflete as pequenas luzes que nascem no inconsciente.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** noite, estrelas, constelações, epifania, inconsciente, pequenas luzes; Van Gogh, Noite Estrelada Sobre o Ródano
 - **Citação completa:**
 
-> "Por outro lado, a sensação de uma divina epifania causada pela visão de um céu nocturno incrustado de jóias pode reflectir «constelações» de discernimento florescente no inconsciente do observador, a miríade de «pequenas luzes» que gradualmente se revelam ao consciente."
+> "Por outro lado, a sensação de uma divina epifania causada pela visão de um céu noturno incrustado de jóias pode refletir «constelações» de discernimento florescente no inconsciente do observador, a miríade de «pequenas luzes» que gradualmente se revelam ao consciente."
 
 ### Trecho 148 — Um escurecimento temporário
 
@@ -1862,17 +1862,17 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Se, por um lado, a luz é rápida, propulsora e transparente, por outro lado, a escuridão é imóvel, expectante e opaca. A luz brilha, transmite, irradia; a escuridão extingue, eclipsa, engole."
 
-### Trecho 151 — Projecções de pecado e de mal
+### Trecho 151 — Projeções de pecado e de mal
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCURIDÃO (p. 100)
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
-- **Âncora editorial (Ateliê Psi):** Por ser ausência, a escuridão recebe as projecções da sombra moral.
+- **Âncora editorial (Ateliê Psi):** Por ser ausência, a escuridão recebe as projeções da sombra moral.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** escuridão, sombra, pecado, mal, projecção, coração das trevas
+- **Cruzamentos:** escuridão, sombra, pecado, mal, projeção, coração das trevas
 - **Citação completa:**
 
-> "Sendo ausência, a escuridão atrai as projecções humanas de deficiência moral ou mental, frequentemente traduzidas em termos de pecado ou de mal"
+> "Sendo ausência, a escuridão atrai as projeções humanas de deficiência moral ou mental, frequentemente traduzidas em termos de pecado ou de mal"
 
 ### Trecho 152 — Nigredo: a capacidade para o mal
 
@@ -1939,7 +1939,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. As Pedras de Stenness, Escócia, ca. 2400 a. C. [fora do acervo]; 2. Machados de pedra do tempo de Stonehenge [fora do acervo]; 3. Akwanshi, monólito dos Ekoi, Nigéria [fora do acervo]; 4. A Rocha Dourada de Shwe Pyi Daw, Birmânia [fora do acervo]
 - **Citação completa:**
 
-> "De facto, foi esse acto de dar significado ao seu mundo – de transformar a pedra em símbolo – que fez dos nossos antepassados seres completamente humanos."
+> "De fato, foi esse ato de dar significado ao seu mundo – de transformar a pedra em símbolo – que fez dos nossos antepassados seres completamente humanos."
 
 ### Trecho 157 — Paralisados como uma pedra
 
@@ -1975,7 +1975,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pedra filosofal, alquimia, self, transformação interior, Morienus
 - **Citação completa:**
 
-> "O alquimista árabe Morienus exprimia o mesmo de um modo ainda mais directo: «Esta coisa [a pedra filosofal] é extraída de ti: tu és o seu mineral e ela pode-se encontrar em ti»"
+> "O alquimista árabe Morienus exprimia o mesmo de um modo ainda mais direto: «Esta coisa [a pedra filosofal] é extraída de ti: tu és o seu mineral e ela pode-se encontrar em ti»"
 
 ### Trecho 160 — Com amor e aprovação
 
@@ -2012,7 +2012,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** montanha, materia prima, alquimia, metais, profundezas, útero
 - **Citação completa:**
 
-> "Desenvolvendo-se no interior cavernoso e uterino da montanha estão os metais preciosos, uma imagem que a alquimia adoptou para descrever a misteriosa materia prima, a substância indiferenciada por onde começamos quando escavamos as nossas profundezas, que gradualmente revela as suas formas e os seus valores potenciais"
+> "Desenvolvendo-se no interior cavernoso e uterino da montanha estão os metais preciosos, uma imagem que a alquimia adotou para descrever a misteriosa materia prima, a substância indiferenciada por onde começamos quando escavamos as nossas profundezas, que gradualmente revela as suas formas e os seus valores potenciais"
 
 ### Trecho 163 — Adormecidos dentro da montanha
 
@@ -2134,7 +2134,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** gruta, caverna de Platão, introversão, incubação, sombras, retiro
 - **Citação completa:**
 
-> "Platão ensinava que o mundo em si é uma caverna para os ignorantes, que observam as sombras nas suas paredes produzidas por uma luz celestial que o iluminado percebe directamente. Em termos psicológicos, entrar numa caverna pode ter a característica de introversão, incubação, regresso à origem, retiro psíquico ou hibernação. A gruta pode representar um refúgio, mas também uma perspectiva restrita e arcaica."
+> "Platão ensinava que o mundo em si é uma caverna para os ignorantes, que observam as sombras nas suas paredes produzidas por uma luz celestial que o iluminado percebe diretamente. Em termos psicológicos, entrar numa caverna pode ter a característica de introversão, incubação, regresso à origem, retiro psíquico ou hibernação. A gruta pode representar um refúgio, mas também uma perspectiva restrita e arcaica."
 
 ### Trecho 173 — O deus nascido no interior secreto da terra
 
@@ -2159,7 +2159,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Cristais de sal, ampliação fotográfica [fora do acervo]; 2. A mulher de Lot transformada num pilar de sal, Haggadah de Sarajevo, séc. XIV [fora do acervo; no acervo, Artemisia Gentileschi, Ló e suas filhas]
 - **Citação completa:**
 
-> "O mar salgado foi o nosso início. [...] é essa menor concentração salina que se repete no nosso sangue de mamíferos, no líquido amnniótico, no suor, nas lágrimas e no sémen."
+> "O mar salgado foi o nosso início. [...] é essa menor concentração salina que se repete no nosso sangue de mamíferos, no líquido amnniótico, no suor, nas lágrimas e no sêmen."
 
 ### Trecho 175 — Uma metáfora de inteligência e sabedoria
 
@@ -2183,7 +2183,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sal, alquimia, lágrimas, amargura, albedo, sabedoria
 - **Citação completa:**
 
-> "O sal era associado às águas baptismais; à humidade e ao frio lunar enquanto sentimento; à «marinada» nos corrosivos desapontamento, tristeza e amargura; ao albedo, ou purificação, na «solução» de lágrimas salgadas até que a amargura se dissolva e transmute no sal da sabedoria."
+> "O sal era associado às águas batismais; à humidade e ao frio lunar enquanto sentimento; à «marinada» nos corrosivos desapontamento, tristeza e amargura; ao albedo, ou purificação, na «solução» de lágrimas salgadas até que a amargura se dissolva e transmute no sal da sabedoria."
 
 ### Trecho 177 — A mulher de Lot olha para trás
 
@@ -2217,7 +2217,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** deserto, retiro, solidão, ermida, êxodo; Leonardo, São Jerónimo no deserto; Bosch, São João Batista no deserto
-- **Imagens do livro:** 1. Georgia O'Keeffe, Bear Lake (Abstracção no Deserto), 1931 [fora do acervo]; 2. Fotografia aérea do Saara [fora do acervo]
+- **Imagens do livro:** 1. Georgia O'Keeffe, Bear Lake (Abstração no Deserto), 1931 [fora do acervo]; 2. Fotografia aérea do Saara [fora do acervo]
 - **Citação completa:**
 
 > "Podemos entrar no deserto tanto para nos perdermos como para nos encontrarmos."
@@ -2238,13 +2238,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DESERTO (p. 116)
 - **Classificação Taxonômica:** 4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior
-- **Âncora editorial (Ateliê Psi):** No deserto encontram-se anjos ou demónios; Santo Antão é alimentado por um corvo.
+- **Âncora editorial (Ateliê Psi):** No deserto encontram-se anjos ou demônios; Santo Antão é alimentado por um corvo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** deserto, provação, anjos, demónios, Santo Antão, corvo; Michelangelo, Os Tormentos de Santo Antão
+- **Cruzamentos:** deserto, provação, anjos, demônios, Santo Antão, corvo; Michelangelo, Os Tormentos de Santo Antão
 - **Citação completa:**
 
-> "Mas se é um lugar de provação, também o é de encontro – com anjos, ou com demónios e abismos. [...] Muito antes, quando Santo Antão morria à fome no deserto, diz-se que foi alimentado por um corvo, emblema do sustento imprevisto da psique activada pelas situações extremas."
+> "Mas se é um lugar de provação, também o é de encontro – com anjos, ou com demônios e abismos. [...] Muito antes, quando Santo Antão morria à fome no deserto, diz-se que foi alimentado por um corvo, emblema do sustento imprevisto da psique ativada pelas situações extremas."
 
 ### Trecho 182 — A água dorme no coração de uma planta
 
@@ -2293,7 +2293,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** floresta, bruxa, sátiro, fada, elfos, regressão; Rubens, The Death of Adonis; Rembrandt, Diana Bathing with her Nymphs with Actaeon and Callisto
 - **Citação completa:**
 
-> "A floresta é um lugar de solidão, complicação, recuperação, regressão, imponência e dissuasão, crescimento espontâneo e decadência contínua. Elfos simpáticos ou perversos materializam-se a partir de raízes envolventes ou silvas picantes. A magnânima e ávida bruxa, o libidinoso sátiro, o demónio, o mágico, a feiticeiro, o anjo e a fada moram na floresta."
+> "A floresta é um lugar de solidão, complicação, recuperação, regressão, imponência e dissuasão, crescimento espontâneo e decadência contínua. Elfos simpáticos ou perversos materializam-se a partir de raízes envolventes ou silvas picantes. A magnânima e ávida bruxa, o libidinoso sátiro, o demônio, o mágico, a feiticeiro, o anjo e a fada moram na floresta."
 
 ### Trecho 186 — O bosque escuro de Dante
 
@@ -2326,7 +2326,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Para os egípcios a morte era como o pântano: lama fértil, devir e renovação.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** pântano, morte, devir, renovação, Egipto, Campo dos Juncos
+- **Cruzamentos:** pântano, morte, devir, renovação, Egito, Campo dos Juncos
 - **Imagens do livro:** Baixo-relevo do túmulo de Ti no Campo dos Juncos, V dinastia [fora do acervo]
 - **Citação completa:**
 
@@ -2379,7 +2379,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Whistler, Harmonia em Azul e Prata: Trouville, 1865 [fora do acervo; no acervo, praias de Trouville por Monet e Caillebotte]
 - **Citação completa:**
 
-> "Representa a convergência de três vastos mundos: céu, mar e terra. Na praia, estamos como que na orla do mundo conhecido, fixando a água na direcção do desconhecido."
+> "Representa a convergência de três vastos mundos: céu, mar e terra. Na praia, estamos como que na orla do mundo conhecido, fixando a água na direção do desconhecido."
 
 ### Trecho 193 — A faixa entre consciente e inconsciente
 
@@ -2405,30 +2405,30 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Às vezes, o que a psique lança para a costa pode, como a medusa, apenas ser sentido, não absorvido."
 
-### Trecho 195 — Inundados por afectos tempestuosos
+### Trecho 195 — Inundados por afetos tempestuosos
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRAIA (p. 122)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
-- **Âncora editorial (Ateliê Psi):** Como a maré e o terramoto de Posídon, os afectos podem invadir a consciência.
+- **Âncora editorial (Ateliê Psi):** Como a maré e o terramoto de Posídon, os afetos podem invadir a consciência.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** praia, maré, Posídon, afectos, choque psíquico, inundação; Géricault, A Balsa da Medusa
+- **Cruzamentos:** praia, maré, Posídon, afetos, choque psíquico, inundação; Géricault, A Balsa da Medusa
 - **Citação completa:**
 
-> "De modo análogo, pode haver deslocamentos sísmicos no nosso estado consciente; podemos ser inundados por afectos tempestuosos, esmagados por choques psíquicos."
+> "De modo análogo, pode haver deslocamentos sísmicos no nosso estado consciente; podemos ser inundados por afetos tempestuosos, esmagados por choques psíquicos."
 
 ### Trecho 196 — Evasão, solidão, refúgio e encanto
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
-- **Âncora editorial (Ateliê Psi):** As ilhas abrigam fantasias conscientes e projecções inconscientes.
+- **Âncora editorial (Ateliê Psi):** As ilhas abrigam fantasias conscientes e projeções inconscientes.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** ilha, refúgio, solidão, exílio, Avalon, Calipso; Böcklin, A Ilha dos Mortos
 - **Imagens do livro:** Suzanne Nessim, Ilha, 1990 [fora do acervo]
 - **Citação completa:**
 
-> "As ilhas sempre abrigaram as nossas fantasias conscientes e projecções inconscientes. Evocam evasão, solidão, refúgio e encanto."
+> "As ilhas sempre abrigaram as nossas fantasias conscientes e projeções inconscientes. Evocam evasão, solidão, refúgio e encanto."
 
 ### Trecho 197 — Porções separadas da consciência
 
@@ -2492,7 +2492,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** árvore, crescimento, raízes, estações, abrigo maternal; Klimt, A Árvore da Vida
-- **Imagens do livro:** 1. Georgia O'Keeffe, The Lawrence Tree, 1929 [fora do acervo]; 2. Ísis como sicómoro amamentando o faraó, túmulo de Tutmés III [fora do acervo]; 3. A Árvore Filosófica numa retorta, gravura, ca. 1470 [fora do acervo]; 4. «Árvore da Bem-Aventurança» invertida, livro de orações turco, séc. XVIII [fora do acervo]
+- **Imagens do livro:** 1. Georgia O'Keeffe, The Lawrence Tree, 1929 [fora do acervo]; 2. Ísis como sicômoro amamentando o faraó, túmulo de Tutmés III [fora do acervo]; 3. A Árvore Filosófica numa retorta, gravura, ca. 1470 [fora do acervo]; 4. «Árvore da Bem-Aventurança» invertida, livro de orações turco, séc. XVIII [fora do acervo]
 - **Citação completa:**
 
 > "Ansiamos por atingir o crescimento da árvore, a sua altura e as suas raízes, a solidez e o equilíbrio entre as suas extremidades, o modo como recebe cada estação"
@@ -2504,10 +2504,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A árvore tem espírito como nós temos alma; mostra como o self se manifesta a partir de uma semente.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** árvore, self, semente, espírito, génio na garrafa, metamorfose; Poussin, Apolo apaixonado por Dafne
+- **Cruzamentos:** árvore, self, semente, espírito, gênio na garrafa, metamorfose; Poussin, Apolo apaixonado por Dafne
 - **Citação completa:**
 
-> "Do mesmo modo que temos uma alma, parece haver um espírito animado na árvore, que imaginámos como sendo uma cobra, uma ave ou um génio numa garrafa enterrada nas raízes. A árvore mostra-nos como, a partir de uma mera e minúscula semente, o self se pode manifestar na existência, centrado e contido"
+> "Do mesmo modo que temos uma alma, parece haver um espírito animado na árvore, que imaginámos como sendo uma cobra, uma ave ou um gênio numa garrafa enterrada nas raízes. A árvore mostra-nos como, a partir de uma mera e minúscula semente, o self se pode manifestar na existência, centrado e contido"
 
 ### Trecho 203 — A árvore como cosmo
 
@@ -2543,7 +2543,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** árvore, alquimia, arbor philosophica, tesouro, dragão, self, sofrimento
 - **Citação completa:**
 
-> "Os alquimistas não esqueceram que a árvore pode representar não só um lugar de tomada de consciência para uma vida nova mas também de sofrimento – suspensões míticas de sacrifício, provação, suicídio, execução e retrocesso. Um tesouro guardado por cobras ou dragões nas raízes retorcidas da árvore aludia à dificuldade de atingir o objectivo, a extracção do self do emaranhado de factores inconscientes"
+> "Os alquimistas não esqueceram que a árvore pode representar não só um lugar de tomada de consciência para uma vida nova mas também de sofrimento – suspensões míticas de sacrifício, provação, suicídio, execução e retrocesso. Um tesouro guardado por cobras ou dragões nas raízes retorcidas da árvore aludia à dificuldade de atingir o objetivo, a extração do self do emaranhado de fatores inconscientes"
 
 ### Trecho 206 — A coroa e os novos ciclos
 
@@ -2594,17 +2594,17 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Mas o mais antigo culto ao carvalho que se conhece ocorria no nordeste da Grécia, em Dodona, onde as folhas sussurrantes dos carvalhos se escutavam como comunicações de um oráculo."
 
-### Trecho 210 — O génio escondido nas raízes
+### Trecho 210 — O gênio escondido nas raízes
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARVALHO (p. 132)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 - **Âncora editorial (Ateliê Psi):** Para Jung, o carvalho que guarda um tesouro é imagem do self, figura régia do inconsciente.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** carvalho, self, Génio da Garrafa, Mercúrio, tesouro, Jung
+- **Cruzamentos:** carvalho, self, Gênio da Garrafa, Mercúrio, tesouro, Jung
 - **Citação completa:**
 
-> "No conto de fadas alquímico «O Génio da Garrafa», o génio sombrio e mercurial da transformação está escondido nas raízes de um carvalho. Para Jung, esta imagem do carvalho contendo um tesouro era uma bela evocação do self, o núcleo inconsciente da personalidade, uma «figura régia» entre todos os conteúdos do inconsciente"
+> "No conto de fadas alquímico «O Gênio da Garrafa», o gênio sombrio e mercurial da transformação está escondido nas raízes de um carvalho. Para Jung, esta imagem do carvalho contendo um tesouro era uma bela evocação do self, o núcleo inconsciente da personalidade, uma «figura régia» entre todos os conteúdos do inconsciente"
 
 ### Trecho 211 — Da bolota à individualidade
 
@@ -2653,7 +2653,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** oliveira, Atena, Posídon, Acrópole, Atenas; Rembrandt, Palas Atena
 - **Citação completa:**
 
-> "Atena plantou uma oliveira ao lado do rochedo e a sua oferta foi considerada mais valiosa; ela ficou com a região da Ática e Atenas foi baptizada em sua honra."
+> "Atena plantou uma oliveira ao lado do rochedo e a sua oferta foi considerada mais valiosa; ela ficou com a região da Ática e Atenas foi batizada em sua honra."
 
 ### Trecho 215 — O ramo que a pomba trouxe a Noé
 
@@ -2665,7 +2665,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** oliveira, pomba, Noé, dilúvio, paz, quintessência; Millais, The Return of the Dove to the Ark
 - **Citação completa:**
 
-> "No episódio bíblico que consta no Génesis, foi um ramo de oliveira que a pomba trouxe a Noé, significando a descida das águas do dilúvio e a restauração da harmonia entre o humano e o divino. A oliveira é, pois, símbolo da quintessência que sobrevive à dissolução das velhas formas e que se renova a partir das raízes."
+> "No episódio bíblico que consta no Gênesis, foi um ramo de oliveira que a pomba trouxe a Noé, significando a descida das águas do dilúvio e a restauração da harmonia entre o humano e o divino. A oliveira é, pois, símbolo da quintessência que sobrevive à dissolução das velhas formas e que se renova a partir das raízes."
 
 ### Trecho 216 — Força na adversidade
 
@@ -2678,7 +2678,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Hasegawa Tohaku, Pinheiros, séc. XVI [fora do acervo]
 - **Citação completa:**
 
-> "Pela sua dureza e pelo facto de as suas folhas se manterem verdes mesmo no Inverno, o pinheiro tornou-se símbolo de vida longa, imortalidade, constância, coragem, força na adversidade e perseverança não afectada pelos sopros da natureza. Os pinheiros desgastados pelo tempo são vistos como imagens do espírito e da sabedoria ancestrais."
+> "Pela sua dureza e pelo fato de as suas folhas se manterem verdes mesmo no Inverno, o pinheiro tornou-se símbolo de vida longa, imortalidade, constância, coragem, força na adversidade e perseverança não afetada pelos sopros da natureza. Os pinheiros desgastados pelo tempo são vistos como imagens do espírito e da sabedoria ancestrais."
 
 ### Trecho 217 — O eterno retorno dos filhos-amantes
 
@@ -2704,18 +2704,18 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Como na árvore de Natal, a pinha coroava frequentemente a mítica Árvore da Vida, morada da Grande Mãe, fonte fecunda e vaso de nutrição, cura e transformação."
 
-### Trecho 219 — A Fénix nas frondes da palmeira
+### Trecho 219 — A Fênix nas frondes da palmeira
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PALMEIRA (p. 138)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** A névoa do pólen da tamareira deu origem à lenda da Fénix renascida.
+- **Âncora editorial (Ateliê Psi):** A névoa do pólen da tamareira deu origem à lenda da Fênix renascida.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** palmeira, Fénix, renascimento, fogo, cinzas, Egipto
+- **Cruzamentos:** palmeira, Fênix, renascimento, fogo, cinzas, Egito
 - **Imagens do livro:** 1. Pashedu bebe à sombra da palmeira, túmulo em Deir el-Medina [fora do acervo]; 2. A saudade de uma jovem pelo amante morto num tronco de palmeira, Punjab, séc. XIX [fora do acervo]
 - **Citação completa:**
 
-> "A variedade egípcia poliniza ao despontar do dia, criando uma névoa que deu origem à lenda da Fénix, a ave mítica renascida numa nuvem de fogo, fumo e cinzas nas frondes da palmeira."
+> "A variedade egípcia poliniza ao despontar do dia, criando uma névoa que deu origem à lenda da Fênix, a ave mítica renascida numa nuvem de fogo, fumo e cinzas nas frondes da palmeira."
 
 ### Trecho 220 — A deusa da tamareira alimenta os mortos
 
@@ -2729,17 +2729,17 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "A tamareira era consagrada às deusas do céu Nut e Hator, que a partir das suas frondes distribuíam comida e bebida aos mortos."
 
-### Trecho 221 — A palmeira que se dobra na fuga para o Egipto
+### Trecho 221 — A palmeira que se dobra na fuga para o Egito
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PALMEIRA (p. 138)
 - **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
 - **Âncora editorial (Ateliê Psi):** Na lenda apócrifa, a palmeira dobra-se para alimentar Maria e revela uma nascente.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** palmeira, fuga para o Egipto, Sagrada Família, Maria, nascente, paraíso; Ticiano, Descanso na fuga para o Egito; Caravaggio, Descanso na Fuga para o Egito
+- **Cruzamentos:** palmeira, fuga para o Egito, Sagrada Família, Maria, nascente, paraíso; Ticiano, Descanso na fuga para o Egito; Caravaggio, Descanso na Fuga para o Egito
 - **Citação completa:**
 
-> "Uma lenda apócrifa refere que, quando a Família Sagrada fugiu para o Egipto atravessando o Sinai, descansou sob uma palmeira. Não conseguindo Maria alcançar os frutos da árvore, Cristo ordenou a esta que se dobrasse, na sequência do que a palmeira exibiu uma nascente de água escondida e deu-lhes de beber."
+> "Uma lenda apócrifa refere que, quando a Família Sagrada fugiu para o Egito atravessando o Sinai, descansou sob uma palmeira. Não conseguindo Maria alcançar os frutos da árvore, Cristo ordenou a esta que se dobrasse, na sequência do que a palmeira exibiu uma nascente de água escondida e deu-lhes de beber."
 
 ### Trecho 222 — A árvore do oásis
 
@@ -2809,10 +2809,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A árvore filosófica enraíza-se nos céus ou no mar: a consciência cresce a partir do inconsciente.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** raízes, Arbor Philosophorum, alquimia, inconsciente, Génio da Garrafa, transformação
+- **Cruzamentos:** raízes, Arbor Philosophorum, alquimia, inconsciente, Gênio da Garrafa, transformação
 - **Citação completa:**
 
-> "Simbolicamente, transmite a ideia de que um processo de crescimento similar ao de uma árvore, em que a consciência é transformada, tem origem na dimensão inconsciente da psique, cujas energias dinâmicas são projectadas nas formas arquetípicas"
+> "Simbolicamente, transmite a ideia de que um processo de crescimento similar ao de uma árvore, em que a consciência é transformada, tem origem na dimensão inconsciente da psique, cujas energias dinâmicas são projetadas nas formas arquetípicas"
 
 ### Trecho 228 — Um sistema de classificação dos arquétipos
 
@@ -2861,7 +2861,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** Cabala, pilares, misericórdia, rigor, equilíbrio, consciência
 - **Citação completa:**
 
-> "É a consciência a todos os níveis que nos permite escolher entre a misericórdia e o rigor, entre a expansão e a contracção, em cada momento das nossas vidas."
+> "É a consciência a todos os níveis que nos permite escolher entre a misericórdia e o rigor, entre a expansão e a contração, em cada momento das nossas vidas."
 
 ### Trecho 232 — Uma única estrutura sustenta todas as coisas
 
@@ -2992,7 +2992,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "As flores são a marca da Primavera. Não há no mundo melhor sinal de renovação, despertar e renascimento."
 
-### Trecho 242 — Efémero desabrochar: Koré
+### Trecho 242 — Efêmero desabrochar: Koré
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FLOR (p. 150)
 - **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
@@ -3002,7 +3002,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** flor, efemeridade, alma, Koré, Perséfone, Hades, submundo; Rossetti, Proserpina
 - **Citação completa:**
 
-> "O efémero desabrochar associa as flores a todas as formas brilhantes que se desvanecem rapidamente. A alma transitória, por exemplo. Ou a Koré, a donzela divina que, quando apanhava flores, foi também ela apanhada por Hades e levada para o submundo para se tornar a rainha deste."
+> "O efêmero desabrochar associa as flores a todas as formas brilhantes que se desvanecem rapidamente. A alma transitória, por exemplo. Ou a Koré, a donzela divina que, quando apanhava flores, foi também ela apanhada por Hades e levada para o submundo para se tornar a rainha deste."
 
 ### Trecho 243 — Ponte entre o manifesto e o oculto
 
@@ -3038,7 +3038,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** flor, prado, alquimia, opus, quatro elementos, orvalho; Jung, OC 14
 - **Citação completa:**
 
-> "Um texto alquímico europeu descreve a esperada síntese dos quatro elementos através da unidade na multiplicidade da natureza e da psique como objectivo do opus: É «como se fosse um prado coberto de cores e flores docemente perfumadas e de vários tipos, que foram concebidas na terra pelo orvalho do céu» (CW 14:389)."
+> "Um texto alquímico europeu descreve a esperada síntese dos quatro elementos através da unidade na multiplicidade da natureza e da psique como objetivo do opus: É «como se fosse um prado coberto de cores e flores docemente perfumadas e de vários tipos, que foram concebidas na terra pelo orvalho do céu» (CW 14:389)."
 
 ### Trecho 246 — Íris, mensageira entre céu e terra
 
@@ -3075,20 +3075,20 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** íris, cauda do pavão, omnes colores, alquimia, self, integração; Jung, OC 14
 - **Citação completa:**
 
-> "Do mesmo modo que a deusa Íris anunciava a aproximação dos deuses, também, psicologicamente, o espectáculo das «muitas cores» anuncia o self transcendente em que as muitas facetas da personalidade, que antes se opunham umas às outras, acabam por se unir (CW 14:388ss)."
+> "Do mesmo modo que a deusa Íris anunciava a aproximação dos deuses, também, psicologicamente, o espetáculo das «muitas cores» anuncia o self transcendente em que as muitas facetas da personalidade, que antes se opunham umas às outras, acabam por se unir (CW 14:388ss)."
 
 ### Trecho 249 — O lírio e o puer
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÍRIO (p. 156)
 - **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
-- **Âncora editorial (Ateliê Psi):** O lírio efémero representa o jovem belo que morre cedo: Narciso, Jacinto.
+- **Âncora editorial (Ateliê Psi):** O lírio efêmero representa o jovem belo que morre cedo: Narciso, Jacinto.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** lírio, puer, Narciso, Jacinto, juventude, morte precoce; Caravaggio, Narciso; Waterhouse, Eco e Narciso
 - **Imagens do livro:** 1. Lírios brancos, fresco cretense, ca. 1650 a. C. [fora do acervo]; 2. Deusa no cálice de uma flor, pedra [fora do acervo]; 3. Gaudenzio Ferrari, Anunciação, ca. 1512-3 [fora do acervo; no acervo, Anunciações com lírio: Rossetti, Ecce Ancilla Domini]
 - **Citação completa:**
 
-> "Na mitologia, o efémero lírio também representava o puer, o jovem belo que morre antes de atingir a maturidade."
+> "Na mitologia, o efêmero lírio também representava o puer, o jovem belo que morre antes de atingir a maturidade."
 
 ### Trecho 250 — O lírio da Anunciação
 
@@ -3118,13 +3118,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÍRIO (p. 156)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
-- **Âncora editorial (Ateliê Psi):** Na alquimia o lírio é Mercúrio e quinta-essência, integridade que o afecto não desfaz.
+- **Âncora editorial (Ateliê Psi):** Na alquimia o lírio é Mercúrio e quinta-essência, integridade que o afeto não desfaz.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** lírio, alquimia, Mercúrio, quinta-essência, integridade, afecto; Jung, OC 14
+- **Cruzamentos:** lírio, alquimia, Mercúrio, quinta-essência, integridade, afeto; Jung, OC 14
 - **Citação completa:**
 
-> "A alquimia reverenciava o lírio como evocando a própria essência de Mercúrio, o espírito das profundezas inconscientes da psique e do opus transformador. Como a quinta-essência, o ansiado objectivo do praticante, o lírio representa a integridade psíquica que já não é desfeita pelo afecto."
+> "A alquimia reverenciava o lírio como evocando a própria essência de Mercúrio, o espírito das profundezas inconscientes da psique e do opus transformador. Como a quinta-essência, o ansiado objetivo do praticante, o lírio representa a integridade psíquica que já não é desfeita pelo afeto."
 
 ### Trecho 253 — O lótus egípcio e o deus-sol
 
@@ -3133,7 +3133,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O lótus nasce das águas primordiais e revela o deus-sol Ré.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** lótus, Egipto, águas primordiais, Ré, criança divina, ventre da deusa; Monet, Nenúfares
+- **Cruzamentos:** lótus, Egito, águas primordiais, Ré, criança divina, ventre da deusa; Monet, Nenúfares
 - **Imagens do livro:** 1. O Mundo do Lótus, Radha e Krishna, Punjab, séc. XVIII [fora do acervo]; 2. Túmulo de Djehuty, mulher cheirando um lótus [fora do acervo]; 3. Tathagata Akshobya, bronze, Guge [fora do acervo]; 4. Figura maia num lírio aquático [fora do acervo]
 - **Citação completa:**
 
@@ -3192,10 +3192,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ROSA (p. 162)
 - **Classificação Taxonômica:** 1.1. Nascimento da Anima e Epifania da Beleza (Anadyomene / Primavera)
-- **Âncora editorial (Ateliê Psi):** A rosa pertence sobretudo à Grande Deusa: Vénus, Cibele, Ísis.
+- **Âncora editorial (Ateliê Psi):** A rosa pertence sobretudo à Grande Deusa: Vênus, Cibele, Ísis.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** rosa, Grande Deusa, Vénus, Afrodite, Cibele, Ísis, Virgem Maria; Botticelli, O Nascimento de Vênus
+- **Cruzamentos:** rosa, Grande Deusa, Vênus, Afrodite, Cibele, Ísis, Virgem Maria; Botticelli, O Nascimento de Vênus
 - **Citação completa:**
 
 > "Embora a rosa seja associada a várias divindades masculinas, ela é predominantemente da Grande Deusa, evocando a sua sensualidade, a sua fertilidade e a sua régia compaixão."
@@ -3252,14 +3252,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARDO (p. 166)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** O cardo espinhoso associa-se à auto-protecção e à resistência.
+- **Âncora editorial (Ateliê Psi):** O cardo espinhoso associa-se à auto-proteção e à resistência.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cardo, espinhos, auto-protecção, resistência; Dürer, Retrato do artista segurando um cardo
-- **Imagens do livro:** Barbara Regina Dietzsch, Cardo com Insectos [fora do acervo]
+- **Cruzamentos:** cardo, espinhos, auto-proteção, resistência; Dürer, Retrato do artista segurando um cardo
+- **Imagens do livro:** Barbara Regina Dietzsch, Cardo com Insetos [fora do acervo]
 - **Citação completa:**
 
-> "Evocando uma pessoa mordaz mas de coração mole, a natureza espinhosa do cardo está associada à auto-protecção, impenetrabilidade, austeridade e resistência."
+> "Evocando uma pessoa mordaz mas de coração mole, a natureza espinhosa do cardo está associada à auto-proteção, impenetrabilidade, austeridade e resistência."
 
 ### Trecho 264 — Cardos depois do Pecado
 
@@ -3476,7 +3476,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** romã, submundo, morte, renascimento, vegetação; Rossetti, Proserpina
-- **Imagens do livro:** 1. Elizabeth J. Milleker, Semente de Romã, 2003 [fora do acervo]; 2. Rapariga com Eros, ajoelhada em meia romã, terracota [fora do acervo]
+- **Imagens do livro:** 1. Elizabeth J. Milleker, Semente de Romã, 2003 [fora do acervo]; 2. Moça com Eros, ajoelhada em meia romã, terracota [fora do acervo]
 - **Citação completa:**
 
 > "Juntamente com o figo e a maçã, a romã é associada ao submundo e aos mistérios da morte, da concepção e do renascimento da vegetação, personificados por donzelas ou jovens do sexo masculino pertencentes ao mundo dos deuses."
@@ -3528,7 +3528,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** cogumelo, Alice no País das Maravilhas, lagarta, alucinação, percepção [fora do acervo]
 - **Citação completa:**
 
-> "Alice ficou mais alta quando deu uma pequena dentada num pedaço de um dos lados do cogumelo e mais baixa quando provou o outro lado – experiências que estão de acordo com o que sabemos actualmente sobre as alucinações induzidas por cogumelos, em que se altera a nossa percepção sobre o tamanho do corpo."
+> "Alice ficou mais alta quando deu uma pequena dentada num pedaço de um dos lados do cogumelo e mais baixa quando provou o outro lado – experiências que estão de acordo com o que sabemos atualmente sobre as alucinações induzidas por cogumelos, em que se altera a nossa percepção sobre o tamanho do corpo."
 
 ### Trecho 286 — O que já prolifera no invisível
 
@@ -3601,7 +3601,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** mandrágora, ambiguidade, Hécate, inconsciente, sexualidade, escuridão
 - **Citação completa:**
 
-> "Diferentes épocas representaram estas forças de diferentes modos: como a sinistra Hécate dos gregos, como os demónios do mundo muçulmano, como o imprevisível inconsciente da moderna psicologia do profundo (Edinger, Whitmont), como o misterioso mundo, sombrio e luminoso, da sexualidade. Para conhecer estes poderes temos de ser sensatos e lúcidos. E não podemos temer a escuridão."
+> "Diferentes épocas representaram estas forças de diferentes modos: como a sinistra Hécate dos gregos, como os demônios do mundo muçulmano, como o imprevisível inconsciente da moderna psicologia do profundo (Edinger, Whitmont), como o misterioso mundo, sombrio e luminoso, da sexualidade. Para conhecer estes poderes temos de ser sensatos e lúcidos. E não podemos temer a escuridão."
 
 
 ## Bloco 08 — (Criaturas Primordiais: CARACOL a COBRA | Livro pp. 184–201)
@@ -3644,7 +3644,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** caracol, opostos, hermafrodita, masculino e feminino, oculto, noite, orvalho
 - **Citação completa:**
 
-> "Isto suscita as nossas projecções da natureza reservada que desdenha da luz, mas também de algo vital e oculto. De facto, o mísero caracol unifica opostos como masculino e feminino, tempo e eternidade e pequeno e grande."
+> "Isto suscita as nossas projeções da natureza reservada que desdenha da luz, mas também de algo vital e oculto. De fato, o mísero caracol unifica opostos como masculino e feminino, tempo e eternidade e pequeno e grande."
 
 ### Trecho 295 — Agricultora de debaixo da terra
 
@@ -3687,13 +3687,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** Na alquimia o verme é a putrefação de atitudes gastas; da cinza da Fénix nasce primeiro um verme.
+- **Âncora editorial (Ateliê Psi):** Na alquimia o verme é a putrefação de atitudes gastas; da cinza da Fênix nasce primeiro um verme.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** verme, alquimia, putrefactio, Fénix, renovação, cinzas, potencial luminoso
+- **Cruzamentos:** verme, alquimia, putrefactio, Fênix, renovação, cinzas, potencial luminoso
 - **Citação completa:**
 
-> "A alquimia associou o verme ao estádio de putrefactio, evocando a decadência de atitudes disfuncionais que estavam «demasiado maduras» preparando assim o plano psíquico individual para a renovação orgânica. [...] Do mesmo modo, no mito da Fénix, o que primeiro emerge das cinzas é um pequeno verme, sugerindo a «coisa desprezada» que paradoxalmente é a fonte do potencial luminoso da personalidade (CW 14:472)."
+> "A alquimia associou o verme ao estádio de putrefactio, evocando a decadência de atitudes disfuncionais que estavam «demasiado maduras» preparando assim o plano psíquico individual para a renovação orgânica. [...] Do mesmo modo, no mito da Fênix, o que primeiro emerge das cinzas é um pequeno verme, sugerindo a «coisa desprezada» que paradoxalmente é a fonte do potencial luminoso da personalidade (CW 14:472)."
 
 ### Trecho 299 — O verme e o chão do renascimento
 
@@ -3730,7 +3730,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sapo, devorador, eclipse, Tlaltecuhtli, ventre, destruição e renascimento
 - **Citação completa:**
 
-> "De boca grande, com a língua ligada à sua parte frontal e não à parte recuada, para que se distenda na direcção do insecto sua presa, o sapo tem sido representado como um devorador, eclipsando o sol como o faz a lua escura. A deusa-sapo asteca Tlaltecuhtli, por exemplo, engolia o sol na sua «pança infernal», o ventre da destruição e renascimento cíclicos (DeGraaff, 82)."
+> "De boca grande, com a língua ligada à sua parte frontal e não à parte recuada, para que se distenda na direção do inseto sua presa, o sapo tem sido representado como um devorador, eclipsando o sol como o faz a lua escura. A deusa-sapo asteca Tlaltecuhtli, por exemplo, engolia o sol na sua «pança infernal», o ventre da destruição e renascimento cíclicos (DeGraaff, 82)."
 
 ### Trecho 302 — O peso da terra para o que é volátil
 
@@ -3754,7 +3754,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sapo, feiura, beleza, sabedoria, magia, olhos
 - **Citação completa:**
 
-> "Há aqueles que entendem que o sapo é o arquétipo do animal banal, até feio, mas outros há que consideram as convoluções rugosas da sua pele e os seus olhos plenos de alma como uma jóia, assim como o seu carácter de sabedoria e magia."
+> "Há aqueles que entendem que o sapo é o arquétipo do animal banal, até feio, mas outros há que consideram as convoluções rugosas da sua pele e os seus olhos plenos de alma como uma jóia, assim como o seu caráter de sabedoria e magia."
 
 ### Trecho 304 — Heqet, parteira das águas embrionárias
 
@@ -3763,11 +3763,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A rã era sagrada para Heqet, protetora das grávidas e dos recém-nascidos.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** rã, Heqet, Khnum, parto, gravidez, águas embrionárias, Egipto
-- **Imagens do livro:** 1. Rã de faiança, reino de Amenhotep III, ca. 1390-53 a. C., Egipto [fora do acervo]; 2. Sengai, Rã em Meditação, tinta sobre papel, séc. XVIII, Japão [fora do acervo]; 3. Rãs no Charco, cópia de pintura de areia navajo, de Wilito Wilson, 1942, EUA [fora do acervo]
+- **Cruzamentos:** rã, Heqet, Khnum, parto, gravidez, águas embrionárias, Egito
+- **Imagens do livro:** 1. Rã de faiança, reino de Amenhotep III, ca. 1390-53 a. C., Egito [fora do acervo]; 2. Sengai, Rã em Meditação, tinta sobre papel, séc. XVIII, Japão [fora do acervo]; 3. Rãs no Charco, cópia de pintura de areia navajo, de Wilito Wilson, 1942, EUA [fora do acervo]
 - **Citação completa:**
 
-> "As rãs eram sagradas para Heqet, deusa das águas embrionárias. Ela era esposa de Khnum, que moldava o material da vida humana na sua roda de oleiro. Heqet ajudava a definir as suas formas dentro do ventre, como parteira e protectora das grávidas e dos recém-nascidos."
+> "As rãs eram sagradas para Heqet, deusa das águas embrionárias. Ela era esposa de Khnum, que moldava o material da vida humana na sua roda de oleiro. Heqet ajudava a definir as suas formas dentro do ventre, como parteira e protetora das grávidas e dos recém-nascidos."
 
 ### Trecho 305 — Ventre, águas e vida nova
 
@@ -3803,7 +3803,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** rã, príncipe sapo, contos de fadas, inconsciente, transformação, aceitação
 - **Citação completa:**
 
-> "Em sonhos e em contos de fadas, a rã surge subitamente, saindo de dentro de água, exactamente como um aspecto de realidade (muitas vezes principesca) que emerge das águas do inconsciente mas que ainda não tem plena consciência nem forma reconhecível. Em muitos desses contos de fadas, esse pequeno ser fértil oriundo das regiões aquáticas, tem de ser aceite e tratado na sua forma de rã, por feio ou estranho que possa parecer, e que se transforma inevitavelmente no afável príncipe ou princesa."
+> "Em sonhos e em contos de fadas, a rã surge subitamente, saindo de dentro de água, exatamente como um aspecto de realidade (muitas vezes principesca) que emerge das águas do inconsciente mas que ainda não tem plena consciência nem forma reconhecível. Em muitos desses contos de fadas, esse pequeno ser fértil oriundo das regiões aquáticas, tem de ser aceite e tratado na sua forma de rã, por feio ou estranho que possa parecer, e que se transforma inevitavelmente no afável príncipe ou princesa."
 
 ### Trecho 308 — A totalidade do cosmo numa carapaça
 
@@ -3828,7 +3828,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** cágado, criação, iroqueses, Vixnu, Kurma, Kashyapa, terra
 - **Citação completa:**
 
-> "Um mito da tribo iroquois relata como os pássaros aquáticos primordiais traziam do fundo pedaços de terra que colocavam no dorso de um cágado que flutuava na superfície do mar e como a terra cresce e se expande tendo como força central o cágado (von Franz, 37). No hinduísmo, o mundo está assente na carapaça de um cágado que assume a forma ctónica do criador e guardião Vixnu."
+> "Um mito da tribo iroquois relata como os pássaros aquáticos primordiais traziam do fundo pedaços de terra que colocavam no dorso de um cágado que flutuava na superfície do mar e como a terra cresce e se expande tendo como força central o cágado (von Franz, 37). No hinduísmo, o mundo está assente na carapaça de um cágado que assume a forma ctônica do criador e guardião Vixnu."
 
 ### Trecho 310 — A libido voltada para o interior
 
@@ -3840,7 +3840,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** cágado, introversão, meditação, libido, recolhimento, alquimia, matéria primária
 - **Citação completa:**
 
-> "No entanto, o cágado também evoca os estados meditativos e introspectivos nos quais, como um processo ou como uma protecção, a libido é afastada do mundo para que o seu calor e humidade possam ser devotados ao interior."
+> "No entanto, o cágado também evoca os estados meditativos e introspectivos nos quais, como um processo ou como uma proteção, a libido é afastada do mundo para que o seu calor e humidade possam ser devotados ao interior."
 
 ### Trecho 311 — Descer às profundezas do mar
 
@@ -3877,7 +3877,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** serpente, olho, vigilância, psique inconsciente, uraeus, faraó, morte
 - **Citação completa:**
 
-> "A serpente vê através de olhos sem pálpebras, cobertos por uma escama transparente, sem nunca pestanejar, evocando uma vigilância sobrenatural, como a cobra que envolve de forma protectora a fronte do faraó egípcio, o olho da psique inconsciente que vê onde a consciência não é capaz, o olhar hipnotizante do herói lendário, ou o olho implacável da morte."
+> "A serpente vê através de olhos sem pálpebras, cobertos por uma escama transparente, sem nunca pestanejar, evocando uma vigilância sobrenatural, como a cobra que envolve de forma protetora a fronte do faraó egípcio, o olho da psique inconsciente que vê onde a consciência não é capaz, o olhar hipnotizante do herói lendário, ou o olho implacável da morte."
 
 ### Trecho 314 — Mudar de pele
 
@@ -3925,7 +3925,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** serpente, Esculápio, Asclépio, incubação, sonho, cura, bordão; acervo: Peter Paul Rubens, The Brazen Serpent (1638)
 - **Citação completa:**
 
-> "Como analogia disso seria a visita de facto da serpente do santuário, emblema de uma «força oculta, escura e fria mas ao mesmo tempo quente e radiante que se move sob a superfície do mundo que desperta e realiza o milagre da cura» (Kerényi, 34)."
+> "Como analogia disso seria a visita de fato da serpente do santuário, emblema de uma «força oculta, escura e fria mas ao mesmo tempo quente e radiante que se move sob a superfície do mundo que desperta e realiza o milagre da cura» (Kerényi, 34)."
 
 ### Trecho 318 — Poder sobre a vida e a morte
 
@@ -3946,8 +3946,8 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A cobra dourada e empinada na fronte dos faraós era o olho ardente do deus e o poder divino de atacar.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cobra, uraeus, faraó, olho de Ré, realeza, Tutankhamon, protecção
-- **Imagens do livro:** Netjer-Ankh, cobra de madeira dourada do túmulo de Tutankhamon, ca. 1332-23 a. C., Egipto [fora do acervo]
+- **Cruzamentos:** cobra, uraeus, faraó, olho de Ré, realeza, Tutankhamon, proteção
+- **Imagens do livro:** Netjer-Ankh, cobra de madeira dourada do túmulo de Tutankhamon, ca. 1332-23 a. C., Egito [fora do acervo]
 - **Citação completa:**
 
 > "Chamada de «a deusa que se erguia» ou «a deusa ardente», uma cobra dourada e empinada era adorno em torno da fronte dos faraós como sinal do seu reinado santificado e do poder divino de atacar em todas as suas manifestações, incluindo a de um rei coroado."
@@ -3974,7 +3974,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** cobra, Apopis, caos, ansiedade, ego, inconsciente, instinto, sombra
 - **Citação completa:**
 
-> "Na nossa era psicológica, Apopis materializa-se nos enlaces sufocantes da ansiedade, a forma pela qual o ego é lembrado do ténue domínio que exerce sobre ela. Jung observou que o medo do inconsciente resultará na emergência das forças instintivas, se ignoradas de forma persistente, transformando-se numa serpente venenosa; e quanto mais negativa for a atitude, mais perigoso se torna o inconsciente (CW 5:450). E se for a cobra, dará aviso prévio."
+> "Na nossa era psicológica, Apopis materializa-se nos enlaces sufocantes da ansiedade, a forma pela qual o ego é lembrado do tênue domínio que exerce sobre ela. Jung observou que o medo do inconsciente resultará na emergência das forças instintivas, se ignoradas de forma persistente, transformando-se numa serpente venenosa; e quanto mais negativa for a atitude, mais perigoso se torna o inconsciente (CW 5:450). E se for a cobra, dará aviso prévio."
 
 
 ## Bloco 09 — (Criaturas Aquáticas: PEIXE a AMÊIJOA/OSTRA | Livro pp. 202–216)
@@ -4023,13 +4023,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PEIXE (p. 202)
 - **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
-- **Âncora editorial (Ateliê Psi):** Os cristãos fizeram do peixe sinal de Cristo e do baptismo.
+- **Âncora editorial (Ateliê Psi):** Os cristãos fizeram do peixe sinal de Cristo e do batismo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** peixe, ichthys, Cristo, pescador de homens, baptismo, piscina, Orfeu, Buda; acervo: Rafael, Madonna with the Fish (1513)
+- **Cruzamentos:** peixe, ichthys, Cristo, pescador de homens, batismo, piscina, Orfeu, Buda; acervo: Rafael, Madonna with the Fish (1513)
 - **Citação completa:**
 
-> "Eles representam aqueles que aguardam o baptismo como peixes que nadam em torno dos tornozelos de Cristo e o próprio Cristo é representado como peixe (ichthys) ou como «pescador de homens» (um epíteto que partilha não apenas com São Pedro como também com Buda e Orfeu)."
+> "Eles representam aqueles que aguardam o batismo como peixes que nadam em torno dos tornozelos de Cristo e o próprio Cristo é representado como peixe (ichthys) ou como «pescador de homens» (um epíteto que partilha não apenas com São Pedro como também com Buda e Orfeu)."
 
 ### Trecho 326 — Os dois peixes de Piscis
 
@@ -4041,7 +4041,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** peixe, Peixes, zodíaco, opostos, espírito e matéria, Rei Pescador, Graal
 - **Citação completa:**
 
-> "Esses dois peixes, caracterizam de forma cabal a nossa actual divisão entre psique consciente e inconsciente, uma divisão igualmente grave quer se interprete como um espírito a que falta materialização ou como matéria a que falta espiritualidade."
+> "Esses dois peixes, caracterizam de forma cabal a nossa atual divisão entre psique consciente e inconsciente, uma divisão igualmente grave quer se interprete como um espírito a que falta materialização ou como matéria a que falta espiritualidade."
 
 ### Trecho 327 — O olho que nunca dorme
 
@@ -4065,19 +4065,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** baleia, profundezas, inconsciente, ventre, submundo, Jonas; acervo: Michelangelo, Prophet Jonah (1508)
 - **Citação completa:**
 
-> "A baleia é o espírito das profundezas, a criatura em cujo tamanho incomparável e capacidade de engolir se reflectem – oceano, inconsciente, memória, noite, ventre e submundo."
+> "A baleia é o espírito das profundezas, a criatura em cujo tamanho incomparável e capacidade de engolir se refletem – oceano, inconsciente, memória, noite, ventre e submundo."
 
-### Trecho 329 — A viagem nocturna pelo mar
+### Trecho 329 — A viagem noturna pelo mar
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BALEIA (p. 204)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** Na barriga da baleia, o herói solar atravessa um inferno e escapa à morte descobrindo uma saída.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** baleia, viagem nocturna pelo mar, herói solar, ventre, renascimento, Jonas; acervo: Michelangelo, Prophet Jonah (1508)
+- **Cruzamentos:** baleia, viagem noturna pelo mar, herói solar, ventre, renascimento, Jonas; acervo: Michelangelo, Prophet Jonah (1508)
 - **Citação completa:**
 
-> "No mito da Viagem Nocturna pelo Mar, o herói solar está aprisionado na «barriga da baleia», sofre um inferno e escapa à morte descobrindo uma saída. Com a ajuda de um deus da cultura, ele é vomitado ou corta o coração à baleia ou ateia um fogo, imagens da consciência humana a quebrar as ligações com a matriz da natureza."
+> "No mito da Viagem Noturna pelo Mar, o herói solar está aprisionado na «barriga da baleia», sofre um inferno e escapa à morte descobrindo uma saída. Com a ajuda de um deus da cultura, ele é vomitado ou corta o coração à baleia ou ateia um fogo, imagens da consciência humana a quebrar as ligações com a matriz da natureza."
 
 ### Trecho 330 — Moby Dick e o abismo desconhecido
 
@@ -4086,10 +4086,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Ahab projeta na baleia branca todas as raivas; matá-la é massacrar o abismo da nossa existência.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** baleia, leviatã, Moby Dick, Ahab, ódio, projecção, sombra; acervo: William Blake, The Spiritual Form of Nelson guiding Leviathan (1800)
+- **Cruzamentos:** baleia, leviatã, Moby Dick, Ahab, ódio, projeção, sombra; acervo: William Blake, The Spiritual Form of Nelson guiding Leviathan (1800)
 - **Citação completa:**
 
-> "O que matou ele, quando massacrou a baleia no conflito frenético entre o nosso terror e a atracção para o abismo da nossa existência desconhecida?"
+> "O que matou ele, quando massacrou a baleia no conflito frenético entre o nosso terror e a atração para o abismo da nossa existência desconhecida?"
 
 ### Trecho 331 — Sondar as nossas profundezas
 
@@ -4219,7 +4219,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** concha, ouvido, escuta, silêncio, meditação, Buda, parábolas
-- **Imagens do livro:** 1. Concha de pedra, asteca, ca. 1486-1502, Templo Mayor, México [fora do acervo]; 2. Odilon Redon, O Nascimento de Vénus, óleo sobre tela, ca. 1912 = no acervo: Odilon Redon, The Birth of Venus (1912); 3. Figura surgindo de uma concha, terracota maia, 600-800 [fora do acervo]; 4. Ouvido do Grande Buda de Leshan, 713, China [fora do acervo]
+- **Imagens do livro:** 1. Concha de pedra, asteca, ca. 1486-1502, Templo Mayor, México [fora do acervo]; 2. Odilon Redon, O Nascimento de Vênus, óleo sobre tela, ca. 1912 = no acervo: Odilon Redon, The Birth of Venus (1912); 3. Figura surgindo de uma concha, terracota maia, 600-800 [fora do acervo]; 4. Ouvido do Grande Buda de Leshan, 713, China [fora do acervo]
 - **Citação completa:**
 
 > "As imagens de Buda com orelhas alongadas dá a ideia de que ouvir com a audição interna implica estar-se em silêncio, meditando acerca do que se disse e abrindo-nos à ressonância da fonte."
@@ -4228,13 +4228,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CONCHA (p. 214)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
-- **Âncora editorial (Ateliê Psi):** A concha é protecção delicada: exposição gradual ao mundo ou retirada para o refúgio.
+- **Âncora editorial (Ateliê Psi):** A concha é proteção delicada: exposição gradual ao mundo ou retirada para o refúgio.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** concha, protecção, privacidade, refúgio, retiro, espiral, labirinto
+- **Cruzamentos:** concha, proteção, privacidade, refúgio, retiro, espiral, labirinto
 - **Citação completa:**
 
-> "Dizemos que vamos sair ou entrar na nossa «concha» no sentido de exposição gradual e ténue ao mundo, ou da retirada dele, para a privacidade, refúgio ou retiro."
+> "Dizemos que vamos sair ou entrar na nossa «concha» no sentido de exposição gradual e tênue ao mundo, ou da retirada dele, para a privacidade, refúgio ou retiro."
 
 ### Trecho 343 — Afrodite nasce numa concha
 
@@ -4243,10 +4243,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A concha evoca o feminino, a fertilidade e o nascimento de Afrodite, deitada e acordada como numa visão.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** concha, Afrodite, Vénus, nascimento, feminino, fertilidade; acervo: Odilon Redon, The Birth of Venus (1912); Sandro Botticelli, O Nascimento de Vênus (1485)
+- **Cruzamentos:** concha, Afrodite, Vênus, nascimento, feminino, fertilidade; acervo: Odilon Redon, The Birth of Venus (1912); Sandro Botticelli, O Nascimento de Vênus (1485)
 - **Citação completa:**
 
-> "Afrodite, a deusa grega do amor (ou a Vénus romana), materializa-se da espuma do oceano mas nasce em terra, numa concha. Nesta pintura célebre, Odilon Redon representa a concha aberta em forma de vulva, com a sua opalescência suave a infundir o céu enquanto a deusa está deitada, e também levantada, adormecida, e no entanto acordada, como se numa visão."
+> "Afrodite, a deusa grega do amor (ou a Vênus romana), materializa-se da espuma do oceano mas nasce em terra, numa concha. Nesta pintura célebre, Odilon Redon representa a concha aberta em forma de vulva, com a sua opalescência suave a infundir o céu enquanto a deusa está deitada, e também levantada, adormecida, e no entanto acordada, como se numa visão."
 
 ### Trecho 344 — A alma partindo para a imortalidade
 
@@ -4286,7 +4286,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 > "A própria abertura da concha evoca as maravilhas da revelação e da encarnação. E o fecho da concha: processo oculto, reticência e isolamento; «fechar na concha», um desenhar de fronteiras, uma reunião interna; ser «secreto e contido em si, e solitário como uma ostra» (Dickens, «A Christmas Carol», 260)."
 
 
-## Bloco 10 — (Aracnídeos e Insectos: ESCORPIÃO a ESCARAVELHO | Livro pp. pp. 218–237)
+## Bloco 10 — (Aracnídeos e Insetos: ESCORPIÃO a ESCARAVELHO | Livro pp. pp. 218–237)
 
 - Total do Bloco 10: 32 trechos (24 legenda / 8 base) — Trechos 347–378
 - Total acumulado (O Livro dos Símbolos): 378 trechos
@@ -4299,7 +4299,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** escorpião, mar, terra, transição, evolução, Selket; acervo: Mandalas · Europa, Saint Simon with the zodiac sign scorpion
-- **Imagens do livro:** 1. Guardiã da entrada, a deusa-escorpião Selket, bronze, 1539–1295 a. C., Egipto [fora do acervo]; 2. Escorpião, o oitavo signo do zodíaco, ilustração de manuscrito, século XVIII, EUA [fora do acervo]
+- **Imagens do livro:** 1. Guardiã da entrada, a deusa-escorpião Selket, bronze, 1539–1295 a. C., Egito [fora do acervo]; 2. Escorpião, o oitavo signo do zodíaco, ilustração de manuscrito, século XVIII, EUA [fora do acervo]
 - **Citação completa:**
 
 > "Desde os tempos mais remotos que o escorpião tem representado a ponte entre as profundezas fluidas e a terra firme."
@@ -4356,14 +4356,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 220)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** A teia evoca todas as matrizes intrincadas e efémeras da vida visível e invisível.
+- **Âncora editorial (Ateliê Psi):** A teia evoca todas as matrizes intrincadas e efêmeras da vida visível e invisível.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** aranha, teia, magia, matriz, efemeridade
 - **Imagens do livro:** 1. Aranha, de Louise Bourgeois, aguarela e tinta sobre papel, 1994 [fora do acervo]; 2. Hokusai, aranha monstruosa, ilustração de livro [fora do acervo]; 3. Tatuagem de aranha, pintura de George Burchett, princípio do século XX [fora do acervo]; 4. Amuleto em gargantilha com aranha e teia, concha, Período Woodland (1300–1500 d. C.) [fora do acervo]; 5. Odilon Redon, The Smiling Spider (1881) [fora do acervo]
 - **Citação completa:**
 
-> "Todas as intrincadas e efémeras matrizes da vida visível e invisível são evocadas pela aranha e pela sua cativante teia."
+> "Todas as intrincadas e efêmeras matrizes da vida visível e invisível são evocadas pela aranha e pela sua cativante teia."
 
 ### Trecho 353 — Uma tecelã, subtil e indispensável
 
@@ -4399,7 +4399,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** aranha, Mãe Terrível, morte, dissolução, teia
 - **Citação completa:**
 
-> "De facto, a aranha personifica os mistérios macabros da morte e da dissolução da Mãe Terrível, em que a sua teia suporta tal tensão e recuo que é à prova da luta das suas vítimas."
+> "De fato, a aranha personifica os mistérios macabros da morte e da dissolução da Mãe Terrível, em que a sua teia suporta tal tensão e recuo que é à prova da luta das suas vítimas."
 
 ### Trecho 356 — Tecendo os fios da vitalidade e da devastação
 
@@ -4420,35 +4420,35 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A barata escorrega pelas paredes das nossas defesas e reaparece sempre.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** barata, ctónico, primitivo, repressão, defesas
+- **Cruzamentos:** barata, ctônico, primitivo, repressão, defesas
 - **Imagens do livro:** 1. Barata antiga engastada em âmbar, cerca de 90 milhões de anos, Novo México [fora do acervo]; 2. Catherine Chalmers, Enforcamento, Série Execuções (2000) [fora do acervo]
 - **Citação completa:**
 
-> "A barata representa um poder elemental profundamente arcaico, enraizado e adaptável que, escorregando pelas paredes das nossas defesas, prolifera no ctónico e no primário, ilude as nossas tentativas calculadas de o reprimir e que, desaparecendo de uma sala da nossa existência aparece inevitavelmente noutra."
+> "A barata representa um poder elemental profundamente arcaico, enraizado e adaptável que, escorregando pelas paredes das nossas defesas, prolifera no ctônico e no primário, ilude as nossas tentativas calculadas de o reprimir e que, desaparecendo de uma sala da nossa existência aparece inevitavelmente noutra."
 
 ### Trecho 358 — Antecessor venerável
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARATA (p. 224)
 - **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
-- **Âncora editorial (Ateliê Psi):** Muitos reconhecem na barata um espírito protector ligado aos primórdios ancestrais.
+- **Âncora editorial (Ateliê Psi):** Muitos reconhecem na barata um espírito protetor ligado aos primórdios ancestrais.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** barata, ancestralidade, espírito protector, sobrevivência, continuidade
+- **Cruzamentos:** barata, ancestralidade, espírito protetor, sobrevivência, continuidade
 - **Citação completa:**
 
-> "No entanto, muitos há que reconhecem na barata um antecessor venerável que está ligado aos primórdios ancestrais, a um espírito protector dos lares, sendo augúrio de boa sorte, e mentor de adaptações a tudo."
+> "No entanto, muitos há que reconhecem na barata um antecessor venerável que está ligado aos primórdios ancestrais, a um espírito protetor dos lares, sendo augúrio de boa sorte, e mentor de adaptações a tudo."
 
 ### Trecho 359 — Visitante do submundo dos sonhos
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARATA (p. 224)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** Nos sonhos, a barata pode assinalar a activação de um complexo antigo.
+- **Âncora editorial (Ateliê Psi):** Nos sonhos, a barata pode assinalar a ativação de um complexo antigo.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** barata, sonhos, submundo, complexo, regressão, arquétipo
 - **Citação completa:**
 
-> "A barata é também um visitante frequente do submundo dos nossos sonhos, muitas vezes assinalando a activação de um complexo antigo ou de uma regressão iminente pela sua presença antiga."
+> "A barata é também um visitante frequente do submundo dos nossos sonhos, muitas vezes assinalando a ativação de um complexo antigo ou de uma regressão iminente pela sua presença antiga."
 
 ### Trecho 360 — As formigas ajudam Psique
 
@@ -4510,7 +4510,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Hieróglifo de «Nesu-bit» («O da junça e da abelha»), pedra, XII dinastia [fora do acervo]; 2. Apanhador de mel, pintura em gruta em La Araña, Espanha [fora do acervo]; 3. Pieter Bruegel, Os Apicultores (pormenor) = no acervo: Pieter Bruegel, The Beekeepers and the Birdnester (1568); 4. Enxame de abelhas ataca ladrões de mel numa gruta díctea, ânfora grega, ca. 550 a. C. [fora do acervo]
 - **Citação completa:**
 
-> "A criação de mel, é uma arte criativa que gera mundos, é essencialmente um «processo de aquecimento» alquímico que se inicia profundamente, algures na interacção entre o sol e a flor, onde se formam néctar e pólen."
+> "A criação de mel, é uma arte criativa que gera mundos, é essencialmente um «processo de aquecimento» alquímico que se inicia profundamente, algures na interação entre o sol e a flor, onde se formam néctar e pólen."
 
 ### Trecho 365 — A grande colmeia no centro da terra
 
@@ -4556,7 +4556,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** poesia
 - **Cruzamentos:** mosca, mosquito, Issa, haiku, Buda
-- **Imagens do livro:** 1. A mosca como zelo militar, ornamentos dourados, XVIII dinastia, Egipto [fora do acervo]; 2. A mosca como diabo, Dictionnaire Infernal de Colin de Plancy, 1863 [fora do acervo]; 3. Máscara de mosquito de um xamã tlingit, ca. 1830–50, Alasca [fora do acervo]
+- **Imagens do livro:** 1. A mosca como zelo militar, ornamentos dourados, XVIII dinastia, Egito [fora do acervo]; 2. A mosca como diabo, Dictionnaire Infernal de Colin de Plancy, 1863 [fora do acervo]; 3. Máscara de mosquito de um xamã tlingit, ca. 1830–50, Alasca [fora do acervo]
 - **Citação completa:**
 
 > "Onde há pessoas / Há moscas, e também / Há Budas / Issa"
@@ -4592,7 +4592,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Na alquimia, a mosca pertence ao nigredo e ao que apodrece reprimido.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** mosca, nigredo, alquimia, putrefacção, repressão, sombra
+- **Cruzamentos:** mosca, nigredo, alquimia, putrefação, repressão, sombra
 - **Citação completa:**
 
 > "Na alquimia, a mosca seria um aspecto do nigredo, relativa a coisas de pestilência, desordem e sujidade, e com o «zumbido» que se sente perto de matéria podre ou reprimida há muito."
@@ -4614,13 +4614,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BORBOLETA/TRAÇA (p. 234)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** A crisálida é vaso alquímico: recipiente e objecto da transformação.
+- **Âncora editorial (Ateliê Psi):** A crisálida é vaso alquímico: recipiente e objeto da transformação.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** borboleta, crisálida, vaso alquímico, renascimento, transformação; acervo: Odilon Redon, Butterflies (1910)
 - **Citação completa:**
 
-> "Como um vaso alquímico, a crisálida é simultaneamente o recipiente «dourado» (chryseos) da transformação e o objecto transformado; agitando-se suavemente ao vento, não dá qualquer sinal exterior do desenvolvimento escondido no interior, enquanto as suas antigas formas se dissolvem e o tecido embrionário é restruturado."
+> "Como um vaso alquímico, a crisálida é simultaneamente o recipiente «dourado» (chryseos) da transformação e o objeto transformado; agitando-se suavemente ao vento, não dá qualquer sinal exterior do desenvolvimento escondido no interior, enquanto as suas antigas formas se dissolvem e o tecido embrionário é restruturado."
 
 ### Trecho 374 — A sombra da borboleta
 
@@ -4634,17 +4634,17 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "A sombra da borboleta e da traça está no seu movimento oscilante que tem sugerido não apenas o cintilar do fogo e das estrelas, como o errático, a ansiedade ou a inconstância do desejo."
 
-### Trecho 375 — A atracção fatal da traça pela luz
+### Trecho 375 — A atração fatal da traça pela luz
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BORBOLETA/TRAÇA (p. 234)
 - **Classificação Taxonômica:** 1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado
-- **Âncora editorial (Ateliê Psi):** A fragilidade da borboleta e a atracção da traça pela luz tornaram-nas imagem do desejo ardente.
+- **Âncora editorial (Ateliê Psi):** A fragilidade da borboleta e a atração da traça pela luz tornaram-nas imagem do desejo ardente.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** traça, borboleta, luz, desejo ardente, Eros e Psique, fragilidade
 - **Citação completa:**
 
-> "No entanto, a fragilidade e o carácter transiente da traça e da borboleta, que pode viver de algumas horas a alguns meses; o brilho floral das cores da borboleta, o facto de beber néctares fragrantes e a maneira como os grãos amanteigados de pólen aderem ao seu corpo; a atracção fatal da traça pela luz, têm feito destas criaturas uma imagem refinadamente potente do desejo ardente."
+> "No entanto, a fragilidade e o caráter transiente da traça e da borboleta, que pode viver de algumas horas a alguns meses; o brilho floral das cores da borboleta, o fato de beber néctares fragrantes e a maneira como os grãos amanteigados de pólen aderem ao seu corpo; a atração fatal da traça pela luz, têm feito destas criaturas uma imagem refinadamente potente do desejo ardente."
 
 ### Trecho 376 — Khepri impulsiona o sol
 
@@ -4681,7 +4681,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** escaravelho, coração, Maet, balança, juízo, amuleto; acervo: Mandalas · Mundo islâmico, Scaraboid: Cow Head with Rosette
 - **Citação completa:**
 
-> "Há textos funerários que esclarecem a noção de que na morte, o coração, considerado o centro da vida, dos sentimentos, da acção e da memória, seria posto numa balança contra uma pena da deusa Maet, deusa da ordem e da proporção."
+> "Há textos funerários que esclarecem a noção de que na morte, o coração, considerado o centro da vida, dos sentimentos, da ação e da memória, seria posto numa balança contra uma pena da deusa Maet, deusa da ordem e da proporção."
 
 
 ## Bloco 11 — (Pássaros: PÁSSARO a PAVÃO | Livro pp. 238–261)
@@ -4712,7 +4712,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** asas, anjo, Espírito Santo, Mercúrio, xamã, imaginação; acervo: Paul Klee, Bird Wandering Off (1926)
 - **Citação completa:**
 
-> "Todo o género de coisa alada nos une com o mundo do além"
+> "Todo o gênero de coisa alada nos une com o mundo do além"
 
 ### Trecho 381 — A nossa alma de pássaro
 
@@ -4733,11 +4733,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A pena de Maet e a pesagem do coração: a medida da vida equilibrada.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** pena, Maet, pesagem do coração, juízo, ordem cósmica, Egipto
+- **Cruzamentos:** pena, Maet, pesagem do coração, juízo, ordem cósmica, Egito
 - **Imagens do livro:** 1. Pena de animal voador em fóssil de calcário, Baviera [fora do acervo]; 2. Chapéu de guerra do Chefe Vitelo Amarelo, arapaho [fora do acervo]; 3. Maet com a pena de avestruz, relevo egípcio, XIX dinastia [fora do acervo]
 - **Citação completa:**
 
-> "No antigo Egipto, as penas de avestruz eram o hieróglifo de Maet, a deusa da ordem."
+> "No antigo Egito, as penas de avestruz eram o hieróglifo de Maet, a deusa da ordem."
 
 ### Trecho 383 — Correntes invisíveis e perceptíveis
 
@@ -4774,19 +4774,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Ferdinand von Wright, pomba branca (pormenor) [fora do acervo]; 2. Purgatio, De sapientia veterum philosophorum, séc. XVIII [fora do acervo]; 3. Pomba do Espírito Santo, Santíssima Trindade, séc. XIV, Itália [fora do acervo]; 4. Relevo grego de sepultura com pombas, séc. V a. C. [fora do acervo]
 - **Citação completa:**
 
-> "Nos mitos da Babilónia e do judaísmo, uma pomba sobrevoa as águas que descem do dilúvio e regressa com um ramo de oliveira, sinal de renovação depois da inundação."
+> "Nos mitos da Babilônia e do judaísmo, uma pomba sobrevoa as águas que descem do dilúvio e regressa com um ramo de oliveira, sinal de renovação depois da inundação."
 
 ### Trecho 386 — A mediadora do casamento
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete POMBA (p. 244)
 - **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
-- **Âncora editorial (Ateliê Psi):** A pomba alquímica une as aspirações elevadas à vida afectiva profunda: coniunctio.
+- **Âncora editorial (Ateliê Psi):** A pomba alquímica une as aspirações elevadas à vida afetiva profunda: coniunctio.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** pomba, alquimia, alma, nigredo, coniunctio, Espírito Santo; acervo: Hilma af Klint, The Dove (1915)
 - **Citação completa:**
 
-> "Desde sempre, a pomba prolífica foi associada à atracção e à devoção mística e erótica que une as coisas em união fértil."
+> "Desde sempre, a pomba prolífica foi associada à atração e à devoção mística e erótica que une as coisas em união fértil."
 
 ### Trecho 387 — A alma luminosa que parte
 
@@ -4807,11 +4807,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O corvo como trickster e voz da sombra que responde à nossa evocação.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** corvo, trickster, sombra, demónio, mistério; acervo: Caspar David Friedrich, Woman with a Raven at an Abyss (1803)
+- **Cruzamentos:** corvo, trickster, sombra, demônio, mistério; acervo: Caspar David Friedrich, Woman with a Raven at an Abyss (1803)
 - **Imagens do livro:** 1. Joseph Cornell, Sem Título, colagem, 1970 [fora do acervo]; 2. Corvos, biombo, período Edo, Japão [fora do acervo]
 - **Citação completa:**
 
-> "Eles despertam em nós um espírito dos elementos de plumagem negra – um demónio – que responde à nossa evocação com um grasnar rouco de reconhecimento."
+> "Eles despertam em nós um espírito dos elementos de plumagem negra – um demônio – que responde à nossa evocação com um grasnar rouco de reconhecimento."
 
 ### Trecho 389 — Pensamento e Memória
 
@@ -4845,10 +4845,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** falcão, Hórus, faraó, realeza, sol, visão
-- **Imagens do livro:** Imagens de falcão do verbete (Egipto, Hórus) [fora do acervo]
+- **Imagens do livro:** Imagens de falcão do verbete (Egito, Hórus) [fora do acervo]
 - **Citação completa:**
 
-> "Um dos símbolos mais antigos da monarquia no Egipto e na cultura humana, foi o falcão que voa longe e vê longe."
+> "Um dos símbolos mais antigos da monarquia no Egito e na cultura humana, foi o falcão que voa longe e vê longe."
 
 ### Trecho 392 — O voo da intuição
 
@@ -4878,7 +4878,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOCHO (p. 254)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** O mocho como consciência apurada e terror nocturno.
+- **Âncora editorial (Ateliê Psi):** O mocho como consciência apurada e terror noturno.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** mocho, escuridão, visão, Atena, morte; acervo: Caspar David Friedrich, An owl on a bare tree (1834)
@@ -4936,14 +4936,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "O ninho da águia, enorme e feito de grandes ramos, galhos e erva, no cimo de uma árvore ou de um penhasco, é o emblema da qualidade aérea do espírito, perspectiva sublimada e vista dominante."
 
-### Trecho 399 — Como uma Fénix
+### Trecho 399 — Como uma Fênix
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁGUIA (p. 258)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 - **Âncora editorial (Ateliê Psi):** Na alquimia, a ascensão tem de descer de novo: subir ao sol e mergulhar nas águas profundas.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** águia, alquimia, prima materia, ascensão, descida, Fénix
+- **Cruzamentos:** águia, alquimia, prima materia, ascensão, descida, Fênix
 - **Citação completa:**
 
 > "Os alquimistas acreditavam que a ascensão tem de ter resposta do seu oposto, o que significa que as iluminações mais elevadas têm de descer à incorporação integral e serem aplicadas."
@@ -4955,7 +4955,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O pavão como ave solar e símbolo cristão da ressurreição.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** pavão, imortalidade, olhos, ressurreição, Fénix; acervo: Paul Gauguin, Matamoe (Death), Landscape with Peacocks (1892)
+- **Cruzamentos:** pavão, imortalidade, olhos, ressurreição, Fênix; acervo: Paul Gauguin, Matamoe (Death), Landscape with Peacocks (1892)
 - **Imagens do livro:** 1. O Rei Pavão, rolo, dinastia Song do Norte [fora do acervo]; 2. Ustad Mansur, Pavão, 1610, Índia [fora do acervo]; 3. O Pavão, Splendor Solis, ca. 1531-2 [fora do acervo]
 - **Citação completa:**
 
@@ -4983,7 +4983,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pavão, cauda pavonis, Íris, arco-íris, opus, alquimia, veneno e remédio
 - **Citação completa:**
 
-> "Íris, o mensageiro dos deuses, o arco-íris, partilha as mesmas cores iridescentes com a cauda do pavão, a cauda pavonis, sinal da síntese iminente do céu e da terra, objectivo final do opus."
+> "Íris, o mensageiro dos deuses, o arco-íris, partilha as mesmas cores iridescentes com a cauda do pavão, a cauda pavonis, sinal da síntese iminente do céu e da terra, objetivo final do opus."
 
 
 ## Bloco 12 — (Animais Selvagens: SÍMIO/MACACO a MORCEGO | Livro pp. 262–294)
@@ -4999,7 +4999,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** macaco, três macacos, instinto, mente macaca, evolução; acervo: Pieter Bruegel, Two Chained Monkeys (1562)
-- **Imagens do livro:** 1. Máscara de dança iniciática, povo maconde, início do século XX, Moçambique/Tanzânia [fora do acervo]; 2. O deus Hanuman sobre pedestal de lótus, bronze, século XI, Tamil Nadu [fora do acervo]; 3. Estátua de um babuíno rezando, Reino Novo, Egipto [fora do acervo]; no acervo: Albrecht Dürer, A Virgem e o Menino com o macaco (1498); Pieter Bruegel, Two Chained Monkeys (1562)
+- **Imagens do livro:** 1. Máscara de dança iniciática, povo maconde, início do século XX, Moçambique/Tanzânia [fora do acervo]; 2. O deus Hanuman sobre pedestal de lótus, bronze, século XI, Tamil Nadu [fora do acervo]; 3. Estátua de um babuíno rezando, Reino Novo, Egito [fora do acervo]; no acervo: Albrecht Dürer, A Virgem e o Menino com o macaco (1498); Pieter Bruegel, Two Chained Monkeys (1562)
 - **Citação completa:**
 
 > "Os macacos, os seres travessos que ainda assim «buscam» um código de conduta – como os três macacos místicos que «não ouvem o mal, não falam do mal e não vêem o mal» – e personificam o dilema da humanidade, dividido entre a amoralidade e a literalidade da expressão instintiva e o impulso para uma evolução social e emocional."
@@ -5008,13 +5008,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SÍMIO/MACACO (p. 262)
 - **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
-- **Âncora editorial (Ateliê Psi):** Do Egipto à Índia, o macaco foi sabedoria divina e guerreiro sagrado.
+- **Âncora editorial (Ateliê Psi):** Do Egito à Índia, o macaco foi sabedoria divina e guerreiro sagrado.
 - **Uso:** legenda
 - **Tipo:** mito
 - **Cruzamentos:** macaco, Thoth, Hanuman, babuíno, sabedoria, vento; acervo: Albrecht Dürer, A Virgem e o Menino com o macaco (1498)
 - **Citação completa:**
 
-> "venerado no antigo Egipto como Thoth, amigo dos mortos e o espírito da sabedoria por detrás do faraó, elevado na Índia como Hanuman, de «mandíbula forte», o guerreiro desarmado e perfeito, filho do vento que move montanhas"
+> "venerado no antigo Egito como Thoth, amigo dos mortos e o espírito da sabedoria por detrás do faraó, elevado na Índia como Hanuman, de «mandíbula forte», o guerreiro desarmado e perfeito, filho do vento que move montanhas"
 
 ### Trecho 405 — Primo do enganador Hermes
 
@@ -5026,7 +5026,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** macaco, trickster, Hermes, alquimia, Viagem ao Oeste; acervo: Franz Marc, The Little Monkey (1912)
 - **Citação completa:**
 
-> "Tal como o seu primo – o enganador Hermes, deus dos mágicos e das transformações da alquimia – o Macaco trata-nos como patetas mas, enquanto personificação da actividade instintiva, traz também enormes vantagens."
+> "Tal como o seu primo – o enganador Hermes, deus dos mágicos e das transformações da alquimia – o Macaco trata-nos como patetas mas, enquanto personificação da atividade instintiva, traz também enormes vantagens."
 
 ### Trecho 406 — Nas visões oníricas da psique humana
 
@@ -5136,7 +5136,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** grande felino, sonho, libido, agressividade criativa, instinto; acervo: Eugène Delacroix, Tigre Jovem Brincando com a Mãe (1830)
 - **Citação completa:**
 
-> "Em sonhos, as imagens de um grande felino a rondar a nossa casa ou nas traseiras, é um aviso da psique de que estamos psíquica ou afectivamente relacionados com a libido de um grande felino e precisamos de afastamento."
+> "Em sonhos, as imagens de um grande felino a rondar a nossa casa ou nas traseiras, é um aviso da psique de que estamos psíquica ou afetivamente relacionados com a libido de um grande felino e precisamos de afastamento."
 
 ### Trecho 415 — Vestir a pele do urso
 
@@ -5173,7 +5173,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** urso, Ártemis, Brauron, ursa, feminino, Ursa Maior; acervo: Ticiano, Diana e Actéon (1557)
 - **Citação completa:**
 
-> "As raparigas atenienses de nove anos eram postas a cargo da ursa Ártemis como membros do seu culto."
+> "As moças atenienses de nove anos eram postas a cargo da ursa Ártemis como membros do seu culto."
 
 ### Trecho 418 — Desmembrado e reconstituído
 
@@ -5195,7 +5195,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** lobo, uivo, sonho, abismo, alma animal; acervo: Franz Marc, Birth of the Wolves (1913)
-- **Imagens do livro:** 1. Loba etrusca com os gémeos de Antonio Pollaiolo, Rómulo e Remo [fora do acervo]; 2. Efígie de cabeça de lobo, madeira, ca. 800–1400, Key Marco, Flórida [fora do acervo]; 3. Fenrir, bronze, século VI d. C., Suécia [fora do acervo]; no acervo: Peter Paul Rubens, Histórias da fundação de Roma (1615); Franz Marc, Birth of the Wolves (1913)
+- **Imagens do livro:** 1. Loba etrusca com os gêmeos de Antonio Pollaiolo, Rômulo e Remo [fora do acervo]; 2. Efígie de cabeça de lobo, madeira, ca. 800–1400, Key Marco, Flórida [fora do acervo]; 3. Fenrir, bronze, século VI d. C., Suécia [fora do acervo]; no acervo: Peter Paul Rubens, Histórias da fundação de Roma (1615); Franz Marc, Birth of the Wolves (1913)
 - **Citação completa:**
 
 > "Na sua magia em estado bruto, o uivo de um lobo invoca cenas oníricas com lobos reunidos no fundo de um abismo, vagueando por ruas desertas da cidade ou surgindo, assustadoramente, à porta das nossas casas."
@@ -5231,7 +5231,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A loba primordial que funda civilizações liga destruição e renascimento.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** lobo, loba, Rómulo e Remo, civilização, dissolução, renascimento; acervo: Peter Paul Rubens, Histórias da fundação de Roma (1615); Jean-Auguste-Dominique Ingres, Romulus (1812)
+- **Cruzamentos:** lobo, loba, Rômulo e Remo, civilização, dissolução, renascimento; acervo: Peter Paul Rubens, Histórias da fundação de Roma (1615); Jean-Auguste-Dominique Ingres, Romulus (1812)
 - **Citação completa:**
 
 > "Sem essas energias, ao contrário do que acontece com o lobo, o universo nunca será a nossa casa."
@@ -5247,7 +5247,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Coiote uivando, cerâmica com pormenores em tinta preta resinosa, séculos V–VI d. C., Veracruz, México [fora do acervo]
 - **Citação completa:**
 
-> "Acredita-se que o coiote é um ventríloquo, diz Dobie, porque quando se ouve o uivo de um coiote é impossível dizer de que direcção vem, e o canto de um só coiote pode parecer de muitos (Dobie, 50, 57)."
+> "Acredita-se que o coiote é um ventríloquo, diz Dobie, porque quando se ouve o uivo de um coiote é impossível dizer de que direção vem, e o canto de um só coiote pode parecer de muitos (Dobie, 50, 57)."
 
 ### Trecho 424 — Um espírito nada perfeito
 
@@ -5329,11 +5329,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A bolsa do canguru é paradigma de gestação do que é criativo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** canguru, marsúpio, mãe, gestação, projecto criativo, consciência embrionária
+- **Cruzamentos:** canguru, marsúpio, mãe, gestação, projeto criativo, consciência embrionária
 - **Imagens do livro:** 1. Canguru com a sua cria, pintura em casca de árvore aborígene, 1921–8, Terra de Arnhem [fora do acervo]; 2. Dois cangurus em disputa, Nova Gales do Sul [fora do acervo]
 - **Citação completa:**
 
-> "A fêmea do canguru oferece um paradigma de alimentação para tudo aquilo a que damos origem, seja manifestado como consciência embrionária ou projecto criativo. Ela ensina-nos a mantê-lo por perto e a alimentá-lo no escuro até estar suficientemente desenvolvido para ser libertado e expresso no mundo."
+> "A fêmea do canguru oferece um paradigma de alimentação para tudo aquilo a que damos origem, seja manifestado como consciência embrionária ou projeto criativo. Ela ensina-nos a mantê-lo por perto e a alimentá-lo no escuro até estar suficientemente desenvolvido para ser libertado e expresso no mundo."
 
 ### Trecho 431 — No calor e no escuro da bolsa materna
 
@@ -5370,7 +5370,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Mandala do veado de Kasuga, século XIII, Japão (no acervo: Mandalas · Japão, Kasuga Deer Mandala); 2. Pisanello, Visão de Santo Eustáquio [fora do acervo]; 3. Suporte de tambor em forma de veado, dinastia Zhou Oriental, Hubei [fora do acervo]; no acervo: Albrecht Dürer, Saint Eustace (1501); Ticiano, Diana e Actéon (1557)
 - **Citação completa:**
 
-> "De pêlo aveludado, focinho húmido e macio, olhos castanhos reluzindo sob longas pestanas e membros esguios e delicados, a própria natureza do veado parece ser a de simbolizar o puro e o sublime."
+> "De pêlo aveludado, focinho úmido e macio, olhos castanhos reluzindo sob longas pestanas e membros esguios e delicados, a própria natureza do veado parece ser a de simbolizar o puro e o sublime."
 
 ### Trecho 434 — Calma reverência pelo invisível
 
@@ -5387,7 +5387,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 435 — Acteão dilacerado pelos próprios cães
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VEADO (p. 284)
-- **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
+- **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
 - **Âncora editorial (Ateliê Psi):** Ártemis, a Mãe Veado, transforma o caçador que a espia.
 - **Uso:** legenda
 - **Tipo:** mito
@@ -5449,14 +5449,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MORCEGO (p. 294)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** O morcego força a atenção ao nocturno e às cavernas da psique.
+- **Âncora editorial (Ateliê Psi):** O morcego força a atenção ao noturno e às cavernas da psique.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** morcego, noite, submundo, caverna, inversão, vampiro
 - **Imagens do livro:** 1. O Vestido de Medalhões com Morcegos, dinastia Qing, século XVIII, China [fora do acervo]; 2. Guardião da porta, morcego de asas abertas, Florença [fora do acervo]; 3. Homem-morcego maia, ca. 550–950, Guatemala [fora do acervo]
 - **Citação completa:**
 
-> "Os morcegos transportam as nossas projecções de uma ordem «inversa» que força a nossa atenção ao nocturno, ao submundo e às equivalentes profundezas cavernosas da psique."
+> "Os morcegos transportam as nossas projeções de uma ordem «inversa» que força a nossa atenção ao noturno, ao submundo e às equivalentes profundezas cavernosas da psique."
 
 ### Trecho 441 — Ver por entre as fendas da escuridão
 
@@ -5492,7 +5492,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** morcego, China, longevidade, bênçãos, vestido imperial
 - **Citação completa:**
 
-> "Uma mulher utilizava este vestido em «ocasiões felizes», cerimónias de dias de anos e outros aniversários; os morcegos simbolizam a longevidade e a graça divina."
+> "Uma mulher utilizava este vestido em «ocasiões felizes», cerimônias de dias de anos e outros aniversários; os morcegos simbolizam a longevidade e a graça divina."
 
 
 ## Bloco 13 — (Animais Domésticos: CÃO a GALINHA/GALO | Livro pp. 296–329)
@@ -5508,7 +5508,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** poesia
 - **Cruzamentos:** cão, psicopompo, rio dos mortos, passagem, huichol, Xolotl; acervo: Francisco de Goya, O Cão (1820)
-- **Imagens do livro:** 1. Os dois cães do faraó, relevo do túmulo de Sarenput II, XII dinastia, Egipto [fora do acervo]; 2. Cave Canem, mosaico da Casa do Fauno, Pompeia [fora do acervo]; 3. Mulher segurando o cão, escultura pré-colombiana, Tlatilco, México [fora do acervo]; 4. Recipiente em efígie de cão, Colima, México [fora do acervo]; 5. Francis Bacon, Cão (1952) [fora do acervo]; no acervo: Francisco de Goya, O Cão (1820)
+- **Imagens do livro:** 1. Os dois cães do faraó, relevo do túmulo de Sarenput II, XII dinastia, Egito [fora do acervo]; 2. Cave Canem, mosaico da Casa do Fauno, Pompeia [fora do acervo]; 3. Mulher segurando o cão, escultura pré-colombiana, Tlatilco, México [fora do acervo]; 4. Recipiente em efígie de cão, Colima, México [fora do acervo]; 5. Francis Bacon, Cão (1952) [fora do acervo]; no acervo: Francisco de Goya, O Cão (1820)
 - **Citação completa:**
 
 > "Há água nesse lugar, por onde tem de passar a alma daquele que morreu. E há lá um cão, um cão pequeno e preto com uma mancha branca na garganta."
@@ -5557,7 +5557,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** gato, limiar, noite, lua, mistério, feminino velado; acervo: Franz Marc, The White Cat (1912); Gustave Courbet, Woman with a Cat (1864)
-- **Imagens do livro:** 1. Bastet com sistro e gatinhos aos pés, Egipto [fora do acervo]; 2. Pablo Picasso, Gato Apanhando um Pássaro (1939) [fora do acervo]; no acervo: Paul Klee, Cat and Bird (1928)
+- **Imagens do livro:** 1. Bastet com sistro e gatinhos aos pés, Egito [fora do acervo]; 2. Pablo Picasso, Gato Apanhando um Pássaro (1939) [fora do acervo]; no acervo: Paul Klee, Cat and Bird (1928)
 - **Citação completa:**
 
 > "Observaremos como atravessa de um modo familiar o limiar e a noite, olhando para fora das suas escuridões com olhos de lua cheia e sorrisos secretos."
@@ -5606,7 +5606,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** vaca, vitelo, leite, mãe, nutrição, Índia, ghee; acervo: Vincent van Gogh, Lying Cow (1883)
-- **Imagens do livro:** 1. Vaca e vitelo em arenito com imagem dupla de Krishna Vaqueiro, Índia [fora do acervo]; 2. Vaca nos subúrbios actuais, com gato e vitelo que não conseguem beber do úbere [fora do acervo]; 3. Hator como vaca celestial, papiro, XIX dinastia, Egipto [fora do acervo]; no acervo: Franz Marc, World Cow (1913)
+- **Imagens do livro:** 1. Vaca e vitelo em arenito com imagem dupla de Krishna Vaqueiro, Índia [fora do acervo]; 2. Vaca nos subúrbios atuais, com gato e vitelo que não conseguem beber do úbere [fora do acervo]; 3. Hator como vaca celestial, papiro, XIX dinastia, Egito [fora do acervo]; no acervo: Franz Marc, World Cow (1913)
 - **Citação completa:**
 
 > "Levemente desgastada pelos elementos e talvez pelo toque dos devotos, uma vaca aconchega com eterna ternura o vitelo recém-nascido em posição para beber o seu leite quente [...]. Todo o ser da vaca irradia a brandura da solicitude materna."
@@ -5633,7 +5633,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** vaca celeste, Hator, Nut, Ísis, estrelas, sol, vitelo dourado
 - **Citação completa:**
 
-> "Como vaca celestial, Hator dobra-se protectoramente sobre a terra, com o estômago cheio de estrelas."
+> "Como vaca celestial, Hator dobra-se protetoramente sobre a terra, com o estômago cheio de estrelas."
 
 ### Trecho 455 — A vereda da vaca
 
@@ -5731,7 +5731,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** cavaleiro, demanda, contos de fadas, Falada, Grimm, Epona, Deméter; acervo: Gustave Moreau, Horse Rider (1870)
 - **Citação completa:**
 
-> "O cavaleiro medieval em busca de algo é uma imagem arquetípica da mais elevada sintonia ao longo de um caminho perigoso em direcção à verdade interior e espiritual."
+> "O cavaleiro medieval em busca de algo é uma imagem arquetípica da mais elevada sintonia ao longo de um caminho perigoso em direção à verdade interior e espiritual."
 
 ### Trecho 463 — Pesadelos com cavalos
 
@@ -5743,20 +5743,20 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** cavalo, pesadelo, Faetonte, mara, bruxa-a-cavalo, Hel; acervo: Henry Füssli, The Night-Hag Visiting Lapland Witches (1796); Eugène Delacroix, Horse Frightened by Lightning (1824)
 - **Citação completa:**
 
-> "Existem pesadelos com cavalos com poder frenético e louco, cavalos fora do controlo, cavalos a fugir connosco, a soltar-se, a pisar tudo, a destruir."
+> "Existem pesadelos com cavalos com poder frenético e louco, cavalos fora do controlo, cavalos a fugir conosco, a soltar-se, a pisar tudo, a destruir."
 
 ### Trecho 464 — A firmeza do burro é lendária
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BURRO (p. 316)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
-- **Âncora editorial (Ateliê Psi):** O burro da fuga para o Egipto, que leva mãe e filho à segurança.
+- **Âncora editorial (Ateliê Psi):** O burro da fuga para o Egito, que leva mãe e filho à segurança.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** burro, fuga para o Egipto, Carpaccio, Maria, José, humildade; acervo: Giotto, A fuga para o Egito (1305); Pieter Bruegel, Fuga para o Egito (1563)
-- **Imagens do livro:** 1. Carpaccio, Fuga para o Egipto (ca. 1515) [fora do acervo]; 2. Bill Traylor, Burro Castanho [fora do acervo]; no acervo: Giotto, A fuga para o Egito (1305)
+- **Cruzamentos:** burro, fuga para o Egito, Carpaccio, Maria, José, humildade; acervo: Giotto, A fuga para o Egito (1305); Pieter Bruegel, Fuga para o Egito (1563)
+- **Imagens do livro:** 1. Carpaccio, Fuga para o Egito (ca. 1515) [fora do acervo]; 2. Bill Traylor, Burro Castanho [fora do acervo]; no acervo: Giotto, A fuga para o Egito (1305)
 - **Citação completa:**
 
-> "A contrastar com as figuras humanas da representação de Carpaccio da fuga para o Egipto [...] está o pequeno burro cinzento do qual todos dependem, transportando mãe e filho até à segurança. A firmeza do burro é lendária."
+> "A contrastar com as figuras humanas da representação de Carpaccio da fuga para o Egito [...] está o pequeno burro cinzento do qual todos dependem, transportando mãe e filho até à segurança. A firmeza do burro é lendária."
 
 ### Trecho 465 — Sob a pele do burro
 
@@ -5790,7 +5790,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** poesia
 - **Cruzamentos:** bode expiatório, Levítico, deserto, culpa, sombra
-- **Imagens do livro:** 1. Francisco de Goya, O Sabat das Bruxas (1820–23); 2. Pã e uma Cabra [fora do acervo]; 3. Bode, relevo, Reino de Khufu, Egipto [fora do acervo]; 4. Pablo Picasso, A Cabra (1950) [fora do acervo]; no acervo: Francisco de Goya, El Aquelarre (1820)
+- **Imagens do livro:** 1. Francisco de Goya, O Sabat das Bruxas (1820–23); 2. Pã e uma Cabra [fora do acervo]; 3. Bode, relevo, Reino de Khufu, Egito [fora do acervo]; 4. Pablo Picasso, A Cabra (1950) [fora do acervo]; no acervo: Francisco de Goya, El Aquelarre (1820)
 - **Citação completa:**
 
 > "O bode levará sobre si todas as iniquidades deles, para uma região solitária e será abandonado nesse deserto."
@@ -5799,13 +5799,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CABRA/BODE (p. 318)
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
-- **Âncora editorial (Ateliê Psi):** A projecção da sombra no bode e o custo psíquico do bode expiatório.
+- **Âncora editorial (Ateliê Psi):** A projeção da sombra no bode e o custo psíquico do bode expiatório.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** bode, diabo, sombra, projecção, individuação, Afrodite; acervo: Francisco de Goya, El Aquelarre (1820); Francisco de Goya, O Sabá das Bruxas (1798)
+- **Cruzamentos:** bode, diabo, sombra, projeção, individuação, Afrodite; acervo: Francisco de Goya, El Aquelarre (1820); Francisco de Goya, O Sabá das Bruxas (1798)
 - **Citação completa:**
 
-> "O bode-expiatório psicológico derrota o crescimento psicológico criativo, pois a difícil compreensão consciente das sombras interiores fertilizam a individuação e a capacidade para amar, sabedoria reflectida na imagem mítica da cabra enquanto montada preferida da deusa Afrodite."
+> "O bode-expiatório psicológico derrota o crescimento psicológico criativo, pois a difícil compreensão consciente das sombras interiores fertilizam a individuação e a capacidade para amar, sabedoria refletida na imagem mítica da cabra enquanto montada preferida da deusa Afrodite."
 
 ### Trecho 469 — Pã, o lascivo «bode velho»
 
@@ -5878,7 +5878,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** ovelha, Cupido e Psique, lã dourada, lua, self, Bom Pastor; acervo: Franz Marc, Young Boy with a Lamb; The Good Shepherd (1911)
 - **Citação completa:**
 
-> "No mito romano de Cupido e Psique, um rebanho de ovelhas douradas num bosque sagrado é tão feroz durante o dia que ninguém se pode aproximar, mas que na calma nocturna, sob as emanações suaves da lua, se podem apanhar em segurança pedaços de lã presos nas roseiras, tal como retiramos dos matagais da mente os pedaços dourados do self (indirectamente) sob o esplendor lunar da imaginação."
+> "No mito romano de Cupido e Psique, um rebanho de ovelhas douradas num bosque sagrado é tão feroz durante o dia que ninguém se pode aproximar, mas que na calma noturna, sob as emanações suaves da lua, se podem apanhar em segurança pedaços de lã presos nas roseiras, tal como retiramos dos matagais da mente os pedaços dourados do self (indiretamente) sob o esplendor lunar da imaginação."
 
 ### Trecho 475 — A massa robusta e maternal de uma porca
 
@@ -5909,7 +5909,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PORCO (p. 324)
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
-- **Âncora editorial (Ateliê Psi):** Com o patriarcado, o porco feminino e fecundo torna-se receptáculo de demónios.
+- **Âncora editorial (Ateliê Psi):** Com o patriarcado, o porco feminino e fecundo torna-se receptáculo de demônios.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** porco, gula, concupiscência, pecado, patriarcado, Orwell
@@ -5921,7 +5921,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GALINHA/GALO (p. 328)
 - **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
-- **Âncora editorial (Ateliê Psi):** A galinha que choca: imagem alquímica da meditação e da protecção materna.
+- **Âncora editorial (Ateliê Psi):** A galinha que choca: imagem alquímica da meditação e da proteção materna.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** galinha, ovo, chocar, alquimia, maternidade, pintos, Jesus
@@ -5983,7 +5983,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** osso, xamã, desmembramento, iniciação, renascimento, reencarnação
 - **Citação completa:**
 
-> "Como parte das iniciações xamãs do Árctico, por exemplo, o aprendiz «morre» num sonho, visão ou transe e é desmembrado, os ossos são limpos e a carne é deitada fora."
+> "Como parte das iniciações xamãs do Ártico, por exemplo, o aprendiz «morre» num sonho, visão ou transe e é desmembrado, os ossos são limpos e a carne é deitada fora."
 
 ### Trecho 483 — Sentir nos ossos
 
@@ -6001,11 +6001,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESPINHA (p. 336)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** O pilar djed, espinha de Osíris, era erguido como acto final do rito da sucessão.
+- **Âncora editorial (Ateliê Psi):** O pilar djed, espinha de Osíris, era erguido como ato final do rito da sucessão.
 - **Uso:** legenda
 - **Tipo:** mito
 - **Cruzamentos:** espinha, coluna vertebral, djed, Osíris, árvore, ressurreição
-- **Imagens do livro:** 1. Coluna vertebral estilizada de pé para suportar uma urna funerária zapoteca, terracota, 200 a. C.–200 d. C., México [fora do acervo]; 2. Pilar djed pintado, a coluna vertebral de Osíris, túmulo de Nefertari, ca. 1270 a. C., Egipto [fora do acervo]
+- **Imagens do livro:** 1. Coluna vertebral estilizada de pé para suportar uma urna funerária zapoteca, terracota, 200 a. C.–200 d. C., México [fora do acervo]; 2. Pilar djed pintado, a coluna vertebral de Osíris, túmulo de Nefertari, ca. 1270 a. C., Egito [fora do acervo]
 - **Citação completa:**
 
 > "«Ergue-te, Osíris! Temos uma vez mais a tua coluna vertebral, Oh coração cansado, nós temos as tuas vértebras!»"
@@ -6020,7 +6020,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** espinha, árvore, cerne, duramen, eixo
 - **Citação completa:**
 
-> "Cada vértebra individual possui uma projecção dorsal chamada espinha e ao mesmo tempo o cerne (duramen) de uma árvore, como uma coluna vertebral como um todo, é igualmente conhecida como a sua espinha."
+> "Cada vértebra individual possui uma projeção dorsal chamada espinha e ao mesmo tempo o cerne (duramen) de uma árvore, como uma coluna vertebral como um todo, é igualmente conhecida como a sua espinha."
 
 ### Trecho 486 — O peso de uma vida autêntica
 
@@ -6042,7 +6042,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** cabeça, alma, força vital, Hator, consciência; acervo: Leonardo da Vinci, Head of Christ (1494)
-- **Imagens do livro:** 1. Cabeça de Hator, amuleto dourado, ca. 825–774 a. C., Egipto [fora do acervo]; 2. Cabeça colossal olmeca, pedra, (1500–300 a. C.), México [fora do acervo]
+- **Imagens do livro:** 1. Cabeça de Hator, amuleto dourado, ca. 825–774 a. C., Egito [fora do acervo]; 2. Cabeça colossal olmeca, pedra, (1500–300 a. C.), México [fora do acervo]
 - **Citação completa:**
 
 > "Na linguagem das imagens e do inconsciente a cabeça ainda simboliza a força vital, a essência e a alma imortal."
@@ -6051,13 +6051,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CABEÇA (p. 340)
 - **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
-- **Âncora editorial (Ateliê Psi):** Redonda, a cabeça é alambique alquímico, microcosmo esférico, alfa e ómega.
+- **Âncora editorial (Ateliê Psi):** Redonda, a cabeça é alambique alquímico, microcosmo esférico, alfa e ômega.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** cabeça, alambique, alquimia, microcosmo, mandala, totalidade
 - **Citação completa:**
 
-> "De forma redonda, a cabeça é um recipiente de transformação e totalidade, semelhante ao «alambique» alquímico, um microcosmo do universo esférico, alfa e ómega."
+> "De forma redonda, a cabeça é um recipiente de transformação e totalidade, semelhante ao «alambique» alquímico, um microcosmo do universo esférico, alfa e ômega."
 
 ### Trecho 489 — A cabeça decapitada de Medusa
 
@@ -6075,13 +6075,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CABEÇA (p. 342)
 - **Classificação Taxonômica:** 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
-- **Âncora editorial (Ateliê Psi):** Cabeças que falam depois da morte: Osíris, Orfeu, João Baptista; e o pobre Yorick.
+- **Âncora editorial (Ateliê Psi):** Cabeças que falam depois da morte: Osíris, Orfeu, João Batista; e o pobre Yorick.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cabeça, oráculo, Orfeu, João Baptista, Yorick, Hamlet; acervo: John William Waterhouse, Nymphs Finding the Head of Orpheus (1900); Caravaggio, Salomé com a Cabeça de João Batista (1609)
+- **Cruzamentos:** cabeça, oráculo, Orfeu, João Batista, Yorick, Hamlet; acervo: John William Waterhouse, Nymphs Finding the Head of Orpheus (1900); Caravaggio, Salomé com a Cabeça de João Batista (1609)
 - **Citação completa:**
 
-> "Uma vez que a cabeça também simboliza o espírito imortal, é frequentemente associada à ressurreição ou ao poder oracular, que perdura após a morte, como as cabeças de Osíris, Orfeu, João Baptista e muitos santos islâmicos e cristãos («cefalofóricos»)."
+> "Uma vez que a cabeça também simboliza o espírito imortal, é frequentemente associada à ressurreição ou ao poder oracular, que perdura após a morte, como as cabeças de Osíris, Orfeu, João Batista e muitos santos islâmicos e cristãos («cefalofóricos»)."
 
 ### Trecho 491 — A caixa negra
 
@@ -6103,7 +6103,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** As meninges são imaginadas como mães que protegem e embalam o cérebro.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cérebro, dura-máter, pia-máter, mãe, protecção, aranha
+- **Cruzamentos:** cérebro, dura-máter, pia-máter, mãe, proteção, aranha
 - **Citação completa:**
 
 > "Entre a aracnóide e a «mãe dócil» há um espaço cheio com o fluido cerebrospinal salgado, para que o cérebro «flutue» dentro da cabeça."
@@ -6197,7 +6197,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COELHO/LEBRE (p. 288)
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
-- **Âncora editorial (Ateliê Psi):** Lua e coelho reflectem a conjunção cíclica de escuridão e luz, morte e renascimento.
+- **Âncora editorial (Ateliê Psi):** Lua e coelho refletem a conjunção cíclica de escuridão e luz, morte e renascimento.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** coelho, lua, ciclo, morte, renascimento; acervo: Eugène Delacroix, Lion Devouring a Rabbit (1853); Pieter Bruegel, Landscape with Rabbit Hunt (1560)
@@ -6373,7 +6373,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Máscara ritual cherokee da «Dança Booger», ca. 1920, Carolina do Norte [fora do acervo]; 2. O faraó Sneferu inala o bafo da vida da deusa Sekhmet, relevo, ca. 2600 a. C. [fora do acervo]; 3. Antes e Depois, de Andy Warhol, 1961, EUA [fora do acervo]
 - **Citação completa:**
 
-> "Embora o faraó Sneferu tenha sido o fundador da maior dinastia de construção de pirâmides do antigo Egipto, o seu desejo de imortalidade é mais bem captado na sua íntima troca de respiração de nariz para nariz com Sekhmet, a Deusa Leão"
+> "Embora o faraó Sneferu tenha sido o fundador da maior dinastia de construção de pirâmides do antigo Egito, o seu desejo de imortalidade é mais bem captado na sua íntima troca de respiração de nariz para nariz com Sekhmet, a Deusa Leão"
 
 ### Trecho 515 — Ternamente trazido à vida
 
@@ -6391,10 +6391,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NARIZ (p. 362)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
-- **Âncora editorial (Ateliê Psi):** O olfacto liga a consciência às partes mais antigas do cérebro, como na madalena de Proust.
+- **Âncora editorial (Ateliê Psi):** O olfato liga a consciência às partes mais antigas do cérebro, como na madalena de Proust.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** nariz, olfacto, Proust, memória, arqueologia da mente
+- **Cruzamentos:** nariz, olfato, Proust, memória, arqueologia da mente
 - **Citação completa:**
 
 > "Os egípcios consideravam que a respiração que passava pelas narinas de uma deusa para dar vida eterna a um rei morto transmitia uma realidade fundamental, uma vez que o nariz é como um portal esquecido para a arqueologia da mente."
@@ -6439,13 +6439,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BOCA (p. 366)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** Sem dizer palavra, a boca descreve o carácter ou o estado de espírito.
+- **Âncora editorial (Ateliê Psi):** Sem dizer palavra, a boca descreve o caráter ou o estado de espírito.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** boca, eros, beijo, carácter, comédia, tragédia; acervo: Leonardo da Vinci, Cabeças Grotescas (1493)
+- **Cruzamentos:** boca, eros, beijo, caráter, comédia, tragédia; acervo: Leonardo da Vinci, Cabeças Grotescas (1493)
 - **Citação completa:**
 
-> "Sem dizer uma palavra, a boca descreve o carácter ou estado de espírito de uma pessoa."
+> "Sem dizer uma palavra, a boca descreve o caráter ou estado de espírito de uma pessoa."
 
 ### Trecho 521 — O martelo e a barba
 
@@ -6455,7 +6455,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** barba, Tor, martelo, raio, chuva, autoridade masculina; acervo: Michelangelo, Bearded Slave (1530)
-- **Imagens do livro:** 1. Tor com a barba e o martelo fundidos, bronze, século X, Islândia [fora do acervo]; 2. O Criador de barba branca, tecto da Capela Sistina, Miguel Ângelo, 1508–12 [fora do acervo]; 3. Batalha dos Gigantes, relevo grego do Templo F, Selinunte, ca. 480 a. C. [fora do acervo]
+- **Imagens do livro:** 1. Tor com a barba e o martelo fundidos, bronze, século X, Islândia [fora do acervo]; 2. O Criador de barba branca, teto da Capela Sistina, Miguel Ângelo, 1508–12 [fora do acervo]; 3. Batalha dos Gigantes, relevo grego do Templo F, Selinunte, ca. 480 a. C. [fora do acervo]
 - **Citação completa:**
 
 > "A fusão entre martelo e barba sugere que a barba possui qualidades simbólicas equivalentes à destruição do lançamento de raios e chuva fecundante."
@@ -6476,7 +6476,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARBA (p. 368)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
-- **Âncora editorial (Ateliê Psi):** Pogonotrophos, «homem com barba», foi sinónimo de filósofo.
+- **Âncora editorial (Ateliê Psi):** Pogonotrophos, «homem com barba», foi sinônimo de filósofo.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** barba, logos, palavra, filósofo, Tor, trovão
@@ -6494,7 +6494,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** barba, anões, contos de fadas, intelecto, palavras superficiais, Barba Azul
 - **Citação completa:**
 
-> "Se as barbas captam a projecção do intelecto e da eloquência, elas representam igualmente o momento em que as coisas dão para o torto."
+> "Se as barbas captam a projeção do intelecto e da eloquência, elas representam igualmente o momento em que as coisas dão para o torto."
 
 ### Trecho 525 — Imagem de potencial devoração
 
@@ -6518,7 +6518,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** dentes, moinho, digestão psíquica, agressão, assimilação
 - **Citação completa:**
 
-> "Simbolicamente, os dentes representam uma espécie de moinho psíquico individual onde tudo o que é demasiado duro para ser engolido directamente pode ser triturado para a ponderação consciente, digerido e metabolizado."
+> "Simbolicamente, os dentes representam uma espécie de moinho psíquico individual onde tudo o que é demasiado duro para ser engolido diretamente pode ser triturado para a ponderação consciente, digerido e metabolizado."
 
 ### Trecho 527 — Uma safra de guerreiros
 
@@ -6552,7 +6552,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** mito
 - **Cruzamentos:** língua, Medusa, Kali, mãe devoradora, Esculápio; acervo: Caravaggio, Medusa (1598); Leonardo da Vinci, Medusa (1597)
-- **Imagens do livro:** 1. Medusa de língua escarlate, hídria ática, ca. 490 a. C., Tarquínia [fora do acervo]; 2. A deusa-vaca Hator eleva o falecido com a sua língua, papiro, XVIII dinastia, Egipto [fora do acervo]
+- **Imagens do livro:** 1. Medusa de língua escarlate, hídria ática, ca. 490 a. C., Tarquínia [fora do acervo]; 2. A deusa-vaca Hator eleva o falecido com a sua língua, papiro, XVIII dinastia, Egito [fora do acervo]
 - **Citação completa:**
 
 > "escondido na sua língua leonina está o seu poder arquetípico de nos destruir ou de nos nutrir."
@@ -6589,7 +6589,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** beijo, mithuni, Konârak, união, self, êxtase; acervo: Gustav Klimt, O beijo (1907); Edvard Munch, O Beijo (1897)
-- **Imagens do livro:** 1. Beijo apaixonado na escultura do templo de Surya, Konârak, século XIII, Índia [fora do acervo]; 2. Bronzino, Alegoria do Triunfo de Vénus, 1544–5 = no acervo: Agnolo Bronzino, Vênus e Cupido
+- **Imagens do livro:** 1. Beijo apaixonado na escultura do templo de Surya, Konârak, século XIII, Índia [fora do acervo]; 2. Bronzino, Alegoria do Triunfo de Vênus, 1544–5 = no acervo: Agnolo Bronzino, Vênus e Cupido
 - **Citação completa:**
 
 > "E aqui, sob as sobrancelhas arqueadas e narizes unidos dos dois que são um, os lábios fundem-se num estado de êxtase que não sabe nada sobre um dentro e um fora, e no qual já não há separação, desejo ou sofrimento"
@@ -6610,7 +6610,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BEIJO (p. 374)
 - **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
-- **Âncora editorial (Ateliê Psi):** O beijo como afecto, reconhecimento e reconciliação.
+- **Âncora editorial (Ateliê Psi):** O beijo como afeto, reconhecimento e reconciliação.
 - **Uso:** legenda
 - **Tipo:** poesia
 - **Cruzamentos:** beijo, Salmo, reconciliação, justiça, paz
@@ -6708,7 +6708,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** mão, homo faber, criação, Mão de Deus, forja; acervo: Michelangelo, A Criação de Adão (1511)
 - **Citação completa:**
 
-> "Em religiões em todo o mundo, a Mão de Deus denota actividade suprema e inexorável."
+> "Em religiões em todo o mundo, a Mão de Deus denota atividade suprema e inexorável."
 
 ### Trecho 542 — A Donzela sem Mãos
 
@@ -6908,13 +6908,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SANGUE (p. 396)
 - **Classificação Taxonômica:** 2.5. Medusa, Olhar Petrificante, Violência e Traição
-- **Âncora editorial (Ateliê Psi):** Munch descreve a génese de O Grito como um céu tingido de sangue.
+- **Âncora editorial (Ateliê Psi):** Munch descreve a gênese de O Grito como um céu tingido de sangue.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** sangue, vermelho, Munch, angústia, morte da mãe; acervo: Edvard Munch, O Grito (1893)
 - **Citação completa:**
 
-> "«Eu caminhava pela estrada com dois amigos quando o sol se pôs; subitamente, o céu ficou vermelho como o sangue», escreve o expressionista norueguês Edvard Munch, descrevendo a génese de O Grito,"
+> "«Eu caminhava pela estrada com dois amigos quando o sol se pôs; subitamente, o céu ficou vermelho como o sangue», escreve o expressionista norueguês Edvard Munch, descrevendo a gênese de O Grito,"
 
 ### Trecho 559 — Seiva e sangue
 
@@ -6950,7 +6950,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sangue, alma, vinho, comunhão, Cristo, cálice, videira
 - **Citação completa:**
 
-> "O sangue simboliza o nosso sentimento pela sacralidade da vida antes de nos distanciarmos em pensamento abstracto sem sangue – é a alma da vida encarnada que forma o nosso carácter essencial."
+> "O sangue simboliza o nosso sentimento pela sacralidade da vida antes de nos distanciarmos em pensamento abstrato sem sangue – é a alma da vida encarnada que forma o nosso caráter essencial."
 
 ### Trecho 562 — O castigo de Prometeu
 
@@ -6972,7 +6972,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Para Platão, o fígado reflectia imagens da alma: instrumento da adivinhação.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** fígado, Platão, adivinhação, sonhos, oráculo, haruspício, Babilónia, Etrúria
+- **Cruzamentos:** fígado, Platão, adivinhação, sonhos, oráculo, haruspício, Babilônia, Etrúria
 - **Citação completa:**
 
 > "Este reflexo tornava o fígado o instrumento natural da adivinhação, cujos presságios se manifestavam nos sonhos e na inspiração oracular."
@@ -6999,7 +6999,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** útero, Terra, Grande Mãe, nascimento, morte, renascimento, Neumann, vaso
 - **Citação completa:**
 
-> "Nos ritos e mitos de criação tradicionais nativos americanos, a Terra é o útero primário. O céu é o seu inseminador através da chuva como sémen."
+> "Nos ritos e mitos de criação tradicionais nativos americanos, a Terra é o útero primário. O céu é o seu inseminador através da chuva como sêmen."
 
 ### Trecho 566 — Onde o fogo é agitado
 
@@ -7032,7 +7032,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O regresso ao útero como descida ao inconsciente: perigo e renascimento.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** útero, Jonas, baleia, viagem nocturna pelo mar, solutio, alquimia, renascimento
+- **Cruzamentos:** útero, Jonas, baleia, viagem noturna pelo mar, solutio, alquimia, renascimento
 - **Citação completa:**
 
 > "Mesmo quando realizado por um ego desenvolvido, é uma longa e perigosa «viagem na escuridão do mar» como a de Jonas na barriga da baleia, exigindo medidas heróicas para recolher o «tesouro» que aí se encontrava e reemergir transformado (CW 5:509–10)."
@@ -7152,10 +7152,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** As Metamorfoses de Ovídio e a tapeçaria de Aracne: as enganadoras transformações do deus fálico.
 - **Uso:** base
 - **Tipo:** mito
-- **Cruzamentos:** falo, Zeus, Europa, Leda, Dánae, Aracne, Ovídio, Sémele; acervo: Ticiano, The Rape of Europa (1560); Artemisia Gentileschi, Danae (1612); Leonardo da Vinci, Leda e o Cisne (1505)
+- **Cruzamentos:** falo, Zeus, Europa, Leda, Dánae, Aracne, Ovídio, Sêmele; acervo: Ticiano, The Rape of Europa (1560); Artemisia Gentileschi, Danae (1612); Leonardo da Vinci, Leda e o Cisne (1505)
 - **Citação completa:**
 
-> "Nas Metamorfoses de Ovídio, o tema da famosa tapeçaria de Aracne é «os deuses, e a sua actividade enganadora» – Zeus, cujos raptos incluem «Europa, enganada pelo disfarce de touro, Leda, deitada sob as asas do cisne», ou Dánae, a quem Zeus apareceu «numa chuva de ouro» (Ovídio, 132)."
+> "Nas Metamorfoses de Ovídio, o tema da famosa tapeçaria de Aracne é «os deuses, e a sua atividade enganadora» – Zeus, cujos raptos incluem «Europa, enganada pelo disfarce de touro, Leda, deitada sob as asas do cisne», ou Dánae, a quem Zeus apareceu «numa chuva de ouro» (Ovídio, 132)."
 
 ### Trecho 579 — O lingam de Shiva
 
@@ -7185,13 +7185,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESPERMA (p. 410)
 - **Classificação Taxonômica:** 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
-- **Âncora editorial (Ateliê Psi):** O sémen como semente e a terra como sulco: imagens agrárias da geração.
+- **Âncora editorial (Ateliê Psi):** O sêmen como semente e a terra como sulco: imagens agrárias da geração.
 - **Uso:** base
 - **Tipo:** mito
 - **Cruzamentos:** esperma, semente, sulco, lavrador, terra, Satapatha Brahmana
 - **Citação completa:**
 
-> "A palavra grega sperma (semente) deriva de speirein (semear), o que reflecte as noções arcaicas do papel masculino activo na geração da vida na passiva terra feminina (Barnhart, 745)."
+> "A palavra grega sperma (semente) deriva de speirein (semear), o que reflete as noções arcaicas do papel masculino ativo na geração da vida na passiva terra feminina (Barnhart, 745)."
 
 ### Trecho 582 — A sombra de Munch
 
@@ -7205,11 +7205,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Na realidade, o milagre da reprodução sexual lança frequentemente uma sórdida sombra, um paradoxo que o expressionista norueguês Edvard Munch captou na sua pintura A Madona (1895),"
 
-### Trecho 583 — Os auto-criadores cosmogónicos
+### Trecho 583 — Os auto-criadores cosmogônicos
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MASTURBAÇÃO (p. 412)
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
-- **Âncora editorial (Ateliê Psi):** Atum dá à luz a enéade egípcia num acto solitário de criação.
+- **Âncora editorial (Ateliê Psi):** Atum dá à luz a enéade egípcia num ato solitário de criação.
 - **Uso:** base
 - **Tipo:** mito
 - **Cruzamentos:** Atum, Min, Chu, Tefnut, enéade, cosmogonia egípcia, auto-criação
@@ -7333,7 +7333,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Zeus coseu o bebé Dioniso à coxa até que estivesse pronto para nascer.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** coxa, Dioniso, Zeus, Sémele, nascimento, êxtase; acervo: Michelangelo, Baco (1497); Caravaggio, Baco (1590)
+- **Cruzamentos:** coxa, Dioniso, Zeus, Sêmele, nascimento, êxtase; acervo: Michelangelo, Baco (1497); Caravaggio, Baco (1590)
 - **Imagens do livro:** 1. Relevo: Hermes recebe Dioniso nascido da coxa de Zeus [fora do acervo]
 - **Citação completa:**
 
@@ -7355,13 +7355,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COXA (p. 420)
 - **Classificação Taxonômica:** 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
-- **Âncora editorial (Ateliê Psi):** O ferimento na coxa do Rei Pescador reflecte-se na esterilidade do reino.
+- **Âncora editorial (Ateliê Psi):** O ferimento na coxa do Rei Pescador reflete-se na esterilidade do reino.
 - **Uso:** legenda
 - **Tipo:** mito
 - **Cruzamentos:** coxa, Rei Pescador, Graal, ferida, esterilidade, renovação psíquica
 - **Citação completa:**
 
-> "o ferimento incurável da coxa do Rei Pescador do Graal reflecte-se na esterilidade de todo o reino."
+> "o ferimento incurável da coxa do Rei Pescador do Graal reflete-se na esterilidade de todo o reino."
 
 ### Trecho 596 — Pés de barro
 
@@ -7371,10 +7371,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** pé, terra, barro, morte, Mãe Terra, Bruce Nauman; acervo: Théodore Géricault, Study of Feet and Hands (1818)
-- **Imagens do livro:** 1. Bruce Nauman, Pés de Barro (1966–70) [fora do acervo]; 2. Pés do Profeta, manuscrito iraniano do séc. XVI [fora do acervo]; 3. Leonardo da Vinci, estudos anatómicos do calcanhar (ca. 1509–10) [fora do acervo]
+- **Imagens do livro:** 1. Bruce Nauman, Pés de Barro (1966–70) [fora do acervo]; 2. Pés do Profeta, manuscrito iraniano do séc. XVI [fora do acervo]; 3. Leonardo da Vinci, estudos anatômicos do calcanhar (ca. 1509–10) [fora do acervo]
 - **Citação completa:**
 
-> "A fotografia de Bruce Nauman Pés de Barro lembra-nos que somos apenas humanos; a terra com a qual os pés têm um contacto tão íntimo é igualmente o pó ao qual regressamos na morte."
+> "A fotografia de Bruce Nauman Pés de Barro lembra-nos que somos apenas humanos; a terra com a qual os pés têm um contato tão íntimo é igualmente o pó ao qual regressamos na morte."
 
 ### Trecho 597 — Lavar os pés
 
@@ -7386,19 +7386,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pé, humildade, lava-pés, discípulos, amor; acervo: Giotto, Washing of the Feet (1303)
 - **Citação completa:**
 
-> "O discípulo lava os pés do seu senhor como acto de respeito humilde; o senhor poderá lavar os pés dos discípulos como acto de entrega de amor."
+> "O discípulo lava os pés do seu senhor como ato de respeito humilde; o senhor poderá lavar os pés dos discípulos como ato de entrega de amor."
 
 ### Trecho 598 — O calcanhar
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÉ (p. 424)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
-- **Âncora editorial (Ateliê Psi):** O calcanhar como vulnerabilidade; os pés como trajecto espiritual e peregrinação.
+- **Âncora editorial (Ateliê Psi):** O calcanhar como vulnerabilidade; os pés como trajeto espiritual e peregrinação.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** pé, calcanhar, vulnerabilidade, peregrinação, Maomé, sandálias; acervo: Jusepe de Ribera, O Pé Boto (1642)
 - **Citação completa:**
 
-> "O calcanhar do pé é emblemático de particular vulnerabilidade, e o seu ferimento afecta muitas vezes toda a perna, e miticamente é a parte mais humana do pé."
+> "O calcanhar do pé é emblemático de particular vulnerabilidade, e o seu ferimento afeta muitas vezes toda a perna, e miticamente é a parte mais humana do pé."
 
 ### Trecho 599 — A essência de um indivíduo
 
@@ -7410,7 +7410,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** urina, Bruegel, provérbios, lua, essência; acervo: Pieter Bruegel, Provérbios Neerlandeses (1559)
 - **Citação completa:**
 
-> "Como podemos imaginar a urina como Bruegel o terá feito, como algo da essência de um indivíduo, da sua própria expressão (ainda que apontando para a lua – um objectivo belo mas inalcançável),"
+> "Como podemos imaginar a urina como Bruegel o terá feito, como algo da essência de um indivíduo, da sua própria expressão (ainda que apontando para a lua – um objetivo belo mas inalcançável),"
 
 ### Trecho 600 — A aqua permanens
 
@@ -7491,7 +7491,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "No verso da medalha está a vertigem, desincorporação ou inflação."
 
-### Trecho 606 — Ascender e descer, na direcção da integridade
+### Trecho 606 — Ascender e descer, na direção da integridade
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ASCENSÃO (p. 430)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
@@ -7575,7 +7575,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** Queda, Adão e Eva, serpente, consciência, Jung; acervo: Ticiano, A Queda do Homem (1550); Peter Paul Rubens, A Queda dos Condenados (1621)
 - **Citação completa:**
 
-> "«Há uma profunda doutrina na lenda da Queda; é a expressão de um ténue pressentimento de que a emancipação da consciência do ego foi um feito de Lúcifer», observou Jung."
+> "«Há uma profunda doutrina na lenda da Queda; é a expressão de um tênue pressentimento de que a emancipação da consciência do ego foi um feito de Lúcifer», observou Jung."
 
 ### Trecho 613 — Apenas pelo prazer de brincar
 
@@ -7585,7 +7585,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** brincadeira, jogo, animais, infância; acervo: Pieter Bruegel, Children's Games (1560)
-- **Imagens do livro:** 1. Keren Su, Macacos da Neve a Fazer Bolas de Neve, fotografia, 2003, Nagano, Japão [fora do acervo]; 2. Corredores gregos a competir, ânfora-prémio dos jogos panatenaicos, ca. 530 a. C. [fora do acervo]
+- **Imagens do livro:** 1. Keren Su, Macacos da Neve a Fazer Bolas de Neve, fotografia, 2003, Nagano, Japão [fora do acervo]; 2. Corredores gregos a competir, ânfora-prêmio dos jogos panatenaicos, ca. 530 a. C. [fora do acervo]
 - **Citação completa:**
 
 > "Brincar é na realidade uma maneira fundamental através da qual duas pessoas ou animais se podem conhecer."
@@ -7606,10 +7606,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BRINCAR (p. 436)
 - **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
-- **Âncora editorial (Ateliê Psi):** A atitude lúdica como ferramenta do opus e da imaginação activa de Jung.
+- **Âncora editorial (Ateliê Psi):** A atitude lúdica como ferramenta do opus e da imaginação ativa de Jung.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** alquimia, ludus puerorum, imaginação activa, Jung; acervo: Francisco de Goya, Boys playing soldiers (1778)
+- **Cruzamentos:** alquimia, ludus puerorum, imaginação ativa, Jung; acervo: Francisco de Goya, Boys playing soldiers (1778)
 - **Citação completa:**
 
 > "A alquimia descreveu uma parte do opus como «brincadeira de criança» não obstante a natureza árdua do trabalho de auto-compreensão,"
@@ -7625,13 +7625,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Jovens indianas a nadar num lago de lótus, com a ajuda de cântaros herméticos, aguarela sobre papel, ca. 1790, Índia [fora do acervo]
 - **Citação completa:**
 
-> "O acto de nadar faz-nos regressar às nossas origens primordiais na água."
+> "O ato de nadar faz-nos regressar às nossas origens primordiais na água."
 
 ### Trecho 617 — O ego auto-navega
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NADAR (p. 438)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
-- **Âncora editorial (Ateliê Psi):** O nadador e as correntes afectivas: a atitude do ego nas águas da mente.
+- **Âncora editorial (Ateliê Psi):** O nadador e as correntes afetivas: a atitude do ego nas águas da mente.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** ego, correntes, marés, pânico, solutio
@@ -7646,7 +7646,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Nadar e voar nos sonhos; o sentimento oceânico e o banho rejuvenescedor.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** sentimento oceânico, baptismo, banho, voo; acervo: Paul Cézanne, Os Banhistas (1906)
+- **Cruzamentos:** sentimento oceânico, batismo, banho, voo; acervo: Paul Cézanne, Os Banhistas (1906)
 - **Citação completa:**
 
 > "Para os humanos, nadar é possivelmente a coisa mais próxima da liberdade de voar, evocando o meio da imaginação fluida e aérea."
@@ -7659,10 +7659,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** bicicleta, progressão, ego, autonomia, sonho
-- **Imagens do livro:** Georg Oddner, Em Direcção à Luz, fotografia, 1999, Suécia [fora do acervo]
+- **Imagens do livro:** Georg Oddner, Em Direção à Luz, fotografia, 1999, Suécia [fora do acervo]
 - **Citação completa:**
 
-> "Em particular, a bicicleta evoca simbolicamente um veículo de energia psíquica e progressão (a bicicleta não anda para trás) que é pessoal e não colectiva,"
+> "Em particular, a bicicleta evoca simbolicamente um veículo de energia psíquica e progressão (a bicicleta não anda para trás) que é pessoal e não coletiva,"
 
 ### Trecho 620 — Um feito de equilíbrio
 
@@ -7688,7 +7688,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "A bicicleta sempre significou independência e liberdade na orientação do curso diário de uma pessoa e o desvio das suas aventuras ocasionais."
 
-### Trecho 622 — Projectados aspectos essenciais de identidade
+### Trecho 622 — Projetados aspectos essenciais de identidade
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARRO (p. 442)
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
@@ -7699,7 +7699,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. John Brack, O Carro, óleo sobre tela, 1955 [fora do acervo]; 2. Andy Warhol, Doze Cadillacs, serigrafia, 1962 [fora do acervo]
 - **Citação completa:**
 
-> "No carro estão projectados aspectos essenciais de identidade, ou da personalidade."
+> "No carro estão projetados aspectos essenciais de identidade, ou da personalidade."
 
 ### Trecho 623 — Quem está ao volante?
 
@@ -7708,10 +7708,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Jung e o carro nos sonhos: quem conduz revela a força que dirige a consciência.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** sonho, condutor, volante, Jung, direcção
+- **Cruzamentos:** sonho, condutor, volante, Jung, direção
 - **Citação completa:**
 
-> "Quem está ao volante, se não for o sonhador, poderá revelar algo sobre a força condutora na mente que actua para ajudar ou subverter a realização da consciência."
+> "Quem está ao volante, se não for o sonhador, poderá revelar algo sobre a força condutora na mente que atua para ajudar ou subverter a realização da consciência."
 
 ### Trecho 624 — Nada tem sucesso como o excesso
 
@@ -7727,20 +7727,20 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 ### Trecho 625 — Um grande dragão que cospe fogo
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COMBOIO (p. 444)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TREM (p. 444)
 - **Classificação Taxonômica:** 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
-- **Âncora editorial (Ateliê Psi):** O comboio como animal mítico: touro, cobra, dragão.
+- **Âncora editorial (Ateliê Psi):** O trem como animal mítico: touro, cobra, dragão.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** comboio, dragão, touro, cobra, locomotiva; acervo: William Turner, Chuva, Vapor e Velocidade (1844)
-- **Imagens do livro:** Claude Monet, Comboio na Neve, óleo sobre tela, 1875, França = no acervo: Claude Monet, Train in the Snow (1875)
+- **Cruzamentos:** trem, dragão, touro, cobra, locomotiva; acervo: William Turner, Chuva, Vapor e Velocidade (1844)
+- **Imagens do livro:** Claude Monet, Trem na Neve, óleo sobre tela, 1875, França = no acervo: Claude Monet, Train in the Snow (1875)
 - **Citação completa:**
 
-> "O comboio sempre pareceu parte animal, um touro enraivecido, uma cobra sibilante, um grande dragão que cospe fogo,"
+> "O trem sempre pareceu parte animal, um touro enraivecido, uma cobra sibilante, um grande dragão que cospe fogo,"
 
 ### Trecho 626 — O agora e o eterno
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COMBOIO (p. 444)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TREM (p. 444)
 - **Classificação Taxonômica:** 6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal
 - **Âncora editorial (Ateliê Psi):** As carruagens em movimento como imagem da vida que avança por panoramas mutáveis.
 - **Uso:** legenda
@@ -7750,17 +7750,17 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "sugeriram o movimento da vida que combina simultaneamente o agora e o eterno."
 
-### Trecho 627 — Perder o comboio
+### Trecho 627 — Perder o trem
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COMBOIO (p. 444)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TREM (p. 444)
 - **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
-- **Âncora editorial (Ateliê Psi):** Freud e o sonho de perder o comboio como disfarce do medo de morrer.
+- **Âncora editorial (Ateliê Psi):** Freud e o sonho de perder o trem como disfarce do medo de morrer.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** Freud, destino, morte, horário, atraso
 - **Citação completa:**
 
-> "No entanto, para muitos o comboio é um veículo de mistério e magia que, se formos receptivos, nos poderá levar a qualquer lado."
+> "No entanto, para muitos o trem é um veículo de mistério e magia que, se formos receptivos, nos poderá levar a qualquer lado."
 
 ### Trecho 628 — Por baixo da terra
 
@@ -7775,29 +7775,29 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "O metropolitano circula por baixo da terra e a imaginação interpreta-o frequentemente como o submundo."
 
-### Trecho 629 — Fundindo a individualidade com o corpo colectivo
+### Trecho 629 — Fundindo a individualidade com o corpo coletivo
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete METROPOLITANO (p. 446)
 - **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
-- **Âncora editorial (Ateliê Psi):** O torniquete e a massa: o indivíduo engolido pelo colectivo.
+- **Âncora editorial (Ateliê Psi):** O torniquete e a massa: o indivíduo engolido pelo coletivo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** massa, anonimato, colectivo, torniquete
+- **Cruzamentos:** massa, anonimato, coletivo, torniquete
 - **Citação completa:**
 
-> "O torniquete permite-nos apenas entrar um a um, fundindo a nossa individualidade com o corpo colectivo."
+> "O torniquete permite-nos apenas entrar um a um, fundindo a nossa individualidade com o corpo coletivo."
 
 ### Trecho 630 — As energias dinâmicas subterrâneas
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete METROPOLITANO (p. 446)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
-- **Âncora editorial (Ateliê Psi):** Metropolitano e psicologia profunda como fenómenos paralelos do século XX.
+- **Âncora editorial (Ateliê Psi):** Metropolitano e psicologia profunda como fenômenos paralelos do século XX.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** inconsciente, sonhos, século XX, profundidade
 - **Citação completa:**
 
-> "A construção de metropolitanos correspondeu a outro fenómeno do século xx, o fascínio pelas energias dinâmicas subterrâneas da mente para alcançar o significado dos sonhos, das motivações, das paixões e dos poderes."
+> "A construção de metropolitanos correspondeu a outro fenômeno do século xx, o fascínio pelas energias dinâmicas subterrâneas da mente para alcançar o significado dos sonhos, das motivações, das paixões e dos poderes."
 
 ### Trecho 631 — O self criativo que sobrevive
 
@@ -7844,7 +7844,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** barco, vaso, útero, berço, arca, grande feminino, Neumann; acervo: John Everett Millais, The Return of the Dove to the Ark (1851)
-- **Imagens do livro:** 1. Barca do sol com o Olho de Udjat, O Livro dos Mortos de Hor, papiro, ca. 300 a. C., Egipto [fora do acervo]; 2. Barco salva-vidas com passageiros do Titanic, fotografia, 1912 [fora do acervo]; 3. Navio Gokstad, navio viquingue, ca. séc. IX d. C., Noruega [fora do acervo]
+- **Imagens do livro:** 1. Barca do sol com o Olho de Udjat, O Livro dos Mortos de Hor, papiro, ca. 300 a. C., Egito [fora do acervo]; 2. Barco salva-vidas com passageiros do Titanic, fotografia, 1912 [fora do acervo]; 3. Navio Gokstad, navio viquingue, ca. séc. IX d. C., Noruega [fora do acervo]
 - **Citação completa:**
 
 > "O barco evoca imediatamente uma passagem e o vaso contentor que nos transporta sobre as profundezas aquosas."
@@ -7853,13 +7853,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARCO (p. 450)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
-- **Âncora editorial (Ateliê Psi):** A viagem nocturna da barca solar egípcia rumo ao renascimento.
+- **Âncora editorial (Ateliê Psi):** A viagem noturna da barca solar egípcia rumo ao renascimento.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** barca solar, Ré, viagem nocturna, renascimento, lua crescente
+- **Cruzamentos:** barca solar, Ré, viagem noturna, renascimento, lua crescente
 - **Citação completa:**
 
-> "Os antigos egípcios retratavam o sol sendo transportado todas as noites num barco à vela sobre o abissal oceano da escuridão em direcção ao nascer do sol e ao renascimento,"
+> "Os antigos egípcios retratavam o sol sendo transportado todas as noites num barco à vela sobre o abissal oceano da escuridão em direção ao nascer do sol e ao renascimento,"
 
 ### Trecho 636 — O barco personifica a viagem da vida
 
@@ -7902,7 +7902,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete NAUFRÁGIO (p. 452)
 - **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
-- **Âncora editorial (Ateliê Psi):** O navio como útero protector; o naufrágio como traição materna.
+- **Âncora editorial (Ateliê Psi):** O navio como útero protetor; o naufrágio como traição materna.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** útero, túmulo, mãe, carrancas de proa; acervo: Eugène Delacroix, Shipwreck on the Coast (1862)
@@ -7921,16 +7921,16 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Dorothea Lange, The Road West, fotografia, 1938, EUA [fora do acervo]; 2. Georgia O'Keeffe, Estrada de Inverno I, óleo sobre tela, 1963, EUA [fora do acervo]; 3. Uma Procissão de Maeda, Daimio de Kaga Atravessando uma Passagem da Montanha, tinta sobre papel, período Edo, Japão [fora do acervo]
 - **Citação completa:**
 
-> "«Segue-me!» diz a estrada à nossa frente, e nós assim fazemos, confiantes que outros já percorreram aquele trajecto anteriormente."
+> "«Segue-me!» diz a estrada à nossa frente, e nós assim fazemos, confiantes que outros já percorreram aquele trajeto anteriormente."
 
 ### Trecho 641 — Há um caminho a seguir
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CAMINHO / ESTRADA (p. 454)
 - **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
-- **Âncora editorial (Ateliê Psi):** O caminho no sonho do perdido: sugestão de direcção e sentido.
+- **Âncora editorial (Ateliê Psi):** O caminho no sonho do perdido: sugestão de direção e sentido.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** Tao, Caminho Óctuplo, direcção, sentido, sonho
+- **Cruzamentos:** Tao, Caminho Óctuplo, direção, sentido, sonho
 - **Citação completa:**
 
 > "Perante o caos e a sensação de que os acontecimentos da vida são aleatórios, ele oferece algo linear, uma sugestão de significado."
@@ -7942,10 +7942,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Escolher o próprio caminho: individuação e o risco do orgulho.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** individuação, herói, génio, profeta, orgulho; acervo: Paul Cézanne, Turning Road at Montgeroult (1898)
+- **Cruzamentos:** individuação, herói, gênio, profeta, orgulho; acervo: Paul Cézanne, Turning Road at Montgeroult (1898)
 - **Citação completa:**
 
-> "Avançar para o desconhecido, onde não há caminho, é a tarefa do herói, do génio, do profeta,"
+> "Avançar para o desconhecido, onde não há caminho, é a tarefa do herói, do gênio, do profeta,"
 
 
 ## Bloco 27 — (Fundamentos do Trabalho e da Sociedade (1.ª parte): TECER/FIAR a GUERRA/GUERREIRO | Livro pp. pp. 456-473)
@@ -8068,13 +8068,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CAÇAR (p. 462)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** O caçado em nós: factores psíquicos compulsivos.
+- **Âncora editorial (Ateliê Psi):** O caçado em nós: fatores psíquicos compulsivos.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** compulsão, sombra, caçador e caçado; acervo: Pieter Bruegel, Caçadores na Neve (1565)
 - **Citação completa:**
 
-> "A unidade escondida entre caçador e caçado sugere a nossa vulnerabilidade aos factores psíquicos"
+> "A unidade escondida entre caçador e caçado sugere a nossa vulnerabilidade aos fatores psíquicos"
 
 ### Trecho 653 — Robusta semeação
 
@@ -8099,7 +8099,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** grão de trigo, João 12:24, alquimia, parte morta, opus; acervo: Pieter Bruegel, Paisagem com a Parábola do Semeador (1557)
 - **Citação completa:**
 
-> "Paradoxalmente, uma vez que a semente incuba invisivelmente na terra escura, tem, desde tempos antigos, captado a projecção do fruto «morto» que renasce"
+> "Paradoxalmente, uma vez que a semente incuba invisivelmente na terra escura, tem, desde tempos antigos, captado a projeção do fruto «morto» que renasce"
 
 ### Trecho 655 — Uma segunda libertação
 
@@ -8158,7 +8158,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** barro, vaso, potes mãe, grande deusa, Neumann
-- **Imagens do livro:** 1. Oleira hopi com os seus materiais e potes, fotografia [fora do acervo]; 2. Khnum, o deus oleiro com cabeça de carneiro, e Hator, desenho de relevo mural, Templo de Amen, Mut e Khonsu, Tebas, XVIII dinastia, Egipto [fora do acervo]
+- **Imagens do livro:** 1. Oleira hopi com os seus materiais e potes, fotografia [fora do acervo]; 2. Khnum, o deus oleiro com cabeça de carneiro, e Hator, desenho de relevo mural, Templo de Amen, Mut e Khonsu, Tebas, XVIII dinastia, Egito [fora do acervo]
 - **Citação completa:**
 
 > "os vasos de barro dos primeiros oleiros eram representações e atributos dela como útero cósmico"
@@ -8182,7 +8182,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O oleiro alquímico une os opostos no forno interior.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** alquimia, Michael Maier, forno, opostos, calor afectivo
+- **Cruzamentos:** alquimia, Michael Maier, forno, opostos, calor afetivo
 - **Citação completa:**
 
 > "«Que o trabalho do oleiro, que consiste em molhado e seco, te ensine», instruiu Maier."
@@ -8194,11 +8194,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Rei e rainha como o que é soberano na psique e na sociedade.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** coroa, ceptro, orbe, mana, dominante; acervo: Jean-Auguste-Dominique Ingres, Retrato de Caroline Murat, Rainha de Nápoles (1814)
-- **Imagens do livro:** 1. O faraó Menkauré e a sua rainha, escultura de pedra, Egipto [fora do acervo]; 2. Rama e Sita no trono com Lakshman e Hanuman, pintura sobre papel, Índia [fora do acervo]; 3. Casamento alquímico do rei e da rainha, gravura de madeira, Rosarium philosophorum, 1550, Alemanha [fora do acervo]; = no acervo (tema): Edward Burne-Jones, O rei Cophetua e a pedinte (1884)
+- **Cruzamentos:** coroa, cetro, orbe, mana, dominante; acervo: Jean-Auguste-Dominique Ingres, Retrato de Caroline Murat, Rainha de Nápoles (1814)
+- **Imagens do livro:** 1. O faraó Menkauré e a sua rainha, escultura de pedra, Egito [fora do acervo]; 2. Rama e Sita no trono com Lakshman e Hanuman, pintura sobre papel, Índia [fora do acervo]; 3. Casamento alquímico do rei e da rainha, gravura de madeira, Rosarium philosophorum, 1550, Alemanha [fora do acervo]; = no acervo (tema): Edward Burne-Jones, O rei Cophetua e a pedinte (1884)
 - **Citação completa:**
 
-> "Eles reflectem o que é soberano no seio da mente de um indivíduo ou de uma sociedade"
+> "Eles refletem o que é soberano no seio da mente de um indivíduo ou de uma sociedade"
 
 ### Trecho 663 — Morte do rei velho
 
@@ -8232,7 +8232,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** Heraclito, opostos, mudança, Ares; acervo: Peter Paul Rubens, As consequências da guerra (1637)
-- **Imagens do livro:** 1. Soldado australiano numa cortina de fumo, Batalha de El Alamein, Segunda Guerra Mundial, fotografia [fora do acervo]; 2. Modelo de soldados do túmulo de Mesehty, madeira pintada, XI dinastia, Egipto [fora do acervo]; 3. A deusa Durga com armas emergindo da cabeça, bronze, ca. séc. II a. C., Índia [fora do acervo]; = no acervo (tema): Peter Paul Rubens, As consequências da guerra (1637)
+- **Imagens do livro:** 1. Soldado australiano numa cortina de fumo, Batalha de El Alamein, Segunda Guerra Mundial, fotografia [fora do acervo]; 2. Modelo de soldados do túmulo de Mesehty, madeira pintada, XI dinastia, Egito [fora do acervo]; 3. A deusa Durga com armas emergindo da cabeça, bronze, ca. séc. II a. C., Índia [fora do acervo]; = no acervo (tema): Peter Paul Rubens, As consequências da guerra (1637)
 - **Citação completa:**
 
 > "Quando o filósofo da antiga Grécia Heraclito escreveu que «a guerra é o pai de tudo e o rei de tudo»"
@@ -8247,7 +8247,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** Ares, Afrodite, Fobos, Deimos; acervo: Peter Paul Rubens, Minerva Protects Pax from Mars (1700)
 - **Citação completa:**
 
-> "Os seus filhos Fobos (Medo) e Deimos (Pânico) reflectem as terríveis emoções na mente de um guerreiro"
+> "Os seus filhos Fobos (Medo) e Deimos (Pânico) refletem as terríveis emoções na mente de um guerreiro"
 
 ### Trecho 667 — Território psíquico ocupado
 
@@ -8296,7 +8296,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PROSTITUTA (p. 474)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** A figura como factor psíquico de limiar, fora dos papéis domésticos.
+- **Âncora editorial (Ateliê Psi):** A figura como fator psíquico de limiar, fora dos papéis domésticos.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** limiar, sombra, desejo, candeeiro da rua, janela; acervo: Georges de La Tour, Magdalene with the Smoking Flame (1642)
@@ -8345,11 +8345,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ALEIJADO (p. 478)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** Hefesto e o ferreiro coxo como poder ctónico.
+- **Âncora editorial (Ateliê Psi):** Hefesto e o ferreiro coxo como poder ctônico.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** Hefesto, cabiros, ferido curador, Quasimodo, Ahab; acervo: Diego Velázquez, Apollo in the Forge of Vulcan (1630)
-- **Imagens do livro:** 1. Hefesto, hídria de Caere com figuras negras, grego jónico, ca. 525 a. C. [fora do acervo]; 2. Pieter Bruegel, o Velho, cinco aleijados leprosos, 1568 = no acervo: Pieter Bruegel, The Beggars (1568)
+- **Imagens do livro:** 1. Hefesto, hídria de Caere com figuras negras, grego jônico, ca. 525 a. C. [fora do acervo]; 2. Pieter Bruegel, o Velho, cinco aleijados leprosos, 1568 = no acervo: Pieter Bruegel, The Beggars (1568)
 - **Citação completa:**
 
 > "A literatura retrata o aleijado como irrevogavelmente ferido e também como um ferido curandeiro."
@@ -8370,14 +8370,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LADRÃO/GATUNO (p. 480)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** Os ladrões como forças autónomas que invadem a ilusão de segurança.
+- **Âncora editorial (Ateliê Psi):** Os ladrões como forças autônomas que invadem a ilusão de segurança.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** Tempo, Doença, Morte, Eros como ladrões; acervo: Rembrandt, Cristo crucificado entre os dois ladrões: as três cruzes (1653)
 - **Imagens do livro:** 1. Georges de La Tour, A Adivinha, ca. 1625 = no acervo: Georges de La Tour, A advinha (1630); 2. Ladrões em fuga com máscaras de esqui, fotografia [fora do acervo]
 - **Citação completa:**
 
-> "Eles personificam as forças autónomas perturbadoras que «forçam e entram» quando nos imaginamos seguros."
+> "Eles personificam as forças autônomas perturbadoras que «forçam e entram» quando nos imaginamos seguros."
 
 ### Trecho 677 — O ladrão sagrado
 
@@ -8435,7 +8435,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A bisbilhotice não é domínio exclusivo das mulheres: desmonte de um estereótipo.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** rumor, notícia, destino, jornalismo, projecção
+- **Cruzamentos:** rumor, notícia, destino, jornalismo, projeção
 - **Citação completa:**
 
 > "Certamente que a bisbilhotice não é do domínio exclusivo das mulheres:"
@@ -8447,7 +8447,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O órfão entre o abandono e a auto-suficiência.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** órfão, abandono, Moisés, Rómulo e Remo, Cinderela; acervo: Eugène Delacroix, Menina Órfã no Cemitério (1824)
+- **Cruzamentos:** órfão, abandono, Moisés, Rômulo e Remo, Cinderela; acervo: Eugène Delacroix, Menina Órfã no Cemitério (1824)
 - **Imagens do livro:** Estatueta egípcia que representa pesar, encontrada num túmulo antigo [fora do acervo]
 - **Citação completa:**
 
@@ -8485,7 +8485,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** legenda de imagem
 - **Cruzamentos:** estranho, limiar, porta, Signorelli, hospitalidade
-- **Imagens do livro:** 1. Luca Signorelli, O Nascimento de São João Baptista, pormenor, óleo sobre painel [fora do acervo]; 2. Betsy Imershein, fotografia sobre O Estranho de Camus, 1993 [fora do acervo]; 3. Michal Rovner, Fronteira #8, tinta sobre tela, 1997-8 [fora do acervo]
+- **Imagens do livro:** 1. Luca Signorelli, O Nascimento de São João Batista, pormenor, óleo sobre painel [fora do acervo]; 2. Betsy Imershein, fotografia sobre O Estranho de Camus, 1993 [fora do acervo]; 3. Michal Rovner, Fronteira #8, tinta sobre tela, 1997-8 [fora do acervo]
 - **Citação completa:**
 
 > "Quando o estranho surge à porta na pintura de Signorelli nós somos chamados a perguntar: «Quem entra? Amigo ou inimigo?»"
@@ -8494,28 +8494,28 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRANHO (p. 486)
 - **Classificação Taxonômica:** 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
-- **Âncora editorial (Ateliê Psi):** Filémon e Baucis e a hospitalidade que salva.
+- **Âncora editorial (Ateliê Psi):** Filêmon e Baucis e a hospitalidade que salva.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** Filémon e Baucis, Júpiter, Mercúrio, Abraão, anjo; acervo: Peter Paul Rubens, Landscape with Philemon and Baucis (1620)
+- **Cruzamentos:** Filêmon e Baucis, Júpiter, Mercúrio, Abraão, anjo; acervo: Peter Paul Rubens, Landscape with Philemon and Baucis (1620)
 - **Citação completa:**
 
-> "Nas Metamorfoses de Ovídio, Filémon e Baucis oferecem hospitalidade a Júpiter e Mercúrio disfarçados de estranhos, e são assim salvos da destruição."
+> "Nas Metamorfoses de Ovídio, Filêmon e Baucis oferecem hospitalidade a Júpiter e Mercúrio disfarçados de estranhos, e são assim salvos da destruição."
 
 ### Trecho 687 — O outro desconhecido
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRANHO (p. 486)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** O estranho dos sonhos como figura da sombra e ecrã das projecções.
+- **Âncora editorial (Ateliê Psi):** O estranho dos sonhos como figura da sombra e ecrã das projeções.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** sombra, projecção, imaginação activa, Otto, sagrado
+- **Cruzamentos:** sombra, projeção, imaginação ativa, Otto, sagrado
 - **Citação completa:**
 
 > "Nos sonhos, o estranho faz a sua aparição como uma figura sombria, um «outro desconhecido» que atravessa as fronteiras do inconsciente para o consciente."
 
 
-## Bloco 18 — (Ferramentas e outros objectos: ESPADA a TELEFONE | Livro pp. 492–555)
+## Bloco 18 — (Ferramentas e outros objetos: ESPADA a TELEFONE | Livro pp. 492–555)
 
 - Total do Bloco 18: 79 trechos (71 legenda / 8 base) — Trechos 688–766
 - Total acumulado (O Livro dos Símbolos): 766 trechos
@@ -8524,7 +8524,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESPADA (p. 492)
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
-- **Âncora editorial (Ateliê Psi):** A espada nomeada e enterrada com o dono: o objecto como extensão da personalidade.
+- **Âncora editorial (Ateliê Psi):** A espada nomeada e enterrada com o dono: o objeto como extensão da personalidade.
 - **Uso:** legenda
 - **Tipo:** mito
 - **Cruzamentos:** espada, Excalibur, Dama do Lago, realeza; acervo: Nicolas Poussin, Teseu encontra a espada de seu pai (1638)
@@ -8543,7 +8543,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** espada, logos, discriminação, ovo cósmico, quatro elementos, alquimia
 - **Citação completa:**
 
-> "A alquimia retratou a espada como o instrumento da descriminação que corta o logos, dividindo o ovo original nos quatro elementos – um acto cosmogónico"
+> "A alquimia retratou a espada como o instrumento da descriminação que corta o logos, dividindo o ovo original nos quatro elementos – um ato cosmogônico"
 
 ### Trecho 690 — Mente e corpo, determinado, resoluto
 
@@ -8654,7 +8654,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** martelo, bigorna, Hefesto, forja, transmutação, criação artística
 - **Citação completa:**
 
-> "O martelo pode significar um mero facto que «não pára de martelar a cabeça» ou uma coisa intencionalmente «feita a martelo», não apenas de construção física, mas de edificação mental, de processo adequado e forma artística."
+> "O martelo pode significar um mero fato que «não pára de martelar a cabeça» ou uma coisa intencionalmente «feita a martelo», não apenas de construção física, mas de edificação mental, de processo adequado e forma artística."
 
 ### Trecho 699 — Quem lavrará o meu alto campo?
 
@@ -8664,7 +8664,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** poesia
 - **Cruzamentos:** arado, Inanna, Dumuzi, hierosgamos, fertilidade
-- **Imagens do livro:** 1. Gravura sueca que representa a lavra, petróglifo da Idade do Bronze [fora do acervo]; 2. Sennedjem a lavrar os campos de Iaru, pintura do túmulo de Sennedjem, XIX dinastia, Egipto [fora do acervo]
+- **Imagens do livro:** 1. Gravura sueca que representa a lavra, petróglifo da Idade do Bronze [fora do acervo]; 2. Sennedjem a lavrar os campos de Iaru, pintura do túmulo de Sennedjem, XIX dinastia, Egito [fora do acervo]
 - **Citação completa:**
 
 > "A deusa Inanna pergunta, «Quem lavrará o meu alto campo? / / Quem lavrará o meu chão molhado?»"
@@ -8753,7 +8753,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** calendário, lua, sol, estações, ciclos naturais
 - **Citação completa:**
 
-> "Os calendários da maioria das sociedades pré-modernas reflectem os ritmos de um cosmo simbólico sentido interiormente,"
+> "Os calendários da maioria das sociedades pré-modernas refletem os ritmos de um cosmo simbólico sentido interiormente,"
 
 ### Trecho 707 — Um eixo central
 
@@ -8767,15 +8767,15 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "permitindo que a pessoa consiga perceber a vida individual em relação às constelações sempre recorrentes do processo em torno de um eixo central."
 
-### Trecho 708 — O arquitecto divino do cosmo
+### Trecho 708 — O arquiteto divino do cosmo
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COMPASSO (p. 510)
 - **Classificação Taxonômica:** 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
-- **Âncora editorial (Ateliê Psi):** Deus geómetra e Urizen de Blake: o compasso como razão criadora e restritiva.
+- **Âncora editorial (Ateliê Psi):** Deus geômetra e Urizen de Blake: o compasso como razão criadora e restritiva.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** compasso, arquitecto divino, Urizen, Blake, geometria sagrada; acervo: William Blake, O ancião de dias (1794)
-- **Imagens do livro:** Deus como arquitecto do universo, Bible moralisée, ca. 1250, França [fora do acervo]; = no acervo: William Blake, O ancião de dias (1794)
+- **Cruzamentos:** compasso, arquiteto divino, Urizen, Blake, geometria sagrada; acervo: William Blake, O ancião de dias (1794)
+- **Imagens do livro:** Deus como arquiteto do universo, Bible moralisée, ca. 1250, França [fora do acervo]; = no acervo: William Blake, O ancião de dias (1794)
 - **Citação completa:**
 
 > "A famosa imagem de Urizen de William Blake, o demiurgo legislador que manuseia um compasso, expressa através do instrumento a extrema racionalidade que pode restringir os nossos horizontes imaginativos (Bloom)."
@@ -8784,7 +8784,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COMPASSO (p. 510)
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
-- **Âncora editorial (Ateliê Psi):** Traçar o círculo como acto primordial de criação.
+- **Âncora editorial (Ateliê Psi):** Traçar o círculo como ato primordial de criação.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** compasso, círculo, ponto central, criação, Big Bang
@@ -8812,7 +8812,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** balança, psychostasis, arcanjo Miguel, juízo final, Maet; acervo: Johannes Vermeer, Mulher Segurando uma Balança (1665)
-- **Imagens do livro:** 1. Pesagem das almas no Juízo Final, retábulo espanhol, ca. século XIII [fora do acervo]; 2. A balança da Justiça na constelação de Libra, manuscrito italiano, século XIII [fora do acervo]; 3. Pesagem do Coração, papiro, ca. 1050 a. C., Egipto [fora do acervo]; = no acervo: Johannes Vermeer, Mulher Segurando uma Balança (1665)
+- **Imagens do livro:** 1. Pesagem das almas no Juízo Final, retábulo espanhol, ca. século XIII [fora do acervo]; 2. A balança da Justiça na constelação de Libra, manuscrito italiano, século XIII [fora do acervo]; 3. Pesagem do Coração, papiro, ca. 1050 a. C., Egito [fora do acervo]; = no acervo: Johannes Vermeer, Mulher Segurando uma Balança (1665)
 - **Citação completa:**
 
 > "A mítica psychostasis, ou a pesagem das almas na vida depois da morte, é um motivo que ocorre em muitas das primeiras culturas,"
@@ -8824,10 +8824,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O rito egípcio da pesagem do coração diante de Maet.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** balança, coração, pena de Maet, Ammit, Egipto
+- **Cruzamentos:** balança, coração, pena de Maet, Ammit, Egito
 - **Citação completa:**
 
-> "Imagens do antigo Egipto retratam o rito da pesagem do coração contra a pena de Maet,"
+> "Imagens do antigo Egito retratam o rito da pesagem do coração contra a pena de Maet,"
 
 ### Trecho 713 — Enantiodromia
 
@@ -8923,7 +8923,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** rede, captura, Hefesto, Afrodite, Ares; acervo: Henri Matisse, Boy with Butterfly Net (1907)
-- **Imagens do livro:** 1. Jesus com pescadores no Lago de Tiberíades, óleo sobre painel de Duccio [fora do acervo]; 2. Vinheta de papiro do Livro dos Mortos de Nestanebtasheru, Egipto [fora do acervo]; 3. Maya dentro do círculo do Tempo, desenho do bramanismo indiano [fora do acervo]
+- **Imagens do livro:** 1. Jesus com pescadores no Lago de Tiberíades, óleo sobre painel de Duccio [fora do acervo]; 2. Vinheta de papiro do Livro dos Mortos de Nestanebtasheru, Egito [fora do acervo]; 3. Maya dentro do círculo do Tempo, desenho do bramanismo indiano [fora do acervo]
 - **Citação completa:**
 
 > "Como pode algo tão delicado ser tão forte?"
@@ -8994,7 +8994,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BOLSA (p. 522)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
-- **Âncora editorial (Ateliê Psi):** Juliano de Norwich e a bolsa do corpo: o sagrado no mais quotidiano.
+- **Âncora editorial (Ateliê Psi):** Juliano de Norwich e a bolsa do corpo: o sagrado no mais cotidiano.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** bolsa, corpo, Juliano de Norwich, mística
@@ -9142,11 +9142,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ELMO (p. 532)
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
-- **Âncora editorial (Ateliê Psi):** O elmo como persona protectora e portadora de poderes atribuídos.
+- **Âncora editorial (Ateliê Psi):** O elmo como persona protetora e portadora de poderes atribuídos.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** elmo, persona, armadura, Freyja, samurai; acervo: Leonardo da Vinci, Warrior with Helmet and Breastplate in Profile (1500)
-- **Imagens do livro:** O rei esparta Leónidas, mármore, 490–80 a. C., Grécia [fora do acervo]; = no acervo: Leonardo da Vinci, Warrior with Helmet and Breastplate in Profile (1500)
+- **Imagens do livro:** O rei esparta Leônidas, mármore, 490–80 a. C., Grécia [fora do acervo]; = no acervo: Leonardo da Vinci, Warrior with Helmet and Breastplate in Profile (1500)
 - **Citação completa:**
 
 > "O seu nome deriva da raiz etimológica que significa esconder ou cobrir."
@@ -9171,7 +9171,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** chapéu, Magritte, persona, papel social; acervo: Johannes Vermeer, Moça com chapéu vermelho (1669)
-- **Imagens do livro:** 1. Le bouchon d'épouvante, de René Magritte, 1966 [fora do acervo]; 2. Homem do povo adis com toucado emplumado [fora do acervo]; 3. Rapariga com um Chapéu Vermelho, de Jan Vermeer = no acervo: Johannes Vermeer, Moça com chapéu vermelho (1669)
+- **Imagens do livro:** 1. Le bouchon d'épouvante, de René Magritte, 1966 [fora do acervo]; 2. Homem do povo adis com toucado emplumado [fora do acervo]; 3. Moça com um Chapéu Vermelho, de Jan Vermeer = no acervo: Johannes Vermeer, Moça com chapéu vermelho (1669)
 - **Citação completa:**
 
 > "Esta imagem sugere que algo da personalidade fica horrivelmente «fechado» sob as convenções sociais e papéis que são frequentemente representados pelo chapéu que usamos."
@@ -9180,13 +9180,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHAPÉU/TOUCADO (p. 534)
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
-- **Âncora editorial (Ateliê Psi):** O chapéu envolve a cabeça, sede da alma, e reflecte a personalidade.
+- **Âncora editorial (Ateliê Psi):** O chapéu envolve a cabeça, sede da alma, e reflete a personalidade.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** chapéu, cabeça, alma, coroa, mitra; acervo: Henri Matisse, Mulher com chapéu (1905)
 - **Citação completa:**
 
-> "O chapéu envolve a cabeça, reflectindo a personalidade que cobre, transmitindo também à personalidade algo da própria importância do chapéu (CW 12:53)."
+> "O chapéu envolve a cabeça, refletindo a personalidade que cobre, transmitindo também à personalidade algo da própria importância do chapéu (CW 12:53)."
 
 ### Trecho 742 — Fantasias de totalidade
 
@@ -9282,10 +9282,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** colar, contas, conchas, sepultura, magia; acervo: Johannes Vermeer, Mulher com colar de pérolas (1664)
-- **Imagens do livro:** 1. Oito contas de seios duplos, marfim de mamute, Dólni Vĕstonice [fora do acervo]; 2. Seti I e o colar menat de Hator, relevo, XIX dinastia, Egipto [fora do acervo]; = no acervo: Johannes Vermeer, Mulher com colar de pérolas (1664)
+- **Imagens do livro:** 1. Oito contas de seios duplos, marfim de mamute, Dólni Vĕstonice [fora do acervo]; 2. Seti I e o colar menat de Hator, relevo, XIX dinastia, Egito [fora do acervo]; = no acervo: Johannes Vermeer, Mulher com colar de pérolas (1664)
 - **Citação completa:**
 
-> "Qualquer coisa que cintila como se fosse «do outro mundo» tem para nós uma atracção especial."
+> "Qualquer coisa que cintila como se fosse «do outro mundo» tem para nós uma atração especial."
 
 ### Trecho 750 — O colar Brísingamen
 
@@ -9297,7 +9297,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** colar, Freyja, Brísingamen, anões, Hefesto, Afrodite
 - **Citação completa:**
 
-> "Estas histórias parecem personificar a união em todos os actos criativos entre a deusa enquanto fonte e a sua manifestação na realidade terrena através do artesão como seu companheiro."
+> "Estas histórias parecem personificar a união em todos os atos criativos entre a deusa enquanto fonte e a sua manifestação na realidade terrena através do artesão como seu companheiro."
 
 ### Trecho 751 — O colar menat de Hator
 
@@ -9347,7 +9347,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Mulher em Turmi, sul da Etiópia, mostra os anéis nos dedos, fotografia de Susan Liebold, 2005 [fora do acervo]
 - **Citação completa:**
 
-> "Num anel, a forma divina do círculo é tornada tangível, é trazida para o quotidiano."
+> "Num anel, a forma divina do círculo é tornada tangível, é trazida para o cotidiano."
 
 ### Trecho 755 — O elo de Prometeu
 
@@ -9386,7 +9386,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Emblemático ao mesmo tempo de mãe e idosa, o amplo avental do grande maternal pode, evidentemente, também sufocar ou unir."
 
-### Trecho 758 — O fogo ctónico gerador
+### Trecho 758 — O fogo ctônico gerador
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete AVENTAL (p. 548)
 - **Classificação Taxonômica:** 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
@@ -9396,7 +9396,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** avental, artesão, fogo, transformação, Jung na oficina
 - **Citação completa:**
 
-> "Os cozinheiros, padeiros, artistas e artesãos usam aventais para se protegerem dos materiais que usam, mas estes aventais transportam igualmente a evocação do «fogo» ctónico gerador"
+> "Os cozinheiros, padeiros, artistas e artesãos usam aventais para se protegerem dos materiais que usam, mas estes aventais transportam igualmente a evocação do «fogo» ctônico gerador"
 
 ### Trecho 759 — Carinho duradouro
 
@@ -9418,7 +9418,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** sapato, Hermes, sandálias aladas, botas de sete léguas, folclore
-- **Imagens do livro:** 1. Sandálias de ouro do túmulo de Tutankhamon, Egipto [fora do acervo]; 2. Vaso com a forma de uma bota alada, Ática, Grécia [fora do acervo]
+- **Imagens do livro:** 1. Sandálias de ouro do túmulo de Tutankhamon, Egito [fora do acervo]; 2. Vaso com a forma de uma bota alada, Ática, Grécia [fora do acervo]
 - **Citação completa:**
 
 > "No entanto, a imaginação permaneceu sobrenaturalmente móvel, calçando-se nas botas de sete léguas do folclore da Europa do norte, ou mais elegantemente, nas sandálias aladas de Hermes que viaja entre as dimensões visíveis e invisíveis."
@@ -9439,14 +9439,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GUARDA-CHUVA/GUARDA-SOL (p. 552)
 - **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
-- **Âncora editorial (Ateliê Psi):** O guarda-sol como axis mundi e protecção celeste do rei.
+- **Âncora editorial (Ateliê Psi):** O guarda-sol como axis mundi e proteção celeste do rei.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** guarda-sol, umbra, axis mundi, realeza, Buda
 - **Imagens do livro:** 1. Guarda-sol, bronze, dinastia Han ocidental, China [fora do acervo]; 2. Rua de Paris, Dia Chuvoso, de Gustave Caillebotte, 1877 [fora do acervo]; 3. Chuvada nas Margens do Rio Sumida, de Utagawa Kuniyoshi, ca. 1834 [fora do acervo]; = no acervo: Ernst Ludwig Kirchner, Girl under a Japanese umbrella (1909)
 - **Citação completa:**
 
-> "O guarda-sol sugere a cúpula curva do céu; uma alusão à protecção do céu ao rei."
+> "O guarda-sol sugere a cúpula curva do céu; uma alusão à proteção do céu ao rei."
 
 ### Trecho 763 — O guarda-chuva branco
 
@@ -9455,7 +9455,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Sitatapatra, a deusa que protege de todos os medos.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** guarda-sol, Sitatapatra, budismo Vajrayana, protecção espiritual
+- **Cruzamentos:** guarda-sol, Sitatapatra, budismo Vajrayana, proteção espiritual
 - **Citação completa:**
 
 > "no budismo Vajrayama é deificado como a deusa de mil braços Sitatapatra, «o guarda-chuva branco» que protege todos os seres de todos os medos (Beer, 176–7)."
@@ -9467,7 +9467,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O eixo entre o pessoal e o transpessoal, e as tempestades que o viram do avesso.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** guarda-chuva, tempestade, ego, protecção; acervo: Ernst Ludwig Kirchner, Girl under a Japanese umbrella (1909)
+- **Cruzamentos:** guarda-chuva, tempestade, ego, proteção; acervo: Ernst Ludwig Kirchner, Girl under a Japanese umbrella (1909)
 - **Citação completa:**
 
 > "No entanto, enquanto realidade exterior, há algumas tempestades que viram o guarda-chuva do avesso."
@@ -9588,7 +9588,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** Fechadura de porta configurada como mulher e ferrolho como marido, madeira, cultura bamana, Mali [fora do acervo]
 - **Citação completa:**
 
-> "A fechadura é também um símbolo venerável, activando um vasto campo em torno da sua função de manter dentro ou manter fora."
+> "A fechadura é também um símbolo venerável, ativando um vasto campo em torno da sua função de manter dentro ou manter fora."
 
 ### Trecho 774 — As defesas psíquicas como fechaduras
 
@@ -9600,13 +9600,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** fechadura, defesa, chave, intuição, contos de fadas, segredo
 - **Citação completa:**
 
-> "As defesas psíquicas podem actuar como fechaduras para conteúdos inconscientes"
+> "As defesas psíquicas podem atuar como fechaduras para conteúdos inconscientes"
 
 ### Trecho 775 — Um fecho que impõe fronteiras
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FECHADURA (p. 560)
 - **Classificação Taxonômica:** 1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares
-- **Âncora editorial (Ateliê Psi):** A figura bamana de marido e mulher: a união como fecho protector.
+- **Âncora editorial (Ateliê Psi):** A figura bamana de marido e mulher: a união como fecho protetor.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** fechadura, casal, união, fronteira, Bamana
@@ -9637,7 +9637,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** chave, sala fechada, Barba Azul, Pandora, segredo
 - **Citação completa:**
 
-> "Destrancadas, tais salas revelam tesouros, segredos, corpos desmembrados, demónios, prisioneiros"
+> "Destrancadas, tais salas revelam tesouros, segredos, corpos desmembrados, demônios, prisioneiros"
 
 ### Trecho 778 — A chave é mercurial
 
@@ -9705,19 +9705,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCADARIA (p. 566)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** A descida pelas escadas até à caverna: imagem fundadora do inconsciente colectivo.
+- **Âncora editorial (Ateliê Psi):** A descida pelas escadas até à caverna: imagem fundadora do inconsciente coletivo.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** escadaria, descida, caverna, Jung, inconsciente colectivo, catábase
+- **Cruzamentos:** escadaria, descida, caverna, Jung, inconsciente coletivo, catábase
 - **Citação completa:**
 
-> "Jung disse que o sonho o conduziu ao conceito do inconsciente colectivo."
+> "Jung disse que o sonho o conduziu ao conceito do inconsciente coletivo."
 
 ### Trecho 784 — Como em cima, assim em baixo
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCADARIA (p. 566)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** A escada alquímica: altos e baixos afectivos e a dissolução dos opostos.
+- **Âncora editorial (Ateliê Psi):** A escada alquímica: altos e baixos afetivos e a dissolução dos opostos.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** escada, alquimia, opus, calcinatio, solutio, coagulatio
@@ -9736,7 +9736,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Escadas de mão miniatura dogon, madeira, Mali [fora do acervo]; 2. Escada de mão de uma kiva pueblo [fora do acervo]; 3. Escada de corda do hospício de St. Lars, 1910 [fora do acervo]; 4. A Escada da Ascensão, ícone bizantino, final do séc. XII, Sinai [fora do acervo]; = no acervo: William Blake, Jacob's Ladder (1805)
 - **Citação completa:**
 
-> "Vulgar e mágico, o carácter específico da escada de mão evoca uma sensação de subir através do espaço"
+> "Vulgar e mágico, o caráter específico da escada de mão evoca uma sensação de subir através do espaço"
 
 ### Trecho 786 — A escada de Jacob
 
@@ -9745,10 +9745,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O sonho de Jacob: degraus como estrada de emissários angélicos.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** escada de Jacob, anjos, Génesis, céu e terra; acervo: William Blake, Jacob's Ladder (1805)
+- **Cruzamentos:** escada de Jacob, anjos, Gênesis, céu e terra; acervo: William Blake, Jacob's Ladder (1805)
 - **Citação completa:**
 
-> "Na Génesis bíblica, o patriarca hebreu Jacob sonha com uma escada de mão entre o céu e a terra"
+> "Na Gênesis bíblica, o patriarca hebreu Jacob sonha com uma escada de mão entre o céu e a terra"
 
 ### Trecho 787 — O risco do orgulho e da queda
 
@@ -9914,14 +9914,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÂMPADA/VELA (p. 580)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** O génio da lâmpada e a chama da vida, da esperança e do sagrado.
+- **Âncora editorial (Ateliê Psi):** O gênio da lâmpada e a chama da vida, da esperança e do sagrado.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** lâmpada, vela, Aladino, génio, luz; acervo: James Ensor, The Lamplighter (1880)
+- **Cruzamentos:** lâmpada, vela, Aladino, gênio, luz; acervo: James Ensor, The Lamplighter (1880)
 - **Imagens do livro:** 1. Três lâmpadas romanas de terracota [fora do acervo]; 2. Gerhard Richter, Duas Velas, 1982 [fora do acervo]
 - **Citação completa:**
 
-> "O «génio» da lâmpada deve ser um recipiente para um pequeno quantum de luz cósmica."
+> "O «gênio» da lâmpada deve ser um recipiente para um pequeno quantum de luz cósmica."
 
 ### Trecho 801 — O apagar da lâmpada
 
@@ -9970,7 +9970,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** forno, mãe devoradora, bruxa, Hansel e Gretel
 - **Citação completa:**
 
-> "Um antigo provérbio di-lo directamente: «O forno é a mãe»"
+> "Um antigo provérbio di-lo diretamente: «O forno é a mãe»"
 
 ### Trecho 805 — Dá à luz e devora
 
@@ -10130,7 +10130,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** espelho, Narciso, Perseu, Medusa, reflexão; acervo: Caravaggio, Narciso (1600)
 - **Citação completa:**
 
-> "Mas o espelho enquanto símbolo da nossa capacidade para reflectir é igualmente um instrumento de salvação."
+> "Mas o espelho enquanto símbolo da nossa capacidade para refletir é igualmente um instrumento de salvação."
 
 ### Trecho 818 — Uma imagem de abundância eterna
 
@@ -10143,7 +10143,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Tapete-jardim «Quatro Jardins», noroeste do Irão, séc. XVIII [fora do acervo]; 2. Fūgai Honkō, imortal em tapete voador, biombo, 1832 [fora do acervo]
 - **Citação completa:**
 
-> "Os motivos em padrão, encaixados numa ordem geométrica rítmica, transmutam o efémero numa imagem de abundância eterna."
+> "Os motivos em padrão, encaixados numa ordem geométrica rítmica, transmutam o efêmero numa imagem de abundância eterna."
 
 ### Trecho 819 — Um templum
 
@@ -10186,7 +10186,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VASSOURA (p. 596)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** A vassoura como veículo autónomo e diabólico do terreno sombrio da mente.
+- **Âncora editorial (Ateliê Psi):** A vassoura como veículo autônomo e diabólico do terreno sombrio da mente.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** vassoura, bruxa, feitiçaria, voo, sombra, Frigg
@@ -10204,7 +10204,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** vassoura, trabalho humilde, feminino, casa
 - **Citação completa:**
 
-> "A sua associação ao trabalho humilde da vida quotidiana e da lida da casa coloca frequentemente a vassoura nas mãos femininas"
+> "A sua associação ao trabalho humilde da vida cotidiana e da lida da casa coloca frequentemente a vassoura nas mãos femininas"
 
 ### Trecho 824 — Um paraíso de sossego
 
@@ -10217,7 +10217,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Vincent van Gogh, Quarto de Vincent em Arles, 1888 = no acervo: Vincent van Gogh, Quarto em Arles (1888); 2. Rembrandt, Ledikant, gravura, 1646 [fora do acervo]
 - **Citação completa:**
 
-> "Distanciado das pressões e actividades da vida quotidiana, o quarto pode ser um local intemporal, um paraíso de sossego."
+> "Distanciado das pressões e atividades da vida cotidiana, o quarto pode ser um local intemporal, um paraíso de sossego."
 
 ### Trecho 825 — Pesadelo e visitação
 
@@ -10238,7 +10238,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Dormir e acordar como morte e renascimento simbólico, como o ciclo do sol.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** quarto, sono, liminaridade, submundo, sol nocturno
+- **Cruzamentos:** quarto, sono, liminaridade, submundo, sol noturno
 - **Citação completa:**
 
 > "Pode dizer-se que o quarto é um espaço liminar onde as defesas da pessoa se rendem"
@@ -10284,14 +10284,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CASA DE BANHO (p. 602)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** A casa de banho como recipiente liminar da matéria sombria da personalidade.
+- **Âncora editorial (Ateliê Psi):** A banheiro como recipiente liminar da matéria sombria da personalidade.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** casa de banho, sombra, eliminação, privado, Freud
+- **Cruzamentos:** banheiro, sombra, eliminação, privado, Freud
 - **Imagens do livro:** 1. Cadeira retrete egípcia, Tebas, ca. 1539-1295 a. C. [fora do acervo]; 2. Retrete de dois lugares, East Anglia [fora do acervo]; 3. Retrete «O Golfinho», Birmingham, década de 1880 [fora do acervo]
 - **Citação completa:**
 
-> "«Casa de banho» é o receptáculo para a matéria não aproveitada do corpo."
+> "«Banheiro» é o receptáculo para a matéria não aproveitada do corpo."
 
 ### Trecho 831 — Vaso alquímico de putrefactio
 
@@ -10300,7 +10300,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A matéria coagulada da alma na sua forma pré-liminar.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** casa de banho, putrefactio, nigredo, alquimia, prima materia
+- **Cruzamentos:** banheiro, putrefactio, nigredo, alquimia, prima materia
 - **Citação completa:**
 
 > "um vaso alquímico de putrefactio para onde a matéria sombria da personalidade pode ser descarregada"
@@ -10312,19 +10312,19 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Mais do que meros detritos: a prima materia básica e nobre.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** casa de banho, submundo, Hillman, prima materia
+- **Cruzamentos:** banheiro, submundo, Hillman, prima materia
 - **Citação completa:**
 
-> "A casa de banho evoca o processo e a contenção desta prima materia «básico e nobre»."
+> "A banheiro evoca o processo e a contenção desta prima materia «básico e nobre»."
 
 ### Trecho 833 — Morte da vida antiga
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BANHEIRA/BANHO (p. 604)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** O baptismo como imersão: afogamento e renascimento.
+- **Âncora editorial (Ateliê Psi):** O batismo como imersão: afogamento e renascimento.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** banho, baptismo, mikveh, renascimento; acervo: Mary Cassatt, The Child's Bath (1893)
+- **Cruzamentos:** banho, batismo, mikveh, renascimento; acervo: Mary Cassatt, The Child's Bath (1893)
 - **Imagens do livro:** 1. Relevo de mármore de deusa a levantar-se das águas, 460-450 a. C. [fora do acervo]; 2. Pierre Bonnard, Nu Feminino numa Banheira, 1937 [fora do acervo]; 3. Splendor Solis, alquimista no banho, ca. 1531-2 [fora do acervo]
 - **Citação completa:**
 
@@ -10340,7 +10340,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** banho, Betsabé, Susana, Actéon, Ártemis; acervo: Rembrandt, Betsabé no Banho (1654); Ticiano, Diana e Actéon (1557)
 - **Citação completa:**
 
-> "Actéon vê Ártemis a tomar banho e é morto pela sua reacção erótica na forma simbólica dos seus próprios cães."
+> "Actéon vê Ártemis a tomar banho e é morto pela sua reação erótica na forma simbólica dos seus próprios cães."
 
 ### Trecho 835 — Um momento fora do tempo
 
@@ -10374,7 +10374,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A piscina como nascente de toda a vida psíquica, ou água estagnada.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** piscina, águas paradas, vida psíquica, Betesda, baptismo
+- **Cruzamentos:** piscina, águas paradas, vida psíquica, Betesda, batismo
 - **Citação completa:**
 
 > "O aforismo «Águas paradas são profundas» sugere significados muito abaixo da superfície plácida da piscina."
@@ -10395,11 +10395,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FONTE (p. 608)
 - **Classificação Taxonômica:** 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
-- **Âncora editorial (Ateliê Psi):** A fonte no jardim de Vénus: humidade, prazer, sentimento.
+- **Âncora editorial (Ateliê Psi):** A fonte no jardim de Vênus: humidade, prazer, sentimento.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** fonte, jardim de Vénus, eros, banho de Vénus; acervo: Francisco de Goya, Pilgrimage to the Fountain of San Isidro (1819)
-- **Imagens do livro:** 1. Fonte, mural da casa de Vénus, Pompeia [fora do acervo]; 2. A Fonte Mercurial, Rosarium philosophorum, 1550 [fora do acervo]; 3. Deusa com um Vaso, Síria, ca. 1779-61 a. C. [fora do acervo]
+- **Cruzamentos:** fonte, jardim de Vênus, eros, banho de Vênus; acervo: Francisco de Goya, Pilgrimage to the Fountain of San Isidro (1819)
+- **Imagens do livro:** 1. Fonte, mural da casa de Vênus, Pompeia [fora do acervo]; 2. A Fonte Mercurial, Rosarium philosophorum, 1550 [fora do acervo]; 3. Deusa com um Vaso, Síria, ca. 1779-61 a. C. [fora do acervo]
 - **Citação completa:**
 
 > "para aqueles que honram a deusa do amor, ela é fons, humidade, prazer, sentimento, o eros que dá origem ao florescer das coisas."
@@ -10525,10 +10525,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CIDADE (p. 614)
 - **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
-- **Âncora editorial (Ateliê Psi):** A cidade personificada: imagem afectiva para cenas urbanas do acervo.
+- **Âncora editorial (Ateliê Psi):** A cidade personificada: imagem afetiva para cenas urbanas do acervo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cidade, personificação, projecção, peregrinação; acervo: Ernst Ludwig Kirchner, Street, Berlin (1913)
+- **Cruzamentos:** cidade, personificação, projeção, peregrinação; acervo: Ernst Ludwig Kirchner, Street, Berlin (1913)
 - **Citação completa:**
 
 > "As cidades são noivas e meretrizes. As cidades dormem e acordam. Nós somos seduzidos e apaixonamo-nos por uma cidade."
@@ -10549,7 +10549,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPLO (p. 616)
 - **Classificação Taxonômica:** 11.1. Jardim, Paraíso e Recinto Sagrado (Temenos)
-- **Âncora editorial (Ateliê Psi):** Etimologia de templo como temenos: ponte directa para o recinto sagrado.
+- **Âncora editorial (Ateliê Psi):** Etimologia de templo como temenos: ponte direta para o recinto sagrado.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** templo, temenos, santuário, sagrado; acervo: Caspar David Friedrich, Temple of Juno in Agrigento (1828)
@@ -10656,7 +10656,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "«Não vás para fora, permanece dentro, a verdade habita com o homem interior.»"
 
-### Trecho 860 — Uma construção que se eleva em direcção ao céu
+### Trecho 860 — Uma construção que se eleva em direção ao céu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TORRE (p. 622)
 - **Classificação Taxonômica:** 3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência
@@ -10667,7 +10667,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Giorgio de Chirico, A Grande Torre (1913) [fora do acervo]; 2. A Torre, Tarot de A. E. Waite, desenho de Pamela Coleman Smith [fora do acervo]; 3. no acervo: Pieter Bruegel, Torre de Babel (1563)
 - **Citação completa:**
 
-> "Sem entrada e sem um horizonte visível, a enigmática visão de de Chirico ainda transmite a essência de uma torre como construção humana que se eleva em direcção ao céu."
+> "Sem entrada e sem um horizonte visível, a enigmática visão de de Chirico ainda transmite a essência de uma torre como construção humana que se eleva em direção ao céu."
 
 ### Trecho 861 — Construir demasiado próximo do céu
 
@@ -10704,7 +10704,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Cariátides do pórtico de templo grego na acrópole [fora do acervo]; 2. Olowe de Ise, pilar de madeira da casa do rei yoruba [fora do acervo]; no acervo: Albrecht Dürer, Saint Sebastian at the Column (1498)
 - **Citação completa:**
 
-> "Das muitas formas de arquitectura, o pilar alto delgado e a coluna são as que mais se aproximam das proporções do corpo humano."
+> "Das muitas formas de arquitetura, o pilar alto delgado e a coluna são as que mais se aproximam das proporções do corpo humano."
 
 ### Trecho 864 — Um pilar de fogo de noite
 
@@ -10716,7 +10716,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pilar de fogo, Êxodo, Shiva, lingam, axis mundi, djed, Osíris
 - **Citação completa:**
 
-> "o Jeová do Antigo Testamento que, na forma de um pilar de nuvem de dia e um pilar de fogo de noite, conduziu os israelitas para fora do Egipto (Êxodo 13:21–2)."
+> "o Jeová do Antigo Testamento que, na forma de um pilar de nuvem de dia e um pilar de fogo de noite, conduziu os israelitas para fora do Egito (Êxodo 13:21–2)."
 
 ### Trecho 865 — O eixo que liga terra e céu
 
@@ -10815,7 +10815,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Giorgio de Chirico, Mistério e Melancolia de uma Rua (1914) [fora do acervo]; no acervo: Johannes Vermeer, A Ruela (1658)
 - **Citação completa:**
 
-> "Aqui, a rua é retratada como uma compressão de edifícios, todos eles ostentando uma igualdade infinita e contrabalançados apenas pelo jogador solitário – um encontro enigmático de realidade quotidiana e vida interior psicossomática."
+> "Aqui, a rua é retratada como uma compressão de edifícios, todos eles ostentando uma igualdade infinita e contrabalançados apenas pelo jogador solitário – um encontro enigmático de realidade cotidiana e vida interior psicossomática."
 
 ### Trecho 873 — Tudo pode acontecer
 
@@ -10824,7 +10824,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A rua como intersecção do doméstico e do comum.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** rua, cidade, acaso, encontro, vida colectiva; acervo: Ernst Ludwig Kirchner, Cena de rua de Berlim (1913)
+- **Cruzamentos:** rua, cidade, acaso, encontro, vida coletiva; acervo: Ernst Ludwig Kirchner, Cena de rua de Berlim (1913)
 - **Citação completa:**
 
 > "As ruas mal iluminadas e isoladas dos sonhos e da realidade são locais onde «tudo pode acontecer»."
@@ -10845,14 +10845,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCOLA (p. 632)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
-- **Âncora editorial (Ateliê Psi):** A sala de aula de Tillberg: expectativas colectivas contra a individualidade.
+- **Âncora editorial (Ateliê Psi):** A sala de aula de Tillberg: expectativas coletivas contra a individualidade.
 - **Uso:** legenda
 - **Tipo:** legenda de imagem
-- **Cruzamentos:** escola, ordem, infância, colectivo, individualidade; acervo: Rafael, Escola de Atenas (1512)
+- **Cruzamentos:** escola, ordem, infância, coletivo, individualidade; acervo: Rafael, Escola de Atenas (1512)
 - **Imagens do livro:** 1. Peter Tillberg, Serás Rentável, Minha Querida? (1972) [fora do acervo]; no acervo: Rafael, Escola de Atenas (1512)
 - **Citação completa:**
 
-> "Ensombrado pela ténue luz de um dia nublado, o espírito da aprendizagem parece oprimir as crianças que parecem pequenos prisioneiros da sua ordem e organização."
+> "Ensombrado pela tênue luz de um dia nublado, o espírito da aprendizagem parece oprimir as crianças que parecem pequenos prisioneiros da sua ordem e organização."
 
 ### Trecho 876 — Tempo de lazer
 
@@ -10889,7 +10889,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Odilon Redon, O Acusado (1881) [fora do acervo]; 2. no acervo: Vincent van Gogh, Prisoners Exercising (1890)
 - **Citação completa:**
 
-> "O facto das grades da prisão se assemelharem a uma janela serve para realçar a insularidade solitária do prisioneiro."
+> "O fato das grades da prisão se assemelharem a uma janela serve para realçar a insularidade solitária do prisioneiro."
 
 ### Trecho 879 — A anima mundi aprisionada na matéria
 
@@ -10999,13 +10999,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERMELHO (p. 640)
 - **Classificação Taxonômica:** 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
-- **Âncora editorial (Ateliê Psi):** Na alquimia o avermelhar é a última etapa: realização espiritual vivida no quotidiano.
+- **Âncora editorial (Ateliê Psi):** Na alquimia o avermelhar é a última etapa: realização espiritual vivida no cotidiano.
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** vermelho, rubedo, alquimia, ouro, individuação, integração
 - **Citação completa:**
 
-> "Significava nada menos que trazer realização espiritual para a realidade, vivendo totalmente na vida quotidiana (Edinger 1995, 296)."
+> "Significava nada menos que trazer realização espiritual para a realidade, vivendo totalmente na vida cotidiana (Edinger 1995, 296)."
 
 ### Trecho 888 — O açafrão da compaixão
 
@@ -11018,7 +11018,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Monges budistas e hindus com vestes cor de açafrão, Laos, fotografia [fora do acervo]; 2. Sem Título, de Ellen Krüger, aguarela, 1997, EUA [fora do acervo]
 - **Citação completa:**
 
-> "No tempo do Buda, os prisioneiros usavam o laranja e dizia-se que o Buda tinha adoptado a veste do açafrão como sinal de compaixão pelos despojados e condenados."
+> "No tempo do Buda, os prisioneiros usavam o laranja e dizia-se que o Buda tinha adotado a veste do açafrão como sinal de compaixão pelos despojados e condenados."
 
 ### Trecho 889 — O véu flamejante da noiva
 
@@ -11101,7 +11101,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** verde, Osíris, Primavera, ressurreição, semente, vegetação; acervo: John William Waterhouse, Spring Spreads One Green Lap of Flowers (1910)
-- **Imagens do livro:** 1. Castanheiro em Flor, de Vincent van Gogh, 1887, França [fora do acervo; cf. no acervo: Vincent van Gogh, Blossoming Chestnut Branches (1890)]; 2. O deus egípcio Osíris ressuscitado, pigmento sobre papiro, 1403–1365 a. C., Egipto [fora do acervo]; 3. Tara Verde tibetana entronizada entre folhas e flores, tinta e aguarela opaca sobre tecido, século XVII [fora do acervo]
+- **Imagens do livro:** 1. Castanheiro em Flor, de Vincent van Gogh, 1887, França [fora do acervo; cf. no acervo: Vincent van Gogh, Blossoming Chestnut Branches (1890)]; 2. O deus egípcio Osíris ressuscitado, pigmento sobre papiro, 1403–1365 a. C., Egito [fora do acervo]; 3. Tara Verde tibetana entronizada entre folhas e flores, tinta e aguarela opaca sobre tecido, século XVII [fora do acervo]
 - **Citação completa:**
 
 > "A divindade, como o deus egípcio Osíris aqui representado, poderá sofrer uma morte aparente, mas regressa à vida cheia de vigor, tal como as plantas verdes germinam novamente, desabrocham e florescem na Primavera."
@@ -11110,13 +11110,13 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERDE (p. 646)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** Para Jung, o verde é a promessa do objectivo para lá da escuridão.
+- **Âncora editorial (Ateliê Psi):** Para Jung, o verde é a promessa do objetivo para lá da escuridão.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** verde, esperança, Jung, crescimento, repouso
 - **Citação completa:**
 
-> "Mas para além da energia física de vida, o verde também representa a esperança, a promessa de se atingir o precioso objectivo para além da escuridão do desânimo (CW 14:623–4)."
+> "Mas para além da energia física de vida, o verde também representa a esperança, a promessa de se atingir o precioso objetivo para além da escuridão do desânimo (CW 14:623–4)."
 
 ### Trecho 897 — O monstro de olhos verdes
 
@@ -11263,7 +11263,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** castanho, sépia, pele, pêlo, penas, calor
 - **Citação completa:**
 
-> "O castanho é ao mesmo tempo rico e humilde, evocando macieza, calor, profundidade e pausa, os tons sépia da escuridão que se aproxima, o tom moreno da pele, as sumptuosas malhas do pêlo e das penas."
+> "O castanho é ao mesmo tempo rico e humilde, evocando macieza, calor, profundidade e pausa, os tons sépia da escuridão que se aproxima, o tom moreno da pele, as suntuosas malhas do pêlo e das penas."
 
 ### Trecho 909 — O suporte materno do solo firme
 
@@ -11285,7 +11285,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** preto, noite, abismo, caverna, melancolia, morte, luto; acervo: Kazimir Malevich, Black Square (1915)
-- **Imagens do livro:** 1. Derradeira Pintura N.º 6, de Ad Reinhardt, pintura a óleo, 1960, EUA [fora do acervo]; 2. Putrefactio philosophorum, vaso alquímico «Cabeça de Corvo», colecção de extractos de Arnaldus de Villanova, século XV, Alemanha ou Áustria [fora do acervo]; 3. No Sermão, de Theodule Ribot, pintura a óleo, ca. 1890, França [fora do acervo]
+- **Imagens do livro:** 1. Derradeira Pintura N.º 6, de Ad Reinhardt, pintura a óleo, 1960, EUA [fora do acervo]; 2. Putrefactio philosophorum, vaso alquímico «Cabeça de Corvo», coleção de extratos de Arnaldus de Villanova, século XV, Alemanha ou Áustria [fora do acervo]; 3. No Sermão, de Theodule Ribot, pintura a óleo, ca. 1890, França [fora do acervo]
 - **Citação completa:**
 
 > "O preto envolve e engole, é caverna e abismo, os buracos do espaço e as entranhas da terra, noite, melancolia e morte."
@@ -11312,7 +11312,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** preto, metanoia, noite escura da alma, conversão, auto-compreensão
 - **Citação completa:**
 
-> "O preto é fundamental a muitas formas de transformação, o tom imaginário da metanoia individual, uma mudança de direcção, ou virar-se para dentro, ou até uma «noite escura da alma», a escuridão luminosa de auto-compreensão."
+> "O preto é fundamental a muitas formas de transformação, o tom imaginário da metanoia individual, uma mudança de direção, ou virar-se para dentro, ou até uma «noite escura da alma», a escuridão luminosa de auto-compreensão."
 
 ### Trecho 913 — O embrião dourado do self
 
@@ -11330,10 +11330,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BRANCO (p. 660)
 - **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
-- **Âncora editorial (Ateliê Psi):** As vestes brancas do baptismo e das iniciações são renascimento.
+- **Âncora editorial (Ateliê Psi):** As vestes brancas do batismo e das iniciações são renascimento.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** branco, baptismo, iniciação, renascimento, alvorada, Primavera; acervo: Kazimir Malevich, Suprematist Composition: White on White (1918)
+- **Cruzamentos:** branco, batismo, iniciação, renascimento, alvorada, Primavera; acervo: Kazimir Malevich, Suprematist Composition: White on White (1918)
 - **Imagens do livro:** 1. Composição Suprematista: Branco sobre Branco, de Kazimir Malevich, óleo sobre tela, 1918, Rússia = no acervo: Kazimir Malevich, Suprematist Composition: White on White (1918); 2. Branco polar sobre branco: um urso funde-se com o gelo, fotografia [fora do acervo]
 - **Citação completa:**
 
@@ -11606,7 +11606,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sino, dorje, budismo tibetano, feminino, masculino, coniunctio
 - **Citação completa:**
 
-> "O sino, que possui uma pega de meio ceptro, representa a sabedoria do vazio, um aspecto feminino, e o dorje significa o aspecto masculino da compaixão universal (Thurman, 104); juntos, eles representam a mente iluminada."
+> "O sino, que possui uma pega de meio cetro, representa a sabedoria do vazio, um aspecto feminino, e o dorje significa o aspecto masculino da compaixão universal (Thurman, 104); juntos, eles representam a mente iluminada."
 
 ### Trecho 937 — Uma alma própria
 
@@ -11616,7 +11616,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** tambor, Congo, nkanu, linguagem, voz, diáspora
-- **Imagens do livro:** 1. Tamborileiro esculpido em madeira, tribo nkanu, República Democrática do Congo (Zaire) [fora do acervo]; 2. Uma ménade em êxtase ao som do tamborim, relevo de mármore, romano, ca. 100 d. C. [fora do acervo]; 3. Estatueta de cerâmica de um tamborileiro, dinastia Han [fora do acervo]
+- **Imagens do livro:** 1. Tamborileiro esculpido em madeira, tribo nkanu, República Democrática do Congo (Zaire) [fora do acervo]; 2. Uma mênade em êxtase ao som do tamborim, relevo de mármore, romano, ca. 100 d. C. [fora do acervo]; 3. Estatueta de cerâmica de um tamborileiro, dinastia Han [fora do acervo]
 - **Citação completa:**
 
 > "A sua capacidade para ecoar o tom, as pausas e acentos da voz humana produziu a fantasia de que o tambor compreendia as línguas tribais e possuía uma alma própria."
@@ -11628,7 +11628,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O som do tambor espelha a pulsação do sangue, do coração e do mundo.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** tambor, ritmo, coração, transe, ménade, grande deusa; acervo: Ticiano, The Bacchanal of the Andrians (1523)
+- **Cruzamentos:** tambor, ritmo, coração, transe, mênade, grande deusa; acervo: Ticiano, The Bacchanal of the Andrians (1523)
 - **Citação completa:**
 
 > "O som do tambor era o reflexo da «teia rítmica» da vida animal, humana e das plantas, a pulsação do sangue, coração e mundo."
@@ -11711,7 +11711,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** anjo, Jacob, luta, glória; acervo: Eugène Delacroix, Jacob Wrestling with the Angel (1861)
 - **Citação completa:**
 
-> "Podemos lutar contra os anjos, perder ou dar connosco na sua glória torrencial, tremer ante as suas previsões."
+> "Podemos lutar contra os anjos, perder ou dar conosco na sua glória torrencial, tremer ante as suas previsões."
 
 ### Trecho 945 — As grandes asas
 
@@ -11935,7 +11935,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Da sua morada subaquática, ela convida ao compromisso, delicadamente manuseando o espelho e o pente favoritos."
 
-### Trecho 963 — A atracção e o perigo
+### Trecho 963 — A atração e o perigo
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SEREIA (p. 694)
 - **Classificação Taxonômica:** 1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso
@@ -11945,7 +11945,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sereia, sirene, dissolução, fascínio; acervo: Gustave Moreau, The Mermaid and the Poet (1895)
 - **Citação completa:**
 
-> "No entanto, a atracção e o perigo são inseparáveis na sereia."
+> "No entanto, a atração e o perigo são inseparáveis na sereia."
 
 ### Trecho 964 — A Pequena Sereia
 
@@ -11982,7 +11982,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** unicórnio, virgem, donzela, Cristo, jardim vedado; acervo: Rafael, Portrait of a Lady with a Unicorn (1505)
 - **Citação completa:**
 
-> "A sua atracção lendária pelo aroma da virgindade (dizia a tradição que ele punha a cabeça no colo de uma virgem, ou que bebia do seu seio, deixando-se assim capturar) era interpretada em termos da vontade do espírito em ser encarnado através do corpo da Virgem Maria."
+> "A sua atração lendária pelo aroma da virgindade (dizia a tradição que ele punha a cabeça no colo de uma virgem, ou que bebia do seu seio, deixando-se assim capturar) era interpretada em termos da vontade do espírito em ser encarnado através do corpo da Virgem Maria."
 
 ### Trecho 967 — Visitante do mundo interior
 
@@ -12033,7 +12033,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Apesar de tudo, os Ciclopes representam a sintonia com a fértil natureza e os poderes brutos e instintivos que fundam biologicamente o ser humano e os animais."
 
-### Trecho 971 — Um estranho fenómeno da imaginação
+### Trecho 971 — Um estranho fenômeno da imaginação
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VAMPIRO (p. 700)
 - **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
@@ -12044,7 +12044,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Bela Lugosi em Drácula (1931) [fora do acervo]; 2. Edvard Munch, Vampiro II, litografia (1895) [fora do acervo; no acervo: Edvard Munch, Amor e Dor (1893)]
 - **Citação completa:**
 
-> "O vampiro é um estranho fenómeno da imaginação, um ser que se metamorfoseia, que hipnotiza e cativa, erótico e, ao mesmo tempo, terrivelmente repugnante."
+> "O vampiro é um estranho fenômeno da imaginação, um ser que se metamorfoseia, que hipnotiza e cativa, erótico e, ao mesmo tempo, terrivelmente repugnante."
 
 ### Trecho 972 — Fantasma faminto
 
@@ -12279,7 +12279,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O Um como origem de todos os números e símbolo da totalidade.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** um, mónada, unidade divina, pitagóricos, unus mundus; acervo: Wassily Kandinsky, Circles in a Circle (1923)
+- **Cruzamentos:** um, mônada, unidade divina, pitagóricos, unus mundus; acervo: Wassily Kandinsky, Circles in a Circle (1923)
 - **Imagens do livro:** 1. Uma mulher do sul da Índia termina uma «prece visual», desenho com arroz em pó no pavimento [fora do acervo]; no acervo: Wassily Kandinsky, Circles in a Circle (1923)
 - **Citação completa:**
 
@@ -12313,7 +12313,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete UM (p. 711)
 - **Classificação Taxonômica:** 7.6. Mandalas e Simetria Circular Sagrada
-- **Âncora editorial (Ateliê Psi):** Legenda do kolam indiano: a unidade sagrada num desenho efémero.
+- **Âncora editorial (Ateliê Psi):** Legenda do kolam indiano: a unidade sagrada num desenho efêmero.
 - **Uso:** legenda
 - **Tipo:** legenda de imagem
 - **Cruzamentos:** um, kolam, prece visual, efemeridade, mandala; acervo: Wassily Kandinsky, Circles in a Circle (1923)
@@ -12417,7 +12417,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** labirinto, centro, regresso, transformação; acervo: John William Waterhouse, Ariadne (1898)
 - **Citação completa:**
 
-> "Na viagem pelo labirinto, assim que o centro ou objectivo for alcançado o caminho de regresso será sempre completamente diferente."
+> "Na viagem pelo labirinto, assim que o centro ou objetivo for alcançado o caminho de regresso será sempre completamente diferente."
 
 ### Trecho 1002 — Rumo à celestial Jerusalém
 
@@ -12442,7 +12442,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Altar a Kalfou, Ounfò de Oungan Guy Bata, Léogâne, Haiti, fotografia de Phyllis Galembo [fora do acervo]; 2. Richard Long, Um Ponto de Cruzamento (1983) [fora do acervo]; no acervo: Gustave Moreau, Oedipus and the Sphinx (1864)
 - **Citação completa:**
 
-> "A encruzilhada, intersecção de vários percursos, foi sempre vista como um lugar de extremo poder e de deuses ambivalentes capazes de conter e sintetizar opostos que fluam na direcção uns dos outros."
+> "A encruzilhada, intersecção de vários percursos, foi sempre vista como um lugar de extremo poder e de deuses ambivalentes capazes de conter e sintetizar opostos que fluam na direção uns dos outros."
 
 ### Trecho 1004 — A imensidade do destino
 
@@ -12588,7 +12588,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** máscara, persona, Noh, disfarce, revelação; acervo: James Ensor, Old Lady with Masks (1889)
 - **Citação completa:**
 
-> "Uma máscara pode disfarçar, cobrir, velar, mentir, capturar, libertar, revelar, projectar, proteger, renegar, recordar, enganar, dissociar, encarnar e transformar."
+> "Uma máscara pode disfarçar, cobrir, velar, mentir, capturar, libertar, revelar, projetar, proteger, renegar, recordar, enganar, dissociar, encarnar e transformar."
 
 ### Trecho 1016 — Identificação e possessão
 
@@ -12651,17 +12651,17 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "A fragrância do incenso evoca a presença do divino e dos jardins floridos do paraíso."
 
-### Trecho 1021 — O ninho perfumado da fénix
+### Trecho 1021 — O ninho perfumado da fênix
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete INCENSO (p. 726)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** A fénix e o renascimento no fumo: fecho mítico do verbete.
+- **Âncora editorial (Ateliê Psi):** A fênix e o renascimento no fumo: fecho mítico do verbete.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** incenso, fénix, renascimento, Tammuz, Adónis; acervo: Ticiano, Vênus e Adônis (1554)
+- **Cruzamentos:** incenso, fênix, renascimento, Tammuz, Adônis; acervo: Ticiano, Vênus e Adônis (1554)
 - **Citação completa:**
 
-> "De um modo semelhante, a fénix constrói o seu ninho com olíbano e mirra, no fundo para renascer no seu fumo perfumado."
+> "De um modo semelhante, a fênix constrói o seu ninho com olíbano e mirra, no fundo para renascer no seu fumo perfumado."
 
 ### Trecho 1022 — O que fica depois da esperança
 
@@ -12674,7 +12674,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Ilustração do manuscrito alquímico Donum Dei, século XV, França [fora do acervo]; no acervo: William Turner, Ancient Rome; Agrippina Landing with the Ashes of Germanicus (1837)
 - **Citação completa:**
 
-> "Na cinza projectamos o fim, o irrevogável, o que esfriou depois de o calor e da luz do desejo, o que fica depois de a esperança, a criatividade ou a produção se terem extinguido."
+> "Na cinza projetamos o fim, o irrevogável, o que esfriou depois de o calor e da luz do desejo, o que fica depois de a esperança, a criatividade ou a produção se terem extinguido."
 
 ### Trecho 1023 — A essência de uma vida completa
 
@@ -12683,7 +12683,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O avesso da cinza: o essencial incorruptível e fertilizante.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** cinzas, essência, fertilidade, fénix, renascimento; acervo: Pieter Bruegel, O Combate entre o Carnaval e a Quaresma (1559)
+- **Cruzamentos:** cinzas, essência, fertilidade, fênix, renascimento; acervo: Pieter Bruegel, O Combate entre o Carnaval e a Quaresma (1559)
 - **Citação completa:**
 
 > "A cinza é a essência de uma vida completa ou de um processo acabado, a substância que não pode sofrer mais decomposição."
@@ -12723,7 +12723,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Imagens do livro:** 1. Rembrandt, Jacob Abençoando os Filhos de José (ca. 1656) = no acervo: Rembrandt, Jacob Blessing the Sons of Joseph (1656)
 - **Citação completa:**
 
-> "Perto da morte, Jacob transmite aos dois filhos mais velhos de José a protecção de Jeová, tanto por palavras como através do clássico gesto da mão direita."
+> "Perto da morte, Jacob transmite aos dois filhos mais velhos de José a proteção de Jeová, tanto por palavras como através do clássico gesto da mão direita."
 
 ### Trecho 1027 — A marca de uma bênção
 
@@ -12759,14 +12759,14 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ENFERMIDADE (p. 732)
 - **Classificação Taxonômica:** 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
-- **Âncora editorial (Ateliê Psi):** Imagens projectivas da doença: o estranho agoirento e a fissura do eu.
+- **Âncora editorial (Ateliê Psi):** Imagens projetivas da doença: o estranho agoirento e a fissura do eu.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** enfermidade, Kali, Shiva, Ártemis, possessão; acervo: Arnold Böcklin, The Plague (1898)
 - **Imagens do livro:** 1. Figura em terracota, Djenne, Mali, África [fora do acervo]; no acervo: John William Waterhouse, A Sick Child brought into the Temple of Aesculapius (1877)
 - **Citação completa:**
 
-> "A psique projecta a enfermidade como a visita de um estranho agoirento, o balbúcio de um animal demoníaco ou a ruína da vegetação luxuriante, uma fissura nos contentores da identidade, da auto-imagem, do auto-controlo."
+> "A psique projeta a enfermidade como a visita de um estranho agoirento, o balbúcio de um animal demoníaco ou a ruína da vegetação luxuriante, uma fissura nos contentores da identidade, da auto-imagem, do auto-controlo."
 
 ### Trecho 1030 — Sintoma e símbolo
 
@@ -12778,7 +12778,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sintoma, símbolo, somatização, presságio
 - **Citação completa:**
 
-> "O «sintoma» partilha com o «símbolo» o prefixo sin-, que evoca a «projecção conjunta» de uma coisa e do seu significado, e que é aviso e presságio, analogia somática de conflito psíquico."
+> "O «sintoma» partilha com o «símbolo» o prefixo sin-, que evoca a «projeção conjunta» de uma coisa e do seu significado, e que é aviso e presságio, analogia somática de conflito psíquico."
 
 ### Trecho 1031 — Travessia reveladora
 
@@ -12790,7 +12790,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** enfermidade, iniciação, natureza, aflição; acervo: John William Waterhouse, A Sick Child brought into the Temple of Aesculapius (1877)
 - **Citação completa:**
 
-> "E se pode ser vivida de um modo profundo, como travessia reveladora, também é a exacta participação nas vastas e cósmicas energias da natureza – intricadas, impessoais e inconstantes."
+> "E se pode ser vivida de um modo profundo, como travessia reveladora, também é a exata participação nas vastas e cósmicas energias da natureza – intricadas, impessoais e inconstantes."
 
 ### Trecho 1032 — Uma porta de entrada
 
@@ -12843,49 +12843,49 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 ### Trecho 1036 — A torrente de vinho
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÓMITO (p. 736)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÔMITO (p. 736)
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
 - **Âncora editorial (Ateliê Psi):** A taça grega como aviso contra o excesso.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** vómito, vinho, excesso, Dioniso; acervo: Pieter Bruegel, The Drunkard pushed into the Pigsty (1557)
-- **Imagens do livro:** 1. Espátula para vómito dos xamãs taino, osso de manatim, 1200–1500, República Dominicana [fora do acervo]; 2. Jovem vomitando vinho, interior de taça grega de Vulci, ca. 490 a. C. [fora do acervo]; no acervo: Pieter Bruegel, The Drunkard pushed into the Pigsty (1557)
+- **Cruzamentos:** vômito, vinho, excesso, Dioniso; acervo: Pieter Bruegel, The Drunkard pushed into the Pigsty (1557)
+- **Imagens do livro:** 1. Espátula para vômito dos xamãs taino, osso de manatim, 1200–1500, República Dominicana [fora do acervo]; 2. Jovem vomitando vinho, interior de taça grega de Vulci, ca. 490 a. C. [fora do acervo]; no acervo: Pieter Bruegel, The Drunkard pushed into the Pigsty (1557)
 - **Citação completa:**
 
 > "Apoiando-se com a ajuda de um bastão retorcido, ele vomita uma torrente de vinho tinto, de que talvez tenha abusado."
 
 ### Trecho 1037 — Como a lava vulcânica
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÓMITO (p. 736)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÔMITO (p. 736)
 - **Classificação Taxonômica:** 2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo
-- **Âncora editorial (Ateliê Psi):** O ventre como assento das paixões: a expulsão afectiva.
+- **Âncora editorial (Ateliê Psi):** O ventre como assento das paixões: a expulsão afetiva.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** ventre, paixões, vulcão, expulsão
 - **Citação completa:**
 
-> "Com origem no ventre, o mítico assento das paixões, o vómito é associado à tumultuosa expulsão afectiva das profundezas da psique, muito como a lava vulcânica."
+> "Com origem no ventre, o mítico assento das paixões, o vômito é associado à tumultuosa expulsão afetiva das profundezas da psique, muito como a lava vulcânica."
 
-### Trecho 1038 — A baleia da viagem nocturna
+### Trecho 1038 — A baleia da viagem noturna
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÓMITO (p. 736)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÔMITO (p. 736)
 - **Classificação Taxonômica:** 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
-- **Âncora editorial (Ateliê Psi):** Serpente arco-íris e baleia: o vómito como nascimento psíquico.
+- **Âncora editorial (Ateliê Psi):** Serpente arco-íris e baleia: o vômito como nascimento psíquico.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** serpente arco-íris, baleia, Jonas, viagem nocturna no mar
+- **Cruzamentos:** serpente arco-íris, baleia, Jonas, viagem noturna no mar
 - **Citação completa:**
 
-> "Recipiente do nascimento psíquico, a serpente arco-íris emerge do fundo do mar cósmico para vomitar a vida humana ancestral, e a grande baleia da viagem nocturna no mar da psique incuba e expulsa para a consciência o indivíduo heróico."
+> "Recipiente do nascimento psíquico, a serpente arco-íris emerge do fundo do mar cósmico para vomitar a vida humana ancestral, e a grande baleia da viagem noturna no mar da psique incuba e expulsa para a consciência o indivíduo heróico."
 
 ### Trecho 1039 — Um conhecimento nuclearmente doloroso
 
-- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÓMITO (p. 736)
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VÔMITO (p. 736)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
 - **Âncora editorial (Ateliê Psi):** O corpo e a psique transmitem significado pelas expulsões.
 - **Uso:** base
 - **Tipo:** explicação
-- **Cruzamentos:** vómito, purgação, corpo, conhecimento
+- **Cruzamentos:** vômito, purgação, corpo, conhecimento
 - **Citação completa:**
 
 > "O corpo e a psique transmitem significado através das horríveis expulsões da natureza; vomitar é como um «conhecimento» nuclearmente doloroso."
@@ -12962,7 +12962,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** Paracelso, pharmakon, Esculápio, serpente, taça
 - **Citação completa:**
 
-> "Psicologicamente, as dolorosas tomadas de consciência que atingem o alvo, os conflitos internos activamente captados, a tristeza corrosiva, a amargura ou o remorso tanto adoecem como curam."
+> "Psicologicamente, as dolorosas tomadas de consciência que atingem o alvo, os conflitos internos ativamente captados, a tristeza corrosiva, a amargura ou o remorso tanto adoecem como curam."
 
 ### Trecho 1046 — O vento escondido
 
@@ -12984,7 +12984,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** afogamento, Ofélia, amor, desespero; acervo: John Everett Millais, Ofélia (1851); John William Waterhouse, Ophelia (1894)
-- **Imagens do livro:** 1. Roy Lichtenstein, Rapariga a Afogar-se (1963) [fora do acervo]; 2. Afogados no dilúvio, manuscrito medieval, Espanha [fora do acervo]; no acervo: Michelangelo, O Dilúvio Universal (1508); William Turner, O Dilúvio (1805)
+- **Imagens do livro:** 1. Roy Lichtenstein, Moça a Afogar-se (1963) [fora do acervo]; 2. Afogados no dilúvio, manuscrito medieval, Espanha [fora do acervo]; no acervo: Michelangelo, O Dilúvio Universal (1508); William Turner, O Dilúvio (1805)
 - **Citação completa:**
 
 > "Ofélia vem-nos à mente. Como as águas, o próprio amor esmaga-nos."
@@ -13005,10 +13005,10 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete AFOGAMENTO (p. 742)
 - **Classificação Taxonômica:** 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
-- **Âncora editorial (Ateliê Psi):** O baptismo como morte simbólica por afogamento.
+- **Âncora editorial (Ateliê Psi):** O batismo como morte simbólica por afogamento.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** baptismo, Noé, arca, renascimento; acervo: Michelangelo, O Dilúvio Universal (1508)
+- **Cruzamentos:** batismo, Noé, arca, renascimento; acervo: Michelangelo, O Dilúvio Universal (1508)
 - **Citação completa:**
 
 > "No princípio, o iniciado era completamente submerso em água, experimentava uma morte simbólica por afogamento e emergia transformado, como alguém recém-nascido."
@@ -13032,7 +13032,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A solidão do crucificado em Grünewald.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** crucificação, Getsémani, cálice, abandono; acervo: Diego Velázquez, Cristo na cruz (1632)
+- **Cruzamentos:** crucificação, Getsêmani, cálice, abandono; acervo: Diego Velázquez, Cristo na cruz (1632)
 - **Imagens do livro:** 1. Matthias Grünewald, painel central do retábulo de Isenheim, ca. 1515 [fora do acervo]; no acervo: Diego Velázquez, Cristo na cruz (1632); Rembrandt, Cristo crucificado entre os dois ladrões: as três cruzes (1653)
 - **Citação completa:**
 
@@ -13097,7 +13097,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** mandrágora, forca, raiz curativa, lenda medieval
 - **Citação completa:**
 
-> "O motivo de um lugar misterioso debaixo da forca reapareceu nas lendas medievais da mandrágora, uma poderosa raiz curativa que brotava do sémen que caía dos homens inocentes enforcados."
+> "O motivo de um lugar misterioso debaixo da forca reapareceu nas lendas medievais da mandrágora, uma poderosa raiz curativa que brotava do sêmen que caía dos homens inocentes enforcados."
 
 ### Trecho 1057 — Transformação, mais do que tormento
 
@@ -13140,7 +13140,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ASSASSÍNIO/CHACINA (p. 750)
 - **Classificação Taxonômica:** 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
-- **Âncora editorial (Ateliê Psi):** O sinal de Caim como protecção e consciência da ira.
+- **Âncora editorial (Ateliê Psi):** O sinal de Caim como proteção e consciência da ira.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** Caim, marca, ira, inocência perdida
@@ -13183,7 +13183,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** sobrevivência, consciência, esquecimento, Dante; acervo: William Blake, The Wood of the Self-Murderers: The Harpies and the Suicides (1824)
 - **Citação completa:**
 
-> "Ou podem reflectir uma tensão inata no interior da própria psique entre, por um lado, lutar pela sobrevivência e pela consciência, e, por outro lado, as energias que puxam na direcção de uma desistência que leve ao esquecimento."
+> "Ou podem refletir uma tensão inata no interior da própria psique entre, por um lado, lutar pela sobrevivência e pela consciência, e, por outro lado, as energias que puxam na direção de uma desistência que leve ao esquecimento."
 
 ### Trecho 1064 — A plantação dos mortos
 
@@ -13220,7 +13220,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** nigredo, Terra Mãe, Deméter, cereal, sepultura
 - **Citação completa:**
 
-> "O declínio também é restauração do contacto com a Terra Mãe, onde a perda é a sementeira do «cereal dourado» e a morte é concepção."
+> "O declínio também é restauração do contato com a Terra Mãe, onde a perda é a sementeira do «cereal dourado» e a morte é concepção."
 
 ### Trecho 1067 — No corpo de Nut
 
@@ -13229,11 +13229,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** O caixão como recipiente de passagem no corpo da deusa do céu.
 - **Uso:** legenda
 - **Tipo:** mito
-- **Cruzamentos:** Nut, sarcófago, céu nocturno, renascimento, sol
-- **Imagens do livro:** 1. «Caixão de fantasia» Mercedes-Benz da tribo Ga, Gana [fora do acervo]; 2. A deusa Nut na tampa de um sarcófago, ca. 664–332 a. C., Egipto [fora do acervo]; no acervo: Eugène Delacroix, Cromwell before the Coffin of Charles I (1831)
+- **Cruzamentos:** Nut, sarcófago, céu noturno, renascimento, sol
+- **Imagens do livro:** 1. «Caixão de fantasia» Mercedes-Benz da tribo Ga, Gana [fora do acervo]; 2. A deusa Nut na tampa de um sarcófago, ca. 664–332 a. C., Egito [fora do acervo]; no acervo: Eugène Delacroix, Cromwell before the Coffin of Charles I (1831)
 - **Citação completa:**
 
-> "Nut, a abóboda celeste no seu aspecto nocturno, preenche completamente a parte interna de um sarcófago egípcio, transmitindo a ideia de que o caixão não é só um receptáculo para os mortos mas também um recipiente de passagem"
+> "Nut, a abóboda celeste no seu aspecto noturno, preenche completamente a parte interna de um sarcófago egípcio, transmitindo a ideia de que o caixão não é só um receptáculo para os mortos mas também um recipiente de passagem"
 
 ### Trecho 1068 — O caixão de vidro
 
@@ -13294,7 +13294,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** Buda, fogo, despertar, sublimação
 - **Citação completa:**
 
-> "No pólo oposto estão as imagens da cremação do Buda: com o seu corpo entregue à cremação após cerimónias com danças e ofertas de flores, as chamas surgem espontaneamente no vermelho-dourado da libertação e do despertar."
+> "No pólo oposto estão as imagens da cremação do Buda: com o seu corpo entregue à cremação após cerimônias com danças e ofertas de flores, as chamas surgem espontaneamente no vermelho-dourado da libertação e do despertar."
 
 ### Trecho 1073 — O psicopompo de cabeça de chacal
 
@@ -13340,7 +13340,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A múmia de gato: imagem delicada.
 - **Uso:** legenda
 - **Tipo:** legenda de imagem
-- **Cruzamentos:** gato, Egipto, eternidade, animal sagrado
+- **Cruzamentos:** gato, Egito, eternidade, animal sagrado
 - **Citação completa:**
 
 > "Confortavelmente enfaixada em camadas de linho, uma múmia de gato contempla a eternidade com olhos de aspecto real pintados na sua cabeça modelada."
@@ -13457,7 +13457,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** base
 - **Tipo:** explicação
 - **Cruzamentos:** transmutação, xamã, trapaceiro, limiar, renovação
-- **Imagens do livro:** 1. Composto humano-animal, pintura em pedra dos bosquímanos san, África do Sul [fora do acervo]; 2. Franz Karl Bühler, obra da Colecção Prinzhorn, 1909-16, Alemanha [fora do acervo]; 3. Jaguar-homem, serpentina verde-escura, olmeca, 900-300 a. C., México [fora do acervo]; 4. Peithinos, O rei Peleu combatendo contra Tétis, fundo de vaso, séc. VI a. C., Grécia [fora do acervo]
+- **Imagens do livro:** 1. Composto humano-animal, pintura em pedra dos bosquímanos san, África do Sul [fora do acervo]; 2. Franz Karl Bühler, obra da Coleção Prinzhorn, 1909-16, Alemanha [fora do acervo]; 3. Jaguar-homem, serpentina verde-escura, olmeca, 900-300 a. C., México [fora do acervo]; 4. Peithinos, O rei Peleu combatendo contra Tétis, fundo de vaso, séc. VI a. C., Grécia [fora do acervo]
 - **Citação completa:**
 
 > "a transmutação simboliza o fluxo da psique e a psicologia coincidente dos estados alterados da consciência."
@@ -13505,7 +13505,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** Kafka e Gregor Samsa: a metamorfose destrutiva da alienação moderna.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** metamorfose, Kafka, insecto, alienação, fachada
+- **Cruzamentos:** metamorfose, Kafka, inseto, alienação, fachada
 - **Imagens do livro:** 1. A. Weaving, Desenvolvimento de uma borboleta de grandes asas, fotografias [fora do acervo]; 2. Gustave Doré, Floresta dos Suicidas, gravura, 1868 [fora do acervo]; 3. Béroalde de Verville, Sete Virgens Sendo Transformadas, xilogravura, Le Songe de Poliphile, 1600 [fora do acervo]; 4. Jean-Léon Gérôme, Pigmalião e Galateia, ca. 1890 [fora do acervo] = no acervo: Edward Burne-Jones, Pygmalion and the Image - The Soul Attains (1878)
 - **Citação completa:**
 
@@ -13594,7 +13594,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** máscara, iniciação, morte e renascimento, costa noroeste
 - **Citação completa:**
 
-> "As «máscaras de transformação» eram utilizadas muitas vezes em cerimónias iniciáticas"
+> "As «máscaras de transformação» eram utilizadas muitas vezes em cerimônias iniciáticas"
 
 ### Trecho 1097 — Do rio negro ao vermelhão
 
@@ -13628,7 +13628,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** racha, chávena, persona, dissociação, Auden
-- **Imagens do livro:** 1. Edward Weston, Terra Rachada, Borrego Desert, fotografia, 1938 [fora do acervo]; 2. Georgia O'Keeffe, Abstracção Negra, 1924 [fora do acervo]
+- **Imagens do livro:** 1. Edward Weston, Terra Rachada, Borrego Desert, fotografia, 1938 [fora do acervo]; 2. Georgia O'Keeffe, Abstração Negra, 1924 [fora do acervo]
 - **Citação completa:**
 
 > "Uma racha pode ser uma abertura para o mundo da imaginação"
@@ -13636,7 +13636,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 ### Trecho 1100 — Fachada rachada
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RACHA (p. 782)
-- **Classificação Taxonômica:** 1.6. O Feminino Velado, Enigmático e a Persona da Dama
+- **Classificação Taxonômica:** 8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica
 - **Âncora editorial (Ateliê Psi):** Do ponto de vista psicológico, a racha denuncia uma persona falsa.
 - **Uso:** base
 - **Tipo:** explicação
@@ -13692,7 +13692,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pérola, ostra, nácar, sofrimento
 - **Citação completa:**
 
-> "O facto de uma jóia poder desenvolver-se como resposta a uma substância irritante faz parte do fascínio da pérola."
+> "O fato de uma jóia poder desenvolver-se como resposta a uma substância irritante faz parte do fascínio da pérola."
 
 ### Trecho 1105 — A alma imortal no corpo mortal
 
@@ -13841,7 +13841,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Como teríamos sobrevivido se não tivéssemos sido carregados aos ombros dos nossos antepassados?"
 
-### Trecho 1117 — Estrelas do céu nocturno
+### Trecho 1117 — Estrelas do céu noturno
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ANTEPASSADO (p. 790)
 - **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
@@ -13851,7 +13851,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** antepassado, estrela, noite, tempo primordial
 - **Citação completa:**
 
-> "São as estrelas do céu nocturno do nosso ser desconhecido, emitindo a luz de há milhões de anos."
+> "São as estrelas do céu noturno do nosso ser desconhecido, emitindo a luz de há milhões de anos."
 
 ### Trecho 1118 — Nem sempre benevolentes
 
@@ -13878,11 +13878,11 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Âncora editorial (Ateliê Psi):** A pele como limiar psíquico: lugar onde o interior encontra o exterior.
 - **Uso:** legenda
 - **Tipo:** explicação
-- **Cruzamentos:** pele, fronteira, tacto, persona, Marsias; acervo: Ticiano, The Flaying of Marsyas (1573)
+- **Cruzamentos:** pele, fronteira, tato, persona, Marsias; acervo: Ticiano, The Flaying of Marsyas (1573)
 - **Imagens do livro:** 1. Pele enquanto nosso casaco vivo de carne. De Cette Femme, de Yves Tremorin, impressão a prata, 1985–6, França [fora do acervo]; 2. Renda de tecido cicatrizado, ou quelóide, nas costas de uma jovem sudanesa, fotografia, século XX, República do Sudão [fora do acervo]
 - **Citação completa:**
 
-> "A pele é uma fronteira receptiva e táctil entre o self e o outro, e o interior e exterior do indivíduo."
+> "A pele é uma fronteira receptiva e tátil entre o self e o outro, e o interior e exterior do indivíduo."
 
 ### Trecho 1120 — Mudar de pele
 
@@ -13896,7 +13896,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 > "Os povos antigos esfolavam e usavam as peles das vítimas humanas como meio de mudança de pele, como a cobra, a pele velha do ano para renovação e transformação."
 
-### Trecho 1121 — Barómetro do bem-estar
+### Trecho 1121 — Barômetro do bem-estar
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PELE (p. 338)
 - **Classificação Taxonômica:** 2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia
@@ -13906,7 +13906,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Cruzamentos:** pele, somatização, corpo, psique; acervo: Agnolo Bronzino, Flaying of Marsyas (1531)
 - **Citação completa:**
 
-> "Uma vez que a pele é muito flexível nas suas reacções aos elementos naturais, às circunstâncias ambientais e aos campos da mente, funciona como barómetro para o bem-estar físico e psicológico."
+> "Uma vez que a pele é muito flexível nas suas reações aos elementos naturais, às circunstâncias ambientais e aos campos da mente, funciona como barômetro para o bem-estar físico e psicológico."
 
 ### Trecho 1122 — Tirar a pele
 
@@ -13928,7 +13928,7 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** olho, luz, alma, visão, olhar; acervo: Odilon Redon, O Olho, como um Balão Bizarro, Dirige-se ao Infinito (1882); Edvard Munch, Eye in Eye (1899)
-- **Imagens do livro:** 1. Ídolos de cinco olhos, alabastro e esteatite, do Templo do Olho de Ishtar em Tell Brak, IV milénio a. C., Síria-Israel [fora do acervo]; 2. O Olho de Hórus (oudjat), amuleto contra a morte, túmulo de Tutankhamon, 1332–23 a. C., Egipto [fora do acervo]; 3. Mandala em forma de amêndoa, O Olho da Sabedoria, manuscrito islâmico, século XV [fora do acervo]; 4. Gémeo Oculto, máscara dos índios tsimshian, século XIX, Colômbia Britânica [fora do acervo]
+- **Imagens do livro:** 1. Ídolos de cinco olhos, alabastro e esteatite, do Templo do Olho de Ishtar em Tell Brak, IV milênio a. C., Síria-Israel [fora do acervo]; 2. O Olho de Hórus (oudjat), amuleto contra a morte, túmulo de Tutankhamon, 1332–23 a. C., Egito [fora do acervo]; 3. Mandala em forma de amêndoa, O Olho da Sabedoria, manuscrito islâmico, século XV [fora do acervo]; 4. Gêmeo Oculto, máscara dos índios tsimshian, século XIX, Colômbia Britânica [fora do acervo]
 - **Citação completa:**
 
 > "O olho recebe e emite luz, olha para fora e para dentro, é uma janela para a alma e para o mundo, revelando e percebendo, vendo tudo."
@@ -13973,26 +13973,26 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLHO (p. 354)
 - **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
-- **Âncora editorial (Ateliê Psi):** Olhado de soslaio, o olho liga-se à iniciação e às visões efémeras de beleza.
+- **Âncora editorial (Ateliê Psi):** Olhado de soslaio, o olho liga-se à iniciação e às visões efêmeras de beleza.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** olho, iniciação, beleza, Olho do Coração; acervo: Diego Velázquez, Mercury and Argus (1659)
 - **Citação completa:**
 
-> "Visto mais obliquamente, o olho corresponde metaforicamente à iniciação, a visões efémeras de beleza, dos espíritos das coisas, o centro emocional de uma tempestade, os essenciais da experiência e os segredos da alma."
+> "Visto mais obliquamente, o olho corresponde metaforicamente à iniciação, a visões efêmeras de beleza, dos espíritos das coisas, o centro emocional de uma tempestade, os essenciais da experiência e os segredos da alma."
 
 ### Trecho 1128 — Embalar perto do coração
 
 - **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BRAÇO (p. 378)
 - **Classificação Taxonômica:** 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
-- **Âncora editorial (Ateliê Psi):** O gesto materno de embalar como acto primeiro do amor.
+- **Âncora editorial (Ateliê Psi):** O gesto materno de embalar como ato primeiro do amor.
 - **Uso:** legenda
 - **Tipo:** explicação
 - **Cruzamentos:** braço, mãe, abraço, coração, Madona; acervo: Leonardo da Vinci, Study for the Virgin's Right Arm
-- **Imagens do livro:** 1. De Hand to Mouth, de Bruce Nauman, cera sobre tecido, 1967, EUA [fora do acervo]; 2. Os muitos braços da deusa budista, liga de cobre, século IX, Sumatra, Indonésia [fora do acervo]; 3. O cúbito, desenho de um relevo de parede, XIX dinastia (ca. 1292–1190 a. C.), Egipto [fora do acervo]
+- **Imagens do livro:** 1. De Hand to Mouth, de Bruce Nauman, cera sobre tecido, 1967, EUA [fora do acervo]; 2. Os muitos braços da deusa budista, liga de cobre, século IX, Sumatra, Indonésia [fora do acervo]; 3. O cúbito, desenho de um relevo de parede, XIX dinastia (ca. 1292–1190 a. C.), Egito [fora do acervo]
 - **Citação completa:**
 
-> "É possível que o acto mais instintivo do amor de uma mãe seja o de embalar o recém-nascido nos seus braços perto do coração e do peito."
+> "É possível que o ato mais instintivo do amor de uma mãe seja o de embalar o recém-nascido nos seus braços perto do coração e do peito."
 
 ### Trecho 1129 — Homo faber
 
@@ -14017,4 +14017,59 @@ Citações literais de fontes/livro-dos-simbolos.txt (ortografia do livro, portu
 - **Citação completa:**
 
 > "Shiva dança e «os seus braços lançam as montanhas pelo ar» enquanto o mundo é incendiado até à extinção para poder encontrar a renovação (Kramrisch, 439)."
+
+
+## Bloco 28 — (Corpo Humano (recuperação): JOELHO | Livro pp. p. 422)
+
+- Total do Bloco 28: 4 trechos (3 legenda / 1 base) — Trechos 1131–1134
+- Total acumulado (O Livro dos Símbolos): 1134 trechos
+
+### Trecho 1131 — Joelhos arranhados
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JOELHO (p. 422)
+- **Classificação Taxonômica:** 10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica
+- **Âncora editorial (Ateliê Psi):** O joelho como articulação da infância: gatinhar, cair, levantar-se.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** joelho, infância, gatinhar, colo, Akhenaton; acervo: Egon Schiele, Seated Woman with Bent Knees (1917)
+- **Imagens do livro:** 1. Faraó Akhenaton, escultura de pedra calcária, ca. 1340 a. C., el-Amarna, Egito [fora do acervo]; 2. A articulação curva do Joelho, sólida, forte e muito exposta. De Anne Thulin, escultura de terra e cera, 1996, Suécia [fora do acervo]
+- **Citação completa:**
+
+> "Os robustos joelhos suportam os impactos do gatinhar das crianças, os joelhos arranhados são os símbolos da exuberância da infância."
+
+### Trecho 1132 — A sede da geração
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JOELHO (p. 422)
+- **Classificação Taxonômica:** 9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial
+- **Âncora editorial (Ateliê Psi):** Para os antigos, o fluido dos joelhos era seiva da vida e sinal de descendência.
+- **Uso:** base
+- **Tipo:** explicação
+- **Cruzamentos:** joelho, paternidade, geração, seiva da vida, Onians, genus
+- **Citação completa:**
+
+> "Assim, os joelhos eram vistos como a sede da paternidade e da geração, da vitalidade e força (Onians, 174ss)."
+
+### Trecho 1133 — Dobrar os joelhos
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JOELHO (p. 422)
+- **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
+- **Âncora editorial (Ateliê Psi):** Ajoelhar-se é submeter a própria força de vida a algo maior.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** joelho, genuflexão, reverência, peregrinação, súplica, santuário; acervo: Fernand Léger, Woman on One Knee (1921)
+- **Citação completa:**
+
+> "Uma pessoa genuflecte ou «dobra os joelhos» diante do divino ou sagrado ou em reverência ao poderoso. Os peregrinos arrastam-se de joelhos em direção ao santuário sagrado."
+
+### Trecho 1134 — A posição de lótus
+
+- **Fonte:** Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete JOELHO (p. 422)
+- **Classificação Taxonômica:** 4.2. Ascese, Solidão Contemplativa e Estudo Interior
+- **Âncora editorial (Ateliê Psi):** Os joelhos sustentam a postura meditativa do equilíbrio axial.
+- **Uso:** legenda
+- **Tipo:** explicação
+- **Cruzamentos:** joelho, lótus, budismo, hinduísmo, chacras, equilíbrio, meditação
+- **Citação completa:**
+
+> "No pólo oposto, os joelhos permitem a posição triangular de lótus do budismo e do hinduísmo, emblemática do equilíbrio axial, estabilidade e de sustentação do circuito mais próximo do campo de energia através do qual os centros dos corpos subtis dos chacras são vitalizados (Mookerjee, 19)."
 

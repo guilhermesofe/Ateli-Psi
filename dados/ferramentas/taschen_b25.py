@@ -73,7 +73,7 @@ L = [
    'A racha como fissura da persona e passagem para outro mundo.',
    'racha, chávena, persona, dissociação, Auden',
    'Uma racha pode ser uma abertura para o mundo da imaginação', img=IMG_RACHA),
- T('RACHA', 'p. 782', 'Fachada rachada', 'explicação', C16,
+ T('RACHA', 'p. 782', 'Fachada rachada', 'explicação', C81,
    'Do ponto de vista psicológico, a racha denuncia uma persona falsa.',
    'racha, fachada, persona, dissociação',
    'Do ponto de vista psicológico, uma racha na fachada sugere uma persona falsa.', uso='base'),

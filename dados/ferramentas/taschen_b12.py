@@ -163,7 +163,7 @@ L = [
    'Os cascos escondidos no caminho labiríntico ensinam a peregrinação interior.',
    'veado, caminho, labirinto, peregrinação, Mercúrio alquímico, invisível; acervo: Franz Marc, Deer in the Forest I (1913)',
    'Os sons ocasionais e misteriosos dos cascos, que ouvimos nas moitas do caminho labiríntico, pertencem a uma criatura escondida que nos ensina a calcorrear o nosso caminho com uma calma reverência pelo invisível e pelo desconhecido.'),
- T('VEADO', 'p. 284', 'Acteão dilacerado pelos próprios cães', 'mito', C25,
+ T('VEADO', 'p. 284', 'Acteão dilacerado pelos próprios cães', 'mito', C14,
    'Ártemis, a Mãe Veado, transforma o caçador que a espia.',
    'veado, Ártemis, Acteão, caça, transfiguração, Cernuno; acervo: Ticiano, Diana e Actéon (1557); Ticiano, A Morte de Acteon (1567)',
    'Conta a lenda como as fêmeas prenhas nadaram até à ilha de Ártemis, conhecida como a Mãe Veado, para parir, ao passo que ela transformava o caçador Acteão, quando este se atreveu a espiá-la no banho, num veado macho que foi dilacerado pelos seus próprios cães'),
