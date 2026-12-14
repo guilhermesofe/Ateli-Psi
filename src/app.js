@@ -19,8 +19,10 @@ const SIMB = Object.fromEntries(SIMBOLOS.map(s => [s[0], s]));
 let db = null;
 const mem = new Map();
 const idbOpen = () => new Promise(res => { try { const r = indexedDB.open('ateliepsi', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } });
-const kvGet = k => new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } });
-const kvSet = (k, v) => new Promise(res => { mem.set(k, v); if (!db) return res(); try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(); tx.onerror = () => res(); } catch (e) { res(); } });
+/* tudo espera o banco abrir: antes, quem lia cedo (a lista de livros, ao carregar o script) recebia vazio e depois gravava esse vazio por cima do disco */
+const dbPronto = idbOpen().then(d => (db = d));
+const kvGet = async k => { await dbPronto; return new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } }); };
+const kvSet = async (k, v) => { await dbPronto; return new Promise(res => { mem.set(k, v); if (!db) return res(false); const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
 /* gravação junta: o estado do post e as imagens dele entram numa transação só (ou tudo, ou nada) */
 const kvLote = (pares, comEstado = true) => new Promise(res => {
   if (comEstado && typeof S !== 'undefined' && S) { clearTimeout(tSave); pares = [...pares, ['state', JSON.stringify(S)]]; }
@@ -989,7 +991,7 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
 
 /* ============ início ============ */
 (async () => {
-  db = await idbOpen();
+  await dbPronto;
   try { const raw = await kvGet('state'); if (raw) { S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...S.perfil }; } } catch (e) {}
   if (!S.posts.length) {
     const ex = [
