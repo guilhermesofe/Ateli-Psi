@@ -439,7 +439,7 @@ V.jung = () => {
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Pesquisar</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section></section>`;
     const bibl = `<section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2><button data-act="jImport" title="PDF (com texto ou escaneado: o OCR lê na hora em que você importa), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livro</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
-      <p class="peq mut" style="margin:6px 0 10px">Importe aqui os seus livros digitais (PDF, EPUB, MOBI, TXT ou fotos das páginas). Só entra o que você importar: o programa não lê pastas sozinho. PDF escaneado é lido com OCR na hora da importação, e o livro passa a entrar na pesquisa de trechos. Os livros ficam só neste computador. Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
+      <p class="peq mut" style="margin:6px 0 10px">PDF, EPUB, MOBI, TXT ou fotos. Os livros ficam só neste computador.</p>
       ${L.length ? `<div class="serieslist">${L.map((l, i) => `<div class="serieitem"><b>${esc(l.titulo)}</b><span class="peq mut">${l.paginas} ${l.tipo === 'epub' ? 'partes' : 'páginas'}</span>${l.ocr ? `<span class="chip ${l.ocr.baixas.length ? 'ocrbaixa' : ''}" title="Lido com OCR; ${l.ocr.baixas.length} páginas com confiança abaixo de 75% — use Ler › Próxima a revisar">OCR ${l.ocr.media}%</span>` : ''}
         <select data-liv="${i}" data-campo="autor" style="width:auto">${[...new Set([...AUTORES, l.autor || 'C. G. Jung'])].map(a => `<option ${(l.autor || 'C. G. Jung') === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}<option value="__outro">Outro autor…</option></select>
         <input data-liv="${i}" data-campo="titulo" value="${esc(l.titulo)}" placeholder="Título" style="width:auto;flex:1">
@@ -448,7 +448,7 @@ V.jung = () => {
         <input data-liv="${i}" data-campo="ano" value="${esc(l.ano)}" placeholder="Ano" style="width:70px">
         ${l.tipo === 'pdf' || l.tipo === 'img' ? `<label class="peq" style="margin:0">pág. impressa = pág. do arquivo + <input type="number" data-liv="${i}" data-campo="offset" value="${+l.offset || 0}" style="width:70px"></label>` : ''}
  <button class="mini pri" data-act="jLer" data-i="${i}">Ler</button><button class="mini" data-act="jMapa" data-i="${i}">Mapa do livro</button>
-        <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro ainda. Sem livros, a busca usa só os trechos com fonte que já vêm no programa.</p>'}</section>`;;
+        <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro importado.</p>'}</section>`;;
     corpo += (() => { let corpo = '';
     corpo = `<p class="peq mut" style="margin-bottom:10px">Trechos transcritos dos livros, palavra por palavra, com a fonte (livro, § e página).</p>
     <div class="trlista">${(typeof jListaCit === 'function' ? jListaCit() : todasCitacoes().slice(0, 60).map((c, i) => [c, i])).map(([c, i]) => ok(c.join(' '), c[6]) ? cartaoTrecho(c, i, p) : '').join('')}</div>
