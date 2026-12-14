@@ -21,8 +21,41 @@ const mem = new Map();
 const idbOpen = () => new Promise(res => { try { const r = indexedDB.open('ateliepsi', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } });
 /* tudo espera o banco abrir: antes, quem lia cedo (a lista de livros, ao carregar o script) recebia vazio e depois gravava esse vazio por cima do disco */
 const dbPronto = idbOpen().then(d => (db = d));
-const kvGet = async k => { await dbPronto; return new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } }); };
-const kvSet = async (k, v) => { await dbPronto; return new Promise(res => { mem.set(k, v); if (!db) return res(false); const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
+const kvGetIdb = async k => { await dbPronto; return new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } }); };
+const kvSetIdb = async (k, v) => { await dbPronto; return new Promise(res => { mem.set(k, v); if (!db) return res(false); const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
+/* biblioteca (livros e páginas) no SQLite do programa, com gravação atômica e busca FTS5;
+   no navegador (sem Tauri) continua no IndexedDB. Na primeira vez, copia uma única vez o que já estava gravado. */
+const bibSql = () => !!window.__TAURI__?.core;
+const bibInv = (c, a) => window.__TAURI__.core.invoke(c, a);
+let bibMig = null;
+function bibMigra() {
+  return bibMig ||= (async () => {
+    const l = await bibInv('bib_livros');
+    if (l) return l;
+    const velho = (await kvGetIdb('jung:livros')) || [];
+    for (const x of velho) { const t = await kvGetIdb('jung:txt:' + x.id); if (t?.length) await bibInv('bib_salvar_paginas', { id: x.id, paginas: t.map(String), extra: { ocr: t.ocr, meta: t.meta } }); }
+    await bibInv('bib_salvar_livros', { lista: velho });
+    return velho;
+  })().catch(e => { bibMig = null; throw e; });
+}
+const kvGet = async k => {
+  if (!bibSql() || !(k === 'jung:livros' || k.startsWith('jung:txt:'))) return kvGetIdb(k);
+  try {
+    if (k === 'jung:livros') return await bibMigra();
+    await bibMigra(); const r = await bibInv('bib_paginas', { id: k.slice(9) }); if (!r) return undefined;
+    const [p, x] = r; if (x?.ocr) p.ocr = x.ocr; if (x?.meta) p.meta = x.meta; return p;
+  } catch (e) { try { toast('Não consegui ler a biblioteca: ' + e); } catch (er) { } return undefined; }
+};
+const kvSet = async (k, v) => {
+  if (!bibSql() || !(k === 'jung:livros' || k.startsWith('jung:txt:'))) return kvSetIdb(k, v);
+  try {
+    await bibMigra();
+    if (k === 'jung:livros') await bibInv('bib_salvar_livros', { lista: v || [] });
+    else if (v === undefined) await bibInv('bib_apagar_paginas', { id: k.slice(9) });
+    else await bibInv('bib_salvar_paginas', { id: k.slice(9), paginas: v.map(String), extra: (v.ocr || v.meta) ? { ocr: v.ocr, meta: v.meta } : null });
+    return true;
+  } catch (e) { try { toast('Não consegui gravar a biblioteca: ' + e); } catch (er) { } return false; }
+};
 /* gravação junta: o estado do post e as imagens dele entram numa transação só (ou tudo, ou nada) */
 const kvLote = (pares, comEstado = true) => new Promise(res => {
   if (comEstado && typeof S !== 'undefined' && S) { clearTimeout(tSave); pares = [...pares, ['state', JSON.stringify(S)]]; }

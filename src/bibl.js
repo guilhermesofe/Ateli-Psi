@@ -40,7 +40,7 @@ importarLivros = async function (files, opt = {}) {
     if (ja && !opt.forcar) { dup.push(ja.titulo); if (f.daPasta && !ja.arquivo) { ja.arquivo = f.name; ja.raiz = f.raiz; } continue; }
     let g = { name: f.name, size: f.size ?? buf.byteLength, daPasta: !!f.daPasta, arrayBuffer: async () => buf };
     /* de fora (Downloads etc.): copia para a pasta Biblioteca, que passa a refletir o acervo */
-    if (!f.daPasta && T?.core) { try { const nome = await T.core.invoke('copiar_para_biblioteca', { nome: f.name, base64: b64DeBuf(buf) }); g = { ...g, name: nome, daPasta: true }; } catch (e) {} }
+    /* o livro não é copiado para pasta nenhuma: o original fica guardado no próprio programa */
     const pr = await transcricaoPronta(hash, f.name); if (pr) { window.PRE_PAGS = pr.pags; window.LOTE = (window.LOTE || '') + 'transcrição pronta — '; }
     const antes = LIVROS.length; try { await _importarOrig([g]); } finally { window.PRE_PAGS = null; }
     const novo = LIVROS.length > antes ? LIVROS[LIVROS.length - 1] : null;

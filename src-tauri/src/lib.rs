@@ -1,3 +1,4 @@
+mod bib;
 use base64::{engine::general_purpose::STANDARD, Engine};
 use std::io::Read;
 use std::path::PathBuf;
@@ -289,10 +290,30 @@ fn ultima_imagem_baixada(app: AppHandle) -> Result<String, String> {
     Ok(STANDARD.encode(std::fs::read(caminho).map_err(|e| e.to_string())?))
 }
 
+/* ---------- biblioteca em SQLite (bib.rs) ---------- */
+fn conn<'a>(st: &'a tauri::State<bib::Bib>) -> Result<std::sync::MutexGuard<'a, rusqlite::Connection>, String> { st.0.lock().map_err(|_| "banco ocupado".to_string()) }
+#[tauri::command]
+fn bib_livros(st: tauri::State<bib::Bib>) -> Result<Option<serde_json::Value>, String> { bib::livros(&*conn(&st)?) }
+#[tauri::command]
+fn bib_salvar_livros(st: tauri::State<bib::Bib>, lista: serde_json::Value) -> Result<(), String> { bib::salvar_livros(&mut *conn(&st)?, &lista) }
+#[tauri::command]
+fn bib_salvar_paginas(st: tauri::State<bib::Bib>, id: String, paginas: Vec<String>, extra: Option<serde_json::Value>) -> Result<(), String> { bib::salvar_paginas(&mut *conn(&st)?, &id, &paginas, extra.as_ref()) }
+#[tauri::command]
+fn bib_apagar_paginas(st: tauri::State<bib::Bib>, id: String) -> Result<(), String> { bib::apagar_livro_paginas(&mut *conn(&st)?, &id) }
+#[tauri::command]
+fn bib_paginas(st: tauri::State<bib::Bib>, id: String) -> Result<Option<(Vec<String>, Option<serde_json::Value>)>, String> { bib::paginas(&*conn(&st)?, &id) }
+#[tauri::command]
+fn bib_buscar(st: tauri::State<bib::Bib>, consulta: String, limite: Option<i64>) -> Result<Vec<serde_json::Value>, String> { bib::buscar(&*conn(&st)?, &consulta, limite.unwrap_or(50)) }
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt, transcricoes_prontas])
+        .setup(|app| {
+            let arq = app.path().app_data_dir().map_err(|e| e.to_string())?.join("biblioteca.sqlite");
+            app.manage(bib::Bib(std::sync::Mutex::new(bib::abrir(&arq)?)));
+            Ok(())
+        })
+        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt, transcricoes_prontas, bib_livros, bib_salvar_livros, bib_salvar_paginas, bib_apagar_paginas, bib_paginas, bib_buscar])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Ateliê Psi");
 }
