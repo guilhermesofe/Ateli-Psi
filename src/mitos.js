@@ -2,7 +2,7 @@
    símbolos, frases prontas para lâminas e referência. "Usar no Ateliê" leva a frase para um post novo. */
 let mitQ = '', MIT_TR = {};
 fetch('mitos-trechos.json').then(r => r.json()).then(d => { MIT_TR = d; }).catch(() => {});
-const MIT_JUNG = ['oc5', 'oc6', 'oc83', 'oc9', 'oc12', 'hom'];
+const MIT_JUNG = ['oc3', 'oc5', 'oc6', 'oc71', 'oc72', 'oc83', 'oc9', 'oc12', 'hom'];
 const mitTrechos = m => (MIT_TR[m.id] || []).map(i => typeof TL_ID !== 'undefined' && TL_ID.get(i)).filter(Boolean)
   .map((t, k) => [t, k]).sort((a, b) => (MIT_JUNG.includes(b[0].l) - MIT_JUNG.includes(a[0].l)) || a[1] - b[1]).map(x => x[0]);
 /* Obras ligadas ao mito: as que o Índice Cruzado liga aos mesmos trechos; curadas primeiro, depois as que mais cruzam. */

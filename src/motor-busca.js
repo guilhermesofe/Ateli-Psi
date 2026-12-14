@@ -27,7 +27,8 @@ function variantesBusca(q) {
    Assim "mar" não casa com Marte, Maria, mármore, Mars. */
 const _DERIV = ['', 'es', 'inh', 'itim', 'zinh', 'zit'];
 const _temW = (n, w) => {
-  if (w.length > 4) return n.includes(' ' + w);
+  /* palavra longa: inteira, no plural ou em -inho/-zinho ("sombra" → sombras; "anima" não casa com animal, "persona" não casa com personagem) */
+  if (w.length > 4) { const r = w.replace(/[aeo]$/, ''); return new RegExp(' ' + w + '(s|es)? ').test(n) || (r !== w && new RegExp(' ' + r + '(inh|zinh)[aeo]s? ').test(n)); }
   const fim = /[aeiou]$/.test(w) ? ['s', 'zinh', 'zit'] : _DERIV;
   return n.includes(' ' + w + ' ') || fim.some(d => d && new RegExp(' ' + w + d + (d === 's' || d === 'es' ? ' ' : '')).test(n));
 };

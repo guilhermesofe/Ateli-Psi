@@ -106,7 +106,7 @@ function cruzaObra(o, i, c) {
 }
 const ordemCruz = (a, b) => b.c.n - a.c.n || b.c.s - a.c.s;
 /* Trechos: em empate de cruzamento, os livros do Jung vêm antes (preferência, não filtro). */
-const LIVROS_JUNG = new Set(['oc5', 'oc6', 'oc83', 'oc9', 'oc12', 'hom']);
+const LIVROS_JUNG = new Set(['oc3', 'oc5', 'oc6', 'oc71', 'oc72', 'oc83', 'oc9', 'oc12', 'hom']);
 const livroDoItem = y => y?.l || (y?.t || y?.tl || y?.x?.tl || y?.x?.[0]?.tl || (y?.id && TL_ID.get(y.id)) || {}).l || '';
 const ehJung = y => LIVROS_JUNG.has(livroDoItem(y)) ? 1 : 0;
 const ordemTrecho = (a, b) => b.c.n - a.c.n || ehJung(b) - ehJung(a) || b.c.s - a.c.s;
