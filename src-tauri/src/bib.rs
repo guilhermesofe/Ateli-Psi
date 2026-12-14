@@ -117,9 +117,17 @@ pub fn buscar(c: &Connection, consulta: &str, limite: i64) -> Result<Vec<Value>,
 fn consulta_fts(s: &str) -> String {
     let mut partes = Vec::new();
     for (i, bloco) in s.split('"').enumerate() {
-        let palavras: Vec<String> = bloco.split(|c: char| !c.is_alphanumeric()).filter(|w| !w.is_empty()).map(|w| w.to_string()).collect();
-        if palavras.is_empty() { continue; }
-        if i % 2 == 1 { partes.push(format!("\"{}\"", palavras.join(" "))); } else { for w in palavras { partes.push(format!("\"{}\"", w)); } }
+        if i % 2 == 1 {
+            let palavras: Vec<&str> = bloco.split(|c: char| !c.is_alphanumeric()).filter(|w| !w.is_empty()).collect();
+            if !palavras.is_empty() { partes.push(format!("\"{}\"", palavras.join(" "))); }
+        } else {
+            // palavra terminada em * vira prefixo (ex.: sombr* acha sombra, sombras, sombrio)
+            for w in bloco.split(|c: char| !(c.is_alphanumeric() || c == '*')) {
+                let nucleo: String = w.chars().filter(|c| c.is_alphanumeric()).collect();
+                if nucleo.is_empty() { continue; }
+                partes.push(if w.ends_with('*') { format!("\"{}\"*", nucleo) } else { format!("\"{}\"", nucleo) });
+            }
+        }
     }
     partes.join(" ")
 }
@@ -164,6 +172,8 @@ mod testes {
         assert_eq!(buscar(&c, "\"com a sombra\"", 10).unwrap().len(), 1);
         assert_eq!(buscar(&c, "\"sombra com\"", 10).unwrap().len(), 0);
         assert_eq!(buscar(&c, "sombra) OR (* NEAR", 10).unwrap().len(), 0); // operadores soltos não quebram
+        assert_eq!(buscar(&c, "individ* confro*", 10).unwrap().len(), 1); // prefixo, todas as palavras
+        assert_eq!(buscar(&c, "individ* nadaass*", 10).unwrap().len(), 0);
     }
 
     #[test]

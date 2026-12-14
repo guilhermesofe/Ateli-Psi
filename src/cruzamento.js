@@ -10,7 +10,11 @@ const emoDaObra = (o, i) => {
 };
 /* trechos dos livros (com emoções e classes), Índice cruzado (obra → verbetes e trechos) e sinônimos de grafia */
 let TL = null, TL_ID = new Map(), SINON = new Map();
-fetch('trechos-livros.json').then(r => r.json()).then(d => { TL = d; for (const t of d.trechos) TL_ID.set(t.id, t);
+fetch('trechos-livros.json').then(r => r.json()).then(d => {
+  /* A Psicologia das Cores (Eva Heller) não serve para trechos: fica fora da lista, da busca e do índice */
+  d.trechos = d.trechos.filter(t => t.l !== 'hel'); delete d.livros?.hel;
+  for (const v of Object.values(d.indice || {})) if (v.t) v.t = v.t.filter(id => !id.startsWith('hel:'));
+  TL = d; for (const t of d.trechos) TL_ID.set(t.id, t);
   for (const g of d.sinonimos.grupos || []) { const c = normT(g[0]).trim(); for (const v of g.slice(1)) SINON.set(normT(v).trim(), c); }
   unificaCitacoes();
   if (typeof ED_SUG !== 'undefined') ED_SUG.chave = ''; if (['atelie', 'acervo'].includes(view)) render(); }).catch(() => {});

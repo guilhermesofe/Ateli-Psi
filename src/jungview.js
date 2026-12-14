@@ -215,10 +215,20 @@ async function buscarFrase(q) {
   const qn = normUm(q).trim().replace(/\s+/g, ' '); const pal = qn.split(' ');
   const sig = [...new Set(pal.filter(w => w.length > 2 && !PARE.has(w)))];
   const res = [];
+  /* com o banco SQLite: o índice FTS5 diz em que páginas procurar (frase inteira, ou páginas com todas as palavras importantes);
+     só essas páginas são lidas e conferidas. Sem o banco (navegador), varre tudo como antes. */
+  let cand = null;
+  if (typeof bibSql === 'function' && bibSql()) try {
+    cand = new Map(); const add = r => r.forEach(h => { if (!cand.has(h.livro)) cand.set(h.livro, new Set()); cand.get(h.livro).add(h.pagina); });
+    add(await bibInv('bib_buscar', { consulta: '"' + q.replace(/"/g, ' ') + '"', limite: 2000 }));
+    if (sig.length >= 2) add(await bibInv('bib_buscar', { consulta: sig.map(w => w.slice(0, 5) + '*').join(' '), limite: 2000 }));
+  } catch (e) { cand = null; }
   for (const l of LIVROS) {
-    const pg = await textoLivro(l.id), pn = TXTN.get(l.id);
+    if (cand && !cand.has(l.id)) continue;
+    const pg = await textoLivro(l.id), pn = TXTN.get(l.id), so = cand?.get(l.id);
     const rx = new RegExp(pal.map(w => w.replace(/[^a-z0-9]/g, '')).filter(Boolean).join('\\s+'), 'g');
     pn.forEach((t, i) => {
+      if (so && !so.has(i)) return;
       let m, achou = false;
       while ((m = rx.exec(t))) { achou = true; res.push({ l, i, ini: m.index, fim: m.index + m[0].length, sc: 100 }); }
       if (achou || sig.length < 2) return;
