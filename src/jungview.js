@@ -426,7 +426,7 @@ function cartaoTrecho(c, i, p) {
   const t = c.tl, livro = t ? ((typeof TL !== 'undefined' && TL?.livros?.[t.l]) || c[2]) : [c[1], c[2]].filter(Boolean).join(' · '), fonte = t ? t.f : [c[3], c[4]].filter(Boolean).join(' · ');
   const tit = t ? t.tit : '', emo = t?.emo || [], longo = c[0].length > 420;
   return `<article class="trcard"><blockquote class="${longo ? 'trlongo' : ''}">“${esc(c[0])}”</blockquote>${longo ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}
-    <p class="trfonte">${tit ? `<b>${esc(tit)}</b> · ` : ''}<span class="mut">${esc(fonte || livro)}</span></p>
+    <p class="trfonte">${t?.uso ? `<span class="chip" style="margin-right:6px">${t.uso === 'base' ? 'Base' : 'Legenda'}</span>` : ''}${tit ? `<b>${esc(tit)}</b> · ` : ''}<span class="mut">${esc(fonte || livro)}</span></p>
     <div class="linha trpe"><span style="flex:1"></span>${(LIVROS || []).length ? `<button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar nos meus livros</button>` : ''}${p?.texto ? `<button class="mini pri" data-act="jCitar" data-c="${i}">Usar na legenda</button>` : ''}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></article>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-trmais]'); if (!b) return; const q = b.previousElementSibling; q.classList.toggle('trlongo'); b.textContent = q.classList.contains('trlongo') ? 'Ler o trecho inteiro' : 'Mostrar menos'; });
@@ -445,7 +445,7 @@ V.jung = () => {
   let corpo = '';
   if (jAba === 'buscar') {
     const L = LIVROS || [];
-    corpo = `<div class="linha" style="justify-content:flex-end;margin-bottom:12px"><button class="pri" data-act="jImport">Importar livro</button></div><section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nos trechos com fonte. Funciona com a frase exata ou parecida.</p>
+    corpo = `<div class="linha" style="justify-content:flex-end;margin-bottom:12px"><button class="pri" data-act="jImport">Importar livro</button></div><section class="pan"><h2>Digite uma frase, ideia ou palavra</h2>
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Pesquisar</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section></section>`;
@@ -461,7 +461,7 @@ V.jung = () => {
  <button class="mini pri" data-act="jLer" data-i="${i}">Ler</button><button class="mini" data-act="jMapa" data-i="${i}">Mapa do livro</button>
         <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro importado.</p>'}</section>`;;
     corpo += (() => { let corpo = '';
-    corpo = `<p class="peq mut" style="margin-bottom:10px">Trechos transcritos dos livros, palavra por palavra, com a fonte (livro, § e página).</p>
+    corpo = `
     <div class="trlista">${(typeof jListaCit === 'function' ? jListaCit() : todasCitacoes().slice(0, 60).map((c, i) => [c, i])).map(([c, i]) => ok(c.join(' '), c[6]) ? cartaoTrecho(c, i, p) : '').join('')}</div>`;
     return `<h2 style="margin:20px 0 10px">${jQ ? `Trechos: ${(typeof jListaCit === 'function' && jListaCit.n || 0).toLocaleString('pt-BR')} cruzam com a sua busca, do que mais cruza para o que menos; depois, o restante` : 'Trechos'}</h2>` + corpo+((typeof jListaCit === 'function' && jListaCit.mais ? `<div class="linha" style="justify-content:center;margin-top:12px"><button data-act="jMaisCit">Mostrar mais</button></div>` : '')); })() + bibl;
   } else if (jAba === 'conceitos') {
@@ -477,7 +477,7 @@ V.jung = () => {
   } else {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Frases que circulam como de Jung, mas não aparecem assim na obra. Evite usar sem fonte: um psicólogo citando errado perde credibilidade.</p><div class="simbs">${NAO_DISSE.map(x => `<div class="obra"><b>${esc(x[0])}</b><p class="peq">${esc(x[1])}</p></div>`).join('')}</div>`;
   }
-  return `<div class="topo"><div><h1>Jung e junguianos</h1><p>Jung, von Franz, Verena Kast, Sylvia B. Perera, Murray Stein, James Hillman e Erich Neumann: obras, conceitos, emoções e trechos com fonte. Digite uma frase e veja em que livro, página e edição ela aparece, com o trecho completo.</p></div></div>
+  return `<div class="topo"><div><h1>Biblioteca</h1></div></div>
   <div class="abas" style="margin-bottom:16px">${abas.map(([k, n]) => `<button class="${jAba === k ? 'on' : ''}" data-act="jAba" data-v="${k}">${esc(n)}</button>`).join('')}</div>
   ${jAba !== 'buscar' && jAba !== 'naodisse' ? `<div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="jf" placeholder="Filtrar (entende sinônimos: medo, saudade, casamento, envelhecer...)" value="${esc(jFiltro)}"></div>` : ''}${corpo}`;
 };
