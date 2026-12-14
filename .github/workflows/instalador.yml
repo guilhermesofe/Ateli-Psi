@@ -2,6 +2,7 @@ name: Instalador Windows
 
 # Só gera o instalador quando pedido (botão "Run workflow" em Actions, ou pela API)
 # ou quando se cria uma versão (tag v*). Enviar alterações (push) NÃO gera instalador.
+# Miniaturas, críticas e descrições das obras já estão dentro do projeto (src/): o instalador não baixa nada.
 on:
   push:
     tags: ['v*']
@@ -22,37 +23,11 @@ jobs:
       - uses: swatinem/rust-cache@v2
         with:
           workspaces: './src-tauri -> target'
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Miniaturas e crítica das obras (cache entre builds)
-        uses: actions/cache@v4
-        with:
-          path: |
-            src/miniaturas
-            src/criticas.json
-          key: dados-obras-${{ github.run_id }}
-          restore-keys: |
-            dados-obras-diario-
-            dados-obras-
-      - name: Baixar miniaturas que faltam
+      - name: Conferir os dados das obras (já estão no projeto)
         shell: bash
-        env:
-          PYTHONIOENCODING: utf-8
-          PYTHONUTF8: "1"
         run: |
-          pip install pillow
-          python ferramentas/resolver_curadas.py || echo "::warning::resolver_curadas falhou"
-          python ferramentas/baixar_miniaturas.py 0.4 240 || echo "::warning::baixar_miniaturas.py falhou"
-          n=$(ls src/miniaturas 2>/dev/null | wc -l); echo "Miniaturas: $n"; [ "$n" -gt 0 ] || echo "::warning::Nenhuma miniatura baixada"
-      - name: Buscar a crítica das obras que falta (Wikipédia)
-        shell: bash
-        env:
-          PYTHONIOENCODING: utf-8
-          PYTHONUTF8: "1"
-        run: |
-          python ferramentas/criticas.py 35 || echo "::warning::criticas.py falhou"
-          python -c "import json;print('Criticas:',len(json.load(open('src/criticas.json',encoding='utf-8'))))" || echo "::warning::Sem criticas.json"
+          echo "Miniaturas: $(ls src/miniaturas | grep -c webp)"
+          python -c "import json;print('Criticas:',len(json.load(open('src/criticas.json',encoding='utf-8'))),'| Descricoes:',len(json.load(open('src/descricoes-obras.json',encoding='utf-8'))))"
       - name: Instalar dependências
         run: npm install
       - name: Compilar o instalador

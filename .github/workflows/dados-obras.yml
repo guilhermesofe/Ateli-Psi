@@ -5,9 +5,8 @@ name: Dados das obras (diário)
 # O resultado é gravado DENTRO do projeto (ramo main, o único), em src/miniaturas e src/criticas.json:
 # o instalador não depende mais do cache. O commit leva [skip ci] para não gerar instalador a cada dia.
 # Rodar todo dia também impede o GitHub de apagar o que está guardado (ele apaga após 7 dias sem uso).
+# Agenda diária DESLIGADA: os dados já estão completos no projeto. Roda só quando pedida (Run workflow).
 on:
-  schedule:
-    - cron: '17 6 * * *'
   workflow_dispatch:
     inputs:
       so_descricoes:

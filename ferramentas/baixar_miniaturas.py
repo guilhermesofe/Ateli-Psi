@@ -49,6 +49,9 @@ def main():
     os.makedirs(DIR, exist_ok=True); t0 = time.time()
     d = json.load(open(P, encoding='utf-8')); obras = [o for a in d['artistas'].values() for o in a['obras']] + [c for c in d['curadas'].values() if c.get('f')]
     obras = sorted((o for o in obras if o.get('q') and (o.get('f') or o.get('imgm'))), key=lambda o: not o.get('imgm'))   # museus (mandalas) primeiro
+    # mutirão: SHARD/NSHARD dividem as obras entre várias máquinas (cada uma pega a sua parte)
+    ns, sh = int(os.environ.get('NSHARD', '1')), int(os.environ.get('SHARD', '0'))
+    if ns > 1: obras = [o for o in obras if int(hashlib.md5(o['q'].encode()).hexdigest(), 16) % ns == sh]
     try: cor = json.load(open(CORES, encoding='utf-8'))
     except Exception: cor = {}
     try: sem = set(json.load(open(SEM, encoding='utf-8')))

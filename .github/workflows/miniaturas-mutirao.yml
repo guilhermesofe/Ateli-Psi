@@ -1,0 +1,83 @@
+name: Miniaturas (mutirão)
+
+# Rodada única, quando pedida: 6 máquinas baixam ao mesmo tempo as miniaturas que faltam
+# (cada uma a sua parte das obras) e a última junta tudo e grava em src/miniaturas no main.
+# Depois disso as miniaturas ficam dentro do projeto e o instalador não baixa mais nada.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Baixar a parte desta máquina
+        env:
+          NSHARD: "6"
+          SHARD: ${{ matrix.shard }}
+          PYTHONUTF8: "1"
+        run: |
+          pip install pillow
+          python ferramentas/resolver_curadas.py || echo "::warning::resolver_curadas falhou"
+          ls src/miniaturas | sort > antes.txt
+          python ferramentas/baixar_miniaturas.py 0.5 300 || echo "::warning::baixar_miniaturas.py falhou"
+          mkdir -p parte/miniaturas
+          ls src/miniaturas | sort | comm -13 antes.txt - | grep '\.webp$' | while read f; do cp "src/miniaturas/$f" parte/miniaturas/; done || true
+          cp src/miniaturas/cores.json parte/cores.json; cp src/miniaturas/sem-imagem.json parte/sem-imagem.json
+          echo "Novas: $(ls parte/miniaturas | wc -l)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.shard }}
+          path: parte
+          retention-days: 3
+
+  juntar:
+    needs: baixar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Juntar e gravar no projeto
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          python ferramentas/resolver_curadas.py || echo "::warning::resolver_curadas falhou"
+          python3 - <<'PY'
+          import json, os, shutil, glob
+          D = 'src/miniaturas'; cor = json.load(open(D + '/cores.json')); sem = set(json.load(open(D + '/sem-imagem.json')))
+          for p in sorted(glob.glob('partes/parte-*')):
+              for f in glob.glob(p + '/miniaturas/*.webp'): shutil.copy(f, D)
+              c = json.load(open(p + '/cores.json')); cor.update(c)
+              sem |= set(json.load(open(p + '/sem-imagem.json')))
+          tem = {f[:-5] for f in os.listdir(D) if f.endswith('.webp')}
+          sem = sorted(q for q in sem if q not in tem)
+          json.dump(cor, open(D + '/cores.json', 'w'), separators=(',', ':')); json.dump(sem, open(D + '/sem-imagem.json', 'w'))
+          print('miniaturas:', len(tem), '| cores:', len(cor), '| sem imagem em nenhuma fonte:', len(sem))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f src/miniaturas src/acervo-ampliado.json
+          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
+          git commit -m "Miniaturas das obras (mutirão) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 10; done
