@@ -10,6 +10,9 @@ sys.path.insert(0, 'ferramentas')
 from gerar_acervo import thumb, hexc
 
 UA = {'User-Agent': 'AtelierPsi/1.0 (thumbnail cache for a desktop catalog; https://github.com/guilhermesofe/ateli-psi)'}
+# o Art Institute of Chicago pede que programas se identifiquem neste cabeçalho (documentação da API do museu)
+UA_AIC = {**UA, 'AIC-User-Agent': 'AtelierPsi (desktop art catalog; https://github.com/guilhermesofe/ateli-psi)'}
+cab = lambda url: UA_AIC if 'artic.edu' in url else UA
 P, DIR = 'src/acervo-ampliado.json', 'src/miniaturas'
 PAUSA = float(sys.argv[1]) if len(sys.argv) > 1 else 1.0
 LIMITE = float(sys.argv[2]) * 60 if len(sys.argv) > 2 else 1e9   # minutos de trabalho por rodada (no CI)
@@ -67,7 +70,7 @@ def main():
         for url in candidatos(o):
             for tent in range(6):
                 try:
-                    raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
+                    raw = urllib.request.urlopen(urllib.request.Request(url, headers=cab(url)), timeout=40).read()
                     im = Image.open(io.BytesIO(raw)).convert('RGB')
                     bg, pal = cores(im); cor[o['q']] = [bg, pal]
                     im.thumbnail((220, 330)); im.save(arq, 'WEBP', quality=72, method=6)

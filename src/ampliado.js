@@ -95,7 +95,7 @@ function juntaDescricao(o) {
   const x = DESCR[o.q]; if (!x) return o;
   o.r = _juntaLista(o.r, x.r); if (x.as) o.assunto = x.as;
   if (x.g) o.g = _juntaLista(o.g, x.g);
-  if (x.d && !/^(pintura|painting|obra|desenho|gravura|escultura)\s+(de|by)\s/i.test(x.d)) o.dcurta = x.d;
+  if (x.d && !/^(pintura|painting|obra|desenho|gravura|escultura)\s+(de|by)\s/i.test(x.d)) { o.dcurta = x.d; if (!o.d || /^(pintura|painting|obra|desenho|gravura|escultura)\s+(de|by)\s/i.test(o.d)) o.d = x.d; }
   if (x.w && !o.resumo_wiki) { o.resumo_wiki = x.w; o.fonte_wiki = x.wu; }
   return o;
 }
@@ -182,7 +182,7 @@ function abrirAmp(i) {
     <div class="ftxt"><h2>${esc(o.t)}</h2><p class="mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''} · ${esc(MOVS[o.mov]?.n || '')}</p>
       <dl>${o.en && o.en !== o.t ? `<dt>Título original/inglês</dt><dd>${esc(o.en)}</dd>` : ''}${o.d ? `<dt>Descrição</dt><dd>${esc(o.d)}</dd>` : ''}
       ${o.m ? `<dt>Onde está</dt><dd>${esc(o.m)}</dd>` : ''}${o.tec ? `<dt>Técnica e suporte</dt><dd>${esc(o.tec)}</dd>` : ''}${o.dim ? `<dt>Dimensões</dt><dd>${esc(o.dim)}</dd>` : ''}
-      ${o.g ? `<dt>Gênero</dt><dd>${esc(o.g)}</dd>` : ''}${o.r ? `<dt>O que retrata</dt><dd>${esc(o.r)}</dd>` : ''}
+      ${o.g ? `<dt>Gênero</dt><dd>${esc(o.g)}</dd>` : ''}${o.r ? `<dt>O que retrata</dt><dd>${esc(o.r)}</dd>` : ''}${o.assunto ? `<dt>Assunto</dt><dd>${esc(o.assunto)}</dd>` : ''}
       ${blocoFundo({ ...fundoDe(o) }, `data-amp="${i}"`)}
       ${o.temas.length ? `<dt>Temas junguianos</dt><dd>${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</dd>` : ''}
       <dt>O artista</dt><dd>${esc(o.artista)}${ar[0] ? ` (${esc(ar[0])})` : ''}. ${esc(ar[3] || '')}</dd>
