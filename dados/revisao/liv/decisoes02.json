@@ -9,7 +9,8 @@
 },
 {
 "id": "liv:145",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Um mito órfico representa a Noite como ela era «no início», uma ave de asas negras com poderes oraculares que inspiravam reverência. A deusa engravida do vento e põe um ovo de prata no enorme regaço da Escuridão. Desse ovo, nasce Eros, o deus do amor de asas douradas.\""
 },
 {
 "id": "liv:146",
@@ -25,7 +26,8 @@
 },
 {
 "id": "liv:149",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Ao longo das nossas vidas — nos ritmos circadianos do sono e do despertar, no processo criativo do jogo e da invenção, no pensamento que espera pela emergência das profundezas do inconsciente; durante os períodos de introversão em que o fascínio exercido pelo mundo exterior é embalado e o transpessoal é encontrado no horizonte da consciência — nós, como os gatos, repetidamente saímos da escuridão e a ela regressamos. A escuridão é a nossa primeira realidade, o vago enigma do nosso devir.\""
 },
 {
 "id": "liv:150",
@@ -33,15 +35,18 @@
 },
 {
 "id": "liv:151",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Sendo ausência, a escuridão atrai as projecções humanas de deficiência moral ou mental, frequentemente traduzidas em termos de pecado ou de mal.\""
 },
 {
 "id": "liv:152",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A alquimia associa as imagens da escuridão ao nigredo – o estádio em que o ego é confrontado não só com o peso da sua mundanidade e das [...] suas possibilidades não vividas como também com a sua capacidade para o mal.\""
 },
 {
 "id": "liv:153",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"De acordo com escritor cristão Gregório de Nissa, do século IV, só depois de se ter extinguido a luz brilhante da mente dotada de razão é que se pode aceder quase imediatamente à presença e ao conhecimento de Deus: «A visão que Moisés teve de Deus começou com luz, depois do que Deus lhe falou numa nuvem. Mas quando Moisés se elevou e se tornou mais perfeito, viu Deus na escuridão.»\""
 },
 {
 "id": "liv:154",
@@ -49,11 +54,13 @@
 },
 {
 "id": "liv:155",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Mas se entrarmos conscientemente na escuridão e suportarmos o seu envolvimento; se, como o gato, aprendermos a ver e a ouvir com astúcia nos seus recessos, a escuridão revelará gradualmente os tesouros que oculta. Neste processo, a escuridão tornar-se-á a misteriosa e familiar fonte de transformação e inspiração, crescimento e lenitivo a que, gratamente, regressamos.\""
 },
 {
 "id": "liv:156",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A posição erecta da pedra revela a sua forma escultural, criando uma presença poderosa e um novo significado. De facto, foi esse acto de dar significado ao seu mundo – de transformar a pedra em símbolo – que fez dos nossos antepassados seres completamente humanos.\""
 },
 {
 "id": "liv:157",
@@ -65,11 +72,13 @@
 },
 {
 "id": "liv:159",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O alquimista árabe Morienus exprimia o mesmo de um modo ainda mais directo: «Esta coisa [a pedra filosofal] é extraída de ti: tu és o seu mineral e ela pode-se encontrar em ti».\""
 },
 {
 "id": "liv:160",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"É-nos dito assim que devemos trabalhar pacientemente ao longo da vida, como os antigos alquimistas, «com amor e aprovação» para transformar aquilo que valorizamos menos – os aspectos mortos, ignorantes ou falsos de nós próprios – na verdadeira pedra, sensata e eterna.\""
 },
 {
 "id": "liv:161",
@@ -77,7 +86,8 @@
 },
 {
 "id": "liv:162",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Desenvolvendo-se no interior cavernoso e uterino da montanha estão os metais preciosos, uma imagem que a alquimia adoptou para descrever a misteriosa materia prima, a substância indiferenciada por onde começamos quando escavamos as nossas profundezas, que gradualmente revela as suas formas e os seus valores potenciais.\""
 },
 {
 "id": "liv:163",
@@ -97,7 +107,8 @@
 },
 {
 "id": "liv:167",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O vale é associado aos pés no chão, ao humilde e também ao ventre como origem, ligando-nos à Via e a unicidade: «Os que vão pela Via do Tao, como a água / Precisam de aceitar o lugar onde se encontram; / E esse lugar pode ser frequentemente o lugar para onde a água corre / Para os lugares mais baixos, e assim é que está bem».\""
 },
 {
 "id": "liv:168",
@@ -105,15 +116,18 @@
 },
 {
 "id": "liv:169",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Sobrepujado pelas majestosas alturas das montanhas imponentes e espirituais e pela «experiência culminante» da transcendência que elas sugerem, o vale comunica uma sensação de experiência não transcendida mas também transmite um profundo e prolongado efeito. «A alma está em casa nos vales fundos e à sombra», disse um Dalai Lama do Tibete.\""
 },
 {
 "id": "liv:170",
-"dec": "ok"
+"dec": "fora",
+"motivo": "repetido: incorporado no liv:171"
 },
 {
 "id": "liv:171",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Ao fornecer uma passagem entre este mundo e o submundo, ou entre a vida e a terra dos mortos, as grutas evocam as funções primordiais da mãe-terra como ventre e como sepultura. [...] Os poetas antigos e medievais representavam a entrada no Hades ou Inferno como uma cave a pique, recorrendo a essas associações maternais para retratar um lugar de morte, regresso, iniciação e renascimento.\""
 },
 {
 "id": "liv:172",
@@ -125,7 +139,8 @@
 },
 {
 "id": "liv:174",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O mar salgado foi o nosso início. [...] No oceano da parte final do Paleozóico, quando os vertebrados se desenvolveram, a concentração de sais era talvez um terço da actual e é essa menor concentração salina que se repete no nosso sangue de mamíferos, no líquido amnniótico, no suor, nas lágrimas e no sémen.\""
 },
 {
 "id": "liv:175",
@@ -137,11 +152,13 @@
 },
 {
 "id": "liv:177",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A mulher de Lot, no episódio bíblico de Sodoma e Gomorra, é transformada num pilar de sal porque volta o olhar para a destruída cidade de Sodoma; ela não consegue renunciar ao que já não existe.\""
 },
 {
 "id": "liv:178",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Jung escreveu que «a sabedoria é o consolo em todo o sofrimento psíquico ... onde há amargura falta sabedoria, e onde há sabedoria não pode haver amargura».\""
 },
 {
 "id": "liv:179",
@@ -173,7 +190,8 @@
 },
 {
 "id": "liv:186",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Muitas viagens espirituais e psicológicas começam, como a viagem de Dante na Divina Comédia, pela entrada num «bosque escuro» de solidão psíquica. E como a floresta tem uma «misteriosa impenetrabilidade ... as coisas aparecem e desaparecem subitamente, e não há itinerários, tudo é possível».\""
 },
 {
 "id": "liv:187",
@@ -181,15 +199,18 @@
 },
 {
 "id": "liv:188",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A lama fértil do pântano e a realidade intermédia da água opaca e do chão seco e insular são emblemáticas do que, para os antigos egípcios, a morte representava: um estado de escondido «devir», uma fonte de vida nova, purificação e constante renovação [...] Todos os verões, com o aumento do caudal do rio Nilo devido às chuvas que caem sobre o planalto, os pântanos e as terras baixas [...] regressavam à forma das águas originais. [...] Deste modo, o encharcamento do pântano anunciava as energias aquáticas de dissolução que estão subjacentes à substância do ser.\""
 },
 {
 "id": "liv:189",
-"dec": "ok"
+"dec": "fora",
+"motivo": "repetido: incorporado no liv:188"
 },
 {
 "id": "liv:190",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Num pântano podem encontrar-se peixes a pulular na água, aves aquáticas fazendo o seu habitat entre as canas e os juncos e também cobras, jacarés ou crocodilos escondidos nas margens, apanhando sol na areia ou nadando na mesma água onde ratos almiscarados fazem os seus elaborados abrigos e lótus de muitas pétalas surgem da lama entre espadanas, ervas e insectos misteriosos. Conjuntos de ovos e peixes ou aves recém-nascidos, sinais de começos, aparecem lado a lado com forças predatórias de aniquilação.\""
 },
 {
 "id": "liv:191",
@@ -197,7 +218,8 @@
 },
 {
 "id": "liv:192",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Limite e fronteira de um mar ou de um lago, a praia é uma margem estreita de areia ou seixo, continuamente criada, deslocada e destruída ao ritmo das marés. Representa a convergência de três vastos mundos: céu, mar e terra. Na praia, estamos como que na orla do mundo conhecido, fixando a água na direcção do desconhecido.\""
 },
 {
 "id": "liv:193",
@@ -209,7 +231,8 @@
 },
 {
 "id": "liv:195",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A terra seca pode ser inundada. A onda da maré e o terramoto pertencem a Posídon, cujos grandes cavalos [...] trovejam num pesado rebentamento. De modo análogo, pode haver deslocamentos sísmicos no nosso estado consciente; podemos ser inundados por afectos tempestuosos, esmagados por choques psíquicos.\""
 },
 {
 "id": "liv:196",
@@ -225,19 +248,23 @@
 },
 {
 "id": "liv:199",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A ilha pode exprimir insularidade no sentido de alienação, auto-absorção ou inacessibilidade, mas também um estado de introversão, uma retirada abençoada de estímulos inundantes, ou a capacidade para ficar só. [...] Ou pode exprimir o espaço imprevisto e inviolável onde o tesouro do self se encontra.\""
 },
 {
 "id": "liv:200",
-"dec": "ok"
+"dec": "fora",
+"motivo": "fragmento; incorporado no liv:199"
 },
 {
 "id": "liv:201",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Ansiamos por atingir o crescimento da árvore, a sua altura e as suas raízes, a solidez e o equilíbrio entre as suas extremidades, o modo como recebe cada estação, mantendo o chão, as reservas e as florescências que lhe pertencem.\""
 },
 {
 "id": "liv:202",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Do mesmo modo que temos uma alma, parece haver um espírito animado na árvore, que imaginámos como sendo uma cobra, uma ave ou um génio numa garrafa enterrada nas raízes. A árvore mostra-nos como, a partir de uma mera e minúscula semente, o self se pode manifestar na existência, centrado e contido, à volta da qual ocorrem incessantes processos de metabolismo, multiplicação, apodrecimento e auto-renovação.\""
 },
 {
 "id": "liv:203",
@@ -245,11 +272,13 @@
 },
 {
 "id": "liv:204",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Entretanto, cervos e cabras mordiscam as folhas e a casca de Yégdrasil, e a grande serpente Nidhogg rói as suas raízes. Uma águia magnificente poisa no seu galho mais alto e o esquilo Ratatosk sobe e desce pelo tronco levando insultos entre os pássaros, em cima, e a serpente, em baixo, numa tensão e equilíbrio de opostos que nunca terminam.\""
 },
 {
 "id": "liv:205",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Os alquimistas não esqueceram que a árvore pode representar não só um lugar de tomada de consciência para uma vida nova mas também de sofrimento – suspensões míticas de sacrifício, provação, suicídio, execução e retrocesso. Um tesouro guardado por cobras ou dragões nas raízes retorcidas da árvore aludia à dificuldade de atingir o objectivo, a extracção do self do emaranhado de factores inconscientes.\""
 },
 {
 "id": "liv:206",
@@ -261,7 +290,8 @@
 },
 {
 "id": "liv:208",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"De modo semelhante, a «árvore filosófica» do alquimista era muitas vezes um carvalho oco, um vaso maternal em cuja racha o rei alquímico instalava o seu banho de simbólico renascimento, numa sugestão da dimensão feminina interna da árvore aparentemente viril que correspondia à substância anímica do praticante.\""
 },
 {
 "id": "liv:209",
@@ -269,7 +299,8 @@
 },
 {
 "id": "liv:210",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"No conto de fadas alquímico «O Génio da Garrafa», o génio sombrio e mercurial da transformação está escondido nas raízes de um carvalho. Para Jung, esta imagem do carvalho contendo um tesouro era uma bela evocação do self, o núcleo inconsciente da personalidade, uma «figura régia» entre todos os conteúdos do inconsciente.\""
 },
 {
 "id": "liv:211",
@@ -285,7 +316,8 @@
 },
 {
 "id": "liv:214",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Atena e Posídon, o deus dos mares, competiram pelo governo da Ática. Posídon golpeou o rochedo da Acrópole com o seu tridente, fazendo com que jorrasse água salgada de uma nascente. Atena plantou uma oliveira ao lado do rochedo e a sua oferta foi considerada mais valiosa; ela ficou com a região da Ática e Atenas foi baptizada em sua honra.\""
 },
 {
 "id": "liv:215",
@@ -305,7 +337,8 @@
 },
 {
 "id": "liv:219",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A palmeira, de que é exemplo a tamareira egípcia (Phoenix dactylifera), deve o nome à semelhança das suas frondes com a palma da mão. [...] A variedade egípcia poliniza ao despontar do dia, criando uma névoa que deu origem à lenda da Fénix, a ave mítica renascida numa nuvem de fogo, fumo e cinzas nas frondes da palmeira.\""
 },
 {
 "id": "liv:220",
@@ -317,7 +350,8 @@
 },
 {
 "id": "liv:222",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Árvore do oásis no deserto, a palmeira oferece uma visão de repouso, de prazer sexual e dos frutos da união erótica, de redenção na solidão, de compaixão pelo sofrimento e de felicidade para aqueles que, como o egípcio Pashedu, se ajoelham agradecidos para beber a «água distante do além» à sombra fresca da palmeira.\""
 },
 {
 "id": "liv:223",
@@ -337,7 +371,8 @@
 },
 {
 "id": "liv:227",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"No conto de fadas alquímico registado por Grimm, «O Génio da Garrafa», o espírito da vida mercurial é descoberto numa garrafa selada escondida entre as raízes de um grande carvalho, que se estendem até ao mundo inorgânico. Na alquimia, uma imagem relacionada com esta é a da Arbor Philosophorum, enraizada não no solo mas nos céus ou no mar. Simbolicamente, transmite a ideia de que um processo de crescimento similar ao de uma árvore, em que a consciência é transformada, tem origem na dimensão inconsciente da psique, cujas energias dinâmicas são projectadas nas formas arquetípicas.\""
 },
 {
 "id": "liv:228",
@@ -349,7 +384,8 @@
 },
 {
 "id": "liv:230",
-"dec": "ok"
+"dec": "fora",
+"motivo": "repetido: incorporado no liv:232"
 },
 {
 "id": "liv:231",
@@ -357,15 +393,18 @@
 },
 {
 "id": "liv:232",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A Árvore Cabalística é muito mais do que um sistema intelectual. É uma ferramenta profunda para expandir os horizontes da consciência. [...] Talvez a lição central deste símbolo profundo seja a de haver uma única estrutura que sustenta todas as coisas. Essa é o aspecto imanente de Deus: o lado do absoluto que podemos conhecer e experimentar.\""
 },
 {
 "id": "liv:233",
-"dec": "ok"
+"dec": "fora",
+"motivo": "repetido: incorporado no liv:234"
 },
 {
 "id": "liv:234",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A sensual ninfa é uma Yakshi, expressão da força vital divina que surge em todos os seres vivos, manifestando-se especialmente no crescimento e no florescimento da vida vegetal. [...] Inicialmente, nas literaturas hindu, budista e jainista, ela é representada mais como uma ogra do que como uma ninfa. [...] Furtivamente, aborda os viajantes e transeuntes, confundindo-os com a sua maya, enredando-os nos seus próprios desejos e delírios, a consumidora «roda da samsara».\""
 },
 {
 "id": "liv:235",
@@ -401,7 +440,8 @@
 },
 {
 "id": "liv:243",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"As características bissexuadas da flor sugerem a união dos opostos no devir do self. Visível na parte de cima e, no entanto, invisível na parte de baixo, a flor faz a ponte, simbolicamente, entre o mundo manifesto e o mundo oculto, os domínios da latência e da potencialidade e os da geração activa.\""
 },
 {
 "id": "liv:244",
@@ -417,7 +457,8 @@
 },
 {
 "id": "liv:247",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Impressionando não apenas pelas suas cores mas também pela sua natureza sensual, o íris tem folhas fálicas, em forma de espada, que rodeiam flores características com três pétalas erectas e três sépalas exteriores semelhantes a pétalas. Estas sépalas sugerem, como no quadro de Georgia O'Keeffe, Íris Negro, a forma e a tentação dos genitais femininos, mesmo que a artista tenha negado que essa imagem lhe estivesse na cabeça (Wright, 65).\""
 },
 {
 "id": "liv:248",
@@ -433,7 +474,8 @@
 },
 {
 "id": "liv:251",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"No Oriente, as imagens de pureza e santidade eram amplamente expressas pelo lótus, uma forma de lírio aquático. [...] O cálice do lírio é bastante característico; por conseguinte, o lótus encarnou a manifestação, o centro, o coração ou o vaso espiritual em cujo interior nasce o divino.\""
 },
 {
 "id": "liv:252",
@@ -449,7 +491,8 @@
 },
 {
 "id": "liv:255",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O par de lótus na pintura de Basohli representa Radha e Krishna. A sua relação erótica manifesta o princípio filosófico indiano de que o Espírito (Purusha, simbolizado por Krishna) e a Natureza (Prakriti, simbolizada por Radha) são princípios eternos.\""
 },
 {
 "id": "liv:256",
@@ -457,7 +500,8 @@
 },
 {
 "id": "liv:257",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Acima de tudo, as rosas significam amor, em todos os seus matizes terrestres e celestiais: aquilo ou aquele que amamos no presente; aquele que amámos e perdemos e o desejo de algo que não tem nome — encarnado na forma e na cor das rosas e no perfume que «repentinamente ... paira no ar como a fama» [...] — e que nos acena ao mesmo tempo que nos escapa.\""
 },
 {
 "id": "liv:258",
@@ -469,7 +513,8 @@
 },
 {
 "id": "liv:260",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Para os alquimistas, todo o processo de transformação psíquica tem lugar sub rosa (sob a rosa). [...] Na alquimia, contudo, os ramos cruzados da rosa branca e da rosa vermelha não só aludem [...] ao «casamento» de naturezas opostas, e ao albedo e ao rubedo como compreensão e realização dos processos psíquicos, como também ao silêncio necessário à natureza interior do trabalho e ao ventre ou «rosa» dentro de cujas dobras de pétalas o Self é secretamente concebido.\""
 },
 {
 "id": "liv:261",
@@ -477,7 +522,8 @@
 },
 {
 "id": "liv:262",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Por outro lado, no conto de fadas «Branca de Neve e Rosa Vermelha», as duas irmãs necessitam precisamente de uma agressividade fálica e espinhosa além do «pico» da realidade, para poderem superar a melosa e «rosada» doçura e bondade – desprovida de quaisquer sombras – que se derramam sobre o mundo idílico e exclusivamente feminino que partilham com a mãe.\""
 },
 {
 "id": "liv:263",
@@ -497,27 +543,33 @@
 },
 {
 "id": "liv:267",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A fatal lenda de Páris, um belo príncipe que assinalou a sua escolha da mais bela de entre três deusas oferecendo-lhe uma maçã fornecida por Éris, a deusa da discórdia, acabou na tragédia da Guerra de Tróia, pois Afrodite recompensou Páris por a ter escolhido com a oferta da mais bonita das mulheres vivas — Helena, a causa imediata da guerra.\""
 },
 {
 "id": "liv:268",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Através de Eva, tanto a maçã como a própria mulher foram estigmatizadas pelos cristãos medievais como tentadoramente belas mas ocultamente enganosas, o que era compensado com a crença cristã de que o paraíso foi restaurado por Maria e pela sua lendária oferta da árvore sobre a qual Cristo foi pendurado como uma imagem da maçã.\""
 },
 {
 "id": "liv:269",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O psicanalista jungiano Erich Neumann chegou mesmo a rebaptizar a obra de Giovanni da Modena «Mistério da Queda e da Redenção do Homem» (uma representação renascentista de Cristo crucificado numa macieira) como «A Restituição da Maçã Mística à Árvore do Conhecimento». Com este título queria transmitir a inversão simbólica do destino humano: a pungente perda da doçura original da vida e a sua potencial transformação através da coexistência paradoxal do bem e do obscuro no ser feminino (Neumann, Ilustração 116).\""
 },
 {
 "id": "liv:270",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Pelo contrário, a pele avermelhada da maçã lembra o pôr-do-sol a oeste no fim da vida, embora tenha sido mais a oeste, no Jardim das Hespérides, que Hércules ganhou a imortalidade ao roubar maçãs das ninfas da noite que guardavam o seu pomar.\""
 },
 {
 "id": "liv:271",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Uma bandeja carregada de suculentos pêssegos rosados, transportada por uma donzela de jade, foi preparada para a deusa. Ela é Xiwangmu, a Rainha-Mãe do Ocidente, e finalmente os seus frutos extraordinários estão prontos. Foram precisos 3000 anos para amadurecerem, pois estes são os pêssegos da imortalidade (Little, 276).\""
 },
 {
 "id": "liv:272",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A árvore que dá os pêssegos de Xiwangmu cresce no jardim do seu palácio, no paraíso chinês da cordilheira de Kunlun (Little, 276). Os ramos intricados desta árvore do mundo atingem o céu três mil léguas acima, servindo de escada para os deuses circularem entre o céu e a terra.\""
 },
 {
 "id": "liv:273",
@@ -541,11 +593,13 @@
 },
 {
 "id": "liv:278",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Dioniso e os seus cultos trouxeram o espírito à vida grega e, com ele, a escuridão da videira. [...] Do mesmo modo que a compressão da uva e as videiras prolíferas, os poderes do deus escuro podem possuir-nos com imprevisíveis desinibições, licenciosidade, êxtase e agressividade.\""
 },
 {
 "id": "liv:279",
-"dec": "ok"
+"dec": "fora",
+"motivo": "depende da descrição de uma imagem do livro (taça dourada)"
 },
 {
 "id": "liv:280",
@@ -557,7 +611,8 @@
 },
 {
 "id": "liv:282",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A romã foi consagrada a Hades, que raptou Perséfone, a filha da deusa dos cereais, Deméter, levando-a para o mundo dos mortos. Quando Deméter, no sofrimento do luto, retirou os cereais à terra, Zeus aceitou que Perséfone regressasse para junto da mãe. Mas Hades deu à donzela «uma única semente doce de romã», o que significava que ela tinha de passar uma terça parte do ano com ele, como sua esposa e Rainha dos Mortos (ibid., 133).\""
 },
 {
 "id": "liv:283",
@@ -565,6 +620,7 @@
 },
 {
 "id": "liv:284",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Há algo de estranho nos cogumelos, que aparecem no chão, repentinamente, de um dia para o outro, onde antes não se via nenhuma planta. São peculiarmente leves. Parecem plantas mas não são verdes. Se os comermos, às vezes são iguarias para os gastrónomos, outras vezes são veneno. Às vezes os cogumelos provocam visões. Pouco admira que estas pequenas plantas, as maiores do grupo dos fungos, tenham sido (e ainda sejam, nalguns lugares) vistas como mágicas – demoníacas ou divinas.\""
 }
 ]
