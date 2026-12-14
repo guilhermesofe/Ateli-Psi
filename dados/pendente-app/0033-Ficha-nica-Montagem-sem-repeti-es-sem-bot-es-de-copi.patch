@@ -1,0 +1,484 @@
+From 27e58b3b62b7f4852f8e40e897c667b556ea4836 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 21:30:25 +0000
+Subject: [PATCH] =?UTF-8?q?Ficha=20=C3=BAnica,=20Montagem=20sem=20repeti?=
+ =?UTF-8?q?=C3=A7=C3=B5es,=20sem=20bot=C3=B5es=20de=20copiar;=20formato=20?=
+ =?UTF-8?q?na=20Arte,=20aba=20Legenda,=20corre=C3=A7=C3=B5es=20da=20audito?=
+ =?UTF-8?q?ria?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- ficha: curada e acervo abrem a mesma ficha; só 'Novo post a partir desta obra' (vai à Legenda) e 'Levar para a Arte'
+- sem 'Usar o fundo', sem '+ Referência', sem nenhum botão de copiar texto
+- Montagem: formatação do texto só no editor; sem Trocar obra, Instagram, pasta, Baixar repetido; Remover imagem só quando há o que remover
+- obra escolhida e textos das lâminas não são trocados ao mexer em temas ou estilo
+- post novo pela obra herdava temas vazios e quebrava (erro em gerarLegenda)
+- auditoria: salvamento imediato, cópias diárias, desfazer global, editor leve, quebra equilibrada, ímã de alinhamento
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
+---
+ src/editor.js          |   8 ++-
+ src/escrever-unico.js  |  40 +++++++++++++
+ src/ficha-enxuta.js    | 102 +++++++++++++++++++++++++++++++
+ src/index.html         |   3 +
+ src/montagem-enxuta.js |  32 ++++++++++
+ src/obras-arte.js      |   3 +-
+ src/qualidade.js       | 132 +++++++++++++++++++++++++++++++++++++++++
+ src/style.css          |  10 +++-
+ src/sugestoes.js       |   4 +-
+ src/taxon.js           |   2 +-
+ 10 files changed, 330 insertions(+), 6 deletions(-)
+ create mode 100644 src/ficha-enxuta.js
+ create mode 100644 src/montagem-enxuta.js
+ create mode 100644 src/qualidade.js
+
+diff --git a/src/editor.js b/src/editor.js
+index d655255..1fbf4a1 100644
+--- a/src/editor.js
++++ b/src/editor.js
+@@ -202,7 +202,13 @@ function ligaPalco() {
+     const c = A.c, { W, H } = ED.doc; ED.guias = [];
+     if (A.m === 'move') {
+       let nx = x - A.dx, ny = y - A.dy; const t = 10 / ED.z;
+-      if (Math.abs(nx - W / 2) < t) { nx = W / 2; ED.guias.push(['x', W / 2]); } if (Math.abs(ny - H / 2) < t) { ny = H / 2; ED.guias.push(['y', H / 2]); }
++      /* encaixe: centro, terços, margens de 8% e bordas/centros das outras camadas; o centro e as bordas da camada se encaixam */
++      const { w: cw, h: ch } = caixa(c), ox = [0, -cw / 2, cw / 2], oy = [0, -ch / 2, ch / 2];
++      const lx = [W / 2, W / 3, 2 * W / 3, W * .08, W * .92], ly = [H / 2, H / 3, 2 * H / 3, H * .08, H * .92];
++      for (const o of ED.doc.camadas) if (o !== c && o.vis !== false && !o.base) { const b = caixa(o); lx.push(o.x, o.x - b.w / 2, o.x + b.w / 2); ly.push(o.y, o.y - b.h / 2, o.y + b.h / 2); }
++      const enc = (v, L, O) => { let m = null; for (const l of L) for (const d of O) { const e = Math.abs(v + d - l); if (e < t && (!m || e < m.e)) m = { e, v: l - d, l }; } return m; };
++      const ex = enc(nx, lx, ox), ey = enc(ny, ly, oy);
++      if (ex) { nx = ex.v; ED.guias.push(['x', ex.l]); } if (ey) { ny = ey.v; ED.guias.push(['y', ey.l]); }
+       c.x = nx; c.y = ny;
+     } else if (A.m === 'escala') { const [lx, ly] = local(c, x, y); c.s = Math.max(.03, A.s0 * Math.hypot(lx, ly) / A.d0); }
+     else if (A.m === 'gira') { let a = Math.atan2(y - c.y, x - c.x) * 180 / Math.PI + 90; for (const s of [0, 90, 180, -90, -180, 270]) if (Math.abs(a - s) < 4) a = s; c.rot = Math.round(a * 10) / 10; }
+diff --git a/src/escrever-unico.js b/src/escrever-unico.js
+index 7a0af68..c4c3885 100644
+--- a/src/escrever-unico.js
++++ b/src/escrever-unico.js
+@@ -79,3 +79,43 @@ document.addEventListener('click', e => {
+ /* miniaturas sem moldura nenhuma, em todas as telas; sem seletor */
+ if (typeof aplicaMoldura === 'function') aplicaMoldura = im => [...im.classList].forEach(c => c.startsWith("mold-") && im.classList.remove(c));
+ new MutationObserver(() => { document.getElementById('molsel')?.remove(); document.querySelectorAll('img[class*="mold-"]').forEach(im => aplicaMoldura(im)); }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
++/* a aba "Escrever" passa a se chamar "Legenda"; o formato (carrossel ou post único) sai dela e vai para a Arte */
++[typeof PASSOS4 !== 'undefined' ? PASSOS4 : [], typeof PASSOS !== 'undefined' ? PASSOS : []].forEach(L => L.forEach(x => { if (x[0] === 'escrever') x[1] = 'Legenda'; }));
++const _atelieFmt = V.atelie;
++V.atelie = () => {
++  let h = _atelieFmt(); const p = P(); if (!p) return h;
++  const at = p.passo === 'arte' ? 'arte' : p.passo === 'publicar' ? 'publicar' : 'escrever';
++  if (at === 'escrever') h = h.replace(/<div class="seg" style="margin-bottom:10px">(?:<button data-act="formato"[^>]*>[^<]*<\/button>)+<\/div>/, '')
++    .replace(/<h2>O texto<\/h2>/, '<h2>Legenda</h2>').replace('<b>Comece pela legenda</b>', '<b>Escreva a legenda</b>');
++  if (at === 'arte') { const seg = `<div class="fmtarte"><span class="peq mut">Formato</span><div class="seg">${['carrossel', 'unico'].map(f => `<button data-act="formato" data-v="${f}" class="${(p.formato || 'carrossel') === f ? 'on' : ''}">${f === 'unico' ? 'Post único' : 'Carrossel'}</button>`).join('')}</div></div>`;
++    h = h.includes('<div class="fxcam">') ? h.replace('<div class="fxcam">', seg + '<div class="fxcam">') : h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + seg);
++    /* post único: o texto da imagem fica aqui (no carrossel, cada lâmina tem o seu em "Lâminas e enquadramento") */
++    if (p.formato === 'unico' && !/data-sl="0" data-f="texto"/.test(h)) { const s0 = (p.slides || [])[0] || {};
++      const box = `<section class="pan fmtunico"><h2>Texto da imagem</h2><p class="peq mut">Opcional: deixe vazio para a imagem só com a obra.</p><label style="margin-top:6px">Texto</label><textarea rows="3" data-sl="0" data-f="texto">${esc(s0.texto || '')}</textarea></section>`;
++      const i = h.lastIndexOf('<div class="linha" style="justify-content:flex-end'); h = i >= 0 ? h.slice(0, i) + box + h.slice(i) : h + box; } }
++  return h;
++};
++/* trocar o formato não apaga nada: a legenda fica; no post único vale a 1ª lâmina, e as outras voltam se ele voltar ao carrossel */
++window.addEventListener('click', e => {
++  const b = e.target.closest('[data-act="formato"]'); if (!b) return; const p = P(); if (!p) return; e.stopImmediatePropagation(); e.preventDefault();
++  const v = b.dataset.v; if (p.formato === v) return; p.formato = v;
++  if (v === 'carrossel' && (p.slides || []).length < 2 && p.texto && typeof gerarSlides === 'function') { const s0 = p.slides?.[0]; const novos = gerarSlides(p); if (s0 && novos[0]) novos[0] = { ...novos[0], ...s0 }; p.slides = novos; }
++  if (Array.isArray(p.edLams)) p.edLams = v === 'unico' ? [p.slides?.[0]?.texto || p.edLams[0] || ''] : (p.slides || []).map(s => s.texto || '');
++  save(); render();
++}, true);
++
++/* Arte: sem "+ Referência". Para pôr outra obra numa lâmina, a lista "Obra desta lâmina" já traz as obras sugeridas; escolher uma a guarda no post */
++function lamObrasSug() {
++  const p = P(); if (!p || !window.OA_SUG?.length) return;
++  document.querySelectorAll('select[data-lamobra]:not([data-sug])').forEach(sel => { sel.dataset.sug = 1;
++    const ops = OA_SUG.filter(k => !temRef(p, k)).map(k => { const f = refInfo(k); return f && f.livre !== false ? `<option value="+${k}">${esc(f.t)} — ${esc(f.ar || '')}</option>` : ''; }).join('');
++    if (ops) sel.insertAdjacentHTML('beforeend', `<optgroup label="Outras obras sugeridas">${ops}</optgroup>`);
++    sel.closest('.fonte-lam')?.querySelectorAll('p.peq.mut').forEach(x => { if (/adicione-a em/.test(x.textContent)) x.remove(); }); });
++}
++window.addEventListener('change', e => {
++  const t = e.target; if (!t.matches?.('select[data-lamobra]') || !t.value.startsWith('+')) return; e.stopImmediatePropagation();
++  const p = P(), k = t.value.slice(1), s = p.slides[+t.dataset.lamobra]; addRef(p, k);
++  s.obraI = k[0] === 'a' ? k : +k.slice(1); if (!s.fonte) s.fonte = ''; save(); render(); toast('Obra guardada no post e usada nesta lâmina');
++}, true);
++const _renderLamSug = render;
++render = function (...a) { const r = _renderLamSug.apply(this, a); Promise.resolve(r).then(() => setTimeout(lamObrasSug, 60)); return r; };
+diff --git a/src/ficha-enxuta.js b/src/ficha-enxuta.js
+new file mode 100644
+index 0000000..7fdd6b7
+--- /dev/null
++++ b/src/ficha-enxuta.js
+@@ -0,0 +1,102 @@
++/* ---------- ficha da obra: só dois botões ----------
++   "Novo post a partir desta obra": começa o post pela obra e vai direto para a Legenda.
++   "Levar para a Arte": põe a obra no post aberto e abre a aba Arte, onde ele decide
++   em que lâmina (ou em todas) usá-la, como se a tivesse escolhido lá. */
++blocoNeste = function (k) {
++  const p = P(), inf = refInfo(k); if (!inf) return '';
++  const tem = p?.slides && temRef(p, k);
++  return `<div class="fneste">
++    <div class="linha"><button class="mini pri" data-ficha-novo="${k}">Novo post a partir desta obra</button>${p?.slides ? `<button class="mini" data-ficha-arte="${k}">Levar para a Arte${tem ? ' (já está no post)' : ''}</button>` : ''}</div>
++    ${inf.livre ? '' : '<p class="peq" style="color:var(--verm);margin-top:6px">Obra ainda protegida por direito autoral: entra só como inspiração, não como imagem.</p>'}</div>`;
++};
++const _limpaEnx = limpaFicha;
++limpaFicha = function (k) { _limpaEnx(k); $('#ficha')?.querySelectorAll('.altares,[data-act="relPaleta"],[data-act="obraEditor"],[data-act="obraBaixar"]').forEach(x => x.remove()); };
++window.addEventListener('click', async e => {
++  const b = e.target.closest('[data-ficha-novo],[data-ficha-arte]'); if (!b) return;
++  e.stopImmediatePropagation(); e.preventDefault();
++  const k = b.dataset.fichaNovo || b.dataset.fichaArte, livre = refInfo(k)?.livre;
++  if (b.dataset.fichaNovo) {
++    const n = novoPost(); n.texto = ''; n.obras = []; n.temas = temasDaObra(k).slice(0, 4); n.daObra = k; S.posts.unshift(n); S.atual = n.id; n.passo = 'escrever'; fecharFicha();
++    if (livre) await principal(n, k); else addRef(n, k);
++    n.passo = 'escrever'; save(); ir('atelie'); return toast('Post começado pela obra. Escreva a legenda: as sugestões partem dela.');
++  }
++  const p = P(); if (!p?.slides) return toast('Abra ou crie um post primeiro');
++  fecharFicha();
++  const semImagem = !p.obraFixa && !(await getImg?.(`img:${p.id}:obra`).catch(() => null));
++  if (livre && semImagem) await principal(p, k); else addRef(p, k);
++  p.passo = 'arte'; save(); ir('atelie');
++  toast(livre ? 'Obra na Arte: escolha em que lâminas usá-la' : 'Obra protegida: entrou como inspiração do post');
++}, true);
++
++/* ---------- uma ficha só: obra curada e acervo ampliado abrem a mesma ficha ----------
++   As 221 curadas estão todas no acervo (AMP[j].cur = índice da curada). A ficha é a do acervo,
++   com os textos da curadoria somados; a obra é a mesma no post venha de onde vier ('c'+i). */
++let _ampDaCur = null;
++const ampDaCur = i => { if (!_ampDaCur) { _ampDaCur = new Map(); AMP.forEach((o, j) => { if (o.cur != null) _ampDaCur.set(o.cur, j); }); } return _ampDaCur.get(i); };
++const chaveObra = j => AMP[j]?.cur != null ? 'c' + AMP[j].cur : 'a' + j;
++const _abrirFichaU = abrirFicha, _abrirAmpU = abrirAmp;
++abrirFicha = function (i) { const j = AMP.length ? ampDaCur(i) : null; return j == null ? _abrirFichaU(i) : abrirAmp(j); };
++abrirAmp = function (j) {
++  _abrirAmpU(j); const f = $('#ficha'), o = AMP[j]; if (!f || !o) return;
++  const k = chaveObra(j); if (k[0] === 'c') limpaFicha(k);
++  const box = f.querySelector('.ftxt'), dl = box?.querySelector('dl'); if (!box || !dl) return;
++  const fc = o.cur != null ? (FICHAS[OBRAS[o.cur]?.[0]] || []) : [];
++  const tem = rot => [...dl.querySelectorAll('dt')].find(d => d.textContent.trim() === rot);
++  // dados técnicos que só a curadoria tem
++  if (fc[0] && !tem('Onde está')) dl.insertAdjacentHTML('beforeend', `<dt>Onde está</dt><dd>${esc(fc[0])}</dd>`);
++  if (fc[1] && !tem('Técnica e suporte')) (tem('Onde está')?.nextElementSibling || dl.lastElementChild).insertAdjacentHTML('afterend', `<dt>Técnica e suporte</dt><dd>${esc(fc[1])}</dd>`);
++  // a "Descrição" curta do Wikidata ("pintura de …") sai quando há texto de verdade
++  const d = tem('Descrição'); if (d && (o.desc || fc[2])) { d.nextElementSibling?.remove(); d.remove(); }
++  // textos: todos juntos, logo abaixo dos botões
++  const cur = box.querySelector('.curad');
++  const partes = [
++    !o.desc && fc[2] ? `<h3>A obra</h3><p>${esc(fc[2])}</p>` : '',
++    fc[3] ? `<h3>Tons e paleta</h3><p>${esc(fc[3])}</p>` : '',
++    !o.critica && fc[4] ? `<h3>Recepção</h3><p>${esc(fc[4])}</p>` : '',
++    !o.jung && fc[5] ? `<h3>Leitura junguiana</h3><p>${esc(fc[5])}</p>` : ''].join('');
++  const txt = document.createElement('div'); txt.className = 'critica ftextos';
++  if (cur) { txt.append(...cur.childNodes); cur.remove(); }
++  if (partes) txt.insertAdjacentHTML('beforeend', partes);
++  // ordem fixa: a obra/cena, a crítica/recepção, tons, leitura junguiana; fontes por último
++  const ordem = ['A cena', 'A obra', 'Sobre a obra', 'O que a crítica diz', 'Recepção', 'Tons e paleta', 'Leitura junguiana'];
++  const blocos = [...txt.querySelectorAll('h3')].map(h => [h, h.nextElementSibling]), resto = [...txt.children].filter(x => x.tagName === 'P' && !blocos.some(b => b[1] === x));
++  blocos.sort((a, b) => ordem.findIndex(t => a[0].textContent.startsWith(t)) - ordem.findIndex(t => b[0].textContent.startsWith(t)));
++  txt.replaceChildren(...blocos.flat().filter(Boolean), ...resto);
++  if (txt.childNodes.length) (box.querySelector('.fneste') || box.querySelector('p.mut'))?.after(txt);
++  const h2 = box.querySelector('h2'), sub = [...box.children].find(x => x.tagName === 'P' && x.classList.contains('mut'));
++  if (h2 && sub) h2.after(sub);
++  f.dataset.ref = k;
++};
++/* post que começa pela obra ainda não tem texto nem temas: os temas vêm da obra */
++const temasDaObra = k => { const i = +k.slice(1); return (k[0] === 'c' ? OBRAS[i]?.[4].split(' ') : AMP[i]?.temas || []).filter(t => TEMAS[t]); };
++const _gerarLegT = gerarLegenda;
++gerarLegenda = function (post) {
++  if (post && !TEMAS[post.temas?.[0]]) {
++    const k = post.obraFixa || (post.obras?.length ? 'c' + post.obras[0] : post.ampRefs?.length ? 'a' + post.ampRefs[0] : '');
++    post.temas = (k && temasDaObra(k).slice(0, 4)) || []; if (!post.temas.length) post.temas = ['individuacao'];
++  }
++  return _gerarLegT.apply(this, arguments);
++};
++
++/* post começado pela obra: direto para a Legenda, sem o "Por onde começar?" */
++const _atelieDaObra = V.atelie;
++V.atelie = function () {
++  const r = _atelieDaObra.apply(this, arguments), p = P();
++  const tira = h => (p?.daObra && !p.texto && typeof h === 'string') ? h.replace(/<section class="pan semideia">[\s\S]*?<\/section>/, '') : h;
++  return r && typeof r.then === 'function' ? r.then(tira) : tira(r);
++};
++
++/* a obra que ele escolheu nunca é trocada por sugestão:
++   mexer nos temas só sugere obras quando o post ainda não tem nenhuma */
++reTemas = function (p) { try { if (!(p.obras || []).length && !(p.ampRefs || []).length) p.obras = sugerirObras(p.temas, p.base, p.toque, 6); p.legenda = gerarLegenda(p); } catch (e) {} };
++/* trocar o estilo não apaga os textos das lâminas nem a obra escolhida */
++window.addEventListener('click', e => {
++  const b = e.target.closest?.('[data-act=fxEst]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
++  const p = P(), k = b.dataset.v; if (!p) return;
++  const velhas = p.slides || [];
++  p.dirSel = -1; p.base = k; p.toque = k; p.slides = gerarSlides(p); p.pal = palDe(k, k);
++  p.slides.forEach((s, i) => { const v = velhas[i]; if (v) for (const f of ['texto', 'rotulo', 'autor', 'casa', 'fonte', 'obraI', 'quadro']) if (v[f] != null && v[f] !== '') s[f] = v[f]; });
++  for (let i = p.slides.length; i < velhas.length; i++) p.slides.push(velhas[i]);
++  if (!(p.obras || []).length && !(p.ampRefs || []).length) p.obras = sugerirObras(p.temas, k, k, 1);
++  p.legenda = gerarLegenda(p); save(); render();
++}, true);
+diff --git a/src/index.html b/src/index.html
+index a61e155..94aef28 100644
+--- a/src/index.html
++++ b/src/index.html
+@@ -80,5 +80,8 @@
+ <script src="obras-arte.js"></script>
+ <script src="escrever-unico.js"></script>
+ <script src="sugestoes.js"></script>
++<script src="qualidade.js"></script>
++<script src="ficha-enxuta.js"></script>
++<script src="montagem-enxuta.js"></script>
+ </body>
+ </html>
+diff --git a/src/montagem-enxuta.js b/src/montagem-enxuta.js
+new file mode 100644
+index 0000000..8add952
+--- /dev/null
++++ b/src/montagem-enxuta.js
+@@ -0,0 +1,32 @@
++/* ---------- nenhum botão de copiar texto, em lugar nenhum ----------
++   (no programa instalado o prompt vai ao Gemini por "Enviar ao Gemini"; a legenda sai em Publicar) */
++const _ehCopiar = b => /^\s*(\d+\.\s*)?Copiar\b/i.test(b.textContent || '') || /^Copiar o trecho/.test(b.textContent || '');
++const tiraCopiar = raiz => (raiz.querySelectorAll ? raiz : document).querySelectorAll('button').forEach(b => { if (_ehCopiar(b)) b.remove(); });
++new MutationObserver(ms => { for (const m of ms) for (const n of m.addedNodes) if (n.nodeType === 1) { if (n.tagName === 'BUTTON') { if (_ehCopiar(n)) n.remove(); } else if (n.querySelector?.('button')) tiraCopiar(n); } })
++  .observe(document.documentElement, { childList: true, subtree: true });
++
++/* ---------- Montagem: formatação do texto só na edição do texto (editor) ----------
++   Posição, alinhamento, cor, tamanho, véu e itálico já existem no editor, por camada de texto.
++   Instagram e pasta são de Publicar. */
++const _montEnx = V.montagem;
++V.montagem = function () {
++  const tira = h => typeof h !== 'string' ? h : h
++    .replace(/<label>Posição<\/label><div class="seg">[\s\S]*?<\/div>/, '')
++    .replace(/<label>Alinhamento<\/label><div class="seg">[\s\S]*?<\/div>/, '')
++    .replace(/<label>Cor do texto<\/label><div class="seg">[\s\S]*?<\/div>/, '')
++    .replace(/<label for="tam">[\s\S]*?<\/label><input type="range" id="tam"[^>]*>/, '')
++    .replace(/<div class="linha" style="margin-top:12px"><label class="linha"[^>]*><input type="checkbox" id="veu"[\s\S]*?Itálico<\/label><\/div>/, '<p class="peq mut" style="margin:6px 0 0">Fonte, tamanho, cor, itálico e véu: em <b>✎ Editar a lâmina</b>, clicando no texto.</p>')
++    .replace(/<button data-act="insta">Abrir Instagram<\/button>/, '')
++    .replace(/<button class="sec" data-act="pasta">Abrir pasta<\/button>/, '');
++  const r = _montEnx.apply(this, arguments);
++  return r && typeof r.then === 'function' ? r.then(tira) : tira(r);
++};
++
++/* "Remover imagem" só quando há imagem própria da lâmina para remover (no panorama a lâmina é um pedaço da obra) */
++const _montSemRemover = V.montagem;
++V.montagem = function () {
++  const p = P(), pano = p && typeof unica === 'function' && p.formato !== 'unico' && unica(p) && !(typeof seq === 'function' && seq(p)) && (p.carModo || 'panorama') === 'panorama' && typeof mSlot === 'number' && p.slides?.[mSlot]?.casa == null;
++  const tira = h => typeof h === 'string' && pano ? h.replace(/<button[^>]*data-act="tiraImg"[^>]*>[\s\S]*?<\/button>/, '') : h;
++  const r = _montSemRemover.apply(this, arguments);
++  return r && typeof r.then === 'function' ? r.then(tira) : tira(r);
++};
+diff --git a/src/obras-arte.js b/src/obras-arte.js
+index 17bcdff..94294bd 100644
+--- a/src/obras-arte.js
++++ b/src/obras-arte.js
+@@ -23,7 +23,7 @@ function oaCard(k, motivo, p) {
+   if (uso) return `<div class="obra on" data-oa="${k}">${oaImg(k)}${quem}${prin ? '<span class="peq" style="color:var(--ouro)">★ Imagem principal do post</span>' : '<span class="peq mut">Referência (para outras lâminas)</span>'}
+     <div class="linha">${!prin && f.livre ? `<button class="mini" data-ref-prin="${k}">★ Tornar principal</button>` : ''}<button class="mini sec" data-ref-ficha="${k}">Detalhes</button><button class="mini sec so-lixo" data-ref-tira="${k}" title="Tirar do post">${typeof LIXO_SVG !== 'undefined' ? LIXO_SVG : '✕'}</button></div></div>`;
+   return `<div class="obra" data-oa="${k}">${oaImg(k)}${quem}${motivo ? `<span class="peq" style="color:var(--ouro)">${esc(motivo)}</span>` : ''}
+-    <div class="linha">${f.livre ? `<button class="mini pri" data-ref-prin="${k}" title="Vira a imagem do post">Usar</button>` : ''}<button class="mini" data-ref-add="${k}" title="Guarda para usar em outra lâmina">+ Referência</button><button class="mini sec" data-ref-ficha="${k}">Detalhes</button></div>
++    <div class="linha">${f.livre ? `<button class="mini pri" data-ref-prin="${k}" title="Vira a imagem do post">Usar</button>` : ''}<button class="mini sec" data-ref-ficha="${k}">Detalhes</button></div>
+     ${f.livre ? '' : '<span class="peq mut">Protegida por direito autoral: só como inspiração.</span>'}</div>`;
+ }
+ function juntaObras() {
+@@ -38,6 +38,7 @@ function juntaObras() {
+   fontes.forEach((l, f) => l.forEach((card, r) => { const k = oaChave(card); if (!k) return;
+     pts.set(k, (pts.get(k) || 0) + 1 / (r + 2) + (f === 2 ? .15 : 0)); const m = oaMotivo(card); if (m && !mot.has(k)) mot.set(k, m); }));
+   const uso = refsDo(p), sug = [...pts.entries()].filter(([k]) => !uso.includes(k) && refInfo(k)).sort((a, b) => b[1] - a[1]).map(x => x[0]);
++  window.OA_SUG = sug.slice(0, 12);
+   const prin = p.obraFixa || (p.obras?.length ? 'c' + p.obras[0] : null);
+   uso.sort((a, b) => (b === prin) - (a === prin));
+   const refadd = sec.querySelector('.refadd');
+diff --git a/src/qualidade.js b/src/qualidade.js
+new file mode 100644
+index 0000000..140f330
+--- /dev/null
++++ b/src/qualidade.js
+@@ -0,0 +1,132 @@
++/* Ateliê Psi · correções da auditoria técnica (P0 e parte do P1)
++   1. Nitidez: toda redução de imagem no canvas em qualidade alta.
++   2. Salvamento: grava na hora ao fechar/ocultar a janela; pede armazenamento persistente; cópia diária (7 dias) com restauração no Perfil.
++   3. Desfazer do editor sem cópias repetidas das imagens (as imagens entram uma vez só no histórico).
++   4. Temas acompanham a legenda enquanto ele escreve (a não ser que ele tenha escolhido os temas à mão).
++   5. Desfazer/refazer no post inteiro, fora do editor (Ctrl+Z / Ctrl+Y e botões ↶ ↷).
++   6. Quebra de linha equilibrada nas lâminas (mesmo número de linhas, sem palavra sozinha na última).
++   7. Acervo: miniaturas carregam sob demanda e cartões fora da tela não são desenhados. */
++
++/* ---------- 1. nitidez ---------- */
++(() => {
++  const P2 = CanvasRenderingContext2D.prototype, di = P2.drawImage;
++  P2.drawImage = function (...a) { if (this.imageSmoothingEnabled !== false && this.imageSmoothingQuality !== 'high') this.imageSmoothingQuality = 'high'; return di.apply(this, a); };
++})();
++
++/* ---------- 2. salvamento ---------- */
++const salvaJa = () => { try { clearTimeout(tSave); if (typeof S !== 'undefined' && S) return kvSet('state', JSON.stringify(S)); } catch (e) { } };
++addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') salvaJa(); });
++addEventListener('pagehide', salvaJa);
++addEventListener('beforeunload', salvaJa);
++try { navigator.storage?.persist?.(); } catch (e) { }
++const BAK = 'bak:state:', hojeBak = () => new Date().toISOString().slice(0, 10);
++async function copiaDiaria() {
++  try {
++    if (typeof S === 'undefined' || !S?.posts) return;
++    const ks = (await kvKeys()).filter(k => String(k).startsWith(BAK)).sort(), k = BAK + hojeBak();
++    if (!ks.includes(k)) { await kvSet(k, JSON.stringify(S)); ks.push(k); }
++    for (const v of ks.sort().slice(0, Math.max(0, ks.length - 7))) await kvSet(v, undefined);
++  } catch (e) { }
++}
++setTimeout(copiaDiaria, 15000); setInterval(copiaDiaria, 60 * 60 * 1000);
++/* Perfil: restaurar uma cópia */
++const _perfilBak = V.perfil;
++V.perfil = (...a) => {
++  const h = _perfilBak(...a);
++  return h + `<section class="pan" id="bakbox"><h2>Cópias de segurança</h2><p class="peq mut">O programa guarda uma cópia por dia dos seus posts (os últimos 7 dias). Restaurar troca os posts atuais pelos da cópia; antes disso, uma cópia de agora é guardada.</p><div class="linha" id="baklista"><span class="peq mut">Carregando…</span></div></section>`;
++};
++async function pintaBak() {
++  const el = document.getElementById('baklista'); if (!el || el.dataset.ok) return; el.dataset.ok = 1;
++  const ks = (await kvKeys()).filter(k => String(k).startsWith(BAK)).sort().reverse();
++  el.innerHTML = ks.length ? ks.map(k => { const d = k.slice(BAK.length).split('-').reverse().join('/'); return `<button class="mini sec" data-bakrest="${esc(k)}">Restaurar ${d}</button>`; }).join('') : '<span class="peq mut">A primeira cópia é feita alguns segundos depois de abrir o programa.</span>';
++}
++document.addEventListener('click', async e => {
++  const b = e.target.closest('[data-bakrest]'); if (!b) return;
++  const raw = await kvGet(b.dataset.bakrest); if (!raw) return toast('Cópia não encontrada');
++  let n = 0; try { n = JSON.parse(raw).posts.length; } catch (x) { return toast('Cópia ilegível'); }
++  if (!confirm(`Restaurar a cópia de ${b.textContent.replace('Restaurar ', '')} (${n} posts)? Os posts atuais serão trocados por ela.`)) return;
++  await kvSet(BAK + 'antes-de-restaurar-' + Date.now(), JSON.stringify(S));
++  const perfil = S.perfil; S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...perfil, ...S.perfil }; await salvaJa(); toast('Cópia restaurada'); render();
++});
++
++/* ---------- 3. desfazer do editor sem duplicar imagens ---------- */
++const ED_SRC = new Map(), ED_SRC_INV = new Map();
++const _guardaSrc = v => { let id = ED_SRC_INV.get(v); if (!id) { id = '@src' + ED_SRC.size; ED_SRC.set(id, v); ED_SRC_INV.set(v, id); } return id; };
++const edSerial = doc => JSON.stringify(doc, (k, v) => typeof v === 'string' && v.length > 2000 && v.startsWith('data:') ? _guardaSrc(v) : v);
++const edLe = s => JSON.parse(s, (k, v) => typeof v === 'string' && v.startsWith('@src') && ED_SRC.has(v) ? ED_SRC.get(v) : v);
++edHist = function () { if (!ED) return; ED.hist.push(edSerial(ED.doc)); if (ED.hist.length > 120) ED.hist.shift(); ED.fut = []; };
++edDesfazer = function () { if (ED.hist.length < 2) return; ED.fut.push(ED.hist.pop()); ED.doc = edLe(ED.hist.at(-1)); ED.sel = Math.min(ED.sel, ED.doc.camadas.length - 1); ED.cache.clear(); painelEd(); desenhaEd(); };
++edRefazer = function () { if (!ED.fut.length) return; const s = ED.fut.pop(); ED.hist.push(s); ED.doc = edLe(s); ED.cache.clear(); painelEd(); desenhaEd(); };
++/* ao fechar o editor, as imagens guardadas para o histórico saem da memória */
++if (typeof fecharEditor === 'function') { const _fe = fecharEditor; fecharEditor = function (...a) { const r = _fe.apply(this, a); if (!ED) { ED_SRC.clear(); ED_SRC_INV.clear(); } return r; }; }
++
++/* ---------- 4. temas acompanham a legenda ---------- */
++let _temT = 0;
++document.addEventListener('input', e => {
++  if (e.target.id !== 'edLeg') return; clearTimeout(_temT);
++  _temT = setTimeout(() => { const p = P(); if (!p || p.temasFix || typeof analisar !== 'function') return;
++    const t = analisar(typeof textoDoPost === 'function' ? textoDoPost(p) : p.legenda || '').temas.map(x => x.k); if (t.length && t.join() !== (p.temas || []).join()) { p.temas = t; save(); } }, 1000);
++});
++
++/* ---------- 5. desfazer/refazer no post ---------- */
++const HP = new Map(); /* id do post -> { pilha, futuro, ultimo, t } */
++const _snapPost = p => JSON.stringify(p, (k, v) => typeof k === 'string' && k.startsWith('_') ? undefined : v);
++function hpDe(p) { let h = HP.get(p.id); if (!h) HP.set(p.id, h = { pilha: [], futuro: [], ultimo: _snapPost(p) }); return h; }
++setInterval(() => {
++  if (typeof ED !== 'undefined' && ED) return; const p = typeof P === 'function' ? P() : null; if (!p) return;
++  const h = hpDe(p), cur = _snapPost(p); if (cur === h.ultimo) return;
++  h.pilha.push(h.ultimo); if (h.pilha.length > 120) h.pilha.shift(); h.futuro = []; h.ultimo = cur; poeBotoesHist();
++}, 700);
++function hpAplica(p, s) { for (const k of Object.keys(p)) delete p[k]; Object.assign(p, JSON.parse(s)); }
++function hpDesfaz(volta) {
++  const p = P(); if (!p) return; const h = hpDe(p), de = volta ? h.pilha : h.futuro, para = volta ? h.futuro : h.pilha; if (!de.length) return toast(volta ? 'Nada para desfazer' : 'Nada para refazer');
++  const cur = _snapPost(p); if (cur !== h.ultimo) { h.pilha.push(h.ultimo); h.ultimo = cur; } /* mudança ainda não registrada */
++  para.push(h.ultimo); const s = de.pop(); hpAplica(p, s); h.ultimo = s; save(); render(); toast(volta ? 'Desfeito' : 'Refeito');
++}
++document.addEventListener('keydown', e => {
++  if (!(e.ctrlKey || e.metaKey) || (typeof ED !== 'undefined' && ED) || document.querySelector('.lmodal')) return;
++  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable) return; /* dentro de um campo vale o desfazer do próprio campo */
++  const k = e.key.toLowerCase(); if (k === 'z') { e.preventDefault(); hpDesfaz(!e.shiftKey); } else if (k === 'y') { e.preventDefault(); hpDesfaz(false); }
++});
++function poeBotoesHist() {
++  const nv = document.querySelector('#view [data-act="novo"]'); const p = typeof P === 'function' ? P() : null; if (!nv || !p) return;
++  const h = hpDe(p); let box = document.querySelector('#view .hpbox');
++  if (!box) { nv.insertAdjacentHTML('beforebegin', '<span class="hpbox"><button class="mini sec" data-hp="z" title="Desfazer (Ctrl+Z)">↶</button><button class="mini sec" data-hp="y" title="Refazer (Ctrl+Y)">↷</button></span>'); box = document.querySelector('#view .hpbox'); }
++  box.querySelector('[data-hp="z"]').disabled = !h.pilha.length; box.querySelector('[data-hp="y"]').disabled = !h.futuro.length;
++}
++document.addEventListener('click', e => { const b = e.target.closest('[data-hp]'); if (b) hpDesfaz(b.dataset.hp === 'z'); });
++
++/* ---------- 6. quebra de linha equilibrada ---------- */
++if (typeof quebrar === 'function') {
++  const _q = quebrar;
++  quebrar = function (ctx, txt, max) {
++    const base = _q(ctx, txt, max); if (base.length < 2 || String(txt).includes('\n')) return base;
++    /* a menor largura que ainda dá o mesmo número de linhas: as linhas ficam parecidas e a última não fica com uma palavra só */
++    let lo = max * .5, hi = max, best = base;
++    for (let i = 0; i < 12; i++) { const mid = (lo + hi) / 2, t = _q(ctx, txt, mid); if (t.length <= base.length) { hi = mid; best = t; } else lo = mid; }
++    return best.length === base.length ? best : base;
++  };
++}
++
++/* ---------- 7. acervo leve ---------- */
++new MutationObserver(() => document.querySelectorAll('#view img.mini-obra:not([loading]), #view img[data-amp]:not([loading])').forEach(im => { im.loading = 'lazy'; im.decoding = 'async'; }))
++  .observe(document.documentElement, { childList: true, subtree: true });
++
++/* render: botões ↶ ↷ e lista de cópias */
++const _renderQual = render;
++render = function (...a) { const r = _renderQual.apply(this, a); Promise.resolve(r).then(() => setTimeout(() => { poeBotoesHist(); pintaBak(); }, 0)); return r; };
++
++/* ---------- 8. a legenda escrita por ele nunca é sobrescrita por uma ação automática ----------
++   (trocar obra, série, temas, formato ou caminho regerava a legenda do zero). Só "Refazer" refaz.
++   Uma citação escolhida na Biblioteca entra no fim da legenda dele, com a referência. */
++const _gerarLegManual = gerarLegenda;
++gerarLegenda = function (post, ...r) {
++  if (!post?.legendaManual || !(post.legenda || '').trim()) return _gerarLegManual.call(this, post, ...r);
++  let s = post.legenda; const c = post.citacao;
++  if (c?.texto && !normT(s).includes(normT(c.texto).slice(0, 40))) {
++    const bloco = `“${c.texto}”${c.ref ? '\n— ' + c.ref : ''}`, m = s.search(/\n\s*(Referências:|#)/);
++    s = m >= 0 ? s.slice(0, m).trim() + '\n\n' + bloco + '\n\n' + s.slice(m).trim() : s.trim() + '\n\n' + bloco;
++  }
++  return s;
++};
++window.addEventListener('click', e => { const b = e.target.closest('[data-act="refLeg"]'); if (b) { const p = P(); if (p) delete p.legendaManual; } }, true);
+diff --git a/src/style.css b/src/style.css
+index 8412d6b..73f923c 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -4,7 +4,7 @@
+    COLOUR  carvão quente, marfim, lápis-lazúli como apoio, vermelhão como acento
+    TYPE    Cormorant Garamond (títulos e arte) + Inter (interface)
+    LAYOUT  menu lateral fixo; conteúdo em painéis; a arte sempre em destaque à direita */
+-:root{--bg:#121114;--pan:#1a191d;--pan2:#222126;--lin:#302e35;--ink:#ede7da;--mut:#a39d91;--lap:#5b74e0;--verm:#e0492f;--ouro:#c8a45d;color-scheme:dark}
++:root{--bg:#121114;--pan:#1a191d;--pan2:#222126;--lin:#302e35;--ink:#ede7da;--mut:#a39d91;--lap:#5b74e0;--verm:#b8452f;--ouro:#c8a45d;color-scheme:dark}
+ *{box-sizing:border-box;min-width:0}
+ html,body{height:100%;margin:0}
+ body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;display:grid;grid-template-columns:230px minmax(0,1fr);overflow:hidden}
+@@ -685,3 +685,11 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
+ .lmcard .linha{margin-top:auto}
+ .lmbot{margin-left:6px;font-size:11px;padding:2px 8px}
+ #molsel{display:none!important}
++.fmtarte{display:flex;align-items:center;gap:10px;margin:0 0 10px}
++.fmtarte .seg{margin:0;max-width:340px;flex:1}
++/* sem "usar o fundo da obra" em lugar nenhum; ficha só com os dois botões */
++[data-act="usarFundo"],[data-act="fundoSerie"],#ficha [data-act="relPaleta"]{display:none!important}
++.ftextos{margin:4px 0 14px}.ftextos h3{margin:12px 0 4px}
++[data-act=copLeg],[data-act=copSerie],[data-act=copSl],[data-act=copStory],[data-act=copReels],[data-act=copAtual],[data-act=jTemaCopia],[data-act=jCopiar],[data-ft=cop],[data-tl-copia],[data-versao-cp]{display:none!important}
++/* Montagem sem repetições: obra se troca no passo Arte; baixar é "Salvar esta arte"; cores das emoções só dentro do editor */
++[data-act=fxTrocar],#editor [data-ed=baixar],#view > .faixa-acordes{display:none!important}
+diff --git a/src/sugestoes.js b/src/sugestoes.js
+index ad37855..a650f60 100644
+--- a/src/sugestoes.js
++++ b/src/sugestoes.js
+@@ -144,7 +144,7 @@ function lmCartoes() {
+   /* busca assertiva: só o que toca na palavra buscada (ou no tema dela), do mais forte ao mais fraco, no máximo 14 */
+   if (q) { const ok = LM.itens.filter(o => o._p >= 1); LM.itens = (ok.length >= 3 ? ok : LM.itens).sort((a, b) => b._p - a._p).slice(0, 14); }
+   else { const lim = { frases: 8, trechos: 6, perg: 4 }; const c = {}; LM.itens = LM.itens.filter(o => !lim[o.g] || (c[o.g] = (c[o.g] || 0) + 1) <= lim[o.g]); }
+-  const nomes = { usadas: 'Escolhidas no Escrever', sua: 'Da sua legenda', frases: 'Frases', trechos: 'Trechos', perg: 'Perguntas' };
++  const nomes = { usadas: 'Escolhidas na Legenda', sua: 'Da sua legenda', frases: 'Frases', trechos: 'Trechos', perg: 'Perguntas' };
+   if (LM.fil && !LM.itens.some(x => x.g === LM.fil)) LM.fil = '';
+   const vis = LM.itens.map((o, i) => [o, i]).filter(([o]) => !LM.fil || o.g === LM.fil);
+   return `${lmContexto(p)}<div class="seg lmfil">${['', ...Object.keys(nomes)].map(g => { const n = g ? LM.itens.filter(x => x.g === g).length : LM.itens.length; return n ? `<button class="mini${LM.fil === g ? ' on' : ''}" data-lmfil="${g}">${g ? nomes[g] : 'Todas'} (${n})</button>` : ''; }).join('')}</div>
+@@ -166,7 +166,7 @@ function lmContexto(p) {
+   const ob = typeof obrasDoPost === 'function' ? obrasDoPost(p)[0] : null; if (ob?.t) ch.push(['Obra escolhida por você', ob.t, true]);
+   ch.sort((x, y) => !!y[2] - !!x[2]);
+   if (!ch.length) return '';
+-  return `<div class="lmctx"><span class="peq mut">${LM.q.trim() ? 'Buscando por “' + esc(LM.q.trim().slice(0, 50)) + (LM.q.trim().length > 50 ? '…' : '') + '”. ' : (ch.some(c => c[2]) ? 'Pelo que você escolheu (★) e pelo que o programa leu no texto. ' : 'Pelo que o programa leu no seu texto. ')}Clique para buscar só por um deles:</span>
++  return `<div class="lmctx"><span class="peq mut">${LM.q.trim() ? 'Buscando por “' + esc(LM.q.trim().slice(0, 50)) + (LM.q.trim().length > 50 ? '…' : '') + '”. ' : (ch.some(c => c[2]) ? 'Pelo que você escolheu (★) e pelo que o programa leu na legenda. ' : 'Pelo que o programa leu no seu texto. ')}Clique para buscar só por um deles:</span>
+     <div class="linha" style="gap:4px;margin-top:4px">${LM.q.trim() ? '<button class="chip x" data-lmq="">↺ O post inteiro</button>' : ''}${ch.map(([t, v, eu]) => `<button class="chip x${normT(LM.q) === normT(v) ? ' on' : ''}" data-lmq="${esc(v)}" title="${t}">${eu ? '★ ' : ''}${esc(v)}</button>`).join('')}</div></div>`;
+ }
+ function lmPinta() { const b = document.querySelector('.lmodal .lmcorpo'); if (b) b.innerHTML = lmCartoes(); }
+diff --git a/src/taxon.js b/src/taxon.js
+index e964013..dcb8f1c 100644
+--- a/src/taxon.js
++++ b/src/taxon.js
+@@ -57,7 +57,7 @@ function obrasDoEixo(p, e, n = 3, fora = []) {
+   return AMP.map((o, i) => (o.livre && o.ramos?.some(id => RAMO[id]?.e === e) && !fora.includes(i)) ? { i, l: ligaObra('a' + i, o.t + ' ' + (o.en || ''), [o.r, o.g].join(' '), o.pal, L, typeof critTxt === 'function' ? critTxt(o.q) : '') } : null)
+     .filter(Boolean).sort((a, b) => b.l.s - a.l.s).slice(0, n);
+ }
+-const cartaoAmp = ({ i, l }, extra = '') => { const o = AMP[i]; return `<div class="obra">${typeof miniObra === "function" ? miniObra(o.t, o) : ""}<b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}</span>${o.ancora ? `<span class="peq mut" style="font-style:italic">${esc(o.ancora.slice(0, 150))}${o.ancora.length > 150 ? '…' : ''}</span>` : ''}<span class="peq" style="color:var(--ouro)">${esc(extra || porQueObra(l))}</span><div class="linha"><button class="mini" data-act="ampInsp" data-i="${i}">Usar esta obra</button><button class="mini sec" data-act="refAddAmp" data-i="${i}">+ Referência</button><button class="mini sec" data-act="ampVer" data-i="${i}">Ver detalhes</button></div></div>`; };
++const cartaoAmp = ({ i, l }, extra = '') => { const o = AMP[i]; return `<div class="obra">${typeof miniObra === "function" ? miniObra(o.t, o) : ""}<b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}</span>${o.ancora ? `<span class="peq mut" style="font-style:italic">${esc(o.ancora.slice(0, 150))}${o.ancora.length > 150 ? '…' : ''}</span>` : ''}<span class="peq" style="color:var(--ouro)">${esc(extra || porQueObra(l))}</span><div class="linha"><button class="mini" data-act="ampInsp" data-i="${i}">Usar esta obra</button><button class="mini sec" data-act="ampVer" data-i="${i}">Ver detalhes</button></div></div>`; };
+ 
+ /* Ateliê: eixo arquetípico do texto + contraponto (Coniunctio Oppositorum) */
+ const _atelieTax = V.atelie;
+-- 
+2.43.0
+

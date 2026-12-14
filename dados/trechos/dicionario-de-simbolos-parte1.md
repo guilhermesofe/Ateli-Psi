@@ -13,7 +13,7 @@
 ### Trecho 01 — A abelha: mel imortal e princípio vital
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ABELHA (p. 3)
-- **Classificação Taxonômica:** SEM ENCAIXE (simbolismo coletivo e individual da abelha)
+- **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
 - **Âncora editorial (Ateliê Psi):** Não fossem as asas e o canto, seriam só formigas; mas transformam o perfume das flores em mel imortal.
 - **Uso:** base
 - **Cruzamentos:** mel, colmeia, imortalidade; Deméter e as Melissas; O Homem e seus Símbolos (Jaffé, símbolos na arte)
@@ -200,7 +200,7 @@
 ### Trecho 18 — O acanto: a provação vencida transformada em glória
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ACANTO (p. 10)
-- **Classificação Taxonômica:** SEM ENCAIXE (ornamento funerário e triunfo sobre as provações)
+- **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** Os espinhos nos capitéis e túmulos dizem que as provações da vida e da morte foram vencidas.
 - **Uso:** base
 - **Cruzamentos:** ornamento coríntio, espinho, provação; arte funerária
@@ -728,7 +728,7 @@
 ### Trecho 66 — O alho contra o mau-olhado
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ALHO (p. 30)
-- **Classificação Taxonômica:** SEM ENCAIXE (amuleto popular de proteção)
+- **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** Vampiros, serpentes e loucura: o alho como agente protetor contra as influências nefastas.
 - **Uso:** base
 - **Cruzamentos:** amuleto, mau-olhado, Hécate
@@ -1285,7 +1285,7 @@
 ### Trecho 116 — O amor-perfeito: a flor do pensamento
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete AMOR-PERFEITO (p. 48)
-- **Classificação Taxonômica:** SEM ENCAIXE (emblema da meditação)
+- **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** Cinco pétalas, o número do homem: a flor que designa o pensar.
 - **Uso:** base
 - **Cruzamentos:** número cinco, pensée, meditação
@@ -1604,7 +1604,7 @@
 ### Trecho 145 — Os animais, espelhos das pulsões
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ANIMAL (p. 59)
-- **Classificação Taxonômica:** SEM ENCAIXE (síntese do simbolismo animal na psique)
+- **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
 - **Âncora editorial (Ateliê Psi):** Cada animal corresponde a uma parte de nós mesmos, integrada ou por integrar.
 - **Uso:** base
 - **Cruzamentos:** bestiário, sonhos, totemismo (Lévi-Strauss); O Homem e seus Símbolos (Jaffé)
@@ -2293,7 +2293,7 @@
 ### Trecho 207 — A artemísia que purifica
 
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ARTEMÍSIA (p. 83)
-- **Classificação Taxonômica:** SEM ENCAIXE (planta ritual de purificação)
+- **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** Flechas de artemísia contra o céu, a terra e os quatro orientes.
 - **Uso:** base
 - **Cruzamentos:** purificação, festa do 5.º dia do 5.º mês, incenso; flechas rituais (v. ARCO)

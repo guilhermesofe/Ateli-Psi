@@ -1,0 +1,295 @@
+From 5b02f5ed0d2c38c526fe3c87a434c69908ab6197 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 20:43:12 +0000
+Subject: [PATCH] =?UTF-8?q?Panorama=20cont=C3=ADnuo:=20escolher=20o=20tipo?=
+ =?UTF-8?q?,=20l=C3=A2minas=20mistas,=20arrastar=20em=20qualquer=20l=C3=A2?=
+ =?UTF-8?q?mina;=20obras=20em=20fileira?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Lâminas e enquadramento: nenhum tipo vem marcado; escolhido o tipo, aparecem lâminas e ajustes
+- Panorama atravessa só as lâminas com a obra principal; lâmina com outra obra, detalhe ou cor fica fora
+  e o panorama continua nas outras (vale ao reordenar e ao acrescentar lâminas)
+- Arrastar na lâmina grande da Montagem ou na faixa move o panorama inteiro; roda do mouse aproxima
+- Faixa do panorama emendada; aviso quando cada lâmina recebe pouca resolução
+- No editor, a obra de uma lâmina do panorama vem travada
+- Obras baixadas em até 3840 px (antes 1200/1280)
+- Arte: 'Quantas lâminas' voltou a aparecer; o '−' não vira lixeira
+- Obras da Arte em cartões menores numa fileira de arrastar, com setas
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
+---
+ src/app.js              | 12 ++++++-----
+ src/arte.js             |  2 +-
+ src/camadas.js          |  8 ++++++++
+ src/carrossel.js        | 44 ++++++++++++++++++++++++++---------------
+ src/legenda-primeiro.js |  2 +-
+ src/limpeza.js          |  2 +-
+ src/obras-arte.js       | 30 ++++++++++++++++++++++++++--
+ src/refs.js             |  7 ++++++-
+ src/style.css           | 21 ++++++++++++++++++++
+ 9 files changed, 101 insertions(+), 27 deletions(-)
+
+diff --git a/src/app.js b/src/app.js
+index 107df03..de14693 100644
+--- a/src/app.js
++++ b/src/app.js
+@@ -303,13 +303,15 @@ async function imagemDaLamina(post, slot) {
+   if (typeof slot !== 'number' || !unica(post)) return getImg(`img:${post.id}:${slot}`);
+   if (seq(post)) { const o = await getImg(`img:${post.id}:${slot}`); if (o || slot === 0) return o; }
+   const m = (await getImg(`img:${post.id}:0`)) || (await getImg(`img:${post.id}:obra`)); /* a obra escolhida também é a imagem do panorama */ if (!m) return null;
+-  const n = post.slides.length, s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama';
++  /* o panorama atravessa só as lâminas que usam a obra principal; uma lâmina com outra obra, detalhe, cor ou imagem própria fica fora e o panorama continua nas outras */
++  const naPan = x => !x?.fonte && (x?.obraI ?? '') === '', pan = post.slides.map((x, i) => naPan(x) ? i : -1).filter(i => i >= 0);
++  const n = Math.max(1, pan.length), s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama', pos = pan.indexOf(slot);
+   const W = m.width, H = m.height, ar = 1080 / 1350; let sx, sy, sw, sh;
+-  if (modo === 'panorama' && !q.modo) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */
++  if (modo === 'panorama' && !q.modo && pos >= 0) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */
+     const pq = post.panQ || {}, R0 = Math.min(W, H * ar * n), z = pq.z || 1, Rw = R0 / z, Rh = Rw / (ar * n);
+     let cx = (pq.x ?? .5) * W, cy = (pq.y ?? .5) * H;
+     cx = Rw <= W ? Math.max(Rw / 2, Math.min(W - Rw / 2, cx)) : W / 2; cy = Rh <= H ? Math.max(Rh / 2, Math.min(H - Rh / 2, cy)) : H / 2;
+-    sw = Rw / n; sh = Rh; sx = cx - Rw / 2 + slot * sw; sy = cy - Rh / 2;
++    sw = Rw / n; sh = Rh; sx = cx - Rw / 2 + pos * sw; sy = cy - Rh / 2;
+     if (sx < -0.01 || sy < -0.01 || sx + sw > W + 0.01 || sy + sh > H + 0.01) { /* afastado além da obra: completa com a cor de fundo */
+       const k = Math.min(1, 1600 / sh), c = document.createElement('canvas'); c.width = Math.round(sw * k); c.height = Math.round(sh * k); const x = c.getContext('2d');
+       x.fillStyle = post.corFundo || post.pal?.[0] || '#1c1a18'; x.fillRect(0, 0, c.width, c.height); x.drawImage(m, -sx * k, -sy * k, W * k, H * k); return c; } }
+@@ -661,8 +663,8 @@ const ANO_PD = new Date().getFullYear() - 71;
+ 
+ /* ============ imagens reais das obras do acervo curado (Wikimedia Commons) ============ */
+ async function imagemObra(o) {
+-  const ck = 'wm:' + o[0]; const c = await kvGet(ck); if (c) return c;
+-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=1&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url&iiurlwidth=1200`;
++  const ck = 'wm3:' + o[0]; const c = await kvGet(ck); if (c) return c;
++  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=1&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url|size&iiurlwidth=3840`;
+   const j = await (await fetch(u)).json();
+   const pg = Object.values(j.query?.pages || {})[0]; const url = pg?.imageinfo?.[0]?.thumburl || pg?.imageinfo?.[0]?.url;
+   if (!url || !/^https:\/\//.test(url)) throw new Error('sem imagem');
+diff --git a/src/arte.js b/src/arte.js
+index 69f09d4..2d4679d 100644
+--- a/src/arte.js
++++ b/src/arte.js
+@@ -58,7 +58,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-bord
+ document.addEventListener('input', e => { if (!e.target.matches?.('[data-corborda]')) return; slotInfo(P(), mSlot).corBorda = e.target.value; save(); redesenhar(); });
+ 
+ /* ---------- 3. a mesma lâmina em toda parte ---------- */
+-const sigLam = (p, slot) => { const s = slotInfo(p, slot) || {}; return JSON.stringify([s.texto, s.rotulo, s.autor, s.casa, s.corCasa, s.fonte, s.obraI, s.quadro, s.layout, s.borda, s.corBorda, s.pb, p.casa, p.corCasa, p.obraFixa, p.base, p.corFundo]); };
++const sigLam = (p, slot) => { const s = slotInfo(p, slot) || {}; return JSON.stringify([s.texto, s.rotulo, s.autor, s.casa, s.corCasa, s.fonte, s.obraI, s.quadro, s.layout, s.borda, s.corBorda, s.pb, p.casa, p.corCasa, p.obraFixa, p.base, p.corFundo, p.carModo, p.panQ, p.slides.map(x => (x.fonte || '') + (x.obraI ?? '')).join(), p.slides.length]); };
+ /* Ateliê → Montagem: a lâmina que ele está editando é a que a Montagem mostra */
+ document.addEventListener('focusin', e => { const t = e.target.closest?.('.slide')?.querySelector('[data-sl]'); if (t && view === 'atelie') mSlot = +t.dataset.sl; });
+ /* a prévia nunca mostra uma arte velha: se a lâmina mudou depois da edição, mostra a lâmina atual */
+diff --git a/src/camadas.js b/src/camadas.js
+index 82559d4..ff66a7b 100644
+--- a/src/camadas.js
++++ b/src/camadas.js
+@@ -162,3 +162,11 @@ document.addEventListener('click', e => {
+    e a letra de máquina de escrever passa a ser uma fonte do texto, em qualquer modelo */
+ if (!ED_FONTES.some(f => f[1] === 'Courier Prime')) ED_FONTES.push(['Máquina de escrever', 'Courier Prime', 400, false]);
+ CASA_GRUPOS.forEach(g => { const i = g[1].indexOf('datilo'); if (i >= 0) g[1].splice(i, 1); });
++
++/* panorama contínuo: no editor da lâmina a obra vem travada (mover aqui quebraria a emenda com as vizinhas);
++   o enquadramento do panorama se ajusta arrastando a lâmina na Montagem ou na faixa da Arte */
++{ const _ab = abrirEditor; abrirEditor = async function (post, slot, ...r) { const out = await _ab.call(this, post, slot, ...r);
++  try { if (ED && typeof panAtivo === 'function' && panAtivo(post) && typeof slot === 'number' && naPanL(post.slides[slot])) {
++    const ob = ED.doc.camadas.find(c => c.t === 'img' && /^Obra/.test(c.nome)); if (ob && !ob.trav) { ob.trav = true; ob.nome = 'Obra (panorama)'; }
++    toast('Panorama contínuo: a obra está travada aqui. Para enquadrar, arraste a lâmina na Montagem; todas mudam juntas.'); painelEd(); } } catch (e) {}
++  return out; }; }
+diff --git a/src/carrossel.js b/src/carrossel.js
+index 815138b..e9ed00d 100644
+--- a/src/carrossel.js
++++ b/src/carrossel.js
+@@ -74,7 +74,8 @@ promptSerie = p => seq(p) ? promptSequencia(p, 0) : unica(p) ? promptCarrossel(p
+ function roteiroCarrossel(p) {
+   const modo = p.carModo || 'panorama', n = p.slides.length, gem = p.caminho === 'gemini';
+   const modos = Object.entries(CAR_MODOS).filter(([k]) => gem || k !== 'sequencia');
+-  const segModo = `<div class="seg" style="margin-bottom:6px">${modos.map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div><p class="peq mut" style="margin-bottom:10px">${esc(CAR_MODOS[modo][1])}</p>`;
++  const escolheu = !!p.carModo;
++  const segModo = `<div class="seg" style="margin-bottom:6px">${modos.map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${escolheu && modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div><p class="peq mut" style="margin-bottom:10px">${escolheu ? esc(CAR_MODOS[modo][1]) : modos.map(([, v]) => `<b>${esc(v[0])}:</b> ${esc(v[1])}`).join('<br>') + '<br><span style="color:var(--ouro)">Escolha um tipo acima: depois aparecem as lâminas e os ajustes.</span>'}</p>`;
+   const panq = () => { const pq = p.panQ || {}; return `<div class="linha panq" style="gap:10px;margin-bottom:10px;flex-wrap:wrap"><label style="margin:0">Aproximação</label><input type="range" min="0.3" max="4" step=".01" value="${pq.z || 1}" data-panq="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".005" value="${pq.x ?? .5}" data-panq="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".005" value="${pq.y ?? .5}" data-panq="y"><button class="mini sec" data-panq-v="inteira">Imagem inteira</button><button class="mini sec" data-panq-v="encher">Preencher</button></div><p class="peq mut" style="margin:-4px 0 8px">Dica: arraste a imagem na prévia abaixo; a roda do mouse aproxima.</p>`; };
+   const tira = `<div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>`;
+   const detQ = (s, i) => { const q = s.quadro || {}, det = q.modo !== 'inteira'; return modo === 'detalhes' && i > 0 ? `<div class="linha" style="margin-top:6px"><label style="margin:0">Enquadramento</label><select data-car-q="${i}" data-f="modo" style="width:auto"><option value="detalhe" ${det ? 'selected' : ''}>Detalhe</option><option value="inteira" ${!det ? 'selected' : ''}>Imagem inteira</option></select>
+@@ -85,9 +86,9 @@ function roteiroCarrossel(p) {
+   if (!gem) /* ---------- Produzir no programa: obra real do acervo, enquadramento; nada de prompt ---------- */
+     return `<section class="pan">${passo('4.', 'Lâminas e enquadramento')}
+     <p class="peq mut" style="margin-bottom:8px">A obra escolhida acima atravessa o carrossel. Escolha como ela se divide entre as lâminas e ajuste o enquadramento.</p>
+-    ${segModo}${modo === 'panorama' ? panq() : ''}${tira}
++    ${segModo}${!escolheu ? '' : `${modo === 'panorama' ? panq() : ''}${tira}
+     ${p.slides.map((s, i) => `<div class="slide">${cab(i)}<label style="margin-top:0">Texto da lâmina</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>${detQ(s, i)}
+-      <div class="linha" style="margin-top:6px"><button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`).join('')}
++      <div class="linha" style="margin-top:6px"><button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`).join('')}`}
+     <div class="linha" style="margin-top:12px"><button class="pri" data-act="irMont">Ir para a montagem</button></div></section>`;
+ 
+   /* ---------- Produzir no Gemini: ① estilo (acima) · ② roteiro · ③ prompt pronto · ④ trazer a imagem · ⑤ enquadrar ---------- */
+@@ -163,27 +164,38 @@ document.addEventListener('click', async e => { const b = e.target.closest('[dat
+   const n = p.slides.length, ar = 1080 / 1350, R0 = Math.min(m.width, m.height * ar * n);
+   p.panQ = b.dataset.panqV === 'inteira' ? { z: R0 / Math.max(m.width, m.height * ar * n), x: .5, y: .5 } : { z: 1, x: .5, y: .5 }; save(); render(); });
+ 
+-/* arrastar na própria prévia das lâminas move o panorama inteiro; a roda do mouse aproxima/afasta */
++/* arrastar em qualquer lâmina do panorama (na faixa da Arte, na faixa da Montagem ou na lâmina grande da Montagem)
++   move a mesma janela sobre a obra: todas as lâminas mudam juntas e a continuidade se mantém; a roda do mouse aproxima/afasta */
+ const panAtivo = p => p && p.formato !== 'unico' && unica(p) && !seq(p) && (p.carModo || 'panorama') === 'panorama';
++const naPanL = x => !x?.fonte && (x?.obraI ?? '') === '';
++const panAlvo = e => { const c = e.target.closest?.('.tira canvas[data-tira], #cv'); if (!c) return null; const p = P(); if (!panAtivo(p)) return null;
++  const i = c.id === 'cv' ? mSlot : +c.dataset.tira; return typeof i === 'number' && naPanL(p.slides[i]) ? c : null; };
++const panObra = async p => (await getImg(`img:${p.id}:0`)) || (await getImg(`img:${p.id}:obra`));
++const panRedesenhaTudo = async () => { const p = P(); await panRedesenha(); const cv = $('#cv'); if (cv && view === 'montagem') await desenhar(cv, p, mSlot, .5, true); };
+ let panDrag = null;
+ document.addEventListener('pointerdown', async e => {
+-  const c = e.target.closest?.('.tira canvas[data-tira]'); const p = P(); if (!c || !panAtivo(p)) return;
+-  e.preventDefault(); const m = await getImg(`img:${p.id}:0`); if (!m) return;
+-  const n = p.slides.length, ar = 1080 / 1350, pq = p.panQ || {}, Rw = Math.min(m.width, m.height * ar * n) / (pq.z || 1);
+-  panDrag = { x0: e.clientX, y0: e.clientY, px: pq.x ?? .5, py: pq.y ?? .5, fx: Rw / m.width / (c.clientWidth * n), fy: (Rw / (ar * n)) / m.height / c.clientHeight };
+-  document.body.style.cursor = 'grabbing';
+-});
++  const c = panAlvo(e); if (!c || e.button !== 0) return; const p = P();
++  e.preventDefault(); const m = await panObra(p); if (!m) return;
++  const n = Math.max(1, p.slides.filter(naPanL).length), ar = 1080 / 1350, pq = p.panQ || {}, Rw = Math.min(m.width, m.height * ar * n) / (pq.z || 1);
++  panDrag = { x0: e.clientX, y0: e.clientY, px: pq.x ?? .5, py: pq.y ?? .5, mov: false, fx: Rw / m.width / (c.clientWidth * n), fy: (Rw / (ar * n)) / m.height / c.clientHeight };
++}, true);
+ document.addEventListener('pointermove', e => {
+-  if (!panDrag) return; const p = P();
+-  p.panQ = { ...(p.panQ || {}), x: Math.max(0, Math.min(1, panDrag.px - (e.clientX - panDrag.x0) * panDrag.fx)), y: Math.max(0, Math.min(1, panDrag.py - (e.clientY - panDrag.y0) * panDrag.fy)) };
+-  clearTimeout(window._panT); window._panT = setTimeout(panRedesenha, 16);
++  if (!panDrag) return; const p = P(), dx = e.clientX - panDrag.x0, dy = e.clientY - panDrag.y0;
++  if (!panDrag.mov && Math.hypot(dx, dy) < 4) return; panDrag.mov = true; document.body.style.cursor = 'grabbing';
++  p.panQ = { ...(p.panQ || {}), x: Math.max(0, Math.min(1, panDrag.px - dx * panDrag.fx)), y: Math.max(0, Math.min(1, panDrag.py - dy * panDrag.fy)) };
++  clearTimeout(window._panT); window._panT = setTimeout(panRedesenhaTudo, 16);
+ });
+ document.addEventListener('pointerup', () => {
+-  if (!panDrag) return; panDrag = null; document.body.style.cursor = ''; save();
++  if (!panDrag) return; const mov = panDrag.mov; panDrag = null; document.body.style.cursor = ''; if (!mov) return; save();
+   const pq = P().panQ || {}; $$('[data-panq]').forEach(i => { i.value = pq[i.dataset.panq] ?? (i.dataset.panq === 'z' ? 1 : .5); });
++  const bloq = ev => { ev.stopPropagation(); ev.preventDefault(); }; window.addEventListener('click', bloq, { capture: true, once: true }); setTimeout(() => window.removeEventListener('click', bloq, true), 60);
+ });
+ document.addEventListener('wheel', e => {
+-  const c = e.target.closest?.('.tira canvas[data-tira]'); const p = P(); if (!c || !panAtivo(p)) return; e.preventDefault(); e.stopPropagation();
++  const c = panAlvo(e); if (!c) return; const p = P(); e.preventDefault(); e.stopPropagation();
+   const z = Math.max(.3, Math.min(4, (p.panQ?.z || 1) * (e.deltaY < 0 ? 1.06 : 1 / 1.06))); p.panQ = { ...(p.panQ || {}), z }; save();
+-  const i = $('[data-panq="z"]'); if (i) i.value = z; clearTimeout(window._panT); window._panT = setTimeout(panRedesenha, 30);
++  const i = $('[data-panq="z"]'); if (i) i.value = z; clearTimeout(window._panT); window._panT = setTimeout(panRedesenhaTudo, 30);
+ }, { passive: false, capture: true });
++
++/* no panorama, a faixa de lâminas fica emendada (uma ao lado da outra, sem vão), como a imagem vai aparecer ao deslizar */
++{ const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => setTimeout(() => { const p = P(), on = panAtivo(p);
++  document.querySelectorAll('.tira').forEach(t => { t.classList.toggle('pan', !!on); t.querySelectorAll('figure').forEach((f, i) => f.classList.toggle('forapan', !!on && !naPanL(p.slides[i]))); }); }, 0)); return r; }; }
+diff --git a/src/legenda-primeiro.js b/src/legenda-primeiro.js
+index 1ba024f..22a5f3e 100644
+--- a/src/legenda-primeiro.js
++++ b/src/legenda-primeiro.js
+@@ -21,7 +21,7 @@ V.atelie = () => {
+   }
+   if (at === 'arte' && p.formato !== 'unico') {
+     const n = p.slides.length;
+-    h = h.replace(/(<h2>Lâminas e enquadramento<\/h2><\/div>)/, `$1<div class="linha" style="gap:8px;margin-bottom:8px"><span class="peq mut">Quantas lâminas</span><button class="mini sec" data-act="carTira" data-i="${n - 1}" ${n < 2 ? 'disabled' : ''}>−</button><b>${n}</b><button class="mini sec" data-act="carAdd" data-i="${n - 1}">+</button></div>`);
++    h = h.replace(/(<h2>Lâminas e enquadramento<\/h2>(?:<\/div>)?)/, `$1<div class="linha" style="gap:8px;margin-bottom:8px"><span class="peq mut">Quantas lâminas</span><button class="mini sec" data-act="carTira" data-i="${n - 1}" ${n < 2 ? 'disabled' : ''}>−</button><b>${n}</b><button class="mini sec" data-act="carAdd" data-i="${n - 1}">+</button></div>`);
+   }
+   return h;
+ };
+diff --git a/src/limpeza.js b/src/limpeza.js
+index d3fe7eb..ee5592a 100644
+--- a/src/limpeza.js
++++ b/src/limpeza.js
+@@ -50,7 +50,7 @@ const LIXO_SVG = '<svg class="ic-lixo" width="15" height="15" viewBox="0 0 24 24
+ const LIXO_SO = ['[data-act="rmSerie"]', '[data-act="carTira"]', '[data-curtira]', '[data-ed="rmSel"]', '[data-ed="rmCam"]', '[data-edlam="del"]', '[data-act="jRmLivro"]', '[data-limp="uma"]', '[data-act="relEmoTira"]', '[data-act="temaTira"]', '[data-act="jTiraCit"]'].join(',');
+ const LIXO_TXT = ['[data-act="rmSl"]', '[data-act="tiraImg"]', '[data-act="rDel"]', '[data-act="limparEx"]', '[data-act="fxExcluir"]', '[data-act="jRmCit"]', '[data-limp="orfas"]', '[data-limp="tudo"]', '[data-limp="post"]'].join(',');
+ function poeLixeiras(raiz = document) {
+-  raiz.querySelectorAll?.(LIXO_SO).forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1;
++  raiz.querySelectorAll?.(LIXO_SO).forEach(b => { if (b.dataset.lixo || /^[−-]$/.test(b.textContent.trim())) return; b.dataset.lixo = 1;
+     const t = (b.textContent || '').trim(), sem = t.replace(/\s*[✕×🗑]\s*$/u, '').trim();
+     if (sem && sem !== t) { b.textContent = sem; b.insertAdjacentHTML('beforeend', LIXO_SVG); b.classList.add('com-lixo'); return; }
+     if (sem.length > 2) { b.insertAdjacentHTML('afterbegin', LIXO_SVG); b.classList.add('com-lixo'); return; }
+diff --git a/src/obras-arte.js b/src/obras-arte.js
+index 6d73a07..17bcdff 100644
+--- a/src/obras-arte.js
++++ b/src/obras-arte.js
+@@ -44,11 +44,37 @@ function juntaObras() {
+   [...sec.children].forEach(c => { if (c !== h2 && c !== refadd) c.remove(); });
+   sAcervo?.remove(); sEixo?.remove();
+   h2.insertAdjacentHTML('afterend', `<p class="peq mut" style="margin:-4px 0 10px">A principal vira a imagem do post. As referências ficam guardadas para usar em outras lâminas.</p>
+-    <span class="rot">No post</span>${uso.length ? `<div class="obras oa-uso">${uso.map(k => oaCard(k, '', p)).join('')}</div>` : '<p class="peq mut" style="margin:4px 0 12px">Nenhuma obra ainda: escolha uma das sugestões abaixo.</p>'}
++    <span class="rot">No post</span>${uso.length ? `<div class="obras oa-uso oa-sug">${uso.map(k => oaCard(k, '', p)).join('')}</div>` : '<p class="peq mut" style="margin:4px 0 12px">Nenhuma obra ainda: escolha uma das sugestões abaixo.</p>'}
+     <span class="rot">Sugestões para o seu texto</span>
+-    ${sug.length ? `<div class="obras oa-sug${oaTodos ? ' todos' : ''}">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div>${sug.length > OA_MAX ? `<button class="mini sec" data-oamais style="margin:6px 0 12px">${oaTodos ? 'Ver menos' : `Ver mais (${sug.length - OA_MAX})`}</button>` : ''}`
++    ${sug.length ? `<div class="oa-fila"><button class="oa-seta e" data-oaseta="-1" aria-label="Anteriores">‹</button><div class="obras oa-sug">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div><button class="oa-seta d" data-oaseta="1" aria-label="Próximas">›</button></div>`
+       : '<p class="peq mut">Escreva a legenda para receber sugestões.</p>'}`);
+   if (refadd) { refadd.querySelectorAll(':scope > p, :scope > .obras').forEach(x => x.remove()); [...refadd.querySelectorAll(':scope > .rot')].filter(x => !/Adicionar outra/.test(x.textContent)).forEach(x => x.remove()); }
+ }
+ document.addEventListener('click', e => { if (!e.target.closest('[data-oamais]')) return; oaTodos = !oaTodos; render(); });
+ { const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => { if (view === 'atelie') juntaObras(); }); return r; }; }
++
++/* fileira de obras: arrastar com o mouse (como nos catálogos de filmes) e setas nas pontas */
++{ let arr = null;
++  document.addEventListener('pointerdown', e => { const f = e.target.closest('.oa-sug'); if (!f || e.button !== 0 || e.target.closest('button,a,input,select')) return;
++    arr = { f, x: e.clientX, s: f.scrollLeft, mov: false }; });
++  document.addEventListener('pointermove', e => { if (!arr) return; const dx = e.clientX - arr.x; if (Math.abs(dx) > 5) { arr.mov = true; arr.f.classList.add('arrastando'); } if (arr.mov) arr.f.scrollLeft = arr.s - dx; });
++  document.addEventListener('pointerup', () => { if (!arr) return; const a = arr; arr = null; a.f.classList.remove('arrastando'); if (a.mov) { const bloq = ev => { ev.stopPropagation(); ev.preventDefault(); }; window.addEventListener('click', bloq, { capture: true, once: true }); setTimeout(() => window.removeEventListener('click', bloq, true), 50); } });
++  document.addEventListener('click', e => { const b = e.target.closest('[data-oaseta]'); if (!b) return; const f = b.parentElement.querySelector('.oa-sug'); f?.scrollBy({ left: +b.dataset.oaseta * f.clientWidth * .8, behavior: 'smooth' }); });
++  document.addEventListener('dragstart', e => { if (e.target.closest?.('.oa-sug')) e.preventDefault(); }); }
++/* setas só aparecem (e só pegam o clique) quando há o que rolar para aquele lado */
++function oaSetas() { document.querySelectorAll('.oa-fila').forEach(fl => { const f = fl.querySelector('.oa-sug'); if (!f) return;
++  fl.querySelector('.oa-seta.e')?.classList.toggle('ativa', f.scrollLeft > 4); fl.querySelector('.oa-seta.d')?.classList.toggle('ativa', f.scrollLeft + f.clientWidth < f.scrollWidth - 4); }); }
++document.addEventListener('scroll', e => { if (e.target.classList?.contains('oa-sug')) oaSetas(); }, true);
++{ const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => setTimeout(oaSetas, 50)); return r; }; }
++
++/* panorama com muitas lâminas: avisa quando cada lâmina fica com pouca resolução da obra */
++async function avisoPanorama() {
++  const p = P(), box = document.querySelector('.panq'); if (!p || !box || view !== 'atelie') return;
++  document.querySelector('.aviso-pan')?.remove();
++  const m = (await getImg(`img:${p.id}:0`)) || (await getImg(`img:${p.id}:obra`)); if (!m) return;
++  const n = p.slides.filter(x => !x.fonte && (x.obraI ?? '') === '').length; if (n < 2) return;
++  const z = p.panQ?.z || 1, w = Math.round(Math.min(m.width, m.height * .8 * n) / z / n);
++  if (w >= 900) return;
++  box.insertAdjacentHTML('afterend', `<p class="peq aviso-pan" style="color:var(--ouro);margin:-4px 0 10px">Atenção: com ${n} lâminas no panorama, cada uma recebe só ${w} px da obra (o Instagram usa 1080). Pode ficar borrado: use menos lâminas, menos aproximação ou uma obra mais larga.</p>`);
++}
++{ const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => setTimeout(avisoPanorama, 60)); return r; }; }
+diff --git a/src/refs.js b/src/refs.js
+index e99d606..10fcf5a 100644
+--- a/src/refs.js
++++ b/src/refs.js
+@@ -22,7 +22,12 @@ function tiraRef(p, k) {
+   for (const s of p.slides || []) if (s.fonte === 'outra' && String(s.obraI) === (k[0] === 'a' ? k : String(i))) { delete s.fonte; delete s.obraI; }
+   p.legenda = gerarLegenda(p); save();
+ }
+-const blobRef = k => { const i = +k.slice(1); return baixarBlob(k[0] === 'c' ? imagemObra(OBRAS[i]) : urlCommons(AMP[i], 1280)); };
++/* a obra vem grande (até 3840 px), para o panorama e as aproximações não ficarem borrados;
++   se o original for menor, o Commons recusa o tamanho e a próxima medida entra */
++const blobRef = async k => { const i = +k.slice(1);
++  if (k[0] === 'c') return baixarBlob(await imagemObra(OBRAS[i]));
++  const o = AMP[i], us = [...new Set([3840, 2560, 1920, 1280].map(w => urlCommons(o, w)).filter(Boolean))];
++  let err; for (const u of us) { try { const b = await baixarBlob(u); if (b && b.size > 2000) return b; } catch (e) { err = e; } } throw err || new Error('sem imagem'); };
+ async function principal(p, k) {
+   addRef(p, k); toast('Baixando a obra…');
+   try { const bl = await blobRef(k); await setImg(`img:${p.id}:obra`, bl); await setImg(`img:${p.id}:0`, bl);
+diff --git a/src/style.css b/src/style.css
+index 231819f..f9affab 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -635,3 +635,24 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
+ .fxbus{margin-bottom:18px}
+ .oa-sug:not(.todos)>.obra:nth-child(n+9){display:none}
+ .oa-uso .obra.on{border-color:var(--ouro)}
++/* obras da Arte: cartões menores numa fileira de arrastar */
++#view .obras.oa-sug{display:flex!important;gap:10px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;cursor:grab;padding:2px 2px 8px;user-select:none}
++#view .obras.oa-sug::-webkit-scrollbar{display:none}
++#view .obras.oa-sug.arrastando{cursor:grabbing;scroll-behavior:auto}
++#view .oa-sug>.obra{flex:0 0 150px;width:150px;padding:8px;gap:3px;display:flex!important;flex-direction:column}
++#view .oa-sug>.obra:nth-child(n){display:flex!important}
++#view .oa-sug .obra .mini-obra{height:120px!important;max-height:120px!important;width:100%;object-fit:contain;pointer-events:none;margin-bottom:4px}
++#view .oa-sug .obra b{font-size:13px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
++#view .oa-sug .obra .peq{font-size:11px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
++#view .oa-sug .obra .linha{margin-top:auto;gap:4px;flex-wrap:wrap}
++#view .oa-sug .obra .linha .mini{padding:3px 7px;font-size:11px}
++.oa-fila{position:relative;margin-bottom:12px}
++.oa-seta{position:absolute;top:0;bottom:8px;width:34px;z-index:3;border:0;border-radius:8px;background:linear-gradient(90deg,rgba(15,14,13,.85),rgba(15,14,13,0));color:#fff;font-size:28px;opacity:0;transition:opacity .15s;padding:0;min-height:0}
++.oa-seta.d{right:0;background:linear-gradient(270deg,rgba(15,14,13,.85),rgba(15,14,13,0))}.oa-seta.e{left:0}
++.oa-fila:hover .oa-seta{opacity:1}
++.oa-seta{pointer-events:none}.oa-fila:hover .oa-seta{opacity:0}.oa-fila:hover .oa-seta.ativa{opacity:1;pointer-events:auto}
++.tira.pan{display:flex!important;gap:0!important;overflow:visible!important}
++.tira.pan figure{flex:1 1 0;min-width:0;width:auto!important;margin:0}
++.tira.pan figure canvas{width:100%!important;height:auto!important;border-radius:0!important;cursor:grab;display:block}
++.tira.pan figure.forapan{margin:0 4px}.tira.pan figure.forapan canvas{cursor:pointer;outline:1px dashed var(--ouro)}
++#cv{touch-action:none}
+-- 
+2.43.0
+

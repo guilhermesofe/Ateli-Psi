@@ -1,0 +1,28 @@
+From 29826da427a3dc9c87cf32f7d429b21211fcf75a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 15:06:22 +0000
+Subject: [PATCH] =?UTF-8?q?Montagem:=20bot=C3=B5es=20de=20Editar=20a=20l?=
+ =?UTF-8?q?=C3=A2mina=20centralizados?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
+---
+ src/style.css | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/src/style.css b/src/style.css
+index 1327b5b..9c9962b 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -584,4 +584,5 @@ label.btn{display:inline-flex;align-items:center;cursor:pointer;padding:8px 14px
+ .edfiltros.linha1{flex-wrap:wrap!important;overflow:visible}
+ .etsug{display:table;font:600 10px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#15120f;background:#d9a441;border-radius:4px;padding:3px 6px;margin-bottom:5px}
+ 
++.edentrada{justify-content:center}
+ .edentrada button{padding:5px 12px;font-size:13px;min-height:0}
+-- 
+2.43.0
+

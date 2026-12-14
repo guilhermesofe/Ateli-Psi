@@ -1,0 +1,78 @@
+From c1ff07c5ee8c4e52cd3dcd622e1ba7828af9e0f3 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 15:49:19 +0000
+Subject: [PATCH] =?UTF-8?q?Pesquisa:=20do=20que=20mais=20cruza=20para=20o?=
+ =?UTF-8?q?=20que=20menos=20cruza,=20depois=20o=20restante;=20cada=20obra?=
+ =?UTF-8?q?=20mostra=20em=20quantos=20crit=C3=A9rios=20cruza?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ src/cruzamento.js | 17 ++++++++++++++---
+ src/jungview.js   |  2 +-
+ 2 files changed, 15 insertions(+), 4 deletions(-)
+
+diff --git a/src/cruzamento.js b/src/cruzamento.js
+index 0311f7c..6c3f2e8 100644
+--- a/src/cruzamento.js
++++ b/src/cruzamento.js
+@@ -112,19 +112,28 @@ function cruzaTrecho(cit, c) {
+ }
+ 
+ /* 1) Acervo: a busca passa a vir ordenada, e há filtro de emoção */
++let CRUZ_AMP = new Map();
+ const _filtraAmpCru = filtraAmp;
+ filtraAmp = function () {
+   const l = _filtraAmpCru().filter(([o, i]) => !ampEmo || emoDaObra(o, i).includes(ampEmo));
+   const c = ctxCruz({ texto: ampQ, temas: ampTema ? [ampTema] : [], emocoes: ampEmo ? [ampEmo] : [] });
++  CRUZ_AMP = new Map();
+   if (ctxVazio(c) || (!ampQ && !ampEmo)) return l;
+-  return l.map(x => ({ x, c: cruzaObra(x[0], x[1], c) })).sort(ordemCruz).map(y => y.x);
++  /* do que mais cruza para o que menos cruza; no fim, o restante que só casou com a busca */
++  const r = l.map(x => ({ x, c: cruzaObra(x[0], x[1], c) })).sort(ordemCruz);
++  r.forEach(y => CRUZ_AMP.set(y.x[1], y.c));
++  return r.map(y => y.x);
+ };
+ const _vistaAmpCru = vistaAmp;
+ vistaAmp = function () {
+   const h = _vistaAmpCru();
+   const sel = `<select id="ampemo"><option value="">Todas as emoções</option>${EMOCOES.filter(e => e[3]?.length).map(e => `<option ${ampEmo === e[0] ? 'selected' : ''}>${esc(e[0])}</option>`).join('')}</select>`;
+   let r = h.replace('<select id="amptema">', sel + '<select id="amptema">');
+-  if (ampQ || ampEmo) r = r.replace(/(<p class="mut peq" style="margin-bottom:10px">[^<]*)/, '$1 · do que mais cruza para o que menos cruza');
++  if (ampQ || ampEmo) {
++    r = r.replace(/(<p class="mut peq" style="margin-bottom:10px">[^<]*)/, '$1 · do que mais cruza para o que menos cruza; no fim, o restante');
++    /* em cada cartão: em quantos critérios cruza e quais */
++    r = r.replace(/data-amp="(\d+)"([\s\S]*?)<div class="linha slotcor">/g, (m, i, meio) => { const c = CRUZ_AMP.get(+i); return `data-amp="${i}"${meio}<span class="peq" style="color:var(--ouro)">${c && c.n ? 'cruza em ' + c.n + ': ' + esc(c.crit.join(', ')) : 'não cruza: só casou com a busca'}</span><div class="linha slotcor">`; });
++  }
+   return r;
+ };
+ document.addEventListener('change', e => { if (e.target.id === 'ampemo') { ampEmo = e.target.value; ampPag = 1; render(); } });
+@@ -194,7 +203,9 @@ let jMaxCit = 60;
+ function jListaCit() {
+   const todas = todasCitacoes().map((c, i) => [c, i]);
+   let l = todas;
+-  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); l = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).filter(y => y.c.n).sort(ordemCruz).map(y => y.x); }
++  jListaCit.n = 0;
++  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); const r = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).sort(ordemCruz);
++    jListaCit.n = r.filter(y => y.c.n).length; l = r.map(y => y.x); /* os que cruzam primeiro; depois, o restante */ }
+   jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
+ }
+ document.addEventListener('click', e => { if (!e.target.closest('[data-act="jMaisCit"]')) return; jMaxCit += 60; render(); });
+diff --git a/src/jungview.js b/src/jungview.js
+index dd2f7ee..27ad30c 100644
+--- a/src/jungview.js
++++ b/src/jungview.js
+@@ -434,7 +434,7 @@ V.jung = () => {
+     <section class="pan" style="margin-top:16px"><h2>Registrar um trecho conferido</h2><div class="nums2" style="margin-top:8px">
+       <textarea id="nc0" rows="3" placeholder="Trecho exato, como está no livro" style="grid-column:1/-1"></textarea><input id="nc1" placeholder="Obra (ex.: Aion)"><input id="nc2" placeholder="Volume (ex.: OC 9/2)"><input id="nc3" placeholder="Página ou § (ex.: p. 45, § 126)"><input id="nc4" placeholder="Edição (ex.: Vozes, 10ª ed., 2015)"></div>
+       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jAddCit">Salvar trecho</button></div></section>`;
+-    return `<h2 style="margin:20px 0 10px">${jQ ? 'Trechos do que mais cruza com a sua busca' : 'Trechos'}</h2>` + corpo + (typeof jListaCit === 'function' && jListaCit.mais ? `<div class="linha" style="justify-content:center;margin-top:12px"><button data-act="jMaisCit">Mostrar mais</button></div>` : ''); })();
++    return `<h2 style="margin:20px 0 10px">${jQ ? `Trechos: ${(typeof jListaCit === 'function' && jListaCit.n || 0).toLocaleString('pt-BR')} cruzam com a sua busca, do que mais cruza para o que menos; depois, o restante` : 'Trechos'}</h2>` + corpo + (typeof jListaCit === 'function' && jListaCit.mais ? `<div class="linha" style="justify-content:center;margin-top:12px"><button data-act="jMaisCit">Mostrar mais</button></div>` : ''); })();
+   } else if (jAba === 'conceitos') {
+     corpo = `<div class="simbs">${JUNG_CONCEITOS.filter(c => ok(c.join(' '), c[1])).map(c => `<div class="obra"><b>${esc(c[0])}</b><p class="peq">${esc(c[2])}</p><p class="peq"><span class="mut">Onde ler:</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Pergunta para post:</span> ${esc(c[4])}</p><div class="linha">${c[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
+       <div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}">Onde aparece nos livros</button>${p?.texto ? `<button class="mini" data-act="jPergunta" data-q="${esc(c[4])}">Usar a pergunta</button>` : ''}</div></div>`).join('')}</div>`;
+-- 
+2.43.0
+

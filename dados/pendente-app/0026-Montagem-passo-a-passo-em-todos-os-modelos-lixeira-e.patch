@@ -1,0 +1,176 @@
+From ebd675fe619d64ecfac1368b0b712b6e151e064a Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 20:16:29 +0000
+Subject: [PATCH] =?UTF-8?q?Montagem=20passo=20a=20passo=20em=20todos=20os?=
+ =?UTF-8?q?=20modelos;=20lixeira=20em=20toda=20exclus=C3=A3o;=20mosaico=20?=
+ =?UTF-8?q?sem=20sobra?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Cada modelo abre com a camada de trás (fundo/obra) e as outras entram uma a uma
+- Rótulo e autor nomeados no passo a passo
+- Mesmo ícone de lixeira em todos os botões de excluir/remover, inclusive no cartão do post
+- Fechar o editor logo após uma mudança não dá mais erro
+- Mosaico: base montada com o arranjo do texto (sem a obra fantasma)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
+---
+ src/app.js            |  1 +
+ src/camadas.js        | 51 ++++++++++++++++++++++++++++++++++++++++---
+ src/curadoria-edit.js |  2 +-
+ src/limpeza.js        | 26 ++++++++++++++++++++++
+ src/style.css         | 10 +++++++++
+ 5 files changed, 86 insertions(+), 4 deletions(-)
+
+diff --git a/src/app.js b/src/app.js
+index 9e1fca1..107df03 100644
+--- a/src/app.js
++++ b/src/app.js
+@@ -424,6 +424,7 @@ function cartaoPost() {
+     <button class="cp-corpo" data-act="postLista" title="Escolher outro post">${p.slides.length ? `<canvas data-capa="${p.id}"></canvas>` : '<span class="cp-vazio"></span>'}
+       <span class="cp-txt"><b>${esc(frase1(p))}</b><span class="peq mut">${p.data ? esc(fmtD(p.data)) + ' · ' : 'sem data · '}${etqStatus(p)} <span class="cp-n">${i + 1}/${n}</span></span></span><span class="cp-abre">▾</span></button>
+     <button class="cp-seta" data-act="postPassa" data-d="1" ${i >= n - 1 ? 'disabled' : ''} title="Próximo post">›</button>
++    <button class="cp-seta cp-lixo" data-act="postExclui" title="Excluir este post"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></svg></button>
+     ${cpAberto ? `<div class="cp-lista">${S.posts.map(x => `<button class="cp-item ${x.id === p.id ? 'on' : ''}" data-act="postEscolhe" data-id="${x.id}">${x.slides.length ? `<canvas data-capa="${x.id}"></canvas>` : '<span class="cp-vazio"></span>'}<span class="cp-txt"><b>${esc(frase1(x))}</b><span class="peq mut">${x.data ? esc(fmtD(x.data)) + ' · ' : 'sem data · '}${etqStatus(x)}</span></span></button>`).join('')}</div>` : ''}
+   </div>`;
+ }
+diff --git a/src/camadas.js b/src/camadas.js
+index 5c8d496..2e0a1b7 100644
+--- a/src/camadas.js
++++ b/src/camadas.js
+@@ -59,13 +59,22 @@ const _baseLamCam = baseDaLamina;
+ baseDaLamina = async function (post, slot) {
+   const m = casaModelo(post, slot) ?? '';
+   if (SIMPLES.has(m) && post.base !== 'col') { try { const d = await docSimples(post, slot, m); if (d) return d; } catch (e) { console.warn(e); } }
+-  const d = await _baseLamCam(post, slot), si = slotInfo(post, slot) || {};
++  /* sem texto, alguns modelos (mosaico) mudam o arranjo: então a base é montada com o arranjo do texto */
++  let sem = null, vaz = null, mk = null, mudaArranjo = false;
++  try { sem = await semTextoNenhum(post, slot); vaz = await variante(post, slot, s => { s.texto = ''; s.rotulo = ''; s.autor = ''; }); mk = mascara(sem, vaz, 30);
++    let n = 0; for (let i = 0; i < mk.length; i += 7) if (mk[i]) n++; mudaArranjo = n / (mk.length / 7) > .25; } catch (e) { console.warn(e); }
++  let d;
++  if (mudaArranjo) { const _v = variante, P0 = CanvasRenderingContext2D.prototype, ft = P0.fillText;
++    variante = async (p, sl, mudar) => { const t = { texto: 'a', rotulo: 'a', autor: 'a' }; mudar(t); if (t.texto || t.rotulo || t.autor) return _v(p, sl, mudar);
++      P0.fillText = function () {}; try { return await _v(p, sl, () => {}); } finally { P0.fillText = ft; } };
++    try { d = await _baseLamCam(post, slot); } finally { variante = _v; } }
++  else d = await _baseLamCam(post, slot);
++  const si = slotInfo(post, slot) || {};
+   const ehTx = c => c.t === 'img' && /^(Rótulo|Texto( \d+)?|Autor)$/.test(c.nome);
+   let calls = []; try { calls = await capturaTextos(post, slot); } catch (e) { console.warn(e); }
+   if (!calls.length) return d;
+   /* placas, faixas e véus que só aparecem junto do texto: uma camada própria */
+-  try { const sem = await semTextoNenhum(post, slot), vaz = await variante(post, slot, s => { s.texto = ''; s.rotulo = ''; s.autor = ''; });
+-    const el = recortaMasc(sem, mascara(sem, vaz, 30), 'Elementos do texto'); if (el) { el.base = true; d.camadas.splice(d.camadas.findIndex(ehTx) >= 0 ? d.camadas.findIndex(ehTx) : d.camadas.length, 0, el); } } catch (e) { console.warn(e); }
++  if (sem && !mudaArranjo) try { const el = recortaMasc(sem, mk, 'Elementos do texto'); if (el) { el.base = true; d.camadas.splice(d.camadas.findIndex(ehTx) >= 0 ? d.camadas.findIndex(ehTx) : d.camadas.length, 0, el); } } catch (e) { console.warn(e); }
+   d.camadas = d.camadas.filter(c => !ehTx(c)).concat(blocosDeTexto(calls, si));
+   return d;
+ };
+@@ -112,3 +121,39 @@ document.addEventListener('pointerdown', e => { if (e.target.id === 'edSobre') _
+ /* o editor abre sem nada selecionado (nada de barrinha no meio da arte) */
+ const _abrirEdSel = abrirEditor;
+ abrirEditor = async function (...a) { const r = await _abrirEdSel.apply(this, a); if (ED) { ED.sel = -1; try { painelEd(); desenhaSobre(); } catch (e) {} } return r; };
++
++/* ===== montagem passo a passo: o modelo começa pela camada de trás; as outras entram uma de cada vez ===== */
++const ATRAS = new Set(['Fundo', 'Fundo (faixa)', 'Obra']);
++const nomePasso = c => c.t === 'txt' ? (c.nome === 'Texto' ? 'Texto: “' + (c.texto || '').slice(0, 28) + ((c.texto || '').length > 28 ? '…”' : '”') : (c.nome === 'Rótulo' ? 'Rótulo (palavra-tema acima do texto): ' : c.nome === 'Autor' ? 'Autor: ' : '') + (c.texto || c.nome).slice(0, 30)) : c.t === 'forma' ? (c.nome === 'Cartão' ? 'Retângulo (cartão)' : c.nome) : c.nome;
++const _abrirEdPasso = abrirEditor;
++abrirEditor = async function (post, slot) {
++  const r = await _abrirEdPasso.apply(this, arguments);
++  if (!ED || (post.editadas || []).includes(String(slot)) || ED.doc.passos) return r;
++  const L = ED.doc.camadas, k = L.findIndex(c => !ATRAS.has(c.nome)); /* as de trás: tudo até a primeira que não é fundo/obra */
++  const atras = k < 0 ? L : L.slice(0, Math.max(1, k)), resto = k < 0 ? [] : L.slice(Math.max(1, k));
++  if (!resto.length) return r;
++  ED.doc.camadas = atras; ED.doc.passos = resto.map(c => ({ c, feito: false })); ED.doc.passoBase = atras.map(c => c.nome);
++  ED.sel = -1; edHist(); desenhaEd(); painelEd(); return r;
++};
++function blocoPassos() {
++  const P0 = ED?.doc.passos; if (!P0?.length) return '';
++  const falta = P0.filter(x => !x.feito).length;
++  return `<div class="edpassos2"><b>Montar passo a passo</b><p class="edsub">Começa pela camada de trás. Acrescente as outras na ordem, só as que quiser.</p>
++    <ol><li class="feito"><span>${esc((ED.doc.passoBase || []).join(' + ') || 'Fundo')}</span><i>✓ na arte</i></li>
++    ${P0.map((x, i) => `<li class="${x.feito ? 'feito' : ''}"><span>${esc(nomePasso(x.c))}</span>${x.feito ? '<i>✓ na arte</i>' : `<button class="mini" data-passo="${i}">+ acrescentar</button>`}</li>`).join('')}</ol>
++    ${falta ? `<div class="edlinha"><button data-passo="todos">+ Acrescentar todas (${falta})</button></div>` : '<p class="edsub">Todas as camadas do modelo estão na arte.</p>'}</div>`;
++}
++const _painelEdPasso = painelEd;
++painelEd = function () { _painelEdPasso(); const el = $('#edPainel'); if (!el || !ED?.doc.passos?.length || ED.sel >= 0 || ED.aba !== 'mover') return;
++  const h3 = [...el.querySelectorAll('h3')].find(x => /Montar a arte/.test(x.textContent)); el.querySelector('.edpassos')?.remove();
++  (h3 || el.firstElementChild || el).insertAdjacentHTML(h3 ? 'afterend' : 'beforebegin', blocoPassos()); };
++document.addEventListener('click', e => {
++  const b = e.target.closest('[data-passo]'); if (!b || !ED?.doc.passos) return; e.stopPropagation();
++  const add = x => { if (x.feito) return; x.feito = true; ED.doc.camadas.push(x.c); };
++  if (b.dataset.passo === 'todos') ED.doc.passos.forEach(add); else add(ED.doc.passos[+b.dataset.passo]);
++  ED.sel = b.dataset.passo === 'todos' ? -1 : ED.doc.camadas.length - 1; edHist(); edMudou(true);
++}, true);
++
++// Fechar o editor logo após uma mudança não pode deixar o histórico pendente
++{ const _h = edHist; edHist = function () { if (!ED) return; return _h.apply(this, arguments); };
++  const _f = fecharEditor; fecharEditor = function () { clearTimeout(edT); return _f.apply(this, arguments); }; }
+diff --git a/src/curadoria-edit.js b/src/curadoria-edit.js
+index dd8f383..4ff9d7d 100644
+--- a/src/curadoria-edit.js
++++ b/src/curadoria-edit.js
+@@ -7,7 +7,7 @@ function curSecao(h, rot, fn) { return h.replace(new RegExp(`(<span class="rot">
+ const _atelieCur = V.atelie;
+ V.atelie = () => {
+   let h = _atelieCur(); const p = P(); if (!p || (p.passo && p.passo !== 'escrever')) return h; const C = curDe(p);
+-  h = h.replace(/<details class="relbox">\s*<summary>[\s\S]*?<\/summary>/, '<section class="pan relbox curbox"><h3 style="margin-bottom:6px">Curadoria do post <span class="peq mut" style="font-weight:400">tudo o que entrou na leitura do texto: tire (✕) ou acrescente (+)</span></h3>');
++  h = h.replace(/<details class="relbox">\s*<summary>[\s\S]*?<\/summary>/, '<section class="pan relbox curbox"><h3 style="margin-bottom:6px">Curadoria do post <span class="peq mut" style="font-weight:400">tudo o que entrou na leitura do texto: tire (lixeira) ou acrescente (+)</span></h3>');
+   /* o que se repete ou complica sai */
+   h = h.replace(/<div><span class="rot">O que as cores exprimem<\/span>[\s\S]*?Usar esta paleta no post<\/button><\/div>/, '')
+     .replace(/<div><span class="rot">Para ler<\/span>[\s\S]*?<\/div>/, '')
+diff --git a/src/limpeza.js b/src/limpeza.js
+index 04f435d..f638509 100644
+--- a/src/limpeza.js
++++ b/src/limpeza.js
+@@ -34,3 +34,29 @@ document.addEventListener('click', e => {
+   if (!e.target.closest('[data-act="fxExcluir"]')) return; const id = String(P()?.id || '');
+   setTimeout(async () => { if (id && !S.posts.some(p => String(p.id) === id)) _apaga((await kvKeys()).filter(k => _imgPost(k) === id)); }, 400);
+ }, true);
++/* lixeirinha ao lado do cartão do post: exclui aqui mesmo, depois de confirmar */
++document.addEventListener('click', async e => {
++  const b = e.target.closest('[data-act="postExclui"]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
++  const p = P(); if (!p) return; const nome = (frase1(p) || 'este post').slice(0, 60);
++  if (!confirm(`Excluir o post “${nome}”?\n\nO texto, a arte e as imagens dele serão apagados. Isso não pode ser desfeito.`)) return;
++  const i = S.posts.findIndex(x => x.id === p.id); S.posts.splice(i, 1);
++  S.atual = (S.posts[i] || S.posts[i - 1] || {}).id; save();
++  _apaga((await kvKeys()).filter(k => _imgPost(k) === String(p.id)).concat((await kvKeys()).filter(k => String(k).startsWith(`arte:${p.id}:`))));
++  toast('Post excluído'); render();
++}, true);
++
++// Todo botão de exclusão usa o mesmo ícone de lixeira
++const LIXO_SVG = '<svg class="ic-lixo" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></svg>';
++const LIXO_SO = ['[data-act="rmSerie"]', '[data-act="carTira"]', '[data-curtira]', '[data-ed="rmSel"]', '[data-ed="rmCam"]', '[data-edlam="del"]', '[data-act="jRmLivro"]', '[data-limp="uma"]', '[data-act="relEmoTira"]', '[data-act="temaTira"]', '[data-act="jTiraCit"]'].join(',');
++const LIXO_TXT = ['[data-act="rmSl"]', '[data-act="tiraImg"]', '[data-act="rDel"]', '[data-act="limparEx"]', '[data-act="fxExcluir"]', '[data-act="jRmCit"]', '[data-limp="orfas"]', '[data-limp="tudo"]', '[data-limp="post"]'].join(',');
++function poeLixeiras(raiz = document) {
++  raiz.querySelectorAll?.(LIXO_SO).forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1;
++    const t = (b.textContent || '').trim(), sem = t.replace(/\s*[✕×🗑]\s*$/u, '').trim();
++    if (sem && sem !== t) { b.textContent = sem; b.insertAdjacentHTML('beforeend', LIXO_SVG); b.classList.add('com-lixo'); return; }
++    if (sem.length > 2) { b.insertAdjacentHTML('afterbegin', LIXO_SVG); b.classList.add('com-lixo'); return; }
++    if (!b.title) b.title = b.getAttribute('aria-label') || 'Excluir'; b.innerHTML = LIXO_SVG; b.classList.add('so-lixo'); });
++  raiz.querySelectorAll?.(LIXO_TXT).forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1; b.insertAdjacentHTML('afterbegin', LIXO_SVG); b.classList.add('com-lixo'); });
++  raiz.querySelectorAll?.('[data-ed="usaSel"][data-v="apagar"] b').forEach(b => { if (b.dataset.lixo) return; b.dataset.lixo = 1; b.innerHTML = LIXO_SVG + ' ' + b.textContent.replace(/^⌫\s*/, ''); });
++}
++new MutationObserver(() => poeLixeiras()).observe(document.documentElement, { childList: true, subtree: true });
++poeLixeiras();
+diff --git a/src/style.css b/src/style.css
+index 66b07e4..1e64abb 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -620,3 +620,13 @@ html,body,#view,main{overflow-x:hidden}
+ .gota{padding:3px 6px!important;display:inline-flex;align-items:center;vertical-align:middle;margin-left:4px}
+ .edcamtopo{display:flex;flex-direction:column;gap:2px;padding:8px 10px;margin-bottom:10px;border:1px solid #3a352e;border-radius:9px;background:#1d1a17}
+ #edFlut[hidden],.edflut[hidden]{display:none!important}
++.edpassos2{border:1px solid #3a352e;border-radius:10px;padding:10px 12px;margin:10px 0;background:#1d1a17}
++.edpassos2 ol{margin:8px 0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
++.edpassos2 li{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
++.edpassos2 li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
++.edpassos2 li.feito{color:#8d877c}.edpassos2 li i{font-style:normal;font-size:12px;color:#7fb38a}
++.cp-lixo{color:#c9a9a0}.cp-lixo:hover{color:#e05a4a}
++.ic-lixo{vertical-align:-2px;flex:none}
++button.so-lixo{display:inline-flex;align-items:center;justify-content:center}
++button.com-lixo{display:inline-flex;align-items:center;gap:6px}
++button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
+-- 
+2.43.0
+

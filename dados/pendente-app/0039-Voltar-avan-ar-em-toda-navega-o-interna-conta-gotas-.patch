@@ -1,0 +1,239 @@
+From d569bb8391e0895c2e6703efabf3de7966a8dddd Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 22:44:58 +0000
+Subject: [PATCH 39/40] =?UTF-8?q?Voltar/avan=C3=A7ar=20em=20toda=20navega?=
+ =?UTF-8?q?=C3=A7=C3=A3o=20interna;=20conta-gotas=20com=20mira=20e=20lupa;?=
+ =?UTF-8?q?=20varia=C3=A7=C3=B5es=20das=20cores=20s=C3=B3lidas=20do=20fund?=
+ =?UTF-8?q?o?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- navegacao.js: telas, passos (Escrever/Arte/Montar/Publicar) e abas da Biblioteca entram no histórico; janela aberta fecha antes; o replaceState antigo de ir() não apaga mais a entrada anterior.
+- gotas.js: clicar no conta-gotas liga uma mira; o próximo clique em qualquer ponto da página pega a cor (pixel de canvas/imagem ou cor do fundo), com lupa redonda 11x11 ampliada e a cor escrita. Esc cancela.
+- regioes.js: fileira 'Variações' (9 tons OKLab, do claro ao escuro) embaixo da cor sólida da lâmina e do Fundo de cada modelo.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01FHGSUi1faDoxGyjYNrcXAi
+---
+ src/gotas.js     | 89 ++++++++++++++++++++++++++++++++++++++++++++++++
+ src/index.html   |  2 ++
+ src/navegacao.js | 51 +++++++++++++++++++++++++++
+ src/regioes.js   | 37 ++++++++++++++++++++
+ 4 files changed, 179 insertions(+)
+ create mode 100644 src/gotas.js
+ create mode 100644 src/navegacao.js
+
+diff --git a/src/gotas.js b/src/gotas.js
+new file mode 100644
+index 0000000..862d28d
+--- /dev/null
++++ b/src/gotas.js
+@@ -0,0 +1,89 @@
++/* Ateliê Psi · conta-gotas
++   Clicou no conta-gotas ao lado de uma bolinha de cor: o cursor vira uma mira e o próximo clique,
++   em qualquer ponto da página em que você está (a lâmina, a obra, um botão, o fundo), pega aquela cor.
++   A cor vai para a bolinha e se aplica na hora. Esc cancela.
++   Uma lupa redonda acompanha a mira: mostra ampliado o redor do ponto, com o ponto do centro marcado. */
++function poeGotasTodas(raiz = document) {
++  raiz.querySelectorAll?.('input[type="color"]:not([data-gota])').forEach(i => {
++    i.dataset.gota = 1;
++    i.insertAdjacentHTML('afterend', `<button type="button" class="mini sec gota" title="Conta-gotas: clique aqui e depois no ponto da página com a cor que quer">${_gota}</button>`);
++  });
++}
++new MutationObserver(() => poeGotasTodas()).observe(document.body, { childList: true, subtree: true });
++setTimeout(poeGotasTodas, 0);
++const GT = { inp: null, on: false, chip: null };
++function gtAplica(inp, hex) {
++  if (!inp || !/^#[0-9a-f]{6}$/i.test(hex || '')) return;
++  inp.value = hex.toLowerCase();
++  inp.dispatchEvent(new Event('input', { bubbles: true })); inp.dispatchEvent(new Event('change', { bubbles: true }));
++}
++const _hx = v => '#' + v.slice(0, 3).map(t => Math.round(t).toString(16).padStart(2, '0')).join('');
++/* a cor do ponto da página: pixel do canvas ou da imagem; senão, a cor de fundo (ou do texto) do elemento */
++function gtCorEm(x, y) {
++  const els = document.elementsFromPoint(x, y).filter(el => !el.classList?.contains('gtchip'));
++  for (const el of els) {
++    if (el.tagName === 'CANVAS' || el.tagName === 'IMG') {
++      try {
++        const r = el.getBoundingClientRect(), w = el.tagName === 'IMG' ? el.naturalWidth : el.width, h = el.tagName === 'IMG' ? el.naturalHeight : el.height;
++        if (!w || !h || !r.width || !r.height) continue;
++        let px = (x - r.left) / r.width, py = (y - r.top) / r.height;
++        if (el.tagName === 'IMG' && getComputedStyle(el).objectFit === 'contain') { /* imagem inteira dentro da caixa: desconta as margens */
++          const k = Math.min(r.width / w, r.height / h), dw = w * k, dh = h * k, ox = (r.width - dw) / 2, oy = (r.height - dh) / 2;
++          px = (x - r.left - ox) / dw; py = (y - r.top - oy) / dh; if (px < 0 || py < 0 || px > 1 || py > 1) continue;
++        }
++        const ix = Math.min(w - 1, Math.max(0, Math.floor(px * w))), iy = Math.min(h - 1, Math.max(0, Math.floor(py * h)));
++        let d;
++        if (el.tagName === 'CANVAS') d = el.getContext('2d', { willReadFrequently: true }).getImageData(ix, iy, 1, 1).data;
++        else { const c = gtCorEm._c || (gtCorEm._c = document.createElement('canvas')); c.width = c.height = 1; const cx = c.getContext('2d', { willReadFrequently: true }); cx.clearRect(0, 0, 1, 1); cx.drawImage(el, ix, iy, 1, 1, 0, 0, 1, 1); d = cx.getImageData(0, 0, 1, 1).data; }
++        if (d[3] > 10) return _hx([...d]);
++      } catch (e) { /* imagem de outro site sem permissão de leitura: segue para o fundo */ }
++      continue;
++    }
++    const cs = getComputedStyle(el), bg = cs.backgroundColor.match(/[\d.]+/g);
++    if (bg && (bg[3] === undefined || +bg[3] > .5)) return _hx(bg.map(Number));
++  }
++  const b = getComputedStyle(document.body).backgroundColor.match(/[\d.]+/g); return b ? _hx(b.map(Number)) : null;
++}
++function gtLiga(inp) {
++  GT.inp = inp; GT.on = true; document.documentElement.classList.add('gtmira');
++  GT.ultima = null;
++  GT.chip = Object.assign(document.createElement('div'), { className: 'gtchip', innerHTML: '<canvas width="110" height="110"></canvas><span>Clique no ponto com a cor · Esc cancela</span>' });
++  document.body.appendChild(GT.chip);
++}
++function gtDesliga() { GT.on = false; document.documentElement.classList.remove('gtmira'); GT.chip?.remove(); GT.chip = null; }
++window.addEventListener('click', async e => {
++  if (GT.on) { /* o clique da mira: pega a cor e não aciona o que estiver embaixo */
++    e.preventDefault(); e.stopImmediatePropagation();
++    const h = GT.ultima || gtCorEm(e.clientX, e.clientY), inp = GT.inp; gtDesliga(); if (h) { gtAplica(inp, h); toast?.(`Cor ${h} aplicada.`); } return;
++  }
++  const g = e.target.closest?.('.gota'); if (!g) return;
++  e.preventDefault(); e.stopImmediatePropagation();
++  const inp = g.previousElementSibling; if (inp?.type !== 'color') return;
++  gtLiga(inp);
++}, true);
++['mousedown', 'pointerdown', 'mouseup', 'pointerup'].forEach(t => window.addEventListener(t, e => { if (GT.on) { e.preventDefault(); e.stopImmediatePropagation(); } }, true));
++/* lupa: 11 × 11 pontos em volta da mira, cada um ampliado 10 vezes */
++const GT_N = 11, GT_Z = 10;
++let _gtRaf = 0, _gtXY = null;
++function gtLupa() {
++  _gtRaf = 0; if (!GT.on || !GT.chip || !_gtXY) return; const [x, y] = _gtXY, cv = GT.chip.querySelector('canvas'), cx = cv.getContext('2d'), m = GT_N >> 1;
++  for (let j = 0; j < GT_N; j++) for (let i = 0; i < GT_N; i++) { cx.fillStyle = gtCorEm(x + i - m, y + j - m) || '#000'; cx.fillRect(i * GT_Z, j * GT_Z, GT_Z, GT_Z); }
++  cx.lineWidth = 2; cx.strokeStyle = '#fff'; cx.strokeRect(m * GT_Z, m * GT_Z, GT_Z, GT_Z); cx.lineWidth = 1; cx.strokeStyle = '#000'; cx.strokeRect(m * GT_Z - 1.5, m * GT_Z - 1.5, GT_Z + 3, GT_Z + 3);
++  const h = gtCorEm(x, y); GT.ultima = h;
++  const sp = GT.chip.querySelector('span'); if (h) { sp.textContent = h; sp.style.background = h; sp.style.color = (typeof escuraOuClara === 'function' && escuraOuClara(h)) || '#fff'; }
++}
++window.addEventListener('mousemove', e => {
++  if (!GT.on || !GT.chip) return; _gtXY = [e.clientX, e.clientY];
++  const fora = e.clientX + 150 > innerWidth, baixo = e.clientY + 160 > innerHeight;
++  GT.chip.style.left = (fora ? e.clientX - 140 : e.clientX + 22) + 'px'; GT.chip.style.top = (baixo ? e.clientY - 150 : e.clientY + 22) + 'px';
++  if (!_gtRaf) _gtRaf = requestAnimationFrame(gtLupa);
++}, true);
++window.addEventListener('keydown', e => { if (GT.on && e.key === 'Escape') { e.stopImmediatePropagation(); gtDesliga(); } }, true);
++(() => {
++  const s = document.createElement('style'); s.textContent = `
++html.gtmira, html.gtmira *{cursor:crosshair!important}
++.gtchip{position:fixed;left:50%;top:12px;z-index:99999;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:6px}
++.gtchip canvas{width:110px;height:110px;border-radius:50%;border:3px solid #fff;box-shadow:0 3px 14px rgba(0,0,0,.55);image-rendering:pixelated;background:#222}
++.gtchip span{padding:4px 9px;border-radius:12px;border:2px solid #fff;background:#222;color:#fff;font:600 12px/1 monospace;box-shadow:0 2px 8px rgba(0,0,0,.5);white-space:nowrap}`;
++  document.head.appendChild(s);
++})();
+diff --git a/src/index.html b/src/index.html
+index 46cf51c..e0989e6 100644
+--- a/src/index.html
++++ b/src/index.html
+@@ -84,6 +84,8 @@
+ <script src="qualidade.js"></script>
+ <script src="acabamento.js"></script>
+ <script src="regioes.js"></script>
++<script src="navegacao.js"></script>
++<script src="gotas.js"></script>
+ <script src="ficha-enxuta.js"></script>
+ <script src="montagem-enxuta.js"></script>
+ </body>
+diff --git a/src/navegacao.js b/src/navegacao.js
+new file mode 100644
+index 0000000..e053628
+--- /dev/null
++++ b/src/navegacao.js
+@@ -0,0 +1,51 @@
++/* Ateliê Psi · voltar e avançar como num navegador
++   - Toda navegação interna entra no histórico: troca de tela, de passo (Legenda, Arte, Montar, Publicar)
++     e de aba da Biblioteca. O botão voltar do mouse, Alt+← e o gesto de voltar levam ao lugar anterior de verdade.
++   - Se houver uma janela aberta (ficha da obra, editor, publicações, trecho de foto), voltar fecha a janela primeiro. */
++let _navVolta = false, _navAtual = null;
++const navEstado = () => ({
++  v: typeof view === 'string' ? view : 'inicio',
++  ps: view === 'atelie' && typeof P === 'function' && P() ? (P().passo || 'escrever') : '',
++  ja: view === 'jung' && typeof jAba !== 'undefined' ? jAba : ''
++});
++const navIgual = (a, b) => !!a && !!b && a.v === b.v && a.ps === b.ps && a.ja === b.ja;
++/* depois de cada desenho da tela: se o lugar mudou, é um passo novo do histórico */
++function navMarca() {
++  if (_navVolta) return;
++  const st = navEstado(); if (navIgual(st, _navAtual)) return;
++  try { if (_navAtual) history.pushState(st, '', '#' + st.v); else history.replaceState(st, '', '#' + st.v); } catch (e) { }
++  _navAtual = st;
++}
++/* a troca de tela antiga reescrevia o endereço da entrada ATUAL (replaceState sem estado) e apagava o lugar anterior: agora quem cuida do histórico é só este arquivo */
++const _histRepl = history.replaceState.bind(history);
++history.replaceState = function (st, ...r) { if (st === null && _navAtual) return; return _histRepl(st, ...r); };
++const _irNav = ir;
++ir = function (...a) { const r = _irNav.apply(this, a); navMarca(); return r; };
++const _renderNav = render;
++render = function (...a) { const r = _renderNav.apply(this, a); navMarca(); return r; };
++function navFechaJanela() {
++  if (typeof ED !== 'undefined' && ED && document.getElementById('editor')) { document.querySelector('#editor [data-ed="cancelar"]')?.click(); return true; }
++  const fic = document.getElementById('ficha'); if (fic) { fecharFicha(); return true; }
++  if (document.querySelector('.igfeed')) { document.querySelector('[data-igfecha]')?.click(); return true; }
++  const ft = document.querySelector('.ftmodal'); if (ft) { ft.remove(); return true; }
++  return false;
++}
++/* links internos (o menu, #tela): trocam de tela sem criar uma entrada solta no histórico */
++document.addEventListener('click', e => {
++  const a = e.target.closest?.('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
++  const v = a.getAttribute('href').slice(1); if (!V[v]) return;
++  e.preventDefault(); if (v !== view) ir(v);
++}, true);
++addEventListener('popstate', e => {
++  /* janela aberta: voltar só fecha a janela e a tela fica onde estava */
++  if (navFechaJanela()) { try { if (_navAtual) history.pushState(_navAtual, '', '#' + _navAtual.v); } catch (x) { } return; }
++  const st = e.state || { v: location.hash.slice(1) || 'inicio', ps: '', ja: '' };
++  _navVolta = true;
++  try {
++    if (st.v === 'atelie' && st.ps && typeof P === 'function' && P()) P().passo = st.ps;
++    if (st.v === 'jung' && st.ja && typeof jAba !== 'undefined') jAba = st.ja;
++    const alvo = V[st.v] ? st.v : 'inicio';
++    if (alvo !== view) ir(alvo); else render();
++  } finally { _navVolta = false; _navAtual = navEstado(); if (!e.state) try { history.replaceState(_navAtual, '', '#' + _navAtual.v); } catch (x) { } }
++});
++setTimeout(() => { if (!_navAtual) { _navAtual = navEstado(); try { history.replaceState(_navAtual, '', '#' + _navAtual.v); } catch (e) { } } }, 0);
+diff --git a/src/regioes.js b/src/regioes.js
+index f77b71f..cef401c 100644
+--- a/src/regioes.js
++++ b/src/regioes.js
+@@ -133,3 +133,40 @@ const _irReg = ir;
+ ir = function (...a) { document.querySelectorAll('.ftmodal').forEach(m => m.remove()); return _irReg.apply(this, a); };
+ document.addEventListener('click', e => { if (e.target.closest?.('[data-act="passo"]')) document.querySelectorAll('.ftmodal').forEach(m => m.remove()); }, true);
+ document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.ftmodal').forEach(m => m.remove()); });
++
++/* Variações de uma cor sólida: a mesma cor, do bem claro ao bem escuro (passos iguais de claridade, OKLab).
++   Aparecem embaixo das cores do fundo (lâmina sem obra) e embaixo das cores do "Fundo:" de cada modelo. */
++function variacoesCor(hex, n = 9) {
++  if (!/^#[0-9a-f]{6}$/i.test(hex || '') || typeof rgbOklab !== 'function') return [];
++  const [, a, b] = rgbOklab(hexRgb(hex)), out = [];
++  const dentro = (L, a, b) => { const l = (L + .3963377774 * a + .2158037573 * b) ** 3, m = (L - .1055613458 * a - .0638541728 * b) ** 3, s = (L - .0894841775 * a - 1.291485548 * b) ** 3;
++    return [4.0767416621 * l - 3.3077115913 * m + .2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - .3413193965 * s, -.0041960863 * l - .7034186147 * m + 1.707614701 * s].every(v => v >= -.002 && v <= 1.002); };
++  for (let i = 0; i < n; i++) {
++    const L = .96 - i * (.80 / (n - 1)); let k = 1;
++    while (k > 0 && !dentro(L, a * k, b * k)) k -= .05;
++    out.push(rgbHex(oklabRgb([L, a * Math.max(k, 0), b * Math.max(k, 0)])));
++  }
++  return [...new Set(out)];
++}
++const linhaVariacoes = (base, atual, attrs) => {
++  const v = variacoesCor(base); if (!v.length) return '';
++  return `<div class="linha cvar" style="margin:4px 0 8px;gap:4px;flex-wrap:wrap;align-items:center"><span class="peq mut">Variações:</span>${v.map(c => `<button class="corb ${String(atual || '').toLowerCase() === c ? 'on' : ''}" ${attrs(c)} style="background:${c};width:20px;height:20px" title="${c}"></button>`).join('')}</div>`;
++};
++/* a cor-base das variações fica guardada enquanto se escolhe uma variação dela (senão a escala mudaria a cada clique) */
++const _varBase = {};
++const _painelCasaVar = painelCasa;
++painelCasa = function (p) {
++  let h = _painelCasaVar(p); const si = slotInfo(p, mSlot) || {}, chave = p.id + ':' + mSlot;
++  if (usaDe(p, mSlot) === 'cor') {
++    const cs = corSolidaDe(p, mSlot), b = _varBase['s' + chave] && variacoesCor(_varBase['s' + chave]).includes(cs.toLowerCase()) ? _varBase['s' + chave] : (_varBase['s' + chave] = cs);
++    h = h.replace(/(<input type="color" data-corsolida-in[^>]*><\/div>)/, `$1${linhaVariacoes(b, cs, c => `data-corsolida="${c}"`)}`);
++  }
++  const i = h.indexOf('data-casacor');
++  if (i > 0) {
++    const atual = si.corCasa || p.corCasa || (CORES_OBRA[p.id] || [])[0] || '';
++    const b = _varBase['c' + chave] && variacoesCor(_varBase['c' + chave]).includes(String(atual).toLowerCase()) ? _varBase['c' + chave] : (_varBase['c' + chave] = atual);
++    const fim = h.indexOf('</div>', i) + 6;
++    if (fim > 5) h = h.slice(0, fim) + linhaVariacoes(b, si.corCasa || p.corCasa, c => `data-casa="cor" data-v="${c}"`) + h.slice(fim);
++  }
++  return h;
++};
+-- 
+2.43.0
+

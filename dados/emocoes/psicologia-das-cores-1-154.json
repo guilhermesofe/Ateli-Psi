@@ -1,0 +1,453 @@
+{
+ "livro": "A Psicologia das Cores (Eva Heller)",
+ "faixa": [
+  1,
+  154
+ ],
+ "emocoes": {
+  "1": [
+   "Confiança",
+   "Amor",
+   "Paz"
+  ],
+  "2": [
+   "Encantamento",
+   "Paz"
+  ],
+  "3": [
+   "Melancolia",
+   "Saudade"
+  ],
+  "4": [
+   "Confiança",
+   "Saudade"
+  ],
+  "5": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "6": [
+   "Encantamento"
+  ],
+  "7": [
+   "Confiança",
+   "Alívio"
+  ],
+  "8": [
+   "Melancolia"
+  ],
+  "9": [],
+  "10": [
+   "Curiosidade"
+  ],
+  "11": [
+   "Ternura"
+  ],
+  "12": [],
+  "13": [
+   "Saudade",
+   "Desejo",
+   "Encantamento"
+  ],
+  "14": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "15": [
+   "Tristeza",
+   "Melancolia",
+   "Saudade"
+  ],
+  "16": [],
+  "17": [
+   "Amor",
+   "Raiva",
+   "Desejo"
+  ],
+  "18": [
+   "Coragem"
+  ],
+  "19": [],
+  "20": [
+   "Desejo"
+  ],
+  "21": [
+   "Raiva",
+   "Esperança"
+  ],
+  "22": [
+   "Alegria",
+   "Amor",
+   "Plenitude"
+  ],
+  "23": [
+   "Inveja",
+   "Medo"
+  ],
+  "24": [],
+  "25": [],
+  "26": [
+   "Raiva"
+  ],
+  "27": [
+   "Raiva",
+   "Coragem"
+  ],
+  "28": [
+   "Desejo"
+  ],
+  "29": [],
+  "30": [],
+  "31": [
+   "Alegria"
+  ],
+  "32": [
+   "Encantamento",
+   "Alegria"
+  ],
+  "33": [
+   "Alegria"
+  ],
+  "34": [
+   "Admiração"
+  ],
+  "35": [
+   "Esperança",
+   "Alegria"
+  ],
+  "36": [
+   "Plenitude",
+   "Gratidão"
+  ],
+  "37": [
+   "Nojo"
+  ],
+  "38": [
+   "Inveja",
+   "Raiva"
+  ],
+  "39": [
+   "Surpresa"
+  ],
+  "40": [],
+  "41": [
+   "Melancolia",
+   "Nostalgia"
+  ],
+  "42": [
+   "Melancolia"
+  ],
+  "43": [
+   "Encantamento"
+  ],
+  "44": [],
+  "45": [
+   "Paz",
+   "Confiança"
+  ],
+  "46": [
+   "Esperança"
+  ],
+  "47": [
+   "Esperança",
+   "Alegria"
+  ],
+  "48": [],
+  "49": [
+   "Esperança"
+  ],
+  "50": [
+   "Esperança",
+   "Alívio",
+   "Culpa"
+  ],
+  "51": [],
+  "52": [
+   "Tédio"
+  ],
+  "53": [
+   "Medo",
+   "Desconfiança"
+  ],
+  "54": [
+   "Medo"
+  ],
+  "55": [
+   "Medo",
+   "Angústia"
+  ],
+  "56": [
+   "Paz"
+  ],
+  "57": [],
+  "58": [
+   "Melancolia"
+  ],
+  "59": [
+   "Nojo",
+   "Tristeza"
+  ],
+  "60": [
+   "Tristeza",
+   "Luto",
+   "Esperança"
+  ],
+  "61": [
+   "Medo"
+  ],
+  "62": [
+   "Confusão"
+  ],
+  "63": [
+   "Melancolia",
+   "Tristeza"
+  ],
+  "64": [],
+  "65": [
+   "Curiosidade"
+  ],
+  "66": [
+   "Melancolia",
+   "Desconfiança"
+  ],
+  "67": [],
+  "68": [
+   "Admiração"
+  ],
+  "69": [],
+  "70": [
+   "Admiração"
+  ],
+  "71": [
+   "Paz"
+  ],
+  "72": [
+   "Esperança"
+  ],
+  "73": [
+   "Confiança"
+  ],
+  "74": [
+   "Encantamento"
+  ],
+  "75": [
+   "Ambivalência"
+  ],
+  "76": [
+   "Paz",
+   "Ternura"
+  ],
+  "77": [
+   "Luto",
+   "Esperança",
+   "Aceitação"
+  ],
+  "78": [
+   "Luto",
+   "Esperança"
+  ],
+  "79": [
+   "Medo"
+  ],
+  "80": [
+   "Vazio"
+  ],
+  "81": [],
+  "82": [],
+  "83": [
+   "Curiosidade"
+  ],
+  "84": [],
+  "85": [
+   "Alegria",
+   "Pertencimento"
+  ],
+  "86": [],
+  "87": [
+   "Alegria"
+  ],
+  "88": [],
+  "89": [
+   "Esperança",
+   "Desejo"
+  ],
+  "90": [
+   "Esperança"
+  ],
+  "91": [],
+  "92": [
+   "Ambivalência",
+   "Rejeição"
+  ],
+  "93": [],
+  "94": [],
+  "95": [],
+  "96": [
+   "Culpa",
+   "Arrependimento"
+  ],
+  "97": [
+   "Luto",
+   "Tristeza"
+  ],
+  "98": [],
+  "99": [
+   "Encantamento",
+   "Curiosidade"
+  ],
+  "100": [],
+  "101": [
+   "Ambivalência",
+   "Insegurança",
+   "Confusão"
+  ],
+  "102": [],
+  "103": [
+   "Angústia",
+   "Ambivalência"
+  ],
+  "104": [],
+  "105": [
+   "Ternura",
+   "Coragem"
+  ],
+  "106": [
+   "Ternura",
+   "Amor"
+  ],
+  "107": [
+   "Ternura"
+  ],
+  "108": [],
+  "109": [
+   "Encantamento",
+   "Desconfiança"
+  ],
+  "110": [
+   "Coragem"
+  ],
+  "111": [],
+  "112": [],
+  "113": [],
+  "114": [
+   "Admiração"
+  ],
+  "115": [
+   "Alegria",
+   "Plenitude"
+  ],
+  "116": [
+   "Esperança",
+   "Desejo"
+  ],
+  "117": [
+   "Orgulho saudável",
+   "Admiração"
+  ],
+  "118": [
+   "Confiança"
+  ],
+  "119": [
+   "Encantamento"
+  ],
+  "120": [],
+  "121": [
+   "Desejo",
+   "Encantamento"
+  ],
+  "122": [
+   "Encantamento"
+  ],
+  "123": [
+   "Paz",
+   "Aceitação"
+  ],
+  "124": [],
+  "125": [],
+  "126": [
+   "Tristeza",
+   "Melancolia"
+  ],
+  "127": [
+   "Amor"
+  ],
+  "128": [
+   "Paz",
+   "Tédio"
+  ],
+  "129": [
+   "Solidão"
+  ],
+  "130": [
+   "Esperança",
+   "Alívio"
+  ],
+  "131": [],
+  "132": [
+   "Confiança",
+   "Paz"
+  ],
+  "133": [
+   "Aceitação",
+   "Ternura"
+  ],
+  "134": [
+   "Rejeição"
+  ],
+  "135": [
+   "Tédio",
+   "Vazio"
+  ],
+  "136": [
+   "Tédio",
+   "Cansaço",
+   "Vazio"
+  ],
+  "137": [
+   "Paz",
+   "Pertencimento"
+  ],
+  "138": [],
+  "139": [],
+  "140": [
+   "Amor",
+   "Orgulho saudável"
+  ],
+  "141": [],
+  "142": [
+   "Nostalgia"
+  ],
+  "143": [],
+  "144": [
+   "Tédio",
+   "Frustração"
+  ],
+  "145": [
+   "Angústia",
+   "Ansiedade",
+   "Culpa"
+  ],
+  "146": [
+   "Tristeza",
+   "Melancolia",
+   "Cansaço"
+  ],
+  "147": [
+   "Melancolia"
+  ],
+  "148": [],
+  "149": [
+   "Medo"
+  ],
+  "150": [
+   "Melancolia",
+   "Cansaço"
+  ],
+  "151": [],
+  "152": [],
+  "153": [
+   "Indignação"
+  ],
+  "154": []
+ }
+}

@@ -1,0 +1,197 @@
+From 64cc4e794bf0bd0a3072c85c6c68283c80c5657f Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 19:41:13 +0000
+Subject: [PATCH] =?UTF-8?q?Legenda=20primeiro=20(sugest=C3=B5es=20mudam=20?=
+ =?UTF-8?q?ao=20escrever),=20sem=20temas=20no=20Escrever,=20l=C3=A2minas?=
+ =?UTF-8?q?=20e=20obra=20no=20passo=20Arte,=20panorama=20cont=C3=ADnuo=20c?=
+ =?UTF-8?q?om=20a=20obra=20escolhida,=20sem=20Auto=20e=20sem=20molduras,?=
+ =?UTF-8?q?=20rolagem=20s=C3=B3=20vertical,=20trecho=20inteiro=20ao=20pass?=
+ =?UTF-8?q?ar=20o=20mouse?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ src/app.js              |  2 +-
+ src/casa.js             | 14 ++++++++------
+ src/editorial.js        |  6 +++---
+ src/index.html          |  2 +-
+ src/legenda-primeiro.js | 38 ++++++++++++++++++++++++++++++++++++++
+ src/memo.js             |  2 +-
+ src/style.css           |  9 +++++++++
+ 7 files changed, 61 insertions(+), 12 deletions(-)
+ create mode 100644 src/legenda-primeiro.js
+
+diff --git a/src/app.js b/src/app.js
+index 5e8982a..9e1fca1 100644
+--- a/src/app.js
++++ b/src/app.js
+@@ -302,7 +302,7 @@ const RATIO_CAR = n => n <= 1 ? '4:5' : n === 2 ? '16:9' : '21:9';
+ async function imagemDaLamina(post, slot) {
+   if (typeof slot !== 'number' || !unica(post)) return getImg(`img:${post.id}:${slot}`);
+   if (seq(post)) { const o = await getImg(`img:${post.id}:${slot}`); if (o || slot === 0) return o; }
+-  const m = await getImg(`img:${post.id}:0`); if (!m) return null;
++  const m = (await getImg(`img:${post.id}:0`)) || (await getImg(`img:${post.id}:obra`)); /* a obra escolhida também é a imagem do panorama */ if (!m) return null;
+   const n = post.slides.length, s = post.slides[slot] || {}, q = s.quadro || {}, modo = post.carModo || 'panorama';
+   const W = m.width, H = m.height, ar = 1080 / 1350; let sx, sy, sw, sh;
+   if (modo === 'panorama' && !q.modo) { /* faixas contíguas e exatas; enquadramento livre (post.panQ: z = aproximação, x/y = centro) */
+diff --git a/src/casa.js b/src/casa.js
+index ac78597..419da1d 100644
+--- a/src/casa.js
++++ b/src/casa.js
+@@ -2,14 +2,16 @@
+    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
+    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
+    rótulo pequeno em versalete e citação com autor embaixo. */
+-const CASA_CURTO = { auto: 'Auto ✦', solido: 'Recorte', faixa: 'Faixa', cartao: 'Cartão', cor: 'Só cor', citacao: 'Trecho', recortes: 'Poema', titulo: 'Título', moldura: 'Moldura', mosaico: 'Mosaico', manchete: 'Chamada', lista: 'Lista', galeria: 'Galeria', ornada: 'Ornada', plaqueta: 'Plaqueta', cena: 'Cena', datilo: 'Máquina', fita: 'Fita', mandala: 'Mandala', arco: 'Arco', circulo: 'Círculo', diptico: 'Díptico', polaroide: 'Polaroide', margem: 'Obra + rodapé', horizontal: 'Faixa horiz.', dourada: 'Moldura dourada', dupla: 'Duas obras', '': 'Livre' };
+-const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Trecho (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['datilo', 'Datilografado (fundo escuro, máquina de escrever)'], ['fita', 'Fita (tira vertical da obra sobre cor)'], ['mandala', 'Mandala junguiana (desenhada pelo programa)'], ['arco', 'Arco (obra numa janela em arco sobre cor)'], ['circulo', 'Círculo (obra num medalhão sobre cor)'], ['diptico', 'Díptico (dois recortes da obra lado a lado)'], ['polaroide', 'Polaroide (foto com moldura branca inclinada)'], ['margem', 'Obra em cima + rodapé de cor com o texto'], ['horizontal', 'Faixa horizontal da obra sobre cor'], ['dourada', 'Moldura dourada (parede de museu)'], ['dupla', 'Duas obras lado a lado'], ['', 'Livre (antigo)']];
+-const CASA_GRUPOS = [['Obra em destaque', ['auto', 'faixa', 'titulo', 'manchete', 'cena', 'plaqueta', 'lista', 'margem', 'horizontal', 'fita']], ['Molduras e formas', ['moldura', 'dourada', 'galeria', 'arco', 'circulo', 'polaroide', 'ornada']], ['Composições', ['mosaico', 'diptico', 'dupla', 'recortes', 'mandala', 'solido']], ['Texto e cor', ['cor', 'citacao', 'cartao', 'datilo', '']]];
++const CASA_CURTO = { auto: 'Auto ✦', solido: 'Recorte', faixa: 'Faixa', cartao: 'Cartão', cor: 'Só cor', citacao: 'Trecho', recortes: 'Poema', titulo: 'Título', moldura: 'Moldura', mosaico: 'Mosaico', manchete: 'Chamada', lista: 'Lista', galeria: 'Galeria', ornada: 'Ornada', plaqueta: 'Plaqueta', cena: 'Cena', datilo: 'Máquina', fita: 'Fita', mandala: 'Mandala', arco: 'Arco', circulo: 'Círculo', diptico: 'Díptico', polaroide: 'Polaroide', margem: 'Obra + rodapé', horizontal: 'Faixa horiz.', dourada: 'Moldura dourada', dupla: 'Duas obras', '': 'Obra + texto' };
++const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Trecho (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['datilo', 'Datilografado (fundo escuro, máquina de escrever)'], ['fita', 'Fita (tira vertical da obra sobre cor)'], ['mandala', 'Mandala junguiana (desenhada pelo programa)'], ['arco', 'Arco (obra numa janela em arco sobre cor)'], ['circulo', 'Círculo (obra num medalhão sobre cor)'], ['diptico', 'Díptico (dois recortes da obra lado a lado)'], ['polaroide', 'Polaroide (foto com moldura branca inclinada)'], ['margem', 'Obra em cima + rodapé de cor com o texto'], ['horizontal', 'Faixa horizontal da obra sobre cor'], ['dourada', 'Moldura dourada (parede de museu)'], ['dupla', 'Duas obras lado a lado'], ['', 'Obra inteira + texto']];
++const CASA_GRUPOS = [['Obra em destaque', ['', 'faixa', 'titulo', 'manchete', 'cena', 'plaqueta', 'lista', 'margem', 'horizontal', 'fita']], ['Composições', ['arco', 'circulo', 'mosaico', 'diptico', 'dupla', 'recortes', 'mandala', 'solido']], ['Texto e cor', ['cor', 'citacao', 'cartao', 'datilo']]];
++/* sem moldura nunca: modelos de moldura antigos viram a obra livre */
++const CASA_SEM_MOLDURA = new Set(['moldura', 'dourada', 'galeria', 'polaroide', 'ornada', 'auto']);
+ const CASA_PASTEIS = ['#efe6dc', '#dcbfc0', '#f3e8c8', '#c9c6d9', '#e9b48f', '#b9c4b4', '#e8d39c', '#d9b8b0', '#c7d3d8'];
+ const CASA_FONTE = 'Figtree';
+ const MAND_TIPOS = [['flor', 'Flor no escuro'], ['olhos', 'Lentes e olhos'], ['vitral', 'Vitral com a obra'], ['quaternidade', 'Quaternidade'], ['rosa', 'Rosa dos ventos']];
+ /* sem escolha manual, o modelo e a cor seguem o tema e o texto do post */
+-function casaAuto(p, slot) {
++function casaAuto(p, slot) { return ''; /* nada automático: sem escolha, fica a obra inteira com o texto por cima */
+   const s = slotInfo(p, slot) || {}, t = norm(textoDoPost(p) || ''), n = (s.texto || '').split(/\s+/).filter(Boolean).length;
+   if (s.autor) return 'citacao';
+   /* carrossel em lista: capa com título grande; lâminas com "subtítulo ⏎ texto" no formato lista */
+@@ -18,7 +20,7 @@ function casaAuto(p, slot) {
+   if (typeof slot === 'number' && slot > 0 && n && n <= 12) return 'cor'; /* aforismo curto no meio do carrossel */
+   return 'faixa';
+ }
+-let casaModelo = (p, slot) => { if (p.base === 'col') return 'solido';  const s = slotInfo(p, slot) || {}; return s.casa ?? p.casa ?? casaAuto(p, slot); };
++let casaModelo = (p, slot) => { if (p.base === 'col') return 'solido';  const s = slotInfo(p, slot) || {}; const m = s.casa ?? p.casa ?? casaAuto(p, slot); return CASA_SEM_MOLDURA.has(m) ? '' : m; };
+ /* intensidade da cor conforme o tema: contemplação = pastel; angústia/barroco = mais densa */
+ const casaMistura = p => { const t = norm(textoDoPost(p) || ''); return /angust|luto|trauma|sombra|culpa|desej|morte|grito/.test(t) ? .28 : /presen|calma|contempl|silenc|pausa|tempo/.test(t) ? .62 : .5; };
+ 
+@@ -399,7 +401,7 @@ async function coresDaObra(p) {
+ function painelCasa(p) {
+   const si = slotInfo(p, mSlot) || {}, m = casaModelo(p, mSlot);
+   return `<div class="casa-pan"><label>Modelos de composição</label>
+-    ${CASA_GRUPOS.map(g => `<div class="casalin"><b class="peq mut">${g[0]}</b><div class="seg crow">${CASA_MODELOS.filter(x => g[1].includes(x[0])).map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' :  v === 'auto' ? (si.casa ?? p.casa) == null : (si.casa ?? p.casa) === v) ? 'on' : ''}" title="${esc(n)}">${esc(CASA_CURTO[v] ?? n.replace(/\s*\(.*\)/, ''))}</button>`).join('')}</div></div>`).join('')}${p.base !== 'col' && (si.casa ?? p.casa) == null ? `<p class="peq mut">Escolhido pelo tema: ${esc((CASA_MODELOS.find(x => x[0] === m) || [0, ''])[1])}</p>` : ''}
++    ${CASA_GRUPOS.map(g => `<div class="casalin"><b class="peq mut">${g[0]}</b><div class="seg crow">${CASA_MODELOS.filter(x => g[1].includes(x[0])).map(([v, n]) => `<button data-casa="modelo" data-v="${v}" class="${(p.base === 'col' ? v === 'solido' :  v === '' ? !(si.casa ?? p.casa) || CASA_SEM_MOLDURA.has(si.casa ?? p.casa) : (si.casa ?? p.casa) === v) ? 'on' : ''}" title="${esc(n)}">${esc(CASA_CURTO[v] ?? n.replace(/\s*\(.*\)/, ''))}</button>`).join('')}</div></div>`).join('')}
+     ${m === 'mandala' ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Mandala:</span>${MAND_TIPOS.map(([k, n]) => `<button class="mini ${(si.mtipo || p.mtipo || 'flor') === k ? 'pri' : 'sec'}" data-casa="mtipo" data-v="${k}">${n}</button>`).join('')}</div>` : ''}
+     ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}</div>
+     <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><textarea data-casa-in="autor" rows="2" placeholder="Autor do trecho (ex.: C. G. JUNG) · Enter quebra a linha" style="flex:1 1 100%;min-height:56px;resize:vertical">${esc(si.autor || '')}</textarea></div>
+diff --git a/src/editorial.js b/src/editorial.js
+index 6b56b7b..ba655e5 100644
+--- a/src/editorial.js
++++ b/src/editorial.js
+@@ -60,9 +60,9 @@ async function edMotor(p) {
+   return (ED_SUG = { chave, dados: { frases: un(frases).slice(0, 14), trechos: un(trechos).slice(0, 12), leg: un(leg).slice(0, 10), temas } }).dados;
+ }
+ 
+-const cartaoEd = (o, i, tipo) => `<div class="edcard"><p>${esc(o.f)}</p><span class="peq mut">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
++const cartaoEd = (o, i, tipo) => `<div class="edcard"><p title="${esc(o.f)}">${esc(o.f)}</p><span class="peq mut" title="${esc(o.ref)}">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
+ const edUsos = o => { const p = P(), u = []; if (!p || !o?.f) return ''; const f = o.f.slice(0, 40); lamsDe(p).forEach((t, i) => t.includes(f) && u.push('Lâmina ' + (i + 1))); if ((p.legenda || '').includes(f)) u.push('Legenda'); if ((p.conceitoGem || '').includes(f)) u.push('Gemini'); return u.length ? `<span class="edusos">✓ ${u.join(' · ')}</span>` : ''; };
+-const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b><span class="linha"><button class="mini sec" data-edrola="-1">‹</button><button class="mini sec" data-edrola="1">›</button></span></div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
++const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b>${arr.length > 6 ? `<button class="mini sec" data-edrola="1">Ver todos (${arr.length})</button>` : ''}</div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
+ async function edPinta() {
+   const box = document.getElementById('edTrilhos'), p = P(); if (!box || !p) return;
+   const temLivros = typeof LIVROS !== 'undefined' && LIVROS?.length;
+@@ -143,7 +143,7 @@ document.addEventListener('change', e => {
+ });
+ document.addEventListener('click', async e => {
+   const b = e.target.closest('[data-edlam],[data-edins],[data-edrola],[data-edpil],[data-edleg]'); if (!b) return; const p = P(); if (!p) return;
+-  if (b.dataset.edrola) { const f = b.closest('.edtrilho').querySelector('.edfaixa'); return f.scrollBy({ left: +b.dataset.edrola * f.clientWidth * .85, behavior: 'smooth' }); }
++  if (b.dataset.edrola) { const f = b.closest('.edtrilho').querySelector('.edfaixa'), t = f.classList.toggle('todos'); b.textContent = t ? 'Ver menos' : 'Ver todos (' + f.children.length + ')'; return; }
+   if (b.dataset.edpil) { const I = intDe(p); I.desc = (I.desc ? I.desc.replace(/[.\s]+$/, '') + ', ' : '') + b.dataset.edpil.toLowerCase(); save(); const i = $('#edIdeia'); if (i) i.value = I.desc; return edPinta(); }
+   if (b.dataset.edleg === 'refaz') { delete p.legendaManual; if (p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
+   if (b.dataset.edins) {
+diff --git a/src/index.html b/src/index.html
+index 90de4d7..da4fe28 100644
+--- a/src/index.html
++++ b/src/index.html
+@@ -68,9 +68,9 @@
+ <script src="previa.js"></script>
+ <script src="tamanho.js"></script>
+ <script src="mitos.js"></script>
+-<script src="molduras.js"></script>
+ <script src="igpost.js"></script>
+ <script src="cruzamento.js"></script>
++<script src="legenda-primeiro.js"></script>
+ <script src="memo.js"></script>
+ </body>
+ </html>
+diff --git a/src/legenda-primeiro.js b/src/legenda-primeiro.js
+new file mode 100644
+index 0000000..e755d69
+--- /dev/null
++++ b/src/legenda-primeiro.js
+@@ -0,0 +1,38 @@
++/* Ateliê Psi · tudo começa pela legenda
++   Escrever: a legenda é a primeira coisa e a referência principal. Enquanto ele escreve, os trechos, as emoções
++   e as obras sugeridas vão mudando. Escolhida a obra, as sugestões param (só mudam ao escolher outra obra, trecho…).
++   Lâminas (quantas e o texto de cada uma) e a escolha da obra ficam no passo Arte. Sem botões de tema. */
++const _atelieLeg1 = V.atelie;
++V.atelie = () => {
++  let h = _atelieLeg1(); const p = P(); if (!p) return h;
++  const at = p.passo === 'publicar' ? 'publicar' : p.passo === 'arte' ? 'arte' : 'escrever';
++  if (at === 'escrever') {
++    const leg = (h.match(/<div class="edlam" style="margin-top:10px"><div class="edlh"><b>Legenda do Instagram<\/b>[\s\S]*?<\/textarea><\/div>/) || [''])[0];
++    h = h.replace(leg, '')
++      .replace(/<span class="peq mut">Lâminas<\/span><button class="mini sec" data-edlam="menos"[^>]*>−<\/button><b>\d+<\/b><button class="mini sec" data-edlam="mais">\+<\/button>/, '')
++      .replace(/<input id="edIdeia"[^>]*>/, '')
++      .replace(/<div class="linha edpil">[\s\S]*?<\/div>\s*<\/div>\s*<div id="edTrilhos"/, '</div><div id="edTrilhos"')
++      .replace(/<div class="edlams[\s\S]*?<span>Adicionar lâmina<\/span><\/button>/, '')
++      .replace(/<div class="edlams[^"]*">[\s\S]*?<\/div>\s*(?=<div class="edlam" style)/, '');
++    if (leg) h = h.replace('<div class="edtopo">', '<div class="edtopo">' + leg.replace('style="margin-top:10px"', 'style="margin:0 0 10px"').replace('<b>Legenda do Instagram</b>', '<b>Comece pela legenda</b>').replace(/rows="5"/, 'rows="8"').replace(/placeholder="[^"]*"/, 'placeholder="Escreva aqui a legenda do post. Enquanto você escreve, os trechos, as emoções e as obras sugeridas vão aparecendo e mudando."'));
++    /* obras ficam no passo Arte */
++    h = h.replace(/<section class="pan">(?:(?!<\/section>)[\s\S])*?(Do acervo:|<h2>Obras de referência|Eixo arquetípico do texto)[\s\S]*?<\/section>/g, '')
++      .replace(/data-act="analisar">Escolher obra →<\/button>/, 'data-act="passo" data-v="arte">Próximo: Arte →</button>');
++  }
++  if (at === 'arte' && p.formato !== 'unico') {
++    const n = p.slides.length;
++    h = h.replace(/(<h2>Lâminas e enquadramento<\/h2><\/div>)/, `$1<div class="linha" style="gap:8px;margin-bottom:8px"><span class="peq mut">Quantas lâminas</span><button class="mini sec" data-act="carTira" data-i="${n - 1}" ${n < 2 ? 'disabled' : ''}>−</button><b>${n}</b><button class="mini sec" data-act="carAdd" data-i="${n - 1}">+</button></div>`);
++  }
++  return h;
++};
++/* a legenda manda: vira o texto do post enquanto ele não escreve um texto à parte */
++const _txPostLeg = textoDoPost;
++textoDoPost = p => { const t = _txPostLeg(p); return p.legendaManual && p.legenda ? [p.legenda, t].filter(Boolean).join('. ') : t; };
++let _legT;
++document.addEventListener('input', e => {
++  if (e.target.id !== 'edLeg' || view !== 'atelie') return; const p = P(); if (!p) return;
++  if (!p.texto || p.textoDaLeg) { p.texto = e.target.value; p.textoDaLeg = true; }
++  clearTimeout(_legT); _legT = setTimeout(() => { const el = document.getElementById('edLeg'); if (!el || document.activeElement !== el) return;
++    const a = el.selectionStart, b = el.selectionEnd, sc = document.getElementById('view')?.scrollTop; save(); render();
++    const n = document.getElementById('edLeg'); if (n) { n.focus(); n.setSelectionRange(a, b); } const v = document.getElementById('view'); if (v && sc != null) v.scrollTop = sc; }, 1200);
++});
+diff --git a/src/memo.js b/src/memo.js
+index 9ade59b..75fdb54 100644
+--- a/src/memo.js
++++ b/src/memo.js
+@@ -5,7 +5,7 @@
+   /* com a obra já escolhida, as sugestões ficam paradas: só mudam quando ele escolhe à mão outra obra, trecho, emoção ou tema */
+   const temObra = p => (p.obras || []).length || (p.ampRefs || []).length || p.fundoObra;
+   const doPost = p => !p ? '' : temObra(p) ? JSON.stringify([p.id, p.obras, p.ampRefs, p.fundoObra?.q, p.emocoesSel, p.ramoSel, (p.slides || []).length])
+-    : JSON.stringify([p.texto, p.intencao, p.temas, p.emocoesSel, p.ramoSel, p.base, p.toque]);
++    : JSON.stringify([p.texto, p.legendaManual && p.legenda, p.intencao, p.temas, p.emocoesSel, p.ramoSel, p.base, p.toque]);
+   const memo = (nome, chave, max = 40) => {
+     const f = window[nome]; if (typeof f !== 'function') return;
+     const C = new Map();
+diff --git a/src/style.css b/src/style.css
+index 5d1b67e..49710bc 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -603,3 +603,12 @@ label.btn{display:inline-flex;align-items:center;cursor:pointer;padding:8px 14px
+ .cp-lista{position:absolute;top:calc(100% + 6px);right:0;z-index:30;width:420px;max-height:60vh;overflow:auto;background:var(--pan);border:1px solid var(--lin);border-radius:10px;padding:6px;box-shadow:0 10px 30px #0008;display:flex;flex-direction:column;gap:4px}
+ .cp-item{display:flex;align-items:center;gap:10px;text-align:left;padding:6px;border:1px solid transparent}
+ .cp-item.on{border-color:var(--ouro)}
++
++/* rolagem só vertical: nada de faixas horizontais; as sugestões quebram em linhas */
++html,body,#view,main{overflow-x:hidden}
++.edfaixa,#view .obras.nf,.tira,.casa-pan .seg.crow{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));overflow:visible!important;scroll-snap-type:none!important;gap:10px}
++.casa-pan .seg.crow{grid-template-columns:repeat(auto-fill,minmax(88px,1fr))}
++.tira{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
++.tira figure,.edcard,#view .obras.nf>.obra,.casa-pan .seg.crow button{width:auto!important;flex:none}
++.edfaixa:not(.todos)>.edcard:nth-child(n+7){display:none}
++.edcard p{cursor:help}
+-- 
+2.43.0
+

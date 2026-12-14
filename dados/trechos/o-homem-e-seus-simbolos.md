@@ -1114,7 +1114,9 @@ Referência taxonômica fixa: 00 — Árvore Taxonômica Mestre (Acervo Ateliê 
 - **Uso:** base
 - **Citação completa:**
 
-> "(Legenda que abre o capítulo: A rosácea da catedral de Notre Dame, Paris.) [Obs.: o livro só identifica a imagem; a leitura como mandala/self é do capítulo de A. Jaffé — usar com atribuição própria.]"
+> "A rosácea da catedral de Notre Dame, Paris."
+
+Obs. editorial: legenda que abre o capítulo; o livro só identifica a imagem. A leitura como mandala/self é do capítulo de A. Jaffé — usar com atribuição própria.
 
 ### Trecho 109 — Os Naskapi e o Grande Homem
 

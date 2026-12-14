@@ -1,0 +1,72 @@
+@N|A trolha maçônica e a unidade fraterna|TROLHA|910|7.4|legenda
+A: Na iniciação maçônica ao grau de companheiro, a trolha simboliza a força que reúne e cimenta as pedras dispersas da construção. Representa a fraternidade universal, a benevolência esclarecida e a tolerância que realizam a unidade espiritual.
+C: trolha, maçom, quinta viagem, iniciação, grau de companheiro, argamassa, pedras, construção, unidade, benevolência, fraternidade universal, tolerância
+Q: É também um dos atributos do maçom, que recebe uma trolha na quinta viagem da iniciação ao grau de companheiro. Toma, então, o seguinte significado: esse instrumento serve para amassar a argamassa destinada, ao cimentar as pedras da construção, a realizar uma unidade; a trolha reúne, funde, unifica. É, assim, essencialmente, o emblema da benevolência esclarecida, da fraternidade universal e da grande tolerância que distinguem o verdadeiro maçom (BOUM, 22).
+@N|A trombeta do Juízo Final e os muros de Jericó|TROMBETA|910|7.3|legenda
+A: A trombeta marca os instantes decisivos do tempo humano e cósmico, anunciando desde cerimônias solenes até o Juízo Final. Seu som sagrado concentra um poder capaz de derrubar barreiras materiais, como na queda dos muros de Jericó.
+C: trombeta, instrumento musical, Juízo Final, ataque, cerimônia solene, circum-ambulação, trompa, muros de Jericó, Josué
+Q: Instrumento musical usado para ordenar os principais momentos do dia ou para anunciar os grandes acontecimentos históricos e cósmicos: o Juízo Final, o ataque, uma cerimônia solene. Uma circum-ambulação silenciosa ao som da trompa faz ruir os muros de Jericó (Josué, 6, 1-4).
+@N|A trombeta como manifestação celeste|TROMBETA|910|7.5|legenda
+A: O toque da trombeta articula o sopro, o ar e o som para sinalizar uma irrupção do sagrado no mundo. Simboliza a convergência entre dimensões celestes e terrenas em momentos de revelação ou rito.
+C: trombeta, conjunção, elementos, manifestação celeste, ar, sopro, som
+Q: Ela simboliza uma conjunção importante de elementos e de acontecimentos, marcada por uma manifestação celeste (ar, sopro, som).
+@N|O trono do Apocalipse e o equilíbrio cósmico|TRONO (pedestal)|910|7.3|legenda
+A: Como suporte da glória divina e humana, o trono celeste do Apocalipse, ladeado pelos quatro viventes, manifesta a soberania absoluta no desfecho dos tempos. Encarna a síntese final do cosmos, na qual todas as antíteses naturais alcançam integração plena.
+C: trono, pedestal, glória, grandeza humana, grandeza divina, céu, Apocalipse, quatro animais simbólicos, fim dos tempos, equilíbrio final do cosmo, integração, antíteses naturais, Burckhardt
+Q: O trono e o pedestal têm a função universal de suporte da glória ou de manifestação da grandeza humana e divina. O trono erigido no céu do Apocalipse, cercado de quatro animais simbólicos, é, assim, a manifestação da glória divina no fim dos tempos. Simboliza o equilíbrio final do cosmo, equilíbrio constituído pela integração total de todas as antíteses naturais (Burckhardt).
+@N|O trono divino sobre as águas primordiais|TRONO (pedestal)|911|7.1|legenda
+A: Erguido sobre as águas primordiais no Corão, o Trono divino domina a totalidade das potencialidades cósmicas antes da manifestação. Corresponde ao símbolo hindu e budista do lótus desabrochado na superfície das águas como assento da divindade revelada.
+C: Trono, manifestação universal, equilíbrio, harmonia, Misericórdia-Beatitude, água, Corão, potencialidades cósmicas, substância primordial, lótus, hinduísmo, budismo, universo, Divindade revelada
+Q: O Trono engloba todas as coisas; simboliza a manifestação universal tomada no seu florescimento total, que encerra o equilíbrio e a harmonia; é o suporte da manifestação gloriosa de Deus, da Misericórdia-Beatitude. O trono divino encontra-se sobre a água (Corão, 11, 9), i.e., domina o conjunto das potencialidades cósmicas ou o oceano da substância primordial, o que nos faz lembrar o símbolo hindu e búdico do lótus que floresce na superfície da água e que é, simultaneamente, a imagem do universo e o assento da Divindade revelada.
+@N|O coração do contemplativo como trono de Deus|TRONO (pedestal)|911|4.2|legenda
+A: Na mística sufista, o centro íntimo do ser humano que se volta à contemplação torna-se a própria morada da presença divina. Assim como o lótus oriental, o coração purificado do crente identifica-se com o trono celeste de Deus.
+C: sufismo, natureza primordial, Trono de Deus, coração, contemplativo, lótus, simbolismo hindu-búdico, crente, Arsh, Jelal ed Din Rumi, Mathnavi
+Q: Do ponto de vista sufista, cada coisa considerada na sua natureza primordial é o Trono de Deus. Em particular, é o coração do contemplativo que se identifica com o trono, da mesma forma que o lótus, segundo o simbolismo hindu-búdico, identifica-se com o coração (RITS, 625). O coração do crente é o trono ('Arsh) de Deus (Jelal ed Din Rumi, Mathnavi, 1, 366-65).
+@N|O trono como microcosmo e direito divino|TRONO (pedestal)|911|8.1|legenda
+A: Sustentado por quatro pilares que evocam os pontos cardeais, o trono funciona como uma síntese espacial do universo e legitima a autoridade sagrada do soberano. Usurpá-lo sem legitimidade constitui transgressão máxima contra a ordem política e divina.
+C: trono, universo, cosmo, quatro figuras, quatro colunas, quatro pontos cardeais, poder supremo, lesa-majestade, lesa-divindade, direito divino, soberanos
+Q: O trono também é concebido como uma redução do universo e muitas vezes apresenta uma decoração que evoca os elementos do cosmo. Às vezes é sustentado por quatro figuras ou quatro colunas, que lembram os quatro pontos cardeais. Sentar-se nele sem ter o direito de fazê-lo significa atribuir-se o poder supremo: crime de lesa-majestade, ou até de lesa-divindade. O trono simboliza o direito divino dos soberanos.
+@N|A simbólica do trono de Salomão|TRONO (pedestal)|912|8.1|legenda
+A: Cada material, animal e número do trono de Salomão compõe uma arquitetura simbólica da soberania perfeita, unindo incorruptibilidade, sabedoria, força e sacrifício. Os seis degraus elevam o monarca acima dos homens comuns e remetem ao Selo de Salomão.
+C: marfim, ouro, sabedoria, leões, força, touros, fecundidade, sacrifício, poder real, Israel, Judá, doze tribos de Israel, seis degraus, Salomão, Selo de Salomão, estrela de seis braços
+Q: Para simplificar, vamos resumir em alguns traços: o marfim indica a incorruptibilidade e a invencibilidade; o ouro, a supremacia e a sabedoria; os leões, a força; os touros, a fecundidade; as cabeças de touro separadas designam o sacrifício e os braços de ambos os lados, a onipresença do poder real; os dois leões significam a autoridade sobre os territórios de Israel e Judá, que só separar-se-ão com a morte do rei; os doze leões designam as doze tribos de Israel; os seis degraus do trono separam Salomão do resto dos humanos, marcam a superioridade suprema do monarca em sabedoria e em força, logo abaixo da divindade; correspondem ao número próprio de Salomão, ao Selo dito de Salomão, à estrela de seis braços.
+@N|O trovão como voz de Jeová no Sinai|TROVÃO|912|7.2|legenda
+A: Na tradição bíblica, o estrondo do trovão anuncia a teofania e manifesta a palavra temível de Deus antes da entrega da Lei. No monte Sinai, trovões, relâmpagos e o som da trompa preparam o povo para a Aliança.
+C: trovão, Jeová, teofania, Aliança, Israel, Decálogo, montanha, relâmpagos, nuvem, trompa, Sinai
+Q: Segundo a tradição bíblica, o trovão é a voz de Jeová. É também a anunciação de uma teofania. Antes de concluir a Aliança com Israel e de confiar-lhe o Decálogo, Jeová fez ressoar um grande ruído no céu e na terra: dois dias depois, de madrugada, apareceram sobre a montanha, trovões, relâmpagos, uma espessa nuvem, acompanhados de um poderoso soar de trompa, e no acampamento todo o povo estremeceu.
+@N|A passagem do trovão da terra ao céu de Zeus|TROVÃO|912|7.1|legenda
+A: Originalmente associado aos tremores subterrâneos da terra primordial, o trovão ascende ao domínio celeste quando Zeus destrona Cronos. Essa transferência marca a instauração da soberania olímpica e da ordenação cósmica.
+C: trovão, terra, terremotos, Zeus, deus do céu, Cronos, destronamento
+Q: Na tradição grega, o trovão era ligado primeiramente aos estrondos das entranhas da terra; certamente uma reminiscência dos terremotos originais. Mas passou da terra para as mãos de Zeus, deus do céu, quando este mutilou e destronou seu pai, Cronos, que tinha a mente perversa, e libertou seus irmãos.
+@N|Tlaloc e a renovação primaveril asteca|TROVÃO|912|6.3|legenda
+A: Entre os astecas, o senhor do trovão e das chuvas habita o leste, ponto cardeal associado ao renascimento da primavera e ao ciclo vital da natureza. Ao lado do deus solar Huitzilopochtli, recebe os maiores sacrifícios para assegurar a continuidade cósmica.
+C: astecas, Tlaloc, chuvas, tempestade, raio, relâmpago, leste, renovação primaveril, Huitzilopochtli, Sol do Meio-Dia, sacrifícios
+Q: Entre os astecas, Tlaloc, deus das chuvas, da tempestade, do raio e do relâmpago, mora no leste, lugar da renovação primaveril. É, juntamente com Huitzilopochtli, o Sol do Meio-Dia, uma das duas Grandes Divindades a quem se oferece o máximo de sacrifícios.
+@N|O pássaro do trovão e a Grande Mãe mítica|TROVÃO|913|9.4|legenda
+A: Nas mitologias ameríndias e siberianas, o trovão vincula-se tanto à Grande Mãe primordial e aos heróis gêmeos quanto a uma ave mítica celeste. O bater de suas asas gera o estrondo atmosférico, unindo fertilidade telúrica e potência aérea.
+C: Austrália, América, trovão, relâmpago, Grande Mãe, heróis Gêmeos, pássaro mítico, norte siberiano
+Q: Em muitos mitos (Austrália, América), o trovão e o relâmpago são ligados à Grande Mãe mítica e aos primeiros heróis Gêmeos. O pássaro mítico, produzindo o trovão com o bater de suas asas, está presente nas mitologias do grande norte siberiano, bem como nas do continente americano, nas mesmas latitudes.
+@N|O espírito do trovão como guia xamânico|TROVÃO|913|10.3|legenda
+A: Como entidade uraniana vinculada às regiões celestes elevadas, o pássaro do trovão auxilia os xamãs em suas ascensões espirituais. Simboliza o impulso vertical que conduz a consciência aos planos superiores do céu.
+C: pássaro do trovão, xamãs, céus superiores, espírito do trovão, divindade uraniana
+Q: O pássaro do trovão é um aliado dos xamãs, que guia em suas viagens aos céus superiores. Pois qualquer que seja a forma que apresente, o espírito do trovão é sempre uma divindade uraniana.
+@N|O trovão como executor da justiça celeste|TROVÃO|913|7.3|legenda
+A: Nas lendas dos buriatos, a divindade do trovão atua como braço justiceiro do deus supremo do céu. Seu estrondo e seu relâmpago punem os transgressores, encarnando a sanção moral que emana do alto.
+C: buriatos, deus do céu, justiça, trovão, relâmpago, ladrões
+Q: Numa lenda dos buriatos, ter-se-ia tornado um auxiliar do velho e acinzentado deus do céu, com as funções de executar justiça. Ao mesmo tempo em que emite o ruído do trovão, lança o relâmpago sobre os ladrões.
+@N|A trufa como fruto do relâmpago e revelação oculta|TRUFA|914|7.2|legenda
+A: Por crescer oculta sob a terra sem cultivo humano e ser tida pelas lendas antigas como fruto do raio, a trufa simboliza a revelação secreta de origem divina. Seu aroma e sabor singulares evocam o conhecimento escondido que irrompe das profundezas.
+C: cogumelo subterrâneo, raio, relâmpago, lendas antigas, revelação oculta
+Q: Cogumelo subterrâneo de origem misteriosa: efeito do raio, fruto do relâmpago, segundo lendas antigas; tem um sabor e cheiro especiais. Essas propriedades e a origem supostamente divina do raio fazem dela o símbolo da revelação oculta.
+@N|A tuia e o renascimento primaveril no Oriente|TUIA|914|6.3|legenda
+A: Na tradição da China antiga, a tuia associa-se ao leste e à estação da primavera, marcando o despertar cíclico da natureza. Plantada sobre o altar do Solo no Oriente, consagra a vitalidade renovada da terra.
+C: tuia, China antiga, árvore, leste, primavera, altar do Solo, Oriente
+Q: A tuia era, na China antiga, a árvore do leste e da primavera. Devia também ser plantada sobre o altar do Solo estabelecido no Oriente.
+@N|Tule e a experiência pessoal no limiar do Outro Mundo|TULE|914|4.3|legenda
+A: Situada na fronteira extrema do mundo conhecido, Tule simboliza o limiar onde o conhecimento primordial e a intuição sagrada se revelam. Essa sabedoria não se transmite por herança ou autoridade, exigindo que cada indivíduo atravesse a prova e beba da taça por si mesmo.
+C: Tule, Outro Mundo, conhecimento supremo, revelação primordial, estojo de jóias, taça, experiência pessoal, intuição
+Q: Conseqüentemente, Tule simbolizaria o limite extremo onde termina este mundo, onde começa o Outro Mundo. Nesse limite encontra-se o conhecimento supremo, ou revelação primordial, que simbolizam o estojo de jóias e a taça. Mas esse conhecimento sagrado, diferentemente dos reinos que podem ser transferidos por herança, não é comunicado por uma decisão autoritária: pode ser somente o objeto de uma experiência pessoal, de uma intuição; é preciso abrir por si mesmo o estojo ou beber da taça.
+@N|O túmulo e a ambivalência do arquétipo materno|TÚMULO|914|5.4|legenda
+A: Segundo Jung, o túmulo encarna a dualidade do arquétipo feminino e materno, que simultaneamente acolhe, nutre e devora. É tanto o útero escuro onde a vida se metamorfoseia para renascer quanto o abismo fatal que absorve o ser.
+C: C. G. Jung, túmulo, arquétipo feminino, nascimento, metamorfose, renascimento, abismo, trevas, mãe
+Q: C. G. Jung associa o túmulo ao arquétipo feminino, como tudo o que envolve ou enlaça. É o lugar da segurança, do nascimento, do crescimento, da doçura; o túmulo é o lugar da metamorfose do corpo em espírito ou do renascimento que se esboça; mas é também o abismo onde o ser é devorado pelas trevas passageiras e fatais. A mãe, e seus símbolos, é simultaneamente amorosa e terrível.
