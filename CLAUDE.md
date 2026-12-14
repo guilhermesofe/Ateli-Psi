@@ -11,3 +11,7 @@
 - Privacidade: nada de dados de família, doença mental ou saúde.
 - Conteúdo vindo do Gemini (ou colado pelo Arthur de outra IA) é conferido em fonte real antes de entrar.
 - Docs de trechos no Drive (IDs e links): ver `dados/HANDOFF.md`, seção "Docs de trechos no Google Drive".
+
+## Legenda x base (regra do usuário, 14/12)
+- **Legenda** = texto com começo, meio e fim sobre um assunto: raciocínio completo do autor. Pode ser grande. Pode usar [...] no meio para encurtar, desde que não perca o contexto nem o tema. Nunca começar ou terminar no meio de uma frase ou de um raciocínio.
+- **Base** = trecho explicativo de apoio (fundamentação), não vai direto para o post.
