@@ -1,0 +1,2262 @@
+[
+ {
+  "id": "oc83:1",
+  "l": "oc83",
+  "n": 1,
+  "tit": "Uma promessa adiada por falta de coragem",
+  "cit": "\"Ao escrever este trabalho, cumpro, por assim dizer, uma promessa que por muitos anos não tive coragem de realizar. [...] Se venci minha hesitação e, afinal, enfrentei o problema, foi sobretudo porque minhas experiências com os fenômenos de sincronicidade se acumularam década após década, enquanto, por outro lado, minhas pesquisas sobre a história dos símbolos e, em particular, sobre o símbolo do peixe, aproximaram-me cada vez mais do problema\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Prefácio (§ 816)",
+  "cls": "SEM ENCAIXE (origem pessoal do estudo da sincronicidade e do símbolo do peixe)",
+  "anc": "Jung confessa que adiou por anos o tema da sincronicidade, até que as próprias experiências e a pesquisa sobre o símbolo do peixe o levaram a enfrentá-lo.",
+  "uso": "base",
+  "emo": [
+   "Coragem",
+   "Vergonha",
+   "Alívio"
+  ]
+ },
+ {
+  "id": "oc83:2",
+  "l": "oc83",
+  "n": 2,
+  "tit": "O segredo cuidadosamente ocultado",
+  "cit": "\"Na maioria das vezes eram coisas de que as pessoas não falam, com medo de se exporem a um ridículo insensato. Espantava-me de ver quantas pessoas tinham experiências desta natureza e como este segredo era cuidadosamente ocultado.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Prefácio (§ 816)",
+  "cls": "SEM ENCAIXE (experiências de sincronicidade silenciadas por medo do ridículo)",
+  "anc": "Muitas pessoas vivem coincidências significativas e as guardam em segredo, com medo de parecer ridículas.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Vergonha",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "oc83:3",
+  "l": "oc83",
+  "n": 3,
+  "tit": "A natureza responde ao que lhe perguntam",
+  "cit": "\"Além disto, o experimento impõe condições limitativas à natureza, porque o seu escopo é fazer com que esta forneça respostas às perguntas formuladas pelo homem. Qualquer resposta da natureza é, por conseguinte, influenciada pelo tipo de perguntas que foram feitas, e o resultado é sempre um produto híbrido.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 821)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "O experimento impõe condições à natureza; por isso toda resposta científica é um produto híbrido, que deixa de fora o único e o raro.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:4",
+  "l": "oc83",
+  "n": 4,
+  "tit": "O gabinete de curiosidades: unicórnio, mandrágora e sereia",
+  "cit": "\"Isto resultaria em uma coleção caótica de curiosidades semelhantes aqueles velhos gabinetes de história natural onde, lado a lado com fósseis e monstros anatômicos guardados em vidros, encontram-se o chifre de um unicórnio, o homúnculo da mandrágora e uma sereia mumificada.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 821)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "Juntar só os casos únicos daria um velho gabinete de maravilhas, onde o chifre de unicórnio e a sereia mumificada convivem com fósseis e monstros em vidros.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:5",
+  "l": "oc83",
+  "n": 5,
+  "tit": "O mundo do acaso contrabalança o mundo das leis",
+  "cit": "\"Ora, em nossa experiência existe um domínio imenso cuja extensão contrabalança por assim dizer o domínio das leis: é o mundo do acaso, onde parece que este último não tem ligação casual com o fato coincidente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 823)",
+  "cls": "SEM ENCAIXE (o acaso como domínio que se opõe ao das leis naturais)",
+  "anc": "Ao lado do domínio das leis existe um domínio imenso, o do acaso, onde nem tudo tem causa conhecida.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Aceitação"
+  ]
+ },
+ {
+  "id": "oc83:6",
+  "l": "oc83",
+  "n": 6,
+  "tit": "O mesmo número no bilhete, no teatro e no telefone",
+  "cit": "\"Quando, por exemplo, me vejo diante do fato de que meu bilhete para o metrô tem o mesmo número que o bilhete de entrada para o teatro que compro logo em seguida, e que, na mesma noite, recebo um telefonema no qual a pessoa que me telefona me comunica o número do aparelho igual ao dos referidos bilhetes, parece sumamente improvável que haja um nexo causal entre estes fatos, e imaginação nenhuma, por mais ousada que possa ser, seria capaz de descobrir como tal coisa poderia acontecer\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 824)",
+  "cls": "SEM ENCAIXE (série de coincidências numéricas sem nexo causal)",
+  "anc": "Um mesmo número se repete no bilhete do metrô, na entrada do teatro e no telefone da mesma noite: nenhuma imaginação descobre a causa.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:7",
+  "l": "oc83",
+  "n": 7,
+  "tit": "A impressão peculiar das séries de acasos",
+  "cit": "\"como todos os temperamentos reflexivos e sensíveis, ele não pode furtar-se à impressão peculiar que as séries de casualidades costumam produzir sobre nós\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 825)",
+  "cls": "SEM ENCAIXE (fascínio pelas séries de coincidências)",
+  "anc": "Os temperamentos sensíveis não escapam à impressão estranha que as séries de coincidências deixam em nós.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:8",
+  "l": "oc83",
+  "n": 8,
+  "tit": "O dia dos peixes: do almoço ao monstro marinho bordado",
+  "cit": "\"Hoje é sexta-feira. Teremos peixe no almoço. Alguém mencionou de passagem o costume do “peixe de abril”. De manhã, eu anotara uma inscrição: Est homo totus medius piscis ab imo (o homem todo é peixe pela metade, na parte de baixo). À tarde, uma antiga paciente, que eu já não via desde vários meses, mostrou-me algumas figuras extremamente impressionantes de peixes que ela pintara nesse entretempo. À noite mostraram-me uma peça de bordado que representava um monstro marinho com figura de peixe.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 826)",
+  "cls": "SEM ENCAIXE (série simbólica do peixe num só dia)",
+  "anc": "Num único dia o peixe volta em toda parte: no almoço, numa inscrição latina, em pinturas e num bordado de monstro marinho.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:9",
+  "l": "oc83",
+  "n": 9,
+  "tit": "O grande peixe que aporta aos pés da sonhadora",
+  "cit": "\"um sonho no qual estava à beira de um lago e via um grande peixe que nadava em sua direção e “aportava”, por assim dizer, em cima de seus pés.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 826)",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "Na beira do lago, um grande peixe vem nadando e aporta aos pés de quem sonha: o inconsciente que se aproxima.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:10",
+  "l": "oc83",
+  "n": 10,
+  "tit": "“Isto não pode ser obra do acaso”: o caráter numinoso",
+  "cit": "\"A suspeita de que este caso seja talvez uma coincidência significativa, isto é, uma conexão acausal, é muito natural. Devo confessar que esta sucessão de acontecimentos me causou impressão. Ela tinha para mim um certo caráter numinoso. Em tais circunstâncias somos inclinados a dizer: “Isto não pode ser obra do acaso”, sem sabermos o que dizemos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 827)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "A sequência de peixes tocou Jung como algo numinoso; diante dela dizemos que não pode ser acaso, sem saber o que dizemos.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:11",
+  "l": "oc83",
+  "n": 11,
+  "tit": "Peixes, símbolos dos conteúdos inconscientes",
+  "cit": "\"Os peixes ocorrem freqüentemente como símbolos dos conteúdos inconscientes. [...] seria preciso, então, admitir que os acontecimentos em geral estivessem relacionados uns com os outros, por um lado, como cadeias causais e, por outro lado, também por uma espécie de conexão cruzada significativa\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 827)",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "O peixe é imagem frequente do que está no inconsciente; se as coincidências passam da probabilidade, há uma conexão cruzada de sentido além das cadeias causais.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:12",
+  "l": "oc83",
+  "n": 12,
+  "tit": "Herói da própria vida e figurante num drama alheio",
+  "cit": "\"O fato de essas duas espécies de conexão existirem simultaneamente e o mesmo fato, embora sendo um elo entre duas cadeias inteiramente diferentes, se encaixar perfeitamente entre as duas, de sorte que o destino de um indivíduo se ajuste ao destino dos outros e cada um seja seu próprio herói e, ao mesmo tempo, o figurante num drama alheio, é realmente algo que ultrapassa a nossa capacidade de compreensão\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 828)",
+  "cls": "SEM ENCAIXE (destino individual entrelaçado ao destino dos outros, segundo Schopenhauer)",
+  "anc": "Cada vida é ao mesmo tempo o drama de seu herói e um papel secundário no drama dos outros: dois fios que se cruzam no mesmo fato.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "oc83:13",
+  "l": "oc83",
+  "n": 13,
+  "tit": "Meridianos e paralelos do grande sonho da vida",
+  "cit": "\"Na sua opinião, o “sujeito do grande sonho da vida... é um só”, isto é, a vontade, a prima causa, de onde se irradiam todas as cadeias causais como os meridianos do pólo e, graças aos paralelos circulares, se acham entre si numa relação de simultaneidade significativa.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 828)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Para Schopenhauer, as cadeias causais partem como meridianos de um único polo, e os paralelos ligam os acontecimentos simultâneos pelo sentido.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "oc83:14",
+  "l": "oc83",
+  "n": 14,
+  "tit": "Agouros, presságios e astrologia: um denominador comum",
+  "cit": "\"Ele reconheceu que os omina (agouros) e os praesagia (presságios), a Astrologia e os vários métodos intuitivos de interpretação dos acontecimentos casuais têm, todos eles, um denominador comum que ele procurou descobrir por meio de uma “especulação transcendental”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 829)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Schopenhauer viu que agouros, presságios, astrologia e as artes de ler o acaso apontam para o mesmo problema de fundo.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:15",
+  "l": "oc83",
+  "n": 15,
+  "tit": "O vento que levou o capítulo sobre o vento",
+  "cit": "\"certo dia, ao trabalhar na sua obra sobre a atmosfera, escrevia justamente o capítulo sobre a força dos ventos, quando, de repente, violenta rajada de vento varreu da sua escrivaninha todas as folhas soltas e as atirou pela janela afora.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 830)",
+  "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+  "anc": "Flammarion escrevia sobre a força dos ventos quando uma rajada varreu as folhas da mesa e as atirou pela janela.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "oc83:16",
+  "l": "oc83",
+  "n": 16,
+  "tit": "Duas crianças no mesmo filme",
+  "cit": "\"Quando o filme foi revelado, verificou-se que ele tinha sido usado duas vezes: a segunda imagem era a fotografia do filhinho, que ela tirara em 1914! [...] Ele suspeita que os acontecimentos se dispuseram de tal modo, como se fossem o sonho de uma “consciência maior e mais abrangente, por nós desconhecida”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 831)",
+  "cls": "SEM ENCAIXE (objeto perdido que volta ao dono; dupla exposição fotográfica)",
+  "anc": "Um filme perdido na guerra volta às mãos da mesma mãe, e a foto do filho aparece sobreposta à da filha, como no sonho de uma consciência maior.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:17",
+  "l": "oc83",
+  "n": 17,
+  "tit": "Estrela, retângulo, círculo, ondas e cruz",
+  "cit": "\"Foi usado um baralho de 25 cartas dividido em cinco grupos de cinco, cada um dos quais com um desenho especial. Cinco dessas cartas continham uma estrela, cinco um retângulo, cinco um circulo, cinco duas linhas onduladas e cinco uma cruz.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 833)",
+  "cls": "SEM ENCAIXE (os cinco sinais das cartas de Rhine)",
+  "anc": "Nos experimentos de Rhine, a adivinhação se fazia com cinco sinais simples: estrela, retângulo, círculo, duas linhas onduladas e cruz.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:18",
+  "l": "oc83",
+  "n": 18,
+  "tit": "A distância reduzida a zero pela psique",
+  "cit": "\"não resta outra alternativa senão admitir que a distância é fisicamente variável e, em determinadas circunstâncias, pode ser reduzida a zero por alguma disposição psíquica. [...] Em tais circunstâncias - parece que o fator tempo foi eliminado por uma função psíquica, ou melhor, por uma disposição psíquica que é capaz de eliminar também o fator espaço.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 835)",
+  "cls": "SEM ENCAIXE (relatividade psíquica do espaço e do tempo)",
+  "anc": "Se a distância não enfraquece o efeito, não se trata de energia: uma disposição psíquica pode reduzir o espaço, e até o tempo, a zero.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:19",
+  "l": "oc83",
+  "n": 19,
+  "tit": "Esperança e fé melhoram o resultado; o tédio o apaga",
+  "cit": "\"A ausência de interesse e o tédio são fatores negativos; a participação direta, a expectativa passiva, a esperança e a fé na possibilidade da ESP [Extra-Sensory Perception, percepção extra-sensorial] melhoram os resultados [...] a famosa médium inglesa, Mrs. Eileen J. Garrett, alcançou maus resultados nos experimentos de Rhine, porque, como ela própria confessou, foi incapaz de estabelecer qualquer relação afetiva com cartas de experimentação sem alma.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 838)",
+  "cls": "SEM ENCAIXE (afeto e interesse como condição do fenômeno)",
+  "anc": "O tédio esvazia o fenômeno; a expectativa, a esperança e a fé o reacendem. Cartas sem alma não despertam afeto.",
+  "uso": "legenda",
+  "emo": [
+   "Esperança",
+   "Confiança",
+   "Tédio"
+  ]
+ },
+ {
+  "id": "oc83:20",
+  "l": "oc83",
+  "n": 20,
+  "tit": "Por que o nome “sincronicidade”",
+  "cit": "\"Por isto, não se pode falar de causa e efeito, mas de uma coincidência no tempo, uma espécie de contemporaneidade. Por causa do caráter desta simultaneidade, escolhi o termo sincronicidade para designar um fator hipotético de explicação equivalente à causalidade.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 840)",
+  "cls": "SEM ENCAIXE (definição do termo sincronicidade)",
+  "anc": "Onde não há causa e efeito, há coincidência no tempo: daí o nome sincronicidade, um princípio de explicação ao lado da causalidade.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:21",
+  "l": "oc83",
+  "n": 21,
+  "tit": "Tempo e espaço elásticos diante da psique",
+  "cit": "\"Nas experiências de Rhine o tempo e o espaço se comportam, por assim dizer, “elasticamente” em relação à psique, podendo ser reduzidos, aparentemente, à vontade. [...] Em si, o espaço e o tempo consistem em nada. São conceitos hipostasiados, nascidos da atividade discriminadora da consciência\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 840)",
+  "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+  "anc": "Diante da psique, tempo e espaço se esticam e se encolhem; em si mesmos, consistem em nada.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:22",
+  "l": "oc83",
+  "n": 22,
+  "tit": "Uma psique idêntica em todos: o psicóide",
+  "cit": "\"Aqui quero apenas lembrar que são os fatores decisivos da psique inconsciente, os arquétipos, os que constituem a estrutura do inconsciente coletivo. Este último, porém, representa uma “psique” idêntica em todos os indivíduos, e não pode ser percebida nem observada diretamente, ao contrário dos fenômenos psíquicos perceptíveis; por esta razão eu a chamei de psicóide (psychoid).\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 840)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Os arquétipos estruturam o inconsciente coletivo, uma psique comum a todos que não se observa diretamente: o psicóide.",
+  "uso": "base",
+  "emo": [
+   "Pertencimento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:23",
+  "l": "oc83",
+  "n": 23,
+  "tit": "Arquétipos: padrões de comportamento com carga numinosa",
+  "cit": "\"Os arquétipos são fatores formais responsáveis pela organização dos processos psíquicos inconscientes: são os patterns of behaviour [padrões de comportamento]. Ao mesmo tempo, os arquétipos têm uma “carga específica”: desenvolvem efeitos numinosos que se expressam como afetos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 841)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "O arquétipo organiza a psique inconsciente e carrega uma força numinosa que se manifesta como afeto.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:24",
+  "l": "oc83",
+  "n": 24,
+  "tit": "O afeto ilumina um conteúdo e escurece os outros",
+  "cit": "\"O afeto produz um abaissement de niveau mental [baixa de nível mental] parcial, porque, justamente na mesma medida em que eleva um determinado conteúdo a um grau supranormal de luminosidade, retira também tal quantidade de energia de outros conteúdos possíveis da consciência, a ponto que estes se tornam obscuros e inconscientes. [...] proporciona ao inconsciente uma oportunidade favorável de penetrar sutilmente no espaço que foi deixado vazio.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 841)",
+  "cls": "SEM ENCAIXE (afeto, estreitamento da consciência e irrupção do inconsciente)",
+  "anc": "Quando um afeto acende um conteúdo, os demais escurecem, e o inconsciente entra pelo espaço que ficou vazio.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:25",
+  "l": "oc83",
+  "n": 25,
+  "tit": "O verme-palolo e a Lua de outubro",
+  "cit": "\"Poderíamos citar aqui a misteriosa orientação do verme-palolo no tempo. Os segmentos da cauda deste verme sobem à superfície do mar, carregados de produtos sexuais, na véspera do segundo quarto da Lua de outubro-novembro.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 842)",
+  "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+  "anc": "O verme-palolo sobe à superfície do mar no ritmo exato da Lua: uma orientação misteriosa no tempo.",
+  "uso": "base",
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:26",
+  "l": "oc83",
+  "n": 26,
+  "tit": "O escaravelho de ouro bate na janela",
+  "cit": "\"No momento crítico do tratamento, uma jovem paciente minha teve um sonho no qual recebia um escaravelho de ouro de presente. Enquanto ela me contava o sonho, eu estava sentado de costas para a janela fechada. De repente escutei um ruído por trás de mim, como se alguma coisa batesse de leve na janela. Voltei-me e vi um inseto alado se debatendo do lado de fora contra a vidraça da janela. Abri a janela e apanhei o inseto em pleno vôo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 843)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "Enquanto o sonho do escaravelho de ouro é contado, um inseto alado bate na vidraça e é colhido em pleno voo: o caso exemplar da sincronicidade.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:27",
+  "l": "oc83",
+  "n": 27,
+  "tit": "O besouro-rosa que quis entrar na sala escura",
+  "cit": "\"Era a analogia mais próxima de um escaravelho de ouro que é impossível encontrar em nossas latitudes, um escarabeideo da espécie Cetonia aurata, o “besouro-rosa comum”. Contrariando seus próprios hábitos, ele se sentiu evidentemente compelido a entrar numa sala escura naquele dado momento. Devo dizer, desde logo, que nada de semelhante jamais me acontecera até então, nem me aconteceu depois\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 843)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "O besouro, contra os próprios hábitos, entra numa sala escura no momento exato: a analogia mais próxima do escaravelho de ouro.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:28",
+  "l": "oc83",
+  "n": 28,
+  "tit": "Pássaros diante da janela da câmara mortuária",
+  "cit": "\"por ocasião da morte de sua mãe e sua avó, um grande número de pássaros reuniu-se do lado de fora, defronte à janela da câmara mortuária [...] logo que seu marido saíra para ir ao médico, um grande bando de pássaros pousara no telhado da casa.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 844)",
+  "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+  "anc": "Nas mortes da família, um bando de pássaros se reúne diante da janela, e volta a pousar no telhado quando outra morte se aproxima.",
+  "uso": "legenda",
+  "emo": [
+   "Luto",
+   "Medo",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "oc83:29",
+  "l": "oc83",
+  "n": 29,
+  "tit": "A alma como pássaro: vestes de penas e o ba egípcio",
+  "cit": "\"Se considerarmos que no Hades babilônico as almas trajavam “vestes de penas” e que no antigo Egito o ba, isto é, a alma, era concebido como pássaro, não será forçado admitir que se trata aqui de um simbolismo arquetípico.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 845)",
+  "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+  "anc": "No Hades babilônico as almas vestem penas; no Egito o ba, a alma, é um pássaro: a morte e o bando de aves se ligam por um símbolo arquetípico.",
+  "uso": "legenda",
+  "emo": [
+   "Luto",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:30",
+  "l": "oc83",
+  "n": 30,
+  "tit": "O escaravelho rompe a couraça do animus",
+  "cit": "\"Para isto, evidentemente, seria necessário um acontecimento de natureza irracional, que eu, naturalmente, não teria condições de produzir. [...] Mas quando o escaravelho penetrou, voando, na realidade dos fatos, o ser natural dela pôde romper a couraça da possessão do animus, e o processo de transformação que acompanhava o tratamento tomou, pela primeira vez, um rumo certo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 845)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "Faltava um acontecimento irracional; quando o escaravelho entra voando na realidade, a couraça racional se rompe e a transformação começa.",
+  "uso": "legenda",
+  "emo": [
+   "Alívio",
+   "Surpresa",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "oc83:31",
+  "l": "oc83",
+  "n": 31,
+  "tit": "Kheperâ: o deus-sol morto renasce como escaravelho",
+  "cit": "\"Qualquer mudança essencial na atitude significa uma renovação psíquica que vem quase sempre acompanhada de símbolos de renascimento, nos sonhos e fantasias do paciente. O escaravelho é um símbolo clássico de renascimento. O livro Am-Tuat do antigo Egito descreve a maneira como o deus-sol morto se transforma no Kheperâ, o escaravelho, na décima estação, e, a seguir, na duodécima estação, sobe à barcaça que trará o deus-sol rejuvenescido de volta ao céu matinal do dia seguinte.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 845)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "Toda mudança essencial vem com símbolos de renascimento; no Egito, o sol morto se torna escaravelho e volta rejuvenescido ao céu da manhã.",
+  "uso": "legenda",
+  "emo": [
+   "Esperança",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:32",
+  "l": "oc83",
+  "n": 32,
+  "tit": "Coincidências significativas têm fundo arquetípico",
+  "cit": "\"Os casos de coincidências significativas, que devemos distinguir dos grupos casuais, parecem repousar sobre fundamentos arquetípicos. [...] Daí se conclui que o fator emocional desempenha um papel importante no experimento. A afetividade, porém, repousa grandemente nos instintos cujo aspecto formal é justamente o arquétipo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 846)",
+  "cls": "SEM ENCAIXE (base arquetípica e afetiva das coincidências significativas)",
+  "anc": "As coincidências que têm sentido repousam sobre arquétipos, e o afeto, ligado aos instintos, é a ponte.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:33",
+  "l": "oc83",
+  "n": 33,
+  "tit": "A situação impossível constela o arquétipo",
+  "cit": "\"Em tais situações, quando bastante sérias, costumam ocorrer sonhos arquetípicos que revelam alguma possibilidade de progresso no qual não se teria pensado. É esta espécie de situações que constela o arquétipo com grande regularidade. [...] Uma vez descoberto este problema, as camadas mais profundas do inconsciente, as imagens primordiais, são ativadas e o processo de transformação da personalidade entra em andamento.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 847)",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Quando não há saída racional, o inconsciente responde com sonhos arquetípicos, e as imagens primordiais põem em marcha a transformação.",
+  "uso": "legenda",
+  "emo": [
+   "Impotência",
+   "Esperança",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "oc83:34",
+  "l": "oc83",
+  "n": 34,
+  "tit": "O desejo universal de ver um milagre",
+  "cit": "\"esta colocação apela para a predisposição sempre inconsciente e universal das pessoas de querer ver um milagre, e para a esperança de que tal coisa seja ainda possível. A superstição primitiva está presente também justamente sob a superfície dos indivíduos até mesmo mais esclarecidos, e são precisamente estes, que mais combatem contra ela, os primeiros a sucumbirem a seu poder de sugestão.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 848)",
+  "cls": "SEM ENCAIXE (predisposição inconsciente ao milagre e à superstição)",
+  "anc": "Debaixo da superfície das pessoas mais esclarecidas vive a vontade de ver um milagre e a esperança de que ele ainda seja possível.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "oc83:35",
+  "l": "oc83",
+  "n": 35,
+  "tit": "Sincronicidade não é sincronismo",
+  "cit": "\"Escolhi este termo, porque a aparição simultânea de dois acontecimentos, ligados pela significação, mas sem ligação causal, me pareceu um critério decisivo. Emprego, pois, aqui, o conceito geral de sincronicidade, no sentido especial de coincidência, no tempo, de dois ou vários eventos, sem relação causal mas com o mesmo conteúdo significativo, em contraste com “sincronismo” cujo significado é apenas o de ocorrência simultânea de dois fenômenos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 849)",
+  "cls": "SEM ENCAIXE (definição de sincronicidade)",
+  "anc": "Sincronicidade é a coincidência no tempo de eventos sem relação causal, mas com o mesmo sentido; sincronismo é só simultaneidade.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:36",
+  "l": "oc83",
+  "n": 36,
+  "tit": "O inconsciente sabe mais: os pássaros como presságio",
+  "cit": "\"Mas o inconsciente muitas vezes sabe mais do que a consciência, e por isto me parece possível que o inconsciente da mulher já pressentia o perigo. [...] O bando de pássaros tem, em si, uma significação mântica. Esta significação aparece também na interpretação da mulher e, por isto, parece que os pássaros representavam uma premonição inconsciente da morte.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 850)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O inconsciente muitas vezes pressente antes da consciência; o bando de pássaros, com seu sentido de presságio, dá forma à premonição da morte.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "oc83:37",
+  "l": "oc83",
+  "n": 37,
+  "tit": "Sonho de um vulcão: quatro mil pessoas serão mortas",
+  "cit": "\"Parecia-lhe que estava numa montanha vulcânica. Era uma ilha com que ele sonhara antes e ele sabia estar ameaçada por uma erupção vulcânica catastrófica iminente (como a de Cracatoa!). Apavorado, ele queria salvar os quatro mil habitantes da ilha. [...] Aqui o sonho começa a desenvolver os motivos do pesadelo típico: a pressa, a caçada e o não conseguir alcançar o lugar desejado, ao mesmo tempo em que, na mente do sonhador, ecoam repetidamente as palavras: “Quatro mil pessoas serão mortas, se não...”\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 852)",
+  "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+  "anc": "Dunne sonha com a ilha prestes a explodir e com a corrida inútil para salvar seus habitantes, dias antes de ler a notícia da catástrofe da Martinica.",
+  "uso": "legenda",
+  "emo": [
+   "Pânico",
+   "Medo",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "oc83:38",
+  "l": "oc83",
+  "n": 38,
+  "tit": "O inconsciente repete o erro de leitura",
+  "cit": "\"O sonho não se deu no momento da verdadeira catástrofe, mas quando o jornal já vinha a caminho com a notícia. Ao ler, ele trocou erradamente o número 40.000 por 4.000. [...] Seu conhecimento inconsciente cometia, por assim dizer, o mesmo erro que ele cometera ao ler a notícia.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 853)",
+  "cls": "SEM ENCAIXE (paramnésia: o sonho antecipa até o erro de leitura)",
+  "anc": "Dunne leu 4.000 em vez de 40.000, e o sonho anterior já trazia o mesmo engano: o inconsciente erra junto com o sonhador.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:39",
+  "l": "oc83",
+  "n": 39,
+  "tit": "Um hino a Ericepaeus, a luz primordial órfica",
+  "cit": "\"Durante a semana de Natal de 1918 eu me ocupava no estudo do Orfismo e em particular com o fragmento órfico de Malalas, no qual a luz primordial é designada “trinitariamente” como Metis, Phanes e Ericepaeus. [...] uma de minhas pacientes, que eu não via desde há quatro semanas, e que não sabia de meus estudos, teve um sonho no qual um desconhecido lhe entregou uma folha de papel em que estava escrito um hino “latino” dirigido a um deus chamado Ericipaeus.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 854)",
+  "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
+  "anc": "Enquanto Jung estuda a luz primordial órfica, alguém que nada sabia disso sonha com um desconhecido que lhe entrega um hino a Ericepaeus.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ],
+  "obs": "grego omitido (as duas grafias gregas do nome, Hericapaios/Heriquepaios, ficaram no corte)."
+ },
+ {
+  "id": "oc83:40",
+  "l": "oc83",
+  "n": 40,
+  "tit": "Não síncronos, mas sincronísticos",
+  "cit": "\"pois estes, evidentemente, não são síncronos, mas sincronísticos, porque são experimentados como imagens psíquicas no presente, como se o acontecimento objetivo já existisse. Um conteúdo inesperado, que está ligado direta ou indiretamente a um acontecimento objetivo exterior, coincide com o estado psiquico ordinário: é isto o que chamo de sincronicidade\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 855)",
+  "cls": "SEM ENCAIXE (definição de sincronicidade aplicada a eventos distantes no espaço e no tempo)",
+  "anc": "Um conteúdo inesperado coincide com um fato exterior, perto ou longe no espaço e no tempo: isso é sincronicidade.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:41",
+  "l": "oc83",
+  "n": 41,
+  "tit": "O declive por onde o inconsciente flui",
+  "cit": "\"Todo estado emocional opera uma mudança na consciência, mudança que P. Janet chamou de abaissement du niveau mental [baixa do nivel mental], isto é, há um certo estreitamento da consciência, acompanhado de um fortalecimento simultâneo do inconsciente [...] O tônus do inconsciente como que se eleva, criando facilmente um declive em que o inconsciente pode fluir para a consciência.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 856)",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "A emoção estreita a consciência; o inconsciente se eleva e escorre para ela como água num declive.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:42",
+  "l": "oc83",
+  "n": 42,
+  "tit": "Um saber a priori no inconsciente",
+  "cit": "\"Por mais incompreensível que isto pareça, nós nos vemos, afinal, forçados a admitir que há, no inconsciente, uma espécie de conhecimento ou “presença” a priori de acontecimentos, sem qualquer base causal.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 856)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Imagens do inconsciente correspondem a fatos distantes sem nenhuma transmissão: há nele uma presença prévia dos acontecimentos.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:43",
+  "l": "oc83",
+  "n": 43,
+  "tit": "Os dois fatores da sincronicidade",
+  "cit": "\"O fenômeno de sincronicidade é constituído, portanto, de dois fatores 1) Uma imagem inconsciente alcança a consciência de maneira direta (literalmente) ou indireta (simbolizada ou sugerida) sob a forma de sonho, associação ou premonição 2) Uma situação objetiva coincide com este conteúdo. Tanto uma coisa como a outra podem, por assim dizer, causar admiração.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 858)",
+  "cls": "SEM ENCAIXE (estrutura do fenômeno sincronístico)",
+  "anc": "Sincronicidade: uma imagem do inconsciente chega à consciência, em sonho ou premonição, e uma situação objetiva coincide com ela.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:44",
+  "l": "oc83",
+  "n": 44,
+  "tit": "O excesso de amor ou de ódio muda a natureza das coisas",
+  "cit": "\"Descobri uma exposição muito instrutiva (sobre a magia) no livro sexto dos Naturalia de Avicena, exposição segundo a qual habita na alma humana um certo poder (virtus) capaz de mudar a natureza das coisas e de subordinar a ela outras coisas, particularmente quando ela se acha arrebatada num grande excesso de amor ou de ódio\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 859)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "Alberto Magno, lendo Avicena: a alma arrebatada por um grande amor ou ódio tem um poder que liga e altera as coisas.",
+  "uso": "legenda",
+  "emo": [
+   "Amor",
+   "Raiva",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:45",
+  "l": "oc83",
+  "n": 45,
+  "tit": "A alma escolhe a hora astrológica",
+  "cit": "\"A alma se acha, com efeito, tão desejosa daquela coisa que ela gostaria de realizar, que escolhe espontaneamente a hora astrológica melhor e mais significativa que rege também as coisas que concordam melhor com o objeto de que se ocupa. Assim é a alma que deseja uma coisa mais intensamente, que torna as coisas mais eficientes e mais semelhantes àquilo que surge...\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 859)",
+  "cls": "SEM ENCAIXE (magia, desejo intenso e hora astrológica em Alberto Magno)",
+  "anc": "A alma que deseja intensamente escolhe por si a hora mais significativa e torna as coisas semelhantes ao seu desejo.",
+  "uso": "base",
+  "emo": [
+   "Desejo",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:46",
+  "l": "oc83",
+  "n": 46,
+  "tit": "Goethe: forças de atração e repulsão dentro de nós",
+  "cit": "\"“Todos nós temos certas forças elétricas e magnéticas dentro de nós e exercemos um poder de atração e repulsão, dependendo do contacto que tivermos com algo afim ou dessemelhante”\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 860)",
+  "cls": "SEM ENCAIXE (concepção mágica de Goethe sobre afinidades)",
+  "anc": "Goethe dizia que trazemos forças elétricas e magnéticas e atraímos ou repelimos conforme o que é afim ou dessemelhante.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:47",
+  "l": "oc83",
+  "n": 47,
+  "tit": "Galileu e as luas de Júpiter",
+  "cit": "\"Por isto, é preciso aventurarmo-nos nos ângulos mais recônditos e termos a coragem de sacudir os preconceitos de nossa época, se queremos ampliar as bases do conhecimento da natureza. Quando Galileu descobriu as luas de Júpiter, com a ajuda de seu telescópio, entrou imediatamente em choque também com os preconceitos de seus contemporâneos eruditos. Ninguém sabia o que era um telescópio nem o que ele poderia fazer. Ninguém jamais ouvira falar em luas de Júpiter.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 861)",
+  "cls": "SEM ENCAIXE (coragem de sacudir os preconceitos da época)",
+  "anc": "Ninguém sabia o que era um telescópio nem ouvira falar das luas de Júpiter: ampliar o conhecimento exige coragem contra os preconceitos.",
+  "uso": "legenda",
+  "emo": [
+   "Coragem",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:48",
+  "l": "oc83",
+  "n": 48,
+  "tit": "O detalhe visto como parte do todo: o I Ching",
+  "cit": "\"Ao inverso do espírito ocidental imbuído de Filosofia grega, o espírito chinês não procura apreender os detalhes, mas uma percepção em que o detalhe seja visto como parte do todo. [...] O I Ging, este fundamento — poderíamos dizer experimental — da Filosofia chinesa clássica, é um método usado desde tempos imemoriais para apreender uma situação de globalidade e assim colocar o problema dos detalhes no grande quadro das inter-relações do Yang e do Yin.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 863)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O espírito chinês não isola o detalhe: o I Ching põe cada parte no grande quadro das relações entre Yang e Yin.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Plenitude"
+  ]
+ },
+ {
+  "id": "oc83:49",
+  "l": "oc83",
+  "n": 49,
+  "tit": "Deixar a natureza responder com sua plenitude",
+  "cit": "\"Mas se queremos conhecer em que consiste esta ação, precisamos de um método de investigação que imponha o mínimo de condições possíveis, ou, se possível, nenhuma condição, e assim deixe a natureza responder com sua plenitude.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 864)",
+  "cls": "SEM ENCAIXE (método sem condições para captar a totalidade)",
+  "anc": "Para conhecer a natureza inteira é preciso perguntar com o mínimo de condições e deixá-la responder com sua plenitude.",
+  "uso": "legenda",
+  "emo": [
+   "Plenitude",
+   "Aceitação"
+  ]
+ },
+ {
+  "id": "oc83:50",
+  "l": "oc83",
+  "n": 50,
+  "tit": "As moedas caem e rolam como lhes apraz",
+  "cit": "\"No I Ging as moedas caem e rolam como lhes apraz. Uma questão desconhecida do ponto de vista do observador é seguida de uma resposta incompreensível. [...] procuraram explicar a simultaneidade de um estado psíquico com um processo físico como uma equivalência de sentido. Em outras palavras: eles supõem que o mesmo ser se exprime tanto no estado psíquico como no estado físico.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 865)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "No I Ching o acaso das moedas responde a uma pergunta oculta; o mesmo ser se exprime no estado psíquico e no fato físico.",
+  "uso": "legenda",
+  "emo": [
+   "Confusão",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:51",
+  "l": "oc83",
+  "n": 51,
+  "tit": "Yang e Yin, mãe e pai de todo acontecimento",
+  "cit": "\"Estes números, como representantes do Yang e do Yin, estão presentes tanto no inconsciente como natureza sob a forma de opostos, como mãe e pai de qualquer acontecimento, e, por isto, se tornam o tertium comparationis (o terceiro termo de comparação) entre o mundo interior psíquico e o mundo exterior físico.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 865)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Pares e ímpares, Yang e Yin, são os opostos que geram todo acontecimento e ligam o mundo interior ao exterior.",
+  "uso": "legenda",
+  "emo": [
+   "Plenitude",
+   "Paz"
+  ]
+ },
+ {
+  "id": "oc83:52",
+  "l": "oc83",
+  "n": 52,
+  "tit": "Quarenta e nove varinhas de milefólio",
+  "cit": "\"O método consiste em dividir aleatoriamente um molho de quarenta e nove varinhas de milefólio em duas pilhas, das quais se retiram quatro ou cinco varinhas, seis vezes seguidas, ou em lançar, também seis vezes seguidas, três moedas de cuja disposição resultará a forma do hexagrama\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 866)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O oráculo chinês se consulta dividindo ao acaso as varinhas de milefólio ou lançando três moedas seis vezes, até formar o hexagrama.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:53",
+  "l": "oc83",
+  "n": 53,
+  "tit": "Pontos marcados na areia: a geomancia",
+  "cit": "\"A única diferença é que, no Ocidente, este princípio não é triádico, mas significativamente tetrádico, e o resultado não é um hexagrama constituído de linhas representativas do Yang e do Yin, mas dezesseis quatérnios compostos de números pares e ímpares. [...] O experimento se baseia em 4x4 linhas constituídas de um número casual de pontos, que o interrogador marca na areia ou num papel, da direita para a esquerda.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 866)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "A geomancia ocidental é tetrádica: o consulente marca ao acaso pontos na areia, em quatro linhas de quatro, da direita para a esquerda.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:54",
+  "l": "oc83",
+  "n": 54,
+  "tit": "Coniunctio Solis et Lunae: as núpcias do Sol e da Lua",
+  "cit": "\"Desde a antiguidade, a correspondência mitológica, astrológica e alquímica tradicional neste sentido é a coniunctio Solis (☉) et Lunae [...] a relação amorosa entre Marte [...] e Vênus [...], assim como as relações destes astros com o ascendente e o descendente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 869)",
+  "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+  "anc": "Desde a antiguidade, o casamento tem no céu suas imagens: a união do Sol com a Lua e o amor de Marte e Vênus.",
+  "uso": "legenda",
+  "emo": [
+   "Amor",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:55",
+  "l": "oc83",
+  "n": 55,
+  "tit": "A aura numinosa do número",
+  "cit": "\"O número é algo de especial — poderiamos mesmo dizer misterioso. Ele nunca foi inteiramente despojado de sua aura numinosa. [...] O número sempre foi usado para caracterizar qualquer objeto numinoso, e todos os números de um até nove são “sagrados”\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 870)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O número nunca perdeu sua aura numinosa: os números de um a nove são sagrados.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:56",
+  "l": "oc83",
+  "n": 56,
+  "tit": "O número, arquétipo da ordem que se tornou consciente",
+  "cit": "\"O número nos ajuda, antes e acima de tudo, a pôr ordem no caos das aparências. É o instrumento indicado para criar a ordem ou para apreender uma certa regularidade já presente, mas ainda desconhecida [...] Por isto não é absolutamente uma conclusão tão ousada definirmos o número como um arquétipo da ordem que se tornou consciente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 870)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O número põe ordem no caos das aparências; é o arquétipo da ordem que chegou à consciência.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Confiança"
+  ]
+ },
+ {
+  "id": "oc83:57",
+  "l": "oc83",
+  "n": 57,
+  "tit": "A mandala aparece na desorientação para criar ordem",
+  "cit": "\"Fato notável é que as imagens psiquicas da totalidade, produzidas espontaneamente pelo inconsciente ou os símbolos do Si-mesmo expressos em forma mandálica, possuem estrutura matemática. Geralmente trata-se de quaternidades (ou seus múltiplos). Essas estruturas não exprimem somente a ordem, como a criam também. É por isto que elas geralmente aparecem em épocas de desorientação psíquica, para compensar um estado caótico ou para formular experiências numinosas.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — A. Exposição (§ 870)",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "As imagens de totalidade e as mandalas do Si-mesmo têm estrutura de quaternidade e surgem nas épocas de caos para criar ordem.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Alívio",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "oc83:58",
+  "l": "oc83",
+  "n": 58,
+  "tit": "Onde se imagina uma causa, a sincronicidade vacila",
+  "cit": "\"sempre que se possa imaginar uma causa por mais remota que seja, a sincronicidade se torna uma questão extremamente duvidosa.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 872)",
+  "cls": "SEM ENCAIXE (critério para distinguir efeito causal de sincronicidade)",
+  "anc": "Se houver uma causa possível, mesmo remota, o fato deixa de ser sincronicidade segura.",
+  "uso": "base",
+  "emo": [
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "oc83:59",
+  "l": "oc83",
+  "n": 59,
+  "tit": "Um terreno desconhecido pede prudência",
+  "cit": "\"Mas se o leitor se der conta de que aqui avançamos pela primeira vez em um terreno desconhecido, facilmente compreenderá que uma empresa tão arriscada como esta exige prudência e cuidado.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 875)",
+  "cls": "SEM ENCAIXE (cautela no primeiro estudo estatístico de horóscopos)",
+  "anc": "Avançar pela primeira vez num terreno desconhecido é empresa arriscada e exige prudência.",
+  "uso": "base",
+  "emo": [
+   "Insegurança",
+   "Coragem"
+  ]
+ },
+ {
+  "id": "oc83:60",
+  "l": "oc83",
+  "n": 60,
+  "tit": "Não rejeitar o que é tão antigo quanto a civilização",
+  "cit": "\"Não tem sentido rejeitar uma doutrina quase tão antiga quanto a civilização humana, por mero preconceito e sem um exame acurado, mas sobretudo porque não se é capaz de ver aí uma conexão causal ou conforme a determinadas leis.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 888)",
+  "cls": "SEM ENCAIXE (respeito à tradição astrológica antes de examiná-la)",
+  "anc": "Uma doutrina quase tão antiga quanto a civilização não se rejeita por preconceito nem por falta de uma causa visível.",
+  "uso": "legenda",
+  "emo": [
+   "Indignação",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:61",
+  "l": "oc83",
+  "n": 61,
+  "tit": "Lusus naturae: o Sol, a Lua e o ascendente",
+  "cit": "\"um lusus naturae (brincadeira da natureza), sem dúvida, mas incompreensível, no qual, de acordo com a antiga tradição, o ascendente ou horóscopo forma juntamente como o Sol e a Lua uma tríade que determina o destino ou o caráter dos indivíduos. Se alguém quisesse falsificar estas conclusões estatísticas, para harmonizá-las com a tradição, não teria encontrado maneira melhor de proceder.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 890)",
+  "cls": "SEM ENCAIXE (brincadeira da natureza que confirma a tríade astrológica tradicional)",
+  "anc": "Uma brincadeira da natureza: o acaso volta a cair justamente no aspecto lunar que a tradição liga ao casamento.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:62",
+  "l": "oc83",
+  "n": 62,
+  "tit": "Fichas misturadas num jarro de barro",
+  "cit": "\"numeraram-se 325 horóscopos masculinos; os números, porém, por sua vez foram copiados individualmente em fichas especiais, que depois eram lançadas misturadas aleatoriamente num jarro de barro. A seguir, convidava-se uma pessoa que não sabia nada a respeito de Astrologia e Psicologia, e muito menos ainda a respeito desta investigação, para retirar do jarro uma ficha em seguida à outra, sem olhar para elas.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 891)",
+  "cls": "SEM ENCAIXE (sorteio às cegas dos horóscopos)",
+  "anc": "Para afastar a suspeita, os números dos horóscopos foram misturados num jarro de barro e tirados às cegas por quem nada sabia da pesquisa.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:63",
+  "l": "oc83",
+  "n": 63,
+  "tit": "Marte, o emocional",
+  "cit": "\"A significação clássica de Marte consiste em sua emocionalidade, no caso presente sustentada pelo Sol masculino. Comparativamente com nossos resultados gerais, observa-se aqui uma predominância dos aspectos de Marte, o que concorda com o estado psíquico do sujeito da experimentação.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 892)",
+  "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
+  "anc": "No sorteio feito em estado de forte emoção, sobressaem os aspectos de Marte, cujo sentido clássico é a emocionalidade.",
+  "uso": "base",
+  "emo": [
+   "Raiva"
+  ]
+ },
+ {
+  "id": "oc83:64",
+  "l": "oc83",
+  "n": 64,
+  "tit": "Sol e Lua, símbolo da união dos opostos",
+  "cit": "\"A clássica coniunctio Solis et Lunae como símbolo da união dos opostos é fortemente enfatizada.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 894)",
+  "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+  "anc": "Quem buscava reconciliar opostos interiores sorteou horóscopos em que se destaca a união do Sol e da Lua.",
+  "uso": "legenda",
+  "emo": [
+   "Plenitude",
+   "Amor"
+  ]
+ },
+ {
+  "id": "oc83:65",
+  "l": "oc83",
+  "n": 65,
+  "tit": "Marte, o eixo e o casamento sagrado",
+  "cit": "\"O estado psíquico em questão foi caracterizado como uma situação em que a compreensão e a decisão se chocavam contra as barreiras intransponíveis de um inconsciente contrário e resistente. Esta relativa derrota das forças da consciência geralmente constela o arquétipo moderador que aparece no primeiro caso como Marte, o Maleficus emocional, no segundo como o sistema axial equilibrador que fortalece a personalidade, e no terceiro, como o hierogamos [casamento sagrado] dos opostos supremos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 895)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "Quando a consciência esbarra num inconsciente resistente, surge o arquétipo moderador: Marte, o eixo que equilibra, ou o casamento sagrado dos opostos.",
+  "uso": "legenda",
+  "emo": [
+   "Frustração",
+   "Impotência"
+  ]
+ },
+ {
+  "id": "oc83:66",
+  "l": "oc83",
+  "n": 66,
+  "tit": "Pouca esperança de provar a astrologia",
+  "cit": "\"Assim sendo, do ponto de vista científico há pouca esperança de provar que a correspondência astrológica é algo que corresponde a determinadas leis.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 896)",
+  "cls": "SEM ENCAIXE (resultado científico pouco animador para a astrologia)",
+  "anc": "Com números grandes, as diferenças desaparecem; cientificamente, há pouca esperança de provar a correspondência astrológica como lei.",
+  "uso": "base",
+  "emo": [
+   "Frustração"
+  ]
+ },
+ {
+  "id": "oc83:67",
+  "l": "oc83",
+  "n": 67,
+  "tit": "A formiga branca sai primeiro das três caixas",
+  "cit": "\"Tomemos, por exemplo, três caixas de fósforos e coloquemos 10.000 formigas pretas na primeira, 10.000 na segunda e 3.000 na terceira, juntamente com uma formiga branca em cada uma das caixas. Fechemos as caixas e abramos um furo pequeno com diâmetro suficiente apenas para permitir a passagem de uma formiga de cada vez. A primeira formiga a sair de cada uma das três caixas é sempre a branca. Este fato casual é extremamente improvável.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 897)",
+  "cls": "SEM ENCAIXE (imagem da improbabilidade do resultado astrológico)",
+  "anc": "Entre milhares de formigas pretas, a primeira a sair de cada caixa é sempre a branca: assim é improvável o que aconteceu.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:68",
+  "l": "oc83",
+  "n": 68,
+  "tit": "Como se o material tivesse sido arranjado",
+  "cit": "\"Na realidade, tem-se a impressão de que o material estatístico foi manipulado e arranjado de tal maneira, que nos dá a aparência de um resultado positivo. Não faltavam as condições emocionais (ou arquetípicas) para um fenômeno sincronístico, porque é de todo evidente que tanto minha colaboradora quanto eu estávamos vivamente interessados no resultado desta pesquisa\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 898)",
+  "cls": "SEM ENCAIXE (interesse vivo como condição arquetípica da sincronicidade)",
+  "anc": "O resultado parece manipulado a favor da tradição; e não faltava o interesse apaixonado que favorece a sincronicidade.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "oc83:69",
+  "l": "oc83",
+  "n": 69,
+  "tit": "Uma conivência secreta entre o material e o astrólogo",
+  "cit": "\"Todavia, acredito que, tanto no seu caso como no meu, houve uma conivência (conniventia) secreta e recíproca entre o material e o estado psíquico do astrólogo. [...] mas é preciso ter a pele grossa para não ficar impressionado com o fato de que, dentre cinqüenta probabilidades, aconteceu por duas ou três vezes justamente aquela que a tradição considera como característica.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 898)",
+  "cls": "SEM ENCAIXE (cumplicidade entre o material e o estado psíquico de quem o examina)",
+  "anc": "Entre o material e quem o examina parece haver uma cumplicidade secreta; é preciso ter a pele grossa para não se impressionar.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "oc83:70",
+  "l": "oc83",
+  "n": 70,
+  "tit": "Os arquétipos, potências numinosas do inconsciente",
+  "cit": "\"As potências ativas (numinosas) do inconsciente são os arquétipos. Na grande maioria dos fenômenos espontâneos de sincronicidade que eu tive ocasião de observar e analisar percebia-se facilmente que havia uma ligação direta com um arquétipo. Este, em si, é um fator psicóide irrepresentável do inconsciente coletivo. Este último não pode ser localizado, porque, em princípio, ou se acha todo inteiro em cada indivíduo ou é o mesmo em toda parte.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 902)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "Por trás de cada coincidência significativa há um arquétipo: uma força numinosa que não está presa a ninguém, porque está inteira em cada um.",
+  "uso": "base",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:71",
+  "l": "oc83",
+  "n": 71,
+  "tit": "A emoção que abre a porta: creatio ex nihilo",
+  "cit": "\"Ele precisou sempre de renovado interesse, isto é, precisou de uma emoção com seu característico abaissement mental, que confere uma certa predominância ao inconsciente. Somente deste modo o espaço e o tempo podem ser relativizados até certo ponto, reduzindo-se, assim, ao mesmo tempo, também a possibilidade de um processo causal. O resultado é, então, uma espécie de creatio ex nihilo [criação a partir do nada], um ato de criação que não pode ser explicado causalmente. Os procedimentos mânticos devem essencialmente sua eficácia à mesma conexão com a emocionalidade: tocando em uma predisposição inconsciente do sujeito, eles estimulam o seu interesse, sua curiosidade, sua expectativa e seus temores e, conseqüentemente, suscitam uma predominância correspondente do inconsciente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 902)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "A emoção rebaixa o limiar da consciência e deixa o inconsciente agir: daí nasce algo que nenhuma causa explica, um pequeno ato de criação.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:72",
+  "l": "oc83",
+  "n": 72,
+  "tit": "O incêndio de Estocolmo ardia dentro de Swedenborg",
+  "cit": "\"Na mesma hora, por exemplo, em que a visão de um incêndio em Estocolmo surgiu na consciência de Swedenborg, um fogo verdadeiro irrompia furiosamente naquela cidade, sem que houvesse qualquer conexão demonstrável ou imaginável entre os dois. [...] Devemos admitir que havia uma baixa do limiar de sua consciência que lhe dava acesso ao “conhecimento absoluto”. O incêndio de Estocolmo ardia, em certo sentido, também dentro dele.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 902)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O visionário vê o fogo a centenas de quilômetros, na mesma hora em que ele irrompe: o incêndio da cidade arde também dentro dele.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Medo"
+  ]
+ },
+ {
+  "id": "oc83:73",
+  "l": "oc83",
+  "n": 73,
+  "tit": "Onde o espaço já não é espaço e o tempo já não é tempo",
+  "cit": "\"Para a psique inconsciente, o espaço e o tempo parecem relativos, isto é, o conhecimento se acha em uma espécie de contínuo espaço-tempo no qual o espaço já não é mais espaço e o tempo já não é mais tempo. Se, portanto, o inconsciente desenvolve e mantém um certo potencial em direção à consciência, há a possibilidade de se perceber e “conhecer” acontecimentos paralelos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 902)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Para a psique inconsciente, distância e hora perdem a medida: tudo cabe num só contínuo, e o que acontece longe pode ser conhecido aqui.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:74",
+  "l": "oc83",
+  "n": 74,
+  "tit": "O sentido como elo entre a psique e o mundo",
+  "cit": "\"Se — como tudo parece indicar — não se pode explicar causalmente a coincidência ou “conexão cruzada” significativa de certos acontecimentos, então o princípio de ligação consiste na equivalência de sentidos dos acontecimentos paralelos; em outras palavras: o seu tertium comparationis é o sentido. Estamos tão acostumados a considerar o “sentido” como um processo ou um conteúdo psíquico, que relutamos em admitir que ele possa existir também fora de nossa psique. [...] Se, portanto, sustentamos a hipótese de que um só e mesmo significado (transcendental) pode manifestar-se simultaneamente na psique humana e na ordem de um acontecimento externo e independente, entramos em conflito com os pontos de vista científicos e epistemológicos habituais.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — B. Um experimento astrológico (§ 905)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O que liga o sonho ao fato não é uma causa, é o sentido comum: um mesmo significado que aparece dentro da psique e fora dela.",
+  "uso": "base",
+  "emo": [
+   "Pertencimento",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:75",
+  "l": "oc83",
+  "n": 75,
+  "tit": "Causalidade e sincronicidade: duas formas de ligar os fatos",
+  "cit": "\"O princípio da causalidade nos afirma que a conexão entre a causa e o efeito é uma conexão necessária. O princípio da sincronicidade nos afirma que os termos de uma coincidência significativa são ligados pela simultaneidade e pelo significado. Se admitirmos, portanto, que tanto os experimentos com a ESP, como as inúmeras outras observações individuais comprovam a existência de fatos reais, forçoso nos é concluir que, ao lado da conexão entre causa e efeito, existe em a natureza também um outro fator que se expressa na sucessão dos acontecimentos e parece ter significado.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 906)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Ao lado da cadeia de causa e efeito, a natureza conhece outra ligação: a dos acontecimentos que se unem pelo tempo e pelo significado.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:76",
+  "l": "oc83",
+  "n": 76,
+  "tit": "A visão unilateral do Ocidente",
+  "cit": "\"Com efeito, devemos lembrar que a atitude racionalista do homem ocidental não é a única possível nem a que tudo abrange; é, sob certos aspectos, um preconceito e uma visão unilateral que talvez seja preciso corrigir. A civilização, muito mais antiga, dos chineses sempre pensou de modo diferente da nossa sob certos aspectos, e temos de recuar até Heráclito, se queremos encontrar algo de parecido em nossa civilização, pelo menos no que diz respeito à Filosofia.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 906)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O racionalismo ocidental é só uma das maneiras de ver o mundo; para achar outra, é preciso ir à China ou voltar até Heráclito.",
+  "uso": "base",
+  "emo": [
+   "Indignação",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:77",
+  "l": "oc83",
+  "n": 77,
+  "tit": "O Tao traduzido como sentido",
+  "cit": "\"Um dos conceitos mais antigos e mais centrais da Filosofia chinesa é o do Tao, que os jesuítas traduziram por “Deus”. Mas isto só é correto na maneira de pensar ocidental. Outras traduções, como “Providência” e outras semelhantes, são meros expedientes. R. Wilhelm interpreta brilhantemente o Tao como sentido. O conceito de Tao impregna todo o pensamento filosófico da China. A causalidade desempenha este mesmo papel entre nós\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 907)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O Tao, que os jesuítas chamaram de Deus, Wilhelm traduziu por sentido: é ele que ocupa no pensamento chinês o lugar que a causalidade ocupa no nosso.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:78",
+  "l": "oc83",
+  "n": 78,
+  "tit": "O Tao, mãe do mundo, que gira em círculos",
+  "cit": "\"Existe algo de indistintamente completo, Anterior à origem do céu e da terra. Quão silencioso! Quão vazio! Independente e imutável, Gira em círculos, desimpedido. Podemos considerá-lo a mãe do mundo. Não conheço o seu nome. Eu o chamo de Tao [Wilhelm: “sentido”].\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 908)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Antes do céu e da terra, algo silencioso e vazio gira em círculos sem obstáculo: Lao-Tse não sabe seu nome e o chama de Tao, a mãe do mundo.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:79",
+  "l": "oc83",
+  "n": 79,
+  "tit": "É do nada que decorre o efeito",
+  "cit": "\"O Tao “veste e alimenta todas as coisas mas não impera sobre elas”. [...] Trinta raios envolvem um meão: Mas é do nada que decorre o efeito do carro [literalmente: utilidade]. Transformamos pratos e panelas em vasilhas: Mas é do nada que decorre o efeito da vasilha. Lavramos portas e janelas para uma sala, Mas é do nada que decorre o efeito da sala. Por isto: se alguma coisa produz a realidade, É o nada que produz o efeito\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 909)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O vazio do cubo da roda, o oco da vasilha, a abertura da porta: é o nada que faz as coisas servirem.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:80",
+  "l": "oc83",
+  "n": 80,
+  "tit": "A forma sem forma, a imagem sem conteúdo",
+  "cit": "\"O “nada” é, evidentemente, o “sentido” ou a “finalidade”, e chama-se nada justamente porque em si ele não aparece no mundo dos sentidos, mas é apenas o seu organizador. Assim diz Lao-Tse: Olhamos para ele e não o vemos, seu nome é: o Aéreo. O ouvido procura escutá-lo mas não consegue ouvi-lo, seu nome é: o Rarefeito. [...] É chamado a forma sem forma, A imagem sem conteúdo, É chamado o Nebuloso-indefinido. Se vamos ao seu encontro, não vemos o seu rosto, Se vamos atrás dele, não vemos as suas costas\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 910)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "O sentido não aparece aos olhos nem às mãos: é a forma sem forma, a imagem sem conteúdo, de quem não se vê o rosto nem as costas.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:81",
+  "l": "oc83",
+  "n": 81,
+  "tit": "Sem em cima nem embaixo, sem antes nem depois",
+  "cit": "\"“Trata-se, portanto — escreve Wilhelm —, de uma concepção que se situa na fronteira do mundo das aparências”. Nele, os opostos “se dissolvem na indeterminação”, embora ainda existam potencialmente. [...] Mas estas três coisas não são claramente distintas nem objetivas; constituem uma unidade não-espacial (sem um “em cima” e um “embaixo”) e atemporal (sem um “antes” e um “depois”). Assim diz o Tao Te King: O Tao [sentido] faz as coisas Totalmente nebulosas, totalmente indistintas, Tão indistintas, tão nebulosas São as imagens nele\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 911)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Na fronteira do mundo das aparências, os opostos se dissolvem: imagem, palavra e forma ainda são uma só coisa, fora do espaço e do tempo.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Plenitude"
+  ]
+ },
+ {
+  "id": "oc83:82",
+  "l": "oc83",
+  "n": 82,
+  "tit": "A rede do céu não deixa escapar nada",
+  "cit": "\"Esta é a idéia fundamental que se acha na base da coincidência significativa: esta é possível, porque os dois lados possuem o mesmo sentido. Onde o sentido prevalece, aí resulta a ordem: [...] O Tao não opera, E, no entanto, todas as coisas são feitas por ele. Ele é impassível, E, no entanto, sabe planejar. A rede do céu é tão grande, tão grande, De grandes malhas, mas não deixa escapar nada\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 912)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Onde o sentido prevalece, nasce a ordem: o Tao não age e tudo se faz por ele; sua rede tem malhas largas, mas nada escapa.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Confiança",
+   "Plenitude"
+  ]
+ },
+ {
+  "id": "oc83:83",
+  "l": "oc83",
+  "n": 83,
+  "tit": "O eixo do Tao, onde o eu e o não-eu não se opõem",
+  "cit": "\"“O estado no qual o eu e o não-eu já não se opõem é chamado o eixo do Tao [Sentido]”. Soa como uma crítica contra nossa visão científica do mundo, quando ele afirma que “O Sentido [Tao] se obscurece, quando fixamos o olhar apenas em pequenos segmentos da existência”\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 913)",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "No centro da roda, o eu e o não-eu deixam de se opor: é o eixo do Tao, que se apaga quando olhamos só os pedaços.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Plenitude"
+  ]
+ },
+ {
+  "id": "oc83:84",
+  "l": "oc83",
+  "n": 84,
+  "tit": "Quando surgiu a afirmação e a negação, o Tao desapareceu",
+  "cit": "\"Os sábios da antiguidade, diz Ch'uang-Tse em outra passagem, tomam como ponto de partida “um estado em que a existência das coisas ainda não havia começado. Este era o limite extremo além do qual não era mais possível avançar. A suposição imediata era a de que, embora existissem as coisas, contudo, elas ainda não tinham começado a ser separadas. A suposição seguinte era a de que, embora tivessem sido separadas em certo sentido, contudo, a afirmação e a negação ainda não haviam começado. Quando surgiu a afirmação e a negação, o Sentido [Tao] desapareceu.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 913)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Os sábios antigos partiam de antes da separação das coisas: quando nasceram o sim e o não, o sentido se perdeu.",
+  "uso": "base",
+  "emo": [
+   "Paz",
+   "Nostalgia"
+  ]
+ },
+ {
+  "id": "oc83:85",
+  "l": "oc83",
+  "n": 85,
+  "tit": "A alma vazia que absorve o mundo inteiro",
+  "cit": "\"“A audição exterior não deve penetrar além do ouvido; o intelecto não deve procurar levar uma existência separada; assim a alma pode tornar-se vazia e absorver o mundo inteiro. E o Sentido [Tao] é que enche este vazio. Quem não tem entendimento, diz Ch'uang-Tse, use de sua visão interior, de seu ouvido interior para penetrar no coração das coisas, e não precisará de conhecimento intelectual”. Isto é, evidentemente, uma alusão ao conhecimento absoluto do inconsciente, e à presença no microcosmos de acontecimentos macrocósmicos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 913)",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Quando o ouvido se cala e o intelecto deixa de viver à parte, a alma se esvazia e o mundo inteiro cabe nela; o Tao enche esse vazio.",
+  "uso": "legenda",
+  "emo": [
+   "Vazio",
+   "Paz",
+   "Plenitude"
+  ]
+ },
+ {
+  "id": "oc83:86",
+  "l": "oc83",
+  "n": 86,
+  "tit": "Um pé de grama, um prado inteiro",
+  "cit": "\"Podemos observar esta peculiaridade numa conversa ordinária com um chinês: o que nos parece uma questão precisa e direta a respeito de algum detalhe, leva o pensador chinês a uma resposta inesperadamente elaborada, como se lhe tivéssemos pedido um pé de grama e ele nos trouxesse um prado inteiro. Para nós, os detalhes são importantes em si mesmos; para a mente oriental, os detalhes juntos é que formam sempre o quadro global.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 914)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Pede-se ao sábio chinês um pé de grama e ele traz o prado inteiro: para a mente oriental, o detalhe só tem sentido no quadro do todo.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:87",
+  "l": "oc83",
+  "n": 87,
+  "tit": "O princípio universal na menor partícula",
+  "cit": "\"É aqui que se situa a teoria da correspondentia, defendida pela Filosofia natural da Idade Média, e particularmente a noção clássica de simpatia de todas as coisas [...] O princípio universal se encontra até na partícula menor e, por conseguinte, corresponde ao todo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 914)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "A velha doutrina da correspondência: tudo simpatiza com tudo, e o todo está presente até no menor fragmento.",
+  "uso": "legenda",
+  "emo": [
+   "Pertencimento",
+   "Encantamento"
+  ],
+  "obs": "grego omitido (termo ou citação em grego no original, ilegível na fonte digitalizada); o corte está marcado com [...]."
+ },
+ {
+  "id": "oc83:88",
+  "l": "oc83",
+  "n": 88,
+  "tit": "O homem, um pequeno céu que traz as estrelas",
+  "cit": "\"“Querendo Deus harmonizar o começo e o fim das coisas criadas, de modo que as coisas ficassem unidas pela necessidade e pela amizade, estabeleceu o céu como começo e o homem como término da criação, criou o primeiro como a mais perfeita de todas as coisas perceptíveis não transitórias, e o segundo como o melhor dos seres passageiros nascidos na terra, como um pequeno céu — para dizermos a verdade — que traz as imagens de diversas naturezas das estrelas... [...] ao começo ele conferiu — como dissemos — a forma do céu, e ao fim a forma do homem”. Aqui se confere ao homem a condição de grande princípio [...] ou de começo dos céus, a saber, o firmamento, porque, como microcosmo e termo da criação, ele encerra as imagens das naturezas estelares, o todo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 915)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência (Gênesis)",
+  "anc": "No começo da criação, o céu; no fim, o homem: um pequeno céu que carrega dentro de si as imagens das estrelas.",
+  "uso": "legenda",
+  "emo": [
+   "Amor",
+   "Pertencimento",
+   "Encantamento"
+  ],
+  "obs": "grego omitido (termo ou citação em grego no original, ilegível na fonte digitalizada); o corte está marcado com [...]."
+ },
+ {
+  "id": "oc83:89",
+  "l": "oc83",
+  "n": 89,
+  "tit": "Almas ligadas por simpatia, sem distância",
+  "cit": "\"o supra-sensível e o sensível estão unidos por um vínculo de comunhão. Este vínculo não pode ser a Matemática, mas, como se presume, somente a divindade. Também, segundo Plotino, as almas individuais originadas da alma universal do mundo se acham ligadas por uma relação mútua de simpatia ou antipatia, na qual a distância não exerce nenhuma influência.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 917)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Para Plotino, as almas nascidas da alma do mundo continuam ligadas entre si; para essa ligação, a distância não conta.",
+  "uso": "base",
+  "emo": [
+   "Amor",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "oc83:90",
+  "l": "oc83",
+  "n": 90,
+  "tit": "Pico della Mirandola: o mundo, um Deus visível",
+  "cit": "\"Para ele, o mundo é um único ser, um Deus visível, no qual todas as coisas se acham naturalmente coordenadas desde o princípio, como convém às partes de um organismo vivo. O mundo é o corpus mysticum de Deus, como a Igreja é o de Cristo, ou pode ser chamado de espada, como um exército bem adestrado na mão de seu comandante. [...] Da mesma forma que as diversas partes de um organismo vivo atuam simultaneamente, numa harmonia recíproca e significativa, assim também os acontecimentos do mundo se acham mutuamente numa relação significativa, que não pode ser deduzida da causalidade imanente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 917)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Para Pico, o mundo é um único ser vivo, corpo místico de Deus: suas partes agem juntas como os membros de um organismo, ou como um exército na mão do comandante.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Pertencimento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:91",
+  "l": "oc83",
+  "n": 91,
+  "tit": "O homem, pequeno Deus do mundo",
+  "cit": "\"Assim como Deus representa como que a copula do mundo, assim também o homem a representa no seio da criação. [...] O homem é, no corpo e no espírito, “o pequeno Deus do mundo”, o microcosmo [...]. Por isto o homem é, como Deus, também o centro dos acontecimentos, e todas as coisas estão orientadas também para ele.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 918)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Na dignidade do homem, segundo Pico: posto no meio do mundo, à imagem de Deus, ele é o elo dos três mundos e o centro para onde tudo se volta.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:92",
+  "l": "oc83",
+  "n": 92,
+  "tit": "A Ciência e o exílio do significado",
+  "cit": "\"Este pensamento estranho à mentalidade moderna dominou a imagem do mundo até nossa época, quando a Ciência provou a subordinação do homem à natureza e sua extrema dependência em relação às causas. Com isto baniu-se a idéia de uma correlação entre os acontecimentos e o significado (agora tomado exclusivamente em sentido humano), para uma região tão obscura e tão longínqua, que se tornou inteiramente inacessível à razão humana.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 918)",
+  "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+  "anc": "Quando a Ciência mostrou o homem subordinado à natureza, a ideia de um sentido nos acontecimentos foi banida para uma região escura e distante.",
+  "uso": "base",
+  "emo": [
+   "Melancolia",
+   "Solidão",
+   "Vazio"
+  ]
+ },
+ {
+  "id": "oc83:93",
+  "l": "oc83",
+  "n": 93,
+  "tit": "“Eu sou uma estrela que percorre a sua trajetória”",
+  "cit": "\"Graças à sua natureza microcósmica, o homem é filho do céu, isto é, do macrocosmo. “Eu sou uma estrela que percorre a sua trajetória em vossa companhia”, lê-se em uma confissão da liturgia mitraica. Na Alquimia, o microcosmo tem a mesma significação que o Rotundum (o redondo), um símbolo muito em voga desde Zósimo de Panópolis (século III), e conhecido também como Monas (mônada).\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 919)",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "Filho do céu, o homem diz na liturgia de Mitra: sou uma estrela que caminha convosco. Na Alquimia, esse microcosmo é o Redondo, a mônada.",
+  "uso": "legenda",
+  "emo": [
+   "Pertencimento",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:94",
+  "l": "oc83",
+  "n": 94,
+  "tit": "Todas as coisas estão cheias de deuses",
+  "cit": "\"Os antigos teriam dito: “omnia plena diis esse” [todas as coisas estão cheias de deuses]. Estes deuses seriam “virtutes divinae in rebus diffusae” [forças divinas difundidas nas coisas]. Zoroastro as teria chamado “divinae illices” (atrativos divinos), e Sinésio, “symbolicae illecebrae” (iscas simbólicas). Esta última interpretação já se aproxima bastante da idéia das projeções arquetípicas da moderna Psicologia\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 920)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "Os antigos viam deuses espalhados nas coisas; Sinésio os chamou de iscas simbólicas: é o que hoje chamamos de projeções arquetípicas.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:95",
+  "l": "oc83",
+  "n": 95,
+  "tit": "O conhecimento absoluto e as imagens sem sujeito",
+  "cit": "\"Não é, certamente, um conhecimento que possa estar ligado ao eu, e, portanto, não é um conhecimento consciente como o conhecemos, mas um conhecimento inconsciente subsistente em si mesmo, e que eu preferiria chamar de conhecimento absoluto. Não é uma cognição no sentido próprio mas, como disse excelentemente Leibniz, uma percepção que consiste — ou, mais cautelosamente, parece consistir — em simulacra (imagens) desprovidos de sujeito. Presumivelmente esses simulacra postulados são equivalentes aos meus arquétipos, que podemos encontrar como fatores formais nos produtos da fantasia. Expressa em linguagem moderna, a idéia do microcosmo que contém “as imagens de todas as criaturas” seria o inconsciente coletivo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 921)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Há um saber que não pertence ao eu: imagens sem sujeito, que Jung chama de arquétipos; o microcosmo que contém as imagens de todas as criaturas é o inconsciente coletivo.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:96",
+  "l": "oc83",
+  "n": 96,
+  "tit": "A alma do mundo que gera semelhantes",
+  "cit": "\"Este espírito que “penetra todas as coisas”, isto é, dá forma a todas as coisas, seria, segundo ele, a alma do mundo [...] Por isto, aquelas coisas, nas quais este espírito é particularmente poderoso, têm uma tendência a “gerar outras semelhantes a si”, ou, em outras palavras: têm a tendência a produzir correspondências ou coincidências significativas\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 921)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Um espírito atravessa e dá forma a todas as coisas; onde ele é mais forte, as coisas tendem a gerar semelhantes e a produzir coincidências significativas.",
+  "uso": "base",
+  "emo": [
+   "Encantamento",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "oc83:97",
+  "l": "oc83",
+  "n": 97,
+  "tit": "A escada da unidade: do nome divino a Lúcifer",
+  "cit": "\"Dessas, eu mencionaria apenas a scala unitatis, porque é particularmente interessante do ponto de vista da história dos símbolos: “Iod [...] — anima mundi — sol — lapis philosophorum — cor — Lucifer”. Contento-me aqui em dizer que se trata de uma tentativa de estabelecer uma hierarquia de arquétipos. É possível provar empiricamente que há tendências do inconsciente neste sentido.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 921)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Iod, alma do mundo, sol, pedra filosofal, coração, Lúcifer: uma escada de símbolos que tenta ordenar os arquétipos.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:98",
+  "l": "oc83",
+  "n": 98,
+  "tit": "Paracelso: o céu e a terra dentro do homem",
+  "cit": "\"de modo que o filósofo não encontra nada no céu e na terra/ que não se encontre também no homem. E o médico não encontra no homem/ o que o céu e a terra também não têm. E estes dois não diferem um do outro/ senão pela forma exterior/ e mesmo a forma de cada lado é entendida como pertencendo a uma só coisa\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 922)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Nada há no céu e na terra que não esteja também no homem, e nada no homem que o céu e a terra não tenham.",
+  "uso": "legenda",
+  "emo": [
+   "Pertencimento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:99",
+  "l": "oc83",
+  "n": 99,
+  "tit": "O arcano quadrangular e o ovo do mundo",
+  "cit": "\"“Por isso (admitimos), não quatro,/ mas apenas um arcano, que, entretanto, é quadrangular/ como uma torre que faz face aos quatro ventos. E da mesma forma como uma torre não pode deixar de ter um dos ângulos,/ assim também um médico não pode deixar de ter uma das partes... E ao mesmo (tempo) (ele) sabe que o mundo é simbolizado [por] um ovo em sua casca/ e que um pintainho com todas suas substâncias está escondido dentro dele. Assim todas as coisas/ contidas no mundo e no homem/ estão escondidas no médico. E como as galinhas transformam, com seu choco, o mundo figurado contido na casca em um pintainho, assim também a Alquimia faz amadurecer os arcanos filosóficos/ que estão contidos no médico...\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 922)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Um só arcano, quadrado como uma torre aos quatro ventos; o mundo como um ovo, e a Alquimia como a galinha que choca o pintainho escondido na casca.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:100",
+  "l": "oc83",
+  "n": 100,
+  "tit": "Kepler: uma natureza capaz de geometria",
+  "cit": "\"que neste mundo inferior ou globo terrestre há uma natureza espiritual, capaz de geometria e que vem à vida ex instinctu creatoris, sine ratiocinatione, e estimula-se a si própria a usar suas forças, através de combinações geométricas e harmônicas dos raios da luz celeste.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 923)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Para Kepler, a própria Terra guarda uma natureza espiritual que sabe geometria por instinto do Criador e responde à harmonia dos raios celestes.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:101",
+  "l": "oc83",
+  "n": 101,
+  "tit": "A alma como um ponto onde os raios do céu convergem",
+  "cit": "\"Este caráter é recebido, não no corpo, porque este é demasiado impróprio para isto, mas na própria natureza da alma, que se comporta como um ponto e, por isto, pode transformar-se no ponto do confluxus radiorum. [...] mas tem também uma outra razão inata, capaz de apreender instantaneamente, sem longa aprendizagem, a geometria tanto nos radii como nas voces ou na música\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 924)",
+  "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
+  "anc": "Kepler imagina a alma como um ponto onde os raios celestes se encontram, com uma razão inata que apreende de imediato a geometria dos raios e da música.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "oc83:102",
+  "l": "oc83",
+  "n": 102,
+  "tit": "O dia do nascimento escolhido pelo céu da família",
+  "cit": "\"“Em terceiro lugar, uma outra coisa maravilhosa é que a natureza que recebe este caráter produz também em seus parentes uma certa correspondência in constellationibus coelestibus. Quando o corpo da mãe grávida está crescido, e se aproxima o tempo natural de dar à luz, a natureza escolhe para o nascimento um dia e uma hora que correspondam ao nascimento do pai ou do irmão da mãe por causa do céu\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 924)",
+  "cls": "9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial",
+  "anc": "Kepler observa que a natureza escolhe para o parto um dia e uma hora que ecoam o céu do nascimento do pai ou do irmão da mãe.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:103",
+  "l": "oc83",
+  "n": 103,
+  "tit": "A alma da Terra que esculpe formas no seu ventre",
+  "cit": "\"Kepler supõe que o segredo da correspondência maravilhosa se funda na terra, pois esta é animada por uma anima telluris, para cuja existência ele apresenta uma série de provas, entre as quais a temperatura constante debaixo da terra, a capacidade que a alma da terra tem de produzir metais, minerais e fósseis, a facultas formatrix, semelhante àquela do ventre materno, e capaz de engendrar formas no interior da terra, que, de outro modo, só ocorrem fora dele, como navios, peixes, reis, soldados, etc., e ainda a prática da geometria, porque ela produz os cinco corpos geométricos e as seis figuras hexagonais nos cristais.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 925)",
+  "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
+  "anc": "Como um ventre materno, a alma da Terra gera metais, minerais e fósseis, desenha navios, peixes, reis e soldados na pedra e pratica a geometria nos cristais.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:104",
+  "l": "oc83",
+  "n": 104,
+  "tit": "A sede da sincronicidade está na alma da Terra",
+  "cit": "\"Ainda segundo Kepler, a sede da sincronicidade não está nos planetas, mas na terra, não na matéria, mas precisamente na anima telluris. Por isto, qualquer espécie de força natural ou viva nos corpos tem certa semelhança com Deus.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 926)",
+  "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
+  "anc": "Não nos planetas, nem na matéria: para Kepler, o que corresponde ao céu mora na alma da Terra, e toda força viva tem algo de divino.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "oc83:105",
+  "l": "oc83",
+  "n": 105,
+  "tit": "Leibniz: dois relógios sincronizados",
+  "cit": "\"Para este último, Deus é o Criador da ordem. Assim ele compara a alma e o corpo a dois relógios sincronizados e emprega esta mesma imagem para exprimir as relações das mônadas ou enteléquias entre si. Embora as mônadas não possam influir diretamente umas nas outras (abolição relativa da causalidade), porque não têm “pequenas janelas” contudo são constituídas de tal maneira, que sempre estão de acordo, sem terem conhecimento umas das outras.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 927)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "Alma e corpo como dois relógios acertados pelo Criador: sem se tocarem e sem janelas, as mônadas marcam sempre a mesma hora.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Paz"
+  ]
+ },
+ {
+  "id": "oc83:106",
+  "l": "oc83",
+  "n": 106,
+  "tit": "A mônada, espelho vivo e eterno do universo",
+  "cit": "\"Ele concebe cada mônada como um “pequeno mundo”, como um “espelho indivisível ativo”. Não somente o homem, portanto, é um microcosmo que encerra a totalidade em si, como também — guardadas as devidas proporções — qualquer enteléquia ou mônada. Qualquer “substância simples” tem conexões “que expressam todas as outras”. “Por isto, ela é um espelho vivo e eterno do universo”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 927)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Cada mônada é um pequeno mundo, um espelho indivisível e ativo: cada ser simples reflete, vivo, o universo inteiro.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:107",
+  "l": "oc83",
+  "n": 107,
+  "tit": "Cada espírito, uma pequena divindade em seu domínio",
+  "cit": "\"As almas “em geral, diz Leibniz, são espelhos ou imagens vivas do universo das coisas criadas...” Ele as distingue, de um lado, dos espíritos que são “imagens da divindade” e “capazes de conhecer o sistema do universo e imitar uma parte dele através de modelos arquitetônicos, porque cada espírito é, por assim dizer, pequena divindade dentro de seu domínio”\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 927)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "As almas espelham o universo; os espíritos vão além: conhecem seu sistema e o imitam em modelos arquitetônicos, como pequenas divindades.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:108",
+  "l": "oc83",
+  "n": 108,
+  "tit": "As percepções que não são percebidas",
+  "cit": "\"A “percepção” é “o estado interior da mônada que representa as coisas exteriores” [...] O grande erro dos cartesianos, diz ele, está no fato de não terem levado em conta as percepções que não são percebidas.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 927)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Leibniz já sabia que a alma percebe mais do que sabe: o erro dos cartesianos foi esquecer as percepções que não chegam à consciência.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:109",
+  "l": "oc83",
+  "n": 109,
+  "tit": "O mundo mágico sepultado",
+  "cit": "\"A concepção primitiva, assim como a concepção clássica e medieval da natureza, postulam a existência de semelhante princípio ao lado da causalidade. [...] No decorrer do século XVIII ela se transforma em princípio exclusivo das Ciências naturais. Com a ascensão das Ciências físicas, no século XIX, a teoria da correspondentia desaparece por completo da superfície e o mundo mágico dos tempos antigos parece sepultado para sempre\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 929)",
+  "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+  "anc": "No século XIX, a velha doutrina das correspondências some da superfície, e o mundo mágico dos antigos parece enterrado para sempre.",
+  "uso": "base",
+  "emo": [
+   "Nostalgia",
+   "Melancolia"
+  ]
+ },
+ {
+  "id": "oc83:110",
+  "l": "oc83",
+  "n": 110,
+  "tit": "O crocodilo enviado e a serpente que era a alma da mãe",
+  "cit": "\"Certamente não é preciso acentuar que a sincronicidade, para a mente primitiva, era um fato que se explicava por si mesmo e, conseqüentemente, nesse estágio também não se pensava em acaso. Não havia acidente, doença e morte casuais ou atribuíveis a causas naturais. Tudo era devido, de algum modo, a uma ação mágica: O crocodilo que abocanha um homem enquanto este se banha no rio, fora mandado por um mágico; a doença fora causada pelo espírito de fulano; a serpente que fora vista junto à sepultura da mãe de alguém evidentemente era sua alma. [...] o desenvolvimento da Filosofia chinesa, partindo da conotação do mágico, produziu o “conceito” do Tao, da coincidência significativa, mas não uma ciência baseada na causalidade.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 931)",
+  "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+  "anc": "Para a mente primitiva não há acaso: o crocodilo foi mandado por um feiticeiro, e a serpente junto ao túmulo é a alma da mãe.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Luto"
+  ]
+ },
+ {
+  "id": "oc83:111",
+  "l": "oc83",
+  "n": 111,
+  "tit": "O número eterno reina no Olimpo",
+  "cit": "\"A sincronicidade postula um significado aprioristicamente relacionado com a consciência humana e que parece existir fora do homem. Semelhante hipótese ocorre sobretudo na filosofia de Platão, a qual admite a existência de imagens ou modelos transcendentais das coisas empíricas [...] “As coisas que contemplas no cosmo são apenas um reflexo da glória divina, É na multidão do Olimpo que o número eterno tem o império”. Atribui-se ao grande matemático Gauss a seguinte frase: [...] (Deus pratica a aritmética).\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 932)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Um sentido anterior ao homem: as formas de Platão, o número eterno de Jacobi, o Deus que faz contas de Gauss.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "obs": "grego omitido (termo ou citação em grego no original, ilegível na fonte digitalizada); o corte está marcado com [...]."
+ },
+ {
+  "id": "oc83:112",
+  "l": "oc83",
+  "n": 112,
+  "tit": "Não uma superstição, mas uma verdade oculta",
+  "cit": "\"Nem mesmo o determinismo da época científica foi capaz de extinguir inteiramente a força persuasiva do princípio da sincronicidade. Com efeito, trata-se, em última análise, não de uma superstição, mas de uma verdade que permaneceu oculta, porque tem menos a ver com o aspecto material dos acontecimentos do que com seu aspecto psíquico.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 934)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Nem o determinismo científico apagou a força da sincronicidade: ela é uma verdade escondida porque diz respeito à alma, não à matéria dos fatos.",
+  "uso": "legenda",
+  "emo": [
+   "Confiança",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:113",
+  "l": "oc83",
+  "n": 113,
+  "tit": "Quadrados concêntricos gravados na pedra",
+  "cit": "\"a idéia peculiar de um significado subsistente por si mesmo é sugerida nos sonhos. Certa vez, enquanto discutíamos esta idéia em meu círculo, alguém fez a seguinte observação: “O quadrado geométrico não ocorre em a natureza, exceto nos cristais”. [...] Uma dessas placas tinha quadrados pretos, dispostos concentricamente. A cor preta não era pintada, mas entranhada na pedra, como as marcas de uma ágata.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 935)",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "Em sonho, placas de pedra verde mostram quadrados negros concêntricos que ninguém pintou: a forma geométrica nasce de dentro da própria pedra, como as marcas de uma ágata.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:114",
+  "l": "oc83",
+  "n": 114,
+  "tit": "Cabeças humanas esculpidas na rocha",
+  "cit": "\"O sonhador estava numa região rochosa selvagem e coberta de floresta. Aí descobriu camadas de uma rocha triádica friável à flor da terra. Arrancou as placas e descobriu, para sua imensa surpresa, que as placas apresentavam cabeças humanas em tamanho natural, esculpidas em baixo-relevo. Este sonho se repetiu várias vezes, a longos intervalos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 935)",
+  "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+  "anc": "O sonhador arranca placas de rocha à flor da terra e descobre, em baixo-relevo, cabeças humanas em tamanho natural que nenhuma mão esculpiu.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:115",
+  "l": "oc83",
+  "n": 115,
+  "tit": "O animal de vidro na tundra",
+  "cit": "\"o sonhador estava “viajando através da tundra siberiana e encontrou um animal que ele procurava havia muito tempo: era maior do que uma galinha em tamanho natural e feito de algo semelhante a um vidro delgado e incolor. Mas estava vivo e acabava de surgir casualmente de um organismo celular microscópico que tinha o poder de se converter subitamente em qualquer espécie de animal (que aliás não existem na tundra) ou em objetos de uso humano de qualquer tamanho. No momento seguinte, todas estas formas casuais desapareceram sem deixar vestígio”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 935)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "Na tundra, um animal vivo de vidro incolor nasce de uma célula que pode virar qualquer bicho ou objeto, e logo todas as formas desaparecem.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento",
+   "Desejo"
+  ]
+ },
+ {
+  "id": "oc83:116",
+  "l": "oc83",
+  "n": 116,
+  "tit": "O homenzinho cor de ferro e as colunas de cabeças",
+  "cit": "\"No topo de uma encosta íngreme deu com um cone rochoso cheio de buracos, onde se encontrava um homenzinho castanho da mesma cor do óxido de ferro de que a rocha se achava revestida. O homenzinho estava ocupado em abrir uma caverna na rocha, no fundo da qual se podia ver um feixe de colunas esculpidas na rocha viva. No topo de cada coluna havia uma cabeça humana moreno-escura com grandes olhos, trabalhada com extremo cuidado em uma pedra muito dura, semelhante à linhita. O homenzinho libertou esta formação do conglomerado amorfo contíguo. [...] O sonhador observou que aquele cone rochoso tinha pelo menos 500.000 anos de existência e que, por conseguinte, era absolutamente impossível que o artefato tivesse sido produzido por mãos humanas.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 935)",
+  "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+  "anc": "Um homenzinho da cor da rocha abre uma caverna e liberta da pedra bruta colunas coroadas de cabeças de grandes olhos, formadas há meio milhão de anos sem mão humana.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:117",
+  "l": "oc83",
+  "n": 117,
+  "tit": "Não uma brincadeira da natureza",
+  "cit": "\"Estes sonhos parecem descrever a presença de um fator formal na natureza. Não se trata de um mero lusus naturae [brincadeira da natureza], mas da coincidência significativa de um produto absolutamente natural com uma idéia humana (independente dela). É isto o que os sonhos evidentemente expressam e procuram aproximar da consciência através da repetição.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — C. Os precursores da sincronicidade (§ 936)",
+  "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+  "anc": "Esses sonhos mostram um fator formal na natureza: um produto natural coincide com uma ideia humana, e o sonho insiste até a consciência ver.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:118",
+  "l": "oc83",
+  "n": 118,
+  "tit": "Uma psique que não está presa ao cérebro",
+  "cit": "\"Dou-me suficientemente conta de que a sincronicidade é um fator sumamente abstrato e irrepresentável. Atribuo aos corpos em movimento uma certa propriedade psicóide que, como o espaço, o tempo e a causalidade, constitui um critério de seu comportamento. Devemos renunciar inteiramente à idéia de uma psique ligada a um cérebro e lembrar-nos, ao contrário, do comportamento “significativo” ou “inteligente” dos organismos inferiores desprovidos de cérebro.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 937)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "Jung pede que se abandone a ideia de uma psique presa ao cérebro e se olhe a inteligência dos organismos que não têm cérebro.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:119",
+  "l": "oc83",
+  "n": 119,
+  "tit": "A ordem sem causa",
+  "cit": "\"A sincronicidade possui certas qualidades que podem ajudar-nos a esclarecer o problema corpo-alma. É sobretudo o fato da ordem sem causa, ou melhor, do ordenamento significativo que poderia lançar alguma luz sobre o paralelismo psicofísico. O “conhecimento absoluto”, que é característico dos fenômenos sincronísticos, conhecimento não transmitido através dos órgãos do sentido, serve de base à hipótese do significado subsistente em si mesmo, ou exprime sua existência. Esta forma de existência só pode ser transcendental porque, como no-lo mostra o conhecimento de acontecimentos futuros ou espacialmente distantes, se situa em um espaço psiquicamente relativo e num tempo correspondente, isto é, em um contínuo espaço-tempo irrepresentável.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 938)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Entre a alma e o corpo talvez não haja causa, mas ordem com sentido; esse saber absoluto mora num espaço-tempo que não podemos representar.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "oc83:120",
+  "l": "oc83",
+  "n": 120,
+  "tit": "A experiência de ascensão aos céus",
+  "cit": "\"embora o barulho de guerra, por ex., possa ceder repentinamente o lugar a um “silêncio” solene. Neste estado, ocorre uma sensação muito nítida e impressionante de alucinação ou levitação: a pessoa ferida tem impressão de que se eleva no ar na mesma posição em que se encontrava no momento em que recebeu o ferimento. [...] Perde-se a sensação do peso. [...] Durante a levitação, a disposição interior é predominantemente eufórica: “sublime, solene, lindo, celestial, relaxante, feliz, despreocupado, excitante”, são as palavras usadas para descrever este estado. É uma espécie de “experiência de ascensão aos céus”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 939)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "O barulho da guerra dá lugar a um silêncio solene; o ferido sente que sobe no ar, sem peso, num estado sublime e celestial.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:121",
+  "l": "oc83",
+  "n": 121,
+  "tit": "O parque de verde esmeralda e o portão para outro mundo",
+  "cit": "\"Em todo este tempo, ela sabia que havia por trás dela uma paisagem magnífica, semelhante a um parque, brilhando com as cores mais vivas, e em particular havia um prado de um verde esmeralda, com a grama cortada rente, que descia suavemente por uma encosta, em direção a um portão de ferro, através do qual se podia entrar no parque. Era a primavera e pequenas flores coloridas como ela nunca tinha visto, permeavam a grama. A região cintilava sob a luz forte do sol e todas as cores eram de um esplendor indescritível. A encosta era flanqueada de ambos os lados por árvores verde-escuras. O parque lhe dava a impressão de ser uma floresta onde pé humano jamais pisara. “Eu sabia que ali estava a entrada para um outro mundo e que, se me voltasse, para olhar diretamente o espetáculo, eu me sentiria tentada a atravessar a porta e, assim, sair da vida”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 940)",
+  "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
+  "anc": "À beira da morte, às suas costas, um parque de primavera cintilante desce até um portão de ferro: a entrada de outro mundo, que ela não atravessa.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Paz",
+   "Plenitude"
+  ]
+ },
+ {
+  "id": "oc83:122",
+  "l": "oc83",
+  "n": 122,
+  "tit": "Os olhos no teto",
+  "cit": "\"ela via toda a situação a partir de cima, como se seus “olhos estivessem no teto”, como ela significativamente explicou.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 942)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "Desacordada, ela vê a cena inteira de cima, como se tivesse os olhos no teto.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:123",
+  "l": "oc83",
+  "n": 123,
+  "tit": "A consciência que muda de lugar",
+  "cit": "\"A sensação de levitação que ocorre nestas ocasiões, bem como a alteração do ângulo de visão e a extinção da audição e das percepções cinestésicas indicam uma mudança da localização da consciência, uma espécie de separação do corpo ou do córtex cerebral ou cérebro, onde se supõe esteja a sede dos fenômenos conscientes.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 945)",
+  "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
+  "anc": "Na síncope, a levitação e o novo ângulo de visão sugerem que a consciência se desloca e como que se separa do corpo.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "oc83:124",
+  "l": "oc83",
+  "n": 124,
+  "tit": "A dança das abelhas",
+  "cit": "\"Ele descobriu que as abelhas não só comunicam a suas companheiras, por meio de uma espécie de dança, que elas encontraram uma fonte de alimentação, mas indicam também a direção e a distância. Esta informação torna as novatas capazes de voar diretamente para a fonte de alimentação. Esta espécie de mensagem não é diferente, em princípio, de uma informação transmitida por um ser humano.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 946)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "Com uma dança, a abelha conta às companheiras onde está o alimento, a que distância e em que direção: uma mensagem como a de um ser humano.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:125",
+  "l": "oc83",
+  "n": 125,
+  "tit": "Sonhos de natureza transcerebral",
+  "cit": "\"Em outras palavras: se não se poderia dizer que os sonhos são produzidos, não tanto pela atividade do córtex adormecido, quanto pelo simpático não afetado pelo sono, e que, por isso, são de natureza transcerebral?\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 947)",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "E se os sonhos não viessem do córtex adormecido, mas do sistema simpático, que o sono não toca?",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:126",
+  "l": "oc83",
+  "n": 126,
+  "tit": "A harmonia ocasional das coisas",
+  "cit": "\"Se, por um lado, nos impressiona a desarmonia das coisas, também nos surpreende sua harmonia ocasional.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 948)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Se a desarmonia das coisas nos impressiona, também nos surpreende sua harmonia ocasional.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:127",
+  "l": "oc83",
+  "n": 127,
+  "tit": "Uma linguagem neutra para o observador e o observado",
+  "cit": "\"A sincronicidade não é uma teoria filosófica, mas um conceito empírico que postula um princípio necessário ao conhecimento. [...] Pelo contrário, parece que aqui se oferece a possibilidade de eliminar a incomensurabilidade entre o observado e o observador. Se isto acontecesse, o resultado seria uma unidade de ser que teria de se exprimir através de uma nova linguagem conceitual, isto é, de uma “linguagem neutra”, como a chamou muito apropriadamente W. Pauli.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 950)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Se a distância entre quem observa e o que é observado desaparecer, será preciso uma nova linguagem, neutra, para dizer a unidade do ser.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Confiança"
+  ]
+ },
+ {
+  "id": "oc83:128",
+  "l": "oc83",
+  "n": 128,
+  "tit": "O quarto recalcitrante do Timeu",
+  "cit": "\"A sincronicidade, aqui, está para os três outros princípios, assim como a unidimensionalidade do tempo está para a tridimensionalidade do espaço, ou se comporta como o quarto recalcitrante do Timeu que só pode juntar-se aos outros três “à força”, como diz Platão.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 952)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Espaço, tempo e causalidade formam um trio; a sincronicidade é o quarto, que só se junta aos outros três à força, como dizia Platão.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:129",
+  "l": "oc83",
+  "n": 129,
+  "tit": "O Axioma de Maria e a mina de ouro dos alquimistas",
+  "cit": "\"Desta forma se repete e se resolve um problema que percorre como um fio vermelho as especulações da Filosofia alquimista durante meio milênio; ou seja, o chamado Axioma de Maria, a Judia (ou Copta): [...] (é do terceiro que provém o Uno [como] quarto). Esta observação de sentido obscuro confirma o que eu disse acima, a saber: que, em princípio, geralmente se descobrem novos pontos de vista, não em terreno já conhecido, mas em lugares marginalizados, evitados ou mesmo mal-afamados. O antigo sonho dos alquimistas, ou seja, a transmutação dos elementos químicos, idéia tão ridicularizada, tornou-se realidade em nossos dias, e seu simbolismo, que era também, e não menos, objeto de escárnio, tornou-se uma mina de ouro para a psicologia do inconsciente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 952)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Do terceiro nasce o Uno como quarto: o velho enigma alquímico, ridicularizado, virou mina de ouro para a psicologia do inconsciente.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ],
+  "obs": "grego omitido (termo ou citação em grego no original, ilegível na fonte digitalizada); o corte está marcado com [...]."
+ },
+ {
+  "id": "oc83:130",
+  "l": "oc83",
+  "n": 130,
+  "tit": "A Trindade e a serpente de quatro chifres",
+  "cit": "\"Seu dilema do três e do quatro, que começa já com a narrativa que serve de moldura para o Timeu e vai até à cena dos Cabiros do Fausto II (de Goethe), foi reconhecido por um alquimista do século XVII, Gerhard Dorn [Gerardus Dorneus], como sendo a decisão entre a Trindade cristã e o serpens quadricornutus [a serpente de quatro chifres], isto é, o Diabo. Como se tivesse uma premonição de coisas que haveriam de acontecer, ele se volta contra a quaternidade pagã que, no entanto, era altamente estimada pelos alquimistas, sob o pretexto de que ela surgira do binarius (do número dois) e, portanto, de alguma coisa material, feminina e diabólica.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 952)",
+  "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+  "anc": "O dilema do três e do quatro, do Timeu aos Cabiros do Fausto: Dorn o viu como escolha entre a Trindade e a serpente de quatro chifres, o Diabo.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:131",
+  "l": "oc83",
+  "n": 131,
+  "tit": "Os arquétipos ultrapassam os próprios limites",
+  "cit": "\"Embora estejam associados a processos causais, ou “portados” por eles, contudo estão continuamente ultrapassando os seus próprios limites, procedimento este a que eu daria o nome de transgressividade porque os arquétipos não se acham de maneira certa e exclusiva na esfera psíquica, mas podem ocorrer também em circunstâncias não psíquicas (equivalência de um processo físico externo com um processo psíquico). [...] O arquétipo representa a probabilidade psíquica, porque retrata os acontecimentos ordinários e instintivos em uma espécie de tipos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 954)",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "O arquétipo não fica só dentro da psique: transgride seus limites e aparece também num fato físico externo.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "oc83:132",
+  "l": "oc83",
+  "n": 132,
+  "tit": "O acaso, matéria sem forma que se revela como imagem",
+  "cit": "\"Devemos concordar com Speiser quando afirma que, embora no âmbito do intelecto puro, o contingente seja “uma matéria sem forma”, contudo ele se revela à introspecção psíquica, na medida em que a percepção interior seja capaz de apreendê-lo como imagem ou, antes, como tipo que está na base não só das equivalências psíquicas mas notavelmente também das equivalências psicofísicas.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 954)",
+  "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+  "anc": "Para o intelecto, o acaso é matéria sem forma; para o olhar interior, ele se mostra como imagem, como tipo.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:133",
+  "l": "oc83",
+  "n": 133,
+  "tit": "Atos de criação no tempo",
+  "cit": "\"o arquétipo é a forma introspectivamente reconhecível da organização psíquica apriorística. Se se acrescentar a isto um processo sincronístico exterior, ele obedecerá ao mesmo esquema fundamental ou, em outras palavras, é organizado da mesma maneira. Esta forma de organização se distingue da organização das propriedades dos números inteiros ou das descontinuidades da Física pelo fato de que estas últimas existem desde toda a eternidade e se repetem regularmente, ao passo que os primeiros são atos de criação no tempo. Digamos de passagem que este é justamente o motivo profundo pelo qual insisti no fator tempo como característico destes fenômenos e chamei-os sincronísticos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 955)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "O arquétipo é a forma da ordem psíquica vista por dentro; as coincidências com sentido são atos de criação que acontecem no tempo.",
+  "uso": "base",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:134",
+  "l": "oc83",
+  "n": 134,
+  "tit": "A varinha de condão e a força do desejo",
+  "cit": "\"Quantas vezes não vimos que as chamadas superstições contêm um núcleo de verdade que mereceria ser conhecido. É bem possível que não só o significado originariamente mágico da palavra alemã wünschen (desejar), que se conserva ainda na expressão wünschelrute (varinha de condão, vara mágica), e exprime não apenas o desejo, no sentido de anseio, aspiração, mas também uma ação (mágica) e a crença tradicional na eficácia da oração tenham tido sua origem na experiência dos fenômenos sincronísticos concomitantes.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 956)",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Desejar já foi um ato mágico, e a fé na oração talvez venha da experiência de coincidências com sentido.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:135",
+  "l": "oc83",
+  "n": 135,
+  "tit": "Creatio continua: a criação que não termina",
+  "cit": "\"A sincronicidade não é mais enigmática nem mais misteriosa do que as descontinuidades da Física. É apenas nossa convicção arraigada do poder absoluto da causalidade que cria as dificuldades ao nosso entendimento e nos faz parecer que não existem nem podem existir acontecimentos acausais. Mas, se existem, devemos considerá-los como atos de criação no sentido de uma creatio continua (criação contínua) de um modelo que se repete esporadicamente desde toda a eternidade, e não pode ser deduzido a partir de antecedentes conhecidos. [...] Isto acontece necessariamente quando o espaço e o tempo perdem seu significado, isto é, quando se tornam relativos, porque, em tais circunstâncias, a causalidade, que pressupõe o espaço e o tempo, torna-se quase impossível de ser determinada ou é simplesmente impensável.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 957)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Os acontecimentos sem causa são atos de criação contínua: um modelo eterno que se repete de vez em quando, quando espaço e tempo perdem o sentido.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:136",
+  "l": "oc83",
+  "n": 136,
+  "tit": "O contingente, eterno e criado a cada instante",
+  "cit": "\"Por estas razões parece-me necessário introduzir, ao lado do espaço, do tempo e da causalidade, também uma categoria que nos possibilite caracterizar os fenômenos de sincronicidade como uma classe especial de acontecimentos naturais, mas considere também o contingente, de um lado, como um fator universal existente desde toda a eternidade e, do outro, como a soma de inumeráveis atos individuais de criação que acontecem “no tempo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — D. Conclusão (§ 958)",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Ao lado de espaço, tempo e causalidade, uma quarta categoria: o acaso com sentido, eterno e feito de inúmeros atos de criação no tempo.",
+  "uso": "base",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:137",
+  "l": "oc83",
+  "n": 137,
+  "tit": "Coincidência significativa",
+  "cit": "\"Como nos mostra sua etimologia, esse termo tem alguma espécie de simultaneidade. Em vez de simultaneidade, poderíamos usar também o conceito de coincidência significativa de dois ou mais acontecimentos, em que se trata de algo mais do que uma probabilidade de acasos.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 959)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Sincronicidade: dois ou mais acontecimentos que coincidem com sentido, além do que o acaso explica.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:138",
+  "l": "oc83",
+  "n": 138,
+  "tit": "A série dos peixes de 1º de abril",
+  "cit": "\"Na manhã do dia 1º de abril de 1949 eu transcrevera uma inscrição referente a uma figura que era metade homem, metade peixe. Ao almoço houve peixe. Alguém nos lembrou o costume do “Peixe de Abril” (primeiro de abril). [...] De noite, alguém me mostrou uma peça de bordado, representando um monstro marinho. [...] Desta vez encontrei um peixe morto, mais ou menos de um pé de comprimento [cerca de 30 cm], sobre a amurada do Lago. Como ninguém pôde estar lá, não tenho idéia de como o peixe foi parar ali.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 960)",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "Num só dia, o homem-peixe, o peixe do almoço, o peixe de abril, o monstro marinho bordado; meses depois, um peixe morto aparece no muro do lago.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:139",
+  "l": "oc83",
+  "n": 139,
+  "tit": "O velho conhecido na esquina seguinte",
+  "cit": "\"Entretanto, às vezes é difícil evitar a impressão de que há uma espécie de precognição de acontecimentos futuros. Este sentimento se torna irresistível nos casos em que, como acontece mais ou menos frequentemente, temos a impressão de encontrar-nos com um velho conhecido, mas para nosso desapontamento logo verificamos que se trata de um estranho. Então vamos até a esquina próxima e topamos com o próprio em pessoa.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 962)",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Achamos ter visto um velho conhecido, era um estranho; viramos a esquina e lá está ele em pessoa.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "oc83:140",
+  "l": "oc83",
+  "n": 140,
+  "tit": "A catedral gótica e os dois cavalos baios",
+  "cit": "\"Este meu amigo sonhou então que estava andando em uma cidade espanhola. A rua conduzia a uma praça onde havia uma catedral gótica. Assim que chegou lá, dobrou a esquina, à direita, entrando noutra rua. Aí ele encontrou uma carruagem elegante, puxada por dois cavalos baios. Nesse momento ele despertou. [...] Encontrou a praça e viu a igreja, que correspondia exatamente à imagem que vira no sonho. Primeiramente, ele queria ir diretamente à igreja, mas se lembrou de que, no sonho, ele dobrava a esquina, à direita, entrando noutra rua. Estava curioso por verificar se seu sonho seria confirmado outra vez. Mal tinha dobrado a esquina, quando viu, na realidade, a carruagem com os dois cavalos baios.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 963)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Um sonho mostra a praça, a catedral gótica e, depois da esquina, a carruagem de cavalos baios; na Espanha, tudo está lá, na mesma ordem.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:141",
+  "l": "oc83",
+  "n": 141,
+  "tit": "O déjà-vu, lembrança de um sonho que previu",
+  "cit": "\"O sentimento do déjà-vu [sensação do já visto] se baseia, como tive oportunidade de verificar em numerosos casos, em uma precognição do sonho, mas vimos que esta precognição ocorre também no estado de vigília.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 964)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "A sensação de já ter visto vem, muitas vezes, de um sonho que antecipou a cena.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Confusão"
+  ]
+ },
+ {
+  "id": "oc83:142",
+  "l": "oc83",
+  "n": 142,
+  "tit": "A psique relativiza o espaço e o tempo",
+  "cit": "\"O experimento espacial mostra com bastante certeza que a psique pode eliminar o fator espaço até certo ponto. A experimentação com o tempo nos mostra que o fator tempo (pelo menos na dimensão do futuro) pode ser relativizado psiquicamente.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 968)",
+  "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+  "anc": "Os experimentos de Rhine mostram que a psique pode eliminar o espaço e relativizar o tempo, ao menos o futuro.",
+  "uso": "base",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:143",
+  "l": "oc83",
+  "n": 143,
+  "tit": "A disposição do sujeito: crença e ceticismo",
+  "cit": "\"As disposições iniciais de um sujeito crente e otimista ocasionam bons resultados. O ceticismo e a resistência produzem o contrário, isto é, criam disposições desfavoráveis no sujeito. [...] Esta observação, que foi sempre confirmada, nos mostra que o fator psíquico que modifica ou elimina os princípios da explicação física do mundo está ligado à afetividade do sujeito da experimentação.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 970)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O sujeito crente e otimista acerta mais; o cético acerta menos: o que mexe com as leis físicas está ligado à afetividade.",
+  "uso": "base",
+  "emo": [
+   "Esperança",
+   "Confiança",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "oc83:144",
+  "l": "oc83",
+  "n": 144,
+  "tit": "O escaravelho de ouro na janela",
+  "cit": "\"Na noite anterior ela havia tido um sonho impressionante no qual alguém lhe dava um escaravelho de ouro (uma jóia preciosa) de presente. Enquanto ela me contava o sonho, eu ouvi que alguma coisa batia de leve na janela, por trás de mim. Voltei-me e vi que se tratava de um inseto alado de certo tamanho, que se chocou com a vidraça, pelo lado de fora, evidentemente com a intenção de entrar no aposento escuro. Isto me pareceu estranho. Abri imediatamente a janela e apanhei o animalzinho em pleno vôo, no ar. Era um escarabeídeo, da espécie da Cetonia aurata, o besouro-rosa comum, cuja cor verde-dourada torna-o muito semelhante a um escaravelho de ouro. Estendi-lhe o besouro, dizendo-lhe: “Está aqui o seu escaravelho”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 972)",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Ela conta o sonho de um escaravelho de ouro; um besouro verde-dourado bate na vidraça, e Jung o entrega: “Está aqui o seu escaravelho”.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:145",
+  "l": "oc83",
+  "n": 145,
+  "tit": "A retorta intelectual que se despedaça",
+  "cit": "\"tive de me limitar à esperança de que algo inesperado e irracional acontecesse, algo que fosse capaz de despedaçar a retorta intelectual em que ela se encerrara. [...] Este acontecimento abriu a brecha desejada no seu racionalismo, e com isto rompeu-se o gelo de sua resistência intelectual.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 972)",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Só algo inesperado e irracional quebraria a retorta em que o intelecto se fechara; o escaravelho abriu a brecha e rompeu o gelo.",
+  "uso": "legenda",
+  "emo": [
+   "Esperança",
+   "Alívio",
+   "Impotência"
+  ]
+ },
+ {
+  "id": "oc83:146",
+  "l": "oc83",
+  "n": 146,
+  "tit": "Três formas de coincidência significativa",
+  "cit": "\"1. Coincidência de um estado psíquico do observador com um acontecimento objetivo externo e simultâneo, que corresponde ao estado ou conteúdo psíquico (p. ex. o escaravelho), onde não há nenhuma evidência de uma conexão causal entre o estado psíquico e o acontecimento externo [...] 2. Coincidência de um estado psíquico com um acontecimento exterior correspondente (mais ou menos simultâneo), que tem lugar fora do campo de percepção do observador [...] 3. Coincidência de um estado psíquico com um acontecimento futuro, portanto, distante no tempo e ainda não presente, e que só pode ser verificado também posteriormente. [...] Por este motivo, digo que semelhantes acontecimentos são sincronísticos, o que não deve ser confundido com “sincrônicos”.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 974)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O fato que coincide com a alma pode estar aqui e agora, longe no espaço ou ainda no futuro.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:147",
+  "l": "oc83",
+  "n": 147,
+  "tit": "As varinhas de milefólio do I Ging",
+  "cit": "\"O I Ging pressupõe que há uma correspondência sincronística entre o estado psíquico do interrogador e o hexagrama que responde. O hexagrama é formado, seja pela divisão puramente aleatória de 49 varinhas de milefólio, seja pelo lançamento igualmente aleatório de três moedas.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 976)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O oráculo chinês supõe que o hexagrama tirado ao acaso, com varinhas ou moedas, corresponde ao estado da alma de quem pergunta.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:148",
+  "l": "oc83",
+  "n": 148,
+  "tit": "Expectativa, esperança e fé",
+  "cit": "\"O êxito do experimento está inteiramente de acordo com os resultados da ESP de Rhine, que foram favoravelmente influenciados pelas expectativas, pela esperança e pela fé.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 984)",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Como nos testes de Rhine, o resultado astrológico de Jung acompanhou as expectativas, a esperança e a fé de quem pesquisava.",
+  "uso": "base",
+  "emo": [
+   "Esperança",
+   "Confiança"
+  ]
+ },
+ {
+  "id": "oc83:149",
+  "l": "oc83",
+  "n": 149,
+  "tit": "Um pequeno milagre e um todo inconfundível",
+  "cit": "\"O que aconteceu aqui foi reconhecidamente uma curiosidade, aparentemente uma coincidência significativa singular. Se alguém se impressionasse com esta coincidência, poderíamos chamá-lo de pequeno milagre. Hoje, porém, temos de considerar a noção de milagre sob uma ótica diferente daquela a que estávamos habituado. [...] Todos os fenômenos naturais desta espécie são combinações singulares extremamente curiosas de acasos, unidas entre si pelo sentido comum de suas partes e resultando em um todo inconfundível.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 985)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Acasos singulares unidos por um sentido comum formam um todo inconfundível: o que antes se chamava milagre.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "oc83:150",
+  "l": "oc83",
+  "n": 150,
+  "tit": "Correspondência, simpatia e harmonia",
+  "cit": "\"A antiga teoria da correspondência se baseava na experiência de tais conexões — teoria esta que atingiu o seu ponto culminante e também o seu fim temporário na idéia da harmonia preestabelecida de Leibniz, e foi a seguir substituída pela doutrina da causalidade. A sincronicidade é uma diferenciação moderna dos conceitos obsoletos de correspondência, simpatia e harmonia. Ela se baseia, não em pressupostos filosóficos, mas na experiência concreta e na experimentação.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 985)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "A sincronicidade é o nome moderno das velhas ideias de correspondência, simpatia e harmonia, agora apoiado na experiência.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "oc83:151",
+  "l": "oc83",
+  "n": 151,
+  "tit": "A psique fora do espaço",
+  "cit": "\"eles provam que um conteúdo percebido pelo observador pode ser representado, ao mesmo tempo, por um acontecimento exterior, sem nenhuma conexão causal. Daí se conclui: ou que a psique não pode ser localizada espacialmente, ou que o espaço é psiquicamente relativo. O mesmo vale para a determinação temporal da psique ou a relatividade do tempo.\"",
+  "f": "C. G. Jung, OC 8/3 — Sincronicidade — Sobre a sincronicidade (§ 986)",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Se o que a alma percebe aparece ao mesmo tempo lá fora, ou a psique não tem lugar no espaço, ou o espaço é relativo à psique.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ }
+]
