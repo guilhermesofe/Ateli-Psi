@@ -1,0 +1,307 @@
+From ec799d672f27578cba429df91ccb971f46854922 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 14 Dec 2026 01:31:35 +0000
+Subject: [PATCH] =?UTF-8?q?Bordas=20com=20pr=C3=A9via=20e=20em=20l=C3=A2mi?=
+ =?UTF-8?q?na=20editada;=20editor=20troca=20de=20l=C3=A2mina=20e=20copia/c?=
+ =?UTF-8?q?ola=20entre=20l=C3=A2minas;=20trava=20total;=20marcar=20publica?=
+ =?UTF-8?q?do;=20ordem=20dos=20rascunhos=20no=20Feed?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- bordas: prévia de cada uma (como os modelos), em qualquer lâmina (também no panorama) e por cima da arte editada
+- editor: abas 1 2 3 no topo (salva a atual se mudou); Ctrl+C / Ctrl+V do objeto selecionado, também de uma lâmina para outra
+- trava: post trancado não muda por caminho nenhum (tela só leitura, editor não abre, mudança forçada é desfeita)
+- publicado: botão no passo Publicar e no Início (próximo post e próximos horários); publicar tranca o post
+- Feed: rascunhos trocam de ordem arrastando ou com ◀ ▶ (a data agendada não muda)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01F3GGyY1CRUwzQU718qiyMd
+---
+ src/arte.js     |   3 +-
+ src/index.html  |   2 +
+ src/laminas.js  | 108 ++++++++++++++++++++++++++++++++++++++++++++++++
+ src/publicar.js | 108 ++++++++++++++++++++++++++++++++++++++++++++++++
+ src/style.css   |  13 ++++++
+ 5 files changed, 233 insertions(+), 1 deletion(-)
+ create mode 100644 src/laminas.js
+ create mode 100644 src/publicar.js
+
+diff --git a/src/arte.js b/src/arte.js
+index d25a3e4..960260b 100644
+--- a/src/arte.js
++++ b/src/arte.js
+@@ -41,7 +41,8 @@ const BORDAS = [['', 'Sem borda'], ['fina', 'Fina'], ['dupla', 'Dupla'], ['gross
+ const _desenharBorda = desenhar;
+ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
+   await _desenharBorda(cv, post, slot, escala, guia);
+-  if ((post.editadas || []).includes(String(slot))) return; const si = slotInfo(post, slot) || {}, b = si.borda ?? post.borda; if (!b) return;
++  /* a borda vale também na lâmina editada no editor: é desenhada por cima da arte salva */
++  if (post._semBorda) return; const si = slotInfo(post, slot) || {}, b = si.borda ?? post.borda; if (!b) return;
+   const ctx = cv.getContext('2d'), W = cv.width, H = cv.height, cor = si.corBorda || post.corBorda || '#f4ecdd', u = W / 1080;
+   ctx.save(); ctx.strokeStyle = cor; ctx.fillStyle = cor;
+   if (b === 'passe') { const m = 46 * u; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.rect(m, m, W - 2 * m, H - 2 * m); ctx.fill('evenodd'); ctx.globalAlpha = .35; ctx.strokeStyle = '#000'; ctx.lineWidth = 1.5 * u; ctx.strokeRect(m, m, W - 2 * m, H - 2 * m); }
+diff --git a/src/index.html b/src/index.html
+index 6f8fd51..9fe8736 100644
+--- a/src/index.html
++++ b/src/index.html
+@@ -90,5 +90,7 @@
+ <script src="imagens-fila.js"></script>
+ <script src="ficha-enxuta.js"></script>
+ <script src="montagem-enxuta.js"></script>
++<script src="laminas.js"></script>
++<script src="publicar.js"></script>
+ </body>
+ </html>
+diff --git a/src/laminas.js b/src/laminas.js
+new file mode 100644
+index 0000000..266fa61
+--- /dev/null
++++ b/src/laminas.js
+@@ -0,0 +1,108 @@
++/* Ateliê Psi · lâminas
++   1. Bordas com prévia (como os modelos), disponíveis em qualquer lâmina, inclusive no panorama e nas editadas.
++   2. Editor: trocar de lâmina sem sair (a atual é salva se mudou) e copiar/colar objetos entre lâminas (Ctrl+C / Ctrl+V). */
++
++/* ---------- 1. bordas com prévia ---------- */
++const BORDA_MINI = {};
++let bordaFila = Promise.resolve();
++function painelBordas(p) {
++  const si = slotInfo(p, mSlot) || {}, b = si.borda ?? p.borda ?? '';
++  return `<div class="borda-pan"><label>Borda</label><div class="seg crow">${BORDAS.map(([v, n]) => `<button data-borda="${v}" class="${b === v ? 'on' : ''}" title="${esc(n)}"><img class="cmini" alt=""><span>${esc(n)}</span></button>`).join('')}</div>
++    ${b ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor da borda:</span><input type="color" data-corborda value="${esc(si.corBorda || p.corBorda || '#f4ecdd')}" title="Cor da borda" style="width:44px;padding:2px"></div>` : ''}</div>`;
++}
++/* prévia: a lâmina é desenhada uma vez, sem borda; cada botão mostra a borda por cima, engrossada para se ver no tamanho pequeno */
++function bordaNaPrevia(ctx, W, H, b, cor) {
++  if (!b) return; const u = W / 1080; ctx.save(); ctx.strokeStyle = cor; ctx.fillStyle = cor;
++  if (b === 'passe') { const m = 46 * u; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.rect(m, m, W - 2 * m, H - 2 * m); ctx.fill('evenodd'); }
++  else { const m = 34 * u, lw = Math.max(1, ({ fina: 2, dupla: 1.6, grossa: 10 }[b] || 2) * u * 2.4); ctx.lineWidth = lw; ctx.strokeRect(m, m, W - 2 * m, H - 2 * m); if (b === 'dupla') ctx.strokeRect(m + 14 * u, m + 14 * u, W - 2 * m - 28 * u, H - 2 * m - 28 * u); }
++  ctx.restore();
++}
++function bordaMiniaturas(p) {
++  const si = slotInfo(p, mSlot) || {}, cor = si.corBorda || p.corBorda || '#f4ecdd';
++  const base = JSON.stringify([p.id, mSlot, si.texto, si.rotulo, si.autor, si.casa ?? p.casa, si.corCasa || p.corCasa, cor, si.usa || p.usa, si.fpos || p.fpos, p.base, p.slides.length, (p.editadas || []).includes(String(mSlot)), p.sigArte?.[mSlot]]);
++  const bts = [...document.querySelectorAll('.borda-pan [data-borda]')]; if (!bts.length) return;
++  const pinta = fundo => bts.forEach(bt => { const im = bt.querySelector('img.cmini'), k = base + '|' + bt.dataset.borda; if (!im) return;
++    if (!BORDA_MINI[k]) { const c = document.createElement('canvas'); c.width = fundo.width; c.height = fundo.height; const x = c.getContext('2d'); x.drawImage(fundo, 0, 0); bordaNaPrevia(x, c.width, c.height, bt.dataset.borda, cor); BORDA_MINI[k] = c.toDataURL('image/jpeg', .85); }
++    im.src = BORDA_MINI[k]; });
++  if (BORDA_MINI[base]) return pinta(BORDA_MINI[base]);
++  bordaFila = bordaFila.then(async () => {
++    try { const q = JSON.parse(JSON.stringify(p)); q._semBorda = true;
++      const cv = document.createElement('canvas'); await desenhar(cv, q, mSlot, .2); BORDA_MINI[base] = cv; if (bts[0].isConnected) pinta(cv); } catch (e) {}
++  });
++}
++function poeBordas() {
++  if (view !== 'montagem' || !P()?.slides?.length || typeof BORDAS === 'undefined') return;
++  /* o seletor antigo (só texto) sai: fica um só, com prévia */
++  document.querySelectorAll('.casa-pan [data-borda]').forEach(b => b.closest('div[style*="margin-top:8px"]')?.remove());
++  if (document.querySelector('.borda-pan')) return bordaMiniaturas(P());
++  const ap = document.querySelector('.casa-pan') || document.querySelector('.mont .abas'); if (!ap) return;
++  ap.insertAdjacentHTML('afterend', painelBordas(P())); bordaMiniaturas(P());
++}
++const _renderBordas = render;
++render = function (...a) { const r = _renderBordas.apply(this, a); Promise.resolve(r).then(() => setTimeout(poeBordas, 0)); return r; };
++
++/* ---------- 2. editor: lâminas no topo ---------- */
++const edSerialDoc = () => { try { return typeof edSerial === 'function' ? edSerial(ED.doc) : JSON.stringify(ED.doc); } catch (e) { return ''; } };
++const _abrirEdLam = abrirEditor;
++abrirEditor = async function (post, slot) {
++  const r = await _abrirEdLam.apply(this, arguments);
++  setTimeout(() => { if (ED) ED._ini = edSerialDoc(); poeLaminasEd(); }, 400);
++  return r;
++};
++function poeLaminasEd() {
++  const tit = document.querySelector('#editor .edtit'); if (!tit || !ED?.post?.slides || document.querySelector('#editor .edlams')) return;
++  const n = ED.post.slides.length; if (n < 2 && typeof ED.slot === 'number') return;
++  tit.insertAdjacentHTML('afterend', `<span class="edlams" title="Trocar de lâmina (a atual é salva se mudou)">${ED.post.slides.map((s, i) => `<button class="${ED.slot === i ? 'on' : ''}" data-edlam="${i}">${i + 1}</button>`).join('')}</span>`);
++}
++new MutationObserver(() => { if (document.querySelector('#editor .edtit') && !document.querySelector('#editor .edlams')) poeLaminasEd(); })
++  .observe(document.documentElement, { childList: true, subtree: true });
++window.addEventListener('click', async e => {
++  const b = e.target.closest?.('[data-edlam]'); if (!b || !ED) return; e.stopImmediatePropagation(); e.preventDefault();
++  const k = +b.dataset.edlam; if (k === ED.slot) return;
++  const mudou = ED._ini != null && ED._ini !== edSerialDoc();
++  if (mudou) await salvarArte(); else fecharEditor();
++  mSlot = k; await render(); await abrirEditor(P(), k);
++}, true);
++
++/* ---------- 3. copiar e colar objetos (também de uma lâmina para outra) ---------- */
++let ED_CLIP = null;
++document.addEventListener('keydown', e => {
++  if (!ED || !document.getElementById('editor') || !(e.ctrlKey || e.metaKey)) return;
++  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable) return;
++  const k = e.key.toLowerCase();
++  if (k === 'c') {
++    const c = ED.doc.camadas[ED.sel]; if (!c) return; e.preventDefault(); e.stopImmediatePropagation();
++    ED_CLIP = { c: JSON.parse(JSON.stringify(c)), de: ED.post.id + ':' + ED.slot, W: ED.doc.W, H: ED.doc.H };
++    return toast(`Copiado: ${c.nome || 'objeto'}. Ctrl+V cola nesta ou em outra lâmina.`);
++  }
++  if (k === 'v' && ED_CLIP) {
++    e.preventDefault(); e.stopImmediatePropagation();
++    const x = JSON.parse(JSON.stringify(ED_CLIP.c)); x.id = edId(); delete x.base;
++    const sx = ED.doc.W / (ED_CLIP.W || ED.doc.W), sy = ED.doc.H / (ED_CLIP.H || ED.doc.H);
++    x.x = (x.x || 0) * sx; x.y = (x.y || 0) * sy; if (x.w) x.w *= sx; if (x.h) x.h *= sy;
++    if (ED_CLIP.de === ED.post.id + ':' + ED.slot) { x.x += 30; x.y += 30; }
++    ED.doc.camadas.push(x); ED.sel = ED.doc.camadas.length - 1; edMudou(true);
++    return toast(`Colado: ${x.nome || 'objeto'}`);
++  }
++}, true);
++
++/* a borda também na lâmina editada: a arte salva é desenhada pronta, então a borda vai por cima dela
++   (quando a arte está desatualizada, o caminho normal já desenha a borda: não duplica) */
++function desenhaBorda(cv, post, slot) {
++  const si = slotInfo(post, slot) || {}, b = si.borda ?? post.borda; if (!b) return;
++  const ctx = cv.getContext('2d'), W = cv.width, H = cv.height, cor = si.corBorda || post.corBorda || '#f4ecdd', u = W / 1080;
++  ctx.save(); ctx.strokeStyle = cor; ctx.fillStyle = cor;
++  if (b === 'passe') { const m = 46 * u; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.rect(m, m, W - 2 * m, H - 2 * m); ctx.fill('evenodd'); ctx.globalAlpha = .35; ctx.strokeStyle = '#000'; ctx.lineWidth = 1.5 * u; ctx.strokeRect(m, m, W - 2 * m, H - 2 * m); }
++  else { const m = 34 * u, lw = ({ fina: 2, dupla: 1.6, grossa: 10 }[b] || 2) * u; ctx.lineWidth = lw; ctx.strokeRect(m, m, W - 2 * m, H - 2 * m); if (b === 'dupla') ctx.strokeRect(m + 12 * u, m + 12 * u, W - 2 * m - 24 * u, H - 2 * m - 24 * u); }
++  ctx.restore();
++}
++const _desenharBordaEd = desenhar;
++desenhar = async function (cv, post, slot, escala = 1, guia = false) {
++  const r = await _desenharBordaEd.apply(this, arguments);
++  try {
++    if (!(post.editadas || []).includes(String(slot))) return r;
++    const velha = post.sigArte?.[slot] && typeof sigLam === 'function' && post.sigArte[slot] !== sigLam(post, slot);
++    if (!velha && cv.width && !post._semBorda) desenhaBorda(cv, post, slot);
++  } catch (e) {}
++  return r;
++};
+diff --git a/src/publicar.js b/src/publicar.js
+new file mode 100644
+index 0000000..2a417ea
+--- /dev/null
++++ b/src/publicar.js
+@@ -0,0 +1,108 @@
++/* Ateliê Psi · publicar
++   1. Trava de verdade: post trancado não muda por nenhum caminho (Legenda, Arte, Montagem, editor, sugestões, ficha).
++      Na tela, só se navega, se vê outras lâminas e se exporta; por baixo, uma rede de segurança desfaz qualquer mudança.
++   2. Marcar como publicado: no passo Publicar e no Início. Publicar também tranca o post.
++   3. Feed: os rascunhos (ainda não publicados) trocam de ordem arrastando ou pelas setas, para testar a melhor sequência. */
++
++/* ---------- 1. trava ---------- */
++const TRAVA_LIVRE = new Set(['trancado', 'status', 'publicadoEm', 'data', 'ordemFeed', 'passo', 'carModo_vis']);
++const fotoTrava = p => JSON.stringify(p, (k, v) => (k && (TRAVA_LIVRE.has(k) || k[0] === '_')) ? undefined : v);
++const TRAVA = new Map();
++const travaAtualiza = () => { for (const p of S.posts || []) { if (p.trancado && !TRAVA.has(p.id)) TRAVA.set(p.id, fotoTrava(p)); if (!p.trancado) TRAVA.delete(p.id); } };
++setInterval(() => {
++  if (typeof S === 'undefined' || !S?.posts) return; let volta = false;
++  for (const p of S.posts) {
++    if (!p.trancado) { TRAVA.delete(p.id); continue; }
++    const f = TRAVA.get(p.id); if (f == null) { TRAVA.set(p.id, fotoTrava(p)); continue; }
++    if (fotoTrava(p) !== f) {
++      const orig = JSON.parse(f); for (const k of Object.keys(p)) if (!TRAVA_LIVRE.has(k) && k[0] !== '_' && !(k in orig)) delete p[k];
++      Object.assign(p, orig); volta = true;
++    }
++  }
++  if (volta) { save(); toast('Post trancado: a mudança foi desfeita. Destranque em Publicar para editar.'); if (!document.getElementById('editor')) render(); }
++}, 600);
++const travado = () => { const p = typeof P === 'function' ? P() : null; return !!p?.trancado; };
++/* o que se pode fazer num post trancado: navegar, ver, exportar, destrancar, marcar publicado */
++const TRAVA_OK = '[data-act=passo],[data-act=postPassa],[data-act=postLista],[data-act=novo],[data-act=novoIr],[data-act=fxDestrancar],[data-act=fxInsta],[data-act=fxExcluir],[data-act=postExclui],[data-act=slot],[data-act=expUm],[data-act=expTodos],[data-pub],[data-sugfil],[data-edrola],[data-act=ficha],[data-act=ampVer],[data-ref-ficha],[data-act=fechaFicha],[data-act=artista],[data-act=faixaAcTog],[data-act=abrePost],[data-act=irPara],[data-ficha-novo],.cpost,.cpost *,[data-act=postEscolhe]';
++const naAreaTravavel = el => (el.closest?.('#view') && ['atelie', 'montagem'].includes(view)) || el.closest?.('#editor,.lmodal') || el.closest?.('[data-ficha-arte]');
++const avisaTrava = () => toast('Post trancado. Destranque em Publicar › Finalizar para editar.');
++window.addEventListener('click', e => {
++  if (!travado()) return; const t = e.target; if (!naAreaTravavel(t)) return;
++  const alvo = t.closest('button,a,[data-act],[data-casa],[data-borda],[data-lamsug],[data-dest],input,select,textarea,label,canvas,.cel,[draggable]'); if (!alvo) return;
++  if (alvo.matches(TRAVA_OK) || alvo.closest(TRAVA_OK)) return;
++  e.stopImmediatePropagation(); e.preventDefault(); avisaTrava();
++}, true);
++for (const tipo of ['pointerdown', 'mousedown', 'dragstart', 'drop', 'paste']) window.addEventListener(tipo, e => {
++  if (!travado() || !naAreaTravavel(e.target)) return;
++  if (e.target.closest?.('canvas,#editor,.lmodal,[data-sl],textarea,input') && !e.target.closest(TRAVA_OK)) { e.stopImmediatePropagation(); if (tipo !== 'pointerdown' && tipo !== 'mousedown') e.preventDefault(); }
++}, true);
++for (const tipo of ['input', 'change', 'beforeinput']) window.addEventListener(tipo, e => {
++  if (!travado() || !naAreaTravavel(e.target)) return; e.stopImmediatePropagation(); if (tipo === 'beforeinput') { e.preventDefault(); avisaTrava(); }
++}, true);
++window.addEventListener('keydown', e => {
++  if (!travado()) return; const k = e.key.toLowerCase();
++  if ((e.ctrlKey || e.metaKey) && ['z', 'y', 'v', 'x'].includes(k) && (document.getElementById('editor') || ['atelie', 'montagem'].includes(view))) { e.stopImmediatePropagation(); e.preventDefault(); avisaTrava(); }
++  if (document.getElementById('editor') && ['delete', 'backspace'].includes(k)) { e.stopImmediatePropagation(); e.preventDefault(); }
++}, true);
++/* o editor nem abre num post trancado */
++const _abrirEdTrava = abrirEditor;
++abrirEditor = async function (post) { if (post?.trancado) { avisaTrava(); return; } return _abrirEdTrava.apply(this, arguments); };
++/* tudo só para leitura na tela */
++function travaTela() {
++  if (!travado() || !['atelie', 'montagem'].includes(view)) return;
++  document.querySelectorAll('#view textarea, #view input:not([type=file]), #view select').forEach(x => { if (!x.closest('.cartao-post,.postcard')) x.disabled = true; });
++  if (!document.querySelector('#view .travaaviso')) document.querySelector('#view .passos, #view .topo')?.insertAdjacentHTML('afterend', '<p class="travaaviso">🔒 Post trancado: só leitura. Para editar, destranque em Publicar › Finalizar.</p>');
++}
++const _renderTrava = render;
++render = function (...a) { const r = _renderTrava.apply(this, a); Promise.resolve(r).then(() => setTimeout(() => { travaAtualiza(); travaTela(); poePublicado(); feedOrdem(); }, 0)); return r; };
++
++/* ---------- 2. marcar como publicado ---------- */
++function marcaPublicado(p, sim) {
++  if (sim) { p.status = 'publicado'; p.publicadoEm = p.publicadoEm || new Date().toISOString().slice(0, 10); p.trancado = true; TRAVA.set(p.id, fotoTrava(p)); }
++  else { p.status = 'pronto'; delete p.publicadoEm; }
++  save(); toast(sim ? 'Post marcado como publicado (e trancado)' : 'Post voltou para pronto, ainda não publicado'); render();
++}
++const botaoPub = p => p.status === 'publicado'
++  ? `<button class="mini sec" data-pub="nao" data-id="${p.id}" title="Desmarcar">✓ Publicado${p.publicadoEm ? ' em ' + esc(p.publicadoEm.split('-').reverse().join('/')) : ''} · desmarcar</button>`
++  : `<button class="mini pri" data-pub="sim" data-id="${p.id}">Marcar como publicado</button>`;
++function poePublicado() {
++  if (view === 'atelie') { const p = P(), fim = document.querySelector('.fxfim .linha'); if (p && fim && !fim.querySelector('[data-pub]')) fim.insertAdjacentHTML('afterbegin', botaoPub(p)); }
++  if (view === 'inicio') {
++    document.querySelectorAll('.destaque [data-act=abrePost]').forEach(b => { const p = S.posts.find(x => String(x.id) === b.dataset.id); if (p && !b.parentElement.querySelector('[data-pub]')) b.parentElement.insertAdjacentHTML('beforeend', botaoPub(p)); });
++    document.querySelectorAll('.inicio .slot canvas[data-capa]').forEach(c => { const sl = c.closest('.slot'), p = S.posts.find(x => String(x.id) === c.dataset.capa); if (p && sl && !sl.querySelector('[data-pub]')) sl.insertAdjacentHTML('beforeend', botaoPub(p)); });
++  }
++}
++window.addEventListener('click', e => {
++  const b = e.target.closest?.('[data-pub]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
++  const p = S.posts.find(x => String(x.id) === b.dataset.id); if (p) marcaPublicado(p, b.dataset.pub === 'sim');
++}, true);
++
++/* ---------- 3. feed: ordem dos rascunhos ---------- */
++let feedArr = null;
++function feedOrdem() {
++  if (view !== 'feed') return; const g = document.querySelector('#view .grade'); if (!g) return;
++  const cels = [...g.querySelectorAll(':scope > .cel[data-id]')], post = c => S.posts.find(x => String(x.id) === c.dataset.id);
++  const rasc = cels.filter(c => post(c) && post(c).status !== 'publicado'); if (rasc.length < 2) return;
++  const vagas = rasc.map(c => cels.indexOf(c)), orig = new Map(rasc.map((c, i) => [c, i]));
++  const ord = [...rasc].sort((a, b) => (post(a).ordemFeed ?? orig.get(a)) - (post(b).ordemFeed ?? orig.get(b)) || orig.get(a) - orig.get(b));
++  const marca = document.createComment('feed'); g.prepend(marca); const todas = [...cels]; vagas.forEach((v, i) => { todas[v] = ord[i]; }); todas.forEach(c => g.append(c));
++  ord.forEach((c, i) => {
++    c.draggable = true; c.dataset.ordem = i; c.classList.add('rasc');
++    if (!c.querySelector('.ordbt')) c.insertAdjacentHTML('beforeend', `<span class="ordbt"><button data-feedmove="-1" title="Mais para cima no feed">◀</button><button data-feedmove="1" title="Mais para baixo no feed">▶</button></span>`);
++  });
++  if (!document.querySelector('.feedordem')) g.insertAdjacentHTML('beforebegin', '<p class="peq mut feedordem">Rascunhos: arraste ou use ◀ ▶ para testar a ordem. A data agendada não muda.</p>');
++}
++const feedSalva = ids => { ids.forEach((id, i) => { const p = S.posts.find(x => String(x.id) === id); if (p) p.ordemFeed = i; }); save(); render(); };
++const feedIds = () => [...document.querySelectorAll('#view .grade > .cel.rasc')].map(c => c.dataset.id);
++window.addEventListener('click', e => {
++  const b = e.target.closest?.('[data-feedmove]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
++  const ids = feedIds(), id = b.closest('.cel').dataset.id, i = ids.indexOf(id), j = i + +b.dataset.feedmove; if (j < 0 || j >= ids.length) return;
++  [ids[i], ids[j]] = [ids[j], ids[i]]; feedSalva(ids);
++}, true);
++document.addEventListener('dragstart', e => { const c = e.target.closest?.('#view .grade > .cel.rasc'); if (c) { feedArr = c.dataset.id; e.dataTransfer.effectAllowed = 'move'; } });
++document.addEventListener('dragover', e => { if (feedArr && e.target.closest?.('#view .grade > .cel.rasc')) e.preventDefault(); });
++document.addEventListener('drop', e => {
++  const c = e.target.closest?.('#view .grade > .cel.rasc'); if (!feedArr || !c) return; e.preventDefault();
++  const ids = feedIds().filter(x => x !== feedArr), k = ids.indexOf(c.dataset.id); ids.splice(feedIds().indexOf(c.dataset.id) > feedIds().indexOf(feedArr) ? k + 1 : k, 0, feedArr); feedArr = null; feedSalva(ids);
++});
++document.addEventListener('dragend', () => { feedArr = null; });
+diff --git a/src/style.css b/src/style.css
+index 73f923c..9c00839 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -693,3 +693,16 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
+ [data-act=copLeg],[data-act=copSerie],[data-act=copSl],[data-act=copStory],[data-act=copReels],[data-act=copAtual],[data-act=jTemaCopia],[data-act=jCopiar],[data-ft=cop],[data-tl-copia],[data-versao-cp]{display:none!important}
+ /* Montagem sem repetições: obra se troca no passo Arte; baixar é "Salvar esta arte"; cores das emoções só dentro do editor */
+ [data-act=fxTrocar],#editor [data-ed=baixar],#view > .faixa-acordes{display:none!important}
++/* bordas com prévia, no mesmo desenho dos modelos */
++.borda-pan{margin-top:12px}.borda-pan .seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
++.borda-pan .seg button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:5px;font-size:11px}
++.borda-pan .cmini{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#2a2830;display:block}
++html.claro .borda-pan .cmini{background:#e6dccb}
++/* lâminas no topo do editor */
++.edlams{display:inline-flex;gap:4px;margin-left:10px}.edlams button{min-width:28px;padding:3px 8px;border-radius:6px;border:1px solid var(--lin);background:transparent;color:inherit;cursor:pointer;font-size:12px}
++.edlams button.on{background:var(--verm);border-color:var(--verm);color:#fff}
++/* trava, publicado e ordem do feed */
++.travaaviso{margin:8px 0 12px;padding:8px 12px;border-radius:8px;background:rgba(200,164,93,.1);border:1px solid rgba(200,164,93,.35);font-size:13px}
++.grade .cel.rasc{cursor:grab}.grade .cel .ordbt{position:absolute;bottom:6px;right:6px;display:none;gap:4px}
++.grade .cel.rasc:hover .ordbt{display:flex}.grade .cel .ordbt button{all:unset;cursor:pointer;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:3px 7px;border-radius:5px}
++.inicio .slot [data-pub]{margin-top:6px}
+-- 
+2.43.0
+
