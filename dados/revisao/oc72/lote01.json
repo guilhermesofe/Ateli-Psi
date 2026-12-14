@@ -1,0 +1,1100 @@
+[
+ {
+  "id": "oc72:1",
+  "tit": "A psique irracional",
+  "f": "C. G. Jung, OC 7/2 — Prefácio à segunda edição",
+  "uso": "base",
+  "cit": "\"Como a psique constitui um dado irracional, não podendo ser equiparada a uma razão mais ou menos divina, não é de estranhar-se que na experiência psicológica encontremos, com extrema frequência, processos e vivências alheios à nossa expectativa racional\"",
+  "alertas": [
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:2",
+  "tit": "Não ditar à natureza",
+  "f": "C. G. Jung, OC 7/2 — Prefácio à segunda edição",
+  "uso": "legenda",
+  "cit": "\"Não devemos sugerir à natureza o que deve fazer, se quisermos observar seu comportamento espontâneo.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:3",
+  "tit": "O drama interior",
+  "f": "C. G. Jung, OC 7/2 — Prefácio à segunda edição",
+  "uso": "base",
+  "cit": "\"o estranho caráter e o transcurso desse drame intérieur que é o processo de transformação da psique inconsciente.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:4",
+  "tit": "Sementes de futuros conteúdos",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 204)",
+  "uso": "base",
+  "cit": "\"o inconsciente também inclui componentes que ainda não alcançaram o limiar da consciência. Constituem eles as sementes de futuros conteúdos conscientes.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:5",
+  "tit": "O inconsciente nunca repousa",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 204)",
+  "uso": "legenda",
+  "cit": "\"o inconsciente jamais se acha em repouso, no sentido de permanecer inativo, mas está sempre empenhado em agrupar e reagrupar seus conteúdos.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:6",
+  "tit": "O piolho e o elefante",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 206)",
+  "uso": "base",
+  "cit": "\"fantasias e lembranças, em si mesmas despidas de interesse, podem ser supervalorizadas, obcecando a consciência (o piolho se torna um elefante!).\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:7",
+  "tit": "O sonho, produto da natureza",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 210)",
+  "uso": "base",
+  "cit": "\"Os sonhos contêm imagens e associações de pensamentos que não criamos através da intenção consciente. Eles aparecem de modo espontâneo, sem nossa intervenção e revelam uma atividade psíquica alheia à nossa vontade arbitrária.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:8",
+  "tit": "Autorretratos da psique",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 210)",
+  "uso": "legenda",
+  "cit": "\"pois são verdadeiros autorretratos do processo psíquico em curso.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:9",
+  "tit": "Nada vivo sem finalidade",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 214)",
+  "uso": "legenda",
+  "cit": "\"nada de verdadeiramente vivo carece de uma finalidade, ou pode ser explicado como um mero resíduo de fatos anteriores.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:10",
+  "tit": "Nostalgia de um deus",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 214)",
+  "uso": "base",
+  "cit": "\"Acaso a nostalgia de um deus poderia ser uma paixão, manando de uma natureza obscura e instintiva, uma paixão intocada por quaisquer influências externas, talvez mais profunda e forte do que o amor por um ser humano?\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:11",
+  "tit": "Amor divino esquecido",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 214)",
+  "uso": "legenda",
+  "cit": "\"Um pouco do verdadeiro “Gottesminne” (amor divino), que desapareceu da nossa consciência desde o século XV?\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:12",
+  "tit": "Deus é o vento",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 218)",
+  "uso": "base",
+  "cit": "\"Θεὸς τὸ πνεῦµα, “Deus é espírito”, podia então ser traduzido em sua forma originária, πνεῦµα, significando “vento”. Deus é o vento, mais forte e poderoso do que o homem, é um ente constituído por um alento invisível.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:13",
+  "tit": "Um núcleo suprapessoal",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 217)",
+  "uso": "base",
+  "cit": "\"Vi como se desenvolve um núcleo normativo suprapessoal, por assim dizer, que exerce uma função diretora e como, pouco a pouco, transfere para si próprio as supervalorizações pessoais anteriores\"",
+  "alertas": [
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:14",
+  "tit": "Conflito com o si-mesmo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 218)",
+  "uso": "base",
+  "cit": "\"O sentimento de inferioridade moral não provém de uma colisão com a lei moral geralmente aceita e de certo modo arbitrária, mas de um conflito com o próprio si-mesmo (Selbst) que, por razões de equilíbrio psíquico, exige que o déficit seja compensado.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:15",
+  "tit": "Ampliação do horizonte",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 218)",
+  "uso": "base",
+  "cit": "\"Todo esse material acrescentado à consciência determina uma considerável ampliação do horizonte, um aprofundamento do autoconhecimento e, principalmente, humaniza o indivíduo, tornando-o modesto.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:16",
+  "tit": "Caminhos virtuais herdados",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 219)",
+  "uso": "base",
+  "cit": "\"Mediante a forma primitiva e analógica do pensamento peculiar aos sonhos, essas imagens arcaicas são restituídas à vida. Não se trata de ideias inatas, mas de caminhos virtuais herdados.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:17",
+  "tit": "Imagem que irrompe de novo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 219)",
+  "uso": "base",
+  "cit": "\"Trata-se de uma imagem histórica que se propagou universalmente e irrompe de novo na existência através de uma função psíquica natural.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:18",
+  "tit": "Inconsciente coletivo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — I. Inconsciente pessoal e inconsciente coletivo (§ 220)",
+  "uso": "base",
+  "cit": "\"o inconsciente, em seus níveis mais profundos, possui conteúdos coletivos em estado relativamente ativo; por isso o designei inconsciente coletivo.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:19",
+  "tit": "Desamparo atrás do otimismo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 222)",
+  "uso": "base",
+  "cit": "\"atrás da autoconfiança otimista dos primeiros se oculta um desamparo intenso, ou um muito mais intenso, em relação ao qual o otimismo consciente atua como uma compensação malograda.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:20",
+  "tit": "Tua semelhança a Deus",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 224)",
+  "uso": "legenda",
+  "cit": "\"“Segue o velho conselho de minha tia, a Serpente. Tua semelhança a Deus te deixará todo tremente”.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:21",
+  "tit": "Barco sem leme",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 224)",
+  "uso": "base",
+  "cit": "\"Há os que se sentem como um objeto desamparado entre o martelo e a bigorna; não como Héracles na encruzilhada dos caminhos, mas como um barco sem leme entre Scila e Caribdis.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:22",
+  "tit": "Prometeu acorrentado",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 224)",
+  "uso": "base",
+  "cit": "\"Poderá sentir-se como um Prometeu acorrentado no Cáucaso ou como um crucificado. Isto representaria uma “semelhança a Deus” no sofrimento.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:23",
+  "tit": "A chave de todas as portas",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 224)",
+  "uso": "legenda",
+  "cit": "\"Sente-se o dono de uma chave que abre muitas portas, e talvez todas!\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:24",
+  "tit": "Luz e sombra",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 225)",
+  "uso": "legenda",
+  "cit": "\"a natureza humana não é constituída apenas de pura luz, mas também de muita sombra\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:25",
+  "tit": "Não somos os únicos com sombra",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 225)",
+  "uso": "base",
+  "cit": "\"Há pessoas que se abalam excessivamente com essa descoberta, esquecendo que não são as únicas a possuírem um lado sombrio.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:26",
+  "tit": "Presunção e pusilanimidade",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 225)",
+  "uso": "base",
+  "cit": "\"a presunção de um e a pusilanimidade do outro participam da mesma insegurança no que concerne a seus limites. O primeiro se infla exageradamente, enquanto o outro se reduz em demasia.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:27",
+  "tit": "O orgulho precede a queda",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 225)",
+  "uso": "base",
+  "cit": "\"a grande humildade se aproxima demais do orgulho e “o orgulho precede a queda”\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:28",
+  "tit": "O desejo secreto do tímido",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 226)",
+  "uso": "legenda",
+  "cit": "\"Quanto mais se retira e se esconde, tanto maior se torna o desejo secreto de ser compreendido e reconhecido.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:29",
+  "tit": "O que nos ultrapassa",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 227)",
+  "uso": "legenda",
+  "cit": "\"O que nos ultrapassa pertence a outro, a todos ou a ninguém.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:30",
+  "tit": "L'état, c'est moi",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 227)",
+  "uso": "base",
+  "cit": "\"Dessa forma me expando exageradamente, usurpando qualidades que não são minhas, mas estão fora de mim. “L’état, c’est moi”, é o lema de tais pessoas.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:31",
+  "tit": "As maçãs de ouro",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 229)",
+  "uso": "legenda",
+  "cit": "\"As maçãs de ouro caem da mesma árvore, quer sejam colhidas pelo insano aprendiz de serralheiro ou por Schopenhauer.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:32",
+  "tit": "Gênio e visão primitiva",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 229)",
+  "uso": "base",
+  "cit": "\"filósofo ou gênio é precisamente aquele que consegue transmudar uma visão primitiva e natural numa ideia abstrata, que pertence ao patrimônio geral da consciência.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:33",
+  "tit": "Entidades vivas",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 230)",
+  "uso": "base",
+  "cit": "\"os conteúdos psíquicos transpessoais não são inertes ou mortos e, portanto, não podem ser manipulados à vontade. São entidades vivas que exercem sua força de atração sobre a consciência.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:34",
+  "tit": "Atrás da casca",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 230)",
+  "uso": "base",
+  "cit": "\"Procuraríamos em vão uma personalidade atrás da casca. Sob o envoltório pomposo encontraríamos um homenzinho deplorável.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:35",
+  "tit": "Imagens que transformam o mundo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 231)",
+  "uso": "base",
+  "cit": "\"outro pode desaparecer com a mesma rapidez diante de uma daquelas poderosas imagens que transformam a face do mundo.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:36",
+  "tit": "Tragados por uma visão",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 233)",
+  "uso": "legenda",
+  "cit": "\"Assim como alguns desaparecem em seu papel social, outros podem ser tragados por uma visão interna, afastando-se definitivamente de seus semelhantes.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:37",
+  "tit": "A ampla base herdada",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 234)",
+  "uso": "base",
+  "cit": "\"nossa psique consciente e pessoal repousa sobre a ampla base de uma disposição psíquica herdada e universal, cuja natureza é inconsciente\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:38",
+  "tit": "Mitos que se repetem",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 235)",
+  "uso": "base",
+  "cit": "\"os processos inconscientes dos povos e raças, separados no tempo e no espaço, apresentem uma correspondência impressionante, que se manifesta, entre outras coisas, pela semelhança fartamente confirmada de temas e formas mitológicas autóctones.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:39",
+  "tit": "O criminoso, o gênio e o santo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 236)",
+  "uso": "legenda",
+  "cit": "\"“Cada um tem em si algo do criminoso, do gênio e do santo”.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:40",
+  "tit": "Tabuleiro de xadrez do mundo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 236)",
+  "uso": "base",
+  "cit": "\"Assim se compõe uma imagem viva, contendo tudo o que se move sobre o tabuleiro de xadrez do mundo: o bom e o mau, o belo e o feio.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:41",
+  "tit": "Pular no desconhecido",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 236)",
+  "uso": "base",
+  "cit": "\"conseguiram inspirar e sentir amor pela primeira vez na vida, ou então ousaram pular no desconhecido, encontrando o destino que lhes convinha.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:42",
+  "tit": "Fim do paraíso",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 237)",
+  "uso": "base",
+  "cit": "\"Queremos ser bons e, portanto, devemos reprimir o mal; e com isto, o paraíso da psique coletiva chega ao fim.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:43",
+  "tit": "A máscara do totem",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 237)",
+  "uso": "base",
+  "cit": "\"Como sabemos, os primitivos usam máscaras nas cerimônias do totem, como meios de exaltar ou transformar a personalidade.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:44",
+  "tit": "O começo do fim",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 238)",
+  "uso": "legenda",
+  "cit": "\"A pessoa se torna então uma verdade coletiva e isto é sempre o começo do fim.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:45",
+  "tit": "O elemento de diferenciação",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 240)",
+  "uso": "base",
+  "cit": "\"O elemento de diferenciação é o indivíduo. As mais altas realizações da virtude, assim como os maiores crimes, são individuais.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:46",
+  "tit": "Sem liberdade",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 240)",
+  "uso": "legenda",
+  "cit": "\"Sem liberdade não pode haver moralidade.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:47",
+  "tit": "O monstro disfarçado",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 240)",
+  "uso": "base",
+  "cit": "\"Um grupo numeroso de pessoas, ainda que composto de indivíduos admiráveis, revela a inteligência e moralidade de um animal pesado, estúpido e predisposto à violência.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:48",
+  "tit": "Antro de criminosos",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 240)",
+  "uso": "legenda",
+  "cit": "\"O homem de hoje, que se volta para o ideal coletivo, faz de seu coração um antro de criminosos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:49",
+  "tit": "O humor divino",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 240)",
+  "uso": "base",
+  "cit": "\"Deveríamos desejar a ambos o “humor” que – segundo Schopenhauer –, sendo um atributo verdadeiramente divino do homem, é a única coisa que lhe permite manter a alma em liberdade.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:50",
+  "tit": "A delicada planta",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 241)",
+  "uso": "base",
+  "cit": "\"a atenção especialíssima que devemos prestar à delicada planta da “individualidade”, se quisermos evitar que seja totalmente sufocada pelo coletivo.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:51",
+  "tit": "A pose",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 242)",
+  "uso": "base",
+  "cit": "\"esta tentativa adulterada de diferenciação individual se enrijece numa “pose” e o indivíduo permanece no mesmo nível que antes\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:52",
+  "tit": "Difícil é ser si mesmo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — II. Fenômenos resultantes da assimilação do inconsciente (§ 242)",
+  "uso": "legenda",
+  "cit": "\"a primeira coisa a descobrirmos é quão difícil se mostra a descoberta da própria individualidade.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:53",
+  "tit": "Culpa prometeica",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 253)",
+  "uso": "base",
+  "cit": "\"cada passo em direção a uma consciência mais ampla é uma espécie de culpa prometeica: mediante o conhecimento rouba-se, por assim dizer, o fogo dos deuses\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:54",
+  "tit": "A rocha do Cáucaso",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 253)",
+  "uso": "base",
+  "cit": "\"O tormento dessa solidão é a vingança dos deuses: tal homem não poderá voltar ao convívio humano. Como diz o mito, é agrilhoado à solitária rocha do Cáucaso, abandonado por deuses e homens.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:55",
+  "tit": "Sacrifica-se humanidade",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 244)",
+  "uso": "legenda",
+  "cit": "\"Em benefício de uma imagem ideal, à qual o indivíduo aspira moldar-se, sacrifica-se muito de sua humanidade.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:56",
+  "tit": "A máscara do ator",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 245)",
+  "uso": "base",
+  "cit": "\"A palavra persona é realmente uma expressão muito apropriada, porquanto designava originalmente a máscara usada pelo ator, significando o papel que ia desempenhar.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:57",
+  "tit": "Um papel onde fala o coletivo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 245)",
+  "uso": "base",
+  "cit": "\"ela é uma simples máscara da psique coletiva, máscara que aparenta uma individualidade, procurando convencer aos outros e a si mesma que é uma individualidade, quando, na realidade, não passa de um papel, no qual fala a psique coletiva.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:58",
+  "tit": "Realidade bidimensional",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 246)",
+  "uso": "legenda",
+  "cit": "\"A persona é uma aparência, uma realidade bidimensional, como se poderia designá-la ironicamente.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:59",
+  "tit": "O si-mesmo não se extingue",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 247)",
+  "uso": "base",
+  "cit": "\"o si-mesmo inconsciente, a verdadeira individualidade, não deixa de estar sempre presente, fazendo-se sentir de forma indireta.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:60",
+  "tit": "O cósmico nos sonhos",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 250)",
+  "uso": "base",
+  "cit": "\"O “cósmico” parece ser um sinal infalível das imagens coletivas; as imagens de sonhos e fantasias são associadas ao elemento “cósmico”, tais como tempo e espaço infinitos, a enorme velocidade e a extensão dos movimentos, conexões “astrológicas”, analogias telúricas, lunares e solares\"",
+  "alertas": [
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:61",
+  "tit": "Voar como um cometa",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 250)",
+  "uso": "base",
+  "cit": "\"sonhos em que se voa através do espaço, a modo de um cometa, ou se tem a impressão de ser a terra, o sol ou uma estrela; ora se é extraordinariamente grande, ora pequeno como um anão\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:62",
+  "tit": "O jogador invisível",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 251)",
+  "uso": "base",
+  "cit": "\"a personalidade consciente, como se fora uma peça entre outras num tabuleiro de xadrez, é movida por um jogador invisível. É este quem decide o jogo do destino e não a consciência e suas intenções.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:63",
+  "tit": "Um novo equilíbrio",
+  "f": "C. G. Jung, OC 7/2 — Parte I — III. A persona como segmento da psique coletiva (§ 253)",
+  "uso": "base",
+  "cit": "\"encaro a perda de equilíbrio como algo adequado, pois substitui uma consciência falha, pela atividade automática e instintiva do inconsciente, que sempre visa à criação de um novo equilíbrio\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:64",
+  "tit": "Fim de mundo em miniatura",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 254)",
+  "uso": "base",
+  "cit": "\"Corresponde a um fim de mundo em miniatura, como se tudo voltasse de novo ao caos original. O indivíduo sente-se abandonado, desorientado, como um barco sem leme entregue ao capricho dos elementos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:65",
+  "tit": "A voz interna",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 254)",
+  "uso": "base",
+  "cit": "\"no momento crítico, um pensamento “salvador”, uma visão, uma “voz interna” imprimem uma nova direção à vida, com um poder de convicção irresistível.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:66",
+  "tit": "Nem ousa tentar",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 254)",
+  "uso": "legenda",
+  "cit": "\"Talvez tenha desejado antes, mais do que podia realizar; agora, no entanto, nem ousa tentar aquilo de que é capaz.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:67",
+  "tit": "O inconsciente cancela desejos",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 257)",
+  "uso": "base",
+  "cit": "\"a existência de uma autorregulação inconsciente. O inconsciente sabe não só “desejar”, mas também cancelar seus próprios desejos.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:68",
+  "tit": "A liberdade é difícil",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 257)",
+  "uso": "legenda",
+  "cit": "\"A liberdade é uma das coisas mais difíceis.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:69",
+  "tit": "A fonte da libido",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 258)",
+  "uso": "base",
+  "cit": "\"ele permanece em contínua atividade, uma vez que não só contém, mas é a fonte da libido, a partir da qual os elementos psíquicos fluem.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:70",
+  "tit": "A mesma face",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 258)",
+  "uso": "base",
+  "cit": "\"os que tiverem um conhecimento maior acerca do inconsciente reconhecerão, atrás da necessidade exterior, a mesma face que antes os espreitava de dentro.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:71",
+  "tit": "Só o que somos cura",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 258)",
+  "uso": "legenda",
+  "cit": "\"Mas sua alma rirá desses subterfúgios. Só aquilo que somos realmente tem o poder de curar-nos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:72",
+  "tit": "Bodas com o abismo",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 260)",
+  "uso": "base",
+  "cit": "\"a dissolução da persona na psique coletiva é um convite direto para as bodas com o abismo, apagando-se toda memória nesse abraço.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:73",
+  "tit": "Nostalgia da mãe",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 260)",
+  "uso": "legenda",
+  "cit": "\"a “nostalgia da mãe”, nostalgia da fonte da qual proviemos.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:74",
+  "tit": "O herói e o monstro",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 261)",
+  "uso": "base",
+  "cit": "\"é ele que segue essa nostalgia regressiva, expondo-se deliberadamente ao perigo de ser devorado pelo monstro do abismo materno. Mas é herói, afinal de contas, porque não é devorado, e vence o monstro, não uma, mas muitas vezes.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:75",
+  "tit": "O tesouro do dragão",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 261)",
+  "uso": "base",
+  "cit": "\"A vitória sobre a psique coletiva, e só ela, confere o verdadeiro valor, a captura do tesouro oculto, da arma invencível, do talismã mágico ou daquilo que o mito determina como o mais desejável.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:76",
+  "tit": "Aos pés do Mestre",
+  "f": "C. G. Jung, OC 7/2 — Parte I — IV. Tentativas de libertar a individualidade da psique coletiva (§ 263)",
+  "uso": "base",
+  "cit": "\"O discípulo é indigno; senta-se modestamente aos pés do “Mestre” e se protege contra os próprios pensamentos. A preguiça mental se torna uma virtude; pelo menos, é possível aquecer-se ao sol de um ser semidivino.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:77",
+  "tit": "Tornar-se si-mesmo",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 266)",
+  "uso": "legenda",
+  "cit": "\"Individuação significa tornar-se um ser único, na medida em que por “individualidade” entendermos nossa singularidade mais íntima, última e incomparável, significando também que nos tornamos o nosso próprio si-mesmo.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:78",
+  "tit": "Alienações do si-mesmo",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 267)",
+  "uso": "base",
+  "cit": "\"As possibilidades de desenvolvimento comentadas nos capítulos anteriores são, no fundo, alienações do si-mesmo, modos de despojar o si-mesmo de sua realidade, em benefício de um papel exterior ou de um significado imaginário.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:79",
+  "tit": "Individuação não é individualismo",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 267)",
+  "uso": "base",
+  "cit": "\"A individuação, no entanto, significa precisamente a realização melhor e mais completa das qualidades coletivas do ser humano; é a consideração adequada e não o esquecimento das peculiaridades individuais, o fator determinante de um melhor rendimento social.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:80",
+  "tit": "Combinação única",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 267)",
+  "uso": "base",
+  "cit": "\"A singularidade de um indivíduo não deve ser compreendida como uma estranheza de sua substância ou de suas componentes, mas sim como uma combinação única, ou como uma diferenciação gradual de funções e faculdades que em si mesmas são universais. Cada rosto humano tem um nariz, dois olhos etc., mas tais fatores universais são variáveis e é esta variabilidade que possibilita as peculiaridades individuais.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:81",
+  "tit": "O ser único que de fato é",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 267)",
+  "uso": "legenda",
+  "cit": "\"é um processo mediante o qual um homem se torna o ser único que de fato é.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:82",
+  "tit": "Cooperação viva",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 268)",
+  "uso": "legenda",
+  "cit": "\"A individuação, pelo contrário, tem por meta a cooperação viva de todos os fatores.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:83",
+  "tit": "Despojar os invólucros",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 269)",
+  "uso": "legenda",
+  "cit": "\"A meta da individuação não é outra senão a de despojar o simesmo dos invólucros falsos da persona, assim como do poder sugestivo das imagens primordiais.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:84",
+  "tit": "Máscara e muralha",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 269)",
+  "uso": "base",
+  "cit": "\"Através da persona o homem quer parecer isto ou aquilo, ou então se esconde atrás de uma “máscara”, ou até mesmo constrói uma persona definida, a modo de muralha protetora.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:85",
+  "tit": "Irrupção na consciência",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 270)",
+  "uso": "base",
+  "cit": "\"Tais processos têm a particularidade de ser inicialmente subliminais, isto é, inconscientes, só alcançando a consciência de modo gradual. O momento da irrupção pode, entretanto, ser repentino, de maneira que a consciência é como que inundada instantaneamente por conteúdos estranhos e inesperados.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:86",
+  "tit": "A maçã de Newton",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 270)",
+  "uso": "base",
+  "cit": "\"O mesmo poderá dizer-se acerca da maioria das intuições criadoras, pois é difícil supor uma relação meramente causal entre a maçã que cai e a teoria da gravitação de Newton.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:87",
+  "tit": "O hipotético “como se”",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 272)",
+  "uso": "legenda",
+  "cit": "\"Não devemos, entretanto, iludir-nos, pensando ter descoberto a verdadeira natureza do processo inconsciente. Jamais conseguiremos ultrapassar o hipotético “como se”.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:88",
+  "tit": "Profundidades da natureza",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 273)",
+  "uso": "legenda",
+  "cit": "\"“Nenhum espírito criado poderá mergulhar nas profundidades da natureza”, e nem do inconsciente. Sabemos, porém, que o inconsciente nunca está em repouso.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:89",
+  "tit": "Mesmo dormindo sonhamos",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 273)",
+  "uso": "legenda",
+  "cit": "\"Sua atividade parece ser contínua, pois mesmo quando dormimos sonhamos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:90",
+  "tit": "À noite, nos sonhos",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 273)",
+  "uso": "base",
+  "cit": "\"Todas estas coisas são sintomas da contínua atividade do nosso inconsciente, que à noite se evidencia nos sonhos e, durante o dia, vence ocasionalmente as inibições impostas pela consciência.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:91",
+  "tit": "Complementam-se",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 274)",
+  "uso": "base",
+  "cit": "\"consciente e inconsciente não se acham necessariamente em oposição, mas se complementam mutuamente, para formar uma totalidade: o si-mesmo (Selbst).\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:92",
+  "tit": "A parte e o todo",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 274)",
+  "uso": "base",
+  "cit": "\"Mas ultrapassa o poder da nossa imaginação a clara imagem do que somos enquanto si-mesmo, pois nesta operação a parte deveria compreender o todo.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:93",
+  "tit": "Grandeza que nos ultrapassa",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 274)",
+  "uso": "legenda",
+  "cit": "\"Este é o motivo pelo qual o si-mesmo sempre constituirá uma grandeza que nos ultrapassa.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:94",
+  "tit": "Autorregulação",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 275)",
+  "uso": "legenda",
+  "cit": "\"Os processos inconscientes compensadores do eu consciente contêm todos os elementos necessários para a autorregulação da psique como um todo.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:95",
+  "tit": "Novelo egoísta",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 275)",
+  "uso": "base",
+  "cit": "\"Desta forma, vai emergindo uma consciência livre do mundo mesquinho, susceptível e pessoal do eu, aberta para a livre participação de um mundo mais amplo de interesses objetivos. Essa consciência ampliada não é mais aquele novelo egoísta de desejos, temores, esperanças e ambições de caráter pessoal\"",
+  "alertas": [
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:96",
+  "tit": "Comunhão com o mundo",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 275)",
+  "uso": "base",
+  "cit": "\"tornar-seá uma função de relação com o mundo de objetos, colocando o indivíduo numa comunhão incondicional, obrigatória e indissolúvel com o mundo.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:97",
+  "tit": "Válidos para todos",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 275)",
+  "uso": "legenda",
+  "cit": "\"É então que podemos constatar que o inconsciente produz conteúdos válidos, não só para o indivíduo, mas para outros: para muitos e talvez para todos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:98",
+  "tit": "A grande visão",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 276)",
+  "uso": "base",
+  "cit": "\"há duas espécies de sonhos: o sonho cotidiano do homem comum e a “grande visão”, que só os grandes homens têm, como por exemplo, o mago e o cacique. Os pequenos sonhos não têm importância alguma; mas quando alguém sonha um “grande sonho”, convoca a tribo para contá-lo a todos.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:99",
+  "tit": "O sonho grande",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 277)",
+  "uso": "base",
+  "cit": "\"Por um sentimento intuitivo de sua importância significativa. Tal impressão é de tal modo avassaladora, que o indivíduo jamais pensaria guardá-lo para si. Tem de contá-lo, supondo, de um modo psicologicamente correto, que o sonho é importante para todos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:100",
+  "tit": "Mais estranha e irresistível",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 278)",
+  "uso": "base",
+  "cit": "\"Quanto mais ampla e impessoal for a condição que desencadeia a reação inconsciente, mais estranha e irresistível será a manifestação compensadora.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:101",
+  "tit": "Interseção de todas as épocas",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 284)",
+  "uso": "base",
+  "cit": "\"Mr. Preemby, um zero à esquerda, sente-se como um ponto de interseção de todas as épocas passadas e futuras.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:102",
+  "tit": "Mago branco, mago negro",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 287)",
+  "uso": "base",
+  "cit": "\"No sonho, ele era o discípulo de um “mago branco”, que só se vestia de negro. Este o ensinou até certo ponto, a partir do qual teria que recorrer ao “mago negro”. Este último se vestia de branco e afirmou ter encontrado as chaves do paraíso; mas precisava recorrer à sabedoria do mago branco para saber usá-las.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:103",
+  "tit": "Yang e Yin",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 287)",
+  "uso": "base",
+  "cit": "\"Em contraste com a visão cristã, o sonho realça a relatividade do bem e do mal de um modo que lembra imediatamente o conhecido símbolo do Yang e do Yin.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:104",
+  "tit": "Entusiasmo com o infinito",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 288)",
+  "uso": "base",
+  "cit": "\"As pessoas que se entusiasmam ilegitimamente com o infinito têm muitas vezes sonhos ridículos e banais, que procuram abrandar tal exaltação.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:105",
+  "tit": "Uma visão artística",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 289)",
+  "uso": "base",
+  "cit": "\"Ele somente cria uma imagem que responde à situação da consciência; esta imagem é tão impregnada de ideia como de sentimento e poderá ser tudo, menos o produto de uma reflexão racionalista. Seria mais certo considerarmos tal imagem como uma visão artística.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:106",
+  "tit": "O germe do mal",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 289)",
+  "uso": "legenda",
+  "cit": "\"“Olha bem, os dois necessitam-se mutuamente; pois mesmo no melhor e precisamente no melhor existe o germe do mal. E nada é tão mau que não possa produzir um bem.”\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:107",
+  "tit": "Mente natural",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 290)",
+  "uso": "base",
+  "cit": "\"A singular configuração, plástica e acertada do pensamento, é uma prerrogativa dessa mente natural e primitiva que vive em todos nós e que só pode ser obscurecida por uma consciência desenvolvida de modo unilateral.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:108",
+  "tit": "Instinto de realização",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 291)",
+  "uso": "legenda",
+  "cit": "\"O motivo propulsor – na medida em que podemos percebê-lo – parece ser essencialmente um instinto de realização do si-mesmo.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:109",
+  "tit": "Cume da consciência",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 292)",
+  "uso": "legenda",
+  "cit": "\"Provavelmente estamos muito longe ainda de ter alcançado o cume da consciência absoluta. Todo ser humano é capaz de ascender a uma consciência mais ampla\"",
+  "alertas": [
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:110",
+  "tit": "O elemento involuntário",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 292)",
+  "uso": "legenda",
+  "cit": "\"Todo homem criador sabe que o elemento involuntário é a qualidade essencial do pensamento criador.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:111",
+  "tit": "Um mundo próprio",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 292)",
+  "uso": "base",
+  "cit": "\"E porque o inconsciente não é apenas um espelhar reativo, mas atividade produtiva e autônoma, seu campo de experiência constitui uma realidade, um mundo próprio.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:112",
+  "tit": "O mundo dos espíritos",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 293)",
+  "uso": "base",
+  "cit": "\"O mundo dos espíritos não foi uma descoberta, como, por exemplo, a do fogo pela fricção, mas sim a experiência ou conscientização de uma realidade tão válida quanto a do mundo material.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:113",
+  "tit": "Revenants",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 294)",
+  "uso": "base",
+  "cit": "\"A imagem é projetada inconscientemente e, quando os pais morrem, continua a atuar como se fosse um espírito autônomo. Os primitivos falam do espírito dos pais que voltam à noite (revenants)\"",
+  "alertas": [
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:114",
+  "tit": "Árvores e pedras dialogam",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 295)",
+  "uso": "legenda",
+  "cit": "\"quando a projeção continua, até mesmo as árvores e as pedras dialogam\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)",
+   "não termina com ponto"
+  ]
+ },
+ {
+  "id": "oc72:115",
+  "tit": "Zona crepuscular",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 295)",
+  "uso": "base",
+  "cit": "\"Ele fica, de certo modo, entre o consciente e o inconsciente, numa zona crepuscular: por um lado, pertence ao sujeito da consciência, mas por outro lhe é estranho, mantendo uma existência autônoma que o opõe ao consciente. [...] podendo constituir um manancial de inspiração, de advertência, ou de informação “sobrenatural”.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:116",
+  "tit": "Ba e ka",
+  "f": "C. G. Jung, OC 7/2 — Parte II — I. A função do inconsciente (§ 295)",
+  "uso": "base",
+  "cit": "\"Esses complexos são as almas primitivas, as ba e ka egípcias. Num nível mais alto e particularmente entre os povos civilizados do Ocidente, este complexo é sempre feminino (anima e Ψυχή), certamente devido a motivos profundos e significativos.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:117",
+  "tit": "Culto dos antepassados",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 296)",
+  "uso": "base",
+  "cit": "\"Entre os espíritos possíveis, os espíritos dos pais são praticamente os mais importantes; daí a difusão universal do culto dos antepassados.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:118",
+  "tit": "Algo de feminino",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 297)",
+  "uso": "legenda",
+  "cit": "\"Não há homem algum tão exclusivamente masculino que não possua em si algo de feminino.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:119",
+  "tit": "A projeção da alma",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 297)",
+  "uso": "base",
+  "cit": "\"o homem, em sua escolha amorosa, sente-se tentado a conquistar a mulher que melhor corresponda à sua própria feminilidade inconsciente: a mulher que acolha prontamente a projeção de sua alma.\"",
+  "alertas": [
+   "começa no meio da frase (minúscula)"
+  ]
+ },
+ {
+  "id": "oc72:120",
+  "tit": "Ela-que-deve-ser-obedecida",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 298)",
+  "uso": "base",
+  "cit": "\"A maioria dos homens, em particular os que possuem um tipo de compreensão psicológica, sabem o que Rider Haggard pretendia dizer ao falar da “Ela-que-deve-ser-obedecida”, ou que corda vibra neles ao lerem a descrição de Antinea feita por Benoît.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:121",
+  "tit": "Imagens virtuais",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 300)",
+  "uso": "base",
+  "cit": "\"A forma do mundo em que nasceu já é inata no homem, como imagem virtual. Assim é que pais, mulher, filhos, nascimento e morte são, para ele, imagens virtuais, predisposições psíquicas.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:122",
+  "tit": "Sedimentos dos antepassados",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 300)",
+  "uso": "legenda",
+  "cit": "\"Num certo sentido, são sedimentos de todas as experiências dos antepassados, mas não essas experiências em si mesmas.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:123",
+  "tit": "Além da consciência",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 302)",
+  "uso": "legenda",
+  "cit": "\"O “além-túmulo” ou o “depois da morte” significam psicologicamente o “além da consciência”.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:124",
+  "tit": "Mundo de coisas invisíveis",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 303)",
+  "uso": "base",
+  "cit": "\"Assim, pois, a atividade da alma é sentida como a de um ser autônomo, aparentemente sem ligação com nossa substância mortal; daí ser fácil imaginar tal ser existindo por si mesmo, talvez num mundo de coisas invisíveis.\"",
+  "alertas": []
+ },
+ {
+  "id": "oc72:125",
+  "tit": "Continuidade eterna",
+  "f": "C. G. Jung, OC 7/2 — Parte II — II. Anima e animus (§ 303)",
+  "uso": "base",
+  "cit": "\"Nossa vida continua a ser como sempre foi. Em nossa mente nada há de transitório, pois os processos fisiológicos e psicológicos dos homens que viveram há centenas de milhares de anos continuam dando-nos o sentimento íntimo e profundo da continuidade “eterna” do que é vivo.\"",
+  "alertas": []
+ }
+]
