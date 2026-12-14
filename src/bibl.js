@@ -91,6 +91,7 @@ pastaAtiva();
 let PRONTAS = null;
 const chaveNome = n => normT(String(n || '').replace(/(_OCR)?\.[a-z0-9]{2,5}$/i, '').replace(/[_\-]+/g, ' ')).trim();
 async function transcricaoPronta(hash, arqNome) {
+  return null;   /* desligado: nada de reaproveitar OCR da pasta; o OCR só roda no livro importado à mão */
   if (!T?.core) return null;
   try {
     if (!PRONTAS) { PRONTAS = new Map(); for (const x of await T.core.invoke('transcricoes_prontas')) { const [r, nome, sha, origem] = x.split('\t'); const v = { raiz: +r, nome };

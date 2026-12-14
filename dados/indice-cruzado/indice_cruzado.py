@@ -1,6 +1,6 @@
 """Índice Cruzado — liga o que cada obra retrata (campo "r" do acervo, vindo do Wikidata)
 aos verbetes e trechos do Dicionário de Símbolos e de O Homem e seus Símbolos.
-Uso: python3 -I indice_cruzado.py acervo.json dic1.txt dic2.txt homem.txt saida.xlsx [oc91.txt] [oc12.txt] [livro-dos-simbolos.txt]
+Uso: python3 -I indice_cruzado.py acervo.json dic1.txt dic2.txt homem.txt saida.xlsx [oc91.txt] [oc12.txt] [livro-dos-simbolos.txt] [oc5.txt]
 Rodar de novo sempre que houver mais trechos: os verbetes novos entram sozinhos."""
 import json, re, sys, unicodedata, collections, datetime
 from openpyxl import Workbook
@@ -8,7 +8,8 @@ from openpyxl import Workbook
 acervo_p, dic1, dic2, homem_p, out = sys.argv[1:6]
 oc91_p = sys.argv[6] if len(sys.argv) > 6 else None
 oc12_p = sys.argv[7] if len(sys.argv) > 7 and sys.argv[7] != "-" else None
-tas_p = sys.argv[8] if len(sys.argv) > 8 else None
+tas_p = sys.argv[8] if len(sys.argv) > 8 and sys.argv[8] != "-" else None
+oc5_p = sys.argv[9] if len(sys.argv) > 9 else None
 
 def _base(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
@@ -229,6 +230,7 @@ HOMEM_MASCULINO = {"homem": {31, 337}, "oc": {164, 212}}
 # Títulos em que a palavra é metáfora, nome próprio ou falso cognato (revisão manual de 12/12):
 # não ligam a obras que retratam a coisa. Chave = palavra normalizada (sem acento).
 EXCLUIR = {
+    "oc5": {85: {"fumaca"}, 212: {"ponte", "pontes"}, 111: {"animal"}, 158: {"animal"}, 183: {"animal"}, 116: {"caminho"}, 265: {"raio", "raios"}, 243: {"olho", "olhos"}, 18: {"mundo"}, 48: {"mundo"}, 53: {"mundo"}, 117: {"mundo"}, 263: {"mundo"}, 275: {"mundo"}, 291: {"mundo"}, 125: {"nome"}, 293: {"nome"}, 16: {"forca"}, 87: {"forca"}, 95: {"forca"}, 119: {"forca"}, 231: {"bencao"}},
     "homem": {1: {"arvore"}, 43: {"ferro"}, 91: {"cabeca"}, 126: {"juizo"}, 147: {"azul", "barba"},
               182: {"deserto"}, 259: {"chave", "chaves"}, 266: {"espelho"}, 278: {"forca"}, 284: {"dente", "dentes"},
               340: {"braco", "bracos"}, 341: {"forca", "forcas"}, 354: {"chave", "chaves"}, 73: {"cinza"}, 80: {"forca"}},
@@ -273,6 +275,18 @@ def oc12_para(chave):
         return []
     rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
     return [n for n, h in sorted(oc12.items()) if rx.search(norm(h["titulo"])) and _ok("oc12", n, chave)]
+
+# ---------- OC 5 (Símbolos da Transformação) ----------
+oc5 = {}
+if oc5_p:
+    for n, corpo in blocos(open(oc5_p, encoding="utf-8-sig").read().replace("\r", ""), r"\n\s*Trecho (\d+) — "):
+        oc5[n] = {"titulo": corpo.split("\n", 1)[0].strip(), "texto": corpo}
+
+def oc5_para(chave):
+    if len(chave) < 4 or chave == "homem":
+        return []
+    rx = re.compile(r"\b" + re.escape(chave) + r"s?\b")
+    return [n for n, h in sorted(oc5.items()) if rx.search(norm(h["titulo"])) and _ok("oc5", n, chave)]
 
 # ---------- O Livro dos Símbolos (Taschen/ARAS): liga pelo nome do verbete ----------
 tas = {}; tas_v = collections.defaultdict(list)
@@ -367,7 +381,7 @@ for artista, o in obras:
         lig.append([o.get("q", ""), o.get("t", ""), artista, o.get("a", ""), o.get("m", ""), "Wikidata (retrata)", it, nome_verbete[k],
                     "; ".join(f"{n} — {dic[n]['titulo']}" for n in ns),
                     f"{n0} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
-                    "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
+                    "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {oc5[n]['titulo']}" for n in oc5_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
         obras_ligadas.add(o.get("q") or o.get("t"))
     # Remissões pelo título da obra (mesmo critério estrito)
     for termo, k in termos_do_titulo(o.get("t", "")):
@@ -378,13 +392,13 @@ for artista, o in obras:
         lig.append([o.get("q", ""), o.get("t", ""), artista, o.get("a", ""), o.get("m", ""), "Título da obra", termo, nome_verbete[k],
                     "; ".join(f"{n} — {dic[n]['titulo']}" for n in ns),
                     f"{n0} — {d0['titulo']}: " + (d0["cit"][:400] + ("…" if len(d0["cit"]) > 400 else "")),
-                    "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
+                    "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {oc5[n]['titulo']}" for n in oc5_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
         titulo_lig += 1
         obras_tit.add(o.get("q") or o.get("t"))
         if not itens: obras_sem_r_tit.add(o.get("q") or o.get("t"))
 
 # ---------- Obras mais citadas nos trechos ----------
-textos = [("Dicionário", n, norm(d["texto"])) for n, d in dic.items()] + [("Homem", n, norm(h["texto"])) for n, h in homem.items()] + [("OC", n, norm(h["texto"])) for n, h in oc.items()] + [("OC12", n, norm(h["texto"])) for n, h in oc12.items()] + [("Taschen", n, norm(h["texto"])) for n, h in tas.items()]
+textos = [("Dicionário", n, norm(d["texto"])) for n, d in dic.items()] + [("Homem", n, norm(h["texto"])) for n, h in homem.items()] + [("OC", n, norm(h["texto"])) for n, h in oc.items()] + [("OC12", n, norm(h["texto"])) for n, h in oc12.items()] + [("OC5", n, norm(h["texto"])) for n, h in oc5.items()] + [("Taschen", n, norm(h["texto"])) for n, h in tas.items()]
 cit = []
 for artista, o in obras:
     sobren = norm(artista).split()[-1]
@@ -395,7 +409,7 @@ for artista, o in obras:
     achados = []
     for livro, n, tx in textos:
         if sobren in tx.split() and any(re.search(r"\b" + re.escape(t) + r"\b", tx) for t in titulos):
-            achados.append({"Dicionário": "D", "Homem": "H", "OC": "J", "OC12": "A", "Taschen": "T"}[livro] + str(n))
+            achados.append({"Dicionário": "D", "Homem": "H", "OC": "J", "OC12": "A", "OC5": "S", "Taschen": "T"}[livro] + str(n))
     if achados:
         cit.append([len(achados), o.get("t", ""), artista, o.get("a", ""), o.get("q", ""), ", ".join(achados)])
 cit.sort(key=lambda x: -x[0])
@@ -409,6 +423,7 @@ res = [["Índice Cruzado — Acervo completo", ""], ["Gerado em", hoje],
        ["Trechos de O Homem e seus Símbolos lidos", len(homem)],
        ["Trechos do OC 9/1 (Os Arquétipos e o Inconsciente Coletivo) lidos", len(oc)],
        ["Trechos do OC 12 (Psicologia e Alquimia) lidos", len(oc12)],
+       ["Trechos do OC 5 (Símbolos da Transformação) lidos", len(oc5)],
        ["Trechos de O Livro dos Símbolos (Taschen/ARAS) lidos", len(tas)],
        ["Verbetes que só existem no Livro dos Símbolos (ligam obras também)", len(so_tas)],
        ["Obras no acervo", len(obras)], ["Obras com lista do que retratam (Wikidata)", obras_com_r],
@@ -423,16 +438,16 @@ res = [["Índice Cruzado — Acervo completo", ""], ["Gerado em", hoje],
 for r in res: ws.append(r)
 w2 = wb.create_sheet("Ligações")
 w2.append(["Q", "Obra", "Artista", "Ano", "Museu", "Origem", "Elemento", "Verbete do Dicionário", "Trechos do Dicionário (nº — título)",
-           "Significado (segundo o trecho)", "Trechos de O Homem e seus Símbolos", "Trechos do OC 9/1", "Trechos do OC 12", "Trechos de O Livro dos Símbolos", "Fonte do elemento"])
+           "Significado (segundo o trecho)", "Trechos de O Homem e seus Símbolos", "Trechos do OC 9/1", "Trechos do OC 12", "Trechos do OC 5", "Trechos de O Livro dos Símbolos", "Fonte do elemento"])
 for r in lig: w2.append(r)
 w3 = wb.create_sheet("Sem verbete")
 w3.append(["Elemento (Wikidata)", "Nº de obras", "Exemplos"])
 for it, lst in sorted(sem.items(), key=lambda x: -len(x[1])):
     w3.append([it, len(lst), "; ".join(lst[:3])])
 w4 = wb.create_sheet("Obras mais citadas")
-w4.append(["Posição", "Nº de trechos", "Obra", "Artista", "Ano", "Q", "Trechos (D = Dicionário, H = O Homem, J = OC 9/1, A = OC 12, T = O Livro dos Símbolos)"])
+w4.append(["Posição", "Nº de trechos", "Obra", "Artista", "Ano", "Q", "Trechos (D = Dicionário, H = O Homem, J = OC 9/1, A = OC 12, S = OC 5, T = O Livro dos Símbolos)"])
 for i, r in enumerate(cit[:200], 1): w4.append([i] + r)
 wb.save(out)
-print(json.dumps({"trechos_dic": len(dic), "max": max(dic), "verbetes": len(verbetes), "homem": len(homem), "oc91": len(oc), "oc12": len(oc12), "taschen": len(tas), "obras_com_r": obras_com_r,
+print(json.dumps({"trechos_dic": len(dic), "max": max(dic), "verbetes": len(verbetes), "homem": len(homem), "oc91": len(oc), "oc12": len(oc12), "oc5": len(oc5), "taschen": len(tas), "obras_com_r": obras_com_r,
                   "obras_ligadas": len(obras_ligadas), "elementos": elementos_total, "ligados": len(lig), "sem_distintos": len(sem),
                   "obras_citadas": len(cit), "titulo_lig": titulo_lig, "verbetes_so_taschen": len(so_tas), "lig_so_taschen": sum(1 for r in lig if not r[8]), "obras_tit": len(obras_tit), "obras_sem_r_tit": len(obras_sem_r_tit)}, ensure_ascii=False))

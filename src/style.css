@@ -735,3 +735,12 @@ html.claro .acq input{background:#fffdf8}
 html.claro .acfil{background:#fffdf8}
 .acvazio{margin:6px 0 14px;padding:14px 16px;border:1px dashed var(--lin);border-radius:10px;color:var(--mut)}
 .acvazio b{color:var(--ink);font-weight:600}
+
+/* Biblioteca: lista de trechos em uma coluna, fonte numa linha */
+.trlista{display:flex;flex-direction:column;gap:12px;max-width:920px}
+.trcard{background:var(--card,#1d1c20);border:1px solid var(--linha,#2c2a30);border-radius:10px;padding:14px 18px}
+.trcard blockquote{margin:0;font-family:var(--serif,Georgia,serif);font-size:17px;line-height:1.5}
+.trcard blockquote.trlongo{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.trcard .trmais{margin-top:4px}
+.trcard .trfonte{margin:8px 0 0;font-size:13px}
+.trcard .trpe{margin-top:8px;gap:6px;align-items:center}

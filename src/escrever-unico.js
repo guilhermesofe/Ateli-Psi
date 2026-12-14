@@ -4,7 +4,22 @@
    - A linha "O programa leu…" entra na Curadoria do post (uma curadoria só).
    - Sem "Acordes cromáticos" no Escrever: as cores das emoções ficam na Montagem.
    - Sem "Anotações deste post" no Escrever. */
-const SUG_TIPOS = { frases: 'Frase', trechos: 'Trecho', leg: 'Para a legenda' };
+const SUG_TIPOS = { trechos: 'Trecho', leg: 'Para a legenda' };
+/* só trechos: entra como Trecho apenas o que está nas transcrições dos livros (ou num livro importado);
+   frases soltas saem; textos do programa (mito, fase, conceito) vão para "Para a legenda". */
+const _limpaAsp = f => String(f || '').replace(/^\s*["“]|["”]\s*$/g, '');
+const ehTrecho = o => o.k === 'livro' || o.k === 'tl' || !!o.tl || (typeof trechoQueContem === 'function' && !!trechoQueContem(_limpaAsp(o.f)));
+function soTrechos(D) {
+  if (!D || D._soTr) return D;
+  const tr = [], leg = [], vis = new Set();
+  for (const o of [...(D.trechos || []), ...(D.frases || [])]) {
+    if (ehTrecho(o)) { const t = typeof trechoQueContem === 'function' ? trechoQueContem(_limpaAsp(o.f)) : null;
+      const x = t ? { ...o, f: _limpaAsp(t.cit), ref: t.f, tl: t } : o, k = normT(_limpaAsp(x.f)).slice(0, 80);
+      if (!vis.has(k)) { vis.add(k); tr.push(x); } }
+    else if (D.trechos?.includes(o) && o.k !== 'cit') leg.push(o);
+  }
+  D.trechos = tr; D.frases = []; D.leg = [...(D.leg || []), ...leg]; D._soTr = true; return D;
+}
 let sugFiltro = '';
 function sugUnificadas(D) {
   const L = Object.keys(SUG_TIPOS).map(t => (D[t] || []).map((o, i) => ({ o, i, t }))), out = [];
@@ -16,12 +31,12 @@ function pintaSugUnica() {
   const leu = box.querySelector('.edbanco');
   if (leu) { const cb = document.querySelector('#view .curbox h3'); document.querySelector('#view .curleu')?.remove();
     if (cb) cb.insertAdjacentHTML('afterend', `<p class="peq curleu" style="color:var(--ouro);margin:0 0 8px">${esc(leu.textContent.replace(/^O programa leu:\s*/, 'Leitura do texto: '))}</p>`); }
-  const todas = sugUnificadas(D); if (!todas.length) return;
+  soTrechos(D); const todas = sugUnificadas(D); if (!todas.length) return;
   const dica = [...box.querySelectorAll(':scope > p.peq')].filter(x => !x.classList.contains('edbanco')).map(x => x.outerHTML).join('');
   const n = t => t ? todas.filter(x => x.t === t).length : todas.length;
   const cards = todas.map(({ o, i, t }) => cartaoEd(o, i, t).replace(/<button[^>]*data-dest="lam"[^>]*>[^<]*<\/button>/, '').replace('<div class="edcard">', `<div class="edcard" data-sugtipo="${t}"${sugFiltro && sugFiltro !== t ? ' hidden' : ''}><span class="edtipo">${SUG_TIPOS[t]}</span>`)).join('');
   box.innerHTML = `<div class="edtrilho edunico"><div class="edtt"><b>Sugestões para o texto</b>
-      <span class="seg sugfil">${['', ...Object.keys(SUG_TIPOS)].map(t => n(t) ? `<button class="mini${sugFiltro === t ? ' on' : ''}" data-sugfil="${t}">${t ? SUG_TIPOS[t] + (t === 'frases' ? 's' : t === 'trechos' ? 's' : '') : 'Todas'} (${n(t)})</button>` : '').join('')}</span>
+      <span class="seg sugfil">${['', ...Object.keys(SUG_TIPOS)].map(t => n(t) ? `<button class="mini${sugFiltro === t ? ' on' : ''}" data-sugfil="${t}">${t ? SUG_TIPOS[t] + (t === 'trechos' ? 's' : '') : 'Todas'} (${n(t)})</button>` : '').join('')}</span>
       <button class="mini sec" data-edrola="1">Ver todos</button></div>
     <div class="edfaixa">${cards}</div></div>${dica}`;
   sugFiltra(box.querySelector('.edunico'));

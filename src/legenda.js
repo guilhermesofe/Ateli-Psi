@@ -83,7 +83,7 @@ const intDe = p => (p.intencao ||= { desc: '', int: 'refletir', emo: '', pens: '
 
 function painelIntencao(p) {
   const I = intDe(p);
-  return `<details class="intencao" ${I.aberto ? 'open' : ''}><summary>${p.texto ? 'Ajuda com a legenda <span class="peq mut">intenção, emoção, frases dos seus livros</span>' : 'Ou descreva o que quer dizer, e eu ajudo a escrever'}</summary>
+  return `<details class="intencao" ${I.aberto ? 'open' : ''}><summary>${p.texto ? 'Ajuda com a legenda <span class="peq mut">intenção, emoção, trechos dos livros</span>' : 'Ou descreva o que quer dizer, e eu ajudo a escrever'}</summary>
     <label for="inDesc">O que quero dizer</label><textarea id="inDesc" rows="2" spellcheck="true" lang="pt-BR" placeholder="Ex.: quero falar da culpa de quem cuida dos pais idosos e mostrar que cansar não é deixar de amar">${esc(I.desc)}</textarea>
     <div class="ingrid"><div><label for="inInt">Intenção</label><select id="inInt">${Object.entries(INTENCOES).map(([k, v]) => `<option value="${k}" ${I.int === k ? 'selected' : ''}>${esc(v[0])}</option>`).join('')}</select></div>
     <div><label for="inEmo">Emoção que quero despertar</label><select id="inEmo"><option value="">Deixe o programa sugerir</option>${EMOCOES.map(e => `<option ${I.emo === e[0] ? 'selected' : ''}>${esc(e[0])}</option>`).join('')}</select></div>

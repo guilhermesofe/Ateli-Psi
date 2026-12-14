@@ -2724,11 +2724,11 @@ Trechos — OC 12 Psicologia e Alquimia (C. G. Jung)
 
 - **Fonte:** C. G. Jung, OC 12 — III. As ideias de salvação na alquimia — 3. A obra (§ 409)
 - **Classificação Taxonômica:** 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
-- **Âncora editorial (Ateliê Psi):** Da consciência insuficiente à iluminação. Obs. editorial: grego transliterado/omitido conforme a tradução entre parênteses.
+- **Âncora editorial (Ateliê Psi):** Da consciência insuficiente à iluminação.
 - **Uso:** base
 - **Citação completa:**
 
-> "Após a criação do mundo, Deus enviou esse vaso à terra como uma espécie de pia batismal"
+> "Após a criação do mundo, Deus enviou esse vaso à terra como uma espécie de pia batismal após havê-lo enchido de νοῦς (= πνεῦμα). Deus quis que desse modo os homens desejosos de se libertarem de seu estado natural (imperfeito, adormecido), isto é, da ἄνοια (consciência insuficiente, na linguagem moderna) tivessem uma oportunidade de mergulhar no νοῦς (fig. 159) a fim de participarem do estado superior da ἔννοια (iluminação, consciência superior)."
 
 ### Trecho 270 — Os prisioneiros do inferno
 

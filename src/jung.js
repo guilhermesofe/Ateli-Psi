@@ -195,18 +195,8 @@ function jungDosTemas(temas) {
    Nas Obras Completas, cite pelo parágrafo (§): é o mesmo na edição da Vozes e nas Collected Works.
    A redação da Vozes é outra tradução: para citar literalmente, copie o trecho da edição que você tem. */
 window.CITACOES0 = [
-  ['Ninguém se ilumina imaginando figuras de luz, mas tornando consciente a escuridão.', 'A árvore filosófica', 'OC 13 (Estudos alquímicos)', '§ 335', 'Collected Works 13 / OC 13, Vozes', 'alta', 'sombra verdade'],
-  ['Quando uma situação interior não se torna consciente, ela acontece do lado de fora, como destino.', 'Aion', 'OC 9/2', '§ 126', 'Collected Works 9/2 / OC 9/2, Vozes', 'alta', 'inconsciente complexo'],
-  ['O encontro de duas personalidades é como o contato de duas substâncias químicas: se há alguma reação, ambas se transformam.', 'Problemas da psicoterapia moderna', 'OC 16/1 (A prática da psicoterapia)', '§ 163', 'Collected Works 16 / OC 16/1, Vozes', 'alta', 'amor cura transformacao'],
-  ['Não podemos mudar nada sem antes aceitar. A condenação não liberta, oprime.', 'Psicoterapeutas ou o clero', 'OC 11/6 (Psicologia e religião ocidental)', '§ 519', 'Collected Works 11 / OC 11, Vozes', 'alta', 'cura culpa'],
-  ['Não se pode viver a tarde da vida segundo o programa da manhã.', 'As etapas da vida', 'OC 8/2 (A natureza da psique)', '§ 784', 'Collected Works 8 / OC 8/2, Vozes', 'alta', 'tempo transformacao'],
-  ['A criação do novo não é obra do intelecto, mas do instinto lúdico movido por uma necessidade interior.', 'Tipos psicológicos', 'OC 6', '§ 197', 'Collected Works 6 / OC 6, Vozes', 'alta', 'criatividade crianca'],
-  ['Sua visão só ficará clara quando você olhar para o seu coração. Quem olha para fora sonha; quem olha para dentro desperta.', 'Carta a Fanny Bowditch (22/10/1916)', 'Cartas, vol. 1 (1906–1945)', 'p. 33', 'C. G. Jung Letters, vol. 1, Princeton/Routledge, 1973', 'média', 'autoconhecimento sonho'],
-  ['A solidão não vem de não ter pessoas por perto, mas de não poder comunicar o que nos parece importante.', 'Memórias, sonhos, reflexões', 'cap. "Retrospectiva"', 'p. 356', 'Vintage Books, 1989 (ed. inglesa). Na ed. Nova Fronteira a página muda', 'média', 'solidao'],
-  ['Tudo o que nos irrita nos outros pode nos levar a compreender a nós mesmos.', 'Memórias, sonhos, reflexões', 'cap. "Pensamentos tardios"', 'p. 247', 'Vintage Books, 1989 (ed. inglesa). Na ed. Nova Fronteira a página muda', 'média', 'sombra narcisismo'],
-  ['Conhecer a própria escuridão é o melhor método para lidar com a escuridão dos outros.', 'Carta (1937)', 'Cartas, vol. 1 (1906–1945)', 'p. 237', 'C. G. Jung Letters, vol. 1, Princeton/Routledge, 1973', 'média', 'sombra amor'],
-  ['O ser humano não suporta uma vida sem sentido.', 'Entrevista "Face to Face" (BBC, John Freeman)', 'Entrevista em vídeo, 1959', 'trecho final', 'BBC, 22/10/1959; transcrita em "C. G. Jung Speaking" (Princeton, 1977)', 'média', 'alma'],
-  ['O pêndulo da mente oscila entre o sentido e o sem-sentido, não entre o certo e o errado.', 'Memórias, sonhos, reflexões', 'cap. "Confronto com o inconsciente"', 'p. 153', 'Vintage Books, 1989 (ed. inglesa)', 'média', 'conflito verdade']
+  /* vazio: as citações livres (traduzidas do inglês, sem conferência no livro) saíram do app; lista em dados/citacoes-fora-do-app.md.
+     Os trechos vêm de src/trechos-livros.json (transcrições conferidas palavra por palavra). */
 ];
 /* frases que circulam como de Jung, mas não aparecem assim na obra dele */
 window.NAO_DISSE = [

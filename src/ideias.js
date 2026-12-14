@@ -54,7 +54,7 @@ let IDEIAS = null;
 function painelSemIdeia() {
   return `<section class="pan semideia"><div class="passo"><i>✦</i><h2>Por onde começar?</h2></div>
     <div class="duas"><button class="cartao" data-act="tenhoTexto"><b>Já tenho um texto</b><span class="peq mut">Escreva ou cole abaixo. O programa encontra os temas, as emoções, as imagens e a melhor forma de postar.</span></button>
-    <button class="cartao" data-act="semIdeia"><b>Estou sem ideia</b><span class="peq mut">O programa sugere temas, datas, frases dos seus livros e obras; depois ajuda a escrever a legenda e montar as imagens.</span></button></div>
+    <button class="cartao" data-act="semIdeia"><b>Estou sem ideia</b><span class="peq mut">O programa sugere temas, datas, trechos dos livros e obras; depois ajuda a escrever a legenda e montar as imagens.</span></button></div>
     ${IDEIAS ? `<div class="ideias">${IDEIAS.map((d, i) => `<div class="obra"><span class="chip">${esc(d.fonte)}</span><b>${esc(d.titulo)}</b><p class="peq">${esc(d.desc)}</p>${d.cuidado ? `<p class="peq" style="color:var(--verm)">${esc(d.cuidado)}</p>` : ''}<div class="linha"><button class="mini pri" data-act="usaIdeia" data-i="${i}">Começar por esta</button></div></div>`).join('')}</div>
     <div class="linha" style="margin-top:10px"><button class="sec" data-act="semIdeia">Outras ideias</button></div>` : ''}</section>`;
 }

@@ -10,6 +10,7 @@ async function carregaLivros() { if (!LIVROS) LIVROS = (await kvGet('jung:livros
 /* pasta Documentos › Ateliê Psi › Biblioteca: tudo o que estiver lá é indexado sozinho */
 let sincronizando = false;
 async function sincronizarPasta(avisar) {
+  return;   /* desligado: o programa não lê a pasta Biblioteca sozinho; o livro entra só pelo Importar */
   if (!T?.core || sincronizando) return; sincronizando = true;
   try {
     await carregaLivros();
@@ -327,8 +328,8 @@ function resultadosTema(R) {
     <p class="peq"><span class="mut">Onde o tema mais aparece:</span></p>${R.porLivro.map(([l, v]) => `<div class="barra"><span>${esc(l.autor || 'C. G. Jung')} · ${esc(l.titulo)}</span><i style="width:${Math.round(100 * v / tot)}%"></i></div>`).join('')}
     ${conc.length ? `<p class="peq"><span class="mut">Conceitos ligados:</span> ${conc.map(c => `<button class="mini sec" data-act="jProcuraTema" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}">${esc(c[0])}</button>`).join(' ')}</p>` : ''}
     ${obras.length ? `<p class="peq"><span class="mut">Obras de arte com o mesmo tema:</span> ${obras.map(([o, i]) => `<button class="mini sec" data-act="ficha" data-i="${i}">${esc(o[0])}</button>`).join(' ')}</p>` : ''}
-    <div class="linha"><button class="mini" data-act="jSerieTema">Criar uma série com as melhores frases</button></div></div>
-    <h3 style="margin:14px 0 8px">Trechos e frases (${R.trechos.length})</h3>` +
+    <div class="linha"><button class="mini" data-act="jSerieTema">Criar uma série com os melhores trechos</button></div></div>
+    <h3 style="margin:14px 0 8px">Trechos (${R.trechos.length})</h3>` +
     R.trechos.map((r, k) => { const d = r.d, t = TXT.get(d.l.id)[d.i], fr = frasesDoTrecho(d, R.pesos), ref = refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 });
       let html = esc(t.slice(d.a, d.b).trim()); fr.forEach(f => { const e = esc(f); html = html.replace(e, '<mark>' + e + '</mark>'); });
       return `<div class="trecho"><div class="linha"><b style="flex:1">${esc(d.l.autor || 'C. G. Jung')} · ${esc(d.l.titulo)}${d.l.vol ? ' · ' + esc(d.l.vol) : ''}</b><span class="chip">${esc(ref.pag)}</span>${ref.par ? `<span class="chip">${esc(ref.par)}</span>` : ''}<span class="chip">relevância ${r.rel}%</span></div>
@@ -350,8 +351,8 @@ function verMapa(M) {
   const l = M.l; let n = 0; MAPA = M; MAPA.lista = [];
   modal(`<div class="ftxt" style="grid-column:1/-1"><h2>${esc(l.titulo)}</h2><p class="mut">${esc(l.autor || 'C. G. Jung')}${l.vol ? ' · ' + esc(l.vol) : ''}${l.edicao ? ' · ' + esc(l.edicao) : ''} · ${M.blocos} trechos analisados</p>
     <h3 style="margin:12px 0 6px">Temas do livro</h3>${M.temas.map(t => `<div class="barra"><span>${esc(TEMAS[t.k].n)}</span><i style="width:${t.pct}%"></i></div>`).join('')}
-    <h3 style="margin:16px 0 6px">Frases-chave por tema</h3>${M.temas.map(t => t.fr.map(([f, d]) => { MAPA.lista.push([f, d]); const ref = refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 }); return `<div class="dica"><span class="chip">${esc(TEMAS[t.k].n)}</span> <b>“${esc(f)}”</b><br><span class="peq mut">${esc(ref.pag)}${ref.par ? ', ' + esc(ref.par) : ''}</span> <button class="mini sec" data-act="jAbreMapa" data-m="${n}">Abrir no livro</button>${blocoParaPost(f, `data-m="${n++}"`)}</div>`; }).join('')).join('')}
-    <div class="linha" style="margin-top:14px"><button class="pri" data-act="jSerieLivro">Criar a série "${esc(l.titulo.slice(0, 40))}" com estas frases</button></div></div>`);
+    <h3 style="margin:16px 0 6px">Trechos-chave por tema</h3>${M.temas.map(t => t.fr.map(([f, d]) => { MAPA.lista.push([f, d]); const ref = refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 }); return `<div class="dica"><span class="chip">${esc(TEMAS[t.k].n)}</span> <b>“${esc(f)}”</b><br><span class="peq mut">${esc(ref.pag)}${ref.par ? ', ' + esc(ref.par) : ''}</span> <button class="mini sec" data-act="jAbreMapa" data-m="${n}">Abrir no livro</button>${blocoParaPost(f, `data-m="${n++}"`)}</div>`; }).join('')).join('')}
+    <div class="linha" style="margin-top:14px"><button class="pri" data-act="jSerieLivro">Criar a série "${esc(l.titulo.slice(0, 40))}" com estes trechos</button></div></div>`);
 }
 function criaPostFrase(frase, ref, serie) {
   const n = novoPost(frase); const r = paraPost(frase);
@@ -398,6 +399,26 @@ const refLivro = (l, r) => {
 };
 /* volume das Obras Completas a partir do título */
 const VOL_OC = Object.fromEntries(JUNG_OBRAS.filter(o => o[0].startsWith('OC')).map(o => [norm(o[1]), o[0]]));
+/* conceito → trechos transcritos que o nomeiam (atualiza sozinho com cada livro novo) */
+const _tcCache = new Map();
+function trechosDoConceito(c, n = 2) {
+  if (typeof TL === 'undefined' || !TL?.trechos) return [];
+  const k = c[0]; if (_tcCache.has(k)) return _tcCache.get(k);
+  const nomes = k.replace(/\(([^)]*)\)/g, ',$1').split(/[,/]| ou /).map(x => normT(x).trim()).filter(x => x.length > 3);
+  const rx = nomes.map(x => new RegExp('(^|[^a-z])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(s|es)?([^a-z]|$)'));
+  const r = TL.trechos.map(t => { const tt = normT(t.tit + ' ' + t.anc), tc = normT(t.cit); return { t, v: rx.reduce((a, x) => a + (x.test(tt) ? 3 : 0) + (x.test(tc) ? 1 : 0), 0) + (t.l.startsWith('oc') ? .5 : 0) }; })
+    .filter(x => x.v >= 1.5).sort((a, b) => b.v - a.v).slice(0, n).map(x => x.t);
+  if (r.length) _tcCache.set(k, r); return r;
+}
+/* cartão de um trecho: citação, título, fonte numa linha só, emoções e ações */
+function cartaoTrecho(c, i, p) {
+  const t = c.tl, livro = t ? ((typeof TL !== 'undefined' && TL?.livros?.[t.l]) || c[2]) : [c[1], c[2]].filter(Boolean).join(' · '), fonte = t ? t.f : [c[3], c[4]].filter(Boolean).join(' · ');
+  const tit = t ? t.tit : '', emo = t?.emo || [], longo = c[0].length > 420;
+  return `<article class="trcard"><blockquote class="${longo ? 'trlongo' : ''}">“${esc(c[0])}”</blockquote>${longo ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}
+    <p class="trfonte">${tit ? `<b>${esc(tit)}</b> · ` : ''}<span class="mut">${esc(fonte || livro)}</span></p>
+    <div class="linha trpe"><span style="flex:1"></span>${(LIVROS || []).length ? `<button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar nos meus livros</button>` : ''}${p?.texto ? `<button class="mini pri" data-act="jCitar" data-c="${i}">Usar na legenda</button>` : ''}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></article>`;
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-trmais]'); if (!b) return; const q = b.previousElementSibling; q.classList.toggle('trlongo'); b.textContent = q.classList.contains('trlongo') ? 'Ler o trecho inteiro' : 'Mostrar menos'; });
 const todasCitacoes = () => [...CITACOES0, ...(S.perfil.citacoes || [])];
 const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''}, ${c[3]}${c[4] ? '. ' + c[4] : ''}`;
 
@@ -405,7 +426,8 @@ const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''
 V.jung = () => {
   if (jAba === 'citacoes') jAba = 'buscar';
   if (jAba === 'naodisse') jAba = 'buscar';
-  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`], ['obras', `Livros (${JUNG_OBRAS.length + AUTORES_OBRAS.length})`], ['emocoes', `Emoções (${EMOCOES.length})`]];
+  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`]];
+  if (jAba === 'obras' || jAba === 'emocoes') jAba = 'buscar';
   const q = norm(jFiltro), xq = q ? expandeBusca(jFiltro) : null;
   const ok = (txt, temas) => !q || norm(txt).includes(q) || (temas || '').split(' ').some(k => xq.temas.includes(k));
   const p = P();
@@ -414,10 +436,10 @@ V.jung = () => {
     const L = LIVROS || [];
     corpo = `<section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nos trechos com fonte. Funciona com a frase exata ou parecida.</p>
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
-      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Trechos sobre este tema</button><button data-act="jBusca">Onde está esta frase</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
+      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Pesquisar</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section>
-      <section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2>${T?.core ? '<button data-act="jPasta">Abrir a pasta Biblioteca</button><button data-act="jSync">Atualizar</button>' : ''}<button data-act="jImport" title="PDF (com texto ou escaneado — o OCR lê sozinho), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livros</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
-      <p class="peq mut" style="margin:6px 0 10px">${T?.core ? 'Coloque todos os livros em Documentos › Ateliê Psi › Biblioteca: o programa indexa sozinho ao abrir — PDFs escaneados são lidos com OCR. ' : ''}Os livros ficam só neste computador. Use os seus exemplares digitais (Obras Completas, Memórias, O Livro Vermelho…). Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
+      <section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2><button data-act="jImport" title="PDF (com texto ou escaneado: o OCR lê na hora em que você importa), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livro</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
+      <p class="peq mut" style="margin:6px 0 10px">Só entra o livro que você importar aqui: o programa não lê pastas nem transcrições sozinho. PDF escaneado é lido com OCR na hora da importação. Os livros ficam só neste computador. Use os seus exemplares digitais (Obras Completas, Memórias, O Livro Vermelho…). Preencha a edição e o deslocamento de página para a referência sair igual à do livro impresso.</p>
       ${L.length ? `<div class="serieslist">${L.map((l, i) => `<div class="serieitem"><b>${esc(l.titulo)}</b><span class="peq mut">${l.paginas} ${l.tipo === 'epub' ? 'partes' : 'páginas'}</span>${l.ocr ? `<span class="chip ${l.ocr.baixas.length ? 'ocrbaixa' : ''}" title="Lido com OCR; ${l.ocr.baixas.length} páginas com confiança abaixo de 75% — use Ler › Próxima a revisar">OCR ${l.ocr.media}%</span>` : ''}
         <select data-liv="${i}" data-campo="autor" style="width:auto">${[...new Set([...AUTORES, l.autor || 'C. G. Jung'])].map(a => `<option ${(l.autor || 'C. G. Jung') === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}<option value="__outro">Outro autor…</option></select>
         <input data-liv="${i}" data-campo="titulo" value="${esc(l.titulo)}" placeholder="Título" style="width:auto;flex:1">
@@ -428,15 +450,14 @@ V.jung = () => {
  <button class="mini pri" data-act="jLer" data-i="${i}">Ler</button><button class="mini" data-act="jMapa" data-i="${i}">Mapa do livro</button>
         <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro ainda. Sem livros, a busca usa só os trechos com fonte que já vêm no programa.</p>'}</section>`;
     corpo += (() => { let corpo = '';
-    corpo = `<p class="peq mut" style="margin-bottom:10px">Tradução livre, com a fonte. Nas Obras Completas, o parágrafo (§) é o mesmo em qualquer edição; a página muda. "Confiança média": confira a página na sua edição antes de publicar.</p>
-    <div class="simbs">${(typeof jListaCit === 'function' ? jListaCit() : todasCitacoes().slice(0, 60).map((c, i) => [c, i])).map(([c, i]) => ok(c.join(' '), c[6]) ? `<div class="obra"><b style="font-size:20px">“${esc(c[0])}”</b><p class="peq"><span class="mut">Obra:</span> ${esc(c[1])}${c[2] ? ' · ' + esc(c[2]) : ''}</p><p class="peq"><span class="mut">Onde:</span> ${esc(c[3])} · <span class="mut">Edição:</span> ${esc(c[4] || '—')}</p><p class="peq"><span class="mut">Confiança:</span> ${esc(c[5])}</p>
-      <div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar na minha edição</button>${p?.texto ? `<button class="mini pri" data-act="jCitar" data-c="${i}">Usar na legenda</button>` : ''}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></div>` : '').join('')}</div>
+    corpo = `<p class="peq mut" style="margin-bottom:10px">Trechos transcritos dos livros, palavra por palavra, com a fonte (livro, § e página).</p>
+    <div class="trlista">${(typeof jListaCit === 'function' ? jListaCit() : todasCitacoes().slice(0, 60).map((c, i) => [c, i])).map(([c, i]) => ok(c.join(' '), c[6]) ? cartaoTrecho(c, i, p) : '').join('')}</div>
     <section class="pan" style="margin-top:16px"><h2>Registrar um trecho conferido</h2><div class="nums2" style="margin-top:8px">
       <textarea id="nc0" rows="3" placeholder="Trecho exato, como está no livro" style="grid-column:1/-1"></textarea><input id="nc1" placeholder="Obra (ex.: Aion)"><input id="nc2" placeholder="Volume (ex.: OC 9/2)"><input id="nc3" placeholder="Página ou § (ex.: p. 45, § 126)"><input id="nc4" placeholder="Edição (ex.: Vozes, 10ª ed., 2015)"></div>
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jAddCit">Salvar trecho</button></div></section>`;
     return `<h2 style="margin:20px 0 10px">${jQ ? `Trechos: ${(typeof jListaCit === 'function' && jListaCit.n || 0).toLocaleString('pt-BR')} cruzam com a sua busca, do que mais cruza para o que menos; depois, o restante` : 'Trechos'}</h2>` + corpo + (typeof jListaCit === 'function' && jListaCit.mais ? `<div class="linha" style="justify-content:center;margin-top:12px"><button data-act="jMaisCit">Mostrar mais</button></div>` : ''); })();
   } else if (jAba === 'conceitos') {
-    corpo = `<div class="simbs">${JUNG_CONCEITOS.filter(c => ok(c.join(' '), c[1])).map(c => `<div class="obra"><b>${esc(c[0])}</b><p class="peq">${esc(c[2])}</p><p class="peq"><span class="mut">Onde ler:</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Pergunta para post:</span> ${esc(c[4])}</p><div class="linha">${c[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
+    corpo = `<div class="simbs">${JUNG_CONCEITOS.filter(c => ok(c.join(' '), c[1])).map(c => `<div class="obra"><b>${esc(c[0])}</b><p class="peq">${esc(c[2])}</p><p class="peq"><span class="mut">Onde ler:</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Pergunta para post:</span> ${esc(c[4])}</p>${trechosDoConceito(c).map(t => `<blockquote class="peq" style="margin:8px 0 0;border-left:2px solid var(--ouro);padding-left:8px">“${esc(t.cit.replace(/^\s*["“]|["”]\s*$/g, '').slice(0, 260))}${t.cit.length > 262 ? '…' : ''}”<br><span class="mut">${esc(t.f)}</span></blockquote>`).join('')}<div class="linha">${c[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
       <div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}">Onde aparece nos livros</button>${p?.texto ? `<button class="mini" data-act="jPergunta" data-q="${esc(c[4])}">Usar a pergunta</button>` : ''}</div></div>`).join('')}</div>`;
   } else if (jAba === 'obras') {
     const chips = t => `<div class="linha">${t.split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>`;
@@ -523,7 +544,7 @@ document.addEventListener('click', async e => {
   if (a === 'jMapa') { toast('Lendo o livro inteiro…'); return verMapa(await mapaLivro(LIVROS[+b.dataset.i])); }
   if (a === 'jSerieLivro') { criaSerie(MAPA.l.titulo.slice(0, 50), MAPA.lista.map(([f, d]) => [f, refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 }).txt])); return; }
   if (a === 'jPasta') { try { await T.core.invoke('abrir_biblioteca'); } catch (er) { toast('Não consegui abrir a pasta'); } return; }
-  if (a === 'jSync') return sincronizarPasta(true);
+  
 
   if (a === 'jProcura' || a === 'jMeuTexto') { jQ = a === 'jMeuTexto' ? (p.texto.split(/(?<=[.!?])\s/)[0] || p.texto).slice(0, 160) : b.dataset.q; jAba = 'buscar'; ir('jung'); return fazBusca(); }
   if (a === 'jImport') return $('#jArq').click();
@@ -554,7 +575,7 @@ document.addEventListener('input', e => {
   if (t.id === 'jf') { jFiltro = t.value; const pos = t.selectionStart; render().then(() => { const n = $('#jf'); n.focus(); n.setSelectionRange(pos, pos); }); }
 });
 document.addEventListener('toggle', e => { if (e.target.classList?.contains('jungbox')) { S.jungAberto = e.target.open; save(); } }, true);
-carregaLivros().then(() => sincronizarPasta(false));
+carregaLivros();   /* sem leitura automática da pasta: só entra o livro importado à mão */
 
 /* ============ leitor: o livro inteiro dentro do programa ============ */
 const PDFDOC = new Map();

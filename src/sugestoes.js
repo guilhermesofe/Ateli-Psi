@@ -128,7 +128,7 @@ function lmCartoes() {
   const p = P(), D = LM.D || {}, q = LM.q.trim();
   const leg = q ? [] : _frasesDaLegenda(p).map(f => ({ f, ref: 'Da sua legenda', k: 'sua' }));
   const usadas = q ? [] : (p.sugUsadas || []).filter(temFonte).slice().reverse();
-  const grupos = { usadas, sua: leg, frases: D.frases || [], trechos: (D.trechos || []).map(o => ({ ...o, f: o.f.replace(/^["“]|["”]$/g, '') })), perg: (D.leg || []).filter(o => o.k === 'fim' && !/^Nota/.test(o.f)) };
+  const grupos = { usadas, sua: leg, frases: [], trechos: (typeof soTrechos === 'function' ? soTrechos(D).trechos : (D.trechos || [])).map(o => ({ ...o, f: o.f.replace(/^["“]|["”]$/g, '') })), perg: (D.leg || []).filter(o => o.k === 'fim' && !/^Nota/.test(o.f)) };
   /* texto de lâmina: curto. De um trecho longo, fica só a frase que mais toca no ponto (até ~25 palavras) */
   const foco = palavrasFoco(q || [p.legenda, p.texto].filter(Boolean).join(' ')), t0 = q ? ampliaCurto(q).temas[0] : (p.temas || [])[0];
   const t0Ter = t0 && typeof termosDoTema === 'function' ? termosDoTema(t0).filter(w => w.length >= 4) : [];
@@ -144,7 +144,7 @@ function lmCartoes() {
   /* busca assertiva: só o que toca na palavra buscada (ou no tema dela), do mais forte ao mais fraco, no máximo 14 */
   if (q) { const ok = LM.itens.filter(o => o._p >= 1); LM.itens = (ok.length >= 3 ? ok : LM.itens).sort((a, b) => b._p - a._p).slice(0, 14); }
   else { const lim = { frases: 8, trechos: 6, perg: 4 }; const c = {}; LM.itens = LM.itens.filter(o => !lim[o.g] || (c[o.g] = (c[o.g] || 0) + 1) <= lim[o.g]); }
-  const nomes = { usadas: 'Escolhidas na Legenda', sua: 'Da sua legenda', frases: 'Frases', trechos: 'Trechos', perg: 'Perguntas' };
+  const nomes = { usadas: 'Escolhidas na Legenda', sua: 'Da sua legenda', frases: 'Trechos', trechos: 'Trechos', perg: 'Perguntas' };
   if (LM.fil && !LM.itens.some(x => x.g === LM.fil)) LM.fil = '';
   const vis = LM.itens.map((o, i) => [o, i]).filter(([o]) => !LM.fil || o.g === LM.fil);
   return `${lmContexto(p)}<div class="seg lmfil">${['', ...Object.keys(nomes)].map(g => { const n = g ? LM.itens.filter(x => x.g === g).length : LM.itens.length; return n ? `<button class="mini${LM.fil === g ? ' on' : ''}" data-lmfil="${g}">${g ? nomes[g] : 'Todas'} (${n})</button>` : ''; }).join('')}</div>

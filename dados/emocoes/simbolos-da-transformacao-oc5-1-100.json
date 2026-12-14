@@ -1,0 +1,350 @@
+{
+ "livro": "Símbolos da Transformação (OC 5)",
+ "faixa": [
+  1,
+  100
+ ],
+ "emocoes": {
+  "1": [
+   "Admiração",
+   "Pertencimento"
+  ],
+  "2": [
+   "Angústia",
+   "Vazio",
+   "Curiosidade"
+  ],
+  "3": [
+   "Curiosidade",
+   "Coragem"
+  ],
+  "4": [
+   "Angústia",
+   "Ambivalência"
+  ],
+  "5": [],
+  "6": [
+   "Encantamento"
+  ],
+  "7": [
+   "Surpresa",
+   "Encantamento",
+   "Admiração"
+  ],
+  "8": [
+   "Surpresa"
+  ],
+  "9": [
+   "Curiosidade"
+  ],
+  "10": [
+   "Desejo",
+   "Medo",
+   "Ambivalência"
+  ],
+  "11": [
+   "Amor",
+   "Medo",
+   "Angústia"
+  ],
+  "12": [
+   "Pertencimento",
+   "Solidão"
+  ],
+  "13": [
+   "Pertencimento",
+   "Solidão"
+  ],
+  "14": [],
+  "15": [
+   "Admiração"
+  ],
+  "16": [
+   "Admiração",
+   "Encantamento"
+  ],
+  "17": [
+   "Encantamento",
+   "Ternura"
+  ],
+  "18": [
+   "Encantamento",
+   "Ternura"
+  ],
+  "19": [],
+  "20": [],
+  "21": [],
+  "22": [
+   "Rejeição",
+   "Desamparo"
+  ],
+  "23": [
+   "Medo"
+  ],
+  "24": [
+   "Nostalgia"
+  ],
+  "25": [],
+  "26": [
+   "Raiva",
+   "Ressentimento",
+   "Desconfiança"
+  ],
+  "27": [],
+  "28": [
+   "Alívio",
+   "Alegria"
+  ],
+  "29": [
+   "Coragem",
+   "Orgulho saudável",
+   "Aceitação"
+  ],
+  "30": [
+   "Orgulho saudável",
+   "Solidão",
+   "Coragem"
+  ],
+  "31": [
+   "Alegria",
+   "Gratidão",
+   "Encantamento"
+  ],
+  "32": [
+   "Encantamento"
+  ],
+  "33": [
+   "Desamparo",
+   "Impotência",
+   "Angústia"
+  ],
+  "34": [
+   "Angústia",
+   "Esperança",
+   "Ambivalência"
+  ],
+  "35": [
+   "Esperança",
+   "Alívio"
+  ],
+  "36": [],
+  "37": [
+   "Luto",
+   "Melancolia",
+   "Saudade"
+  ],
+  "38": [
+   "Desejo",
+   "Ambivalência",
+   "Angústia"
+  ],
+  "39": [
+   "Medo",
+   "Admiração"
+  ],
+  "40": [
+   "Medo",
+   "Coragem"
+  ],
+  "41": [
+   "Impotência",
+   "Desamparo"
+  ],
+  "42": [],
+  "43": [
+   "Surpresa"
+  ],
+  "44": [
+   "Confiança"
+  ],
+  "45": [
+   "Amor",
+   "Admiração"
+  ],
+  "46": [
+   "Curiosidade",
+   "Vergonha"
+  ],
+  "47": [
+   "Admiração",
+   "Saudade"
+  ],
+  "48": [
+   "Medo",
+   "Frustração",
+   "Angústia"
+  ],
+  "49": [
+   "Medo",
+   "Indignação"
+  ],
+  "50": [
+   "Encantamento",
+   "Vazio"
+  ],
+  "51": [
+   "Encantamento",
+   "Admiração",
+   "Paz"
+  ],
+  "52": [
+   "Amor",
+   "Admiração"
+  ],
+  "53": [
+   "Vazio",
+   "Melancolia"
+  ],
+  "54": [],
+  "55": [
+   "Desejo",
+   "Esperança"
+  ],
+  "56": [
+   "Desejo",
+   "Melancolia"
+  ],
+  "57": [
+   "Desejo",
+   "Encantamento",
+   "Saudade"
+  ],
+  "58": [
+   "Amor",
+   "Encantamento"
+  ],
+  "59": [],
+  "60": [
+   "Admiração"
+  ],
+  "61": [
+   "Plenitude",
+   "Orgulho saudável"
+  ],
+  "62": [
+   "Plenitude",
+   "Encantamento"
+  ],
+  "63": [
+   "Plenitude",
+   "Orgulho saudável"
+  ],
+  "64": [
+   "Admiração"
+  ],
+  "65": [
+   "Amor",
+   "Ternura",
+   "Plenitude"
+  ],
+  "66": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "67": [
+   "Plenitude",
+   "Paz",
+   "Ternura"
+  ],
+  "68": [
+   "Desejo",
+   "Plenitude"
+  ],
+  "69": [
+   "Admiração",
+   "Ternura"
+  ],
+  "70": [
+   "Surpresa"
+  ],
+  "71": [],
+  "72": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "73": [
+   "Admiração",
+   "Medo"
+  ],
+  "74": [],
+  "75": [
+   "Esperança"
+  ],
+  "76": [
+   "Esperança",
+   "Luto"
+  ],
+  "77": [
+   "Desejo",
+   "Medo",
+   "Ambivalência"
+  ],
+  "78": [
+   "Desejo",
+   "Medo"
+  ],
+  "79": [
+   "Ambivalência"
+  ],
+  "80": [
+   "Desejo",
+   "Medo"
+  ],
+  "81": [
+   "Medo",
+   "Angústia",
+   "Esperança"
+  ],
+  "82": [
+   "Esperança",
+   "Melancolia",
+   "Luto"
+  ],
+  "83": [
+   "Admiração"
+  ],
+  "84": [
+   "Paz",
+   "Plenitude"
+  ],
+  "85": [
+   "Admiração",
+   "Plenitude"
+  ],
+  "86": [
+   "Curiosidade"
+  ],
+  "87": [
+   "Ambivalência",
+   "Esperança"
+  ],
+  "88": [
+   "Curiosidade"
+  ],
+  "89": [
+   "Esperança",
+   "Confiança",
+   "Curiosidade"
+  ],
+  "90": [
+   "Encantamento"
+  ],
+  "91": [
+   "Ternura",
+   "Encantamento"
+  ],
+  "92": [],
+  "93": [
+   "Ambivalência"
+  ],
+  "94": [],
+  "95": [],
+  "96": [],
+  "97": [
+   "Desejo"
+  ],
+  "98": [],
+  "99": [],
+  "100": []
+ }
+}

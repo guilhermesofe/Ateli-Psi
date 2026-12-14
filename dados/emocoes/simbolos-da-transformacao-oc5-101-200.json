@@ -1,0 +1,362 @@
+{
+ "livro": "Símbolos da Transformação (OC 5)",
+ "faixa": [
+  101,
+  200
+ ],
+ "emocoes": {
+  "101": [
+   "Medo",
+   "Angústia"
+  ],
+  "102": [],
+  "103": [],
+  "104": [
+   "Encantamento"
+  ],
+  "105": [
+   "Esperança",
+   "Confiança",
+   "Solidão"
+  ],
+  "106": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "107": [
+   "Curiosidade"
+  ],
+  "108": [
+   "Amor",
+   "Curiosidade"
+  ],
+  "109": [],
+  "110": [
+   "Esperança"
+  ],
+  "111": [
+   "Coragem"
+  ],
+  "112": [
+   "Vazio",
+   "Cansaço",
+   "Melancolia"
+  ],
+  "113": [
+   "Coragem",
+   "Culpa"
+  ],
+  "114": [
+   "Coragem"
+  ],
+  "115": [
+   "Esperança",
+   "Tristeza",
+   "Alegria"
+  ],
+  "116": [
+   "Aceitação",
+   "Melancolia"
+  ],
+  "117": [
+   "Amor",
+   "Vazio",
+   "Esperança"
+  ],
+  "118": [
+   "Admiração"
+  ],
+  "119": [
+   "Pertencimento",
+   "Confiança"
+  ],
+  "120": [
+   "Medo",
+   "Angústia"
+  ],
+  "121": [
+   "Impotência",
+   "Curiosidade"
+  ],
+  "122": [
+   "Ambivalência",
+   "Medo"
+  ],
+  "123": [
+   "Coragem"
+  ],
+  "124": [
+   "Esperança",
+   "Cansaço"
+  ],
+  "125": [
+   "Pertencimento"
+  ],
+  "126": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "127": [
+   "Esperança"
+  ],
+  "128": [
+   "Esperança",
+   "Medo",
+   "Alívio"
+  ],
+  "129": [
+   "Medo",
+   "Nostalgia",
+   "Esperança"
+  ],
+  "130": [
+   "Ambivalência"
+  ],
+  "131": [],
+  "132": [],
+  "133": [
+   "Pertencimento",
+   "Esperança"
+  ],
+  "134": [
+   "Nostalgia",
+   "Saudade",
+   "Solidão"
+  ],
+  "135": [
+   "Nostalgia",
+   "Esperança"
+  ],
+  "136": [
+   "Solidão",
+   "Encantamento"
+  ],
+  "137": [
+   "Encantamento"
+  ],
+  "138": [
+   "Pertencimento",
+   "Amor"
+  ],
+  "139": [],
+  "140": [
+   "Esperança"
+  ],
+  "141": [
+   "Coragem",
+   "Medo"
+  ],
+  "142": [
+   "Coragem"
+  ],
+  "143": [
+   "Desejo",
+   "Nostalgia",
+   "Esperança"
+  ],
+  "144": [
+   "Nostalgia"
+  ],
+  "145": [
+   "Medo",
+   "Nojo"
+  ],
+  "146": [
+   "Aceitação",
+   "Medo",
+   "Esperança"
+  ],
+  "147": [],
+  "148": [
+   "Pertencimento"
+  ],
+  "149": [
+   "Curiosidade"
+  ],
+  "150": [
+   "Esperança",
+   "Plenitude",
+   "Paz"
+  ],
+  "151": [
+   "Curiosidade"
+  ],
+  "152": [],
+  "153": [],
+  "154": [
+   "Confiança",
+   "Medo"
+  ],
+  "155": [],
+  "156": [
+   "Ambivalência",
+   "Esperança"
+  ],
+  "157": [
+   "Encantamento"
+  ],
+  "158": [
+   "Nostalgia",
+   "Melancolia",
+   "Saudade"
+  ],
+  "159": [
+   "Luto",
+   "Amor",
+   "Esperança"
+  ],
+  "160": [
+   "Esperança"
+  ],
+  "161": [
+   "Esperança"
+  ],
+  "162": [
+   "Esperança",
+   "Pertencimento"
+  ],
+  "163": [
+   "Esperança",
+   "Luto"
+  ],
+  "164": [
+   "Esperança",
+   "Medo",
+   "Confiança"
+  ],
+  "165": [
+   "Confiança",
+   "Coragem"
+  ],
+  "166": [
+   "Esperança"
+  ],
+  "167": [
+   "Medo",
+   "Angústia"
+  ],
+  "168": [
+   "Encantamento"
+  ],
+  "169": [
+   "Nostalgia",
+   "Pertencimento"
+  ],
+  "170": [
+   "Medo",
+   "Coragem"
+  ],
+  "171": [],
+  "172": [
+   "Esperança"
+  ],
+  "173": [
+   "Insegurança",
+   "Desamparo"
+  ],
+  "174": [
+   "Medo",
+   "Melancolia"
+  ],
+  "175": [
+   "Coragem",
+   "Esperança"
+  ],
+  "176": [
+   "Coragem"
+  ],
+  "177": [
+   "Luto",
+   "Aceitação"
+  ],
+  "178": [
+   "Angústia",
+   "Solidão",
+   "Aceitação"
+  ],
+  "179": [
+   "Plenitude",
+   "Paz"
+  ],
+  "180": [
+   "Esperança"
+  ],
+  "181": [
+   "Luto",
+   "Raiva",
+   "Tristeza"
+  ],
+  "182": [
+   "Luto",
+   "Aceitação",
+   "Compaixão"
+  ],
+  "183": [
+   "Solidão",
+   "Coragem",
+   "Luto"
+  ],
+  "184": [
+   "Nostalgia",
+   "Medo",
+   "Esperança"
+  ],
+  "185": [
+   "Pertencimento"
+  ],
+  "186": [
+   "Confiança"
+  ],
+  "187": [
+   "Encantamento",
+   "Admiração"
+  ],
+  "188": [
+   "Curiosidade"
+  ],
+  "189": [
+   "Esperança"
+  ],
+  "190": [
+   "Luto"
+  ],
+  "191": [
+   "Angústia",
+   "Desejo"
+  ],
+  "192": [
+   "Ambivalência",
+   "Amor"
+  ],
+  "193": [
+   "Coragem",
+   "Esperança"
+  ],
+  "194": [
+   "Tristeza",
+   "Compaixão"
+  ],
+  "195": [
+   "Angústia",
+   "Culpa",
+   "Impotência"
+  ],
+  "196": [
+   "Cansaço",
+   "Vazio",
+   "Esperança"
+  ],
+  "197": [
+   "Esperança",
+   "Alívio"
+  ],
+  "198": [
+   "Encantamento"
+  ],
+  "199": [],
+  "200": [
+   "Ambivalência",
+   "Medo"
+  ]
+ }
+}

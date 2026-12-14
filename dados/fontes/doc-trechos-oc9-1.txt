@@ -1389,8 +1389,7 @@ Fonte: C. G. Jung, OC 9/1 — VIII. A fenomenologia do espírito no conto de fad
 Classificação Taxonômica: SEM ENCAIXE (etimologia de espírito)
 Âncora editorial (Ateliê Psi): Psique vem do frio, pneuma do ar em movimento, anima do vento: o espírito nasce como um sopro.
 Uso: base
-Citação: "O 'sopro fresco do espírito' indica, por um lado, o parentesco originário da psyché com psychrós e psýchos sendo que estes dois últimos têm o sentido de frio e, por outro lado, o significado originário de pneúma, o que designa somente 'o ar em movimento'; animus e anima, por sua vez, têm a ver com ánemos (vento). [...] A emoção é concebida como possessão, desde os tempos mais remotos, e por isso dizemos ainda hoje que um indivíduo irascível é possuído pelo demônio ou por um mau espírito [...]."
-Obs. editorial: as palavras gregas foram transliteradas (no livro estão em alfabeto grego).
+Citação: "O 'sopro fresco do espírito' indica, por um lado, o parentesco originário da ψυχή com ψυχρός e ψῦχος sendo que estes dois últimos têm o sentido de frio e, por outro lado, o significado originário de πνεῦμα, o que designa somente 'o ar em movimento'; animus e anima, por sua vez, têm a ver com ἄνεμος (vento). [...] A emoção é concebida como possessão, desde os tempos mais remotos, e por isso dizemos ainda hoje que um indivíduo irascível é possuído pelo demônio ou por um mau espírito [...]."
 
 
 Trecho 167 — O espírito alado: o vivificante contra a inércia da matéria
@@ -1495,8 +1494,7 @@ Fonte: C. G. Jung, OC 9/1 — VIII. A fenomenologia do espírito no conto de fad
 Classificação Taxonômica: SEM ENCAIXE (saber subliminar do destino)
 Âncora editorial (Ateliê Psi): O incidente desagradável pode ser obra de um saber maior que nos tira do lugar — o mesmo xamã que cura prepara o veneno.
 Uso: base
-Citação: "Isto é claramente possível, como mostra a experiência do dia a dia: o saber superior, mas subliminar do destino, encerra o incidente desagradável, a fim de intimidar o João bobo da consciência do eu, para trazê-lo ao caminho próprio que ele jamais teria encontrado em sua estupidez. [...] O Velho, na realidade, também tem um aspecto mau, como um xamã primitivo que, por um lado, cura, e ainda, por outro, é o temível preparador de venenos. A palavra phármakon significa tanto remédio como veneno, e veneno afinal pode ser um ou outro."
-Obs. editorial: a palavra grega foi transliterada (no livro está em alfabeto grego).
+Citação: "Isto é claramente possível, como mostra a experiência do dia a dia: o saber superior, mas subliminar do destino, encerra o incidente desagradável, a fim de intimidar o João bobo da consciência do eu, para trazê-lo ao caminho próprio que ele jamais teria encontrado em sua estupidez. [...] O Velho, na realidade, também tem um aspecto mau, como um xamã primitivo que, por um lado, cura, e ainda, por outro, é o temível preparador de venenos. A palavra φάρμακον significa tanto remédio como veneno, e veneno afinal pode ser um ou outro."
 
 
 Trecho 180 — Se o animal fosse consciente, seria mais piedoso que o homem
@@ -1672,8 +1670,7 @@ Fonte: C. G. Jung, OC 9/1 — IX. A psicologia da figura do trickster (§§ 487�
 Classificação Taxonômica: 9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva
 Âncora editorial (Ateliê Psi): Só no desamparo total nasce a nostalgia do salvador; e a própria sombra traz em si o germe de sua conversão.
 Uso: legenda
-Citação: "Somente no estado de total desamparo e desespero surgirá a nostalgia do 'salvador', isto é, o conhecimento e a integração inevitável da sombra criam um estado tal de angústia que, de certa forma, somente um salvador sobrenatural poderá desemaranhar o novelo do destino. [...] trata-se de um desenvolvimento da consciência, a qual se liberta gradualmente da prisão da agnoia, ou seja, da inconsciência, e o salvador é por isso um portador de luz. Tal como na forma coletivo-mitológica, a sombra individual também traz em si o germe da enantiodromia, da conversão, em seu oposto."
-Obs. editorial: a palavra grega foi transliterada (no livro está em alfabeto grego).
+Citação: "Somente no estado de total desamparo e desespero surgirá a nostalgia do 'salvador', isto é, o conhecimento e a integração inevitável da sombra criam um estado tal de angústia que, de certa forma, somente um salvador sobrenatural poderá desemaranhar o novelo do destino. [...] trata-se de um desenvolvimento da consciência, a qual se liberta gradualmente da prisão da ἀγνοία, ou seja, da inconsciência, e o salvador é por isso um portador de luz. Tal como na forma coletivo-mitológica, a sombra individual também traz em si o germe da enantiodromia, da conversão, em seu oposto."
 
 
 
