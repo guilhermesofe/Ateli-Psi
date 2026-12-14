@@ -63,7 +63,7 @@ jListaCit = function () {
   const r = todasCitacoes().map((cit, i) => { const x = [cit, i]; let n = _citN.get(cit); if (!n) { n = ' ' + normT(cit[0]).trim() + ' '; _citN.set(cit, n); }
     const lit = ws.lit.some(w => _temW(n, w)), v = lit ? 2 + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : 0;
     return { x, v, c: cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c) }; })
-    .sort((a, b) => b.v - a.v || ordemCruz(a, b));
+    .sort((a, b) => b.v - a.v || ordemTrecho(a, b));
   jListaCit.n = r.filter(y => y.v || y.c.n).length;
   const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
 };

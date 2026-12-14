@@ -105,6 +105,11 @@ function cruzaObra(o, i, c) {
   return _junta(base, cruzaExtra(o._cn, c, o._cnc));
 }
 const ordemCruz = (a, b) => b.c.n - a.c.n || b.c.s - a.c.s;
+/* Trechos: em empate de cruzamento, os livros do Jung vêm antes (preferência, não filtro). */
+const LIVROS_JUNG = new Set(['oc5', 'oc6', 'oc83', 'oc9', 'oc12', 'hom']);
+const livroDoItem = y => y?.l || (y?.t || y?.tl || y?.x?.tl || y?.x?.[0]?.tl || (y?.id && TL_ID.get(y.id)) || {}).l || '';
+const ehJung = y => LIVROS_JUNG.has(livroDoItem(y)) ? 1 : 0;
+const ordemTrecho = (a, b) => b.c.n - a.c.n || ehJung(b) - ehJung(a) || b.c.s - a.c.s;
 
 /* um trecho (citação) contra o contexto */
 function cruzaTrecho(cit, c) {
@@ -150,7 +155,7 @@ const _relacionarCru = relacionar;
 relacionar = function (opt = {}) {
   const R = _relacionarCru(opt);
   const c = ctxCruz({ texto: opt.texto || '', temas: (opt.temas || []).slice(0, 3), emocoes: (R.emocoes || []).map(e => e[0]), obras: obrasDoPost(P()) });
-  if (!ctxVazio(c)) R.citacoes = todasCitacoes().map(x => ({ x, c: x.tl ? cruzaTrechoLivro(x.tl, c, null) : cruzaTrecho(x, c) })).filter(y => y.c.n).sort(ordemCruz).slice(0, 3).map(y => y.x);
+  if (!ctxVazio(c)) R.citacoes = todasCitacoes().map(x => ({ x, c: x.tl ? cruzaTrechoLivro(x.tl, c, null) : cruzaTrecho(x, c) })).filter(y => y.c.n).sort(ordemTrecho).slice(0, 3).map(y => y.x);
   return R;
 };
 
@@ -172,7 +177,7 @@ function trechosDoTexto(p, n = 6) {
   /* trechos que o Índice liga às obras escolhidas para o post */
   const qs = [...(p.obras || []).map(i => { const j = OBRAS_AMP[i]; return j != null && AMP[j]?.q; }), ...(p.ampRefs || []).map(r => AMP[r?.i ?? r]?.q), p.fundoObra?.q].filter(Boolean);
   const obrasQ = new Set(qs.flatMap(q => (TL.indice[q] || {}).t || []));
-  return TL.trechos.map(t => ({ t, c: cruzaTrechoLivro(t, c, obrasQ) })).filter(x => x.c.n >= 2).sort(ordemCruz).slice(0, n);
+  return TL.trechos.map(t => ({ t, c: cruzaTrechoLivro(t, c, obrasQ) })).filter(x => x.c.n >= 2).sort(ordemTrecho).slice(0, n);
 }
 /* os "Trechos dos livros" do Ateliê passam a juntar os trechos dos livros e as citações, do que mais cruza para o que menos cruza */
 const _edMotorCru = edMotor;
@@ -186,9 +191,9 @@ edMotor = async function (p) {
     return t ? { f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', id: t.id, c: cruzaTrechoLivro(t, c, null) }
       : { ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }; });
   const vistos = new Set();
-  D.trechos = [...tl, ...outros].filter(o => { const k = _nCit(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemCruz).slice(0, 14); D._cruz = TL ? 2 : 1;
+  D.trechos = [...tl, ...outros].filter(o => { const k = _nCit(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemTrecho).slice(0, 14); D._cruz = TL ? 2 : 1;
   const tf = f => { const t = trechoQueContem(f); return t ? cruzaTrechoLivro(t, c, null) : cruzaTrecho([f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(f), k) > 0).join(' ')], c); };
-  if (D.frases) { const vf = new Set(); D.frases = D.frases.map(o => { const t = trechoQueContem(o.f); return { ...o, ref: t ? t.f : o.ref, c: tf(o.f) }; }).filter(o => { const k = _nCit(o.f).slice(0, 80); if (vf.has(k)) return false; vf.add(k); return true; }).sort(ordemCruz); }
+  if (D.frases) { const vf = new Set(); D.frases = D.frases.map(o => { const t = trechoQueContem(o.f); return { ...o, ref: t ? t.f : o.ref, c: tf(o.f) }; }).filter(o => { const k = _nCit(o.f).slice(0, 80); if (vf.has(k)) return false; vf.add(k); return true; }).sort(ordemTrecho); }
   return D;
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-tl-copia]'); if (!b) return; const t = TL_ID.get(b.dataset.tlCopia); if (!t) return;
@@ -200,7 +205,7 @@ function jListaCit() {
   const todas = todasCitacoes().map((c, i) => [c, i]);
   let l = todas;
   jListaCit.n = 0;
-  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); const r = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).sort(ordemCruz);
+  if (typeof jQ !== 'undefined' && jQ.trim()) { const c = ctxCruz({ texto: jQ }); const r = todas.map(x => ({ x, c: x[0].tl ? cruzaTrechoLivro(x[0].tl, c, null) : cruzaTrecho(x[0], c) })).sort(ordemTrecho);
     jListaCit.n = r.filter(y => y.c.n).length; l = r.map(y => y.x); /* os que cruzam primeiro; depois, o restante */ }
   jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
 }
