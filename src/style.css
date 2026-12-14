@@ -733,3 +733,5 @@ html.claro .borda-pan .cmini{background:#e6dccb}
 .accont b{color:var(--ink);font-weight:600}
 html.claro .acq input{background:#fffdf8}
 html.claro .acfil{background:#fffdf8}
+.acvazio{margin:6px 0 14px;padding:14px 16px;border:1px dashed var(--lin);border-radius:10px;color:var(--mut)}
+.acvazio b{color:var(--ink);font-weight:600}

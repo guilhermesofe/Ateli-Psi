@@ -25,6 +25,15 @@ vistaAmp = function () {
     const n = (t.match(/^[\d.]+ obras/) || [''])[0];
     const ent = (t.match(/a busca também entende: ([^·]*)/) || [])[1];
     const ordem = /mais cruza/.test(t) ? ' title="Em ordem: do que mais cruza com a busca para o que menos cruza; no fim, o que só casou com a palavra."' : '';
+    const I = window._ampInfo, nn = (n.match(/[\d.]+/) || ['0'])[0];
+    if (nn === '0') {
+      const tira = [ampArt && ['ampart', 'artista'], ampEmo && ['ampemo', 'emoção'], ampTema && ['amptema', 'tema']].filter(Boolean);
+      return `<div class="acvazio"><b>Nenhuma obra${ampQ ? ` para “${esc(ampQ)}”` : ''}${tira.length ? ' com esses filtros' : ''}.</b> ${tira.length ? `Tente sem o filtro: ${tira.map(([id, nm]) => `<button class="mini sec" data-aclimpa="${id}">tirar ${nm}</button>`).join(' ')}` : 'Tente outra palavra, ou uma parecida (no singular costuma achar mais).'}</div>`;
+    }
+    if (I && I.q === ampQ) {
+      const fmt = k => k.toLocaleString('pt-BR');
+      return `<p class="mut peq accont"${ordem}><b>${fmt(I.lit)} ${I.lit === 1 ? 'obra' : 'obras'} com “${esc(ampQ)}”</b>${I.tema ? ` · depois, mais ${fmt(I.tema)} pelo tema ${I.temas.map(k => esc(TEMAS[k]?.n || k)).join(', ')}` : ''}</p>`;
+    }
     return `<p class="mut peq accont"${ordem}><b>${n}</b>${ampQ ? ` para “${esc(ampQ)}”` : ''}${ent ? ` · também: ${ent.trim()}` : ''}${ordem ? ' · as que mais cruzam primeiro' : ''}</p>`;
   });
   return h;

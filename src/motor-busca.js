@@ -23,19 +23,32 @@ function variantesBusca(q) {
   for (const w of lit) { const c = SINON.get(w) || w; (g.get(c) || []).forEach(x => x !== w && sin.add(x)); }
   return { lit, sin: [...sin].filter(w => w.length > 2) };
 }
-const _temW = (n, w) => w.length <= 4 ? (n.includes(' ' + w + ' ') || n.includes(' ' + w + 's ')) : n.includes(' ' + w);
+/* palavra curta (até 4 letras) só vale inteira, no plural ou numa derivação comum: mar → mares, marinha, marítimo; mãe → mães, mãezinha.
+   Assim "mar" não casa com Marte, Maria, mármore, Mars. */
+const _DERIV = ['', 'es', 'inh', 'itim', 'zinh', 'zit'];
+const _temW = (n, w) => {
+  if (w.length > 4) return n.includes(' ' + w);
+  const fim = /[aeiou]$/.test(w) ? ['s', 'zinh', 'zit'] : _DERIV;
+  return n.includes(' ' + w + ' ') || fim.some(d => d && new RegExp(' ' + w + d + (d === 's' || d === 'es' ? ' ' : '')).test(n));
+};
 
 /* Acervo: busca curta ordenada pela palavra */
 const _filtraAmpCurta = filtraAmp;
 filtraAmp = function () {
-  const l = _filtraAmpCurta(); if (!ampQ || !ehBuscaCurta(ampQ)) return l;
+  window._ampInfo = null; const l = _filtraAmpCurta(); if (!ampQ || !ehBuscaCurta(ampQ)) return l;
   const ws = variantesBusca(ampQ); if (!ws.lit.length) return l;
   const nivel = o => {
-    const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = ' ' + (o.busca || '') + ' ';
+    const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = o._bn || (o._bn = ' ' + normT(o.busca || '').trim() + ' ');
     if (ws.lit.some(w => _temW(t, w))) return 4; if (ws.sin.some(w => _temW(t, w))) return 3;
     if (ws.lit.some(w => _temW(b, w))) return 2; if (ws.sin.some(w => _temW(b, w))) return 1; return 0;
   };
-  return l.map((x, k) => ({ x, k, v: nivel(x[0]) })).sort((a, b) => b.v - a.v || a.k - b.k).map(y => y.x);
+  /* fica de fora o que só casou por pedaço de outra palavra ("mar" dentro de Marte, Maria, mármore);
+     o que veio pelo tema que a palavra puxa (mar → Inconsciente) fica, mas depois das que têm a palavra */
+  const xq = expandeBusca(ampQ), r = l.map((x, k) => ({ x, k, v: nivel(x[0]) }))
+    .filter(y => y.v || y.x[0].temas.some(t => xq.temas.includes(t)))
+    .sort((a, b) => b.v - a.v || a.k - b.k);
+  window._ampInfo = { q: ampQ, lit: r.filter(y => y.v).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
+  return r.map(y => y.x);
 };
 
 /* Biblioteca: busca curta, primeiro os trechos que têm a palavra (ou um sinônimo) */
