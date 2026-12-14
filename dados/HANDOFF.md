@@ -422,7 +422,7 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Arquivos: `fontes/doc-trechos-psicologia-das-cores.txt`, `trechos/psicologia-das-cores.json/.md`, `cores/acordes-heller.json` (194 acordes com porcentagens; os acordes só em prosa ficaram fora).
 - Google Doc: 13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps
 
-## Pendências do app (dados/pendente-app/)
+## Pendências do app (todas aplicadas no `main` em 14/12; a pasta dados/pendente-app/ foi apagada)
 - 0001–0002: prefixos e sufixos na busca.
 - 0003: acordes cromáticos de Eva Heller no Ateliê, embaixo de "Emoções e sentimentos" (src/acordes-heller.js; mapa emoção → conceitos da Heller em HELLER_EMO).
 - correcoes-acervo.md: Ensor, The Intrigue = 1890.

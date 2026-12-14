@@ -9,7 +9,7 @@ Cole este arquivo inteiro no começo da nova conversa.
   - **Ramo único: `main`** (desde 14/12/2026). Tem o app (`src/`, `src-tauri/`, `ferramentas/`) e os dados (`dados/`) juntos.
   - Cada sessão nova do Claude recebe um ramo próprio (`claude/...`). Trabalhe nele e, no fim de cada etapa, junte no `main`: `git fetch origin main && git merge origin/main`, depois `git push origin HEAD:main` (e também no seu ramo).
   - **Push não gera mais instalador.** O instalador só é gerado quando o usuário pedir: Actions → "Instalador Windows" → Run workflow no `main` (ou `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`), ou ao criar uma tag `v*`.
-  - Mudanças no app vão direto em `src/` (não há mais patches em `dados/pendente-app/`; essa pasta ficou só como histórico, 0001–0044 todos aplicados).
+  - Mudanças no app vão direto em `src/` (não há mais patches; os antigos 0001–0044 foram todos aplicados e a pasta `dados/pendente-app/` foi apagada em 14/12, fica só no histórico do git).
   - Histórico dos patches do app (0001–0044, todos aplicados; antes pendentes: gravação junta e aspas penduradas, cores da obra com contraste APCA, limpezas, Arte obra-ou-cor e partes da lâmina; 0038 emoção só com prova e sem sentidos; 0039 voltar/avançar em toda navegação, conta-gotas com mira e lupa, variações das cores sólidas; 0040 motor oculto de 679 vivências no cruzamento; 0041 vivências casam na ordem e sem falso "casa"≈"casamento"; 0042 imagens do Wikimedia com fila e nova tentativa no erro 429; 0043 instalador usa primeiro o cache da tarefa diária "Dados das obras" (ramo main, roda todo dia, mantém o cache vivo)); 0044 (aplicado no `main` em 14/12): bordas com prévia, editor troca de lâmina e copia/cola entre lâminas, trava total, marcar publicado, ordem dos rascunhos no Feed. Restante da auditoria: `dados/SCRIPT-AUDITORIA-RESTANTE.md`. Testes: `dados/ferramentas/testes-app/`. Mais `correcoes-acervo.md`.
 - O Google Drive também deve ser atualizado (pasta `1OeKgeUhRRl33OKor2FxLgrMnrIPVK31R`). Arquivos que você mesmo criou e que foram substituídos vão para a lixeira.
 - Citações sempre literais, mantendo a grafia de Portugal (edição Taschen).
@@ -34,7 +34,7 @@ Cole este arquivo inteiro no começo da nova conversa.
   - Doc no Drive: `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps`.
 - Índice Cruzado inclui o Livro dos Símbolos. Planilha no Drive: `1fFOYfTP1f2XrjvjCK8BB-82d8jmXNXejNhjgfhibIDI`.
 - Emoções por contexto (0 a 3 por trecho) em `dados/emocoes/*.json`, para todos os livros. O guia está em `dados/AGENTE-EMOCOES.md`.
-- Patches do app em `dados/pendente-app/`:
+- Patches do app (todos aplicados no `main`; a pasta foi apagada em 14/12):
   - 0001–0002: prefixos e sufixos;
   - 0003: Acordes cromáticos no Ateliê e no topo da Montagem e do editor;
   - 0004: quadro "Editar a lâmina" compacto;
