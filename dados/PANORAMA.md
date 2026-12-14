@@ -46,6 +46,6 @@ Observações:
 1. *O Livro dos Símbolos*: completo. Joelho entrou (Bloco 28); ano da Intriga de Ensor no acervo (1880 × 1890 no livro).
 2. ~~OC 9/1: conferir 34 trechos~~ — feito em 13/12.
 3. Piloto Gemini + Arts & Culture: Grupos 12–14.
-4. Índice Cruzado: já inclui *O Livro dos Símbolos* (planilha 14sKYX5d1kepDrGtvrZlPGyKJT0HOm1N8IUfFCDvqvE0; inclui os 160 verbetes que só existem no Livro dos Símbolos); conferir ligações falsas dos trechos 387–544 do OC 12.
+4. Índice Cruzado: já inclui *O Livro dos Símbolos* (planilha 1fFOYfTP1f2XrjvjCK8BB-82d8jmXNXejNhjgfhibIDI; inclui os 160 verbetes que só existem no Livro dos Símbolos); conferir ligações falsas dos trechos 387–544 do OC 12.
 5. App (só no final): Eixo XI em `src/taxonomia.json`; patches de prefixos e sufixos; integrar trechos, Cruzamentos e Índice Cruzado; Juízo Final com ano 1600 (certo: 1536–1541); Dürer, "Melancolia I" provavelmente em 6.1.
 6. Decisão do usuário: plano de cruzamentos do Dicionário como eixo entre os livros.

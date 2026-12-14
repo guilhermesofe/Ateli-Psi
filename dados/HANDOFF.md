@@ -30,7 +30,7 @@ Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (
 - Dicionário, Parte 1 (trechos 1–673): Doc `1n0qOecXPtq6kMaQ5epUYAzy9tmUz8d5XiN_R6GaR8g8`
 - Dicionário, Parte 2 (trechos 674 em diante): Doc `1ckyNbGtQMIBAwnzV7B3keHBv1ADpCwtL7OZpnaHr7no`
 - Planilha do piloto: `1aBdzuRGz-trgwbok4nXjXx4x_SY6tuESKYX540HFml0`
-- Planilha do Índice Cruzado atual (com OC 9/1, OC 12 e O Livro dos Símbolos, 13/12): `14sKYX5d1kepDrGtvrZlPGyKJT0HOm1N8IUfFCDvqvE0`; 8º argumento do `indice_cruzado.py` = `fontes/doc-trechos-livro-dos-simbolos.txt` (use `-` no 7º para pular o OC 12)
+- Planilha do Índice Cruzado atual (com OC 9/1, OC 12 e O Livro dos Símbolos, 13/12): `1fFOYfTP1f2XrjvjCK8BB-82d8jmXNXejNhjgfhibIDI`; 8º argumento do `indice_cruzado.py` = `fontes/doc-trechos-livro-dos-simbolos.txt` (use `-` no 7º para pular o OC 12)
 - Planilha anterior (com OC 9/1): `1YTV_-yvJV86xQmqjjDqtAXsE7PFeP5ifUWjVUNI62kI` (a anterior, sem o OC 9/1: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`)
 - Árvore Taxonômica Mestre: Doc `13g59iitk4oytYHlKmS9wZBf0F2bBdSZS59U4RpYdT34` (com Eixo XI, 13/12; o antigo `1JNypeeyZS2km9G8HpNqVdjqtbk4VfqwmlZagylQO34U` só tem I–X)
 - Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` deste repositório (ramo `main`)

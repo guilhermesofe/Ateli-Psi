@@ -32,7 +32,7 @@ Cole este arquivo inteiro no começo da nova conversa.
 - Eva Heller, *A Psicologia das Cores*:
   - trechos (154) e acordes cromáticos em `dados/cores/acordes-heller.json` (194 da pesquisa e 60 em prosa);
   - Doc no Drive: `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps`.
-- Índice Cruzado inclui o Livro dos Símbolos. Planilha no Drive: `14sKYX5d1kepDrGtvrZlPGyKJT0HOm1N8IUfFCDvqvE0`.
+- Índice Cruzado inclui o Livro dos Símbolos. Planilha no Drive: `1fFOYfTP1f2XrjvjCK8BB-82d8jmXNXejNhjgfhibIDI`.
 - Emoções por contexto (0 a 3 por trecho) em `dados/emocoes/*.json`, para todos os livros. O guia está em `dados/AGENTE-EMOCOES.md`.
 - Patches do app em `dados/pendente-app/`:
   - 0001–0002: prefixos e sufixos;
