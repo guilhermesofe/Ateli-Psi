@@ -62,7 +62,7 @@ function _contaTermo(txtN, w) {
 }
 /* texto de uma obra para achar os temas: tira o que toda obra tem ("pintura de Fulano", "arte", "obra",
    o gênero "interior") e que punha quase todas em Criatividade; soma o que a obra retrata e o resumo/crítica em português */
-const _GENERICO = new Set(['renascimento', 'renascentista', 'renascentistas', 'ceu', 'pintura', 'pinturas', 'painting', 'paintings', 'arte', 'artes', 'obra', 'obras', 'obra-prima', 'artistico', 'artistica', 'interior', 'interiors', 'genero', 'tela', 'oleo']);
+const _GENERICO = new Set(['casa', 'casas', 'renascimento', 'renascentista', 'renascentistas', 'ceu', 'pintura', 'pinturas', 'painting', 'paintings', 'arte', 'artes', 'obra', 'obras', 'obra-prima', 'artistico', 'artistica', 'interior', 'interiors', 'genero', 'tela', 'oleo']);
 const _limpaObra = (...xs) => ' ' + normT(xs.join(' ')).replace(/ corpos? de agua /g, ' agua ').split(' ').filter(w => w && !_GENERICO.has(w)).join(' ') + ' ';
 function textoTemaObra(o) {
   return _limpaObra(o.t, o.en, String(o.d || '').replace(/^(pintura|obra|painting|desenho|gravura|escultura)\s+(de|by)\s+.*$/i, ''), o.g, o.r, o.assunto, o.resumo_wiki, o.critica);
