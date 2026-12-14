@@ -106,7 +106,7 @@ Promise.all([fetch('acervo-ampliado.json').then(r => r.json()), fetch('descricoe
     for (const o of a.obras || []) {
       juntaDescricao(o);
       const temas = temasCalcObra(o);
-      AMP.push({ ...o, artista: nome, mov: (ARTISTAS[nome] || [])[2] || 'ren', livre, temas, busca: norm([o.t, o.en, nome, o.d, o.dcurta, o.g, o.r, o.assunto, o.m, o.tec].join(' ')) });
+      AMP.push({ ...o, artista: o.grupo || nome, mov: (ARTISTAS[nome] || [])[2] || 'ren', livre, temas, busca: norm([o.t, o.en, nome, o.d, o.dcurta, o.g, o.r, o.assunto, o.m, o.tec].join(' ')) });
     }
   }
   CUR = d.curadas || {};
