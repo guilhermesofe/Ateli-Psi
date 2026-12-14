@@ -703,7 +703,7 @@ html.claro .borda-pan .cmini{background:#e6dccb}
 .edlams button.on{background:var(--verm);border-color:var(--verm);color:#fff}
 /* trava, publicado e ordem do feed */
 .travaaviso{margin:8px 0 12px;padding:8px 12px;border-radius:8px;background:rgba(200,164,93,.1);border:1px solid rgba(200,164,93,.35);font-size:13px}
-.grade .cel.rasc{cursor:grab}.grade .cel .ordbt{position:absolute;bottom:6px;right:6px;display:none;gap:4px}
+.grade .cel.rasc{cursor:grab}.feedordem{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.feedordem{font-size:11px;text-align:center}.grade .cel .ordbt{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);white-space:nowrap;display:none;gap:4px}
 .grade .cel.rasc:hover .ordbt{display:flex}.grade .cel .ordbt button{all:unset;cursor:pointer;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:3px 7px;border-radius:5px}
 .inicio .slot [data-pub]{margin-top:6px}
 /* Acervo: busca em destaque, filtros em etiquetas */

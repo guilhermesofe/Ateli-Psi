@@ -494,7 +494,7 @@ V.inicio = () => {
       : `<div><h2>Nenhum post agendado</h2><p class="mut" style="margin-top:6px">Crie um post no Ateliê e encaixe-o na Agenda.</p></div>`}</section>
     <section class="pan"><h3>Próximos horários</h3>${sl.map(d => { const x = S.posts.find(y => y.data === d); return `<div class="slot ${x ? '' : 'vazio'}" style="margin-top:8px">${x ? `<canvas data-capa="${x.id}"></canvas>` : ''}<span class="dt">${esc(nomes[parseD(d).getDay()])}, ${esc(parseD(d).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }))}</span><span class="peq mut corta">${x ? esc(x.slides[0]?.texto || x.texto) : 'livre'}</span></div>`; }).join('')}
       <div class="linha" style="margin-top:12px"><button class="mini" data-act="irPara" data-v="agenda">Abrir agenda</button></div></section>
-    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${S.posts.filter(x => x.status === 'pronto').length}</b><span>prontos</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${(typeof AMP !== 'undefined' && AMP.length ? AMP.length : OBRAS.length).toLocaleString('pt-BR')}</b><span>obras no acervo</span></div></div>
+    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${(typeof AMP !== 'undefined' && AMP.length ? AMP.length : OBRAS.length).toLocaleString('pt-BR')}</b><span>obras no acervo</span></div></div>
       <p class="peq mut" style="margin-top:12px">Ritmo: ${S.perfil.dias.map(d => nomes[d]).join(' e ')}, às ${esc(S.perfil.hora)}.</p></section>
   </div>`;
 };
@@ -564,7 +564,7 @@ V.montagem = () => {
   const abas = [...p.slides.map((s, i) => [i, `${i + 1}`]), ['story', 'Story'], ['reels', 'Capa Reels']];
   return `<div class="topo"><div><h1>Montagem</h1><p>A arte final de cada lâmina.</p></div>
     <div class="linha">${cartaoPost()}
-    <select id="status" style="width:auto">${['rascunho', 'pronto', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
+    <select id="status" style="width:auto">${['rascunho', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
   <div class="mont">
     <div class="palco"><canvas id="cv"></canvas></div>
     <div class="pan">
@@ -982,7 +982,7 @@ document.addEventListener('change', async e => {
   if (t.id === 'wmov') { wMov = t.value; wArtistas = null; return carregarArtistasMundo(); }
   if (t.id === 'selPost') { S.atual = t.value; mSlot = 0; save(); return render(); }
   if (t.id === 'base' || t.id === 'toque') { p[t.id] = t.value; if (p.base === 'man') p.mandala ||= 'flor'; p.dirSel = -1; p.pal = palDe(p.base, p.toque); save(); return render(); }
-  if (t.id === 'status') { p.status = t.value; return save(); }
+  if (t.id === 'status') { if (typeof marcaPublicado === 'function') return marcaPublicado(p, t.value === 'publicado'); p.status = t.value; return save(); }
   if (t.id === 'veu' || t.id === 'ital') { slotInfo(p, mSlot).layout[t.id] = t.checked; save(); return redesenhar(); }
   if (t.id === 'fm') { fA.m = t.value; return render(); }
   if (t.id === 'ft') { fA.t = t.value; return render(); }
@@ -1026,6 +1026,8 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
 (async () => {
   await dbPronto;
   try { const raw = await kvGet('state'); if (raw) { S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...S.perfil }; } } catch (e) {}
+  /* 'pronto' não existe mais: só rascunho ou publicado */
+  for (const x of S.posts || []) if (x.status === 'pronto') { x.status = 'publicado'; x.publicadoEm = x.publicadoEm || x.data || ''; }
   if (!S.posts.length) {
     const ex = [
       'Assim como o raio, a verdade deve ofuscar gradualmente ou todos serão cegados.',
