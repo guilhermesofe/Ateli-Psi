@@ -1,0 +1,1983 @@
+[
+ {
+  "id": "sha:1",
+  "l": "sha",
+  "n": 1,
+  "tit": "Oito tipos: duas atitudes e quatro funções",
+  "cit": "\"Enquanto as antigas classificações foram feitas com base na observação de padrões de comportamento temperamental ou emocional, o modelo de Jung diz respeito ao movimento da energia psíquica e ao modo como cada indivíduo se orienta no mundo, habitual ou preferencialmente. A partir desse ponto de vista, Jung discrimina oito grupos tipológicos: Duas atitudes da personalidade – introversão e extroversão – e quatro funções ou formas de orientação – pensamento, sensação, intuição e sentimento –, cada qual operando de modo introvertido ou extrovertido.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Sharp resume o modelo: não temperamentos, mas o movimento da energia psíquica; duas atitudes vezes quatro funções dão oito tipos.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:2",
+  "l": "sha",
+  "n": 2,
+  "tit": "Introversão e extroversão: para dentro e para fora",
+  "cit": "\"A introversão e a extroversão são formas psicológicas de adaptação. No primeiro caso, o movimento da energia psíquica é direcionado para o mundo interior; no segundo, a atenção é dirigida para o mundo exterior. Num caso, o sujeito (a realidade interior) e, no outro, o objeto (as coisas e as outras pessoas – a realidade exterior) são de vital importância.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "As duas atitudes como direções opostas da energia psíquica: o mundo interior do sujeito e o mundo exterior do objeto.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:3",
+  "l": "sha",
+  "n": 3,
+  "tit": "O introvertido recua diante dos objetos (Jung citado por Sharp)",
+  "cit": "\"A introversão, descreve Jung, “costuma ser caracterizada por uma natureza vacilante, meditativa, reservada, que espontaneamente se mantém isolada dos outros, recua diante dos objetos e está sempre um pouco na defensiva”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Definição de Jung, citada por Sharp: a natureza introvertida hesita, medita, se isola e fica sempre um pouco na defensiva.",
+  "uso": "legenda",
+  "emo": [
+   "Insegurança",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:4",
+  "l": "sha",
+  "n": 4,
+  "tit": "O extrovertido arrisca-se com despreocupada confiança (Jung citado por Sharp)",
+  "cit": "\"A extroversão, pelo contrário, “costuma ser caracterizada por uma natureza saliente, franca e obsequiosa, que se adapta com facilidade às situações propostas, estabelece rapidamente ligações e, pondo de lado qualquer tipo de apreensão, arrisca-se, com despreocupada confiança, a situações desconhecidas”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Definição de Jung, citada por Sharp: a natureza extrovertida se adapta, cria laços depressa e entra no desconhecido sem apreensão.",
+  "uso": "legenda",
+  "emo": [
+   "Confiança",
+   "Coragem"
+  ]
+ },
+ {
+  "id": "sha:5",
+  "l": "sha",
+  "n": 5,
+  "tit": "Desmancha-prazeres e fanfarrão: como um tipo vê o outro",
+  "cit": "\"Para o extrovertido, o introvertido é pachorrento, um desmancha-prazeres, maçante e negativo. O introvertido, ao contrário, que tende a ser mais autossuficiente do que o extrovertido, deve considerá-lo um tipo excêntrico, um fanfarrão superficial.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "O aventureiro social e o conservador do lar se julgam mutuamente pelo avesso: cada atitude caricatura a outra.",
+  "uso": "legenda",
+  "emo": [
+   "Desconfiança",
+   "Rejeição"
+  ]
+ },
+ {
+  "id": "sha:6",
+  "l": "sha",
+  "n": 6,
+  "tit": "A quaternidade das funções",
+  "cit": "\"O modelo básico de Jung, que abrange a relação entre as quatro funções, é uma quaternidade [...] O pensamento encontra-se aqui arbitrariamente colocado no topo; qualquer uma das outras funções poderia figurar ali, de acordo com a preferência de cada pessoa. Contudo, a posição relativa das outras funções – uma simetricamente abaixo e duas no eixo horizontal – será determinada pela que figurar no alto do diagrama.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "O modelo de Jung é uma cruz de quatro: a função do alto determina a que fica embaixo e as duas do eixo horizontal.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:7",
+  "l": "sha",
+  "n": 7,
+  "tit": "Existe, o que é, quanto vale, o que pode ser",
+  "cit": "\"Em síntese, a função da sensação nos assegura de que algo existe; a do pensamento nos diz do que se trata; o sentimento nos fornece o seu valor e, por meio da intuição, temos um palpite do que podemos fazer com isso (as possibilidades).\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "A síntese mais clara das quatro funções: sensação, pensamento, sentimento e intuição respondem a quatro perguntas diferentes.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:8",
+  "l": "sha",
+  "n": 8,
+  "tit": "Superior e inferior não são juízo de valor",
+  "cit": "\"Os termos “superior” e “inferior”, nesse contexto, não implicam um julgamento de valor. Nenhuma função é melhor ou pior que as outras. A função superior é simplesmente aquela que uma pessoa usa com mais frequência; do mesmo modo, a função inferior não se refere a um estado doentio, mas apenas àquela função não utilizada pelo indivíduo (ou pelo menos utilizada em menor grau, se comparada com a função preferida).\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Sharp esclarece: a função superior é só a mais usada; a inferior não é doença, é a menos usada.",
+  "uso": "base",
+  "emo": [
+   "Aceitação",
+   "Confiança"
+  ]
+ },
+ {
+  "id": "sha:9",
+  "l": "sha",
+  "n": 9,
+  "tit": "As funções não vividas ficam primitivas e infantis (Jung citado por Sharp)",
+  "cit": "\"Elas permanecem num estado mais ou menos primitivo e infantil, muitas vezes apenas semiconsciente, ou ainda totalmente inconsciente. As funções relativamente não desenvolvidas constituem uma inferioridade peculiar, que é uma característica de cada tipo e parte integrante de sua personalidade. A ênfase dada à função do pensamento será sempre acompanhada pela inferiorização da função do sentimento, e a diferenciação da função da sensação será prejudicial à da intuição, e vice-versa.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Jung, citado por Sharp: o que não se desenvolve permanece semiconsciente; pensar muito inferioriza o sentir, e a sensação prejudica a intuição.",
+  "uso": "base",
+  "emo": [
+   "Insegurança",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:10",
+  "l": "sha",
+  "n": 10,
+  "tit": "O equilíbrio aparente é inconsciência (com Jung citado por Sharp)",
+  "cit": "\"Assim, à primeira vista, essas pessoas podem parecer bem equilibradas. Contudo, as características acima descritas são típicas da inconsciência, pois a consciência implica certa diferenciação na maneira como cada indivíduo age. “O estado uniformemente consciente das funções”, observa Jung, “é indício de uma mentalidade primitiva.”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Modelo Básico",
+  "cls": "2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva",
+  "anc": "Quem age ao acaso, ora para dentro ora para fora, parece equilibrado mas está inconsciente; Jung, citado por Sharp, chama isso de mentalidade primitiva.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:11",
+  "l": "sha",
+  "n": 11,
+  "tit": "Irracional não é sem razão: as coisas apenas são",
+  "cit": "\"A sensação vê o que está no mundo exterior; a intuição vê (ou poderíamos dizer “capta”) o que está no mundo interior. O termo “irracional”, aplicado às funções da sensação e da intuição, não significa ilógico ou sem razão, mas, antes, além ou exterior à razão. A percepção física de alguma coisa não depende da lógica – as coisas apenas são.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Funções Racionais e Irracionais",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Sensação e intuição são irracionais no sentido de estarem além da razão: percebem simplesmente o que é, fora e dentro.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Aceitação"
+  ]
+ },
+ {
+  "id": "sha:12",
+  "l": "sha",
+  "n": 12,
+  "tit": "Sentimento: quanto algo ou alguém significa para nós",
+  "cit": "\"No modelo de Jung, o termo sentimento refere-se, de maneira estrita, ao modo pelo qual avaliamos subjetivamente quanto algo ou alguém significa para nós. É nesse sentido que ele é racional; de fato, à medida que o sentimento não é afetado pela emoção, ou seja, não é influenciado por um complexo ativado, ele pode ser totalmente desinteressado.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Funções Racionais e Irracionais",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Definição estrita de sentimento no modelo de Jung: avaliação subjetiva do valor, racional e, sem afeto, até desinteressada.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:13",
+  "l": "sha",
+  "n": 13,
+  "tit": "O afeto contamina todas as funções",
+  "cit": "\"O afeto tende a contaminar ou a distorcer cada uma das funções: não podemos pensar com clareza quando estamos irados; a felicidade altera o modo pelo qual percebemos as coisas e as pessoas; quando estamos desnorteados, não podemos avaliar com precisão o que algo pode significar para nós; as possibilidades se esgotam quando nos encontramos deprimidos.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Funções Racionais e Irracionais",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "O afeto turva cada função: a raiva o pensar, a felicidade o perceber, o desnorteio o avaliar, a depressão o intuir.",
+  "uso": "legenda",
+  "emo": [
+   "Raiva",
+   "Confusão",
+   "Tristeza"
+  ]
+ },
+ {
+  "id": "sha:14",
+  "l": "sha",
+  "n": 14,
+  "tit": "A função auxiliar é de natureza diferente da dominante",
+  "cit": "\"A função secundária é, portanto, sempre aquela cuja natureza difere, embora não de maneira antagônica, da função dominante: cada uma das funções irracionais pode ser auxiliar para cada uma das funções racionais, e vice-versa.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Dominante e as Funções Auxiliares",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Regra da função auxiliar: um juízo racional é auxiliado por uma percepção irracional, e vice-versa, nunca pela sua oposta.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:15",
+  "l": "sha",
+  "n": 15,
+  "tit": "A intuição artística e a intuição filosófica (Jung citado por Sharp)",
+  "cit": "\"As combinações resultantes apresentam um quadro familiar: por exemplo, o pensamento prático associado à sensação; o pensamento especulativo levado adiante por meio da intuição; a intuição artística selecionando e apresentando suas imagens com a ajuda dos valores sentimentais; a intuição filosófica sistematizando sua visão, através de um pensamento abrangente, por meio de um poderoso intelecto, e assim por diante.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Dominante e as Funções Auxiliares",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Jung, citado por Sharp, mostra as duplas de funções no retrato de tipos conhecidos, entre eles o artista e o filósofo.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:16",
+  "l": "sha",
+  "n": 16,
+  "tit": "A função inferior ataca, fascina e rouba o controle (Jung citado por Sharp)",
+  "cit": "\"“A essência da função inferior”, escreve Jung, “é a autonomia: ela é independente; ela ataca, fascina e nos rouba o controle; dá-nos a impressão de que já não somos donos de nós mesmos, de que já não podemos mais distinguir corretamente nossa pessoa da dos outros.”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Inferior",
+  "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
+  "anc": "Jung, citado por Sharp, define a quarta função pela autonomia: diante dela deixamos de ser donos de nós mesmos.",
+  "uso": "legenda",
+  "emo": [
+   "Impotência",
+   "Medo",
+   "Confusão"
+  ]
+ },
+ {
+  "id": "sha:17",
+  "l": "sha",
+  "n": 17,
+  "tit": "Cada tipo é traído pela sua quarta função",
+  "cit": "\"De acordo com a experiência geral, o pensador costuma ser traído por valores do sentimento; o tipo praticamente sensitivo cai facilmente na rotina, cego quanto às possibilidades. “vistas” pela intuição; o tipo sentimental é surdo às conclusões apresentadas pelo pensamento lógico, e o intuitivo, sintonizado com seu mundo interior, mete-se em apuros ao lidar com a realidade concreta.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Inferior",
+  "cls": "2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva",
+  "anc": "O ponto cego de cada tipo: o pensador traído pelo sentimento, o sensitivo cego às possibilidades, o sentimental surdo à lógica, o intuitivo em apuros com a realidade.",
+  "uso": "legenda",
+  "emo": [
+   "Insegurança",
+   "Frustração"
+  ]
+ },
+ {
+  "id": "sha:18",
+  "l": "sha",
+  "n": 18,
+  "tit": "Unilateralidade e crise da meia-idade",
+  "cit": "\"A energia psíquica exigida pela função dominante rouba a energia da função inferior, que acaba por cair no inconsciente, o que a torna propensa a ser ativada de um modo artificial, provocando, assim, fantasias infantis e uma variedade de distúrbios da personalidade. É isso o que geralmente acontece na chamada “crise da meia-idade”, quando aspectos da personalidade durante muito tempo negligenciados finalmente exigem um reconhecimento. Nessas ocasiões, é comum que um indivíduo projete a causa de seus “distúrbios” sobre as outras pessoas. No entanto, só um período de autorreflexão e análise das fantasias poderá restaurar o equilíbrio e promover futuros e possíveis desenvolvimentos.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Inferior",
+  "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
+  "anc": "A energia roubada da função inferior volta como fantasia e distúrbio; na meia-idade o negligenciado exige reconhecimento.",
+  "uso": "base",
+  "emo": [
+   "Angústia",
+   "Confusão",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "sha:19",
+  "l": "sha",
+  "n": 19,
+  "tit": "O carro velho e o mundo redescoberto (Von Franz citada por Sharp)",
+  "cit": "\"No âmbito da função inferior, existe uma grande concentração de vida. Se, no momento em que a função superior estiver desgastada – podemos dizer que começa a fazer barulho e perder óleo como um carro velho –, as pessoas conseguirem se voltar para a função inferior, elas redescobrirão um novo potencial de vida. [...] é como se o mundo, por assim dizer, fosse redescoberto através da função inferior.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Inferior",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Von Franz, citada por Sharp: quando a função superior se gasta como um carro velho, a inferior guarda uma grande concentração de vida.",
+  "uso": "legenda",
+  "emo": [
+   "Esperança",
+   "Cansaço",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:20",
+  "l": "sha",
+  "n": 20,
+  "tit": "Da paixão à raiva cega: sinal da função inferior",
+  "cit": "\"a hipersensibilidade e as fortes reações emocionais – desde a paixão até a raiva cega – são um sinal incontestável de que a função inferior, juntamente com um ou mais complexos, foi ativada. Isso, sem dúvida, dá origem a uma infinidade de problemas de relacionamento.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — A Função Inferior",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "Hipersensibilidade e reações fortes denunciam a função inferior ativada junto com complexos.",
+  "uso": "legenda",
+  "emo": [
+   "Raiva",
+   "Desejo"
+  ]
+ },
+ {
+  "id": "sha:21",
+  "l": "sha",
+  "n": 21,
+  "tit": "A atitude não desenvolvida é a vida não vivida",
+  "cit": "\"Na verdade, a atitude não desenvolvida torna-se um aspecto da sombra, todas aquelas coisas acerca de nós mesmos das quais não temos consciência: nossa potencialidade não realizada, nossa “vida não vivida”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "A extroversão do introvertido e a introversão do extrovertido dormem na sombra e, quando despertam, agem de modo emocional e desajustado.",
+  "uso": "legenda",
+  "emo": [
+   "Melancolia",
+   "Vazio"
+  ]
+ },
+ {
+  "id": "sha:22",
+  "l": "sha",
+  "n": 22,
+  "tit": "Os dois jovens no portão do castelo (história de Jung recontada por Sharp)",
+  "cit": "\"No portão, o introvertido retorna. “Talvez eles não nos deixem entrar”, diz, antevendo cães de guarda, policiais e possíveis penalidades. O extrovertido não se detém. “Oh, eles nos deixarão entrar, sim”, diz ele – já imaginando velhos vigias cheios de simpatia e a possibilidade de encontrar uma garota atraente.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Na história de Jung contada por Sharp, diante do mesmo portão o introvertido prevê cães e penalidades, o extrovertido imagina vigias simpáticos.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Confiança",
+   "Desejo"
+  ]
+ },
+ {
+  "id": "sha:23",
+  "l": "sha",
+  "n": 23,
+  "tit": "“Não é maravilhoso?” — “Nada me interessa aqui”",
+  "cit": "\"“Não é maravilhoso”, exclama o introvertido, “olhe só para isto!” – ao que o extrovertido retruca, mal-humorado: “Nada me interessa aqui, vamos embora”. Isso irrita o introvertido, que secretamente jura nunca mais sair para passear com um extrovertido indelicado. O extrovertido sente-se completamente frustrado e agora já não pode pensar em nada, exceto que preferiria estar lá fora, naquele adorável dia primaveril.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "O desencontro dos dois jovens no castelo, na história de Jung recontada por Sharp: o êxtase de um irrita o outro, e o tédio de um ofende o primeiro.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Frustração",
+   "Raiva"
+  ]
+ },
+ {
+  "id": "sha:24",
+  "l": "sha",
+  "n": 24,
+  "tit": "Um é curioso, o outro abre a porta: os tipos se invertem",
+  "cit": "\"O introvertido é curioso, mas hesitante; o extrovertido abre a porta. Mas, uma vez dentro do castelo, os tipos se invertem: o primeiro fica fascinado pelo objeto, o segundo deixa-se dominar por pensamentos negativos. O introvertido já não pode ser induzido a sair, e o extrovertido lamenta ter posto os pés no castelo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Fora do castelo, os dois se completam; dentro, cada um cai na atitude contrária, e ela aparece de forma socialmente inferior.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Arrependimento"
+  ]
+ },
+ {
+  "id": "sha:25",
+  "l": "sha",
+  "n": 25,
+  "tit": "Irmãos de sombra",
+  "cit": "\"Aquilo que não conhecemos em nós mesmos está, por definição, além do nosso controle. Quando a atitude não desenvolvida é “constelada”, ou seja, ativada, nós nos tornamos vítimas de toda espécie de emoções que machucam – nós nos tornamos “complexados”. Na história acima, os dois jovens poderiam ser chamados de irmãos de sombra.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "O que não conhecemos em nós está além do controle: quando a atitude não desenvolvida é constelada, viramos vítimas das próprias emoções.",
+  "uso": "legenda",
+  "emo": [
+   "Impotência",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "sha:26",
+  "l": "sha",
+  "n": 26,
+  "tit": "Anima introvertida, animus extrovertido: os opostos se atraem",
+  "cit": "\"Em geral, o homem extrovertido tem uma anima introvertida, ao passo que a mulher introvertida tem um animus extrovertido, e vice-versa. Esse quadro pode mudar por meio do trabalho psicológico, mas essas imagens interiores são frequentemente projetadas em pessoas do sexo oposto. Portanto, os dois tipos de atitude são atraídos pelo seu oposto.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+  "anc": "A imagem interior do outro sexo tem a atitude contrária; projetada, faz cada tipo se apaixonar pelo seu oposto.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:27",
+  "l": "sha",
+  "n": 27,
+  "tit": "O casamento dos opostos e o conflito dos tipos (Jung citado por Sharp)",
+  "cit": "\"Mas agora ambos se voltam, face a face, rumo ao conhecimento mútuo – apenas para descobrir que jamais compreenderam um ao outro. Cada um deles fala uma linguagem diferente. [...] O valor de um é a negação do valor do outro.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+  "anc": "Jung, citado por Sharp: o casal de tipos opostos, unido contra o mundo, ao se voltar face a face descobre que nunca se compreendeu.",
+  "uso": "legenda",
+  "emo": [
+   "Frustração",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:28",
+  "l": "sha",
+  "n": 28,
+  "tit": "Sem a atitude inferior perde-se o gosto pela vida",
+  "cit": "\"Se não permitirmos – de maneira consciente – que a atitude inferior tenha alguma expressão em nossa vida, sem dúvida ficaremos aborrecidos e entediados, desinteressantes não só para nós mesmos, mas também para os outros. Existe uma energia relacionada com o que quer que seja inconsciente em nós mesmos e, se não a considerarmos, acabaremos por perder o gosto pela vida, que só pode ser levada adiante se nossa personalidade estiver em equilíbrio.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Os Dois Tipos de Atitude",
+  "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+  "anc": "Deixar o outro carregar a nossa atitude inferior empobrece: sem lhe dar expressão, ficamos entediados e desinteressantes.",
+  "uso": "legenda",
+  "emo": [
+   "Tédio",
+   "Vazio"
+  ]
+ },
+ {
+  "id": "sha:29",
+  "l": "sha",
+  "n": 29,
+  "tit": "Toda atitude unilateral é compensada pelo inconsciente",
+  "cit": "\"Como toda atitude é em si unilateral, ocorrerá uma completa perda do equilíbrio psíquico se não houver uma compensação por meio de uma contraposição inconsciente. É por isso que, juntamente com o comportamento introvertido, ou oculto sob ele, existe uma atitude extrovertida inconsciente que compensa, de imediato, a unilateralidade da consciência. De modo análogo, a parcialidade da extroversão é contrabalançada ou abrandada pela atitude introvertida inconsciente.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Papel do Inconsciente",
+  "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+  "anc": "A balança psíquica: sob o comportamento introvertido há uma extroversão inconsciente, e vice-versa.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Paz"
+  ]
+ },
+ {
+  "id": "sha:30",
+  "l": "sha",
+  "n": 30,
+  "tit": "O inconsciente impressiona mais que o consciente (Jung citado por Sharp)",
+  "cit": "\"deve-se reconhecer que apenas com bastante frequência o inconsciente de um homem provoca uma impressão infinitamente mais forte sobre quem o observa do que aquela que o seu consciente poderia produzir, e que suas ações são de uma importância consideravelmente maior do que suas intenções racionais.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Papel do Inconsciente",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "Jung, citado por Sharp: quem observa de perto vê mais o que acontece a uma pessoa do que o que ela pretende.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:31",
+  "l": "sha",
+  "n": 31,
+  "tit": "Qual é o meu maior sofrimento?",
+  "cit": "\"De fato, é muito útil perguntar-se: qual é o meu maior sofrimento? Do que padeço mais? Que tipo de conduta é esta que me mete em apuros e faz com que eu pareça ridículo? As respostas para essas perguntas geralmente conduzem à atitude e à função inferiores, que, com alguma determinação e uma boa dose de paciência, poderão atingir talvez o nível da consciência.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — O Papel do Inconsciente",
+  "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
+  "anc": "As perguntas que levam à função inferior: o que mais me faz padecer e parecer ridículo.",
+  "uso": "legenda",
+  "emo": [
+   "Angústia",
+   "Vergonha",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "sha:32",
+  "l": "sha",
+  "n": 32,
+  "tit": "A bússola das quatro funções (Jung citado por Sharp)",
+  "cit": "\"As quatro funções são, de certa maneira, como os quatro pontos da bússola: tão arbitrárias quanto indispensáveis. [...] Mas uma coisa devo confessar: por nada no mundo eu dispensaria esta bússola em minhas viagens de descobertas psicológicas.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Advertência ao Leitor",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "Jung, citado por Sharp: as funções são como os quatro pontos cardeais, arbitrárias e indispensáveis nas viagens psicológicas.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:33",
+  "l": "sha",
+  "n": 33,
+  "tit": "As circunstâncias exteriores não substituem a experiência interior (Jung citado por Sharp)",
+  "cit": "\"As circunstâncias exteriores não substituem a experiência interior. [...] Posso compreender a mim mesmo apenas à luz dos acontecimentos interiores. É isso que compõe a singularidade da minha vida.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 1 — Advertência ao Leitor",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Jung, citado por Sharp a partir do prólogo das Memórias, como prova de introversão: só se compreende à luz dos acontecimentos interiores.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Aceitação"
+  ]
+ },
+ {
+  "id": "sha:34",
+  "l": "sha",
+  "n": 34,
+  "tit": "Definição da atitude extrovertida",
+  "cit": "\"Quando a orientação consciente de uma pessoa é determinada pela realidade objetiva – fatos ocorridos no mundo exterior –, podemos falar de uma atitude extrovertida. Quando isso é habitual, temos um tipo extrovertido.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Definição de Sharp: a consciência orientada pelos fatos do mundo exterior; quando isso é hábito, há um tipo extrovertido.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:35",
+  "l": "sha",
+  "n": 35,
+  "tit": "Ele se esconde de si mesmo sob os véus da inconsciência (Jung citado por Sharp)",
+  "cit": "\"Ele se esconde de si mesmo, sob os véus da inconsciência [...]. Ele não tem segredos, não os tem mais, já que os compartilhou com os outros. Todavia, se algo vergonhoso lhe ocorrer, ele preferirá esquecê-lo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Jung, citado por Sharp: o extrovertido não tem segredos porque os partilha, esquece o vergonhoso e protege a ostentação de otimismo.",
+  "uso": "legenda",
+  "emo": [
+   "Vergonha"
+  ]
+ },
+ {
+  "id": "sha:36",
+  "l": "sha",
+  "n": 36,
+  "tit": "Qualquer autocomunhão lhe causa horror (Jung citado por Sharp)",
+  "cit": "\"Ele vive nos outros e através dos outros; qualquer autocomunhão lhe causa horror. Quanto aos perigos que o rodeiam, é melhor afugentá-los pelo alarde. Por mais que um “complexo” o perturbe, ele encontrará refúgio nos círculos sociais e permitir-se-á assegurar-se, várias vezes por dia, de que tudo está em ordem.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Jung, citado por Sharp: o extrovertido vive nos outros e foge do próprio complexo para os círculos sociais.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:37",
+  "l": "sha",
+  "n": 37,
+  "tit": "A criança extrovertida: tudo o que é desconhecido a fascina (Jung citado por Sharp)",
+  "cit": "\"O medo de objetos é mínimo; a criança vive e movimenta-se entre eles com segurança [...] e por isso pode brincar livremente e aprender por meio deles. Ela gosta de levar suas aventuras até o limite; gosta de expor-se a riscos. Tudo o que é desconhecido a fascina.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
+  "anc": "Jung, citado por Sharp, vê a extroversão desde a infância: a criança que brinca entre os objetos sem medo e gosta de riscos.",
+  "uso": "legenda",
+  "emo": [
+   "Alegria",
+   "Coragem",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:38",
+  "l": "sha",
+  "n": 38,
+  "tit": "O que os outros pensarão? (exemplos de Jung citados por Sharp)",
+  "cit": "\"Santo Agostinho: “Eu não acreditaria no Evangelho se a autoridade da Igreja Católica não me obrigasse a isso”. Uma filha respeitadora: “Eu não me permitiria pensar em nada que desagradasse a meu pai”. Um homem julga uma música moderna bonita porque todos a acham bonita. Um outro casa-se para agradar aos pais, embora contra seus próprios interesses. [...] Não são poucos os que, em tudo o que fazem ou não, têm apenas uma questão em mente: o que os outros pensarão deles?\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Os exemplos de Jung, citados por Sharp: de Santo Agostinho obedecendo à Igreja ao homem que se casa para agradar aos pais.",
+  "uso": "base",
+  "emo": [
+   "Insegurança",
+   "Vergonha"
+  ]
+ },
+ {
+  "id": "sha:39",
+  "l": "sha",
+  "n": 39,
+  "tit": "Perder-se nos objetos: o perigo do extrovertido (Jung citado por Sharp)",
+  "cit": "\"“Este é o perigo do extrovertido”, diz Jung. “Ele se deixa atrair pelos objetos e perde-se completamente neles. Os distúrbios funcionais resultantes, nervosos ou físicos, têm um valor compensatório, à medida que o forçam a um autodomínio involuntário.”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo",
+  "anc": "Jung, citado por Sharp: atraído pelos objetos, o extrovertido se perde neles, e o sintoma o força a voltar a si.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Vazio"
+  ]
+ },
+ {
+  "id": "sha:40",
+  "l": "sha",
+  "n": 40,
+  "tit": "O egoísmo infantil entra pela porta dos fundos (com Jung citado por Sharp)",
+  "cit": "\"Todas as necessidades ou desejos que foram abafados ou reprimidos pela atitude consciente virão, por assim dizer, “à porta dos fundos”, na forma de pensamentos primitivos e infantis e de emoções egoístas. [...] Quanto mais plena for a atitude consciente do extrovertido, mais infantil e arcaica será sua atitude inconsciente. O egoísmo que a caracteriza vai muito além do mero interesse infantil; esse egoísmo tende a ser implacável e brutal.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+  "anc": "A sombra do extrovertido abnegado: o desejo reprimido volta primitivo e, diz Jung citado por Sharp, implacável e brutal.",
+  "uso": "legenda",
+  "emo": [
+   "Nojo",
+   "Medo"
+  ]
+ },
+ {
+  "id": "sha:41",
+  "l": "sha",
+  "n": 41,
+  "tit": "O tipógrafo que decorou o próprio negócio (história de Jung recontada por Sharp)",
+  "cit": "\"Jung conta a história de um tipógrafo que progrediu graças ao próprio esforço e, após alguns anos de luta, tornou-se proprietário de um próspero negócio. A firma expandiu-se e absorveu-o por completo. Finalmente, o negócio acabou por fazer desaparecer todos os seus outros interesses. Então, uma compensação inconsciente de sua unilateralidade, lembranças de sua infância, de seu aprimorado gosto pela pintura e pelo desenho vieram-lhe à mente. Mas em vez de reencetar essa atividade como um passatempo que complementaria de forma agradável suas preocupações comerciais, ele a incorporou ao negócio e passou a decorar artisticamente seus produtos. E como sua inclinação para o desenho era primitiva e infantil, seu negócio acabou falindo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "3.2. Hybris Artística e Esfolamento do Ego",
+  "anc": "A história de Jung contada por Sharp: o gosto infantil pelo desenho, abafado pelo negócio, volta e o leva à falência.",
+  "uso": "base",
+  "emo": [
+   "Frustração",
+   "Tristeza",
+   "Nostalgia"
+  ]
+ },
+ {
+  "id": "sha:42",
+  "l": "sha",
+  "n": 42,
+  "tit": "Pêsames num casamento, congratulações num funeral",
+  "cit": "\"Ele pode dar pêsames num casamento e congratulações num funeral. Essas gafes provêm do pensamento inferior, da quarta função, que nesse tipo não está sob controle consciente e, portanto, relaciona-se mal com as outras.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — A Atitude Extrovertida",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "As gafes do extrovertido sentimental vêm do pensamento inferior, a quarta função fora de controle.",
+  "uso": "legenda",
+  "emo": [
+   "Vergonha",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:43",
+  "l": "sha",
+  "n": 43,
+  "tit": "Definição do tipo extrovertido reflexivo",
+  "cit": "\"Quando a vida de um indivíduo é governada sobretudo pela reflexão, de tal forma que suas ações procedam de razões consideradas do ponto de vista intelectual, podemos falar de um tipo reflexivo. Quando esse modo de ser é combinado com uma orientação direcionada para o mundo exterior, temos um tipo extrovertido reflexivo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Definição de Sharp: a vida governada pela reflexão e voltada para o mundo exterior; o juízo segue as regras da tradição e da cultura.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:44",
+  "l": "sha",
+  "n": 44,
+  "tit": "Estadista no melhor, fanático no pior",
+  "cit": "\"No seu melhor momento, os extrovertidos reflexivos são estadistas, advogados, virtuosos pesquisadores, respeitáveis filósofos, empresários bem-sucedidos. São excelentes no que toca à organização, seja teoricamente, seja na vida prática, ou às reuniões comerciais. Com um aguçado senso dos fatos, eles ajudam a esclarecer situações complicadas e emocionais. [...] No pior dos casos, esse tipo torna-se um religioso fanático, um político oportunista, um homem (ou mulher) mentiroso, um pedagogo severo que não tolera que discordem de suas opiniões.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Os dois rostos do extrovertido reflexivo: o organizador que esclarece situações confusas e o pedagogo severo que não tolera discordância.",
+  "uso": "base",
+  "emo": [
+   "Admiração",
+   "Indignação"
+  ]
+ },
+ {
+  "id": "sha:45",
+  "l": "sha",
+  "n": 45,
+  "tit": "Reformista ou tirano: a fórmula rígida (Jung citado por Sharp)",
+  "cit": "\"Se a fórmula for suficientemente liberal, esse tipo poderá desempenhar um papel muito útil na vida social como promotor, reformista, defensor de causas humanitárias ou divulgador de importantes inovações. Mas quanto mais rígida for essa fórmula, mais ele se tornará um tirano, um ser pedante e pretensioso, que forçará a si próprio e aos outros a se sujeitarem a um padrão único de comportamento.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Jung, citado por Sharp: quanto mais rígida a fórmula do extrovertido reflexivo, mais ele força todos a um padrão único.",
+  "uso": "legenda",
+  "emo": [
+   "Indignação",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "sha:46",
+  "l": "sha",
+  "n": 46,
+  "tit": "“Eu a amo, mas isso não é da sua conta”: Rilke (Von Franz citada por Sharp)",
+  "cit": "\"Um ótimo exemplo é o poeta austríaco Rainer Maria Rilke, que uma vez escreveu: “Eu a amo, mas isso não é da sua conta”. É um caso de amor pelo amor. O sentimento é muito forte, mas não flui em direção ao objeto.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima",
+  "anc": "Von Franz, citada por Sharp, usa a frase de Rilke para mostrar o sentimento introvertido — inferior no extrovertido reflexivo: forte, mas sem fluir para o objeto.",
+  "uso": "legenda",
+  "emo": [
+   "Amor",
+   "Solidão",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:47",
+  "l": "sha",
+  "n": 47,
+  "tit": "O fim justifica os meios: o egoísmo secreto do idealista (Jung citado por Sharp)",
+  "cit": "\"o altruísmo consciente desse tipo, que muitas vezes chega a ser surpreendente, pode ser contrariado por uma espécie de egoísmo secreto, o que provocará uma tendência interesseira em ações que, em si mesmas, são desinteressadas [...]. Há idealistas extrovertidos consumidos de tal modo pelo desejo de salvar a humanidade que não hesitam em recorrer a mentiras ou tramoias na busca de seu ideal [...] Sua premissa é: o fim justifica os meios.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+  "anc": "Jung, citado por Sharp: o sentimento inferior reprimido faz o altruísta agir por interesse e o salvador da humanidade mentir.",
+  "uso": "legenda",
+  "emo": [
+   "Indignação",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "sha:48",
+  "l": "sha",
+  "n": 48,
+  "tit": "O fanatismo é uma dúvida compensada (Jung citado por Sharp)",
+  "cit": "\"Todas as tendências psicológicas que foram reprimidas estabelecem, a partir de então, uma contraposição dentro do inconsciente, dando origem aos paroxismos da dúvida. Quanto mais tenta se afastar da dúvida, mais a atitude consciente torna-se fanática, pois o fanatismo é apenas uma dúvida altamente compensada.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Jung, citado por Sharp: quanto mais a consciência foge da dúvida, mais fanática fica; a fórmula ganha a qualidade religiosa do absolutismo.",
+  "uso": "legenda",
+  "emo": [
+   "Insegurança",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "sha:49",
+  "l": "sha",
+  "n": 49,
+  "tit": "Explosões de afeição e lealdades sem razão: o sentimento inferior",
+  "cit": "\"As manifestações do sentimento introvertido inferior desse tipo são menos desagradáveis, mas, para o observador, não são menos intrincadas: súbitas e inexplicáveis explosões de afeição; sentimento violento e duradouro de lealdade sem razão; ligações sentimentais ou interesses místicos que desafiam qualquer lógica.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Reflexivo",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "A função inferior do extrovertido reflexivo, o sentimento introvertido, irrompe em afetos súbitos e interesses místicos que desafiam a lógica.",
+  "uso": "legenda",
+  "emo": [
+   "Confusão",
+   "Amor"
+  ]
+ },
+ {
+  "id": "sha:50",
+  "l": "sha",
+  "n": 50,
+  "tit": "Definição do sentimento extrovertido (com Jung citado por Sharp)",
+  "cit": "\"O sentimento do tipo extrovertido, tal como ocorre com o pensamento extrovertido, é orientado pelos dados objetivos e geralmente em harmonia com os valores objetivos. [...] O sentimento extrovertido se afasta, tanto quanto possível, do fator subjetivo e se submete inteiramente à influência do objeto. Mesmo quando parece não estar limitado por um objeto concreto, ainda estará sujeito, no entanto, ao encanto de algum tipo de valor tradicional ou geralmente aceito.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O sentimento extrovertido avalia pelos valores objetivos e tradicionais; Jung, citado por Sharp, diz que ele se submete ao encanto do objeto.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:51",
+  "l": "sha",
+  "n": 51,
+  "tit": "Um quadro com assinatura famosa na sala de visitas (Jung citado por Sharp)",
+  "cit": "\"Um quadro, por exemplo, é considerado “bonito” porque geralmente se admite que um quadro, pendurado numa sala de visitas e ostentando uma assinatura famosa, é algo bonito, ou então porque chamá-lo de “horrível” provavelmente ofenderia a família ou o afortunado possuidor de tal obra, ou ainda porque a visita deseja criar uma atmosfera sentimental agradável e, para tanto, está disposta a aceitar tudo como agradável.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Jung, citado por Sharp: o sentimento extrovertido chama o quadro de bonito pela assinatura, pelo dono e pela atmosfera — adaptação, não hipocrisia.",
+  "uso": "legenda",
+  "emo": [
+   "Vergonha",
+   "Tédio"
+  ]
+ },
+ {
+  "id": "sha:52",
+  "l": "sha",
+  "n": 52,
+  "tit": "Teatro, concertos, casamentos e funerais: o sentimento que faz a vida social",
+  "cit": "\"Sem o sentimento extrovertido, a vida social “civilizada” seria virtualmente impossível. As expressões coletivas de cultura dependem dele. Devido ao sentimento extrovertido, as pessoas vão ao teatro, aos concertos, à igreja e à ópera; participam de reuniões comerciais, de piqueniques promovidos pela empresa, de festas de aniversário etc.; enviam cartões de Natal ou de Páscoa, comparecem a casamentos e funerais, celebram aniversários e comemoram o Dia das Mães.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Sem o sentimento extrovertido não haveria ritos coletivos: é ele que leva as pessoas à ópera, à igreja e às festas.",
+  "uso": "legenda",
+  "emo": [
+   "Pertencimento",
+   "Alegria"
+  ]
+ },
+ {
+  "id": "sha:53",
+  "l": "sha",
+  "n": 53,
+  "tit": "O anfitrião caloroso: retrato do extrovertido sentimental",
+  "cit": "\"Em geral, os tipos extrovertidos sentimentais são cordiais e fazem amigos com facilidade. Rapidez não lhes falta para avaliar o que a situação exterior requer e se sacrificam de boa vontade pelos outros. Eles transmitem uma atmosfera de calorosa e sincera acolhida e sabem, numa festa, manter o ritmo de uma boa conversa.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Cordial, rápido em ver o que a situação pede, disposto a se sacrificar e a manter a conversa viva numa festa.",
+  "uso": "legenda",
+  "emo": [
+   "Ternura",
+   "Gratidão",
+   "Pertencimento"
+  ]
+ },
+ {
+  "id": "sha:54",
+  "l": "sha",
+  "n": 54,
+  "tit": "Ela ama o homem “adequado” (Jung citado por Sharp)",
+  "cit": "\"Ela ama o homem “adequado”, e a ninguém mais. O homem é adequado não porque agrade à sua natureza subjetiva oculta – a respeito da qual ela, geralmente, nada sabe –, mas porque corresponde a todas as razoáveis expectativas quanto à sua idade, quanto à posição social, situação financeira, importância e respeitabilidade de sua família etc. [...]. O sentimento amoroso desse tipo de mulher [...] é genuíno, e não apenas astuto e interesseiro\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "1.6. O Feminino Velado, Enigmático e a Persona da Dama",
+  "anc": "Jung, citado por Sharp: no sentimento extrovertido, o amor escolhe quem corresponde às expectativas sociais — e é genuíno.",
+  "uso": "base",
+  "emo": [
+   "Ambivalência",
+   "Amor"
+  ]
+ },
+ {
+  "id": "sha:55",
+  "l": "sha",
+  "n": 55,
+  "tit": "Um processo sentimental sem sujeito (Jung citado por Sharp)",
+  "cit": "\"O sujeito torna-se de tal modo envolvido na teia dos processos sentimentais individuais que o observador terá a impressão de que há apenas um processo sentimental, e não mais um sujeito do sentimento. Nesse estágio, o sentimento perdeu todo o calor humano; dá a impressão de ser falso, volúvel, inconstante e, na pior das hipóteses, histérico.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Jung, citado por Sharp: quando só a harmonia externa importa, já não há sujeito do sentimento, e o sentimento perde todo o calor humano.",
+  "uso": "legenda",
+  "emo": [
+   "Vazio",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "sha:56",
+  "l": "sha",
+  "n": 56,
+  "tit": "“Você não é nada”: o pensamento inferior sussurra (Von Franz citada por Sharp)",
+  "cit": "\"No fundo, ele se permite pensar que é um ninguém, que sua vida é desprezível [...] especialmente quando se retrai, isto é, quando fica sozinho por alguns instantes, essa coisa negativa sussurra-lhe ao ouvido: “Você não é nada, tudo o que você faz é errado”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sentimental",
+  "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
+  "anc": "O pensamento inferior do extrovertido sentimental é negativo e cético; Von Franz, citada por Sharp, o ouve sussurrar quando ele fica sozinho.",
+  "uso": "legenda",
+  "emo": [
+   "Vergonha",
+   "Vazio",
+   "Tristeza"
+  ]
+ },
+ {
+  "id": "sha:57",
+  "l": "sha",
+  "n": 57,
+  "tit": "Definição do tipo extrovertido sensitivo",
+  "cit": "\"Na sensação extrovertida, o componente subjetivo encontra-se inibido ou reprimido. A reação ao objeto é condicionada pelo objeto. Quando o indivíduo age habitualmente desse modo, temos um tipo sensitivo extrovertido. Esse tipo procurará aqueles objetos – sejam pessoas ou situações – que lhe provoquem as mais fortes sensações. O resultado será um poderoso vínculo sensual com o mundo exterior.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
+  "anc": "Definição de Sharp: a reação condicionada pelo objeto e a busca das sensações mais fortes criam um vínculo sensual com o mundo.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Desejo"
+  ]
+ },
+ {
+  "id": "sha:58",
+  "l": "sha",
+  "n": 58,
+  "tit": "Mestres nas pequenas coisas da vida",
+  "cit": "\"Embora tais pessoas tenham pouca paciência, ou pouca compreensão, em relação à realidade abstrata, sua percepção dos fatos objetivos é por demais desenvolvida. Eles são verdadeiros mestres nas pequenas coisas da vida. Podem decifrar mapas, orientar-se numa cidade estranha; seus aposentos são limpos e bem arranjados; não se esquecem de seus compromissos e são pontuais; não perdem chaves; lembram-se de desligar o fogão e não deixam as luzes acesas à noite.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "O extrovertido sensitivo lê mapas, é pontual, não perde chaves e desliga o fogão: a percepção dos fatos no seu ponto alto.",
+  "uso": "base",
+  "emo": [
+   "Admiração"
+  ]
+ },
+ {
+  "id": "sha:59",
+  "l": "sha",
+  "n": 59,
+  "tit": "Boa mesa, bom vinho e o Everest “porque ele está ali”",
+  "cit": "\"Estão sempre a par da moda e gostam de se apresentar impecavelmente vestidos; sabem como prover uma boa mesa com fartura de bom vinho e cercam-se de objetos requintados e de gente bonita. Adoram festas e esportes movimentados, reuniões e comitês. São o tipo de pessoas que escalam o monte Everest “porque ele está ali”. [...] Em síntese, esse tipo é orientado para um prazer concreto – para a “vida real” plenamente vivida.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
+  "anc": "O retrato do extrovertido sensitivo: moda, mesa farta, gente bonita, festas e esportes — a vida real plenamente vivida.",
+  "uso": "legenda",
+  "emo": [
+   "Alegria",
+   "Desejo",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "sha:60",
+  "l": "sha",
+  "n": 60,
+  "tit": "Sentir o objeto e desfrutá-lo (Jung citado por Sharp)",
+  "cit": "\"Sentir o objeto, ter sensações e, se possível, desfrutá-las – este é o seu objetivo constante. Ele não é, de modo algum, desagradável; ao contrário, sua vigorosa disposição para o prazer faz com que ele seja uma boa companhia; geralmente, é um companheiro alegre e, às vezes, um esteta refinado\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
+  "anc": "Jung, citado por Sharp: o extrovertido sensitivo é companheiro alegre e às vezes esteta refinado, sempre em busca de sensações mais fortes.",
+  "uso": "legenda",
+  "emo": [
+   "Alegria",
+   "Desejo"
+  ]
+ },
+ {
+  "id": "sha:61",
+  "l": "sha",
+  "n": 61,
+  "tit": "Um novo penteado, o modelo dos brincos",
+  "cit": "\"Seu amor depende, irrevogavelmente, dos atrativos físicos da pessoa amada. Os pensamentos, os sentimentos ou as vontades de seus parceiros poderão despertar neles pouco ou mesmo nenhum interesse – mas eles notarão e comentarão detalhes que aos outros tipos passam despercebidos: um novo penteado, o corte de um terno ou vestido, o modelo dos brincos, a marca de uma loção pós-barba.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
+  "anc": "No amor, o extrovertido sensitivo depende dos atrativos físicos e nota os detalhes que os outros tipos não veem.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:62",
+  "l": "sha",
+  "n": 62,
+  "tit": "O calcanhar de Aquiles: a intuição inferior, um cão farejando o lixo (com Von Franz citada por Sharp)",
+  "cit": "\"O calcanhar de Aquiles desse tipo é a intuição introvertida. O que não é fatual, o que não pode ser visto, ouvido, tocado ou cheirado, é automaticamente suspeito. Qualquer coisa que procede do mundo interior parece-lhe doentio. [...] No interior do indivíduo, a intuição inferior manifesta-se por meio de pressentimentos negativos, de pensamentos de desconfiança, de possibilidades de desgraça, de ideias sombrias etc. Von Franz compara a intuição inferior a “um cão farejando uma lata de lixo”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "A função inferior do extrovertido sensitivo é a intuição introvertida: o invisível parece doentio e volta como pressentimento sombrio; Von Franz, citada por Sharp, dá a imagem do cão.",
+  "uso": "base",
+  "emo": [
+   "Desconfiança",
+   "Medo"
+  ]
+ },
+ {
+  "id": "sha:63",
+  "l": "sha",
+  "n": 63,
+  "tit": "A intuição, dom mais nobre, vira mesquinhez (Jung citado por Sharp)",
+  "cit": "\"a religião converte-se em ridícula superstição, e a intuição – o dom mais nobre do homem –, numa oficiosidade intrometida que mete o nariz em todas as coisas; em vez de contemplar de uma boa distância, ela desce ao nível mais inferior da mesquinhez humana.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "Jung, citado por Sharp: na paródia patológica do extrovertido sensitivo, a religião vira superstição e a intuição se mete em tudo.",
+  "uso": "legenda",
+  "emo": [
+   "Indignação",
+   "Melancolia"
+  ]
+ },
+ {
+  "id": "sha:64",
+  "l": "sha",
+  "n": 64,
+  "tit": "Uma encantadora inconsistência: vislumbres espirituais do sensitivo",
+  "cit": "\"Na maioria dos casos, a função inferior compensada simplesmente empresta à personalidade um ar de encantadora inconsistência. Nesse tipo, por exemplo, a intuição introvertida é observada por meio de uma ligação singela aos movimentos religiosos, de um interesse infantil pelas ciências ocultas ou por súbitos vislumbres espirituais.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Sensitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Na maioria dos casos, a intuição inferior do extrovertido sensitivo aparece só como interesse ingênuo pelo oculto e pelo espiritual.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Ternura"
+  ]
+ },
+ {
+  "id": "sha:65",
+  "l": "sha",
+  "n": 65,
+  "tit": "Onde o sensitivo vê uma pessoa, o intuitivo vê a sua alma",
+  "cit": "\"A intuição é como um sexto sentido, que “vê” aquilo que não está efetivamente presente. [...] ela “vê através” da camada exterior. Onde a percepção comparativamente mundana do tipo sensitivo vê “uma coisa” ou “uma pessoa”, o intuitivo vê a sua alma.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Definição de Sharp: a intuição é percepção inconsciente, um sexto sentido; no extrovertido, ela vê através das aparências das coisas e das pessoas.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "sha:66",
+  "l": "sha",
+  "n": 66,
+  "tit": "O logotipo da Belltower: o movimento do badalo",
+  "cit": "\"Um homem de negócios, um tipo sensitivo, pediu a um amigo, um artista intuitivo, que desenhasse um logotipo para sua nova empresa, que se chamava Belltower Enterprise. [...] “O que é isso?”, indagou o tipo sensitivo, sinceramente desconcertado. Ele via apenas três formas ovaladas, ligadas por linhas descontínuas. “Você não vê”, explicou o intuitivo, “a linha tracejada indica o movimento do badalo dos sinos, quando tocam.”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "O empresário sensitivo vê três ovais e linhas; o artista intuitivo desenhou o som dos sinos tocando.",
+  "uso": "legenda",
+  "emo": [
+   "Confusão",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:67",
+  "l": "sha",
+  "n": 67,
+  "tit": "A casa vazia: paredes nuas e a casa já mobiliada",
+  "cit": "\"Os tipos sensitivos veem apenas o que está à sua frente. Os intuitivos veem a mesma cena transformada, como numa visão interior, como se a casa já estivesse mobiliada e completamente redecorada.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Diante da casa vazia, o sensitivo vê só o que está à frente; o intuitivo, como numa visão interior, já a vê mobiliada e redecorada.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:68",
+  "l": "sha",
+  "n": 68,
+  "tit": "As situações estáveis o sufocam (Jung citado por Sharp)",
+  "cit": "\"O intuitivo jamais participa do mundo dos valores preconcebidos a respeito da realidade, mas tem um faro aguçado para qualquer coisa nova em desenvolvimento. Por estar sempre em busca de novas possibilidades, as situações estáveis o sufocam [...]. Portanto, enquanto houver ao menos uma nova possibilidade, o intuitivo estará, como se impelido pela força do destino, inteiramente voltado para ela.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "10.3. Eros Juvenil, Voo e Ímpeto Ascensional",
+  "anc": "Jung, citado por Sharp: o extrovertido intuitivo tem faro para o novo e segue cada possibilidade como impelido pelo destino.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Desejo",
+   "Ansiedade"
+  ]
+ },
+ {
+  "id": "sha:69",
+  "l": "sha",
+  "n": 69,
+  "tit": "Da liberdade ao aprisionamento",
+  "cit": "\"O principal dilema dos extrovertidos intuitivos é que as próprias situações, que aparentemente prometem liberdade e excitação, uma vez examinadas suas possibilidades, rapidamente conduzem a uma sensação de aprisionamento. E difícil aterem-se a alguma coisa durante algum tempo, por menor que seja. Tão logo pressentem a inexistência de futuros desenvolvimentos, eles a abandonarão e procurarão alguma outra coisa.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "O dilema do extrovertido intuitivo: o que prometia liberdade, uma vez explorado, aprisiona, e ele parte em busca de outra coisa.",
+  "uso": "legenda",
+  "emo": [
+   "Frustração",
+   "Tédio",
+   "Ansiedade"
+  ]
+ },
+ {
+  "id": "sha:70",
+  "l": "sha",
+  "n": 70,
+  "tit": "Casamenteiros e campeões das minorias que têm futuro",
+  "cit": "\"Quando a orientação desse tipo é mais dirigida a pessoas do que a coisas, eles revelam uma habilidade excepcional em diagnosticar aptidões potenciais. Por isso, frequentemente ressaltam o que há de melhor nos outros, e podem ser fantásticos casamenteiros. São também campeões naturais das minorias (daquelas que têm futuro) e possuem uma incomparável capacidade de despertar entusiasmo por qualquer coisa nova – embora eles próprios possam mostrar-se indiferentes a ela no dia seguinte.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Voltado para as pessoas, o extrovertido intuitivo diagnostica aptidões, ressalta o melhor dos outros e desperta entusiasmo pelo novo.",
+  "uso": "base",
+  "emo": [
+   "Admiração",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "sha:71",
+  "l": "sha",
+  "n": 71,
+  "tit": "O artista introvertido e seu divulgador intuitivo (Von Franz citada por Sharp)",
+  "cit": "\"As próprias pessoas criativas são introvertidas e estão tão ocupadas com suas criações que não podem dedicar-se à divulgação de suas obras. Seu trabalho absorve de tal modo suas energias, que não podem se preocupar com o modo de apresentá-lo ao mundo, como divulgá-lo etc. [...]. Então, com muita frequência, acontece de o extrovertido intuitivo vir em seu auxílio. Mas, naturalmente, se fizer isso por toda a vida, começará a projetar sua própria habilidade criativa inferior no artista, e acabará se perdendo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+  "anc": "Von Franz, citada por Sharp: o extrovertido intuitivo socorre o criador absorvido na obra, mas acaba projetando nele a própria criatividade inferior.",
+  "uso": "base",
+  "emo": [
+   "Compaixão",
+   "Melancolia"
+  ]
+ },
+ {
+  "id": "sha:72",
+  "l": "sha",
+  "n": 72,
+  "tit": "Semeia e outros colhem: o perigo do extrovertido intuitivo",
+  "cit": "\"Eles têm uma visão do que poderia ser, mas não conseguem dar-se ao trabalho de levá-lo a cabo. São tipicamente capazes de levantar um negócio e deixá-lo a um passo do sucesso; por essa razão, muitas vezes outras pessoas colhem os frutos que eles semearam.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
+  "anc": "Gastar a vida nas possibilidades dos outros e nunca concluir a própria obra: o negócio deixado a um passo do sucesso.",
+  "uso": "legenda",
+  "emo": [
+   "Frustração",
+   "Arrependimento"
+  ]
+ },
+ {
+  "id": "sha:73",
+  "l": "sha",
+  "n": 73,
+  "tit": "Cansado ou faminto sem perceber: a sensação inferior do intuitivo",
+  "cit": "\"visto que a sensação introvertida é, nesse caso, a função mais inferior, geralmente ocorre uma acentuada ruptura entre a consciência e o corpo físico. Até mesmo os extrovertidos intuitivos “normais” tendem a dedicar muito pouca atenção às suas necessidades físicas. Eles simplesmente não percebem, por exemplo, quando estão cansados ou famintos. Essa negligência do sujeito eventualmente terá sua cobrança por meio de toda sorte de doenças físicas, reais ou imaginárias.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 2 — O Tipo Extrovertido Intuitivo",
+  "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
+  "anc": "A função inferior do extrovertido intuitivo é a sensação introvertida: ruptura com o corpo, que cobra a conta em doenças reais ou imaginárias.",
+  "uso": "base",
+  "emo": [
+   "Cansaço",
+   "Ansiedade"
+  ]
+ },
+ {
+  "id": "sha:74",
+  "l": "sha",
+  "n": 74,
+  "tit": "Definição da atitude introvertida",
+  "cit": "\"Ao contrário da extroversão, que se refere fundamentalmente ao objeto e aos dados originados no mundo exterior, a introversão distingue-se principalmente por encontrar sua orientação em fatores interiores pessoais. [...] Enquanto o extrovertido reage ao que chega ao sujeito proveniente do objeto (realidade exterior), o introvertido se relaciona sobretudo com as impressões provocadas pelo objeto no sujeito (realidade interior).\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Definição de Sharp: a introversão se orienta por fatores interiores e reage às impressões que o objeto deixa no sujeito.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:75",
+  "l": "sha",
+  "n": 75,
+  "tit": "Santo Agostinho ao avesso (Jung citado por Sharp)",
+  "cit": "\"Uma pessoa assim teria respondido a Santo Agostinho (ver p. 57): “Eu acreditaria no Evangelho se a autoridade da Igreja Católica não me obrigasse a tanto.” Esse tipo precisa sempre provar que tudo o que ele faz baseia-se em suas próprias decisões e convicções, e nunca por ter sido influenciado por alguém ou por ter desejado agradar ou conquistar alguma pessoa ou alguma opinião.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Jung, citado por Sharp: o introvertido precisa da aprovação do sujeito a cada passo e responderia a Agostinho pelo avesso.",
+  "uso": "legenda",
+  "emo": [
+   "Orgulho saudável",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "sha:76",
+  "l": "sha",
+  "n": 76,
+  "tit": "No meio da multidão, solitário e perdido (Jung citado por Sharp)",
+  "cit": "\"O introvertido não é acessível; ele se comporta como se estivesse em contínuo recuo diante do objeto. [...] No meio da multidão, ele se sente solitário e perdido. Quanto maior a aglomeração, mais acirrada será sua resistência.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "O retrato “rude” de Jung, citado por Sharp: o introvertido recua diante do objeto e resiste mais quanto maior a aglomeração.",
+  "uso": "legenda",
+  "emo": [
+   "Solidão",
+   "Desamparo"
+  ]
+ },
+ {
+  "id": "sha:77",
+  "l": "sha",
+  "n": 77,
+  "tit": "O sistema defensivo do introvertido (Jung citado por Sharp)",
+  "cit": "\"Ele é bem desconfiado, obstinado, frequentemente sujeito a sentimentos de inferioridade e, por isso, também é invejoso. Ele enfrenta o mundo com um elaborado sistema defensivo, cujos componentes são: escrupulosidade, pedantismo, frugalidade, precaução, consciência angustiada, probidade inabalável, polidez e uma perspicaz desconfiança [...]. Geralmente, é pessimista e inquieto, porque o mundo e os seres humanos não são nada bons e o oprimem\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "Jung, citado por Sharp: desconfiança, inferioridade e inveja levam o introvertido a vestir uma armadura de escrúpulo, pedantismo e precaução.",
+  "uso": "base",
+  "emo": [
+   "Desconfiança",
+   "Insegurança",
+   "Inveja"
+  ]
+ },
+ {
+  "id": "sha:78",
+  "l": "sha",
+  "n": 78,
+  "tit": "Um jardim protegido com muros (Jung citado por Sharp)",
+  "cit": "\"Seu mundo particular é um abrigo seguro, um jardim protegido com muros e cuidadosamente cultivado, fechado ao público e a salvo dos olhares curiosos. Seu melhor companheiro é ele próprio.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Jung, citado por Sharp: o mundo interior do introvertido é um jardim murado, cultivado e fechado aos olhares curiosos.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:79",
+  "l": "sha",
+  "n": 79,
+  "tit": "A criança que aprendeu os nomes antes de andar (Jung citado por Sharp)",
+  "cit": "\"Quando faz perguntas, não é por curiosidade ou desejo de provocar uma sensação, mas porque ela precisa de nomes, de significados, de explicações que lhe forneçam uma proteção subjetiva diante do objeto. Conheci uma criança introvertida que só fez suas primeiras tentativas para caminhar depois de ter aprendido os nomes de todos os objetos da sala que estavam ao seu alcance.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
+  "anc": "Jung, citado por Sharp: a criança introvertida pergunta para se proteger do objeto; uma só caminhou depois de nomear tudo na sala.",
+  "uso": "legenda",
+  "emo": [
+   "Insegurança",
+   "Ternura",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:80",
+  "l": "sha",
+  "n": 80,
+  "tit": "A despotencialização mágica do objeto",
+  "cit": "\"Essa espécie de ação apotropeica – uma despotencialização “mágica” do objeto – também é uma característica da atitude introvertida no adulto. Há uma acentuada tendência para desvalorizar as coisas e as outras pessoas, em negar sua importância. O objeto, que desempenha um papel decisivo na atitude extrovertida, significa muito pouco para o introvertido.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "2.5. Medusa, Olhar Petrificante, Violência e Traição",
+  "anc": "O gesto apotropaico do introvertido: desvalorizar as coisas e as pessoas para tirar-lhes o poder.",
+  "uso": "base",
+  "emo": [
+   "Desconfiança",
+   "Rejeição"
+  ]
+ },
+ {
+  "id": "sha:81",
+  "l": "sha",
+  "n": 81,
+  "tit": "O desejo de dominar termina na ânsia de ser amado (Jung citado por Sharp)",
+  "cit": "\"Quanto mais o ego se esforça para preservar sua independência, sua libertação da obrigação e sua superioridade, mais se torna escravo dos dados objetivos. [...] Seu desejo de dominar termina numa deplorável ânsia de ser amado. A partir de então, é o inconsciente que se encarrega da relação com o objeto, e o faz de um modo calculado a fim de levar a ilusão de poder e a fantasia de superioridade à completa ruína.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência",
+  "anc": "Jung, citado por Sharp: quanto mais o ego introvertido busca independência, mais escravo fica do objeto, e a ilusão de poder vai à ruína.",
+  "uso": "legenda",
+  "emo": [
+   "Desamparo",
+   "Insegurança",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:82",
+  "l": "sha",
+  "n": 82,
+  "tit": "O retraimento é busca de quietude (Jung citado por Sharp)",
+  "cit": "\"Seu retraimento não é uma renúncia definitiva ao mundo, mas uma busca de quietude. Aí, sozinho, ser-lhe-á possível contribuir para a vida da comunidade\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Jung, citado por Sharp, defende o introvertido: ele não renuncia ao mundo, recolhe-se para poder contribuir com a comunidade.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:83",
+  "l": "sha",
+  "n": 83,
+  "tit": "Em seu mundo, ele se sente em casa (Jung citado por Sharp)",
+  "cit": "\"Em seu mundo, ele se sente em casa. As únicas mudanças que ocorrem são as que ele próprio promove. Sua melhor obra é feita com seus próprios recursos, por meio de sua própria iniciativa e ao seu modo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — A Atitude Introvertida",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Jung, citado por Sharp: as autocomunhões são um prazer para o introvertido; sua melhor obra nasce de seus próprios recursos.",
+  "uso": "legenda",
+  "emo": [
+   "Paz",
+   "Orgulho saudável"
+  ]
+ },
+ {
+  "id": "sha:84",
+  "l": "sha",
+  "n": 84,
+  "tit": "Definição do pensamento introvertido",
+  "cit": "\"pensamento, na atitude introvertida, é orientado fundamentalmente pelo fator subjetivo. Quer o processo reflexivo se concentre em objetos concretos ou abstratos, sua motivação é interior. O introvertido reflexivo não depende nem da experiência imediata nem das ideias tradicionais geralmente aceitas; ele não é menos (nem mais) lógico que o extrovertido reflexivo, mas não é motivado pela realidade objetiva, nem tampouco orientado para esta.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Definição de Sharp: o pensamento introvertido tem motivação interior; não depende da experiência imediata nem das ideias aceitas.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:85",
+  "l": "sha",
+  "n": 85,
+  "tit": "A imagem simbólica que paira diante da mente (Jung citado por Sharp)",
+  "cit": "\"O pensamento começa pelo sujeito e leva de volta ao sujeito, muito embora ele possa percorrer o reino da realidade objetiva [...]. O que lhe parece de máxima importância é o desenvolvimento e a apresentação da ideia subjetiva, da imagem simbólica inicial, que paira de maneira obscura diante da mente.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Jung, citado por Sharp: o pensamento introvertido parte do sujeito e volta ao sujeito; importa-lhe desenvolver a imagem simbólica inicial.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:86",
+  "l": "sha",
+  "n": 86,
+  "tit": "De fora para dentro, de dentro para fora",
+  "cit": "\"Em outras palavras, enquanto o pensamento extrovertido procura conseguir primeiro os fatos para depois pensar a respeito deles, o pensamento introvertido preocupa-se em esclarecer as ideias, ou mesmo em elucidar o próprio processo mental, para somente então tratar (talvez) da sua aplicação prática. Ambos se distinguem por ordenar a vida; o primeiro, trabalhando de fora para dentro, e o segundo, de dentro para fora.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
+  "anc": "Os dois pensamentos ordenam a vida em direções opostas: um parte dos fatos, o outro parte das ideias.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:87",
+  "l": "sha",
+  "n": 87,
+  "tit": "Amar sem saber expressar: o sentimento inferior do reflexivo introvertido",
+  "cit": "\"O ponto particularmente fraco desse tipo, sua função inferior, é o sentimento extrovertido. Estreitamente ligado a um mundo interior de pensamentos e ideais, estará sujeito a se esquecer das exigências objetivas de um relacionamento, por exemplo. Isso não quer dizer que essas pessoas não amem, mas sim que são simplesmente incapazes de saber como expressar esse sentimento. Seus sentimentos tendem a ser excêntricos – muitas vezes não sabem nem mesmo como se sentem –, mas, quando vêm à tona – geralmente contaminados pelo afeto – podem ser opressivos e incontroláveis.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
+  "anc": "A função inferior do introvertido reflexivo é o sentimento extrovertido: ele ama, mas não sabe dizê-lo, e quando o sentimento vem à tona é incontrolável.",
+  "uso": "base",
+  "emo": [
+   "Amor",
+   "Frustração",
+   "Impotência"
+  ]
+ },
+ {
+  "id": "sha:88",
+  "l": "sha",
+  "n": 88,
+  "tit": "“Eu farei com que isso seja da sua conta!”: a lava do vulcão (Von Franz citada por Sharp)",
+  "cit": "\"Ele diria, portanto, no estilo de Rilke: “Eu a amo, e isso será da sua conta. Eu farei com que isso seja da sua conta!” [...] Poder-se-ia comparar o sentimento inferior de um tipo introvertido reflexivo ao fluxo da lava quente de um vulcão – ele avança, por hora, apenas 1,50 m, mas devasta tudo o que estiver no seu caminho.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "Von Franz, citada por Sharp, inverte Rilke para o introvertido reflexivo: o sentimento inferior gruda e avança como lava, devastando o caminho.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Medo"
+  ]
+ },
+ {
+  "id": "sha:89",
+  "l": "sha",
+  "n": 89,
+  "tit": "O Anjo Azul: o professor e a dançarina de cabaré",
+  "cit": "\"No filme O Anjo Azul, um professor de meia-idade apaixona-se por uma jovem dançarina de cabaré, uma vamp sedutora que faz com que ele interprete um palhaço que apresenta o seu número. Ele a ama tanto que abandona a vida acadêmica e acaba completamente arruinado. Eis um bom exemplo da fidelidade do sentimento inferior, mas também do seu mau gosto.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
+  "anc": "No filme citado por Sharp, o professor de meia-idade se apaixona pela dançarina, vira palhaço no número dela e se arruína: fidelidade e mau gosto do sentimento inferior.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Tristeza",
+   "Vergonha"
+  ]
+ },
+ {
+  "id": "sha:90",
+  "l": "sha",
+  "n": 90,
+  "tit": "O professor distraído",
+  "cit": "\"Pelo fato de prestar muito pouca atenção à realidade exterior, esse tipo é o proverbial “professor distraído”, “o tipo esquecido”, que, aliás, pode ser bastante encantador. Porém, esse encanto diminui à medida que se tornam cada vez mais voltados para suas próprias ideias ou imagens interiores.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "O introvertido reflexivo esquecido pode encantar, mas, fechado nas próprias imagens, endurece e se isola.",
+  "uso": "legenda",
+  "emo": [
+   "Ternura",
+   "Melancolia"
+  ]
+ },
+ {
+  "id": "sha:91",
+  "l": "sha",
+  "n": 91,
+  "tit": "A representação do irrepresentável (Jung citado por Sharp)",
+  "cit": "\"“Enquanto o último decai ao nível de uma mera representação dos fatos”, escreve Jung, “o primeiro perde-se numa representação do irrepresentável, muito além de tudo o que poderia ser expresso através de uma imagem.”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Reflexivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Jung, citado por Sharp, compara os extremos: o pensamento extrovertido decai em mero fato, o introvertido se perde além de qualquer imagem.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Confusão"
+  ]
+ },
+ {
+  "id": "sha:92",
+  "l": "sha",
+  "n": 92,
+  "tit": "Águas paradas são profundas (com Jung citado por Sharp)",
+  "cit": "\"É difícil compreender esse tipo, pois seu aspecto exterior nos revela muito pouco. De acordo com Jung, a expressão “As águas paradas são profundas” aplica-se a tais pessoas. [...] Será fácil confundi-las, por um lado, com pessoas frias ou indiferentes e, por outro, com pessoas estúpidas.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "O introvertido sentimental mostra pouco por fora; Jung, citado por Sharp, aplica-lhe o provérbio das águas paradas.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Admiração"
+  ]
+ },
+ {
+  "id": "sha:93",
+  "l": "sha",
+  "n": 93,
+  "tit": "Retrai-se como uma violeta (Jung citado por Sharp)",
+  "cit": "\"Ele busca continuamente uma imagem que não existe na realidade, mas que observa através de uma espécie de visão. [...] A profundidade desse sentimento só pode ser imaginada – ele nunca pode ser claramente compreendido. Ele torna as pessoas reservadas e de difícil acesso; retrai-se, como uma violeta, diante da natureza bruta do objeto, a fim de preencher as profundezas do sujeito.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "1.6. O Feminino Velado, Enigmático e a Persona da Dama",
+  "anc": "Jung, citado por Sharp: o sentimento introvertido busca uma imagem que não existe na realidade e se recolhe diante da brutalidade do objeto.",
+  "uso": "legenda",
+  "emo": [
+   "Ternura",
+   "Melancolia",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:94",
+  "l": "sha",
+  "n": 94,
+  "tit": "A espinha dorsal ética do grupo (Von Franz citada por Sharp)",
+  "cit": "\"os tipos introvertidos sentimentais muitas vezes constituem a espinha dorsal ética de um grupo; sem irritar os outros com pregações a respeito de preceitos éticos ou morais, eles próprios exibem um sistema de valores éticos tão irrepreensível que, misteriosamente, emanam uma influência positiva sobre aqueles que se encontram ao seu redor.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
+  "anc": "Von Franz, citada por Sharp: sem pregar, o introvertido sentimental irradia valores tão firmes que todos se comportam melhor perto dele.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Gratidão",
+   "Confiança"
+  ]
+ },
+ {
+  "id": "sha:95",
+  "l": "sha",
+  "n": 95,
+  "tit": "Uma máscara infantil ou banal e um temperamento melancólico (Jung citado por Sharp)",
+  "cit": "\"Elas são por demais reservadas, inacessíveis, difíceis de compreender; e escondem-se frequentemente por detrás de uma máscara infantil ou banal, e seu temperamento é propenso à melancolia [...]. Esse tipo mantém uma neutralidade benevolente, embora crítica, ao lado de um leve traço de superioridade que, num instante, roubará o fôlego e as esperanças de uma pessoa sensitiva.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "1.6. O Feminino Velado, Enigmático e a Persona da Dama",
+  "anc": "Jung, citado por Sharp: o introvertido sentimental se esconde, passa despercebido em serena neutralidade, mas sua leve superioridade pode ferir.",
+  "uso": "legenda",
+  "emo": [
+   "Melancolia",
+   "Rejeição"
+  ]
+ },
+ {
+  "id": "sha:96",
+  "l": "sha",
+  "n": 96,
+  "tit": "O vazio que clama por ser preenchido",
+  "cit": "\"O tipo introvertido sentimental perturba os extrovertidos, em particular aqueles cuja função dominante é o pensamento. Os extrovertidos o consideram ao mesmo tempo esquisito e fascinante. Essa atração magnética deve-se ao aparente “vazio” – do ponto de vista do extrovertido – que clama por ser preenchido. [...] Em cada caso, o outro é a personificação da função inferior.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
+  "anc": "Extrovertido reflexivo e introvertido sentimental se fascinam: cada um vê no outro a personificação da própria função inferior.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Desejo",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:97",
+  "l": "sha",
+  "n": 97,
+  "tit": "O sentimento intensivo vira desejo vaidoso de dominar (Jung citado por Sharp)",
+  "cit": "\"Descontrolado, o ego do introvertido assume uma importância esmagadora. Nesse caso, escreve Jung, “o poder misterioso do sentimento intensivo transforma-se num desejo vulgar e vaidoso de dominar, numa vontade de ditar ordens, de maneira vaidosa e despótica”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+  "anc": "Quando o ego do introvertido sentimental se descontrola, diz Jung citado por Sharp, a força misteriosa do sentimento se torna despotismo.",
+  "uso": "legenda",
+  "emo": [
+   "Indignação",
+   "Medo"
+  ]
+ },
+ {
+  "id": "sha:98",
+  "l": "sha",
+  "n": 98,
+  "tit": "“O que os outros pensam”: o pensamento inferior se projeta (Jung citado por Sharp)",
+  "cit": "\"O sujeito egocentrizado passa a sentir, a partir de então, o poder e a importância do objeto desvalorizado. Ela começa a sentir, de modo consciente, “o que os outros pensam”. Naturalmente, os outros estão pensando toda sorte de coisas mesquinhas, intrigas maldosas, planos ardilosos, ciladas etc. A fim de antecipar-se a eles, ela própria é obrigada a iniciar um contragolpe para essas intrigas, a desconfiar dos outros, a investigá-los, e a engendrar conspirações.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sentimental",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "A função inferior do introvertido sentimental é o pensamento extrovertido; reprimido, ele se projeta, e Jung, citado por Sharp, descreve a pessoa que vê intrigas por toda parte.",
+  "uso": "base",
+  "emo": [
+   "Desconfiança",
+   "Ansiedade"
+  ]
+ },
+ {
+  "id": "sha:99",
+  "l": "sha",
+  "n": 99,
+  "tit": "Definição da sensação introvertida (com Jung citado por Sharp)",
+  "cit": "\"Na atitude introvertida, a sensação é baseada sobretudo no componente subjetivo da percepção. Embora sua própria natureza a torne dependente do estímulo objetivo, o sujeito que percebe confere ao objeto percebido uma importância secundária. [...] “Ao passo que o tipo sensitivo extrovertido é guiado pela intensidade das influências objetivas”, observa Jung, “o tipo introvertido é guiado pela intensidade da sensação subjetiva excitada pelo estímulo objetivo.”\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "A sensação introvertida percebe pelo componente subjetivo; Jung, citado por Sharp, a distingue da extrovertida pela intensidade da sensação interna.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:100",
+  "l": "sha",
+  "n": 100,
+  "tit": "Uma chapa fotográfica altamente sensibilizada",
+  "cit": "\"O tipo sensitivo é como uma chapa fotográfica altamente sensibilizada. A sensitividade física a objetos e a outras pessoas capta cada minúcia ou nuança – com o que se parecem, que sensação fornecem ao tato, seu sabor e cheiro e os sons que emitem.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "A imagem de Sharp para o introvertido sensitivo: registra cada nuance de forma, tato, sabor, cheiro e som.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:101",
+  "l": "sha",
+  "n": 101,
+  "tit": "Uma pedra que mergulha em águas profundas (Von Franz citada por Sharp)",
+  "cit": "\"A impressão vem do objeto para o sujeito; é como se uma pedra mergulhasse em águas profundas – a impressão torna-se cada vez mais profunda, até ser totalmente tragada. [...] Estas são as pessoas que, se ouvirem uma piada de manhã, provavelmente só acharão graça à meia-noite.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Von Franz, citada por Sharp: a impressão afunda no introvertido sensitivo como pedra na água; por fora ele parece madeira, e ri da piada à meia-noite.",
+  "uso": "legenda",
+  "emo": [
+   "Surpresa",
+   "Ternura"
+  ]
+ },
+ {
+  "id": "sha:102",
+  "l": "sha",
+  "n": 102,
+  "tit": "Thomas Mann e os impressionistas franceses",
+  "cit": "\"Os tipos introvertidos sensitivos, quando são artistas criativos, têm a facilidade de, através da pintura ou da escrita, dar vida a uma determinada cena. Thomas Mann, por exemplo, ao descrever cada detalhe de uma cena, evoca toda a atmosfera de um aposento ou o caráter de uma pessoa. Os pintores impressionistas franceses também se incluem nesse grupo; eles reproduzem exatamente as impressões interiores neles estimuladas por um ambiente, por uma paisagem ou por uma pessoa do mundo exterior.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
+  "anc": "O introvertido sensitivo como artista: pinta não o objeto, mas a impressão que a paisagem ou a pessoa deixou nele.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:103",
+  "l": "sha",
+  "n": 103,
+  "tit": "A pátina da antiquíssima experiência (Jung citado por Sharp)",
+  "cit": "\"A sensação introvertida apreende muito mais o fundo do que a superfície do mundo físico. O importante não é a realidade do objeto, mas a realidade do fator subjetivo, das imagens primordiais que, em sua totalidade, constituem um espelho psíquico do mundo. [...] A sensação introvertida transmite uma imagem que, muito mais do que reproduzir o objeto, espalha sobre ele a pátina da antiquíssima experiência subjetiva\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Jung, citado por Sharp: a sensação introvertida vê o fundo do mundo físico, como uma consciência milenar, refletido no espelho das imagens primordiais.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Nostalgia"
+  ]
+ },
+ {
+  "id": "sha:104",
+  "l": "sha",
+  "n": 104,
+  "tit": "A intuição arcaica fareja o sombrio (Jung citado por Sharp)",
+  "cit": "\"essa mesma intuição, quando se torna arcaica, adquire uma espantosa aptidão para todas as possibilidades ambíguas, sombrias, sórdidas e perigosas, ocultas na obscuridade. Os propósitos reais e conscientes do objeto nada significam para ela; em vez disso, ela fareja cada estímulo arcaico concebível, subjacente a esses propósitos.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "A função inferior do introvertido sensitivo é a intuição extrovertida; Jung, citado por Sharp, diz que, arcaica, ela fareja o ambíguo, o sórdido e o perigoso.",
+  "uso": "legenda",
+  "emo": [
+   "Medo",
+   "Desconfiança"
+  ]
+ },
+ {
+  "id": "sha:105",
+  "l": "sha",
+  "n": 105,
+  "tit": "Sombrias fantasias proféticas",
+  "cit": "\"Ao contrário dos tipos extrovertidos sensitivos, que captam as intuições que interessam ao sujeito – a eles próprios –, os tipos introvertidos sensitivos são mais inclinados a ter sombrias fantasias proféticas sobre o que poderia acontecer no mundo exterior – à sua família ou à “humanidade”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "A intuição inferior do introvertido sensitivo se volta para o mundo: pressentimentos sombrios sobre a família ou a humanidade.",
+  "uso": "legenda",
+  "emo": [
+   "Ansiedade",
+   "Medo"
+  ]
+ },
+ {
+  "id": "sha:106",
+  "l": "sha",
+  "n": 106,
+  "tit": "O cristal na vitrine (Von Franz citada por Sharp)",
+  "cit": "\"Esse tipo, ao caminhar por uma rua, poderia ver um cristal numa vitrine e sua intenção poderia, de repente, compreender seu significado simbólico: esse significado simbólico do cristal fluiria para dentro da sua alma\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Sensitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Von Franz, citada por Sharp: um objeto comum na rua pode, de repente, revelar ao introvertido sensitivo seu sentido simbólico.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:107",
+  "l": "sha",
+  "n": 107,
+  "tit": "Definição da intuição introvertida (com Jung citado por Sharp)",
+  "cit": "\"A intuição introvertida dirige-se para os conteúdos do inconsciente. Embora possa ser estimulada por objetos exteriores, escreve Jung, “ela não se interessa pelas possibilidades exteriores, mas pelo que o objeto exterior liberou interiormente”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "A intuição introvertida se volta para os conteúdos do inconsciente; Jung, citado por Sharp: interessa-lhe o que o objeto liberou interiormente.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:108",
+  "l": "sha",
+  "n": 108,
+  "tit": "A vertigem e o quadro que se desdobra (Jung citado por Sharp)",
+  "cit": "\"“Ela se agarra firmemente à visão, observando, com o mais vivo interesse, como o quadro se altera, se desdobra e, por fim, se desvanece”: Desse modo, a intuição introvertida percebe todos os processos que ocorrem nos bastidores da consciência com quase a mesma clareza com que a sensação extrovertida registra os objetos exteriores. Para a intuição, portanto, as imagens inconscientes adquirem o valor de uma coisa viva.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "No exemplo de Jung citado por Sharp, diante de uma vertigem o intuitivo introvertido não nota o corpo: segue as imagens, que ganham valor de coisa viva.",
+  "uso": "legenda",
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:109",
+  "l": "sha",
+  "n": 109,
+  "tit": "Videntes, profetas, poetas, artistas e xamãs",
+  "cit": "\"O tipo introvertido intuitivo, do mesmo modo que o extrovertido intuitivo, possui uma misteriosa capacidade de pressentir o futuro, as possibilidades ainda não visíveis de uma situação. Contudo, a intuição se dirige para o interior; por isso podemos encontrá-los principalmente entre os videntes, os profetas, os poetas e os artistas; entre os povos primitivos, eles são os xamãs, que transmitem as mensagens dos deuses à tribo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "O intuitivo introvertido pressente o futuro voltado para dentro: é o vidente, o poeta, o xamã que leva à tribo a mensagem dos deuses.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Encantamento"
+  ]
+ },
+ {
+  "id": "sha:110",
+  "l": "sha",
+  "n": 110,
+  "tit": "No encalço do fértil útero do inconsciente (com Jung citado por Sharp)",
+  "cit": "\"Num nível mais mundano, as pessoas desse tipo tendem a ser utopistas místicos. Elas não se comunicam bem, são frequentemente mal compreendidas, falta-lhes um bom senso de julgamento, tanto sobre elas próprias como a respeito dos outros, e jamais concluem coisa alguma. Passam de uma imagem para outra, escreve Jung, “no encalço das possibilidades existentes no fértil útero do inconsciente”, sem estabelecer qualquer conexão pessoal.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
+  "anc": "No nível mundano, o intuitivo introvertido é utopista místico e passa de imagem em imagem, que Jung, citado por Sharp, diz brotarem do fértil útero do inconsciente.",
+  "uso": "legenda",
+  "emo": [
+   "Confusão",
+   "Solidão"
+  ]
+ },
+ {
+  "id": "sha:111",
+  "l": "sha",
+  "n": 111,
+  "tit": "Sem esse tipo não haveria profetas em Israel (Jung citado por Sharp)",
+  "cit": "\"Mas, desde que essas imagens representam possíveis visões do mundo que podem gerar um novo potencial, essa função, que para o mundo exterior é a mais estranha de todas, é tão indispensável para a economia psíquica global, quanto o tipo humano correspondente o é para a vida psíquica de um povo. Se esse tipo não existisse, não teria havido profetas em Israel.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
+  "anc": "Jung, citado por Sharp, defende o intuitivo introvertido: suas imagens, inúteis à primeira vista, são visões de mundo que geram novo potencial.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "sha:112",
+  "l": "sha",
+  "n": 112,
+  "tit": "Fiéis às imagens interiores, não aos fatos",
+  "cit": "\"Eles são fiéis às imagens interiores e não aos fatos exteriores. Conscientemente, não conseguem mentir, mas sua lembrança ou evocação de um evento dificilmente coincidirá com a assim chamada realidade objetiva. No caso extremo, a pessoa desse tipo torna-se um completo enigma para os amigos\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "O intuitivo introvertido não mente, mas sua lembrança segue a imagem interior; no extremo vira enigma e os amigos rareiam.",
+  "uso": "legenda",
+  "emo": [
+   "Confusão",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:113",
+  "l": "sha",
+  "n": 113,
+  "tit": "Instintividade e intemperança: a sensação inferior do intuitivo (Jung citado por Sharp)",
+  "cit": "\"A instintividade e a intemperança são as marcas distintivas dessa sensação, associadas a uma singular dependência das impressões sensoriais. Isso compensa o ar rarefeito da atitude consciente do intuitivo, dando-lhe certo peso, de modo a impedir a total “sublimação”.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+  "anc": "A função inferior do intuitivo introvertido é a sensação extrovertida; Jung, citado por Sharp, diz que ela dá peso ao ar rarefeito da consciência.",
+  "uso": "legenda",
+  "emo": [
+   "Desejo",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:114",
+  "l": "sha",
+  "n": 114,
+  "tit": "Sua vida ensina mais que suas palavras (Jung citado por Sharp)",
+  "cit": "\"De um ponto de vista mais crítico, eles são uma forte evidência de que este mundo rico e variado, com sua vida exuberante e inebriante, é algo que existe não só exteriormente como também interiormente [...]. À sua própria maneira, eles são educadores e fomentadores de cultura. Sua vida ensina mais que suas palavras.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 3 — O Tipo Introvertido Intuitivo",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Jung, citado por Sharp: os introvertidos irracionais, “inúteis” aos olhos extrovertidos, mostram que o mundo rico existe também por dentro.",
+  "uso": "legenda",
+  "emo": [
+   "Admiração",
+   "Gratidão"
+  ]
+ },
+ {
+  "id": "sha:115",
+  "l": "sha",
+  "n": 115,
+  "tit": "A conformidade e a singularidade (Jung citado por Sharp)",
+  "cit": "\"Nunca se pode fornecer a descrição de um tipo, por mais completa que seja, que pudesse ser aplicada a mais de um indivíduo, a despeito do fato de que, em alguns pontos, ela caracterize de modo adequado milhares de outros. A conformidade é uma faceta de um homem; a outra é a singularidade.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — Por que Tipologia?",
+  "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
+  "anc": "Ninguém é um tipo puro; Jung, citado por Sharp: a descrição de um tipo serve a milhares em alguns pontos e a ninguém por inteiro.",
+  "uso": "legenda",
+  "emo": [
+   "Aceitação",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:116",
+  "l": "sha",
+  "n": 116,
+  "tit": "Perdidos numa floresta, e sem bússola",
+  "cit": "\"Mas isso não anula o valor prático de seu modelo, particularmente em situações clínicas, quando o indivíduo encalhou nos escolhos de sua própria psicologia. Sem algum tipo de modelo, simplesmente ficaremos ao sabor das ondas, num mar de opiniões individuais – perdidos numa floresta, e sem bússola.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — Por que Tipologia?",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "O valor prático do modelo para quem encalhou nos escolhos da própria psicologia: sem ele, fica-se à deriva.",
+  "uso": "legenda",
+  "emo": [
+   "Confiança",
+   "Desamparo"
+  ]
+ },
+ {
+  "id": "sha:117",
+  "l": "sha",
+  "n": 117,
+  "tit": "Uma visão quádrupla, semelhante à mandala",
+  "cit": "\"Embora lhe falte uma comprovação estatística, é igualmente difícil refutá-lo. Não obstante, ele corresponde à realidade empírica. Além disso, pelo fato de ter como base uma visão quádrupla, arquetípica, das coisas – semelhante à mandala –, ele é psicologicamente satisfatório.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — Por que Tipologia?",
+  "cls": "7.6. Mandalas e Simetria Circular Sagrada",
+  "anc": "Sem prova estatística e difícil de refutar, o modelo satisfaz psicologicamente por sua estrutura arquetípica em quatro.",
+  "uso": "legenda",
+  "emo": [
+   "Confiança",
+   "Paz"
+  ]
+ },
+ {
+  "id": "sha:118",
+  "l": "sha",
+  "n": 118,
+  "tit": "Como eu agi nesta situação?",
+  "cit": "\"Quais complexos foram ativados em mim? Com que fim? Como e por que eu confundi as coisas? E o que isso significa no que concerne à minha psicologia? O que posso fazer quanto a isso? O que desejo fazer a respeito?\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — Por que Tipologia?",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "As perguntas práticas que Sharp propõe no lugar dos rótulos: que complexos foram ativados, o que isso significa, o que desejo fazer.",
+  "uso": "legenda",
+  "emo": [
+   "Curiosidade",
+   "Confusão"
+  ]
+ },
+ {
+  "id": "sha:119",
+  "l": "sha",
+  "n": 119,
+  "tit": "Nada substitui uma contínua autorreflexão",
+  "cit": "\"A conclusão é que um teste avaliado exteriormente, ainda que auto-administrado, não é um guia confiável daquilo que está ocorrendo interiormente. No campo da tipologia, como em qualquer tentativa de autoconhecimento, não há nada que possa substituir uma contínua autorreflexão.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — Teste Tipológico",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Contra os testes escritos: o tipo muda com o tempo e só a reflexão contínua mostra o que se passa por dentro.",
+  "uso": "legenda",
+  "emo": [
+   "Confiança",
+   "Curiosidade"
+  ]
+ },
+ {
+  "id": "sha:120",
+  "l": "sha",
+  "n": 120,
+  "tit": "A sombra é criativa e destrutiva",
+  "cit": "\"Potencialmente, a sombra, tanto é criativa como destrutiva: criativa porque representa os aspectos da pessoa que foram enterrados ou que ainda poderiam ser realizados; destrutiva, no sentido de que seu sistema de valores e suas motivações tendem a enfraquecer ou a perturbar a imagem consciente que a pessoa tem de si mesma.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+  "anc": "A atitude e as funções inferiores pertencem à sombra: o que foi enterrado e ainda pode ser realizado, e o que perturba a autoimagem.",
+  "uso": "legenda",
+  "emo": [
+   "Ambivalência",
+   "Medo",
+   "Esperança"
+  ]
+ },
+ {
+  "id": "sha:121",
+  "l": "sha",
+  "n": 121,
+  "tit": "Sorrir rangendo os dentes: a persona",
+  "cit": "\"Ela é, ao mesmo tempo, uma ponte socialmente útil e uma indispensável capa protetora; sem uma persona, simplesmente seríamos muito vulneráveis aos outros. De maneira constante, ocultamos nossa inferioridade como uma persona, já que não gostamos que vejam nossas fraquezas. O tipo introvertido reflexivo, numa festa barulhenta, sorri enquanto range os dentes.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
+  "anc": "A persona é ponte e capa protetora que esconde a função inferior: o introvertido sorri na festa, o extrovertido finge estudar.",
+  "uso": "legenda",
+  "emo": [
+   "Vergonha",
+   "Insegurança",
+   "Raiva"
+  ]
+ },
+ {
+  "id": "sha:122",
+  "l": "sha",
+  "n": 122,
+  "tit": "Quanto mais clara a luz, mais escura a sombra",
+  "cit": "\"Portanto, a sombra e a persona operam de um modo compensatório: quanto mais clara a luz, mais escura a sombra. Quanto mais um indivíduo se identifica com a persona – o que significa, de fato, a negação da sombra – mais problemas terá com o “outro lado” não reconhecido de sua personalidade.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
+  "anc": "Persona e sombra se compensam: quem mais se identifica com a própria imagem mais problemas terá com o outro lado.",
+  "uso": "legenda",
+  "emo": [
+   "Ambivalência",
+   "Angústia"
+  ]
+ },
+ {
+  "id": "sha:123",
+  "l": "sha",
+  "n": 123,
+  "tit": "“A vida é muito mais do que isso”",
+  "cit": "\"De fato, como já foi observado, a sombra, e tudo que a ela se associa, é realmente sinônimo de vida não vivida. “A vida é muito mais do que isso” é uma observação que se ouve com frequência no consultório do analista. Tudo o que eu, de maneira consciente, sou e aspiro a ser exclui, de fato, o que eu deveria ser, o que poderia ser, e também o que eu sou.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
+  "anc": "A sombra como vida não vivida: o que eu sou e aspiro a ser exclui o que eu poderia ser e também o que sou.",
+  "uso": "legenda",
+  "emo": [
+   "Melancolia",
+   "Vazio",
+   "Desejo"
+  ]
+ },
+ {
+  "id": "sha:124",
+  "l": "sha",
+  "n": 124,
+  "tit": "Quero me divertir na festa, mas meu lado extrovertido desapareceu",
+  "cit": "\"Posso saber que, numa determinada situação, o sentimento é necessário e, contudo, é-me humanamente impossível manifestá-lo. Quero me divertir numa festa, mas meu lado extrovertido, despreocupado, desapareceu. Reconheço que deveria me dedicar a uma introversão solitária, mas a atração exercida pelas luzes brilhantes é mais forte.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
+  "anc": "Conhecer a sombra não basta para invocá-la: o sentimento que não vem, a festa sem alegria, as luzes que puxam o introvertido.",
+  "uso": "legenda",
+  "emo": [
+   "Frustração",
+   "Impotência",
+   "Ambivalência"
+  ]
+ },
+ {
+  "id": "sha:125",
+  "l": "sha",
+  "n": 125,
+  "tit": "Uma janela que se abrisse para a rua (Kafka citado por Sharp)",
+  "cit": "\"Quem quer que leve uma vida solitária, e vez por outra deseje vincular-se a algum lugar; seja quem for que, de acordo com as variações das horas do dia, do tempo, da situação do seu trabalho ou de algo semelhante, de súbito anseie por um braço qualquer, ao qual possa de algum modo se agarrar – ele não seria capaz de aguentar por muito tempo sem uma janela que se abrisse para a rua.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "Franz Kafka, citado por Sharp como retrato do introvertido: o solitário que anseia por um braço e precisa de uma janela para a rua.",
+  "uso": "legenda",
+  "emo": [
+   "Solidão",
+   "Desejo",
+   "Desamparo"
+  ]
+ },
+ {
+  "id": "sha:126",
+  "l": "sha",
+  "n": 126,
+  "tit": "Derrotar a tirania da atitude dominante",
+  "cit": "\"O distúrbio resultante talvez não pareça muito benéfico, e até mesmo abale muito daquilo que o indivíduo sabia ou acreditava a respeito de si mesmo, mas tem a vantagem de derrotar a tirania da atitude dominante da consciência. Se então os sintomas forem observados com alguma seriedade, toda a personalidade poderá ser estimulada. [...] Por isso o processo de assimilação da sombra requer a capacidade de se viver com certo grau de tensão psicológica.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "O abalo do ego, levado a sério, pode estimular toda a personalidade; integrar a sombra pede viver com certa tensão.",
+  "uso": "base",
+  "emo": [
+   "Esperança",
+   "Coragem",
+   "Ansiedade"
+  ]
+ },
+ {
+  "id": "sha:127",
+  "l": "sha",
+  "n": 127,
+  "tit": "Um introvertido solitário, saudoso do lar",
+  "cit": "\"Sua sombra o conduzirá aos locais mais perniciosos e mal frequentados para, em seguida, e de modo estranho, o abandonar. O que sobrou? Um introvertido solitário, saudoso do lar.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
+  "anc": "A sombra extrovertida promete excitação, leva o introvertido aos piores lugares e o abandona lá.",
+  "uso": "legenda",
+  "emo": [
+   "Solidão",
+   "Saudade",
+   "Vazio"
+  ]
+ },
+ {
+  "id": "sha:128",
+  "l": "sha",
+  "n": 128,
+  "tit": "O intelectual cuja sombra é um Don Juan",
+  "cit": "\"Assim, o intelectual introvertido, cuja sombra é um despreocupado Don Juan, desafoga-se destruindo o coração de mulheres que nem suspeitam desse seu lado.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
+  "anc": "No momento de extroversão, o introvertido causa grande impacto e some no dia seguinte: a sombra sedutora do intelectual.",
+  "uso": "legenda",
+  "emo": [
+   "Indignação",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:129",
+  "l": "sha",
+  "n": 129,
+  "tit": "Os personagens do sonho são o sonhador",
+  "cit": "\"A atitude oposta e as funções inferiores aparecem regularmente como imagens da sombra em sonhos ou fantasias. De acordo com a interpretação de Jung, todos os personagens que aparecem nos sonhos são personificações de aspectos do sonhador. [...] Assim, um homem do tipo reflexivo, depois de uma discussão com a esposa, por exemplo, pode ser assaltado em seus sonhos por imagens de pessoas sentimentais, primitivas, ilustrando de forma dramática um lado de si mesmo que ele precisa admitir.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
+  "anc": "A função inferior aparece em sonho como figura de sombra: o reflexivo, depois de brigar com a esposa, sonha com gente sentimental e primitiva.",
+  "uso": "base",
+  "emo": [
+   "Curiosidade",
+   "Surpresa"
+  ]
+ },
+ {
+  "id": "sha:130",
+  "l": "sha",
+  "n": 130,
+  "tit": "“Isso não tem mais nenhuma graça” (Von Franz citada por Sharp)",
+  "cit": "\"O melhor modo de saber como mudar consiste simplesmente em dizer: “Muito bem, isso não tem mais nenhuma graça, não significa mais nada para mim. Há, em meu passado, alguma atividade que eu ainda poderia apreciar? Uma atividade que me trouxesse de novo alguma emoção?”. Então, se a pessoa realmente recuperar essa atividade, perceberá que mudou para outra função.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
+  "anc": "Von Franz, citada por Sharp: quando a vida fica insípida, perguntar que atividade do passado ainda traria emoção é o caminho para outra função.",
+  "uso": "legenda",
+  "emo": [
+   "Tédio",
+   "Esperança",
+   "Nostalgia"
+  ]
+ },
+ {
+  "id": "sha:131",
+  "l": "sha",
+  "n": 131,
+  "tit": "O autoconhecimento não tem atalhos",
+  "cit": "\"O processo de autoconhecimento, no entanto, não tem atalhos. Ele permanece obstinadamente associado ao esforço individual, que o torna cada vez mais fecundo.\"",
+  "f": "Daryl Sharp, Tipos de Personalidade: o modelo tipológico de Jung (Cultrix) — Capítulo 4 — A Tipologia e a Sombra",
+  "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
+  "anc": "A última palavra de Sharp: a técnica abrevia tarefas, mas o autoconhecimento continua dependendo do esforço individual.",
+  "uso": "legenda",
+  "emo": [
+   "Coragem",
+   "Esperança"
+  ]
+ }
+]
