@@ -29,7 +29,8 @@
 },
 {
 "id": "liv:8",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:9",
@@ -53,7 +54,8 @@
 },
 {
 "id": "liv:14",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:15",
@@ -69,7 +71,8 @@
 },
 {
 "id": "liv:18",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:19",
@@ -85,7 +88,8 @@
 },
 {
 "id": "liv:22",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:23",
@@ -117,7 +121,8 @@
 },
 {
 "id": "liv:30",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:31",
@@ -133,7 +138,8 @@
 },
 {
 "id": "liv:34",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:35",
@@ -149,7 +155,8 @@
 },
 {
 "id": "liv:38",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:39",
@@ -169,7 +176,8 @@
 },
 {
 "id": "liv:43",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A gravura em madeira de Hokusai representa uma queda de água cujo nome, Amida, reflecte a semelhança entre o desfiladeiro redondo da queda de água e o halo luminoso de Amida, o Buda que preside ao Paraíso Ocidental.\""
 },
 {
 "id": "liv:44",
@@ -201,7 +209,8 @@
 },
 {
 "id": "liv:51",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Houve um tempo em que vivíamos a uma grande e respeitável distância do céu. O céu era uma grande taça azul invertida, uma ampla tenda, ou, de acordo com a Bíblia, um grande prato metálico arqueado sobre a terra.\""
 },
 {
 "id": "liv:52",
@@ -209,7 +218,8 @@
 },
 {
 "id": "liv:53",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Então, abruptamente, muitas vezes com violência e fúria, o céu e os seres divinos afastaram-se para cima. Depois disso, o céu divino tornou-se distante, difícil de alcançar, aparentemente indiferente à vida na terra.\""
 },
 {
 "id": "liv:54",
@@ -229,7 +239,8 @@
 },
 {
 "id": "liv:58",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O sábio chinês chega a ser comparado a uma nuvem: ele transforma-se, pela prática espiritual; perdendo a rigidez do ego e sofrendo uma metamorfose, mistura-se com a massa informe do infinito.\""
 },
 {
 "id": "liv:59",
@@ -281,7 +292,8 @@
 },
 {
 "id": "liv:71",
-"dec": "ok"
+"dec": "fora",
+"motivo": "começa em \"De modo semelhante\": depende de caso anterior e da legenda de figura"
 },
 {
 "id": "liv:72",
@@ -301,7 +313,8 @@
 },
 {
 "id": "liv:76",
-"dec": "ok"
+"dec": "fora",
+"motivo": "epígrafe/verso solto sem comentário do autor"
 },
 {
 "id": "liv:77",
@@ -325,15 +338,18 @@
 },
 {
 "id": "liv:82",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O mito mexicano situa a descoberta do milho no momento em que um clarão de relâmpago rachou e revelou a semente original.\""
 },
 {
 "id": "liv:83",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Para o hinduísmo e para o budismo, o raio do relâmpago está envolto no vajra, uma arma de transformação espiritual que «destrói sem piedade» as ilusões inchadas do ego.\""
 },
 {
 "id": "liv:84",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Mas o relâmpago também é iluminação quintessencial. O xamanismo sabe que a experiência mística do qaumaneq («relâmpago») contacta com o inconsciente, abrindo os domínios psíquicos da clarividência.\""
 },
 {
 "id": "liv:85",
@@ -349,7 +365,8 @@
 },
 {
 "id": "liv:88",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A alquimia representa o arco-íris como uma forma da cauda pavonis, a cauda do pavão com as suas brilhantes tonalidades, aludindo ao pincel que une todas as qualidades.\""
 },
 {
 "id": "liv:89",
@@ -369,7 +386,8 @@
 },
 {
 "id": "liv:93",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A literatura budista fala de Kuan Yin emergindo do centro do lótus com o seu vaso de «orvalho doce» da compaixão.\""
 },
 {
 "id": "liv:94",
@@ -377,11 +395,13 @@
 },
 {
 "id": "liv:95",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Para os primeiros cristãos, o orvalho simbolizava a dádiva do Espírito Santo, uma bênção do céu que revitalizava as almas ressequidas. Bebendo em parte nessas fontes, a alquimia via no orvalho um sinónimo da aqua sapientia, a água mercurial da sabedoria (Abraham, 5) Não meramente uma forma mercurial de entendimento, mas incorporando valores de sentimento, o «orvalho» aludia à capacidade da psique para restaurar e reanimar à personalidade desidratada pela inconsciência da sua substância anímica. A iluminação destes conteúdos, qual gotas brilhantes de orvalho, representa a «humidade que anuncia o regresso da alma».\""
 },
 {
 "id": "liv:96",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"As imagens mais sombrias surgiram na Escandinávia, onde Niflheim, uma mítica terra desoladora envolta numa bruma glacial e nevoeiro, povoada por monstros, também incluía o domínio dos mortos.\""
 },
 {
 "id": "liv:97",
@@ -413,7 +433,8 @@
 },
 {
 "id": "liv:104",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A neve cria a beleza simples e activa tantasias de transtormação. Assim podemos compreender por que tanto se regozijavam os alquimistas medievais ao verem o sublimado branco «cair como neve», repentinamente, nas suas retortas – um acontecimento fulcral para a obtenção da evasiva pedra filosofal.\""
 },
 {
 "id": "liv:105",
@@ -441,11 +462,13 @@
 },
 {
 "id": "liv:111",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"«É através do fogo que a Natureza muda», escreveu Eliade (p. 170), fazendo dele a «base das magias mais ancestrais», e carregando no seu simbolismo, ainda hoje, os nossos terrores e esperanças de transmutação.\""
 },
 {
 "id": "liv:112",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Na visão de Hildegarda, o globo brilhante e ardente, com a forma de um olho do Deus Criador, dispara uma lingua de chama sobre a escura esfera caótica, desencadeando a criação do céu e da terra e inflamando os corações da humanidade nos modestos pedaços de barro, «cada alma uma centelha surgida do grande fogo vivo».\""
 },
 {
 "id": "liv:113",
@@ -457,7 +480,8 @@
 },
 {
 "id": "liv:115",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"Os gnósticos viam a alma de uma pessoa como uma centelha ou semente de luz de um fogo de Deus, maior, deixado para trás ou caído aquando da sua Criação, aprisionado na escuridão da matéria, à espera do regresso ao domínio da luz. Essa centelha anímica formava o suporte da humanidade, sem o qual não haveria redenção.\""
 },
 {
 "id": "liv:116",
@@ -505,7 +529,8 @@
 },
 {
 "id": "liv:127",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O solstício é um ponto de viragem. No hemisfério norte, o sol «pára» no seu zénite no solstício de Verão de finais de Junho, e no seu nadir no solstício de Inverno de finais de Dezembro; é essa «curva que forma o baloiço dourado no céu».\""
 },
 {
 "id": "liv:128",
@@ -513,11 +538,13 @@
 },
 {
 "id": "liv:129",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"A noite relacionada com o solstício de Verão, é uma noite de magia e sonho, de ver a extravagante frescura da terra a ser sorvida pelo sol, é a noite da voluptuosidade e da ternura dos amantes. Desde tempos remotos que as celebrações tradicionais no solstício de Verão – rodas ou danças circulares; banquetes; a luz das fogueiras – marcam o dia mais longo: «Numa meia-noite de Verão, pode ouvir-se a música / da frágil flauta e do pequeno tambor / E vê-los dançar em redor da fogueira» [...]. Ao mesmo tempo, o solstício de Verão significa a primeira colheita e o início do mergulho gradual do sol na escuridão.\""
 },
 {
 "id": "liv:130",
-"dec": "ok"
+"dec": "recorte",
+"cit": "\"O solstício de Inverno é o dia mais curto do ano, a altura em que dominam Saturno, o fim das colheitas, a escuridão, o frio, a morte e o ancestral pressentimento da extinção da luz. Mas o solstício de Inverno também é o ponto em que a descida acaba e recomeça a subida; na Saturnália, neste dia, os papéis de senhor e escravo eram trocados, indicando a noção de inversão de direcção.\""
 },
 {
 "id": "liv:131",
