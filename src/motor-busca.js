@@ -103,14 +103,19 @@ const EMO_OPOSTAS = new Map();
 for (const [a, l] of _OPOSTAS_BASE) for (const b of l) { (EMO_OPOSTAS.get(a) || EMO_OPOSTAS.set(a, new Set()).get(a)).add(b); (EMO_OPOSTAS.get(b) || EMO_OPOSTAS.set(b, new Set()).get(b)).add(a); }
 function emocoesContrarias(emos) { const s = new Set(); emos.forEach(e => (EMO_OPOSTAS.get(e) || []).forEach(x => s.add(x))); emos.forEach(e => s.delete(e)); return s; }
 
-/* sugestões de obras para o texto do post */
+/* sugestões de obras para o texto do post: DEFINIÇÃO ÚNICA (antes havia camadas em relacoes.js, cruzamento.js,
+   curadoria-edit.js, imagens-obras.js e busca-ajustes.js; as regras delas estão todas aqui):
+   - só obra em domínio público, com imagem, que não seja repetida e que ele não tenha tirado na curadoria;
+   - pelo menos um critério; no texto longo, palavra sozinha não basta; emoção contrária perde um critério;
+   - as 120 que mais cruzam passam pela leitura de símbolos e cores; fica quem cruza em 2 ou tem leitura forte. */
 obrasAmpDoTexto = _memo(function (p, n = 6) {
   if (typeof AMP === 'undefined' || !AMP.length) return [];
+  const tirou = new Set(p?.cur?.tira?.amp || []);
   const texto = textoDoPost(p), emoP = emocoesDoPost(p).map(e => e[0]);
   const c = ctxCruz({ texto, temas: p.temas || [], emocoes: emoP, obras: obrasDoPost(p) });
   const curto = ehBuscaCurta(texto), contra = emocoesContrarias(c.emocoes), r = [];
   AMP.forEach((o, i) => {
-    if (!o.livre || (typeof ampSemImg === 'function' && ampSemImg(i))) return; const x = cruzaObra(o, i, c); if (!x.n) return;
+    if (!o.livre || o.dup || tirou.has(i) || (typeof ampSemImg === 'function' && ampSemImg(i))) return; const x = cruzaObra(o, i, c); if (!x.n) return;
     if (!curto && x.n === 1 && x.crit[0] === 'palavras') return;
     if (contra.size && emoDaObra(o, i).some(e => contra.has(e))) { x.n -= 1; x.s -= 2; }
     if (x.n > 0) r.push({ i, c: x });

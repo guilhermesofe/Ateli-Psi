@@ -117,6 +117,11 @@ Promise.all([fetch('acervo-ampliado.json').then(r => r.json()), fetch('descricoe
     const x = CUR[c[0]] || {};
     AMP.push({ ...x, t: c[0], en: c[5], a: c[2], artista: c[1], mov: c[3], livre: true, cur: k, temas: c[4].split(' ').filter(t => TEMAS[t]).slice(0, 3), busca: norm([c[0], c[5], c[1], c[4], x.d].join(' ')) });
   });
+  /* a mesma imagem cadastrada duas vezes (mesmo artista, mesmo arquivo: "Virgem das Rochas" e "Virgem dos Rochedos")
+     aparece uma vez só: fica a que tem mais informação */
+  { const peso = o => (o.cur != null ? 4 : 0) + (o.resumo_wiki ? 2 : 0) + (o.critica ? 2 : 0) + (o.r ? 1 : 0), vistos = new Map();
+    AMP.forEach((o, i) => { if (!o.f) return; const k = o.artista + '|' + o.f, j = vistos.get(k);
+      if (j == null) return vistos.set(k, i); if (peso(o) > peso(AMP[j])) { AMP[j].dup = true; vistos.set(k, i); } else o.dup = true; }); }
   ampEstado = 'ok';
   if (['acervo', 'artistas', 'inicio'].includes(view)) render();
 }).catch(() => { ampEstado = 'erro'; });
@@ -188,10 +193,13 @@ function abrirAmp(i) {
   if (!o.bg) coresDe(o, urlCommons(o, 330)).then(() => { const dl = $('#ficha dl'); if (dl && !$('#ficha .bolinha.g')) dl.insertAdjacentHTML('beforeend', blocoFundo(fundoDe(o), `data-amp="${i}"`)); }).catch(() => {});
 }
 
+/* obra que aparece nas listas: nem repetida nem sem imagem em nenhuma fonte */
+const ampVisivel = o => !o.dup && !(typeof semImagem === 'function' && semImagem(o.q));
+const ampTotal = () => AMP.filter(ampVisivel).length;
 function filtraAmp() {
   const q = norm(ampQ), xq = q ? expandeBusca(ampQ) : null;
   const casa = o => o.busca.includes(q) || o.temas.some(k => xq.temas.includes(k)) || xq.termos.some(w => w.length > 3 && (' ' + o.busca).includes(' ' + w));
-  return AMP.map((o, i) => [o, i]).filter(([o]) => (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
+  return AMP.map((o, i) => [o, i]).filter(([o]) => ampVisivel(o) && (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
 }
 function vistaAmp() {
   const p = P(), cardAmp = ([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:6px">
@@ -201,7 +209,7 @@ function vistaAmp() {
   if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo.' : 'Carregando o acervo…'}</p>`;
   const l = filtraAmp(), n = 60 * ampPag;
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
-  return `<div class="topo"><div><h1>Acervo</h1><p>${AMP.length.toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
+  return `<div class="topo"><div><h1>Acervo</h1><p>${ampTotal().toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, o que retratam e dimensões. A cor de fundo e a paleta são medidas na imagem real.</p></div></div>
   <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
   ${!ampQ && !ampArt && !ampTema && !(typeof ampEmo !== 'undefined' && ampEmo) ? (() => { const G = new Map(); l.forEach(x => { const k = x[0].artista; if (!G.has(k)) G.set(k, []); G.get(k).push(x); }); const gs = [...G], ng = 12 * ampPag;
@@ -212,8 +220,8 @@ function vistaAmp() {
 /* abas do acervo: curado · ampliado · mundial */
 const _acervoAntigo = V.acervo;
 V.acervo = () => {
-  if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length ? AMP.length.toLocaleString("pt-BR") : "…"})</button>`);
-  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length.toLocaleString("pt-BR")})</button><button data-act="fxMand" class="${ampArt === '__mand' ? 'on' : ''}">◎ Mandalas (${AMP.filter(o => o.col === 'mandala').length})</button></div>` + vistaAmp();
+  if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length ? ampTotal().toLocaleString("pt-BR") : "…"})</button>`);
+  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${ampTotal().toLocaleString("pt-BR")})</button><button data-act="fxMand" class="${ampArt === '__mand' ? 'on' : ''}">◎ Mandalas (${AMP.filter(o => o.col === 'mandala' && ampVisivel(o)).length})</button></div>` + vistaAmp();
 };
 /* artistas: atalho para as obras de cada um no acervo ampliado */
 const _artistasAntigo = V.artistas;

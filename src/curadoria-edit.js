@@ -46,8 +46,7 @@ ctxCruz = function (o = {}) { const c = _ctxCur(o), p = typeof P === 'function' 
   const n = x => canon(x).trim(); const fora = new Set((p.cur.tira?.conc || []).map(n));
   c.conceitos = [...new Set([...c.conceitos.filter(x => !fora.has(x)), ...(p.cur.add?.conc || []).map(n)])];
   c.simbolos = [...new Set([...c.simbolos.filter(x => !(p.cur.tira?.simb || []).includes(x)), ...(p.cur.add?.simb || [])])]; return c; };
-const _ampCurEd = obrasAmpDoTexto;
-obrasAmpDoTexto = function (p, n = 6) { const t = p?.cur?.tira?.amp || []; return _ampCurEd(p, n + t.length).filter(x => !t.includes(x.i)).slice(0, n); };
+/* obras do acervo que ele tirou (p.cur.tira.amp): saem dentro de obrasAmpDoTexto, em motor-busca.js */
 const _sugCurEd = sugerirObras;
 sugerirObras = function (...a) { const t = P()?.cur?.tira?.obra || []; return _sugCurEd(...a).filter(i => !t.includes(i)); };
 

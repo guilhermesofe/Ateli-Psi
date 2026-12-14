@@ -24,16 +24,20 @@ function decompoe(palavra) {
   if (suf && w.length > 4) w = w.replace(/[ie]$/, '');   // sincer-i-cídio → sincer
   return { pre, base: w, suf, sentido: [AFX_PRE[pre], AFX_SUF[suf]].filter(Boolean).join(' ') };
 }
-/* palavras extras derivadas de um texto: formas da família do radical + sentido dos afixos */
+/* palavras extras derivadas de um texto: só quando o afixo é raro e tem sentido de verdade
+   (sincericídio, claustrofobia, necrofilia…), e só a família da palavra (sincericídio → sinceridade, sincero).
+   Afixos comuns geravam palavras falsas ("casamento" → "casa", "interior" → "terior") que puxavam obras sem relação;
+   o "sentido" do afixo (cídio = morte) também não entra: puxava quadros de morte para um texto sobre sinceridade. */
+const AFX_RAROS_SUF = new Set(['cidio', 'cida', 'fobia', 'fobico', 'filia', 'mania', 'maniaco', 'latria', 'fagia', 'cracia', 'patia', 'algia', 'mancia', 'gonia']);
+const AFX_RAROS_PRE = new Set(['anti', 'auto', 'hiper', 'hipo', 'ultra', 'pseudo', 'proto', 'arqui', 'neo', 'pan', 'poli', 'mono', 'multi', 'meta', 'retro', 'necro', 'psico', 'teo', 'andro', 'gine', 'gino']);
 const _afxCache = new Map();
 function derivaPalavras(txt) {
   const extra = new Set();
   for (const w of String(txt || '').split(/[^A-Za-zÀ-ÿ]+/)) {
     if (w.length < 7) continue;
     let d = _afxCache.get(w); if (!d) { d = decompoe(w); _afxCache.set(w, d); }
-    if (!d.pre && !d.suf) continue;
-    _AFX_FIM.forEach(f => extra.add(d.base + f)); extra.add(d.base);
-    d.sentido.split(' ').forEach(s => s && extra.add(s));
+    if (!AFX_RAROS_SUF.has(d.suf) && !AFX_RAROS_PRE.has(d.pre)) continue;
+    if (AFX_RAROS_SUF.has(d.suf)) { _AFX_FIM.forEach(f => extra.add(d.base + f)); extra.add(d.base); }
   }
   return [...extra];
 }

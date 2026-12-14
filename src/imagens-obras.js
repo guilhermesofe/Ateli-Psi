@@ -21,7 +21,7 @@ window.addEventListener('error', e => {
 }, true);
 
 /* as listas não oferecem obra sem imagem */
-{ const _a = obrasAmpDoTexto; obrasAmpDoTexto = function (p, n = 6) { return _a.call(this, p, n + 12).filter(x => !ampSemImg(x.i)).slice(0, n); }; }
+/* obrasAmpDoTexto: a obra sem imagem já sai na definição única, em motor-busca.js */
 if (typeof obrasDoEixo === 'function') { const _e = obrasDoEixo; obrasDoEixo = function (p, e, n = 3, fora = []) { return _e.call(this, p, e, n + 6, fora).filter(x => !ampSemImg(x.i)).slice(0, n); }; }
 
 /* depois de cada tela: some com as obras sabidas sem imagem */

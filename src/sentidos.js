@@ -70,6 +70,19 @@ function textoTemaObra(o) {
 /* temas de uma obra: o que ela é e retrata (título, gênero, o que retrata, assunto) pesa 2 por termo;
    o resumo e a crítica, textos longos que falam também da técnica e da vida do artista, pesam 0,5.
    Cada termo conta uma vez por texto. Fica o tema com pelo menos 1,5 ponto (um termo no que a obra retrata, ou três no resumo); no máximo 3. */
+/* iconografia → tema (só para obras): o que a imagem mostra e que é sinal claro de um tema */
+const ICONO_TEMA = [
+  [/ (jesus|cristo|anjos?|arcanjo|santos?|santa|sao|anunciacao|arte sacra|pintura religiosa|escultura religiosa|madalena|apostolo|evangelista|ressurreicao|ascensao|transfiguracao|paraiso|buda|bodisatva|bodhisattva|divindade|thangka|christ|angel|angels|saint|saints|st|annunciation|resurrection|holy) /, 'alma'],
+  [/ (virgem maria|madona|madonna|nossa senhora|sagrada familia|maternidade|amamenta|virgin|mother)/, 'mae'],
+  [/ (menino jesus|crianca|criancas|menino|menina|bebe) /, 'crianca'],
+  [/ (crucificacao|crucifixo|pieta|lamentacao|deposicao|sepultamento|calvario|caveira|cranio|vanitas|martirio|esqueleto|morte|crucifixion|crucifix|lamentation|entombment|skull|death) /, 'morte'],
+  [/ (autorretrato|auto-retrato|self-portrait|selfportrait) /, 'autoconhecimento'],
+  [/ (alegoria|mitologica|mitologia|deusa|deus|ninfa|centauro|sereia|tita|allegory|nymph|venus|apolo|apollo|baco|bacchus|hercules|minerva|diana|juno|jupiter|mercurio) /, 'arquetipo'],
+  [/ (batalha|guerra|combate|luta|duelo) /, 'conflito'],
+  [/ (espelho|narciso) /, 'narcisismo'],
+  [/ (sonho|noite|sono|adormecid|dormindo) /, 'sonho'],
+  [/ (alquimia|alquimista|alquimistas|alchemy|alchemist) /, 'transformacao'],
+  [/ (casal|beijo|amantes|namorados|casamento|noivos|ramo de noiva) /, 'amor']];
 function temasCalcObra(o) {
   const forte = _limpaObra(o.t, o.en, o.dcurta, String(o.d || '').replace(/^(pintura|obra|painting|desenho|gravura|escultura)\s+(de|by)\s+.*$/i, ''), o.g, o.r, o.assunto);
   const fraco = _limpaObra(o.resumo_wiki, o.critica);
@@ -77,7 +90,8 @@ function temasCalcObra(o) {
     let sc = 0; const nome = normT((TEMAS[k] || {}).n || '').trim();
     for (const w of termosDoTema(k)) { const p = w === nome || w === k ? 1.5 : 1; if (_contaTermo(forte, w)) sc += 2 * p; if (fraco.length > 2 && _contaTermo(fraco, w)) sc += .5 * p; }
     return [k, sc];
-  }).filter(x => x[1] >= 1.5).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => x[0]);
+  }).map(([k, sc]) => { for (const [re, t] of ICONO_TEMA) if (t === k && re.test(forte)) sc += 2; return [k, sc]; })
+    .filter(x => x[1] >= 1.5).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => x[0]);
 }
 function pontuaTema(txtN, k) {
   let sc = 0; const nome = normT((TEMAS[k] || {}).n || '').trim();

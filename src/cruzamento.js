@@ -139,16 +139,7 @@ vistaAmp = function () {
 };
 document.addEventListener('change', e => { if (e.target.id === 'ampemo') { ampEmo = e.target.value; ampPag = 1; render(); } });
 
-/* 2) Ateliê, "Do acervo:": o texto, os temas, as emoções do post e os símbolos cruzam juntos */
-const _obrasAmpCru = obrasAmpDoTexto;
-obrasAmpDoTexto = function (p, n = 6) {
-  if (typeof AMP === 'undefined' || !AMP.length) return [];
-  const base = new Map(_obrasAmpCru(p, 400).map(x => [x.i, x.l]));
-  const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]), obras: obrasDoPost(p) });
-  return AMP.map((o, i) => ({ i, o, c: cruzaObra(o, i, c) })).filter(x => x.o.livre && (x.c.n >= 2 || base.has(x.i)))
-    .map(x => { const l = base.get(x.i) || { s: 0, simb: [], leit: [], pal: [], cor: [] }; x.c.s += l.s; return { i: x.i, l, c: x.c }; })
-    .sort(ordemCruz).slice(0, n);
-};
+/* 2) Ateliê, "Do acervo:": definição única de obrasAmpDoTexto em motor-busca.js */
 
 /* 3) trechos: as citações sugeridas também vêm do que mais cruza */
 const _relacionarCru = relacionar;

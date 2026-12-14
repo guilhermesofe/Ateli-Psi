@@ -171,10 +171,8 @@ sugerirObras = function (temas, base, toque, n = 8, texto) {
     let s = l.s * 2; o[4].split(' ').forEach(k => { const j = tk.indexOf(k); if (j >= 0) s += 2 - j * .4; }); if (o[3] === base) s += .8; if (o[3] === toque) s += .5;
     return { i, s, l }; }).filter(x => x.s > 2).sort((a, b) => b.s - a.s).slice(0, n).map(x => x.i);
 };
-function obrasAmpDoTexto(p, n = 6) {
-  if (typeof AMP === 'undefined' || !AMP.length) return [];
-  const L = leituraTexto(p); return AMP.map((o, i) => (!o.livre ? { i, l: { s: 0 } } : { i, l: ligaObra('a' + i, o.t + ' ' + (o.en || ''), [o.r, o.g].join(' '), o.pal, L, critTxt(o.q)) })).filter(x => x.l.s >= 4).sort((a, b) => b.l.s - a.l.s).slice(0, n);
-}
+/* obrasAmpDoTexto (obras do acervo que conversam com o texto do post): definição única em motor-busca.js */
+function obrasAmpDoTexto() { return []; }
 /* Ateliê, passo 3: "por que esta obra" em cada cartão + obras do acervo ampliado que conversam com o texto */
 const _atelieSimb = V.atelie;
 V.atelie = () => {
