@@ -94,7 +94,7 @@ obrasAmpDoTexto = _memo(function (p, n = 6) {
   const c = ctxCruz({ texto, temas: p.temas || [], emocoes: emoP, obras: obrasDoPost(p) });
   const curto = ehBuscaCurta(texto), contra = emocoesContrarias(c.emocoes), r = [];
   AMP.forEach((o, i) => {
-    if (!o.livre) return; const x = cruzaObra(o, i, c); if (!x.n) return;
+    if (!o.livre || (typeof ampSemImg === 'function' && ampSemImg(i))) return; const x = cruzaObra(o, i, c); if (!x.n) return;
     if (!curto && x.n === 1 && x.crit[0] === 'palavras') return;
     if (contra.size && emoDaObra(o, i).some(e => contra.has(e))) { x.n -= 1; x.s -= 2; }
     if (x.n > 0) r.push({ i, c: x });

@@ -706,3 +706,30 @@ html.claro .borda-pan .cmini{background:#e6dccb}
 .grade .cel.rasc{cursor:grab}.grade .cel .ordbt{position:absolute;bottom:6px;right:6px;display:none;gap:4px}
 .grade .cel.rasc:hover .ordbt{display:flex}.grade .cel .ordbt button{all:unset;cursor:pointer;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:3px 7px;border-radius:5px}
 .inicio .slot [data-pub]{margin-top:6px}
+/* Acervo: busca em destaque, filtros em etiquetas */
+.acbusca{display:grid;gap:10px;margin-bottom:14px}
+.acq{position:relative;display:block}
+.acq input{font-size:17px;padding:13px 44px 13px 42px;border:1.5px solid #4a4752;border-radius:10px;background:#0e0d10}
+.acq input:focus{border-color:var(--ouro);outline:none;box-shadow:0 0 0 3px rgba(200,164,93,.18)}
+.acq input::-webkit-search-cancel-button{display:none}
+.aclupa{position:absolute;left:13px;top:50%;transform:translateY(-52%);font-size:22px;color:var(--mut);pointer-events:none}
+.acq .acx{position:absolute;right:7px;top:50%;transform:translateY(-50%)}
+.acx{min-height:0;width:26px;height:26px;padding:0;border-radius:50%;border:0;background:transparent;color:var(--mut);font-size:17px;line-height:1}
+.acx:hover{background:var(--pan2);color:var(--ink)}
+.acfiltros{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.acfil{display:inline-flex;align-items:center;border:1px solid var(--lin);border-radius:999px;background:var(--pan);padding-right:2px}
+.acfil{position:relative}
+.acrot{padding:4px 12px;font-size:13px;color:var(--mut);white-space:nowrap;max-width:260px;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.acrot b{font-weight:600;color:var(--ink)}
+.acseta{margin-left:6px;font-size:10px;opacity:.7}
+.acfil select.acsel{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;padding:0;border:0}
+.acfil:hover{border-color:#4a4752}
+.acfil:focus-within{outline:2px solid var(--lap);outline-offset:2px}
+.acfil.on{border-color:var(--ouro);background:rgba(200,164,93,.12)}
+.acfil .acx{position:relative;z-index:1}
+.acfil select.acsel option{background:var(--pan);color:var(--ink)}
+.aclimpa{min-height:0;padding:4px 10px;font-size:12.5px;border-radius:999px;background:transparent;border-color:transparent;color:var(--mut);text-decoration:underline}
+.accont{margin-bottom:10px}
+.accont b{color:var(--ink);font-weight:600}
+html.claro .acq input{background:#fffdf8}
+html.claro .acfil{background:#fffdf8}

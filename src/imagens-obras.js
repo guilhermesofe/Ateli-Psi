@@ -14,6 +14,9 @@ window.addEventListener('error', e => {
   e.stopImmediatePropagation();
   const remoto = urlConserta(im.dataset.remoto || im.dataset.remoto2);
   if (!im.dataset.fase && remoto) { im.dataset.fase = 'remoto'; if (!/upload\.wikimedia\.org/.test(remoto)) im.removeAttribute('crossorigin'); im.src = remoto; return; }
+  /* recusa por excesso de pedidos (Wikimedia, erro 429): espera e tenta de novo, até 5 vezes, antes de tirar a obra da tela */
+  const n = +(im.dataset.tentou || 0), src = im.src;
+  if (/^https:\/\//.test(src) && n < 5) { im.dataset.tentou = n + 1; setTimeout(() => { if (im.isConnected) { im.removeAttribute('src'); im.src = src; } }, Math.min(30000, 2000 * 2 ** n) + Math.random() * 1500); return; }
   cardDaObra(im).remove();
 }, true);
 
