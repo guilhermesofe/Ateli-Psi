@@ -1,0 +1,33 @@
+name: Descrições das obras (outras fontes)
+
+# Rodada única, quando pedida: Wikipédia em outras línguas, Wikidata e museus (Chicago, Met,
+# Cleveland, Europeana) para as obras sem descrição em português. Grava dados/descricoes-fontes.json.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Coletar
+        env:
+          PYTHONUTF8: "1"
+        run: python ferramentas/descricoes_fontes.py 170 || echo "::warning::descricoes_fontes.py falhou"
+      - name: Gravar no projeto
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f dados/descricoes-fontes.json
+          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
+          git commit -m "Descrições das obras: textos de outras fontes (Wikipédia, Wikidata, museus) [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 15; done
