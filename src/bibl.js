@@ -30,7 +30,7 @@ salvaPaginaTexto = async function (l, ...r) { const x = await _salvaPagTxt(l, ..
 const _importarOrig = importarLivros;
 importarLivros = async function (files, opt = {}) {
   await carregaLivros(); const imgs = files.filter(f => /\.(png|jpe?g|webp|bmp)$/i.test(f.name)), docs = files.filter(f => !imgs.includes(f));
-  if (imgs.length) await _importarOrig(imgs);
+  if (imgs.length) await _importarOrig(imgs, opt.manter);
   const dup = [];
   for (const [k, f] of docs.entries()) {
     window.LOTE = docs.length > 1 ? `Livro ${k + 1} de ${docs.length} — ` : '';

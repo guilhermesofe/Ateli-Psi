@@ -153,7 +153,7 @@ function separaAutor(t) {
 const limpaTitulo = s => limpaTitulo0(limpaTitulo0(s).replace(/\s+([A-ZÀ-Ú][a-zà-ú]+),?\s+([A-ZÀ-Ú][a-zà-ú]+)\s*$/, (m, a, b) => ehNomeAutor(b + ' ' + a) ? '' : m).replace(/\s+Cole[çc][ãa]o\s+[A-ZÀ-Ú].*$/, '')).replace(/[\s.,;:-]+$/, '');
 const autorConhecido = q => /emma[\s_]+jung|jung,\s*emma/i.test(q) ? 'Emma Jung' : /neumann/i.test(q) ? 'Erich Neumann' : /hillman/i.test(q) ? 'James Hillman' : /kast\b/i.test(q) ? 'Verena Kast' : /von[\s_]+franz|franz, marie|marie-louise/i.test(q) ? 'Marie-Louise von Franz'
   : /perera/i.test(q) ? 'Sylvia Brinton Perera' : /murray stein|stein, murray/i.test(q) ? 'Murray Stein' : /\bjung\b/i.test(q) ? 'C. G. Jung' : '';
-async function importarLivros(files) {
+async function importarLivros(files, dados) {
   await carregaLivros(); files = agrupaImagens(files);
   for (const f of files) {
     const prog = m => { jEstado = `${window.LOTE || ''}${(typeof nomeLegivel === 'function' && nomeLegivel(f.name)) || f.name}: ${m}`; const el = $('#jEst'); if (el) el.textContent = jEstado; };
@@ -199,6 +199,7 @@ async function importarLivros(files) {
       const semDados = !cat && !cip.autor && !metaAutor && !sepMeta.autor && !sepArq.autor && !autorConhecido((meta.autor || '') + ' ' + bruto);
       IDX = null;
       LIVROS.push({ id, arquivo: f.name, tamanho: f.size, daPasta: !!f.daPasta, autor, titulo: nome, vol: vol ? 'OC ' + vol : (cat?.vol || VOL_OC[norm(nome)] || ''), edicao: vozes && (!editoraF || /vozes/i.test(editoraF)) ? 'Ed. Vozes (Obras Completas)' : editoraF ? 'Ed. ' + editoraF.replace(/^Ed(itora)?\.?\s+/i, '') : vozes ? 'Ed. Vozes (Obras Completas)' : '', ano: anoF, offset: pags.offset || 0, tipo, paginas: pags.length, ...(pags.ocr ? { ocr: pags.ocr } : {}) });
+      if (dados) { const l = LIVROS[LIVROS.length - 1]; for (const [k, v] of Object.entries(dados)) if (v !== '' && v != null) { l[k] = k === 'offset' ? +v || 0 : v; if (k === 'titulo') nome = v; } }
       await kvSet('jung:livros', LIVROS);
       /* livro com texto limpo ensina vocabulário ao OCR (nomes, termos técnicos, latim) */
       if (!pags.ocr && typeof aprendeVocab === 'function') aprendeVocab(pags).catch(() => {});
@@ -434,11 +435,11 @@ V.jung = () => {
   let corpo = '';
   if (jAba === 'buscar') {
     const L = LIVROS || [];
-    corpo = `<section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nos trechos com fonte. Funciona com a frase exata ou parecida.</p>
+    corpo = `<div class="linha" style="justify-content:flex-end;margin-bottom:12px"><button class="pri" data-act="jImport">Importar livro</button></div><section class="pan"><h2>Digite uma frase, ideia ou palavra</h2><p class="peq mut">O programa procura nos livros de Jung que você importou (texto completo, página, edição e parágrafo) e nos trechos com fonte. Funciona com a frase exata ou parecida.</p>
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Pesquisar</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section></section>`;
-    const bibl = `<section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2><button data-act="jImport" title="PDF (com texto ou escaneado: o OCR lê na hora em que você importa), EPUB, MOBI/AZW3, TXT ou fotos das páginas">Importar livro</button><input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden></div>
+    const bibl = `<section class="pan" style="margin-top:16px"><div class="linha"><h2 style="flex:1">Minha biblioteca</h2></div>
       <p class="peq mut" style="margin:6px 0 10px">PDF, EPUB, MOBI, TXT ou fotos. Os livros ficam só neste computador.</p>
       ${L.length ? `<div class="serieslist">${L.map((l, i) => `<div class="serieitem"><b>${esc(l.titulo)}</b><span class="peq mut">${l.paginas} ${l.tipo === 'epub' ? 'partes' : 'páginas'}</span>${l.ocr ? `<span class="chip ${l.ocr.baixas.length ? 'ocrbaixa' : ''}" title="Lido com OCR; ${l.ocr.baixas.length} páginas com confiança abaixo de 75% — use Ler › Próxima a revisar">OCR ${l.ocr.media}%</span>` : ''}
         <select data-liv="${i}" data-campo="autor" style="width:auto">${[...new Set([...AUTORES, l.autor || 'C. G. Jung'])].map(a => `<option ${(l.autor || 'C. G. Jung') === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}<option value="__outro">Outro autor…</option></select>
@@ -451,11 +452,8 @@ V.jung = () => {
         <button class="mini sec" data-act="jRmLivro" data-i="${i}" aria-label="Remover livro">×</button></div>`).join('')}</div>` : '<p class="peq">Nenhum livro importado.</p>'}</section>`;;
     corpo += (() => { let corpo = '';
     corpo = `<p class="peq mut" style="margin-bottom:10px">Trechos transcritos dos livros, palavra por palavra, com a fonte (livro, § e página).</p>
-    <div class="trlista">${(typeof jListaCit === 'function' ? jListaCit() : todasCitacoes().slice(0, 60).map((c, i) => [c, i])).map(([c, i]) => ok(c.join(' '), c[6]) ? cartaoTrecho(c, i, p) : '').join('')}</div>
-    <section class="pan" style="margin-top:16px"><h2>Registrar um trecho conferido</h2><div class="nums2" style="margin-top:8px">
-      <textarea id="nc0" rows="3" placeholder="Trecho exato, como está no livro" style="grid-column:1/-1"></textarea><input id="nc1" placeholder="Obra (ex.: Aion)"><input id="nc2" placeholder="Volume (ex.: OC 9/2)"><input id="nc3" placeholder="Página ou § (ex.: p. 45, § 126)"><input id="nc4" placeholder="Edição (ex.: Vozes, 10ª ed., 2015)"></div>
-      <div class="linha" style="margin-top:8px"><button class="pri" data-act="jAddCit">Salvar trecho</button></div></section>`;
-    return `<h2 style="margin:20px 0 10px">${jQ ? `Trechos: ${(typeof jListaCit === 'function' && jListaCit.n || 0).toLocaleString('pt-BR')} cruzam com a sua busca, do que mais cruza para o que menos; depois, o restante` : 'Trechos'}</h2>` + corpo.replace('<section class="pan" style="margin-top:16px"><h2>Registrar', (typeof jListaCit === 'function' && jListaCit.mais ? `<div class="linha" style="justify-content:center;margin-top:12px"><button data-act="jMaisCit">Mostrar mais</button></div>` : '') + '<section class="pan" style="margin-top:16px"><h2>Registrar'); })() + bibl;
+    <div class="trlista">${(typeof jListaCit === 'function' ? jListaCit() : todasCitacoes().slice(0, 60).map((c, i) => [c, i])).map(([c, i]) => ok(c.join(' '), c[6]) ? cartaoTrecho(c, i, p) : '').join('')}</div>`;
+    return `<h2 style="margin:20px 0 10px">${jQ ? `Trechos: ${(typeof jListaCit === 'function' && jListaCit.n || 0).toLocaleString('pt-BR')} cruzam com a sua busca, do que mais cruza para o que menos; depois, o restante` : 'Trechos'}</h2>` + corpo+((typeof jListaCit === 'function' && jListaCit.mais ? `<div class="linha" style="justify-content:center;margin-top:12px"><button data-act="jMaisCit">Mostrar mais</button></div>` : '')); })() + bibl;
   } else if (jAba === 'conceitos') {
     corpo = `<div class="simbs">${JUNG_CONCEITOS.filter(c => ok(c.join(' '), c[1])).map(c => `<div class="obra"><b>${esc(c[0])}</b><p class="peq">${esc(c[2])}</p><p class="peq"><span class="mut">Onde ler:</span> ${esc(c[3])}</p><p class="peq"><span class="mut">Pergunta para post:</span> ${esc(c[4])}</p>${trechosDoConceito(c).map(t => `<blockquote class="peq" style="margin:8px 0 0;border-left:2px solid var(--ouro);padding-left:8px">“${esc(t.cit.replace(/^\s*["“]|["”]\s*$/g, '').slice(0, 260))}${t.cit.length > 262 ? '…' : ''}”<br><span class="mut">${esc(t.f)}</span></blockquote>`).join('')}<div class="linha">${c[1].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
       <div class="linha"><button class="mini sec" data-act="jProcura" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}">Onde aparece nos livros</button>${p?.texto ? `<button class="mini" data-act="jPergunta" data-q="${esc(c[4])}">Usar a pergunta</button>` : ''}</div></div>`).join('')}</div>`;
@@ -547,7 +545,9 @@ document.addEventListener('click', async e => {
   
 
   if (a === 'jProcura' || a === 'jMeuTexto') { jQ = a === 'jMeuTexto' ? (p.texto.split(/(?<=[.!?])\s/)[0] || p.texto).slice(0, 160) : b.dataset.q; jAba = 'buscar'; ir('jung'); return fazBusca(); }
-  if (a === 'jImport') return $('#jArq').click();
+  if (a === 'jImport') return modalImport();
+  if (a === 'jImpEsc') return $('#jArq').click();
+  if (a === 'jImpOk') { const f = window._impArq || []; if (!f.length) return toast('Selecione ou arraste o livro.'); const d = {}; document.querySelectorAll('#ficha [data-imp]').forEach(x => d[x.dataset.imp] = x.value.trim()); fecharFicha(); window._impArq = null; const m = {}; for (const k in d) if (d[k]) m[k] = k === 'offset' ? +d[k] || 0 : d[k]; return importarLivros(f, { manter: m }); }
   if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); return render(); }
   if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; p.citacao = { texto: c[0], ref: refCit(c) }; p.legenda = gerarLegenda(p); save(); toast('Trecho e referência adicionados à legenda'); return render(); }
   if (a === 'jTiraCit') { delete p.citacao; p.legenda = gerarLegenda(p); save(); return render(); }
@@ -565,7 +565,7 @@ document.addEventListener('click', async e => {
 });
 document.addEventListener('change', async e => {
   const t = e.target;
-  if (t.id === 'jArq' && t.files.length) return importarLivros([...t.files]);
+  if (t.id === 'jArq' && t.files.length) return impEscolhe([...t.files]);
   if (t.dataset.liv != null && t.value === '__outro') { const nv = (prompt('Nome do autor:') || '').trim(); if (!nv) return render(); t.value = nv; const o = document.createElement('option'); o.textContent = nv; t.appendChild(o); t.value = nv; }
   if (t.dataset.liv != null) { const l = LIVROS[+t.dataset.liv]; l[t.dataset.campo] = t.dataset.campo === 'offset' ? +t.value || 0 : t.value; await kvSet('jung:livros', LIVROS); }
 });
@@ -653,3 +653,27 @@ document.addEventListener('click', async e => {
 });
 document.addEventListener('change', e => { if (e.target.id === 'lPag' && LEITOR) { LEITOR.pag = (+e.target.value || 1) - 1; desenhaPagina(); } });
 document.addEventListener('keydown', e => { if (!LEITOR || !$('#lCorpo') || /INPUT|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') { LEITOR.pag++; desenhaPagina(); } if (e.key === 'ArrowLeft') { LEITOR.pag--; desenhaPagina(); } });
+
+/* janela de importação: dados do livro + caixa para selecionar ou arrastar o arquivo */
+function impEscolhe(f) { window._impArq = f; const z = $('#impZona'); if (z) z.innerHTML = '<b>' + f.map(x => esc(x.name)).join('<br>') + '</b><br><span class="peq mut">Clique para trocar</span>'; }
+function modalImport() {
+  window._impArq = null;
+  const m = modal(`<div class="ftxt"><h2>Importar livro</h2>
+    <div id="impZona" data-act="jImpEsc" style="border:2px dashed var(--ouro);border-radius:10px;padding:28px;text-align:center;cursor:pointer;margin:12px 0">Arraste o livro aqui ou clique para selecionar<br><span class="peq mut">PDF, EPUB, MOBI, TXT ou fotos das páginas</span></div>
+    <input type="file" id="jArq" accept=".pdf,.epub,.mobi,.azw3,.azw,.prc,.txt,.png,.jpg,.jpeg,.webp,.bmp" multiple hidden>
+    <p class="peq mut">Deixe em branco o que não souber: o programa tenta descobrir pelo arquivo.</p>
+    <div class="nums2" style="margin-top:8px">
+      <input data-imp="titulo" placeholder="Título" style="grid-column:1/-1">
+      <input data-imp="autor" placeholder="Autor (ex.: C. G. Jung)" list="impAutores"><datalist id="impAutores">${AUTORES.map(a => `<option value="${esc(a)}">`).join('')}</datalist>
+      <input data-imp="vol" placeholder="Volume (ex.: OC 9/1)">
+      <input data-imp="edicao" placeholder="Edição (ex.: Vozes, 11ª ed.)">
+      <input data-imp="ano" placeholder="Ano">
+      <label class="peq" style="grid-column:1/-1;margin:0">pág. impressa = pág. do arquivo + <input type="number" data-imp="offset" placeholder="0" style="width:80px"></label>
+    </div>
+    <div class="linha" style="margin-top:14px;justify-content:flex-end"><button class="sec" data-act="fechaFicha">Cancelar</button><button class="pri" data-act="jImpOk">Importar</button></div></div>`);
+  const cx = m.querySelector('.fcaixa'); cx.style.maxWidth = '620px'; cx.style.display = 'block';
+  const z = m.querySelector('#impZona');
+  z.addEventListener('dragover', e => { e.preventDefault(); z.style.background = 'rgba(200,164,93,.12)'; });
+  z.addEventListener('dragleave', () => z.style.background = '');
+  z.addEventListener('drop', e => { e.preventDefault(); z.style.background = ''; if (e.dataTransfer.files.length) impEscolhe([...e.dataTransfer.files]); });
+}
