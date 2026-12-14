@@ -807,7 +807,7 @@ async function render() {
     const w = off.height * .75; c.width = w; c.height = off.height; c.getContext('2d').drawImage(off, (off.width - w) / 2, 0, w, off.height, 0, 0, w, off.height);
   }
   if (view === 'montagem' && $('#cv')) desenhar($('#cv'), P(), mSlot, .5, true);
-  const ck = $('#chk'); if (ck) { const p = S.posts.find(x => x.id === ck.dataset.id); let n = 0; for (let i = 0; i < p.slides.length; i++) if (await getImg(`img:${p.id}:${i}`)) n++; const li = $('[data-k=img]', ck); const acervo = p.obraFixa || p.obras?.length || p.ampRefs?.length; if (acervo && n < p.slides.length) { li.textContent = 'Imagem: obra do acervo'; li.classList.add('ok'); } else { li.textContent = `Imagens do Gemini (${n}/${p.slides.length})`; if (n === p.slides.length) li.classList.add('ok'); } }
+  const ck = $('#chk'); if (ck && S.posts.some(x => x.id === ck.dataset.id)) { const p = S.posts.find(x => x.id === ck.dataset.id); let n = 0; for (let i = 0; i < p.slides.length; i++) if (await getImg(`img:${p.id}:${i}`)) n++; const li = $('[data-k=img]', ck); const acervo = p.obraFixa || p.obras?.length || p.ampRefs?.length; if (acervo && n < p.slides.length) { li.textContent = 'Imagem: obra do acervo'; li.classList.add('ok'); } else { li.textContent = `Imagens do Gemini (${n}/${p.slides.length})`; if (n === p.slides.length) li.classList.add('ok'); } }
   for (const c of $$('canvas[data-tira]', el)) await desenhar(c, P(), +c.dataset.tira, .32);
 }
 const redesenhar = () => { if ($('#cv')) desenhar($('#cv'), P(), mSlot, .5, true); };

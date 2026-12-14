@@ -290,9 +290,11 @@ if tas_p:
                         tas_v[forma].append(n)
 
 # Verbetes que só existem no Livro dos Símbolos passam a valer para ligar obras.
-so_tas = set()
+so_tas = set(); _verb_dic = set(verbetes)
 for forma, ns_t in list(tas_v.items()):
-    if forma not in verbetes and len(forma) >= 3 and forma not in AMBIGUAS:
+    # "cinzas" não vira verbete próprio se o singular ("cinza") já é verbete do Dicionário: liga ao do Dicionário,
+    # que também traz os trechos do Livro dos Símbolos (tas_v guarda as duas formas).
+    if forma not in verbetes and len(forma) >= 3 and forma not in AMBIGUAS and not any(x in _verb_dic for x in singular(forma)):
         verbetes[forma] = []; so_tas.add(forma)
         nome_verbete[forma] = tas[ns_t[0]]["verbete"].title()
 
@@ -324,7 +326,11 @@ def termos_do_titulo(t):
                 continue
             k = acha_verbete(" ".join(orig[i:i + tam]))
             if k:
-                out.append((" ".join(orig[i:i + tam]), k)); usados.update(range(i, i + tam))
+                out.append((" ".join(orig[i:i + tam]), k))
+                # Expressão que só existe no Livro dos Símbolos ("nascer do sol") não tira as palavras dela
+                # do Dicionário: "sol" continua ligando a SOL.
+                if not (tam > 1 and k in so_tas):
+                    usados.update(range(i, i + tam))
     return out
 
 titulo_lig = 0; obras_tit = set(); obras_sem_r_tit = set()
@@ -336,11 +342,22 @@ for artista, o in obras:
     ja = set()
     if itens:
         obras_com_r += 1
+    pares = []
     for it in itens:
         elementos_total += 1
         k = acha_verbete(it)
         if not k:
             sem[it].append(f"{artista}, {o.get('t','')}")
+            continue
+        pares.append((it, k, False))
+        # Item com expressão só do Livro dos Símbolos ("nascer do sol"): liga também as palavras que são verbete do Dicionário.
+        if k in so_tas and " " in k:
+            for w in re.findall(r"[A-Za-zÀ-ÿ]+", it):
+                kw = acha_verbete(w) if len(w) >= 3 and norm(w) not in TITULO_FORA else None
+                if kw and kw != k and kw not in so_tas:
+                    pares.append((it, kw, True))
+    for it, k, extra in pares:
+        if extra and nome_verbete[k] in ja:
             continue
         ns = verbetes[k]
         hs = homem_para(k)
