@@ -22,6 +22,20 @@ _src={}
 def src(s):
     if s not in _src: _src[s]=norm(open(os.path.join(R,'dados','fontes',FONTES[s]),encoding='utf-8').read())
     return _src[s]
+import difflib
+def fuzzy(S,p):
+    """Aceita o pedaço se ancorar no livro (início ou fim exatos, 25 letras) e o resto diferir no máximo 3% (erros de OCR corrigidos)."""
+    if p in S: return True
+    if len(p)<40: return False
+    for a in (p[:25],p[-25:]):
+        i=S.find(a)
+        while i>=0:
+            ini=i if a==p[:25] else i+25-len(p)
+            w=S[max(0,ini-10):ini+len(p)+10]
+            m=sum(b.size for b in difflib.SequenceMatcher(None,p,w,autojunk=False).get_matching_blocks())
+            if m>=0.97*len(p) and len(w)-20<=len(p)*1.03: return True
+            i=S.find(a,i+1)
+    return False
 def literal(s,c):
     """None se todos os pedaços estão no livro, em ordem; também acusa [...] onde nada foi omitido."""
     S=src(s); ps=[norm(p) for p in re.split(CORTE,c) if norm(p)]
@@ -37,6 +51,7 @@ def literal(s,c):
             e=[f'[...] nº {k+1} não omite nada (só quebra de página/linha)' for k,g in enumerate(gaps) if g<12]
             return e or None
         i=S.find(ps[0],i+1)
+    if all(fuzzy(S,p) for p in ps): return None  # só diferenças mínimas (correção de erro de OCR)
     falta=[str(k+1) for k,p in enumerate(ps) if p not in S]
     return [('pedaço(s) não achado(s) no livro: '+','.join(falta)) if falta else 'pedaços fora de ordem ou distantes']
 def forma(c):

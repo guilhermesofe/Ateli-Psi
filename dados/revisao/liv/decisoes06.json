@@ -1,1 +1,653 @@
-[{"id": "liv:711", "dec": "ok"}, {"id": "liv:712", "dec": "ok"}, {"id": "liv:713", "dec": "ok"}, {"id": "liv:714", "dec": "ok"}, {"id": "liv:715", "dec": "ok"}, {"id": "liv:716", "dec": "ok"}, {"id": "liv:717", "dec": "ok"}, {"id": "liv:718", "dec": "ok"}, {"id": "liv:719", "dec": "ok"}, {"id": "liv:720", "dec": "ok"}, {"id": "liv:721", "dec": "ok"}, {"id": "liv:722", "dec": "ok"}, {"id": "liv:723", "dec": "ok"}, {"id": "liv:724", "dec": "ok"}, {"id": "liv:725", "dec": "ok"}, {"id": "liv:726", "dec": "ok"}, {"id": "liv:727", "dec": "ok"}, {"id": "liv:728", "dec": "ok"}, {"id": "liv:729", "dec": "ok"}, {"id": "liv:730", "dec": "ok"}, {"id": "liv:731", "dec": "ok"}, {"id": "liv:732", "dec": "ok"}, {"id": "liv:733", "dec": "ok"}, {"id": "liv:734", "dec": "ok"}, {"id": "liv:735", "dec": "ok"}, {"id": "liv:736", "dec": "ok"}, {"id": "liv:737", "dec": "ok"}, {"id": "liv:738", "dec": "ok"}, {"id": "liv:739", "dec": "ok"}, {"id": "liv:740", "dec": "ok"}, {"id": "liv:741", "dec": "ok"}, {"id": "liv:742", "dec": "ok"}, {"id": "liv:743", "dec": "ok"}, {"id": "liv:744", "dec": "ok"}, {"id": "liv:745", "dec": "ok"}, {"id": "liv:746", "dec": "ok"}, {"id": "liv:747", "dec": "ok"}, {"id": "liv:748", "dec": "ok"}, {"id": "liv:749", "dec": "ok"}, {"id": "liv:750", "dec": "ok"}, {"id": "liv:751", "dec": "ok"}, {"id": "liv:752", "dec": "ok"}, {"id": "liv:753", "dec": "ok"}, {"id": "liv:754", "dec": "ok"}, {"id": "liv:755", "dec": "ok"}, {"id": "liv:756", "dec": "ok"}, {"id": "liv:757", "dec": "ok"}, {"id": "liv:758", "dec": "ok"}, {"id": "liv:759", "dec": "ok"}, {"id": "liv:760", "dec": "ok"}, {"id": "liv:761", "dec": "ok"}, {"id": "liv:762", "dec": "ok"}, {"id": "liv:763", "dec": "ok"}, {"id": "liv:764", "dec": "ok"}, {"id": "liv:765", "dec": "ok"}, {"id": "liv:766", "dec": "ok"}, {"id": "liv:767", "dec": "ok"}, {"id": "liv:768", "dec": "ok"}, {"id": "liv:769", "dec": "ok"}, {"id": "liv:770", "dec": "ok"}, {"id": "liv:771", "dec": "ok"}, {"id": "liv:772", "dec": "ok"}, {"id": "liv:773", "dec": "ok"}, {"id": "liv:774", "dec": "ok"}, {"id": "liv:775", "dec": "ok"}, {"id": "liv:776", "dec": "ok"}, {"id": "liv:777", "dec": "ok"}, {"id": "liv:778", "dec": "ok"}, {"id": "liv:779", "dec": "ok"}, {"id": "liv:780", "dec": "ok"}, {"id": "liv:781", "dec": "ok"}, {"id": "liv:782", "dec": "ok"}, {"id": "liv:783", "dec": "ok"}, {"id": "liv:784", "dec": "ok"}, {"id": "liv:785", "dec": "ok"}, {"id": "liv:786", "dec": "ok"}, {"id": "liv:787", "dec": "ok"}, {"id": "liv:788", "dec": "ok"}, {"id": "liv:789", "dec": "ok"}, {"id": "liv:790", "dec": "ok"}, {"id": "liv:791", "dec": "ok"}, {"id": "liv:792", "dec": "ok"}, {"id": "liv:793", "dec": "ok"}, {"id": "liv:794", "dec": "ok"}, {"id": "liv:795", "dec": "ok"}, {"id": "liv:796", "dec": "ok"}, {"id": "liv:797", "dec": "ok"}, {"id": "liv:798", "dec": "ok"}, {"id": "liv:799", "dec": "ok"}, {"id": "liv:800", "dec": "ok"}, {"id": "liv:801", "dec": "ok"}, {"id": "liv:802", "dec": "ok"}, {"id": "liv:803", "dec": "ok"}, {"id": "liv:804", "dec": "ok"}, {"id": "liv:805", "dec": "ok"}, {"id": "liv:806", "dec": "ok"}, {"id": "liv:807", "dec": "ok"}, {"id": "liv:808", "dec": "ok"}, {"id": "liv:809", "dec": "ok"}, {"id": "liv:810", "dec": "ok"}, {"id": "liv:811", "dec": "ok"}, {"id": "liv:812", "dec": "ok"}, {"id": "liv:813", "dec": "ok"}, {"id": "liv:814", "dec": "ok"}, {"id": "liv:815", "dec": "ok"}, {"id": "liv:816", "dec": "ok"}, {"id": "liv:817", "dec": "ok"}, {"id": "liv:818", "dec": "ok"}, {"id": "liv:819", "dec": "ok"}, {"id": "liv:820", "dec": "ok"}, {"id": "liv:821", "dec": "ok"}, {"id": "liv:822", "dec": "ok"}, {"id": "liv:823", "dec": "ok"}, {"id": "liv:824", "dec": "ok"}, {"id": "liv:825", "dec": "ok"}, {"id": "liv:826", "dec": "ok"}, {"id": "liv:827", "dec": "ok"}, {"id": "liv:828", "dec": "ok"}, {"id": "liv:829", "dec": "ok"}, {"id": "liv:830", "dec": "ok"}, {"id": "liv:831", "dec": "ok"}, {"id": "liv:832", "dec": "ok"}, {"id": "liv:833", "dec": "ok"}, {"id": "liv:834", "dec": "ok"}, {"id": "liv:835", "dec": "ok"}, {"id": "liv:836", "dec": "ok"}, {"id": "liv:837", "dec": "ok"}, {"id": "liv:838", "dec": "ok"}, {"id": "liv:839", "dec": "ok"}, {"id": "liv:840", "dec": "ok"}, {"id": "liv:841", "dec": "ok"}, {"id": "liv:842", "dec": "ok"}, {"id": "liv:843", "dec": "ok"}, {"id": "liv:844", "dec": "ok"}, {"id": "liv:845", "dec": "ok"}, {"id": "liv:846", "dec": "ok"}, {"id": "liv:847", "dec": "ok"}, {"id": "liv:848", "dec": "ok"}, {"id": "liv:849", "dec": "ok"}, {"id": "liv:850", "dec": "ok"}, {"id": "liv:851", "dec": "ok"}, {"id": "liv:852", "dec": "ok"}]
+[
+ {
+  "id": "liv:711",
+  "dec": "recorte",
+  "cit": "\"A mítica psychostasis, ou a pesagem das almas na vida depois da morte, é um motivo que ocorre em muitas das primeiras culturas, sugerindo a ideia de que até mesmo as atitudes e princípios segundo os quais a pessoa vive e a maneira como são personificados possuem substância real.\""
+ },
+ {
+  "id": "liv:712",
+  "dec": "recorte",
+  "cit": "\"Imagens do antigo Egipto retratam o rito da pesagem do coração contra a pena de Maet, a deusa da «ordem, a justa medição das coisas, que suporta o mundo» (Hornunég, 213).\""
+ },
+ {
+  "id": "liv:713",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:714",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:715",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:716",
+  "dec": "recorte",
+  "cit": "\"A imagem da ave que voa longínqua como a águia unida por uma corrente a um sapo ou a um animal terrestre significava o espírito da imaginação e as suas voláteis intuições, fantasias e aspirações que desapareceriam se não estivessem presas à matéria sólida da vida (ibid., 145).\""
+ },
+ {
+  "id": "liv:717",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:718",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:719",
+  "dec": "recorte",
+  "cit": "\"Possivelmente porque se assemelha facilmente à estranha serpente ou a trepadeira que serpenteia pela árvore da nossa experiência primordial, a corda sempre foi a ferramenta dos xamãs, sugerindo ascensão extática para as regiões celestes, um meio de união e de voo e a estrada mágica na qual os espíritos viajam.\""
+ },
+ {
+  "id": "liv:720",
+  "dec": "recorte",
+  "cit": "\"Feitas a partir do material pouco tangível e com muito espaço vazio, as redes puxam a imaginação. Como pode algo tão delicado ser tão forte?\""
+ },
+ {
+  "id": "liv:721",
+  "dec": "recorte",
+  "cit": "\"No cristianismo medieval, Satanás era imaginado a trabalhar com uma grande rede para capturar almas imprudentes (Tresidder, 144). Mas Cristo também ensinou aos seus discípulos a serem «pescadores de homens».\""
+ },
+ {
+  "id": "liv:722",
+  "dec": "recorte",
+  "cit": "\"A interligação da rede entra aqui no jogo simbólico, como acontece na visão taoista das estrelas como nós na «rede do céu», que ligam tudo no céu e na terra e que é «de malha larga mas que não deixa passar nada» (Cirlot, 217).\""
+ },
+ {
+  "id": "liv:723",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:724",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:725",
+  "dec": "fora",
+  "motivo": "legenda de figura (cariátide)"
+ },
+ {
+  "id": "liv:726",
+  "dec": "recorte",
+  "cit": "\"No entanto, o visionário religioso do século XIV Juliano de Norwich localizou deleitavelmente a bolsa em outra parte do corpo: «Um homem caminha direito, é a comida no seu corpo está fechada como uma bolsa bem feita. Quando chega o seu tempo de necessidade, a bolsa é aberta e depois novamente fechada, da maneira mais decente.»\""
+ },
+ {
+  "id": "liv:727",
+  "dec": "recorte",
+  "cit": "\"O dinheiro é currency, do latim currere, «correr» ou «fluir», evocando bens líquidos, circulação e comércio, desde os actos mais simples de troca às mais sofisticadas versões de compra e venda, de empréstimo e pagamento, de lucro e prejuízo.\""
+ },
+ {
+  "id": "liv:728",
+  "dec": "recorte",
+  "cit": "\"O dinheiro é descendente das coisas que os primeiros povos consideravam como sendo tesouros, maná, fetiche, o que era visto como possuindo propriedades mágicas talismânicas ou cra adequado como oferta aos deuses (EoR, 10:50).\""
+ },
+ {
+  "id": "liv:729",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:730",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:731",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:732",
+  "dec": "fora",
+  "motivo": "verso solto, sem comentário"
+ },
+ {
+  "id": "liv:733",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:734",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:735",
+  "dec": "recorte",
+  "cit": "\"Véu refere-se basicamente ao tecido usado para esconder ou proteger um objecto, especialmente para esconder o rosto [...]. Mas esta noção expandiu-se, e véu significa qualquer coisa que esconde, disfarça ou separa.\""
+ },
+ {
+  "id": "liv:736",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:737",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:738",
+  "dec": "recorte",
+  "cit": "\"O elmo fazia originalmente parte do equipamento militar. O seu nome deriva da raiz etimológica que significa esconder ou cobrir.\""
+ },
+ {
+  "id": "liv:739",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:740",
+  "dec": "recorte",
+  "cit": "\"O chapéu de coco da espirituosa e perturbadora pintura de Rene Magritte possui um rótulo estranho, indicando que é para «uso extéro», como se fosse um unguento ou linimento. Beliscando ainda mais as nossas noções sobre a natureza do chapéu, esta imagem surrealista é intitulada Le bouchon d'epouvante. Esta imagem sugere que algo da personalidade fica horrivelmente «fechado» sob as convenções sociais e papéis que são frequentemente representados pelo chapéu que usamos.\""
+ },
+ {
+  "id": "liv:741",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:742",
+  "dec": "fora",
+  "motivo": "frase truncada no OCR (quebra de página), sem fim recuperável"
+ },
+ {
+  "id": "liv:743",
+  "dec": "recorte",
+  "cit": "\"A coroa de espinhos era uma inversão deliberada do simbolismo da grinalda, uma vez que a grinalda serve tipicamente como uma coroa «viva» envolvendo a cabeça como um halo com a vitalidade da vida das plantas que absorveram os raios celestes do sol.\""
+ },
+ {
+  "id": "liv:744",
+  "dec": "recorte",
+  "cit": "\"Dedos ociosamente a tocar nas flores silvestres que cobrem o prado e o bosque começam quase instintivamente a tecer grinaldas, coroas de flores e colares para a cabeça, sugerindo inconscientemente a substância da natureza majestosamente tecida.\""
+ },
+ {
+  "id": "liv:745",
+  "dec": "recorte",
+  "cit": "\"E embora os elementos orgânicos que constituem a grinalda sequem inevitavelmente e murchem, trata-se de mais uma alusão à continuidade circular que a grinalda evoca. Tal como o «Ano Rei» que a grinalda outrora coroou, o velho será substituído pelo novo em ordem interminável.\""
+ },
+ {
+  "id": "liv:746",
+  "dec": "recorte",
+  "cit": "\"Uma coroação é um solificatio, porque a cabeça coroada é identificada com o sol e a sua força de vida e de fertilidade, que, na coroação de um soberano, é conferida a todo o reino.\""
+ },
+ {
+  "id": "liv:747",
+  "dec": "recorte",
+  "cit": "\"Em Henrique IV (Parte 2) de Shakespeare, o rei lamenta, «Que pesada sempre se encontra a fronte coroada» (3.1.33), e o príncipe Fla reitera a angústia do seu enfraquecido pai, «Ó desordem brilhante, áurea ansiedade» (4.5.27).\""
+ },
+ {
+  "id": "liv:748",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:749",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:750",
+  "dec": "recorte",
+  "cit": "\"Mais tarde foi Hefesto que casou com Afrodite, a mais bela das deusas. Estas histórias parecem personificar a união em todos os actos criativos entre a deusa enquanto fonte e a sua manifestação na realidade terrena através do artesão como seu companheiro.\""
+ },
+ {
+  "id": "liv:751",
+  "dec": "recorte",
+  "cit": "\"Na realidade, acreditava-se que Hator se manifestava no colar e era por vezes chamada «Ela a do Menat» ou «O Grande Menat». Ao tocar ou usar o seu colar, passava um fluxo de vida como fluido divino, proporcionando prazer, fertilidade e renascimento.\""
+ },
+ {
+  "id": "liv:752",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:753",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:754",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:755",
+  "dec": "recorte",
+  "cit": "\"A origem do anel de dedo, segundo o historiador romano Plínio, assenta no mítico grego Prometeu que foi acorrentado a uma rocha por Zeus como castigo pela sua imprudente ousadia [...]. Ele foi libertado antes da sua sentença estar concluída, mas foi obrigado a usar um elo da sua corrente com um pedaço da rocha agarrado, como um anel. Este simbolizava que ele ainda estava ligado à rocha, e ligado em submissão a Zeus.\""
+ },
+ {
+  "id": "liv:756",
+  "dec": "recorte",
+  "cit": "\"Os heróis dos contos de fadas beneficiam do poder dos seus anéis mágicos, mas o simbolismo mais moderno concentra-se nos perigos de tal poder mágico. Em séculos recentes, Richard Wagner (no ciclo de ópera O Anel dos Nibelungos) e J. R. R. Tolkien (em O Senhor dos Anéis) oferecem-nos épicos populares sobre este tema. Estes anéis modernos, simbolizando o ímpeto do poder humano, estão amaldiçoados na sua fonte e trazem corrupção moral e desastre aos seus portadores e potencialmente ao mundo. Embora estes portadores de anéis acreditem que têm controlo sobre todos os homens e sobre a natureza, torna-se claro que eles próprios são escravos do seu próprio vício demoníaco do poder (DosS, 808). Para além de totalidade divina, o anel pode igualmente significar este diabólico amor pelo poder.\""
+ },
+ {
+  "id": "liv:757",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:758",
+  "dec": "recorte",
+  "cit": "\"Os cozinheiros, padeiros, artistas e artesãos usam aventais para se protegerem dos materiais que usam, mas estes aventais transportam igualmente a evocação do «fogo» ctónico gerador que, conscientemente usado e direccionado, transforma a matéria em formas diferenciadas.\""
+ },
+ {
+  "id": "liv:759",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:760",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:761",
+  "dec": "recorte",
+  "cit": "\"No conto de fadas «The shoes that were danced to pieces» [...], as filhas do rei descem secretamente todas as noites para um reino [...] onde dançam toda a noite com pretendentes fantasma. Elas regressam a casa exaustas com os sapatos em pedaços, lembrando-nos que demasiado investimento num mundo de fantasia pode sacrificar os pés bem assentes na realidade.\""
+ },
+ {
+  "id": "liv:762",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:763",
+  "dec": "fora",
+  "motivo": "início da frase perdido no OCR (legenda de figura intercalada)"
+ },
+ {
+  "id": "liv:764",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:765",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:766",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:767",
+  "dec": "recorte",
+  "cit": "\"Psiquicamente, a nossa primeira casa é o útero materno no qual nos desenvolvemos, e tal como os animais que fazem instintivamente as suas casas em ninhos, em tocas na terra, € nos buracos das árvores, cavernas é fendas, muitas das primeiras casas por nós fabricadas eram estruturas uterinas fndimas e acolhedoras.\""
+ },
+ {
+  "id": "liv:768",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:769",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:770",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:771",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:772",
+  "dec": "recorte",
+  "cit": "\"Há muito que a Virgem Maria é a personificação cristã do portão sagrado, fechado na virgindade mas aberto como canal para a passagem de Cristo do céu para a terra Um hino do século xy descreve-a: Saneta Maria Portão fechado Aberto ao comando de Deus — Fonte selada, Jardim fechado, Portão do paraiso.\""
+ },
+ {
+  "id": "liv:773",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:774",
+  "dec": "recorte",
+  "cit": "\"As defesas psíquicas podem actuar como fechaduras para conteúdos inconscientes, mas se estes devem ser fechados ou libertados requer descriminação.\""
+ },
+ {
+  "id": "liv:775",
+  "dec": "fora",
+  "motivo": "depende de figura (figura bamana)"
+ },
+ {
+  "id": "liv:776",
+  "dec": "recorte",
+  "cit": "\"Os especialistas interpretaram esta chave metafórica e a sua capacidade para «unir e libertar» como a autoridade de Pedro para interpretar as leis que regulam a comunidade dos fiéis (Laymon, 630).\""
+ },
+ {
+  "id": "liv:777",
+  "dec": "recorte",
+  "cit": "\"Destrancadas, tais salas revelam tesouros, segredos, corpos desmembrados, demónios, prisioneiros - ou absolutamente nada.\""
+ },
+ {
+  "id": "liv:778",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:779",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:780",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:781",
+  "dec": "recorte",
+  "cit": "\"Os sonhos, as memórias e as fantasias são janelas para a realidade eterna da mente e dos complexos e potencialidades do sonhador.\""
+ },
+ {
+  "id": "liv:782",
+  "dec": "recorte",
+  "cit": "\"A etimologia da palavra inglesa stairs [escada] - com origem na palavra de inglês antigo stigan [subir] e stacger Idegrau] - sugere que a escadaria é fundamentalmente compreendida como algo que sobe e não que tem duas direcções, criando um símbolo de ascensão em lentas etapas e transições através de passos difíceis.\""
+ },
+ {
+  "id": "liv:783",
+  "dec": "recorte",
+  "cit": "\"Jung sonhou com a mente como sendo os diferentes níveis de uma casa ligados por uma série de escadarias. A escadaria desce de um salão rococó do piso superior para um rés-do-chão do século xv ou xvi para uma cave com abóbadas que a colocam na era romana. Depois, após ter levantado o anel de uma laje de pedra, estreitos degraus de pedra conduziram-no até às profundezas e mais além, até uma caverna com ossos espalhados e cerâmica quebrada, uma imagem do «homem primitivo dentro de mim próprio». Jung disse que o sonho o conduziu ao conceito do inconsciente colectivo.\""
+ },
+ {
+  "id": "liv:784",
+  "dec": "recorte",
+  "cit": "\"Não apenas alto e baixo perdem a sua distinção absoluta nestes mistérios, como qualquer ordem fixa se dissolve nas passagens dinâmicas que conduzem em direcções opostas a locais onde os opostos desaparecem.\""
+ },
+ {
+  "id": "liv:785",
+  "dec": "recorte",
+  "cit": "\"Vulgar e mágico, o carácter específico da escada de mão evoca uma sensação de subir através do espaço, de suspensão sobre um abismo e a ligação de reinos diferentes.\""
+ },
+ {
+  "id": "liv:786",
+  "dec": "recorte",
+  "cit": "\"Na Génesis bíblica, o patriarca hebreu Jacob sonha com uma escada de mão entre o céu e a terra, cujos degraus formam uma espécie de estrada para emissários angélicos.\""
+ },
+ {
+  "id": "liv:787",
+  "dec": "recorte",
+  "cit": "\"A escada de mão do processo da mente evoca sublimação e fundamento, a espiritualização da matéria e a ligação à terra do espírito, os altos e baixos afecetivos e 0 risco do orgulho e da queda.\""
+ },
+ {
+  "id": "liv:788",
+  "dec": "recorte",
+  "cit": "\"Sótão, a parte que está mesmo por baixo do telhado, evoca as memórias armazenadas da infância, «pedaços da nossa personalidade ainda vivos, que se agarram a nós e que nos enchem com o sentimento dos primeiros tempos» (CW 12:81).\""
+ },
+ {
+  "id": "liv:789",
+  "dec": "recorte",
+  "cit": "\"Em Jane Eyre de Charlotte Brontë, o sótão da mansão de Rochester significa ao mesmo tempo a suite proibida onde a sua mulher louca Bertha está secretamente confinada, e o espaço atormentado da mente de Rochester ao qual Jane não tem acesso.\""
+ },
+ {
+  "id": "liv:790",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:791",
+  "dec": "recorte",
+  "cit": "\"A cave é a parte mais baixa de um edifício e absorve a energia da terra de fria escuridão, esconderijo, isolamento, conferindo-lhe afinidade com o útero do submundo e os mistérios sagrados das divindades da vegetação que morrem e renascem.\""
+ },
+ {
+  "id": "liv:792",
+  "dec": "recorte",
+  "cit": "\"«No Islão, também, a cave na qual é armazenado o vinho do conhecimento divino simboliza a câmara secreta para onde se retira o místico» para alcançar a união com Deus (Dos, 172).\""
+ },
+ {
+  "id": "liv:793",
+  "dec": "recorte",
+  "cit": "\"O que é «rebaixado» pode amadurecer ou desfazer-se, e a cave possui associações muito mais cruas com o submundo do que ser o espaço de armazenamento para cereais.\""
+ },
+ {
+  "id": "liv:794",
+  "dec": "recorte",
+  "cit": "\"No calor ardente dos amores e ódios, a matéria da nossa mente fica «cozinhada», alimentando a possibilidade de mudança ou de estabilidade, de desenvolvimento e crescimento.\""
+ },
+ {
+  "id": "liv:795",
+  "dec": "recorte",
+  "cit": "\"Onde quer que a cozinha se situe na casa, ela evoca simbolicamente o centro, porque a sua origem e correspondência está na lareira e no caldeirão mágico, no estômago do corpo, na retorta alquímica, no centro criativo da mente. Como estes, a cozinha representa um recipiente no qual os diferentes ingredientes sofrem processos de caos e de ordem, misturando-se e separando-se, aquecendo, arretecendo, de decocção, destilação e transmutação.\""
+ },
+ {
+  "id": "liv:796",
+  "dec": "recorte",
+  "cit": "\"No entanto, a cozinha nunca é meramente serena, uma vez que os seus utensílios e operações são potencialmente mortais, e o cozinheiro tem a capacidade para alimentar e envenenar.\""
+ },
+ {
+  "id": "liv:797",
+  "dec": "recorte",
+  "cit": "\"O fogo ardente na lareira é o símbolo para o centro da vida - da família, da comunidade e da nação — embora já não dependamos dele como anteriormente para obter calor, luz e para cozinhar alimentos.\""
+ },
+ {
+  "id": "liv:798",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:799",
+  "dec": "recorte",
+  "cit": "\"Ligado a este centro interno a pessoa sente-se «em casa» e não «desajustada», «em equilíbrio» e não «descentrada», «descontraída» e não «incapaz de assentar» (ibid., 169).\""
+ },
+ {
+  "id": "liv:800",
+  "dec": "recorte",
+  "cit": "\"No famoso conto das Mil e Uma Noites, o mágico da lâmpada era um génio que satisfazia desejos que se materializavam quando se estregava a lâmpada. «Lâmpada» deriva da origem grega que significa luz, brilho, feixe, ser brilhante, radiante. O «génio» da lâmpada deve ser um recipiente para um pequeno quantum de luz cósmica.\""
+ },
+ {
+  "id": "liv:801",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:802",
+  "dec": "recorte",
+  "cit": "\"Ou a figura do Tarot do Eremita, cuja lanterna significa uma procura solitária e dedicada do caminho autêntico da pessoa e a sabedoria luminosa da introspecção.\""
+ },
+ {
+  "id": "liv:803",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:804",
+  "dec": "recorte",
+  "cit": "\"Um antigo provérbio di-lo directamente: «O forno é a mãe» (Neumann, 286).\""
+ },
+ {
+  "id": "liv:805",
+  "dec": "recorte",
+  "cit": "\"O calor do forno coze e transforma, mas também pode imolar, tal como a mãe dual dá à luz e sustenta, mas também devora e puxa a sua criação de volta à morte.\""
+ },
+ {
+  "id": "liv:806",
+  "dec": "recorte",
+  "cit": "\"A mesa é potencialmente um meio para a vida animada, companhia reunida e relação, seja de harmonia ou de discórdia.\""
+ },
+ {
+  "id": "liv:807",
+  "dec": "recorte",
+  "cit": "\"A mesa circular, em particular, como a da alquimia, em redor da qual os quatro elementos são combinados, ou a mesa solar dos mistérios órficos [...], aponta simbolicamente para a perfeição do rotundum e da união das coisas num todo integrado (CW 14:7).\""
+ },
+ {
+  "id": "liv:808",
+  "dec": "recorte",
+  "cit": "\"E embora o indivíduo solitário sentado à mesa possa sugerir vida digerida em solidão ou uma espera por um «outro», poderá alternativamente implicar um pacífico «estar apenas comigo próprio».\""
+ },
+ {
+  "id": "liv:809",
+  "dec": "recorte",
+  "cit": "\"O trono original é o colo da Grande Mãe, o útero imaginário e infinito da natureza no qual tudo é concebido [...]. Fisicamente, o seu colo ecoa na colina, montanha, ramo de árvore, fenda de rocha e superfícies lisas de grandes pedregulhos.\""
+ },
+ {
+  "id": "liv:810",
+  "dec": "recorte",
+  "cit": "\"O trono, e a sua personificação mais humilde, a cadeira, evocam figurativamente a maneira como nós estamos sentados na vida, e, num sentido mais amplo, o quê ou quem é «entronizado» como princípios dirigentes.\""
+ },
+ {
+  "id": "liv:811",
+  "dec": "recorte",
+  "cit": "\"Aqui, o trono simboliza não apenas o assento da unidade cósmica que combina formas femininas e masculinas, mas também O assento da unidade potencial dentro do indivíduo.\""
+ },
+ {
+  "id": "liv:812",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:813",
+  "dec": "recorte",
+  "cit": "\"Sugerindo perda da alma e a árdua viagem para a encontrar, uma princesa está frequentemente cativa numa montanha de vidro, que só pode ser penetrada pelo seu verdadeiro amor.\""
+ },
+ {
+  "id": "liv:814",
+  "dec": "recorte",
+  "cit": "\"O vidro transmite beleza, ornamentação, pureza, delicadeza, mas também extraordinária fragilidade enquanto substância que pode ser partida em minúsculos e cortantes fragmentos.\""
+ },
+ {
+  "id": "liv:815",
+  "dec": "recorte",
+  "cit": "\"Os espelhos sempre existiram, Antes do uso do metal, eles eram os reflexos nas águas reunidas nos recortes da terra, Os primeiros povos acreditavam que nesses reflexos o elemento da alma podia ser apercebido e ainda nos dias de hoje persiste a fantasia de que o espelho nos pode roubar a alma.\""
+ },
+ {
+  "id": "liv:816",
+  "dec": "recorte",
+  "cit": "\"A natureza extraordinária do espelho é a maneira como ele leva a nossa imaginação para as suas aparentes profundezas — para a sensação de que por trás da imagem do espelho da nossa realidade imediata se poderá ver algo inteiramente diferente.\""
+ },
+ {
+  "id": "liv:817",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:818",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:819",
+  "dec": "recorte",
+  "cit": "\"Em diversas tradições religiosas, o tapete constitui um templum, um local que é tornado sagrado, separado do mundo profano (Dos, 159).\""
+ },
+ {
+  "id": "liv:820",
+  "dec": "recorte",
+  "cit": "\"No entanto, diz-se também que os sábios artesãos, reflectindo como o desejo humano, por maior que seja, terá de ficar aquém de alcançar a usidade com o divino, teciam um único erro minúsculo nas suas deslumbrantes e harmoniosas composições.\""
+ },
+ {
+  "id": "liv:821",
+  "dec": "recorte",
+  "cit": "\"A vassoura sugere simplicidade através da eliminação do que é desnecessário — o varrer das ilusões, dos esforços e apegos que atravancam a consciência — e alude ao vazio no qual possibilidades imprevisíveis de iluminação podem emergir espontaneamente.\""
+ },
+ {
+  "id": "liv:822",
+  "dec": "recorte",
+  "cit": "\"Repleta de energias misteriosas, a vassoura, despercebida no fundo do armário das vassouras, vibra com uma vida própria; varre, dança, voa.\""
+ },
+ {
+  "id": "liv:823",
+  "dec": "fora",
+  "motivo": "texto corrompido no OCR (frase repetida e truncada)"
+ },
+ {
+  "id": "liv:824",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:825",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:826",
+  "dec": "recorte",
+  "cit": "\"Pode dizer-se que o quarto é um espaço liminar onde as defesas da pessoa se rendem à humanidade vulnerável do self nu.\""
+ },
+ {
+  "id": "liv:827",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:828",
+  "dec": "recorte",
+  "cit": "\"Os movimentos familiares recorrentes do berço acalmam-nos como uma canção de embalar e garantem-nos que estamos seguros.\""
+ },
+ {
+  "id": "liv:829",
+  "dec": "recorte",
+  "cit": "\"A terra fértil entre os rios Eufrates e Tigre no Próximo Oriente é chamada «berço da civilização», onde os ciclos anuais de trabalho deram à luz a cultura.\""
+ },
+ {
+  "id": "liv:830",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:831",
+  "dec": "recorte",
+  "cit": "\"A casa de banho representa neste sentido um recipiente para a matéria coagulada da alma na sua forma preliminar, e um vaso alquímico de putrefactio para onde a matéria sombria da personalidade pode ser descarregada.\""
+ },
+ {
+  "id": "liv:832",
+  "dec": "recorte",
+  "cit": "\"No entanto, a potência compreendida e a veneração atribuídas às substâncias excretórias em muitas culturas, atestam o facto de serem vistas como algo mais do que meros detritos. A casa de banho evoca o processo e a contenção desta prima materia «básico e nobre».\""
+ },
+ {
+  "id": "liv:833",
+  "dec": "recorte",
+  "cit": "\"Mas o baptismo cristão, com o seu compromisso em relação à vida do espírito sobre a vida da carne, era em si próprio uma imersão parecida com a do banho, que originalmente pretendia simbolizar o afogamento, e que representava a morte da vida antiga e o renascimento como um novo ser.\""
+ },
+ {
+  "id": "liv:834",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:835",
+  "dec": "fora",
+  "motivo": "texto corrompido no OCR, frase ilegível"
+ },
+ {
+  "id": "liv:836",
+  "dec": "fora",
+  "motivo": "depende de pintura (figura) e OCR corrompido no referente"
+ },
+ {
+  "id": "liv:837",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:838",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:839",
+  "dec": "recorte",
+  "cit": "\"A exuberante e húmida fora e as aves exóticas são emblemáticas da sua irrigação; para aqueles que honram a deusa do amor, ela é fons, humidade, prazer, sentimento, o eros que dá origem ao florescer das coisas.\""
+ },
+ {
+  "id": "liv:840",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:841",
+  "dec": "recorte",
+  "cit": "\"A fonte é uma forma de Mercúrio, o meio fluido no qual a transformação ocorrerá, e o espírito animador do trabalho, sempre em movimento e em mudança. A «destilação circular» através da qual a água flui num circulo eterno sugere a maneira como a personalidade é sustentada e regada pela troca entre inconsciente e consciente. A «fonte» sagrada no meio de uma «Judeia» escondida corresponde ao centro imaginário da personalidade da qual saem ideias, fantasias e sonhos frutuosos (CW 14:341ss).\""
+ },
+ {
+  "id": "liv:842",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:843",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:844",
+  "dec": "recorte",
+  "cit": "\"Embora os poços míticos sejam inesgotáveis, na realidade um poço pode secar, e poderá ter de ser enchido de água a partir de cima para que se possa regenerar em baixo.\""
+ },
+ {
+  "id": "liv:845",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:846",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:847",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:848",
+  "dec": "fora",
+  "motivo": "descrição de figura (miniatura ilustrada)"
+ },
+ {
+  "id": "liv:849",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:850",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:851",
+  "dec": "ok"
+ },
+ {
+  "id": "liv:852",
+  "dec": "recorte",
+  "cit": "\"Uma árvore com a sua estrutura de entrada de raízes, tronco e ramos formava o elemento central dos templos pagãos no norte da Europa — que parecem ter sido recordados séculos mais tarde pelos construtores das catedrais góticas cujas altas colunas e abóbadas de nervos raiados evocam uma vasta floresta imobilizada na pedra.\""
+ }
+]
