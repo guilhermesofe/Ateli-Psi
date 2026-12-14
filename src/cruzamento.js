@@ -35,7 +35,7 @@ function unificaCitacoes() {
   if (!TL || typeof CITACOES0 === 'undefined' || CITACOES0._tl) return;
   const tira = new Set(); CITACOES0.forEach((c, i) => { if (trechoQueContem(c[0])) tira.add(i); });
   for (const i of [...tira].sort((a, b) => b - a)) CITACOES0.splice(i, 1);
-  for (const t of TL.trechos) {
+  for (const t of [...TL.trechos].sort((a, b) => (a.l === 'dic') - (b.l === 'dic'))) {
     if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(canon(t.tit + ' ' + t.anc + ' ' + t.cit), k) > 1);
     const c = [t.cit.replace(/^\s*["“]|["”]\s*$/g, ''), t.tit, TL.livros[t.l] || '', t.f.split(' — ').slice(1).join(' — ') || t.f, '', 'alta', t._tm.join(' ')];
     c.ref = t.f; c.tl = t; CITACOES0.push(c);
