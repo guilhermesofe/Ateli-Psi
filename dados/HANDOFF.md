@@ -427,3 +427,32 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - 0003: acordes cromáticos de Eva Heller no Ateliê, embaixo de "Emoções e sentimentos" (src/acordes-heller.js; mapa emoção → conceitos da Heller em HELLER_EMO).
 - correcoes-acervo.md: Ensor, The Intrigue = 1890.
 Tudo aplicado no `main` em 14/12/2026 (0001–0044). Desde então o app e os dados ficam no mesmo ramo, e push não gera instalador.
+
+## Docs de trechos no Google Drive (atualizado em 14/12/2026)
+
+Pasta do projeto no Drive: `1OeKgeUhRRl33OKor2FxLgrMnrIPVK31R`. Cada Doc é gerado de `src/trechos-livros.json`.
+Os Docs marcados com ✎ foram criados pelo conector do Drive, então o Claude consegue editar, mover e apagar.
+Os outros foram feitos por sessões antigas e só o Arthur mexe neles.
+
+| Livro | Trechos | Doc |
+|---|---|---|
+| O Homem e seus Símbolos ✎ | 355 | `1yI7v8XZ6OXfackzZtKzinLY25S1MVX7sKf3UhsoHess` |
+| OC 9/1 Arquétipos e Inconsciente Coletivo ✎ | 370 | `1Xq9OirY68U38zps0gtWj3wU-99nvyi1djBZAVLlStLE` |
+| OC 12 Psicologia e Alquimia ✎ | 544 | `1Za4YNe9AoyPlb93H7S2ztkoxHfU1f6bKmbeMg1ywZVc` |
+| Dicionário de Símbolos, parte 1 ✎ | 1038 | `1WW1-TQ3IEEZRu2tTMb2rAgiLa1srpDsOxU0PpBtAtkg` |
+| Dicionário de Símbolos, parte 2 ✎ | 1038 | `1lRHV61lz36mgZNvYYYGeIt_pRu6iUu2vvViOd442Zy4` |
+| OC 5 Símbolos da Transformação ✎ | 297 | `1GUznUBycxgcycNATIQ_ZQrtD4cVIP3DbDZZw3EFjSBc` |
+| OC 8/3 Sincronicidade ✎ | 151 | `1-AEFnb9ZPP01zYIpTO9BCSxJAslpOxHGae1QaurgCbA` |
+| Tipos de Personalidade (Sharp) ✎ | 131 | `1l-Uf1LSTQKiw1YFk1zr0hAZrmspUqBCOT0ehqFZPa9o` |
+| OC 6 Tipos Psicológicos ✎ | 918 | `1lNBw5-LzKxd9clPK8jhcldu-ml2y3MHoBUr-s1mbjPU` |
+| Livro de Ouro da Mitologia (Bulfinch) ✎ | 557 | `1gciyUJiqsfx3s7SeehFCOgie24cKT377XqfssxEHMVA` |
+| O Livro dos Símbolos (Taschen) ✎ | 1134 | `1FQxjmfzyNEPMwYgIchxcAT9ESxpFNtBAlrn01qON1QM` |
+| Psicologia das Cores (Heller), só cores ✎ | 154 | `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps` |
+
+Link de cada Doc: `https://docs.google.com/document/d/<ID>/edit`.
+
+As versões antigas, feitas por outras sessões, devem ser apagadas pelo Arthur:
+- Homem: `1rgp-LakUBVj2E7eiwGc_YsoDQP41kNVgn6_EzjH4VQs`, `1ScVmP4iNFPW_yTvU8-nsz4dMD04krJtUlmzInEgzLz4`, `1EyjVQ__fxY427_FkTow4TazpFVEZ37IYDjZ6OGKHqDE`
+- OC 9/1: `1mEOruyF3aXRHmda__muwF5DsOGnWLbCaqZ8TofNmhC8`, `127se3U0HvX5CN4aqqEu65sMjXuuo5qIsBAED0fjErMU`
+
+A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda material antigo para o Arthur apagar.
