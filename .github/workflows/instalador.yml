@@ -1,8 +1,9 @@
 name: Instalador Windows
 
+# Só gera o instalador quando pedido (botão "Run workflow" em Actions, ou pela API)
+# ou quando se cria uma versão (tag v*). Enviar alterações (push) NÃO gera instalador.
 on:
   push:
-    branches: ['**']
     tags: ['v*']
   workflow_dispatch:
 

@@ -11,6 +11,8 @@ Aplicativo para Windows que transforma textos de psicologia analítica (Jung) em
 3. Execute o arquivo `Atelie Psi_1.0.0_x64-setup.exe`.
    - Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o app não tem assinatura digital paga.
 
+Enviar alterações não gera instalador. Para gerar um novo: aba **Actions** → **Instalador Windows** → **Run workflow** (ramo `main`).
+
 Quando houver uma versão publicada (tag `v1.0.0`), o instalador também fica na aba **Releases**.
 
 ## Duas formas de começar

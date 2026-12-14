@@ -2,7 +2,7 @@ name: Dados das obras (diário)
 
 # Roda sozinha todo dia: baixa com calma as miniaturas e as críticas que ainda faltam
 # e deixa tudo guardado para o instalador já sair completo.
-# O resultado é gravado DENTRO do projeto (ramo do app), em src/miniaturas e src/criticas.json:
+# O resultado é gravado DENTRO do projeto (ramo main, o único), em src/miniaturas e src/criticas.json:
 # o instalador não depende mais do cache. O commit leva [skip ci] para não gerar instalador a cada dia.
 # Rodar todo dia também impede o GitHub de apagar o que está guardado (ele apaga após 7 dias sem uso).
 on:
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: claude/modest-bohr-vdkif5
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -60,4 +60,4 @@ jobs:
           git add -f src/miniaturas src/criticas.json
           if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
           git commit -m "Miniaturas e críticas das obras (tarefa diária) [skip ci]"
-          for i in 1 2 3; do git pull --rebase -q origin claude/modest-bohr-vdkif5 && git push origin HEAD:claude/modest-bohr-vdkif5 && break; sleep 10; done
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 10; done

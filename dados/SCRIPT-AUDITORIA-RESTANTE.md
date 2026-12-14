@@ -5,13 +5,10 @@ Cole este arquivo inteiro no começo da conversa. Ele se basta: diz onde está t
 ## 1. Regras do usuário (obrigatórias)
 - Responda sempre em português.
 - Repositório `guilhermesofe/ateli-psi`.
-  - Branch do app: `claude/modest-bohr-vdkif5`. **Cada push gera o instalador.** Só faça push quando o usuário pedir.
-  - Branch de dados: `claude/hopeful-mccarthy-to3kx3`. As mudanças do app vão como patch em `dados/pendente-app/` (próximo número livre: **0045**).
-  - Para gerar um patch:
-    1. Faça uma cópia do branch do app com `git worktree add`.
-    2. Faça o commit da mudança.
-    3. Rode `git format-patch -1 -o dados/pendente-app --start-number N`.
-    4. Faça commit e push no branch de dados.
+  - **Ramo único: `main`** (desde 14/12/2026). Tem o app (`src/`, `src-tauri/`, `ferramentas/`) e os dados (`dados/`) juntos.
+  - Cada sessão nova do Claude recebe um ramo próprio (`claude/...`). Trabalhe nele e, no fim de cada etapa, junte no `main`: `git fetch origin main && git merge origin/main`, depois `git push origin HEAD:main` (e também no seu ramo).
+  - **Push não gera mais instalador.** O instalador só é gerado quando o usuário pedir: Actions → "Instalador Windows" → Run workflow no `main` (ou `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`), ou ao criar uma tag `v*`.
+  - Mudanças no app vão direto em `src/` (não há mais patches em `dados/pendente-app/`; essa pasta ficou só como histórico, 0001–0044 todos aplicados).
 - **Nada genérico e nada sem fonte** nos textos de legenda e de lâmina. Toda frase sugerida tem livro e página ou parágrafo.
 - Citações literais (grafia de Portugal da edição Taschen). "Obs." editorial só nos 4 casos de sempre:
   1. político;
@@ -65,7 +62,7 @@ Cole este arquivo inteiro no começo da conversa. Ele se basta: diz onde está t
 | Paleta da obra em OKLab; cor do texto com contraste APCA | 0035 |
 | Bordas com prévia; Ctrl+C/Ctrl+V entre lâminas; trava total; marcar publicado; ordem dos rascunhos no Feed | laminas.js e publicar.js (0044) |
 
-## 4. O que falta, em ordem (um patch por item)
+## 4. O que falta, em ordem (um commit por item, no `main`)
 
 ### 4.1 Uma fonte só para o texto (P0)
 - **Problema:** o texto existe em `p.texto`, `p.legenda`, `p.edLams`, `slides[i].texto` e na arte salva do editor. Valores calculados (temas lidos, emoções lidas) ficam gravados como se fossem escolha.
@@ -138,4 +135,4 @@ Cole este arquivo inteiro no começo da conversa. Ele se basta: diz onde está t
 
 ## 6. Testes automáticos (use sempre)
 - Ficam em `dados/ferramentas/testes-app/`; veja o `LEIA-ME.md` de lá.
-- Rode todos antes de cada patch. Teste novo de cada item entra na mesma pasta.
+- Rode todos antes de cada commit. Teste novo de cada item entra na mesma pasta.

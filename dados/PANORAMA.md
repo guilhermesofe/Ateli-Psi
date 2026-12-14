@@ -12,6 +12,8 @@ Dados que o app já embute: `src/acervo-ampliado.json` (7.081 obras, ~96 artista
 
 ## 2. Branches
 
+**Desde 14/12/2026 há um ramo só: `main`, com o app e os dados juntos.** Os ramos abaixo foram todos juntados nele e ficam só como histórico. Push não gera mais instalador (só quando pedido, em Actions, ou com tag `v*`).
+
 | Branch | O que tem | Última atualização |
 |---|---|---|
 | `main` | Snapshot de 12/12: Dicionário só até o Trecho 944 | 12/12 |

@@ -6,9 +6,11 @@ Cole este arquivo inteiro no começo da nova conversa.
 - Responda SEMPRE em português.
 - Projeto: app Tauri (Windows) que transforma textos junguianos em posts de Instagram com obras de arte. Base de dados em `dados/`.
 - Repositório `guilhermesofe/ateli-psi`.
-  - Branch de dados: `claude/hopeful-mccarthy-to3kx3`. Faça commit e push aqui.
-  - Branch do app: `claude/modest-bohr-vdkif5`. **NÃO faça push** sem o usuário pedir, porque cada push dispara a geração do instalador. O instalador só sai no final.
-  - Mudanças no app ficam como patches em `dados/pendente-app/` (0001–0043 JÁ APLICADOS no ramo do app; antes pendentes: gravação junta e aspas penduradas, cores da obra com contraste APCA, limpezas, Arte obra-ou-cor e partes da lâmina; 0038 emoção só com prova e sem sentidos; 0039 voltar/avançar em toda navegação, conta-gotas com mira e lupa, variações das cores sólidas; 0040 motor oculto de 679 vivências no cruzamento; 0041 vivências casam na ordem e sem falso "casa"≈"casamento"; 0042 imagens do Wikimedia com fila e nova tentativa no erro 429; 0043 instalador usa primeiro o cache da tarefa diária "Dados das obras" (ramo main, roda todo dia, mantém o cache vivo)); **0044 PENDENTE de aplicar no ramo do app**: bordas com prévia, editor troca de lâmina e copia/cola entre lâminas, trava total, marcar publicado, ordem dos rascunhos no Feed. Restante da auditoria: `dados/SCRIPT-AUDITORIA-RESTANTE.md`. Testes: `dados/ferramentas/testes-app/`. Mais `correcoes-acervo.md`.
+  - **Ramo único: `main`** (desde 14/12/2026). Tem o app (`src/`, `src-tauri/`, `ferramentas/`) e os dados (`dados/`) juntos.
+  - Cada sessão nova do Claude recebe um ramo próprio (`claude/...`). Trabalhe nele e, no fim de cada etapa, junte no `main`: `git fetch origin main && git merge origin/main`, depois `git push origin HEAD:main` (e também no seu ramo).
+  - **Push não gera mais instalador.** O instalador só é gerado quando o usuário pedir: Actions → "Instalador Windows" → Run workflow no `main` (ou `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`), ou ao criar uma tag `v*`.
+  - Mudanças no app vão direto em `src/` (não há mais patches em `dados/pendente-app/`; essa pasta ficou só como histórico, 0001–0044 todos aplicados).
+  - Histórico dos patches do app (0001–0044, todos aplicados; antes pendentes: gravação junta e aspas penduradas, cores da obra com contraste APCA, limpezas, Arte obra-ou-cor e partes da lâmina; 0038 emoção só com prova e sem sentidos; 0039 voltar/avançar em toda navegação, conta-gotas com mira e lupa, variações das cores sólidas; 0040 motor oculto de 679 vivências no cruzamento; 0041 vivências casam na ordem e sem falso "casa"≈"casamento"; 0042 imagens do Wikimedia com fila e nova tentativa no erro 429; 0043 instalador usa primeiro o cache da tarefa diária "Dados das obras" (ramo main, roda todo dia, mantém o cache vivo)); 0044 (aplicado no `main` em 14/12): bordas com prévia, editor troca de lâmina e copia/cola entre lâminas, trava total, marcar publicado, ordem dos rascunhos no Feed. Restante da auditoria: `dados/SCRIPT-AUDITORIA-RESTANTE.md`. Testes: `dados/ferramentas/testes-app/`. Mais `correcoes-acervo.md`.
 - O Google Drive também deve ser atualizado (pasta `1OeKgeUhRRl33OKor2FxLgrMnrIPVK31R`). Arquivos que você mesmo criou e que foram substituídos vão para a lixeira.
 - Citações sempre literais, mantendo a grafia de Portugal (edição Taschen).
 - Obs. editorial só em 4 casos:
@@ -55,14 +57,10 @@ Cole este arquivo inteiro no começo da nova conversa.
      - um clique que abre a lista com miniaturas.
    - Mostrar capturas de tela ao usuário (Playwright).
 4. **Sugestão de trechos no app pela emoção escolhida**, usando `dados/emocoes/`. Opcional: usar também os acordes.
-5. **No final, quando o usuário pedir:**
-   - aplicar os patches 0001–0008 e `correcoes-acervo.md` na branch do app;
-   - fazer push para gerar o instalador.
+5. **No final, quando o usuário pedir:** gerar o instalador (Run workflow de "Instalador Windows" no `main`). Mostrar capturas das telas antes.
 
 Como fazer patches:
-- Faça checkout da `modest-bohr` numa pasta separada.
-- Faça commit da mudança.
-- Rode `git format-patch -1 -o dados/pendente-app --start-number N`.
+- Não há mais patches: mude `src/` direto no `main` (ramo único) e teste com `dados/ferramentas/testes-app/`.
 
 Fim de todo commit:
 ```
@@ -90,7 +88,7 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 5. Se o texto da obra for pobre (só título e ano), use o que você sabe com segurança da obra. Na dúvida, deixe `[]`.
 
 **Divisão:** blocos de cerca de 300 obras por agente, em paralelo. Cada agente:
-- primeiro faz `git fetch origin claude/hopeful-mccarthy-to3kx3 && git reset --hard FETCH_HEAD`;
+- primeiro faz `git fetch origin main && git reset --hard FETCH_HEAD`;
 - usa uma subpasta própria no scratchpad;
 - lê as obras em fatias de 20 a 30.
 

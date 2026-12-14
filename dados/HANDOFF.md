@@ -33,7 +33,7 @@ Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (
 - Planilha do Índice Cruzado atual (com OC 9/1, OC 12 e O Livro dos Símbolos, 13/12): `14sKYX5d1kepDrGtvrZlPGyKJT0HOm1N8IUfFCDvqvE0`; 8º argumento do `indice_cruzado.py` = `fontes/doc-trechos-livro-dos-simbolos.txt` (use `-` no 7º para pular o OC 12)
 - Planilha anterior (com OC 9/1): `1YTV_-yvJV86xQmqjjDqtAXsE7PFeP5ifUWjVUNI62kI` (a anterior, sem o OC 9/1: `1azFW6_HawG8AZ63R6mWb8U-9WypeqbtVik5etrtshQY`)
 - Árvore Taxonômica Mestre: Doc `13g59iitk4oytYHlKmS9wZBf0F2bBdSZS59U4RpYdT34` (com Eixo XI, 13/12; o antigo `1JNypeeyZS2km9G8HpNqVdjqtbk4VfqwmlZagylQO34U` só tem I–X)
-- Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` no branch `claude/modest-bohr-vdkif5` deste repositório
+- Acervo do app (~7 mil obras, 96 artistas): `src/acervo-ampliado.json` deste repositório (ramo `main`)
 
 ## 2. Onde o trabalho parou
 
@@ -375,7 +375,7 @@ Estado atual: usa os trechos do Dicionário até o 894 (verbetes A–E) e os 355
 Como rodar de novo (detalhes em `indice-cruzado/LEIA-ME.md`):
 
 1. Exportar como texto puro os 3 Docs de trechos (Drive → Arquivo → Fazer download → Texto simples, ou a API do Drive com `text/plain`): `dic1.txt`, `dic2.txt`, `homem.txt`.
-2. Baixar `src/acervo-ampliado.json` do branch `claude/modest-bohr-vdkif5`.
+2. Usar `src/acervo-ampliado.json` (ramo `main`).
 3. `pip install openpyxl` e rodar: `python3 -I indice_cruzado.py acervo-ampliado.json dic1.txt dic2.txt homem.txt saida.xlsx`
 4. Subir o `.xlsx` ao Drive (abrir como Planilhas) no lugar da planilha antiga, e rodar `ferramentas/xlsx2csv.py saida.xlsx planilhas indice-cruzado` para atualizar os CSVs aqui.
 
@@ -426,4 +426,4 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - 0001–0002: prefixos e sufixos na busca.
 - 0003: acordes cromáticos de Eva Heller no Ateliê, embaixo de "Emoções e sentimentos" (src/acordes-heller.js; mapa emoção → conceitos da Heller em HELLER_EMO).
 - correcoes-acervo.md: Ensor, The Intrigue = 1890.
-Aplicar no branch do app só quando o usuário pedir o instalador (cada push lá gera o build).
+Tudo aplicado no `main` em 14/12/2026 (0001–0044). Desde então o app e os dados ficam no mesmo ramo, e push não gera instalador.

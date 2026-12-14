@@ -80,7 +80,7 @@ Cada Parte começa com "Parte NN (§§ a–b — tema)" e "Total da Parte NN: X 
    ```bash
    python3 ferramentas/parse_trechos.py /tmp/parse.txt "Psicologia e Alquimia (OC 12)" trechos/psicologia-e-alquimia-oc12.json trechos/psicologia-e-alquimia-oc12.md
    ```
-7. **Índice Cruzado (cerca de 10 minutos).** Precisa do acervo, que está no branch `claude/modest-bohr-vdkif5`, arquivo `src/acervo-ampliado.json`, e das exportações do dicionário (`dic1.txt`, `dic2.txt`) e de O Homem e seus Símbolos (`homem.txt`).
+7. **Índice Cruzado (cerca de 10 minutos).** Precisa do acervo, arquivo `src/acervo-ampliado.json` (ramo `main`), e das exportações do dicionário (`dic1.txt`, `dic2.txt`) e de O Homem e seus Símbolos (`homem.txt`).
    - Elas estão em `ferramentas/entradas-indice/`.
    - Comando:
      ```bash

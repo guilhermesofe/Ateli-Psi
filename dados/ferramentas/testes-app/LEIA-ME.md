@@ -5,9 +5,9 @@ São testes de interação: abrem o app num Chromium, clicam e conferem o result
 ## Como rodar
 ```bash
 cd dados/ferramentas/testes-app
-APP=/caminho/da/copia-do-ramo-do-app/src node mont4.js
+node mont4.js            # usa ../../../src (o app do próprio repositório)
 ```
-- `APP` aponta para a pasta `src` do app (uma cópia do branch `claude/modest-bohr-vdkif5`).
+- Sem `APP`, testa o `src/` do próprio repositório (ramo `main`). Para testar outra cópia: `APP=/caminho/src node mont4.js`.
 - O Playwright e o Chromium já vêm instalados no ambiente; não instale outra versão.
 - Rode um teste por vez: em paralelo, este ambiente às vezes não roda o segundo grupo.
 

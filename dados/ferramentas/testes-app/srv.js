@@ -1,2 +1,2 @@
-const path=require('path');const fs=require('fs');const R=process.env.APP||require('path').resolve(__dirname,'../../../app/src');
+const path=require('path');const fs=require('fs');const R=process.env.APP||require('path').resolve(__dirname,'../../../src');
 module.exports=async(p)=>{await p.route('http://app.local/**',r=>{let u=decodeURIComponent(new URL(r.request().url()).pathname);const f=path.join(R,u);if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({path:f});else r.fulfill({status:404,body:''})});await p.route(/^https?:\/\/(?!app\.local)/,r=>r.abort());};
