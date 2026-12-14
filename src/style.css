@@ -744,3 +744,15 @@ html.claro .acfil{background:#fffdf8}
 .trcard .trmais{margin-top:4px}
 .trcard .trfonte{margin:8px 0 0;font-size:13px}
 .trcard .trpe{margin-top:8px;gap:6px;align-items:center}
+
+/* Bolinhas de cor: sempre círculos perfeitos (nada herda altura mínima de botão nem encolhe na linha) */
+.corb,.edcores button,.bolinha,.cvar .corb{flex:none!important;aspect-ratio:1/1;box-sizing:border-box;min-height:0!important;min-width:0!important;padding:0!important;border-radius:50%!important;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.35);transition:transform .12s,box-shadow .12s}
+.corb{width:26px!important;height:26px!important;border:2px solid rgba(237,231,218,.28)}
+.edcores button{width:28px!important;height:28px!important;border:2px solid rgba(255,255,255,.16)}
+.corb:hover,.edcores button:hover{transform:scale(1.12)}
+.corb.on,.edcores button.on{border-color:#fff;outline:none;box-shadow:0 0 0 2px var(--ouro,#c9a45c),0 1px 3px rgba(0,0,0,.4)}
+/* Seletor de cor nativo: vira bolinha com arco-íris por fora, a cor escolhida por dentro */
+input[type=color]{-webkit-appearance:none;appearance:none;flex:none;width:28px!important;height:28px!important;min-height:0!important;aspect-ratio:1/1;padding:3px!important;border:0!important;border-radius:50%!important;background:conic-gradient(#e0533d,#e8c547,#5fb35a,#3fa7c9,#6d5bd0,#c95aa8,#e0533d)!important;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.35);vertical-align:middle}
+input[type=color]::-webkit-color-swatch-wrapper{padding:0;border-radius:50%}
+input[type=color]::-webkit-color-swatch{border:2px solid #1b1917;border-radius:50%}
+input[type=color]::-moz-color-swatch{border:2px solid #1b1917;border-radius:50%}
