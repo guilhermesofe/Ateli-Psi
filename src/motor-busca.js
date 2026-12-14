@@ -1,0 +1,118 @@
+/* Ateliê Psi · motor de busca: busca curta x texto do post, emoções contrárias, velocidade
+   - Busca curta (até 3 palavras, sem frase), como o Arthur faz no Acervo e na Biblioteca: a palavra sozinha vale.
+     Vêm primeiro as obras com a palavra no título, depois com um sinônimo no título, depois com a palavra na descrição.
+   - Texto do post (frase ou parágrafo), nas sugestões da Arte:
+     · o tom da frase: em "meu casamento acabou", "perdi minha mãe", "sem fé", a palavra é da perda, não da coisa;
+       ela deixa de puxar obras pelo nome (casamento → festas de casamento);
+     · obra cuja emoção é contrária à do post (Alegria para um post de Luto) perde um critério;
+     · palavra sozinha não basta: a obra precisa cruzar também em tema, emoção, símbolo, conceito ou vivência.
+   - Velocidade: só as 120 obras que mais cruzam passam pela leitura detalhada (símbolos e cores);
+     e, com o programa parado, as obras já são preparadas aos poucos para a primeira busca sair rápida. */
+const ehBuscaCurta = q => { const t = String(q || '').trim(); return !!t && !/[.!?;\n]/.test(t) && t.split(/\s+/).length <= 3; };
+
+/* sinônimos: grupos da planilha (variante → forma principal) */
+let _GRUPOS = null;
+function _gruposSin() {
+  if (_GRUPOS && _GRUPOS.n === SINON.size) return _GRUPOS.m;
+  const m = new Map(); for (const [v, c] of SINON) { if (!m.has(c)) m.set(c, new Set([c])); m.get(c).add(v); }
+  _GRUPOS = { n: SINON.size, m }; return m;
+}
+function variantesBusca(q) {
+  const lit = normT(q).trim().split(' ').filter(w => w.length > 2 && !(typeof PARE_TX !== 'undefined' && PARE_TX.has(w)));
+  const g = _gruposSin(), sin = new Set();
+  for (const w of lit) { const c = SINON.get(w) || w; (g.get(c) || []).forEach(x => x !== w && sin.add(x)); }
+  return { lit, sin: [...sin].filter(w => w.length > 2) };
+}
+const _temW = (n, w) => w.length <= 4 ? (n.includes(' ' + w + ' ') || n.includes(' ' + w + 's ')) : n.includes(' ' + w);
+
+/* Acervo: busca curta ordenada pela palavra */
+const _filtraAmpCurta = filtraAmp;
+filtraAmp = function () {
+  const l = _filtraAmpCurta(); if (!ampQ || !ehBuscaCurta(ampQ)) return l;
+  const ws = variantesBusca(ampQ); if (!ws.lit.length) return l;
+  const nivel = o => {
+    const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = ' ' + (o.busca || '') + ' ';
+    if (ws.lit.some(w => _temW(t, w))) return 4; if (ws.sin.some(w => _temW(t, w))) return 3;
+    if (ws.lit.some(w => _temW(b, w))) return 2; if (ws.sin.some(w => _temW(b, w))) return 1; return 0;
+  };
+  return l.map((x, k) => ({ x, k, v: nivel(x[0]) })).sort((a, b) => b.v - a.v || a.k - b.k).map(y => y.x);
+};
+
+/* Biblioteca: busca curta, primeiro os trechos que têm a palavra (ou um sinônimo) */
+const _jListaCitCurta = jListaCit, _citN = new WeakMap();
+jListaCit = function () {
+  if (typeof jQ === 'undefined' || !jQ.trim() || !ehBuscaCurta(jQ)) return _jListaCitCurta();
+  const ws = variantesBusca(jQ), c = ctxCruz({ texto: jQ });
+  const conta = (n, w) => { let k = 0, i = n.indexOf(' ' + w); while (i >= 0 && k < 6) { k++; i = n.indexOf(' ' + w, i + 1); } return k; };
+  const r = todasCitacoes().map((cit, i) => { const x = [cit, i]; let n = _citN.get(cit); if (!n) { n = ' ' + normT(cit[0]).trim() + ' '; _citN.set(cit, n); }
+    const lit = ws.lit.some(w => _temW(n, w)), v = lit ? 2 + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : 0;
+    return { x, v, c: cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c) }; })
+    .sort((a, b) => b.v - a.v || ordemCruz(a, b));
+  jListaCit.n = r.filter(y => y.v || y.c.n).length;
+  const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
+};
+
+/* texto do post: palavras da perda ("X acabou", "perdi X", "fim do X", "sem X") não puxam obras pelo nome */
+const PERDA_DEPOIS = /^(acab|termin|morr|morre|parti|foi|se foi|desmoron|ruiu|desfez|esfri)/;   /* X acabou */
+const PERDA_ANTES = /^(perdi|perdeu|perdemos|perda|fim|sem|terminei|terminar|acabei|deixei|larguei|abandonei|separ|divorc)/; /* perdi X */
+function palavrasDaPerda(texto) {
+  const fora = new Set();
+  for (const o of String(texto || '').split(/[.!?;:,\n]+/)) {
+    const ws = normT(o).trim().split(' ').filter(Boolean), cont = i => ws[i] && ws[i].length > 3 && !(typeof PARE_TX !== 'undefined' && PARE_TX.has(ws[i]));
+    ws.forEach((w, i) => {
+      if (PERDA_DEPOIS.test(w)) for (let k = i - 1, n = 0; k >= 0 && k >= i - 3 && n < 2; k--) if (cont(k)) { fora.add(ws[k]); n++; }
+      if (PERDA_ANTES.test(w)) for (let k = i + 1, n = 0; k < ws.length && k <= i + 4 && n < 2; k++) if (cont(k)) { fora.add(ws[k]); n++; }
+    });
+  }
+  return fora;
+}
+const _ctxCruzMotor = ctxCruz;
+ctxCruz = function (o = {}) {
+  const c = _ctxCruzMotor(o);
+  if (o.texto && !ehBuscaCurta(o.texto)) {
+    const fora = palavrasDaPerda(o.texto);
+    if (fora.size) { c.perda = [...fora]; c.pals = c.pals.filter(w => ![...fora].some(f => f === w || (f.length > 5 && w.startsWith(f.slice(0, 6))))); }
+  }
+  return c;
+};
+
+/* emoções contrárias */
+const _OPOSTAS_BASE = [
+  ['Alegria', ['Tristeza', 'Luto', 'Melancolia', 'Vazio']], ['Plenitude', ['Vazio', 'Desamparo']],
+  ['Paz', ['Angústia', 'Ansiedade', 'Pânico', 'Raiva']], ['Esperança', ['Desamparo', 'Impotência']],
+  ['Encantamento', ['Tédio', 'Nojo']], ['Confiança', ['Desconfiança', 'Insegurança']],
+  ['Pertencimento', ['Rejeição', 'Solidão']], ['Coragem', ['Medo', 'Pânico']], ['Aceitação', ['Ressentimento', 'Frustração']],
+  ['Orgulho saudável', ['Vergonha']], ['Alívio', ['Angústia', 'Ansiedade']], ['Ternura', ['Raiva', 'Nojo']]];
+const EMO_OPOSTAS = new Map();
+for (const [a, l] of _OPOSTAS_BASE) for (const b of l) { (EMO_OPOSTAS.get(a) || EMO_OPOSTAS.set(a, new Set()).get(a)).add(b); (EMO_OPOSTAS.get(b) || EMO_OPOSTAS.set(b, new Set()).get(b)).add(a); }
+function emocoesContrarias(emos) { const s = new Set(); emos.forEach(e => (EMO_OPOSTAS.get(e) || []).forEach(x => s.add(x))); emos.forEach(e => s.delete(e)); return s; }
+
+/* sugestões de obras para o texto do post */
+obrasAmpDoTexto = _memo(function (p, n = 6) {
+  if (typeof AMP === 'undefined' || !AMP.length) return [];
+  const texto = textoDoPost(p), emoP = emocoesDoPost(p).map(e => e[0]);
+  const c = ctxCruz({ texto, temas: p.temas || [], emocoes: emoP, obras: obrasDoPost(p) });
+  const curto = ehBuscaCurta(texto), contra = emocoesContrarias(c.emocoes), r = [];
+  AMP.forEach((o, i) => {
+    if (!o.livre) return; const x = cruzaObra(o, i, c); if (!x.n) return;
+    if (!curto && x.n === 1 && x.crit[0] === 'palavras') return;
+    if (contra.size && emoDaObra(o, i).some(e => contra.has(e))) { x.n -= 1; x.s -= 2; }
+    if (x.n > 0) r.push({ i, c: x });
+  });
+  r.sort(ordemCruz);
+  const L = leituraTexto(p), top = r.slice(0, 120);
+  for (const y of top) { const o = AMP[y.i]; y.l = ligaObra('a' + y.i, o.t + ' ' + (o.en || ''), [o.r, o.g].join(' '), o.pal, L, critTxt(o.q)); y.c.s += y.l.s; }
+  return top.filter(y => y.c.n >= 2 || y.l.s >= 4).sort(ordemCruz).slice(0, n);
+});
+
+/* preparo com o programa parado: lê cada obra uma vez, para a primeira busca já sair rápida */
+(function prepara() {
+  const vazio = { tn: ' ', conceitos: [], sentidos: [], verbObras: new Set(), idObras: new Set(), pals: [], temas: [], emocoes: [], simbolos: [] };
+  let k = 0; const idle = window.requestIdleCallback || (f => setTimeout(() => f({ timeRemaining: () => 8 }), 50));
+  const passo = d => {
+    if (typeof AMP === 'undefined' || !AMP.length || (typeof ampEstado !== 'undefined' && ampEstado !== 'ok')) return setTimeout(() => idle(passo), 1500);
+    while (k < AMP.length && d.timeRemaining() > 2) { try { cruzaObra(AMP[k], k, vazio); } catch (e) { } k++; }
+    if (k < AMP.length) idle(passo);
+  };
+  setTimeout(() => idle(passo), 3000);
+})();

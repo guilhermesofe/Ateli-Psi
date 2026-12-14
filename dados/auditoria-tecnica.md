@@ -270,3 +270,9 @@ Problemas achados e corrigidos (0044, `busca-ajustes.js`):
 5. Sugestões recalculadas a cada desenho da tela (~300–600 ms). Agora ficam em memória para o mesmo texto e as mesmas escolhas.
 
 Pendentes (não corrigidos): palavra literal ainda pesa (fim do casamento → "Casamento da Virgem"); primeira busca de obras leva ~0,3–0,6 s.
+
+### Segunda rodada (14/12/2026) — `src/motor-busca.js`
+- Busca curta (até 3 palavras, sem frase; é como o Arthur busca): a palavra sozinha vale. Acervo: primeiro a palavra no título, depois um sinônimo no título, depois a palavra na descrição. Biblioteca: primeiro os trechos com a palavra (mais vezes, mais acima), depois com sinônimo.
+- Texto do post: palavras da perda ("X acabou", "perdi X", "fim do X", "sem X") não puxam obras pelo nome; obra de emoção contrária à do post perde um critério (tabela de opostas); palavra sozinha não basta.
+- Velocidade: só as 120 obras que mais cruzam passam pela leitura detalhada; as obras são preparadas aos poucos com o programa parado. Sugestões da Arte: de ~300–600 ms para ~80–240 ms.
+- Exemplo: "Depois que meu casamento acabou…" não traz mais "Casamento da Virgem"; a busca curta "casamento" continua trazendo os casamentos primeiro.
