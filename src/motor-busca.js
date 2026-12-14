@@ -35,7 +35,10 @@ const _temW = (n, w) => {
 /* Acervo: busca curta ordenada pela palavra */
 const _filtraAmpCurta = filtraAmp;
 filtraAmp = function () {
-  window._ampInfo = null; const l = _filtraAmpCurta(); if (!ampQ || !ehBuscaCurta(ampQ)) return l;
+  window._ampInfo = null; const l = _filtraAmpCurta();
+  /* só filtro, sem palavra: o tema escolhido como tema principal da obra vem primeiro */
+  if (!ampQ && ampTema) return l.map((x, k) => ({ x, k, v: x[0].temas.indexOf(ampTema) })).sort((a, b) => a.v - b.v || a.k - b.k).map(y => y.x);
+  if (!ampQ || !ehBuscaCurta(ampQ)) return l;
   const ws = variantesBusca(ampQ); if (!ws.lit.length) return l;
   const nivel = o => {
     const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = o._bn || (o._bn = ' ' + normT(o.busca || '').trim() + ' ');

@@ -36,7 +36,10 @@ window.SINONIMOS = {
 };
 
 /* normaliza: minúsculas, sem acento, pontuação vira espaço */
-const normT = s => ' ' + String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9\- ]+/g, ' ').replace(/\s+/g, ' ') + ' ';
+/* "país" (nação) não pode virar "pais" (pai e mãe) quando o acento sai: vira "nação" antes */
+const semPais = s => String(s || '').replace(/(?<![\p{L}])pa[íÍ]s(es)?(?![\p{L}])/gu, (m, pl) => pl ? 'nações' : 'nação')
+  .replace(/(?<![\p{L}])ir[áÁ](?![\p{L}])/gu, 'vai'); /* "irá" (verbo) não é "ira" (raiva) */
+const normT = s => ' ' + semPais(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9\- ]+/g, ' ').replace(/\s+/g, ' ') + ' ';
 /* termos de um tema: palavras-chave originais + sinônimos */
 const _termosCache = {}, _FORA = new Set(['cria', 'fe', 'outro', 'uno', 'consider', 'representa', 'imagem que', 'muda']);
 function termosDoTema(k) {
@@ -47,11 +50,39 @@ function termosDoTema(k) {
 }
 /* pontua um tema num texto já normalizado com normT: casa só no início de palavra;
    expressões de várias palavras e o nome do tema valem mais */
+/* termos que só valem como palavra inteira (ou no plural): pelo começo pegariam outras palavras
+   (pais → paisagem; casa → casal, casaco; colo → color; anima → animal; self → self-portrait;
+    natureza → natureza-morta; sono → sonoro; bebe → bebedor; arte → Artemisia) */
+const TERMO_INTEIRO = new Set(['pais', 'casa', 'colo', 'anima', 'self', 'natureza', 'sono', 'bebe', 'arte', 'obra', 'conto', 'claro', 'raio', 'rito', 'mito', 'deus', 'amor', 'fome', 'sede', 'lar', 'terra', 'corpo', 'pele', 'centro', 'eixo', 'nega', 'papel', 'fera', 'besta', 'cura', 'falta', 'erro', 'dever', 'livre', 'preso', 'presa', 'asas', 'trava', 'palco', 'filtro', 'status', 'like', 'mascara', 'luz', 'ceu', 'cinza', 'poco', 'raiz', 'final', 'fim', 'passo', 'morte', 'interior', 'interno', 'interna', 'superior', 'consider']);
+function _contaTermo(txtN, w) {
+  let c = 0;
+  const alvos = w.length <= 3 || TERMO_INTEIRO.has(w) ? [' ' + w + ' ', ' ' + w + 's ', ' ' + w + 'es '] : [' ' + w];
+  for (const alvo of alvos) { let i = txtN.indexOf(alvo); while (i >= 0) { c++; i = txtN.indexOf(alvo, i + 1); } }
+  return c;
+}
+/* texto de uma obra para achar os temas: tira o que toda obra tem ("pintura de Fulano", "arte", "obra",
+   o gênero "interior") e que punha quase todas em Criatividade; soma o que a obra retrata e o resumo/crítica em português */
+const _GENERICO = new Set(['renascimento', 'renascentista', 'renascentistas', 'ceu', 'pintura', 'pinturas', 'painting', 'paintings', 'arte', 'artes', 'obra', 'obras', 'obra-prima', 'artistico', 'artistica', 'interior', 'interiors', 'genero', 'tela', 'oleo']);
+const _limpaObra = (...xs) => ' ' + normT(xs.join(' ')).replace(/ corpos? de agua /g, ' agua ').split(' ').filter(w => w && !_GENERICO.has(w)).join(' ') + ' ';
+function textoTemaObra(o) {
+  return _limpaObra(o.t, o.en, String(o.d || '').replace(/^(pintura|obra|painting|desenho|gravura|escultura)\s+(de|by)\s+.*$/i, ''), o.g, o.r, o.assunto, o.resumo_wiki, o.critica);
+}
+/* temas de uma obra: o que ela é e retrata (título, gênero, o que retrata, assunto) pesa 2 por termo;
+   o resumo e a crítica, textos longos que falam também da técnica e da vida do artista, pesam 0,5.
+   Cada termo conta uma vez por texto. Fica o tema com pelo menos 1,5 ponto (um termo no que a obra retrata, ou três no resumo); no máximo 3. */
+function temasCalcObra(o) {
+  const forte = _limpaObra(o.t, o.en, o.dcurta, String(o.d || '').replace(/^(pintura|obra|painting|desenho|gravura|escultura)\s+(de|by)\s+.*$/i, ''), o.g, o.r, o.assunto);
+  const fraco = _limpaObra(o.resumo_wiki, o.critica);
+  return Object.keys(TEMAS).map(k => {
+    let sc = 0; const nome = normT((TEMAS[k] || {}).n || '').trim();
+    for (const w of termosDoTema(k)) { const p = w === nome || w === k ? 1.5 : 1; if (_contaTermo(forte, w)) sc += 2 * p; if (fraco.length > 2 && _contaTermo(fraco, w)) sc += .5 * p; }
+    return [k, sc];
+  }).filter(x => x[1] >= 1.5).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => x[0]);
+}
 function pontuaTema(txtN, k) {
   let sc = 0; const nome = normT((TEMAS[k] || {}).n || '').trim();
   for (const w of termosDoTema(k)) {
-    const alvo = ' ' + w + (w.length <= 3 ? ' ' : ''); let i = txtN.indexOf(alvo), c = 0;
-    while (i >= 0) { c++; i = txtN.indexOf(alvo, i + 1); }
+    const c = _contaTermo(txtN, w);
     if (c) sc += c * (w === nome || w === k ? 2 : w.includes(' ') ? 1.5 : 1);
   }
   return sc;
