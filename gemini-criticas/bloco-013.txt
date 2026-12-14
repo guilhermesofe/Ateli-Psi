@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 13 de 162):
+{"id": "Arnold Böcklin#49", "artista": "Arnold Böcklin", "titulo": "Petrarch at the Spring of Vaucluse", "ano": "1867"}
+{"id": "Arnold Böcklin#52", "artista": "Arnold Böcklin", "titulo": "Magdalene Grieving over the Body of Christ", "ano": "1867"}
+{"id": "Arnold Böcklin#51", "artista": "Arnold Böcklin", "titulo": "King David", "ano": "1868"}
+{"id": "Arnold Böcklin#59", "artista": "Arnold Böcklin", "titulo": "Landscape with Castle", "ano": "1870"}
+{"id": "Arnold Böcklin#43", "artista": "Arnold Böcklin", "titulo": "A Sacred Grove", "ano": "1871"}
+{"id": "Arnold Böcklin#46", "artista": "Arnold Böcklin", "titulo": "God father leading Adam into paradise", "ano": "1871"}
+{"id": "Arnold Böcklin#11", "artista": "Arnold Böcklin", "titulo": "Venus Anadyomene", "ano": "1872"}
+{"id": "Arnold Böcklin#17", "artista": "Arnold Böcklin", "titulo": "Villa by the Sea III", "ano": "1872"}
+{"id": "Arnold Böcklin#50", "artista": "Arnold Böcklin", "titulo": "The Death of Cleopatra", "ano": "1872"}
+{"id": "Arnold Böcklin#58", "artista": "Arnold Böcklin", "titulo": "The Muse Euterpe", "ano": "1872"}
+{"id": "Arnold Böcklin#5", "artista": "Arnold Böcklin", "titulo": "Roger freeing Angelica", "ano": "1873"}
+{"id": "Arnold Böcklin#18", "artista": "Arnold Böcklin", "titulo": "Autorretrato", "ano": "1873"}
+{"id": "Arnold Böcklin#21", "artista": "Arnold Böcklin", "titulo": "Battle of the Centaurs", "ano": "1873"}
+{"id": "Arnold Böcklin#57", "artista": "Arnold Böcklin", "titulo": "Anacreon's muse", "ano": "1873"}
+{"id": "Arnold Böcklin#41", "artista": "Arnold Böcklin", "titulo": "Triton and Nereid", "ano": "1874"}
+{"id": "Arnold Böcklin#62", "artista": "Arnold Böcklin", "titulo": "Vestal Virgin", "ano": "1874"}
+{"id": "Arnold Böcklin#32", "artista": "Arnold Böcklin", "titulo": "Sirens", "ano": "1875"}
+{"id": "Arnold Böcklin#16", "artista": "Arnold Böcklin", "titulo": "A Deposição", "ano": "1876"}
+{"id": "Arnold Böcklin#13", "artista": "Arnold Böcklin", "titulo": "Sleeping Diana Watched by Two Fauns", "ano": "1877"}
+{"id": "Arnold Böcklin#33", "artista": "Arnold Böcklin", "titulo": "The Honeymoon", "ano": "1878"}
+{"id": "Arnold Böcklin#9", "artista": "Arnold Böcklin", "titulo": "Spring Evening", "ano": "1879"}
+{"id": "Arnold Böcklin#31", "artista": "Arnold Böcklin", "titulo": "Sea Surf (the Sound)", "ano": "1879"}
+{"id": "Arnold Böcklin#23", "artista": "Arnold Böcklin", "titulo": "Ruins by the Sea", "ano": "1880"}
+{"id": "Arnold Böcklin#24", "artista": "Arnold Böcklin", "titulo": "Ruin by the Sea", "ano": "1881"}
+{"id": "Arnold Böcklin#53", "artista": "Arnold Böcklin", "titulo": "The March of the Goths", "ano": "1881"}
+{"id": "Arnold Böcklin#8", "artista": "Arnold Böcklin", "titulo": "Playing in the Waves", "ano": "1882"}
+{"id": "Arnold Böcklin#12", "artista": "Arnold Böcklin", "titulo": "Odysseus and Calypso", "ano": "1882"}
+{"id": "Arnold Böcklin#39", "artista": "Arnold Böcklin", "titulo": "In the Sea", "ano": "1883"}
+{"id": "Arnold Böcklin#6", "artista": "Arnold Böcklin", "titulo": "The Sanctuary of Hercules", "ano": "1884"}
+{"id": "Arnold Böcklin#34", "artista": "Arnold Böcklin", "titulo": "Farmland in Early Spring /", "ano": "1884"}
+{"id": "Arnold Böcklin#26", "artista": "Arnold Böcklin", "titulo": "Self-portrait with a Wine Glass", "ano": "1885"}
+{"id": "Arnold Böcklin#35", "artista": "Arnold Böcklin", "titulo": "Play of the Nereides", "ano": "1886"}
+{"id": "Arnold Böcklin#48", "artista": "Arnold Böcklin", "titulo": "Attack by Pirates", "ano": "1886"}
+{"id": "Arnold Böcklin#10", "artista": "Arnold Böcklin", "titulo": "The Homecoming", "ano": "1887"}
+{"id": "Arnold Böcklin#47", "artista": "Arnold Böcklin", "titulo": "Vita somnium breve", "ano": "1888"}
+{"id": "Arnold Böcklin#56", "artista": "Arnold Böcklin", "titulo": "Retrato de Gottfried Keller", "ano": "1889"}
+{"id": "Arnold Böcklin#22", "artista": "Arnold Böcklin", "titulo": "Paolo and Francesca", "ano": "1893"}
+{"id": "Arnold Böcklin#54", "artista": "Arnold Böcklin", "titulo": "Self-Portrait in the Studio", "ano": "1893"}
+{"id": "Arnold Böcklin#3", "artista": "Arnold Böcklin", "titulo": "The War", "ano": "1896"}
+{"id": "Arnold Böcklin#7", "artista": "Arnold Böcklin", "titulo": "Odysseus and Polyphemus", "ano": "1896"}

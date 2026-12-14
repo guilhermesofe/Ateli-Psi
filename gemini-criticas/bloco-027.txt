@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 27 de 162):
+{"id": "Diego Velázquez#70", "artista": "Diego Velázquez", "titulo": "Mercury and Argus", "ano": "1659"}
+{"id": "Edgar Degas#13", "artista": "Edgar Degas", "titulo": "Ukrainian dancers", "ano": ""}
+{"id": "Edgar Degas#34", "artista": "Edgar Degas", "titulo": "Autorretrato", "ano": "1854"}
+{"id": "Edgar Degas#56", "artista": "Edgar Degas", "titulo": "Hilaire de Gas", "ano": "1857"}
+{"id": "Edgar Degas#65", "artista": "Edgar Degas", "titulo": "Auto-retrato", "ano": "1857"}
+{"id": "Edgar Degas#17", "artista": "Edgar Degas", "titulo": "Young Spartans Exercising", "ano": "1860"}
+{"id": "Edgar Degas#69", "artista": "Edgar Degas", "titulo": "La Savoisienne", "ano": "1860"}
+{"id": "Edgar Degas#61", "artista": "Edgar Degas", "titulo": "Semiramis Building Babylon", "ano": "1861"}
+{"id": "Edgar Degas#47", "artista": "Edgar Degas", "titulo": "Gentlemen's Race. Before the Start", "ano": "1862"}
+{"id": "Edgar Degas#45", "artista": "Edgar Degas", "titulo": "Retrato de Léon Bonnat", "ano": "1863"}
+{"id": "Edgar Degas#32", "artista": "Edgar Degas", "titulo": "A Woman Seated beside a Vase of Flowers", "ano": "1865"}
+{"id": "Edgar Degas#24", "artista": "Edgar Degas", "titulo": "The Collector of Prints", "ano": "1866"}
+{"id": "Edgar Degas#36", "artista": "Edgar Degas", "titulo": "The Parade", "ano": "1866"}
+{"id": "Edgar Degas#70", "artista": "Edgar Degas", "titulo": "Scene from the Steeplechase: The Fallen Jockey", "ano": "1866"}
+{"id": "Edgar Degas#38", "artista": "Edgar Degas", "titulo": "Portrait of a young woman", "ano": "1867"}
+{"id": "Edgar Degas#44", "artista": "Edgar Degas", "titulo": "James-Jacques-Joseph Tissot (1836–1902)", "ano": "1867"}
+{"id": "Edgar Degas#48", "artista": "Edgar Degas", "titulo": "Retrato de Mlle Fiocre no Ballet \"La Source\"", "ano": "1867"}
+{"id": "Edgar Degas#5", "artista": "Edgar Degas", "titulo": "Intérieur", "ano": "1868"}
+{"id": "Edgar Degas#18", "artista": "Edgar Degas", "titulo": "A Orquestra da Ópera", "ano": "1868"}
+{"id": "Edgar Degas#57", "artista": "Edgar Degas", "titulo": "Joseph-Henri Altès (1826–1895)", "ano": "1868"}
+{"id": "Edgar Degas#63", "artista": "Edgar Degas", "titulo": "Le Violoncelliste Pilet", "ano": "1868"}
+{"id": "Edgar Degas#11", "artista": "Edgar Degas", "titulo": "Mr. and Mrs. Édouard Manet", "ano": "1869"}
+{"id": "Edgar Degas#33", "artista": "Edgar Degas", "titulo": "At the Races in the Countryside", "ano": "1869"}
+{"id": "Edgar Degas#41", "artista": "Edgar Degas", "titulo": "Mademoiselle Dihau Playing the Piano", "ano": "1869"}
+{"id": "Edgar Degas#12", "artista": "Edgar Degas", "titulo": "The Dancing Class", "ano": "1870"}
+{"id": "Edgar Degas#4", "artista": "Edgar Degas", "titulo": "The Ballet Class", "ano": "1871"}
+{"id": "Edgar Degas#10", "artista": "Edgar Degas", "titulo": "Count Lepic and His Daughters", "ano": "1871"}
+{"id": "Edgar Degas#16", "artista": "Edgar Degas", "titulo": "Lorenzo Pagans and Auguste de Gas", "ano": "1871"}
+{"id": "Edgar Degas#35", "artista": "Edgar Degas", "titulo": "Jeantaud, Linet et Lainé", "ano": "1871"}
+{"id": "Edgar Degas#64", "artista": "Edgar Degas", "titulo": "Washerwomen", "ano": "1871"}
+{"id": "Edgar Degas#23", "artista": "Edgar Degas", "titulo": "Orchestra Musicians", "ano": "1872"}
+{"id": "Edgar Degas#28", "artista": "Edgar Degas", "titulo": "O ensaio de dança da Ópera na rua Le Peletier", "ano": "1872"}
+{"id": "Edgar Degas#9", "artista": "Edgar Degas", "titulo": "Escritório do algodão em Nova Orleans", "ano": "1873"}
+{"id": "Edgar Degas#19", "artista": "Edgar Degas", "titulo": "Ballet Rehearsal on Stage", "ano": "1874"}
+{"id": "Edgar Degas#21", "artista": "Edgar Degas", "titulo": "A aula de dança", "ano": "1874"}
+{"id": "Edgar Degas#40", "artista": "Edgar Degas", "titulo": "Le champ de courses. Jockeys amateurs près d'une voiture", "ano": "1874"}
+{"id": "Edgar Degas#55", "artista": "Edgar Degas", "titulo": "Racehorses at Longchamp", "ano": "1874"}
+{"id": "Edgar Degas#14", "artista": "Edgar Degas", "titulo": "Place de la Concorde", "ano": "1875"}
+{"id": "Edgar Degas#30", "artista": "Edgar Degas", "titulo": "Dancer Posing for a Photographer (Dancer in Front of the Window)", "ano": "1875"}
+{"id": "Edgar Degas#53", "artista": "Edgar Degas", "titulo": "Mrs Jeantaud in the Mirror", "ano": "1875"}

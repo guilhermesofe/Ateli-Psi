@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 39 de 162):
+{"id": "Ernst Ludwig Kirchner#44", "artista": "Ernst Ludwig Kirchner", "titulo": "Rebanho de ovelhas", "ano": "1938"}
+{"id": "Eugène Delacroix#24", "artista": "Eugène Delacroix", "titulo": "The Lion Hunt", "ano": ""}
+{"id": "Eugène Delacroix#47", "artista": "Eugène Delacroix", "titulo": "Saint Sébastien secouru par les Saintes Femmes", "ano": "1621"}
+{"id": "Eugène Delacroix#58", "artista": "Eugène Delacroix", "titulo": "O Sepultamento", "ano": "1820"}
+{"id": "Eugène Delacroix#74", "artista": "Eugène Delacroix", "titulo": "Étude d'après le modèle Aspasie", "ano": "1820"}
+{"id": "Eugène Delacroix#13", "artista": "Eugène Delacroix", "titulo": "Senhorita Rose", "ano": "1821"}
+{"id": "Eugène Delacroix#27", "artista": "Eugène Delacroix", "titulo": "Head of a Woman", "ano": "1822"}
+{"id": "Eugène Delacroix#68", "artista": "Eugène Delacroix", "titulo": "Rebecca and the Wounded Ivanhoe", "ano": "1823"}
+{"id": "Eugène Delacroix#46", "artista": "Eugène Delacroix", "titulo": "Horse Frightened by Lightning", "ano": "1824"}
+{"id": "Eugène Delacroix#23", "artista": "Eugène Delacroix", "titulo": "Louis d'Orleans shows his mistress", "ano": "1825"}
+{"id": "Eugène Delacroix#42", "artista": "Eugène Delacroix", "titulo": "The Execution of the Doge Marino Faliero", "ano": "1826"}
+{"id": "Eugène Delacroix#59", "artista": "Eugène Delacroix", "titulo": "The Combat of the Giaour and Hassan", "ano": "1826"}
+{"id": "Eugène Delacroix#10", "artista": "Eugène Delacroix", "titulo": "Woman with a Parrot", "ano": "1827"}
+{"id": "Eugène Delacroix#25", "artista": "Eugène Delacroix", "titulo": "Painter Louis-Auguste Schwiter at the Fog Weg Evening Fall ...«Hardo Menia Ferdi...»!", "ano": "1827"}
+{"id": "Eugène Delacroix#40", "artista": "Eugène Delacroix", "titulo": "Nature morte au homard et trophées de chasse et de pêche", "ano": "1827"}
+{"id": "Eugène Delacroix#75", "artista": "Eugène Delacroix", "titulo": "Tigre attaquant un cheval sauvage", "ano": "1827"}
+{"id": "Eugène Delacroix#34", "artista": "Eugène Delacroix", "titulo": "The Murder of the Bishop of Liège", "ano": "1828"}
+{"id": "Eugène Delacroix#35", "artista": "Eugène Delacroix", "titulo": "Cromwell at Windsor Castle", "ano": "1828"}
+{"id": "Eugène Delacroix#11", "artista": "Eugène Delacroix", "titulo": "Medea", "ano": "1830"}
+{"id": "Eugène Delacroix#16", "artista": "Eugène Delacroix", "titulo": "Tigre Jovem Brincando com a Mãe", "ano": "1830"}
+{"id": "Eugène Delacroix#65", "artista": "Eugène Delacroix", "titulo": "(King John at the) Battle of Poitiers", "ano": "1830"}
+{"id": "Eugène Delacroix#20", "artista": "Eugène Delacroix", "titulo": "Battle of Nancy (1477)", "ano": "1831"}
+{"id": "Eugène Delacroix#33", "artista": "Eugène Delacroix", "titulo": "Cromwell before the Coffin of Charles I", "ano": "1831"}
+{"id": "Eugène Delacroix#60", "artista": "Eugène Delacroix", "titulo": "The Picador", "ano": "1832"}
+{"id": "Eugène Delacroix#71", "artista": "Eugène Delacroix", "titulo": "Arab Rider Charging", "ano": "1832"}
+{"id": "Eugène Delacroix#43", "artista": "Eugène Delacroix", "titulo": "The Prisoner of Chillon", "ano": "1834"}
+{"id": "Eugène Delacroix#18", "artista": "Eugène Delacroix", "titulo": "Cristo na Cruz", "ano": "1835"}
+{"id": "Eugène Delacroix#36", "artista": "Eugène Delacroix", "titulo": "The Natchez", "ano": "1835"}
+{"id": "Eugène Delacroix#9", "artista": "Eugène Delacroix", "titulo": "Retrato de Frédéric Chopin e George Sand", "ano": "1837"}
+{"id": "Eugène Delacroix#17", "artista": "Eugène Delacroix", "titulo": "The Battle of Taillebourg, 21st July 1242", "ano": "1837"}
+{"id": "Eugène Delacroix#21", "artista": "Eugène Delacroix", "titulo": "Auto-retrato", "ano": "1837"}
+{"id": "Eugène Delacroix#45", "artista": "Eugène Delacroix", "titulo": "Moroccan caid visiting his tribe", "ano": "1837"}
+{"id": "Eugène Delacroix#70", "artista": "Eugène Delacroix", "titulo": "Convulsionists of Tangier", "ano": "1837"}
+{"id": "Eugène Delacroix#52", "artista": "Eugène Delacroix", "titulo": "The Arabs at the Grave", "ano": "1838"}
+{"id": "Eugène Delacroix#66", "artista": "Eugène Delacroix", "titulo": "Cleopatra and the Peasant", "ano": "1838"}
+{"id": "Eugène Delacroix#8", "artista": "Eugène Delacroix", "titulo": "Casamento judaico em Marrocos", "ano": "1839"}
+{"id": "Eugène Delacroix#39", "artista": "Eugène Delacroix", "titulo": "Hamlet and Horatio in the Graveyard", "ano": "1839"}
+{"id": "Eugène Delacroix#7", "artista": "Eugène Delacroix", "titulo": "Entry of the Crusaders in Constantinople", "ano": "1840"}
+{"id": "Eugène Delacroix#41", "artista": "Eugène Delacroix", "titulo": "La justice de Trajan", "ano": "1840"}
+{"id": "Eugène Delacroix#62", "artista": "Eugène Delacroix", "titulo": "The Shipwreck of Don Juan", "ano": "1840"}

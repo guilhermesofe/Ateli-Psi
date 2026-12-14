@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 115 de 162):
+{"id": "Rafael#67", "artista": "Rafael", "titulo": "O Batismo de Constantino", "ano": "1524"}
+{"id": "Rembrandt#56", "artista": "Rembrandt", "titulo": "Cena Histórica", "ano": "1626"}
+{"id": "Rembrandt#57", "artista": "Rembrandt", "titulo": "O Batismo do Eunuco", "ano": "1626"}
+{"id": "Rembrandt#68", "artista": "Rembrandt", "titulo": "Tobias Acusando Ana de Roubar o Cabrito", "ano": "1626"}
+{"id": "Rembrandt#37", "artista": "Rembrandt", "titulo": "Fuga para o Egito", "ano": "1627"}
+{"id": "Rembrandt#33", "artista": "Rembrandt", "titulo": "Artista em Seu Estúdio", "ano": "1628"}
+{"id": "Rembrandt#52", "artista": "Rembrandt", "titulo": "Self-portrait with dishevelled hair", "ano": "1628"}
+{"id": "Rembrandt#72", "artista": "Rembrandt", "titulo": "The Supper at Emmaus", "ano": "1628"}
+{"id": "Rembrandt#48", "artista": "Rembrandt", "titulo": "Autorretrato com Gorjeira", "ano": "1629"}
+{"id": "Rembrandt#19", "artista": "Rembrandt", "titulo": "Andromeda Chained to the Rocks", "ano": "1630"}
+{"id": "Rembrandt#31", "artista": "Rembrandt", "titulo": "Jeremiah Lamenting the Destruction of Jerusalem", "ano": "1630"}
+{"id": "Rembrandt#58", "artista": "Rembrandt", "titulo": "The Raising of Lazarus", "ano": "1630"}
+{"id": "Rembrandt#38", "artista": "Rembrandt", "titulo": "Philosopher in Meditation", "ano": "1632"}
+{"id": "Rembrandt#49", "artista": "Rembrandt", "titulo": "A Deposição", "ano": "1633"}
+{"id": "Rembrandt#39", "artista": "Rembrandt", "titulo": "Diana Bathing with her Nymphs with Actaeon and Callisto", "ano": "1634"}
+{"id": "Rembrandt#25", "artista": "Rembrandt", "titulo": "Sacrifício de Isaac", "ano": "1635"}
+{"id": "Rembrandt#54", "artista": "Rembrandt", "titulo": "O Rapto de Ganimedes", "ano": "1635"}
+{"id": "Rembrandt#71", "artista": "Rembrandt", "titulo": "Minerva em Seu Escritório", "ano": "1635"}
+{"id": "Rembrandt#77", "artista": "Rembrandt", "titulo": "Samson threatens his father-in-law", "ano": "1635"}
+{"id": "Rembrandt#20", "artista": "Rembrandt", "titulo": "The Blinding of Samson", "ano": "1636"}
+{"id": "Rembrandt#66", "artista": "Rembrandt", "titulo": "Natureza Morta com Pavões", "ano": "1636"}
+{"id": "Rembrandt#43", "artista": "Rembrandt", "titulo": "A Polish Nobleman", "ano": "1637"}
+{"id": "Rembrandt#44", "artista": "Rembrandt", "titulo": "Ponte de Pedra", "ano": "1638"}
+{"id": "Rembrandt#78", "artista": "Rembrandt", "titulo": "Landscape with the Good Samaritan", "ano": "1638"}
+{"id": "Rembrandt#46", "artista": "Rembrandt", "titulo": "Retrato de Maria Trip", "ano": "1639"}
+{"id": "Rembrandt#35", "artista": "Rembrandt", "titulo": "Girl in a Picture Frame", "ano": "1641"}
+{"id": "Rembrandt#60", "artista": "Rembrandt", "titulo": "Scholar at his desk", "ano": "1641"}
+{"id": "Rembrandt#53", "artista": "Rembrandt", "titulo": "Separation of David and Jonathan", "ano": "1642"}
+{"id": "Rembrandt#27", "artista": "Rembrandt", "titulo": "The Woman Taken in Adultery", "ano": "1644"}
+{"id": "Rembrandt#40", "artista": "Rembrandt", "titulo": "O Moinho", "ano": "1645"}
+{"id": "Rembrandt#45", "artista": "Rembrandt", "titulo": "Santa Família com Anjos", "ano": "1645"}
+{"id": "Rembrandt#36", "artista": "Rembrandt", "titulo": "Gravura dos Cem Florins", "ano": "1647"}
+{"id": "Rembrandt#61", "artista": "Rembrandt", "titulo": "Susana e os anciãos", "ano": "1647"}
+{"id": "Rembrandt#63", "artista": "Rembrandt", "titulo": "Head of Christ", "ano": "1647"}
+{"id": "Rembrandt#47", "artista": "Rembrandt", "titulo": "Saul and David", "ano": "1650"}
+{"id": "Rembrandt#70", "artista": "Rembrandt", "titulo": "Haman recognizes his fate", "ano": "1650"}
+{"id": "Rembrandt#75", "artista": "Rembrandt", "titulo": "Portrait of a Man", "ano": "1650"}
+{"id": "Rembrandt#62", "artista": "Rembrandt", "titulo": "A Doméstica", "ano": "1651"}
+{"id": "Rembrandt#69", "artista": "Rembrandt", "titulo": "Autorretrato de 1652", "ano": "1652"}
+{"id": "Rembrandt#26", "artista": "Rembrandt", "titulo": "Cristo crucificado entre os dois ladrões: as três cruzes", "ano": "1653"}

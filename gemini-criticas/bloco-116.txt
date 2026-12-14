@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 116 de 162):
+{"id": "Rembrandt#42", "artista": "Rembrandt", "titulo": "Mulher se Banhando em um Rio", "ano": "1654"}
+{"id": "Rembrandt#55", "artista": "Rembrandt", "titulo": "Retrato de Jan Six", "ano": "1654"}
+{"id": "Rembrandt#23", "artista": "Rembrandt", "titulo": "Boi Dissecado", "ano": "1655"}
+{"id": "Rembrandt#28", "artista": "Rembrandt", "titulo": "O Cavaleiro Polonês", "ano": "1655"}
+{"id": "Rembrandt#67", "artista": "Rembrandt", "titulo": "Palas Atena", "ano": "1655"}
+{"id": "Rembrandt#24", "artista": "Rembrandt", "titulo": "Jacob Blessing the Sons of Joseph", "ano": "1656"}
+{"id": "Rembrandt#30", "artista": "Rembrandt", "titulo": "The anatomy lesson of Dr. Joan Deijman", "ano": "1656"}
+{"id": "Rembrandt#65", "artista": "Rembrandt", "titulo": "Auto-retrato", "ano": "1658"}
+{"id": "Rembrandt#74", "artista": "Rembrandt", "titulo": "Autorretrato com Boina e Colarinho Levantado", "ano": "1659"}
+{"id": "Rembrandt#21", "artista": "Rembrandt", "titulo": "Negação de Pedro", "ano": "1660"}
+{"id": "Rembrandt#32", "artista": "Rembrandt", "titulo": "Ahasuerus and Haman at the Feast of Esther", "ano": "1660"}
+{"id": "Rembrandt#34", "artista": "Rembrandt", "titulo": "Titus as a Monk", "ano": "1660"}
+{"id": "Rembrandt#22", "artista": "Rembrandt", "titulo": "The Conspiracy of Claudius Civilis", "ano": "1661"}
+{"id": "Rembrandt#51", "artista": "Rembrandt", "titulo": "Auto-retrato como o apóstolo Paulo", "ano": "1661"}
+{"id": "Rembrandt#59", "artista": "Rembrandt", "titulo": "Saint Matthew and the Angel", "ano": "1661"}
+{"id": "Rembrandt#76", "artista": "Rembrandt", "titulo": "Homer", "ano": "1663"}
+{"id": "Rembrandt#64", "artista": "Rembrandt", "titulo": "Lucretia", "ano": "1664"}
+{"id": "Rembrandt#29", "artista": "Rembrandt", "titulo": "Autorretrato com Dois Círculos", "ano": "1665"}
+{"id": "Rembrandt#50", "artista": "Rembrandt", "titulo": "Self-portrait as Zeuxis Laughing", "ano": "1668"}
+{"id": "Rembrandt#73", "artista": "Rembrandt", "titulo": "Portrait of a family", "ano": "1668"}
+{"id": "Rembrandt#41", "artista": "Rembrandt", "titulo": "Self-Portrait at the Age of 63", "ano": "1669"}
+{"id": "Robert Delaunay#11", "artista": "Robert Delaunay", "titulo": "The Windows", "ano": ""}
+{"id": "Robert Delaunay#26", "artista": "Robert Delaunay", "titulo": "Simultaneous Disc", "ano": "1793"}
+{"id": "Robert Delaunay#48", "artista": "Robert Delaunay", "titulo": "Market in Brittany", "ano": "1905"}
+{"id": "Robert Delaunay#21", "artista": "Robert Delaunay", "titulo": "Landscape with Disc", "ano": "1906"}
+{"id": "Robert Delaunay#3", "artista": "Robert Delaunay", "titulo": "Still Life with a Parrot", "ano": "1907"}
+{"id": "Robert Delaunay#49", "artista": "Robert Delaunay", "titulo": "Still Life with Gloves", "ano": "1907"}
+{"id": "Robert Delaunay#23", "artista": "Robert Delaunay", "titulo": "Saint-Séverin", "ano": "1909"}
+{"id": "Robert Delaunay#31", "artista": "Robert Delaunay", "titulo": "The Spire of Notre-Dame", "ano": "1909"}
+{"id": "Robert Delaunay#38", "artista": "Robert Delaunay", "titulo": "Autorretrato", "ano": "1909"}
+{"id": "Robert Delaunay#47", "artista": "Robert Delaunay", "titulo": "Saint-Séverin No. 4", "ano": "1909"}
+{"id": "Robert Delaunay#24", "artista": "Robert Delaunay", "titulo": "The City, No. 2", "ano": "1910"}
+{"id": "Robert Delaunay#52", "artista": "Robert Delaunay", "titulo": "Eiffel Tower with Trees", "ano": "1910"}
+{"id": "Robert Delaunay#57", "artista": "Robert Delaunay", "titulo": "View over the Eiffel Tower", "ano": "1910"}
+{"id": "Robert Delaunay#2", "artista": "Robert Delaunay", "titulo": "Champs de Mars, the Red Tower", "ano": "1911"}
+{"id": "Robert Delaunay#17", "artista": "Robert Delaunay", "titulo": "Retrato de Guillaume Apollinaire", "ano": "1911"}
+{"id": "Robert Delaunay#28", "artista": "Robert Delaunay", "titulo": "La Ville de Paris", "ano": "1911"}
+{"id": "Robert Delaunay#29", "artista": "Robert Delaunay", "titulo": "La Ville de Paris (study for La Tour Eiffel)", "ano": "1911"}
+{"id": "Robert Delaunay#32", "artista": "Robert Delaunay", "titulo": "Red Eiffel Tower", "ano": "1911"}
+{"id": "Robert Delaunay#34", "artista": "Robert Delaunay", "titulo": "Simultaneous Tower", "ano": "1911"}

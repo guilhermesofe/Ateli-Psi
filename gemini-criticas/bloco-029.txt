@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 29 de 162):
+{"id": "Edvard Munch#40", "artista": "Edvard Munch", "titulo": "Spring", "ano": "1889"}
+{"id": "Edvard Munch#43", "artista": "Edvard Munch", "titulo": "Hans Jæger", "ano": "1889"}
+{"id": "Edvard Munch#19", "artista": "Edvard Munch", "titulo": "Night in Saint-Cloud", "ano": "1890"}
+{"id": "Edvard Munch#61", "artista": "Edvard Munch", "titulo": "Spring Day on Karl Johan", "ano": "1890"}
+{"id": "Edvard Munch#36", "artista": "Edvard Munch", "titulo": "Rue Lafayette", "ano": "1891"}
+{"id": "Edvard Munch#14", "artista": "Edvard Munch", "titulo": "Evening on Karl Johan", "ano": "1892"}
+{"id": "Edvard Munch#24", "artista": "Edvard Munch", "titulo": "Beijo na Janela", "ano": "1892"}
+{"id": "Edvard Munch#32", "artista": "Edvard Munch", "titulo": "Despair (Sick Mood at Sunset)", "ano": "1892"}
+{"id": "Edvard Munch#42", "artista": "Edvard Munch", "titulo": "August Strindberg", "ano": "1892"}
+{"id": "Edvard Munch#58", "artista": "Edvard Munch", "titulo": "Inger in Black and Violet", "ano": "1892"}
+{"id": "Edvard Munch#12", "artista": "Edvard Munch", "titulo": "Noite Estrelada", "ano": "1893"}
+{"id": "Edvard Munch#38", "artista": "Edvard Munch", "titulo": "The Storm", "ano": "1893"}
+{"id": "Edvard Munch#62", "artista": "Edvard Munch", "titulo": "The Angel of Death", "ano": "1893"}
+{"id": "Edvard Munch#7", "artista": "Edvard Munch", "titulo": "Ansiedade", "ano": "1894"}
+{"id": "Edvard Munch#30", "artista": "Edvard Munch", "titulo": "Woman in Three Stages", "ano": "1894"}
+{"id": "Edvard Munch#41", "artista": "Edvard Munch", "titulo": "Woman. Sphinx", "ano": "1894"}
+{"id": "Edvard Munch#47", "artista": "Edvard Munch", "titulo": "Despair", "ano": "1894"}
+{"id": "Edvard Munch#8", "artista": "Edvard Munch", "titulo": "Puberdade", "ano": "1895"}
+{"id": "Edvard Munch#9", "artista": "Edvard Munch", "titulo": "Ciúmes", "ano": "1895"}
+{"id": "Edvard Munch#16", "artista": "Edvard Munch", "titulo": "Cinzas", "ano": "1895"}
+{"id": "Edvard Munch#22", "artista": "Edvard Munch", "titulo": "Self-Portrait with Cigarette", "ano": "1895"}
+{"id": "Edvard Munch#54", "artista": "Edvard Munch", "titulo": "At the Deathbed", "ano": "1895"}
+{"id": "Edvard Munch#69", "artista": "Edvard Munch", "titulo": "Moonlight", "ano": "1895"}
+{"id": "Edvard Munch#25", "artista": "Edvard Munch", "titulo": "Separation", "ano": "1896"}
+{"id": "Edvard Munch#6", "artista": "Edvard Munch", "titulo": "O Beijo", "ano": "1897"}
+{"id": "Edvard Munch#39", "artista": "Edvard Munch", "titulo": "Inheritance", "ano": "1897"}
+{"id": "Edvard Munch#49", "artista": "Edvard Munch", "titulo": "Paul Herrmann and Paul Contard", "ano": "1897"}
+{"id": "Edvard Munch#72", "artista": "Edvard Munch", "titulo": "Bathing Children", "ano": "1897"}
+{"id": "Edvard Munch#59", "artista": "Edvard Munch", "titulo": "Red Virginia Creeper", "ano": "1898"}
+{"id": "Edvard Munch#20", "artista": "Edvard Munch", "titulo": "Death and the Child", "ano": "1899"}
+{"id": "Edvard Munch#57", "artista": "Edvard Munch", "titulo": "Eye in Eye", "ano": "1899"}
+{"id": "Edvard Munch#73", "artista": "Edvard Munch", "titulo": "Summer Night in Studenterlunden", "ano": "1899"}
+{"id": "Edvard Munch#28", "artista": "Edvard Munch", "titulo": "Bathing Men", "ano": "1900"}
+{"id": "Edvard Munch#34", "artista": "Edvard Munch", "titulo": "Golgotha", "ano": "1900"}
+{"id": "Edvard Munch#35", "artista": "Edvard Munch", "titulo": "Weeping Woman", "ano": "1900"}
+{"id": "Edvard Munch#64", "artista": "Edvard Munch", "titulo": "Two Human Beings. The Lonely Ones (1906-08)", "ano": "1900"}
+{"id": "Edvard Munch#66", "artista": "Edvard Munch", "titulo": "Winter Night", "ano": "1900"}
+{"id": "Edvard Munch#10", "artista": "Edvard Munch", "titulo": "The Girls on the Bridge", "ano": "1901"}
+{"id": "Edvard Munch#52", "artista": "Edvard Munch", "titulo": "Street in Åsgårdstrand and a Woman in Red Dress", "ano": "1902"}
+{"id": "Edvard Munch#67", "artista": "Edvard Munch", "titulo": "Bending and upright Nude", "ano": "1902"}

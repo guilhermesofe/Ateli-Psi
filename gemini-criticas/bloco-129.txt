@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 129 de 162):
+{"id": "Wassily Kandinsky#62", "artista": "Wassily Kandinsky", "titulo": "Autumn", "ano": "1902"}
+{"id": "Wassily Kandinsky#1", "artista": "Wassily Kandinsky", "titulo": "O Cavaleiro Azul", "ano": "1903"}
+{"id": "Wassily Kandinsky#65", "artista": "Wassily Kandinsky", "titulo": "Gabriele Münter Painting", "ano": "1903"}
+{"id": "Wassily Kandinsky#71", "artista": "Wassily Kandinsky", "titulo": "Windmill in Holland", "ano": "1904"}
+{"id": "Wassily Kandinsky#27", "artista": "Wassily Kandinsky", "titulo": "Cidade árabe", "ano": "1905"}
+{"id": "Wassily Kandinsky#66", "artista": "Wassily Kandinsky", "titulo": "Gabriele Münter", "ano": "1905"}
+{"id": "Wassily Kandinsky#44", "artista": "Wassily Kandinsky", "titulo": "Couple on Horseback", "ano": "1906"}
+{"id": "Wassily Kandinsky#6", "artista": "Wassily Kandinsky", "titulo": "A Vida Colorida", "ano": "1907"}
+{"id": "Wassily Kandinsky#30", "artista": "Wassily Kandinsky", "titulo": "Murnau, Landscape with a Tower", "ano": "1908"}
+{"id": "Wassily Kandinsky#48", "artista": "Wassily Kandinsky", "titulo": "Blue Mountain", "ano": "1908"}
+{"id": "Wassily Kandinsky#29", "artista": "Wassily Kandinsky", "titulo": "Murnau View With Railway and Castle", "ano": "1909"}
+{"id": "Wassily Kandinsky#31", "artista": "Wassily Kandinsky", "titulo": "Improvisation 6 (African)", "ano": "1909"}
+{"id": "Wassily Kandinsky#53", "artista": "Wassily Kandinsky", "titulo": "Summer Landscape", "ano": "1909"}
+{"id": "Wassily Kandinsky#64", "artista": "Wassily Kandinsky", "titulo": "Picture with an Archer", "ano": "1909"}
+{"id": "Wassily Kandinsky#70", "artista": "Wassily Kandinsky", "titulo": "Mountain", "ano": "1909"}
+{"id": "Wassily Kandinsky#19", "artista": "Wassily Kandinsky", "titulo": "Church at Murnau", "ano": "1910"}
+{"id": "Wassily Kandinsky#51", "artista": "Wassily Kandinsky", "titulo": "Improvisation 11", "ano": "1910"}
+{"id": "Wassily Kandinsky#63", "artista": "Wassily Kandinsky", "titulo": "Cossacks", "ano": "1910"}
+{"id": "Wassily Kandinsky#75", "artista": "Wassily Kandinsky", "titulo": "Sketch for \"Composition II\"", "ano": "1910"}
+{"id": "Wassily Kandinsky#78", "artista": "Wassily Kandinsky", "titulo": "Improvisation 14", "ano": "1910"}
+{"id": "Wassily Kandinsky#14", "artista": "Wassily Kandinsky", "titulo": "Composição IV", "ano": "1911"}
+{"id": "Wassily Kandinsky#21", "artista": "Wassily Kandinsky", "titulo": "Impression lll (Concert)", "ano": "1911"}
+{"id": "Wassily Kandinsky#22", "artista": "Wassily Kandinsky", "titulo": "Improvisation 19", "ano": "1911"}
+{"id": "Wassily Kandinsky#24", "artista": "Wassily Kandinsky", "titulo": "Composição V", "ano": "1911"}
+{"id": "Wassily Kandinsky#46", "artista": "Wassily Kandinsky", "titulo": "Lyrical", "ano": "1911"}
+{"id": "Wassily Kandinsky#54", "artista": "Wassily Kandinsky", "titulo": "St. George (II)", "ano": "1911"}
+{"id": "Wassily Kandinsky#69", "artista": "Wassily Kandinsky", "titulo": "Improvisation 21", "ano": "1911"}
+{"id": "Wassily Kandinsky#77", "artista": "Wassily Kandinsky", "titulo": "Impression V", "ano": "1911"}
+{"id": "Wassily Kandinsky#33", "artista": "Wassily Kandinsky", "titulo": "Picture with a Black Arch", "ano": "1912"}
+{"id": "Wassily Kandinsky#35", "artista": "Wassily Kandinsky", "titulo": "Improvisation 26", "ano": "1912"}
+{"id": "Wassily Kandinsky#41", "artista": "Wassily Kandinsky", "titulo": "Improvisation 28 (second version)", "ano": "1912"}
+{"id": "Wassily Kandinsky#43", "artista": "Wassily Kandinsky", "titulo": "Improvisação 27 (Jardim do amor II)", "ano": "1912"}
+{"id": "Wassily Kandinsky#52", "artista": "Wassily Kandinsky", "titulo": "Black Spot 1", "ano": "1912"}
+{"id": "Wassily Kandinsky#60", "artista": "Wassily Kandinsky", "titulo": "Mulher em Moscou", "ano": "1912"}
+{"id": "Wassily Kandinsky#0", "artista": "Wassily Kandinsky", "titulo": "Composição VII", "ano": "1913"}
+{"id": "Wassily Kandinsky#4", "artista": "Wassily Kandinsky", "titulo": "Composição VI", "ano": "1913"}
+{"id": "Wassily Kandinsky#38", "artista": "Wassily Kandinsky", "titulo": "Painting with White Border", "ano": "1913"}
+{"id": "Wassily Kandinsky#42", "artista": "Wassily Kandinsky", "titulo": "Paisagem com Pontos Vermelhos, no. 2", "ano": "1913"}
+{"id": "Wassily Kandinsky#55", "artista": "Wassily Kandinsky", "titulo": "Black Lines", "ano": "1913"}
+{"id": "Wassily Kandinsky#58", "artista": "Wassily Kandinsky", "titulo": "Painting with Green Center", "ano": "1913"}

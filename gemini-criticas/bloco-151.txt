@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 151 de 162):
+{"id": "Mandalas · Mundo islâmico#14", "artista": "Mandalas · Mundo islâmico", "titulo": "Astrological Drawing Depicting the Constellation Andromeda", "ano": "16th century"}
+{"id": "Mandalas · Mundo islâmico#0", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette for Wig Decoration · nº 1", "ano": "1980–1801 BCE"}
+{"id": "Mandalas · Mundo islâmico#1", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette for Wig Decoration · nº 2", "ano": "1980–1801 BCE"}
+{"id": "Mandalas · Mundo islâmico#2", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette for Wig Decoration · nº 3", "ano": "1980–1801 BCE"}
+{"id": "Mandalas · Mundo islâmico#4", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosettes for Wig Decoration", "ano": "1980–1801 BCE"}
+{"id": "Mandalas · Mundo islâmico#3", "artista": "Mandalas · Mundo islâmico", "titulo": "Samite with roundels of rosettes", "ano": "700s-800s"}
+{"id": "Mandalas · Mundo islâmico#6", "artista": "Mandalas · Mundo islâmico", "titulo": "Scaraboid: Cow Head with Rosette", "ano": "New Kingdom, Dynasties 18–20 (about 1550–1069 BCE)"}
+{"id": "Mandalas · Mundo islâmico#8", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette from the Temple of Ramesses III · nº 2", "ano": "New Kingdom, Dynasty 20 (1186–1069 BCE)"}
+{"id": "Mandalas · Mundo islâmico#7", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette from the Temple of Ramesses III · nº 1", "ano": "New Kingdom, Dynasty 20 (about 1186–1069 BCE)"}
+{"id": "Mandalas · Mundo islâmico#9", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette from the Temple of Ramesses III · nº 3", "ano": "New Kingdom, Dynasty 20 (about 1186–1069 BCE)"}
+{"id": "Mandalas · Mundo islâmico#10", "artista": "Mandalas · Mundo islâmico", "titulo": "Rosette from the Temple of Ramesses III · nº 4", "ano": "New Kingdom, Dynasty 20 (about 1186–1069 BCE)"}
+{"id": "Mandalas · Mundo islâmico#13", "artista": "Mandalas · Mundo islâmico", "titulo": "Chimneypiece: Architrave decorated with a Greek key motif and a circular fireback with figures of the zodiac (Ch. décorée d'une grecque), from Diverse Maniere d'adornare i cammini ed ogni altra parte degli edifizi...(Different Ways of ornamenting chimneypieces and all other parts of houses)", "ano": "ca. 1769"}
+{"id": "Mandalas · Mundo islâmico#11", "artista": "Mandalas · Mundo islâmico", "titulo": "Inkwell with Zodiac Signs", "ano": "early 13th century"}
+{"id": "Mandalas · Mundo islâmico#12", "artista": "Mandalas · Mundo islâmico", "titulo": "Basin with Zodiac Signs and Royal Titles", "ano": "late 13th–early 14th century"}
+{"id": "Mandalas · Mundo islâmico#5", "artista": "Mandalas · Mundo islâmico", "titulo": "Busts and Animals Under Tree of Life", "ano": "late 700s - 800s"}
+{"id": "Mandalas · Nepal#9", "artista": "Mandalas · Nepal", "titulo": "Chakrasamvara and Vajravarahi", "ano": "1575–1600"}
+{"id": "Mandalas · Nepal#1", "artista": "Mandalas · Nepal", "titulo": "Thangka · nº 2", "ano": "1600s"}
+{"id": "Mandalas · Nepal#6", "artista": "Mandalas · Nepal", "titulo": "Three-Dimensional Mandala", "ano": "18th–19th century"}
+{"id": "Mandalas · Nepal#3", "artista": "Mandalas · Nepal", "titulo": "Tiered Offering Mandala of the Goddess of Wealth (Vasudhara)", "ano": "19th century"}
+{"id": "Mandalas · Nepal#4", "artista": "Mandalas · Nepal", "titulo": "Vasudhara Mandala", "ano": "Dated to 1777 (Samvat 897)"}
+{"id": "Mandalas · Nepal#2", "artista": "Mandalas · Nepal", "titulo": "Ratnasambhava, Akshobhya, Vairochana with attendants, Amitabha, and Amoghasiddhi, Top cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)", "ano": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)"}
+{"id": "Mandalas · Nepal#5", "artista": "Mandalas · Nepal", "titulo": "Chakrasamvara Mandala", "ano": "ca. 1100"}
+{"id": "Mandalas · Nepal#0", "artista": "Mandalas · Nepal", "titulo": "Mandala de Chakrasamvara and Vajravarahi", "ano": "late 1400s"}
+{"id": "Mandalas · Nepal#8", "artista": "Mandalas · Nepal", "titulo": "Mandala de Chandra, God of the Moon", "ano": "late 14th–early 15th century"}
+{"id": "Mandalas · Nepal#7", "artista": "Mandalas · Nepal", "titulo": "Mandala de Sun God Surya", "ano": "likely 1379"}
+{"id": "Mandalas · Outras tradições#35", "artista": "Mandalas · Outras tradições", "titulo": "The Celestial Ladder of St. Bonaventura", "ano": ""}
+{"id": "Mandalas · Outras tradições#39", "artista": "Mandalas · Outras tradições", "titulo": "Astrology, from \"The Liberal Arts\"", "ano": ""}
+{"id": "Mandalas · Outras tradições#42", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 2", "ano": ""}
+{"id": "Mandalas · Outras tradições#43", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 10", "ano": ""}
+{"id": "Mandalas · Outras tradições#44", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 3", "ano": ""}
+{"id": "Mandalas · Outras tradições#45", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 11", "ano": ""}
+{"id": "Mandalas · Outras tradições#46", "artista": "Mandalas · Outras tradições", "titulo": "Mandala (thangka) · nº 1", "ano": ""}
+{"id": "Mandalas · Outras tradições#47", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 4", "ano": ""}
+{"id": "Mandalas · Outras tradições#48", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 5", "ano": ""}
+{"id": "Mandalas · Outras tradições#49", "artista": "Mandalas · Outras tradições", "titulo": "Mandala (thangka) · nº 2", "ano": ""}
+{"id": "Mandalas · Outras tradições#50", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 6", "ano": ""}
+{"id": "Mandalas · Outras tradições#51", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 7", "ano": ""}
+{"id": "Mandalas · Outras tradições#52", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 12", "ano": ""}
+{"id": "Mandalas · Outras tradições#53", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 8", "ano": ""}
+{"id": "Mandalas · Outras tradições#54", "artista": "Mandalas · Outras tradições", "titulo": "Mandala · nº 9", "ano": ""}

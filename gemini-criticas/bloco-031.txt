@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 31 de 162):
+{"id": "Edward Burne-Jones#2", "artista": "Edward Burne-Jones", "titulo": "The Golden Stairs", "ano": "1876"}
+{"id": "Edward Burne-Jones#31", "artista": "Edward Burne-Jones", "titulo": "The Feast of Peleus", "ano": "1876"}
+{"id": "Edward Burne-Jones#41", "artista": "Edward Burne-Jones", "titulo": "Cupid and Psyche - Palace Green Murals", "ano": "1876"}
+{"id": "Edward Burne-Jones#45", "artista": "Edward Burne-Jones", "titulo": "Perseu e Andrômeda", "ano": "1876"}
+{"id": "Edward Burne-Jones#61", "artista": "Edward Burne-Jones", "titulo": "A Anunciação", "ano": "1876"}
+{"id": "Edward Burne-Jones#12", "artista": "Edward Burne-Jones", "titulo": "O Espelho de Vénus", "ano": "1877"}
+{"id": "Edward Burne-Jones#34", "artista": "Edward Burne-Jones", "titulo": "The Call of Perseus", "ano": "1877"}
+{"id": "Edward Burne-Jones#39", "artista": "Edward Burne-Jones", "titulo": "Perseus and the Graiae", "ano": "1877"}
+{"id": "Edward Burne-Jones#50", "artista": "Edward Burne-Jones", "titulo": "Perseus and the Sea Nymphs", "ano": "1877"}
+{"id": "Edward Burne-Jones#54", "artista": "Edward Burne-Jones", "titulo": "Atlas Turned to Stone", "ano": "1878"}
+{"id": "Edward Burne-Jones#56", "artista": "Edward Burne-Jones", "titulo": "Pygmalion and the Image - The Soul Attains", "ano": "1878"}
+{"id": "Edward Burne-Jones#57", "artista": "Edward Burne-Jones", "titulo": "Pygmalion and the Image - The Godhead Fires", "ano": "1878"}
+{"id": "Edward Burne-Jones#58", "artista": "Edward Burne-Jones", "titulo": "Pygmalion and the Image - The Hand Refrains", "ano": "1878"}
+{"id": "Edward Burne-Jones#59", "artista": "Edward Burne-Jones", "titulo": "Pygmalion and the Image - The Heart Desires", "ano": "1878"}
+{"id": "Edward Burne-Jones#7", "artista": "Edward Burne-Jones", "titulo": "The Last Sleep of Arthur in Avalon", "ano": "1881"}
+{"id": "Edward Burne-Jones#10", "artista": "Edward Burne-Jones", "titulo": "The Tree of Forgiveness", "ano": "1881"}
+{"id": "Edward Burne-Jones#44", "artista": "Edward Burne-Jones", "titulo": "The Death of Medusa II", "ano": "1881"}
+{"id": "Edward Burne-Jones#47", "artista": "Edward Burne-Jones", "titulo": "Study of Perseus in Armour for The Finding of Medusa", "ano": "1881"}
+{"id": "Edward Burne-Jones#18", "artista": "Edward Burne-Jones", "titulo": "The Mill", "ano": "1882"}
+{"id": "Edward Burne-Jones#40", "artista": "Edward Burne-Jones", "titulo": "Cupid's Hunting Fields", "ano": "1882"}
+{"id": "Edward Burne-Jones#48", "artista": "Edward Burne-Jones", "titulo": "The Death of Medusa I", "ano": "1882"}
+{"id": "Edward Burne-Jones#49", "artista": "Edward Burne-Jones", "titulo": "The Finding of Medusa", "ano": "1882"}
+{"id": "Edward Burne-Jones#5", "artista": "Edward Burne-Jones", "titulo": "The Wheel of Fortune", "ano": "1883"}
+{"id": "Edward Burne-Jones#1", "artista": "Edward Burne-Jones", "titulo": "O rei Cophetua e a pedinte", "ano": "1884"}
+{"id": "Edward Burne-Jones#42", "artista": "Edward Burne-Jones", "titulo": "The Rock of Doom", "ano": "1884"}
+{"id": "Edward Burne-Jones#51", "artista": "Edward Burne-Jones", "titulo": "The Arming of Perseus", "ano": "1885"}
+{"id": "Edward Burne-Jones#8", "artista": "Edward Burne-Jones", "titulo": "The Garden of Pan", "ano": "1886"}
+{"id": "Edward Burne-Jones#21", "artista": "Edward Burne-Jones", "titulo": "The Baleful Head", "ano": "1886"}
+{"id": "Edward Burne-Jones#35", "artista": "Edward Burne-Jones", "titulo": "Katie Lewis reading a book", "ano": "1886"}
+{"id": "Edward Burne-Jones#29", "artista": "Edward Burne-Jones", "titulo": "The Depths of the Sea", "ano": "1887"}
+{"id": "Edward Burne-Jones#15", "artista": "Edward Burne-Jones", "titulo": "A Natividade", "ano": "1888"}
+{"id": "Edward Burne-Jones#33", "artista": "Edward Burne-Jones", "titulo": "The Doom Fulfilled", "ano": "1888"}
+{"id": "Edward Burne-Jones#52", "artista": "Edward Burne-Jones", "titulo": "The Death of Medusa", "ano": "1888"}
+{"id": "Edward Burne-Jones#4", "artista": "Edward Burne-Jones", "titulo": "Estrela de Belém", "ano": "1890"}
+{"id": "Edward Burne-Jones#43", "artista": "Edward Burne-Jones", "titulo": "Ignacy Jan Paderewski (1860–1941)", "ano": "1890"}
+{"id": "Edward Burne-Jones#24", "artista": "Edward Burne-Jones", "titulo": "Sponsa de Libano", "ano": "1891"}
+{"id": "Edward Burne-Jones#14", "artista": "Edward Burne-Jones", "titulo": "O Mito de Perseu", "ano": "1892"}
+{"id": "Edward Burne-Jones#25", "artista": "Edward Burne-Jones", "titulo": "Tomb Of Frederick R Leyland, Brompton Cemetery", "ano": "1892"}
+{"id": "Edward Burne-Jones#16", "artista": "Edward Burne-Jones", "titulo": "Vespertina Quies", "ano": "1893"}
+{"id": "Edward Burne-Jones#27", "artista": "Edward Burne-Jones", "titulo": "Psyche's wedding", "ano": "1895"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 7 de 162):
+{"id": "Alfred Sisley#68", "artista": "Alfred Sisley", "titulo": "Barges on the Canal Saint-Martin", "ano": "1870"}
+{"id": "Alfred Sisley#0", "artista": "Alfred Sisley", "titulo": "The Bridge at Villeneuve-la-Garenne", "ano": "1872"}
+{"id": "Alfred Sisley#12", "artista": "Alfred Sisley", "titulo": "Village on the Banks of the Seine", "ano": "1872"}
+{"id": "Alfred Sisley#17", "artista": "Alfred Sisley", "titulo": "The Seine at Argenteuil (1872)", "ano": "1872"}
+{"id": "Alfred Sisley#18", "artista": "Alfred Sisley", "titulo": "Le Canal Saint-Martin", "ano": "1872"}
+{"id": "Alfred Sisley#20", "artista": "Alfred Sisley", "titulo": "Square in Argenteuil", "ano": "1872"}
+{"id": "Alfred Sisley#22", "artista": "Alfred Sisley", "titulo": "The Ferry of the Ile de la Loge Flood", "ano": "1872"}
+{"id": "Alfred Sisley#30", "artista": "Alfred Sisley", "titulo": "The Grand-Rue in Argenteuil", "ano": "1872"}
+{"id": "Alfred Sisley#31", "artista": "Alfred Sisley", "titulo": "Drying Nets", "ano": "1872"}
+{"id": "Alfred Sisley#35", "artista": "Alfred Sisley", "titulo": "Port-Marly, Frost", "ano": "1872"}
+{"id": "Alfred Sisley#46", "artista": "Alfred Sisley", "titulo": "The Route from Saint-Germain to Marly", "ano": "1872"}
+{"id": "Alfred Sisley#62", "artista": "Alfred Sisley", "titulo": "Passerelle d'Argenteuil", "ano": "1872"}
+{"id": "Alfred Sisley#13", "artista": "Alfred Sisley", "titulo": "Frosty Morning in Louveciennes", "ano": "1873"}
+{"id": "Alfred Sisley#14", "artista": "Alfred Sisley", "titulo": "Le chemin de la Machine, Louveciennes", "ano": "1873"}
+{"id": "Alfred Sisley#32", "artista": "Alfred Sisley", "titulo": "La Machine de Marly", "ano": "1873"}
+{"id": "Alfred Sisley#41", "artista": "Alfred Sisley", "titulo": "Louveciennes. Sentier de la Mi-côte", "ano": "1873"}
+{"id": "Alfred Sisley#43", "artista": "Alfred Sisley", "titulo": "Autumn: Banks of the Seine near Bougival", "ano": "1873"}
+{"id": "Alfred Sisley#60", "artista": "Alfred Sisley", "titulo": "Bateaux à l'écluse de Bougival", "ano": "1873"}
+{"id": "Alfred Sisley#1", "artista": "Alfred Sisley", "titulo": "The Regatta at Molesey", "ano": "1874"}
+{"id": "Alfred Sisley#9", "artista": "Alfred Sisley", "titulo": "Under the Bridge of Hampton Court", "ano": "1874"}
+{"id": "Alfred Sisley#11", "artista": "Alfred Sisley", "titulo": "Village de Voisins", "ano": "1874"}
+{"id": "Alfred Sisley#27", "artista": "Alfred Sisley", "titulo": "The Aqueduct at Marly", "ano": "1874"}
+{"id": "Alfred Sisley#29", "artista": "Alfred Sisley", "titulo": "La Place du Chenil à Marly, effet de neige", "ano": "1874"}
+{"id": "Alfred Sisley#38", "artista": "Alfred Sisley", "titulo": "The Bell Tower at Noisy-le-Roi, Autumn", "ano": "1874"}
+{"id": "Alfred Sisley#47", "artista": "Alfred Sisley", "titulo": "Snow landscape in Louveciennes", "ano": "1874"}
+{"id": "Alfred Sisley#51", "artista": "Alfred Sisley", "titulo": "The Road to Hampton Court", "ano": "1874"}
+{"id": "Alfred Sisley#57", "artista": "Alfred Sisley", "titulo": "Fog, Voisins", "ano": "1874"}
+{"id": "Alfred Sisley#63", "artista": "Alfred Sisley", "titulo": "The Seine near Bougival, Winter Morning", "ano": "1874"}
+{"id": "Alfred Sisley#73", "artista": "Alfred Sisley", "titulo": "The Road to Mantes", "ano": "1874"}
+{"id": "Alfred Sisley#2", "artista": "Alfred Sisley", "titulo": "The Seine at Port-Marly, Piles of Sand", "ano": "1875"}
+{"id": "Alfred Sisley#23", "artista": "Alfred Sisley", "titulo": "Meadow", "ano": "1875"}
+{"id": "Alfred Sisley#24", "artista": "Alfred Sisley", "titulo": "The Terrace at Saint-Germain, Spring", "ano": "1875"}
+{"id": "Alfred Sisley#33", "artista": "Alfred Sisley", "titulo": "La neige à Louveciennes", "ano": "1875"}
+{"id": "Alfred Sisley#34", "artista": "Alfred Sisley", "titulo": "The forge in Marly-le-Roi", "ano": "1875"}
+{"id": "Alfred Sisley#3", "artista": "Alfred Sisley", "titulo": "Flooding at Port-Marly", "ano": "1876"}
+{"id": "Alfred Sisley#4", "artista": "Alfred Sisley", "titulo": "The Seine at Bougival", "ano": "1876"}
+{"id": "Alfred Sisley#16", "artista": "Alfred Sisley", "titulo": "Street in Marly", "ano": "1876"}
+{"id": "Alfred Sisley#26", "artista": "Alfred Sisley", "titulo": "The Watering Pond at Marly with Hoarfrost", "ano": "1876"}
+{"id": "Alfred Sisley#42", "artista": "Alfred Sisley", "titulo": "Boat in the Flood at Port-Marly", "ano": "1876"}
+{"id": "Alfred Sisley#52", "artista": "Alfred Sisley", "titulo": "The Flood at Port Marly", "ano": "1876"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 21 de 162):
+{"id": "Caspar David Friedrich#28", "artista": "Caspar David Friedrich", "titulo": "Morning in the Mountains", "ano": "1820"}
+{"id": "Caspar David Friedrich#59", "artista": "Caspar David Friedrich", "titulo": "Mist", "ano": "1820"}
+{"id": "Caspar David Friedrich#78", "artista": "Caspar David Friedrich", "titulo": "Dois homens contemplam a lua", "ano": "1820"}
+{"id": "Caspar David Friedrich#17", "artista": "Caspar David Friedrich", "titulo": "Daytime cycle: The Evening", "ano": "1821"}
+{"id": "Caspar David Friedrich#38", "artista": "Caspar David Friedrich", "titulo": "Ship in the early morning fog", "ano": "1821"}
+{"id": "Caspar David Friedrich#41", "artista": "Caspar David Friedrich", "titulo": "Moonrise over the Sea", "ano": "1821"}
+{"id": "Caspar David Friedrich#76", "artista": "Caspar David Friedrich", "titulo": "Meadows near Greifswald", "ano": "1821"}
+{"id": "Caspar David Friedrich#9", "artista": "Caspar David Friedrich", "titulo": "Solitary Tree", "ano": "1822"}
+{"id": "Caspar David Friedrich#11", "artista": "Caspar David Friedrich", "titulo": "Árvore de Corvos", "ano": "1822"}
+{"id": "Caspar David Friedrich#13", "artista": "Caspar David Friedrich", "titulo": "Woman at a Window", "ano": "1822"}
+{"id": "Caspar David Friedrich#15", "artista": "Caspar David Friedrich", "titulo": "Nascer da Lua ao Mar", "ano": "1822"}
+{"id": "Caspar David Friedrich#21", "artista": "Caspar David Friedrich", "titulo": "Hutten's Grave", "ano": "1823"}
+{"id": "Caspar David Friedrich#12", "artista": "Caspar David Friedrich", "titulo": "The Watzmann", "ano": "1824"}
+{"id": "Caspar David Friedrich#32", "artista": "Caspar David Friedrich", "titulo": "Man and Woman contemplating the moon", "ano": "1824"}
+{"id": "Caspar David Friedrich#57", "artista": "Caspar David Friedrich", "titulo": "The Cemetery Entrance", "ano": "1825"}
+{"id": "Caspar David Friedrich#77", "artista": "Caspar David Friedrich", "titulo": "Hill and Ploughed Field near Dresden", "ano": "1825"}
+{"id": "Caspar David Friedrich#20", "artista": "Caspar David Friedrich", "titulo": "Snowy cottage", "ano": "1827"}
+{"id": "Caspar David Friedrich#27", "artista": "Caspar David Friedrich", "titulo": "Boats in the Harbour at Evening", "ano": "1828"}
+{"id": "Caspar David Friedrich#40", "artista": "Caspar David Friedrich", "titulo": "Temple of Juno in Agrigento", "ano": "1828"}
+{"id": "Caspar David Friedrich#49", "artista": "Caspar David Friedrich", "titulo": "Easter Morning", "ano": "1828"}
+{"id": "Caspar David Friedrich#39", "artista": "Caspar David Friedrich", "titulo": "The ruins of Eldena in the Giant Mountains", "ano": "1830"}
+{"id": "Caspar David Friedrich#53", "artista": "Caspar David Friedrich", "titulo": "Daytime cycle: The Morning", "ano": "1830"}
+{"id": "Caspar David Friedrich#73", "artista": "Caspar David Friedrich", "titulo": "The Riesengebirge Mountains", "ano": "1830"}
+{"id": "Caspar David Friedrich#23", "artista": "Caspar David Friedrich", "titulo": "The big enclosure", "ano": "1832"}
+{"id": "Caspar David Friedrich#42", "artista": "Caspar David Friedrich", "titulo": "Swans in the reeds at the first dawn", "ano": "1832"}
+{"id": "Caspar David Friedrich#68", "artista": "Caspar David Friedrich", "titulo": "An owl on a bare tree", "ano": "1834"}
+{"id": "Caspar David Friedrich#18", "artista": "Caspar David Friedrich", "titulo": "Ruins of the Oybin", "ano": "1835"}
+{"id": "Caspar David Friedrich#33", "artista": "Caspar David Friedrich", "titulo": "Memories of the Giant Mountains", "ano": "1835"}
+{"id": "Caspar David Friedrich#51", "artista": "Caspar David Friedrich", "titulo": "Riesengebirge Landscape", "ano": "1835"}
+{"id": "Caspar David Friedrich#69", "artista": "Caspar David Friedrich", "titulo": "Forest in late autumn", "ano": "1835"}
+{"id": "Caspar David Friedrich#70", "artista": "Caspar David Friedrich", "titulo": "Sea Shore in Moonlight", "ano": "1835"}
+{"id": "Caspar David Friedrich#71", "artista": "Caspar David Friedrich", "titulo": "Mountains in the Rising Fog", "ano": "1835"}
+{"id": "Caspar David Friedrich#10", "artista": "Caspar David Friedrich", "titulo": "Sunset", "ano": "1837"}
+{"id": "Charles-François Daubigny#0", "artista": "Charles-François Daubigny", "titulo": "O Vau", "ano": "1865"}
+{"id": "Claude Monet#15", "artista": "Claude Monet", "titulo": "Houses of Parliament series", "ano": ""}
+{"id": "Claude Monet#26", "artista": "Claude Monet", "titulo": "Um carrinho na estrada nevada em Honfleur", "ano": "1865"}
+{"id": "Claude Monet#27", "artista": "Claude Monet", "titulo": "Camille", "ano": "1866"}
+{"id": "Claude Monet#31", "artista": "Claude Monet", "titulo": "The Beach at Sainte-Adresse", "ano": "1867"}
+{"id": "Claude Monet#67", "artista": "Claude Monet", "titulo": "The Road in Front of Saint-Simeon Farm in Winter", "ano": "1867"}
+{"id": "Claude Monet#25", "artista": "Claude Monet", "titulo": "Capa Vermelha", "ano": "1868"}

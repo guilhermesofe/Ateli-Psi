@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 106 de 162):
+{"id": "Peter Paul Rubens#70", "artista": "Peter Paul Rubens", "titulo": "Venus and Adonis (Rubens, 1614)", "ano": "1610"}
+{"id": "Peter Paul Rubens#25", "artista": "Peter Paul Rubens", "titulo": "The Four Philosophers", "ano": "1611"}
+{"id": "Peter Paul Rubens#57", "artista": "Peter Paul Rubens", "titulo": "A Ressurreição de Cristo", "ano": "1611"}
+{"id": "Peter Paul Rubens#56", "artista": "Peter Paul Rubens", "titulo": "Ecce Homo", "ano": "1612"}
+{"id": "Peter Paul Rubens#46", "artista": "Peter Paul Rubens", "titulo": "Rockox Triptych", "ano": "1613"}
+{"id": "Peter Paul Rubens#35", "artista": "Peter Paul Rubens", "titulo": "The Death of Adonis", "ano": "1614"}
+{"id": "Peter Paul Rubens#76", "artista": "Peter Paul Rubens", "titulo": "Venus Frigida", "ano": "1614"}
+{"id": "Peter Paul Rubens#14", "artista": "Peter Paul Rubens", "titulo": "O Jardim do Éden e a Queda do Homem", "ano": "1615"}
+{"id": "Peter Paul Rubens#41", "artista": "Peter Paul Rubens", "titulo": "Daniel in the Lions' Den", "ano": "1615"}
+{"id": "Peter Paul Rubens#42", "artista": "Peter Paul Rubens", "titulo": "Os Quatro Continentes", "ano": "1615"}
+{"id": "Peter Paul Rubens#20", "artista": "Peter Paul Rubens", "titulo": "The Hippopotamus and Crocodile Hunt", "ano": "1616"}
+{"id": "Peter Paul Rubens#27", "artista": "Peter Paul Rubens", "titulo": "The Tiger Hunt", "ano": "1617"}
+{"id": "Peter Paul Rubens#33", "artista": "Peter Paul Rubens", "titulo": "O Grande Juízo Final", "ano": "1617"}
+{"id": "Peter Paul Rubens#19", "artista": "Peter Paul Rubens", "titulo": "The Battle of the Amazons", "ano": "1618"}
+{"id": "Peter Paul Rubens#43", "artista": "Peter Paul Rubens", "titulo": "The Union of Earth and Water (Antwerp and the Scheldt)", "ano": "1618"}
+{"id": "Peter Paul Rubens#63", "artista": "Peter Paul Rubens", "titulo": "Two Satyrs", "ano": "1618"}
+{"id": "Peter Paul Rubens#73", "artista": "Peter Paul Rubens", "titulo": "São Sebastião", "ano": "1618"}
+{"id": "Peter Paul Rubens#75", "artista": "Peter Paul Rubens", "titulo": "Santos Domingos e Francisco Salvando o Mundo da Ira de Cristo", "ano": "1619"}
+{"id": "Peter Paul Rubens#53", "artista": "Peter Paul Rubens", "titulo": "Santa Maria Madalena em Êxtase", "ano": "1620"}
+{"id": "Peter Paul Rubens#64", "artista": "Peter Paul Rubens", "titulo": "Angelica and the Hermit", "ano": "1620"}
+{"id": "Peter Paul Rubens#68", "artista": "Peter Paul Rubens", "titulo": "Landscape with Philemon and Baucis", "ano": "1620"}
+{"id": "Peter Paul Rubens#13", "artista": "Peter Paul Rubens", "titulo": "A Queda dos Condenados", "ano": "1621"}
+{"id": "Peter Paul Rubens#29", "artista": "Peter Paul Rubens", "titulo": "Perseus Freeing Andromeda", "ano": "1621"}
+{"id": "Peter Paul Rubens#52", "artista": "Peter Paul Rubens", "titulo": "The Lion Hunt", "ano": "1621"}
+{"id": "Peter Paul Rubens#17", "artista": "Peter Paul Rubens", "titulo": "Maria de Médici - série", "ano": "1622"}
+{"id": "Peter Paul Rubens#18", "artista": "Peter Paul Rubens", "titulo": "Retrato de Susanna Lunden", "ano": "1622"}
+{"id": "Peter Paul Rubens#30", "artista": "Peter Paul Rubens", "titulo": "Perseu e Andrômeda", "ano": "1622"}
+{"id": "Peter Paul Rubens#31", "artista": "Peter Paul Rubens", "titulo": "The Disembarkation at Marseilles", "ano": "1622"}
+{"id": "Peter Paul Rubens#55", "artista": "Peter Paul Rubens", "titulo": "Adoração dos Reis Magos", "ano": "1624"}
+{"id": "Peter Paul Rubens#12", "artista": "Peter Paul Rubens", "titulo": "The Garden of Love", "ano": "1630"}
+{"id": "Peter Paul Rubens#67", "artista": "Peter Paul Rubens", "titulo": "Odysseus on the island of the Phaecians", "ano": "1630"}
+{"id": "Peter Paul Rubens#71", "artista": "Peter Paul Rubens", "titulo": "Baco", "ano": "1630"}
+{"id": "Peter Paul Rubens#77", "artista": "Peter Paul Rubens", "titulo": "São Francisco Recebendo os Estigmas", "ano": "1630"}
+{"id": "Peter Paul Rubens#79", "artista": "Peter Paul Rubens", "titulo": "The Dance of the Villagers", "ano": "1630"}
+{"id": "Peter Paul Rubens#38", "artista": "Peter Paul Rubens", "titulo": "A Última Ceia", "ano": "1631"}
+{"id": "Peter Paul Rubens#39", "artista": "Peter Paul Rubens", "titulo": "Diana and Callisto", "ano": "1635"}
+{"id": "Peter Paul Rubens#61", "artista": "Peter Paul Rubens", "titulo": "Feasting and dancing peasants", "ano": "1635"}
+{"id": "Peter Paul Rubens#72", "artista": "Peter Paul Rubens", "titulo": "Bathsheba at Her Toilet", "ano": "1635"}
+{"id": "Peter Paul Rubens#26", "artista": "Peter Paul Rubens", "titulo": "A View of Het Steen in the Early Morning", "ano": "1636"}
+{"id": "Peter Paul Rubens#49", "artista": "Peter Paul Rubens", "titulo": "Portrait of Helena Fourment with Two of Her Children", "ano": "1636"}

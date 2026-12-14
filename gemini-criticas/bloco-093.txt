@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 93 de 162):
+{"id": "Michelangelo#55", "artista": "Michelangelo", "titulo": "Prophet Joel", "ano": "1508"}
+{"id": "Michelangelo#57", "artista": "Michelangelo", "titulo": "O Dilúvio Universal", "ano": "1508"}
+{"id": "Michelangelo#60", "artista": "Michelangelo", "titulo": "Prophet Jeremiah", "ano": "1508"}
+{"id": "Michelangelo#61", "artista": "Michelangelo", "titulo": "Prophet Isaiah", "ano": "1508"}
+{"id": "Michelangelo#62", "artista": "Michelangelo", "titulo": "O Sacrifício de Noé", "ano": "1508"}
+{"id": "Michelangelo#69", "artista": "Michelangelo", "titulo": "Erythraean Sibyl", "ano": "1508"}
+{"id": "Michelangelo#72", "artista": "Michelangelo", "titulo": "Prophet Zechariah", "ano": "1508"}
+{"id": "Michelangelo#74", "artista": "Michelangelo", "titulo": "Prophet Jonah", "ano": "1508"}
+{"id": "Michelangelo#48", "artista": "Michelangelo", "titulo": "O Pecado Original e a Expulsão do Paraíso", "ano": "1510"}
+{"id": "Michelangelo#39", "artista": "Michelangelo", "titulo": "Criação do Sol, Lua e Plantas", "ano": "1511"}
+{"id": "Michelangelo#56", "artista": "Michelangelo", "titulo": "Deus separando a terra das águas", "ano": "1511"}
+{"id": "Michelangelo#64", "artista": "Michelangelo", "titulo": "A Criação de Eva", "ano": "1511"}
+{"id": "Michelangelo#66", "artista": "Michelangelo", "titulo": "Sistine Chapel ceiling - Persian Sibyl", "ano": "1511"}
+{"id": "Michelangelo#76", "artista": "Michelangelo", "titulo": "Cumaean Sibyl", "ano": "1511"}
+{"id": "Michelangelo#50", "artista": "Michelangelo", "titulo": "Deus separando a Luz das Trevas", "ano": "1512"}
+{"id": "Michelangelo#71", "artista": "Michelangelo", "titulo": "Libyan Sibyl", "ano": "1512"}
+{"id": "Michelangelo#27", "artista": "Michelangelo", "titulo": "Medici Madonna", "ano": "1521"}
+{"id": "Michelangelo#40", "artista": "Michelangelo", "titulo": "Dawn", "ano": "1524"}
+{"id": "Michelangelo#44", "artista": "Michelangelo", "titulo": "Dusk", "ano": "1524"}
+{"id": "Michelangelo#43", "artista": "Michelangelo", "titulo": "Night", "ano": "1526"}
+{"id": "Michelangelo#45", "artista": "Michelangelo", "titulo": "Day", "ano": "1526"}
+{"id": "Michelangelo#49", "artista": "Michelangelo", "titulo": "Portrait of Giuliano de' Medici, Duke of Nemours", "ano": "1526"}
+{"id": "Michelangelo#33", "artista": "Michelangelo", "titulo": "Leda and the Swan", "ano": "1530"}
+{"id": "Michelangelo#46", "artista": "Michelangelo", "titulo": "Apolo", "ano": "1530"}
+{"id": "Michelangelo#51", "artista": "Michelangelo", "titulo": "Atlas Slave", "ano": "1530"}
+{"id": "Michelangelo#73", "artista": "Michelangelo", "titulo": "Bearded Slave", "ano": "1530"}
+{"id": "Michelangelo#75", "artista": "Michelangelo", "titulo": "Statue of Lorenzo de' Medici, Duke of Urbino", "ano": "1531"}
+{"id": "Michelangelo#35", "artista": "Michelangelo", "titulo": "The Genius of Victory", "ano": "1532"}
+{"id": "Michelangelo#67", "artista": "Michelangelo", "titulo": "The Punishment of Tityus", "ano": "1532"}
+{"id": "Michelangelo#29", "artista": "Michelangelo", "titulo": "The Conversion of Saul", "ano": "1542"}
+{"id": "Michelangelo#42", "artista": "Michelangelo", "titulo": "Leah", "ano": "1545"}
+{"id": "Michelangelo#47", "artista": "Michelangelo", "titulo": "Rachel", "ano": "1545"}
+{"id": "Michelangelo#37", "artista": "Michelangelo", "titulo": "Palestrina Pietà", "ano": "1550"}
+{"id": "Michelangelo#38", "artista": "Michelangelo", "titulo": "Epifania", "ano": "1550"}
+{"id": "Nicolas Poussin#2", "artista": "Nicolas Poussin", "titulo": "Massacre dos Inocentes", "ano": "1620"}
+{"id": "Nicolas Poussin#27", "artista": "Nicolas Poussin", "titulo": "A Morte de Chione", "ano": "1622"}
+{"id": "Nicolas Poussin#32", "artista": "Nicolas Poussin", "titulo": "Vitória de Josué sobre os amalequitas", "ano": "1623"}
+{"id": "Nicolas Poussin#25", "artista": "Nicolas Poussin", "titulo": "Midas e Baco", "ano": "1624"}
+{"id": "Nicolas Poussin#14", "artista": "Nicolas Poussin", "titulo": "A vitória de Josué sobre os amoritas", "ano": "1625"}
+{"id": "Nicolas Poussin#16", "artista": "Nicolas Poussin", "titulo": "Vénus e Adónis", "ano": "1625"}

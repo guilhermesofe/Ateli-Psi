@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 109 de 162):
+{"id": "Pierre Puvis de Chavannes#53", "artista": "Pierre Puvis de Chavannes", "titulo": "Marseilles, Gateway to the Orient", "ano": "1868"}
+{"id": "Pierre Puvis de Chavannes#54", "artista": "Pierre Puvis de Chavannes", "titulo": "Massilia, Greek Colony", "ano": "1868"}
+{"id": "Pierre Puvis de Chavannes#37", "artista": "Pierre Puvis de Chavannes", "titulo": "Mary Magdalene in the desert (Meditation)", "ano": "1869"}
+{"id": "Pierre Puvis de Chavannes#40", "artista": "Pierre Puvis de Chavannes", "titulo": "The Beheading of Saint John the Baptist", "ano": "1869"}
+{"id": "Pierre Puvis de Chavannes#50", "artista": "Pierre Puvis de Chavannes", "titulo": "At the Fountain", "ano": "1869"}
+{"id": "Pierre Puvis de Chavannes#58", "artista": "Pierre Puvis de Chavannes", "titulo": "Death and the Maidens", "ano": "1869"}
+{"id": "Pierre Puvis de Chavannes#9", "artista": "Pierre Puvis de Chavannes", "titulo": "The balloon", "ano": "1870"}
+{"id": "Pierre Puvis de Chavannes#12", "artista": "Pierre Puvis de Chavannes", "titulo": "Mary Magdalene in the Desert", "ano": "1870"}
+{"id": "Pierre Puvis de Chavannes#10", "artista": "Pierre Puvis de Chavannes", "titulo": "The pigeon", "ano": "1871"}
+{"id": "Pierre Puvis de Chavannes#5", "artista": "Pierre Puvis de Chavannes", "titulo": "Hope", "ano": "1872"}
+{"id": "Pierre Puvis de Chavannes#35", "artista": "Pierre Puvis de Chavannes", "titulo": "The Summer", "ano": "1873"}
+{"id": "Pierre Puvis de Chavannes#43", "artista": "Pierre Puvis de Chavannes", "titulo": "The fishing family", "ano": "1875"}
+{"id": "Pierre Puvis de Chavannes#4", "artista": "Pierre Puvis de Chavannes", "titulo": "Jeunes Filles au bord de la mer", "ano": "1879"}
+{"id": "Pierre Puvis de Chavannes#23", "artista": "Pierre Puvis de Chavannes", "titulo": "Young Girls on the Edge of the Sea", "ano": "1879"}
+{"id": "Pierre Puvis de Chavannes#60", "artista": "Pierre Puvis de Chavannes", "titulo": "The Pastoral Life of Saint Geneviève", "ano": "1879"}
+{"id": "Pierre Puvis de Chavannes#1", "artista": "Pierre Puvis de Chavannes", "titulo": "The Poor Fisherman", "ano": "1881"}
+{"id": "Pierre Puvis de Chavannes#0", "artista": "Pierre Puvis de Chavannes", "titulo": "The Sweet Landscape", "ano": "1882"}
+{"id": "Pierre Puvis de Chavannes#11", "artista": "Pierre Puvis de Chavannes", "titulo": "The dream", "ano": "1883"}
+{"id": "Pierre Puvis de Chavannes#16", "artista": "Pierre Puvis de Chavannes", "titulo": "Ludus Pro Patria", "ano": "1883"}
+{"id": "Pierre Puvis de Chavannes#24", "artista": "Pierre Puvis de Chavannes", "titulo": "Ludus pro patria (Patriotic Games)", "ano": "1883"}
+{"id": "Pierre Puvis de Chavannes#25", "artista": "Pierre Puvis de Chavannes", "titulo": "Grooming", "ano": "1883"}
+{"id": "Pierre Puvis de Chavannes#57", "artista": "Pierre Puvis de Chavannes", "titulo": "A Maid combing a Woman", "ano": "1883"}
+{"id": "Pierre Puvis de Chavannes#6", "artista": "Pierre Puvis de Chavannes", "titulo": "The Sacred Grove, Beloved of the Arts and the Muses", "ano": "1886"}
+{"id": "Pierre Puvis de Chavannes#39", "artista": "Pierre Puvis de Chavannes", "titulo": "Tamaris", "ano": "1886"}
+{"id": "Pierre Puvis de Chavannes#15", "artista": "Pierre Puvis de Chavannes", "titulo": "Charity", "ano": "1887"}
+{"id": "Pierre Puvis de Chavannes#38", "artista": "Pierre Puvis de Chavannes", "titulo": "Inspiration Chretienne", "ano": "1887"}
+{"id": "Pierre Puvis de Chavannes#48", "artista": "Pierre Puvis de Chavannes", "titulo": "The Fisherman's Family", "ano": "1887"}
+{"id": "Pierre Puvis de Chavannes#52", "artista": "Pierre Puvis de Chavannes", "titulo": "Woman on the Beach", "ano": "1887"}
+{"id": "Pierre Puvis de Chavannes#32", "artista": "Pierre Puvis de Chavannes", "titulo": "The Allegory of the Sorbonne", "ano": "1889"}
+{"id": "Pierre Puvis de Chavannes#56", "artista": "Pierre Puvis de Chavannes", "titulo": "Poor Fisherman", "ano": "1889"}
+{"id": "Pierre Puvis de Chavannes#13", "artista": "Pierre Puvis de Chavannes", "titulo": "Inter artes et naturam (Between Art and Nature)", "ano": "1890"}
+{"id": "Pierre Puvis de Chavannes#22", "artista": "Pierre Puvis de Chavannes", "titulo": "Recolte des Pommes", "ano": "1890"}
+{"id": "Pierre Puvis de Chavannes#7", "artista": "Pierre Puvis de Chavannes", "titulo": "The Shepherd's Song", "ano": "1891"}
+{"id": "Pierre Puvis de Chavannes#14", "artista": "Pierre Puvis de Chavannes", "titulo": "Summer", "ano": "1891"}
+{"id": "Pierre Puvis de Chavannes#51", "artista": "Pierre Puvis de Chavannes", "titulo": "Homer: Epic Poetry (reduction of a mural in Boston Public Library)", "ano": "1895"}
+{"id": "Pierre Puvis de Chavannes#42", "artista": "Pierre Puvis de Chavannes", "titulo": "The Poet", "ano": "1896"}
+{"id": "Pierre Puvis de Chavannes#49", "artista": "Pierre Puvis de Chavannes", "titulo": "In the Heather", "ano": "1896"}
+{"id": "Pierre Puvis de Chavannes#41", "artista": "Pierre Puvis de Chavannes", "titulo": "Maria Madalena", "ano": "1897"}
+{"id": "Pierre Puvis de Chavannes#17", "artista": "Pierre Puvis de Chavannes", "titulo": "Sainte Geneviève watching over Paris", "ano": "1898"}
+{"id": "Pierre-Auguste Renoir#35", "artista": "Pierre-Auguste Renoir", "titulo": "A Nymph by a Stream", "ano": "1850"}

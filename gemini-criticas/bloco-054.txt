@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 54 de 162):
+{"id": "George Frederic Watts#6", "artista": "George Frederic Watts", "titulo": "The All-Pervading", "ano": "1887"}
+{"id": "George Frederic Watts#13", "artista": "George Frederic Watts", "titulo": "A Sea Ghost", "ano": "1887"}
+{"id": "George Frederic Watts#41", "artista": "George Frederic Watts", "titulo": "Self Portrait, Aged 24", "ano": "1887"}
+{"id": "George Frederic Watts#44", "artista": "George Frederic Watts", "titulo": "Dante Gabriel Rossetti (1828–1882)", "ano": "1887"}
+{"id": "George Frederic Watts#28", "artista": "George Frederic Watts", "titulo": "Ganymede", "ano": "1888"}
+{"id": "George Frederic Watts#42", "artista": "George Frederic Watts", "titulo": "Lord Leighton (1830–1896)", "ano": "1888"}
+{"id": "George Frederic Watts#43", "artista": "George Frederic Watts", "titulo": "Alfred Tennyson (1809–1892), 1st Baron Tennyson, Honorary Fellow (1869), Poet Laureate", "ano": "1890"}
+{"id": "George Frederic Watts#63", "artista": "George Frederic Watts", "titulo": "George Meredith", "ano": "1893"}
+{"id": "George Frederic Watts#46", "artista": "George Frederic Watts", "titulo": "Ariadne", "ano": "1894"}
+{"id": "George Frederic Watts#55", "artista": "George Frederic Watts", "titulo": "Friedrich Max-Müller", "ano": "1894"}
+{"id": "George Frederic Watts#53", "artista": "George Frederic Watts", "titulo": "Cecil John Rhodes", "ano": "1898"}
+{"id": "George Frederic Watts#2", "artista": "George Frederic Watts", "titulo": "Memorial to Heroic Self-Sacrifice", "ano": "1899"}
+{"id": "George Frederic Watts#73", "artista": "George Frederic Watts", "titulo": "Sir (William Matthew) Flinders Petrie", "ano": "1900"}
+{"id": "George Frederic Watts#38", "artista": "George Frederic Watts", "titulo": "Nassau William Senior", "ano": "1901"}
+{"id": "George Frederic Watts#26", "artista": "George Frederic Watts", "titulo": "Self Portrait in Old Age", "ano": "1903"}
+{"id": "George Frederic Watts#16", "artista": "George Frederic Watts", "titulo": "Statue of Alfred, Lord Tennyson", "ano": "1905"}
+{"id": "George Frederic Watts#7", "artista": "George Frederic Watts", "titulo": "Physical Energy", "ano": "1907"}
+{"id": "Georges Seurat#68", "artista": "Georges Seurat", "titulo": "The Bridge at Bineau", "ano": ""}
+{"id": "Georges Seurat#44", "artista": "Georges Seurat", "titulo": "Angélica no rochedo", "ano": "1878"}
+{"id": "Georges Seurat#45", "artista": "Georges Seurat", "titulo": "Vase of Flowers", "ano": "1878"}
+{"id": "Georges Seurat#74", "artista": "Georges Seurat", "titulo": "Landscape at Saint-Ouen", "ano": "1878"}
+{"id": "Georges Seurat#42", "artista": "Georges Seurat", "titulo": "Paysage rose", "ano": "1879"}
+{"id": "Georges Seurat#10", "artista": "Georges Seurat", "titulo": "A ponte de Courbevoie", "ano": "1880"}
+{"id": "Georges Seurat#9", "artista": "Georges Seurat", "titulo": "Banlieue", "ano": "1881"}
+{"id": "Georges Seurat#11", "artista": "Georges Seurat", "titulo": "The Forest at Pontaubert", "ano": "1881"}
+{"id": "Georges Seurat#20", "artista": "Georges Seurat", "titulo": "Landscape with Puvis de Chavannes' Poor Fisherman", "ano": "1881"}
+{"id": "Georges Seurat#24", "artista": "Georges Seurat", "titulo": "Paysage d'Ile de France", "ano": "1881"}
+{"id": "Georges Seurat#30", "artista": "Georges Seurat", "titulo": "Homem Apoiado em Parapeito", "ano": "1881"}
+{"id": "Georges Seurat#37", "artista": "Georges Seurat", "titulo": "Le Petit paysan en bleu", "ano": "1881"}
+{"id": "Georges Seurat#58", "artista": "Georges Seurat", "titulo": "Margem Gramada", "ano": "1881"}
+{"id": "Georges Seurat#35", "artista": "Georges Seurat", "titulo": "Lisière de bois au printemps", "ano": "1882"}
+{"id": "Georges Seurat#38", "artista": "Georges Seurat", "titulo": "The Gardener", "ano": "1882"}
+{"id": "Georges Seurat#53", "artista": "Georges Seurat", "titulo": "O Jardineiro", "ano": "1882"}
+{"id": "Georges Seurat#55", "artista": "Georges Seurat", "titulo": "Ville d'Avray, white houses", "ano": "1882"}
+{"id": "Georges Seurat#65", "artista": "Georges Seurat", "titulo": "View of the Seine", "ano": "1882"}
+{"id": "Georges Seurat#70", "artista": "Georges Seurat", "titulo": "Medas de feno", "ano": "1882"}
+{"id": "Georges Seurat#75", "artista": "Georges Seurat", "titulo": "Haymakers at Montfermeil", "ano": "1882"}
+{"id": "Georges Seurat#76", "artista": "Georges Seurat", "titulo": "Peasant with Hoe II", "ano": "1882"}
+{"id": "Georges Seurat#77", "artista": "Georges Seurat", "titulo": "Farm Women at Work", "ano": "1882"}
+{"id": "Georges Seurat#13", "artista": "Georges Seurat", "titulo": "The Anglers, Study for la Grande Jatte", "ano": "1883"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 1 de 162):
+{"id": "Agnolo Bronzino#19", "artista": "Agnolo Bronzino", "titulo": "Cappella di Eleonora", "ano": ""}
+{"id": "Agnolo Bronzino#22", "artista": "Agnolo Bronzino", "titulo": "Portrait of a lady", "ano": ""}
+{"id": "Agnolo Bronzino#38", "artista": "Agnolo Bronzino", "titulo": "Resurrection of Christ", "ano": ""}
+{"id": "Agnolo Bronzino#63", "artista": "Agnolo Bronzino", "titulo": "Moses Striking the Rock and the Gathering of Manna", "ano": ""}
+{"id": "Agnolo Bronzino#68", "artista": "Agnolo Bronzino", "titulo": "Vênus e Cupido", "ano": ""}
+{"id": "Agnolo Bronzino#41", "artista": "Agnolo Bronzino", "titulo": "O Sagrada Família", "ano": "1525"}
+{"id": "Agnolo Bronzino#58", "artista": "Agnolo Bronzino", "titulo": "São Miguel", "ano": "1525"}
+{"id": "Agnolo Bronzino#66", "artista": "Agnolo Bronzino", "titulo": "Portrait of a young Man in black with a book", "ano": "1526"}
+{"id": "Agnolo Bronzino#35", "artista": "Agnolo Bronzino", "titulo": "Virgin and Child with the Young Saint John the Baptist", "ano": "1528"}
+{"id": "Agnolo Bronzino#40", "artista": "Agnolo Bronzino", "titulo": "Pietà com Maria Madalena", "ano": "1529"}
+{"id": "Agnolo Bronzino#44", "artista": "Agnolo Bronzino", "titulo": "The Ten Thousand Martyrs", "ano": "1529"}
+{"id": "Agnolo Bronzino#65", "artista": "Agnolo Bronzino", "titulo": "Pygmalion and Galatea", "ano": "1529"}
+{"id": "Agnolo Bronzino#8", "artista": "Agnolo Bronzino", "titulo": "Retrato de um jovem", "ano": "1530"}
+{"id": "Agnolo Bronzino#70", "artista": "Agnolo Bronzino", "titulo": "Madonna and Child with St. John the Baptist", "ano": "1530"}
+{"id": "Agnolo Bronzino#17", "artista": "Agnolo Bronzino", "titulo": "Flaying of Marsyas", "ano": "1531"}
+{"id": "Agnolo Bronzino#34", "artista": "Agnolo Bronzino", "titulo": "Portrait of Guidobaldo II della Rovere", "ano": "1531"}
+{"id": "Agnolo Bronzino#25", "artista": "Agnolo Bronzino", "titulo": "Portrait of a young man with a lute", "ano": "1532"}
+{"id": "Agnolo Bronzino#12", "artista": "Agnolo Bronzino", "titulo": "São Sebastião", "ano": "1533"}
+{"id": "Agnolo Bronzino#33", "artista": "Agnolo Bronzino", "titulo": "Retrato de uma senhora", "ano": "1533"}
+{"id": "Agnolo Bronzino#46", "artista": "Agnolo Bronzino", "titulo": "Portrait of Cosimo I de' Medici as Orpheus", "ano": "1537"}
+{"id": "Agnolo Bronzino#7", "artista": "Agnolo Bronzino", "titulo": "Panciatichi Holy Family", "ano": "1539"}
+{"id": "Agnolo Bronzino#27", "artista": "Agnolo Bronzino", "titulo": "A Adoração dos Pastores", "ano": "1539"}
+{"id": "Agnolo Bronzino#6", "artista": "Agnolo Bronzino", "titulo": "Retrato de Bartolomeo Panciatichi", "ano": "1540"}
+{"id": "Agnolo Bronzino#11", "artista": "Agnolo Bronzino", "titulo": "Retrato de Ugolino Martelli", "ano": "1540"}
+{"id": "Agnolo Bronzino#15", "artista": "Agnolo Bronzino", "titulo": "Crossing of the Red Sea", "ano": "1540"}
+{"id": "Agnolo Bronzino#39", "artista": "Agnolo Bronzino", "titulo": "Christ at the Cross", "ano": "1540"}
+{"id": "Agnolo Bronzino#48", "artista": "Agnolo Bronzino", "titulo": "Portrait of an Elderly Lady", "ano": "1540"}
+{"id": "Agnolo Bronzino#61", "artista": "Agnolo Bronzino", "titulo": "A Young Woman and Her Little Boy", "ano": "1540"}
+{"id": "Agnolo Bronzino#62", "artista": "Agnolo Bronzino", "titulo": "Ceiling of the Chapel of Eleonora of Toledo", "ano": "1540"}
+{"id": "Agnolo Bronzino#64", "artista": "Agnolo Bronzino", "titulo": "The adoration of the bronze snake", "ano": "1540"}
+{"id": "Agnolo Bronzino#69", "artista": "Agnolo Bronzino", "titulo": "Madona e o Menino com São João Batista", "ano": "1540"}
+{"id": "Agnolo Bronzino#29", "artista": "Agnolo Bronzino", "titulo": "Virgem e o Menino com Santa Isabel e São João Batista", "ano": "1542"}
+{"id": "Agnolo Bronzino#5", "artista": "Agnolo Bronzino", "titulo": "Deposition of Christ", "ano": "1543"}
+{"id": "Agnolo Bronzino#10", "artista": "Agnolo Bronzino", "titulo": "Portrait of Bia de' Medici", "ano": "1543"}
+{"id": "Agnolo Bronzino#51", "artista": "Agnolo Bronzino", "titulo": "Eleonora of Toledo", "ano": "1543"}
+{"id": "Agnolo Bronzino#4", "artista": "Agnolo Bronzino", "titulo": "Portrait of Cosimo I de' Medici", "ano": "1544"}
+{"id": "Agnolo Bronzino#3", "artista": "Agnolo Bronzino", "titulo": "Retrato de Lucrezia Panciatichi", "ano": "1545"}
+{"id": "Agnolo Bronzino#9", "artista": "Agnolo Bronzino", "titulo": "Portrait of Giovanni de' Medici as a Child", "ano": "1545"}
+{"id": "Agnolo Bronzino#24", "artista": "Agnolo Bronzino", "titulo": "Retrato de uma menina", "ano": "1545"}
+{"id": "Agnolo Bronzino#36", "artista": "Agnolo Bronzino", "titulo": "Andrea Doria as Neptune", "ano": "1545"}

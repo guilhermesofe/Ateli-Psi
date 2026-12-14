@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 135 de 162):
+{"id": "Édouard Manet#31", "artista": "Édouard Manet", "titulo": "Combate Entre o Kearsarge e o Alabama", "ano": "1865"}
+{"id": "Édouard Manet#56", "artista": "Édouard Manet", "titulo": "Tourada", "ano": "1865"}
+{"id": "Édouard Manet#65", "artista": "Édouard Manet", "titulo": "Corrida: a morte do touro", "ano": "1865"}
+{"id": "Édouard Manet#73", "artista": "Édouard Manet", "titulo": "Jesus insultado pelos soldados", "ano": "1865"}
+{"id": "Édouard Manet#40", "artista": "Édouard Manet", "titulo": "As Corridas em Longchamp", "ano": "1866"}
+{"id": "Édouard Manet#45", "artista": "Édouard Manet", "titulo": "Mulher com papagaio", "ano": "1866"}
+{"id": "Édouard Manet#50", "artista": "Édouard Manet", "titulo": "Saudação do Toureiro", "ano": "1866"}
+{"id": "Édouard Manet#26", "artista": "Édouard Manet", "titulo": "As Bolas de sabão", "ano": "1867"}
+{"id": "Édouard Manet#19", "artista": "Édouard Manet", "titulo": "Almoço no atelier", "ano": "1868"}
+{"id": "Édouard Manet#55", "artista": "Édouard Manet", "titulo": "Rapaz descascando uma pera", "ano": "1868"}
+{"id": "Édouard Manet#37", "artista": "Édouard Manet", "titulo": "Suzanne Manet ao piano", "ano": "1869"}
+{"id": "Édouard Manet#38", "artista": "Édouard Manet", "titulo": "Luar no porto de Boulogne", "ano": "1869"}
+{"id": "Édouard Manet#52", "artista": "Édouard Manet", "titulo": "A partida do navio a vapor Folkestone", "ano": "1869"}
+{"id": "Édouard Manet#57", "artista": "Édouard Manet", "titulo": "O Funeral", "ano": "1869"}
+{"id": "Édouard Manet#58", "artista": "Édouard Manet", "titulo": "Garçonete servindo cerveja", "ano": "1870"}
+{"id": "Édouard Manet#63", "artista": "Édouard Manet", "titulo": "Efeito da neve em Petit-Montrouge", "ano": "1870"}
+{"id": "Édouard Manet#76", "artista": "Édouard Manet", "titulo": "O Brioche", "ano": "1870"}
+{"id": "Édouard Manet#79", "artista": "Édouard Manet", "titulo": "O Repouso", "ano": "1871"}
+{"id": "Édouard Manet#23", "artista": "Édouard Manet", "titulo": "Baile de Máscaras na Ópera", "ano": "1873"}
+{"id": "Édouard Manet#46", "artista": "Édouard Manet", "titulo": "O Jogo de Croqué", "ano": "1873"}
+{"id": "Édouard Manet#66", "artista": "Édouard Manet", "titulo": "Nina de Callais", "ano": "1873"}
+{"id": "Édouard Manet#24", "artista": "Édouard Manet", "titulo": "Boating", "ano": "1874"}
+{"id": "Édouard Manet#32", "artista": "Édouard Manet", "titulo": "Claude Monet pintando no seu ateliê", "ano": "1874"}
+{"id": "Édouard Manet#35", "artista": "Édouard Manet", "titulo": "Argenteuil", "ano": "1874"}
+{"id": "Édouard Manet#59", "artista": "Édouard Manet", "titulo": "Retrato de Berthe Morisot com Leque", "ano": "1874"}
+{"id": "Édouard Manet#44", "artista": "Édouard Manet", "titulo": "Na Tortoni", "ano": "1875"}
+{"id": "Édouard Manet#49", "artista": "Édouard Manet", "titulo": "Retrato de Stéphane Mallarmé", "ano": "1876"}
+{"id": "Édouard Manet#74", "artista": "Édouard Manet", "titulo": "Marguerite de Confians", "ano": "1876"}
+{"id": "Édouard Manet#18", "artista": "Édouard Manet", "titulo": "Na estufa", "ano": "1878"}
+{"id": "Édouard Manet#42", "artista": "Édouard Manet", "titulo": "O Café-concerto", "ano": "1878"}
+{"id": "Édouard Manet#61", "artista": "Édouard Manet", "titulo": "Loira com seios nus", "ano": "1878"}
+{"id": "Édouard Manet#62", "artista": "Édouard Manet", "titulo": "Rue Mosnier com bandeiras", "ano": "1878"}
+{"id": "Édouard Manet#68", "artista": "Édouard Manet", "titulo": "Retrato de Marguerite Gauthier-Lathuille", "ano": "1878"}
+{"id": "Édouard Manet#25", "artista": "Édouard Manet", "titulo": "Na esplanada Lathuille", "ano": "1879"}
+{"id": "Édouard Manet#27", "artista": "Édouard Manet", "titulo": "Autorretrato com paleta", "ano": "1879"}
+{"id": "Édouard Manet#71", "artista": "Édouard Manet", "titulo": "Sra. Edouard Manet na estufa", "ano": "1879"}
+{"id": "Édouard Manet#75", "artista": "Édouard Manet", "titulo": "Georges Clemenceau", "ano": "1879"}
+{"id": "Édouard Manet#28", "artista": "Édouard Manet", "titulo": "Espargo", "ano": "1880"}
+{"id": "Édouard Manet#43", "artista": "Édouard Manet", "titulo": "Molho de espargos", "ano": "1880"}
+{"id": "Édouard Manet#48", "artista": "Édouard Manet", "titulo": "A Fuga de Rochefort", "ano": "1880"}

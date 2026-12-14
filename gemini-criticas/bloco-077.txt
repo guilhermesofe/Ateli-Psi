@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 77 de 162):
+{"id": "Jean-Auguste-Dominique Ingres#70", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Madame Edmond Cavé (Marie-Élisabeth Blavot, born 1810)", "ano": "1831"}
+{"id": "Jean-Auguste-Dominique Ingres#59", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Martírio de São Sinforiano", "ano": "1834"}
+{"id": "Jean-Auguste-Dominique Ingres#63", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Louis-Mathieu Molé", "ano": "1834"}
+{"id": "Jean-Auguste-Dominique Ingres#16", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Odalisca com Escrava", "ano": "1839"}
+{"id": "Jean-Auguste-Dominique Ingres#18", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "O Mal de Antíoco", "ano": "1840"}
+{"id": "Jean-Auguste-Dominique Ingres#35", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Luigi Cherubini e a musa da poesia lírica", "ano": "1842"}
+{"id": "Jean-Auguste-Dominique Ingres#66", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Ferdinand-Philippe d'Orleans by Ingres - RF 2005-13", "ano": "1842"}
+{"id": "Jean-Auguste-Dominique Ingres#14", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Comtesse d'Haussonville", "ano": "1845"}
+{"id": "Jean-Auguste-Dominique Ingres#22", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Baronne de Rothschild", "ano": "1848"}
+{"id": "Jean-Auguste-Dominique Ingres#49", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Aretino e o Embaixador de Carlos V", "ano": "1848"}
+{"id": "Jean-Auguste-Dominique Ingres#31", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A Odisseia", "ano": "1850"}
+{"id": "Jean-Auguste-Dominique Ingres#55", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Vénus em Paphos", "ano": "1852"}
+{"id": "Jean-Auguste-Dominique Ingres#12", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesa de Broglie", "ano": "1853"}
+{"id": "Jean-Auguste-Dominique Ingres#26", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Joana d'Arc na coroação de Carlos VII", "ano": "1854"}
+{"id": "Jean-Auguste-Dominique Ingres#67", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Auto-Retrato", "ano": "1858"}
+{"id": "Jean-Auguste-Dominique Ingres#23", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Delphine Ramel", "ano": "1859"}
+{"id": "Jean-Auguste-Dominique Ingres#64", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "A idade de ouro", "ano": "1862"}
+{"id": "Jean-Auguste-Dominique Ingres#77", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Jesus entre os doutores", "ano": "1862"}
+{"id": "Jean-Auguste-Dominique Ingres#71", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Autorretrato", "ano": "1864"}
+{"id": "Jean-Honoré Fragonard#6", "artista": "Jean-Honoré Fragonard", "titulo": "The See-Saw", "ano": "1750"}
+{"id": "Jean-Honoré Fragonard#54", "artista": "Jean-Honoré Fragonard", "titulo": "A educação faz tudo", "ano": "1750"}
+{"id": "Jean-Honoré Fragonard#58", "artista": "Jean-Honoré Fragonard", "titulo": "The Shepherdess", "ano": "1750"}
+{"id": "Jean-Honoré Fragonard#10", "artista": "Jean-Honoré Fragonard", "titulo": "Jeroboam Sacrificing to Idols", "ano": "1752"}
+{"id": "Jean-Honoré Fragonard#57", "artista": "Jean-Honoré Fragonard", "titulo": "The Joys of Motherhood", "ano": "1752"}
+{"id": "Jean-Honoré Fragonard#5", "artista": "Jean-Honoré Fragonard", "titulo": "The Birth of Venus", "ano": "1753"}
+{"id": "Jean-Honoré Fragonard#16", "artista": "Jean-Honoré Fragonard", "titulo": "Psyche showing her Sisters her Gifts from Cupid", "ano": "1753"}
+{"id": "Jean-Honoré Fragonard#51", "artista": "Jean-Honoré Fragonard", "titulo": "Diana and Endymion", "ano": "1753"}
+{"id": "Jean-Honoré Fragonard#59", "artista": "Jean-Honoré Fragonard", "titulo": "The Happy Lovers", "ano": "1753"}
+{"id": "Jean-Honoré Fragonard#25", "artista": "Jean-Honoré Fragonard", "titulo": "The Musical Contest", "ano": "1754"}
+{"id": "Jean-Honoré Fragonard#50", "artista": "Jean-Honoré Fragonard", "titulo": "Aurora Triumphing over Night", "ano": "1755"}
+{"id": "Jean-Honoré Fragonard#4", "artista": "Jean-Honoré Fragonard", "titulo": "Blind Man's Bluff", "ano": "1757"}
+{"id": "Jean-Honoré Fragonard#27", "artista": "Jean-Honoré Fragonard", "titulo": "La Bascule", "ano": "1760"}
+{"id": "Jean-Honoré Fragonard#29", "artista": "Jean-Honoré Fragonard", "titulo": "The Stolen Kiss", "ano": "1760"}
+{"id": "Jean-Honoré Fragonard#30", "artista": "Jean-Honoré Fragonard", "titulo": "The Cradle", "ano": "1760"}
+{"id": "Jean-Honoré Fragonard#36", "artista": "Jean-Honoré Fragonard", "titulo": "Le Jeu de la palette", "ano": "1760"}
+{"id": "Jean-Honoré Fragonard#62", "artista": "Jean-Honoré Fragonard", "titulo": "The Happy Mother", "ano": "1760"}
+{"id": "Jean-Honoré Fragonard#23", "artista": "Jean-Honoré Fragonard", "titulo": "The Storm", "ano": "1762"}
+{"id": "Jean-Honoré Fragonard#21", "artista": "Jean-Honoré Fragonard", "titulo": "The Little Park", "ano": "1763"}
+{"id": "Jean-Honoré Fragonard#49", "artista": "Jean-Honoré Fragonard", "titulo": "Renaud dans les jardins d'Armide", "ano": "1763"}
+{"id": "Jean-Honoré Fragonard#56", "artista": "Jean-Honoré Fragonard", "titulo": "Landscape with Shepherds and Flock of Sheep", "ano": "1763"}

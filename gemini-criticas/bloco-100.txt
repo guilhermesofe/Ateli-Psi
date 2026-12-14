@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 100 de 162):
+{"id": "Paul Cézanne#71", "artista": "Paul Cézanne", "titulo": "The Gulf of Marseilles Seen from L'Estaque", "ano": "1885"}
+{"id": "Paul Cézanne#40", "artista": "Paul Cézanne", "titulo": "Chestnut and Jas de Bouffan farm", "ano": "1886"}
+{"id": "Paul Cézanne#13", "artista": "Paul Cézanne", "titulo": "Mont Sainte-Victoire with Large Pine", "ano": "1887"}
+{"id": "Paul Cézanne#23", "artista": "Paul Cézanne", "titulo": "Along the Banks of the Marne", "ano": "1888"}
+{"id": "Paul Cézanne#56", "artista": "Paul Cézanne", "titulo": "Madame Cézanne in a Yellow Chair", "ano": "1888"}
+{"id": "Paul Cézanne#14", "artista": "Paul Cézanne", "titulo": "Still Life with Apples", "ano": "1890"}
+{"id": "Paul Cézanne#22", "artista": "Paul Cézanne", "titulo": "Peaches and Pears", "ano": "1890"}
+{"id": "Paul Cézanne#29", "artista": "Paul Cézanne", "titulo": "Retrato de Madame Cézanne", "ano": "1890"}
+{"id": "Paul Cézanne#54", "artista": "Paul Cézanne", "titulo": "Le Vase bleu", "ano": "1890"}
+{"id": "Paul Cézanne#68", "artista": "Paul Cézanne", "titulo": "Apotheosis of Delacroix", "ano": "1890"}
+{"id": "Paul Cézanne#69", "artista": "Paul Cézanne", "titulo": "Les Baigneurs 1890", "ano": "1890"}
+{"id": "Paul Cézanne#73", "artista": "Paul Cézanne", "titulo": "Bathers", "ano": "1890"}
+{"id": "Paul Cézanne#42", "artista": "Paul Cézanne", "titulo": "Le Fumeur de pipe (The Smoker)", "ano": "1891"}
+{"id": "Paul Cézanne#72", "artista": "Paul Cézanne", "titulo": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory", "ano": "1891"}
+{"id": "Paul Cézanne#10", "artista": "Paul Cézanne", "titulo": "Monte Sainte-Victoire Visto de Bellevue", "ano": "1892"}
+{"id": "Paul Cézanne#48", "artista": "Paul Cézanne", "titulo": "Seated Peasant", "ano": "1892"}
+{"id": "Paul Cézanne#5", "artista": "Paul Cézanne", "titulo": "A Cesta de Maçãs", "ano": "1893"}
+{"id": "Paul Cézanne#6", "artista": "Paul Cézanne", "titulo": "Cortina, Jarro, e Fruteira", "ano": "1893"}
+{"id": "Paul Cézanne#25", "artista": "Paul Cézanne", "titulo": "Bathers (Les Grandes Baigneuses)", "ano": "1894"}
+{"id": "Paul Cézanne#30", "artista": "Paul Cézanne", "titulo": "Auto-retrato", "ano": "1894"}
+{"id": "Paul Cézanne#38", "artista": "Paul Cézanne", "titulo": "Le Pont sur la Marne à Créteil", "ano": "1894"}
+{"id": "Paul Cézanne#57", "artista": "Paul Cézanne", "titulo": "Still Life with Statuette", "ano": "1894"}
+{"id": "Paul Cézanne#17", "artista": "Paul Cézanne", "titulo": "La Femme à la cafetière (Woman with a Coffeepot)", "ano": "1895"}
+{"id": "Paul Cézanne#51", "artista": "Paul Cézanne", "titulo": "Le pont de l'île Machefer à Saint-Maur-des-Fossés", "ano": "1895"}
+{"id": "Paul Cézanne#64", "artista": "Paul Cézanne", "titulo": "Still life with Cherub in plaster", "ano": "1895"}
+{"id": "Paul Cézanne#27", "artista": "Paul Cézanne", "titulo": "Mountains Mont Sainte-Victoire Seen from the Bibémus Quarry", "ano": "1897"}
+{"id": "Paul Cézanne#36", "artista": "Paul Cézanne", "titulo": "Man Smoking a Pipe", "ano": "1897"}
+{"id": "Paul Cézanne#79", "artista": "Paul Cézanne", "titulo": "Natureza-Morta com Crânio", "ano": "1897"}
+{"id": "Paul Cézanne#12", "artista": "Paul Cézanne", "titulo": "Still Life with Onions", "ano": "1898"}
+{"id": "Paul Cézanne#60", "artista": "Paul Cézanne", "titulo": "Turning Road at Montgeroult", "ano": "1898"}
+{"id": "Paul Cézanne#63", "artista": "Paul Cézanne", "titulo": "Still Life with a Curtain", "ano": "1898"}
+{"id": "Paul Cézanne#15", "artista": "Paul Cézanne", "titulo": "Apples and Oranges", "ano": "1899"}
+{"id": "Paul Cézanne#18", "artista": "Paul Cézanne", "titulo": "Retrato de Ambroise Vollard", "ano": "1899"}
+{"id": "Paul Cézanne#20", "artista": "Paul Cézanne", "titulo": "Pirâmide de Caveiras", "ano": "1899"}
+{"id": "Paul Cézanne#28", "artista": "Paul Cézanne", "titulo": "Women Bathing", "ano": "1900"}
+{"id": "Paul Cézanne#61", "artista": "Paul Cézanne", "titulo": "Retrato de Gustave Geffroy", "ano": "1900"}
+{"id": "Paul Cézanne#19", "artista": "Paul Cézanne", "titulo": "Forest", "ano": "1902"}
+{"id": "Paul Cézanne#32", "artista": "Paul Cézanne", "titulo": "Natureza Morta com Bule", "ano": "1902"}
+{"id": "Paul Cézanne#55", "artista": "Paul Cézanne", "titulo": "The Bunch of Flowers", "ano": "1902"}
+{"id": "Paul Cézanne#7", "artista": "Paul Cézanne", "titulo": "Mulher de Azul", "ano": "1904"}

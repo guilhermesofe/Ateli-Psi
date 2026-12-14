@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 65 de 162):
+{"id": "Gustave Moreau#52", "artista": "Gustave Moreau", "titulo": "Rape of Deianira", "ano": "1872"}
+{"id": "Gustave Moreau#10", "artista": "Gustave Moreau", "titulo": "Salomé", "ano": "1874"}
+{"id": "Gustave Moreau#50", "artista": "Gustave Moreau", "titulo": "Messalina", "ano": "1874"}
+{"id": "Gustave Moreau#46", "artista": "Gustave Moreau", "titulo": "Orestes and the Erinyes", "ano": "1875"}
+{"id": "Gustave Moreau#1", "artista": "Gustave Moreau", "titulo": "The Apparition", "ano": "1876"}
+{"id": "Gustave Moreau#4", "artista": "Gustave Moreau", "titulo": "Salomé Dancing before Herod", "ano": "1876"}
+{"id": "Gustave Moreau#6", "artista": "Gustave Moreau", "titulo": "Hercules and the Lernaean Hydra", "ano": "1876"}
+{"id": "Gustave Moreau#20", "artista": "Gustave Moreau", "titulo": "La mort de Sapho", "ano": "1876"}
+{"id": "Gustave Moreau#22", "artista": "Gustave Moreau", "titulo": "Saint Sebastian and the Angel", "ano": "1876"}
+{"id": "Gustave Moreau#42", "artista": "Gustave Moreau", "titulo": "Jacob and the Angel", "ano": "1876"}
+{"id": "Gustave Moreau#7", "artista": "Gustave Moreau", "titulo": "São Jorge e o Dragão", "ano": "1880"}
+{"id": "Gustave Moreau#17", "artista": "Gustave Moreau", "titulo": "Galatea", "ano": "1880"}
+{"id": "Gustave Moreau#53", "artista": "Gustave Moreau", "titulo": "Pasiphaë", "ano": "1880"}
+{"id": "Gustave Moreau#61", "artista": "Gustave Moreau", "titulo": "Magdalene on Golgotha", "ano": "1880"}
+{"id": "Gustave Moreau#27", "artista": "Gustave Moreau", "titulo": "Les Chimères", "ano": "1884"}
+{"id": "Gustave Moreau#45", "artista": "Gustave Moreau", "titulo": "Cleopatra", "ano": "1887"}
+{"id": "Gustave Moreau#56", "artista": "Gustave Moreau", "titulo": "The Toilette", "ano": "1887"}
+{"id": "Gustave Moreau#9", "artista": "Gustave Moreau", "titulo": "The Unicorns", "ano": "1888"}
+{"id": "Gustave Moreau#30", "artista": "Gustave Moreau", "titulo": "Helen at the Scaean Gate", "ano": "1888"}
+{"id": "Gustave Moreau#40", "artista": "Gustave Moreau", "titulo": "Œdipus the Wayfarer", "ano": "1888"}
+{"id": "Gustave Moreau#35", "artista": "Gustave Moreau", "titulo": "Study for Jupiter and Semele", "ano": "1889"}
+{"id": "Gustave Moreau#8", "artista": "Gustave Moreau", "titulo": "Mystic Flower", "ano": "1890"}
+{"id": "Gustave Moreau#11", "artista": "Gustave Moreau", "titulo": "The Parca and the Angel of Death", "ano": "1890"}
+{"id": "Gustave Moreau#12", "artista": "Gustave Moreau", "titulo": "Dead Poet Carried by a Centaur", "ano": "1890"}
+{"id": "Gustave Moreau#23", "artista": "Gustave Moreau", "titulo": "Orpheus on Eurydice's Tomb", "ano": "1890"}
+{"id": "Gustave Moreau#36", "artista": "Gustave Moreau", "titulo": "The Travelling Poet", "ano": "1890"}
+{"id": "Gustave Moreau#62", "artista": "Gustave Moreau", "titulo": "Return of the Argonauts", "ano": "1890"}
+{"id": "Gustave Moreau#16", "artista": "Gustave Moreau", "titulo": "Hesiod and the Muse", "ano": "1891"}
+{"id": "Gustave Moreau#5", "artista": "Gustave Moreau", "titulo": "Jupiter and Semele", "ano": "1895"}
+{"id": "Gustave Moreau#28", "artista": "Gustave Moreau", "titulo": "The Mermaid and the Poet", "ano": "1895"}
+{"id": "Gustave Moreau#48", "artista": "Gustave Moreau", "titulo": "Angels following the Three Magi", "ano": "1898"}
+{"id": "Henri Matisse#15", "artista": "Henri Matisse", "titulo": "Bathers with a Turtle", "ano": "1900"}
+{"id": "Henri Matisse#22", "artista": "Henri Matisse", "titulo": "The Conversation", "ano": "1900"}
+{"id": "Henri Matisse#41", "artista": "Henri Matisse", "titulo": "Academy Study of a Man", "ano": "1901"}
+{"id": "Henri Matisse#30", "artista": "Henri Matisse", "titulo": "Notre-Dame, one late afternoon", "ano": "1902"}
+{"id": "Henri Matisse#9", "artista": "Henri Matisse", "titulo": "Luxe, Calme et Volupté", "ano": "1904"}
+{"id": "Henri Matisse#6", "artista": "Henri Matisse", "titulo": "The Open Window", "ano": "1905"}
+{"id": "Henri Matisse#13", "artista": "Henri Matisse", "titulo": "The Roofs of Collioure", "ano": "1905"}
+{"id": "Henri Matisse#34", "artista": "Henri Matisse", "titulo": "André Derain", "ano": "1905"}
+{"id": "Henri Matisse#21", "artista": "Henri Matisse", "titulo": "Self-Portrait in a Striped T-shirt", "ano": "1906"}

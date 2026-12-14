@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 80 de 162):
+{"id": "John Everett Millais#40", "artista": "John Everett Millais", "titulo": "Eve of St Agnes", "ano": "1863"}
+{"id": "John Everett Millais#50", "artista": "John Everett Millais", "titulo": "The Wolf’s Den", "ano": "1863"}
+{"id": "John Everett Millais#65", "artista": "John Everett Millais", "titulo": "Leisure Hours", "ano": "1864"}
+{"id": "John Everett Millais#15", "artista": "John Everett Millais", "titulo": "Esther", "ano": "1865"}
+{"id": "John Everett Millais#41", "artista": "John Everett Millais", "titulo": "Juana of Arco", "ano": "1865"}
+{"id": "John Everett Millais#23", "artista": "John Everett Millais", "titulo": "Vanessa", "ano": "1868"}
+{"id": "John Everett Millais#16", "artista": "John Everett Millais", "titulo": "The Knight Errant", "ano": "1870"}
+{"id": "John Everett Millais#21", "artista": "John Everett Millais", "titulo": "The Boyhood of Raleigh", "ano": "1870"}
+{"id": "John Everett Millais#26", "artista": "John Everett Millais", "titulo": "Chill October", "ano": "1870"}
+{"id": "John Everett Millais#14", "artista": "John Everett Millais", "titulo": "Victory O Lord!", "ano": "1871"}
+{"id": "John Everett Millais#24", "artista": "John Everett Millais", "titulo": "The Martyr of the Solway", "ano": "1871"}
+{"id": "John Everett Millais#28", "artista": "John Everett Millais", "titulo": "Hearts are Trumps", "ano": "1872"}
+{"id": "John Everett Millais#45", "artista": "John Everett Millais", "titulo": "Winter Fuel", "ano": "1873"}
+{"id": "John Everett Millais#51", "artista": "John Everett Millais", "titulo": "Effie Millais, née Gray (1828–1897)", "ano": "1873"}
+{"id": "John Everett Millais#19", "artista": "John Everett Millais", "titulo": "The North-West Passage", "ano": "1874"}
+{"id": "John Everett Millais#56", "artista": "John Everett Millais", "titulo": "Miss Eveleen Tennant", "ano": "1874"}
+{"id": "John Everett Millais#30", "artista": "John Everett Millais", "titulo": "The Twins, Kate and Grace Hoare", "ano": "1876"}
+{"id": "John Everett Millais#35", "artista": "John Everett Millais", "titulo": "The Sound of Many Waters", "ano": "1876"}
+{"id": "John Everett Millais#46", "artista": "John Everett Millais", "titulo": "The Yeoman of the Guard", "ano": "1876"}
+{"id": "John Everett Millais#42", "artista": "John Everett Millais", "titulo": "Thomas Carlyle", "ano": "1877"}
+{"id": "John Everett Millais#25", "artista": "John Everett Millais", "titulo": "The Princes in the Tower", "ano": "1878"}
+{"id": "John Everett Millais#36", "artista": "John Everett Millais", "titulo": "Princess Elizabeth in Prison at St James’s", "ano": "1879"}
+{"id": "John Everett Millais#60", "artista": "John Everett Millais", "titulo": "Louise Jane Jopling (née Goode, later Rowe)", "ano": "1879"}
+{"id": "John Everett Millais#63", "artista": "John Everett Millais", "titulo": "William Ewart Gladstone", "ano": "1879"}
+{"id": "John Everett Millais#52", "artista": "John Everett Millais", "titulo": "Alfred Tennyson (1809–1892), 1st Baron Tennyson, FRS", "ano": "1881"}
+{"id": "John Everett Millais#55", "artista": "John Everett Millais", "titulo": "Benjamin Disraeli, Earl of Beaconsfield", "ano": "1881"}
+{"id": "John Everett Millais#58", "artista": "John Everett Millais", "titulo": "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury", "ano": "1883"}
+{"id": "John Everett Millais#37", "artista": "John Everett Millais", "titulo": "An Idyll of 1745", "ano": "1884"}
+{"id": "John Everett Millais#27", "artista": "John Everett Millais", "titulo": "The Ruling Passion", "ano": "1885"}
+{"id": "John Everett Millais#9", "artista": "John Everett Millais", "titulo": "Bubbles", "ano": "1886"}
+{"id": "John Everett Millais#39", "artista": "John Everett Millais", "titulo": "Portia", "ano": "1886"}
+{"id": "John Everett Millais#67", "artista": "John Everett Millais", "titulo": "Mercy: St Bartholomew’s Day, 1572", "ano": "1886"}
+{"id": "John Everett Millais#54", "artista": "John Everett Millais", "titulo": "Sir Arthur Seymour Sullivan", "ano": "1888"}
+{"id": "John Everett Millais#48", "artista": "John Everett Millais", "titulo": "Blow Blow Thou Winter Wind", "ano": "1892"}
+{"id": "John Everett Millais#62", "artista": "John Everett Millais", "titulo": "Sir John Hare", "ano": "1893"}
+{"id": "John William Waterhouse#46", "artista": "John William Waterhouse", "titulo": "Miss Claire Kenworthy", "ano": "1850"}
+{"id": "John William Waterhouse#25", "artista": "John William Waterhouse", "titulo": "Uma indesejável companhia: Uma cena de rua no Cairo", "ano": "1872"}
+{"id": "John William Waterhouse#42", "artista": "John William Waterhouse", "titulo": "Undine", "ano": "1872"}
+{"id": "John William Waterhouse#39", "artista": "John William Waterhouse", "titulo": "Gone, But Not Forgotten", "ano": "1873"}
+{"id": "John William Waterhouse#9", "artista": "John William Waterhouse", "titulo": "Sono e o seu Meio-irmão, Morte", "ano": "1874"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 112 de 162):
+{"id": "Piet Mondrian#11", "artista": "Piet Mondrian", "titulo": "Lighthouse in Westkapelle", "ano": "1908"}
+{"id": "Piet Mondrian#12", "artista": "Piet Mondrian", "titulo": "Moinho ao Sol", "ano": "1908"}
+{"id": "Piet Mondrian#15", "artista": "Piet Mondrian", "titulo": "Devotion", "ano": "1908"}
+{"id": "Piet Mondrian#31", "artista": "Piet Mondrian", "titulo": "Passion Flower", "ano": "1908"}
+{"id": "Piet Mondrian#52", "artista": "Piet Mondrian", "titulo": "The Winkel Mill, Pointillist Version", "ano": "1908"}
+{"id": "Piet Mondrian#55", "artista": "Piet Mondrian", "titulo": "Woods near Oele", "ano": "1908"}
+{"id": "Piet Mondrian#62", "artista": "Piet Mondrian", "titulo": "Mill at Domburg", "ano": "1908"}
+{"id": "Piet Mondrian#65", "artista": "Piet Mondrian", "titulo": "Apple Tree, Pointillist Version", "ano": "1908"}
+{"id": "Piet Mondrian#66", "artista": "Piet Mondrian", "titulo": "Metamorphosis", "ano": "1908"}
+{"id": "Piet Mondrian#20", "artista": "Piet Mondrian", "titulo": "View from the Dunes with Beach and Piers, Domburg", "ano": "1909"}
+{"id": "Piet Mondrian#42", "artista": "Piet Mondrian", "titulo": "By the Sea", "ano": "1909"}
+{"id": "Piet Mondrian#50", "artista": "Piet Mondrian", "titulo": "Spring Sun (Lentezon): Castle Ruin Brederode", "ano": "1909"}
+{"id": "Piet Mondrian#60", "artista": "Piet Mondrian", "titulo": "Dune III", "ano": "1909"}
+{"id": "Piet Mondrian#8", "artista": "Piet Mondrian", "titulo": "O Moinho Vermelho", "ano": "1910"}
+{"id": "Piet Mondrian#39", "artista": "Piet Mondrian", "titulo": "Dunes near Domburg", "ano": "1910"}
+{"id": "Piet Mondrian#57", "artista": "Piet Mondrian", "titulo": "Arum lilies", "ano": "1910"}
+{"id": "Piet Mondrian#4", "artista": "Piet Mondrian", "titulo": "A Árvore Cinzenta", "ano": "1911"}
+{"id": "Piet Mondrian#6", "artista": "Piet Mondrian", "titulo": "Evolução", "ano": "1911"}
+{"id": "Piet Mondrian#16", "artista": "Piet Mondrian", "titulo": "Natureza Morta com Vaso de Gengibre II", "ano": "1911"}
+{"id": "Piet Mondrian#34", "artista": "Piet Mondrian", "titulo": "Natureza Morta com Vaso de Gengibre I", "ano": "1911"}
+{"id": "Piet Mondrian#43", "artista": "Piet Mondrian", "titulo": "Dune landscape at Domburg", "ano": "1911"}
+{"id": "Piet Mondrian#58", "artista": "Piet Mondrian", "titulo": "Zeeuwsche Church Tower", "ano": "1911"}
+{"id": "Piet Mondrian#17", "artista": "Piet Mondrian", "titulo": "Composition XIV", "ano": "1913"}
+{"id": "Piet Mondrian#36", "artista": "Piet Mondrian", "titulo": "Composition No.IV / Composition 6", "ano": "1914"}
+{"id": "Piet Mondrian#71", "artista": "Piet Mondrian", "titulo": "Composition 8", "ano": "1914"}
+{"id": "Piet Mondrian#10", "artista": "Piet Mondrian", "titulo": "Composição n.º10", "ano": "1915"}
+{"id": "Piet Mondrian#29", "artista": "Piet Mondrian", "titulo": "Composition in line, second state", "ano": "1916"}
+{"id": "Piet Mondrian#47", "artista": "Piet Mondrian", "titulo": "Farm near Duivendrecht", "ano": "1916"}
+{"id": "Piet Mondrian#54", "artista": "Piet Mondrian", "titulo": "Farm Near Duivendrecht, in the Evening", "ano": "1916"}
+{"id": "Piet Mondrian#69", "artista": "Piet Mondrian", "titulo": "Composition with Color Planes and Gray Lines", "ano": "1916"}
+{"id": "Piet Mondrian#72", "artista": "Piet Mondrian", "titulo": "Composition", "ano": "1916"}
+{"id": "Piet Mondrian#37", "artista": "Piet Mondrian", "titulo": "Composition in Color B", "ano": "1917"}
+{"id": "Piet Mondrian#38", "artista": "Piet Mondrian", "titulo": "Composition in colour A", "ano": "1917"}
+{"id": "Piet Mondrian#45", "artista": "Piet Mondrian", "titulo": "Composition with colour fields", "ano": "1917"}
+{"id": "Piet Mondrian#61", "artista": "Piet Mondrian", "titulo": "Windmill", "ano": "1917"}
+{"id": "Piet Mondrian#75", "artista": "Piet Mondrian", "titulo": "Composition with Color Planes 5", "ano": "1917"}
+{"id": "Piet Mondrian#19", "artista": "Piet Mondrian", "titulo": "Composition with Grid 1", "ano": "1918"}
+{"id": "Piet Mondrian#28", "artista": "Piet Mondrian", "titulo": "Autorretrato", "ano": "1918"}
+{"id": "Piet Mondrian#32", "artista": "Piet Mondrian", "titulo": "Composição em tabuleiro de damas com cores claras", "ano": "1919"}
+{"id": "Piet Mondrian#51", "artista": "Piet Mondrian", "titulo": "Composition Checkerboard, Dark Colors", "ano": "1919"}

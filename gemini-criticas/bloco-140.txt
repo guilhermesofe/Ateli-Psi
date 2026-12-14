@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 140 de 162):
+{"id": "Mandalas · Europa#112", "artista": "Mandalas · Europa", "titulo": "Jaipur, Observatorium Jantar Mantar. Zwei Männern in Jai Prakash Yantra (einer von zwei halbkugelförmigen Schüssel-Sonnenuhr mit markierten Marmorplatten)", "ano": ""}
+{"id": "Mandalas · Europa#113", "artista": "Mandalas · Europa", "titulo": "O alquimista · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#114", "artista": "Mandalas · Europa", "titulo": "Satirical interpretation of the alchemist curing illnesses", "ano": ""}
+{"id": "Mandalas · Europa#116", "artista": "Mandalas · Europa", "titulo": "Spotprent op Jacobus II en Lodewijk XIV als alchemisten, 1688 · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#118", "artista": "Mandalas · Europa", "titulo": "Spotprent op Jacobus II en Lodewijk XIV als alchemisten, 1688 · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#119", "artista": "Mandalas · Europa", "titulo": "Het oplossen van de Rijnbond, 1813", "ano": ""}
+{"id": "Mandalas · Europa#121", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#122", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#123", "artista": "Mandalas · Europa", "titulo": "Alchemistisches Gefäß · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#124", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen mit Fässern, Zuber, Badewanne", "ano": ""}
+{"id": "Mandalas · Europa#125", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 3", "ano": ""}
+{"id": "Mandalas · Europa#126", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#127", "artista": "Mandalas · Europa", "titulo": "Representações da teosofia alquímica", "ano": ""}
+{"id": "Mandalas · Europa#128", "artista": "Mandalas · Europa", "titulo": "Darstellung zur alchemistischen Theosophie", "ano": ""}
+{"id": "Mandalas · Europa#129", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#130", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#131", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 4", "ano": ""}
+{"id": "Mandalas · Europa#132", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 5", "ano": ""}
+{"id": "Mandalas · Europa#133", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#134", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 3", "ano": ""}
+{"id": "Mandalas · Europa#135", "artista": "Mandalas · Europa", "titulo": "Alchemistische Gefäße, Öfen", "ano": ""}
+{"id": "Mandalas · Europa#136", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 6", "ano": ""}
+{"id": "Mandalas · Europa#137", "artista": "Mandalas · Europa", "titulo": "Alchemistische Gefäße, Ofen · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#138", "artista": "Mandalas · Europa", "titulo": "Darstellung zur Alchemie", "ano": ""}
+{"id": "Mandalas · Europa#139", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 4", "ano": ""}
+{"id": "Mandalas · Europa#140", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 7", "ano": ""}
+{"id": "Mandalas · Europa#141", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia (Topf der Philosophen oder Weisen) · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#142", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen mit Gefäßen · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#143", "artista": "Mandalas · Europa", "titulo": "Alchemistisches Gefäß · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#144", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 8", "ano": ""}
+{"id": "Mandalas · Europa#145", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 5", "ano": ""}
+{"id": "Mandalas · Europa#146", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 9", "ano": ""}
+{"id": "Mandalas · Europa#147", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 6", "ano": ""}
+{"id": "Mandalas · Europa#148", "artista": "Mandalas · Europa", "titulo": "Alchemistisches Gefäß · nº 3", "ano": ""}
+{"id": "Mandalas · Europa#149", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 7", "ano": ""}
+{"id": "Mandalas · Europa#150", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 8", "ano": ""}
+{"id": "Mandalas · Europa#151", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 10", "ano": ""}
+{"id": "Mandalas · Europa#152", "artista": "Mandalas · Europa", "titulo": "Árvore filosófica dos alquimistas · nº 11", "ano": ""}
+{"id": "Mandalas · Europa#153", "artista": "Mandalas · Europa", "titulo": "Alchemistische Gefäße, Ofen · nº 2", "ano": ""}
+{"id": "Mandalas · Europa#154", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen mit Tiegel und Zange", "ano": ""}

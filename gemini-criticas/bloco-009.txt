@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 9 de 162):
+{"id": "Almeida Júnior#39", "artista": "Almeida Júnior", "titulo": "Figura (Academia, Estudo de Nu)", "ano": "1850"}
+{"id": "Almeida Júnior#48", "artista": "Almeida Júnior", "titulo": "Retrato do Dr. Cesário Motta", "ano": "1850"}
+{"id": "Almeida Júnior#50", "artista": "Almeida Júnior", "titulo": "Porträt des Ezequiel Freire", "ano": "1850"}
+{"id": "Almeida Júnior#65", "artista": "Almeida Júnior", "titulo": "O estatuário (Ressurreição)", "ano": "1850"}
+{"id": "Almeida Júnior#75", "artista": "Almeida Júnior", "titulo": "Retrato de Pierre de Frédy", "ano": "1850"}
+{"id": "Almeida Júnior#78", "artista": "Almeida Júnior", "titulo": "Repouso", "ano": "1850"}
+{"id": "Almeida Júnior#34", "artista": "Almeida Júnior", "titulo": "Monge capuchinho", "ano": "1874"}
+{"id": "Almeida Júnior#42", "artista": "Almeida Júnior", "titulo": "Tarquínio e Lucrécia", "ano": "1874"}
+{"id": "Almeida Júnior#38", "artista": "Almeida Júnior", "titulo": "O Derrubador Brasileiro", "ano": "1875"}
+{"id": "Almeida Júnior#11", "artista": "Almeida Júnior", "titulo": "Retrato de Antonio Paes de Barros (Primeiro Barão de Piracicaba)", "ano": "1876"}
+{"id": "Almeida Júnior#17", "artista": "Almeida Júnior", "titulo": "Autorretrato", "ano": "1878"}
+{"id": "Almeida Júnior#23", "artista": "Almeida Júnior", "titulo": "Ateliê em Paris", "ano": "1880"}
+{"id": "Almeida Júnior#33", "artista": "Almeida Júnior", "titulo": "Arredores do Louvre", "ano": "1880"}
+{"id": "Almeida Júnior#41", "artista": "Almeida Júnior", "titulo": "Remorso de Judas", "ano": "1880"}
+{"id": "Almeida Júnior#24", "artista": "Almeida Júnior", "titulo": "Estudo para \"Fuga da Sagrada Família para o Egito\"", "ano": "1881"}
+{"id": "Almeida Júnior#79", "artista": "Almeida Júnior", "titulo": "Depois do banho", "ano": "1881"}
+{"id": "Almeida Júnior#1", "artista": "Almeida Júnior", "titulo": "Descanso do Modelo", "ano": "1882"}
+{"id": "Almeida Júnior#26", "artista": "Almeida Júnior", "titulo": "Perfil de mulher", "ano": "1882"}
+{"id": "Almeida Júnior#16", "artista": "Almeida Júnior", "titulo": "Salto de Itú, Piquenique da Família do Dr. Elias Chaves", "ano": "1886"}
+{"id": "Almeida Júnior#40", "artista": "Almeida Júnior", "titulo": "O Ateliê do Artista", "ano": "1886"}
+{"id": "Almeida Júnior#44", "artista": "Almeida Júnior", "titulo": "A noiva", "ano": "1886"}
+{"id": "Almeida Júnior#5", "artista": "Almeida Júnior", "titulo": "Retrato do General José Couto de Magalhães", "ano": "1888"}
+{"id": "Almeida Júnior#8", "artista": "Almeida Júnior", "titulo": "A Conversão de São Paulo a Caminho de Damasco", "ano": "1888"}
+{"id": "Almeida Júnior#35", "artista": "Almeida Júnior", "titulo": "Retrato de José Estanislau de Oliveira (Visconde de Rio Claro)", "ano": "1888"}
+{"id": "Almeida Júnior#51", "artista": "Almeida Júnior", "titulo": "General J. V. Couto de Magalhães", "ano": "1888"}
+{"id": "Almeida Júnior#15", "artista": "Almeida Júnior", "titulo": "Retrato de Pedro II", "ano": "1889"}
+{"id": "Almeida Júnior#22", "artista": "Almeida Júnior", "titulo": "Cristo crucificado", "ano": "1889"}
+{"id": "Almeida Júnior#3", "artista": "Almeida Júnior", "titulo": "Partida da Monção (Estudo)", "ano": "1890"}
+{"id": "Almeida Júnior#25", "artista": "Almeida Júnior", "titulo": "Moça com Livro", "ano": "1890"}
+{"id": "Almeida Júnior#46", "artista": "Almeida Júnior", "titulo": "José Alves de Cerqueira César", "ano": "1890"}
+{"id": "Almeida Júnior#56", "artista": "Almeida Júnior", "titulo": "Jóquei, cavalo puro sangue e ovelha em estrebaria", "ano": "1890"}
+{"id": "Almeida Júnior#57", "artista": "Almeida Júnior", "titulo": "Padre Miguel Correa Pacheco", "ano": "1890"}
+{"id": "Almeida Júnior#43", "artista": "Almeida Júnior", "titulo": "Negra", "ano": "1891"}
+{"id": "Almeida Júnior#62", "artista": "Almeida Júnior", "titulo": "Retrato do Dr. Manoel Lopes de Oliveira", "ano": "1891"}
+{"id": "Almeida Júnior#29", "artista": "Almeida Júnior", "titulo": "A Pintura (Alegoria)", "ano": "1892"}
+{"id": "Almeida Júnior#31", "artista": "Almeida Júnior", "titulo": "Leitura", "ano": "1892"}
+{"id": "Almeida Júnior#58", "artista": "Almeida Júnior", "titulo": "Rubino de Oliveira, 1892.", "ano": "1892"}
+{"id": "Almeida Júnior#13", "artista": "Almeida Júnior", "titulo": "Caipira picando fumo", "ano": "1893"}
+{"id": "Almeida Júnior#19", "artista": "Almeida Júnior", "titulo": "Cascata de Votorantim", "ano": "1893"}
+{"id": "Almeida Júnior#68", "artista": "Almeida Júnior", "titulo": "Estudo para Cabeça de Caipira", "ano": "1893"}

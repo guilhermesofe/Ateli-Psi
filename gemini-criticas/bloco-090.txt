@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 90 de 162):
+{"id": "Leonardo da Vinci#37", "artista": "Leonardo da Vinci", "titulo": "Study for the Head of a Girl", "ano": "1483"}
+{"id": "Leonardo da Vinci#62", "artista": "Leonardo da Vinci", "titulo": "Tête d'enfant de trois quarts à droite", "ano": "1483"}
+{"id": "Leonardo da Vinci#39", "artista": "Leonardo da Vinci", "titulo": "The Holy Infants Embracing", "ano": "1486"}
+{"id": "Leonardo da Vinci#56", "artista": "Leonardo da Vinci", "titulo": "A study of a woman's hands", "ano": "1490"}
+{"id": "Leonardo da Vinci#64", "artista": "Leonardo da Vinci", "titulo": "Study of the Head of a Woman", "ano": "1490"}
+{"id": "Leonardo da Vinci#46", "artista": "Leonardo da Vinci", "titulo": "Cabeças Grotescas", "ano": "1493"}
+{"id": "Leonardo da Vinci#40", "artista": "Leonardo da Vinci", "titulo": "Head of Christ", "ano": "1494"}
+{"id": "Leonardo da Vinci#53", "artista": "Leonardo da Vinci", "titulo": "studies for the Last Supper", "ano": "1494"}
+{"id": "Leonardo da Vinci#59", "artista": "Leonardo da Vinci", "titulo": "Sforza Family portraits in Santa Maria delle Grazie by Leonardo da Vinci", "ano": "1497"}
+{"id": "Leonardo da Vinci#28", "artista": "Leonardo da Vinci", "titulo": "Sala delle Asse", "ano": "1498"}
+{"id": "Leonardo da Vinci#26", "artista": "Leonardo da Vinci", "titulo": "Portrait of Isabella d'Este", "ano": "1500"}
+{"id": "Leonardo da Vinci#42", "artista": "Leonardo da Vinci", "titulo": "Warrior with Helmet and Breastplate in Profile", "ano": "1500"}
+{"id": "Leonardo da Vinci#49", "artista": "Leonardo da Vinci", "titulo": "Studies for the Infant Christ", "ano": "1500"}
+{"id": "Leonardo da Vinci#63", "artista": "Leonardo da Vinci", "titulo": "Virgem e o Menino com Santa Ana", "ano": "1500"}
+{"id": "Leonardo da Vinci#65", "artista": "Leonardo da Vinci", "titulo": "A portrait of a woman in profile", "ano": "1500"}
+{"id": "Leonardo da Vinci#25", "artista": "Leonardo da Vinci", "titulo": "Mona Lisa de Isleworth", "ano": "1502"}
+{"id": "Leonardo da Vinci#45", "artista": "Leonardo da Vinci", "titulo": "Map of Imola", "ano": "1502"}
+{"id": "Leonardo da Vinci#36", "artista": "Leonardo da Vinci", "titulo": "Tavola Doria", "ano": "1503"}
+{"id": "Leonardo da Vinci#29", "artista": "Leonardo da Vinci", "titulo": "Leda e o Cisne", "ano": "1505"}
+{"id": "Leonardo da Vinci#30", "artista": "Leonardo da Vinci", "titulo": "Retrato Lucano de Leonardo da Vinci", "ano": "1505"}
+{"id": "Leonardo da Vinci#47", "artista": "Leonardo da Vinci", "titulo": "Horse and Rider", "ano": "1509"}
+{"id": "Leonardo da Vinci#41", "artista": "Leonardo da Vinci", "titulo": "Cabeça da virgem vista de três-quartos olhando à direita", "ano": "1511"}
+{"id": "Leonardo da Vinci#27", "artista": "Leonardo da Vinci", "titulo": "Medusa", "ano": "1597"}
+{"id": "Leonardo da Vinci#48", "artista": "Leonardo da Vinci", "titulo": "Drapery Study for the Virgin", "ano": "1600"}
+{"id": "Leonardo da Vinci#60", "artista": "Leonardo da Vinci", "titulo": "Sheet of Studies of Cats, a Dragon and other Animals", "ano": "1600"}
+{"id": "Mary Cassatt#57", "artista": "Mary Cassatt", "titulo": "Woman Sitting with a Child in Her Arms", "ano": ""}
+{"id": "Mary Cassatt#35", "artista": "Mary Cassatt", "titulo": "After the Bullfight", "ano": "1873"}
+{"id": "Mary Cassatt#53", "artista": "Mary Cassatt", "titulo": "Spanish Dancer Wearing a Lace Mantilla", "ano": "1873"}
+{"id": "Mary Cassatt#14", "artista": "Mary Cassatt", "titulo": "Auto-retrato", "ano": "1874"}
+{"id": "Mary Cassatt#47", "artista": "Mary Cassatt", "titulo": "Ida", "ano": "1874"}
+{"id": "Mary Cassatt#65", "artista": "Mary Cassatt", "titulo": "Eddy Cassatt (Edward Buchanan Cassatt)", "ano": "1875"}
+{"id": "Mary Cassatt#54", "artista": "Mary Cassatt", "titulo": "Mrs. Duffee Seated on a Striped Sofa, Reading", "ano": "1876"}
+{"id": "Mary Cassatt#1", "artista": "Mary Cassatt", "titulo": "Little Girl in a Blue Armchair", "ano": "1878"}
+{"id": "Mary Cassatt#10", "artista": "Mary Cassatt", "titulo": "In the Loge", "ano": "1878"}
+{"id": "Mary Cassatt#16", "artista": "Mary Cassatt", "titulo": "The Loge", "ano": "1878"}
+{"id": "Mary Cassatt#22", "artista": "Mary Cassatt", "titulo": "Reading “Le Figaro”", "ano": "1878"}
+{"id": "Mary Cassatt#68", "artista": "Mary Cassatt", "titulo": "Woman Reading", "ano": "1878"}
+{"id": "Mary Cassatt#71", "artista": "Mary Cassatt", "titulo": "Children in a Garden (The Nurse)", "ano": "1878"}
+{"id": "Mary Cassatt#2", "artista": "Mary Cassatt", "titulo": "Woman with a Pearl Necklace in a Loge", "ano": "1879"}
+{"id": "Mary Cassatt#17", "artista": "Mary Cassatt", "titulo": "Portrait of a Little Girl", "ano": "1879"}

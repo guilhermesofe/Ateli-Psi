@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 15 de 162):
+{"id": "Artemisia Gentileschi#60", "artista": "Artemisia Gentileschi", "titulo": "The Sleeping Christ Child", "ano": "1630"}
+{"id": "Artemisia Gentileschi#65", "artista": "Artemisia Gentileschi", "titulo": "Suzana e os idosos (versão autografada)", "ano": "1630"}
+{"id": "Artemisia Gentileschi#64", "artista": "Artemisia Gentileschi", "titulo": "Maria Madalena segurando um crânio", "ano": "1631"}
+{"id": "Artemisia Gentileschi#42", "artista": "Artemisia Gentileschi", "titulo": "Saint Catherine of Alexandria", "ano": "1632"}
+{"id": "Artemisia Gentileschi#32", "artista": "Artemisia Gentileschi", "titulo": "Cleópatra descoberta por seus amos", "ano": "1635"}
+{"id": "Artemisia Gentileschi#35", "artista": "Artemisia Gentileschi", "titulo": "Nascimento de São João Batista", "ano": "1635"}
+{"id": "Artemisia Gentileschi#49", "artista": "Artemisia Gentileschi", "titulo": "Minerva", "ano": "1635"}
+{"id": "Artemisia Gentileschi#18", "artista": "Artemisia Gentileschi", "titulo": "Adoração dos magos", "ano": "1636"}
+{"id": "Artemisia Gentileschi#29", "artista": "Artemisia Gentileschi", "titulo": "O martírio de São Januário no Anfiteatro de Pozzuoli", "ano": "1636"}
+{"id": "Artemisia Gentileschi#26", "artista": "Artemisia Gentileschi", "titulo": "Betsabá", "ano": "1637"}
+{"id": "Artemisia Gentileschi#44", "artista": "Artemisia Gentileschi", "titulo": "Cristo e a mulher samaritana", "ano": "1637"}
+{"id": "Artemisia Gentileschi#51", "artista": "Artemisia Gentileschi", "titulo": "São Próculo de Pozzuoli e sua mãe Santa Nicea", "ano": "1637"}
+{"id": "Artemisia Gentileschi#54", "artista": "Artemisia Gentileschi", "titulo": "Sansão e Dalila", "ano": "1638"}
+{"id": "Artemisia Gentileschi#63", "artista": "Artemisia Gentileschi", "titulo": "Betsabá no banho", "ano": "1638"}
+{"id": "Artemisia Gentileschi#43", "artista": "Artemisia Gentileschi", "titulo": "Judith and her Maidservant with the Head of Holofernes", "ano": "1639"}
+{"id": "Artemisia Gentileschi#57", "artista": "Artemisia Gentileschi", "titulo": "Susanna and the Elders", "ano": "1639"}
+{"id": "Artemisia Gentileschi#25", "artista": "Artemisia Gentileschi", "titulo": "Alegoria da pintura", "ano": "1640"}
+{"id": "Artemisia Gentileschi#58", "artista": "Artemisia Gentileschi", "titulo": "Ulysses finding Achilles at the Court of King Lycomedes", "ano": "1640"}
+{"id": "Artemisia Gentileschi#36", "artista": "Artemisia Gentileschi", "titulo": "Santa Apolônia", "ano": "1642"}
+{"id": "Artemisia Gentileschi#48", "artista": "Artemisia Gentileschi", "titulo": "Santa Lúcia", "ano": "1642"}
+{"id": "Artemisia Gentileschi#53", "artista": "Artemisia Gentileschi", "titulo": "Lucrécia (1643)", "ano": "1643"}
+{"id": "Artemisia Gentileschi#39", "artista": "Artemisia Gentileschi", "titulo": "Judite e criadas com a cabeça de Holofernes", "ano": "1645"}
+{"id": "Artemisia Gentileschi#40", "artista": "Artemisia Gentileschi", "titulo": "Judite e criada com a cabeça de Holofernes", "ano": "1645"}
+{"id": "Artemisia Gentileschi#62", "artista": "Artemisia Gentileschi", "titulo": "Davi e Betsabá", "ano": "1645"}
+{"id": "Artemisia Gentileschi#19", "artista": "Artemisia Gentileschi", "titulo": "Suzana e os idosos (Brno)", "ano": "1649"}
+{"id": "Artemisia Gentileschi#37", "artista": "Artemisia Gentileschi", "titulo": "Virgem e criança com rosário", "ano": "1651"}
+{"id": "Berthe Morisot#46", "artista": "Berthe Morisot", "titulo": "Calvary", "ano": "1858"}
+{"id": "Berthe Morisot#37", "artista": "Berthe Morisot", "titulo": "Study at the Water's Edge", "ano": "1864"}
+{"id": "Berthe Morisot#5", "artista": "Berthe Morisot", "titulo": "The Port at Lorient", "ano": "1869"}
+{"id": "Berthe Morisot#6", "artista": "Berthe Morisot", "titulo": "The Mother and Sister of the Artist", "ano": "1869"}
+{"id": "Berthe Morisot#28", "artista": "Berthe Morisot", "titulo": "The Sisters", "ano": "1869"}
+{"id": "Berthe Morisot#31", "artista": "Berthe Morisot", "titulo": "The Artist's Sister at a Window", "ano": "1869"}
+{"id": "Berthe Morisot#58", "artista": "Berthe Morisot", "titulo": "Peonies", "ano": "1869"}
+{"id": "Berthe Morisot#51", "artista": "Berthe Morisot", "titulo": "The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935)", "ano": "1870"}
+{"id": "Berthe Morisot#0", "artista": "Berthe Morisot", "titulo": "The Cradle", "ano": "1872"}
+{"id": "Berthe Morisot#21", "artista": "Berthe Morisot", "titulo": "Woman and child on a balcony", "ano": "1872"}
+{"id": "Berthe Morisot#47", "artista": "Berthe Morisot", "titulo": "View of Paris from the Trocadero", "ano": "1873"}
+{"id": "Berthe Morisot#48", "artista": "Berthe Morisot", "titulo": "Portrait of a Woman", "ano": "1873"}
+{"id": "Berthe Morisot#3", "artista": "Berthe Morisot", "titulo": "In a Park", "ano": "1874"}
+{"id": "Berthe Morisot#26", "artista": "Berthe Morisot", "titulo": "Caça de borboleta", "ano": "1874"}

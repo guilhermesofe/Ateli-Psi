@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 44 de 162):
+{"id": "Fra Angelico#19", "artista": "Fra Angelico", "titulo": "Perugia Altarpiece", "ano": "1438"}
+{"id": "Fra Angelico#32", "artista": "Fra Angelico", "titulo": "Entombment of Christ", "ano": "1438"}
+{"id": "Fra Angelico#52", "artista": "Fra Angelico", "titulo": "The Saints Cosmas and Damian with their Brothers before the Proconsul Lysias", "ano": "1438"}
+{"id": "Fra Angelico#54", "artista": "Fra Angelico", "titulo": "Saint Cosmas and Saint Damian Salvaged", "ano": "1438"}
+{"id": "Fra Angelico#55", "artista": "Fra Angelico", "titulo": "Sepulchring of Saint Cosmas and Saint Damian", "ano": "1438"}
+{"id": "Fra Angelico#56", "artista": "Fra Angelico", "titulo": "Saints Cosmas and Damian and their Brothers Surviving the Stake", "ano": "1438"}
+{"id": "Fra Angelico#57", "artista": "Fra Angelico", "titulo": "The Healing of Palladia by Saints Cosmas and Damian", "ano": "1438"}
+{"id": "Fra Angelico#38", "artista": "Fra Angelico", "titulo": "The Healing of Justinian by Saint Cosmas and Saint Damian", "ano": "1439"}
+{"id": "Fra Angelico#58", "artista": "Fra Angelico", "titulo": "Crucifixion of Saints Cosmas and Damian", "ano": "1439"}
+{"id": "Fra Angelico#21", "artista": "Fra Angelico", "titulo": "Presentation at the Temple", "ano": "1440"}
+{"id": "Fra Angelico#28", "artista": "Fra Angelico", "titulo": "The Beheading of Saints Cosmas and Damian", "ano": "1440"}
+{"id": "Fra Angelico#31", "artista": "Fra Angelico", "titulo": "Coroação da Virgem", "ano": "1440"}
+{"id": "Fra Angelico#48", "artista": "Fra Angelico", "titulo": "Christ as pilgrim welcomed by two Dominicans", "ano": "1440"}
+{"id": "Fra Angelico#68", "artista": "Fra Angelico", "titulo": "Crucifixion with Virgin, Mary Magdalene, Dominic, and John Evangelist", "ano": "1440"}
+{"id": "Fra Angelico#69", "artista": "Fra Angelico", "titulo": "Madonna of Humility", "ano": "1440"}
+{"id": "Fra Angelico#70", "artista": "Fra Angelico", "titulo": "Lunette of San Domenico", "ano": "1440"}
+{"id": "Fra Angelico#25", "artista": "Fra Angelico", "titulo": "Crucificação", "ano": "1441"}
+{"id": "Fra Angelico#53", "artista": "Fra Angelico", "titulo": "Saint Peter Martyr", "ano": "1442"}
+{"id": "Fra Angelico#64", "artista": "Fra Angelico", "titulo": "Sermon on the Mount", "ano": "1442"}
+{"id": "Fra Angelico#71", "artista": "Fra Angelico", "titulo": "Saint Thomas Aquinas", "ano": "1442"}
+{"id": "Fra Angelico#49", "artista": "Fra Angelico", "titulo": "Saint Dominic adoring the Crucifixion", "ano": "1443"}
+{"id": "Fra Angelico#67", "artista": "Fra Angelico", "titulo": "Man of Sorrows", "ano": "1443"}
+{"id": "Fra Angelico#36", "artista": "Fra Angelico", "titulo": "Ordination of St Laurence", "ano": "1447"}
+{"id": "Fra Angelico#37", "artista": "Fra Angelico", "titulo": "Lunette of the north wall", "ano": "1447"}
+{"id": "Fra Angelico#41", "artista": "Fra Angelico", "titulo": "Martyrdom of St Lawrence", "ano": "1447"}
+{"id": "Fra Angelico#43", "artista": "Fra Angelico", "titulo": "Condemnation of St Lawrence by the Emperor Valerian", "ano": "1447"}
+{"id": "Fra Angelico#44", "artista": "Fra Angelico", "titulo": "St Lawrence Distributing Alms", "ano": "1447"}
+{"id": "Fra Angelico#50", "artista": "Fra Angelico", "titulo": "Triptych of the Last Judgment, Ascension, and Pentecost", "ano": "1447"}
+{"id": "Fra Angelico#59", "artista": "Fra Angelico", "titulo": "Lunette of the east wall in Niccoline Chapel", "ano": "1447"}
+{"id": "Fra Angelico#60", "artista": "Fra Angelico", "titulo": "Lunette of the west wall in Niccoline Chapel", "ano": "1447"}
+{"id": "Fra Angelico#18", "artista": "Fra Angelico", "titulo": "Armadio degli Argenti", "ano": "1450"}
+{"id": "Fra Angelico#30", "artista": "Fra Angelico", "titulo": "Christ on the Cross, the Virgin, Saint John the Evangelist, and Cardinal Torquemada", "ano": "1450"}
+{"id": "Fra Angelico#40", "artista": "Fra Angelico", "titulo": "Bosco ai Frati Altarpiece", "ano": "1450"}
+{"id": "Fra Angelico#62", "artista": "Fra Angelico", "titulo": "The Naming of Saint John the Baptist", "ano": "1450"}
+{"id": "Fra Angelico#65", "artista": "Fra Angelico", "titulo": "Communion of the Apostles", "ano": "1450"}
+{"id": "Fra Angelico#3", "artista": "Fra Angelico", "titulo": "San Marco Altarpiece", "ano": "1500"}
+{"id": "Fra Angelico#4", "artista": "Fra Angelico", "titulo": "A Anunciação", "ano": "1500"}
+{"id": "Fra Angelico#5", "artista": "Fra Angelico", "titulo": "Deposição de Cristo", "ano": "1500"}
+{"id": "Fra Angelico#10", "artista": "Fra Angelico", "titulo": "Coroação da Virgem", "ano": "1500"}
+{"id": "Fra Angelico#16", "artista": "Fra Angelico", "titulo": "Noli me tangere", "ano": "1500"}

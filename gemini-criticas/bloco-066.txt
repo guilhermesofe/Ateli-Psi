@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 66 de 162):
+{"id": "Henri Matisse#31", "artista": "Henri Matisse", "titulo": "The Young Sailor II", "ano": "1906"}
+{"id": "Henri Matisse#42", "artista": "Henri Matisse", "titulo": "The Red Carpets", "ano": "1906"}
+{"id": "Henri Matisse#8", "artista": "Henri Matisse", "titulo": "Blue Nude", "ano": "1907"}
+{"id": "Henri Matisse#24", "artista": "Henri Matisse", "titulo": "Madras Rouge", "ano": "1907"}
+{"id": "Henri Matisse#54", "artista": "Henri Matisse", "titulo": "Marguerite", "ano": "1907"}
+{"id": "Henri Matisse#61", "artista": "Henri Matisse", "titulo": "Luxury I", "ano": "1907"}
+{"id": "Henri Matisse#69", "artista": "Henri Matisse", "titulo": "Still life with African statuette", "ano": "1907"}
+{"id": "Henri Matisse#70", "artista": "Henri Matisse", "titulo": "Boy with Butterfly Net", "ano": "1907"}
+{"id": "Henri Matisse#18", "artista": "Henri Matisse", "titulo": "Game of Bowls", "ano": "1908"}
+{"id": "Henri Matisse#35", "artista": "Henri Matisse", "titulo": "Le Luxe II", "ano": "1908"}
+{"id": "Henri Matisse#38", "artista": "Henri Matisse", "titulo": "Retrato de Greta Moll", "ano": "1908"}
+{"id": "Henri Matisse#44", "artista": "Henri Matisse", "titulo": "The Girl with Green Eyes", "ano": "1908"}
+{"id": "Henri Matisse#62", "artista": "Henri Matisse", "titulo": "Bronze Figure", "ano": "1908"}
+{"id": "Henri Matisse#64", "artista": "Henri Matisse", "titulo": "Still Life with Blue Tablecloth", "ano": "1909"}
+{"id": "Henri Matisse#7", "artista": "Henri Matisse", "titulo": "Music", "ano": "1910"}
+{"id": "Henri Matisse#32", "artista": "Henri Matisse", "titulo": "Bathers by a River", "ano": "1910"}
+{"id": "Henri Matisse#11", "artista": "Henri Matisse", "titulo": "L’Atelier Rouge", "ano": "1911"}
+{"id": "Henri Matisse#20", "artista": "Henri Matisse", "titulo": "Painter’s Family", "ano": "1911"}
+{"id": "Henri Matisse#23", "artista": "Henri Matisse", "titulo": "Interior with Aubergines", "ano": "1911"}
+{"id": "Henri Matisse#49", "artista": "Henri Matisse", "titulo": "The Pink Studio", "ano": "1911"}
+{"id": "Henri Matisse#14", "artista": "Henri Matisse", "titulo": "Goldfish", "ano": "1912"}
+{"id": "Henri Matisse#37", "artista": "Henri Matisse", "titulo": "View from a Window. Tangier", "ano": "1912"}
+{"id": "Henri Matisse#39", "artista": "Henri Matisse", "titulo": "Zorah on the Terrace", "ano": "1912"}
+{"id": "Henri Matisse#68", "artista": "Henri Matisse", "titulo": "Seated Riffian", "ano": "1912"}
+{"id": "Henri Matisse#25", "artista": "Henri Matisse", "titulo": "Arab Coffeehouse", "ano": "1913"}
+{"id": "Henri Matisse#40", "artista": "Henri Matisse", "titulo": "Blue Window", "ano": "1913"}
+{"id": "Henri Matisse#65", "artista": "Henri Matisse", "titulo": "View of Notre-Dame", "ano": "1914"}
+{"id": "Henri Matisse#55", "artista": "Henri Matisse", "titulo": "Le rideau jaune", "ano": "1915"}
+{"id": "Henri Matisse#50", "artista": "Henri Matisse", "titulo": "Piano Lesson", "ano": "1916"}
+{"id": "Henri Matisse#66", "artista": "Henri Matisse", "titulo": "Apples", "ano": "1916"}
+{"id": "Henri Matisse#29", "artista": "Henri Matisse", "titulo": "The Music Lesson", "ano": "1917"}
+{"id": "Henri Matisse#43", "artista": "Henri Matisse", "titulo": "The Painter and His Model", "ano": "1917"}
+{"id": "Henri Matisse#47", "artista": "Henri Matisse", "titulo": "Autorretrato", "ano": "1918"}
+{"id": "Henri Matisse#48", "artista": "Henri Matisse", "titulo": "Interior with a Violin", "ano": "1918"}
+{"id": "Henri Matisse#53", "artista": "Henri Matisse", "titulo": "Odalisque in red trousers", "ano": "1920"}
+{"id": "Henri Matisse#46", "artista": "Henri Matisse", "titulo": "Odalisque in Red Culottes", "ano": "1921"}
+{"id": "Henri Matisse#57", "artista": "Henri Matisse", "titulo": "Blue Odalisque", "ano": "1921"}
+{"id": "Henri Matisse#67", "artista": "Henri Matisse", "titulo": "Woman Before an Aquarium", "ano": "1922"}
+{"id": "Henri Matisse#27", "artista": "Henri Matisse", "titulo": "Odalisque with Raised Arms", "ano": "1923"}
+{"id": "Henri Matisse#56", "artista": "Henri Matisse", "titulo": "Nu drapé étendu", "ano": "1923"}

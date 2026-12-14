@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 59 de 162):
+{"id": "Giotto#45", "artista": "Giotto", "titulo": "Nascimento de Jesus", "ano": "1306"}
+{"id": "Giotto#53", "artista": "Giotto", "titulo": "Judas' Betrayal", "ano": "1306"}
+{"id": "Giotto#54", "artista": "Giotto", "titulo": "Chapelle de la Madeleine", "ano": "1307"}
+{"id": "Giotto#43", "artista": "Giotto", "titulo": "Death of the Virgin", "ano": "1310"}
+{"id": "Giotto#6", "artista": "Giotto", "titulo": "Crucificação de Estrasburgo", "ano": "1315"}
+{"id": "Giotto#67", "artista": "Giotto", "titulo": "Ognissanti Crucifix by Giotto", "ano": "1315"}
+{"id": "Giotto#21", "artista": "Giotto", "titulo": "The Crucifixion of Christ", "ano": "1317"}
+{"id": "Giotto#11", "artista": "Giotto", "titulo": "Peruzzi Chapel", "ano": "1318"}
+{"id": "Giotto#18", "artista": "Giotto", "titulo": "Bardi Chapel", "ano": "1318"}
+{"id": "Giotto#33", "artista": "Giotto", "titulo": "Peruzzi Altarpiece", "ano": "1318"}
+{"id": "Giotto#10", "artista": "Giotto", "titulo": "Saint Stephen", "ano": "1320"}
+{"id": "Giotto#13", "artista": "Giotto", "titulo": "Stefaneschi Triptych", "ano": "1320"}
+{"id": "Giotto#31", "artista": "Giotto", "titulo": "Vida de Cristo", "ano": "1320"}
+{"id": "Giotto#44", "artista": "Giotto", "titulo": "Madonna with the Child", "ano": "1325"}
+{"id": "Giotto#16", "artista": "Giotto", "titulo": "Coronation of Mary with Angels and Saints (Baroncelli Polyptych)", "ano": "1328"}
+{"id": "Giotto#4", "artista": "Giotto", "titulo": "Navicella", "ano": "1330"}
+{"id": "Giotto#48", "artista": "Giotto", "titulo": "Bologna Polyptych", "ano": "1333"}
+{"id": "Giotto#66", "artista": "Giotto", "titulo": "Painted Cross", "ano": "1400"}
+{"id": "Gustav Klimt#48", "artista": "Gustav Klimt", "titulo": "O Século XV em Roma e Veneza", "ano": "1850"}
+{"id": "Gustav Klimt#66", "artista": "Gustav Klimt", "titulo": "Grécia Antiga e Egito Antigo", "ano": "1850"}
+{"id": "Gustav Klimt#68", "artista": "Gustav Klimt", "titulo": "Arte Italiana Antiga", "ano": "1850"}
+{"id": "Gustav Klimt#71", "artista": "Gustav Klimt", "titulo": "Florença dos séculos XV e XVI", "ano": "1850"}
+{"id": "Gustav Klimt#78", "artista": "Gustav Klimt", "titulo": "Fábula", "ano": "1883"}
+{"id": "Gustav Klimt#55", "artista": "Gustav Klimt", "titulo": "Auditório do antigo Burgtheater", "ano": "1888"}
+{"id": "Gustav Klimt#79", "artista": "Gustav Klimt", "titulo": "Allegory of Sculpture", "ano": "1889"}
+{"id": "Gustav Klimt#56", "artista": "Gustav Klimt", "titulo": "Príncipe William Nii Nortey Dowuona", "ano": "1898"}
+{"id": "Gustav Klimt#61", "artista": "Gustav Klimt", "titulo": "Água em movimento", "ano": "1898"}
+{"id": "Gustav Klimt#15", "artista": "Gustav Klimt", "titulo": "Klimt University of Vienna Ceiling Paintings", "ano": "1899"}
+{"id": "Gustav Klimt#23", "artista": "Gustav Klimt", "titulo": "Schubert ao Piano II", "ano": "1899"}
+{"id": "Gustav Klimt#30", "artista": "Gustav Klimt", "titulo": "Palas Atena", "ano": "1899"}
+{"id": "Gustav Klimt#33", "artista": "Gustav Klimt", "titulo": "Nuda Veritas", "ano": "1899"}
+{"id": "Gustav Klimt#43", "artista": "Gustav Klimt", "titulo": "Serena Pulitzer Lederer (1867–1943)", "ano": "1899"}
+{"id": "Gustav Klimt#58", "artista": "Gustav Klimt", "titulo": "Traças (Nixen, Sereias)", "ano": "1899"}
+{"id": "Gustav Klimt#20", "artista": "Gustav Klimt", "titulo": "Stoclet Frieze", "ano": "1900"}
+{"id": "Gustav Klimt#50", "artista": "Gustav Klimt", "titulo": "No Lago Attersee", "ano": "1900"}
+{"id": "Gustav Klimt#9", "artista": "Gustav Klimt", "titulo": "Beethoven Frieze", "ano": "1901"}
+{"id": "Gustav Klimt#74", "artista": "Gustav Klimt", "titulo": "Insel em Attersee", "ano": "1901"}
+{"id": "Gustav Klimt#27", "artista": "Gustav Klimt", "titulo": "Retrato de Emilie Flöge", "ano": "1902"}
+{"id": "Gustav Klimt#29", "artista": "Gustav Klimt", "titulo": "Peixe dourado", "ano": "1902"}
+{"id": "Gustav Klimt#77", "artista": "Gustav Klimt", "titulo": "Os Poderes Hostis, o Titã Tífon, as Três Górgonas", "ano": "1902"}

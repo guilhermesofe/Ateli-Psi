@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 75 de 162):
+{"id": "Jan van Eyck#40", "artista": "Jan van Eyck", "titulo": "João Batista", "ano": "1432"}
+{"id": "Jan van Eyck#42", "artista": "Jan van Eyck", "titulo": "Prophet Zechariah", "ano": "1432"}
+{"id": "Jan van Eyck#43", "artista": "Jan van Eyck", "titulo": "Cumaean Sibyl", "ano": "1432"}
+{"id": "Jan van Eyck#44", "artista": "Jan van Eyck", "titulo": "Erythraean Sibyl", "ano": "1432"}
+{"id": "Jan van Eyck#45", "artista": "Jan van Eyck", "titulo": "Erythraean Sibyl and arched window with a view", "ano": "1432"}
+{"id": "Jan van Eyck#54", "artista": "Jan van Eyck", "titulo": "Prophet Zacharias; Angel of The Annunciation", "ano": "1432"}
+{"id": "Jan van Eyck#56", "artista": "Jan van Eyck", "titulo": "St Christopher leading the pilgrims", "ano": "1432"}
+{"id": "Jan van Eyck#57", "artista": "Jan van Eyck", "titulo": "The hermits", "ano": "1432"}
+{"id": "Jan van Eyck#58", "artista": "Jan van Eyck", "titulo": "The Ghent Altarpiece: The Donor", "ano": "1432"}
+{"id": "Jan van Eyck#19", "artista": "Jan van Eyck", "titulo": "Retrato de Baudouin de Lannoy", "ano": "1434"}
+{"id": "Jan van Eyck#10", "artista": "Jan van Eyck", "titulo": "Portrait of a Man with a Blue Chaperon", "ano": "1435"}
+{"id": "Jan van Eyck#22", "artista": "Jan van Eyck", "titulo": "Saint Jerome in His Study", "ano": "1435"}
+{"id": "Jan van Eyck#23", "artista": "Jan van Eyck", "titulo": "Retrato de um Homem com um Cravo", "ano": "1435"}
+{"id": "Jan van Eyck#20", "artista": "Jan van Eyck", "titulo": "Retrato de Jan de Leeuw", "ano": "1436"}
+{"id": "Jan van Eyck#16", "artista": "Jan van Eyck", "titulo": "Saint Barbara", "ano": "1437"}
+{"id": "Jan van Eyck#11", "artista": "Jan van Eyck", "titulo": "Retrato do Cardeal Niccolò Albergati", "ano": "1438"}
+{"id": "Jan van Eyck#18", "artista": "Jan van Eyck", "titulo": "Portrait of Giovanni di Nicolao Arnolfini", "ano": "1438"}
+{"id": "Jan van Eyck#14", "artista": "Jan van Eyck", "titulo": "Portrait of Margareta van Eyck", "ano": "1439"}
+{"id": "Jan van Eyck#17", "artista": "Jan van Eyck", "titulo": "Madona com Menino", "ano": "1439"}
+{"id": "Jan van Eyck#27", "artista": "Jan van Eyck", "titulo": "Vera Icon", "ano": "1439"}
+{"id": "Jan van Eyck#47", "artista": "Jan van Eyck", "titulo": "Mary with Holy Spirit", "ano": "1439"}
+{"id": "Jan van Eyck#15", "artista": "Jan van Eyck", "titulo": "Anunciação", "ano": "1440"}
+{"id": "Jan van Eyck#21", "artista": "Jan van Eyck", "titulo": "Virgin and Child, with Saints and Donor", "ano": "1442"}
+{"id": "Jan van Eyck#46", "artista": "Jan van Eyck", "titulo": "Virgin at the fountain", "ano": "1450"}
+{"id": "Jan van Eyck#50", "artista": "Jan van Eyck", "titulo": "Page from the Très Belles Heures de Notre Dame de Jean de Berry", "ano": "1450"}
+{"id": "Jan van Eyck#53", "artista": "Jan van Eyck", "titulo": "Prayer at the Shore", "ano": "1450"}
+{"id": "Jan van Eyck#49", "artista": "Jan van Eyck", "titulo": "The three Marys at the tomb and the resurrection", "ano": "1470"}
+{"id": "Jan van Eyck#35", "artista": "Jan van Eyck", "titulo": "Saint Francis receives the stigmata", "ano": "1500"}
+{"id": "Jan van Eyck#37", "artista": "Jan van Eyck", "titulo": "The Holy Face of Christ", "ano": "1500"}
+{"id": "Jan van Eyck#38", "artista": "Jan van Eyck", "titulo": "Portrait of a woman", "ano": "1550"}
+{"id": "Jean-Auguste-Dominique Ingres#54", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Pierre-François Bernier", "ano": "1800"}
+{"id": "Jean-Auguste-Dominique Ingres#11", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Os embaixadores de Agamemnon na tenda de Aquiles", "ano": "1801"}
+{"id": "Jean-Auguste-Dominique Ingres#20", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Bonaparte, Primeiro Cônsul", "ano": "1803"}
+{"id": "Jean-Auguste-Dominique Ingres#56", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Joseph Ingres, pai do artista", "ano": "1804"}
+{"id": "Jean-Auguste-Dominique Ingres#62", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Auto-retrato aos vinte e quatro anos", "ano": "1804"}
+{"id": "Jean-Auguste-Dominique Ingres#68", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de homem com brinco", "ano": "1804"}
+{"id": "Jean-Auguste-Dominique Ingres#33", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Philibert Rivière", "ano": "1805"}
+{"id": "Jean-Auguste-Dominique Ingres#47", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Jean-François Gilibert", "ano": "1805"}
+{"id": "Jean-Auguste-Dominique Ingres#57", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Lorenzo Bartolini", "ano": "1805"}
+{"id": "Jean-Auguste-Dominique Ingres#60", "artista": "Jean-Auguste-Dominique Ingres", "titulo": "Retrato de Belvèze-Foulon", "ano": "1805"}

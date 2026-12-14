@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 69 de 162):
+{"id": "Henri de Toulouse-Lautrec#53", "artista": "Henri de Toulouse-Lautrec", "titulo": "Jane Avril", "ano": "1899"}
+{"id": "Henri de Toulouse-Lautrec#33", "artista": "Henri de Toulouse-Lautrec", "titulo": "The modiste", "ano": "1900"}
+{"id": "Henri de Toulouse-Lautrec#34", "artista": "Henri de Toulouse-Lautrec", "titulo": "Paul Viaud em almirante do século XVIII", "ano": "1901"}
+{"id": "Henri de Toulouse-Lautrec#41", "artista": "Henri de Toulouse-Lautrec", "titulo": "Examination at faculty of medicine of Paris", "ano": "1901"}
+{"id": "Henri de Toulouse-Lautrec#64", "artista": "Henri de Toulouse-Lautrec", "titulo": "Retrato de Octave Raquin", "ano": "1901"}
+{"id": "Henri de Toulouse-Lautrec#68", "artista": "Henri de Toulouse-Lautrec", "titulo": "Messalina by Henri de Toulouse-Lautrec", "ano": "1901"}
+{"id": "Henry Füssli#27", "artista": "Henry Füssli", "titulo": "Portrait of Magdalena Hess from Zurich", "ano": ""}
+{"id": "Henry Füssli#39", "artista": "Henry Füssli", "titulo": "Friar Puck", "ano": ""}
+{"id": "Henry Füssli#40", "artista": "Henry Füssli", "titulo": "Albemarle Street, London", "ano": ""}
+{"id": "Henry Füssli#41", "artista": "Henry Füssli", "titulo": "The Dream of Queen Katherine (from William Shakespeare's 'Henry VIII', Act IV, Scene 2) (fragment)", "ano": ""}
+{"id": "Henry Füssli#42", "artista": "Henry Füssli", "titulo": "The Tempest", "ano": ""}
+{"id": "Henry Füssli#45", "artista": "Henry Füssli", "titulo": "An Old Man Murdered by Three Younger Men", "ano": ""}
+{"id": "Henry Füssli#16", "artista": "Henry Füssli", "titulo": "The Dream of Belinda", "ano": "1750"}
+{"id": "Henry Füssli#49", "artista": "Henry Füssli", "titulo": "Head of a Damned Soul from Dante's \"Inferno,\" (verso)", "ano": "1774"}
+{"id": "Henry Füssli#33", "artista": "Henry Füssli", "titulo": "Teiresias Foretells the Future to Odysseus", "ano": "1775"}
+{"id": "Henry Füssli#43", "artista": "Henry Füssli", "titulo": "Retrato de Maria Hess", "ano": "1778"}
+{"id": "Henry Füssli#28", "artista": "Henry Füssli", "titulo": "Julia Appearing to Pompey in a Dream", "ano": "1779"}
+{"id": "Henry Füssli#48", "artista": "Henry Füssli", "titulo": "Sketch for \"Oath on the Rütli,\" Female Figure (verso)", "ano": "1779"}
+{"id": "Henry Füssli#7", "artista": "Henry Füssli", "titulo": "Bodmer und Füssli vor der Büste Homers", "ano": "1780"}
+{"id": "Henry Füssli#8", "artista": "Henry Füssli", "titulo": "The Oath on the Rütli", "ano": "1780"}
+{"id": "Henry Füssli#34", "artista": "Henry Füssli", "titulo": "Tiresias appears to Ulysses during the sacrifice", "ano": "1780"}
+{"id": "Henry Füssli#3", "artista": "Henry Füssli", "titulo": "The Vision of Catherine of Aragon", "ano": "1781"}
+{"id": "Henry Füssli#4", "artista": "Henry Füssli", "titulo": "Dido", "ano": "1781"}
+{"id": "Henry Füssli#6", "artista": "Henry Füssli", "titulo": "The sleepwalking Lady Macbeth", "ano": "1781"}
+{"id": "Henry Füssli#15", "artista": "Henry Füssli", "titulo": "Portrait of a Lady", "ano": "1781"}
+{"id": "Henry Füssli#18", "artista": "Henry Füssli", "titulo": "Percival Delivering Belisane from the Enchantment of Urma", "ano": "1783"}
+{"id": "Henry Füssli#21", "artista": "Henry Füssli", "titulo": "Theodore Meets in the Wood the Spectre of His Ancestor Guido Cavalcanti", "ano": "1783"}
+{"id": "Henry Füssli#24", "artista": "Henry Füssli", "titulo": "Psyche, Unperturbed, Passing the Fates", "ano": "1783"}
+{"id": "Henry Füssli#51", "artista": "Henry Füssli", "titulo": "The Mandrake: a Charm", "ano": "1785"}
+{"id": "Henry Füssli#17", "artista": "Henry Füssli", "titulo": "The Shepherd's Dream", "ano": "1786"}
+{"id": "Henry Füssli#31", "artista": "Henry Füssli", "titulo": "Oedipus Cursing His Son, Polynices", "ano": "1786"}
+{"id": "Henry Füssli#29", "artista": "Henry Füssli", "titulo": "Danaë and Perseus on Seriphos (?)", "ano": "1787"}
+{"id": "Henry Füssli#32", "artista": "Henry Füssli", "titulo": "Hero, Ursula and Beatrice", "ano": "1789"}
+{"id": "Henry Füssli#1", "artista": "Henry Füssli", "titulo": "Thor Battering the Midgard Serpent", "ano": "1790"}
+{"id": "Henry Füssli#2", "artista": "Henry Füssli", "titulo": "Titania and Bottom", "ano": "1790"}
+{"id": "Henry Füssli#12", "artista": "Henry Füssli", "titulo": "The Nightmare", "ano": "1791"}
+{"id": "Henry Füssli#10", "artista": "Henry Füssli", "titulo": "Falstaff in the Laundry Basket", "ano": "1792"}
+{"id": "Henry Füssli#23", "artista": "Henry Füssli", "titulo": "Christ Disappearing at Emmaus", "ano": "1792"}
+{"id": "Henry Füssli#47", "artista": "Henry Füssli", "titulo": "Satan and Death with Sin Intervening", "ano": "1792"}
+{"id": "Henry Füssli#14", "artista": "Henry Füssli", "titulo": "Titania, Bottom and the Fairies", "ano": "1793"}

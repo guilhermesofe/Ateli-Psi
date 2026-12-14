@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 113 de 162):
+{"id": "Piet Mondrian#68", "artista": "Piet Mondrian", "titulo": "Composition with Grid 4 (Lozenge)", "ano": "1919"}
+{"id": "Piet Mondrian#18", "artista": "Piet Mondrian", "titulo": "Composição A", "ano": "1920"}
+{"id": "Piet Mondrian#13", "artista": "Piet Mondrian", "titulo": "Composition with Large Red Plane, Yellow, Black, Grey and Blue", "ano": "1921"}
+{"id": "Piet Mondrian#30", "artista": "Piet Mondrian", "titulo": "Tableau I", "ano": "1921"}
+{"id": "Piet Mondrian#70", "artista": "Piet Mondrian", "titulo": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray", "ano": "1921"}
+{"id": "Piet Mondrian#3", "artista": "Piet Mondrian", "titulo": "Composição II em Vermelho, Azul e Amarelo", "ano": "1930"}
+{"id": "Piet Mondrian#73", "artista": "Piet Mondrian", "titulo": "Composition No. 1: Lozenge with Four Lines", "ano": "1930"}
+{"id": "Piet Mondrian#64", "artista": "Piet Mondrian", "titulo": "Composition with Blue and Yellow", "ano": "1932"}
+{"id": "Piet Mondrian#67", "artista": "Piet Mondrian", "titulo": "Composition with White and Red", "ano": "1936"}
+{"id": "Piet Mondrian#9", "artista": "Piet Mondrian", "titulo": "Composition with Red, Yellow and Blue", "ano": "1937"}
+{"id": "Piet Mondrian#40", "artista": "Piet Mondrian", "titulo": "Composition in red, blue and white II", "ano": "1937"}
+{"id": "Piet Mondrian#35", "artista": "Piet Mondrian", "titulo": "Composition No. 1 with Grey and Red 1938 / Composition with Red 1939", "ano": "1938"}
+{"id": "Piet Mondrian#76", "artista": "Piet Mondrian", "titulo": "Trafalgar Square", "ano": "1939"}
+{"id": "Piet Mondrian#7", "artista": "Piet Mondrian", "titulo": "New York City I", "ano": "1941"}
+{"id": "Piet Mondrian#5", "artista": "Piet Mondrian", "titulo": "New York City", "ano": "1942"}
+{"id": "Piet Mondrian#59", "artista": "Piet Mondrian", "titulo": "Composition No. 10", "ano": "1942"}
+{"id": "Pieter Bruegel#55", "artista": "Pieter Bruegel", "titulo": "The Four Seasons", "ano": ""}
+{"id": "Pieter Bruegel#61", "artista": "Pieter Bruegel", "titulo": "O Juízo Final", "ano": ""}
+{"id": "Pieter Bruegel#65", "artista": "Pieter Bruegel", "titulo": "Avarice", "ano": ""}
+{"id": "Pieter Bruegel#66", "artista": "Pieter Bruegel", "titulo": "Lust", "ano": ""}
+{"id": "Pieter Bruegel#71", "artista": "Pieter Bruegel", "titulo": "View of Reggio Calabria on the Strait of Messina", "ano": "1500"}
+{"id": "Pieter Bruegel#70", "artista": "Pieter Bruegel", "titulo": "Landscape with Pilgrims", "ano": "1540"}
+{"id": "Pieter Bruegel#48", "artista": "Pieter Bruegel", "titulo": "Christ and Apostles at the Sea of Galilee", "ano": "1553"}
+{"id": "Pieter Bruegel#31", "artista": "Pieter Bruegel", "titulo": "Naval Battle in the Gulf of Naples", "ano": "1554"}
+{"id": "Pieter Bruegel#36", "artista": "Pieter Bruegel", "titulo": "Big Fish Eat Little Fish", "ano": "1556"}
+{"id": "Pieter Bruegel#40", "artista": "Pieter Bruegel", "titulo": "Adoração dos Magos", "ano": "1556"}
+{"id": "Pieter Bruegel#46", "artista": "Pieter Bruegel", "titulo": "The Drunkard pushed into the Pigsty", "ano": "1557"}
+{"id": "Pieter Bruegel#56", "artista": "Pieter Bruegel", "titulo": "Wrath", "ano": "1557"}
+{"id": "Pieter Bruegel#57", "artista": "Pieter Bruegel", "titulo": "Pride", "ano": "1557"}
+{"id": "Pieter Bruegel#58", "artista": "Pieter Bruegel", "titulo": "Gluttony", "ano": "1557"}
+{"id": "Pieter Bruegel#59", "artista": "Pieter Bruegel", "titulo": "Envy", "ano": "1557"}
+{"id": "Pieter Bruegel#64", "artista": "Pieter Bruegel", "titulo": "Luxuria", "ano": "1557"}
+{"id": "Pieter Bruegel#38", "artista": "Pieter Bruegel", "titulo": "Twelve Flemish proverbs", "ano": "1558"}
+{"id": "Pieter Bruegel#47", "artista": "Pieter Bruegel", "titulo": "Sloth", "ano": "1558"}
+{"id": "Pieter Bruegel#50", "artista": "Pieter Bruegel", "titulo": "Ice Skating before the St. George's Gate, Antwerp", "ano": "1558"}
+{"id": "Pieter Bruegel#52", "artista": "Pieter Bruegel", "titulo": "Charity", "ano": "1559"}
+{"id": "Pieter Bruegel#54", "artista": "Pieter Bruegel", "titulo": "Faith", "ano": "1559"}
+{"id": "Pieter Bruegel#60", "artista": "Pieter Bruegel", "titulo": "Hope", "ano": "1559"}
+{"id": "Pieter Bruegel#62", "artista": "Pieter Bruegel", "titulo": "The Fair at Hoboken", "ano": "1559"}
+{"id": "Pieter Bruegel#63", "artista": "Pieter Bruegel", "titulo": "Justice", "ano": "1559"}

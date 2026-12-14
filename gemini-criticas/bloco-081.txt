@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 81 de 162):
+{"id": "John William Waterhouse#33", "artista": "John William Waterhouse", "titulo": "The Spinner", "ano": "1874"}
+{"id": "John William Waterhouse#35", "artista": "John William Waterhouse", "titulo": "In the Peristyle", "ano": "1874"}
+{"id": "John William Waterhouse#30", "artista": "John William Waterhouse", "titulo": "Miranda", "ano": "1875"}
+{"id": "John William Waterhouse#40", "artista": "John William Waterhouse", "titulo": "Two Little Italian Girls by a Village", "ano": "1875"}
+{"id": "John William Waterhouse#32", "artista": "John William Waterhouse", "titulo": "After The Dance", "ano": "1876"}
+{"id": "John William Waterhouse#36", "artista": "John William Waterhouse", "titulo": "A Sick Child brought into the Temple of Aesculapius", "ano": "1877"}
+{"id": "John William Waterhouse#27", "artista": "John William Waterhouse", "titulo": "Remorso de Nero", "ano": "1878"}
+{"id": "John William Waterhouse#47", "artista": "John William Waterhouse", "titulo": "A Grecian Flower Market", "ano": "1880"}
+{"id": "John William Waterhouse#44", "artista": "John William Waterhouse", "titulo": "Diogenes", "ano": "1882"}
+{"id": "John William Waterhouse#6", "artista": "John William Waterhouse", "titulo": "Os Favoritos do Imperador Honorius", "ano": "1883"}
+{"id": "John William Waterhouse#16", "artista": "John William Waterhouse", "titulo": "Consultando o Oráculo", "ano": "1884"}
+{"id": "John William Waterhouse#12", "artista": "John William Waterhouse", "titulo": "O Círculo Mágico", "ano": "1886"}
+{"id": "John William Waterhouse#61", "artista": "John William Waterhouse", "titulo": "Study for The Magic Circle", "ano": "1886"}
+{"id": "John William Waterhouse#67", "artista": "John William Waterhouse", "titulo": "The Magic Circle", "ano": "1886"}
+{"id": "John William Waterhouse#37", "artista": "John William Waterhouse", "titulo": "Mariamne Leaving the Judgement Seat of Herod", "ano": "1887"}
+{"id": "John William Waterhouse#26", "artista": "John William Waterhouse", "titulo": "Cleópatra - 1888 (John Willian Waterhouse)", "ano": "1888"}
+{"id": "John William Waterhouse#7", "artista": "John William Waterhouse", "titulo": "Ulisses e as sirenas", "ano": "1891"}
+{"id": "John William Waterhouse#59", "artista": "John William Waterhouse", "titulo": "Sketch for A Mermaid", "ano": "1892"}
+{"id": "John William Waterhouse#38", "artista": "John William Waterhouse", "titulo": "La Belle Dame sans Merci (Pintura 1893)", "ano": "1893"}
+{"id": "John William Waterhouse#48", "artista": "John William Waterhouse", "titulo": "Gathering Summer Flowers in a Devonshire Garden", "ano": "1893"}
+{"id": "John William Waterhouse#19", "artista": "John William Waterhouse", "titulo": "Ophelia", "ano": "1894"}
+{"id": "John William Waterhouse#23", "artista": "John William Waterhouse", "titulo": "A Senhora de Shalott Olhando para Lancelot", "ano": "1894"}
+{"id": "John William Waterhouse#63", "artista": "John William Waterhouse", "titulo": "The Shrine", "ano": "1895"}
+{"id": "John William Waterhouse#11", "artista": "John William Waterhouse", "titulo": "Pandora", "ano": "1896"}
+{"id": "John William Waterhouse#22", "artista": "John William Waterhouse", "titulo": "Mariana no Sul", "ano": "1897"}
+{"id": "John William Waterhouse#41", "artista": "John William Waterhouse", "titulo": "Ariadne", "ano": "1898"}
+{"id": "John William Waterhouse#53", "artista": "John William Waterhouse", "titulo": "Juliet", "ano": "1898"}
+{"id": "John William Waterhouse#17", "artista": "John William Waterhouse", "titulo": "A Sereia", "ano": "1900"}
+{"id": "John William Waterhouse#18", "artista": "John William Waterhouse", "titulo": "A Sirena", "ano": "1900"}
+{"id": "John William Waterhouse#28", "artista": "John William Waterhouse", "titulo": "Destino", "ano": "1900"}
+{"id": "John William Waterhouse#54", "artista": "John William Waterhouse", "titulo": "Nymphs Finding the Head of Orpheus", "ano": "1900"}
+{"id": "John William Waterhouse#66", "artista": "John William Waterhouse", "titulo": "The Lady Clare", "ano": "1900"}
+{"id": "John William Waterhouse#73", "artista": "John William Waterhouse", "titulo": "The Flower Picker", "ano": "1900"}
+{"id": "John William Waterhouse#14", "artista": "John William Waterhouse", "titulo": "A Bola de Cristal", "ano": "1902"}
+{"id": "John William Waterhouse#8", "artista": "John William Waterhouse", "titulo": "Bóreas", "ano": "1903"}
+{"id": "John William Waterhouse#29", "artista": "John William Waterhouse", "titulo": "The Soul of the Rose", "ano": "1903"}
+{"id": "John William Waterhouse#51", "artista": "John William Waterhouse", "titulo": "Psyche Opening the Door into Cupid's Garden", "ano": "1903"}
+{"id": "John William Waterhouse#55", "artista": "John William Waterhouse", "titulo": "Thisbe", "ano": "1903"}
+{"id": "John William Waterhouse#75", "artista": "John William Waterhouse", "titulo": "Windflowers", "ano": "1903"}
+{"id": "John William Waterhouse#43", "artista": "John William Waterhouse", "titulo": "Psyche Opening the Golden Box", "ano": "1904"}

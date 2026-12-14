@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 154 de 162):
+{"id": "Mandalas · Outras tradições#135", "artista": "Mandalas · Outras tradições", "titulo": "Kolonnmatta, thanka, tanka, thangka", "ano": ""}
+{"id": "Mandalas · Outras tradições#136", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 86", "ano": ""}
+{"id": "Mandalas · Outras tradições#137", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 87", "ano": ""}
+{"id": "Mandalas · Outras tradições#138", "artista": "Mandalas · Outras tradições", "titulo": "Tanka, thanka, kolonnmatta, thangka", "ano": ""}
+{"id": "Mandalas · Outras tradições#139", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 88", "ano": ""}
+{"id": "Mandalas · Outras tradições#140", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 89", "ano": ""}
+{"id": "Mandalas · Outras tradições#141", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 90", "ano": ""}
+{"id": "Mandalas · Outras tradições#142", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 91", "ano": ""}
+{"id": "Mandalas · Outras tradições#143", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 92", "ano": ""}
+{"id": "Mandalas · Outras tradições#144", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 93", "ano": ""}
+{"id": "Mandalas · Outras tradições#145", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 94", "ano": ""}
+{"id": "Mandalas · Outras tradições#146", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 95", "ano": ""}
+{"id": "Mandalas · Outras tradições#147", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 96", "ano": ""}
+{"id": "Mandalas · Outras tradições#148", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 97", "ano": ""}
+{"id": "Mandalas · Outras tradições#149", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 98", "ano": ""}
+{"id": "Mandalas · Outras tradições#150", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 99", "ano": ""}
+{"id": "Mandalas · Outras tradições#151", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 100", "ano": ""}
+{"id": "Mandalas · Outras tradições#152", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 101", "ano": ""}
+{"id": "Mandalas · Outras tradições#153", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 102", "ano": ""}
+{"id": "Mandalas · Outras tradições#154", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 103", "ano": ""}
+{"id": "Mandalas · Outras tradições#155", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 104", "ano": ""}
+{"id": "Mandalas · Outras tradições#156", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 105", "ano": ""}
+{"id": "Mandalas · Outras tradições#157", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 106", "ano": ""}
+{"id": "Mandalas · Outras tradições#158", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 107", "ano": ""}
+{"id": "Mandalas · Outras tradições#159", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 108", "ano": ""}
+{"id": "Mandalas · Outras tradições#160", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 109", "ano": ""}
+{"id": "Mandalas · Outras tradições#161", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 110", "ano": ""}
+{"id": "Mandalas · Outras tradições#162", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 111", "ano": ""}
+{"id": "Mandalas · Outras tradições#163", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 112", "ano": ""}
+{"id": "Mandalas · Outras tradições#164", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 113", "ano": ""}
+{"id": "Mandalas · Outras tradições#165", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 114", "ano": ""}
+{"id": "Mandalas · Outras tradições#166", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 115", "ano": ""}
+{"id": "Mandalas · Outras tradições#167", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 116", "ano": ""}
+{"id": "Mandalas · Outras tradições#168", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 117", "ano": ""}
+{"id": "Mandalas · Outras tradições#169", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 118", "ano": ""}
+{"id": "Mandalas · Outras tradições#170", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 119", "ano": ""}
+{"id": "Mandalas · Outras tradições#171", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 120", "ano": ""}
+{"id": "Mandalas · Outras tradições#172", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 121", "ano": ""}
+{"id": "Mandalas · Outras tradições#173", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 122", "ano": ""}
+{"id": "Mandalas · Outras tradições#174", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 123", "ano": ""}

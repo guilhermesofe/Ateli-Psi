@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 94 de 162):
+{"id": "Nicolas Poussin#46", "artista": "Nicolas Poussin", "titulo": "Venus Weeping for Adonis", "ano": "1626"}
+{"id": "Nicolas Poussin#55", "artista": "Nicolas Poussin", "titulo": "Midas na fonte de Pactolus", "ano": "1626"}
+{"id": "Nicolas Poussin#57", "artista": "Nicolas Poussin", "titulo": "Baco-Apolo", "ano": "1626"}
+{"id": "Nicolas Poussin#22", "artista": "Nicolas Poussin", "titulo": "A Morte de Germânico", "ano": "1627"}
+{"id": "Nicolas Poussin#37", "artista": "Nicolas Poussin", "titulo": "O triunfo de Flora", "ano": "1627"}
+{"id": "Nicolas Poussin#51", "artista": "Nicolas Poussin", "titulo": "Bacanal com um tocador de alaúde", "ano": "1627"}
+{"id": "Nicolas Poussin#62", "artista": "Nicolas Poussin", "titulo": "Midas lavando-se na fonte de Pactolus", "ano": "1627"}
+{"id": "Nicolas Poussin#20", "artista": "Nicolas Poussin", "titulo": "O Martírio de São Erasmo", "ano": "1628"}
+{"id": "Nicolas Poussin#47", "artista": "Nicolas Poussin", "titulo": "O Casamento Místico de Santa Catarina", "ano": "1628"}
+{"id": "Nicolas Poussin#50", "artista": "Nicolas Poussin", "titulo": "Lamentação sobre o Corpo de Cristo", "ano": "1628"}
+{"id": "Nicolas Poussin#64", "artista": "Nicolas Poussin", "titulo": "A inspiração de Anacreon", "ano": "1628"}
+{"id": "Nicolas Poussin#5", "artista": "Nicolas Poussin", "titulo": "Eco e Narciso", "ano": "1629"}
+{"id": "Nicolas Poussin#17", "artista": "Nicolas Poussin", "titulo": "A inspiração do poeta", "ano": "1629"}
+{"id": "Nicolas Poussin#19", "artista": "Nicolas Poussin", "titulo": "A Aparição da Virgem a São Tiago Magno", "ano": "1629"}
+{"id": "Nicolas Poussin#77", "artista": "Nicolas Poussin", "titulo": "Sagrada Família com São João", "ano": "1629"}
+{"id": "Nicolas Poussin#6", "artista": "Nicolas Poussin", "titulo": "A Peste em Ashdod", "ano": "1630"}
+{"id": "Nicolas Poussin#12", "artista": "Nicolas Poussin", "titulo": "Parnaso", "ano": "1630"}
+{"id": "Nicolas Poussin#58", "artista": "Nicolas Poussin", "titulo": "Céfalo e Aurora", "ano": "1630"}
+{"id": "Nicolas Poussin#15", "artista": "Nicolas Poussin", "titulo": "O Império da Flora", "ano": "1631"}
+{"id": "Nicolas Poussin#21", "artista": "Nicolas Poussin", "titulo": "A Travessia do Mar Vermelho", "ano": "1632"}
+{"id": "Nicolas Poussin#30", "artista": "Nicolas Poussin", "titulo": "Bacanal diante de uma estátua de Pã", "ano": "1632"}
+{"id": "Nicolas Poussin#26", "artista": "Nicolas Poussin", "titulo": "Adoração dos Pastores", "ano": "1633"}
+{"id": "Nicolas Poussin#1", "artista": "Nicolas Poussin", "titulo": "A adoração do Bezerro de Ouro", "ano": "1634"}
+{"id": "Nicolas Poussin#66", "artista": "Nicolas Poussin", "titulo": "A Caçada de Meleagro", "ano": "1634"}
+{"id": "Nicolas Poussin#72", "artista": "Nicolas Poussin", "titulo": "Tancredo e Erminia", "ano": "1634"}
+{"id": "Nicolas Poussin#73", "artista": "Nicolas Poussin", "titulo": "Resgate do jovem rei Pirro", "ano": "1634"}
+{"id": "Nicolas Poussin#3", "artista": "Nicolas Poussin", "titulo": "Uma Dança ao som da Música do Tempo", "ano": "1635"}
+{"id": "Nicolas Poussin#4", "artista": "Nicolas Poussin", "titulo": "The Abduction of the Sabine Women", "ano": "1635"}
+{"id": "Nicolas Poussin#13", "artista": "Nicolas Poussin", "titulo": "Santa Cecília", "ano": "1635"}
+{"id": "Nicolas Poussin#31", "artista": "Nicolas Poussin", "titulo": "A conquista de Jerusalém pelo imperador Tito", "ano": "1635"}
+{"id": "Nicolas Poussin#45", "artista": "Nicolas Poussin", "titulo": "O Nascimento de Vénus", "ano": "1635"}
+{"id": "Nicolas Poussin#52", "artista": "Nicolas Poussin", "titulo": "São João Batizando o Povo", "ano": "1635"}
+{"id": "Nicolas Poussin#39", "artista": "Nicolas Poussin", "titulo": "Camille entrega o mestre-escola de Falerii aos seus alunos", "ano": "1637"}
+{"id": "Nicolas Poussin#63", "artista": "Nicolas Poussin", "titulo": "Pã e Siringe", "ano": "1637"}
+{"id": "Nicolas Poussin#70", "artista": "Nicolas Poussin", "titulo": "O Rapto das Sabinas", "ano": "1637"}
+{"id": "Nicolas Poussin#10", "artista": "Nicolas Poussin", "titulo": "Et in Arcadia ego", "ano": "1638"}
+{"id": "Nicolas Poussin#18", "artista": "Nicolas Poussin", "titulo": "Os israelitas recolhendo maná no deserto", "ano": "1638"}
+{"id": "Nicolas Poussin#34", "artista": "Nicolas Poussin", "titulo": "Teseu encontra a espada de seu pai", "ano": "1638"}
+{"id": "Nicolas Poussin#71", "artista": "Nicolas Poussin", "titulo": "Eucaristia", "ano": "1638"}
+{"id": "Nicolas Poussin#28", "artista": "Nicolas Poussin", "titulo": "Paisagem com São João em Patmos", "ano": "1640"}

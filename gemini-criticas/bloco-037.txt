@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 37 de 162):
+{"id": "Eliseu Visconti#15", "artista": "Eliseu Visconti", "titulo": "Céu de Teresópolis", "ano": "1935"}
+{"id": "Eliseu Visconti#39", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1935", "ano": "1935"}
+{"id": "Eliseu Visconti#47", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1938", "ano": "1938"}
+{"id": "Eliseu Visconti#49", "artista": "Eliseu Visconti", "titulo": "Autorretrato em três posições", "ano": "1938"}
+{"id": "Eliseu Visconti#35", "artista": "Eliseu Visconti", "titulo": "Um ninho", "ano": "1940"}
+{"id": "Eliseu Visconti#46", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1940", "ano": "1940"}
+{"id": "Eliseu Visconti#45", "artista": "Eliseu Visconti", "titulo": "Autorretrato 1942", "ano": "1942"}
+{"id": "Ernst Ludwig Kirchner#6", "artista": "Ernst Ludwig Kirchner", "titulo": "Cenas de rua", "ano": ""}
+{"id": "Ernst Ludwig Kirchner#17", "artista": "Ernst Ludwig Kirchner", "titulo": "Lehrer Florian Bätschi mit Schulkindern", "ano": ""}
+{"id": "Ernst Ludwig Kirchner#41", "artista": "Ernst Ludwig Kirchner", "titulo": "Czardas Dancers", "ano": ""}
+{"id": "Ernst Ludwig Kirchner#28", "artista": "Ernst Ludwig Kirchner", "titulo": "Variedades; Par de dançarinos ingleses", "ano": "1900"}
+{"id": "Ernst Ludwig Kirchner#71", "artista": "Ernst Ludwig Kirchner", "titulo": "Tightrope Walk", "ano": "1900"}
+{"id": "Ernst Ludwig Kirchner#69", "artista": "Ernst Ludwig Kirchner", "titulo": "Frauenkopf vor Sonnenblumen", "ano": "1906"}
+{"id": "Ernst Ludwig Kirchner#26", "artista": "Ernst Ludwig Kirchner", "titulo": "Nuas de pé junto ao fogão", "ano": "1908"}
+{"id": "Ernst Ludwig Kirchner#58", "artista": "Ernst Ludwig Kirchner", "titulo": "Women drinking Coffee", "ano": "1908"}
+{"id": "Ernst Ludwig Kirchner#59", "artista": "Ernst Ludwig Kirchner", "titulo": "On Fehmarn", "ano": "1908"}
+{"id": "Ernst Ludwig Kirchner#11", "artista": "Ernst Ludwig Kirchner", "titulo": "Marzella", "ano": "1909"}
+{"id": "Ernst Ludwig Kirchner#22", "artista": "Ernst Ludwig Kirchner", "titulo": "Mulher reclinada (?) com camisa branca", "ano": "1909"}
+{"id": "Ernst Ludwig Kirchner#56", "artista": "Ernst Ludwig Kirchner", "titulo": "Girl under a Japanese umbrella", "ano": "1909"}
+{"id": "Ernst Ludwig Kirchner#73", "artista": "Ernst Ludwig Kirchner", "titulo": "Head of a Woman", "ano": "1909"}
+{"id": "Ernst Ludwig Kirchner#33", "artista": "Ernst Ludwig Kirchner", "titulo": "Villa em Dresden", "ano": "1910"}
+{"id": "Ernst Ludwig Kirchner#37", "artista": "Ernst Ludwig Kirchner", "titulo": "Fränzi em frente duma cadeira esculpida", "ano": "1910"}
+{"id": "Ernst Ludwig Kirchner#53", "artista": "Ernst Ludwig Kirchner", "titulo": "Painter and Model", "ano": "1910"}
+{"id": "Ernst Ludwig Kirchner#3", "artista": "Ernst Ludwig Kirchner", "titulo": "Nu feminino com chapéu", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#12", "artista": "Ernst Ludwig Kirchner", "titulo": "Cinco banhistas num lago", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#24", "artista": "Ernst Ludwig Kirchner", "titulo": "Retrato de uma mulher", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#46", "artista": "Ernst Ludwig Kirchner", "titulo": "Dodo com um chapéu de plumas", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#51", "artista": "Ernst Ludwig Kirchner", "titulo": "Nude on a Blue Ground", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#63", "artista": "Ernst Ludwig Kirchner", "titulo": "Seis dançarinas", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#64", "artista": "Ernst Ludwig Kirchner", "titulo": "Portrait of a Woman", "ano": "1911"}
+{"id": "Ernst Ludwig Kirchner#21", "artista": "Ernst Ludwig Kirchner", "titulo": "Quatro esculturas de madeira", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#32", "artista": "Ernst Ludwig Kirchner", "titulo": "Two Bathers (Fehmarn)", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#34", "artista": "Ernst Ludwig Kirchner", "titulo": "Rückenakt mit Spiegel und Mann", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#43", "artista": "Ernst Ludwig Kirchner", "titulo": "Nollendorfplatz", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#45", "artista": "Ernst Ludwig Kirchner", "titulo": "Nus no estúdio", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#49", "artista": "Ernst Ludwig Kirchner", "titulo": "The Russian Woman", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#57", "artista": "Ernst Ludwig Kirchner", "titulo": "Judgement of Paris (recto) / Bathers at Fehmarn (verso)", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#61", "artista": "Ernst Ludwig Kirchner", "titulo": "Street at Schöneberg City Park", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#70", "artista": "Ernst Ludwig Kirchner", "titulo": "Grüne Dame im Gartencafé", "ano": "1912"}
+{"id": "Ernst Ludwig Kirchner#0", "artista": "Ernst Ludwig Kirchner", "titulo": "Cena de rua de Berlim", "ano": "1913"}

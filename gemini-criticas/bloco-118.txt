@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 118 de 162):
+{"id": "Sandro Botticelli#14", "artista": "Sandro Botticelli", "titulo": "Madonna and Child with an Angel", "ano": "1465"}
+{"id": "Sandro Botticelli#20", "artista": "Sandro Botticelli", "titulo": "Madonna della Loggia", "ano": "1467"}
+{"id": "Sandro Botticelli#36", "artista": "Sandro Botticelli", "titulo": "Madona e o Menino Jesus", "ano": "1467"}
+{"id": "Sandro Botticelli#22", "artista": "Sandro Botticelli", "titulo": "Madonna and Child and Two Angels", "ano": "1468"}
+{"id": "Sandro Botticelli#66", "artista": "Sandro Botticelli", "titulo": "Virgin and Child with two Angels", "ano": "1468"}
+{"id": "Sandro Botticelli#25", "artista": "Sandro Botticelli", "titulo": "Madonna in Glory with Seraphim", "ano": "1469"}
+{"id": "Sandro Botticelli#40", "artista": "Sandro Botticelli", "titulo": "Madonna of the Rose Garden", "ano": "1469"}
+{"id": "Sandro Botticelli#27", "artista": "Sandro Botticelli", "titulo": "Fortitude", "ano": "1470"}
+{"id": "Sandro Botticelli#33", "artista": "Sandro Botticelli", "titulo": "Retrato de um homem jovem.", "ano": "1470"}
+{"id": "Sandro Botticelli#34", "artista": "Sandro Botticelli", "titulo": "The Return of Judith to Bethulia", "ano": "1470"}
+{"id": "Sandro Botticelli#35", "artista": "Sandro Botticelli", "titulo": "Virgin and Child with an Angel", "ano": "1470"}
+{"id": "Sandro Botticelli#43", "artista": "Sandro Botticelli", "titulo": "Retábulo de Sant'Ambrogio", "ano": "1470"}
+{"id": "Sandro Botticelli#45", "artista": "Sandro Botticelli", "titulo": "Portrait of a Lady known as Esmeralda Brandini", "ano": "1470"}
+{"id": "Sandro Botticelli#52", "artista": "Sandro Botticelli", "titulo": "The Discovery of the Body of Holofernes", "ano": "1470"}
+{"id": "Sandro Botticelli#55", "artista": "Sandro Botticelli", "titulo": "The Virgin of the Sea", "ano": "1470"}
+{"id": "Sandro Botticelli#75", "artista": "Sandro Botticelli", "titulo": "Adoration of the Magi of ca. 1470-1475", "ano": "1470"}
+{"id": "Sandro Botticelli#16", "artista": "Sandro Botticelli", "titulo": "Retrato de um homem", "ano": "1474"}
+{"id": "Sandro Botticelli#21", "artista": "Sandro Botticelli", "titulo": "São Sebastião", "ano": "1474"}
+{"id": "Sandro Botticelli#62", "artista": "Sandro Botticelli", "titulo": "Studiolo di Federico da Montefeltro", "ano": "1476"}
+{"id": "Sandro Botticelli#65", "artista": "Sandro Botticelli", "titulo": "The Virgin and the Child with the Crown of Thorns and Three Nails", "ano": "1477"}
+{"id": "Sandro Botticelli#23", "artista": "Sandro Botticelli", "titulo": "Portrait of Giuliano de' Medici", "ano": "1478"}
+{"id": "Sandro Botticelli#74", "artista": "Sandro Botticelli", "titulo": "Mary with the Child and Singing Angels", "ano": "1478"}
+{"id": "Sandro Botticelli#18", "artista": "Sandro Botticelli", "titulo": "Young Man Holding a Roundel", "ano": "1480"}
+{"id": "Sandro Botticelli#19", "artista": "Sandro Botticelli", "titulo": "Madonna of the Book", "ano": "1480"}
+{"id": "Sandro Botticelli#32", "artista": "Sandro Botticelli", "titulo": "Santo Agostinho", "ano": "1480"}
+{"id": "Sandro Botticelli#73", "artista": "Sandro Botticelli", "titulo": "Madonna Adoring the Child with Five Angels", "ano": "1480"}
+{"id": "Sandro Botticelli#57", "artista": "Sandro Botticelli", "titulo": "A Anunciação", "ano": "1481"}
+{"id": "Sandro Botticelli#67", "artista": "Sandro Botticelli", "titulo": "Adoração dos Magos", "ano": "1482"}
+{"id": "Sandro Botticelli#46", "artista": "Sandro Botticelli", "titulo": "The Story of Nastagio Degli Onesti, part one", "ano": "1483"}
+{"id": "Sandro Botticelli#48", "artista": "Sandro Botticelli", "titulo": "Retrato de um jovem", "ano": "1483"}
+{"id": "Sandro Botticelli#56", "artista": "Sandro Botticelli", "titulo": "The Story of Nastagio Degli Onesti, part three", "ano": "1483"}
+{"id": "Sandro Botticelli#58", "artista": "Sandro Botticelli", "titulo": "A Young Man Being Introduced to the Seven Liberal Arts", "ano": "1483"}
+{"id": "Sandro Botticelli#61", "artista": "Sandro Botticelli", "titulo": "The Story of Nastagio Degli Onesti, part two", "ano": "1483"}
+{"id": "Sandro Botticelli#63", "artista": "Sandro Botticelli", "titulo": "The Story of Nastagio Degli Onesti, part four", "ano": "1483"}
+{"id": "Sandro Botticelli#49", "artista": "Sandro Botticelli", "titulo": "Venus and the Three Graces Presenting Gifts to Giovanna degli Albizzi", "ano": "1484"}
+{"id": "Sandro Botticelli#53", "artista": "Sandro Botticelli", "titulo": "Portrait of a Young Woman", "ano": "1485"}
+{"id": "Sandro Botticelli#64", "artista": "Sandro Botticelli", "titulo": "Divine Comedy Illustrated by Botticelli", "ano": "1485"}
+{"id": "Sandro Botticelli#72", "artista": "Sandro Botticelli", "titulo": "Judgement of Paris", "ano": "1486"}
+{"id": "Sandro Botticelli#12", "artista": "Sandro Botticelli", "titulo": "Madonna of the Pomegranate", "ano": "1487"}
+{"id": "Sandro Botticelli#26", "artista": "Sandro Botticelli", "titulo": "A Anunciação", "ano": "1487"}

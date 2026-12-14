@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 86 de 162):
+{"id": "Katsushika Hokusai#13", "artista": "Katsushika Hokusai", "titulo": "A Tour of the Waterfalls of the Provinces", "ano": ""}
+{"id": "Katsushika Hokusai#55", "artista": "Katsushika Hokusai", "titulo": "Unusual Views of Celebrated Bridges in the Provinces", "ano": ""}
+{"id": "Katsushika Hokusai#71", "artista": "Katsushika Hokusai", "titulo": "Telescope", "ano": ""}
+{"id": "Katsushika Hokusai#75", "artista": "Katsushika Hokusai", "titulo": "A Picture Book on the Communication of Home Precepts (Ehon teikin ōrai)", "ano": ""}
+{"id": "Katsushika Hokusai#62", "artista": "Katsushika Hokusai", "titulo": "Brocade Prints of the Thirty-six Poetesses", "ano": "1801"}
+{"id": "Katsushika Hokusai#64", "artista": "Katsushika Hokusai", "titulo": "New Year's Day at the Ogiya Seiro", "ano": "1804"}
+{"id": "Katsushika Hokusai#63", "artista": "Katsushika Hokusai", "titulo": "The Story of Aoto Fujitsuna", "ano": "1811"}
+{"id": "Katsushika Hokusai#60", "artista": "Katsushika Hokusai", "titulo": "Mixed Verses on Jōruri (Ehon jōruri zekku)", "ano": "1815"}
+{"id": "Katsushika Hokusai#18", "artista": "Katsushika Hokusai", "titulo": "Great Daruma", "ano": "1817"}
+{"id": "Katsushika Hokusai#61", "artista": "Katsushika Hokusai", "titulo": "Sketches by Hokusai (Hokusai soga)", "ano": "1820"}
+{"id": "Katsushika Hokusai#76", "artista": "Katsushika Hokusai", "titulo": "Picture Book of the Suikoden (The Water Margin) Loyalty (Chūgi Suikoden ehon)", "ano": "1829"}
+{"id": "Katsushika Hokusai#5", "artista": "Katsushika Hokusai", "titulo": "A Tempestade sob o Cume", "ano": "1831"}
+{"id": "Katsushika Hokusai#6", "artista": "Katsushika Hokusai", "titulo": "Kajikazawa in Kai Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#8", "artista": "Katsushika Hokusai", "titulo": "Lake Suwa in Shinano province", "ano": "1831"}
+{"id": "Katsushika Hokusai#9", "artista": "Katsushika Hokusai", "titulo": "Sundai, Edo", "ano": "1831"}
+{"id": "Katsushika Hokusai#12", "artista": "Katsushika Hokusai", "titulo": "Under the Mannen Bridge at Fukagawa", "ano": "1831"}
+{"id": "Katsushika Hokusai#14", "artista": "Katsushika Hokusai", "titulo": "Senju in Musashi Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#15", "artista": "Katsushika Hokusai", "titulo": "Inume Pass in Kai Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#16", "artista": "Katsushika Hokusai", "titulo": "Sazai Hall at the Temple of the Five Hundred Arhats", "ano": "1831"}
+{"id": "Katsushika Hokusai#17", "artista": "Katsushika Hokusai", "titulo": "Fujimigahara in Owari Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#19", "artista": "Katsushika Hokusai", "titulo": "Honjo Tatekawa", "ano": "1831"}
+{"id": "Katsushika Hokusai#20", "artista": "Katsushika Hokusai", "titulo": "Enoshima in Sagami Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#21", "artista": "Katsushika Hokusai", "titulo": "Dawn at Isawa in Kai Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#22", "artista": "Katsushika Hokusai", "titulo": "Tama River in Musashi Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#23", "artista": "Katsushika Hokusai", "titulo": "Village of Sekiya at Sumida river", "ano": "1831"}
+{"id": "Katsushika Hokusai#24", "artista": "Katsushika Hokusai", "titulo": "Hodogaya on the Tōkaidō", "ano": "1831"}
+{"id": "Katsushika Hokusai#25", "artista": "Katsushika Hokusai", "titulo": "The back of the Fuji from the Minobu river", "ano": "1831"}
+{"id": "Katsushika Hokusai#26", "artista": "Katsushika Hokusai", "titulo": "Morning after a Snowfall at Koishikawa", "ano": "1831"}
+{"id": "Katsushika Hokusai#28", "artista": "Katsushika Hokusai", "titulo": "Fuji from the Tea Plantation at Katakura in Suruga Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#29", "artista": "Katsushika Hokusai", "titulo": "Ōno Shinden in Suruga Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#30", "artista": "Katsushika Hokusai", "titulo": "Watermill at Onden", "ano": "1831"}
+{"id": "Katsushika Hokusai#31", "artista": "Katsushika Hokusai", "titulo": "Nakahara in Sagami Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#32", "artista": "Katsushika Hokusai", "titulo": "Umezawa Manor in Sagami Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#33", "artista": "Katsushika Hokusai", "titulo": "Mishima Pass in Kai Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#34", "artista": "Katsushika Hokusai", "titulo": "Ejiri in Suruga Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#35", "artista": "Katsushika Hokusai", "titulo": "In the Mountains of Tōtōmi Province", "ano": "1831"}
+{"id": "Katsushika Hokusai#36", "artista": "Katsushika Hokusai", "titulo": "Bay of Noboto", "ano": "1831"}
+{"id": "Katsushika Hokusai#37", "artista": "Katsushika Hokusai", "titulo": "Shimomeguro", "ano": "1831"}
+{"id": "Katsushika Hokusai#38", "artista": "Katsushika Hokusai", "titulo": "Asakusa Hongan-ji temple in the Eastern capital", "ano": "1831"}
+{"id": "Katsushika Hokusai#39", "artista": "Katsushika Hokusai", "titulo": "Yoshida at Tokaido", "ano": "1831"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 35 de 162):
+{"id": "El Greco#67", "artista": "El Greco", "titulo": "Saint Ildefonso", "ano": "1597"}
+{"id": "El Greco#10", "artista": "El Greco", "titulo": "A Ressurreição", "ano": "1598"}
+{"id": "El Greco#46", "artista": "El Greco", "titulo": "O Batismo de Cristo", "ano": "1598"}
+{"id": "El Greco#72", "artista": "El Greco", "titulo": "A Crucificação", "ano": "1598"}
+{"id": "El Greco#9", "artista": "El Greco", "titulo": "Retrato de Jorge Manuel Theotocópuli", "ano": "1600"}
+{"id": "El Greco#13", "artista": "El Greco", "titulo": "A concerto dos ángelos", "ano": "1600"}
+{"id": "El Greco#32", "artista": "El Greco", "titulo": "Christ Driving the Money Changers from the Temple", "ano": "1600"}
+{"id": "El Greco#38", "artista": "El Greco", "titulo": "Retrato de um cardeal, provavelmente Don Fernando Niño de Guevara (1541–1609)", "ano": "1600"}
+{"id": "El Greco#41", "artista": "El Greco", "titulo": "Portrait of Diego de Covarrubias y Leiva", "ano": "1600"}
+{"id": "El Greco#50", "artista": "El Greco", "titulo": "Portrait of a Young Gentleman", "ano": "1600"}
+{"id": "El Greco#68", "artista": "El Greco", "titulo": "The Pentecost", "ano": "1600"}
+{"id": "El Greco#75", "artista": "El Greco", "titulo": "Retrato de un caballero desconocido", "ano": "1600"}
+{"id": "El Greco#60", "artista": "El Greco", "titulo": "Cristo Carregando a Cruz", "ano": "1602"}
+{"id": "El Greco#21", "artista": "El Greco", "titulo": "Anunciação", "ano": "1603"}
+{"id": "El Greco#47", "artista": "El Greco", "titulo": "San Bernardino de Siena", "ano": "1603"}
+{"id": "El Greco#52", "artista": "El Greco", "titulo": "São João Evangelista", "ano": "1605"}
+{"id": "El Greco#37", "artista": "El Greco", "titulo": "San Pedro", "ano": "1608"}
+{"id": "El Greco#59", "artista": "El Greco", "titulo": "Batismo de Cristo", "ano": "1608"}
+{"id": "El Greco#62", "artista": "El Greco", "titulo": "Immaculate Conception", "ano": "1608"}
+{"id": "El Greco#8", "artista": "El Greco", "titulo": "Fray Hortensio Félix Paravicino", "ano": "1609"}
+{"id": "El Greco#40", "artista": "El Greco", "titulo": "Retrato de Cardinal Tavera", "ano": "1609"}
+{"id": "El Greco#63", "artista": "El Greco", "titulo": "Saint Ildefonso of Toledo", "ano": "1609"}
+{"id": "El Greco#24", "artista": "El Greco", "titulo": "Panorama de Toledo", "ano": "1610"}
+{"id": "El Greco#57", "artista": "El Greco", "titulo": "Martyrdom of Saint Sebastian", "ano": "1610"}
+{"id": "El Greco#66", "artista": "El Greco", "titulo": "Christ the Saviour", "ano": "1611"}
+{"id": "El Greco#7", "artista": "El Greco", "titulo": "A Adoração dos Pastores", "ano": "1612"}
+{"id": "El Greco#42", "artista": "El Greco", "titulo": "Retrato de Dr. Francisco de Pisa", "ano": "1612"}
+{"id": "El Greco#31", "artista": "El Greco", "titulo": "Casamento da Virgem", "ano": "1613"}
+{"id": "El Greco#43", "artista": "El Greco", "titulo": "Retrato de Jerónimo de Cevallos", "ano": "1613"}
+{"id": "Eliseu Visconti#8", "artista": "Eliseu Visconti", "titulo": "Casebre no fim da Praia do Flamengo", "ano": "1888"}
+{"id": "Eliseu Visconti#11", "artista": "Eliseu Visconti", "titulo": "Mamoeiro", "ano": "1889"}
+{"id": "Eliseu Visconti#40", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1890", "ano": "1890"}
+{"id": "Eliseu Visconti#17", "artista": "Eliseu Visconti", "titulo": "Morro do Castelo", "ano": "1892"}
+{"id": "Eliseu Visconti#41", "artista": "Eliseu Visconti", "titulo": "A leitura", "ano": "1893"}
+{"id": "Eliseu Visconti#53", "artista": "Eliseu Visconti", "titulo": "No verão ou Menina com ventarola", "ano": "1893"}
+{"id": "Eliseu Visconti#38", "artista": "Eliseu Visconti", "titulo": "Cabeça de menino", "ano": "1894"}
+{"id": "Eliseu Visconti#54", "artista": "Eliseu Visconti", "titulo": "As duas irmãs ou No verão", "ano": "1894"}
+{"id": "Eliseu Visconti#7", "artista": "Eliseu Visconti", "titulo": "Dorso de mulher", "ano": "1895"}
+{"id": "Eliseu Visconti#16", "artista": "Eliseu Visconti", "titulo": "Busto de mulher", "ano": "1895"}
+{"id": "Eliseu Visconti#18", "artista": "Eliseu Visconti", "titulo": "Nu", "ano": "1895"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 130 de 162):
+{"id": "Wassily Kandinsky#73", "artista": "Wassily Kandinsky", "titulo": "Small Pleasures", "ano": "1913"}
+{"id": "Wassily Kandinsky#20", "artista": "Wassily Kandinsky", "titulo": "Improvisação Desfiladeiro", "ano": "1914"}
+{"id": "Wassily Kandinsky#56", "artista": "Wassily Kandinsky", "titulo": "Painting with a Red Stain", "ano": "1914"}
+{"id": "Wassily Kandinsky#36", "artista": "Wassily Kandinsky", "titulo": "Moscow I", "ano": "1916"}
+{"id": "Wassily Kandinsky#68", "artista": "Wassily Kandinsky", "titulo": "Composition (1916)", "ano": "1916"}
+{"id": "Wassily Kandinsky#74", "artista": "Wassily Kandinsky", "titulo": "Simple", "ano": "1916"}
+{"id": "Wassily Kandinsky#49", "artista": "Wassily Kandinsky", "titulo": "Blue Crest", "ano": "1917"}
+{"id": "Wassily Kandinsky#61", "artista": "Wassily Kandinsky", "titulo": "Amazon in Mountains", "ano": "1917"}
+{"id": "Wassily Kandinsky#11", "artista": "Wassily Kandinsky", "titulo": "Em cinzento", "ano": "1919"}
+{"id": "Wassily Kandinsky#50", "artista": "Wassily Kandinsky", "titulo": "Two Ovals", "ano": "1919"}
+{"id": "Wassily Kandinsky#37", "artista": "Wassily Kandinsky", "titulo": "Red Oval", "ano": "1920"}
+{"id": "Wassily Kandinsky#76", "artista": "Wassily Kandinsky", "titulo": "White Line", "ano": "1920"}
+{"id": "Wassily Kandinsky#18", "artista": "Wassily Kandinsky", "titulo": "Red Spot II", "ano": "1921"}
+{"id": "Wassily Kandinsky#17", "artista": "Wassily Kandinsky", "titulo": "Grade preta", "ano": "1922"}
+{"id": "Wassily Kandinsky#2", "artista": "Wassily Kandinsky", "titulo": "No branco II", "ano": "1923"}
+{"id": "Wassily Kandinsky#7", "artista": "Wassily Kandinsky", "titulo": "Composição VIII", "ano": "1923"}
+{"id": "Wassily Kandinsky#39", "artista": "Wassily Kandinsky", "titulo": "Circles in a Circle", "ano": "1923"}
+{"id": "Wassily Kandinsky#3", "artista": "Wassily Kandinsky", "titulo": "Amarelo-Vermelho-Azul", "ano": "1925"}
+{"id": "Wassily Kandinsky#26", "artista": "Wassily Kandinsky", "titulo": "Três Elementos", "ano": "1925"}
+{"id": "Wassily Kandinsky#28", "artista": "Wassily Kandinsky", "titulo": "Swinging", "ano": "1925"}
+{"id": "Wassily Kandinsky#45", "artista": "Wassily Kandinsky", "titulo": "In Blue", "ano": "1925"}
+{"id": "Wassily Kandinsky#9", "artista": "Wassily Kandinsky", "titulo": "Vários Círculos", "ano": "1926"}
+{"id": "Wassily Kandinsky#16", "artista": "Wassily Kandinsky", "titulo": "Akzent in Rosa", "ano": "1926"}
+{"id": "Wassily Kandinsky#79", "artista": "Wassily Kandinsky", "titulo": "Gentle Event", "ano": "1928"}
+{"id": "Wassily Kandinsky#13", "artista": "Wassily Kandinsky", "titulo": "Para Cima", "ano": "1929"}
+{"id": "Wassily Kandinsky#59", "artista": "Wassily Kandinsky", "titulo": "Inner Alliance", "ano": "1929"}
+{"id": "Wassily Kandinsky#72", "artista": "Wassily Kandinsky", "titulo": "Levels", "ano": "1929"}
+{"id": "Wassily Kandinsky#34", "artista": "Wassily Kandinsky", "titulo": "Graceful Ascent", "ano": "1934"}
+{"id": "Wassily Kandinsky#40", "artista": "Wassily Kandinsky", "titulo": "Movement I", "ano": "1935"}
+{"id": "Wassily Kandinsky#8", "artista": "Wassily Kandinsky", "titulo": "Composição IX", "ano": "1936"}
+{"id": "Wassily Kandinsky#15", "artista": "Wassily Kandinsky", "titulo": "Trinta", "ano": "1937"}
+{"id": "Wassily Kandinsky#23", "artista": "Wassily Kandinsky", "titulo": "Conjunto colorido", "ano": "1938"}
+{"id": "Wassily Kandinsky#5", "artista": "Wassily Kandinsky", "titulo": "Composição X", "ano": "1939"}
+{"id": "Wassily Kandinsky#25", "artista": "Wassily Kandinsky", "titulo": "Complexo-Simples", "ano": "1939"}
+{"id": "Wassily Kandinsky#10", "artista": "Wassily Kandinsky", "titulo": "Azul do céu", "ano": "1940"}
+{"id": "Wassily Kandinsky#57", "artista": "Wassily Kandinsky", "titulo": "Reciprocal Accords", "ano": "1942"}
+{"id": "Wassily Kandinsky#12", "artista": "Wassily Kandinsky", "titulo": "Gedämpfter schwung", "ano": "1944"}
+{"id": "William Blake#7", "artista": "William Blake", "titulo": "Visionary Heads", "ano": ""}
+{"id": "William Blake#14", "artista": "William Blake", "titulo": "All Religions are One", "ano": ""}
+{"id": "William Blake#25", "artista": "William Blake", "titulo": "Ruth the Dutiful Daughter-in-law", "ano": ""}

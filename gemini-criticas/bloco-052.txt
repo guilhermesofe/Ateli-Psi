@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 52 de 162):
+{"id": "Félix Vallotton#1", "artista": "Félix Vallotton", "titulo": "Honfleur in Fog", "ano": "1911"}
+{"id": "Félix Vallotton#43", "artista": "Félix Vallotton", "titulo": "Sunset, Gray-Blue High Tide", "ano": "1911"}
+{"id": "Félix Vallotton#37", "artista": "Félix Vallotton", "titulo": "La Réussite", "ano": "1912"}
+{"id": "Félix Vallotton#63", "artista": "Félix Vallotton", "titulo": "Femme aux colliers", "ano": "1912"}
+{"id": "Félix Vallotton#67", "artista": "Félix Vallotton", "titulo": "Blooming Field", "ano": "1912"}
+{"id": "Félix Vallotton#2", "artista": "Félix Vallotton", "titulo": "La blanche et la noire", "ano": "1913"}
+{"id": "Félix Vallotton#49", "artista": "Félix Vallotton", "titulo": "La marée montante près de Houlgate", "ano": "1913"}
+{"id": "Félix Vallotton#9", "artista": "Félix Vallotton", "titulo": "Orpheus dismembered", "ano": "1914"}
+{"id": "Félix Vallotton#59", "artista": "Félix Vallotton", "titulo": "La Source", "ano": "1914"}
+{"id": "Félix Vallotton#57", "artista": "Félix Vallotton", "titulo": "Landscape of Ruins and Fires", "ano": "1915"}
+{"id": "Félix Vallotton#60", "artista": "Félix Vallotton", "titulo": "The library", "ano": "1915"}
+{"id": "Félix Vallotton#17", "artista": "Félix Vallotton", "titulo": "Soldats sénégalais au camp de Mailly", "ano": "1917"}
+{"id": "Félix Vallotton#22", "artista": "Félix Vallotton", "titulo": "Verdun", "ano": "1917"}
+{"id": "Félix Vallotton#12", "artista": "Félix Vallotton", "titulo": "Andromède debout et Persée", "ano": "1918"}
+{"id": "Félix Vallotton#48", "artista": "Félix Vallotton", "titulo": "Baigneure aux oiseaux", "ano": "1919"}
+{"id": "Félix Vallotton#34", "artista": "Félix Vallotton", "titulo": "Femme nue dormant au bord de l'eau", "ano": "1921"}
+{"id": "Félix Vallotton#50", "artista": "Félix Vallotton", "titulo": "Le Panier de cerises", "ano": "1921"}
+{"id": "Félix Vallotton#66", "artista": "Félix Vallotton", "titulo": "Cruche et hortensia", "ano": "1921"}
+{"id": "Félix Vallotton#68", "artista": "Félix Vallotton", "titulo": "House and Reeds", "ano": "1921"}
+{"id": "Félix Vallotton#71", "artista": "Félix Vallotton", "titulo": "Bancs de sable sur la Loire", "ano": "1923"}
+{"id": "Félix Vallotton#42", "artista": "Félix Vallotton", "titulo": "Cagnes, palme", "ano": "1924"}
+{"id": "Félix Vallotton#64", "artista": "Félix Vallotton", "titulo": "La lecture abandonnée", "ano": "1924"}
+{"id": "Félix Vallotton#61", "artista": "Félix Vallotton", "titulo": "Nu de dos sur un canapé rouge", "ano": "1925"}
+{"id": "George Frederic Watts#14", "artista": "George Frederic Watts", "titulo": "Equestrian statue of Hugh Lupus, 1st Earl of Chester", "ano": ""}
+{"id": "George Frederic Watts#22", "artista": "George Frederic Watts", "titulo": "Prince de Joinville (1818–1900)", "ano": ""}
+{"id": "George Frederic Watts#27", "artista": "George Frederic Watts", "titulo": "John Stuart Mill (1806–1873) (?)", "ano": ""}
+{"id": "George Frederic Watts#34", "artista": "George Frederic Watts", "titulo": "Sir John Walrond (1818–1889), President of the Royal Devon and Exeter Hospital (1874), and Benefactor", "ano": ""}
+{"id": "George Frederic Watts#33", "artista": "George Frederic Watts", "titulo": "Self Portrait, Aged 17", "ano": "1834"}
+{"id": "George Frederic Watts#68", "artista": "George Frederic Watts", "titulo": "Ruth and Boaz", "ano": "1836"}
+{"id": "George Frederic Watts#8", "artista": "George Frederic Watts", "titulo": "The Wounded Heron", "ano": "1837"}
+{"id": "George Frederic Watts#56", "artista": "George Frederic Watts", "titulo": "Nymphs and Satyrs", "ano": "1840"}
+{"id": "George Frederic Watts#17", "artista": "George Frederic Watts", "titulo": "Alexander Constantine Ionides and His Wife Euterpe, with Their Children Constantine, Alexander, Aglaia and Alecco", "ano": "1841"}
+{"id": "George Frederic Watts#10", "artista": "George Frederic Watts", "titulo": "Mary Augusta, Lady Holland (1812-89)", "ano": "1843"}
+{"id": "George Frederic Watts#18", "artista": "George Frederic Watts", "titulo": "Alfred Inciting the Saxons to Prevent the Landing of the Danes", "ano": "1846"}
+{"id": "George Frederic Watts#12", "artista": "George Frederic Watts", "titulo": "Orlando Pursuing the Fata Morgana", "ano": "1847"}
+{"id": "George Frederic Watts#4", "artista": "George Frederic Watts", "titulo": "Found Drowned", "ano": "1850"}
+{"id": "George Frederic Watts#72", "artista": "George Frederic Watts", "titulo": "Julia Margaret Cameron", "ano": "1850"}
+{"id": "George Frederic Watts#60", "artista": "George Frederic Watts", "titulo": "John Russell, 1st Earl Russell", "ano": "1851"}
+{"id": "George Frederic Watts#49", "artista": "George Frederic Watts", "titulo": "George Frederic Watts", "ano": "1860"}
+{"id": "George Frederic Watts#50", "artista": "George Frederic Watts", "titulo": "Thomas Graham (1805–1869)", "ano": "1860"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 42 de 162):
+{"id": "Fernand Léger#5", "artista": "Fernand Léger", "titulo": "The Houses in the Trees. Landscape No. 3", "ano": "1914"}
+{"id": "Fernand Léger#8", "artista": "Fernand Léger", "titulo": "The Staircase", "ano": "1914"}
+{"id": "Fernand Léger#9", "artista": "Fernand Léger", "titulo": "The Alarm Clock", "ano": "1914"}
+{"id": "Fernand Léger#61", "artista": "Fernand Léger", "titulo": "The Woman in Red and Green", "ano": "1914"}
+{"id": "Fernand Léger#21", "artista": "Fernand Léger", "titulo": "The Pink Tug", "ano": "1918"}
+{"id": "Fernand Léger#23", "artista": "Fernand Léger", "titulo": "The Mechanic", "ano": "1918"}
+{"id": "Fernand Léger#48", "artista": "Fernand Léger", "titulo": "L'Horloge", "ano": "1918"}
+{"id": "Fernand Léger#3", "artista": "Fernand Léger", "titulo": "The City", "ano": "1919"}
+{"id": "Fernand Léger#35", "artista": "Fernand Léger", "titulo": "Le Petit Djeuner", "ano": "1919"}
+{"id": "Fernand Léger#6", "artista": "Fernand Léger", "titulo": "The Tug", "ano": "1920"}
+{"id": "Fernand Léger#18", "artista": "Fernand Léger", "titulo": "The Aviator", "ano": "1920"}
+{"id": "Fernand Léger#40", "artista": "Fernand Léger", "titulo": "Woman at the Mirror", "ano": "1920"}
+{"id": "Fernand Léger#41", "artista": "Fernand Léger", "titulo": "The Reclining Woman", "ano": "1920"}
+{"id": "Fernand Léger#42", "artista": "Fernand Léger", "titulo": "Woman with a mirror", "ano": "1920"}
+{"id": "Fernand Léger#50", "artista": "Fernand Léger", "titulo": "Woman with a Bouquet of Flowers", "ano": "1920"}
+{"id": "Fernand Léger#51", "artista": "Fernand Léger", "titulo": "Two Women and still life (2nd state)", "ano": "1920"}
+{"id": "Fernand Léger#7", "artista": "Fernand Léger", "titulo": "Two Women with Flowers", "ano": "1921"}
+{"id": "Fernand Léger#14", "artista": "Fernand Léger", "titulo": "Man and Woman", "ano": "1921"}
+{"id": "Fernand Léger#24", "artista": "Fernand Léger", "titulo": "House with dog", "ano": "1921"}
+{"id": "Fernand Léger#25", "artista": "Fernand Léger", "titulo": "The Fishermen", "ano": "1921"}
+{"id": "Fernand Léger#27", "artista": "Fernand Léger", "titulo": "Three People", "ano": "1921"}
+{"id": "Fernand Léger#29", "artista": "Fernand Léger", "titulo": "Animated Landscape, first state", "ano": "1921"}
+{"id": "Fernand Léger#36", "artista": "Fernand Léger", "titulo": "Woman and Still Life", "ano": "1921"}
+{"id": "Fernand Léger#37", "artista": "Fernand Léger", "titulo": "Interior, Study for The Three Women", "ano": "1921"}
+{"id": "Fernand Léger#43", "artista": "Fernand Léger", "titulo": "Woman with a Cat (MET)", "ano": "1921"}
+{"id": "Fernand Léger#46", "artista": "Fernand Léger", "titulo": "A woman in front of the landscape", "ano": "1921"}
+{"id": "Fernand Léger#47", "artista": "Fernand Léger", "titulo": "The Confidences", "ano": "1921"}
+{"id": "Fernand Léger#52", "artista": "Fernand Léger", "titulo": "Woman on One Knee", "ano": "1921"}
+{"id": "Fernand Léger#60", "artista": "Fernand Léger", "titulo": "The Meal", "ano": "1921"}
+{"id": "Fernand Léger#62", "artista": "Fernand Léger", "titulo": "The Cup of Tea (II)", "ano": "1921"}
+{"id": "Fernand Léger#2", "artista": "Fernand Léger", "titulo": "Still Life with Candlestick", "ano": "1922"}
+{"id": "Fernand Léger#31", "artista": "Fernand Léger", "titulo": "Three Women by a Garden", "ano": "1922"}
+{"id": "Fernand Léger#32", "artista": "Fernand Léger", "titulo": "Two Women", "ano": "1922"}
+{"id": "Fernand Léger#53", "artista": "Fernand Léger", "titulo": "Woman holding flowers", "ano": "1922"}
+{"id": "Fernand Léger#57", "artista": "Fernand Léger", "titulo": "Two Women Standing", "ano": "1922"}
+{"id": "Fernand Léger#30", "artista": "Fernand Léger", "titulo": "Woman with a Book", "ano": "1923"}
+{"id": "Fernand Léger#34", "artista": "Fernand Léger", "titulo": "Woman in Front of the Window", "ano": "1923"}
+{"id": "Fernand Léger#56", "artista": "Fernand Léger", "titulo": "Woman with a bouquet", "ano": "1924"}
+{"id": "Fernand Léger#58", "artista": "Fernand Léger", "titulo": "Reading", "ano": "1924"}
+{"id": "Fernand Léger#38", "artista": "Fernand Léger", "titulo": "The Apples", "ano": "1925"}

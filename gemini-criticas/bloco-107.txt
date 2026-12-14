@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 107 de 162):
+{"id": "Peter Paul Rubens#62", "artista": "Peter Paul Rubens", "titulo": "Landscape with a Rainbow", "ano": "1636"}
+{"id": "Peter Paul Rubens#65", "artista": "Peter Paul Rubens", "titulo": "The Feast of Venus", "ano": "1636"}
+{"id": "Peter Paul Rubens#15", "artista": "Peter Paul Rubens", "titulo": "The Origin of the Milky Way", "ano": "1637"}
+{"id": "Peter Paul Rubens#16", "artista": "Peter Paul Rubens", "titulo": "O Rapto de Ganímedes", "ano": "1637"}
+{"id": "Peter Paul Rubens#22", "artista": "Peter Paul Rubens", "titulo": "Saturno", "ano": "1637"}
+{"id": "Peter Paul Rubens#23", "artista": "Peter Paul Rubens", "titulo": "As consequências da guerra", "ano": "1637"}
+{"id": "Peter Paul Rubens#74", "artista": "Peter Paul Rubens", "titulo": "Pallas and Arachne", "ano": "1637"}
+{"id": "Peter Paul Rubens#32", "artista": "Peter Paul Rubens", "titulo": "Auto-retrato", "ano": "1638"}
+{"id": "Peter Paul Rubens#78", "artista": "Peter Paul Rubens", "titulo": "The Brazen Serpent", "ano": "1638"}
+{"id": "Peter Paul Rubens#69", "artista": "Peter Paul Rubens", "titulo": "Helena Fourment with a Carriage", "ano": "1639"}
+{"id": "Peter Paul Rubens#59", "artista": "Peter Paul Rubens", "titulo": "The Peasants Returning From The Fields", "ano": "1640"}
+{"id": "Peter Paul Rubens#28", "artista": "Peter Paul Rubens", "titulo": "Minerva Protects Pax from Mars", "ano": "1700"}
+{"id": "Piero della Francesca#45", "artista": "Piero della Francesca", "titulo": "Stories of the Virgin from Sant'Egidio", "ano": ""}
+{"id": "Piero della Francesca#49", "artista": "Piero della Francesca", "titulo": "Federico da Montefeltro, Duke of Urbino", "ano": ""}
+{"id": "Piero della Francesca#13", "artista": "Piero della Francesca", "titulo": "Saint Jerome and a Donor", "ano": "1440"}
+{"id": "Piero della Francesca#9", "artista": "Piero della Francesca", "titulo": "Retrato de Sigismondo Pandolfo Malatesta", "ano": "1450"}
+{"id": "Piero della Francesca#21", "artista": "Piero della Francesca", "titulo": "Saint Jerome penitent", "ano": "1450"}
+{"id": "Piero della Francesca#7", "artista": "Piero della Francesca", "titulo": "The History of the True Cross", "ano": "1452"}
+{"id": "Piero della Francesca#19", "artista": "Piero della Francesca", "titulo": "Anunciação", "ano": "1452"}
+{"id": "Piero della Francesca#23", "artista": "Piero della Francesca", "titulo": "The torture of the Jew", "ano": "1452"}
+{"id": "Piero della Francesca#25", "artista": "Piero della Francesca", "titulo": "The Queen of Sheba", "ano": "1452"}
+{"id": "Piero della Francesca#26", "artista": "Piero della Francesca", "titulo": "Death and Burial of Adam", "ano": "1452"}
+{"id": "Piero della Francesca#30", "artista": "Piero della Francesca", "titulo": "Raising the wood of the Cross", "ano": "1452"}
+{"id": "Piero della Francesca#37", "artista": "Piero della Francesca", "titulo": "Cupido", "ano": "1452"}
+{"id": "Piero della Francesca#42", "artista": "Piero della Francesca", "titulo": "Angel", "ano": "1452"}
+{"id": "Piero della Francesca#16", "artista": "Piero della Francesca", "titulo": "Santo Agostinho", "ano": "1454"}
+{"id": "Piero della Francesca#17", "artista": "Piero della Francesca", "titulo": "Saint Julian the Hospitaller", "ano": "1454"}
+{"id": "Piero della Francesca#18", "artista": "Piero della Francesca", "titulo": "Políptico de Santo Agostinho", "ano": "1454"}
+{"id": "Piero della Francesca#22", "artista": "Piero della Francesca", "titulo": "São Miguel", "ano": "1454"}
+{"id": "Piero della Francesca#29", "artista": "Piero della Francesca", "titulo": "St. John the Evangelist", "ano": "1454"}
+{"id": "Piero della Francesca#38", "artista": "Piero della Francesca", "titulo": "An Augustinian Nun (Saint Monica)", "ano": "1454"}
+{"id": "Piero della Francesca#40", "artista": "Piero della Francesca", "titulo": "Saint Apollonia", "ano": "1454"}
+{"id": "Piero della Francesca#43", "artista": "Piero della Francesca", "titulo": "Augustinian Saint", "ano": "1454"}
+{"id": "Piero della Francesca#48", "artista": "Piero della Francesca", "titulo": "Solomon and Sheba", "ano": "1454"}
+{"id": "Piero della Francesca#5", "artista": "Piero della Francesca", "titulo": "Madonna del Parto", "ano": "1455"}
+{"id": "Piero della Francesca#27", "artista": "Piero della Francesca", "titulo": "Saint Nicholas of Tolentino", "ano": "1456"}
+{"id": "Piero della Francesca#14", "artista": "Piero della Francesca", "titulo": "Constantine's Dream", "ano": "1458"}
+{"id": "Piero della Francesca#28", "artista": "Piero della Francesca", "titulo": "Battle between Heraclius and Chosroes", "ano": "1458"}
+{"id": "Piero della Francesca#31", "artista": "Piero della Francesca", "titulo": "Exaltation of the Cross", "ano": "1458"}
+{"id": "Piero della Francesca#32", "artista": "Piero della Francesca", "titulo": "Discovery and Proof of the True Cross", "ano": "1458"}

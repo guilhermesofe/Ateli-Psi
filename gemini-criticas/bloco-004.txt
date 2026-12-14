@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 4 de 162):
+{"id": "Albrecht Dürer#39", "artista": "Albrecht Dürer", "titulo": "Holy Family with the Three Hares", "ano": "1497"}
+{"id": "Albrecht Dürer#45", "artista": "Albrecht Dürer", "titulo": "Grande Paixão", "ano": "1497"}
+{"id": "Albrecht Dürer#67", "artista": "Albrecht Dürer", "titulo": "A penitência de São Cristóvão", "ano": "1497"}
+{"id": "Albrecht Dürer#47", "artista": "Albrecht Dürer", "titulo": "The Sea Monster", "ano": "1498"}
+{"id": "Albrecht Dürer#62", "artista": "Albrecht Dürer", "titulo": "Saint Sebastian at the Column", "ano": "1498"}
+{"id": "Albrecht Dürer#66", "artista": "Albrecht Dürer", "titulo": "A Virgem e o Menino com o macaco", "ano": "1498"}
+{"id": "Albrecht Dürer#52", "artista": "Albrecht Dürer", "titulo": "Retrato de Oswolt Krel", "ano": "1499"}
+{"id": "Albrecht Dürer#69", "artista": "Albrecht Dürer", "titulo": "Retrato de Hans Tucher", "ano": "1499"}
+{"id": "Albrecht Dürer#15", "artista": "Albrecht Dürer", "titulo": "Retábulo Paumgartner", "ano": "1500"}
+{"id": "Albrecht Dürer#26", "artista": "Albrecht Dürer", "titulo": "A lamentação sobre o Cristo morto.", "ano": "1500"}
+{"id": "Albrecht Dürer#30", "artista": "Albrecht Dürer", "titulo": "Wing of a European Roller", "ano": "1500"}
+{"id": "Albrecht Dürer#55", "artista": "Albrecht Dürer", "titulo": "Hercules Killing the Stymphalian Birds", "ano": "1500"}
+{"id": "Albrecht Dürer#59", "artista": "Albrecht Dürer", "titulo": "Nemesis", "ano": "1501"}
+{"id": "Albrecht Dürer#68", "artista": "Albrecht Dürer", "titulo": "Saint Eustace", "ano": "1501"}
+{"id": "Albrecht Dürer#19", "artista": "Albrecht Dürer", "titulo": "Great Piece of Turf", "ano": "1503"}
+{"id": "Albrecht Dürer#38", "artista": "Albrecht Dürer", "titulo": "Jabach Altarpiece", "ano": "1503"}
+{"id": "Albrecht Dürer#41", "artista": "Albrecht Dürer", "titulo": "Madonna degli Animali", "ano": "1503"}
+{"id": "Albrecht Dürer#50", "artista": "Albrecht Dürer", "titulo": "Joaquim e Ana se encontram na Porta Dourada", "ano": "1504"}
+{"id": "Albrecht Dürer#56", "artista": "Albrecht Dürer", "titulo": "Visitação", "ano": "1504"}
+{"id": "Albrecht Dürer#33", "artista": "Albrecht Dürer", "titulo": "Portrait of a Venetian Woman", "ano": "1505"}
+{"id": "Albrecht Dürer#18", "artista": "Albrecht Dürer", "titulo": "Christ Among the Doctors", "ano": "1506"}
+{"id": "Albrecht Dürer#46", "artista": "Albrecht Dürer", "titulo": "Madonna with the Siskin", "ano": "1506"}
+{"id": "Albrecht Dürer#73", "artista": "Albrecht Dürer", "titulo": "Retrato de um jovem", "ano": "1506"}
+{"id": "Albrecht Dürer#28", "artista": "Albrecht Dürer", "titulo": "Avarice", "ano": "1507"}
+{"id": "Albrecht Dürer#16", "artista": "Albrecht Dürer", "titulo": "Martyrdom of the Ten Thousand", "ano": "1508"}
+{"id": "Albrecht Dürer#17", "artista": "Albrecht Dürer", "titulo": "Pintura de Dürer, intitulada Adoração da Santíssima Trindade.", "ano": "1511"}
+{"id": "Albrecht Dürer#58", "artista": "Albrecht Dürer", "titulo": "Pequena Paixão", "ano": "1511"}
+{"id": "Albrecht Dürer#24", "artista": "Albrecht Dürer", "titulo": "Madona com Menino.", "ano": "1512"}
+{"id": "Albrecht Dürer#29", "artista": "Albrecht Dürer", "titulo": "Triumphal Arch", "ano": "1512"}
+{"id": "Albrecht Dürer#74", "artista": "Albrecht Dürer", "titulo": "Portrait of the Artist's Mother at the Age of 63", "ano": "1514"}
+{"id": "Albrecht Dürer#49", "artista": "Albrecht Dürer", "titulo": "Portrait of the Nuremberg Painter Michael Wolgemut", "ano": "1516"}
+{"id": "Albrecht Dürer#63", "artista": "Albrecht Dürer", "titulo": "The Madonna of the Carnation", "ano": "1516"}
+{"id": "Albrecht Dürer#43", "artista": "Albrecht Dürer", "titulo": "The Suicide of Lucretia", "ano": "1518"}
+{"id": "Albrecht Dürer#25", "artista": "Albrecht Dürer", "titulo": "Emperor Maximilian I", "ano": "1519"}
+{"id": "Albrecht Dürer#32", "artista": "Albrecht Dürer", "titulo": "A Virgem e o Menino com Santa Ana", "ano": "1519"}
+{"id": "Albrecht Dürer#34", "artista": "Albrecht Dürer", "titulo": "Retrato de Jakob Fugger o Rich", "ano": "1520"}
+{"id": "Albrecht Dürer#44", "artista": "Albrecht Dürer", "titulo": "Portrait of Bernhart von Reesen", "ano": "1521"}
+{"id": "Albrecht Dürer#72", "artista": "Albrecht Dürer", "titulo": "Cabeça de a Walrus", "ano": "1521"}
+{"id": "Albrecht Dürer#20", "artista": "Albrecht Dürer", "titulo": "Retrato de Hieronymus Holzschuher", "ano": "1526"}
+{"id": "Albrecht Dürer#35", "artista": "Albrecht Dürer", "titulo": "Retrato de Johann Kleberger", "ano": "1526"}

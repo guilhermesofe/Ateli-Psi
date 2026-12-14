@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 36 de 162):
+{"id": "Eliseu Visconti#32", "artista": "Eliseu Visconti", "titulo": "Nu masculino de punhos cerrados", "ano": "1895"}
+{"id": "Eliseu Visconti#19", "artista": "Eliseu Visconti", "titulo": "A convalescente", "ano": "1896"}
+{"id": "Eliseu Visconti#0", "artista": "Eliseu Visconti", "titulo": "Gioventù", "ano": "1898"}
+{"id": "Eliseu Visconti#55", "artista": "Eliseu Visconti", "titulo": "Recompensa de São Sebastião", "ano": "1898"}
+{"id": "Eliseu Visconti#31", "artista": "Eliseu Visconti", "titulo": "Jovem parisiense", "ano": "1899"}
+{"id": "Eliseu Visconti#43", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1900", "ano": "1900"}
+{"id": "Eliseu Visconti#25", "artista": "Eliseu Visconti", "titulo": "Autorretrato 1901", "ano": "1901"}
+{"id": "Eliseu Visconti#37", "artista": "Eliseu Visconti", "titulo": "Autorretrato", "ano": "1902"}
+{"id": "Eliseu Visconti#50", "artista": "Eliseu Visconti", "titulo": "Autorretrato 1902", "ano": "1902"}
+{"id": "Eliseu Visconti#14", "artista": "Eliseu Visconti", "titulo": "Retrato da escultora Nicolina Vaz de Assis", "ano": "1905"}
+{"id": "Eliseu Visconti#48", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1905", "ano": "1905"}
+{"id": "Eliseu Visconti#57", "artista": "Eliseu Visconti", "titulo": "Maternidade", "ano": "1906"}
+{"id": "Eliseu Visconti#21", "artista": "Eliseu Visconti", "titulo": "Pintando com a família", "ano": "1909"}
+{"id": "Eliseu Visconti#3", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1910", "ano": "1910"}
+{"id": "Eliseu Visconti#12", "artista": "Eliseu Visconti", "titulo": "Retrato de Gonzaga Duque", "ano": "1910"}
+{"id": "Eliseu Visconti#22", "artista": "Eliseu Visconti", "titulo": "Jardim tropical", "ano": "1912"}
+{"id": "Eliseu Visconti#29", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1912", "ano": "1912"}
+{"id": "Eliseu Visconti#9", "artista": "Eliseu Visconti", "titulo": "Paisagem tropical", "ano": "1913"}
+{"id": "Eliseu Visconti#23", "artista": "Eliseu Visconti", "titulo": "A Casa de Louise em Saint Hubert", "ano": "1913"}
+{"id": "Eliseu Visconti#36", "artista": "Eliseu Visconti", "titulo": "Nu feminino", "ano": "1914"}
+{"id": "Eliseu Visconti#42", "artista": "Eliseu Visconti", "titulo": "Nu feminino recostado", "ano": "1914"}
+{"id": "Eliseu Visconti#51", "artista": "Eliseu Visconti", "titulo": "Autorretrato 1914", "ano": "1914"}
+{"id": "Eliseu Visconti#6", "artista": "Eliseu Visconti", "titulo": "A leiteira", "ano": "1915"}
+{"id": "Eliseu Visconti#30", "artista": "Eliseu Visconti", "titulo": "Sob a folhagem", "ano": "1915"}
+{"id": "Eliseu Visconti#44", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1915", "ano": "1915"}
+{"id": "Eliseu Visconti#1", "artista": "Eliseu Visconti", "titulo": "Moça no trigal", "ano": "1916"}
+{"id": "Eliseu Visconti#10", "artista": "Eliseu Visconti", "titulo": "Meditando", "ano": "1916"}
+{"id": "Eliseu Visconti#33", "artista": "Eliseu Visconti", "titulo": "Cabeça de mulher", "ano": "1916"}
+{"id": "Eliseu Visconti#2", "artista": "Eliseu Visconti", "titulo": "Flores", "ano": "1917"}
+{"id": "Eliseu Visconti#13", "artista": "Eliseu Visconti", "titulo": "Volta às trincheiras", "ano": "1917"}
+{"id": "Eliseu Visconti#5", "artista": "Eliseu Visconti", "titulo": "Colheita do trigo", "ano": "1918"}
+{"id": "Eliseu Visconti#24", "artista": "Eliseu Visconti", "titulo": "Tobias no jardim de Saint Hubert", "ano": "1918"}
+{"id": "Eliseu Visconti#27", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1921", "ano": "1921"}
+{"id": "Eliseu Visconti#56", "artista": "Eliseu Visconti", "titulo": "Autorretrato c.1925", "ano": "1925"}
+{"id": "Eliseu Visconti#4", "artista": "Eliseu Visconti", "titulo": "Assinatura da Constituição de 189", "ano": "1926"}
+{"id": "Eliseu Visconti#26", "artista": "Eliseu Visconti", "titulo": "Autorretrato 1928", "ano": "1928"}
+{"id": "Eliseu Visconti#34", "artista": "Eliseu Visconti", "titulo": "Mãe e filho", "ano": "1930"}
+{"id": "Eliseu Visconti#20", "artista": "Eliseu Visconti", "titulo": "Retratos de família", "ano": "1934"}
+{"id": "Eliseu Visconti#28", "artista": "Eliseu Visconti", "titulo": "Autorretrato 1934", "ano": "1934"}
+{"id": "Eliseu Visconti#52", "artista": "Eliseu Visconti", "titulo": "Autorretrato em azul 1934", "ano": "1934"}

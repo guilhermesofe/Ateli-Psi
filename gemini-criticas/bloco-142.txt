@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 142 de 162):
+{"id": "Mandalas · Europa#195", "artista": "Mandalas · Europa", "titulo": "Darstellung von führenden Alchemisten aus zwölf Nationen", "ano": ""}
+{"id": "Mandalas · Europa#196", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 37", "ano": ""}
+{"id": "Mandalas · Europa#197", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 38", "ano": ""}
+{"id": "Mandalas · Europa#198", "artista": "Mandalas · Europa", "titulo": "Alchemistisches Prinzip der Dreieinigkeit", "ano": ""}
+{"id": "Mandalas · Europa#199", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 39", "ano": ""}
+{"id": "Mandalas · Europa#200", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 40", "ano": ""}
+{"id": "Mandalas · Europa#201", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 41", "ano": ""}
+{"id": "Mandalas · Europa#202", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 42", "ano": ""}
+{"id": "Mandalas · Europa#203", "artista": "Mandalas · Europa", "titulo": "Titelkupfer (Representação teosófica da alquimia) · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#204", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 43", "ano": ""}
+{"id": "Mandalas · Europa#205", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 44", "ano": ""}
+{"id": "Mandalas · Europa#206", "artista": "Mandalas · Europa", "titulo": "Darstellung zur theosophischen Alchemie · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#207", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 45", "ano": ""}
+{"id": "Mandalas · Europa#208", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 46", "ano": ""}
+{"id": "Mandalas · Europa#209", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 47", "ano": ""}
+{"id": "Mandalas · Europa#210", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 48", "ano": ""}
+{"id": "Mandalas · Europa#211", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 49", "ano": ""}
+{"id": "Mandalas · Europa#212", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 50", "ano": ""}
+{"id": "Mandalas · Europa#213", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 51", "ano": ""}
+{"id": "Mandalas · Europa#214", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen · nº 5", "ano": ""}
+{"id": "Mandalas · Europa#215", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 52", "ano": ""}
+{"id": "Mandalas · Europa#216", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen, Gefäße", "ano": ""}
+{"id": "Mandalas · Europa#217", "artista": "Mandalas · Europa", "titulo": "Alchemistische Öfen · nº 1", "ano": ""}
+{"id": "Mandalas · Europa#218", "artista": "Mandalas · Europa", "titulo": "Alchemistischer Ofen, Gefäß", "ano": ""}
+{"id": "Mandalas · Europa#219", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 53", "ano": ""}
+{"id": "Mandalas · Europa#220", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 54", "ano": ""}
+{"id": "Mandalas · Europa#221", "artista": "Mandalas · Europa", "titulo": "Theospophical representation on alchemy", "ano": ""}
+{"id": "Mandalas · Europa#222", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 55", "ano": ""}
+{"id": "Mandalas · Europa#223", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 56", "ano": ""}
+{"id": "Mandalas · Europa#224", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 57", "ano": ""}
+{"id": "Mandalas · Europa#225", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 58", "ano": ""}
+{"id": "Mandalas · Europa#226", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 59", "ano": ""}
+{"id": "Mandalas · Europa#227", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 60", "ano": ""}
+{"id": "Mandalas · Europa#228", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 61", "ano": ""}
+{"id": "Mandalas · Europa#229", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 62", "ano": ""}
+{"id": "Mandalas · Europa#230", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 63", "ano": ""}
+{"id": "Mandalas · Europa#231", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 64", "ano": ""}
+{"id": "Mandalas · Europa#232", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 65", "ano": ""}
+{"id": "Mandalas · Europa#233", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 66", "ano": ""}
+{"id": "Mandalas · Europa#234", "artista": "Mandalas · Europa", "titulo": "Representação teosófica da alquimia · nº 67", "ano": ""}

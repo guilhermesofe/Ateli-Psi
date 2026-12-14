@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 110 de 162):
+{"id": "Pierre-Auguste Renoir#51", "artista": "Pierre-Auguste Renoir", "titulo": "William Sisley", "ano": "1864"}
+{"id": "Pierre-Auguste Renoir#67", "artista": "Pierre-Auguste Renoir", "titulo": "Romaine Lacaux", "ano": "1864"}
+{"id": "Pierre-Auguste Renoir#37", "artista": "Pierre-Auguste Renoir", "titulo": "Mother Anthony's Tavern", "ano": "1866"}
+{"id": "Pierre-Auguste Renoir#24", "artista": "Pierre-Auguste Renoir", "titulo": "Retrato de Frédéric Bazille Pintando", "ano": "1867"}
+{"id": "Pierre-Auguste Renoir#43", "artista": "Pierre-Auguste Renoir", "titulo": "Diana", "ano": "1867"}
+{"id": "Pierre-Auguste Renoir#21", "artista": "Pierre-Auguste Renoir", "titulo": "Marriage of Sisley", "ano": "1868"}
+{"id": "Pierre-Auguste Renoir#44", "artista": "Pierre-Auguste Renoir", "titulo": "Patinadores em Longchamp", "ano": "1868"}
+{"id": "Pierre-Auguste Renoir#45", "artista": "Pierre-Auguste Renoir", "titulo": "A banhista e o cão griffon - Lise à beira do Sena", "ano": "1870"}
+{"id": "Pierre-Auguste Renoir#63", "artista": "Pierre-Auguste Renoir", "titulo": "Senhora Clémentine Valensi Stora", "ano": "1870"}
+{"id": "Pierre-Auguste Renoir#50", "artista": "Pierre-Auguste Renoir", "titulo": "Woman with Parrot", "ano": "1871"}
+{"id": "Pierre-Auguste Renoir#27", "artista": "Pierre-Auguste Renoir", "titulo": "Le Pont Neuf", "ano": "1872"}
+{"id": "Pierre-Auguste Renoir#29", "artista": "Pierre-Auguste Renoir", "titulo": "Mulheres parisienses com traje da Argélia", "ano": "1872"}
+{"id": "Pierre-Auguste Renoir#76", "artista": "Pierre-Auguste Renoir", "titulo": "Monet a ler", "ano": "1873"}
+{"id": "Pierre-Auguste Renoir#18", "artista": "Pierre-Auguste Renoir", "titulo": "A Parisiense", "ano": "1874"}
+{"id": "Pierre-Auguste Renoir#77", "artista": "Pierre-Auguste Renoir", "titulo": "Retrato de Camille Monet", "ano": "1874"}
+{"id": "Pierre-Auguste Renoir#28", "artista": "Pierre-Auguste Renoir", "titulo": "Mãe e Filhas", "ano": "1875"}
+{"id": "Pierre-Auguste Renoir#33", "artista": "Pierre-Auguste Renoir", "titulo": "Claude Monet", "ano": "1875"}
+{"id": "Pierre-Auguste Renoir#38", "artista": "Pierre-Auguste Renoir", "titulo": "The Grands Boulevards", "ano": "1875"}
+{"id": "Pierre-Auguste Renoir#39", "artista": "Pierre-Auguste Renoir", "titulo": "Woman with a Cat", "ano": "1875"}
+{"id": "Pierre-Auguste Renoir#56", "artista": "Pierre-Auguste Renoir", "titulo": "Lunch at the Restaurant Fournaise", "ano": "1875"}
+{"id": "Pierre-Auguste Renoir#69", "artista": "Pierre-Auguste Renoir", "titulo": "The Skiff (La Yole)", "ano": "1875"}
+{"id": "Pierre-Auguste Renoir#22", "artista": "Pierre-Auguste Renoir", "titulo": "Nude woman, Anna", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#23", "artista": "Pierre-Auguste Renoir", "titulo": "Menina com Regador", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#32", "artista": "Pierre-Auguste Renoir", "titulo": "Torse, effet de soleil", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#36", "artista": "Pierre-Auguste Renoir", "titulo": "At the Theatre (La Première Sortie)", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#41", "artista": "Pierre-Auguste Renoir", "titulo": "Woman in Black", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#42", "artista": "Pierre-Auguste Renoir", "titulo": "Retrato de Madame Charpentier", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#70", "artista": "Pierre-Auguste Renoir", "titulo": "Under the Arbor", "ano": "1876"}
+{"id": "Pierre-Auguste Renoir#17", "artista": "Pierre-Auguste Renoir", "titulo": "Portrait of the actress Jeanne Samary", "ano": "1877"}
+{"id": "Pierre-Auguste Renoir#49", "artista": "Pierre-Auguste Renoir", "titulo": "The Cup of Chocolate", "ano": "1877"}
+{"id": "Pierre-Auguste Renoir#53", "artista": "Pierre-Auguste Renoir", "titulo": "Eugène Murer (Hyacinthe-Eugène Meunier, 1841–1906)", "ano": "1877"}
+{"id": "Pierre-Auguste Renoir#19", "artista": "Pierre-Auguste Renoir", "titulo": "Madame Georges Charpentier (nascida Marguérite-Louise Lemonnier, 1848–1904) e seus filhos, Georgette-Berthe (1872–1945) e Paul-Émile-Charles (1875–1895)", "ano": "1878"}
+{"id": "Pierre-Auguste Renoir#48", "artista": "Pierre-Auguste Renoir", "titulo": "Retrato de Jeanne Samary", "ano": "1878"}
+{"id": "Pierre-Auguste Renoir#47", "artista": "Pierre-Auguste Renoir", "titulo": "Paisagem na Margem do Sena", "ano": "1879"}
+{"id": "Pierre-Auguste Renoir#20", "artista": "Pierre-Auguste Renoir", "titulo": "Young Girls in Black", "ano": "1880"}
+{"id": "Pierre-Auguste Renoir#78", "artista": "Pierre-Auguste Renoir", "titulo": "Richard Wagner", "ano": "1882"}
+{"id": "Pierre-Auguste Renoir#26", "artista": "Pierre-Auguste Renoir", "titulo": "Mulher Sentada à Beira-mar", "ano": "1883"}
+{"id": "Pierre-Auguste Renoir#64", "artista": "Pierre-Auguste Renoir", "titulo": "Naked Woman in a Landscape", "ano": "1883"}
+{"id": "Pierre-Auguste Renoir#30", "artista": "Pierre-Auguste Renoir", "titulo": "Girl with a Fan", "ano": "1885"}
+{"id": "Pierre-Auguste Renoir#68", "artista": "Pierre-Auguste Renoir", "titulo": "Still Life: Flowers", "ano": "1885"}

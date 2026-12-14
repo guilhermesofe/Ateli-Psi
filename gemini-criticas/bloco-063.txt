@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 63 de 162):
+{"id": "Gustave Courbet#38", "artista": "Gustave Courbet", "titulo": "The Happy Lovers", "ano": "1844"}
+{"id": "Gustave Courbet#17", "artista": "Gustave Courbet", "titulo": "After Dinner at Ornans", "ano": "1848"}
+{"id": "Gustave Courbet#30", "artista": "Gustave Courbet", "titulo": "Retrato de Charles Baudelaire", "ano": "1848"}
+{"id": "Gustave Courbet#42", "artista": "Gustave Courbet", "titulo": "Self-Portrait with Pipe", "ano": "1849"}
+{"id": "Gustave Courbet#51", "artista": "Gustave Courbet", "titulo": "Peasants from Flagey back from the Fair", "ano": "1850"}
+{"id": "Gustave Courbet#19", "artista": "Gustave Courbet", "titulo": "Young Ladies of the Village", "ano": "1851"}
+{"id": "Gustave Courbet#23", "artista": "Gustave Courbet", "titulo": "Madame Auguste Cuoq (Mathilde Desportes, 1827–1910)", "ano": "1852"}
+{"id": "Gustave Courbet#15", "artista": "Gustave Courbet", "titulo": "The Bathers", "ano": "1853"}
+{"id": "Gustave Courbet#25", "artista": "Gustave Courbet", "titulo": "The Wrestlers", "ano": "1853"}
+{"id": "Gustave Courbet#37", "artista": "Gustave Courbet", "titulo": "The Sleeping Spinner", "ano": "1853"}
+{"id": "Gustave Courbet#22", "artista": "Gustave Courbet", "titulo": "The Beach at Palavas", "ano": "1854"}
+{"id": "Gustave Courbet#55", "artista": "Gustave Courbet", "titulo": "self-portrait with Striped Collar", "ano": "1854"}
+{"id": "Gustave Courbet#60", "artista": "Gustave Courbet", "titulo": "Deer Running in the Snow", "ano": "1856"}
+{"id": "Gustave Courbet#33", "artista": "Gustave Courbet", "titulo": "The Quarry", "ano": "1857"}
+{"id": "Gustave Courbet#53", "artista": "Gustave Courbet", "titulo": "Louis Gueymard (1822–1880) as Robert le Diable", "ano": "1857"}
+{"id": "Gustave Courbet#26", "artista": "Gustave Courbet", "titulo": "The Hunt Breakfast", "ano": "1858"}
+{"id": "Gustave Courbet#49", "artista": "Gustave Courbet", "titulo": "Bathers (Baigneuses)", "ano": "1858"}
+{"id": "Gustave Courbet#65", "artista": "Gustave Courbet", "titulo": "Portrait of a lady, seated in a parc (La dame de Francfort)", "ano": "1858"}
+{"id": "Gustave Courbet#32", "artista": "Gustave Courbet", "titulo": "Femme couchée", "ano": "1860"}
+{"id": "Gustave Courbet#36", "artista": "Gustave Courbet", "titulo": "Fox in the Snow", "ano": "1860"}
+{"id": "Gustave Courbet#61", "artista": "Gustave Courbet", "titulo": "The Forest in Winter", "ano": "1860"}
+{"id": "Gustave Courbet#34", "artista": "Gustave Courbet", "titulo": "Femme nue au chien", "ano": "1861"}
+{"id": "Gustave Courbet#48", "artista": "Gustave Courbet", "titulo": "Deer by Water", "ano": "1861"}
+{"id": "Gustave Courbet#46", "artista": "Gustave Courbet", "titulo": "Trellis", "ano": "1862"}
+{"id": "Gustave Courbet#54", "artista": "Gustave Courbet", "titulo": "Seashore", "ano": "1863"}
+{"id": "Gustave Courbet#21", "artista": "Gustave Courbet", "titulo": "Woman with White Stockings (La Femme aux bas blancs)", "ano": "1864"}
+{"id": "Gustave Courbet#28", "artista": "Gustave Courbet", "titulo": "The Oak at Flagey", "ano": "1864"}
+{"id": "Gustave Courbet#52", "artista": "Gustave Courbet", "titulo": "The 'Mirror' on the River Loue at Scey-en-Varais, near Ornans", "ano": "1864"}
+{"id": "Gustave Courbet#56", "artista": "Gustave Courbet", "titulo": "Woman with a Cat", "ano": "1864"}
+{"id": "Gustave Courbet#59", "artista": "Gustave Courbet", "titulo": "Waterfalls", "ano": "1864"}
+{"id": "Gustave Courbet#20", "artista": "Gustave Courbet", "titulo": "Jo, the Beautiful Irish Girl", "ano": "1865"}
+{"id": "Gustave Courbet#24", "artista": "Gustave Courbet", "titulo": "Proudhon and His Children", "ano": "1865"}
+{"id": "Gustave Courbet#31", "artista": "Gustave Courbet", "titulo": "The Fishing Boat", "ano": "1865"}
+{"id": "Gustave Courbet#35", "artista": "Gustave Courbet", "titulo": "The Gust of Wind", "ano": "1865"}
+{"id": "Gustave Courbet#41", "artista": "Gustave Courbet", "titulo": "Le ruisseau noir", "ano": "1865"}
+{"id": "Gustave Courbet#44", "artista": "Gustave Courbet", "titulo": "Retrato de Countess Karoly", "ano": "1865"}
+{"id": "Gustave Courbet#50", "artista": "Gustave Courbet", "titulo": "The Stream at Puits-Noir", "ano": "1865"}
+{"id": "Gustave Courbet#45", "artista": "Gustave Courbet", "titulo": "Running deer in Plaisir-Fontaine creek", "ano": "1866"}
+{"id": "Gustave Courbet#29", "artista": "Gustave Courbet", "titulo": "Source", "ano": "1868"}
+{"id": "Gustave Courbet#62", "artista": "Gustave Courbet", "titulo": "The Charity of a Beggar at Ornans", "ano": "1868"}

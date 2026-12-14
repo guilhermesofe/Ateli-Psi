@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 41 de 162):
+{"id": "Ferdinand Hodler#39", "artista": "Ferdinand Hodler", "titulo": "The Tired of Life", "ano": "1892"}
+{"id": "Ferdinand Hodler#8", "artista": "Ferdinand Hodler", "titulo": "Madame de R.", "ano": "1893"}
+{"id": "Ferdinand Hodler#40", "artista": "Ferdinand Hodler", "titulo": "O Eleito", "ano": "1893"}
+{"id": "Ferdinand Hodler#30", "artista": "Ferdinand Hodler", "titulo": "Porträt der Berthe Jacques", "ano": "1894"}
+{"id": "Ferdinand Hodler#4", "artista": "Ferdinand Hodler", "titulo": "Halberdier", "ano": "1895"}
+{"id": "Ferdinand Hodler#15", "artista": "Ferdinand Hodler", "titulo": "The Halberdier", "ano": "1895"}
+{"id": "Ferdinand Hodler#3", "artista": "Ferdinand Hodler", "titulo": "The Dream of the Shepherd (Der Traum des Hirten)", "ano": "1896"}
+{"id": "Ferdinand Hodler#19", "artista": "Ferdinand Hodler", "titulo": "Day III", "ano": "1900"}
+{"id": "Ferdinand Hodler#37", "artista": "Ferdinand Hodler", "titulo": "Profound Emotion", "ano": "1900"}
+{"id": "Ferdinand Hodler#5", "artista": "Ferdinand Hodler", "titulo": "Spring", "ano": "1901"}
+{"id": "Ferdinand Hodler#10", "artista": "Ferdinand Hodler", "titulo": "The Jungfrau seen from Isenfluh", "ano": "1902"}
+{"id": "Ferdinand Hodler#2", "artista": "Ferdinand Hodler", "titulo": "View into Infinity", "ano": "1903"}
+{"id": "Ferdinand Hodler#9", "artista": "Ferdinand Hodler", "titulo": "The Adored Youth", "ano": "1904"}
+{"id": "Ferdinand Hodler#13", "artista": "Ferdinand Hodler", "titulo": "Enchanted Boy", "ano": "1905"}
+{"id": "Ferdinand Hodler#20", "artista": "Ferdinand Hodler", "titulo": "Lake Geneva with the Savoy Alps", "ano": "1907"}
+{"id": "Ferdinand Hodler#26", "artista": "Ferdinand Hodler", "titulo": "Aare Gorge", "ano": "1907"}
+{"id": "Ferdinand Hodler#32", "artista": "Ferdinand Hodler", "titulo": "James Vibert, Sculptor", "ano": "1907"}
+{"id": "Ferdinand Hodler#25", "artista": "Ferdinand Hodler", "titulo": "Evening fog on Lake Thun", "ano": "1908"}
+{"id": "Ferdinand Hodler#7", "artista": "Ferdinand Hodler", "titulo": "Portrait of the dancer Giulia Leonardi", "ano": "1910"}
+{"id": "Ferdinand Hodler#11", "artista": "Ferdinand Hodler", "titulo": "Mount Niesen seen from Heustrich", "ano": "1910"}
+{"id": "Ferdinand Hodler#12", "artista": "Ferdinand Hodler", "titulo": "The Woodcutter", "ano": "1910"}
+{"id": "Ferdinand Hodler#17", "artista": "Ferdinand Hodler", "titulo": "Woodcutter", "ano": "1910"}
+{"id": "Ferdinand Hodler#29", "artista": "Ferdinand Hodler", "titulo": "The Reaper", "ano": "1910"}
+{"id": "Ferdinand Hodler#36", "artista": "Ferdinand Hodler", "titulo": "Lake Thun and the Stockhorn Mountains", "ano": "1910"}
+{"id": "Ferdinand Hodler#35", "artista": "Ferdinand Hodler", "titulo": "Lake", "ano": "1911"}
+{"id": "Ferdinand Hodler#14", "artista": "Ferdinand Hodler", "titulo": "Retrato de Valentine Godé-Darel", "ano": "1912"}
+{"id": "Ferdinand Hodler#21", "artista": "Ferdinand Hodler", "titulo": "The Dents du Midi seen from Chesières", "ano": "1912"}
+{"id": "Ferdinand Hodler#6", "artista": "Ferdinand Hodler", "titulo": "Lake Thun and Stockhorn mountains", "ano": "1913"}
+{"id": "Ferdinand Hodler#18", "artista": "Ferdinand Hodler", "titulo": "Madame Valentine Godé-Darel malade", "ano": "1914"}
+{"id": "Ferdinand Hodler#23", "artista": "Ferdinand Hodler", "titulo": "Valentine Godé-Darel one day before her death", "ano": "1915"}
+{"id": "Ferdinand Hodler#31", "artista": "Ferdinand Hodler", "titulo": "Porträt des James Vibert", "ano": "1915"}
+{"id": "Fernand Léger#12", "artista": "Fernand Léger", "titulo": "Saint-Germain-d’Auxerre church", "ano": "1703"}
+{"id": "Fernand Léger#11", "artista": "Fernand Léger", "titulo": "Nudes in the forest", "ano": "1910"}
+{"id": "Fernand Léger#16", "artista": "Fernand Léger", "titulo": "The Wedding", "ano": "1910"}
+{"id": "Fernand Léger#13", "artista": "Fernand Léger", "titulo": "Les Fumeurs", "ano": "1911"}
+{"id": "Fernand Léger#20", "artista": "Fernand Léger", "titulo": "Smoke Over Rooftops", "ano": "1911"}
+{"id": "Fernand Léger#10", "artista": "Fernand Léger", "titulo": "The Level Crossing (Le Passage à niveau)", "ano": "1912"}
+{"id": "Fernand Léger#17", "artista": "Fernand Léger", "titulo": "The Woman in Blue", "ano": "1912"}
+{"id": "Fernand Léger#19", "artista": "Fernand Léger", "titulo": "Contrast of Forms", "ano": "1913"}
+{"id": "Fernand Léger#55", "artista": "Fernand Léger", "titulo": "La femme au fauteuil", "ano": "1913"}

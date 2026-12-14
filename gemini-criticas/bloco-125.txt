@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 125 de 162):
+{"id": "Utagawa Hiroshige#42", "artista": "Utagawa Hiroshige", "titulo": "Seki", "ano": ""}
+{"id": "Utagawa Hiroshige#43", "artista": "Utagawa Hiroshige", "titulo": "Otsu", "ano": ""}
+{"id": "Utagawa Hiroshige#44", "artista": "Utagawa Hiroshige", "titulo": "Odawara", "ano": ""}
+{"id": "Utagawa Hiroshige#45", "artista": "Utagawa Hiroshige", "titulo": "Ishiyakushi", "ano": ""}
+{"id": "Utagawa Hiroshige#46", "artista": "Utagawa Hiroshige", "titulo": "Kusatsu", "ano": ""}
+{"id": "Utagawa Hiroshige#47", "artista": "Utagawa Hiroshige", "titulo": "Shimada", "ano": ""}
+{"id": "Utagawa Hiroshige#48", "artista": "Utagawa Hiroshige", "titulo": "Kanaya", "ano": ""}
+{"id": "Utagawa Hiroshige#49", "artista": "Utagawa Hiroshige", "titulo": "Nissaka", "ano": ""}
+{"id": "Utagawa Hiroshige#50", "artista": "Utagawa Hiroshige", "titulo": "Kuwana", "ano": ""}
+{"id": "Utagawa Hiroshige#51", "artista": "Utagawa Hiroshige", "titulo": "Shono", "ano": ""}
+{"id": "Utagawa Hiroshige#52", "artista": "Utagawa Hiroshige", "titulo": "Minakuchi", "ano": ""}
+{"id": "Utagawa Hiroshige#53", "artista": "Utagawa Hiroshige", "titulo": "Ishibe", "ano": ""}
+{"id": "Utagawa Hiroshige#54", "artista": "Utagawa Hiroshige", "titulo": "Totsuka", "ano": ""}
+{"id": "Utagawa Hiroshige#55", "artista": "Utagawa Hiroshige", "titulo": "Kanagawa", "ano": ""}
+{"id": "Utagawa Hiroshige#56", "artista": "Utagawa Hiroshige", "titulo": "Hodogaya", "ano": ""}
+{"id": "Utagawa Hiroshige#57", "artista": "Utagawa Hiroshige", "titulo": "Kawasaki", "ano": ""}
+{"id": "Utagawa Hiroshige#58", "artista": "Utagawa Hiroshige", "titulo": "Shinagawa", "ano": ""}
+{"id": "Utagawa Hiroshige#59", "artista": "Utagawa Hiroshige", "titulo": "Among Eight Views of Ōmi", "ano": ""}
+{"id": "Utagawa Hiroshige#60", "artista": "Utagawa Hiroshige", "titulo": "Grand Series of Famous Teahouses of Edo", "ano": ""}
+{"id": "Utagawa Hiroshige#61", "artista": "Utagawa Hiroshige", "titulo": "Fifty-three pairings along the Tokaido Road", "ano": ""}
+{"id": "Utagawa Hiroshige#62", "artista": "Utagawa Hiroshige", "titulo": "Numazu", "ano": ""}
+{"id": "Utagawa Hiroshige#63", "artista": "Utagawa Hiroshige", "titulo": "Ejiri", "ano": ""}
+{"id": "Utagawa Hiroshige#64", "artista": "Utagawa Hiroshige", "titulo": "Mariko", "ano": ""}
+{"id": "Utagawa Hiroshige#7", "artista": "Utagawa Hiroshige", "titulo": "Fuchu", "ano": "1831"}
+{"id": "Utagawa Hiroshige#6", "artista": "Utagawa Hiroshige", "titulo": "The Sixty-nine Stations of the Kiso Kaidō", "ano": "1834"}
+{"id": "Utagawa Hiroshige#4", "artista": "Utagawa Hiroshige", "titulo": "Famous Views of the Sixty-odd Provinces", "ano": "1853"}
+{"id": "Utagawa Hiroshige#66", "artista": "Utagawa Hiroshige", "titulo": "Nihonbashi: Clearing after Snow", "ano": "1856"}
+{"id": "Utagawa Hiroshige#71", "artista": "Utagawa Hiroshige", "titulo": "Kinryūzan Temple in Asakusa", "ano": "1856"}
+{"id": "Utagawa Hiroshige#74", "artista": "Utagawa Hiroshige", "titulo": "Senju Great Bridge", "ano": "1856"}
+{"id": "Utagawa Hiroshige#76", "artista": "Utagawa Hiroshige", "titulo": "The Fukagawa Lumberyards", "ano": "1856"}
+{"id": "Utagawa Hiroshige#78", "artista": "Utagawa Hiroshige", "titulo": "View of Shiba Coast", "ano": "1856"}
+{"id": "Utagawa Hiroshige#3", "artista": "Utagawa Hiroshige", "titulo": "Sudden Shower over Shin-Ōhashi Bridge and Atake", "ano": "1857"}
+{"id": "Utagawa Hiroshige#5", "artista": "Utagawa Hiroshige", "titulo": "Plum Park in Kameido", "ano": "1857"}
+{"id": "Utagawa Hiroshige#65", "artista": "Utagawa Hiroshige", "titulo": "Tsukudajima and Eitai Bridge", "ano": "1857"}
+{"id": "Utagawa Hiroshige#67", "artista": "Utagawa Hiroshige", "titulo": "Kasumigaseki", "ano": "1857"}
+{"id": "Utagawa Hiroshige#68", "artista": "Utagawa Hiroshige", "titulo": "Hibiya and Soto-Sakurada from Yamashita-chō", "ano": "1857"}
+{"id": "Utagawa Hiroshige#69", "artista": "Utagawa Hiroshige", "titulo": "Ekōin Temple in Ryōgoku and Moto-Yanagi Bridge", "ano": "1857"}
+{"id": "Utagawa Hiroshige#72", "artista": "Utagawa Hiroshige", "titulo": "Nihon Embankment and Yoshiwara", "ano": "1857"}
+{"id": "Utagawa Hiroshige#73", "artista": "Utagawa Hiroshige", "titulo": "Asakusa Ricefields and Torinomachi Festival", "ano": "1857"}
+{"id": "Utagawa Hiroshige#75", "artista": "Utagawa Hiroshige", "titulo": "Koume Embankment", "ano": "1857"}

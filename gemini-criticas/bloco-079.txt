@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 79 de 162):
+{"id": "Joachim Patinir#0", "artista": "Joachim Patinir", "titulo": "Paisagem com São Cristóvão", "ano": "1520"}
+{"id": "Joachim Patinir#1", "artista": "Joachim Patinir", "titulo": "Caronte atravessando o Estige", "ano": "1520"}
+{"id": "John Everett Millais#57", "artista": "John Everett Millais", "titulo": "Thomas Oldham Barlow (1824–1889)", "ano": ""}
+{"id": "John Everett Millais#43", "artista": "John Everett Millais", "titulo": "Pizarro Seizing the Inca of Peru", "ano": "1846"}
+{"id": "John Everett Millais#49", "artista": "John Everett Millais", "titulo": "Cymon and Iphigenia", "ano": "1847"}
+{"id": "John Everett Millais#66", "artista": "John Everett Millais", "titulo": "Serjeant Ralph Thomas", "ano": "1848"}
+{"id": "John Everett Millais#68", "artista": "John Everett Millais", "titulo": "Retrato de Hugh Fenn", "ano": "1848"}
+{"id": "John Everett Millais#69", "artista": "John Everett Millais", "titulo": "James Wyatt and his Granddaughter Mary", "ano": "1849"}
+{"id": "John Everett Millais#22", "artista": "John Everett Millais", "titulo": "Ferdinand Lured by Ariel", "ano": "1850"}
+{"id": "John Everett Millais#53", "artista": "John Everett Millais", "titulo": "Thomas Combe (1796–1872)", "ano": "1850"}
+{"id": "John Everett Millais#64", "artista": "John Everett Millais", "titulo": "Wilkie Collins", "ano": "1850"}
+{"id": "John Everett Millais#5", "artista": "John Everett Millais", "titulo": "Mariana", "ano": "1851"}
+{"id": "John Everett Millais#12", "artista": "John Everett Millais", "titulo": "The Return of the Dove to the Ark", "ano": "1851"}
+{"id": "John Everett Millais#29", "artista": "John Everett Millais", "titulo": "The Bridesmaid", "ano": "1851"}
+{"id": "John Everett Millais#31", "artista": "John Everett Millais", "titulo": "The Woodman's Daughter", "ano": "1851"}
+{"id": "John Everett Millais#61", "artista": "John Everett Millais", "titulo": "Mrs Coventry Patmore", "ano": "1851"}
+{"id": "John Everett Millais#6", "artista": "John Everett Millais", "titulo": "The Order of Release", "ano": "1852"}
+{"id": "John Everett Millais#10", "artista": "John Everett Millais", "titulo": "A Huguenot", "ano": "1852"}
+{"id": "John Everett Millais#70", "artista": "John Everett Millais", "titulo": "Memory", "ano": "1852"}
+{"id": "John Everett Millais#17", "artista": "John Everett Millais", "titulo": "The Proscribed Royalist, 1651", "ano": "1853"}
+{"id": "John Everett Millais#18", "artista": "John Everett Millais", "titulo": "John Ruskin", "ano": "1853"}
+{"id": "John Everett Millais#59", "artista": "John Everett Millais", "titulo": "Euphemia 'Effie' Chalmers Gray, Mrs John Ruskin (1828-1898), later Lady Millais, with Foxgloves in her Hair (The Foxglove)", "ano": "1853"}
+{"id": "John Everett Millais#71", "artista": "John Everett Millais", "titulo": "The Waterfall", "ano": "1853"}
+{"id": "John Everett Millais#38", "artista": "John Everett Millais", "titulo": "L'Enfant du Regiment", "ano": "1854"}
+{"id": "John Everett Millais#72", "artista": "John Everett Millais", "titulo": "The Violet's Message", "ano": "1854"}
+{"id": "John Everett Millais#73", "artista": "John Everett Millais", "titulo": "Annie Miller", "ano": "1854"}
+{"id": "John Everett Millais#74", "artista": "John Everett Millais", "titulo": "The Wedding Cards", "ano": "1854"}
+{"id": "John Everett Millais#13", "artista": "John Everett Millais", "titulo": "The Rescue", "ano": "1855"}
+{"id": "John Everett Millais#11", "artista": "John Everett Millais", "titulo": "Peace Concluded", "ano": "1856"}
+{"id": "John Everett Millais#32", "artista": "John Everett Millais", "titulo": "The Escape of a Heretic, 1559", "ano": "1856"}
+{"id": "John Everett Millais#33", "artista": "John Everett Millais", "titulo": "Pot Pourri", "ano": "1856"}
+{"id": "John Everett Millais#20", "artista": "John Everett Millais", "titulo": "A Dream of the Past: Sir Isumbras at the Ford", "ano": "1857"}
+{"id": "John Everett Millais#75", "artista": "John Everett Millais", "titulo": "Sophie Gray", "ano": "1857"}
+{"id": "John Everett Millais#76", "artista": "John Everett Millais", "titulo": "Alice Gray", "ano": "1857"}
+{"id": "John Everett Millais#8", "artista": "John Everett Millais", "titulo": "The Vale of Rest", "ano": "1858"}
+{"id": "John Everett Millais#77", "artista": "John Everett Millais", "titulo": "The Love of James the First, of Scotland", "ano": "1858"}
+{"id": "John Everett Millais#44", "artista": "John Everett Millais", "titulo": "Spring (Apple Blossoms)", "ano": "1859"}
+{"id": "John Everett Millais#7", "artista": "John Everett Millais", "titulo": "The Black Brunswicker", "ano": "1860"}
+{"id": "John Everett Millais#47", "artista": "John Everett Millais", "titulo": "The Ransom", "ano": "1860"}
+{"id": "John Everett Millais#34", "artista": "John Everett Millais", "titulo": "My First Sermon", "ano": "1863"}

@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 51 de 162):
+{"id": "Félix Vallotton#23", "artista": "Félix Vallotton", "titulo": "Seated Female Nude", "ano": "1897"}
+{"id": "Félix Vallotton#41", "artista": "Félix Vallotton", "titulo": "Naked Women and Cats", "ano": "1897"}
+{"id": "Félix Vallotton#5", "artista": "Félix Vallotton", "titulo": "The Red Room", "ano": "1898"}
+{"id": "Félix Vallotton#13", "artista": "Félix Vallotton", "titulo": "Misia à sa coiffeuse", "ano": "1898"}
+{"id": "Félix Vallotton#19", "artista": "Félix Vallotton", "titulo": "Couple dans un intérieur", "ano": "1898"}
+{"id": "Félix Vallotton#39", "artista": "Félix Vallotton", "titulo": "Interiors with figures", "ano": "1898"}
+{"id": "Félix Vallotton#6", "artista": "Félix Vallotton", "titulo": "La Visite", "ano": "1899"}
+{"id": "Félix Vallotton#10", "artista": "Félix Vallotton", "titulo": "The Ball", "ano": "1899"}
+{"id": "Félix Vallotton#28", "artista": "Félix Vallotton", "titulo": "Madame Vallotton and her Niece, Germaine Aghion", "ano": "1899"}
+{"id": "Félix Vallotton#32", "artista": "Félix Vallotton", "titulo": "Dinner, lighting effect", "ano": "1899"}
+{"id": "Félix Vallotton#35", "artista": "Félix Vallotton", "titulo": "Retrato de Alexandre Natanson", "ano": "1899"}
+{"id": "Félix Vallotton#38", "artista": "Félix Vallotton", "titulo": "Sleeping Woman", "ano": "1899"}
+{"id": "Félix Vallotton#47", "artista": "Félix Vallotton", "titulo": "Interior with red armchair and figures", "ano": "1899"}
+{"id": "Félix Vallotton#55", "artista": "Félix Vallotton", "titulo": "Sur la plage", "ano": "1899"}
+{"id": "Félix Vallotton#15", "artista": "Félix Vallotton", "titulo": "Femme nue devant une salamandre", "ano": "1900"}
+{"id": "Félix Vallotton#72", "artista": "Félix Vallotton", "titulo": "The Laundress, Blue Room", "ano": "1900"}
+{"id": "Félix Vallotton#73", "artista": "Félix Vallotton", "titulo": "Cloud in Romanel", "ano": "1900"}
+{"id": "Félix Vallotton#65", "artista": "Félix Vallotton", "titulo": "Femme fouillant dans un placard", "ano": "1901"}
+{"id": "Félix Vallotton#21", "artista": "Félix Vallotton", "titulo": "Les Cinq Peintres", "ano": "1902"}
+{"id": "Félix Vallotton#33", "artista": "Félix Vallotton", "titulo": "Retrato de Ambroise Vollard", "ano": "1902"}
+{"id": "Félix Vallotton#56", "artista": "Félix Vallotton", "titulo": "Poker", "ano": "1902"}
+{"id": "Félix Vallotton#74", "artista": "Félix Vallotton", "titulo": "Portrait d'Hector Berlioz", "ano": "1902"}
+{"id": "Félix Vallotton#31", "artista": "Félix Vallotton", "titulo": "Intérieur avec femme en rouge de dos", "ano": "1903"}
+{"id": "Félix Vallotton#53", "artista": "Félix Vallotton", "titulo": "Woman at a Piano", "ano": "1904"}
+{"id": "Félix Vallotton#69", "artista": "Félix Vallotton", "titulo": "Le Salon d'angle", "ano": "1904"}
+{"id": "Félix Vallotton#51", "artista": "Félix Vallotton", "titulo": "The rest of the models", "ano": "1905"}
+{"id": "Félix Vallotton#54", "artista": "Félix Vallotton", "titulo": "Marthe Mellot", "ano": "1905"}
+{"id": "Félix Vallotton#58", "artista": "Félix Vallotton", "titulo": "Fleurs blanches dans un vase décoré", "ano": "1906"}
+{"id": "Félix Vallotton#8", "artista": "Félix Vallotton", "titulo": "Le Bain turc", "ano": "1907"}
+{"id": "Félix Vallotton#11", "artista": "Félix Vallotton", "titulo": "The violet hat", "ano": "1907"}
+{"id": "Félix Vallotton#36", "artista": "Félix Vallotton", "titulo": "Three Women and One Little Girl Playing in the Water", "ano": "1907"}
+{"id": "Félix Vallotton#0", "artista": "Félix Vallotton", "titulo": "The Abduction of Europa", "ano": "1908"}
+{"id": "Félix Vallotton#7", "artista": "Félix Vallotton", "titulo": "Hate", "ano": "1908"}
+{"id": "Félix Vallotton#14", "artista": "Félix Vallotton", "titulo": "L’Automne", "ano": "1908"}
+{"id": "Félix Vallotton#24", "artista": "Félix Vallotton", "titulo": "Woman in a Black Hat", "ano": "1908"}
+{"id": "Félix Vallotton#29", "artista": "Félix Vallotton", "titulo": "Box Seats at the Theater, the Gentleman and the Lady", "ano": "1909"}
+{"id": "Félix Vallotton#18", "artista": "Félix Vallotton", "titulo": "Sitting on a rock", "ano": "1910"}
+{"id": "Félix Vallotton#20", "artista": "Félix Vallotton", "titulo": "Femme africaine", "ano": "1910"}
+{"id": "Félix Vallotton#40", "artista": "Félix Vallotton", "titulo": "Femme lisant dans un intérieur", "ano": "1910"}
+{"id": "Félix Vallotton#46", "artista": "Félix Vallotton", "titulo": "Still Life with Apples", "ano": "1910"}

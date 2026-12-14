@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 137 de 162):
+{"id": "Élisabeth Vigée Le Brun#13", "artista": "Élisabeth Vigée Le Brun", "titulo": "Marie-Antoinette seated, in blue coat and white dress, holding a book in her hand", "ano": "1788"}
+{"id": "Élisabeth Vigée Le Brun#14", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Muhammad Dervish Khan", "ano": "1788"}
+{"id": "Élisabeth Vigée Le Brun#16", "artista": "Élisabeth Vigée Le Brun", "titulo": "Hubert Robert", "ano": "1788"}
+{"id": "Élisabeth Vigée Le Brun#2", "artista": "Élisabeth Vigée Le Brun", "titulo": "Autorretrato com Julie", "ano": "1789"}
+{"id": "Élisabeth Vigée Le Brun#6", "artista": "Élisabeth Vigée Le Brun", "titulo": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)", "ano": "1789"}
+{"id": "Élisabeth Vigée Le Brun#17", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato do Duchess de Orleans", "ano": "1789"}
+{"id": "Élisabeth Vigée Le Brun#19", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Madame Perregaux", "ano": "1789"}
+{"id": "Élisabeth Vigée Le Brun#28", "artista": "Élisabeth Vigée Le Brun", "titulo": "Madame Rousseau and her Daughter", "ano": "1789"}
+{"id": "Élisabeth Vigée Le Brun#4", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Princess Maria Christina", "ano": "1790"}
+{"id": "Élisabeth Vigée Le Brun#5", "artista": "Élisabeth Vigée Le Brun", "titulo": "Autorretrato pintando Maria Antonieta", "ano": "1790"}
+{"id": "Élisabeth Vigée Le Brun#9", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of countess Yekaterina Skavronskaya", "ano": "1790"}
+{"id": "Élisabeth Vigée Le Brun#35", "artista": "Élisabeth Vigée Le Brun", "titulo": "Lady Hamilton (1761–1815), as a Bacchante", "ano": "1790"}
+{"id": "Élisabeth Vigée Le Brun#53", "artista": "Élisabeth Vigée Le Brun", "titulo": "Maria Luisa of Naples and Sicily", "ano": "1790"}
+{"id": "Élisabeth Vigée Le Brun#25", "artista": "Élisabeth Vigée Le Brun", "titulo": "Lady Hamilton as a Sibyl", "ano": "1791"}
+{"id": "Élisabeth Vigée Le Brun#36", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Hyacinthe Gabrielle Roland by Élisabeth Vigée-Lebrun", "ano": "1791"}
+{"id": "Élisabeth Vigée Le Brun#64", "artista": "Élisabeth Vigée Le Brun", "titulo": "Countess Anna Potocka", "ano": "1791"}
+{"id": "Élisabeth Vigée Le Brun#22", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Anna Pitt as Hebe", "ano": "1792"}
+{"id": "Élisabeth Vigée Le Brun#24", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Countess Kagenek as Flora", "ano": "1792"}
+{"id": "Élisabeth Vigée Le Brun#15", "artista": "Élisabeth Vigée Le Brun", "titulo": "Princess Karoline von Liechtenstein (1768–1831), née Countess von Manderscheidt-Blankenheim as Iris", "ano": "1793"}
+{"id": "Élisabeth Vigée Le Brun#65", "artista": "Élisabeth Vigée Le Brun", "titulo": "The Countess von Schoenfeld with Her Daughter", "ano": "1793"}
+{"id": "Élisabeth Vigée Le Brun#66", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Countess Maria Theresia Bucquoi, ne Parr (1746-1818)", "ano": "1793"}
+{"id": "Élisabeth Vigée Le Brun#55", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Pélagie Sapieżyna née Potocka", "ano": "1794"}
+{"id": "Élisabeth Vigée Le Brun#69", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of princess Alexandra Golitsyna and her son Piotr", "ano": "1794"}
+{"id": "Élisabeth Vigée Le Brun#45", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Countess Anna Stroganova with Her Son", "ano": "1795"}
+{"id": "Élisabeth Vigée Le Brun#11", "artista": "Élisabeth Vigée Le Brun", "titulo": "Countess Ekaterina Vassilievna Skavronskaia", "ano": "1796"}
+{"id": "Élisabeth Vigée Le Brun#31", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Stanislaus Augustus Poniatowski, king of Poland", "ano": "1797"}
+{"id": "Élisabeth Vigée Le Brun#37", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de Countess Golovina", "ano": "1797"}
+{"id": "Élisabeth Vigée Le Brun#51", "artista": "Élisabeth Vigée Le Brun", "titulo": "Stanisław Augustus with masonic emblem on his breast", "ano": "1797"}
+{"id": "Élisabeth Vigée Le Brun#61", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Princess Anna Alexandrovna Galitzin", "ano": "1797"}
+{"id": "Élisabeth Vigée Le Brun#70", "artista": "Élisabeth Vigée Le Brun", "titulo": "Retrato de uma jovem mulher", "ano": "1797"}
+{"id": "Élisabeth Vigée Le Brun#39", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Princess Belozersky", "ano": "1798"}
+{"id": "Élisabeth Vigée Le Brun#18", "artista": "Élisabeth Vigée Le Brun", "titulo": "Varvara Ivanovna Ladomirsky", "ano": "1800"}
+{"id": "Élisabeth Vigée Le Brun#41", "artista": "Élisabeth Vigée Le Brun", "titulo": "Luise von Mecklenburg-Strelitz, Queen of Prussia", "ano": "1802"}
+{"id": "Élisabeth Vigée Le Brun#54", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Helena Radziwiłł née Przeździecka.", "ano": "1802"}
+{"id": "Élisabeth Vigée Le Brun#67", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Aniela Czartoryska nee Radziwiłł.", "ano": "1802"}
+{"id": "Élisabeth Vigée Le Brun#56", "artista": "Élisabeth Vigée Le Brun", "titulo": "Giuseppina Grassini Playing Zaire", "ano": "1805"}
+{"id": "Élisabeth Vigée Le Brun#40", "artista": "Élisabeth Vigée Le Brun", "titulo": "Caroline Murat with her daughter Letizia", "ano": "1807"}
+{"id": "Élisabeth Vigée Le Brun#21", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Madame de Staël as Corinne on Cape Misenum", "ano": "1808"}
+{"id": "Élisabeth Vigée Le Brun#68", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Helena Apolonia Potocka née Massalska.", "ano": "1808"}
+{"id": "Élisabeth Vigée Le Brun#52", "artista": "Élisabeth Vigée Le Brun", "titulo": "Portrait of Stanislaus Augustus Poniatowski (1732–1798) Dressed as Henry IV", "ano": "1823"}

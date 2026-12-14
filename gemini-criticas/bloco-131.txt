@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 131 de 162):
+{"id": "William Blake#36", "artista": "William Blake", "titulo": "A Virgem com o Menino", "ano": ""}
+{"id": "William Blake#70", "artista": "William Blake", "titulo": "Joseph of Arimathea among The Rocks of Albion", "ano": "1773"}
+{"id": "William Blake#65", "artista": "William Blake", "titulo": "\"Age teaching Youth\"", "ano": "1780"}
+{"id": "William Blake#61", "artista": "William Blake", "titulo": "The Witch of Endor raising the Spirit of Samuel", "ano": "1783"}
+{"id": "William Blake#64", "artista": "William Blake", "titulo": "Oberon, Titania e Puck com Fadas Dançando", "ano": "1785"}
+{"id": "William Blake#26", "artista": "William Blake", "titulo": "A Natividade", "ano": "1790"}
+{"id": "William Blake#42", "artista": "William Blake", "titulo": "Abraham and Isaac", "ano": "1790"}
+{"id": "William Blake#54", "artista": "William Blake", "titulo": "Bathsheba at the Bath", "ano": "1790"}
+{"id": "William Blake#68", "artista": "William Blake", "titulo": "Eve Tempted by the Serpent", "ano": "1790"}
+{"id": "William Blake#15", "artista": "William Blake", "titulo": "Europe Supported by Africa and America", "ano": "1792"}
+{"id": "William Blake#19", "artista": "William Blake", "titulo": "A Negro hung alive by the Ribs to a Gallows", "ano": "1792"}
+{"id": "William Blake#57", "artista": "William Blake", "titulo": "'Non Angli sed Angeli'", "ano": "1793"}
+{"id": "William Blake#2", "artista": "William Blake", "titulo": "Newton", "ano": "1795"}
+{"id": "William Blake#5", "artista": "William Blake", "titulo": "Pity", "ano": "1795"}
+{"id": "William Blake#6", "artista": "William Blake", "titulo": "Nebuchadnezzar", "ano": "1795"}
+{"id": "William Blake#9", "artista": "William Blake", "titulo": "Elohim creating Adam", "ano": "1795"}
+{"id": "William Blake#12", "artista": "William Blake", "titulo": "The Night of Enitharmon's Joy", "ano": "1795"}
+{"id": "William Blake#31", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 43, \"The Progress of Poesy.\"", "ano": "1797"}
+{"id": "William Blake#32", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 9, \"Ode on the Death of a Favourite Cat.\"", "ano": "1797"}
+{"id": "William Blake#34", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 3, \"Ode on the Spring.\"", "ano": "1797"}
+{"id": "William Blake#43", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 5, \"Ode on the Spring.\"", "ano": "1797"}
+{"id": "William Blake#44", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 97, \"Ode for Music.\"", "ano": "1797"}
+{"id": "William Blake#50", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 113, \"Elegy Written in a Country Church-Yard.\"", "ano": "1797"}
+{"id": "William Blake#51", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 17, \"Ode on a Distant Prospect of Eton College.\"", "ano": "1797"}
+{"id": "William Blake#56", "artista": "William Blake", "titulo": "The Poems of Thomas Gray, Design 101, \"Ode for Music.\"", "ano": "1797"}
+{"id": "William Blake#28", "artista": "William Blake", "titulo": "Batismo de Cristo", "ano": "1799"}
+{"id": "William Blake#38", "artista": "William Blake", "titulo": "The Adoration of the Kings", "ano": "1799"}
+{"id": "William Blake#47", "artista": "William Blake", "titulo": "The Angel Appearing to Zacharias", "ano": "1799"}
+{"id": "William Blake#29", "artista": "William Blake", "titulo": "The Wise and Foolish Virgins", "ano": "1800"}
+{"id": "William Blake#37", "artista": "William Blake", "titulo": "Our Lady with the Infant Jesus riding on a Lamb", "ano": "1800"}
+{"id": "William Blake#39", "artista": "William Blake", "titulo": "Torquato Tasso (1544–1595)", "ano": "1800"}
+{"id": "William Blake#40", "artista": "William Blake", "titulo": "Alexander Pope (1688–1744)", "ano": "1800"}
+{"id": "William Blake#45", "artista": "William Blake", "titulo": "William Cowper (1731–1800)", "ano": "1800"}
+{"id": "William Blake#46", "artista": "William Blake", "titulo": "John Dryden (1631–1700)", "ano": "1800"}
+{"id": "William Blake#52", "artista": "William Blake", "titulo": "Thomas Otway (1652–1685)", "ano": "1800"}
+{"id": "William Blake#53", "artista": "William Blake", "titulo": "Alonso de Ercilla y Zúñiga (1533–1594)", "ano": "1800"}
+{"id": "William Blake#58", "artista": "William Blake", "titulo": "The Great Red Dragon and the Woman Clothed with the Sun (Rev. 12: 1-4)", "ano": "1800"}
+{"id": "William Blake#59", "artista": "William Blake", "titulo": "Death on a Pale Horse", "ano": "1800"}
+{"id": "William Blake#60", "artista": "William Blake", "titulo": "Cabeça de Milton", "ano": "1800"}
+{"id": "William Blake#67", "artista": "William Blake", "titulo": "Landscape near Felpham", "ano": "1800"}

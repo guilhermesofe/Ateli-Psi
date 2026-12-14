@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 5 de 162):
+{"id": "Albrecht Dürer#37", "artista": "Albrecht Dürer", "titulo": "Retrato de Jakob Muffel", "ano": "1526"}
+{"id": "Albrecht Dürer#61", "artista": "Albrecht Dürer", "titulo": "Erasmus of Rotterdam", "ano": "1526"}
+{"id": "Albrecht Dürer#75", "artista": "Albrecht Dürer", "titulo": "Madona e o Menino", "ano": "1526"}
+{"id": "Albrecht Dürer#53", "artista": "Albrecht Dürer", "titulo": "Self-Portrait in the Nude", "ano": "1600"}
+{"id": "Albrecht Dürer#57", "artista": "Albrecht Dürer", "titulo": "The Life of the Virgin", "ano": "1600"}
+{"id": "Alfons Mucha#40", "artista": "Alfons Mucha", "titulo": "Hussite 80 (H)", "ano": ""}
+{"id": "Alfons Mucha#41", "artista": "Alfons Mucha", "titulo": "Hussite 90 (H)", "ano": ""}
+{"id": "Alfons Mucha#65", "artista": "Alfons Mucha", "titulo": "The Enchantress", "ano": ""}
+{"id": "Alfons Mucha#67", "artista": "Alfons Mucha", "titulo": "Portrait of Mucha's wife Maruska", "ano": ""}
+{"id": "Alfons Mucha#68", "artista": "Alfons Mucha", "titulo": "Justice - Master Jan Hus", "ano": ""}
+{"id": "Alfons Mucha#6", "artista": "Alfons Mucha", "titulo": "Byzantine Heads", "ano": "1827"}
+{"id": "Alfons Mucha#18", "artista": "Alfons Mucha", "titulo": "Self-portrait, sketching in his apartment, Paris", "ano": "1889"}
+{"id": "Alfons Mucha#3", "artista": "Alfons Mucha", "titulo": "Zodiac", "ano": "1896"}
+{"id": "Alfons Mucha#13", "artista": "Alfons Mucha", "titulo": "La Dame aux Camélias", "ano": "1896"}
+{"id": "Alfons Mucha#22", "artista": "Alfons Mucha", "titulo": "JOB", "ano": "1896"}
+{"id": "Alfons Mucha#35", "artista": "Alfons Mucha", "titulo": "Biscuits Lefèvre-Utile", "ano": "1896"}
+{"id": "Alfons Mucha#45", "artista": "Alfons Mucha", "titulo": "Advertisement for Job cigarettes.", "ano": "1896"}
+{"id": "Alfons Mucha#46", "artista": "Alfons Mucha", "titulo": "Biscuits Champagne-Lefèvre-Utile", "ano": "1896"}
+{"id": "Alfons Mucha#53", "artista": "Alfons Mucha", "titulo": "Three Seasons", "ano": "1896"}
+{"id": "Alfons Mucha#55", "artista": "Alfons Mucha", "titulo": "Bénédictine", "ano": "1896"}
+{"id": "Alfons Mucha#69", "artista": "Alfons Mucha", "titulo": "As Estações", "ano": "1896"}
+{"id": "Alfons Mucha#7", "artista": "Alfons Mucha", "titulo": "Rêveur", "ano": "1897"}
+{"id": "Alfons Mucha#15", "artista": "Alfons Mucha", "titulo": "Cycles Perfecta", "ano": "1897"}
+{"id": "Alfons Mucha#21", "artista": "Alfons Mucha", "titulo": "Salon des cent", "ano": "1897"}
+{"id": "Alfons Mucha#23", "artista": "Alfons Mucha", "titulo": "Byzantine Heads: Brunette", "ano": "1897"}
+{"id": "Alfons Mucha#24", "artista": "Alfons Mucha", "titulo": "Byzantine Head: Blonde", "ano": "1897"}
+{"id": "Alfons Mucha#25", "artista": "Alfons Mucha", "titulo": "Chocolat Ideal", "ano": "1897"}
+{"id": "Alfons Mucha#26", "artista": "Alfons Mucha", "titulo": "Bières de la Meuse (1897)", "ano": "1897"}
+{"id": "Alfons Mucha#50", "artista": "Alfons Mucha", "titulo": "Fruit", "ano": "1897"}
+{"id": "Alfons Mucha#54", "artista": "Alfons Mucha", "titulo": "Peonies", "ano": "1897"}
+{"id": "Alfons Mucha#5", "artista": "Alfons Mucha", "titulo": "Médée", "ano": "1898"}
+{"id": "Alfons Mucha#47", "artista": "Alfons Mucha", "titulo": "Waverley Cycles", "ano": "1898"}
+{"id": "Alfons Mucha#48", "artista": "Alfons Mucha", "titulo": "Benedictine", "ano": "1898"}
+{"id": "Alfons Mucha#17", "artista": "Alfons Mucha", "titulo": "Autorretrato (1899)", "ano": "1899"}
+{"id": "Alfons Mucha#34", "artista": "Alfons Mucha", "titulo": "Poster design for Moët et Chandon champagne.", "ano": "1899"}
+{"id": "Alfons Mucha#1", "artista": "Alfons Mucha", "titulo": "Nature", "ano": "1900"}
+{"id": "Alfons Mucha#4", "artista": "Alfons Mucha", "titulo": "Madonna of the Lilies", "ano": "1905"}
+{"id": "Alfons Mucha#42", "artista": "Alfons Mucha", "titulo": "Autorretrato (1907)", "ano": "1907"}
+{"id": "Alfons Mucha#27", "artista": "Alfons Mucha", "titulo": "Portrait of Josephine Crane-Bradley as Slavia", "ano": "1908"}
+{"id": "Alfons Mucha#8", "artista": "Alfons Mucha", "titulo": "Maude Adams (1872–1953) as Joan of Arc", "ano": "1909"}

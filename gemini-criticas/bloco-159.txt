@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 159 de 162):
+{"id": "Mandalas · Outras tradições#335", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 279", "ano": ""}
+{"id": "Mandalas · Outras tradições#336", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 280", "ano": ""}
+{"id": "Mandalas · Outras tradições#337", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 281", "ano": ""}
+{"id": "Mandalas · Outras tradições#338", "artista": "Mandalas · Outras tradições", "titulo": "Chartres. Cathédrale Notre-Dame de Chartres Interior: Illustration of detail of a rose window", "ano": ""}
+{"id": "Mandalas · Outras tradições#339", "artista": "Mandalas · Outras tradições", "titulo": "Viterbo. Chiesa di San Giovanni in Zoccoli Exterior: Frontage, rose window", "ano": ""}
+{"id": "Mandalas · Outras tradições#340", "artista": "Mandalas · Outras tradições", "titulo": "Amiens. Cathédrale Notre-Dame. Exterior: triforium, royal gallery and rose window in the west facade", "ano": ""}
+{"id": "Mandalas · Outras tradições#342", "artista": "Mandalas · Outras tradições", "titulo": "York Minster", "ano": ""}
+{"id": "Mandalas · Outras tradições#343", "artista": "Mandalas · Outras tradições", "titulo": "The Western Rose Window, Uppsala Cathedral, Uppsala 2013 · nº 1", "ano": ""}
+{"id": "Mandalas · Outras tradições#344", "artista": "Mandalas · Outras tradições", "titulo": "The Western Rose Window, Uppsala Cathedral, Uppsala 2013 · nº 2", "ano": ""}
+{"id": "Mandalas · Outras tradições#345", "artista": "Mandalas · Outras tradições", "titulo": "Musikinstrument, trumma, trumpinne, drum, drumstick", "ano": ""}
+{"id": "Mandalas · Outras tradições#346", "artista": "Mandalas · Outras tradições", "titulo": "Apollo enthroned in the clouds over a wide landscape with the zodiac behind him", "ano": ""}
+{"id": "Mandalas · Outras tradições#347", "artista": "Mandalas · Outras tradições", "titulo": "Zodíaco · nº 1", "ano": ""}
+{"id": "Mandalas · Outras tradições#348", "artista": "Mandalas · Outras tradições", "titulo": "Trophy with mythical figures, zodiac and leaf tendrils", "ano": ""}
+{"id": "Mandalas · Outras tradições#349", "artista": "Mandalas · Outras tradições", "titulo": "Amiens. Notre-Dame Cathedral Exterior: Relief with the Zodiac in the Saint-Firmin portal in the south facade", "ano": ""}
+{"id": "Mandalas · Outras tradições#353", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 282", "ano": ""}
+{"id": "Mandalas · Outras tradições#355", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 283", "ano": ""}
+{"id": "Mandalas · Outras tradições#356", "artista": "Mandalas · Outras tradições", "titulo": "Thangka · nº 284", "ano": ""}
+{"id": "Mandalas · Outras tradições#357", "artista": "Mandalas · Outras tradições", "titulo": "Plakett", "ano": ""}
+{"id": "Mandalas · Outras tradições#358", "artista": "Mandalas · Outras tradições", "titulo": "Der Weg zu dir ist ein Labyrinth und ich muß doch fragen um richtig ans Ziel zu gelangen... (Tagebucheintrag)", "ano": ""}
+{"id": "Mandalas · Outras tradições#362", "artista": "Mandalas · Outras tradições", "titulo": "Stone labyrinth", "ano": ""}
+{"id": "Mandalas · Outras tradições#367", "artista": "Mandalas · Outras tradições", "titulo": "Cork, Lucca Italy, the second half of the 1300s. Detail of the symbolic decoration of the fief, the Tree of Life. Uppsala Cathedral, Uppsala 2009", "ano": ""}
+{"id": "Mandalas · Outras tradições#368", "artista": "Mandalas · Outras tradições", "titulo": "Photo. Life trees in Old Vigala", "ano": ""}
+{"id": "Mandalas · Outras tradições#369", "artista": "Mandalas · Outras tradições", "titulo": "Batik, Kain panjang", "ano": ""}
+{"id": "Mandalas · Outras tradições#372", "artista": "Mandalas · Outras tradições", "titulo": "Netsuke", "ano": ""}
+{"id": "Mandalas · Outras tradições#374", "artista": "Mandalas · Outras tradições", "titulo": "Illustration for Friedebert Tuglas short story Two celestial sections · nº 1", "ano": ""}
+{"id": "Mandalas · Outras tradições#375", "artista": "Mandalas · Outras tradições", "titulo": "Illustration for Friedebert Tuglas short story Two celestial sections · nº 2", "ano": ""}
+{"id": "Mandalas · Outras tradições#376", "artista": "Mandalas · Outras tradições", "titulo": "Illustration for Friedebert Tuglas short story Two celestial sections · nº 3", "ano": ""}
+{"id": "Mandalas · Outras tradições#377", "artista": "Mandalas · Outras tradições", "titulo": "Joannes Adamus Schall", "ano": ""}
+{"id": "Mandalas · Outras tradições#24", "artista": "Mandalas · Outras tradições", "titulo": "Temple Pendant with Two Sirens Flanking a Tree of Life (front) and Confronted Birds (back)", "ano": "11th–12th century"}
+{"id": "Mandalas · Outras tradições#26", "artista": "Mandalas · Outras tradições", "titulo": "Temple Pendant with Two Birds Flanking a Tree of Life (front) and Geometric and Vegetal Motifs (back)", "ano": "11th–12th century"}
+{"id": "Mandalas · Outras tradições#27", "artista": "Mandalas · Outras tradições", "titulo": "One of a Pair of Temple Pendants, with Two Birds Flanking a Tree of Life (front) and Leaf and Rosette Motifs (back) · nº 1", "ano": "11th–12th century"}
+{"id": "Mandalas · Outras tradições#28", "artista": "Mandalas · Outras tradições", "titulo": "One of a Pair of Temple Pendants, with Two Birds Flanking a Tree of Life (front) and Leaf and Rosette Motifs (back) · nº 2", "ano": "11th–12th century"}
+{"id": "Mandalas · Outras tradições#341", "artista": "Mandalas · Outras tradições", "titulo": "Paris. Cathédrale Notre-Dame Rose window in the west facade", "ano": "1225"}
+{"id": "Mandalas · Outras tradições#5", "artista": "Mandalas · Outras tradições", "titulo": "Zodiac Beaker", "ano": "14th century"}
+{"id": "Mandalas · Outras tradições#17", "artista": "Mandalas · Outras tradições", "titulo": "The Celestial Map- Northern Hemisphere", "ano": "1515"}
+{"id": "Mandalas · Outras tradições#32", "artista": "Mandalas · Outras tradições", "titulo": "The Celestial Globe-Southern Hemisphere", "ano": "1515"}
+{"id": "Mandalas · Outras tradições#378", "artista": "Mandalas · Outras tradições", "titulo": "Die Weltkarte des Johannes Stabius (Mappa Mundi): Östliche Halbkugel (linke Seite)", "ano": "1515"}
+{"id": "Mandalas · Outras tradições#380", "artista": "Mandalas · Outras tradições", "titulo": "Die Weltkarte des Johannes Stabius (Mappa Mundi): Östliche Halbkugel (linke Seite, Südpol)", "ano": "1515"}
+{"id": "Mandalas · Outras tradições#359", "artista": "Mandalas · Outras tradições", "titulo": "Das kretische Labyrinth", "ano": "1558"}
+{"id": "Mandalas · Outras tradições#360", "artista": "Mandalas · Outras tradições", "titulo": "Venus und Adonis; Das kretische Labyrinth", "ano": "1558"}

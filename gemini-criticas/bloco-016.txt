@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 16 de 162):
+{"id": "Berthe Morisot#54", "artista": "Berthe Morisot", "titulo": "Retrato de Madame Hubbard", "ano": "1874"}
+{"id": "Berthe Morisot#63", "artista": "Berthe Morisot", "titulo": "harbor in the port of Fecamp", "ano": "1874"}
+{"id": "Berthe Morisot#4", "artista": "Berthe Morisot", "titulo": "Eugène Manet on Isle of Wight", "ano": "1875"}
+{"id": "Berthe Morisot#15", "artista": "Berthe Morisot", "titulo": "No baile", "ano": "1875"}
+{"id": "Berthe Morisot#39", "artista": "Berthe Morisot", "titulo": "The Thames", "ano": "1875"}
+{"id": "Berthe Morisot#59", "artista": "Berthe Morisot", "titulo": "In the wheat", "ano": "1875"}
+{"id": "Berthe Morisot#60", "artista": "Berthe Morisot", "titulo": "Hanging the Laundry out to Dry", "ano": "1875"}
+{"id": "Berthe Morisot#2", "artista": "Berthe Morisot", "titulo": "The Psyche mirror", "ano": "1876"}
+{"id": "Berthe Morisot#13", "artista": "Berthe Morisot", "titulo": "Young Woman Watering a Shrub", "ano": "1876"}
+{"id": "Berthe Morisot#11", "artista": "Berthe Morisot", "titulo": "Woman at Her Toilette", "ano": "1877"}
+{"id": "Berthe Morisot#27", "artista": "Berthe Morisot", "titulo": "Young woman powdering", "ano": "1877"}
+{"id": "Berthe Morisot#43", "artista": "Berthe Morisot", "titulo": "Le Corsage Noir", "ano": "1878"}
+{"id": "Berthe Morisot#1", "artista": "Berthe Morisot", "titulo": "Summer's Day", "ano": "1879"}
+{"id": "Berthe Morisot#8", "artista": "Berthe Morisot", "titulo": "Young Girl in a Ball Gown", "ano": "1879"}
+{"id": "Berthe Morisot#25", "artista": "Berthe Morisot", "titulo": "l'Été", "ano": "1879"}
+{"id": "Berthe Morisot#38", "artista": "Berthe Morisot", "titulo": "Boats on the River Seine", "ano": "1879"}
+{"id": "Berthe Morisot#50", "artista": "Berthe Morisot", "titulo": "Young Woman Seated on a Sofa", "ano": "1879"}
+{"id": "Berthe Morisot#24", "artista": "Berthe Morisot", "titulo": "Winter", "ano": "1880"}
+{"id": "Berthe Morisot#30", "artista": "Berthe Morisot", "titulo": "In the Bois de Boulogne", "ano": "1880"}
+{"id": "Berthe Morisot#18", "artista": "Berthe Morisot", "titulo": "Child among the Hollyhocks", "ano": "1881"}
+{"id": "Berthe Morisot#33", "artista": "Berthe Morisot", "titulo": "Woman in a Garden", "ano": "1882"}
+{"id": "Berthe Morisot#40", "artista": "Berthe Morisot", "titulo": "Nice Harbour", "ano": "1882"}
+{"id": "Berthe Morisot#36", "artista": "Berthe Morisot", "titulo": "Banks of the Seine", "ano": "1883"}
+{"id": "Berthe Morisot#52", "artista": "Berthe Morisot", "titulo": "Young Woman Knitting", "ano": "1883"}
+{"id": "Berthe Morisot#29", "artista": "Berthe Morisot", "titulo": "Young girl with a doll", "ano": "1884"}
+{"id": "Berthe Morisot#16", "artista": "Berthe Morisot", "titulo": "Young Girl with Cage", "ano": "1885"}
+{"id": "Berthe Morisot#22", "artista": "Berthe Morisot", "titulo": "The Cage", "ano": "1885"}
+{"id": "Berthe Morisot#49", "artista": "Berthe Morisot", "titulo": "A Woman Seated at a Bench on the Avenue du Bois", "ano": "1885"}
+{"id": "Berthe Morisot#9", "artista": "Berthe Morisot", "titulo": "In the Dining Room", "ano": "1886"}
+{"id": "Berthe Morisot#53", "artista": "Berthe Morisot", "titulo": "Child with a Red Apron", "ano": "1886"}
+{"id": "Berthe Morisot#7", "artista": "Berthe Morisot", "titulo": "Young girl in a park", "ano": "1888"}
+{"id": "Berthe Morisot#14", "artista": "Berthe Morisot", "titulo": "Louise Riesener", "ano": "1888"}
+{"id": "Berthe Morisot#41", "artista": "Berthe Morisot", "titulo": "The Shuttlecock", "ano": "1888"}
+{"id": "Berthe Morisot#61", "artista": "Berthe Morisot", "titulo": "Landscape (Tree-trunks near a River)", "ano": "1888"}
+{"id": "Berthe Morisot#10", "artista": "Berthe Morisot", "titulo": "The Little Girl from Nice", "ano": "1889"}
+{"id": "Berthe Morisot#44", "artista": "Berthe Morisot", "titulo": "Embroidery", "ano": "1889"}
+{"id": "Berthe Morisot#45", "artista": "Berthe Morisot", "titulo": "Young Girl with a Cat, after a portrait of Julie Manet by Renoir", "ano": "1889"}
+{"id": "Berthe Morisot#12", "artista": "Berthe Morisot", "titulo": "Reclining Nude Shepherdess", "ano": "1891"}
+{"id": "Berthe Morisot#62", "artista": "Berthe Morisot", "titulo": "Julie at the Table", "ano": "1891"}
+{"id": "Berthe Morisot#42", "artista": "Berthe Morisot", "titulo": "Lucie Léon at the Piano", "ano": "1892"}

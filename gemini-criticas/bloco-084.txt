@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 84 de 162):
+{"id": "Juan Gris#61", "artista": "Juan Gris", "titulo": "Guitar, Book and Newspaper", "ano": "1920"}
+{"id": "Juan Gris#68", "artista": "Juan Gris", "titulo": "Guitar and Clarinet", "ano": "1920"}
+{"id": "Juan Gris#2", "artista": "Juan Gris", "titulo": "Le Canigou", "ano": "1921"}
+{"id": "Juan Gris#39", "artista": "Juan Gris", "titulo": "View across the Bay", "ano": "1921"}
+{"id": "Juan Gris#46", "artista": "Juan Gris", "titulo": "Le guéridon devant la fenêtre", "ano": "1921"}
+{"id": "Juan Gris#53", "artista": "Juan Gris", "titulo": "Guitar and Bottle", "ano": "1921"}
+{"id": "Juan Gris#67", "artista": "Juan Gris", "titulo": "Still Life with a White Cloud", "ano": "1921"}
+{"id": "Juan Gris#43", "artista": "Juan Gris", "titulo": "The Dice", "ano": "1922"}
+{"id": "Juan Gris#54", "artista": "Juan Gris", "titulo": "The Pedestal Table", "ano": "1923"}
+{"id": "Juan Gris#57", "artista": "Juan Gris", "titulo": "Open Window with Hills", "ano": "1923"}
+{"id": "Juan Gris#59", "artista": "Juan Gris", "titulo": "The Basket", "ano": "1924"}
+{"id": "Juan Gris#9", "artista": "Juan Gris", "titulo": "Violão e Jornal", "ano": "1925"}
+{"id": "Juan Gris#16", "artista": "Juan Gris", "titulo": "The Blue Carpet", "ano": "1925"}
+{"id": "Juan Gris#56", "artista": "Juan Gris", "titulo": "The Open Book", "ano": "1925"}
+{"id": "Juan Gris#58", "artista": "Juan Gris", "titulo": "The Red Book", "ano": "1925"}
+{"id": "Juan Gris#65", "artista": "Juan Gris", "titulo": "The Electric Lamp", "ano": "1925"}
+{"id": "Juan Gris#55", "artista": "Juan Gris", "titulo": "The Album", "ano": "1926"}
+{"id": "Juan Gris#66", "artista": "Juan Gris", "titulo": "Still Life: Table with Red Cloth", "ano": "1926"}
+{"id": "Jusepe de Ribera#23", "artista": "Jusepe de Ribera", "titulo": "Prophets and Patriarchs", "ano": ""}
+{"id": "Jusepe de Ribera#31", "artista": "Jusepe de Ribera", "titulo": "Deposition of Christ", "ano": ""}
+{"id": "Jusepe de Ribera#35", "artista": "Jusepe de Ribera", "titulo": "Penitent Magdalene", "ano": ""}
+{"id": "Jusepe de Ribera#62", "artista": "Jusepe de Ribera", "titulo": "St. Andrew", "ano": "1601"}
+{"id": "Jusepe de Ribera#61", "artista": "Jusepe de Ribera", "titulo": "São João Evangelista", "ano": "1607"}
+{"id": "Jusepe de Ribera#52", "artista": "Jusepe de Ribera", "titulo": "Heraclitus", "ano": "1615"}
+{"id": "Jusepe de Ribera#56", "artista": "Jusepe de Ribera", "titulo": "Saint Jerome writing", "ano": "1615"}
+{"id": "Jusepe de Ribera#60", "artista": "Jusepe de Ribera", "titulo": "Saint James the Greater", "ano": "1615"}
+{"id": "Jusepe de Ribera#24", "artista": "Jusepe de Ribera", "titulo": "São Pedro e São Paulo", "ano": "1616"}
+{"id": "Jusepe de Ribera#33", "artista": "Jusepe de Ribera", "titulo": "The Flagellation of Christ", "ano": "1618"}
+{"id": "Jusepe de Ribera#39", "artista": "Jusepe de Ribera", "titulo": "Samson and Delilah", "ano": "1620"}
+{"id": "Jusepe de Ribera#10", "artista": "Jusepe de Ribera", "titulo": "Drunken Silenus", "ano": "1626"}
+{"id": "Jusepe de Ribera#13", "artista": "Jusepe de Ribera", "titulo": "St. Jerome and the Angel of Judgment", "ano": "1626"}
+{"id": "Jusepe de Ribera#58", "artista": "Jusepe de Ribera", "titulo": "O Arrependimento de São Pedro", "ano": "1626"}
+{"id": "Jusepe de Ribera#16", "artista": "Jusepe de Ribera", "titulo": "Martyrdom of Saint Andrew", "ano": "1628"}
+{"id": "Jusepe de Ribera#7", "artista": "Jusepe de Ribera", "titulo": "Demócrito", "ano": "1630"}
+{"id": "Jusepe de Ribera#26", "artista": "Jusepe de Ribera", "titulo": "Trinitas terrestris con santi e l'Eterno Padre", "ano": "1630"}
+{"id": "Jusepe de Ribera#45", "artista": "Jusepe de Ribera", "titulo": "Magdalene in meditation of the skull", "ano": "1630"}
+{"id": "Jusepe de Ribera#46", "artista": "Jusepe de Ribera", "titulo": "Euclid", "ano": "1630"}
+{"id": "Jusepe de Ribera#48", "artista": "Jusepe de Ribera", "titulo": "Saint Joseph with the Flowering Rod", "ano": "1630"}
+{"id": "Jusepe de Ribera#53", "artista": "Jusepe de Ribera", "titulo": "Plato", "ano": "1630"}
+{"id": "Jusepe de Ribera#57", "artista": "Jusepe de Ribera", "titulo": "Saint Simon", "ano": "1630"}

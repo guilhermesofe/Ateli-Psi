@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 22 de 162):
+{"id": "Claude Monet#46", "artista": "Claude Monet", "titulo": "L'Enfant a la tasse", "ano": "1868"}
+{"id": "Claude Monet#57", "artista": "Claude Monet", "titulo": "On the Bank of the Seine, Bennecourt", "ano": "1868"}
+{"id": "Claude Monet#72", "artista": "Claude Monet", "titulo": "The Luncheon", "ano": "1868"}
+{"id": "Claude Monet#45", "artista": "Claude Monet", "titulo": "Hôtel des Roches Noires", "ano": "1870"}
+{"id": "Claude Monet#30", "artista": "Claude Monet", "titulo": "Houses on the Achterzaan", "ano": "1871"}
+{"id": "Claude Monet#64", "artista": "Claude Monet", "titulo": "Windmill and Boats near Zaandam", "ano": "1871"}
+{"id": "Claude Monet#14", "artista": "Claude Monet", "titulo": "Regata em Argenteuil", "ano": "1872"}
+{"id": "Claude Monet#21", "artista": "Claude Monet", "titulo": "Springtime", "ano": "1872"}
+{"id": "Claude Monet#55", "artista": "Claude Monet", "titulo": "Seine at Rouen", "ano": "1872"}
+{"id": "Claude Monet#77", "artista": "Claude Monet", "titulo": "Le Bassin d'Argenteuil", "ano": "1872"}
+{"id": "Claude Monet#20", "artista": "Claude Monet", "titulo": "The Poppy Field near Argenteuil", "ano": "1873"}
+{"id": "Claude Monet#23", "artista": "Claude Monet", "titulo": "monet boulevard", "ano": "1873"}
+{"id": "Claude Monet#28", "artista": "Claude Monet", "titulo": "O almoço", "ano": "1873"}
+{"id": "Claude Monet#34", "artista": "Claude Monet", "titulo": "La Seine à Asnières", "ano": "1873"}
+{"id": "Claude Monet#56", "artista": "Claude Monet", "titulo": "The Seine in Argenteuil", "ano": "1873"}
+{"id": "Claude Monet#58", "artista": "Claude Monet", "titulo": "Lilac in the Sun", "ano": "1873"}
+{"id": "Claude Monet#65", "artista": "Claude Monet", "titulo": "Boulevard des Capucines", "ano": "1873"}
+{"id": "Claude Monet#73", "artista": "Claude Monet", "titulo": "Camille Monet on a Garden Bench", "ano": "1873"}
+{"id": "Claude Monet#75", "artista": "Claude Monet", "titulo": "Le boulevard des Capucines", "ano": "1873"}
+{"id": "Claude Monet#38", "artista": "Claude Monet", "titulo": "The Railway Bridge at Argenteuil", "ano": "1874"}
+{"id": "Claude Monet#61", "artista": "Claude Monet", "titulo": "Bacia do Argenteuil com um Único Veleiro", "ano": "1874"}
+{"id": "Claude Monet#69", "artista": "Claude Monet", "titulo": "Embankment in Le Havre", "ano": "1874"}
+{"id": "Claude Monet#32", "artista": "Claude Monet", "titulo": "Neve em Argenteuil", "ano": "1875"}
+{"id": "Claude Monet#52", "artista": "Claude Monet", "titulo": "Les bateaux rouges", "ano": "1875"}
+{"id": "Claude Monet#70", "artista": "Claude Monet", "titulo": "Train in the Snow", "ano": "1875"}
+{"id": "Claude Monet#18", "artista": "Claude Monet", "titulo": "Gare Saint-Lazare (Monet series)", "ano": "1877"}
+{"id": "Claude Monet#47", "artista": "Claude Monet", "titulo": "Corner of the Garden at Montgeron", "ano": "1877"}
+{"id": "Claude Monet#49", "artista": "Claude Monet", "titulo": "Arrival of the Normandy Train, Gare Saint-Lazare", "ano": "1877"}
+{"id": "Claude Monet#53", "artista": "Claude Monet", "titulo": "Pont de l'Europe, gare Saint-Lazare", "ano": "1877"}
+{"id": "Claude Monet#60", "artista": "Claude Monet", "titulo": "Pond at Montgeron", "ano": "1877"}
+{"id": "Claude Monet#76", "artista": "Claude Monet", "titulo": "The Turkeys", "ano": "1877"}
+{"id": "Claude Monet#35", "artista": "Claude Monet", "titulo": "La Rue Montorgueil", "ano": "1878"}
+{"id": "Claude Monet#37", "artista": "Claude Monet", "titulo": "Camille Monet on her deathbed", "ano": "1879"}
+{"id": "Claude Monet#66", "artista": "Claude Monet", "titulo": "Poppy Field near Vétheuil", "ano": "1879"}
+{"id": "Claude Monet#16", "artista": "Claude Monet", "titulo": "Beach in Pourville", "ano": "1882"}
+{"id": "Claude Monet#39", "artista": "Claude Monet", "titulo": "Fishermen in Poissy", "ano": "1882"}
+{"id": "Claude Monet#44", "artista": "Claude Monet", "titulo": "Retrato de Père Paul", "ano": "1882"}
+{"id": "Claude Monet#51", "artista": "Claude Monet", "titulo": "The Cliff Walk at Pourville", "ano": "1882"}
+{"id": "Claude Monet#42", "artista": "Claude Monet", "titulo": "Etretat, Rough Seas", "ano": "1883"}
+{"id": "Claude Monet#40", "artista": "Claude Monet", "titulo": "The Valley of the Nervia", "ano": "1884"}

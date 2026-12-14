@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 124 de 162):
+{"id": "Umberto Boccioni#17", "artista": "Umberto Boccioni", "titulo": "Charge of the Lancers", "ano": "1915"}
+{"id": "Umberto Boccioni#59", "artista": "Umberto Boccioni", "titulo": "Plastic Synthesis of a Seated Figure (Silva)", "ano": "1915"}
+{"id": "Umberto Boccioni#63", "artista": "Umberto Boccioni", "titulo": "Landscape of Milan (Boccioni)", "ano": "1915"}
+{"id": "Umberto Boccioni#56", "artista": "Umberto Boccioni", "titulo": "Retrato de Mrs. Busoni", "ano": "1916"}
+{"id": "Umberto Boccioni#57", "artista": "Umberto Boccioni", "titulo": "Retrato de Maestro Busoni", "ano": "1916"}
+{"id": "Umberto Boccioni#37", "artista": "Umberto Boccioni", "titulo": "Antigraceful", "ano": "1931"}
+{"id": "Utagawa Hiroshige#8", "artista": "Utagawa Hiroshige", "titulo": "Kanbara", "ano": ""}
+{"id": "Utagawa Hiroshige#9", "artista": "Utagawa Hiroshige", "titulo": "Tsuchiyama", "ano": ""}
+{"id": "Utagawa Hiroshige#10", "artista": "Utagawa Hiroshige", "titulo": "Oiso", "ano": ""}
+{"id": "Utagawa Hiroshige#11", "artista": "Utagawa Hiroshige", "titulo": "Nihonbashi", "ano": ""}
+{"id": "Utagawa Hiroshige#12", "artista": "Utagawa Hiroshige", "titulo": "Yoshiwara", "ano": ""}
+{"id": "Utagawa Hiroshige#13", "artista": "Utagawa Hiroshige", "titulo": "Yui", "ano": ""}
+{"id": "Utagawa Hiroshige#14", "artista": "Utagawa Hiroshige", "titulo": "Okabe", "ano": ""}
+{"id": "Utagawa Hiroshige#15", "artista": "Utagawa Hiroshige", "titulo": "Hiratsuka", "ano": ""}
+{"id": "Utagawa Hiroshige#16", "artista": "Utagawa Hiroshige", "titulo": "Okitsu", "ano": ""}
+{"id": "Utagawa Hiroshige#17", "artista": "Utagawa Hiroshige", "titulo": "Hakone", "ano": ""}
+{"id": "Utagawa Hiroshige#18", "artista": "Utagawa Hiroshige", "titulo": "Fukuroi", "ano": ""}
+{"id": "Utagawa Hiroshige#19", "artista": "Utagawa Hiroshige", "titulo": "Fujisawa", "ano": ""}
+{"id": "Utagawa Hiroshige#20", "artista": "Utagawa Hiroshige", "titulo": "Fujieda", "ano": ""}
+{"id": "Utagawa Hiroshige#21", "artista": "Utagawa Hiroshige", "titulo": "Fujikawa", "ano": ""}
+{"id": "Utagawa Hiroshige#22", "artista": "Utagawa Hiroshige", "titulo": "Narumi", "ano": ""}
+{"id": "Utagawa Hiroshige#23", "artista": "Utagawa Hiroshige", "titulo": "Miya", "ano": ""}
+{"id": "Utagawa Hiroshige#24", "artista": "Utagawa Hiroshige", "titulo": "Arai", "ano": ""}
+{"id": "Utagawa Hiroshige#25", "artista": "Utagawa Hiroshige", "titulo": "Goyu", "ano": ""}
+{"id": "Utagawa Hiroshige#26", "artista": "Utagawa Hiroshige", "titulo": "Shirasuka", "ano": ""}
+{"id": "Utagawa Hiroshige#27", "artista": "Utagawa Hiroshige", "titulo": "Chiryu", "ano": ""}
+{"id": "Utagawa Hiroshige#28", "artista": "Utagawa Hiroshige", "titulo": "Maisaka", "ano": ""}
+{"id": "Utagawa Hiroshige#29", "artista": "Utagawa Hiroshige", "titulo": "Kakegawa", "ano": ""}
+{"id": "Utagawa Hiroshige#30", "artista": "Utagawa Hiroshige", "titulo": "Hamamatsu", "ano": ""}
+{"id": "Utagawa Hiroshige#31", "artista": "Utagawa Hiroshige", "titulo": "Mitsuke", "ano": ""}
+{"id": "Utagawa Hiroshige#32", "artista": "Utagawa Hiroshige", "titulo": "Akasaka", "ano": ""}
+{"id": "Utagawa Hiroshige#33", "artista": "Utagawa Hiroshige", "titulo": "Yoshida", "ano": ""}
+{"id": "Utagawa Hiroshige#34", "artista": "Utagawa Hiroshige", "titulo": "Okazaki", "ano": ""}
+{"id": "Utagawa Hiroshige#35", "artista": "Utagawa Hiroshige", "titulo": "Futagawa", "ano": ""}
+{"id": "Utagawa Hiroshige#36", "artista": "Utagawa Hiroshige", "titulo": "Kameyama", "ano": ""}
+{"id": "Utagawa Hiroshige#37", "artista": "Utagawa Hiroshige", "titulo": "Sakanoshita", "ano": ""}
+{"id": "Utagawa Hiroshige#38", "artista": "Utagawa Hiroshige", "titulo": "Yokkaichi", "ano": ""}
+{"id": "Utagawa Hiroshige#39", "artista": "Utagawa Hiroshige", "titulo": "Keishi", "ano": ""}
+{"id": "Utagawa Hiroshige#40", "artista": "Utagawa Hiroshige", "titulo": "Mishima", "ano": ""}
+{"id": "Utagawa Hiroshige#41", "artista": "Utagawa Hiroshige", "titulo": "Hara", "ano": ""}

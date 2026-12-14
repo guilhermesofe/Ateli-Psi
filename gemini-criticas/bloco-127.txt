@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 127 de 162):
+{"id": "Victor Meirelles#69", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 17", "ano": "1856"}
+{"id": "Victor Meirelles#70", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 18", "ano": "1856"}
+{"id": "Victor Meirelles#71", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 19", "ano": "1856"}
+{"id": "Victor Meirelles#72", "artista": "Victor Meirelles", "titulo": "Estudo de Panejamento 20", "ano": "1856"}
+{"id": "Victor Meirelles#54", "artista": "Victor Meirelles", "titulo": "Mulheres suliotas", "ano": "1857"}
+{"id": "Victor Meirelles#53", "artista": "Victor Meirelles", "titulo": "Le Radeau de la Meduse (O Naufrágio da Medusa)", "ano": "1858"}
+{"id": "Victor Meirelles#1", "artista": "Victor Meirelles", "titulo": "Primeira Missa no Brasil", "ano": "1859"}
+{"id": "Victor Meirelles#16", "artista": "Victor Meirelles", "titulo": "Estudo para \"Primeira Missa no Brasil\"", "ano": "1860"}
+{"id": "Victor Meirelles#52", "artista": "Victor Meirelles", "titulo": "Estudo para \"Primeira missa no Brasil\" (mãos)", "ano": "1860"}
+{"id": "Victor Meirelles#10", "artista": "Victor Meirelles", "titulo": "Dom Pedro II", "ano": "1864"}
+{"id": "Victor Meirelles#11", "artista": "Victor Meirelles", "titulo": "Dona Tereza Cristina", "ano": "1864"}
+{"id": "Victor Meirelles#51", "artista": "Victor Meirelles", "titulo": "Estudo para \"Casamento da Princesa Isabel\"", "ano": "1864"}
+{"id": "Victor Meirelles#28", "artista": "Victor Meirelles", "titulo": "Cabeça de velho", "ano": "1865"}
+{"id": "Victor Meirelles#0", "artista": "Victor Meirelles", "titulo": "Moema", "ano": "1866"}
+{"id": "Victor Meirelles#7", "artista": "Victor Meirelles", "titulo": "O Barão de Porto Alegre liderando as tropas em Curuzu", "ano": "1870"}
+{"id": "Victor Meirelles#12", "artista": "Victor Meirelles", "titulo": "Retrato de Senhora", "ano": "1870"}
+{"id": "Victor Meirelles#15", "artista": "Victor Meirelles", "titulo": "Cabeça de guerreiro holandês (estudo)", "ano": "1870"}
+{"id": "Victor Meirelles#42", "artista": "Victor Meirelles", "titulo": "Esboço de paisagem para \"Passagem do Humaitá\"", "ano": "1870"}
+{"id": "Victor Meirelles#29", "artista": "Victor Meirelles", "titulo": "Estudo para \"Combate Naval do Riachuelo\"", "ano": "1871"}
+{"id": "Victor Meirelles#5", "artista": "Victor Meirelles", "titulo": "Passagem de Humaitá", "ano": "1872"}
+{"id": "Victor Meirelles#50", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha Naval do Riachuelo\"", "ano": "1872"}
+{"id": "Victor Meirelles#32", "artista": "Victor Meirelles", "titulo": "Passagem de Humaytá", "ano": "1873"}
+{"id": "Victor Meirelles#33", "artista": "Victor Meirelles", "titulo": "O Dr. José Maria Chaves", "ano": "1873"}
+{"id": "Victor Meirelles#31", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\"", "ano": "1874"}
+{"id": "Victor Meirelles#22", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\" 03", "ano": "1876"}
+{"id": "Victor Meirelles#23", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\" 04", "ano": "1876"}
+{"id": "Victor Meirelles#24", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\" 05", "ano": "1876"}
+{"id": "Victor Meirelles#41", "artista": "Victor Meirelles", "titulo": "Esboceto para \"Batalha dos Guararapes\"", "ano": "1876"}
+{"id": "Victor Meirelles#43", "artista": "Victor Meirelles", "titulo": "Esboço para \"Batalha dos Guararapes\"", "ano": "1876"}
+{"id": "Victor Meirelles#48", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\" (Felipe Camarão)", "ano": "1876"}
+{"id": "Victor Meirelles#49", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\" (guerreiro holandês caído)", "ano": "1876"}
+{"id": "Victor Meirelles#2", "artista": "Victor Meirelles", "titulo": "Batalha dos Mobiles", "ano": "1877"}
+{"id": "Victor Meirelles#21", "artista": "Victor Meirelles", "titulo": "Estudo para \"Batalha dos Guararapes\" 02", "ano": "1879"}
+{"id": "Victor Meirelles#4", "artista": "Victor Meirelles", "titulo": "Batalha Naval do Riachuelo", "ano": "1882"}
+{"id": "Victor Meirelles#9", "artista": "Victor Meirelles", "titulo": "Panorama of Rio de Janeiro", "ano": "1887"}
+{"id": "Victor Meirelles#6", "artista": "Victor Meirelles", "titulo": "Abolição da Escravatura", "ano": "1888"}
+{"id": "Victor Meirelles#18", "artista": "Victor Meirelles", "titulo": "Estudo para \"Invocação à Virgem\"", "ano": "1898"}
+{"id": "Vincent van Gogh#41", "artista": "Vincent van Gogh", "titulo": "A Arlesiana", "ano": ""}
+{"id": "Vincent van Gogh#67", "artista": "Vincent van Gogh", "titulo": "Congregation Leaving the Reformed Church in Nuenen", "ano": "1880"}
+{"id": "Vincent van Gogh#62", "artista": "Vincent van Gogh", "titulo": "Still Life with Straw Hat", "ano": "1881"}

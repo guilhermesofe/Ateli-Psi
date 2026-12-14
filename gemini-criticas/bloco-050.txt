@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 50 de 162):
+{"id": "Franz Marc#73", "artista": "Franz Marc", "titulo": "Sleeping Shepherdess", "ano": "1912"}
+{"id": "Franz Marc#0", "artista": "Franz Marc", "titulo": "The Tower of Blue Horses", "ano": "1913"}
+{"id": "Franz Marc#4", "artista": "Franz Marc", "titulo": "The fate of the animals", "ano": "1913"}
+{"id": "Franz Marc#8", "artista": "Franz Marc", "titulo": "The Foxes", "ano": "1913"}
+{"id": "Franz Marc#18", "artista": "Franz Marc", "titulo": "The Unfortunate Land of Tyrol", "ano": "1913"}
+{"id": "Franz Marc#21", "artista": "Franz Marc", "titulo": "Wild boars", "ano": "1913"}
+{"id": "Franz Marc#31", "artista": "Franz Marc", "titulo": "Deer in the Forest I", "ano": "1913"}
+{"id": "Franz Marc#42", "artista": "Franz Marc", "titulo": "Three Cats", "ano": "1913"}
+{"id": "Franz Marc#53", "artista": "Franz Marc", "titulo": "Elephant, Horse, Cattle, Winter", "ano": "1913"}
+{"id": "Franz Marc#54", "artista": "Franz Marc", "titulo": "Three horses at the watering place", "ano": "1913"}
+{"id": "Franz Marc#57", "artista": "Franz Marc", "titulo": "World Cow", "ano": "1913"}
+{"id": "Franz Marc#59", "artista": "Franz Marc", "titulo": "The Sheep", "ano": "1913"}
+{"id": "Franz Marc#62", "artista": "Franz Marc", "titulo": "Foxes", "ano": "1913"}
+{"id": "Franz Marc#65", "artista": "Franz Marc", "titulo": "The Wolves (Balkan War)", "ano": "1913"}
+{"id": "Franz Marc#66", "artista": "Franz Marc", "titulo": "The Bewitched Mill", "ano": "1913"}
+{"id": "Franz Marc#68", "artista": "Franz Marc", "titulo": "Lying bull", "ano": "1913"}
+{"id": "Franz Marc#69", "artista": "Franz Marc", "titulo": "The mandrill", "ano": "1913"}
+{"id": "Franz Marc#74", "artista": "Franz Marc", "titulo": "Dreaming Horse", "ano": "1913"}
+{"id": "Franz Marc#75", "artista": "Franz Marc", "titulo": "Birth of the Wolves", "ano": "1913"}
+{"id": "Franz Marc#78", "artista": "Franz Marc", "titulo": "Stables", "ano": "1913"}
+{"id": "Franz Marc#19", "artista": "Franz Marc", "titulo": "Fighting forms", "ano": "1914"}
+{"id": "Franz Marc#20", "artista": "Franz Marc", "titulo": "Tyrol", "ano": "1914"}
+{"id": "Franz Marc#23", "artista": "Franz Marc", "titulo": "Deer in the forest II", "ano": "1914"}
+{"id": "Franz Marc#34", "artista": "Franz Marc", "titulo": "Landscape with house, dog and cattle", "ano": "1914"}
+{"id": "Franz Marc#58", "artista": "Franz Marc", "titulo": "Birds", "ano": "1914"}
+{"id": "Franz Marc#67", "artista": "Franz Marc", "titulo": "Animals in a Landscape", "ano": "1914"}
+{"id": "Franz Marc#79", "artista": "Franz Marc", "titulo": "Broken Forms", "ano": "1914"}
+{"id": "Frida Kahlo#0", "artista": "Frida Kahlo", "titulo": "Self-Portrait Dedicated to Leon Trotsky", "ano": "1937"}
+{"id": "Félix Vallotton#27", "artista": "Félix Vallotton", "titulo": "Intimités", "ano": ""}
+{"id": "Félix Vallotton#44", "artista": "Félix Vallotton", "titulo": "Sunset", "ano": ""}
+{"id": "Félix Vallotton#3", "artista": "Félix Vallotton", "titulo": "Étude de fesses", "ano": "1884"}
+{"id": "Félix Vallotton#25", "artista": "Félix Vallotton", "titulo": "Self-portrait at 20", "ano": "1885"}
+{"id": "Félix Vallotton#70", "artista": "Félix Vallotton", "titulo": "Le Haut-de-forme, intérieur", "ano": "1887"}
+{"id": "Félix Vallotton#30", "artista": "Félix Vallotton", "titulo": "The Sick Girl", "ano": "1892"}
+{"id": "Félix Vallotton#62", "artista": "Félix Vallotton", "titulo": "La Cuisinière au fourneau", "ano": "1892"}
+{"id": "Félix Vallotton#16", "artista": "Félix Vallotton", "titulo": "Bathing on a Summer Evening", "ano": "1893"}
+{"id": "Félix Vallotton#45", "artista": "Félix Vallotton", "titulo": "Valsa", "ano": "1893"}
+{"id": "Félix Vallotton#52", "artista": "Félix Vallotton", "titulo": "Street Scene in Paris (Coin de rue à Paris)", "ano": "1895"}
+{"id": "Félix Vallotton#26", "artista": "Félix Vallotton", "titulo": "The Mistress and the Servant", "ano": "1896"}
+{"id": "Félix Vallotton#4", "artista": "Félix Vallotton", "titulo": "Naked Women playing Checkers", "ano": "1897"}

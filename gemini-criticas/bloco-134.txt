@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 134 de 162):
+{"id": "William Turner#41", "artista": "William Turner", "titulo": "Childe Harold’s Pilgrimage - Italy", "ano": "1832"}
+{"id": "William Turner#27", "artista": "William Turner", "titulo": "Quillebeuf, na Foz do Sena", "ano": "1833"}
+{"id": "William Turner#44", "artista": "William Turner", "titulo": "Bridge of Sighs, Ducal Palace and Custom House, Venice: Canaletto painting", "ano": "1833"}
+{"id": "William Turner#13", "artista": "William Turner", "titulo": "The Golden Bough", "ano": "1834"}
+{"id": "William Turner#65", "artista": "William Turner", "titulo": "Venice - The Dogana and San Giorgio Maggiore", "ano": "1834"}
+{"id": "William Turner#20", "artista": "William Turner", "titulo": "Rome, From Mount Aventine", "ano": "1835"}
+{"id": "William Turner#29", "artista": "William Turner", "titulo": "Venice, from the Porch of Madonna della Salute", "ano": "1835"}
+{"id": "William Turner#77", "artista": "William Turner", "titulo": "Keelmen Heaving in Coals by Moonlight", "ano": "1835"}
+{"id": "William Turner#47", "artista": "William Turner", "titulo": "Juliet and her Nurse", "ano": "1836"}
+{"id": "William Turner#24", "artista": "William Turner", "titulo": "Ancient Rome; Agrippina Landing with the Ashes of Germanicus", "ano": "1837"}
+{"id": "William Turner#78", "artista": "William Turner", "titulo": "Fishing Boats with Hucksters Bargaining for Fish", "ano": "1837"}
+{"id": "William Turner#16", "artista": "William Turner", "titulo": "Roma Moderna - Campo Vaccino", "ano": "1839"}
+{"id": "William Turner#25", "artista": "William Turner", "titulo": "Venice from the Giudecca", "ano": "1840"}
+{"id": "William Turner#5", "artista": "William Turner", "titulo": "Nevasca: Barco a Vapor na Entrada do Porto", "ano": "1842"}
+{"id": "William Turner#18", "artista": "William Turner", "titulo": "Peace – Burial at Sea", "ano": "1842"}
+{"id": "William Turner#30", "artista": "William Turner", "titulo": "The Dogano, San Giorgio, Citella, from the Steps of the Europa", "ano": "1842"}
+{"id": "William Turner#31", "artista": "William Turner", "titulo": "War. The Exile and the Rock Limpet", "ano": "1842"}
+{"id": "William Turner#43", "artista": "William Turner", "titulo": "O Campo Santo", "ano": "1842"}
+{"id": "William Turner#12", "artista": "William Turner", "titulo": "Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis", "ano": "1843"}
+{"id": "William Turner#62", "artista": "William Turner", "titulo": "The Sun of Venice Going to Sea", "ano": "1843"}
+{"id": "William Turner#11", "artista": "William Turner", "titulo": "Nascer do Sol com Monstros Marinhos", "ano": "1845"}
+{"id": "William Turner#22", "artista": "William Turner", "titulo": "Castelo Norham, Alvorada", "ano": "1845"}
+{"id": "William Turner#36", "artista": "William Turner", "titulo": "O barco baleeiro", "ano": "1845"}
+{"id": "William Turner#54", "artista": "William Turner", "titulo": "Seascape: Folkestone", "ano": "1845"}
+{"id": "William Turner#74", "artista": "William Turner", "titulo": "Shade and Darkness", "ano": "1848"}
+{"id": "William Turner#67", "artista": "William Turner", "titulo": "The Departure of the Fleet", "ano": "1850"}
+{"id": "Édouard Manet#77", "artista": "Édouard Manet", "titulo": "A barca de Dante", "ano": "1854"}
+{"id": "Édouard Manet#70", "artista": "Édouard Manet", "titulo": "Jesus Cristo como jardineiro", "ano": "1856"}
+{"id": "Édouard Manet#33", "artista": "Édouard Manet", "titulo": "Retrato de M. e Mme Auguste Manet", "ano": "1860"}
+{"id": "Édouard Manet#22", "artista": "Édouard Manet", "titulo": "Rapaz com espada", "ano": "1861"}
+{"id": "Édouard Manet#64", "artista": "Édouard Manet", "titulo": "Le Petit Lange", "ano": "1861"}
+{"id": "Édouard Manet#21", "artista": "Édouard Manet", "titulo": "Victorine Meurent em traje de toureiro", "ano": "1862"}
+{"id": "Édouard Manet#30", "artista": "Édouard Manet", "titulo": "Lola de Valência", "ano": "1862"}
+{"id": "Édouard Manet#36", "artista": "Édouard Manet", "titulo": "A cantora de rua", "ano": "1862"}
+{"id": "Édouard Manet#47", "artista": "Édouard Manet", "titulo": "Homem jovem em traje de mágico", "ano": "1863"}
+{"id": "Édouard Manet#34", "artista": "Édouard Manet", "titulo": "O Toureiro morto", "ano": "1864"}
+{"id": "Édouard Manet#51", "artista": "Édouard Manet", "titulo": "O Kearsarge em Boulogne", "ano": "1864"}
+{"id": "Édouard Manet#54", "artista": "Édouard Manet", "titulo": "Cristo Morto Com Anjos", "ano": "1864"}
+{"id": "Édouard Manet#72", "artista": "Édouard Manet", "titulo": "A Tourada", "ano": "1864"}
+{"id": "Édouard Manet#20", "artista": "Édouard Manet", "titulo": "A Leitura", "ano": "1865"}

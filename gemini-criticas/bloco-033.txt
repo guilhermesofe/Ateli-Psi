@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 33 de 162):
+{"id": "Egon Schiele#18", "artista": "Egon Schiele", "titulo": "Mother and Child", "ano": "1912"}
+{"id": "Egon Schiele#26", "artista": "Egon Schiele", "titulo": "Cardinal and Nun (Caress)", "ano": "1912"}
+{"id": "Egon Schiele#28", "artista": "Egon Schiele", "titulo": "Self-Portrait with Bare Shoulder", "ano": "1912"}
+{"id": "Egon Schiele#40", "artista": "Egon Schiele", "titulo": "Autumn Tree in Stirred Air (Winter Tree)", "ano": "1912"}
+{"id": "Egon Schiele#46", "artista": "Egon Schiele", "titulo": "Mourning Woman", "ano": "1912"}
+{"id": "Egon Schiele#49", "artista": "Egon Schiele", "titulo": "Agony (The Death Struggle)", "ano": "1912"}
+{"id": "Egon Schiele#67", "artista": "Egon Schiele", "titulo": "Calvary", "ano": "1912"}
+{"id": "Egon Schiele#70", "artista": "Egon Schiele", "titulo": "Crouching Nude in Shoes and Black Stockings, Back View", "ano": "1912"}
+{"id": "Egon Schiele#74", "artista": "Egon Schiele", "titulo": "Self-Portrait with Lowered Head", "ano": "1912"}
+{"id": "Egon Schiele#12", "artista": "Egon Schiele", "titulo": "Stein on the Danube, Seen from the South (Large)", "ano": "1913"}
+{"id": "Egon Schiele#39", "artista": "Egon Schiele", "titulo": "Setting Sun", "ano": "1913"}
+{"id": "Egon Schiele#59", "artista": "Egon Schiele", "titulo": "Double Portrait of Heinrich and Otto Benesch", "ano": "1913"}
+{"id": "Egon Schiele#13", "artista": "Egon Schiele", "titulo": "Houses on the River (The Old Town)", "ano": "1914"}
+{"id": "Egon Schiele#33", "artista": "Egon Schiele", "titulo": "Lesbian lovers", "ano": "1914"}
+{"id": "Egon Schiele#44", "artista": "Egon Schiele", "titulo": "Blind Mother, or The Mother", "ano": "1914"}
+{"id": "Egon Schiele#55", "artista": "Egon Schiele", "titulo": "Standing Nude with Orange Drapery", "ano": "1914"}
+{"id": "Egon Schiele#58", "artista": "Egon Schiele", "titulo": "Young Mother", "ano": "1914"}
+{"id": "Egon Schiele#61", "artista": "Egon Schiele", "titulo": "Old Houses in Krumau", "ano": "1914"}
+{"id": "Egon Schiele#62", "artista": "Egon Schiele", "titulo": "Houses with Laundry (Suburb II)", "ano": "1914"}
+{"id": "Egon Schiele#69", "artista": "Egon Schiele", "titulo": "Street Cart", "ano": "1914"}
+{"id": "Egon Schiele#72", "artista": "Egon Schiele", "titulo": "Self-Portrait in Yellow Vest", "ano": "1914"}
+{"id": "Egon Schiele#1", "artista": "Egon Schiele", "titulo": "Death and the Maiden", "ano": "1915"}
+{"id": "Egon Schiele#14", "artista": "Egon Schiele", "titulo": "Portrait of Edith (the artist's wife)", "ano": "1915"}
+{"id": "Egon Schiele#31", "artista": "Egon Schiele", "titulo": "Female Lovers", "ano": "1915"}
+{"id": "Egon Schiele#45", "artista": "Egon Schiele", "titulo": "Levitation (The Blind II)", "ano": "1915"}
+{"id": "Egon Schiele#51", "artista": "Egon Schiele", "titulo": "House with shingle roof", "ano": "1915"}
+{"id": "Egon Schiele#60", "artista": "Egon Schiele", "titulo": "Retrato de Trude Engel", "ano": "1915"}
+{"id": "Egon Schiele#4", "artista": "Egon Schiele", "titulo": "The embrace", "ano": "1917"}
+{"id": "Egon Schiele#6", "artista": "Egon Schiele", "titulo": "Seated Woman with Bent Knees", "ano": "1917"}
+{"id": "Egon Schiele#11", "artista": "Egon Schiele", "titulo": "Four trees", "ano": "1917"}
+{"id": "Egon Schiele#15", "artista": "Egon Schiele", "titulo": "Retrato do Artist's Sister-in-Law, Adele Harms", "ano": "1917"}
+{"id": "Egon Schiele#17", "artista": "Egon Schiele", "titulo": "Reclining Woman", "ano": "1917"}
+{"id": "Egon Schiele#54", "artista": "Egon Schiele", "titulo": "Seated Woman, Back View", "ano": "1917"}
+{"id": "Egon Schiele#68", "artista": "Egon Schiele", "titulo": "Retrato de Dr. Franz Martin Haberditzl", "ano": "1917"}
+{"id": "Egon Schiele#71", "artista": "Egon Schiele", "titulo": "Female Nude from Behind", "ano": "1917"}
+{"id": "Egon Schiele#3", "artista": "Egon Schiele", "titulo": "The Family", "ano": "1918"}
+{"id": "Egon Schiele#34", "artista": "Egon Schiele", "titulo": "Still life with crockery", "ano": "1918"}
+{"id": "Egon Schiele#37", "artista": "Egon Schiele", "titulo": "Portrait of Paris von Gütersloh", "ano": "1918"}
+{"id": "Egon Schiele#56", "artista": "Egon Schiele", "titulo": "Two Squatting Women", "ano": "1918"}
+{"id": "Egon Schiele#57", "artista": "Egon Schiele", "titulo": "Three Standing Women", "ano": "1918"}

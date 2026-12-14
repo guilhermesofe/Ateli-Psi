@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 83 de 162):
+{"id": "Juan Gris#19", "artista": "Juan Gris", "titulo": "Pears and Grapes on a Table", "ano": "1913"}
+{"id": "Juan Gris#23", "artista": "Juan Gris", "titulo": "The Music Paper", "ano": "1913"}
+{"id": "Juan Gris#24", "artista": "Juan Gris", "titulo": "Violin and Guitar", "ano": "1913"}
+{"id": "Juan Gris#28", "artista": "Juan Gris", "titulo": "Violin and Engraving", "ano": "1913"}
+{"id": "Juan Gris#34", "artista": "Juan Gris", "titulo": "The Tankard", "ano": "1913"}
+{"id": "Juan Gris#38", "artista": "Juan Gris", "titulo": "Guitar and Pipe", "ano": "1913"}
+{"id": "Juan Gris#40", "artista": "Juan Gris", "titulo": "Abstraction (Guitar and Glass)", "ano": "1913"}
+{"id": "Juan Gris#41", "artista": "Juan Gris", "titulo": "The Guitar on the Table", "ano": "1913"}
+{"id": "Juan Gris#52", "artista": "Juan Gris", "titulo": "The Three Cards", "ano": "1913"}
+{"id": "Juan Gris#60", "artista": "Juan Gris", "titulo": "Pen and Pipe", "ano": "1913"}
+{"id": "Juan Gris#69", "artista": "Juan Gris", "titulo": "Violin Hanging on a Wall", "ano": "1913"}
+{"id": "Juan Gris#70", "artista": "Juan Gris", "titulo": "Violino e Tabuleiro", "ano": "1913"}
+{"id": "Juan Gris#0", "artista": "Juan Gris", "titulo": "The Bottle of Anís del Mono", "ano": "1914"}
+{"id": "Juan Gris#31", "artista": "Juan Gris", "titulo": "The Glass of Beer", "ano": "1914"}
+{"id": "Juan Gris#6", "artista": "Juan Gris", "titulo": "Still Life with Checked Tablecloth", "ano": "1915"}
+{"id": "Juan Gris#7", "artista": "Juan Gris", "titulo": "The Breakfast", "ano": "1915"}
+{"id": "Juan Gris#27", "artista": "Juan Gris", "titulo": "Still Life with a Poem", "ano": "1915"}
+{"id": "Juan Gris#48", "artista": "Juan Gris", "titulo": "Cherries", "ano": "1915"}
+{"id": "Juan Gris#64", "artista": "Juan Gris", "titulo": "Guitar on a table", "ano": "1915"}
+{"id": "Juan Gris#20", "artista": "Juan Gris", "titulo": "Grapes", "ano": "1916"}
+{"id": "Juan Gris#21", "artista": "Juan Gris", "titulo": "Glass and newspaper", "ano": "1916"}
+{"id": "Juan Gris#25", "artista": "Juan Gris", "titulo": "Wine Jug and Glass", "ano": "1916"}
+{"id": "Juan Gris#26", "artista": "Juan Gris", "titulo": "Retrato de Josette Gris", "ano": "1916"}
+{"id": "Juan Gris#29", "artista": "Juan Gris", "titulo": "Still Life with Newspaper", "ano": "1916"}
+{"id": "Juan Gris#33", "artista": "Juan Gris", "titulo": "The Guitar (Still Life with Guitar)", "ano": "1916"}
+{"id": "Juan Gris#36", "artista": "Juan Gris", "titulo": "Bottle and Fruit Bowl (Bottle, Newspaper and Fruit Bowl)", "ano": "1916"}
+{"id": "Juan Gris#37", "artista": "Juan Gris", "titulo": "Fruit Bowl on a Blue Cloth", "ano": "1916"}
+{"id": "Juan Gris#62", "artista": "Juan Gris", "titulo": "Woman with Mandolin, after Corot", "ano": "1916"}
+{"id": "Juan Gris#8", "artista": "Juan Gris", "titulo": "Harlequin with a Guitar", "ano": "1917"}
+{"id": "Juan Gris#22", "artista": "Juan Gris", "titulo": "Still Life on a Chair", "ano": "1917"}
+{"id": "Juan Gris#30", "artista": "Juan Gris", "titulo": "Still Life with a Plaque", "ano": "1917"}
+{"id": "Juan Gris#44", "artista": "Juan Gris", "titulo": "Fruit Bowl, Pipe and Journal", "ano": "1917"}
+{"id": "Juan Gris#12", "artista": "Juan Gris", "titulo": "Guitar and Fruit Bowl on a Table", "ano": "1918"}
+{"id": "Juan Gris#32", "artista": "Juan Gris", "titulo": "Bottle of Wine", "ano": "1918"}
+{"id": "Juan Gris#35", "artista": "Juan Gris", "titulo": "Houses at Beaulieu", "ano": "1918"}
+{"id": "Juan Gris#47", "artista": "Juan Gris", "titulo": "The Lemon", "ano": "1919"}
+{"id": "Juan Gris#49", "artista": "Juan Gris", "titulo": "Harlequin Sitting with Guitar", "ano": "1919"}
+{"id": "Juan Gris#50", "artista": "Juan Gris", "titulo": "Pierrot à la guitare", "ano": "1919"}
+{"id": "Juan Gris#45", "artista": "Juan Gris", "titulo": "The Bag of Coffee", "ano": "1920"}
+{"id": "Juan Gris#51", "artista": "Juan Gris", "titulo": "Guitar and Fruit Bowl", "ano": "1920"}

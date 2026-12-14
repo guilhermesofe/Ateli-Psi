@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 11 de 162):
+{"id": "Amedeo Modigliani#43", "artista": "Amedeo Modigliani", "titulo": "Bride and groom", "ano": "1915"}
+{"id": "Amedeo Modigliani#59", "artista": "Amedeo Modigliani", "titulo": "Retrato de Beatrice Hastings", "ano": "1915"}
+{"id": "Amedeo Modigliani#63", "artista": "Amedeo Modigliani", "titulo": "Fat Child", "ano": "1915"}
+{"id": "Amedeo Modigliani#65", "artista": "Amedeo Modigliani", "titulo": "Retrato de Raymond", "ano": "1915"}
+{"id": "Amedeo Modigliani#70", "artista": "Amedeo Modigliani", "titulo": "Madam Pompadour", "ano": "1915"}
+{"id": "Amedeo Modigliani#71", "artista": "Amedeo Modigliani", "titulo": "Retrato de Celso Lagar", "ano": "1915"}
+{"id": "Amedeo Modigliani#4", "artista": "Amedeo Modigliani", "titulo": "Female Nude", "ano": "1916"}
+{"id": "Amedeo Modigliani#5", "artista": "Amedeo Modigliani", "titulo": "Retrato de Jacques e Berthe Lipchitz", "ano": "1916"}
+{"id": "Amedeo Modigliani#21", "artista": "Amedeo Modigliani", "titulo": "Chaim Soutine", "ano": "1916"}
+{"id": "Amedeo Modigliani#25", "artista": "Amedeo Modigliani", "titulo": "Sitting Almaiisa", "ano": "1916"}
+{"id": "Amedeo Modigliani#28", "artista": "Amedeo Modigliani", "titulo": "Reclining Nude on Blue Cushion", "ano": "1916"}
+{"id": "Amedeo Modigliani#37", "artista": "Amedeo Modigliani", "titulo": "Madame G. van Muyden", "ano": "1916"}
+{"id": "Amedeo Modigliani#46", "artista": "Amedeo Modigliani", "titulo": "Retrato de Monsieur Lepoutre", "ano": "1916"}
+{"id": "Amedeo Modigliani#48", "artista": "Amedeo Modigliani", "titulo": "Nude on the sofa (Almaiisa)", "ano": "1916"}
+{"id": "Amedeo Modigliani#53", "artista": "Amedeo Modigliani", "titulo": "Portrait of a waiting girl", "ano": "1916"}
+{"id": "Amedeo Modigliani#60", "artista": "Amedeo Modigliani", "titulo": "Jean Cocteau", "ano": "1916"}
+{"id": "Amedeo Modigliani#66", "artista": "Amedeo Modigliani", "titulo": "Retrato de Chaim Soutine", "ano": "1916"}
+{"id": "Amedeo Modigliani#73", "artista": "Amedeo Modigliani", "titulo": "The Waitress", "ano": "1916"}
+{"id": "Amedeo Modigliani#3", "artista": "Amedeo Modigliani", "titulo": "Nu Sentado em um Divã", "ano": "1917"}
+{"id": "Amedeo Modigliani#6", "artista": "Amedeo Modigliani", "titulo": "Nua Sentada", "ano": "1917"}
+{"id": "Amedeo Modigliani#18", "artista": "Amedeo Modigliani", "titulo": "Retrato de Blaise Cendrars", "ano": "1917"}
+{"id": "Amedeo Modigliani#20", "artista": "Amedeo Modigliani", "titulo": "Reclining nude (on the left side)", "ano": "1917"}
+{"id": "Amedeo Modigliani#26", "artista": "Amedeo Modigliani", "titulo": "Chakoska", "ano": "1917"}
+{"id": "Amedeo Modigliani#27", "artista": "Amedeo Modigliani", "titulo": "Renée", "ano": "1917"}
+{"id": "Amedeo Modigliani#33", "artista": "Amedeo Modigliani", "titulo": "Nu reclinado", "ano": "1917"}
+{"id": "Amedeo Modigliani#36", "artista": "Amedeo Modigliani", "titulo": "Retrato de Leopold Zborowski", "ano": "1917"}
+{"id": "Amedeo Modigliani#39", "artista": "Amedeo Modigliani", "titulo": "Young Girl with a Striped Blouse", "ano": "1917"}
+{"id": "Amedeo Modigliani#44", "artista": "Amedeo Modigliani", "titulo": "Madame Kisling", "ano": "1917"}
+{"id": "Amedeo Modigliani#50", "artista": "Amedeo Modigliani", "titulo": "Retrato de Elena Pavlowski", "ano": "1917"}
+{"id": "Amedeo Modigliani#56", "artista": "Amedeo Modigliani", "titulo": "Reclining Nude", "ano": "1917"}
+{"id": "Amedeo Modigliani#57", "artista": "Amedeo Modigliani", "titulo": "Nude on a Blue Cushion", "ano": "1917"}
+{"id": "Amedeo Modigliani#58", "artista": "Amedeo Modigliani", "titulo": "Reclining Nude from the Back", "ano": "1917"}
+{"id": "Amedeo Modigliani#62", "artista": "Amedeo Modigliani", "titulo": "Léon Bakst", "ano": "1917"}
+{"id": "Amedeo Modigliani#7", "artista": "Amedeo Modigliani", "titulo": "O Pequeno Camponês", "ano": "1918"}
+{"id": "Amedeo Modigliani#8", "artista": "Amedeo Modigliani", "titulo": "Seated Nude", "ano": "1918"}
+{"id": "Amedeo Modigliani#15", "artista": "Amedeo Modigliani", "titulo": "Nu em pé - Elvira", "ano": "1918"}
+{"id": "Amedeo Modigliani#19", "artista": "Amedeo Modigliani", "titulo": "The Young Apprentice", "ano": "1918"}
+{"id": "Amedeo Modigliani#24", "artista": "Amedeo Modigliani", "titulo": "Jeanne Hébuterne in yellow sweater", "ano": "1918"}
+{"id": "Amedeo Modigliani#32", "artista": "Amedeo Modigliani", "titulo": "The Pretty Vegetable Vendor", "ano": "1918"}
+{"id": "Amedeo Modigliani#35", "artista": "Amedeo Modigliani", "titulo": "Portrait of the Artist Léopold Survage", "ano": "1918"}

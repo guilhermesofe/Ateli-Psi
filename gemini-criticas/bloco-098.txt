@@ -1,0 +1,53 @@
+Você é pesquisador de história da arte. Para CADA obra da lista abaixo, procure crítica de arte REAL e publicada (museu, catálogo, livro, artigo acadêmico, crítico reconhecido).
+
+Regras (obrigatórias):
+1. Só use fontes que existem de verdade e que você consegue citar com link ou referência completa (autor, título, editora/site, ano). Nada inventado.
+2. "citacao": copie o trecho LITERALMENTE, no idioma original da fonte, entre 1 e 3 frases. Não reescreva.
+3. "resumo": em português do Brasil, 2 a 3 frases suas explicando o que a crítica diz da obra (atmosfera, sentido, contexto).
+4. Se não achar crítica real para uma obra, NÃO invente: devolva "fonte": "SEM FONTE" e deixe os outros campos vazios.
+5. Mantenha o "id" exatamente como está na lista.
+
+Responda SÓ com um bloco de código JSON, uma lista neste formato, uma entrada por obra, na mesma ordem:
+[{"id":"...","fonte":"autor, título, editora/site, ano","url":"https://...","citacao":"...","resumo":"..."}]
+
+Lista (40 obras, bloco 98 de 162):
+{"id": "Parmigianino#5", "artista": "Parmigianino", "titulo": "Retrato de Lorenzo Cybo", "ano": "1524"}
+{"id": "Parmigianino#8", "artista": "Parmigianino", "titulo": "Retrato de Gian Galeazzo Sanvitale", "ano": "1524"}
+{"id": "Parmigianino#21", "artista": "Parmigianino", "titulo": "Retrato de Collector", "ano": "1524"}
+{"id": "Parmigianino#31", "artista": "Parmigianino", "titulo": "Mystic Marriage of Saint Catherine", "ano": "1524"}
+{"id": "Parmigianino#38", "artista": "Parmigianino", "titulo": "Stufetta di Diana e Atteone", "ano": "1524"}
+{"id": "Parmigianino#33", "artista": "Parmigianino", "titulo": "Nativity of Christ with angels", "ano": "1525"}
+{"id": "Parmigianino#39", "artista": "Parmigianino", "titulo": "Doria Madonna", "ano": "1525"}
+{"id": "Parmigianino#2", "artista": "Parmigianino", "titulo": "The Vision of Saint Jerome", "ano": "1526"}
+{"id": "Parmigianino#7", "artista": "Parmigianino", "titulo": "The Conversion of Saint Paul", "ano": "1527"}
+{"id": "Parmigianino#28", "artista": "Parmigianino", "titulo": "A Virgem com o Menino", "ano": "1527"}
+{"id": "Parmigianino#50", "artista": "Parmigianino", "titulo": "São Roque e um Doador", "ano": "1527"}
+{"id": "Parmigianino#55", "artista": "Parmigianino", "titulo": "Portrait of a Man (Condottiere Malatesta Baglioni?)", "ano": "1527"}
+{"id": "Parmigianino#9", "artista": "Parmigianino", "titulo": "The Holy Family with St. John", "ano": "1528"}
+{"id": "Parmigianino#16", "artista": "Parmigianino", "titulo": "Mystic Marriage of St. Catherine", "ano": "1528"}
+{"id": "Parmigianino#24", "artista": "Parmigianino", "titulo": "Madona com Menino", "ano": "1528"}
+{"id": "Parmigianino#42", "artista": "Parmigianino", "titulo": "Saint Rocco", "ano": "1528"}
+{"id": "Parmigianino#11", "artista": "Parmigianino", "titulo": "Madonna of the rose", "ano": "1529"}
+{"id": "Parmigianino#15", "artista": "Parmigianino", "titulo": "The Mystic Marriage of Saint Catherine", "ano": "1529"}
+{"id": "Parmigianino#18", "artista": "Parmigianino", "titulo": "Man Holding a Book", "ano": "1529"}
+{"id": "Parmigianino#25", "artista": "Parmigianino", "titulo": "Madonna of Saint Margaret", "ano": "1529"}
+{"id": "Parmigianino#27", "artista": "Parmigianino", "titulo": "A Adoração dos Magos", "ano": "1529"}
+{"id": "Parmigianino#58", "artista": "Parmigianino", "titulo": "Cardinal Lorenzo Pucci", "ano": "1529"}
+{"id": "Parmigianino#12", "artista": "Parmigianino", "titulo": "Portrait of a Young Woman", "ano": "1530"}
+{"id": "Parmigianino#29", "artista": "Parmigianino", "titulo": "Portrait of a man", "ano": "1530"}
+{"id": "Parmigianino#35", "artista": "Parmigianino", "titulo": "Madonna and Child with Saints", "ano": "1530"}
+{"id": "Parmigianino#36", "artista": "Parmigianino", "titulo": "Retrato de Homem com livro", "ano": "1530"}
+{"id": "Parmigianino#37", "artista": "Parmigianino", "titulo": "Boy with a Finger in His Mouth", "ano": "1530"}
+{"id": "Parmigianino#44", "artista": "Parmigianino", "titulo": "Madonna and Child with St. Bruno", "ano": "1530"}
+{"id": "Parmigianino#46", "artista": "Parmigianino", "titulo": "Retrato de Charles V", "ano": "1530"}
+{"id": "Parmigianino#48", "artista": "Parmigianino", "titulo": "São Jerônimo", "ano": "1530"}
+{"id": "Parmigianino#57", "artista": "Parmigianino", "titulo": "A Martyrdom", "ano": "1530"}
+{"id": "Parmigianino#40", "artista": "Parmigianino", "titulo": "Retrato de um homem", "ano": "1531"}
+{"id": "Parmigianino#54", "artista": "Parmigianino", "titulo": "Three Foolish Virgins Flanked by Adam and Eve", "ano": "1531"}
+{"id": "Parmigianino#4", "artista": "Parmigianino", "titulo": "Turkish Slave", "ano": "1533"}
+{"id": "Parmigianino#41", "artista": "Parmigianino", "titulo": "Pallas Athena", "ano": "1534"}
+{"id": "Parmigianino#3", "artista": "Parmigianino", "titulo": "Antea", "ano": "1535"}
+{"id": "Parmigianino#14", "artista": "Parmigianino", "titulo": "Portrait of Pier Maria Rossi di San Secondo", "ano": "1535"}
+{"id": "Parmigianino#19", "artista": "Parmigianino", "titulo": "Portrait of Camilla Gonzaga and Her Three Sons", "ano": "1535"}
+{"id": "Parmigianino#52", "artista": "Parmigianino", "titulo": "Virgem e o Menino com São João Batista e Maria Madalena", "ano": "1535"}
+{"id": "Parmigianino#62", "artista": "Parmigianino", "titulo": "Profile Head of a Woman", "ano": "1535"}
