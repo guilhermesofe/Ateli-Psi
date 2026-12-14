@@ -756,3 +756,6 @@ input[type=color]{-webkit-appearance:none;appearance:none;flex:none;width:28px!i
 input[type=color]::-webkit-color-swatch-wrapper{padding:0;border-radius:50%}
 input[type=color]::-webkit-color-swatch{border:2px solid #1b1917;border-radius:50%}
 input[type=color]::-moz-color-swatch{border:2px solid #1b1917;border-radius:50%}
+.mitobras{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:6px}
+.mitobras figure{margin:0;cursor:pointer}.mitobras img{width:100%;height:90px;object-fit:cover;border-radius:6px;background:#222}
+.mitobras figcaption{line-height:1.2;margin-top:3px}
