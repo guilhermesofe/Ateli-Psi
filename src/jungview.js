@@ -668,7 +668,6 @@ function modalImport() {
       <input data-imp="vol" placeholder="Volume (ex.: OC 9/1)">
       <input data-imp="edicao" placeholder="Edição (ex.: Vozes, 11ª ed.)">
       <input data-imp="ano" placeholder="Ano">
-      <label class="peq" style="grid-column:1/-1;margin:0">pág. impressa = pág. do arquivo + <input type="number" data-imp="offset" placeholder="0" style="width:80px"></label>
     </div>
     <div class="linha" style="margin-top:14px;justify-content:flex-end"><button class="sec" data-act="fechaFicha">Cancelar</button><button class="pri" data-act="jImpOk">Importar</button></div></div>`);
   const cx = m.querySelector('.fcaixa'); cx.style.maxWidth = '620px'; cx.style.display = 'block';
