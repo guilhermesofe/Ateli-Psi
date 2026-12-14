@@ -41,7 +41,8 @@ const BORDAS = [['', 'Sem borda'], ['fina', 'Fina'], ['dupla', 'Dupla'], ['gross
 const _desenharBorda = desenhar;
 desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   await _desenharBorda(cv, post, slot, escala, guia);
-  if ((post.editadas || []).includes(String(slot))) return; const si = slotInfo(post, slot) || {}, b = si.borda ?? post.borda; if (!b) return;
+  /* a borda vale também na lâmina editada no editor: é desenhada por cima da arte salva */
+  if (post._semBorda) return; const si = slotInfo(post, slot) || {}, b = si.borda ?? post.borda; if (!b) return;
   const ctx = cv.getContext('2d'), W = cv.width, H = cv.height, cor = si.corBorda || post.corBorda || '#f4ecdd', u = W / 1080;
   ctx.save(); ctx.strokeStyle = cor; ctx.fillStyle = cor;
   if (b === 'passe') { const m = 46 * u; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.rect(m, m, W - 2 * m, H - 2 * m); ctx.fill('evenodd'); ctx.globalAlpha = .35; ctx.strokeStyle = '#000'; ctx.lineWidth = 1.5 * u; ctx.strokeRect(m, m, W - 2 * m, H - 2 * m); }

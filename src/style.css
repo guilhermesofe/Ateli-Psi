@@ -693,3 +693,16 @@ button.so-lixo:hover,button.com-lixo:hover,.cp-lixo:hover{color:#e06c5a}
 [data-act=copLeg],[data-act=copSerie],[data-act=copSl],[data-act=copStory],[data-act=copReels],[data-act=copAtual],[data-act=jTemaCopia],[data-act=jCopiar],[data-ft=cop],[data-tl-copia],[data-versao-cp]{display:none!important}
 /* Montagem sem repetições: obra se troca no passo Arte; baixar é "Salvar esta arte"; cores das emoções só dentro do editor */
 [data-act=fxTrocar],#editor [data-ed=baixar],#view > .faixa-acordes{display:none!important}
+/* bordas com prévia, no mesmo desenho dos modelos */
+.borda-pan{margin-top:12px}.borda-pan .seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.borda-pan .seg button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:5px;font-size:11px}
+.borda-pan .cmini{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#2a2830;display:block}
+html.claro .borda-pan .cmini{background:#e6dccb}
+/* lâminas no topo do editor */
+.edlams{display:inline-flex;gap:4px;margin-left:10px}.edlams button{min-width:28px;padding:3px 8px;border-radius:6px;border:1px solid var(--lin);background:transparent;color:inherit;cursor:pointer;font-size:12px}
+.edlams button.on{background:var(--verm);border-color:var(--verm);color:#fff}
+/* trava, publicado e ordem do feed */
+.travaaviso{margin:8px 0 12px;padding:8px 12px;border-radius:8px;background:rgba(200,164,93,.1);border:1px solid rgba(200,164,93,.35);font-size:13px}
+.grade .cel.rasc{cursor:grab}.grade .cel .ordbt{position:absolute;bottom:6px;right:6px;display:none;gap:4px}
+.grade .cel.rasc:hover .ordbt{display:flex}.grade .cel .ordbt button{all:unset;cursor:pointer;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:3px 7px;border-radius:5px}
+.inicio .slot [data-pub]{margin-top:6px}
