@@ -257,3 +257,16 @@ const Escrever = ({ post }) => html`
 - Paleta em OKLab e contraste APCA.
 - Mapa de saliência para posicionar o texto.
 - Pontuação pendurada.
+
+## Auditoria do motor de busca (14/12/2026) — src/busca-ajustes.js
+
+Como funciona: o texto vira um contexto (`ctxCruz`): palavras, temas, emoções, símbolos, conceitos, vivências e obras escolhidas. Cada obra (7.083) e cada trecho (4.633) é pontuado pelo número de critérios em que cruza (desempate pela força) e ordenado.
+
+Problemas achados e corrigidos (0044, `busca-ajustes.js`):
+1. Afixos geravam palavras falsas: casamento→"casa", inimiga→"imiga…", interior→"terior…", reprime→"prime…". Puxavam casas para um texto sobre o fim do casamento. Agora só afixos raros (‑cídio, ‑fobia, ‑filia, auto‑, psico‑…) e sem o "sentido" do afixo (cídio = morte puxava quadros de morte).
+2. Emoção negada entrava na busca ("não sinto medo" procurava medo). Corrigido.
+3. "Obra escolhida" contava as obras que o próprio motor sugeriu: quase tudo ganhava um critério a mais. Agora só a obra principal fixada e as referências escolhidas.
+4. Obras com 0 critérios apareciam como sugestão. Saíram.
+5. Sugestões recalculadas a cada desenho da tela (~300–600 ms). Agora ficam em memória para o mesmo texto e as mesmas escolhas.
+
+Pendentes (não corrigidos): palavra literal ainda pesa (fim do casamento → "Casamento da Virgem"); primeira busca de obras leva ~0,3–0,6 s.
