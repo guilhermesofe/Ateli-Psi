@@ -444,7 +444,7 @@ V.jung = () => {
   let corpo = '';
   if (jAba === 'buscar') {
     const L = LIVROS || [];
-    corpo = `<div class="linha" style="justify-content:flex-end;margin-bottom:12px"><button class="pri" data-act="jImport">Importar livro</button></div><section class="pan"><h2>Digite uma frase, ideia ou palavra</h2>
+    corpo = `<section class="pan"><h2>Digite uma frase, ideia ou palavra</h2>
       <textarea id="jq" rows="2" placeholder="Uma frase (ex.: tornando consciente a escuridão) ou um tema descrito (ex.: quero falar da culpa de quem cuida dos pais idosos)" style="margin-top:10px">${esc(jQ)}</textarea>
       <div class="linha" style="margin-top:8px"><button class="pri" data-act="jBuscaTema">Pesquisar</button>${jQ ? '<button class="sec" data-act="jLimpa">Limpar</button>' : ''}</div>
       <p class="peq mut" id="jEst" style="margin-top:8px">${esc(jEstado)}</p>${jRes ? (jRes.trechos ? resultadosTema(jRes) : resultadosJung(jRes)) : ''}</section></section>`;
@@ -476,7 +476,7 @@ V.jung = () => {
   } else {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Frases que circulam como de Jung, mas não aparecem assim na obra. Evite usar sem fonte: um psicólogo citando errado perde credibilidade.</p><div class="simbs">${NAO_DISSE.map(x => `<div class="obra"><b>${esc(x[0])}</b><p class="peq">${esc(x[1])}</p></div>`).join('')}</div>`;
   }
-  return `<div class="topo"><div><h1>Biblioteca</h1></div></div>
+  return `<div class="topo"><div><h1>Biblioteca</h1></div><button class="sec" data-act="jImport" title="Trazer um livro (PDF, EPUB, TXT) para a biblioteca">＋ Importar livro</button></div>
   ${corpo}`;
 };
 function resultadosJung(R) {
