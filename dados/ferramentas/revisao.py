@@ -88,12 +88,13 @@ def confere(s,arq):
         for m in (literal(s,c) or [])+forma(c): er.append(f'{i}: {m}')
     print(os.path.basename(arq),cont,'| ERROS:',len(er)); [print('  ',e) for e in er]
     return er
-def aplica(s):
-    arqs=sorted(glob.glob(os.path.join(R,'dados','revisao',s,'decisoes*.json'))); dec={}
+def aplica(s,arqs=None):
+    parcial=bool(arqs); arqs=arqs or sorted(glob.glob(os.path.join(R,'dados','revisao',s,'decisoes*.json'))); dec={}
     for a in arqs:
         if confere(s,a): sys.exit('corrija os erros antes de aplicar')
         for x in json.load(open(a,encoding='utf-8')): dec[x['id']]=x
     d=carrega(); T=[t for t in d['trechos'] if t['l']==s]; falta=[t['id'] for t in T if t['id'] not in dec]
+    if parcial: T=[t for t in T if t['id'] in dec]; falta=[]
     if falta: sys.exit(f'faltam decisões para {len(falta)} trechos: {falta[:10]}')
     fora=json.load(open(FORA,encoding='utf-8')) if os.path.exists(FORA) else []; ja={x['id'] for x in fora}; sai=set()
     for t in T:
@@ -117,4 +118,4 @@ if __name__=='__main__':
     a=sys.argv[1:]
     if a[0]=='exporta': exporta(a[1],int(a[2]) if len(a)>2 else 60)
     elif a[0]=='confere': sys.exit(1 if confere(a[1],a[2]) else 0)
-    elif a[0]=='aplica': aplica(a[1])
+    elif a[0]=='aplica': aplica(a[1],a[2:])
