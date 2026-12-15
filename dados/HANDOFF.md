@@ -465,10 +465,10 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 
 | Livro | Legendas |
 |---|---|
-| OC 6 | 918 |
-| Sharp | 131 |
-| Sincronicidade | 151 (256 correções de OCR conferidas na imagem) |
-| Bolen | — |
+| OC 6 | 742 |
+| Sharp | 113 |
+| Sincronicidade | 133 (256 correções de OCR conferidas na imagem) |
+| Bolen | 317 |
 | Memórias | 78 |
 | Liber Novus | 215 |
 | Hopcke | 36 |
@@ -489,6 +489,9 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
   - Os trechos da Psicologia das Cores saíram (agora estão em `dados/trechos-fora-do-app.json`).
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
+
+- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 329, deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 190, oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, ste 53, hop 36, vfi 32.
+- Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
 1. **Testar os botões "Usar no Ateliê"** (Mitos e Símbolos, `mitos.js`: cria um post novo com `texto = cit`) e "Usar na legenda" (Biblioteca, `jUsarTrecho`). Ver se a frase entra certa na legenda e o que acontece quando o trecho é maior que o espaço da legenda. O teste foi começado, mas não rodou.
