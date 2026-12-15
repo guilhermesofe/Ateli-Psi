@@ -533,6 +533,12 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - Todos os 24 livros do app foram revistos: 1.470 ligações novas de trechos a mitos e símbolos (nenhuma tirada). Por livro: dic 243, deu 168, oc9 127, oc5 115, cam 115, oc12 100, bul 89, hom 84, lib 59, liv 151, hil 42, oc6 33, vff 29, oc82 22, oc71 21, oc83 20, hop 17, vfi 14, ste 9, oc81 3, oc3 3, sha 3, mem 3. O OC 7/2 será ligado depois de refeito (os ids mudam).
 - Critério: o trecho narra ou interpreta o mito ou o símbolo; menção de passagem e metáfora solta não ligam. Nos dicionários (dic, liv), liga pelo verbete. "sombra" = arquétipo junguiano; "nekyia" inclui viagem noturna e descida ao mundo dos mortos; "roma" = romã.
 
+### Descrições das obras pela imagem (15/12, em andamento)
+- As obras sem `desc` em `src/acervo-ampliado.json` recebem uma descrição feita olhando a miniatura (`src/miniaturas/<q>.webp`): só o que se vê (figuras, poses, roupas, cores, cenário, técnica quando é visível, inscrições legíveis). Nada de cena tirada do título e nada de interpretação simbólica.
+- Quando o campo `r` (Wikidata "retrata") traz nomes ou temas (itens com inicial maiúscula), a descrição termina com "Segundo o Wikidata, retrata: ...".
+- Obras cuja miniatura não mostra a obra (verso de painel, fragmento ilegível) ficam sem descrição, listadas em `dados/obras-sem-descricao.json`.
+- Feito em lotes, na ordem do acervo. Lote 1: 626 descrições (Michelangelo a Georges de La Tour, parcial); 2 obras na lista à parte.
+
 ### Próximo passo imediato
 Ordem que o Arthur definiu em 15/12:
 1. Descrições das obras sem `desc` em `src/acervo-ampliado.json` (pendência 4): só o que se vê na imagem (miniaturas em `src/miniaturas` ou imagem da fonte) e dados de fonte verificável; o que não der para confirmar fica numa lista à parte. Envio ao `main` em lotes.
