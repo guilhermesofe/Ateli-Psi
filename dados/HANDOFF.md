@@ -447,7 +447,7 @@ Os outros foram feitos por sessões antigas e só o Arthur mexe neles.
 | OC 6 Tipos Psicológicos ✎ | 918 | `1lNBw5-LzKxd9clPK8jhcldu-ml2y3MHoBUr-s1mbjPU` |
 | Livro de Ouro da Mitologia (Bulfinch) ✎ | 557 | `1gciyUJiqsfx3s7SeehFCOgie24cKT377XqfssxEHMVA` |
 | O Livro dos Símbolos (Taschen) ✎ | 1134 | `1FQxjmfzyNEPMwYgIchxcAT9ESxpFNtBAlrn01qON1QM` |
-| Psicologia das Cores (Heller), só cores ✎ | 154 | `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps` |
+| Psicologia das Cores (Heller), só cores ✎ — trechos tirados do app em 15/12 | 154 | `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps` |
 
 Link de cada Doc: `https://docs.google.com/document/d/<ID>/edit`.
 
@@ -456,3 +456,52 @@ As versões antigas, feitas por outras sessões, devem ser apagadas pelo Arthur:
 - OC 9/1: `1mEOruyF3aXRHmda__muwF5DsOGnWLbCaqZ8TofNmhC8`, `127se3U0HvX5CN4aqqEu65sMjXuuo5qIsBAED0fjErMU`
 
 A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda material antigo para o Arthur apagar.
+
+## Estado do `main` em 15/12/2026 (commit 778b8e8)
+
+### Concluído e já no `main`
+- O app tem 7.770 trechos em 22 livros: dic, liv, hom, oc9, oc12, oc5, bul, sha, oc6, oc83, oc3, oc71, oc72, cam, deu, mem, lib, hop, ste, hil, vfi e vff.
+- Livros novos desde 14/12, todos conferidos no PDF:
+
+| Livro | Legendas |
+|---|---|
+| OC 6 | 918 |
+| Sharp | 131 |
+| Sincronicidade | 151 (256 correções de OCR conferidas na imagem) |
+| Bolen | — |
+| Memórias | 78 |
+| Liber Novus | 215 |
+| Hopcke | 36 |
+| Stein | 53 |
+| Hillman | 259 |
+| von Franz, Interpretação dos Contos de Fada | 32 |
+| von Franz, O Feminino nos Contos de Fada | 90 |
+
+  As diferenças com o OCR bruto são correções conferidas na página, cada uma com Obs. editorial.
+- **Acervo, fichas e descrições:**
+  - Mandalas do Met com descrições traduzidas do texto do museu, com link da fonte (commits 771c13b a f2073be).
+  - O filtro Mandalas mostra só mandalas (82). As demais foram para grupos próprios.
+  - O subtítulo do Acervo fica numa linha só.
+- **Biblioteca:**
+  - A aba Conceitos saiu.
+  - "Importar livro" foi para o topo.
+  - A etiqueta Legenda/Base saiu.
+  - Os trechos da Psicologia das Cores saíram (agora estão em `dados/trechos-fora-do-app.json`).
+- **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
+- **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
+
+### Pendências em aberto, por prioridade
+1. **Testar os botões "Usar no Ateliê"** (Mitos e Símbolos, `mitos.js`: cria um post novo com `texto = cit`) e "Usar na legenda" (Biblioteca, `jUsarTrecho`). Ver se a frase entra certa na legenda e o que acontece quando o trecho é maior que o espaço da legenda. O teste foi começado, mas não rodou.
+2. **Kast:** extrair "A sombra em nós" (epub) e "O significado dos conflitos" (pdf, 116 págs.). Os arquivos foram enviados na sessão anterior. Numa sessão nova, é preciso enviá-los de novo.
+3. **Biblioteca, persistência:** o livro importado fica gravado só no armazenamento do app (`kvSet`: `jung:livros`, `jung:txt:*`, `jung:arq:*`). Ainda não foi confirmado que isso sobrevive ao fechar o app instalado no Windows, nem que existe salvamento em disco. A versão instalada no PC do usuário é antiga (ainda mostra Conceitos e a etiqueta Legenda). Instalador só quando o usuário pedir.
+4. **Obras sem descrição própria:** 5.666 de 7.080 obras (campo `desc` vazio em `src/acervo-ampliado.json`). Descrever só o que se vê na imagem e os dados confirmados, sem inferir pelo título.
+5. **Emoções das obras** (`src/emocoes-obras.json`, inferidas pelo título e pela descrição): perguntar ao usuário se saem, junto com o filtro de emoção do Acervo.
+6. **Mitos e Símbolos:**
+   - Sem trecho: o mito "prodigo" e o símbolo "prisma".
+   - Com poucos trechos: ouroboros, vela, ampulheta, ruína, gaiola e cadeira.
+7. **von Franz:** revisar os trechos 15 a 21 de Interpretação (OCR sem conferência na imagem) e os erros pequenos de OCR deixados literais (ex.: "simbolo", "agressiviade").
+8. **Dicionário de Símbolos:** 11 trechos ainda "base". A revisão depende do texto do livro, que o usuário vai enviar.
+9. **Divisão do trabalho:** OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 são da outra sessão.
+
+### Próximo passo imediato
+Rodar o teste dos botões "Usar no Ateliê" e "Usar na legenda", com um trecho curto e um trecho longo (mais de 2.200 caracteres). Ver como a legenda fica no Ateliê e corrigir se cortar ou estourar. Depois, os dois livros de Kast.
