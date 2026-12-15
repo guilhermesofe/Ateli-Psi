@@ -508,10 +508,17 @@ V.atelie = () => {
   return h.replace('<div class="corr" id="corr"></div>', '<div class="corr" id="corr"></div>' + painel);
 };
 /* legenda com a citação e a referência completa */
+const _soEsp = x => String(x || '').replace(/\s+/g, ' ').trim();
+/* as lâminas (até 10) não cabem o trecho inteiro do post: o resto fica só na legenda */
+const lamCurtas = p => !!p?.citacao && _soEsp(p.texto) === _soEsp(p.citacao.texto) && p.formato !== 'unico' && _soEsp((p.slides || []).map(s => s.texto || '').join(' ')).length < _soEsp(p.citacao.texto).length * .9;
 const _legendaAntiga = gerarLegenda;
 gerarLegenda = function (post) {
   const s = _legendaAntiga(post); if (!post.citacao) return s;
-  const bloco = `“${post.citacao.texto}”\n(${post.citacao.ref})`; const k = s.lastIndexOf('\n\n— ');
+  const bloco = `“${post.citacao.texto}”\n(${post.citacao.ref})`;
+  /* o texto do post já é o próprio trecho: a citação entra no lugar dele, uma vez só (antes saía duas vezes) */
+  const tx = (post.texto || '').trim().replace(/\n\s*-{3,}\s*(\n|$)/g, '\n\n'), j = tx ? s.indexOf(tx) : -1;
+  if (j >= 0 && _soEsp(tx) === _soEsp(post.citacao.texto)) return s.slice(0, j) + bloco + s.slice(j + tx.length);
+  const k = s.lastIndexOf('\n\n— ');
   return k >= 0 ? s.slice(0, k) + '\n\n' + bloco + s.slice(k) : s + '\n\n' + bloco;
 };
 /* emoção e sentidos entram no prompt */

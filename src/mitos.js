@@ -5,7 +5,7 @@ fetch('mitos-trechos.json').then(r => r.json()).then(d => { MIT_TR = d; if (type
 const MIT_JUNG = ['oc3', 'oc5', 'oc6', 'oc71', 'oc72', 'oc83', 'oc9', 'oc12', 'hom'];
 const mitTrechos = m => (MIT_TR[m.id] || []).map(i => typeof TL_ID !== 'undefined' && TL_ID.get(i)).filter(Boolean);
 /* trecho de livro em cartão: citação (com 'ler inteiro' se longa), título e fonte, botão de uso */
-const trechoCartao = (t, nome) => { const lg = t.cit.length > 420; return `<div class="mittr"><blockquote class="peq ${lg ? 'trlongo' : ''}" style="margin:6px 0 0">${esc(t.cit)}</blockquote>${lg ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}<p class="peq mut" style="margin-top:4px"><b>${esc(t.tit)}</b> · ${esc((TL.livros[t.l] || '') + ' — ' + t.f)}</p><div class="linha"><button class="mini sec" data-act="mitUsar" data-v="${esc(t.cit)}" data-t="${esc(nome)}">Usar no Ateliê</button></div></div>`; };
+const trechoCartao = (t, nome) => { const lg = t.cit.length > 420; return `<div class="mittr"><blockquote class="peq ${lg ? 'trlongo' : ''}" style="margin:6px 0 0">${esc(t.cit)}</blockquote>${lg ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}<p class="peq mut" style="margin-top:4px"><b>${esc(t.tit)}</b> · ${esc((TL.livros[t.l] || '') + ' — ' + t.f)}</p><div class="linha"><button class="mini sec" data-act="mitUsar" data-id="${esc(t.id)}" data-t="${esc(nome)}">Usar no Ateliê</button></div></div>`; };
 /* Obras ligadas ao mito: as que o Índice Cruzado liga aos mesmos trechos; curadas primeiro, depois as que mais cruzam. */
 const mitObras = m => {
   if (typeof TL === 'undefined' || !TL || typeof AMP === 'undefined') return [];
@@ -32,5 +32,9 @@ const simTrechos = id => (SIM_TR[id] || []).map(i => typeof TL_ID !== 'undefined
 document.addEventListener('input', e => { if (e.target.id !== 'mitQ') return; mitQ = e.target.value; const pos = e.target.selectionStart; render(); const n = document.getElementById('mitQ'); if (n) { n.focus(); n.setSelectionRange(pos, pos); } });
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act="mitUsar"]'); if (!b) return;
-  const n = novoPost(); n.texto = b.dataset.v; S.posts.unshift(n); S.atual = n.id; save(); toast(`Post novo com a frase de “${b.dataset.t}”`); ir('atelie');
+  /* o trecho vira o texto do post e entra na legenda uma vez só, entre aspas e com a fonte (como "Usar" na Biblioteca) */
+  const t = typeof TL_ID !== 'undefined' && TL_ID.get(b.dataset.id); if (!t) return toast('Não achei esse trecho nos livros do app');
+  const cit = typeof _limpaAsp === 'function' ? _limpaAsp(t.cit) : t.cit.replace(/^\s*["“]|["”]\s*$/g, '');
+  const n = criaPostFrase(cit, t.f); S.atual = n.id; save();
+  toast(lamCurtas(n) ? `Post novo com o trecho de “${b.dataset.t}”. O trecho inteiro está na legenda; as lâminas levam só o começo.` : `Post novo com o trecho de “${b.dataset.t}”, com a fonte na legenda`); ir('atelie');
 });

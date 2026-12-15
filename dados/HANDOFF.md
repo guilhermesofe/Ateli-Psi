@@ -494,7 +494,12 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
-1. **Testar os botões "Usar no Ateliê"** (Mitos e Símbolos, `mitos.js`: cria um post novo com `texto = cit`) e "Usar na legenda" (Biblioteca, `jUsarTrecho`). Ver se a frase entra certa na legenda e o que acontece quando o trecho é maior que o espaço da legenda. O teste foi começado, mas não rodou.
+1. ~~Testar os botões "Usar no Ateliê" e "Usar na legenda"~~ **Feito em 15/12** (teste com trechos de 47, 387, 2.228 e 2.799 caracteres):
+   - "Usar no Ateliê" (Mitos e Símbolos) criava o post sem legenda, sem a fonte e com o trecho inteiro numa lâmina só. Agora usa o mesmo caminho da Biblioteca (`criaPostFrase`): o trecho entra na legenda uma vez, entre aspas e com a fonte, e as lâminas são montadas.
+   - A legenda repetia o trecho duas vezes quando o texto do post era o próprio trecho. Agora sai uma vez só (`gerarLegenda` em `jungview.js`).
+   - Trecho longo: as lâminas vão até 10 e levam só o começo. O passo Arte avisa isso, e o trecho inteiro fica na legenda. Passando de 2.200 caracteres, o contador da legenda fica vermelho; o corte com [...] é decisão do Arthur, o app não corta sozinho.
+   - "Usar na legenda" (Biblioteca) já punha o trecho e a fonte antes da assinatura, nos dois modos (legenda automática e escrita à mão).
+   - Corrigido também um erro que travava os "Trechos dos livros" do Ateliê desde a retirada das emoções dos trechos (`e` sem definição em `cruzamento.js`).
 2. **Kast:** extrair "A sombra em nós" (epub) e "O significado dos conflitos" (pdf, 116 págs.). Os arquivos foram enviados na sessão anterior. Numa sessão nova, é preciso enviá-los de novo.
 3. **Biblioteca, persistência:** o livro importado fica gravado só no armazenamento do app (`kvSet`: `jung:livros`, `jung:txt:*`, `jung:arq:*`). Ainda não foi confirmado que isso sobrevive ao fechar o app instalado no Windows, nem que existe salvamento em disco. A versão instalada no PC do usuário é antiga (ainda mostra Conceitos e a etiqueta Legenda). Instalador só quando o usuário pedir.
 4. **Obras sem descrição própria:** 5.666 de 7.080 obras (campo `desc` vazio em `src/acervo-ampliado.json`). Descrever só o que se vê na imagem e os dados confirmados, sem inferir pelo título.
@@ -507,4 +512,4 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 9. **Divisão do trabalho:** OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 são da outra sessão.
 
 ### Próximo passo imediato
-Rodar o teste dos botões "Usar no Ateliê" e "Usar na legenda", com um trecho curto e um trecho longo (mais de 2.200 caracteres). Ver como a legenda fica no Ateliê e corrigir se cortar ou estourar. Depois, os dois livros de Kast.
+Os dois livros de Kast (o Arthur precisa enviar os arquivos de novo).

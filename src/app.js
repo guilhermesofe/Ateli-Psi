@@ -239,7 +239,7 @@ function gerarLegenda(post) {
   const imp = post.slides[0]?.texto || '';
   const partes = [];
   const dia = post.slides.find(x => x.tipo === 'No dia a dia');
-  if (imp && !post.texto.trim().startsWith(imp)) partes.push(imp);
+  if (imp && !post.texto.replace(/\s+/g, ' ').trim().startsWith(imp.replace(/\s+/g, ' ').trim())) partes.push(imp);
   partes.push(post.texto.trim().replace(/\n\s*-{3,}\s*(\n|$)/g, '\n\n'));
   if (dia) partes.push(dia.texto);
   partes.push(TEMAS[post.temas[0]].perg[0]);

@@ -21,7 +21,8 @@ V.atelie = () => {
   }
   if (at === 'arte' && p.formato !== 'unico') {
     const n = p.slides.length;
-    h = h.replace(/(<h2>Lâminas e enquadramento<\/h2>(?:<\/div>)?)/, `$1<div class="linha" style="gap:8px;margin-bottom:8px"><span class="peq mut">Quantas lâminas</span><button class="mini sec" data-act="carTira" data-i="${n - 1}" ${n < 2 ? 'disabled' : ''}>−</button><b>${n}</b><button class="mini sec" data-act="carAdd" data-i="${n - 1}">+</button></div>`);
+    const aviso = typeof lamCurtas === 'function' && lamCurtas(p) ? `<p class="peq mut" style="margin:0 0 8px">O trecho tem ${p.citacao.texto.length.toLocaleString('pt-BR')} caracteres e não cabe inteiro nas lâminas: elas levam só o começo. O trecho inteiro, com a fonte, está na legenda. Escolha nas lâminas a parte que quer na arte.</p>` : '';
+    h = h.replace(/(<h2>Lâminas e enquadramento<\/h2>(?:<\/div>)?)/, `$1<div class="linha" style="gap:8px;margin-bottom:8px"><span class="peq mut">Quantas lâminas</span><button class="mini sec" data-act="carTira" data-i="${n - 1}" ${n < 2 ? 'disabled' : ''}>−</button><b>${n}</b><button class="mini sec" data-act="carAdd" data-i="${n - 1}">+</button></div>${aviso}`);
   }
   return h;
 };

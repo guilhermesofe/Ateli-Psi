@@ -168,7 +168,7 @@ function cruzaTrechoLivro(t, c, obrasQ) {
   const tm = t._tm.filter(k => c.temas.includes(k)).length; if (tm) { n++; s += tm * 2; }
   const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && canon(t.tit).includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
   const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
-  return _junta({ n, s, crit: [a && 'palavras', tm && 'temas', e && 'emoções', y && 'símbolos', ix && 'obra do post'].filter(Boolean) }, ix ? { n: 0, s: 0, crit: [] } : cruzaExtra(t._n, c));
+  return _junta({ n, s, crit: [a && 'palavras', tm && 'temas', y && 'símbolos', ix && 'obra do post'].filter(Boolean) }, ix ? { n: 0, s: 0, crit: [] } : cruzaExtra(t._n, c));
 }
 function trechosDoTexto(p, n = 6) {
   if (!TL) return [];
