@@ -15,3 +15,8 @@
 ## Legenda x base (regra do usuário, 14/12)
 - **Legenda** = texto com começo, meio e fim sobre um assunto: raciocínio completo do autor. Pode ser grande. Pode usar [...] no meio para encurtar, mas só para tirar partes acessórias (exemplos repetidos, digressões, referências); nunca uma ideia importante para o contexto ou a conclusão. Na dúvida, manter inteiro. Nunca começar ou terminar no meio de uma frase ou de um raciocínio. Toda referência ("esta oposição", "ele", "isso") precisa ter o seu referente dentro da legenda: quem lê sem o livro tem de entender do que se fala.
 - **Base** = trecho explicativo de apoio (fundamentação), não vai direto para o post.
+
+## Mitos e Símbolos: o ponto de contato (regra do usuário, 15/12)
+- O que for de mito deve ser ligado ao respectivo mito, e o que for de símbolo ao respectivo símbolo (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Liga-se o trecho que trata do mito ou do símbolo (narra ou interpreta), não o que só cita a palavra de passagem.
+- O símbolo ou o mito é o elo entre os trechos dos livros e as obras do acervo: cada mito e cada símbolo fica ligado às obras que de fato o retratam, só pelo que se vê na imagem e por fonte verificável (Wikidata "retrata", página do museu, Wikipédia), nunca pelo título da obra. Assim, de um trecho se chega às obras e de uma obra aos trechos.
+- Todo livro novo passa por essa ligação antes de ir para o `main`. Nunca tirar ligações que já existem sem o Arthur pedir.

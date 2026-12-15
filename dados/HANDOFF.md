@@ -342,6 +342,7 @@ Citação completa: "Símbolo da alma, a abelha é por vezes identificada com De
 6. Cada bloco cobre cerca de 40 páginas do livro e abre com o cabeçalho de totais e acumulado.
 7. Um Google Doc fica pesado perto de 750 mil caracteres: abrir um Doc novo (Parte 3) quando a Parte 2 chegar perto disso.
 8. Objetivo final: tudo entra no instalador do app (trechos, Cruzamentos, índice cruzado de símbolos e descritivo das obras).
+9. **Mitos e Símbolos, ponto de contato (Arthur, 15/12):** o que for de mito é ligado ao respectivo mito, e o que for de símbolo ao respectivo símbolo (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada mito e cada símbolo se liga às obras que de fato o retratam, só pela imagem e por fonte verificável (Wikidata "retrata", museu, Wikipédia), nunca pelo título. Todo livro novo passa por essa ligação no fluxo (depois do `integra_livro.py`, antes do commit). Ligações existentes não se tiram sem o Arthur pedir.
 
 ## 5. Gemini + Google Arts & Culture (elementos das obras)
 
@@ -507,8 +508,9 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 4. **Obras sem descrição própria:** 5.666 de 7.080 obras (campo `desc` vazio em `src/acervo-ampliado.json`). Descrever só o que se vê na imagem e os dados confirmados, sem inferir pelo título.
 5. **Emoções das obras** (`src/emocoes-obras.json`, inferidas pelo título e pela descrição): perguntar ao usuário se saem, junto com o filtro de emoção do Acervo.
 6. **Mitos e Símbolos:**
-   - Sem trecho: o mito "prodigo" e o símbolo "prisma".
-   - Com poucos trechos: ouroboros, vela, ampulheta, ruína, gaiola e cadeira.
+   - Sem trecho: o mito "prodigo" (nenhum livro do app trata do filho pródigo). "prisma" ganhou 11 (OC 9/1, OC 12 e os dois dicionários, pelo arco-íris e a cauda de pavão).
+   - Com poucos trechos (menos de 5): gaiola 1, ampulheta 2, ruína 2, xadrez 3, cadeira 4, ouroboros 4, relógio 4; mitos atlas 2, sísifo 2, quíron 3, eco 4.
+   - Ligação mito/símbolo → obras do acervo: hoje vem de `simbolosDaObra` (`src/relacoes.js`, pela raiz do nome no título e no texto da obra) e de `mitObras` (`src/mitos.js`, pelo Índice Cruzado). Falta refazer só por imagem e fonte verificável (regra 9 da seção 4).
 7. **von Franz:** revisar os trechos 15 a 21 de Interpretação (OCR sem conferência na imagem) e os erros pequenos de OCR deixados literais (ex.: "simbolo", "agressiviade").
 8. **Dicionário de Símbolos:** 11 trechos ainda "base". A revisão depende do texto do livro, que o usuário vai enviar.
 9. **Divisão do trabalho:** desde 15/12 o Arthur pediu que tudo seja feito nesta sessão (antes, OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 eram da outra sessão).
@@ -523,11 +525,21 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 
 ### Como entrou o OC 8/2 (15/12)
 - Fonte: `dados/fontes/oc8-2.txt`, do .txt (convertido de epub) que o Arthur enviou, §§131–815, caps. II a XVII. Partes: `dados/ferramentas/oc82/parte01.py` a `parte06.py`, conferidas por `gen_livro.py` e de novo contra o arquivo original (106 pedaços, 0 faltando).
-- Já entrou com a revisão da regra de legenda: legendas juntadas quando uma dependia da anterior (função transcendente §143–146; herói solar e imagens míticas; o violeta do arquétipo com o §415; os grandes sonhos com a pintura do sonho de Nabucodonosor) e inícios completados com o parágrafo anterior quando havia "isto", "esta", "nossa analogia" sem referente (§166, §171, §228 parcial, §338 fim, §408, §691–692, §745). Um corte com [...] no §739 tirava a ideia central e foi desfeito.
+- Já entrou com a revisão da regra de legenda: legendas juntadas quando uma dependia da anterior (função transcendente e transferência; herói solar e imagens míticas; o violeta do arquétipo com o §415; os grandes sonhos com a pintura do sonho de Nabucodonosor) e inícios completados com o parágrafo anterior quando havia "isto", "esta", "nossa analogia" sem referente (§166, §171, §228 parcial, §338 fim, §408, §691–692, §745). Um corte com [...] no §739 tirava a ideia central e foi desfeito.
 - Ficaram de fora: os casos clínicos (§164, §183, §303–313, §317–320, §809), passagens com termos raciais datados (§228 fim, §780–783), §338 (comparação entre confissões religiosas), §358, a tabela do §149, §476 (sem referente) e o trecho corrompido do §356 ("100 uniaginara").
 - O Doc do OC 8/2 no Google Drive ainda não foi criado.
 
+### Mitos e Símbolos: revisão das ligações dos trechos (15/12)
+- Todos os 24 livros do app foram revistos: 1.470 ligações novas de trechos a mitos e símbolos (nenhuma tirada). Por livro: dic 243, deu 168, oc9 127, oc5 115, cam 115, oc12 100, bul 89, hom 84, lib 59, liv 151, hil 42, oc6 33, vff 29, oc82 22, oc71 21, oc83 20, hop 17, vfi 14, ste 9, oc81 3, oc3 3, sha 3, mem 3. O OC 7/2 será ligado depois de refeito (os ids mudam).
+- Critério: o trecho narra ou interpreta o mito ou o símbolo; menção de passagem e metáfora solta não ligam. Nos dicionários (dic, liv), liga pelo verbete. "sombra" = arquétipo junguiano; "nekyia" inclui viagem noturna e descida ao mundo dos mortos; "roma" = romã.
+
 ### Próximo passo imediato
+Ordem que o Arthur definiu em 15/12:
+1. Descrições das obras sem `desc` em `src/acervo-ampliado.json` (pendência 4): só o que se vê na imagem (miniaturas em `src/miniaturas` ou imagem da fonte) e dados de fonte verificável; o que não der para confirmar fica numa lista à parte. Envio ao `main` em lotes.
+2. Ligar cada mito e cada símbolo às obras que o retratam (regra 9 da seção 4), atualizar o Índice Cruzado com todos os livros do app e contar, sem apagar, as ligações atuais que existem só pelo título.
+3. Depois, os livros da fila, começando pelo OC 7/2.
+
+Fila de livros:
 1. OC 7/2 O Eu e o Inconsciente: o Arthur enviou o .txt em 15/12. Já há 190 trechos no app; revisar esses trechos com a regra de legenda e acrescentar o que faltar, sem duplicar.
 2. OC 9/2 Aion: o Arthur enviou o .txt (convertido de PDF) em 15/12. Conferir erros de conversão antes de escolher as citações.
 3. Os dois livros de Kast (o Arthur precisa enviar os arquivos de novo).
