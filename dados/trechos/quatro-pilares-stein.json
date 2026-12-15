@@ -9,7 +9,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Stein apresenta o que distingue a análise junguiana: individuação, relação analítica, sonhos e imaginação ativa.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:2",
@@ -21,7 +24,10 @@
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Individuação é a realização do potencial do si-mesmo, do útero até a morte, em estágios.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Esperança",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:3",
@@ -33,7 +39,10 @@
   "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
   "anc": "Como a bolota contém o carvalho, o eu contém em potência a personalidade que levará a vida inteira para se tornar.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Esperança",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:4",
@@ -45,7 +54,10 @@
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Nascemos como um self em potência, prima materia que se desdobra num indivíduo, num lugar e num tempo.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Esperança",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:5",
@@ -57,7 +69,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O ego e a persona são só o começo: individuar-se é tornar-se o que se é, a totalidade consciente e inconsciente.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Surpresa"
+  ]
  },
  {
   "id": "ste:6",
@@ -69,7 +84,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A individuação é um impulso arquetípico de todos, nunca completo, e exige coragem e esforço consciente.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Aceitação",
+   "Esperança"
+  ]
  },
  {
   "id": "ste:7",
@@ -81,7 +99,10 @@
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Jung compara a vida ao percurso do Sol: nasce no escuro do útero, sobe ao meio-dia e desce ao escuro do túmulo.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Aceitação",
+   "Melancolia"
+  ]
  },
  {
   "id": "ste:8",
@@ -93,7 +114,10 @@
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Com Neumann, três estágios simbólicos: a autoridade passa da mãe ao pai e, por fim, ao self.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Pertencimento",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:9",
@@ -105,7 +129,10 @@
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "Deixamos partes de nós fora da consciência para ganhar uma persona; depois é preciso recuperá-las — a mandala é o símbolo do todo.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Esperança",
+   "Plenitude"
+  ]
  },
  {
   "id": "ste:10",
@@ -117,7 +144,10 @@
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "O paraíso da infância é uma imagem arquetípica projetada para trás: na verdade, o estágio materno é o de assegurar e nutrir.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Nostalgia",
+   "Saudade"
+  ]
  },
  {
   "id": "ste:11",
@@ -129,7 +159,10 @@
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Com a vontade própria nasce o ego, e com ele a divisão entre consciência e inconsciente, persona e sombra.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Ambivalência",
+   "Coragem"
+  ]
  },
  {
   "id": "ste:12",
@@ -141,7 +174,10 @@
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Entre o Mundo Mãe e o Mundo Pai, o adolescente troca de pele como a cobra e não pode voltar para casa.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Insegurança",
+   "Ternura"
+  ]
  },
  {
   "id": "ste:13",
@@ -153,7 +189,10 @@
   "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
   "anc": "Quem não quer deixar o paraíso da infância resiste ao Mundo Pai: Peter Pan é o representante clássico.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Ansiedade",
+   "Frustração"
+  ]
  },
  {
   "id": "ste:14",
@@ -165,7 +204,10 @@
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "Na maturidade, o ego sai do centro: a vida passa a circular em torno do self, consultado pelos sonhos e pela imaginação.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Paz"
+  ]
  },
  {
   "id": "ste:15",
@@ -177,7 +219,10 @@
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Em vez de obedecer ao pai, ao professor ou ao chefe, busca-se um professor interior: como posso servir o si-mesmo?",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Coragem",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:16",
@@ -189,7 +234,10 @@
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Na velhice a pergunta é 'quem sou eu?', e a figura do velho sábio, como Lao-Tzu, sorri além das preocupações mundanas.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Paz",
+   "Ternura"
+  ]
  },
  {
   "id": "ste:17",
@@ -201,7 +249,10 @@
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A individuação é separação e depois união: o que foi dividido se torna um, no mysterium coniunctionis.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Esperança"
+  ]
  },
  {
   "id": "ste:18",
@@ -213,7 +264,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A relação analítica é o vaso bem selado dos alquimistas: sem ele, nenhuma transformação acontece.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Confiança",
+   "Pertencimento"
+  ]
  },
  {
   "id": "ste:19",
@@ -225,7 +279,10 @@
   "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
   "anc": "O analista está ao mesmo tempo perto e longe do paciente, dentro e fora do processo alquímico.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Pertencimento",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:20",
@@ -237,7 +294,10 @@
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Na transferência, sentimentos antigos deslocam-se para o presente: o tempo entra em colapso.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Surpresa",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:21",
@@ -249,7 +309,10 @@
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A transferência não é unilateral: analista e paciente partilham um clima afetivo, como dois corpos na mesma água.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Amor",
+   "Ambivalência"
+  ]
  },
  {
   "id": "ste:22",
@@ -261,7 +324,10 @@
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Para Jung, qualquer conteúdo inconsciente pode ser projetado, desde que encontre o anzol lançado pelo outro.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Desconfiança",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:23",
@@ -273,7 +339,10 @@
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "No nível mais profundo, as duas psiques se encontram e se tornam uma, num vínculo de parentesco que transforma ambos.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:24",
@@ -285,7 +354,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Confissão, elucidação, educação e transformação: na quarta fase, analista e paciente se transformam juntos.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:25",
@@ -297,7 +369,10 @@
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "Na participação mística há fusão; na projeção arquetípica, o analista vira Grande Mãe, Grande Pai, deus ou deusa.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:26",
@@ -309,7 +384,10 @@
   "cls": "10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico",
   "anc": "Como Hermes, o terapeuta trickster brinca, surpreende e devolve movimento à psique estagnada.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Admiração"
+  ]
  },
  {
   "id": "ste:27",
@@ -321,7 +399,10 @@
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "O analista maiêutico, como a parteira de Sócrates, ajuda a dar à luz um futuro; os sonhos são o útero das possibilidades.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Esperança",
+   "Ternura"
+  ]
  },
  {
   "id": "ste:28",
@@ -333,7 +414,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "O inconsciente tem vida própria e, ao dormir, pensa de outro modo: os sonhos constroem o caminho para a integração.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
  },
  {
   "id": "ste:29",
@@ -345,7 +429,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Os sonhos falam uma linguagem simbólica que precisa ser aprendida.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
  },
  {
   "id": "ste:30",
@@ -357,7 +444,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Como José diante do faraó, o analista decifra mensagens que podem salvar a vida do sonhador.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Admiração",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:31",
@@ -369,7 +459,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Na análise imaginada com Jung, ele não dá conselhos: a resposta virá dos sonhos, do próprio inconsciente.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Surpresa",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:32",
@@ -381,7 +474,10 @@
   "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
   "anc": "Jung compara o sonho ao teatro grego: cenário, personagens, desenvolvimento, clímax e lise.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
  },
  {
   "id": "ste:33",
@@ -393,7 +489,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Ao acordar, como ao sair do teatro, sentimos que algo aconteceu; às vezes é um grande sonho, numinoso.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Encantamento",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:34",
@@ -405,7 +504,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Jung trocou a associação livre, que volta sempre aos mesmos complexos, pela pergunta: o que o sonho quer dizer?",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:35",
@@ -417,7 +519,10 @@
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "A amplificação liga as imagens do sonho aos mitos e religiões do mundo, e depois retorna ao sonhador: um círculo.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
  },
  {
   "id": "ste:36",
@@ -429,7 +534,10 @@
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "A consciência escolhe um lado dos opostos; o sonho traz o outro, buscando equilíbrio — como Yin e Yang.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Confiança",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:37",
@@ -441,7 +549,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "O símbolo representa algo ainda desconhecido; o homem moderno, voltado ao concreto, perdeu contato com ele.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Surpresa"
+  ]
  },
  {
   "id": "ste:38",
@@ -453,7 +564,10 @@
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A função sentimento traz ao sonho a pergunta ética do valor; os alquimistas sabiam que a obra exige amor.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Ternura",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:39",
@@ -465,7 +579,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A intuição antecipa a pedra filosofal e leva o sonho ao jardim das possibilidades mágicas.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Encantamento",
+   "Esperança"
+  ]
  },
  {
   "id": "ste:40",
@@ -477,7 +594,10 @@
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "A série de sonhos revela que o inconsciente não só compensa: ele tem uma meta, o instinto de individuação.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Esperança"
+  ]
  },
  {
   "id": "ste:41",
@@ -489,7 +609,10 @@
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Ouvir é extroversão; perceber as imagens e emoções que a música cria em nós é introversão — o início da imaginação ativa.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Paz",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:42",
@@ -501,7 +624,10 @@
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Diferente do sonho e do devaneio, a imaginação ativa é feita acordado, por escolha consciente — nem passiva, nem fantasia solta.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Coragem"
+  ]
  },
  {
   "id": "ste:43",
@@ -513,7 +639,10 @@
   "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
   "anc": "O pensamento das crianças que brincam, julgado pueril, revelou a Jung uma verdade psicológica que a lógica não alcança.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Encantamento"
+  ]
  },
  {
   "id": "ste:44",
@@ -525,7 +654,10 @@
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Desorientado, Jung decidiu brincar e pensar pela fantasia; ao experimentar a imaginação, acabou por se descobrir.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Coragem",
+   "Alegria"
+  ]
  },
  {
   "id": "ste:45",
@@ -537,7 +669,11 @@
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "Jung chama a alma pela janela, noite após noite, no deserto da espera, até que o espírito das profundezas lhe abre os olhos.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Solidão",
+   "Saudade",
+   "Coragem"
+  ]
  },
  {
   "id": "ste:46",
@@ -549,7 +685,10 @@
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Na caverna da imaginação surgem a pedra vermelha, o escaravelho e o sol nas águas escuras: uma Nekyia.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Medo",
+   "Coragem"
+  ]
  },
  {
   "id": "ste:47",
@@ -561,7 +700,10 @@
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "No inconsciente, passado, presente e futuro coexistem: Elias e Salomé vivem na Terra dos Mortos, fonte dos mitos.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Encantamento",
+   "Medo"
+  ]
  },
  {
   "id": "ste:48",
@@ -573,7 +715,10 @@
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A imaginação ativa ergue uma ponte sobre o abismo entre consciência e inconsciente e conduz ao Mundus Imaginalis.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Esperança",
+   "Curiosidade"
+  ]
  },
  {
   "id": "ste:49",
@@ -585,7 +730,10 @@
   "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
   "anc": "A imaginação ativa pode se dar na mente, na pintura, na argila, no movimento ou na caixa de areia.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Alegria"
+  ]
  },
  {
   "id": "ste:50",
@@ -597,7 +745,10 @@
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "A primeira regra é a passividade ativa: esvaziar a mente e esperar. 'A tormenta pertence ao deserto.'",
   "uso": "legenda",
-  "emo": [],
+  "emo": [
+   "Paz",
+   "Aceitação"
+  ],
   "obs": "“geschenlassen” está assim no livro (no título da dica: “Geschehenlassen”)."
  },
  {
@@ -610,7 +761,11 @@
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Deixe de lado o editor interno que julga o nobre e o indigno: receba a primeira coisa que vier.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Medo",
+   "Aceitação",
+   "Coragem"
+  ]
  },
  {
   "id": "ste:52",
@@ -622,7 +777,10 @@
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Na imaginação ativa o ego entra na cena como se fosse real, diante de figuras com vida e vontade próprias.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Curiosidade",
+   "Confiança"
+  ]
  },
  {
   "id": "ste:53",
@@ -634,6 +792,9 @@
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Registre tudo, fique com os símbolos e só depois interprete: compreender o significado virá mais tarde.",
   "uso": "legenda",
-  "emo": []
+  "emo": [
+   "Confiança",
+   "Curiosidade"
+  ]
  }
 ]
