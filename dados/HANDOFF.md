@@ -537,7 +537,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - As obras sem `desc` em `src/acervo-ampliado.json` recebem uma descrição feita olhando a miniatura (`src/miniaturas/<q>.webp`): só o que se vê (figuras, poses, roupas, cores, cenário, técnica quando é visível, inscrições legíveis). Nada de cena tirada do título e nada de interpretação simbólica.
 - Quando o campo `r` (Wikidata "retrata") traz nomes ou temas (itens com inicial maiúscula), a descrição termina com "Segundo o Wikidata, retrata: ...".
 - Obras cuja miniatura não mostra a obra (verso de painel, fragmento ilegível) ficam sem descrição, listadas em `dados/obras-sem-descricao.json`.
-- Feito em lotes, na ordem do acervo. Lote 1: 626 descrições (Michelangelo a Georges de La Tour, parcial); 2 obras na lista à parte.
+- Feito em lotes, na ordem do acervo. Lote 1: 626 descrições (de Botticelli até parte de Georges de La Tour); 2 obras na lista à parte.
 
 ### Próximo passo imediato
 Ordem que o Arthur definiu em 15/12:
