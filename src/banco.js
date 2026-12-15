@@ -79,23 +79,20 @@ edMotor = async function (p) {
   const lam = [], tre = [], leg = [];
   /* 1. lâmina */
   sits.forEach(({ s }, j) => s.lam.slice(0, j ? 2 : 4).forEach(f => lam.push({ f, ref: 'Banco · ' + s.n, k: 'ban' })));
-  mts.forEach(m => m.lam.slice(0, 2).forEach(f => lam.push({ f, ref: 'Mito · ' + m.t, k: 'ban' })));
   if (fz) fz.f.lam.slice(0, 1).forEach(f => lam.push({ f, ref: 'Fase · ' + fz.f.n, k: 'ban' }));
   const cits = citDoBanco(temas);
   cits.filter(c => c[0].split(/\s+/).length <= 25).slice(0, 3).forEach(c => lam.push({ f: c[0], ref: refB(c), k: 'cit' }));
   /* 2. legenda / ampliação */
   cits.forEach(c => tre.push({ f: `“${c[0]}”`, ref: refB(c), k: 'cit' }));
-  mts.forEach(m => tre.push({ f: `${m.t}. ${m.sint} ${m.clin}`, ref: 'Para aprofundar: ' + m.ref, k: 'mito' }));
+  mts.forEach(m => { const t = typeof mitTrechos === 'function' && mitTrechos(m)[0]; if (t) tre.push({ f: t.cit, ref: `Mito · ${m.t} · ${(TL.livros[t.l] || '')} — ${t.f}`, k: 'mito' }); });
   if (fz) tre.push({ f: `${fz.f.n}. ${fz.f.sint}`, ref: 'Fase alquímica', k: 'fase' });
   sits.forEach(({ s }, j) => s.leg.slice(0, j ? 1 : 2).forEach(f => leg.push({ f, ref: 'Desenvolvimento · ' + s.n, k: 'dev' })));
-  mts.slice(0, 2).forEach(m => m.leg.slice(0, 1).forEach(f => leg.push({ f, ref: 'Desenvolvimento · ' + m.t, k: 'dev' })));
   if (fz) fz.f.leg.slice(0, 1).forEach(f => leg.push({ f, ref: 'Desenvolvimento · ' + fz.f.n, k: 'dev' }));
   /* encerramento escolhido */
   if (fecho === 'pergunta') sits.flatMap(x => x.s.perg).slice(0, 3).forEach(f => leg.push({ f, ref: 'Fechamento · pergunta', k: 'fim' }));
   if (fecho === 'silencio') { cits.filter(c => c[0].split(/\s+/).length <= 20).slice(0, 2).forEach(c => leg.push({ f: `“${c[0]}”\n— ${refB(c)}`, ref: 'Fechamento · aforismo', k: 'fim' }));
-    [...sits.flatMap(x => x.s.lam), ...mts.flatMap(m => m.lam), ...(fz ? fz.f.lam : [])].filter(f => f.split(/\s+/).length <= 14).slice(0, 4).forEach(f => leg.push({ f, ref: 'Fechamento · aforismo', k: 'fim' })); }
-  if (fecho === 'nota') { mts.slice(0, 2).forEach(m => leg.push({ f: `Nota de curadoria: ${m.t}. ${m.sint}`, ref: 'Fechamento · nota · ' + m.ref, k: 'fim' }));
-    if (fz) leg.push({ f: `Nota de curadoria: ${fz.f.linha}`, ref: 'Fechamento · nota', k: 'fim' }); }
+    [...sits.flatMap(x => x.s.lam), ...(fz ? fz.f.lam : [])].filter(f => f.split(/\s+/).length <= 14).slice(0, 4).forEach(f => leg.push({ f, ref: 'Fechamento · aforismo', k: 'fim' })); }
+  if (fecho === 'nota') { if (fz) leg.push({ f: `Nota de curadoria: ${fz.f.linha}`, ref: 'Fechamento · nota', k: 'fim' }); }
   const vis = new Set([...D.frases, ...D.trechos, ...D.leg].map(o => normT(o.f).slice(0, 60))), tx = normT(p.texto || '');
   const un = a => a.filter(o => { const n = normT(o.f).slice(0, 60); if (vis.has(n) || tx.includes(n.slice(0, 40))) return false; vis.add(n); return true; });
   /* o banco vem primeiro (é o mais específico), depois o que veio dos livros e do resto */
