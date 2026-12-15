@@ -1,5 +1,5 @@
 """Junta as partes conferidas de um livro (gen_livro.py) em src/trechos-livros.json, dados/fontes/doc-trechos-<arq>.txt,
-dados/emocoes e o Índice (obra → trechos pelo verbete no título do trecho, como no OC 5).
+e o Índice (obra → trechos pelo verbete no título do trecho, como no OC 5).
 Uso: python3 integra_livro.py <sigla> "<nome do livro>" <arq-base>"""
 import sys,os,re,json,glob,importlib.util,unicodedata
 D=os.path.dirname(os.path.abspath(__file__)); R=os.path.join(D,'..','..')
@@ -10,14 +10,13 @@ for f in partes:
     n=int(re.search(r'parte(\d+)',f).group(1)); txt,bad,k2=gen_livro.gera(sig,n,k)
     assert not bad,(f,bad); doc.append(txt)
     sp=importlib.util.spec_from_file_location('p',f); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
-    assert len(m.E)==len(m.T),f
     fontes=re.findall(r'^Fonte: (.*)$',txt,re.M)
-    for i,(t,e,fo) in enumerate(zip(m.T,m.E,fontes)):
+    for i,(t,fo) in enumerate(zip(m.T,fontes)):
         tit,cl,anc,uso,cit=t; nn=k+i
-        novos.append({'id':f'{sig}:{nn}','l':sig,'n':nn,'tit':tit,'cit':'"'+cit+'"','f':fo,'cls':cl,'anc':anc,'uso':uso,'emo':e})
+        novos.append({'id':f'{sig}:{nn}','l':sig,'n':nn,'tit':tit,'cit':'"'+cit+'"','f':fo,'cls':cl,'anc':anc,'uso':uso})
     k=k2
 open(os.path.join(R,'dados','fontes',f'doc-trechos-{base}.txt'),'w').write(f'Trechos — {nome}\n\n'+'\n'.join(doc))
-json.dump({'livro':nome,'faixa':[1,len(novos)],'emocoes':{str(t['n']):t['emo'] for t in novos}},open(os.path.join(R,'dados','emocoes',f'{base}-1-{len(novos)}.json'),'w'),ensure_ascii=False,indent=1)
+json.dump(novos,open(os.path.join(R,'dados','trechos',f'{base}.json'),'w'),ensure_ascii=False,indent=1)
 p=os.path.join(R,'src','trechos-livros.json'); TL=json.load(open(p))
 TL['trechos']=[t for t in TL['trechos'] if t['l']!=sig]+novos; TL['livros'][sig]=nome
 def norm(s):

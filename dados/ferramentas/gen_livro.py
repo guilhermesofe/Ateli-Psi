@@ -6,7 +6,7 @@ Uso: python3 gen_livro.py <sigla> NN [trecho_inicial] [saida.txt]
 """
 import re,sys,os,unicodedata,bisect,importlib.util
 D=os.path.dirname(os.path.abspath(__file__))
-LIVROS={'oc3':('oc3.txt','OC 3'),'oc71':('oc7-1.txt','OC 7/1'),'oc72':('oc7-2.txt','OC 7/2')}
+LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc71':('oc7-1.txt','OC 7/1'),'oc72':('oc7-2.txt','OC 7/2')}
 def norm(t):
     t=unicodedata.normalize('NFD',t.lower().replace('ﬁ','fi').replace('ﬂ','fl')); t=''.join(c for c in t if not unicodedata.combining(c))
     t=re.sub(r'⟦[^⟧]*⟧','',t); return re.sub(r'[^a-zα-ω]','',t)
