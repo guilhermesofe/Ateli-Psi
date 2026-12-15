@@ -460,7 +460,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 ## Estado do `main` em 15/12/2026 (commit 778b8e8)
 
 ### Concluído e já no `main`
-- O app tem 7.833 trechos em 23 livros: dic, liv, hom, oc9, oc12, oc5, bul, sha, oc6, oc83, oc3, oc71, oc72, cam, deu, mem, lib, hop, ste, hil, vfi, vff e oc81.
+- O app tem 7.930 trechos em 24 livros: dic, liv, hom, oc9, oc12, oc5, bul, sha, oc6, oc83, oc3, oc71, oc72, cam, deu, mem, lib, hop, ste, hil, vfi, vff, oc81 e oc82.
 - Livros novos desde 14/12, todos conferidos no PDF:
 
 | Livro | Legendas |
@@ -476,7 +476,8 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 | Hillman | 259 |
 | von Franz, Interpretação dos Contos de Fada | 32 |
 | von Franz, O Feminino nos Contos de Fada | 90 |
-| OC 8/1 A Energia Psíquica (15/12, do .txt do epub que o Arthur enviou) | 63 |
+| OC 8/1 A Energia Psíquica (15/12, do .txt do epub que o Arthur enviou; revisado na regra de legenda) | 60 |
+| OC 8/2 A Natureza da Psique (15/12, do .txt do epub que o Arthur enviou) | 100 |
 
   As diferenças com o OCR bruto são correções conferidas na página, cada uma com Obs. editorial.
 - **Acervo, fichas e descrições:**
@@ -491,7 +492,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 329, deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 190, oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc81 63, ste 53, hop 36, vfi 32.
+- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 329, deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 190, oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc82 100, oc81 60, ste 53, hop 36, vfi 32.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
@@ -510,7 +511,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
    - Com poucos trechos: ouroboros, vela, ampulheta, ruína, gaiola e cadeira.
 7. **von Franz:** revisar os trechos 15 a 21 de Interpretação (OCR sem conferência na imagem) e os erros pequenos de OCR deixados literais (ex.: "simbolo", "agressiviade").
 8. **Dicionário de Símbolos:** 11 trechos ainda "base". A revisão depende do texto do livro, que o usuário vai enviar.
-9. **Divisão do trabalho:** OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 são da outra sessão.
+9. **Divisão do trabalho:** desde 15/12 o Arthur pediu que tudo seja feito nesta sessão (antes, OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 eram da outra sessão).
 
 ### Como entrou o OC 8/1 (15/12)
 - Fonte: `dados/fontes/oc8-1.txt`, feita do .txt (convertido de epub) que o Arthur enviou: notas de rodapé tiradas, `[n]` virou `⟦§ n⟧`, títulos dos capítulos viraram `⟦c …⟧`.
@@ -518,6 +519,15 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - `integra_livro.py` não usa mais emoções: grava `dados/trechos/<base>.json`, o Doc de texto em `dados/fontes/doc-trechos-<base>.txt` e o Índice.
 - Ficaram de fora: §92 depois de "formação do símbolo individual" (o texto do arquivo está corrompido em "sinal eloqa Christian Science") e o exemplo do fim do §94.
 - O Doc do OC 8/1 no Google Drive ainda não foi criado.
+- **Revisão de 15/12 (regra de legenda: começo, meio e fim, referente dentro da legenda):** de 63 passaram a 60. Juntos: o dragão-baleia (§68–70), a dança dos Watchandis e o leito nupcial (§83–85), a dança do búfalo e o batismo do navio (§86–87). O início do "Onde foi parar a libido" agora traz a frase inteira do §34 e o fim do §35 ("nessa área"). "O lodo e os germes" terminava em "reflexão abaixo": a frase saiu. "Só a experiência direta" começava em "desses medos": começa na frase seguinte. "Wakanda" começava em "ilustrá-lo": agora traz o §114 antes.
+
+### Como entrou o OC 8/2 (15/12)
+- Fonte: `dados/fontes/oc8-2.txt`, do .txt (convertido de epub) que o Arthur enviou, §§131–815, caps. II a XVII. Partes: `dados/ferramentas/oc82/parte01.py` a `parte06.py`, conferidas por `gen_livro.py` e de novo contra o arquivo original (106 pedaços, 0 faltando).
+- Já entrou com a revisão da regra de legenda: legendas juntadas quando uma dependia da anterior (função transcendente §143–146; herói solar e imagens míticas; o violeta do arquétipo com o §415; os grandes sonhos com a pintura do sonho de Nabucodonosor) e inícios completados com o parágrafo anterior quando havia "isto", "esta", "nossa analogia" sem referente (§166, §171, §228 parcial, §338 fim, §408, §691–692, §745). Um corte com [...] no §739 tirava a ideia central e foi desfeito.
+- Ficaram de fora: os casos clínicos (§164, §183, §303–313, §317–320, §809), passagens com termos raciais datados (§228 fim, §780–783), §338 (comparação entre confissões religiosas), §358, a tabela do §149, §476 (sem referente) e o trecho corrompido do §356 ("100 uniaginara").
+- O Doc do OC 8/2 no Google Drive ainda não foi criado.
 
 ### Próximo passo imediato
-OC 8/2 A Natureza da Psique (o Arthur já enviou o .txt em 15/12). Depois, os dois livros de Kast (o Arthur precisa enviar os arquivos de novo).
+1. OC 7/2 O Eu e o Inconsciente: o Arthur enviou o .txt em 15/12. Já há 190 trechos no app; revisar esses trechos com a regra de legenda e acrescentar o que faltar, sem duplicar.
+2. OC 9/2 Aion: o Arthur enviou o .txt (convertido de PDF) em 15/12. Conferir erros de conversão antes de escolher as citações.
+3. Os dois livros de Kast (o Arthur precisa enviar os arquivos de novo).
