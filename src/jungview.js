@@ -424,7 +424,7 @@ function trechosDoConceito(c, n = 2) {
 /* cartão de um trecho: citação, título, fonte numa linha só, emoções e ações */
 function cartaoTrecho(c, i, p) {
   const t = c.tl, livro = t ? ((typeof TL !== 'undefined' && TL?.livros?.[t.l]) || c[2]) : [c[1], c[2]].filter(Boolean).join(' · '), fonte = t ? t.f : [c[3], c[4]].filter(Boolean).join(' · ');
-  const tit = t ? t.tit : '', emo = t?.emo || [], longo = c[0].length > 420;
+  const tit = t ? t.tit : '', longo = c[0].length > 420;
   return `<article class="trcard"><blockquote class="${longo ? 'trlongo' : ''}">“${esc(c[0])}”</blockquote>${longo ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}
     <p class="trfonte">${t?.uso ? `<span class="chip" style="margin-right:6px">${t.uso === 'base' ? 'Base' : 'Legenda'}</span>` : ''}${tit ? `<b>${esc(tit)}</b> · ` : ''}<span class="mut">${esc(fonte || livro)}</span></p>
     <div class="linha trpe"><span style="flex:1"></span>${(LIVROS || []).length ? `<button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar nos meus livros</button>` : ''}${p?.texto ? `<button class="mini pri" data-act="jCitar" data-c="${i}">Usar na legenda</button>` : ''}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></article>`;

@@ -8,11 +8,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Prólogo",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Jung abre a autobiografia dizendo que só o mito, e não a ciência, dá conta daquilo que se é sub specie aeternitatis.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:2",
@@ -23,11 +19,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Prólogo",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "A imagem do rizoma: o visível floresce e desaparece, mas a vida verdadeira persiste sob a terra.",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:3",
@@ -38,11 +30,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Prólogo",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Só merecem ser narrados os acontecimentos em que o mundo eterno irrompeu no efêmero: sonhos e fantasias como lava que se cristaliza em obra.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:4",
@@ -53,12 +41,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Visões",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Na visão do templo de pedra, tudo o que se desejava se desprende, e resta apenas o que se viveu: pobreza extrema e extrema satisfação.",
-  "uso": "legenda",
-  "emo": [
-   "Desamparo",
-   "Aceitação",
-   "Vazio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:5",
@@ -69,12 +52,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Visões",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Jung descreve um estado em que passado, presente e futuro são uma só coisa, totalidade percebida com plena objetividade.",
-  "uso": "legenda",
-  "emo": [
-   "Plenitude",
-   "Encantamento",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:6",
@@ -85,11 +63,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Visões",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "Os laços afetivos carregam projeções e exigências; só o conhecimento objetivo, além deles, torna possível a verdadeira conjunctio.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Solidão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:7",
@@ -100,11 +74,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Visões",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Quem segue o caminho da individuação precisa aceitar também o erro: não há caminho seguro que não seja o dos mortos.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Insegurança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:8",
@@ -115,11 +85,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Visões",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Os pensamentos espontâneos são parte da nossa realidade; a existência das ideias importa mais que seu julgamento subjetivo.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:9",
@@ -130,11 +96,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Sobre a morte só se pode mitologizar; o homem moderno, identificado com a consciência, perdeu a capacidade salutar de fabular.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Nostalgia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:10",
@@ -145,11 +107,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O que a razão considera especulação estéril é, para o coração e a sensibilidade, atividade vital que dá brilho à existência.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:11",
@@ -160,11 +118,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Onde não se pode penetrar na essência, ainda se deve ter a audácia de acolher as ideias que vêm dos sonhos e das tradições míticas.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:12",
@@ -175,11 +129,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Formar uma imagem da vida após a morte é dever arquetípico; quanto mais domina a razão crítica, mais a vida empobrece.",
-  "uso": "legenda",
-  "emo": [
-   "Frustração",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:13",
@@ -190,11 +140,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Respeito crítico pelas alusões do inconsciente: Jung admite possuir um mito, pois sobre a morte só pode valer-se de sonhos e mitos.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:14",
@@ -205,11 +151,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Se parte da psique escapa à causalidade espaço-temporal, nosso mundo se relaciona com outra ordem onde antes e depois não são essenciais.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:15",
@@ -220,12 +162,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "A morte deveria ser o centro de interesse de quem envelhece; o mito oferece imagens onde a razão só mostra o fosso escuro.",
-  "uso": "legenda",
-  "emo": [
-   "Angústia",
-   "Aceitação",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:16",
@@ -236,11 +173,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "As figuras interiores, sem contato com o eu, permanecem inalteradas: dependem da consciência para adquirir saber.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Surpresa"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:17",
@@ -251,11 +184,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Os mortos só sabem o que sabiam ao morrer; buscam nos vivos respostas, pois o conhecimento pressupõe o contraste do espaço e do tempo.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:18",
@@ -266,11 +195,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Uma existência consciente após a morte seguiria a consciência da humanidade, buscando o que não se tornou consciente em vida.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:19",
@@ -281,11 +206,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O método da implicação necessária: o Um é ao mesmo tempo número, ideia filosófica, arquétipo e mônada divina.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:20",
@@ -296,11 +217,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Como as equações antecipam a matéria, os mitologemas exprimem há muito processos subliminais que só hoje podemos explicar.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:21",
@@ -311,11 +228,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Só na vida terrestre, onde se chocam os contrários, a consciência se eleva; o mito é o degrau intermediário entre inconsciente e consciência.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:22",
@@ -326,12 +239,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Vista pelo eu, a morte é brutalidade; sub specie aeternitatis, é mysterium conjunctionis, a alma que alcança sua metade faltante.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Luto",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:23",
@@ -342,11 +250,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "As alusões do inconsciente servem de base a amplificações míticas; sem esse mundo intermediário, o espírito se congela no doutrinarismo.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:24",
@@ -357,10 +261,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O ocidental projeta o sentido no mundo, o oriental o sente em si; mas o sentido está tanto fora quanto dentro.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:25",
@@ -371,11 +272,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A existência como pergunta a ser respondida; o que parece carma pessoal pode ser um arquétipo impessoal que mantém o mundo em suspenso.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:26",
@@ -386,11 +283,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Se há continuação no além, ela é psíquica: um caminhar pelo mundo das imagens, e inconsciente e país dos mortos seriam sinônimos.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:27",
@@ -401,11 +294,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Na velhice a vida interior cresce; refletir o passado em imagens prepara a existência no além, como a filosofia prepara para a morte.",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:28",
@@ -416,11 +305,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "O mundo após a morte não seria uma campina florida, mas grandioso e assustador como a divindade e a natureza que conhecemos.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:29",
@@ -431,11 +316,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Uma necessidade criadora decidiria quais almas retornam ao mundo; as que atingiram compreensão superior escapariam ao desejo de reencarnar.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:30",
@@ -446,11 +327,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O complexo autônomo aparece como personalidade consciente de si, indício que se poderia invocar em favor de uma continuidade da consciência.",
-  "uso": "legenda",
-  "emo": [
-   "Insegurança",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:31",
@@ -461,11 +338,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Parábola do Si-Mesmo que medita a forma terrestre do eu, como quem veste um escafandro para mergulhar no mundo tridimensional.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:32",
@@ -476,11 +349,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "Os sonhos invertem a relação: a existência inconsciente seria a real, e nosso mundo consciente uma realidade aparente, como a Maya oriental.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Surpresa"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:33",
@@ -491,11 +360,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "A totalidade inconsciente tende à consciência total; o conhecimento de si é o coração desse processo e caminho para a cognitio Dei.",
-  "uso": "legenda",
-  "emo": [
-   "Confiança",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:34",
@@ -506,11 +371,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O critério de uma vida é a relação com o infinito; quem o ignora se agarra a falsas posses e vive insatisfeito.",
-  "uso": "legenda",
-  "emo": [
-   "Plenitude",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:35",
@@ -521,11 +382,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Só se alcança o ilimitado limitando-se ao extremo: a consciência da própria unicidade vincula ao infinito do inconsciente.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:36",
@@ -536,11 +393,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Sobre a Vida depois da Morte",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Despojado do sentido do além, o homem torna-se presa do inconsciente; sua vocação é criar consciência, acender a luz nas trevas.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:37",
@@ -551,11 +404,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "A serpente, a queda dos anjos e a encarnação como degraus de um mito que antecipa a transformação de Deus e da consciência.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:38",
@@ -566,11 +415,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "O mal tornou-se realidade determinante; é preciso aprender a conviver com ele sem sucumbir, nem mesmo ao bem.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:39",
@@ -581,11 +426,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "Bem e mal formam um todo paradoxal; sem código seguro, a decisão ética torna-se ato criador que precisa de um impulso vindo do inconsciente.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Ambivalência"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:40",
@@ -596,11 +437,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Quem quer responder ao problema do mal precisa conhecer, sem se poupar, a soma de atos vergonhosos e bons de que é capaz.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:41",
@@ -611,12 +448,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Sem conhecimento de nós mesmos, não percebemos o mal: alguns nada querem saber dele, outros com ele se identificam.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Impotência",
-   "Confusão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:42",
@@ -627,11 +459,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Nosso mito emudeceu não por culpa dele, mas porque deixamos de desenvolvê-lo e calamos os que davam voz à sua dinâmica obscura.",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Frustração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:43",
@@ -642,11 +470,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "A pergunta gnóstica sobre a origem do mal volta a nos assediar, e nenhum mito nos ajuda; trata-se da alma do homem, há muito esquecida.",
-  "uso": "legenda",
-  "emo": [
-   "Angústia",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:44",
@@ -657,11 +481,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Da totalidade do Criador nasceu, sem consciência, um reino de luz e outro de trevas; a mandala de Boehme mostra o deus dissociado.",
-  "uso": "legenda",
-  "emo": [
-   "Ambivalência",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:45",
@@ -672,11 +492,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "Diante da dissociação do mundo, surgem espontaneamente imagens unitárias; a mandala designa a totalidade do si-mesmo e antecipa a superação da cisão.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:46",
@@ -687,11 +503,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "Da tensão entre os opostos surge espontaneamente, como graça, uma terceira solução: o símbolo, moeda cortada cujas metades se encaixam.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Ambivalência"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:47",
@@ -702,11 +514,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A psique é estruturada à imagem do mundo; a experiência subjugante do opositor poderoso recebe os nomes de mana, Demônio ou Deus.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:48",
@@ -717,11 +525,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Não fabricamos sonhos nem ideias; mana, demônio e Deus evocam o numinoso, enquanto \"inconsciente\" é banal e, por isso, mais próximo da realidade.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:49",
@@ -732,11 +536,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Personificados, Deus e Demônio dramatizam a confrontação; só nela o homem atinge a totalidade e Deus pode nascer como homem.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:50",
@@ -747,11 +547,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "O símbolo une os opostos e dá à vida forma plena de sentido; servir a Deus é ajudar o Criador a tomar consciência de Sua criação.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:51",
@@ -762,11 +558,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Pela reflexão o homem confirma o mundo ao Criador; o sentido jazia oculto no aparato biológico e emergiu como um impulso obscuro.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:52",
@@ -777,11 +569,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "O fim do eon de Peixes e a chegada de Aquário, de forma humana, como imagem do Si-mesmo; depois dele, o Capricórnio, monstro cabra-peixe.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:53",
@@ -792,11 +580,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Nenhuma ciência substitui o mito: ele é revelação de uma vida divina no homem e nos fala como \"Verbo de Deus\".",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:54",
@@ -807,11 +591,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "O Verbo nos ocorre e nos expõe à insegurança; o homem ingênuo crê que tudo vem de si, sem distinguir o que inventa do que lhe advém.",
-  "uso": "legenda",
-  "emo": [
-   "Insegurança",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:55",
@@ -822,11 +602,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Os dados que assaltam o homem por fora e por dentro consubstanciam-se na imagem da divindade, e o mito os descreve como revelação.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:56",
@@ -837,11 +613,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
   "anc": "O segredo compartilhado é o cimento das sociedades e uma compensação da falta de coesão da personalidade individual.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:57",
@@ -852,11 +624,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva",
   "anc": "A sociedade secreta é estágio intermediário da individuação; as identidades coletivas são muletas e escudos, mas também abrigo e porto.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Insegurança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:58",
@@ -867,11 +635,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Quem não encontra molde que lhe sirva vai só, como sua própria sociedade, carregando a multiplicidade interior que o cinde.",
-  "uso": "legenda",
-  "emo": [
-   "Solidão",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:59",
@@ -882,11 +646,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O indivíduo solitário precisa de um segredo que não pode revelar; essa dira necessitas mostra fatores mais poderosos que ele em seu íntimo.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:60",
@@ -897,11 +657,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "O Jacó de hoje guarda em segredo a luta com o anjo e sai do círculo coletivo; quem quer seguir a meta individual e adaptar-se ao mesmo tempo adoece.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:61",
@@ -912,12 +668,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Quem, impelido pelo daimon, ultrapassa o coletivo, enfrenta o conflito de deveres num tribunal interior, de portas fechadas.",
-  "uso": "legenda",
-  "emo": [
-   "Solidão",
-   "Angústia",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:62",
@@ -928,11 +679,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "A confrontação interior com os opostos aumenta a consciência: o eu torna-se acusador e acusado, e os pares de opostos nunca desaparecem.",
-  "uso": "legenda",
-  "emo": [
-   "Angústia",
-   "Impotência"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:63",
@@ -943,10 +690,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Toda energia procede de polos opostos; a energia psíquica aflora primeiro projetada em deuses e demônios, e o eu que dela se apossa é possuído.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:64",
@@ -957,11 +701,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Admitida a psique inconsciente, os arquétipos aparecem como formas a priori do fundamento instintivo, com energia própria e numinosidade.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:65",
@@ -972,11 +712,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Mudar o nome não amputa a realidade: chamar Deus de arquétipo reconhece que Ele está inscrito na alma anterior à consciência.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:66",
@@ -987,11 +723,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
   "anc": "Como o corpo, a psique tem pré-história de milhões de anos; a consciência é secundária e a criança já nasce pré-formada.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:67",
@@ -1002,11 +734,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Nenhuma vontade consciente substitui o instinto de vida, que surge do íntimo como ordem: chamá-lo de daimon exprime bem a situação.",
-  "uso": "legenda",
-  "emo": [
-   "Confiança",
-   "Desamparo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:68",
@@ -1017,11 +745,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Religião e filosofia, vistas psicologicamente, são fenômenos psíquicos; a psique é processo dinâmico que repousa sobre antíteses.",
-  "uso": "legenda",
-  "emo": [
-   "Ambivalência",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:69",
@@ -1032,11 +756,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Ao proclamar verdades absolutas a psique cai num dos polos; entre tese e antítese nasce um terceiro, uma solução antes imperceptível.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:70",
@@ -1047,11 +767,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Estamos fechados num mundo psíquico, mas há motivos para supor, além do véu, um objeto absoluto; os arquétipos repousam numa base psicóide.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:71",
@@ -1062,11 +778,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Certas convicções coletivas são psicologicamente objetivas: é o arquétipo que se exprime, e considerá-lo é a essência da religião.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:72",
@@ -1077,11 +789,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "Eros é um daimon que vai do Céu ao Inferno, criador e pai e mãe de toda consciência, cuja essência é a convivência dos opostos.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Amor"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:73",
@@ -1092,12 +800,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Últimos Pensamentos",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "Somos vítimas e instrumentos do amor cosmogônico, um todo que se impõe; o sábio o chama ignotum per ignotius, pelo nome de Deus.",
-  "uso": "legenda",
-  "emo": [
-   "Amor",
-   "Encantamento",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:74",
@@ -1108,11 +811,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Retrospectiva",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "A lenda do rabino: ninguém mais vê Deus porque ninguém se inclina o bastante; em Jung, as paredes divisórias são transparentes.",
-  "uso": "legenda",
-  "emo": [
-   "Ternura",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:75",
@@ -1123,11 +822,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Retrospectiva",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Solidão não é ausência de pessoas, mas não poder comunicar o que importa; ninguém sente a comunidade mais que o solitário.",
-  "uso": "legenda",
-  "emo": [
-   "Solidão",
-   "Melancolia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:76",
@@ -1138,11 +833,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Retrospectiva",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "Ter um segredo e a intuição do incognoscível dá à vida um tom numinoso; o inesperado faz parte do mundo.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:77",
@@ -1153,12 +844,7 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Retrospectiva",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "O mundo é brutal e de beleza divina; a vida tem e não tem sentido, e Jung espera que o sentido ganhe a batalha.",
-  "uso": "legenda",
-  "emo": [
-   "Ambivalência",
-   "Aceitação",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "mem:78",
@@ -1169,11 +855,6 @@
   "f": "C. G. Jung, Memórias, Sonhos, Reflexões — Retrospectiva",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "O arquétipo do velho que contemplou a vida, de Lao-Tse ao camponês; com a incerteza sobre si, cresce o parentesco com as coisas.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Aceitação",
-   "Ternura"
-  ]
+  "uso": "legenda"
  }
 ]

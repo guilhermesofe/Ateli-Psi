@@ -8,11 +8,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prefácio",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Campbell abre o livro com a premissa de que as mitologias dizem uma mesma verdade sob nomes diversos.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:2",
@@ -23,12 +19,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "O mito é a fenda por onde as energias do cosmos entram na cultura humana.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Admiração",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:3",
@@ -39,11 +30,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Os símbolos míticos nascem espontaneamente da psique e carregam o poder criador de sua fonte.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:4",
@@ -54,11 +41,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Sem mitologia comum, cada pessoa carrega seu próprio panteão onírico, vivo na esquina da cidade moderna.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:5",
@@ -69,12 +52,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Sob a consciência há cavernas com tesouros e gênios perigosos, mensageiros que ameaçam e prometem a descoberta de si.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Medo",
-   "Desejo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:6",
@@ -85,11 +63,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "O guia de almas dos mitos indica a espada mágica, cura as feridas e reconduz o herói à vida comum.",
-  "uso": "base",
-  "emo": [
-   "Confiança",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:7",
@@ -100,12 +74,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
   "anc": "Os ritos de passagem arrancam a pessoa do estágio anterior e a devolvem ao mundo como renascida.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Coragem",
-   "Angústia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:8",
@@ -116,11 +85,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A função do mito é oferecer símbolos que empurram para a frente, contra as fantasias que puxam para trás.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:9",
@@ -131,12 +96,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Na segunda metade da vida, o sol desce; o ciclo vai do túmulo do útero ao útero do túmulo.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Melancolia",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:10",
@@ -147,10 +107,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "A culpa de Minos: reter o touro divino para si, convertendo o cargo sagrado em proveito privado.",
-  "uso": "base",
-  "emo": [
-   "Indignação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:11",
@@ -161,11 +118,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "O tirano mítico acumula o bem comum e seu ego inflado amaldiçoa a si e ao mundo.",
-  "uso": "legenda",
-  "emo": [
-   "Indignação",
-   "Rejeição"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:12",
@@ -176,10 +129,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Não o retorno ao passado nem o futuro idealizado: só um nascimento novo vence a morte.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:13",
@@ -190,11 +140,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O herói se retira do mundo dos efeitos e desce às regiões causais da psique, rumo às imagens arquetípicas.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:14",
@@ -205,11 +151,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Sonho e mito falam a mesma língua da psique: um pessoal, o outro válido para toda a humanidade.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:15",
@@ -220,12 +162,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "O herói vence suas limitações históricas, renasce universal e volta para ensinar a vida renovada.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Esperança",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:16",
@@ -236,12 +173,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 1. Mito e sonho",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Os heróis já percorreram o labirinto: basta seguir o fio, e o monstro se revela divindade e o exterior, centro.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Pertencimento",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:17",
@@ -252,11 +184,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 2. Tragédia e comédia",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Tragédia e comédia são as duas faces de uma só experiência: a queda e a ascensão.",
-  "uso": "legenda",
-  "emo": [
-   "Ambivalência",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:18",
@@ -267,11 +195,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 2. Tragédia e comédia",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "A jornada mítica é, no fundo, descida às camadas profundas onde forças esquecidas são revitalizadas.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:19",
@@ -282,11 +206,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 2. Tragédia e comédia",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Campbell vira Tolstói do avesso: os mitos redimidos, como as famílias felizes, se assemelham.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:20",
@@ -297,12 +217,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A fórmula nuclear do monomito: partir, vencer forças fabulosas e voltar com dons para os semelhantes.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Esperança",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:21",
@@ -313,12 +228,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "As armas de Kama-Mara viram flores diante da concentração imóvel do futuro Buda.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Paz",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:22",
@@ -329,11 +239,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Todo ato criador nasce de uma espécie de morte para o mundo e de um retorno renascido.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:23",
@@ -344,11 +250,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "3.2. Hybris Artística e Esfolamento do Ego",
   "anc": "O herói que rouba a graça sem passar pelas provas é destruído por dentro e por fora, como Prometeu.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Angústia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:24",
@@ -359,11 +261,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Os poderes divinos que o herói busca sempre estiveram em seu coração: a jornada é reobtenção.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:25",
@@ -374,11 +272,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "O herói simboliza a imagem redentora que espera, dentro de cada um, ser conhecida e vivida.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:26",
@@ -389,12 +283,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "O místico descreve a fusão com o divino como fogo no ferro e luz no vidro.",
-  "uso": "legenda",
-  "emo": [
-   "Plenitude",
-   "Amor",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:27",
@@ -405,11 +294,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 3. O herói e o deus",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Herói e deus são as faces externa e interna de um mesmo mistério.",
-  "uso": "base",
-  "emo": [
-   "Plenitude",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:28",
@@ -420,11 +305,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "No Ponto Imóvel cresce a árvore do mundo, enraizada na escuridão, com o pássaro do sol na copa.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:29",
@@ -435,11 +316,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O herói é o umbigo do mundo, por onde a eternidade irrompe no tempo.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:30",
@@ -450,11 +327,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O sacerdote traça um círculo que é ninho, mundo e clã ao mesmo tempo.",
-  "uso": "base",
-  "emo": [
-   "Pertencimento",
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:31",
@@ -465,11 +338,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Lareira, altar e cúpula traçam o eixo entre a roda terrestre e a celestial.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:32",
@@ -480,11 +349,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Quem caminha até o altar central repete a jornada heroica e evoca em si a renovação da vida.",
-  "uso": "base",
-  "emo": [
-   "Pertencimento",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:33",
@@ -495,11 +360,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O Todo está em toda parte; qualquer lugar pode ser o centro sagrado.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:34",
@@ -510,11 +371,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "A virtude é só o prelúdio de uma percepção que ultrapassa o bem e o mal.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:35",
@@ -525,11 +382,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "SEM ENCAIXE (trickster iorubá e discórdia; não há classe de trapaceiro na árvore)",
   "anc": "Exu, o trapaceiro do centro do mundo, semeia discórdia com um chapéu de quatro cores.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:36",
@@ -540,11 +393,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Prólogo: O monomito — 4. O Centro do Mundo",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "O riso olímpico do mito não foge da vida: tem a dureza do próprio Criador.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Ambivalência"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:37",
@@ -555,11 +404,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Um erro aparentemente casual revela um mundo insuspeito e inicia um destino.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Surpresa"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:38",
@@ -570,12 +415,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "O chamado abre um rito de morte e renascimento: os velhos padrões já não servem.",
-  "uso": "base",
-  "emo": [
-   "Ansiedade",
-   "Esperança",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:39",
@@ -586,12 +426,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "O arauto repugnante guarda o que foi rejeitado no fundo da psique — e nele brilham as joias.",
-  "uso": "base",
-  "emo": [
-   "Rejeição",
-   "Nojo",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:40",
@@ -602,11 +437,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "O mensageiro da aventura parece maléfico, mas abre o caminho para a noite onde brilham as joias.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:41",
@@ -617,11 +448,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "10.3. Eros Juvenil, Voo e Ímpeto Ascensional",
   "anc": "Seguindo o porco-espinho, a menina arapaho sobe na árvore que cresce até o céu.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Surpresa"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:42",
@@ -632,12 +459,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "O guia surge com fascínio irresistível e o que antes tinha sentido perde o valor.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Curiosidade",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:43",
@@ -648,11 +470,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Velho, enfermo, morto e monge: os sinais que chamam o príncipe Gautama.",
-  "uso": "base",
-  "emo": [
-   "Angústia",
-   "Tristeza"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:44",
@@ -663,11 +481,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 1. O chamado da aventura",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "O chamado desloca o centro de gravidade do herói para uma região desconhecida e polimorfa.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:45",
@@ -678,12 +492,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Quem recusa o chamado vira vítima: o mundo floresce em deserto e a casa vira labirinto da morte.",
-  "uso": "base",
-  "emo": [
-   "Vazio",
-   "Tédio",
-   "Cansaço"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:46",
@@ -694,11 +503,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência",
   "anc": "Na recusa, o divino que destruiria o sistema egocêntrico se converte em monstro.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:47",
@@ -709,12 +514,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Fugimos do ser divino pelos corredores labirínticos da própria mente.",
-  "uso": "legenda",
-  "emo": [
-   "Angústia",
-   "Desamparo",
-   "Medo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:48",
@@ -725,12 +525,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
   "anc": "Fugindo de Apolo, Dafne pede ao pai que destrua sua beleza e se transforma em árvore.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Tristeza",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:49",
@@ -741,11 +536,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "Pai e mãe guardam a porta, e a alma temerosa não consegue nascer para o mundo exterior.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Insegurança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:50",
@@ -756,11 +547,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "Todo o reino para no tempo e o espinheiro cresce até cobrir o castelo.",
-  "uso": "base",
-  "emo": [
-   "Melancolia",
-   "Vazio"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:51",
@@ -771,12 +558,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A psique guarda segredos: até a recusa pode virar ocasião de libertação.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Confiança",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:52",
@@ -787,11 +569,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 2. A recusa do chamado",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O recolhimento deliberado ativa o continente perdido das imagens arquetípicas.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:53",
@@ -802,11 +580,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 3. O auxílio sobrenatural",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A avó subterrânea dá aos gêmeos navajos a fórmula de pólen que torna bela a trilha.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:54",
@@ -817,11 +591,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 3. O auxílio sobrenatural",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "A ajudante sobrenatural promete que a paz do útero não se perdeu: basta confiar.",
-  "uso": "legenda",
-  "emo": [
-   "Confiança",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:55",
@@ -832,11 +602,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 3. O auxílio sobrenatural",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "O guia sobrenatural é protetor e perigoso, reunindo todas as ambiguidades do inconsciente.",
-  "uso": "base",
-  "emo": [
-   "Ambivalência",
-   "Insegurança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:56",
@@ -847,11 +613,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 3. O auxílio sobrenatural",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Enquanto o príncipe recusa a vida, numa região inconsciente seu destino já se move.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:57",
@@ -862,11 +624,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Além do horizonte guardado estão as trevas e o desconhecido, como além do olhar paterno.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Insegurança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:58",
@@ -877,11 +635,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "2.2. O Jardim das Delícias, Dissolução Pulsional e Queda no Abismo",
   "anc": "Deserto, selva e fundo do mar recebem as projeções do inconsciente: ogros e sereias.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Desejo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:59",
@@ -892,11 +646,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico",
   "anc": "Pã habita além dos muros da cidade: dá pânico aos incautos e bênçãos a quem o cultua.",
-  "uso": "base",
-  "emo": [
-   "Pânico",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:60",
@@ -907,11 +657,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
   "anc": "Pã, Cibele, Dioniso, as Musas, Ares e o amor: frenesis que superam a razão.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Desejo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:61",
@@ -922,11 +668,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A aventura é sempre a travessia de um véu; para os corajosos, o perigo desaparece.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Medo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:62",
@@ -937,11 +679,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "Preso pelas cinco armas ao ogro, o príncipe vence com a arma invisível do conhecimento.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:63",
@@ -952,11 +690,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "Quando o herói recorda o que é além do nome e da forma, deixa de estar preso.",
-  "uso": "legenda",
-  "emo": [
-   "Alívio",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:64",
@@ -967,11 +701,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Os pares de opostos são as Simplégades que esmagam viajantes, mas pelas quais os heróis passam.",
-  "uso": "base",
-  "emo": [
-   "Angústia",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:65",
@@ -982,11 +712,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 4. A passagem pelo primeiro limiar",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Livre do ego, o herói atravessa as paredes do mundo como a fumaça pela porta do sol.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Alívio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:66",
@@ -997,11 +723,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 5. O ventre da baleia",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Ser engolido pela baleia é a imagem universal do renascimento: o herói parece morrer.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:67",
@@ -1012,11 +734,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 5. O ventre da baleia",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Ser engolido é aniquilar-se para renascer; o ventre da baleia é o interior do templo.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:68",
@@ -1027,11 +745,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 5. O ventre da baleia",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Dragões, leões e touros alados guardam o templo: quem entra deixa a natureza secular como a cobra deixa a pele.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:69",
@@ -1042,11 +756,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 5. O ventre da baleia",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Quem não compreende o deus o vê como demônio, e assim se protege dele.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Desconfiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:70",
@@ -1057,11 +767,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 5. O ventre da baleia",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Nenhuma criatura sobe de grau sem morrer; Osíris é desmembrado e espalhado pela terra.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:71",
@@ -1072,11 +778,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. I — 5. O ventre da baleia",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "O herói sem apego ao ego entra e sai do dragão, mostrando que nada há a temer.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:72",
@@ -1088,10 +790,6 @@
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "No culto frígio, o pinheiro de Átis é envolto como cadáver e o sangue dos sacerdotes rega o altar.",
   "uso": "base",
-  "emo": [
-   "Luto",
-   "Esperança"
-  ],
   "obs": "\"mãedeusa\" está assim no arquivo (hifenização perdida de \"mãe-deusa\")."
  },
  {
@@ -1103,12 +801,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Cruzado o limiar, o herói atravessa formas fluidas e ambíguas, sustentado por um poder benigno.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Esperança",
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:74",
@@ -1119,11 +812,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "Psique enfrenta as provas de Vênus ajudada por formigas, um junco, uma águia e uma torre.",
-  "uso": "base",
-  "emo": [
-   "Gratidão",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:75",
@@ -1134,11 +823,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "O xamã siberiano voa sobre o tambor, seu animal, em busca das almas perdidas.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:76",
@@ -1149,11 +834,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Quem desce ao labirinto espiritual encontra figuras simbólicas tão maravilhosas quanto as do xamã.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:77",
@@ -1164,11 +845,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "No sonho de Swedenborg, as bestas abrem asas e viram dragões — e um deles o sustenta.",
-  "uso": "legenda",
-  "emo": [
-   "Confiança",
-   "Surpresa"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:78",
@@ -1179,11 +856,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "O homem moderno enfrenta sozinho os perigos que outrora o mito ajudava a atravessar.",
-  "uso": "base",
-  "emo": [
-   "Vazio",
-   "Nostalgia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:79",
@@ -1194,11 +867,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "O mais antigo relato da descida: a rainha do céu deixa céu e terra rumo ao \"grande abaixo\".",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Luto"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:80",
@@ -1209,11 +878,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Em cada portão Inana perde um adorno até chegar nua diante dos olhos da morte.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Desamparo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:81",
@@ -1224,11 +889,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Luz e trevas são aspectos de uma só deusa; o herói descobre que ele e seu oposto são da mesma carne.",
-  "uso": "base",
-  "emo": [
-   "Ambivalência",
-   "Angústia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:82",
@@ -1239,11 +900,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "5.1. Agonia no Horto, Traição e Comunhão Sacrificial",
   "anc": "O herói deve depor orgulho, virtude e beleza e descobrir-se feito da mesma carne de seu oposto.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:83",
@@ -1254,11 +911,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 1. O caminho de provas",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "A prova é uma Hidra: cortada uma cabeça, nascem duas — a pergunta é se o ego aceita morrer.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Angústia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:84",
@@ -1270,10 +923,6 @@
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "A aventura última é a hierogamia da alma-herói com a Rainha-Deusa, no ponto central do cosmo.",
   "uso": "base",
-  "emo": [
-   "Plenitude",
-   "Amor"
-  ],
   "obs": "\"mísico\" está assim no arquivo (provável erro por \"místico\")."
  },
  {
@@ -1285,11 +934,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
   "anc": "No décimo terceiro quarto, a Senhora jaz num divã de ouro que gira sem parar sobre o poço de fogo.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:86",
@@ -1300,11 +945,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
   "anc": "A Senhora da Casa do Sono é a promessa de perfeição, a resposta a todos os desejos.",
-  "uso": "legenda",
-  "emo": [
-   "Amor",
-   "Desejo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:87",
@@ -1315,11 +956,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "A boa mãe da infância ainda habita, adormecida, a intemporalidade.",
-  "uso": "legenda",
-  "emo": [
-   "Saudade",
-   "Melancolia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:88",
@@ -1330,11 +967,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal",
   "anc": "Por ver a deusa nua, Actéon vira cervo e é despedaçado pelos próprios cães.",
-  "uso": "base",
-  "emo": [
-   "Pânico",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:89",
@@ -1345,11 +978,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A criança diante da mãe é o adulto diante do mundo: daí a imagem da Mãe Universal.",
-  "uso": "base",
-  "emo": [
-   "Ternura",
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:90",
@@ -1360,12 +989,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A deusa tântrica, vermelha como o fogo da vida, traz as galáxias no útero.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Encantamento",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:91",
@@ -1376,11 +1000,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A deusa é também a morte de tudo o que morre: une o \"bom\" e o \"mau\".",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Ambivalência"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:92",
@@ -1391,12 +1011,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "Kali cria, preserva e destrói ao mesmo tempo, como o rio do tempo.",
-  "uso": "base",
-  "emo": [
-   "Ambivalência",
-   "Medo",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:93",
@@ -1407,11 +1022,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A bela mulher que sai do Ganges dá à luz e, no instante seguinte, devora o próprio filho.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Surpresa"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:94",
@@ -1422,11 +1033,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.6. O Feminino Velado, Enigmático e a Persona da Dama",
   "anc": "A deusa se transfigura conforme o herói aprende: sempre promete mais do que ele compreende.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:95",
@@ -1437,11 +1044,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.6. O Feminino Velado, Enigmático e a Persona da Dama",
   "anc": "Vista pela ignorância, a deusa é banal e feia; pelos olhos da compreensão, é redimida.",
-  "uso": "legenda",
-  "emo": [
-   "Compaixão",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:96",
@@ -1452,11 +1055,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
   "anc": "Niall beija a velha do poço e ela se torna a mais bela das jovens: a Soberania.",
-  "uso": "base",
-  "emo": [
-   "Surpresa",
-   "Ternura"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:97",
@@ -1467,11 +1066,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
   "anc": "A regra real, como a vida, só se conquista após conflito — e no fim é bela.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:98",
@@ -1482,11 +1077,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A deusa do poço não se rende ao desejo animal nem à repulsa, mas à gentileza.",
-  "uso": "legenda",
-  "emo": [
-   "Amor",
-   "Ternura"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:99",
@@ -1498,10 +1089,6 @@
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "O encontro com a deusa, presente em toda mulher, testa a capacidade de amar a vida.",
   "uso": "base",
-  "emo": [
-   "Amor",
-   "Gratidão"
-  ],
   "obs": "\"amor jaú\" está assim no arquivo (provável deformação de \"amor fati\")."
  },
  {
@@ -1513,12 +1100,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "Cumpridas as tarefas, Psique bebe o elixir e vive para sempre unida a Cupido.",
-  "uso": "legenda",
-  "emo": [
-   "Amor",
-   "Plenitude",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:101",
@@ -1529,11 +1111,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 2. O encontro com a deusa",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "A Igreja celebra a hierogamia na Assunção: a Virgem levada ao quarto nupcial celeste.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:102",
@@ -1544,11 +1122,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 3. A mulher como tentação",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "Os monstros do caminho são reflexos dos enigmas não resolvidos da própria humanidade.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Insegurança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:103",
@@ -1559,11 +1133,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 3. A mulher como tentação",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "Recusamos admitir em nós a febre carnívora da vida e atribuímos a sujeira aos outros.",
-  "uso": "base",
-  "emo": [
-   "Nojo",
-   "Vergonha"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:104",
@@ -1574,10 +1144,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 3. A mulher como tentação",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "Ao perceber o odor da carne em tudo, a alma pura sente repugnância pela vida e pela mulher.",
-  "uso": "base",
-  "emo": [
-   "Nojo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:105",
@@ -1588,12 +1155,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 3. A mulher como tentação",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "Sob a repugnância de Édipo-Hamlet, a ética que nega o mundo transfigura todas as imagens do mito.",
-  "uso": "legenda",
-  "emo": [
-   "Culpa",
-   "Vergonha",
-   "Desejo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:106",
@@ -1604,11 +1166,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 3. A mulher como tentação",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "Nem os muros do mosteiro nem o deserto protegem o eremita das imagens da vida.",
-  "uso": "base",
-  "emo": [
-   "Desejo",
-   "Culpa"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:107",
@@ -1619,10 +1177,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "O sermão puritano mostra o aspecto ogro do pai: a ira divina como torrente contida.",
-  "uso": "base",
-  "emo": [
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:108",
@@ -1633,12 +1188,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Xiva dança a destruição universal e, com a mão, diz: não temais, tudo está nas mãos de Deus.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Confiança",
-   "Alívio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:109",
@@ -1649,12 +1199,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "5.1. Agonia no Horto, Traição e Comunhão Sacrificial",
   "anc": "A sintonia exige abandonar o dragão que se crê Deus e o dragão que se crê Pecado — e confiar.",
-  "uso": "base",
-  "emo": [
-   "Confiança",
-   "Esperança",
-   "Aceitação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:110",
@@ -1665,11 +1210,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Ao fim da crise, descobre-se que pai e mãe se espelham e são, em essência, o mesmo.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:111",
@@ -1680,11 +1221,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "O Sol atira os filhos sobre lanças nas quatro direções; eles seguram as penas de vida e sobrevivem.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:112",
@@ -1695,11 +1232,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "3.2. Hybris Artística e Esfolamento do Ego",
   "anc": "Faetonte, sem iniciação, toma o carro do pai e incendeia céus e terra até ser fulminado.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Tristeza"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:113",
@@ -1710,12 +1243,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "3.2. Hybris Artística e Esfolamento do Ego",
   "anc": "Fracassou muito, mas ousou mais: o epitáfio do jovem que dirigiu o sol.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Admiração",
-   "Tristeza"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:114",
@@ -1726,11 +1254,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Purgado das catexias infantis, o filho investido se torna o pai, a porta do sol para os outros.",
-  "uso": "base",
-  "emo": [
-   "Orgulho saudável",
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:115",
@@ -1741,11 +1265,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
   "anc": "Dioniso, renascido do útero masculino de Zeus, é \"aquele da dupla porta\", origem da tragédia.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:116",
@@ -1756,11 +1276,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "O Grande Chefe dos mortos tem um lado belo e outro podre: num dia amaldiçoa, no outro abençoa.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Nojo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:117",
@@ -1771,11 +1287,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "O Deus Universal do Peru tem o sol por tiara e chora as chuvas que refrescam os vales.",
-  "uso": "legenda",
-  "emo": [
-   "Compaixão",
-   "Tristeza"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:118",
@@ -1786,10 +1298,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O divino está oculto em todas as coisas, mesmo no deus mendigo.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:119",
@@ -1800,11 +1309,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "As águas vivas são as lágrimas do deus que, sabendo da dor do mundo, aceita dar vida à vida.",
-  "uso": "legenda",
-  "emo": [
-   "Compaixão",
-   "Tristeza"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:120",
@@ -1815,11 +1320,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "O paradoxo da criação é o umbigo inexplicável que o herói deve atravessar.",
-  "uso": "base",
-  "emo": [
-   "Confusão",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:121",
@@ -1830,11 +1331,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "O herói abre a alma além do terror e vê as tragédias do cosmo validadas na majestade do Ser.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:122",
@@ -1845,11 +1342,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 4. A sintonia com o pai",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "Jó recusa a teologia fácil dos amigos e recebe uma revelação maior.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Surpresa"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:123",
@@ -1860,10 +1353,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Avalokiteshvara, o Senhor que olha para baixo com piedade, adia o Nirvana por todas as criaturas.",
-  "uso": "base",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:124",
@@ -1874,10 +1364,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O Bodisatva não é retido pelo mundo: ele o segura, como o lótus, em profunda tranquilidade.",
-  "uso": "legenda",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:125",
@@ -1888,11 +1375,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "A joia da eternidade está no lótus do nascimento e da morte.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:126",
@@ -1903,11 +1386,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "Avalokiteshvara e Kwan Yin: o divino bissexual conduz a mente além da dualidade.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:127",
@@ -1918,10 +1397,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Macho e fêmea, de olhos fechados para os opostos, Tirésias vê na escuridão o destino de Édipo.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:128",
@@ -1932,10 +1408,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "Os cultos tribais ampliam o ego e projetam o ódio no vizinho: amor dentro, guerra fora.",
-  "uso": "base",
-  "emo": [
-   "Indignação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:129",
@@ -1946,11 +1419,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "A cruz do Salvador é mais democrática que qualquer bandeira local.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Indignação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:130",
@@ -1961,11 +1430,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "O sofredor em nós é o ser divino; até o inimigo é Deus.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Compaixão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:131",
@@ -1976,11 +1441,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Deusa e pai se reúnem: descobre-se que o herói é aquele que veio encontrar.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:132",
@@ -1991,11 +1452,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O Bodisatva vê fora o mesmo oceano de existência que encontrou dentro.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Confusão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:133",
@@ -2006,11 +1463,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Extinto o fogo do desejo, da hostilidade e da ilusão, este mundo é Nirvana.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Compaixão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:134",
@@ -2021,12 +1474,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "\"Apresente-a e eu a pacificarei\": o erudito não encontra a alma e parte em paz.",
-  "uso": "legenda",
-  "emo": [
-   "Alívio",
-   "Paz",
-   "Surpresa"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:135",
@@ -2037,11 +1485,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Quem sabe ser o Eterno ouve em todo lugar a música silenciosa da harmonia universal.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:136",
@@ -2052,11 +1496,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O inacabado da sala de chá deixa um vazio onde a imaginação mergulha.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:137",
@@ -2067,11 +1507,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "Plantas, rochas, fogo e água estão vivos e se revelam a quem nada tem.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:138",
@@ -2082,10 +1518,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 5. A apoteose",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A união dos Budas com seus aspectos femininos figura tempo e eternidade produzindo o mundo.",
-  "uso": "base",
-  "emo": [
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:139",
@@ -2096,10 +1529,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O poço é o Centro do Mundo, sua água de fogo a essência da existência, o leito giratório o Eixo do Mundo.",
-  "uso": "base",
-  "emo": [
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:140",
@@ -2110,10 +1540,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "10.1. Epifania Dionisíaca, Vinho, Êxtase e Embriaguez Vital",
   "anc": "Ambrosia, haoma, saquê: a imagem do alimento inesgotável dos imortais em todo o mundo.",
-  "uso": "base",
-  "emo": [
-   "Alegria"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:141",
@@ -2124,11 +1551,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "Deuses e titãs batem o oceano com o Monte Mandara, enrolado na serpente, sobre a tartaruga Vishnu.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:142",
@@ -2139,11 +1562,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "5.1. Agonia no Horto, Traição e Comunhão Sacrificial",
   "anc": "Xiva bebe o veneno da morte e o retém na garganta, para que a obra prossiga.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:143",
@@ -2154,10 +1573,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Os deuses não são fins em si: seus mitos transportam a mente através deles, para o vazio.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:144",
@@ -2168,11 +1584,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Um lama resume: de um ponto de vista os deuses existem; de outro, não são reais.",
-  "uso": "legenda",
-  "emo": [
-   "Confusão",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:145",
@@ -2183,11 +1595,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "3.2. Hybris Artística e Esfolamento do Ego",
   "anc": "Quando os deuses guardam demais o elixir, o herói precisa roubá-lo e é honrado como salvador.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Indignação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:146",
@@ -2198,11 +1606,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "A deusa velada aconselha Gilgamesh a contentar-se com os prazeres mortais.",
-  "uso": "base",
-  "emo": [
-   "Melancolia",
-   "Aceitação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:147",
@@ -2213,11 +1617,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Enquanto Gilgamesh dorme, a serpente come a planta e troca de pele; o herói chora.",
-  "uso": "base",
-  "emo": [
-   "Frustração",
-   "Tristeza"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:148",
@@ -2228,11 +1628,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A imortalidade não é física: é ampliar a visão até que ela se torne um fato presente.",
-  "uso": "legenda",
-  "emo": [
-   "Plenitude",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:149",
@@ -2243,10 +1639,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "O Tao: as plantas florescem para voltar à raiz; conhecer a eternidade é iluminar-se.",
-  "uso": "legenda",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:150",
@@ -2257,11 +1650,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "Midas pede que tudo vire ouro — e a filha amada se torna estátua em seus braços.",
-  "uso": "base",
-  "emo": [
-   "Tristeza",
-   "Arrependimento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:151",
@@ -2272,11 +1661,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
   "anc": "Arte, mito e filosofia ajudam a romper horizontes; a dor de ultrapassar limites é a dor de crescer.",
-  "uso": "legenda",
-  "emo": [
-   "Angústia",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:152",
@@ -2287,11 +1672,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Odin, ferido pela lança, pende nove noites na árvore cujas raízes ninguém conhece, oferecido a si mesmo.",
-  "uso": "base",
-  "emo": [
-   "Angústia",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:153",
@@ -2302,10 +1683,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. II — 6. A bênção última",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Na iluminação do Buda o universo explode e se renova, coberto de lótus.",
-  "uso": "base",
-  "emo": [
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:154",
@@ -2316,11 +1694,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 1. A recusa do retorno",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "O círculo do monomito exige que o herói traga o troféu de volta para renovar a comunidade.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Gratidão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:155",
@@ -2331,10 +1705,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 1. A recusa do retorno",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O rei cansado pede um sono sem fim, e eras passam enquanto ele dorme na montanha.",
-  "uso": "base",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:156",
@@ -2345,11 +1716,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 1. A recusa do retorno",
   "cls": "2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral",
   "anc": "Muchukunda confessa: tomou o sofrimento por prazer e miragens por água.",
-  "uso": "legenda",
-  "emo": [
-   "Arrependimento",
-   "Frustração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:157",
@@ -2360,10 +1727,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 2. A fuga mágica",
   "cls": "8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza",
   "anc": "Três gotas do caldeirão dão ao jovem a ciência de tudo e desencadeiam a perseguição metamórfica.",
-  "uso": "base",
-  "emo": [
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:158",
@@ -2374,11 +1738,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 2. A fuga mágica",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Jung: o símbolo tradicional protege da experiência direta, avassaladora, de Deus.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:159",
@@ -2389,11 +1749,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 2. A fuga mágica",
   "cls": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
   "anc": "Izanagi desobedece, acende a tocha e vê a esposa apodrecendo no mundo inferior.",
-  "uso": "base",
-  "emo": [
-   "Nojo",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:160",
@@ -2404,11 +1760,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 2. A fuga mágica",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "A rocha de Izanagi é o véu que todos mantemos entre os olhos e o túmulo.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:161",
@@ -2419,10 +1771,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 2. A fuga mágica",
   "cls": "1.3. Eros Trágico, Eros Fúnebre e Despedida do Amado",
   "anc": "Orfeu e Eurídice: o monomito precisa mostrar não o fracasso humano nem o sucesso divino, mas o sucesso humano.",
-  "uso": "base",
-  "emo": [
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:162",
@@ -2433,11 +1782,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 3. O resgate com auxílio externo",
   "cls": "SEM ENCAIXE (conto esquimó do trapaceiro Corvo; sem classe para trickster)",
   "anc": "Dentro da baleia, Corvo encontra uma bela jovem que é a alma do animal e cuida de uma lâmpada.",
-  "uso": "base",
-  "emo": [
-   "Surpresa",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:163",
@@ -2448,11 +1793,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 3. O resgate com auxílio externo",
   "cls": "1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima",
   "anc": "A deusa do sol é atraída para fora da caverna pelo riso dos deuses e por seu reflexo no espelho.",
-  "uso": "base",
-  "emo": [
-   "Surpresa",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:164",
@@ -2463,11 +1804,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 3. O resgate com auxílio externo",
   "cls": "1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima",
   "anc": "O espelho simboliza o mundo, em que a divindade se compraz em olhar sua glória e assim cria.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:165",
@@ -2478,11 +1815,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 3. O resgate com auxílio externo",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "A cruz marca a passagem ao abismo da morte; a corda de palha, a ressurreição.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Luto"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:166",
@@ -2493,11 +1826,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 3. O resgate com auxílio externo",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Alimento e água da vida, espargidos sessenta vezes, fazem Inana despertar e subir.",
-  "uso": "base",
-  "emo": [
-   "Alívio",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:167",
@@ -2508,11 +1837,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 3. O resgate com auxílio externo",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Sucumbida a consciência, o inconsciente produz seus equilíbrios e o herói renasce.",
-  "uso": "legenda",
-  "emo": [
-   "Gratidão",
-   "Alívio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:168",
@@ -2523,11 +1848,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Os dois reinos são um só: o divino é uma dimensão esquecida do mundo que conhecemos.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Saudade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:169",
@@ -2538,11 +1859,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "A alma do herói avança e descobre bruxas convertidas em deusas e dragões em guardiães.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Surpresa"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:170",
@@ -2553,11 +1870,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "A última tarefa: retraduzir na linguagem do mundo os pronunciamentos que desafiam a fala.",
-  "uso": "base",
-  "emo": [
-   "Frustração",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:171",
@@ -2568,11 +1881,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Como os sonhos à luz do dia, a visão do profeta pode parecer tolice diante dos sóbrios.",
-  "uso": "legenda",
-  "emo": [
-   "Vergonha",
-   "Insegurança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:172",
@@ -2583,11 +1892,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Visitamos toda noite a fonte escura, mas voltamos como Rip, só com as barbas.",
-  "uso": "base",
-  "emo": [
-   "Frustração",
-   "Vazio"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:173",
@@ -2598,11 +1903,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Trezentos anos parecem três: ao tocar o chão, Oisin fica velho e cego.",
-  "uso": "base",
-  "emo": [
-   "Tristeza",
-   "Arrependimento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:174",
@@ -2613,11 +1914,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "O sabor do conhecimento temporal desvia o espírito do centro para a crise do momento.",
-  "uso": "legenda",
-  "emo": [
-   "Tristeza",
-   "Frustração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:175",
@@ -2628,10 +1925,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "O rei sagrado não toca o chão: a virtude mágica se descarregaria como numa garrafa de Leyden.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:176",
@@ -2642,10 +1936,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "O anel trocado por Kamar al-Zaman e Budur prova que a realidade do profundo não é desmentida pelo dia.",
-  "uso": "base",
-  "emo": [
-   "Confiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:177",
@@ -2656,11 +1947,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 4. A passagem pelo limiar do retorno",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Só tem destino o herói que estendeu a mão e voltou trazendo o anel.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Orgulho saudável"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:178",
@@ -2671,10 +1958,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico",
   "anc": "O mestre vai e vem entre os mundos com leveza, como o Dançarino Cósmico de Nietzsche.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:179",
@@ -2685,11 +1969,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "No monte, o rosto de Jesus resplandece como o sol: todo o mito num instante.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:180",
@@ -2700,10 +1980,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Pouco importa se os heróis existiram: suas histórias são o objeto.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:181",
@@ -2714,11 +1991,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "Krishna revela a Arjuna sua forma universal, brilhante como mil sóis.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:182",
@@ -2729,10 +2002,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Os guerreiros se precipitam nas bocas do deus como mariposas na chama.",
-  "uso": "base",
-  "emo": [
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:183",
@@ -2743,10 +2013,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Os símbolos são veículos; o teólogo deve mantê-los translúcidos à luz que expressam.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:184",
@@ -2757,11 +2024,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Confundir o veículo com a referência pode custar sangue.",
-  "uso": "legenda",
-  "emo": [
-   "Confusão",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:185",
@@ -2772,11 +2035,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "5.1. Agonia no Horto, Traição e Comunhão Sacrificial",
   "anc": "A renúncia às ambições pessoais é a condição da grande sintonia.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:186",
@@ -2787,12 +2046,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 5. Senhor dos dois mundos",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O homem que entendeu vive em beatitude, sábio ou bobo, honrado ou insultado.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria",
-   "Plenitude",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:187",
@@ -2803,11 +2057,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 6. Liberdade para viver",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "Toda criatura vive da morte de outra; o mito reconcilia a consciência individual com a vontade universal.",
-  "uso": "base",
-  "emo": [
-   "Culpa",
-   "Angústia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:188",
@@ -2818,11 +2068,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 6. Liberdade para viver",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "O Eu despe corpos usados como roupas: é impenetrável e inalterável.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:189",
@@ -2833,11 +2079,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 6. Liberdade para viver",
   "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
   "anc": "Na rede de pesca, um bebê de testa radiante consola Elphin com versos.",
-  "uso": "base",
-  "emo": [
-   "Alegria",
-   "Surpresa"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:190",
@@ -2848,10 +2090,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 6. Liberdade para viver",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "Nada perece no universo, só varia e se renova; o herói não teme o momento seguinte.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:191",
@@ -2862,11 +2101,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. III — 6. Liberdade para viver",
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "Quando o Príncipe da Eternidade beija a Princesa do Mundo, todo o reino volta a viver.",
-  "uso": "base",
-  "emo": [
-   "Ternura",
-   "Alegria"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:192",
@@ -2877,11 +2112,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. IV — As chaves",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Campbell resume o ciclo: limiar, provas, triunfo no nadir, retorno e elixir.",
-  "uso": "base",
-  "emo": [
-   "Plenitude",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:193",
@@ -2892,10 +2123,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. IV — As chaves",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "Fazer fogo com dois gravetos dentro do monstro é uma variante do casamento sagrado.",
-  "uso": "base",
-  "emo": [
-   "Desejo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:194",
@@ -2906,11 +2134,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. IV — As chaves",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Lido como biografia ou ciência, o mito morre e os templos viram museus.",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Frustração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:195",
@@ -2921,10 +2145,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte I, Cap. IV — As chaves",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "No Sábado Santo, o círio mergulha três vezes na água: casamento sagrado e renascimento.",
-  "uso": "base",
-  "emo": [
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:196",
@@ -2935,10 +2156,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 1. Da psicologia à metafísica",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Mitos e sonhos têm a mesma gramática, mas os mitos são linguagem pictórica consciente da sabedoria.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:197",
@@ -2949,10 +2167,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 1. Da psicologia à metafísica",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Uma só força ubíqua sustenta todas as formas e recebe nomes diversos em cada tradição.",
-  "uso": "base",
-  "emo": [
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:198",
@@ -2963,10 +2178,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 1. Da psicologia à metafísica",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O mito leva até a abertura; ali a mente deve mergulhar sozinha.",
-  "uso": "legenda",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:199",
@@ -2977,10 +2189,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 1. Da psicologia à metafísica",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A equação dos psicanalistas, invertida, abre a porta de volta: o reino de Deus está dentro de vós.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:200",
@@ -2991,11 +2200,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 1. Da psicologia à metafísica",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Deus é o meio de despertar a princesa adormecida, a alma.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:201",
@@ -3006,11 +2211,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 1. Da psicologia à metafísica",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Na cruz, o homem sobe e Deus desce pela mesma porta do sol.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Compaixão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:202",
@@ -3021,11 +2222,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 2. O giro universal",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Os deuses personificam as leis do fluxo e se dissolvem no crepúsculo do ciclo.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Melancolia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:203",
@@ -3036,11 +2233,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 2. O giro universal",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Na idade de ouro jainista, árvores cantavam, davam luz, joias e vestes.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:204",
@@ -3051,10 +2244,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 2. O giro universal",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "O tempo é uma roda de doze raios, em séries descendente e ascendente.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:205",
@@ -3065,11 +2255,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 2. O giro universal",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "A sílaba sagrada percorre vigília, sonho e sono; o silêncio em volta é o Quarto.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:206",
@@ -3080,11 +2266,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 2. O giro universal",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "O mito revela o silêncio que envolve cada átomo da existência.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:207",
@@ -3095,10 +2277,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 2. O giro universal",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "Na Cabala, da barba branca do Ancião procede o mundo; os olhos da Pequena Face abrem e fecham com o destino.",
-  "uso": "base",
-  "emo": [
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:208",
@@ -3109,10 +2288,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 3. A partir do vazio-espaço",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Todas as formas nascem do imperecível e a ele retornam.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:209",
@@ -3123,10 +2299,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 3. A partir do vazio-espaço",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Sob a disposição mitológica a tragédia é impossível: o ser não está nas formas, mas no sonhador.",
-  "uso": "legenda",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:210",
@@ -3137,10 +2310,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 3. A partir do vazio-espaço",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "O cântico maori desdobra vazios, noites e madrugadas até o Céu e a Terra.",
-  "uso": "base",
-  "emo": [
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:211",
@@ -3151,11 +2321,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 3. A partir do vazio-espaço",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "As camadas da criação correspondem às profundezas que o herói atinge na meditação.",
-  "uso": "legenda",
-  "emo": [
-   "Angústia",
-   "Desamparo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:212",
@@ -3166,11 +2332,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 3. A partir do vazio-espaço",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "As emanações são ramos de uma árvore cósmica de raízes no alto; nosso mundo é seu reflexo.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:213",
@@ -3181,10 +2343,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 3. A partir do vazio-espaço",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Na China, cinco sábios nascem da névoa do caos e separam céu e terra.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:214",
@@ -3195,11 +2354,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 4. Dentro do espaço-vida",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "O ovo se parte: metade prata vira terra, metade ouro vira céu.",
-  "uso": "base",
-  "emo": [
-   "Surpresa",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:215",
@@ -3210,11 +2365,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 4. Dentro do espaço-vida",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A fórmula de um físico moderno ecoa o ovo cósmico: uma casca flutuando no que não é.",
-  "uso": "legenda",
-  "emo": [
-   "Vazio",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:216",
@@ -3225,11 +2376,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 4. Dentro do espaço-vida",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "O deus taitiano, sozinho no vazio, deixa cair sua casca, que se torna terra.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:217",
@@ -3240,12 +2387,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 4. Dentro do espaço-vida",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "No princípio, o Eu sozinho teme, sente-se infeliz e se divide em homem e mulher.",
-  "uso": "base",
-  "emo": [
-   "Solidão",
-   "Medo",
-   "Desejo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:218",
@@ -3256,11 +2398,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 4. Dentro do espaço-vida",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A experiência última do amor revela a identidade por trás da duplicidade; o amado se torna espelho da criação.",
-  "uso": "base",
-  "emo": [
-   "Amor",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:219",
@@ -3271,11 +2409,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 4. Dentro do espaço-vida",
   "cls": "1.1. Nascimento da Anima e Epifania da Beleza",
   "anc": "Quem ama cosmicamente entoa: Ó maravilha!",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:220",
@@ -3286,11 +2420,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 5. A transformação do Uno múltiplo",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "Vistas pelas criaturas, as formas do mundo ficam recalcitrantes: o pão vem com suor.",
-  "uso": "legenda",
-  "emo": [
-   "Cansaço",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:221",
@@ -3301,10 +2431,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 5. A transformação do Uno múltiplo",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Com a cabeça na mãe e os pés no pai, Tane-mahuta empurra o céu para longe.",
-  "uso": "base",
-  "emo": [
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:222",
@@ -3315,10 +2442,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 5. A transformação do Uno múltiplo",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "Da carne, suor, ossos e crânio do gigante os deuses fazem o mundo.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:223",
@@ -3329,11 +2453,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 5. A transformação do Uno múltiplo",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "O deus do sol vence o dragão do caos e o divide como um peixe para fazer o céu.",
-  "uso": "base",
-  "emo": [
-   "Admiração",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:224",
@@ -3344,11 +2464,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 5. A transformação do Uno múltiplo",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Vista do centro, a carne do caos se oferece voluntariamente; o algoz é agente da vítima.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Confusão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:225",
@@ -3359,12 +2475,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 5. A transformação do Uno múltiplo",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Os mitos não negam a agonia, mas revelam a paz essencial dentro e em volta dela.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Esperança",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:226",
@@ -3375,12 +2486,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 6. Histórias folclóricas sobre a criação",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Entre os Pés-Negros, a mulher atira a pedra no rio e escolhe a morte, para que haja compaixão.",
-  "uso": "base",
-  "emo": [
-   "Tristeza",
-   "Luto",
-   "Compaixão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:227",
@@ -3391,10 +2497,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. I — 6. Histórias folclóricas sobre a criação",
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "O antagonista toma a sombra pela substância e desaparece quando a perspectiva se eleva.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:228",
@@ -3405,11 +2508,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 1. Mãe-Universo",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A mãe do universo como meio transportador e casca do ovo cósmico.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:229",
@@ -3420,11 +2519,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 1. Mãe-Universo",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "Nas mitologias de ênfase materna, a mulher original ocupa o centro do palco do mundo.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:230",
@@ -3435,11 +2530,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 1. Mãe-Universo",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Na Kalevala, a filha do ar flutuando no mar primevo ordena o universo.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:231",
@@ -3451,10 +2542,6 @@
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Väinämöinen, nascido, ainda passa pelo útero do oceano cósmico.",
   "uso": "base",
-  "emo": [
-   "Desamparo",
-   "Coragem"
-  ],
   "obs": "grafias do nome (Vãinãmõinen / Váinámõinen) conforme o .txt."
  },
  {
@@ -3466,11 +2553,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 2. Matriz do destino",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A deusa universal tem aspectos múltiplos e contraditórios.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Ambivalência"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:233",
@@ -3481,11 +2564,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 2. Matriz do destino",
   "cls": "1.6. O Feminino Velado, Enigmático e a Persona da Dama",
   "anc": "Virgem, meretriz e bruxa do inferno: a fêmea cósmica nas fases de Vênus.",
-  "uso": "legenda",
-  "emo": [
-   "Ambivalência",
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:234",
@@ -3496,11 +2575,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 2. Matriz do destino",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "Mito Wahungwe: a estrela matutina cobre a terra de vegetação.",
-  "uso": "legenda",
-  "emo": [
-   "Encantamento",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:235",
@@ -3511,11 +2586,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 2. Matriz do destino",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "O Homem-Lua não terá negada a realização do destino: o movimento se inicia.",
-  "uso": "base",
-  "emo": [
-   "Desejo",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:236",
@@ -3526,10 +2597,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 2. Matriz do destino",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "As figuras parentais voltam ao abismo; a iniciativa passa à comunidade dos filhos.",
-  "uso": "base",
-  "emo": [
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:237",
@@ -3540,11 +2608,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 3. Ventre da redenção",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "Quando o campo da consciência se contrai, perde-se a forma significativa da agonia humana.",
-  "uso": "base",
-  "emo": [
-   "Frustração",
-   "Indignação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:238",
@@ -3556,10 +2620,6 @@
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "A donzela imaculada, miniatura da mulher cósmica, chama para si o poder original.",
   "uso": "base",
-  "emo": [
-   "Esperança",
-   "Paz"
-  ],
   "obs": "\"Nu mu\" conforme o .txt (provável \"Numa\")."
  },
  {
@@ -3571,11 +2631,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 3. Ventre da redenção",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "O anjo anuncia a Maria a luz que habitará nela.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:240",
@@ -3586,11 +2642,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 3. Ventre da redenção",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Na Colômbia, a virgem fecundada pelos raios do sol dá à luz uma esmeralda.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:241",
@@ -3601,11 +2653,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 3. Ventre da redenção",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Parvati medita como Xiva para movê-lo à união.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:242",
@@ -3617,10 +2665,6 @@
   "cls": "1.4. Hierogamia Olímpica, Sedução Transpessoal e Possessão pelo Numinoso",
   "anc": "A virgem responde ao jovem disfarçado com os paradoxos do deus.",
   "uso": "legenda",
-  "emo": [
-   "Amor",
-   "Admiração"
-  ],
   "obs": "\"guirkndas\" conforme o .txt (guirlandas)."
  },
  {
@@ -3632,11 +2676,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 4. Histórias folclóricas sobre as virgens-mães",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "Uma folha, uma noz ou um hausto de ar podem fertilizar um ventre preparado.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Insegurança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:244",
@@ -3647,11 +2687,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 4. Histórias folclóricas sobre as virgens-mães",
   "cls": "9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial",
   "anc": "O conto tonganês anuncia, em forma burlesca, os motivos da vida do herói.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Alegria"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:245",
@@ -3662,11 +2698,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. II — 4. Histórias folclóricas sobre as virgens-mães",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "A provação dos filhos diante do pai desconhecido.",
-  "uso": "legenda",
-  "emo": [
-   "Desconfiança",
-   "Insegurança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:246",
@@ -3677,11 +2709,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 1. O herói primordial e o herói humano",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "O ciclo cosmogônico prossegue pela ação dos heróis, e o mito cede lugar à lenda.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:247",
@@ -3692,11 +2720,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 1. O herói primordial e o herói humano",
   "cls": "9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial",
   "anc": "Filhos diretos do pai cósmico, portadores de dupla carga de energia criativa.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Pertencimento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:248",
@@ -3707,11 +2731,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 1. O herói primordial e o herói humano",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "De uma placa confiada por um monstro do rio, o imperador celeste deduz os Oito Diagramas.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Encantamento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:249",
@@ -3722,11 +2742,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 1. O herói primordial e o herói humano",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "Quando o trabalho cabe ao homem, o ciclo produz um imperador de forma humana.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:250",
@@ -3737,11 +2753,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 1. O herói primordial e o herói humano",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Huang-Ti aprende em sonho a controlar o coração e ensina as pessoas.",
-  "uso": "base",
-  "emo": [
-   "Encantamento",
-   "Admiração"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:251",
@@ -3752,11 +2764,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "O herói como símbolo para contemplação, não exemplo a imitar literalmente.",
-  "uso": "base",
-  "emo": [
-   "Confiança",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:252",
@@ -3767,11 +2775,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "A dupla tarefa do herói: percorrer retroativamente as emanações e retornar como transformador.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:253",
@@ -3782,10 +2786,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "As façanhas da segunda parte do ciclo são proporcionais à profundidade alcançada na primeira.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:254",
@@ -3796,11 +2797,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "O exílio na infância: o rei acadiano entregue às águas do Eufrates.",
-  "uso": "legenda",
-  "emo": [
-   "Desamparo",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:255",
@@ -3811,11 +2808,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "Tema proeminente de toda lenda, conto folclórico e mito.",
-  "uso": "legenda",
-  "emo": [
-   "Saudade",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:256",
@@ -3826,11 +2819,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "A luz do semblante do recém-nascido enche a gruta.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:257",
@@ -3841,11 +2830,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O menino Abraão passa das estrelas, sol e lua ao Único que os move.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:258",
@@ -3856,11 +2841,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
   "anc": "O conto Pueblo do filho em forma de jarro, que pede para ver o mundo.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Ternura"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:259",
@@ -3871,12 +2852,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "O longo período de obscuridade em que o jovem aprende a lição das forças-semente.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Desamparo",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:260",
@@ -3887,11 +2863,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "10.2. O Puer Aeternus, Infância Divina e Inocência Lúdica",
   "anc": "A mãe de criação contempla os Três Mundos na boca do menino travesso.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:261",
@@ -3902,11 +2874,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "Krishna ergue a montanha com o dedo mínimo contra o dilúvio de Indra.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:262",
@@ -3917,11 +2885,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "O retorno do herói emerge como forças excluídas: massacre aparente e glória insuspeitada.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:263",
@@ -3932,11 +2896,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
   "anc": "Ao bater na pedra, o jarro se quebra e dele sai um garoto.",
-  "uso": "legenda",
-  "emo": [
-   "Alegria",
-   "Alívio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:264",
@@ -3947,11 +2907,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "A abundância de poder irrompe das profundezas do jovem guerreiro.",
-  "uso": "base",
-  "emo": [
-   "Surpresa",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:265",
@@ -3962,11 +2918,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 2. A infância do herói humano",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "A fúria do herói é aplacada em barris que se partem e fervem.",
-  "uso": "legenda",
-  "emo": [
-   "Alívio",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:266",
@@ -3977,11 +2929,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O local de nascimento do herói como umbigo de onde o universo se expande em círculos.",
-  "uso": "base",
-  "emo": [
-   "Pertencimento",
-   "Encantamento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:267",
@@ -3992,11 +2940,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial",
   "anc": "A deusa emerge das raízes e amamenta o Jovem Branco dos Yakuti.",
-  "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Medo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:268",
@@ -4007,11 +2951,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "O dragão a matar é o monstro da situação vigente, o que conserva.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:269",
@@ -4022,10 +2962,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência",
   "anc": "O tirano confunde sombra e substância; o herói abala as cristalizações do momento.",
-  "uso": "base",
-  "emo": [
-   "Indignação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:270",
@@ -4036,11 +2973,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "A transformação e a fluidez caracterizam o Deus vivo.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:271",
@@ -4051,11 +2984,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Coágulo Sangüíneo dança até que a faca atinja o coração do peixe sugador.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Alívio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:272",
@@ -4066,11 +2995,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "3.4. Centauromaquia e Combate Heroico contra o Monstro / Dragão",
   "anc": "A santa doma o dragão do Ródano com água benta e o crucifixo.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Alívio"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:273",
@@ -4081,11 +3006,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 3. O herói como guerreiro",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "A fórmula do herói contra o dragão serve à autojustificação dos reis-guerreiros.",
-  "uso": "base",
-  "emo": [
-   "Indignação",
-   "Desconfiança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:274",
@@ -4096,11 +3017,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 4. O herói como amante",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "A energia vital libertada é simbolizada como uma mulher, imagem do destino do herói.",
-  "uso": "base",
-  "emo": [
-   "Amor",
-   "Desejo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:275",
@@ -4111,11 +3028,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 4. O herói como amante",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Na planície maldita, Cuchulainn segue a tênue linha-guia sem pisar dos lados.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Ansiedade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:276",
@@ -4126,11 +3039,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 4. O herói como amante",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "A ponte que derruba quem pisa numa extremidade.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:277",
@@ -4141,11 +3050,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 4. O herói como amante",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "Diante do candidato adequado, as barreiras se dissolvem e o destino dá uma mão.",
-  "uso": "base",
-  "emo": [
-   "Confiança",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:278",
@@ -4156,11 +3061,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 4. O herói como amante",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A estrada imprevisível vai sendo formada à medida que o herói caminha.",
-  "uso": "base",
-  "emo": [
-   "Confiança",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:279",
@@ -4171,11 +3072,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 5. O herói como imperador e tirano",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "O herói de ação busca a noiva; o herói supremo vai ao encontro do pai.",
-  "uso": "base",
-  "emo": [
-   "Coragem",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:280",
@@ -4186,11 +3083,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 5. O herói como imperador e tirano",
   "cls": "9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial",
   "anc": "A pergunta do filho da virgem remete ao problema do homem e do invisível.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Saudade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:281",
@@ -4201,11 +3094,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 5. O herói como imperador e tirano",
   "cls": "9.2. Linhagem Matriarcal, Ancestralidade e Prefiguração Sacrificial",
   "anc": "O garoto Jarro de Água encontra o pai junto à fonte.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Ternura"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:282",
@@ -4216,10 +3105,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 5. O herói como imperador e tirano",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O herói abençoado pelo pai torna visível a harmonia do ponto central.",
-  "uso": "base",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:283",
@@ -4230,11 +3116,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 5. O herói como imperador e tirano",
   "cls": "3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência",
   "anc": "O imperador da Idade de Ouro se declara único monarca e seu esplendor vira trevas.",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Tristeza"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:284",
@@ -4245,11 +3127,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 5. O herói como imperador e tirano",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "Desvinculado da fonte transcendente, o poder só se mantém pela força.",
-  "uso": "base",
-  "emo": [
-   "Indignação",
-   "Tristeza"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:285",
@@ -4260,11 +3138,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Dois graus de iniciação: o emissário e a encarnação.",
-  "uso": "base",
-  "emo": [
-   "Plenitude",
-   "Pertencimento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:286",
@@ -4275,11 +3149,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "O Matador-de-Inimigos dos Apaches Jicarilla: estou em toda parte.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:287",
@@ -4291,10 +3161,6 @@
   "cls": "2.4. O Olho da Sombra: Vigilância do Inconsciente, Grotesco e Fisiognomonia",
   "anc": "No estádio de Kans, Krishna aparece a cada um segundo sua própria natureza.",
   "uso": "legenda",
-  "emo": [
-   "Surpresa",
-   "Curiosidade"
-  ],
   "obs": "\"Mar a\" conforme o .txt (Mara)."
  },
  {
@@ -4306,11 +3172,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Krishna consola as viúvas do tirano com a sabedoria primal.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Luto"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:289",
@@ -4321,11 +3183,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "A vida precipita formas e fenece; o deus criador torna-se destruidor.",
-  "uso": "base",
-  "emo": [
-   "Melancolia",
-   "Aceitação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:290",
@@ -4336,11 +3194,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares",
   "anc": "Sacrificador e vítima são inimigos no palco e uma só mente nos bastidores.",
-  "uso": "base",
-  "emo": [
-   "Confusão",
-   "Aceitação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:291",
@@ -4351,10 +3205,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Advertência contra a cristalização do herói em tirano.",
-  "uso": "legenda",
-  "emo": [
-   "Desconfiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:292",
@@ -4365,11 +3216,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 6. O herói como redentor do mundo",
   "cls": "3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência",
   "anc": "O fato semi-oculto do patricídio e a dissolução das figuras no caos primordial.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Confusão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:293",
@@ -4380,11 +3227,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 7. O herói como santo",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "O santo dá o passo sem retorno: o ego se dissolve no oceano da bem-aventurança.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:294",
@@ -4395,11 +3238,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 7. O herói como santo",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Após a experiência mística, a obra escrita parece pouco importante.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:295",
@@ -4410,10 +3249,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 7. O herói como santo",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Uma vez descoberto o perfil oculto, o mito é a penúltima palavra.",
-  "uso": "legenda",
-  "emo": [
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:296",
@@ -4424,11 +3260,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 7. O herói como santo",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "A cruz não é ponto de chegada, mas caminho: a porta do sol.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Angústia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:297",
@@ -4439,11 +3271,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "A primeira condição do heroísmo.",
-  "uso": "legenda",
-  "emo": [
-   "Coragem",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:298",
@@ -4454,11 +3282,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "A Morte se apresenta a Abraão com coroa e glória.",
-  "uso": "legenda",
-  "emo": [
-   "Paz",
-   "Confiança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:299",
@@ -4469,11 +3293,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "A serpente de plumas olha-se no espelho: \"Estou velho\".",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:300",
@@ -4484,12 +3304,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Da pira funerária do herói elevam-se pássaros; a alma vira estrela.",
-  "uso": "legenda",
-  "emo": [
-   "Luto",
-   "Encantamento",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:301",
@@ -4500,11 +3315,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "A deusa da batalha guarda o leito de morte do herói.",
-  "uso": "legenda",
-  "emo": [
-   "Luto",
-   "Medo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:302",
@@ -4515,11 +3326,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "As divindades livres das paixões aceitam a morte do Buda.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:303",
@@ -4530,11 +3337,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. III — 8. A partida do herói",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "Trabalhai vossa salvação com diligência.",
-  "uso": "legenda",
-  "emo": [
-   "Aceitação",
-   "Luto"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:304",
@@ -4545,11 +3348,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "O poderoso herói é cada um de nós: não o eu do espelho, mas o rei interior.",
-  "uso": "base",
-  "emo": [
-   "Confiança",
-   "Orgulho saudável"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:305",
@@ -4560,11 +3359,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Na morte, a pessoa se liberta dos liames e todas as coisas a esperam como a um rei.",
-  "uso": "legenda",
-  "emo": [
-   "Alívio",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:306",
@@ -4575,11 +3370,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "Nos Textos das Tumbas, o morto canta a si mesmo como unidade com Deus.",
-  "uso": "legenda",
-  "emo": [
-   "Orgulho saudável",
-   "Admiração"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:307",
@@ -4590,11 +3381,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "O percurso regressivo depende do caráter do homem quando vivo.",
-  "uso": "base",
-  "emo": [
-   "Medo",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:308",
@@ -4605,11 +3392,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "Oração asteca no leito de morte: a vida é breve.",
-  "uso": "legenda",
-  "emo": [
-   "Melancolia",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:309",
@@ -4620,11 +3403,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além",
   "anc": "Os papéis que guiam o morto asteca pelas montanhas que esmagam.",
-  "uso": "legenda",
-  "emo": [
-   "Confiança",
-   "Gratidão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:310",
@@ -4635,11 +3414,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "A alma gravita para o nível de sua densidade e percorre os níveis de valor vital.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:311",
@@ -4650,11 +3425,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "No Livro dos Mortos, a morte anunciada como renascimento.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:312",
@@ -4665,11 +3436,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)",
   "anc": "A oração do escarabeu colocado no coração da múmia.",
-  "uso": "legenda",
-  "emo": [
-   "Ternura",
-   "Amor"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:313",
@@ -4680,10 +3447,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "A alma assimila as divindades que eram projeções do seu próprio ser.",
-  "uso": "base",
-  "emo": [
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:314",
@@ -4694,10 +3458,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "A alma alcança a plenitude reassumindo as divindades antes tidas por externas.",
-  "uso": "base",
-  "emo": [
-   "Plenitude"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:315",
@@ -4708,11 +3469,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 1. Fim do microcosmo",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Na saída à luz, a alma e o ser universal revelam-se um só.",
-  "uso": "legenda",
-  "emo": [
-   "Orgulho saudável",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:316",
@@ -4723,11 +3480,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 2. Fim do macrocosmo",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "Os deuses anunciam a destruição do mundo e pedem compaixão.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Medo"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:317",
@@ -4738,12 +3491,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 2. Fim do macrocosmo",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "Diante do fim do ciclo, a exortação à amizade e ao cuidado.",
-  "uso": "legenda",
-  "emo": [
-   "Compaixão",
-   "Ternura",
-   "Gratidão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:318",
@@ -4754,10 +3502,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 2. Fim do macrocosmo",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "A velha deusa de presas de tigre entorna a tigela das águas celestiais.",
-  "uso": "legenda",
-  "emo": [
-   "Medo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:319",
@@ -4768,11 +3513,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 2. Fim do macrocosmo",
   "cls": "8.3. Guerra, Ímpeto Bélico e Anatomia do Movimento",
   "anc": "A Mulher Sábia anuncia a Odin o Crepúsculo dos Deuses.",
-  "uso": "legenda",
-  "emo": [
-   "Medo",
-   "Angústia"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:320",
@@ -4783,11 +3524,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 2. Fim do macrocosmo",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "Surt incendeia o mundo; a terra afunda no mar.",
-  "uso": "legenda",
-  "emo": [
-   "Pânico",
-   "Medo"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:321",
@@ -4798,11 +3535,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Parte II, Cap. IV — 2. Fim do macrocosmo",
   "cls": "7.3. Juízo Final, Apocalipse e Balança Cósmica",
   "anc": "O discurso escatológico do monte das Oliveiras.",
-  "uso": "legenda",
-  "emo": [
-   "Insegurança",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:322",
@@ -4813,10 +3546,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 1. As mil formas",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "Não há sistema definitivo de interpretação; o mito responde à pergunta feita.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:323",
@@ -4827,10 +3557,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 1. As mil formas",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "O que Proteu revela depende da pergunta.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:324",
@@ -4841,10 +3568,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 1. As mil formas",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "As interpretações de Frazer a Jung; o julgamento depende do ponto de vista.",
-  "uso": "base",
-  "emo": [
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:325",
@@ -4855,10 +3579,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "6.1. As Idades do Homem, Alegoria da Prudência e o Ciclo Temporal",
   "anc": "A plenitude do homem está no corpo da sociedade; o indivíduo é um órgão.",
-  "uso": "base",
-  "emo": [
-   "Pertencimento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:326",
@@ -4869,10 +3590,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
   "anc": "As cerimônias traduzem as crises da vida em formas clássicas e impessoais.",
-  "uso": "base",
-  "emo": [
-   "Pertencimento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:327",
@@ -4883,11 +3601,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano",
   "anc": "A sociedade se torna visível a si mesma como unidade viva imperecível.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Aceitação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:328",
@@ -4898,11 +3612,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana",
   "anc": "Os festivais sazonais não controlam a natureza: preparam para suportá-la.",
-  "uso": "base",
-  "emo": [
-   "Aceitação",
-   "Pertencimento"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:329",
@@ -4913,11 +3623,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "A cabana como imagem do cosmo e da harmonia entre o homem e o mundo.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:330",
@@ -4928,11 +3634,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "Do outro ponto de vista, o exílio da comunidade é o início da busca.",
-  "uso": "base",
-  "emo": [
-   "Esperança",
-   "Coragem"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:331",
@@ -4943,11 +3645,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "As designações sociais denotam acidentes, não o que é ser um homem.",
-  "uso": "legenda",
-  "emo": [
-   "Curiosidade",
-   "Confusão"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:332",
@@ -4958,11 +3656,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "As meditações preliminares retiram a ênfase das vestes.",
-  "uso": "base",
-  "emo": [
-   "Vazio",
-   "Paz"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:333",
@@ -4973,11 +3667,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima",
   "anc": "A contemplação é passo necessário, mas não o alvo último.",
-  "uso": "base",
-  "emo": [
-   "Paz",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:334",
@@ -4988,11 +3678,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 2. A função do mito, do culto e da meditação",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "O caminho social e o exílio convergem: não há separação.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Plenitude"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:335",
@@ -5003,11 +3689,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "3.3. A Torre de Babel, Rebelião Cósmica e Ruína da Onipotência",
   "anc": "O universo intemporal de símbolos entrou em colapso na época moderna.",
-  "uso": "base",
-  "emo": [
-   "Vazio",
-   "Melancolia"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:336",
@@ -5018,11 +3700,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "10.3. Eros Juvenil, Voo e Ímpeto Ascensional",
   "anc": "O homem moderno emerge da ignorância antiga.",
-  "uso": "legenda",
-  "emo": [
-   "Esperança",
-   "Alegria"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:337",
@@ -5033,12 +3711,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "2.1. A Nau dos Insensatos, Navegação Inconsciente e Cegueira Coletiva",
   "anc": "Hoje tudo está no indivíduo, mas o sentido é inconsciente.",
-  "uso": "base",
-  "emo": [
-   "Confusão",
-   "Vazio",
-   "Solidão"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:338",
@@ -5049,11 +3722,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita",
   "anc": "A tarefa moderna do herói é trazer de volta à luz a alma coordenada.",
-  "uso": "base",
-  "emo": [
-   "Saudade",
-   "Esperança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:339",
@@ -5064,10 +3733,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "A nação engrandece o ego infantil e serve a Gancho, o tirano-dragão.",
-  "uso": "base",
-  "emo": [
-   "Indignação"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:340",
@@ -5078,10 +3744,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "8.1. Persona do Poder, Armadura, Império e Autoridade Eclesiástica",
   "anc": "A pantomima religiosa de domingo e a ética dos negócios nos outros dias.",
-  "uso": "legenda",
-  "emo": [
-   "Indignação"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:341",
@@ -5092,11 +3755,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "4.4. Travessia das Águas, Peregrinação da Vida e Exílio",
   "anc": "A consciência não inventa símbolos; a alma deve passar sem se identificar com nenhum lado.",
-  "uso": "base",
-  "emo": [
-   "Angústia",
-   "Insegurança"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:342",
@@ -5107,11 +3766,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "7.5. Música Celeste, Êxtase Sonoro e Transcendência",
   "anc": "Por meio dos vários símbolos é revelada a mesma redenção.",
-  "uso": "legenda",
-  "emo": [
-   "Pertencimento",
-   "Paz"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:343",
@@ -5122,11 +3777,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva",
   "anc": "Tornar-se humano é reconhecer Deus nas modulações da face do homem.",
-  "uso": "legenda",
-  "emo": [
-   "Compaixão",
-   "Esperança"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:344",
@@ -5137,11 +3788,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "3.1. O Caçador Devorado: Transgressão do Sagrado e Metamorfose Animal",
   "anc": "Para os caçadores, o mistério e o perigo residiam no reino animal.",
-  "uso": "legenda",
-  "emo": [
-   "Admiração",
-   "Pertencimento"
-  ]
+  "uso": "legenda"
  },
  {
   "id": "cam:345",
@@ -5152,11 +3799,7 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica",
   "anc": "O centro do mistério deslocou-se dos animais e astros para o próprio homem, entendido como Tu.",
-  "uso": "base",
-  "emo": [
-   "Compaixão",
-   "Curiosidade"
-  ]
+  "uso": "base"
  },
  {
   "id": "cam:346",
@@ -5167,11 +3810,6 @@
   "f": "Joseph Campbell, O Herói de Mil Faces — Epílogo — 3. O herói hoje",
   "cls": "5.3. Via Crucis, Crucificação, Martírio e Entrega Corporal",
   "anc": "Não é a sociedade que salva o herói criativo; todos carregamos a cruz do redentor.",
-  "uso": "base",
-  "emo": [
-   "Solidão",
-   "Compaixão",
-   "Angústia"
-  ]
+  "uso": "base"
  }
 ]

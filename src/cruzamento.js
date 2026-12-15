@@ -166,7 +166,6 @@ function cruzaTrechoLivro(t, c, obrasQ) {
   const a = c.pals.length ? afinidade(t, 't' + t.id, canon(t.tit), canon(t.anc + ' ' + t.cit), c.pals) : 0; if (a) { n++; s += a; }
   if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(t._n, k) > 1);
   const tm = t._tm.filter(k => c.temas.includes(k)).length; if (tm) { n++; s += tm * 2; }
-  const e = (t.emo || []).filter(x => c.emocoes.includes(x)).length; if (e) { n++; s += e * 3; }
   const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && canon(t.tit).includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
   const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
   return _junta({ n, s, crit: [a && 'palavras', tm && 'temas', e && 'emoções', y && 'símbolos', ix && 'obra do post'].filter(Boolean) }, ix ? { n: 0, s: 0, crit: [] } : cruzaExtra(t._n, c));
@@ -185,10 +184,10 @@ edMotor = async function (p) {
   const D = await _edMotorCru(p); if (!D || !p) return D;
   if (D._cruz === (TL ? 2 : 1)) return D;
   const c = ctxCruz({ texto: textoDoPost(p), temas: p.temas || D.temas || [], emocoes: emocoesDoPost(p).map(e => e[0]), obras: obrasDoPost(p) });
-  const tl = TL ? trechosDoTexto(p, 10).map(({ t, c: x }) => ({ id: t.id, f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', c: x })) : [];
+  const tl = TL ? trechosDoTexto(p, 10).map(({ t, c: x }) => ({ id: t.id, f: t.cit, ref: t.f, k: 'tl', c: x })) : [];
   /* unifica: citação do app que já está num trecho dos livros vira esse trecho (citação inteira, fonte e emoções); nada aparece duas vezes */
   const outros = (D.trechos || []).filter(o => o.k !== 'tl').map(o => { const t = trechoQueContem(o.f);
-    return t ? { f: t.cit, ref: t.f + (t.emo?.length ? ' · ' + t.emo.join(', ') : ''), k: 'tl', id: t.id, c: cruzaTrechoLivro(t, c, null) }
+    return t ? { f: t.cit, ref: t.f, k: 'tl', id: t.id, c: cruzaTrechoLivro(t, c, null) }
       : { ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }; });
   const vistos = new Set();
   D.trechos = [...tl, ...outros].filter(o => { const k = _nCit(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemTrecho).slice(0, 14); D._cruz = TL ? 2 : 1;
