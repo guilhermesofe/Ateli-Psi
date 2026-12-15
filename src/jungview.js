@@ -437,8 +437,7 @@ const refCit = c => c.ref || `C. G. Jung, ${c[1]}${c[2] ? ' (' + c[2] + ')' : ''
 V.jung = () => {
   if (jAba === 'citacoes') jAba = 'buscar';
   if (jAba === 'naodisse') jAba = 'buscar';
-  const abas = [['buscar', `Trechos (${todasCitacoes().length.toLocaleString('pt-BR')})`], ['conceitos', `Conceitos (${JUNG_CONCEITOS.length})`]];
-  if (jAba === 'obras' || jAba === 'emocoes') jAba = 'buscar';
+  jAba = 'buscar'; /* a biblioteca tem só os trechos; a aba de conceitos saiu */
   const q = norm(jFiltro), xq = q ? expandeBusca(jFiltro) : null;
   const ok = (txt, temas) => !q || norm(txt).includes(q) || (temas || '').split(' ').some(k => xq.temas.includes(k));
   const p = P();
@@ -478,8 +477,7 @@ V.jung = () => {
     corpo = `<p class="peq mut" style="margin-bottom:10px">Frases que circulam como de Jung, mas não aparecem assim na obra. Evite usar sem fonte: um psicólogo citando errado perde credibilidade.</p><div class="simbs">${NAO_DISSE.map(x => `<div class="obra"><b>${esc(x[0])}</b><p class="peq">${esc(x[1])}</p></div>`).join('')}</div>`;
   }
   return `<div class="topo"><div><h1>Biblioteca</h1></div></div>
-  <div class="abas" style="margin-bottom:16px">${abas.map(([k, n]) => `<button class="${jAba === k ? 'on' : ''}" data-act="jAba" data-v="${k}">${esc(n)}</button>`).join('')}</div>
-  ${jAba !== 'buscar' && jAba !== 'naodisse' ? `<div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="jf" placeholder="Filtrar (entende sinônimos: medo, saudade, casamento, envelhecer...)" value="${esc(jFiltro)}"></div>` : ''}${corpo}`;
+  ${corpo}`;
 };
 function resultadosJung(R) {
   const p = P(); let h = '';
