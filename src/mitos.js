@@ -6,13 +6,14 @@ const MIT_JUNG = ['oc3', 'oc5', 'oc6', 'oc71', 'oc72', 'oc83', 'oc9', 'oc12', 'h
 const mitTrechos = m => (MIT_TR[m.id] || []).map(i => typeof TL_ID !== 'undefined' && TL_ID.get(i)).filter(Boolean);
 /* trecho de livro em cartão: citação (com 'ler inteiro' se longa), título e fonte, botão de uso */
 const trechoCartao = (t, nome) => { const lg = t.cit.length > 420; return `<div class="mittr"><blockquote class="peq ${lg ? 'trlongo' : ''}" style="margin:6px 0 0">${esc(t.cit)}</blockquote>${lg ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}<p class="peq mut" style="margin-top:4px"><b>${esc(t.tit)}</b> · ${esc((TL.livros[t.l] || '') + ' — ' + t.f)}</p><div class="linha"><button class="mini sec" data-act="mitUsar" data-id="${esc(t.id)}" data-t="${esc(nome)}">Usar no Ateliê</button></div></div>`; };
-/* Obras ligadas ao mito: as que o Índice Cruzado liga aos mesmos trechos; curadas primeiro, depois as que mais cruzam. */
+/* Obras ligadas ao mito pelo Índice (aos mesmos trechos), fora as que já aparecem como obras que retratam o mito (ponto-contato.js). */
 const mitObras = m => {
   if (typeof TL === 'undefined' || !TL || typeof AMP === 'undefined') return [];
   const ids = new Set(MIT_TR[m.id] || []); if (!ids.size) return [];
   const r = [];
   AMP.forEach((o, i) => { const t = o.q && TL.indice[o.q] && TL.indice[o.q].t; if (!t) return; const n = t.filter(x => ids.has(x)).length; if (n) r.push([o, i, n]); });
-  return r.sort((a, b) => ((b[0].cur != null) - (a[0].cur != null)) || b[2] - a[2]).slice(0, 8);
+  const ja = new Set((typeof MIT_OB !== 'undefined' && MIT_OB[m.id]) || []);
+  return r.filter(x => !ja.has(x[0].q)).sort((a, b) => ((b[0].cur != null) - (a[0].cur != null)) || b[2] - a[2]).slice(0, 8);
 };
 V.mitos = () => {
   if (!BANCO) return '<div class="vazio-st"><h2>Carregando…</h2></div>';
@@ -24,7 +25,8 @@ V.mitos = () => {
     ${tr.length ? trechoCartao(tr[0], m.t) : '<p class="peq mut">Ainda sem trecho nos livros do app.</p>'}
     ${(m.simb || []).length ? `<div class="linha" style="margin-top:6px">${m.simb.map(s => `<span class="chip">${esc(nomeS(s))}</span>`).join('')}</div>` : ''}
     ${tr.length > 1 ? `<details style="margin-top:8px"><summary class="peq"><b>Mais trechos dos livros (${tr.length - 1})</b></summary>${tr.slice(1).map(t => trechoCartao(t, m.t)).join('')}</details>` : ''}
-    ${(ob => ob.length ? `<details style="margin-top:6px"><summary class="peq"><b>Obras ligadas (${ob.length})</b></summary><div class="mitobras">${ob.map(([o, i]) => `<figure data-act="ampVer" data-i="${i}" title="${esc(o.t)}"><img src="miniaturas/${esc(o.q)}.webp" alt="${esc(o.t)}" loading="lazy"><figcaption class="peq">${esc(o.t)}</figcaption></figure>`).join('')}</div></details>` : '')(mitObras(m))}</section>`; }).join('') || '<p class="mut">Nenhum mito com esse termo.</p>'}</div>`;
+    ${(ob => ob.length ? `<details style="margin-top:6px"><summary class="peq"><b>Obras que retratam o mito (${ob.length})</b></summary>${pcFiguras(ob)}</details>` : '')(typeof pcObras === 'function' ? pcObras(MIT_OB[m.id]) : [])}
+    ${(ob => ob.length ? `<details style="margin-top:6px"><summary class="peq"><b>Outras obras ligadas pelo Índice (${ob.length})</b></summary><div class="mitobras">${ob.map(([o, i]) => `<figure data-act="ampVer" data-i="${i}" title="${esc(o.t)}"><img src="miniaturas/${esc(o.q)}.webp" alt="${esc(o.t)}" loading="lazy"><figcaption class="peq">${esc(o.t)}</figcaption></figure>`).join('')}</div></details>` : '')(mitObras(m))}</section>`; }).join('') || '<p class="mut">Nenhum mito com esse termo.</p>'}</div>`;
 };
 let SIM_TR = {}; fetch('simbolos-trechos.json').then(r => r.json()).then(d => { SIM_TR = d; if (typeof view !== 'undefined' && view === 'simbolos') render(); }).catch(() => {});
 const simTrechos = id => (SIM_TR[id] || []).map(i => typeof TL_ID !== 'undefined' && TL_ID.get(i)).filter(Boolean);

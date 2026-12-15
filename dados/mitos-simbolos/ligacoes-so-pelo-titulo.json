@@ -1,0 +1,403 @@
+{
+ "simbolos_da_obra": {
+  "ligacoes": 2308,
+  "so_pelo_titulo": 238,
+  "destas_confirmadas_agora": 118,
+  "so_pelo_titulo_sem_confirmacao": 120,
+  "por_simbolo": {
+   "espelho": [
+    2,
+    2
+   ],
+   "mascara": [
+    1,
+    0
+   ],
+   "lua": [
+    1,
+    0
+   ],
+   "sol": [
+    8,
+    0
+   ],
+   "agua": [
+    4,
+    1
+   ],
+   "mar": [
+    23,
+    6
+   ],
+   "labirinto": [
+    3,
+    1
+   ],
+   "ponte": [
+    5,
+    2
+   ],
+   "porta": [
+    3,
+    1
+   ],
+   "arvore": [
+    28,
+    2
+   ],
+   "ovo": [
+    1,
+    1
+   ],
+   "mandala": [
+    83,
+    79
+   ],
+   "rosa": [
+    6,
+    2
+   ],
+   "roma": [
+    4,
+    0
+   ],
+   "barco": [
+    2,
+    1
+   ],
+   "ilha": [
+    1,
+    0
+   ],
+   "torre": [
+    1,
+    1
+   ],
+   "jardim": [
+    11,
+    0
+   ],
+   "floresta": [
+    6,
+    1
+   ],
+   "cavalo": [
+    4,
+    3
+   ],
+   "borboleta": [
+    1,
+    0
+   ],
+   "cranio": [
+    1,
+    1
+   ],
+   "relogio": [
+    1,
+    1
+   ],
+   "sombra": [
+    1,
+    0
+   ],
+   "crianca": [
+    4,
+    4
+   ],
+   "velho": [
+    4,
+    0
+   ],
+   "coroa": [
+    5,
+    4
+   ],
+   "balanca": [
+    1,
+    0
+   ],
+   "raio": [
+    1,
+    0
+   ],
+   "estrela": [
+    2,
+    0
+   ],
+   "fogo": [
+    1,
+    1
+   ],
+   "pedra": [
+    2,
+    0
+   ],
+   "tempestade": [
+    4,
+    1
+   ],
+   "saturno": [
+    1,
+    0
+   ],
+   "peixe": [
+    1,
+    1
+   ],
+   "xadrez": [
+    1,
+    0
+   ],
+   "montanha": [
+    1,
+    0
+   ],
+   "caminho": [
+    4,
+    1
+   ],
+   "cadeira": [
+    3,
+    0
+   ],
+   "pena": [
+    1,
+    0
+   ],
+   "musa": [
+    1,
+    1
+   ]
+  }
+ },
+ "indice_cruzado": {
+  "verbetes_de_obra": 8168,
+  "verbetes_so_pelo_titulo": 1143,
+  "ligacoes_obra_trecho": 132082,
+  "ligacoes_so_por_verbete_do_titulo": 15865,
+  "obras_com_alguma": 969,
+  "por_livro": {
+   "dic": 3548,
+   "oc9": 2118,
+   "oc12": 1368,
+   "bul": 1208,
+   "hom": 917,
+   "oc6": 854,
+   "oc5": 809,
+   "deu": 801,
+   "hil": 722,
+   "cam": 671,
+   "lib": 544,
+   "liv": 419,
+   "oc72": 358,
+   "oc83": 267,
+   "vff": 188,
+   "sha": 188,
+   "oc3": 170,
+   "oc82": 164,
+   "oc71": 148,
+   "mem": 143,
+   "hop": 82,
+   "ste": 78,
+   "oc81": 69,
+   "vfi": 31
+  }
+ },
+ "mitos_obras_pelo_indice": {
+  "nota": "[obras ligadas pelo Índice, só pelo título, destas confirmadas agora]",
+  "por_mito": {
+   "psique": [
+    192,
+    22,
+    0
+   ],
+   "minotauro": [
+    96,
+    3,
+    0
+   ],
+   "sisifo": [
+    32,
+    9,
+    0
+   ],
+   "hera": [
+    596,
+    73,
+    0
+   ],
+   "parsifal": [
+    31,
+    6,
+    0
+   ],
+   "icaro": [
+    27,
+    8,
+    0
+   ],
+   "saturno": [
+    73,
+    27,
+    0
+   ],
+   "hestia": [
+    247,
+    81,
+    0
+   ],
+   "graal": [
+    87,
+    15,
+    0
+   ],
+   "androgino": [
+    28,
+    17,
+    0
+   ],
+   "teseu": [
+    153,
+    14,
+    0
+   ],
+   "atlas": [
+    118,
+    7,
+    0
+   ],
+   "orfeu": [
+    653,
+    81,
+    0
+   ],
+   "eco": [
+    10,
+    5,
+    1
+   ],
+   "fenix": [
+    31,
+    22,
+    0
+   ],
+   "senex": [
+    13,
+    3,
+    0
+   ],
+   "perseu": [
+    235,
+    36,
+    0
+   ],
+   "afrodite": [
+    1012,
+    311,
+    1
+   ],
+   "heroi": [
+    1278,
+    156,
+    0
+   ],
+   "nekyia": [
+    141,
+    39,
+    0
+   ],
+   "demeter": [
+    1242,
+    62,
+    0
+   ],
+   "hermes": [
+    468,
+    27,
+    0
+   ],
+   "narciso": [
+    154,
+    3,
+    0
+   ],
+   "persefone": [
+    635,
+    57,
+    0
+   ],
+   "apolo-dioniso": [
+    449,
+    40,
+    2
+   ],
+   "dante": [
+    73,
+    17,
+    0
+   ],
+   "self-mandala": [
+    901,
+    118,
+    68
+   ],
+   "puer": [
+    480,
+    19,
+    0
+   ],
+   "ulisses": [
+    517,
+    37,
+    0
+   ],
+   "grande-mae": [
+    540,
+    114,
+    0
+   ],
+   "ariadne": [
+    90,
+    2,
+    1
+   ],
+   "eros-psique": [
+    476,
+    62,
+    0
+   ],
+   "atena": [
+    171,
+    38,
+    0
+   ],
+   "hermitao": [
+    303,
+    34,
+    0
+   ],
+   "midas": [
+    129,
+    6,
+    0
+   ],
+   "medusa": [
+    346,
+    32,
+    0
+   ],
+   "musas": [
+    162,
+    12,
+    0
+   ],
+   "quiron": [
+    27,
+    1,
+    0
+   ]
+  },
+  "total_so_pelo_titulo": 1616
+ }
+}
