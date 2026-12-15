@@ -4548,5 +4548,691 @@
   "f": "Thomas Bulfinch, O Livro de Ouro da Mitologia — Cap. XLI — Iona",
   "cit": "\"A própria natureza parecia Um templo haver erguido ao Criador! [...] Nem é menos solene a harmonia Que das ondas o eterno movimento Provoca reboando na caverna E que de um órgão a música recorda. Em sua frente se ergue o velho templo De longa, e de natura a voz potente Parece lhe dizer: \"Muito fizeste, Frágil filho da argila! Teu humilde Poder, este imponente santuário Ao levantar, foi grande. Mas compara Com meu poder todo esse esforço ingente!\"",
   "motivo": "versos soltos, sem comentário"
+ },
+ {
+  "id": "liv:8",
+  "tit": "Van Gogh: saio pela noite dentro a pintar estrelas",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESTRELA (p. 18)",
+  "cit": "\"Não me impede de ter uma terrível necessidade de, para dizer a palavra, religião. Então saio pela noite dentro a pintar estrelas... Vincent van Gogh, em carta ao irmão Theo, Arles, Setembro de 1888\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:14",
+  "tit": "Três epígrafes do sol: Roethke, Ovídio e Praxila",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SOL (p. 22)",
+  "cit": "\"Ter o ar todo! – A lus, o sol cheio Descendo sobre as flores ... Theodore Roethke, «The Shape of the Fire» Assim, quando a terra, Após esse dilúvio, ainda lamacenta, recebeu o calor, Sentiu o ardente fogo da luz do sol e concebeu ... Ovídio, Metamorfoses, Bk 1:432–434 O mais adorável do que deixo para trás É a luz do sol... Praxila de Sícion\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:18",
+  "tit": "Três epígrafes da lua: Kunitz, Lorca e Saigyō",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LUA (p. 26)",
+  "cit": "\"Eu era um estranho na terra. Pondo o pé na lua, iniciei A alegre peregrinação para novos Jerusaléns Em galáxias estrangeiras. Calor. Frio. Crateras de silêncio. O Mar da Tranquilidade rolando sobre as praias da entropia. E, acolá, a inteligência das estrelas. Stanley Kunitz, The Flight of Apollo Mãe, a lua está a dançar Na quinta dos mortos. Federico Garcia Lorca, Dance of the Moon in Santiago Nunca uma só alma visita a minha cabana A não ser a luz amiga da lua, Que espreita através do bosque. Saigyō\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:22",
+  "tit": "Sylvia Plath: a lua e o completo desespero",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LUA (p. 28)",
+  "cit": "\"O frio lunar que emana da sombra de cada um pode entorpecer a alma, espelhando-se a sua desolação na face da lua: Branca como os nós dos dedos e terrivelmente perturbada. Arrasta o mar atrás de si como um crime sombrio; está quieta Com a abertura do completo desespero. Eu vivo aqui. Sylvia Plath, «The Moon and the Yew Tree»\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:30",
+  "tit": "Três epígrafes do oceano: Conrad, Beston e o Rig Veda",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OCEANO (p. 36)",
+  "cit": "\"Não era um mar severo – era um mar enlouque- cido! Imagino que o fim do mundo será algo assim... Joseph Conrad, The Secret Sharer Numa encantadora tarde de Outono, vi uma linda gaivota branca planando sobre a espiral de espuma, acompanhada do seu reflexo na onda. Henry Beston, The Outermost House Não havia não-existência nem existência, então; não havia o domínio do espaço nem o céu que está além. O que se agitava? Onde? Sob protecção de quem? Havia água, profundamente sem fundo? Rig Veda, 10.129 Hino da Criação\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:34",
+  "tit": "Bachelard e a Upanixade: o ser em fluxo, entre sonho e vigília",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RIO (p. 40)",
+  "cit": "\"... é impossível banharmo-nos duas vezes no mesmo rio porque, nos seus recessos mais esconsos, o ser humano já partilha o destino da água que flui ... um ser dedicado à água é um ser em fluxo. Ele morre todos os minutos; algo da sua substância está constantemente a diminuir. Gaston Bachelard, Water and Dreams Como um peixe grande viaja entre ambas as margens, a mais próxima e a mais distante, também uma pessoa viaja entre ambos os estados, o estado do sonho e o estado desperto. Upanixade Brihadaranyaka, Livro IV.3:18\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:38",
+  "tit": "Bachelard: o lago é um grande olho tranquilo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LAGO/LAGOA (p. 44)",
+  "cit": "\"O lago é um grande olho tranquilo. O lago toma toda a luz e dela faz um mundo. Através dele, o mundo já é contemplado, já é representado. Ele também poderia dizer: «O mundo é a representação que faço dele.» Gaston Bachelard, Water and Dreams\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:71",
+  "tit": "Sob os guarda-chuvas, na ponte",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHUVA (p. 64)",
+  "cit": "\"a característica humilde da imagem de Hiroshige, representando as pessoas protegidas sob guarda-chuvas e passando para um e outro lado de uma ponte, numa paisagem aquática, pode ser vista como uma atitude correcta ante a superioridade tanto da chuva como da travessia em si.\"",
+  "motivo": "começa em \"De modo semelhante\": depende de caso anterior e da legenda de figura"
+ },
+ {
+  "id": "liv:76",
+  "tit": "Próspero convoca a tempestade",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TEMPESTADE (p. 66)",
+  "cit": "\"O sol do meio-dia, evoquei os ventos amotinados E entre o mar verde e a abóbada azulada Provoquei tremenda guerra\"",
+  "motivo": "epígrafe/verso solto sem comentário do autor"
+ },
+ {
+  "id": "liv:170",
+  "tit": "Ventre e sepultura da mãe-terra",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GRUTA (p. 112)",
+  "cit": "\"Ao fornecer uma passagem entre este mundo e o submundo, ou entre a vida e a terra dos mortos, as grutas evocam as funções primordiais da mãe-terra como ventre e como sepultura.\"",
+  "motivo": "repetido: incorporado no liv:171"
+ },
+ {
+  "id": "liv:189",
+  "tit": "Energias aquáticas de dissolução",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÂNTANO (p. 120)",
+  "cit": "\"Deste modo, o encharcamento do pântano anunciava as energias aquáticas de dissolução que estão subjacentes à substância do ser.\"",
+  "motivo": "repetido: incorporado no liv:188"
+ },
+ {
+  "id": "liv:200",
+  "tit": "Onde o tesouro do self se encontra",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ILHA (p. 124)",
+  "cit": "\"Ou pode exprimir o espaço imprevisto e inviolável onde o tesouro do self se encontra.\"",
+  "motivo": "fragmento; incorporado no liv:199"
+ },
+ {
+  "id": "liv:230",
+  "tit": "Uma ferramenta para expandir a consciência",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ÁRVORE CABALÍSTICA (p. 142)",
+  "cit": "\"A Árvore Cabalística é muito mais do que um sistema intelectual. É uma ferramenta profunda para expandir os horizontes da consciência.\"",
+  "motivo": "repetido: incorporado no liv:232"
+ },
+ {
+  "id": "liv:233",
+  "tit": "A força vital da árvore em forma de mulher",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete YAKSHI (p. 144)",
+  "cit": "\"A sensual ninfa é uma Yakshi, expressão da força vital divina que surge em todos os seres vivos, manifestando-se especialmente no crescimento e no florescimento da vida vegetal.\"",
+  "motivo": "repetido: incorporado no liv:234"
+ },
+ {
+  "id": "liv:279",
+  "tit": "Cristo, a videira verdadeira",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete UVA (p. 174)",
+  "cit": "\"Aqui, como a divindade pagã dos primeiros tempos, o crucificado e ressurrecto Cristo é identificado com a uva, esmagada para fazer o vinho vivificante.\"",
+  "motivo": "depende da descrição de uma imagem do livro (taça dourada)"
+ },
+ {
+  "id": "liv:295",
+  "tit": "Agricultora de debaixo da terra",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)",
+  "cit": "\"Quem a respeita verdadeiramente, esta profunda e calma trabalhadora da terra, a imortal, parda e minúscula agricultora da terra deste planeta.\"",
+  "motivo": "verso de epígrafe (poema de Martinson), sem comentário do autor"
+ },
+ {
+  "id": "liv:296",
+  "tit": "Como em cima, assim em baixo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERME (p. 186)",
+  "cit": "\"No entanto, seguindo o princípio alquímico de «como em cima, assim em baixo», a imaginação de Blake vê na minhoca tanto um campo para o divino como os aspectos mais elevados dos céus (Raine, 1968, 1:122).\"",
+  "motivo": "depende da gravura de Blake descrita (legenda de figura)"
+ },
+ {
+  "id": "liv:317",
+  "tit": "A serpente de Esculápio e o milagre da cura",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SERPENTE (p. 196)",
+  "cit": "\"Como analogia disso seria a visita de facto da serpente do santuário, emblema de uma «força oculta, escura e fria mas ao mesmo tempo quente e radiante que se move sob a superfície do mundo que desperta e realiza o milagre da cura» (Kerényi, 34).\"",
+  "motivo": "«disso» remete à incubação no santuário de Esculápio, trecho anterior ilegível no OCR; sem referente não fecha"
+ },
+ {
+  "id": "liv:353",
+  "tit": "Uma tecelã, subtil e indispensável",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ARANHA (p. 220)",
+  "cit": "\"A artista Louise Bourgeois comparou a aranha à sua mãe, «uma tecelã», e chamou-lhe «subtil, indispensável, asseada e útil» (Sischy).\"",
+  "motivo": "dado de família (a mãe da artista); sem raciocínio sobre o símbolo"
+ },
+ {
+  "id": "liv:368",
+  "tit": "Onde há pessoas há Budas",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MOSCA/MOSQUITO (p. 232)",
+  "cit": "\"Onde há pessoas / Há moscas, e também / Há Budas / Issa\"",
+  "motivo": "haiku de epígrafe (Issa), sem comentário"
+ },
+ {
+  "id": "liv:422",
+  "tit": "Sem o lobo, o universo nunca será casa",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LOBO (p. 274)",
+  "cit": "\"Sem essas energias, ao contrário do que acontece com o lobo, o universo nunca será a nossa casa.\"",
+  "motivo": "«essas energias» remete a trecho anterior ilegível no OCR; sem referente"
+ },
+ {
+  "id": "liv:429",
+  "tit": "O esquivo feminino dentro de nós",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RAPOSA (p. 280)",
+  "cit": "\"Assim, o esquivo feminino dentro de nós vence-nos com astúcia de raposa, regressando discretamente ao inconsciente depois de ter lançado os seus feitiços.\"",
+  "motivo": "fragmento; o referente está em texto ilegível (OCR)"
+ },
+ {
+  "id": "liv:439",
+  "tit": "Orelhas perto do (sub)solo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RATAZANA/RATO (p. 292)",
+  "cit": "\"Oracular, com as orelhas perto do (sub)solo, pode alertar-nos para os pontos escuros e mediar o nosso caminho através deles.\"",
+  "motivo": "referente (a ratazana) em texto ilegível (OCR)"
+ },
+ {
+  "id": "liv:444",
+  "tit": "O cão à porta da outra margem",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÃO (p. 296)",
+  "cit": "\"Há água nesse lugar, por onde tem de passar a alma daquele que morreu. E há lá um cão, um cão pequeno e preto com uma mancha branca na garganta.\"",
+  "motivo": "citação solta e truncada, sem comentário"
+ },
+ {
+  "id": "liv:446",
+  "tit": "O cão negro da depressão",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÃO (p. 296)",
+  "cit": "\"Mordidos pela alquímica «cão de Corascino», podemos cair na boca da depressão, engolidos pelo cão devorador de um inferno pessoal, tornando-nos macabramente ferozes, mordazes, encurralados e famintos. Churchill referia-se às suas depressões recorrentes como o seu «cão negro».\"",
+  "motivo": "doença mental de pessoa identificável (Churchill)"
+ },
+ {
+  "id": "liv:449",
+  "tit": "Selvas primordiais nas salas de estar",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GATO (p. 300)",
+  "cit": "\"Nos seus limites incessantemente inventivos, as selvas primordiais brotam invisíveis nas salas de estar, os ribeiros das florestas inundam uma tigela de água, afloramentos rochosos elevam-se dos peitoris.\"",
+  "motivo": "começo em texto ilegível (OCR); a ideia já está no liv:448"
+ },
+ {
+  "id": "liv:456",
+  "tit": "Quase encantado por uma energia reprimida",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TOURO (p. 308)",
+  "cit": "\"Embora esteja imóvel, parece, segundo as palavras de Stella Kramrisch, «quase encantado por uma energia reprimida».\"",
+  "motivo": "fragmento; o referente está fora, em texto ilegível"
+ },
+ {
+  "id": "liv:457",
+  "tit": "Um urro profundo e cornos imponentes",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TOURO (p. 308)",
+  "cit": "\"O seu urro profundo e cornos imponentes evocavam as divindades do trovão e do relâmpago. O corpo maciço do touro parecia tão sólido como a terra.\"",
+  "motivo": "referente (o touro) em texto ilegível (OCR)"
+ },
+ {
+  "id": "liv:459",
+  "tit": "Surpreendentemente brando",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TOURO (p. 310)",
+  "cit": "\"Psicologicamente, é a história do nosso relacionamento com a natureza instintiva, em que os humanos são confrontados com a energia animal do touro em investida, como totalmente «outra». [...] Quando apropriadamente amansado, o touro enraivecido pode demonstrar-se surpreendentemente brando.\"",
+  "motivo": "referente («é a história») no trecho anterior ilegível"
+ },
+ {
+  "id": "liv:460",
+  "tit": "Como se quisesse fugir da própria pele",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CAVALO (p. 312)",
+  "cit": "\"Voa pela paisagem com o estrondo dos seus cascos como se quisesse fugir da própria pele por amor à liberdade.\"",
+  "motivo": "fragmento, sem o sujeito"
+ },
+ {
+  "id": "liv:466",
+  "tit": "O asno que viu o anjo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BURRO (p. 316)",
+  "cit": "\"O burro é um velho veículo de tal transcendência: na famosa lenda bíblica do livro dos Números, Balaam chicoteia o seu asno por ter parado abruptamente, mas o asno tinha parado por o seu instinto firme e inerente humildade lhe terem permitido ver um anjo a bloquear o seu caminho, presença divina invisível ao seu arrogante passageiro humano.\"",
+  "motivo": "incorporado ao liv:465 (mesmo raciocínio)"
+ },
+ {
+  "id": "liv:467",
+  "tit": "O bode levará as iniquidades",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CABRA/BODE (p. 318)",
+  "cit": "\"O bode levará sobre si todas as iniquidades deles, para uma região solitária e será abandonado nesse deserto.\"",
+  "motivo": "versículo solto, sem comentário"
+ },
+ {
+  "id": "liv:484",
+  "tit": "Ergue-te, Osíris",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESPINHA (p. 336)",
+  "cit": "\"«Ergue-te, Osíris! Temos uma vez mais a tua coluna vertebral, Oh coração cansado, nós temos as tuas vértebras!»\"",
+  "motivo": "fórmula ritual solta, sem comentário"
+ },
+ {
+  "id": "liv:485",
+  "tit": "O cerne de uma árvore",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESPINHA (p. 336)",
+  "cit": "\"Cada vértebra individual possui uma projecção dorsal chamada espinha e ao mesmo tempo o cerne (duramen) de uma árvore, como uma coluna vertebral como um todo, é igualmente conhecida como a sua espinha.\"",
+  "motivo": "definição etimológica seca"
+ },
+ {
+  "id": "liv:489",
+  "tit": "A cabeça decapitada de Medusa",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CABEÇA (p. 340)",
+  "cit": "\"Uma variação deste motivo está contida no mito grego de Perseu e da górgona Medusa, cujo terrível poder da sua cabeça decapitada passou para Perseu, e depois numa forma menor e emblemática para Atena, e cujo sangue deu à luz as Musas.\"",
+  "motivo": "referente («deste motivo») em texto ilegível (OCR)"
+ },
+ {
+  "id": "liv:492",
+  "tit": "As mães duras e dóceis",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CÉREBRO (p. 344)",
+  "cit": "\"Entre a aracnóide e a «mãe dócil» há um espaço cheio com o fluido cerebrospinal salgado, para que o cérebro «flutue» dentro da cabeça.\"",
+  "motivo": "descrição anatómica seca"
+ },
+ {
+  "id": "liv:498",
+  "tit": "Como a crina de um cavalo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CABELO (p. 348)",
+  "cit": "\"Uma mulher a escovar o seu cabelo, a colocar-lhe um laço, a deixá-lo cair em cascata como sinal de receptividade, a passar os dedos pelo cabelo, e a lançá-lo como a crina de um cavalo\"",
+  "motivo": "frase truncada, continuação cortada"
+ },
+ {
+  "id": "liv:512",
+  "tit": "Como a espiral de uma concha",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORELHA/OUVIDO (p. 358)",
+  "cit": "\"Tão complexo como a espiral de uma concha, o ouvido reúne estas ondas na sua aurícula cartilaginosa\"",
+  "motivo": "descrição anatómica seca"
+ },
+ {
+  "id": "liv:513",
+  "tit": "Ouvir com o Terceiro Ouvido",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ORELHA/OUVIDO (p. 358)",
+  "cit": "\"A alquimia compreendia a «meditação» como um diálogo criativo interior com «alguém invisível»\"",
+  "motivo": "frase truncada e texto ilegível (OCR)"
+ },
+ {
+  "id": "liv:521",
+  "tit": "O martelo e a barba",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BARBA (p. 368)",
+  "cit": "\"A fusão entre martelo e barba sugere que a barba possui qualidades simbólicas equivalentes à destruição do lançamento de raios e chuva fecundante.\"",
+  "motivo": "legenda de figura; referente fora"
+ },
+ {
+  "id": "liv:527",
+  "tit": "Uma safra de guerreiros",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DENTES (p. 370)",
+  "cit": "\"Os dentes de dragão eram espalhados, como as sementes, pelo mítico Cadmo para colher uma safra de guerreiros\"",
+  "motivo": "mito solto, sem comentário"
+ },
+ {
+  "id": "liv:530",
+  "tit": "Um pequeno fogo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LÍNGUA (p. 372)",
+  "cit": "\"A língua que profere abuso verbal, a ameaça sádica ou rumor é uma conflagração\"",
+  "motivo": "fragmento truncado"
+ },
+ {
+  "id": "liv:543",
+  "tit": "Eloquente silêncio",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MÃO (p. 380)",
+  "cit": "\"As mãos falam com eloquente silêncio: as mãos dadas dos amantes, a reconfortante mão no ombro de quem sofre,\"",
+  "motivo": "fragmento truncado"
+ },
+ {
+  "id": "liv:552",
+  "tit": "O elixir ou o veneno",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SEIO (p. 388)",
+  "cit": "\"Ele representa o centro ardente, a chama divina, de onde vem o elixir – o leite ou o veneno.\"",
+  "motivo": "referente (o seio) em texto ilegível (OCR)"
+ },
+ {
+  "id": "liv:554",
+  "tit": "A janela do coração",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CORAÇÃO (p. 392)",
+  "cit": "\"Pára o fluxo das tuas palavras, / abre a janela do teu coração / e deixa o espírito falar.\"",
+  "motivo": "verso solto (Rumi), sem comentário"
+ },
+ {
+  "id": "liv:556",
+  "tit": "Os dardos de Eros",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CORAÇÃO (p. 392)",
+  "cit": "\"o coração pode ser perfurado e derretido pelos dardos de Eros assim como quebrado pela rejeição do amor (ARAS, 2:287–89).\"",
+  "motivo": "começa no meio da frase; início ilegível (OCR)"
+ },
+ {
+  "id": "liv:558",
+  "tit": "O céu vermelho como o sangue",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SANGUE (p. 396)",
+  "cit": "\"«Eu caminhava pela estrada com dois amigos quando o sol se pôs; subitamente, o céu ficou vermelho como o sangue», escreve o expressionista norueguês Edvard Munch, descrevendo a génese de O Grito,\"",
+  "motivo": "dados de família/morte da mãe de pessoa identificável (Munch); frase truncada"
+ },
+ {
+  "id": "liv:573",
+  "tit": "O milagre do nascimento",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VULVA (p. 404)",
+  "cit": "\"As gravações parecem manifestar insinuações pré-gravadas da pedra, como se o milagre do nascimento estivesse latente nela.\"",
+  "motivo": "legenda de figura (escultura de Lepenski Vir); início ilegível no OCR"
+ },
+ {
+  "id": "liv:576",
+  "tit": "A Pessoa do tamanho de um polegar",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VULVA (p. 404)",
+  "cit": "\"«O que está aqui, está ali; o que está ali, está aqui. A Pessoa do tamanho de um polegar habita no corpo.\"",
+  "motivo": "citação de escritura solta; a frase do autor que a introduz está ilegível no OCR"
+ },
+ {
+  "id": "liv:624",
+  "tit": "Nada tem sucesso como o excesso",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CARRO (p. 442)",
+  "cit": "\"Nada tem sucesso como o excesso, como Andy Warhol parece sugerir em Doze Cadillacs, 1962,\"",
+  "motivo": "legenda de figura (Warhol, Doze Cadillacs)"
+ },
+ {
+  "id": "liv:629",
+  "tit": "Fundindo a individualidade com o corpo colectivo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete METROPOLITANO (p. 446)",
+  "cit": "\"O torniquete permite-nos apenas entrar um a um, fundindo a nossa individualidade com o corpo colectivo.\"",
+  "motivo": "repetido: já está dentro da legenda de liv:628"
+ },
+ {
+  "id": "liv:643",
+  "tit": "Tecido no útero",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TECER/FIAR (p. 456)",
+  "cit": "\"É o cruzamento da união sexual, e onde os «tecidos» do corpo da criança são tecidos no útero na mãe\"",
+  "motivo": "o referente de 'É o cruzamento' está num trecho ilegível no OCR; o resto do parágrafo também está corrompido"
+ },
+ {
+  "id": "liv:648",
+  "tit": "Os pontos caídos",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete COSER (p. 460)",
+  "cit": "\"aqueles que são suficientemente sábios para pegar nos pontos caídos da potencial totalidade.\"",
+  "motivo": "repetido: já está dentro da legenda de liv:647"
+ },
+ {
+  "id": "liv:657",
+  "tit": "Útero maternal da terra",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete EXPLORAÇÃO MINEIRA (p. 466)",
+  "cit": "\"A mina era vista como uma matriz vaginal da qual era possível extrair o minério fetal\"",
+  "motivo": "frase truncada: o fim e o contexto em volta estão ilegíveis no OCR"
+ },
+ {
+  "id": "liv:668",
+  "tit": "A honrada e a desprezada",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PROSTITUTA (p. 474)",
+  "cit": "\"Eu sou a honrada e a desprezada. Eu sou a prostituta e a santa.\"",
+  "motivo": "epígrafe em verso (Nag Hammadi), sem comentário do autor"
+ },
+ {
+  "id": "liv:725",
+  "tit": "A cariátide guardiã",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BOLSA (p. 522)",
+  "cit": "\"A bolsa desta vigilante cariátide poderá conter água sagrada para rejuvenescer o rei Kapara (ARAS, 2Bt.600).\"",
+  "motivo": "legenda de figura (cariátide)"
+ },
+ {
+  "id": "liv:732",
+  "tit": "Como um pente no topo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PENTE (p. 526)",
+  "cit": "\"Temos de morrer para nos tornarmos verdadeiros seres humanos.\"",
+  "motivo": "verso solto, sem comentário"
+ },
+ {
+  "id": "liv:742",
+  "tit": "Fantasias de totalidade",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CHAPÉU/TOUCADO (p. 536)",
+  "cit": "\"Como a mandala, os chapéus podem expressar as nossas fantasias de totalidade\"",
+  "motivo": "frase truncada no OCR (quebra de página), sem fim recuperável"
+ },
+ {
+  "id": "liv:763",
+  "tit": "O guarda-chuva branco",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete GUARDA-CHUVA/GUARDA-SOL (p. 552)",
+  "cit": "\"no budismo Vajrayama é deificado como a deusa de mil braços Sitatapatra, «o guarda-chuva branco» que protege todos os seres de todos os medos (Beer, 176–7).\"",
+  "motivo": "início da frase perdido no OCR (legenda de figura intercalada)"
+ },
+ {
+  "id": "liv:775",
+  "tit": "Um fecho que impõe fronteiras",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FECHADURA (p. 560)",
+  "cit": "\"Tal como a figura bamana de marido e mulher, a fechadura é um «fecho» que impõe fronteiras.\"",
+  "motivo": "depende de figura (figura bamana)"
+ },
+ {
+  "id": "liv:823",
+  "tit": "Nas mãos femininas",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VASSOURA (p. 596)",
+  "cit": "\"A sua associação ao trabalho humilde da vida quotidiana e da lida da casa coloca frequentemente a vassoura nas mãos femininas\"",
+  "motivo": "texto corrompido no OCR (frase repetida e truncada)"
+ },
+ {
+  "id": "liv:835",
+  "tit": "Um momento fora do tempo",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BANHEIRA/BANHO (p. 604)",
+  "cit": "\"a descida do corpo para dentro de um banho conduz a um momento fora do tempo\"",
+  "motivo": "texto corrompido no OCR, frase ilegível"
+ },
+ {
+  "id": "liv:836",
+  "tit": "A promessa de uma vida feliz",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PISCINA (p. 606)",
+  "cit": "\"Ela não apenas representa o melhor da vida mortal, a tranquilidade e a abundância, mas também a promessa de uma vida feliz após a morte.\"",
+  "motivo": "depende de pintura (figura) e OCR corrompido no referente"
+ },
+ {
+  "id": "liv:848",
+  "tit": "Uma totalidade circular preciosa",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CIDADE (p. 614)",
+  "cit": "\"Situada entre o terreno e o ideal, a «cidade eterna» de Roma é visualizada numa miniatura ilustrada do século xv como totalidade circular preciosa contida numa parede dourada.\"",
+  "motivo": "descrição de figura (miniatura ilustrada)"
+ },
+ {
+  "id": "liv:860",
+  "tit": "Uma construção que se eleva em direcção ao céu",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TORRE (p. 622)",
+  "cit": "\"Sem entrada e sem um horizonte visível, a enigmática visão de de Chirico ainda transmite a essência de uma torre como construção humana que se eleva em direcção ao céu.\"",
+  "motivo": "legenda de figura (comenta o quadro de De Chirico)"
+ },
+ {
+  "id": "liv:872",
+  "tit": "Um encontro enigmático",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete RUA (p. 630)",
+  "cit": "\"Aqui, a rua é retratada como uma compressão de edifícios, todos eles ostentando uma igualdade infinita e contrabalançados apenas pelo jogador solitário – um encontro enigmático de realidade quotidiana e vida interior psicossomática.\"",
+  "motivo": "legenda de figura (descreve o quadro de De Chirico)"
+ },
+ {
+  "id": "liv:875",
+  "tit": "Pequenos prisioneiros da sua ordem",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESCOLA (p. 632)",
+  "cit": "\"Ensombrado pela ténue luz de um dia nublado, o espírito da aprendizagem parece oprimir as crianças que parecem pequenos prisioneiros da sua ordem e organização.\"",
+  "motivo": "legenda de figura (descreve o quadro de Tillberg)"
+ },
+ {
+  "id": "liv:878",
+  "tit": "O aprisionamento existencial",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRISÃO (p. 634)",
+  "cit": "\"O facto das grades da prisão se assemelharem a uma janela serve para realçar a insularidade solitária do prisioneiro.\"",
+  "motivo": "legenda de figura (descreve a gravura de Redon)"
+ },
+ {
+  "id": "liv:880",
+  "tit": "O próprio artista no centro",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PRISÃO (p. 634)",
+  "cit": "\"Períodos tipo nigredo, fechados de afastamento ou forçados de reflexão podem parecer como uma prisão, como transmite van Gogh na sua pintura de uma prisão em torno na qual ele se colocou a si próprio como o centro, realizada durante a sua estadia no hospício de Saint-Rémy.\"",
+  "motivo": "privacidade: refere a internação psiquiátrica de pessoa identificável (van Gogh)"
+ },
+ {
+  "id": "liv:887",
+  "tit": "Rubedo: viver totalmente",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete VERMELHO (p. 640)",
+  "cit": "\"Significava nada menos que trazer realização espiritual para a realidade, vivendo totalmente na vida quotidiana (Edinger 1995, 296).\"",
+  "motivo": "OCR entremeado com a bibliografia (frase partida); sem leitura limpa"
+ },
+ {
+  "id": "liv:889",
+  "tit": "O véu flamejante da noiva",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LARANJA (p. 642)",
+  "cit": "\"A noiva romana usava o flammeum ou véu flamejante de Aurora, a deusa da alvorada.\"",
+  "motivo": "exemplo solto, sem a ideia do verbete"
+ },
+ {
+  "id": "liv:903",
+  "tit": "Grandeza e diminuição",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PÚRPURA (p. 654)",
+  "cit": "\"O Papa imaginário de Francis Bacon é ao mesmo tempo uma figura de grandeza e de diminuição, envolvido na ambiguidade do púrpura majestático.\"",
+  "motivo": "legenda de figura (descreve o quadro de Francis Bacon)"
+ },
+ {
+  "id": "liv:928",
+  "tit": "A angélica anunciadora",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete TROMBETA (p. 668)",
+  "cit": "\"No entanto, a trombeta é também a angélica anunciadora de boas notícias.\"",
+  "motivo": "repetido: incorporado ao recorte de liv:927"
+ },
+ {
+  "id": "liv:941",
+  "tit": "O companheiro do silêncio",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SILÊNCIO (p. 676)",
+  "cit": "\"Ao nível simbólico, o silêncio faz parte de todas as tradições sagradas, uma vez que os mistérios profundos poderão dirigir-se a nós apenas em silêncio, como encorajam as regras monásticas de silêncio no Ocidente.\"",
+  "motivo": "repetido: incorporado ao recorte de liv:940"
+ },
+ {
+  "id": "liv:955",
+  "tit": "Morte e renascimento",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete QUETZALCOATL (p. 688)",
+  "cit": "\"Na qualidade de serpente, que repetidamente muda de pele e surge renovada, Quetzalcoatl encarna a imagem básica natural da morte e do renascimento.\"",
+  "motivo": "legenda de figura (escultura asteca)"
+ },
+ {
+  "id": "liv:962",
+  "tit": "O espelho e o pente",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete SEREIA (p. 694)",
+  "cit": "\"Da sua morada subaquática, ela convida ao compromisso, delicadamente manuseando o espelho e o pente favoritos.\"",
+  "motivo": "legenda de figura (relevo de mosteiro irlandês)"
+ },
+ {
+  "id": "liv:976",
+  "tit": "Leva a vida a fugir para dentro de nós",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BRUXA (p. 702)",
+  "cit": "\"Ela torna as coisas tão intoleráveis que somos obrigados a partir a fechadura. Ela leva a vida a fugir para dentro de nós.\"",
+  "motivo": "contexto anterior ilegível no OCR; frase solta sem o referente"
+ },
+ {
+  "id": "liv:984",
+  "tit": "O universo expande-se do ponto",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete PONTO/BINDU (p. 706)",
+  "cit": "\"A partir do ponto mais insignificante, o universo expande-se.\"",
+  "motivo": "legenda de figura (imagem tântrica)"
+ },
+ {
+  "id": "liv:985",
+  "tit": "O sinal do nada cintila",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ZERO (p. 708)",
+  "cit": "\"Este sinal do nada cintila com a energia de pinceladas brilhantemente coloridas.\"",
+  "motivo": "legenda de figura (pintura de Jasper Johns)"
+ },
+ {
+  "id": "liv:989",
+  "tit": "Uma presença cheia e energética",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ZERO (p. 709)",
+  "cit": "\"As pinceladas gestuais da pintura sugerem que o zero, o sinal numérico do nada, é na verdade uma presença cheia e energética.\"",
+  "motivo": "legenda de figura (pintura de Jasper Johns)"
+ },
+ {
+  "id": "liv:993",
+  "tit": "A prece visual de arroz",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete UM (p. 711)",
+  "cit": "\"Não resistirá, até ao fim do dia, à passagem dos peões, mas exprime com eloquência a ideia da unidade que tudo abarca, o Um sagrado.\"",
+  "motivo": "legenda de figura (desenho de arroz no sul da Índia)"
+ },
+ {
+  "id": "liv:996",
+  "tit": "A luz branca que contém todas as cores",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MANDALA (p. 712)",
+  "cit": "\"Assim como a luz branca contém diferentes comprimentos de onda associados a diferentes cores, também o branco Vairocana, muitas vezes visto no meio da mandala, contém e abarca todas as capacidades e qualidades dos outros quatro Tathagatas.\"",
+  "motivo": "repetido: incorporado na legenda de liv:995"
+ },
+ {
+  "id": "liv:997",
+  "tit": "Nada existe por si só",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MANDALA (p. 712)",
+  "cit": "\"No seu lugar, surge a compreensão de que nada existe por si só.\"",
+  "motivo": "depende de frase anterior embaralhada pelo OCR; referente ('no seu lugar') não recuperável literalmente"
+ },
+ {
+  "id": "liv:1002",
+  "tit": "Rumo à celestial Jerusalém",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete LABIRINTO (p. 715)",
+  "cit": "\"sugerindo que se o mundo do pecado for atravessado no espírito cristão chegar-se-á à celestial Jerusalém\"",
+  "motivo": "legenda de figura, fragmento sem começo"
+ },
+ {
+  "id": "liv:1007",
+  "tit": "Onde os opostos se reconciliam",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ENCRUZILHADA (p. 716)",
+  "cit": "\"A reunião sagrada dos percursos, onde os opostos se reconciliam, representa um lugar crucial de transição nas nossas vidas\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1012",
+  "tit": "A serpente enrolada",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ESPIRAL (p. 721)",
+  "cit": "\"Na tradição tântrica, o kundalini (energia) é representado como uma serpente enrolada antes de ser despertada.\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1013",
+  "tit": "O rosto de antes do nascimento",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MÁSCARA (p. 722)",
+  "cit": "\"Com que se parecia a tua cara antes de os teus pais terem nascido?\"",
+  "motivo": "epígrafe (koan) solta, sem comentário"
+ },
+ {
+  "id": "liv:1025",
+  "tit": "Não rejeites as cinzas",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete CINZAS (p. 728)",
+  "cit": "\"«Não rejeites as cinzas pois elas são o diadema do teu coração e a cinza das coisas que perduram.»\"",
+  "motivo": "citação em legenda de figura; a ideia já está em liv:1024"
+ },
+ {
+  "id": "liv:1027",
+  "tit": "A marca de uma bênção",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete BÊNÇÃO (p. 730)",
+  "cit": "\"Ao abençoar deste modo os filhos de José, Jacob solicita a transferência do poder ou energia sagrada que é a marca de uma bênção.\"",
+  "motivo": "repetido: incorporado na legenda de liv:1026"
+ },
+ {
+  "id": "liv:1033",
+  "tit": "O encontro deslocado com o divino",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete FERIDA (p. 734)",
+  "cit": "\"Do mesmo modo, quando o patriarca bíblico Jacob luta com o anjo de Deus, sofre um ferimento na coxa, um encontro deslocado com o divino.\"",
+  "motivo": "começa por 'Do mesmo modo', ligado a frase anterior truncada pelo OCR; sem referente"
+ },
+ {
+  "id": "liv:1050",
+  "tit": "O mini-dilúvio de lágrimas",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete AFOGAMENTO (p. 743)",
+  "cit": "\"Talvez o mini-dilúvio de lágrimas dissolva a sua raiva e a salve de se afogar.\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1057",
+  "tit": "Transformação, mais do que tormento",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ENFORCAMENTO/SUSPENSÃO (p. 749)",
+  "cit": "\"Sugerindo transformação, mais do que tormento, o Dependurado, 12.º Arcano nos baralhos tradicionais de Tarot, data do período da Baixa Idade Média.\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1058",
+  "tit": "O nosso sombrio ancestral",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ASSASSÍNIO/CHACINA (p. 750)",
+  "cit": "\"Claro que Caim, bem-sucedido no seu assassínio, é o único sobrevivente deste par de irmãos e, portanto, o nosso sombrio ancestral.\"",
+  "motivo": "'deste par de irmãos' depende do sonho de Jung citado antes (relato pessoal); a ideia de Caim fica em liv:1060"
+ },
+ {
+  "id": "liv:1075",
+  "tit": "Todos os mortos podiam tornar-se Osíris",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MÚMIA (p. 761)",
+  "cit": "\"Assim como os membros de Osíris lhe foram recolocados e ele renasceu após o seu fatal desmembramento, também, através do processo de mumificação, todos os mortos podiam tornar-se «Osíris», com o potencial para a ressurreição.\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1076",
+  "tit": "Contempla a eternidade",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete MÚMIA (p. 762)",
+  "cit": "\"Confortavelmente enfaixada em camadas de linho, uma múmia de gato contempla a eternidade com olhos de aspecto real pintados na sua cabeça modelada.\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1084",
+  "tit": "Morreu o agricultor primordial",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete DESMEMBRAMENTO (p. 766)",
+  "cit": "\"Morreu o agricultor primordial. O seu corpo separa-se. Os órgãos desintegram-se mas metamorfoseiam-se em flores e plantas.\"",
+  "motivo": "legenda de figura"
+ },
+ {
+  "id": "liv:1117",
+  "tit": "Estrelas do céu nocturno",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete ANTEPASSADO (p. 790)",
+  "cit": "\"São as estrelas do céu nocturno do nosso ser desconhecido, emitindo a luz de há milhões de anos.\"",
+  "motivo": "começa em pronome sem referente; o texto anterior está fragmentado pelo OCR"
+ },
+ {
+  "id": "liv:1126",
+  "tit": "Quem acreditaria",
+  "f": "Archive for Research in Archetypal Symbolism (ARAS) — O Livro dos Símbolos (Taschen): verbete OLHO (p. 352)",
+  "cit": "\"Quem acreditaria que um espaço tão reduzido poderia conter as imagens de todo o universo?\"",
+  "motivo": "epígrafe solta, sem comentário"
  }
 ]
