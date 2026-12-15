@@ -40,7 +40,7 @@ SIMB = {
  'barco': dict(r=['barco', 'barco a vela', 'navio', 'veleiro', 'barca', 'gondola', 'canoa', 'embarcacao', 'bote', 'navio a vela'], d=r' (barcos?|barcas?|navios?|veleiros?|gondolas?|canoas?|embarcac(ao|oes)|botes?|caravelas?|naus?) '),
  'ilha': dict(r=['ilha'], d=r' ilhas? '),
  'torre': dict(r=['torre', 'torre sineira', 'torre de babel'], d=r' torres? '),
- 'jardim': dict(r=['jardim'], d=r' jardins? '),
+ 'jardim': dict(r=['jardim'], d=r' (jardim|jardins) '),
  'floresta': dict(r=['floresta', 'bosque'], d=r' (florestas?|bosques?) '),
  'lobo': dict(r=['lobo', 'loba'], d=r' (lobos?|lobas?) '),
  'cavalo': dict(r=['cavalo', 'egua'], d=r' (cavalos?|eguas?) '),
@@ -131,6 +131,10 @@ for m, qs in CONFERIDOS_WIKI.items():
     if m.startswith('_'): continue
     for q in qs:
         if q not in mit[m]: mit[m].append(q); ORIG[('Mito', m, q)] = 'Wikipédia ou museu, conferido com a imagem'
+for s_, qs in CONFERIDOS_WIKI.get('_simbolos', {}).items():   # só o título indicava; a imagem confirmou
+    if s_.startswith('_'): continue
+    for q in qs:
+        if q not in simb[s_]: simb[s_].append(q); orig['imagem conferida'] += 1; ORIG[('Símbolo', s_, q)] = 'Imagem conferida'
 mit[MIT_SIMB_MANDALA] = list(simb['mandala'])
 for q in simb['mandala']: ORIG[('Mito', MIT_SIMB_MANDALA, q)] = ORIG[('Símbolo', 'mandala', q)]
 for s_, m_ in (('fenix', 'fenix'), ('musa', 'musas')):   # a mesma conferência vale para o símbolo

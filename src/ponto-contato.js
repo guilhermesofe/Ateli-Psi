@@ -25,11 +25,12 @@ function pcIndice(tent = 0) {
     for (const i of ids) if (!tem.has(i)) { v.t.push(i); tem.add(i); }
   }
 }
-/* símbolos de uma obra: os conferidos (imagem e Wikidata) e os que já vinham */
-const _simbDaObraAntigo = simbolosDaObra;
+/* símbolos de uma obra: os conferidos (imagem e Wikidata) e os que o Wikidata diz que ela retrata.
+   O título (em português ou em inglês) não liga mais símbolo a obra (Arthur, 15/12). */
 simbolosDaObra = function (o) {
   if (o._simbV) return o._simbV;
-  const r = [...new Set([...(OBRA_SIM.get(o.q) || []), ..._simbDaObraAntigo(o)])];
+  const n = normT(o.r || '');
+  const r = [...new Set([...(OBRA_SIM.get(o.q) || []), ...SIMB_N.filter(([s, x]) => x.length > 2 && n.includes(' ' + x)).map(([s]) => s[0])])];
   if (OBRA_SIM.size) o._simbV = r; return r;
 };
 /* obras que retratam um mito ou símbolo, na ordem do acervo (curadas primeiro) */

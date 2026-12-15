@@ -384,7 +384,7 @@ for artista, o in obras:
                     "; ".join(f"{n} — {homem[n]['titulo']}" for n in hs), "; ".join(f"{n} — {oc[n]['titulo']}" for n in oc_para(k)), "; ".join(f"{n} — {oc12[n]['titulo']}" for n in oc12_para(k)), "; ".join(f"{n} — {oc5[n]['titulo']}" for n in oc5_para(k)), "; ".join(f"{n} — {tas[n]['titulo']}" for n in tas_para(k)), link])
         obras_ligadas.add(o.get("q") or o.get("t"))
     # Remissões pelo título da obra (mesmo critério estrito)
-    for termo, k in termos_do_titulo(o.get("t", "")):
+    for termo, k in []:  # o título não liga mais obra a verbete (Arthur, 15/12); era termos_do_titulo(o.get("t", ""))
         if nome_verbete[k] in ja:
             continue
         ja.add(nome_verbete[k])

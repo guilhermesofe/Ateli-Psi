@@ -83,5 +83,86 @@
   "Q16069001",
   "Q138009279",
   "Q2565646"
- ]
+ ],
+ "_simbolos": {
+  "_nota": "Símbolos que só o título indicava, mantidos porque a descrição ou a imagem mostra o símbolo (conferido em 15/12).",
+  "sol": [
+   "Q3696827"
+  ],
+  "montanha": [
+   "Q884782"
+  ],
+  "estrela": [
+   "Q1464531"
+  ],
+  "cadeira": [
+   "Q3824118"
+  ],
+  "narciso": [
+   "Q5332757"
+  ],
+  "tempestade": [
+   "Q19911431",
+   "Q3646554",
+   "Q135103562",
+   "Q18173384"
+  ],
+  "barco": [
+   "Q16038731"
+  ],
+  "cavalo": [
+   "Q1334925",
+   "Q62033535"
+  ],
+  "mar": [
+   "Q194137"
+  ],
+  "mascara": [
+   "Q20816383"
+  ],
+  "ponte": [
+   "Q27062267"
+  ],
+  "pena": [
+   "Q17428114"
+  ],
+  "pedra": [
+   "Q2270768"
+  ],
+  "jardim": [
+   "Q19912834"
+  ],
+  "labirinto": [
+   "cma442249",
+   "euAGHOUOAHIVCVHU57ONE7SL57"
+  ],
+  "mandala": [
+   "eu7libruse_EXLIBRIS_228008"
+  ],
+  "arvore": [
+   "euONBV7SEHURY5XSIQXRW3MMQT",
+   "euACO6QTWVML5HTVWEAI5K2NHT",
+   "euQXSTJUDHNWJV3VCMHRLZWUFH",
+   "euN26GZ63L6YZZA6UGHO64LRFU",
+   "eu7MYPQXYRXZVYQTUQ5QHPNA2M",
+   "euYTMCIQ323BS7SYFP5X5BZEJL",
+   "euS25MFN5PZB7AYQ26XUPQLQ6R",
+   "euPJTM7XMOPWFZIOP3OWRNQEQL",
+   "euTHQTH7COQM477AX6VYCIMVNB",
+   "euFAGIYYTYHFPEVMQG3JOPXTWK",
+   "euDK4N3PI5MZD4ITJEARTTLH2T",
+   "eu3D5EY3E5V73CY55J4CTJMXIX",
+   "euUKAUAK5SER4DBJ6X5LWNKF6S",
+   "euQSYTJYRIC4M7BNLGNWNKC4FV",
+   "euI3TXLXL2CK3BWK7HBA7KC7NO",
+   "euIRRCQXMKSJ4ZUYN7A7Z4KELQ",
+   "euBTVQ7ATDZ6T45O77J3C4YWIX",
+   "euQF4FS4XVH4YWPYSMQQDVO3FI",
+   "eu6CZF4DOFAR6RSTXBXNBBP3ON",
+   "euGFFSYUPXU7ZV62DM6CZ3EFW3",
+   "euMGVT2TRZYAN6PX233PYMFCBT",
+   "euJEKSK6T3ZKEOEKOZ4JNAJZKX",
+   "euNCDPNQVAUB6RTSJWBTO5RCQC"
+  ]
+ }
 }
