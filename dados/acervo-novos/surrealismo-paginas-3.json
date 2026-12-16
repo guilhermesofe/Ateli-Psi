@@ -1,0 +1,59 @@
+[
+ {
+  "chave": "Q196001",
+  "cands": [
+   {
+    "fonte": "catalogues.salvador-dali.org",
+    "pagina": "https://catalogues.salvador-dali.org/catalogues/fr/heritageobject/100-c0f2/",
+    "img": "https://d1i5r06pd82mff.cloudfront.net/public/DigitalAsset/afb40dfe-4bea-b3c4-1364-4375a6587efb/2c4e143665933b249dd3a594a7f6a30a/full/large/0/default.jpg",
+    "titulo": "",
+    "ano": "",
+    "w0": 800,
+    "h0": 590,
+    "bg": "#4c5d45",
+    "pal": [
+     "#4562ad",
+     "#705f2b",
+     "#b08e0c",
+     "#353631",
+     "#bfbdad"
+    ],
+    "arq": "Q196001-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q107450158",
+  "cands": [
+   {
+    "fonte": "search.smb.museum",
+    "pagina": "https://search.smb.museum/object/obj-965973",
+    "img": "https://search.smb.museum/media/thumbnail/images/thumbs/extra_large/197/007/7197859.jpg",
+    "titulo": "",
+    "ano": ""
+   }
+  ]
+ },
+ {
+  "chave": "chthonian-divinity-watching-over-sleep-y",
+  "cands": [
+   {
+    "fonte": "www.dazeddigital.com",
+    "pagina": "https://www.dazeddigital.com/art-photography/gallery/28945/4/fantastic-women",
+    "img": "https://images-prod.dazeddigital.com/900/azure/dazed-prod/1290/4/1294704.jpg",
+    "titulo": "",
+    "ano": "",
+    "w0": 900,
+    "h0": 589,
+    "bg": "#352921",
+    "pal": [
+     "#413225",
+     "#1d1916",
+     "#995838",
+     "#ae7751"
+    ],
+    "arq": "chthonian-divinity-watching-over-sleep-y-p1.webp"
+   }
+  ]
+ }
+]
