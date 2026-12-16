@@ -10,7 +10,7 @@ on:
         description: 'Nome do arquivo de saída (ex.: surrealismo)'
         required: true
       artistas:
-        description: 'Lista "Nome:QID" separada por ponto e vírgula'
+        description: 'Lista "Nome:QID" separada por ponto e vírgula, ou "lista:<arquivo>" (Artista|Artigo da Wikipédia em inglês, por linha)'
         required: true
       obras:
         description: 'QIDs de obras avulsas para conferir (separados por vírgula)'
@@ -41,6 +41,8 @@ jobs:
           pip install pillow
           python3 - <<'PY'
           import os, subprocess, sys
+          if os.environ['ARTISTAS'].startswith('lista:'):   # obras que o Commons não tem, a partir da Wikipédia (en)
+              sys.exit(subprocess.call([sys.executable, 'ferramentas/coleta_obras_wiki.py', os.environ['ROTULO'], os.environ['ARTISTAS'][6:]]))
           a = [x.strip() for x in os.environ['ARTISTAS'].split(';') if x.strip()]
           cmd = [sys.executable, 'ferramentas/coleta_artistas.py', os.environ['ROTULO']] + a
           if os.environ.get('OBRAS', '').strip(): cmd += ['--obras', os.environ['OBRAS'].strip()]
