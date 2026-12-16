@@ -1,6 +1,7 @@
 /* Obras sem imagem: as miniaturas vêm no instalador (baixadas no build, de várias fontes).
    A lista miniaturas/sem-imagem.json traz as obras que nenhuma fonte entrega: essas não aparecem.
-   Se faltar a miniatura de alguma outra, tenta o museu na hora; se também falhar, a obra some da tela. */
+   Se faltar a miniatura de alguma outra, tenta o museu na hora; se também falhar, fica um quadro com o título
+   no lugar da imagem (a obra não some da lista). */
 let SEM_IMG = new Set();
 fetch('miniaturas/sem-imagem.json').then(r => r.ok ? r.json() : []).catch(() => []).then(l => { if (Array.isArray(l) && l.length) { SEM_IMG = new Set(l); if (typeof render === 'function') render(); } });
 const semImagem = q => !!q && SEM_IMG.has(q);
@@ -14,10 +15,10 @@ window.addEventListener('error', e => {
   e.stopImmediatePropagation();
   const remoto = urlConserta(im.dataset.remoto || im.dataset.remoto2);
   if (!im.dataset.fase && remoto) { im.dataset.fase = 'remoto'; if (!/upload\.wikimedia\.org/.test(remoto)) im.removeAttribute('crossorigin'); im.src = remoto; return; }
-  /* recusa por excesso de pedidos (Wikimedia, erro 429): espera e tenta de novo, até 5 vezes, antes de tirar a obra da tela */
+  /* recusa por excesso de pedidos (Wikimedia, erro 429): espera e tenta de novo, até 5 vezes, antes de pôr o quadro com o título */
   const n = +(im.dataset.tentou || 0), src = im.src;
   if (/^https:\/\//.test(src) && n < 5) { im.dataset.tentou = n + 1; setTimeout(() => { if (im.isConnected) { im.removeAttribute('src'); im.src = src; } }, Math.min(30000, 2000 * 2 ** n) + Math.random() * 1500); return; }
-  cardDaObra(im).remove();
+  if (typeof quadroSemImagem === 'function') quadroSemImagem(im); else cardDaObra(im).remove();
 }, true);
 
 /* as listas não oferecem obra sem imagem */

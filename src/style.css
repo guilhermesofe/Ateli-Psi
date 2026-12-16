@@ -816,3 +816,6 @@ html.claro .dica.al{background:#f8e4dd}
 html.claro .corr div{background:#fbeee4;border-color:#e2c6b0}
 html.claro .corr s{color:#a3302a}
 html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var(--ink)}
+/* obra cuja imagem não carregou: quadro com o título no lugar (a obra continua na lista) */
+.mini-falta{display:flex!important;align-items:center;justify-content:center;text-align:center;padding:10px;box-sizing:border-box;min-height:90px;aspect-ratio:4/5;background:var(--pan2)!important;border:1px dashed var(--lin);border-radius:6px;color:var(--mut);font-size:12px;line-height:1.3;overflow:hidden}
+.mini-falta span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}

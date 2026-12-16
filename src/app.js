@@ -451,13 +451,48 @@ const V = {};
 const chipsTemas = post => post.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`).join('');
 /* miniatura da obra INTEIRA (sem cortar); usada em todo lugar onde uma obra aparece */
 function miniObra(titulo, amp) {
-  const c = amp || (typeof CUR !== 'undefined' && CUR[titulo]) || null;
+  let c = amp || (typeof CUR !== 'undefined' && CUR[titulo]) || null;
+  /* curada sem dados próprios: usa a mesma obra no acervo (OBRAS_AMP), que já tem miniatura embutida */
+  if (!c?.q) { const i = OBRAS.findIndex(o => o[0] === titulo), j = i < 0 || typeof OBRAS_AMP === 'undefined' ? null : OBRAS_AMP[i]; if (j != null && typeof AMP !== 'undefined' && AMP[j]?.q) c = AMP[j]; }
   if (!c?.q) { const i = OBRAS.findIndex(o => o[0] === titulo); return i < 0 ? '' : `<img class="mini-obra" data-busca-obra="${i}" alt="${esc(titulo)}" style="background:#0a090b">`; }
   return `<img class="mini-obra" src="miniaturas/${esc(c.q)}.webp" data-remoto2="${esc(typeof urlCommons === 'function' ? urlCommons(c, 330) : '')}" alt="${esc(titulo)}" loading="lazy" style="background:${esc(c.bg || '#0a090b')}">`;
 }
-/* obras curadas sem miniatura embutida: busca a imagem no Wikimedia (fica guardada) */
-new MutationObserver(() => { for (const im of document.querySelectorAll('img[data-busca-obra]:not([data-buscando])')) { im.dataset.buscando = 1; imagemObra(OBRAS[+im.dataset.buscaObra]).then(u => im.src = u).catch(() => im.remove()); } }).observe(document.body, { childList: true, subtree: true });
-document.addEventListener('error', e => { const im = e.target; if (!im.classList?.contains('mini-obra')) return; if (im.dataset.remoto2 && !im.dataset.t2) { im.dataset.t2 = 1; im.src = im.dataset.remoto2; } else im.remove(); }, true);
+/* imagem que não carregou: fica um quadro com o título no lugar, e a obra continua na lista */
+function quadroSemImagem(im, titulo) {
+  if (!im?.isConnected) return;
+  const t = titulo || im.getAttribute('alt') || (im.dataset.amp != null && typeof AMP !== 'undefined' ? AMP[+im.dataset.amp]?.t : '') || 'Obra sem imagem';
+  const q = document.createElement('div'); q.className = (im.className || '') + ' mini-falta'; q.setAttribute('role', 'img'); q.setAttribute('aria-label', t); q.title = t;
+  for (const k of Object.keys(im.dataset)) if (!/^(remoto2?|fase|tentou|t2|buscando)$/.test(k)) q.dataset[k] = im.dataset[k];
+  q.innerHTML = `<span>${esc(t)}</span>`; im.replaceWith(q);
+}
+/* obras curadas sem miniatura embutida: pede ao Wikimedia a miniatura em 330 px (não a imagem em alta),
+   no máximo 2 por vez, um pedido só por obra; o endereço fica guardado. Se não vier, fica o quadro com o título. */
+const _miniCur = { ativos: 0, fila: [], emCurso: new Map() };
+const _miniVez = () => new Promise(ok => { if (_miniCur.ativos < 2) { _miniCur.ativos++; ok(); } else _miniCur.fila.push(ok); });
+const _miniSai = () => { const n = _miniCur.fila.shift(); if (n) n(); else _miniCur.ativos--; };
+function miniaturaCurada(o) {
+  if (_miniCur.emCurso.has(o[0])) return _miniCur.emCurso.get(o[0]);
+  const pr = (async () => {
+    const c = (typeof CUR !== 'undefined' && CUR[o[0]]) || {};
+    if (c.f && c.h) return urlCommons(c, 330);
+    const ck = 'wmm:' + o[0], g = await kvGet(ck); if (g) return g;
+    await _miniVez();
+    try {
+      const sob = norm(o[1].split(' ').pop());
+      const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url&iiurlwidth=330`;
+      const j = await (await fetch(u)).json();
+      /* só aceita arquivo que traga o sobrenome do artista no nome, para não pegar outra obra */
+      const pg = Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).find(p => norm(p.title).includes(sob));
+      const url = pg?.imageinfo?.[0]?.thumburl;
+      if (!url || !/^https:\/\//.test(url)) throw new Error('sem imagem');
+      await kvSet(ck, url); return url;
+    } finally { _miniSai(); }
+  })();
+  _miniCur.emCurso.set(o[0], pr); pr.catch(() => _miniCur.emCurso.delete(o[0]));
+  return pr;
+}
+new MutationObserver(() => { for (const im of document.querySelectorAll('img[data-busca-obra]:not([data-buscando])')) { im.dataset.buscando = 1; const o = OBRAS[+im.dataset.buscaObra]; if (!o) { quadroSemImagem(im); continue; } miniaturaCurada(o).then(u => { im.dataset.fase = 'remoto'; im.src = u; }).catch(() => quadroSemImagem(im, o[0])); } }).observe(document.body, { childList: true, subtree: true });
+document.addEventListener('error', e => { const im = e.target; if (!im.classList?.contains('mini-obra')) return; if (im.dataset.remoto2 && !im.dataset.t2) { im.dataset.t2 = 1; im.src = im.dataset.remoto2; } else quadroSemImagem(im); }, true);
 const sw = pal => `<div class="sw">${pal.map(c => `<span style="background:${c}"></span>`).join('')}</div>`;
 const optPosts = () => S.posts.map(p => `<option value="${p.id}" ${p.id === P()?.id ? 'selected' : ''}>${esc((p.data ? fmtD(p.data) + ' · ' : '') + (p.slides[0]?.texto || p.texto || 'Post sem texto').slice(0, 60))}</option>`).join('');
 /* Cartão do post: miniatura da 1ª lâmina, primeira frase, data e status; ‹ › passa de post; clique abre a lista com miniaturas */
@@ -701,7 +736,7 @@ async function geminiImagem(prompt, ratio) {
 function b64blob(b64, tipo) { const bin = atob(b64); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new Blob([u], { type: tipo }); }
 /* baixa imagens de museus sem esbarrar em CORS: no app usa o Rust; no navegador, fetch */
 async function baixarBlob(url) {
-  if (T) { const r = await inv('baixar_url', { url }); return b64blob(r, 'image/jpeg'); }
+  if (T && /^https?:\/\//i.test(url)) { const r = await inv('baixar_url', { url }); return b64blob(r, 'image/jpeg'); }
   return (await fetch(url)).blob();
 }
 const semHtml = h => { try { return new DOMParser().parseFromString(String(h || ''), 'text/html').body.textContent.trim(); } catch (e) { return ''; } };
@@ -711,10 +746,23 @@ const ANO_PD = 9999;
 
 /* ============ imagens reais das obras do acervo curado (Wikimedia Commons) ============ */
 async function imagemObra(o) {
-  const ck = 'wm3:' + o[0]; const c = await kvGet(ck); if (c) return c;
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=1&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url|size&iiurlwidth=3840`;
+  /* a curada já sabe qual é o seu arquivo no Commons: pede esse arquivo pelo nome (nunca o 1º resultado de uma busca) */
+  const c = (typeof CUR !== 'undefined' && CUR[o[0]]) || {};
+  if (c.f) {
+    const ck = 'wm4:' + c.f, g = await kvGet(ck); if (g) return g;
+    try {
+      const j = await (await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&titles=${encodeURIComponent('File:' + c.f)}&prop=imageinfo&iiprop=url&iiurlwidth=3840`)).json();
+      const ii = Object.values(j.query?.pages || {})[0]?.imageinfo?.[0], url = ii?.thumburl || ii?.url;
+      if (url && /^https:\/\//.test(url)) { await kvSet(ck, url); return url; }
+    } catch (e) {}
+    if (c.h) return urlCommons(c, 1920);
+  }
+  if (c.img) return new URL(c.img, location.href).href;
+  const ck = 'wm3:' + o[0]; const g = await kvGet(ck); if (g) return g;
+  const sob = norm(o[1].split(' ').pop());
+  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=${encodeURIComponent(o[5] + ' ' + o[1].split(' ').pop())}&prop=imageinfo&iiprop=url|size&iiurlwidth=3840`;
   const j = await (await fetch(u)).json();
-  const pg = Object.values(j.query?.pages || {})[0]; const url = pg?.imageinfo?.[0]?.thumburl || pg?.imageinfo?.[0]?.url;
+  const pg = Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index).find(p => norm(p.title).includes(sob)); const url = pg?.imageinfo?.[0]?.thumburl || pg?.imageinfo?.[0]?.url;
   if (!url || !/^https:\/\//.test(url)) throw new Error('sem imagem');
   await kvSet(ck, url); return url;
 }
