@@ -1,0 +1,220 @@
+Q141734582|As Fantasias do Sol (A Aurora)|1.1|Figura feminina alada e loura que se desfaz em véus azuis, lançada num céu amarelo-claro.
+Q141734656|As Fantasias do Sol (O Homem que Caminha sobre o Mar)|4.4|Figura de manto escuro, de pé sobre as ondas, envolta num clarão branco que sobe ao céu.
+Q141734664|As Fantasias do Sol (A Gruta das Pérolas)|6.3|Rochedos pontiagudos azuis e dourados formam a boca de uma gruta, por onde se veem o mar e o céu claro.
+Q141734718|As Fantasias do Sol (A Esfinge do Mar)|6.3|Montanhas e mar em azuis pálidos, cortados por uma faixa vertical de arco-íris; embaixo, uma forma arredondada clara.
+Q141711420|Diana|1.6|Mulher ruiva com uma lua crescente sobre a cabeça, o colo nu e o corpo envolto num véu transparente, contra um céu escuro com estrelas.
+Q142579517|Vanitas com Autorretrato|6.2|Natureza-morta sobre um pano azul-escuro: uma concha, um vaso alto, um crânio e um livro fechado.
+Q141711035|Casal|1.2|Dois rostos estilizados, em planos de cor clara, azul e vermelha, se sobrepõem; um olho aberto aparece sobre a testa de um deles.
+Q141711042|A Marquesa Casati como Euterpe|7.5|Rosto feminino de olhos muito pintados, construído em planos geométricos, ao lado de um violino e de formas curvas castanhas.
+Q141711057|O Nome de Jesus nos Lábios|1.2|Um casal se abraça e se beija, em linhas e cores claras sobre papel; embaixo, uma mão aberta e um sol vermelho.
+Q122913233|Orfeu e Eurídice|1.3|Um homem de suéter cinza, sentado, e uma mulher loura envolta num manto ondulado, lado a lado diante de um fundo escuro.
+Q60144024|Udnie|10.1|Composição abstrata de planos curvos e facetados em cinza, preto, verde e azul, com a palavra UDNIE no alto.
+Q3363223|Parada Amorosa|8.4|Uma máquina desenhada com precisão: hastes, bielas, cilindros e uma bobina verde sobre fundo claro.
+Q119362783|O Mundo Duplo|2.4|Sobre fundo claro, linhas pretas em laços se cruzam entre as letras L H O O Q dispostas na vertical, com palavras escritas nas bordas.
+Q44848921|O Olho Cacodilato|2.4|Tela coberta de assinaturas, frases e fotos coladas, com um grande olho pintado embaixo.
+Q20087552|A Noite Espanhola|1.2|Silhueta negra de um homem diante de uma mulher nua branca com alvos de tiro pintados sobre o seio e o ventre; fundo metade preto, metade branco.
+Q106713760|Hache-Paille|8.4|Sobre papel pardo, círculos e anéis pretos e brancos ligados por linhas finas, como engrenagens e correias.
+Q28552928|A Folha de Parreira|3.2|Silhueta negra de um homem nu, com uma folha de parreira verde, apoia o pé numa grande esfera preta; há palavras escritas em volta.
+Q124684425|A Mulher de Monóculo|1.6|Figura feminina de chapéu e monóculo, coberta de pérolas e pontos, com uma luva rendada, em cores fortes.
+Q124685435|Veglione, Cannes|8.2|Um casal de rostos caricatos, ela de cachos louros e ele de perfil, cercados de serpentinas e manchas negras de baile.
+Q124685442|Nascer do Sol|10.1|Figura deitada feita de tiras de cores vivas, de cabelos ruivos ondulados, sob um céu de traços azuis e uma faixa de pontos verdes.
+Q131882318|Salicis|1.4|Figuras sobrepostas em transparência sobre fundo ocre: rostos femininos, um corpo nu e folhagens desenhadas em linhas finas.
+Q27667303|Amsel ou Sabedoria|7.4|Um grande rosto frontal de lábios vermelhos, sobreposto a outros rostos e a linhas finas, em tons castanhos e verdes.
+Q28553931|Otaïti|1.4|Figura feminina nua de braços erguidos, em tons escuros, sobreposta a folhagens e a outras formas transparentes.
+Q124684321|A Revolução Espanhola|6.2|Dois esqueletos, um vestido de toureiro com uma bandeira vermelha e outro com um tambor, ladeiam uma mulher de mantilha branca.
+Q124683949|A Adoração do Bezerro|2.3|Uma cabeça de bezerro de olhar fixo, envolta num manto azul, sobre mãos que se erguem em sua direção.
+Q100528757|Mão Misteriosa|2.4|Uma mão azul de dedos abertos, atravessada por fitas amarela e vermelha, sobre fundo preto.
+Q124684406|A Mulher e o Ídolo|1.4|Uma mulher de sapatos de salto e lingerie preta se debruça sobre uma escultura escura de um ídolo agachado.
+Q19925398|Egoísmo|1.5|Sobre fundo preto, uma forma branca como um osso, cercada por cinco círculos de cores diferentes.
+Q19898216|O que a Água me Deu|1.5|Vista de dentro de uma banheira: os pés da pintora e, sobre a água, pequenas cenas: um vulcão do qual sai um prédio, plantas, conchas, figuras e um vestido.
+Q7732268|O Enigma da Hora|6.1|Arcadas vazias sob um edifício com um relógio no alto; uma pequena figura de branco perto de um tanque de água, em luz de fim de tarde.
+Q3798257|A Nostalgia do Infinito|7.4|Uma torre branca e alta, com bandeirolas no topo, ergue-se numa praça; sombras longas e duas figuras minúsculas ao longe.
+Q19918956|Praça com Ariadne|1.3|A estátua de uma mulher deitada, adormecida, numa praça vazia entre arcadas, com uma torre branca e um muro ao fundo.
+Q4289293|Mistério e Melancolia de uma Rua|10.2|Uma menina corre com um arco por uma rua iluminada entre arcadas; à direita, um carroção vazio e a sombra de uma estátua.
+Q5522671|A Estação de Montparnasse (A Melancolia da Partida)|4.4|Arcadas e um relógio no alto de uma plataforma; um trem soltando fumaça ao fundo e um cacho de bananas no primeiro plano.
+Q16987108|O Cérebro da Criança|8.1|Um homem de bigode, de olhos fechados e torso nu, atrás de uma mesa com um livro amarelo fechado.
+Q1154410|Canção de Amor|1.2|Num muro, uma cabeça de mármore clássica e uma grande luva de borracha vermelha; embaixo, uma bola verde e, ao fundo, a fumaça de uma locomotiva.
+Q25449372|O Duplo Sonho da Primavera|7.4|Sobre um cavalete, um quadro com o desenho de uma praça, entre uma estátua branca e um manequim; ao fundo, nuvens e uma bola vermelha.
+Q7730357|As Musas Inquietantes|7.2|Dois manequins de cabeças lisas, um sentado e outro de pé como uma coluna, numa praça diante de um castelo; ao fundo, uma estátua e chaminés.
+Q65165244|Autorretrato|1.2|Um homem de camisa branca e calça escura, com outra cabeça de perfil colada ao rosto, diante de casas de telhado vermelho, palmeiras, o mar e a Torre Eiffel.
+Q27615760|Árvore de Taças|7.4|Escultura de bronze escuro: três formas como taças empilhadas umas sobre as outras, sobre um pedestal de pedra.
+Q5418545|Evocação de uma Forma Humana, Lunar, Espectral|1.1|Escultura de bronze polido, de formas arredondadas e curvas que lembram um corpo, sobre um pedestal branco num jardim.
+Q99203631|Pastor de Nuvens|7.1|Grande escultura de bronze de formas orgânicas arredondadas, que se erguem como um corpo ou uma nuvem, sobre a grama.
+Q90602935|Pastor de Nuvens|7.1|Escultura de bronze de formas orgânicas arredondadas diante de um mural colorido, numa praça.
+Q109608170|Taça de Nuvem|7.1|Escultura de mármore branco, uma forma lisa e arredondada como uma nuvem pousada na grama.
+Q110826366|Perscrutando o Horizonte|4.2|Escultura de pedra clara em formas verticais curvas e cortadas, sobre um pedestal redondo num jardim.
+Q121508788|Folha em Repouso|6.3|Escultura de bronze escuro de forma curva, como uma folha, sobre uma haste no meio de um espelho de água numa praça.
+Q22976979|O Sonâmbulo|7.4|Planos retangulares em tons pastel, ao modo cubista, com uma escada e superfícies quadriculadas.
+Q117213448|Do Meu Diário|4.2|Sobre um céu azul estrelado, uma forma alta como um espelho com uma máscara, um gato preto e uma figura envolta num manto cinza.
+Q117214337|Raízes|6.3|Uma raiz clara e torcida, como uma fita, flutua sobre um fundo castanho-avermelhado.
+Q117215186|Uma Carta|6.2|Sobre fundo preto, uma colagem de formas como madeira rasgada, com flores no alto e uma forma longa clara embaixo.
+Q142246420|Raízes|6.3|Uma raiz seca e retorcida, como madeira levada pelo mar, sobre um chão castanho, contra um céu verde-acinzentado.
+Q25443512|Monumento à Mulher|9.4|Escultura de bronze escuro, uma forma vertical com uma grande abertura oval e uma esfera no alto, diante de um muro de pedra.
+Q1192436|A Fazenda|8.2|A fazenda da família do pintor, vista em detalhe: casas, galinheiro, uma grande árvore, um regador, animais e a terra arada sob um céu azul.
+Q19882802|O Campo Lavrado|6.3|Paisagem amarela com uma árvore de onde saem uma orelha e um olho, animais estilizados, sulcos ondulados e bandeiras.
+Q782079|O Carnaval do Arlequim|8.2|Sala cheia de pequenas criaturas fantásticas que dançam e tocam música; à esquerda, o Arlequim de bigode, e uma janela com céu escuro.
+Q11924520|Cão Latindo para a Lua|6.3|Paisagem noturna dividida entre chão castanho e céu negro: um pequeno cão colorido, uma escada que sobe ao céu e uma lua.
+Q1781689|Natureza-Morta com Sapato Velho|6.2|Sobre fundo escuro, um sapato velho, uma maçã com um garfo espetado, um pão e uma garrafa, em cores ácidas.
+Q1782933|Constelações|7.1|Pequenas figuras, estrelas, olhos e pássaros ligados por linhas finas, em preto e cores vivas sobre fundo claro.
+Q6703651|Pássaro Lunar|10.3|Escultura de bronze escuro: um pássaro arredondado de braços abertos e chifres, sobre um pedestal.
+Q1628251|A Carícia de um Pássaro|10.3|Escultura de bronze pintado em vermelho, verde, amarelo e azul: uma figura vertical com um pássaro e um rosto no alto, num terraço.
+Q20108417|Sol, Lua e uma Estrela|7.1|Escultura de bronze escuro, uma figura esguia com um garfo e uma meia-lua no alto, sobre um pedestal num jardim.
+Q108514773|Mulher-Garrafa|9.4|Escultura escura e alta em forma de garrafa, com sulcos e um pequeno rosto, sobre um pedestal de pedra.
+Q18005025|Mosaico do Pla de l'Os|7.6|Mosaico no chão de uma rua, com um grande círculo de formas vermelha, azul, amarela e preta sobre fundo branco.
+Q1607260|Mulher|9.4|Escultura de bronze escuro: uma forma de cabeça achatada sobre um corpo com uma grande abertura, diante de uma parede de pedra.
+Q593202|Mulher e Pássaro|9.4|Escultura alta de concreto revestida de cerâmica colorida, com um crescente e um pássaro no alto, refletida num espelho de água.
+Q19917972|Autorretrato (A Pousada do Cavalo da Aurora)|10.3|A pintora, de cabelos soltos, sentada numa poltrona azul, estende a mão para uma hiena; atrás, um cavalo de balanço branco e uma janela com um cavalo galopando.
+Q41792251|A Giganta (A Guardiã do Ovo)|9.4|Uma figura imensa de capa branca e cabelos louros segura um pequeno ovo entre as mãos; pássaros voam à sua volta e minúsculas figuras e barcos estão a seus pés.
+Q41793342|Como Faz o Pequeno Crocodilo|4.4|Escultura de bronze: crocodilos com figuras humanas sentadas em fila formam um barco, numa calçada da cidade.
+Q27960842|Man Ray 1914|7.4|Planos escuros, azuis e cinzentos em ângulos e curvas, onde se escondem as letras do nome do pintor e do ano.
+Q3228161|O Violino de Ingres|1.6|Fotografia: as costas nuas de uma mulher de turbante, com os dois ff de um violino pintados sobre a pele.
+Q7736407|Presente|2.4|Um ferro de passar roupa escuro com uma fileira de pregos colados na base.
+Q134884751|A Roda-Gigante|8.2|Uma roda-gigante amarela, casas e a Torre Eiffel, em cores fortes (fotografia do quadro emoldurado numa exposição).
+Q2272215|Eu e a Aldeia|9.2|Uma cabeça verde de homem de perfil olha para a cabeça de uma vaca; entre eles, uma árvore, casas e um camponês com uma foice.
+Q114503601|O Pai|9.2|Retrato de um homem barbado de boné escuro, rosto rosado e olhar baixo, em pinceladas largas.
+Q20189678|Neve, Inverno em Vitebsk|8.2|Rua com casas cobertas de neve, um trenó com figuras e um homem de verde que caminha, em cores fortes.
+Q3630757|Autorretrato com Sete Dedos|1.5|O pintor, de sete dedos numa das mãos, pinta diante de um quadro; pela janela, a Torre Eiffel, e numa nuvem, uma aldeia russa.
+Q19882479|Paris pela Janela|4.4|Pela janela, a Torre Eiffel e um paraquedista; no parapeito, um gato de rosto humano e, à direita, um homem de duas faces (fotografia do quadro na parede).
+Q1943810|Homenagem a Apollinaire|1.2|Uma figura nua dupla, homem e mulher, num grande círculo dividido em setores coloridos, segurando uma maçã (fotografia do quadro na parede).
+Q20816264|Autorretrato com Gola Branca|1.5|Retrato do pintor jovem, de cabelos ruivos ondulados e gola branca, olhando de frente, com folhagens escuras à esquerda.
+Q3685142|O Aniversário|1.2|Num quarto, um homem flutua e se torce no ar para beijar uma mulher de vestido preto que segura flores; mesa, tapete e janela ao redor.
+Q3823469|O Passeio|10.3|Um homem de pé numa colina verde segura pela mão uma mulher de vestido roxo que voa no ar; ao fundo, a cidade de Vitebsk e uma igreja rosa.
+Q21711833|A Casa Cinzenta|8.2|Uma casa de madeira cinzenta e uma cerca em primeiro plano; ao fundo, as cúpulas brancas de uma cidade e um pequeno homem de azul no céu.
+Q20192125|Casas em Vitebsk|8.2|Um portão de madeira aberto, cercas e casas baixas de uma rua de Vitebsk sob um céu claro.
+Q19914322|A Praça do Mercado, Vitebsk|8.2|Uma praça com casas de várias cores, uma barraca vermelha e uma igreja, em cores fortes.
+Q29696717|Casa de Verão|6.3|Um caminho entre bétulas e pinheiros altos, com a parede vermelha de uma casa à direita.
+Q3796270|O Violinista Verde|7.5|Um violinista de rosto verde e casaco roxo toca de pé sobre os telhados de uma aldeia; ao redor, casas, uma figura voando e animais.
+Q20272660|O Judeu Rezando|9.2|Um homem de barba, com o xale de oração listrado em preto e branco e os filactérios, reza de olhos baixos (fotografia do quadro na parede).
+Q3698207|Crucificação Branca|5.3|Cristo crucificado, envolto num xale de oração, no centro de uma cena de destruição: uma sinagoga em chamas, um barco com fugitivos e figuras que correm.
+Q7042852|Vitrais de Jerusalém (Sinagoga do Hospital Hadassah)|9.2|Vista de uma sinagoga com doze janelas de vitral em vermelho, azul, verde e amarelo, na parte alta das paredes.
+Q58018175|Janelas da América|7.4|Vitral em vários tons de azul, com figuras, instrumentos musicais, edifícios e símbolos das artes em linhas finas.
+Q60462546|Belo Hálito, Água de Véu|1.6|Fotografia de um frasco de perfume com o rótulo Belle Haleine, Eau de Voilette e o retrato de uma mulher de chapéu.
+Q19882531|Nu (Estudo), Jovem Triste num Trem|4.4|Figura masculina decomposta em planos escuros e castanhos, como se fosse vista em movimento (fotografia do quadro na parede).
+Q421716|Nu Descendo uma Escada, nº 2|8.4|Uma figura decomposta em muitos planos castanhos e ocre, repetidos em sequência como o movimento de quem desce uma escada.
+Q6753412|A Noiva|8.4|Formas como peças de máquina e tubos, em tons de castanho e rosa, no lugar de um corpo (fotografia do quadro na parede).
+Q19883612|Passagem da Virgem à Noiva|8.4|Planos e formas como de máquina, em castanhos e ocres, que se misturam e se transformam (fotografia do quadro na parede).
+Q164918|Roda de Bicicleta|8.4|Uma roda de bicicleta presa de cabeça para baixo sobre um banquinho branco.
+Q20816340|Moedor de Chocolate (nº 1)|8.4|Uma máquina de três tambores sobre um pequeno suporte redondo, desenhada como um objeto técnico, sobre fundo escuro (fotografia do quadro na parede).
+Q3339457|Porta-Garrafas|8.4|Um secador de garrafas de ferro galvanizado, com cinco anéis cheios de hastes, exposto sobre um pedestal branco.
+Q20816341|Moedor de Chocolate (nº 2)|8.4|Três tambores castanhos sobre um suporte redondo de pés curvos, com uma haste no alto, sobre fundo escuro.
+Q19883709|Rede de Paradas-Padrão|7.4|Linhas brancas que se ramificam como trilhos sobre uma tela escura, por cima de restos de uma pintura anterior.
+Q2915336|A Noiva Despida por seus Celibatários, Mesmo (O Grande Vidro)|8.4|Dois painéis de vidro, um sobre o outro, com formas de máquina pintadas: em cima, a Noiva e uma nuvem; embaixo, moinhos, cilindros e figuras de moldes.
+Q1206847|Fonte|3.2|Fotografia de um mictório de porcelana deitado de costas, assinado R. Mutt 1917.
+Q137739164|Semiesfera Rotativa|8.4|Um disco preto com uma espiral branca, montado sobre um aparelho de metal com motor e tripé.
+Q109655267|Sexta-Feira das Dores|5.4|Altar doméstico com a imagem da Virgem das Dores de manto azul entre cortinas de renda; embaixo, frutas, melancia cortada, velas, flores e papel recortado colorido.
+Q1052784|O Elefante Celebes|2.4|Uma enorme forma redonda, como uma caldeira com tromba e chifres, num pátio; à direita, uma mulher sem cabeça faz um gesto com a mão.
+Q17017585|Os Homens Nada Saberão Disto|1.2|Sobre um céu escuro, uma lua crescente com um par de pernas, mãos e um corpo, e figuras geométricas presas por fios acima de uma paisagem.
+Q7193118|Pietà ou A Revolução à Noite|5.4|Um homem de bigode e chapéu-coco, de joelhos, segura no colo um jovem de olhos fechados, como numa Pietà; atrás, uma parede castanha.
+Q5469141|Floresta e Pomba|6.3|Uma floresta de troncos castanhos e retorcidos, como raspados na tinta, com uma pequena pomba presa entre as árvores.
+Q114106043|O Anjo do Lar|2.5|Uma criatura monstruosa e colorida, de braços e pernas abertos, dança e pisoteia sobre uma planície, com outra figura agarrada a ela.
+Q54894183|O Olho do Silêncio|6.3|Uma paisagem de rochas e ruínas verdes e porosas em volta de um lago escuro; à direita, uma mulher sentada.
+Q42079755|A Tentação de Santo Antão|4.1|Santo Antão, caído numa margem, é atacado por monstros de várias cores e formas; ao fundo, uma paisagem de rochas e um céu claro.
+Q22941086|Fonte de Max Ernst|7.4|Uma fonte numa praça arborizada: um tanque redondo com esculturas empilhadas no centro e figuras nas bordas.
+Q2919779|Objeto (Café da Manhã em Pele)|1.4|Uma xícara, um pires e uma colher inteiramente forrados de pele de animal.
+Q17278728|O Quarto Azul|1.5|Num quarto azul, uma mulher nua se lava de pé numa bacia, ao lado de uma cama; na parede, cartazes; perto da janela, um vaso de flores.
+Q3228112|O Velho Guitarrista Cego|4.2|Um velho magro e cego, curvado, toca uma guitarra castanha, todo em tons de azul.
+Q1799228|A Vida|6.1|Em tons de azul, um casal nu, ela encostada nele, encara uma mulher de manto com um bebê ao colo; entre eles, desenhos de figuras encolhidas.
+Q5433371|A Família de Saltimbancos|8.2|Num descampado, cinco saltimbancos de pé, entre eles um arlequim e um homem gordo vestido de vermelho, e uma mulher sentada à parte.
+Q80317|Menino com Cachimbo|10.2|Um rapaz de roupa azul, com uma coroa de flores na cabeça, segura um cachimbo, diante de um fundo com grandes buquês de flores.
+Q860930|Retrato de Gertrude Stein|8.1|Uma mulher de casaco castanho, sentada numa poltrona, inclinada para a frente, com as mãos nos joelhos e o rosto como uma máscara.
+Q28128884|Acrobata e Jovem Arlequim|10.2|Um acrobata alto, todo de vermelho, de pé ao lado de um menino vestido de arlequim em losangos; ao fundo, um muro e um vaso.
+Q3234200|As Bodas de Pierrette|8.2|Uma sala escura em tons de azul, com uma bailarina no centro e figuras sentadas em volta; à direita, um arlequim manda um beijo.
+Q3929376|Rapaz Conduzindo um Cavalo|10.2|Um rapaz nu, de pé, conduz sem rédeas um cavalo cinzento, sobre um fundo ocre e liso.
+Q910199|As Senhoritas de Avignon|1.6|Cinco mulheres nuas em planos angulosos, duas delas com rostos como máscaras africanas; embaixo, uma natureza-morta de frutas.
+Q3713924|Mulher com Leque|1.6|Uma mulher sentada, de chapéu, segura um leque, com o corpo decomposto em planos verdes e cinzentos.
+Q24046506|Arlequim|8.2|Figura vertical de arlequim decomposta em planos cinzentos, brancos e ocres, com um pequeno losango no meio.
+Q30332241|Três Músicos|8.2|Três figuras recortadas em planos de cor, um pierrô com clarinete, um arlequim com violão e um monge, sentadas diante de uma mesa, num quarto castanho.
+Q3235867|As Três Bailarinas|10.1|Três figuras dançam diante de uma janela; a da esquerda se dobra para trás com os braços erguidos, a do centro abre os braços como numa cruz.
+Q19589746|Moça Diante do Espelho|1.5|Uma moça de perfil e de frente ao mesmo tempo toca um espelho oval, onde aparece um reflexo mais escuro de si mesma.
+Q1810165|O Sonho|1.4|Uma mulher adormecida numa poltrona vermelha, de cabeça inclinada, mãos no colo e colar de pérolas, diante de uma parede de losangos.
+Q175036|Guernica|8.3|Em preto, branco e cinza: um touro, um cavalo ferido que relincha, uma mulher que grita com um filho morto nos braços, um guerreiro caído, uma lâmpada e uma mulher que entra com uma vela.
+Q3267954|A Mulher que Chora|1.3|Uma mulher de chapéu vermelho e azul cobre a boca com um lenço; o rosto se parte em planos verdes, brancos e azuis de choro.
+Q3714168|Retrato de Dora Maar|1.6|Uma mulher de cabelos escuros, sentada numa poltrona, apoia o rosto na mão; o rosto mostra perfil e frente ao mesmo tempo.
+Q75564|Dora Maar com Gato|1.6|Uma mulher de chapéu com plumas, sentada numa cadeira de madeira, com um pequeno gato preto no ombro.
+Q7722212|O Ossário|6.2|Em cinza e preto, um monte de corpos amontoados sob uma mesa, entre eles uma criança e um homem de braços amarrados.
+Q29351056|Sereia|8.3|Num muro branco, o desenho a carvão de uma sereia com um martelo erguido e um escudo; ao lado, uma placa com texto.
+Q495447|Massacre na Coreia|8.3|À esquerda, mulheres nuas e crianças; à direita, soldados como robôs apontam fuzis para elas, numa paisagem cinza e verde.
+Q18239012|Almoço na Relva|8.2|Escultura de concreto: uma grande figura plana sentada, com linhas gravadas, num jardim com neve.
+Q24572909|Figura Recortada (O Pássaro)|10.3|Grande escultura de concreto, plana e recortada, com linhas pretas gravadas que desenham um pássaro, num parque.
+Q18245084|Escultura de Picasso em Kristinehamn|1.6|Coluna alta de concreto à beira da água, com um rosto feminino de perfil e de frente gravado no alto.
+Q5095736|O Picasso de Chicago|9.4|Enorme escultura de aço numa praça entre prédios: uma cabeça com longas abas laterais, como cabelos ou asas, e hastes verticais.
+Q29736128|Sylvette|1.6|Escultura alta de concreto, feita de planos dobrados com linhas pretas gravadas que desenham um rosto de mulher.
+Q28549263|Vênus Adormecida|1.3|À noite, numa praça de templos clássicos, uma mulher nua dorme num divã; ao lado, um esqueleto e uma mulher vestida, e ao fundo, mulheres que erguem os braços.
+Q28110225|A Bela Noite|1.6|Rua noturna entre árvores altas e casas de tijolo, por onde caminham duas mulheres nuas, sob a luz de lampiões (fotografia do quadro emoldurado).
+Q20087529|Estamos Fazendo um Mundo Novo|8.3|Um campo de batalha devastado, de troncos partidos e montes de terra, sob um céu vermelho onde nasce um sol pálido.
+Q59507032|Vazio|8.3|Um campo de batalha cheio de destroços, terra revolvida e um avião caído, em tons escuros e cinzentos.
+Q20054071|A Estrada de Menin|8.3|Uma estrada em ruínas entre crateras cheias de água e troncos partidos, cortada por fachos de luz e fumaça.
+Q109747801|Bosque nas Colinas|6.3|Um grupo de árvores de troncos finos, sob uma copa escura que se curva como uma onda, sobre colinas suaves.
+Q110683463|Aventura do Norte|8.4|Uma estrutura amarela como um andaime ou uma escada diante da fachada de uma estação, com janelas e um arco.
+Q28540181|Paisagem em Iden|6.3|Uma pilha de toras cortadas, um painel de cerca, um barco de madeira e uma sebe, num campo diante de árvores.
+Q110684681|Paisagem com Megálitos|6.3|Pedras erguidas como menires num campo, com uma forma retorcida e plantas, em tons claros (litografia).
+Q28532596|Mar Morto (Totes Meer)|8.3|Um mar de aviões destroçados, com asas e caudas como ondas congeladas, sob o céu da noite com uma lua.
+Q97357937|A Batalha da Inglaterra|8.3|Rastros brancos de aviões se enroscam no céu azul sobre um estuário e campos amarelos.
+Q65683944|A Batalha da Alemanha|8.3|Composição quase abstrata de planos coloridos, com uma lua cheia e colunas de fumaça sobre uma paisagem.
+Q134106656|Homo Rodans|7.1|Pequena escultura feita de ossos e de uma roda, dentro de uma vitrine de madeira e vidro.
+Q3818801|O Assassino Ameaçado|2.5|Numa sala, um homem ouve um gramofone ao lado do corpo de uma mulher nua estendida num divã; dois homens de chapéu-coco, com uma rede e um porrete, esperam à porta.
+Q3230453|Os Amantes|1.3|Um homem e uma mulher se beijam com as cabeças inteiramente cobertas por panos brancos.
+Q1061035|A Traição das Imagens|7.4|Um cachimbo pintado com precisão sobre fundo claro e, embaixo, a frase Ceci n'est pas une pipe.
+Q19883989|O Falso Espelho|2.4|Um olho humano em close, cuja íris é um céu azul com nuvens brancas, com a pupila negra no centro.
+Q52707506|A Condição Humana|7.4|Diante de uma janela, um quadro sobre um cavalete mostra exatamente a paisagem que ele esconde: uma árvore, um campo e o céu.
+Q2571851|Afinidades Eletivas|9.1|Dentro de uma gaiola de passarinho, no lugar do pássaro, um ovo enorme ocupa todo o espaço, numa moldura amarela de colunas torneadas.
+Q2022606|A Reprodução Proibida|1.5|Um homem de costas diante de um espelho, que mostra de novo as suas costas, e não o rosto; sobre a lareira, um livro.
+Q7805163|O Tempo Trespassado|6.1|Uma pequena locomotiva soltando fumaça sai da lareira de uma sala vazia; sobre a lareira, um relógio e castiçais diante de um espelho.
+Q2600695|O Império das Luzes|1.1|Uma rua escura de noite, com uma casa iluminada por um poste e árvores negras, sob um céu azul de dia com nuvens brancas.
+Q7747550|A Sala de Escuta|9.4|Uma maçã verde gigante ocupa quase todo um quarto, do chão ao teto, ao lado de uma janela.
+Q663481|Golconda|8.1|Homens iguais de sobretudo e chapéu-coco flutuam, em fileiras regulares, no céu diante de casas de telhado vermelho.
+Q1923232|O Castelo dos Pirineus|3.3|Uma enorme rocha cinzenta, com um pequeno castelo no alto, flutua no céu azul sobre o mar agitado.
+Q1151384|O Filho do Homem|1.6|Um homem de sobretudo, gravata vermelha e chapéu-coco, de pé diante de um muro e do mar, com uma maçã verde flutuando na frente do rosto.
+Q98399009|Unicórnio|10.3|Escultura de bronze de um unicórnio empinado, cujo chifre toca um monolito de pedra, sobre um pedestal numa praça.
+Q211293|Retrato de Luis Buñuel|8.1|Retrato de um jovem de cabelo escuro e casaco, de olhar sério, diante de uma paisagem com casas, árvores e nuvens alongadas (fotografia do quadro emoldurado).
+Q153552|Moça à Janela|1.6|Uma moça de costas, de vestido claro, debruçada numa janela aberta diante do mar e da baía de Cadaqués.
+Q167536|O Grande Masturbador|1.4|Uma grande cabeça mole de perfil, com o nariz encostado no chão, da qual sai um busto de mulher; um gafanhoto agarrado na boca e formigas sobre ele.
+Q25729|A Persistência da Memória|6.1|Três relógios moles derretem sobre um galho seco, a borda de uma mesa e uma forma clara deitada no chão; um relógio laranja está coberto de formigas; ao fundo, falésias douradas e o mar.
+Q12406429|Eco Morfológico|7.4|Uma planície deserta ao entardecer; à direita, uma construção como um arco e uma torre, com uma pequena figura ao longe.
+Q63844|Construção Mole com Feijões Cozidos (Premonição da Guerra Civil)|8.3|Uma enorme figura feita de pedaços de corpo se agarra e se rasga a si mesma, sob um céu de nuvens; no chão, feijões cozidos espalhados.
+Q2990594|Telefone-Lagosta|1.4|Um telefone preto antigo com uma lagosta de gesso pintada de vermelho deitada sobre o gancho.
+Q167082|Canibalismo de Outono|2.3|Duas figuras moles e entrelaçadas se devoram com talheres sobre uma cômoda, numa paisagem de montanhas.
+Q172558|Cisnes Refletindo Elefantes|1.5|Três cisnes num lago, diante de árvores secas, se refletem na água como três elefantes; ao fundo, rochedos e um homem de pé.
+Q133839|Girafa em Chamas|6.3|Uma mulher de pé, com gavetas abertas no corpo e muletas apoiando as costas, numa planície azul; ao fundo, uma pequena girafa pega fogo.
+Q3227283|O Sono|4.2|Uma enorme cabeça mole, de olhos fechados, flutua no céu sustentada por muletas finas; embaixo, uma paisagem com uma pequena cidade e um cão.
+Q2464824|Metamorfose de Narciso|1.5|À esquerda, Narciso agachado à beira da água; à direita, uma mão de pedra que segura um ovo de onde brota um narciso, repetindo a forma do corpo dele.
+Q1446552|Aparição de Rosto e Fruteira numa Praia|7.4|Numa praia, uma fruteira com peras forma também um rosto, e o rosto forma também um cão, cuja coleira é um viaduto.
+Q17986845|Sofá Lábios de Mae West|1.4|Um sofá vermelho em forma de um par de lábios, exposto numa sala.
+Q2663568|A Face da Guerra|8.3|Uma cabeça como uma caveira ressecada num deserto, com crânios dentro dos olhos e da boca, cercada de serpentes.
+Q3054146|Criança Geopolítica Observando o Nascimento do Homem Novo|9.3|De um ovo mole com o mapa do mundo sai um homem; ao lado, uma mulher aponta e uma criança se esconde nas pernas dela, sob um pano que pende do alto.
+Q172354|Sonho Causado pelo Voo de uma Abelha ao Redor de uma Romã um Segundo Antes de Acordar|1.4|Uma mulher nua dorme sobre uma rocha no mar; de uma romã saem um peixe e dois tigres que saltam sobre ela, e um elefante de pernas finas atravessa o céu.
+Q94845|A Tentação de Santo Antão|4.1|Santo Antão, nu, ergue uma cruz diante de um cavalo e de elefantes de pernas finíssimas, que carregam mulheres e edifícios.
+Q4423965|Os Elefantes|6.3|Dois elefantes de pernas finíssimas, com obeliscos no dorso, caminham um para o outro sob um céu vermelho e amarelo.
+Q133508|Leda Atômica|1.4|Leda, nua, sentada sobre um pedestal, toca o pescoço de um cisne; tudo flutua no ar, sem se tocar, diante do mar e de rochedos.
+Q2758680|A Madona de Port Lligat|9.1|Uma Madona sentada, com um buraco retangular no peito onde flutua o Menino, sob um arco partido em pedaços suspensos, diante do mar.
+Q25749|Cristo de São João da Cruz|5.3|Cristo na cruz visto do alto, contra um céu negro, suspenso sobre uma baía com barcos e pescadores.
+Q137457|Galateia das Esferas|1.1|O rosto de uma mulher formado por muitas esferas suspensas no espaço, sobre o horizonte do mar.
+Q2461937|A Desintegração da Persistência da Memória|6.1|A paisagem dos relógios moles submersa e partida em blocos, com uma oliveira flutuando e peixes; os relógios se desfazem.
+Q2583260|Crucificação (Corpus Hypercubus)|5.3|Cristo flutua diante de uma cruz feita de oito cubos, sobre um chão de xadrez; embaixo, uma mulher de manto o contempla.
+Q30521|O Sacramento da Última Ceia|5.1|Cristo e os doze apóstolos, de cabeças baixas, em volta de uma mesa sob um grande dodecaedro de vidro, diante do mar; no alto, um torso de braços abertos.
+Q2136474|O Toureiro Alucinógeno|8.2|Repetições da Vênus de Milo formam o rosto de um toureiro; em volta, uma arena, moscas e um cão.
+Q50225924|O Arco-Íris|6.3|Relevo de bronze dourado com um arco-íris colorido sobre uma paisagem com figuras e elefantes de pernas finas.
+Q18175799|Dólmen de Dalí|7.4|Um dólmen de pedras altas numa praça, com a estátua de bronze de um homem de braços abertos e uma pedra com a letra G.
+Q28064679|País Proibido|6.2|Um rochedo escuro e coberto de fiapos sob um céu verde; de cima caem gotas luminosas, e uma esfera transparente pousa na rocha; no alto, uma pequena figura.
+Q18663548|Nuvem Articulada|10.3|Um guarda-chuva cuja cobertura é feita de esponja natural, sobre um móvel de madeira.
+Q28563693|Os Estrangeiros|6.3|Formas altas e pontiagudas, como árvores ou torres de fios, erguem-se sobre um chão emaranhado, em cinzas, azuis e amarelos.
+Q20816856|A Tempestade (Paisagem Negra)|7.1|Sobre um fundo negro, pequenas formas brancas, vermelhas e azuis flutuam como faíscas, fumaças e peixes (fotografia do quadro emoldurado).
+Q19883963|Mamãe, Papai Está Ferido!|7.1|Uma planície cinzenta e vazia, com pequenas formas espalhadas, uma haste vermelha comprida e, no alto à direita, uma forma escura e peluda.
+Q21713164|A Morte Vigiando sua Família|6.2|Uma torre branca numa paisagem de céu azul pálido, com pequenas figuras espalhadas em volta e um chão escuro (fotografia do quadro emoldurado).
+Q27668274|Belomancia I|7.2|Sobre fundo cinza, linhas finas, uma forma como uma bolsa ou um saco e outras pequenas figuras claras (fotografia do quadro emoldurado).
+Q19928732|Paisagem com Nuvens Rosadas|7.1|Uma paisagem escura onde fiapos brancos como fumaça cruzam o céu e o chão, com pequenas formas rosadas e claras (fotografia do quadro emoldurado).
+Q136748057|O Jardim Escuro|6.3|Uma planície escura sob um céu esverdeado, cheia de formas moles e verticais, como plantas ou pedras.
+Q97190375|Às Quatro Horas no Verão, a Esperança|7.1|Uma paisagem esverdeada com faixas ondulantes no chão, uma pequena forma amarela no céu e uma nuvem branca rente ao solo.
+Q27955525|Lá Fora|7.1|Um espaço cinzento e nebuloso, com uma forma escura flutuando no meio e pequenos objetos no chão (fotografia do quadro emoldurado).
+Q131631447|Os Amantes|1.2|Um espaço verde profundo, como o fundo do mar, onde flutuam e pousam pequenas formas escuras e torcidas.
+Q137805167|Fraude no Jardim|7.1|Sobre um fundo claro e vazio, formas moles e empilhadas, de tons rosados e cinzentos, projetam sombras negras.
+Q19883036|Palácio do Promontório|7.4|Um promontório de formas brancas e lisas, como construções derretidas, avança num mar claro; pequenas figuras coloridas ao pé.
+Q27955524|A Fita dos Excessos|7.1|Uma faixa de pequenas formas escuras e claras se estende sobre uma planície cinzenta, sob um céu violáceo (fotografia do quadro emoldurado).
+Q58022535|A Certeza do Nunca Visto|7.4|Pequenas formas sobre uma planície, pintadas dentro de uma moldura de madeira entalhada em formas onduladas e irregulares.
+Q19883039|O Sol em seu Estojo|7.1|Uma planície cinzenta e azul, sem horizonte nítido, com uma forma amarela alta e pequenas figuras moles que projetam sombras.
+Q27968266|Nunca Mais|6.3|Um espaço de faixas azuis e cinzentas, sem horizonte, com pequenas formas coloridas no chão (fotografia do quadro emoldurado).
+Q21712033|Ainda e Sempre|7.1|Uma planície verde e cinzenta que se perde num céu claro, com um grupo de pequenas formas coloridas, como ossos e pedras, no centro.
+Q77477098|Divisibilidade Indefinida|7.4|Uma estrutura de peças lisas, cinzentas e brancas, empilhadas como uma construção sobre uma mesa, que projeta sombras longas.
+Q19883040|Lá, o Movimento Ainda Não Cessou|6.3|Duas grandes formas brancas como esqueletos de pedra, ligadas por uma linha vermelha, sob um céu claro; embaixo, formas coloridas.
+Q19887229|Multiplicação dos Arcos|7.1|Uma planície inteiramente coberta por milhares de pedras e formas cinzentas, sob um céu nublado e sombrio.
+Q21713169|Números Imaginários|7.4|Blocos e formas cinzentas e claras empilhados como muralhas e escadas, sob um céu escuro.
