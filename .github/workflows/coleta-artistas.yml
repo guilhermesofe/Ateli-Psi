@@ -1,0 +1,56 @@
+name: Coleta de artistas novos (para conferência)
+
+# Rodada única, quando pedida: baixa do Wikidata e do Wikimedia Commons as obras com imagem dos
+# artistas indicados, com licença, crédito, artigos da Wikipédia e miniatura, e grava em
+# dados/acervo-novos/ (nada entra em src/ sem conferência obra a obra).
+on:
+  workflow_dispatch:
+    inputs:
+      rotulo:
+        description: 'Nome do arquivo de saída (ex.: surrealismo)'
+        required: true
+      artistas:
+        description: 'Lista "Nome:QID" separada por ponto e vírgula'
+        required: true
+      obras:
+        description: 'QIDs de obras avulsas para conferir (separados por vírgula)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Coletar
+        env:
+          PYTHONUTF8: "1"
+          ROTULO: ${{ inputs.rotulo }}
+          ARTISTAS: ${{ inputs.artistas }}
+          OBRAS: ${{ inputs.obras }}
+        run: |
+          pip install pillow
+          python3 - <<'PY'
+          import os, subprocess, sys
+          a = [x.strip() for x in os.environ['ARTISTAS'].split(';') if x.strip()]
+          cmd = [sys.executable, 'ferramentas/coleta_artistas.py', os.environ['ROTULO']] + a
+          if os.environ.get('OBRAS', '').strip(): cmd += ['--obras', os.environ['OBRAS'].strip()]
+          sys.exit(subprocess.call(cmd))
+          PY
+      - name: Gravar no projeto
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f dados/acervo-novos
+          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
+          git commit -m "Coleta de artistas novos para conferência: ${{ inputs.rotulo }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 15; done
