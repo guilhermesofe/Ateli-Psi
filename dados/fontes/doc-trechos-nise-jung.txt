@@ -1,7 +1,7 @@
 Trechos — Jung: Vida e Obra (Nise da Silveira)
 
 Parte 01 (C. G. Jung: Vida e Obra; Complexos; A Energia Psíquica; Tipos Psicológicos)
-Total da Parte 01: 19 trechos — 16 legenda e 3 base.
+Total da Parte 01: 19 trechos — 19 legenda e 0 base.
 
 Trecho 01 — O confronto com o inconsciente (1913)
 Fonte: Nise da Silveira, Jung: Vida e Obra — C. G. Jung: Vida e Obra
@@ -21,7 +21,7 @@ Trecho 03 — Uma vida de acontecimentos interiores
 Fonte: Nise da Silveira, Jung: Vida e Obra — C. G. Jung: Vida e Obra
 Classificação Taxonômica: 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 Âncora editorial (Ateliê Psi): Jung só se compreende à luz dos acontecimentos interiores: vida e obra inseparáveis.
-Uso: base
+Uso: legenda
 Citação: "Seu último livro é um livro de memórias, mas memórias muito especiais. "Minha vida foi singularmente pobre em acontecimentos exteriores. Sobre estes não posso dizer muito, pois se me afiguram ocos e desprovidos de consistência. Eu só me posso compreender à luz dos acontecimentos interiores. São estes que constituem a peculiaridade de minha vida e é deles que trata minha autobiografia". Nas MEMÓRIAS de Jung acompanha-se a realização de uma vida e de uma obra inextrincáveis uma da outra."
 
 Trecho 04 — Bollingen, representação em pedra da totalidade
@@ -63,8 +63,8 @@ Trecho 09 — A energia psíquica (libido)
 Fonte: Nise da Silveira, Jung: Vida e Obra — A Energia Psíquica e Suas Metamorfoses
 Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 Âncora editorial (Ateliê Psi): A libido é a intensidade do processo psíquico; fome, sexo e agressividade são formas dela, como calor e luz o são da energia física.
-Uso: base
-Citação: "A energia psíquica (libido) "é a intensidade do processo psíquico, seu valor psicológico". Não se trata de valor em acepção moral, estética ou intelectual. Valor tem aqui o significado de intensidade. "que se manifesta por efeitos definidos ou rendimentos psíquicos”. Energia psíquica é um conceito abstrato de relações de movimento, algo inapreensível, um X, comparável (mas não idêntica) à energia física. Jung construiu para a psicologia, uma interpretação nos moldes da teoria energética das ciências físicas. Fome, sexo, agressividade, seriam expressões múltiplas da energia psíquica, tal como calor, luz, eletricidade, são manifestações diferentes da energia física. "Do mesmo modo que não ocorreria ao físico moderno derivar todas as forças, por exemplo, somente do calor, também o psicólogo deve preservar-se de englobar todos os instintos no conceito de sexualidade”."
+Uso: legenda
+Citação: "A energia psíquica (libido) "é a intensidade do processo psíquico, seu valor psicológico". Não se trata de valor em acepção moral, estética ou intelectual. Valor tem aqui o significado de intensidade. "que se manifesta por efeitos definidos ou rendimentos psíquicos”. Energia psíquica é um conceito abstrato de relações de movimento, algo inapreensível, um X, comparável (mas não idêntica) à energia física. Jung construiu para a psicologia, uma interpretação nos moldes da teoria energética das ciências físicas. Fome, sexo, agressividade, seriam expressões múltiplas da energia psíquica, tal como calor, luz, eletricidade, são manifestações diferentes da energia física. "Do mesmo modo que não ocorreria ao físico moderno derivar todas as forças, por exemplo, somente do calor, também o psicólogo deve preservar-se de englobar todos os instintos no conceito de sexualidade”. Jung concebe o psiquismo (consciente e inconsciente) como um sistema energético relativamente fechado, possuidor de um potencial que permanece o mesmo em quantidade através de suas múltiplas manifestações, durante toda a vida de cada individuo. Isso vale dizer que, se a energia psíquica abandona um de seus investimentos virá reaparecer sob outra forma. No sistema psíquico a quantidade de energia é constante, varia apenas sua distribuição, "Nenhum valor psíquico pode, desaparecer sem que seja substituído por outro”."
 
 Trecho 10 — Progressão e regressão da libido
 Fonte: Nise da Silveira, Jung: Vida e Obra — A Energia Psíquica e Suas Metamorfoses
@@ -84,8 +84,8 @@ Trecho 12 — Símbolos novos sucedendo a símbolos caducos
 Fonte: Nise da Silveira, Jung: Vida e Obra — A Energia Psíquica e Suas Metamorfoses
 Classificação Taxonômica: 7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência
 Âncora editorial (Ateliê Psi): A psique se desenvolve por transmutações de energia: símbolos novos tomam o lugar dos que se esvaziaram.
-Uso: base
-Citação: "É através de transmutações da energia psíquica, da formação de símbolos novos sucedendo a símbolos caducos, esvaziado da energia que antes os animava, que se processa, na sua essência, o desenvolvimento da psique do homem."
+Uso: legenda
+Citação: "A libido mostra-se recalcitrante às ordens da vontade consciente. Os esforços mais obstinados não serão suficientes se não existir, na mesma direção, um declive natural favorável à canalização da energia. "A vida somente flui para diante ao longo de declive adequado". É através de transmutações da energia psíquica, da formação de símbolos novos sucedendo a símbolos caducos, esvaziado da energia que antes os animava, que se processa, na sua essência, o desenvolvimento da psique do homem."
 
 Trecho 13 — Extroversão e introversão
 Fonte: Nise da Silveira, Jung: Vida e Obra — Tipos Psicológicos
@@ -137,7 +137,7 @@ Uso: legenda
 Citação: "O conhecimento da vida e da obra de Jung, a valorização que ele dá aos fatores subjetivos, permitem situá-lo do lado dos introvertidos. Mas, sendo um homem extraordinariamente bem centrado em si mesmo punha em atividade suas quatro funções. Não era um sábio de gabinete. Não desdenhava a vida real. Sabia usar as mãos: lavrava a terra, rachava lenha, cozinhava, esculpia a pedra. Introduziu a dimensão sentimento na sua obra científica, dando a importância devida à tonalidade afetiva que impregna toda experiência vivida de verdade. E seu pensamento era decerto poderoso. Mas a leitura atenta de seus livros, permite discernir que sua função principal era a intuição. Parece que em visões de longo alcance ele apreendia o sentido dos processos psíquicos de maneira imediata para depois passar todo o material assim colhido pelos crivos do pensamento, trabalhando-o refletidamente e documentando-o exaustivamente."
 
 Parte 02 (Estrutura da Psique (Inconsciente Coletivo, Arquétipos, Símbolo); Processo de Individuação)
-Total da Parte 02: 29 trechos — 23 legenda e 6 base.
+Total da Parte 02: 29 trechos — 29 legenda e 0 base.
 
 Trecho 20 — A psique: um oceano e uma pequena ilha
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Inconsciente Coletivo
@@ -150,8 +150,8 @@ Trecho 21 — O inconsciente pessoal
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Inconsciente Coletivo
 Classificação Taxonômica: 2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral
 Âncora editorial (Ateliê Psi): Nas camadas mais superficiais do inconsciente ficam o esquecido, o penoso, os complexos e o nosso lado escuro.
-Uso: base
-Citação: "Esta denominação refere-se às camadas mais superficiais do inconsciente, cujas fronteiras com o consciente são bastante imprecisas. Aí estão incluídas as percepções e impressões subliminares dotadas de carga energética insuficiente para atingir o consciente; combinações de idéias ainda demasiado fracas e indiferenciadas; traços de acontecimentos ocorridos durante o curso da vida e perdidos pela memória consciente; recordações penosas de serem relembradas; e, sobretudo, grupos de representações carregados de forte potencial afetivo, incompatíveis com a atitude consciente (complexos). Acrescente-se a soma das qualidades que nos são inerentes porém, que nos desagradam e que ocultamos de nós próprios, nosso lado negativo, escuro. Esses diversos elementos, embora não estejam em conexão com o ego, nem por isso deixam de ter atuação e de influenciar os processos conscientes, podendo provocar distúrbios tanto de natureza psíquica quanto de natureza somática."
+Uso: legenda
+Citação: "INCONSCIENTE - O inconsciente, na psicologia jungueana, compreende inconsciente pessoal e inconsciente coletivo. Inconsciente pessoal Esta denominação refere-se às camadas mais superficiais do inconsciente, cujas fronteiras com o consciente são bastante imprecisas. Aí estão incluídas as percepções e impressões subliminares dotadas de carga energética insuficiente para atingir o consciente; combinações de idéias ainda demasiado fracas e indiferenciadas; traços de acontecimentos ocorridos durante o curso da vida e perdidos pela memória consciente; recordações penosas de serem relembradas; e, sobretudo, grupos de representações carregados de forte potencial afetivo, incompatíveis com a atitude consciente (complexos). Acrescente-se a soma das qualidades que nos são inerentes porém, que nos desagradam e que ocultamos de nós próprios, nosso lado negativo, escuro. Esses diversos elementos, embora não estejam em conexão com o ego, nem por isso deixam de ter atuação e de influenciar os processos conscientes, podendo provocar distúrbios tanto de natureza psíquica quanto de natureza somática."
 
 Trecho 22 — O inconsciente coletivo, substrato comum
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Inconsciente Coletivo
@@ -185,8 +185,8 @@ Trecho 26 — A formação das imagens interiores
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Arquétipos
 Classificação Taxonômica: 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
 Âncora editorial (Ateliê Psi): Ninguém sabe como a energia psíquica vira imagem; a prova nos é dada toda noite nos sonhos.
-Uso: base
-Citação: "Nunca nos maravilharemos bastante se pensarmos neste prodigioso fenômeno que é a formação de imagens interiores. Como elas se configuram às custas da energia psíquica, ninguém sabe. Também não se conhece o como das transformações energéticas das quedas dágua em luz, da luz em calor. Mas a prova da transformação de energia psíquica em imagens nos é dada todas as noites nos nossos próprios sonhos, quando personagens conhecidos ou estranhos surgem das profundezas para desempenhar comédias ou dramas em cenários mais ou menos fantásticos."
+Uso: legenda
+Citação: "Seja qual for sua origem, o arquétipo funciona como um nódulo de concentração de energia psíquica. Quando esta energia, em estado potencial, atualiza-se, toma forma, então teremos a imagem arquetípica. Não poderemos denominar esta imagem de arquétipo, pois o arquétipo é unicamente uma virtualidade. Nunca nos maravilharemos bastante se pensarmos neste prodigioso fenômeno que é a formação de imagens interiores. Como elas se configuram às custas da energia psíquica, ninguém sabe. Também não se conhece o como das transformações energéticas das quedas dágua em luz, da luz em calor. Mas a prova da transformação de energia psíquica em imagens nos é dada todas as noites nos nossos próprios sonhos, quando personagens conhecidos ou estranhos surgem das profundezas para desempenhar comédias ou dramas em cenários mais ou menos fantásticos."
 
 Trecho 27 — O tema mítico do eterno retorno
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Arquétipos
@@ -206,8 +206,8 @@ Trecho 29 — Símbolo para Freud e para Jung
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Símbolo
 Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 Âncora editorial (Ateliê Psi): Para Freud o símbolo disfarça o reprimido; para Jung é ação mediadora, linguagem universal.
-Uso: base
-Citação: "O conceito jungueano de símbolo difere, portanto, do conceito de símbolo da escola freudiana. As representações disfarçadas de conteúdos reprimidos no inconsciente são símbolos para os freudianos e apenas sinais para os jungueanos. Freud afirma que a simbolização surge como resultado do conflito entre a censura e as pulsões reprimidas, enquanto Jung, em vez de ver na atividade formadora de símbolos o resultado de conflitos, vê uma ação mediadora, uma tentativa de encontro entre opostos movida pela tendência inconsciente à totalização. Outra diferença consiste em que, na concepção freudiana, embora os símbolos sejam numerosos, referem-se sempre a reduzido número de idéias inconscientes que dizem respeito ao corpo do individuo, as personagens da família, aos fenômenos do nascimento, da sexualidade e da morte. O símbolo, na concepção jungueana é uma linguagem universal infinitamente rica, capaz de exprimir por meio de imagens muitas coisas que transcendem das problemáticas especificas dos indivíduos."
+Uso: legenda
+Citação: "Os símbolos têm vida. Atuam. Alcançam dimensões que o conhecimento racional não pode atingir. Transmitem intuições altamente estimulantes prenunciadoras de fenômenos ainda desconhecidos. Mas desde que seu conteúdo misterioso venha a ser apreendido pelo pensamento lógico, esvaziam-se e morrem. O conceito jungueano de símbolo difere, portanto, do conceito de símbolo da escola freudiana. As representações disfarçadas de conteúdos reprimidos no inconsciente são símbolos para os freudianos e apenas sinais para os jungueanos. Freud afirma que a simbolização surge como resultado do conflito entre a censura e as pulsões reprimidas, enquanto Jung, em vez de ver na atividade formadora de símbolos o resultado de conflitos, vê uma ação mediadora, uma tentativa de encontro entre opostos movida pela tendência inconsciente à totalização. Outra diferença consiste em que, na concepção freudiana, embora os símbolos sejam numerosos, referem-se sempre a reduzido número de idéias inconscientes que dizem respeito ao corpo do individuo, as personagens da família, aos fenômenos do nascimento, da sexualidade e da morte. O símbolo, na concepção jungueana é uma linguagem universal infinitamente rica, capaz de exprimir por meio de imagens muitas coisas que transcendem das problemáticas especificas dos indivíduos."
 
 Trecho 30 — Roma em corte: o inconsciente que se transforma
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Símbolo
@@ -220,7 +220,7 @@ Trecho 31 — O diálogo entre consciente e inconsciente
 Fonte: Nise da Silveira, Jung: Vida e Obra — Estrutura da Psique — Símbolo
 Classificação Taxonômica: 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 Âncora editorial (Ateliê Psi): Quando se abrem fendas largas demais entre consciente e inconsciente, surge a neurose; é preciso elaborar as imagens arquetípicas.
-Uso: base
+Uso: legenda
 Citação: "Desde que a atividade consciente repousa sobre o lastro básico dos instintos e dos arquétipos, será utilíssimo para a saúde psíquica estabelecermos diálogo entre consciente e inconsciente a fim de nos apropriarmos do influxo energético que emana do dinamismo das estruturas de fundamento da vida psíquica. Quando se abrem fendas demasiado largas entre consciente e inconsciente, surge a neurose, a doença da nossa época. Será, portanto, de vital importância dedicar conscienciosa atenção às imagens arquetípicas. Tais como se apresentam, elas correspondem a um modo de vida arcaico. Teremos de elaborá-las, na medida em que possamos atingi-las, e modificá-las no sentido de adaptação às necessidades de nosso tempo."
 
 Trecho 32 — Um símbolo em pele de urso: a reaproximação dos opostos
@@ -248,7 +248,7 @@ Trecho 35 — As imagens do caminho de individuação
 Fonte: Nise da Silveira, Jung: Vida e Obra — Processo de Individuação
 Classificação Taxonômica: 4.4. Travessia das Águas, Peregrinação da Vida e Exílio
 Âncora editorial (Ateliê Psi): Contos, mitos, opus alquímico e sobretudo sonhos traçam o itinerário da individuação.
-Uso: base
+Uso: legenda
 Citação: "O processo de individuação é descrito em imagens nos contos de fada, mitos, no opus alquímico, nos sonhos, nas diferentes produções do inconsciente. Sobretudo através dos sonhos será possível acompanhá-lo ao vivo nos progressos, interrupções, regressões e interferências várias que perturbem seu desenvolvimento. Seguindo-o em numerosíssimos casos, Jung verificou a constante emergência de imagens análogas ou semelhantes que se sucediam, traçando, por assim dizer, o itinerário do caminho percorrido. Baseado nessas observações, Jung descreveu as principais etapas do processo de individuação."
 
 Trecho 36 — A persona, máscara do ator
@@ -304,7 +304,7 @@ Trecho 43 — A anima como função de relação
 Fonte: Nise da Silveira, Jung: Vida e Obra — Processo de Individuação
 Classificação Taxonômica: 1.1. Nascimento da Anima e Epifania da Beleza
 Âncora editorial (Ateliê Psi): Confrontada pelo ego, a anima deixa de agir sozinha e passa a ligar consciente e inconsciente.
-Uso: base
+Uso: legenda
 Citação: "Se o principio feminino no homem (anima) for atentamente tomado em consideração e confrontado pelo ego, os fenômenos decorrentes de seus movimentos autônomos dissolvem-se, suas personificações desfazem-se. A anima torna-se uma função psicológica da mais alta importância. Função de relacionamento com o mundo interior, na qualidade de intermediária entre consciente e inconsciente, função de relacionamento com o mundo exterior na qualidade de sentimento conscientemente aceito."
 
 Trecho 44 — O mito dos Andróginos
@@ -343,7 +343,7 @@ Uso: legenda
 Citação: "Valerá a pena o árduo trabalho da individuação? Aqueles que não se diferenciam permanecem obscuramente envolvidos numa trama de projeções, confundem-se, fusionam-se com outros e deste modo são levados a agir em desacordo consigo, com o plano básico inato de seu próprio ser. E é este "desacordo consigo mesmo que constitui fundamentalmente o estado neurótico”. Prossegue Jung: "A libertação deste estado só sobreviverá quando se pode existir e agir de conformidade com aquilo que é sentido como sendo a própria verdadeira natureza”. Este sentimento será de início nebuloso e incerto mas, à medida que evolui o processo de individuação, fortalece-se e afirma-se claramente. Então o homem poderá dizer, ainda que em meio a dificuldades externas e internas, ainda reconhecendo que nenhuma carga é tão pesada quanto suportar a si mesmo: "Tal como sou assim eu ajo”."
 
 Parte 03 (O Sonho; Contos de Fada; Mitos; Alquimia)
-Total da Parte 03: 25 trechos — 24 legenda e 1 base.
+Total da Parte 03: 25 trechos — 25 legenda e 0 base.
 
 Trecho 49 — O sonho é coisa viva
 Fonte: Nise da Silveira, Jung: Vida e Obra — O Sonho
@@ -356,7 +356,7 @@ Trecho 50 — Desejo disfarçado ou expressão da natureza
 Fonte: Nise da Silveira, Jung: Vida e Obra — O Sonho
 Classificação Taxonômica: 7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo
 Âncora editorial (Ateliê Psi): Os sonhos não traduzem só desejos: podem ser verdades, sentenças, recordações, antecipações.
-Uso: base
+Uso: legenda
 Citação: "Para Freud "o sonho é a realização (disfarçada) de um desejo reprimido". Jung não aceita o disfarce nem admite que todos os sonhos traduzam sempre desejos. Haverá decerto sonhos que revelem desejos secretos, mas a escala de coisas que os sonhos poderão exprimir é infinitamente mais ampla que a mera realização de aspirações não aceitas pelos códigos morais. "Os sonhos podem ser feitos de verdades inelutáveis, de sentenças filosóficas, de ilusões, de fantasias desordenadas, de recordações, projetos, antecipações, seja mesmo de visões telepáticas, de experiências íntimas irracionais, e de não sei mais o que ainda"."
 
 Trecho 51 — O sonho é um teatro
@@ -521,7 +521,7 @@ Uso: legenda
 Citação: "Como poder-se-ia explicar essa inesperada coincidência entre o "grande trabalho" alquímico e o processo de ordenação e totalização psíquica? A hipótese de Jung é que o alquimista projetava sobre os materiais manipulados acontecimentos em curso no seu inconsciente. Essas projeções se afiguravam ao alquimista propriedades da matéria, mas de fato, no seu laboratório, o que ele experienciava era o próprio inconsciente. [...] No caso dos alquimistas, eles desconhecem por completo a constituição da matéria, não há dados objetivos que os retenham. Por isso, tanto mais facilmente a matéria tornou-se, na expressão de Jung, espelho da psique do investigador. E, o que é ainda interessante para o psicólogo, a projeção de conteúdos do inconsciente vem, na alquimia, acompanhada de especulações teóricas que equivalem a amplos desenvolvimentos associativos."
 
 Parte 04 (Religião Como Função Psíquica; A Obra de Arte e o Artista; Educação de Jovens e de Adultos; Obra e Tempo)
-Total da Parte 04: 24 trechos — 20 legenda e 4 base.
+Total da Parte 04: 24 trechos — 24 legenda e 0 base.
 
 Trecho 74 — A religiosidade, função natural da psique
 Fonte: Nise da Silveira, Jung: Vida e Obra — Religião Como Função Psíquica
@@ -555,7 +555,7 @@ Trecho 78 — O que a psicologia pode dizer da arte
 Fonte: Nise da Silveira, Jung: Vida e Obra — A Obra de Arte e o Artista
 Classificação Taxonômica: 7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica
 Âncora editorial (Ateliê Psi): A psicologia não julga o valor estético: decifra as imagens simbólicas que tomam forma na obra.
-Uso: base
+Uso: legenda
 Citação: "A psicologia analítica não pretende nunca opinar sobre o valor estético das obras de arte nem explicar o fenômeno arte. Estas áreas pertencem aos críticos de arte. Seus pronunciamentos limitam-se a pesquisas concernentes aos processos da atividade criadora e ao estudo psicológico da estrutura da produção artística. Sua contribuição maior será a decifração das imagens simbólicas que tomam forma na obra de arte, trazendo luz sobre as significações que encerram e que excedem as possibilidades comuns de compreensão da época em que adquiriram vida."
 
 Trecho 79 — A obra psicológica
@@ -604,7 +604,7 @@ Trecho 85 — Da imagem arquetípica à obra de arte
 Fonte: Nise da Silveira, Jung: Vida e Obra — A Obra de Arte e o Artista
 Classificação Taxonômica: 4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)
 Âncora editorial (Ateliê Psi): Imagens arquetípicas surgem em todos os sonhos; obra de arte só há quando são transmutadas em forma.
-Uso: base
+Uso: legenda
 Citação: "Seria talvez desnecessário frisar que a simples emergência de imagens arquetipicas não resulta em obras de arte. Estas imagens surgem cotidianamente nos sonhos e nas fantasias de todos os humanos. Entretanto as obras de arte são raras. Faz-se necessário que as rudes imagens primordiais sejam elaboradas, ou melhor, transmutadas, em formas que possuam certas qualidades, ditas artísticas. É preciso que essas formas façam apelo aos sentidos e falem a linguagem da época. A maneira como se realiza essa transmutação (processo criador) não foi jamais explicada por nenhuma psicologia."
 
 Trecho 86 — O sonho do menino Jung
@@ -625,8 +625,8 @@ Trecho 88 — A educação do educador
 Fonte: Nise da Silveira, Jung: Vida e Obra — Educação de Jovens e de Adultos
 Classificação Taxonômica: 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 Âncora editorial (Ateliê Psi): As crianças descobrem as falhas do educador: pais e mestres são chamados a educar-se a si próprios.
-Uso: base
-Citação: "Evidentemente os mestres, ao lado dos pais, desempenham papel muito importante nesta fase da educação pelo exemplo. As crianças, observa Jung, possuem um instinto espantoso para descobrir as insuficiências do educador. "O pedagogo deveria estar atento a seu próprio estado mental para verificar de onde provêm as dificuldades que encontra com as crianças que lhe são confiadas. Pode muito bem acontecer que seja ele a causa inconsciente do mal”. Portanto, pais e mestres são chamados a se conhecerem a si próprios, a se educarem a si próprios. Os métodos, as experiências antigas e as novíssimas no campo da educação dependeram e dependerão sempre, em primeiro lugar, daqueles que as conduzem."
+Uso: legenda
+Citação: "1) Educação através do exemplo o que educa fundamentalmente a criança é a vida dos pais. Abundantes palavreados e exuberantes gestos não são eficazes ou mesmo tornam-se contra-producentes. Segundo Jung este tipo de educação, o mais importante de todos, pode processar-se de maneira completamente inconsciente. A criança identifica-se com o ambiente onde vive, e de modo especial com os pais. [...] "As dificuldades parentais refletem-se inevitavelmente na psique da criança. A criança faz de tal maneira parte da atmosfera psicológica dos pais que problemas secretos entre eles podem influenciar profundamente sua saúde". E o mais grave é que os esforços de controle por parte dos pais para não exteriorizarem perante os filhos seus conflitos íntimos adiantam pouco, porque a comunicação de filhos com pais se realiza por via inconsciente. "Quanto menos os pais aceitem seus próprios problemas, tanto mais os filhos sofrerão pela vida não vivida de seus pais e tanto mais serão forçados a realizar tudo quanto os pais reprimiram no inconsciente”. Não é que os pais tenham de ser perfeitos a fim de não exercerem efeitos deletérios sobre seus filhos, diz Jung, pois se os pais fossem perfeitos, seria uma verdadeira catástrofe. Os filhos se sentiriam aniquilados por um sentimento de inferioridade moral ou fariam grandes tentativas para copiá-los. Isso apenas transferiria o final ajuste de contas para a geração seguinte. "A única coisa que pode salvar a criança desses danos é o esforço dos pais para não fugir às dificuldades psíquicas da vida por meio de manobras falsificadoras ou permanecendo artificialmente inconscientes, mas aceitando-as como tarefas, sendo honestos com eles mesmos tanto quanto possível e deixando cair um raio de luz nos cantos mais escuros de suas almas". Evidentemente os mestres, ao lado dos pais, desempenham papel muito importante nesta fase da educação pelo exemplo. As crianças, observa Jung, possuem um instinto espantoso para descobrir as insuficiências do educador. "O pedagogo deveria estar atento a seu próprio estado mental para verificar de onde provêm as dificuldades que encontra com as crianças que lhe são confiadas. Pode muito bem acontecer que seja ele a causa inconsciente do mal”. Portanto, pais e mestres são chamados a se conhecerem a si próprios, a se educarem a si próprios. Os métodos, as experiências antigas e as novíssimas no campo da educação dependeram e dependerão sempre, em primeiro lugar, daqueles que as conduzem."
 
 Trecho 89 — Educação individual: o que nunca se completa no adulto
 Fonte: Nise da Silveira, Jung: Vida e Obra — Educação de Jovens e de Adultos
@@ -667,7 +667,7 @@ Trecho 94 — O observador faz parte do mundo observado
 Fonte: Nise da Silveira, Jung: Vida e Obra — C. G. Jung: Obra e Tempo
 Classificação Taxonômica: 8.4. Engenho Mecânico, Embriologia e Anatomia da Natureza
 Âncora editorial (Ateliê Psi): A física moderna reconhece que não se elimina o observador: só a relação homem-coisa tem realidade.
-Uso: base
+Uso: legenda
 Citação: "É problema atualíssimo chegar a uma conclusão sobre a possibilidade ou não possibilidade de conseguir-se o conhecimento de objetos observados sem que o observador esteja envolvido na avaliação final. A ciência esforçou-se obstinadamente para não tomar em apreço o observador cuja função seria realizar operações racionais sobre os dados colhidos no exterior e exprimir, sob a forma de conceitos, os resultados obtidos, mantendo-se sempre o mais possível distante. Tudo faz crer que esse ideal não foi alcançado, salvo talvez em campos restritos. Desde que o observador é parte integrante do mesmo mundo onde estão os objetos da sua investigação, resulta difícil eliminá-lo. Na esfera da microfisica, o cientista reconhece: "unicamente a totalidade da relação homem-coisa é que tem validez de realidade perceptível para a física moderna" (C.F. von Weizsacker)."
 
 Trecho 95 — Bachelard entre a ciência e a imagem
