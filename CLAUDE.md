@@ -5,6 +5,7 @@
 - Cada citação é copiada literalmente do livro e conferida antes de gravar. Nada de marca "não verificado": o que não puder ser confirmado em fonte real fica fora, numa lista à parte.
 - **A Psicologia das Cores (Eva Heller) não serve para trechos.** Não entra na lista de trechos, na busca nem no índice (filtro em `src/cruzamento.js`). Pode continuar sendo usada para cores.
 - Livro só entra no programa quando o Arthur importa. Nada de importação automática, leitura de pasta ou OCR sozinho.
+  Importar = função do próprio programa: o Arthur importa o livro manualmente, dentro do app, para leitura em OCR.
 - Alfabeto grego fica como no livro, sem transliteração.
 - Classes só da árvore mestre (`dados/ferramentas/classes-arvore-mestre.txt`); se nada servir, `SEM ENCAIXE (motivo)`.
 - Nos Cruzamentos, obras do acervo vêm primeiro; obra fora do acervo leva "[fora do acervo]".
