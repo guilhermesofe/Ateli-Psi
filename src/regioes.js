@@ -47,11 +47,11 @@ document.addEventListener('click', async e => {
     inp.onchange = async () => { const f = inp.files[0]; if (!f) return; const im = new Image(); im.src = await lerArquivo(f); await im.decode(); await preencheRegiao(i, 'outra', im); toast('Parte preenchida com ' + f.name); }; inp.click(); return; }
   if (a === 'regCancela') { e.stopImmediatePropagation(); ED.preencher = null; ED.aba = 'mover'; return painelEd(); }
   if (a === 'addObra' && ED.preencher != null) {
-    e.stopImmediatePropagation(); const ref = b.dataset.k, inf = infoObra(ref), i = ED.preencher;
+    e.stopImmediatePropagation(); const ref = b.dataset.k, inf = infoObra(ref), i = ED.preencher, ed = ED;
     if (!inf.livre) return toast(`${inf.artista}: obra ainda protegida por direito autoral. Use como inspiração, não no post.`);
     toast('Baixando a obra…');
-    try { const bl = await blobObra(ref), im = new Image(); im.src = await lerArquivo(bl); await im.decode(); ED._credPre = `${inf.nome} — ${inf.artista}`; ED.preencher = null; ED.aba = 'mover'; await preencheRegiao(i, 'outra', im); toast('Parte preenchida com ' + inf.nome); }
-    catch (er) { toast('Não consegui baixar a obra (verifique a internet)'); } finally { ED._credPre = null; }
+    try { const bl = await blobObra(ref), im = new Image(); im.src = await lerArquivo(bl); await im.decode(); if (ED !== ed) return; /* o editor foi fechado (ou reaberto) durante o download */ ED._credPre = `${inf.nome} — ${inf.artista}`; ED.preencher = null; ED.aba = 'mover'; await preencheRegiao(i, 'outra', im); toast('Parte preenchida com ' + inf.nome); }
+    catch (er) { toast('Não consegui baixar a obra (verifique a internet)'); } finally { if (ED === ed) ED._credPre = null; }
   }
 }, true);
 

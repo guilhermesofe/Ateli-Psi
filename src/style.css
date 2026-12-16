@@ -810,3 +810,9 @@ html.claro .edpassos ol{color:var(--ink)}html.claro .edpassos button{background:
 html.claro .edcamtopo,html.claro .edpassos2{background:var(--pan2);border-color:var(--lin)}
 html.claro .edpassos2 li.feito{color:var(--mut)}
 html.claro .eduso button.edpri span{color:rgba(255,255,255,.9)}
+/* tema claro: pontos que ficavam com fundo escuro e texto escuro */
+html.claro .chip.on{background:#f3e6cc;border-color:var(--ouro)}
+html.claro .dica.al{background:#f8e4dd}
+html.claro .corr div{background:#fbeee4;border-color:#e2c6b0}
+html.claro .corr s{color:#a3302a}
+html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var(--ink)}
