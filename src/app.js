@@ -633,8 +633,8 @@ V.feed = () => {
   const chave = p => p.data || (p.status === 'publicado' ? '0000' : '9999');
   const lista = [...S.posts].filter(p => (!fSerie || p.serie === fSerie) && (p.status === 'publicado' || (p.texto || '').trim() || p.slides.some(s => (s.texto || '').trim()))).sort((a, b) => chave(b).localeCompare(chave(a)) || b.criado - a.criado);
   return `<div class="topo"><div><h1>Feed</h1><p>Simulação do perfil: veja como cada novo post conversa com os outros antes de publicar. Clique numa imagem para editar.</p></div>
-    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar posts já publicados</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
-  <p class="mut peq" style="margin:-8px 0 16px">Importe as imagens dos posts que já estão no Instagram (do mais antigo ao mais recente): o simulador mostra os novos por cima, como ficará de verdade.</p>
+    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar post já publicado</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
+  <p class="mut peq" style="margin:-8px 0 16px">Importe os posts que já estão no Instagram, um de cada vez, do mais antigo ao mais recente. Num carrossel, escolha todas as imagens do post: na tela seguinte você as põe na ordem do Instagram. O simulador mostra os novos por cima, como ficará de verdade.</p>
   <div class="perfilIG igm">
     <div class="igbar"><span class="igmais">＋</span><b>${esc(pf.usuario || 'seu.usuario')} <small>⌄</small></b><span class="igic">☰</span></div>
     <div class="igtopo"><div class="av" data-act="fotoPerfil" title="Clique para escolher a foto do perfil" style="cursor:pointer">${pf.foto ? `<img src="${pf.foto}" alt="">` : `<div>${esc((pf.nome || 'Ψ').trim()[0])}</div>`}</div>
@@ -793,6 +793,27 @@ function abrirFicha(i) {
   imagemObra(o).then(u => mostraImg(u, o[0])).catch(() => { const l = $('#fload'); if (l) l.textContent = 'Sem conexão para a imagem. Use o Arts & Culture.'; });
 }
 function fecharFicha() { $('#ficha')?.remove(); }
+/* importar post já publicado: um carrossel (na ordem do Instagram) ou posts separados */
+let impPub = [], impCar = true;
+function impTela() {
+  const n = impPub.length;
+  modal(`<div class="imppub"><h2>Importar post já publicado</h2>
+    <p class="peq mut">Deixe as imagens na mesma ordem em que aparecem no post do Instagram (a 1ª é a capa). Use as setas para mudar a ordem.</p>
+    <div class="linha" style="margin:10px 0"><button class="mini ${impCar ? 'pri' : ''}" data-act="impModo" data-v="1">Um post só (carrossel com ${n} imagens)</button><button class="mini ${impCar ? '' : 'pri'}" data-act="impModo" data-v="0">${n} posts separados</button></div>
+    <div class="impgrade">${impPub.map((x, i) => `<div class="impcel"><img src="${x.u}" alt=""><span class="impn">${i + 1}</span><div class="linha"><button class="mini sec" data-act="impMove" data-i="${i}" data-d="-1" ${i ? '' : 'disabled'} aria-label="Mover para antes">◀</button><button class="mini sec" data-act="impMove" data-i="${i}" data-d="1" ${i < n - 1 ? '' : 'disabled'} aria-label="Mover para depois">▶</button><button class="mini sec" data-act="impTira" data-i="${i}" aria-label="Tirar esta imagem">×</button></div></div>`).join('')}</div>
+    <div class="linha" style="margin-top:12px"><button class="pri" data-act="impOk" ${n ? '' : 'disabled'}>Importar</button><button class="sec" data-act="fechaFicha">Cancelar</button></div></div>`);
+}
+async function importaPub(grupos, msg) {
+  let base = Date.now() - 1e9;
+  for (const fs of grupos) {
+    const n = novoPost(); n.status = 'publicado'; n.criado = base++; n.texto = '';
+    if (fs.length > 1) { n.formato = 'carrossel'; n.carModo = 'sequencia'; }
+    n.slides = fs.map(() => ({ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }));
+    for (let i = 0; i < fs.length; i++) await setImg(`img:${n.id}:${i}`, fs[i]);
+    S.posts.push(n);
+  }
+  save(); render(); toast(msg);
+}
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharFicha(); });
 
 /* ============ acervo mundial ao vivo ============ */
@@ -954,6 +975,10 @@ document.addEventListener('click', async e => {
   }
   if (a === 'wCarregar') return carregarArtistasMundo();
   if (a === 'importar') return $('#arqPub').click();
+  if (a === 'impModo') { impCar = b.dataset.v === '1'; return impTela(); }
+  if (a === 'impMove') { const i = +b.dataset.i, j = i + +b.dataset.d; [impPub[i], impPub[j]] = [impPub[j], impPub[i]]; return impTela(); }
+  if (a === 'impTira') { URL.revokeObjectURL(impPub[+b.dataset.i].u); impPub.splice(+b.dataset.i, 1); return impPub.length ? impTela() : fecharFicha(); }
+  if (a === 'impOk') { const fs = impPub.map(x => x.f), car = impCar && fs.length > 1; fecharFicha(); impPub.forEach(x => URL.revokeObjectURL(x.u)); impPub = []; return importaPub(car ? [fs] : fs.map(f => [f]), car ? `Carrossel com ${fs.length} imagens importado` : `${fs.length} posts importados`); }
   if (a === 'perfilReal') return abrir('instagram', 'https://www.instagram.com/' + encodeURIComponent((S.perfil.usuario || '').replace(/^@/, '')) + '/', 'Instagram');
   if (a === 'irPara') return ir(b.dataset.v);
   if (a === 'novoIr') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
@@ -1044,15 +1069,9 @@ document.addEventListener('change', async e => {
   if (t.id === 'arqRec' && t.files[0]) { const rs = garanteRecortes(p, mSlot); const k = 'c' + uid(); await setImg(`img:${p.id}:${mSlot}:${k}`, t.files[0]); rs.push({ k, forma: 'retangulo', x: .5, y: .5, w: .4, rot: 0 }); rAt = rs.length - 1; arranjo(p, mSlot); save(); return render(); }
   if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, t.files[0]); render(); return toast('Imagem aplicada'); }
   if (t.id === 'arqPub' && t.files.length) {
-    let base = Date.now() - 1e9; const fs = [...t.files].sort((a, b) => a.name.localeCompare(b.name, 'pt', { numeric: true }));
-    if (fs.length > 1 && confirm(`Estas ${fs.length} imagens são UM carrossel (um post só, na ordem dos nomes dos arquivos)?\n\nOK = um carrossel · Cancelar = posts separados`)) {
-      const n = novoPost(); n.status = 'publicado'; n.criado = base; n.texto = ''; n.formato = 'carrossel'; n.carModo = 'sequencia';
-      n.slides = fs.map(() => ({ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }));
-      for (let i = 0; i < fs.length; i++) await setImg(`img:${n.id}:${i}`, fs[i]);
-      S.posts.push(n); save(); render(); t.value = ''; return toast(`Carrossel com ${fs.length} imagens importado`);
-    }
-    for (const f of fs) { const n = novoPost(); n.status = 'publicado'; n.criado = base++; n.texto = ''; n.slides = [{ tipo: 'Publicado', texto: '', cena: '', simb: '', layout: LAY('base') }]; await setImg(`img:${n.id}:0`, f); S.posts.push(n); }
-    save(); render(); return toast(`${fs.length} posts importados`);
+    const fs = [...t.files].sort((a, b) => a.name.localeCompare(b.name, 'pt', { numeric: true })); t.value = '';
+    if (fs.length === 1) return importaPub([fs], 'Post importado');
+    impPub.forEach(x => URL.revokeObjectURL(x.u)); impPub = fs.map(f => ({ f, u: URL.createObjectURL(f) })); impCar = true; return impTela();
   }
   if (t.id === 'arqBk' && t.files[0]) {
     try { const d = JSON.parse(await t.files[0].text()); for (const [k, v] of Object.entries(d.imgs || {})) await kvSet(k, v); IMG.clear(); S = d.S; S.perfil = { ...PERFIL0, ...S.perfil }; save(); render(); toast('Cópia restaurada'); } catch (er) { toast('Arquivo inválido'); }
