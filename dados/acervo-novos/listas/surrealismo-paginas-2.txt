@@ -1,0 +1,15 @@
+# Imagens das fichas de museu (URL da imagem conferido na própria ficha) e WikiArt para trocar fotos de sala.
+Q19883704|img:https://www.moma.org/media/W1siZiIsIjQ3NjkwMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=f71a13e7eeff7601|https://www.moma.org/collection/works/80587
+Q19883706|img:https://www.moma.org/media/W1siZiIsIjQ1NzQxMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=485063640b449078|https://www.moma.org/collection/works/80589
+and-then-we-saw-daughter-minotaur|img:https://www.moma.org/media/W1siZiIsIjY0NTkwMiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=049740439b675e94|https://www.moma.org/collection/works/393384
+Q65363686|img:https://api.nga.gov/iiif/8f02528c-782c-46a2-95e0-d0f3a85b9972/full/!800,800/0/default.jpg|https://www.nga.gov/artworks/39112-blinded-minotaur-led-girl-iii-minotaur-aveugle-guide-par-une-fillette-iii
+Q27955513|img:https://s3-eu-west-2.amazonaws.com/ngs-mw-prod-v2/0/63/41360/41360.jpg|https://www.nationalgalleries.org/art-and-artists/20881
+Q19882479|wikiart:marc-chagall|Paris Through the Window
+Q1943810|wikiart:marc-chagall|Homage to Apollinaire
+Q134884751|wikiart:marc-chagall|The Big Wheel;La Grande Roue;The Ferris Wheel;Big wheel
+Q3698207|wikiart:marc-chagall|White Crucifixion
+Q20272660|wikiart:marc-chagall|The Praying Jew;Praying Jew
+Q19882531|wikiart:marcel-duchamp|Nude (Study), Sad Young Man on a Train;Sad Young Man on a Train
+Q6753412|wikiart:marcel-duchamp|Bride;The Bride
+Q19883612|wikiart:marcel-duchamp|The Passage from Virgin to Bride;Passage from Virgin to Bride
+Q20816340|wikiart:marcel-duchamp|Chocolate Grinder (No. 1);Chocolate Grinder No 1

@@ -102,7 +102,10 @@ if coleta == 'paginas':   # lista "chave|URL da ficha do museu" ou "chave|wikiar
         l = l.strip()
         if not l or l.startswith('#'): continue
         ch, src = l.split('|', 1); cands = []
-        if src.startswith('wikiart:'):
+        if src.startswith('img:'):   # imagem direta da ficha do museu: "chave|img:<URL da imagem>|<URL da ficha>"
+            u, pg = src[4:].rsplit('|', 1)
+            cands.append({'fonte': urllib.parse.urlparse(pg).netloc, 'pagina': pg, 'img': u, 'titulo': '', 'ano': ''})
+        elif src.startswith('wikiart:'):
             slug, tits = src[8:].split('|', 1); tits = tits.split(';')
             art = next((k for k, v in SLUG.items() if v == slug), slug); SLUG.setdefault(art, slug)
             ws = sorted(((nota(p.get('title', ''), tits, '', None), p) for p in wikiart(art)), key=lambda x: -x[0])
