@@ -1,0 +1,27 @@
+TITULO = '2. O OVNI no sonho (§§ 663–702)'
+C74='7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica'
+S = [
+ ('O símbolo que atinge o homem todo', C74, 'A visão une formas arquetípicas e instinto, e por isso toca o homem também na sua natureza animal.', 'legenda', [663]),
+ ('A escolhida pelo fenômeno', '9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva', 'O sonho compensa o sentimento de insignificância fazendo da sonhadora o alvo marcado pelo fogo.', 'legenda', [(664,665,None,'brota do inconsciente.')]),
+ ('A aranha voadora', 'SEM ENCAIXE (relato de sonho usado como base da interpretação)', 'O terceiro sonho: uma aranha metálica que voa e reza junto ao edifício das decisões internacionais.', 'base', [(666,666,None,'não estar completamente vestida.')]),
+ ('A psique contra a gravidade', C74, 'Tudo o que conhecemos tem peso, menos a psique: ela é antigravitação no sentido próprio.', 'legenda', [(667,667,'Todas as coisas da nossa experiência',None)]),
+ ('A aranha no centro da teia', '7.6. Mandalas e Simetria Circular Sagrada', 'A aranha azul no centro dos círculos lembra o olho de Deus e avisa do perigo de se identificar com o si-mesmo.', 'legenda', [(671,671,'A aranha e todos os outros animais',None),(672,672,None,'além de si mesmo.')]),
+ ('A prece para guiar as almas para baixo', '7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo', 'A prece pede à aranha divina que mantenha as almas na Terra: o eu não é o único senhor da casa.', 'legenda', [(666,666,'Uma figura preta','carregue-nos para a altura!"'),(673,673,None,'chamamos de inconsciente.')]),
+ ('Descer antes de subir', '5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção', 'Primeiro a descida ao chão da realidade e à própria sombra, depois a subida: uma catábase e uma anábase.', 'legenda', [(666,666,'Do corpo da aranha','carregue-nos para a altura!"'),674]),
+ ('A inconsciência não desculpa', '2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral', 'Ninguém vive sem pecar, e a natureza cobra a culpa mesmo de quem não sabe que a tem.', 'legenda', [(676,676,'Ninguém supõe de sã consciência','consciente da culpa, ou não.')]),
+ ('O ethos que não se codifica', '2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral', 'Cumprir um mandamento é obediência; a decisão ética começa no conflito de deveres e pede o homem todo.', 'legenda', [677]),
+ ('Carregado por algo que não conhece', C74, 'O homem se julga o agente, mas depende do inconsciente como o filho da mãe, e os sonhos falam ao homem inteiro.', 'legenda', [678]),
+ ('A prece como suspiro', '7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo', 'A vontade não força a subida; a aranha voadora traz a totalidade e lembra o instinto esquecido.', 'legenda', [(679,679,'Enquanto o consciente é dominado pelo funcionalismo',None)]),
+ ('O preço de dominar o afeto', '2.3. Os Sete Pecados Capitais, Intemperança e Sombra Moral', 'O afeto reprimido continua agindo; até o santo paga com sofrimento o domínio de si.', 'legenda', [680]),
+ ('Parente dos antropoides', '7.3. Juízo Final, Apocalipse e Balança Cósmica', 'O homem pode subir sem mutilar a natureza, mas só se algo o carregar; a vontade sozinha não basta.', 'legenda', [(681,681,None,'esses poderes se comportam como tais.')]),
+ ('Os dois sóis e as bolas que caem', 'SEM ENCAIXE (relato de sonho usado como base da interpretação)', 'O quarto sonho: um sol pálido, um segundo sol que vira bola e muitas outras que caem na Terra.', 'base', [(683,683,None,'viveria até onze-oito.')]),
+ ('Júpiter se aproxima da Terra', '7.3. Juízo Final, Apocalipse e Balança Cósmica', 'O sol empalidece de medo, e o inconsciente interpreta a ameaça como a vinda do pai dos deuses.', 'legenda', [(689,690,None,'aparição de pequenas imagens do grande Júpiter.')]),
+ ('O onze que leva ao oito', '7.6. Mandalas e Simetria Circular Sagrada', 'O oito é a quaternidade dupla, a ogdóade, símbolo da totalidade já insinuada pelos OVNIs.', 'legenda', [(691,692)]),
+ ('A anima calma diante do pânico', '1.6. O Feminino Velado, Enigmático e a Persona da Dama', 'A jovem que continua o seu trabalho é a anima, que insinua o si-mesmo escondido na projeção.', 'legenda', [693]),
+ ('A morte, grande concluidora', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'Só na morte se alcança a totalidade; teme o fim tudo o que ainda não está onde deveria estar.', 'legenda', [(694,695)]),
+ ('O medo coletivo da morte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'O fim do mundo temido seria a própria morte, e o medo não reconhecido é projetado nos OVNIs.', 'legenda', [(696,696,None,'não abro mão de nenhuma"')]),
+ ('O barco de Caronte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'O disco que vem do além buscar as almas lembra a barca que as leva através do Estige.', 'legenda', [699]),
+ ('A nave da morte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'Numa situação-limite chega a nave com os espíritos dos mortos, ou o exército dos mortos leva a alma.', 'base', [702]),
+ ('A magia que continua viva', '8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano', 'Curandeiros, livros de magia e horóscopos: a Idade Média e a Pré-história continuam vivas.', 'legenda', [700]),
+ ('O ser eterno esquecido', C74, 'Presos à consciência do momento, esquecemos os fundamentos psíquicos e caímos nos "ismos" sem raiz.', 'legenda', [(701,701,'Precisa-se de tão pouco','sem levar em conta o homem verdadeiro.')]),
+]
