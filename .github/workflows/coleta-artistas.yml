@@ -41,6 +41,8 @@ jobs:
           pip install pillow
           python3 - <<'PY'
           import os, subprocess, sys
+          if os.environ['ARTISTAS'].startswith('paginas:'):  # fichas de museu e WikiArt indicadas uma a uma
+              sys.exit(subprocess.call([sys.executable, 'ferramentas/coleta_imagens_fontes.py', 'paginas', os.environ['ARTISTAS'][8:], os.environ['ROTULO']]))
           if os.environ['ARTISTAS'].startswith('fontes:'):  # imagens de museus e WikiArt para obras sem imagem na Wikimedia
               c, l = os.environ['ARTISTAS'][7:].split('|')
               sys.exit(subprocess.call([sys.executable, 'ferramentas/coleta_imagens_fontes.py', c, l, os.environ['ROTULO']]))

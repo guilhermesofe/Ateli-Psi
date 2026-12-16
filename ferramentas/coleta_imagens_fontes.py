@@ -85,6 +85,52 @@ def mini(raw, nome):
     return {'w0': w0, 'h0': h0, 'bg': bg, 'pal': pal}
 
 
+WA = {}
+def wikiart(art):
+    if art not in WA:
+        s = SLUG.get(art); WA[art] = []
+        if s:
+            j = jget('https://www.wikiart.org/en/App/Painting/PaintingsByArtist?artistUrl=%s&json=2' % s)
+            WA[art] = j if isinstance(j, list) else []
+            print('wikiart', art, len(WA[art]), flush=True)
+    return WA[art]
+
+
+if coleta == 'paginas':   # lista "chave|URL da ficha do museu" ou "chave|wikiart:<artista>|título;título"
+    res = []
+    for l in open(lista, encoding='utf-8'):
+        l = l.strip()
+        if not l or l.startswith('#'): continue
+        ch, src = l.split('|', 1); cands = []
+        if src.startswith('wikiart:'):
+            slug, tits = src[8:].split('|', 1); tits = tits.split(';')
+            art = next((k for k, v in SLUG.items() if v == slug), slug); SLUG.setdefault(art, slug)
+            ws = sorted(((nota(p.get('title', ''), tits, '', None), p) for p in wikiart(art)), key=lambda x: -x[0])
+            for sc, p in ws[:3]:
+                if sc >= 2: cands.append({'fonte': 'WikiArt', 'pagina': 'https://www.wikiart.org/en/%s/%s' % (p.get('artistUrl', ''), p.get('url', '')),
+                                         'img': (p.get('image') or '').replace('!Large.jpg', ''), 'titulo': p.get('title', ''), 'ano': p.get('completitionYear')})
+        else:
+            r = tenta(src, 2); h = r.decode('utf-8', 'ignore') if r else ''
+            def meta(k):
+                m = re.search(r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]+content=["\']([^"\']+)' % k, h) or \
+                    re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']%s' % k, h)
+                return m.group(1).replace('&amp;', '&') if m else ''
+            t = meta('og:title') or (re.search(r'<title>(.*?)</title>', h, re.S) or [None, ''])[1] if h else ''
+            cands.append({'fonte': urllib.parse.urlparse(src).netloc, 'pagina': src, 'img': meta('og:image') or meta('twitter:image'),
+                          'titulo': (t or '').strip()[:200], 'ano': '', 'desc_pagina': meta('og:description')[:400]})
+        n = 0
+        for cd in cands:
+            if not cd.get('img'): continue
+            raw = tenta(urllib.parse.urljoin(cd['pagina'], cd['img']), 3)
+            if not raw: continue
+            try:
+                n += 1; nome = '%s-p%d' % (ch, n); cd.update(mini(raw, nome)); cd['arq'] = nome + '.webp'
+            except Exception as e: print('  imagem inválida', str(e)[:60]); n -= 1
+        print(ch, [(c['fonte'], c.get('titulo', '')[:60], c.get('arq')) for c in cands], flush=True)
+        res.append({'chave': ch, 'cands': cands}); time.sleep(1)
+    json.dump(res, open(os.path.join(OUT, rot + '.json'), 'w'), ensure_ascii=False, indent=1)
+    sys.exit(0)
+
 L = json.load(open(coleta))
 linhas = [l.strip() for l in open(lista, encoding='utf-8') if l.strip() and not l.startswith('#')]
 assert len(L) == len(linhas)
@@ -110,15 +156,6 @@ def vals(c, p):
     return [x['mainsnak'].get('datavalue', {}).get('value') for x in c.get(p, []) if x['mainsnak'].get('datavalue')]
 
 
-WA = {}
-def wikiart(art):
-    if art not in WA:
-        s = SLUG.get(art); WA[art] = []
-        if s:
-            j = jget('https://www.wikiart.org/en/App/Painting/PaintingsByArtist?artistUrl=%s&json=2' % s)
-            WA[art] = j if isinstance(j, list) else []
-            print('wikiart', art, len(WA[art]), flush=True)
-    return WA[art]
 
 
 res = []
