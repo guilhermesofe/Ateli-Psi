@@ -1,5 +1,7 @@
 # Guia: emoções por trecho (pelo contexto)
 
+> **Desativado em 15/12:** as emoções dos trechos saíram do app. Não marcar emoções em trechos novos. Este guia fica só como histórico.
+
 Objetivo: para cada trecho de `dados/trechos/<livro>.json`, dizer quais emoções do app ele evoca **pelo sentido** (citação + título + âncora), não pela palavra.
 
 ## Lista fechada (use só estes nomes, exatamente assim)

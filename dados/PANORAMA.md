@@ -1,6 +1,6 @@
 # PANORAMA — Ateliê Psi (estado em 13/12/2026)
 
-Visão de todo o programa, juntando os branches que andaram em paralelo. Leia antes do `HANDOFF.md` de cada branch.
+Visão de todo o programa, juntando os branches que andaram em paralelo. Leia antes do `HANDOFF.md`. Desde 14/12 há um ramo só, o `main`; trabalhe só nele.
 
 ## 1. O que é o programa
 
@@ -8,7 +8,7 @@ App para Windows (Tauri: HTML/CSS/JS em `src/`, Rust em `src-tauri/`) que transf
 
 Dados que o app já embute: `src/acervo-ampliado.json` (7.081 obras, ~96 artistas, Wikidata), `src/acervo.js` e `src/data.js` (obras curadas, temas, símbolos), `src/taxonomia.json` (Árvore Taxonômica: 10 eixos, ainda **sem o Eixo XI**), `src/banco.json` (situações, mitos, fases, citações curtas; gerado por `tools/banco/build.py`).
 
-**O banco de dados de conteúdo (pasta `dados/`) ainda não entra no app.** Os trechos, os Cruzamentos e o Índice Cruzado serão integrados só no final, quando o usuário pedir o instalador. Todo push no branch do app dispara o GitHub Actions que compila o instalador, por isso nada foi enviado para lá.
+**O banco de dados de conteúdo (pasta `dados/`) ainda não entra no app.** Os trechos, os Cruzamentos e o Índice Cruzado serão integrados só no final, quando o usuário pedir o instalador. (Desde 14/12 o app e os dados ficam no `main`, e push não gera instalador: só quando o Arthur pedir.)
 
 ## 2. Branches
 

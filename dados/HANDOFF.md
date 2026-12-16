@@ -330,7 +330,7 @@ Uso: legenda
 Citação completa: "Símbolo da alma, a abelha é por vezes identificada com Deméter [...]"
 ```
 
-`legenda` = trecho curto e imagético, pronto para acompanhar uma obra. `base` = trecho teórico, de fundamento, que não se liga a uma imagem.
+`legenda` = texto com começo, meio e fim sobre um assunto: o raciocínio completo do autor. Pode ser grande e pode usar [...] para tirar só partes acessórias; nunca começa ou termina no meio de uma frase, e todo referente fica dentro da legenda (regra do `CLAUDE.md`, 14/12). `base` = trecho explicativo de apoio (fundamentação), que não vai direto para o post.
 
 ## 4. Regras (obrigatórias)
 
@@ -399,7 +399,7 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - O acervo traz o Juízo Final de Michelangelo com ano 1600 (o certo é 1536–1541).
 
 ## Pendente para o app (enviar junto com a próxima leva, quando o usuário pedir o instalador)
-- `dados/pendente-app/*.patch`: prefixos e sufixos na busca e na análise (novo `src/afixos.js`; ganchos em `app.js`, `sentidos.js`, `index.html`). Ex.: sincericídio = sinceridade desmedida. Aplicar no branch do app (`claude/modest-bohr-vdkif5`) com `git am dados/pendente-app/*.patch`. Não enviado antes porque todo push no app dispara o instalador.
+- `dados/pendente-app/*.patch`: prefixos e sufixos na busca e na análise (novo `src/afixos.js`; ganchos em `app.js`, `sentidos.js`, `index.html`). Ex.: sincericídio = sinceridade desmedida. Já aplicado no `main` em 14/12 (ver "Pendências do app" abaixo).
 
 ## O Livro dos Símbolos (Taschen/ARAS) — trechos
 
@@ -415,7 +415,7 @@ O script confere numeração (sem duplicatas nem lacunas), campos vazios e a con
 - Acrescentado o EIXO XI — NATUREZA VIVA (11.1 Jardim/Temenos, 11.2 Plantas de Poder, 11.3 Flor e Fruto, 11.4 Animais-Guia), a pedido do usuário; pode ser revisto.
 - Livro dos Símbolos, Bloco 07: 11 trechos reclassificados (Jardim → 11.1; Cogumelo e Mandrágora → 11.2; cálice do lírio, lótus da lama e pêssego → 11.3). Não há mais SEM ENCAIXE nesse livro.
 - Dicionário parte 1 (Doc e json/md): Trechos 1 abelha, 145 animais → 11.4; 66 alho, 207 artemísia → 11.2; 18 acanto, 116 amor-perfeito → 11.3.
-- O app (`src/taxonomia.json`, branch do app) ainda não tem o Eixo XI. Não foi alterado: precisa de pedido do usuário.
+- O app (`src/taxonomia.json`, no `main`) ainda não tem o Eixo XI. Não foi alterado: precisa de pedido do usuário.
 
 ## A Psicologia das Cores (Eva Heller) — fonte não junguiana (13/12)
 - 154 trechos, um Bloco por cor (13 cores). Âncora sempre começa com "Fonte não junguiana (psicologia das cores)"; Classificação = ramo da Árvore só em 12 casos, senão `SEM ENCAIXE (psicologia das cores)`.

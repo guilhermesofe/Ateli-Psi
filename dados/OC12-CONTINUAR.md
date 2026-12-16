@@ -3,7 +3,7 @@
 Este guia é para a próxima sessão do Claude que for continuar o trabalho. Leia tudo antes de começar.
 
 ## Onde estamos (12/12/2026)
-- **Repositório e branch:** `guilhermesofe/Ateli-Psi`, branch `claude/funny-ride-kjqthh`. O PR #3 já está aberto; não abra outro.
+- **Repositório:** `guilhermesofe/Ateli-Psi`. Trabalhe só no `main`; não crie branches.
 - **Feito: OC 12 COMPLETA.** Partes 01–10, §§ 1–566, 544 trechos (último: 544, § 565). Omitidos por regra: §§ 494–495 (lembrança familiar), § 539 (boato sobre o Templo de Jerusalém), trechos políticos dos §§ 503, 557, 559, 562–563 e o colapso de Nietzsche (§ 559, dado de saúde).
 - **Doc no Google:** `1jJvqmbJ45Fz0fLPjjruzisHjcuQxvBz5sb17mkaTIHM`, título "Ateliê Psi — Trechos do OC 12 (Psicologia e Alquimia)".
 - **Faltam:** nada. Próximos passos: rodar o Índice Cruzado com as Partes 09–10, conferir ligações falsas dos trechos 387–544 e atualizar a planilha de teste do cruzamento.
@@ -97,7 +97,7 @@ Cada Parte começa com "Parte NN (§§ a–b — tema)" e "Total da Parte NN: X 
    python3 -I indice-cruzado/cruzar_mandalas.py <acervo.json> fontes/doc-trechos-oc12.txt planilhas/mandalas-oc12.csv
    ```
    Ponto fraco conhecido: o trecho 31 (chapéu) aparece em demasia.
-9. **Commit e push** em `claude/funny-ride-kjqthh`.
+9. **Commit e push** direto no `main` (`git pull --rebase origin main` antes do push).
 
 ## Pendências abertas
 - A planilha do Índice no Drive (`1YTV_-yvJV86xQmqjjDqtAXsE7PFeP5ifUWjVUNI62kI`) está desatualizada. Foi oferecida a atualização; o usuário não respondeu.

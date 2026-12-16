@@ -6,7 +6,7 @@ Cole este arquivo inteiro no começo da conversa. Ele se basta: diz onde está t
 - Responda sempre em português.
 - Repositório `guilhermesofe/ateli-psi`.
   - **Ramo único: `main`** (desde 14/12/2026). Tem o app (`src/`, `src-tauri/`, `ferramentas/`) e os dados (`dados/`) juntos.
-  - Cada sessão nova do Claude recebe um ramo próprio (`claude/...`). Trabalhe nele e, no fim de cada etapa, junte no `main`: `git fetch origin main && git merge origin/main`, depois `git push origin HEAD:main` (e também no seu ramo).
+  - Trabalhe só no `main`; não crie branches. Antes de cada push: `git pull --rebase origin main`, depois `git push origin main`.
   - **Push não gera mais instalador.** O instalador só é gerado quando o usuário pedir: Actions → "Instalador Windows" → Run workflow no `main` (ou `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`), ou ao criar uma tag `v*`.
   - Mudanças no app vão direto em `src/` (não há mais patches; os antigos 0001–0044 foram todos aplicados e a pasta `dados/pendente-app/` foi apagada em 14/12, fica só no histórico do git).
 - **Nada genérico e nada sem fonte** nos textos de legenda e de lâmina. Toda frase sugerida tem livro e página ou parágrafo.
