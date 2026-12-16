@@ -515,6 +515,8 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 8. **Dicionário de Símbolos:** 11 trechos ainda "base". A revisão depende do texto do livro, que o usuário vai enviar.
 9. **Divisão do trabalho:** desde 15/12 o Arthur pediu que tudo seja feito nesta sessão (antes, OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 eram da outra sessão).
 
+- **Texto da OC 10/4 (16/12):** `dados/fontes/oc10.txt` feito das duas versões .txt que o Arthur enviou. Texto da versão "cgjung" (menos erros de conversão: "eletr6nica", "H6rus", "totalidadade" etc. estão na outra), notas de rodapé e legendas dos quadros tiradas, §§ 589–824 postos pela versão "zlib" (a única que tem os números), capítulos em `⟦c …⟧`. Os 4 trechos oc10 batem com a fonte. As 47 palavras em que as versões discordam estão em `dados/revisao/oc10-diferencas-1612.txt`. Legendas novas do livro: o Arthur decide.
+
 ### Como entrou o OC 8/1 (15/12)
 - Fonte: `dados/fontes/oc8-1.txt`, feita do .txt (convertido de epub) que o Arthur enviou: notas de rodapé tiradas, `[n]` virou `⟦§ n⟧`, títulos dos capítulos viraram `⟦c …⟧`.
 - Partes: `dados/ferramentas/oc81/parte01.py` a `parte03.py`. Cada citação é copiada do livro (parágrafos inteiros ou cortes com [...] só em partes acessórias) e foi conferida por `gen_livro.py` e de novo contra o arquivo original.
