@@ -9,7 +9,8 @@ D=os.path.dirname(os.path.abspath(__file__))
 LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.txt','OC 8/2'),'oc71':('oc7-1.txt','OC 7/1'),'oc72':('oc7-2.txt','OC 7/2'),
        'oc10':('oc10.txt','OC 10/4'),'oc15':('oc15.txt','OC 15'),
        'oc92':('oc9-2.txt','OC 9/2'),
-       'bach':('agua-e-sonhos.txt','A Água e os Sonhos','Gaston Bachelard')}
+       'bach':('agua-e-sonhos.txt','A Água e os Sonhos','Gaston Bachelard'),
+       'oc161':('oc16-1.txt','OC 16/1')}
 # Terceiro campo (opcional) = autor da Fonte; sem ele, "C. G. Jung".
 # oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.
@@ -59,7 +60,7 @@ def gera(sigla,n,ini):
             if 'editores' in cap: bad.append((k,tit,'prefácio dos editores não é texto de Jung'))
             i=bisect.bisect_right(PP,pos)-1
             par=f"§ {PAR[i][1]}" if i>=0 and CAP[bisect.bisect_right(CP,PP[i])-1][1]==cap else None
-            if par and sigla in ('oc10','oc15','oc92'):
+            if par and sigla in ('oc10','oc15','oc92','oc161'):
                 j=bisect.bisect_left(PP,acha_fim(SRC,cit))-1
                 if j>i: par=f"§§ {PAR[i][1]}–{PAR[j][1]}"
             PAG=gera.PAG; pg=None
