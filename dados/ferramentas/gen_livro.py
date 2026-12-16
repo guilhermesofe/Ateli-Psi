@@ -7,7 +7,8 @@ Uso: python3 gen_livro.py <sigla> NN [trecho_inicial] [saida.txt]
 import re,sys,os,unicodedata,bisect,importlib.util
 D=os.path.dirname(os.path.abspath(__file__))
 LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.txt','OC 8/2'),'oc71':('oc7-1.txt','OC 7/1'),'oc72':('oc7-2.txt','OC 7/2'),
-       'oc10':('oc10.txt','OC 10/4'),'oc15':('oc15.txt','OC 15')}
+       'oc10':('oc10.txt','OC 10/4'),'oc15':('oc15.txt','OC 15'),
+       'oc92':('oc9-2.txt','OC 9/2')}
 # oc10 e oc15: o texto do livro (fontes/oc10.txt, fontes/oc15.txt) fica só na máquina (.gitignore), porque o repositório é público.
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.
 def norm(t):
@@ -56,7 +57,7 @@ def gera(sigla,n,ini):
             if 'editores' in cap: bad.append((k,tit,'prefácio dos editores não é texto de Jung'))
             i=bisect.bisect_right(PP,pos)-1
             par=f"§ {PAR[i][1]}" if i>=0 and CAP[bisect.bisect_right(CP,PP[i])-1][1]==cap else None
-            if par and sigla in ('oc10','oc15'):
+            if par and sigla in ('oc10','oc15','oc92'):
                 j=bisect.bisect_left(PP,acha_fim(SRC,cit))-1
                 if j>i: par=f"§§ {PAR[i][1]}–{PAR[j][1]}"
             PAG=gera.PAG; pg=None
