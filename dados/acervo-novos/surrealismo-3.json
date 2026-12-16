@@ -1,0 +1,753 @@
+{
+ "rotulo": "surrealismo-3",
+ "artistas": {
+  "Ismael Nery": {
+   "q": "Q1674197",
+   "nasc": "1900-10-09",
+   "morte": "1934-04-06",
+   "pais": "Brasil",
+   "mov": "",
+   "obras": [
+    {
+     "q": "Q65165244",
+     "t": "Autorretrato, 1927",
+     "en": "Self-portrait",
+     "a": "1927",
+     "d": "quadro de Ismael Nery",
+     "m": "",
+     "tec": "tinta a óleo, tela",
+     "g": "autorretrato",
+     "r": "autorretrato, Ismael Nery, céu",
+     "dim": "129.0 × 84.0 cm",
+     "f": "Ismael_Nery_-_Auto-retrato,_1927.jpg",
+     "h": "06",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Ismael_Nery\" class=\"extiw\" title=\"w:en:Ismael Nery\"><span title=\"Artista Brasileiro (1900–1934)\">Ismael Nery</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://issuu.com/bienal/docs/name208154\">[1]</a>",
+      "uso": "Public domain",
+      "w": 263,
+      "h": 400
+     },
+     "wiki": {
+      "pt": "Autorretrato, 1927"
+     },
+     "resumo_pt": "Autorretrato Rio/Paris é uma obra icônica de Ismael Nery, pintada em 1927, logo após o retorno de sua segunda viagem a Paris.",
+     "bg": "#9e9b7b",
+     "pal": [
+      "#262e1a",
+      "#567950",
+      "#afbac0",
+      "#6f451a",
+      "#8ca78e"
+     ]
+    }
+   ]
+  },
+  "Alberto Martini": {
+   "q": "Q2831794",
+   "nasc": "1876-11-24",
+   "morte": "1954-11-08",
+   "pais": "Reino da Itália, Itália",
+   "mov": "simbolismo",
+   "obras": [
+    {
+     "q": "Q133316241",
+     "t": "Portrait of Wally Toscanini",
+     "en": "Portrait of Wally Toscanini",
+     "a": "1925",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "retrato",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_Ritratto_di_Wally_Toscanini_1925.jpg",
+     "h": "f5",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 10748,
+      "h": 7050
+     },
+     "wiki": {},
+     "bg": "#050403",
+     "pal": [
+      "#020203",
+      "#4d3d24",
+      "#2a231b",
+      "#7e6235",
+      "#b29557"
+     ]
+    },
+    {
+     "q": "Q133316473",
+     "t": "Marchioness Casati as Sioux chief (Grand Canyon)",
+     "en": "Marchioness Casati as Sioux chief (Grand Canyon)",
+     "a": "1925",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_La_marchesa_Casati_come_capo_Sioux_(Grand_Canyon).jpg",
+     "h": "00",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 2919,
+      "h": 6343
+     },
+     "wiki": {},
+     "bg": "#63543b",
+     "pal": [
+      "#4c3d2c",
+      "#281c15",
+      "#827c65",
+      "#b9b28e",
+      "#735d3d"
+     ]
+    },
+    {
+     "q": "Q133316659",
+     "t": "The Daumier album",
+     "en": "The Daumier album",
+     "a": "1924",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_L'album_di_Daumier.jpg",
+     "h": "39",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 8238,
+      "h": 8390
+     },
+     "wiki": {},
+     "bg": "#4d2d13",
+     "pal": [
+      "#80775d",
+      "#0b0706",
+      "#412514",
+      "#574429",
+      "#b0591a"
+     ]
+    },
+    {
+     "q": "Q133319551",
+     "t": "The Marchesa Casati as Cesare Borgia",
+     "en": "The Marchesa Casati as Cesare Borgia",
+     "a": "1925",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_La_marchesa_Casati_come_Cesare_Borgia.jpg",
+     "h": "4a",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3884,
+      "h": 8080
+     },
+     "wiki": {},
+     "bg": "#28261d",
+     "pal": [
+      "#0b0b0c",
+      "#3e4331",
+      "#645a37",
+      "#9e9465",
+      "#897845"
+     ]
+    },
+    {
+     "q": "Q133319967",
+     "t": "Maria Petringa Martini",
+     "en": "Maria Petringa Martini",
+     "a": "1925",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_Maria_Petringa_Martini.jpg",
+     "h": "d0",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4083,
+      "h": 5406
+     },
+     "wiki": {},
+     "bg": "#394154",
+     "pal": [
+      "#323f57",
+      "#d6b68f",
+      "#070604",
+      "#907c67"
+     ]
+    },
+    {
+     "q": "Q133320033",
+     "t": "Lady with pink feathers",
+     "en": "Lady with pink feathers",
+     "a": "1927",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_Signora_con_piume_rosa.jpg",
+     "h": "e6",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4569,
+      "h": 5493
+     },
+     "wiki": {},
+     "bg": "#080606",
+     "pal": [
+      "#21251d",
+      "#c0784c",
+      "#020101",
+      "#c79f71",
+      "#473525"
+     ]
+    },
+    {
+     "q": "Q141697698",
+     "t": "Isotta",
+     "en": "Isotta",
+     "a": "1924",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_Isotta.jpg",
+     "h": "7d",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 5065,
+      "h": 7100
+     },
+     "wiki": {},
+     "bg": "#312913",
+     "pal": [
+      "#19170e",
+      "#caa970",
+      "#493d1a",
+      "#b78c54",
+      "#d8cb9c"
+     ]
+    },
+    {
+     "q": "Q141711035",
+     "t": "Couple",
+     "en": "Couple",
+     "a": "1928",
+     "d": "",
+     "m": "",
+     "tec": "tinta a óleo, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_Couple_(La_coppia).jpg",
+     "h": "8a",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3799,
+      "h": 4949
+     },
+     "wiki": {},
+     "bg": "#685a44",
+     "pal": [
+      "#454134",
+      "#c7be9c",
+      "#968b6f",
+      "#747360",
+      "#e5dab3"
+     ]
+    },
+    {
+     "q": "Q141711042",
+     "t": "The Marchesa Casati as Euterpe",
+     "en": "The Marchesa Casati as Euterpe",
+     "a": "1931",
+     "d": "",
+     "m": "",
+     "tec": "tinta a óleo, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_La_marchesa_Casati_come_Euterpe.jpg",
+     "h": "ea",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4317,
+      "h": 5441
+     },
+     "wiki": {},
+     "bg": "#845a30",
+     "pal": [
+      "#72573d",
+      "#21120e",
+      "#c9b491",
+      "#a28b6b",
+      "#966a35"
+     ]
+    },
+    {
+     "q": "Q141711057",
+     "t": "The name of Jesus on the lips",
+     "en": "The name of Jesus on the lips",
+     "a": "1934",
+     "d": "",
+     "m": "",
+     "tec": "papel, tinta a óleo",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Alberto_Martini_-_Sulle_labbra_il_nome_di_Gesù.jpg",
+     "h": "a1",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 6926,
+      "h": 9228
+     },
+     "wiki": {},
+     "bg": "#b3a594",
+     "pal": [
+      "#957e76",
+      "#b09894",
+      "#8d544c",
+      "#cbcfd3",
+      "#beaeb3"
+     ]
+    },
+    {
+     "q": "Q141711420",
+     "t": "Diana",
+     "en": "Diana",
+     "a": "1916",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Diana_by_Alberto_Martini.jpg",
+     "h": "9e",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3246,
+      "h": 5222
+     },
+     "wiki": {},
+     "bg": "#09090c",
+     "pal": [
+      "#7e6858",
+      "#a98f79",
+      "#4f4b4a",
+      "#020203",
+      "#cab093"
+     ]
+    },
+    {
+     "q": "Q141734307",
+     "t": "The Sun's Fantasies (Enchanted Garden)",
+     "en": "The Sun's Fantasies (Enchanted Garden)",
+     "a": "1912",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(Giardino_incantato)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "f2",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3957,
+      "h": 5670
+     },
+     "wiki": {},
+     "bg": "#a1938c",
+     "pal": [
+      "#9794a2",
+      "#ac9378",
+      "#b8aca6",
+      "#8b7e82"
+     ]
+    },
+    {
+     "q": "Q141734533",
+     "t": "The Sun's Fantasies (The Rivers)",
+     "en": "The Sun's Fantasies (The Rivers)",
+     "a": "1912",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(I_Fiumi)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "62",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4178,
+      "h": 5804
+     },
+     "wiki": {},
+     "bg": "#afa78a",
+     "pal": [
+      "#99a181",
+      "#aab3a5",
+      "#bc9c65",
+      "#cec394"
+     ]
+    },
+    {
+     "q": "Q141734582",
+     "t": "The Sun's Fantasies (The Aurora)",
+     "en": "The Sun's Fantasies (The Aurora)",
+     "a": "1912",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(L'Aurora)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "16",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4711,
+      "h": 6641
+     },
+     "wiki": {},
+     "bg": "#bdb989",
+     "pal": [
+      "#beb773",
+      "#dedc86",
+      "#99a6b0",
+      "#dcddb8",
+      "#bec0a7"
+     ]
+    },
+    {
+     "q": "Q141734656",
+     "t": "The Sun's Fantasies (The Man Who Walks on the Sea)",
+     "en": "The Sun's Fantasies (The Man Who Walks on the Sea)",
+     "a": "1912",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(L'uomo_che_cammina_sul_mare)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "98",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4527,
+      "h": 6485
+     },
+     "wiki": {},
+     "bg": "#bab2a4",
+     "pal": [
+      "#9ca7af",
+      "#c3a86d",
+      "#cebda5",
+      "#c9cbcb",
+      "#7a6b77"
+     ]
+    },
+    {
+     "q": "Q141734664",
+     "t": "The Sun's Fantasies (The Pearl Cave)",
+     "en": "The Sun's Fantasies (The Pearl Cave)",
+     "a": "1912",
+     "d": "",
+     "m": "Luigi Bailo Museum",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(La_grotta_delle_perle)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "c5",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4078,
+      "h": 5710
+     },
+     "wiki": {},
+     "bg": "#bca48f",
+     "pal": [
+      "#9390b3",
+      "#bebac5",
+      "#b19071",
+      "#8b727f",
+      "#684c6a"
+     ]
+    },
+    {
+     "q": "Q141734718",
+     "t": "The Sun's Fantasies (The Sphinx of the Sea)",
+     "en": "The Sun's Fantasies (The Sphinx of the Sea)",
+     "a": "1912",
+     "d": "",
+     "m": "",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(La_sfinge_del_Mare)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "29",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3579,
+      "h": 4991
+     },
+     "wiki": {},
+     "bg": "#8f97a8",
+     "pal": [
+      "#99adba",
+      "#868ca2",
+      "#797185",
+      "#d4d1c9",
+      "#bcbdad"
+     ]
+    },
+    {
+     "q": "Q141734739",
+     "t": "The Sun's Fantasies (The Golden Cabins)",
+     "en": "The Sun's Fantasies (The Golden Cabins)",
+     "a": "1912",
+     "d": "",
+     "m": "Luigi Bailo Museum",
+     "tec": "pastel, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "(Treviso)_Le_fantasie_del_sole_(Le_capanne_d'oro)_di_Alberto_Martini_-_Museo_Civico_Luigi_Bailo.jpg",
+     "h": "75",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3344,
+      "h": 4610
+     },
+     "wiki": {},
+     "bg": "#aaacac",
+     "pal": [
+      "#bdc2c1",
+      "#9da5b3",
+      "#d0c49a",
+      "#b7a671",
+      "#86888d"
+     ]
+    },
+    {
+     "q": "Q142323077",
+     "t": "",
+     "en": "",
+     "a": "1895",
+     "d": "painting by Alberto Martini",
+     "m": "",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "135.0 × 185.0 cm",
+     "f": "Alberto_Martini_-_Antica_gualchiera_trevigiana.jpg",
+     "h": "5e",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alberto_Martini\" class=\"extiw\" title=\"w:en:Alberto Martini\"><span title=\"Italian painter (1876-1954)\">Alberto Martini</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.finestresullarte.info/mostre/a-oderzo-mostra-alberto-martini-e-edgar-allan-poe\">https://www.finestresullarte.info/mostre/a-oderzo-mostra-alberto-martini-e-edgar-allan-poe</a>",
+      "uso": "Public domain",
+      "w": 1300,
+      "h": 952
+     },
+     "wiki": {},
+     "bg": "#554e4c",
+     "pal": [
+      "#665c57",
+      "#4a423f",
+      "#a9a29d",
+      "#897f77"
+     ]
+    },
+    {
+     "q": "Q142579517",
+     "t": "Vanitas with Self-Portrait",
+     "en": "Vanitas with Self-Portrait",
+     "a": "1920",
+     "d": "",
+     "m": "",
+     "tec": "pastel, papel",
+     "g": "",
+     "r": "",
+     "dim": "54.0 × 46.0 cm",
+     "f": "Alberto_Martini_-_Vanitas_con_Autoritratto_(1920).jpg",
+     "h": "da",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alberto_Martini\" class=\"extiw\" title=\"w:en:Alberto Martini\"><span title=\"Italian painter (1876-1954)\">Alberto Martini</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.artribune.com/editoria/grafica-illustrazione/2021/06/illustrazione-alberto-martini-edgar-allan-poe/\">https://www.artribune.com/editoria/grafica-illustrazione/2021/06/illustrazione-alberto-martini-edgar-allan-poe/</a>",
+      "uso": "Public domain",
+      "w": 1077,
+      "h": 1300
+     },
+     "wiki": {},
+     "bg": "#353f3b",
+     "pal": [
+      "#252527",
+      "#3e4547",
+      "#684a3f",
+      "#807a6b",
+      "#a3a094"
+     ]
+    }
+   ]
+  },
+  "Wols": {
+   "q": "Q553952",
+   "nasc": "1913-05-27",
+   "morte": "1951-09-01",
+   "pais": "Alemanha",
+   "mov": "arte abstrata",
+   "obras": []
+  },
+  "María Izquierdo": {
+   "q": "Q461937",
+   "nasc": "1902-11-12",
+   "morte": "1955-12-03",
+   "pais": "México",
+   "mov": "",
+   "obras": [
+    {
+     "q": "Q109655267",
+     "t": "Viernes de Dolores",
+     "en": "Viernes de Dolores",
+     "a": "1945",
+     "d": "painting by María Izquierdo",
+     "m": "Colección Andrés Blaisten",
+     "tec": "tela, tinta a óleo",
+     "g": "alegoria",
+     "r": "flor, altar, melancia, Nossa Senhora das Dores, Papel picado, vela",
+     "dim": "76.0 × 60.5 cm",
+     "f": "Viernes_de_Dolores_de_María_Izquierdo_en_el_Museo_Nacional_de_San_Carlos.jpg",
+     "h": "d1",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Luisalvaz\" title=\"User:Luisalvaz\">Luisalvaz</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 3448,
+      "h": 4592
+     },
+     "wiki": {
+      "es": "Viernes de Dolores (pintura)"
+     },
+     "bg": "#8a5c37",
+     "pal": [
+      "#792814",
+      "#301619",
+      "#433a3b",
+      "#924c1b",
+      "#9e896d"
+     ]
+    }
+   ]
+  }
+ },
+ "obras_avulsas": [
+  {
+   "q": "120",
+   "en": "",
+   "img": "",
+   "criador": ""
+  }
+ ]
+}
