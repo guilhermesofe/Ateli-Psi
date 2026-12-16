@@ -1,0 +1,3558 @@
+[
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Les Demoiselles d'Avignon",
+  "q": "Q910199",
+  "wiki": {
+   "en": "Les Demoiselles d'Avignon",
+   "pt": "Les demoiselles d'Avignon"
+  },
+  "arq_en": "Les_Demoiselles_d'Avignon.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/4/4c/Les_Demoiselles_d%27Avignon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Les_Demoiselles_d%27Avignon.jpg/330px-Les_Demoiselles_d%27Avignon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>\n</p>",
+   "credito": "<p>Museum of Modern Art, New York\n</p>",
+   "w": 4500,
+   "h": 4661,
+   "pagina": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg"
+  },
+  "t": "Les demoiselles d'Avignon",
+  "en": "Les Demoiselles d'Avignon",
+  "a": "1907",
+  "d": "Pintura feita em 1907 ,demorou 9 meses para ser feita",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato de grupo",
+  "r": "mulher, nudez, nu artístico, fruta, prostituto(a)",
+  "dim": "96.0 × 92.0 cm",
+  "f": "",
+  "resumo_pt": "Les Demoiselles d'Avignon é um quadro do pintor espanhol Pablo Picasso feito em 1907. Levou nove meses para ser feito, vindo a se tornar uma das obras responsáveis por revolucionar a história da arte, formando a base para o cubismo e a pintura abstrata. Ela é o marco, portanto, do início dos experimentos com a linguagem cubista. Mas esta revolucionária obra foi incompreendida até mesmo pelos amigos do pintor, pois esses não aprovaram seu estilo, onde corpos e fundos transformam-se em formas geométricas. O primeiro título que o quadro recebeu foi Bordel Filosófico.",
+  "resumo_en": "Les Demoiselles d'Avignon is a large oil painting created in 1907 by the Spanish artist Pablo Picasso. Part of the permanent collection of the Museum of Modern Art in New York, it portrays five nude female prostitutes in a brothel on Carrer d'Avinyó, a street in Barcelona, Spain. The figures are confrontational and not conventionally feminine, being rendered with angular and disjointed body shapes, some to a menacing degree. The far left figure exhibits facial features and dress of Egyptian or southern Asian style. The two adjacent figures are in an Iberian style of Picasso's Spain, while the two on the right have African mask-like features. Picasso said the ethnic primitivism evoked in these masks moved him to \"liberate an utterly original artistic style of compelling, even savage force\" leading him to add a shamanistic aspect to his project.",
+  "bg": "#ac998d",
+  "pal": [
+   "#664e4a",
+   "#94594e",
+   "#d5a092",
+   "#a89790",
+   "#797978"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Les_Demoiselles_d%27Avignon.jpg/330px-Les_Demoiselles_d%27Avignon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Guernica (Picasso)",
+  "q": "Q175036",
+  "wiki": {
+   "en": "Guernica (Picasso)",
+   "pt": "Guernica (quadro)"
+  },
+  "arq_en": "PicassoGuernica.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/PicassoGuernica.jpg/330px-PicassoGuernica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "<p>Pablo Picasso\n</p>",
+   "credito": "<p>PICASSO, la exposición del Reina-Prado.  <i>Guernica</i> is in the collection of <a href=\"//en.wikipedia.org/wiki/Museo_Reina_Sofia\" class=\"mw-redirect\" title=\"Museo Reina Sofia\">Museo Reina Sofia</a>, <a href=\"//en.wikipedia.org/wiki/Madrid\" title=\"Madrid\">Madrid</a>.<sup id=\"cite_ref-1\" class=\"",
+   "w": 464,
+   "h": 211,
+   "pagina": "https://en.wikipedia.org/wiki/File:PicassoGuernica.jpg"
+  },
+  "t": "Guernica",
+  "en": "Guernica",
+  "a": "1937",
+  "d": "pintura anti-guerra de Pablo Picasso de 1937",
+  "m": "Museu Nacional Centro de Arte Reina Sofia",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura histórica",
+  "r": "Guerra Civil Espanhola, Bombardeio de Guernica",
+  "dim": "349.0 × 776.0 cm",
+  "f": "Mural_del_\"Guernica\"_de_Picasso.jpg",
+  "h": "76",
+  "resumo_pt": "Com 349 cm de altura por 776,5 cm de comprimento, Guernica, uma das obras mais famosas de Pablo Picasso (1881–1973), pintada a óleo em 1937, é uma “declaração de guerra contra a guerra e um manifesto contra a violência”. O quadro, além de ser um ícone da Guerra Civil Espanhola, é hoje um símbolo do antimilitarismo mundial e da luta pela liberdade do ser humano.",
+  "resumo_en": "Guernica is a large 1937 oil painting by Spanish artist Pablo Picasso. It is one of his best-known works, regarded by many art critics as the most moving and powerful anti-war painting in history. It is exhibited in the Museo Reina Sofía in Madrid.",
+  "bg": "#655a5c",
+  "pal": [
+   "#585055",
+   "#2d2b35",
+   "#8d878a",
+   "#d6d6d7",
+   "#bab9ba"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Mural_del_%22Guernica%22_de_Picasso.jpg/330px-Mural_del_%22Guernica%22_de_Picasso.jpg"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "The Old Guitarist",
+  "q": "Q3228112",
+  "wiki": {
+   "en": "The Old Guitarist",
+   "pt": "Vieux guitariste aveugle"
+  },
+  "arq_en": "Old_guitarist_chicago.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/bc/Old_guitarist_chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/Old_guitarist_chicago.jpg/330px-Old_guitarist_chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.artic.edu/aic/collections/artwork/28067?search_no=5&amp;index=0\">The Art Institute of Chicago</a> and <a rel=\"nofollow\" class=\"external text\" href=\"http://jacquelinemhadel.com/tag/pablo-picasso/\">jacquelinemhadel.com</a>\n</p>",
+   "w": 5363,
+   "h": 7989,
+   "pagina": "https://en.wikipedia.org/wiki/File:Old_guitarist_chicago.jpg"
+  },
+  "t": "Vieux guitariste aveugle",
+  "en": "The Old Guitarist",
+  "a": "1903",
+  "d": "pintura de Pablo Picasso",
+  "m": "Art Institute of Chicago",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo",
+  "g": "retrato",
+  "r": "homem, guitarra, guitarrista",
+  "dim": "121.0 × 92.0 cm",
+  "f": "",
+  "resumo_pt": "Vieux guitariste aveugle é uma pintura do espanhol Pablo Picasso, concebida por este no ano de 1903.",
+  "resumo_en": "The Old Guitarist is an oil painting by Pablo Picasso, which he created in late 1900 and early 1901. It depicts an elderly musician, a haggard man with threadbare clothing, who is hunched over his guitar while playing in the streets of Barcelona, Spain. It is on display at the Art Institute of Chicago as part of the Helen Birch Bartlett Memorial Collection.",
+  "bg": "#2e3e41",
+  "pal": [
+   "#243238",
+   "#416369",
+   "#444c42"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/Old_guitarist_chicago.jpg/330px-Old_guitarist_chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "La Vie (painting)",
+  "q": "Q1799228",
+  "wiki": {
+   "en": "La Vie (painting)",
+   "pt": "La vie"
+  },
+  "arq_en": "La_Vie_by_Pablo_Picasso.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/1/11/La_Vie_by_Pablo_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/La_Vie_by_Pablo_Picasso.jpg/330px-La_Vie_by_Pablo_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p>Pablo Picasso<br>\n(Life time: 1973)\n</p>",
+   "credito": "<p>2. <a rel=\"nofollow\" class=\"external free\" href=\"https://www.clevelandart.org/art/1945.24\">https://www.clevelandart.org/art/1945.24</a><br>1, <a rel=\"nofollow\" class=\"external free\" href=\"http://m.iphotoscrap.com/m.scrap.view.php?q=La+Vie+%26+Picasso&amp;ap=0&amp;df=3\">http://m.iphotoscrap.com/m.",
+   "w": 5102,
+   "h": 7834,
+   "pagina": "https://en.wikipedia.org/wiki/File:La_Vie_by_Pablo_Picasso.jpg"
+  },
+  "t": "La vie",
+  "en": "La Vie",
+  "a": "1903",
+  "d": "pintura de Pablo Picasso",
+  "m": "Cleveland Museum of Art",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "alegoria",
+  "r": "homem, Carles Casagemas",
+  "dim": "196.5 × 129.2 cm",
+  "f": "",
+  "resumo_pt": "La vie é uma pintura do espanhol Pablo Picasso, concebida por este no ano de 1903.",
+  "resumo_en": "La Vie is a 1903 oil painting by Pablo Picasso. It is widely regarded as the pinnacle of Picasso's Blue Period.",
+  "bg": "#245154",
+  "pal": [
+   "#113b49",
+   "#1f5a64",
+   "#6d877e"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/La_Vie_by_Pablo_Picasso.jpg/330px-La_Vie_by_Pablo_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Family of Saltimbanques",
+  "q": "Q5433371",
+  "wiki": {
+   "en": "Family of Saltimbanques",
+   "pt": "La famille de saltimbanques"
+  },
+  "arq_en": "Family_of_Saltimbanques.JPG",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/c/ca/Family_of_Saltimbanques.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ca/Family_of_Saltimbanques.JPG/330px-Family_of_Saltimbanques.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.nga.gov/artworks/46665-family-saltimbanques\">https://www.nga.gov/artworks/46665-family-saltimbanques</a><br><small>Under US laws mechanical reproduction of a work does not create an additional copyright to that of the original.</small>\n</p",
+   "w": 6311,
+   "h": 5887,
+   "pagina": "https://en.wikipedia.org/wiki/File:Family_of_Saltimbanques.JPG"
+  },
+  "t": "La famille de saltimbanques",
+  "en": "Family of Saltimbanques",
+  "a": "1905",
+  "d": "pintura de Pablo Picasso",
+  "m": "Galeria Nacional de Arte",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "83.8 × 90.4 cm",
+  "f": "",
+  "resumo_pt": "La famille de saltimbanques,, é um quadro do pintor espanhol Pablo Picasso, datado de 1905, que marca a transição entre sua fase azul e a fase rosa, sendo considerado uma das maiores obras-primas. O óleo sobre tela tem 212,8 X 229,6 cm e encontra-se exposto em Washington, na National Gallery of Art. Pertence à fase rosa, anterior ao cubismo, em que Picasso volta a se aproximar dos princípios clássicos de beleza. Suas telas adquirem um tom mais natural e delicado, com predominância da cor rosa e vermelho. Nesta fase, ocorrida entre a segunda metade do ano 1904 e durante 1905, o artista desenhava, gravava e pintava várias figuras e pequenos grupos de saltimbancos, arlequins e bobos da corte.",
+  "resumo_en": "Family of Saltimbanques is a 1905 oil on canvas painting by Pablo Picasso. The work depicts six saltimbanques, a kind of itinerant circus performer, in a desolate landscape. It is considered the masterpiece of Picasso's Rose Period, sometimes called his circus period. The painting is housed in the collection of the National Gallery of Art in Washington, D.C.",
+  "bg": "#978d85",
+  "pal": [
+   "#766661",
+   "#a29185",
+   "#584543",
+   "#a2afb3"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ca/Family_of_Saltimbanques.JPG/330px-Family_of_Saltimbanques.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Garçon à la pipe",
+  "q": "Q80317",
+  "wiki": {
+   "en": "Garçon à la pipe",
+   "pt": "Garçon à la Pipe"
+  },
+  "arq_en": "Garçon_à_la_pipe.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/9/9c/Gar%C3%A7on_%C3%A0_la_pipe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Gar%C3%A7on_%C3%A0_la_pipe.jpg/330px-Gar%C3%A7on_%C3%A0_la_pipe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.emaze.com/@AIQZZLQF/Presentation-Name\">[1]</a>\n</p>",
+   "w": 1286,
+   "h": 1600,
+   "pagina": "https://en.wikipedia.org/wiki/File:Gar%C3%A7on_%C3%A0_la_pipe.jpg"
+  },
+  "t": "Garçon à la pipe",
+  "en": "Garçon à la pipe",
+  "a": "1905",
+  "d": "pintura de Pablo Picasso",
+  "m": "",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato",
+  "r": "menino, cachimbo",
+  "dim": "100.0 × 81.3 cm",
+  "f": "",
+  "resumo_pt": "Garçon à la Pipe é uma pintura do espanhol Pablo Picasso, concebida por este no ano de 1905. Picasso pintou o famoso quadro aos 24 anos, durante o seu Período Rosa.",
+  "resumo_en": "Garçon à la Pipe is an oil on canvas painting by Pablo Picasso. It was painted in 1905 when Picasso was 24 years old, during his Rose Period, soon after he settled in the Montmartre area of Paris. The painting depicts a Parisian adolescent boy who holds a pipe in his left hand and wears a garland of flowers on his head, surrounded by two floral decorations. The subject was a local boy named \"P’tit Louis\" who died at a young age. The painting is listed as one of the most expensive paintings, after being sold at Sotheby's auction for $104 million on 5 May 2004. It is currently the fifth highest selling painting by Picasso.",
+  "bg": "#5b381a",
+  "pal": [
+   "#5f2715",
+   "#2a3e4c",
+   "#987545",
+   "#514c40"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Gar%C3%A7on_%C3%A0_la_pipe.jpg/330px-Gar%C3%A7on_%C3%A0_la_pipe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Girl before a Mirror",
+  "q": "Q19589746",
+  "wiki": {
+   "en": "Girl before a Mirror"
+  },
+  "arq_en": "GirlBeforeAMirror.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/6/60/GirlBeforeAMirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/6/60/GirlBeforeAMirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "<p>painting by Pablo Picasso, photo unknown\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"http://www.moma.org/collection/works/78311\">http://www.moma.org/collection/works/78311</a>\n</p>",
+   "w": 282,
+   "h": 352,
+   "pagina": "https://en.wikipedia.org/wiki/File:GirlBeforeAMirror.jpg"
+  },
+  "t": "Girl before a Mirror",
+  "en": "Girl before a Mirror",
+  "a": "1932",
+  "d": "pintura de Pablo Picasso",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "162.3 × 130.2 cm",
+  "f": "",
+  "resumo_en": "Girl before a Mirror (French: Jeune fille devant un miroir) is an oil on canvas painting by Pablo Picasso, which he created in 1932. The painting is a portrait of Picasso's mistress and muse, Marie-Thérèse Walter, who is depicted standing in front of a mirror looking at her reflection. It has been in the permanent collection of the Museum of Modern Art in New York City since 1938.",
+  "bg": "#785345",
+  "pal": [
+   "#4b4d4c",
+   "#616b67",
+   "#2c2828",
+   "#8f8271",
+   "#c5c0b5"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/6/60/GirlBeforeAMirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "The Weeping Woman",
+  "q": "Q3267954",
+  "wiki": {
+   "en": "The Weeping Woman",
+   "pt": "A mulher que chora"
+  },
+  "arq_en": "Picasso_The_Weeping_Woman_Tate_identifier_T05010_10.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/1/14/Picasso_The_Weeping_Woman_Tate_identifier_T05010_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/1/14/Picasso_The_Weeping_Woman_Tate_identifier_T05010_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "<a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://media.tate.org.uk/art/images/work/T/T05/T05010_10.jpg\">https://media.tate.org.uk/art/images/work/T/T05/T05010_10.jpg</a>",
+   "w": 286,
+   "h": 348,
+   "pagina": "https://en.wikipedia.org/wiki/File:Picasso_The_Weeping_Woman_Tate_identifier_T05010_10.jpg"
+  },
+  "t": "A mulher que chora",
+  "en": "Weeping Woman",
+  "a": "1937",
+  "d": "quadro de Pablo Rolasso",
+  "m": "Tate",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato",
+  "r": "mulher, Dora Maar, choro",
+  "dim": "50.0 × 60.8 cm",
+  "f": "",
+  "resumo_pt": "A mulher que chora é uma pintura de Pablo Picasso. A data de criação é 1937. A obra é um retrato de Dora Maar chorando.",
+  "resumo_en": "The Weeping Woman is a series of oil on canvas paintings by Pablo Picasso, the last of which was created in late 1937. The paintings depict Dora Maar, Picasso's mistress and muse. The Weeping Woman paintings were produced by Picasso in response to the bombing of Guernica in the Spanish Civil War and are closely associated with the iconography in his painting Guernica.",
+  "bg": "#804b20",
+  "pal": [
+   "#19212b",
+   "#d39d13",
+   "#936d2b",
+   "#4e3627",
+   "#4c5d56"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/1/14/Picasso_The_Weeping_Woman_Tate_identifier_T05010_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Three Musicians",
+  "q": "Q124651266",
+  "wiki": {
+   "en": "Three Musicians"
+  },
+  "arq_en": "",
+  "img_en": "",
+  "mini_en": "",
+  "t": "Three Musicians",
+  "en": "Three Musicians",
+  "a": "",
+  "d": "página de desambiguação da Wikimedia",
+  "m": "",
+  "criador_wd": "",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "Three Musicians may refer to:Trio (music)\nThree Musicians (Picasso), either of two oil paintings of the same subject by Pablo Picasso\nThree Musicians (Velázquez), an oil painting by Diego Velázquez"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Le Rêve (Picasso)",
+  "q": "Q1810165",
+  "wiki": {
+   "en": "Le Rêve (Picasso)",
+   "pt": "Le Rêve"
+  },
+  "arq_en": "Le-reve-1932.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/9/9d/Le-reve-1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/9/9d/Le-reve-1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Pablo Picasso",
+   "credito": "<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://ocasionalidades.wordpress.com/2006/11/11/milionario-estraga-quadro-de-picasso/\">[1]</a>",
+   "w": 269,
+   "h": 370,
+   "pagina": "https://en.wikipedia.org/wiki/File:Le-reve-1932.jpg"
+  },
+  "t": "Le Rêve",
+  "en": "Le Rêve",
+  "a": "1932",
+  "d": "pintura de Pablo Picasso",
+  "m": "",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "sonho, Femme, assento, colar de pérolas",
+  "dim": "130.0 × 97.0 cm",
+  "f": "",
+  "resumo_pt": "Le Rêve é um óleo sobre tela, elaborado por Pablo Picasso no ano de 1932, no seu estúdio de Boisgeloup, perto de Paris, medindo 130 × 97 cm. O quadro representa a amante de Picasso Marie-Thérèse Walter, então com 22 anos. Ela é dita como tendo sido pintada em uma tarde, quando Picasso resolveu fazer uma grande retrospectiva da sua obra em Paris, após ver uma pintura de seu rival na época, o pintor Henri Matisse. A pintura possui um conteúdo erótico e cores chamativas. Muitos estudioso acreditam que Picasso representou na tela o desenho de seu próprio falo, na parte superior da cabeça curvada da figura feminina que é representada. É uma pintura pertencente ao movimento artístico Fauvismo.[carece de fontes]?",
+  "resumo_en": "Le Rêve is a 1932 oil on canvas painting by Pablo Picasso, then 50 years old, portraying his 22-year-old mistress Marie-Thérèse Walter. It is said to have been painted in one afternoon, on 24 January 1932. It belongs to Picasso's period of distorted depictions, with its oversimplified outlines and contrasted colors resembling early cubism. The erotic content of the painting has been noted repeatedly, with critics pointing out that Picasso painted an erect penis, presumably symbolizing his own, in the upturned face of his model. On 26 March 2013, the painting was sold in a private sale for $155 million, making it one of the most expensive paintings ever sold.",
+  "bg": "#6a441d",
+  "pal": [
+   "#ebe2e0",
+   "#4b2611",
+   "#c30906",
+   "#9b4e1f",
+   "#52886f"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/9/9d/Le-reve-1932.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Minotauromachy",
+  "q": "Q3858606",
+  "wiki": {
+   "en": "Minotauromachy"
+  },
+  "arq_en": "",
+  "img_en": "",
+  "mini_en": "",
+  "t": "Minotauromachy",
+  "en": "Minotauromachy",
+  "a": "1935",
+  "d": "estampa de Pablo Picasso",
+  "m": "Museu Picasso",
+  "criador_wd": "Pablo Picasso",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "49.8 × 69.3 cm",
+  "f": "",
+  "resumo_en": "\nMinotauromachy is a 19.5 by 27.4” etching and engraving created by Spanish artist Pablo Picasso in Paris in 1935. The etching and resulting prints, literally entitled Minotaur Battle, feature many compositional aspects and themes seen often in Picasso’s art throughout the 1930s. These include the Minotaur, an unconscious or dying female matador on an injured horse, a young girl holding a candle and flowers, a man scaling a ladder, and two women watching with doves from a window. Created during a time of personal turmoil within which Picasso created little artwork, Minotauromachy stands out as a seminal and striking piece with no shortage of artistic interpretations."
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Portrait of Gertrude Stein",
+  "q": "Q860930",
+  "wiki": {
+   "en": "Portrait of Gertrude Stein"
+  },
+  "arq_en": "GertrudeStein.JPG",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/d/d6/GertrudeStein.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d6/GertrudeStein.JPG/330px-GertrudeStein.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p>Pablo Picasso\n</p>",
+   "credito": "<p>1. <a rel=\"nofollow\" class=\"external free\" href=\"https://www.metmuseum.org/essays/picasso-gertrude-stein\">https://www.metmuseum.org/essays/picasso-gertrude-stein</a><br> 1. <a rel=\"nofollow\" class=\"external text\" href=\"http://www.metmuseum.org/toah/works-of-art/47.106\">The Met Museum: Gertrude St",
+   "w": 1497,
+   "h": 1851,
+   "pagina": "https://en.wikipedia.org/wiki/File:GertrudeStein.JPG"
+  },
+  "t": "Gertrude Stein",
+  "en": "Gertrude Stein",
+  "a": "1905",
+  "d": "pintura de Pablo Picasso",
+  "m": "Metropolitan Museum of Art",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato",
+  "r": "mulher, Gertrude Stein, retrato, cabelo castanho, sentado",
+  "dim": "99.6 × 81.3 cm",
+  "f": "",
+  "resumo_en": "Portrait of Gertrude Stein is an oil-on-canvas painting of the American writer and art collector Gertrude Stein by Pablo Picasso, which was begun in 1905 and finished the following year. The painting is housed in the Metropolitan Museum of Art in New York. It is considered one of the important works of Picasso's Rose Period. The portrait has historical significance, due to the subject's role in Picasso's early life as a struggling artist and eventual commercial success. It also represents a significant transitional step in the artist's move towards Cubism.",
+  "bg": "#544236",
+  "pal": [
+   "#5a483b",
+   "#393430",
+   "#947860"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d6/GertrudeStein.JPG/330px-GertrudeStein.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "The Blue Room (Picasso)",
+  "q": "Q17278728",
+  "wiki": {
+   "en": "The Blue Room (Picasso)"
+  },
+  "arq_en": "Picasso's_Blue_Room_1901.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/7/75/Picasso%27s_Blue_Room_1901.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/75/Picasso%27s_Blue_Room_1901.jpg/330px-Picasso%27s_Blue_Room_1901.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>",
+   "credito": "2. <a rel=\"nofollow\" class=\"external free\" href=\"https://www.ilmuromagazine.com/en/palazzo-delle-esposizioni-russia-on-the-roaduna-dolce-vitaimpressionisti-e-moderni/\">https://www.ilmuromagazine.com/en/palazzo-delle-esposizioni-russia-on-the-roaduna-dolce-vitaimpressionisti-e-moderni/</a><br>1. <a r",
+   "w": 2812,
+   "h": 2300,
+   "pagina": "https://en.wikipedia.org/wiki/File:Picasso%27s_Blue_Room_1901.jpg"
+  },
+  "t": "The Blue Room",
+  "en": "The Blue Room",
+  "a": "1901",
+  "d": "pintura de Pablo Picasso",
+  "m": "Phillips Collection",
+  "criador_wd": "Pablo Picasso",
+  "tec": "",
+  "g": "pintura de género",
+  "r": "mulher, nudez, lavar, tapete, mesa, cama, janela, cabelo loiro",
+  "dim": "",
+  "f": "",
+  "resumo_en": "The Blue Room is a 1901 oil on canvas painting by Pablo Picasso, which he painted during his Blue Period. It depicts a scene of a nude woman bending over in a bath tub. A hidden painting was revealed beneath the surface by x-ray images and infra-red scans, showing a portrait of a bearded man. The painting has been housed in The Phillips Collection, in Washington D.C. since 1927.",
+  "bg": "#445c5e",
+  "pal": [
+   "#2a4d5c",
+   "#497c8d",
+   "#253439",
+   "#c5dbc9",
+   "#84aba8"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/75/Picasso%27s_Blue_Room_1901.jpg/330px-Picasso%27s_Blue_Room_1901.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Boy Leading a Horse",
+  "q": "Q3929376",
+  "wiki": {
+   "en": "Boy Leading a Horse",
+   "pt": "Jeune homme et cheval"
+  },
+  "arq_en": "Boy_Leading_a_Horse.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/0/03/Boy_Leading_a_Horse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Boy_Leading_a_Horse.jpg/330px-Boy_Leading_a_Horse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p>Pablo Picasso\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/collection/works/79994\">https://www.moma.org/collection/works/79994</a>\n</p>",
+   "w": 851,
+   "h": 1440,
+   "pagina": "https://en.wikipedia.org/wiki/File:Boy_Leading_a_Horse.jpg"
+  },
+  "t": "Jeune homme et cheval",
+  "en": "Boy Leading a Horse",
+  "a": "1906",
+  "d": "pintura de Pablo Picasso",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura de género, nu artístico",
+  "r": "cavalo, nudez, menino, umbigo, cabelo castanho, passeio",
+  "dim": "220.3 × 130.6 cm",
+  "f": "",
+  "resumo_pt": "Jeune homme et cheval,, é uma pintura de Pablo Picasso, criada em 1906, durante o seu período rosa.",
+  "resumo_en": "Jeune garçon au cheval is an oil on canvas painting by Pablo Picasso. The painting is housed in the Museum of Modern Art in New York. It was painted in Picasso's Rose Period from 1905 to 1906, when he was still a struggling artist living in Paris. The painting is a study for a much larger composition that Picasso never completed.",
+  "bg": "#7c6855",
+  "pal": [
+   "#8f755d",
+   "#938980",
+   "#554b41"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Boy_Leading_a_Horse.jpg/330px-Boy_Leading_a_Horse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Acrobat and Young Harlequin",
+  "q": "Q28128884",
+  "wiki": {
+   "en": "Acrobat and Young Harlequin"
+  },
+  "arq_en": "Pablo_Picasso,_1905,_Acrobate_et_jeune_Arlequin_(Acrobat_and_Young_Harlequin),_oil_on_canvas,_191.1_x_108.6_cm,_The_Barnes_Foundation,_Philadelphia.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/be/Pablo_Picasso%2C_1905%2C_Acrobate_et_jeune_Arlequin_%28Acrobat_and_Young_Harlequin%29%2C_oil_on_canvas%2C_191.1_x_108.6_cm%2C_The_Barnes_Foundation%2C_Philadelphia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/Pablo_Picasso%2C_1905%2C_Acrobate_et_jeune_Arlequin_%28Acrobat_and_Young_Harlequin%29%2C_oil_on_canvas%2C_191.1_x_108.6_cm%2C_The_Barnes_Foundation%2C_Philadelphia.jpg/330px-Pablo_Picasso%2C_1905%2C_Acrobate_et_jeune_Arlequin_%28Acrobat_and_Young_Harlequin%29%2C_oil_on_canvas%2C_191.1_x_108.6_cm%2C_The_Barnes_Foundation%2C_Philadelphia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://april04.myweb.uga.edu/picassogallery.htm\">uga</a>. Note: the colors of the painting in this image are closer to the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.barnesfoundation.org/collections/art-collection/object/5878/acrobat-and",
+   "w": 684,
+   "h": 1230,
+   "pagina": "https://en.wikipedia.org/wiki/File:Pablo_Picasso,_1905,_Acrobate_et_jeune_Arlequin_(Acrobat_and_Young_Harlequin),_oil_on_canvas,_191.1_x_108.6_cm,_The_Barnes_Foundation,_Philadelphia.jpg"
+  },
+  "t": "Acrobat and Young Harlequin (Acrobate et jeune Arlequin)",
+  "en": "Acrobat and Young Harlequin (Acrobate et jeune Arlequin)",
+  "a": "1905",
+  "d": "pintura de Pablo Picasso",
+  "m": "Fundação Barnes",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "191.1 × 108.6 cm",
+  "f": "",
+  "resumo_en": "Acrobat and Young Harlequin is a 1905 oil on canvas painting by Pablo Picasso. Painted toward the end of Picasso's Blue Period and the outset of his Rose Period, the work displays characteristics of both, with its melancholic subject and its blue and rose palette. Picasso created the painting while at the Le Bateau-Lavoir, his home and studio in Montmartre, Paris.",
+  "bg": "#7c715b",
+  "pal": [
+   "#4f3b35",
+   "#795f4f",
+   "#b8a283",
+   "#88a19d",
+   "#908a7b"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/Pablo_Picasso%2C_1905%2C_Acrobate_et_jeune_Arlequin_%28Acrobat_and_Young_Harlequin%29%2C_oil_on_canvas%2C_191.1_x_108.6_cm%2C_The_Barnes_Foundation%2C_Philadelphia.jpg/330px-Pablo_Picasso%2C_1905%2C_Acrobate_et_jeune_Arlequin_%28Acrobat_and_Young_Harlequin%29%2C_oil_on_canvas%2C_191.1_x_108.6_cm%2C_The_Barnes_Foundation%2C_Philadelphia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Harlequin (Picasso)",
+  "q": "Q24046506",
+  "wiki": {
+   "en": "Harlequin (Picasso)"
+  },
+  "arq_en": "Picasso_-_Harlequin_1913_(Kunstmuseum_Den_Haag).jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/4/45/Picasso_-_Harlequin_1913_%28Kunstmuseum_Den_Haag%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/45/Picasso_-_Harlequin_1913_%28Kunstmuseum_Den_Haag%29.jpg/330px-Picasso_-_Harlequin_1913_%28Kunstmuseum_Den_Haag%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Pablo_Picasso\" title=\"Pablo Picasso\">Pablo Picasso</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.kunstmuseum.nl/en/collection/arlequin-harlequin\">https://www.kunstmuseum.nl/en/collection/arlequin-harlequin</a>\n</p>",
+   "w": 640,
+   "h": 1276,
+   "pagina": "https://en.wikipedia.org/wiki/File:Picasso_-_Harlequin_1913_(Kunstmuseum_Den_Haag).jpg"
+  },
+  "t": "Harlequin",
+  "en": "Harlequin",
+  "a": "1913",
+  "d": "pintura de Pablo Picasso",
+  "m": "Museu Municipal de Haia",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato",
+  "r": "Arlequim",
+  "dim": "88.5 × 46.9 cm",
+  "f": "",
+  "resumo_en": "Harlequin is a painting of 1913 by the Spanish artist Pablo Picasso. It can loosely be considered a portrait of a harlequin, but through the lens of Picasso's cubist style, in which \"Picasso paints a figure from several angles at once, dividing it into rectangles and circles\". The painting is considered an example of \"synthetic cubism\", a development from Picasso's earlier \"geometric cubism\". Within \"synthetic cubism\" elements of collages were included and the image appeared slightly closer to reality than the abstractions of geometric cubism.",
+  "bg": "#a79e91",
+  "pal": [
+   "#9e9588",
+   "#817b71",
+   "#c2beb6",
+   "#6e6153"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/45/Picasso_-_Harlequin_1913_%28Kunstmuseum_Den_Haag%29.jpg/330px-Picasso_-_Harlequin_1913_%28Kunstmuseum_Den_Haag%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Seated Harlequin (Picasso)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Les Noces de Pierrette",
+  "q": "Q3234200",
+  "wiki": {
+   "en": "Les Noces de Pierrette",
+   "pt": "Les Noces de Pierrette"
+  },
+  "arq_en": "Lesnoces.JPG",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/3/34/Lesnoces.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/34/Lesnoces.JPG/330px-Lesnoces.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p>Pablo Picasso\n</p>",
+   "credito": "<p>Pablo Picasso\n</p>",
+   "w": 1024,
+   "h": 571,
+   "pagina": "https://en.wikipedia.org/wiki/File:Lesnoces.JPG"
+  },
+  "t": "Les Noces de Pierrette",
+  "en": "Les Noces de Pierrette",
+  "a": "1905",
+  "d": "pintura de Pablo Picasso",
+  "m": "",
+  "criador_wd": "Pablo Picasso",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_pt": "Les Noces de Pierrette é um óleo sobre tela do artista espanhol Pablo Picasso, datado de 1905. Foi, portanto, criado durante o famoso Período Azul, enquanto o artista vivia uma grande depressão devido ao suicídio do seu amigo Carlos Casagemas, em 1901.",
+  "resumo_en": "Les Noces de Pierrette is a 1905 painting by the Spanish artist Pablo Picasso. While belonging chronologically to Picasso's Rose Period, it is artistically characteristic of the Blue Period, when the artist faced poverty and depression following the suicide of his friend Carlos Casagemas in 1901. In 1989, it was sold for $51,670,000, making it one of the world's most expensive paintings at the time although its history was considered \"enigmatic\".",
+  "bg": "#2d3a2f",
+  "pal": [
+   "#1f261f",
+   "#3b514c",
+   "#909d79",
+   "#5b7567",
+   "#b1d0b4"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/34/Lesnoces.JPG/330px-Lesnoces.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "The Three Dancers",
+  "q": "Q3235867",
+  "wiki": {
+   "en": "The Three Dancers"
+  },
+  "arq_en": "Three_Dancers_Picasso.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/b9/Three_Dancers_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Three_Dancers_Picasso.jpg/330px-Three_Dancers_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Public domain",
+   "nao_livre": "",
+   "autor": "<p>Pablo Picasso<br>\n(Life time: d. 1973)\n</p>",
+   "credito": "<p>'<i>Original publication<b>: Completed 1925, published in 1926 in André Breton</b>Le surréalisme et la peinture</i> (Surrealism and Painting).<br>\n<b>Immediate source</b>: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.tate.org.uk/art/artworks/picasso-the-three-dancers-t00729\">https://",
+   "w": 1024,
+   "h": 1536,
+   "pagina": "https://en.wikipedia.org/wiki/File:Three_Dancers_Picasso.jpg"
+  },
+  "t": "The Three Dancers",
+  "en": "The Three Dancers",
+  "a": "1925",
+  "d": "pintura de Pablo Picasso",
+  "m": "Tate",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura de género",
+  "r": "mulher, nudez, bailarino",
+  "dim": "142.2 × 215.3 cm",
+  "f": "",
+  "resumo_en": "The Three Dancers is a painting by Spanish artist Pablo Picasso, painted in June 1925. It is an oil on canvas and measures 84.8 in x 56 in .",
+  "bg": "#52423c",
+  "pal": [
+   "#323436",
+   "#7b6759",
+   "#7d9bab",
+   "#546774",
+   "#c6a086"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Three_Dancers_Picasso.jpg/330px-Three_Dancers_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Dora Maar au Chat",
+  "q": "Q75564",
+  "wiki": {
+   "en": "Dora Maar au Chat",
+   "pt": "Dora Maar au Chat"
+  },
+  "arq_en": "Dora_Maar_Au_Chat.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dora_Maar_Au_Chat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dora_Maar_Au_Chat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "",
+   "w": 270,
+   "h": 368,
+   "pagina": "https://en.wikipedia.org/wiki/File:Dora_Maar_Au_Chat.jpg"
+  },
+  "t": "Dora Maar au Chat",
+  "en": "Dora Maar au Chat",
+  "a": "1941",
+  "d": "pintura de Pablo Picasso",
+  "m": "",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato",
+  "r": "gato, mulher, chapéu, poltrona",
+  "dim": "129.5 × 97.0 cm",
+  "f": "",
+  "resumo_pt": "Dora Maar au Chat, em português Dora Maar ao Gato, é uma das mais famosas obras do espanhol Pablo Picasso.",
+  "resumo_en": "Dora Maar au Chat is an oil-on-canvas painting by Pablo Picasso. It was painted in 1941 and depicts Dora Maar, the artist's lover, seated on a chair with a small cat perched on her shoulders. The painting is listed as one of the most expensive paintings, after achieving a price of $95 million at Sotheby's on 3 May 2006. It is currently the sixth-highest-selling painting by Picasso.",
+  "bg": "#cacab0",
+  "pal": [
+   "#141413",
+   "#d4d7be",
+   "#65777c",
+   "#461717",
+   "#a4ac96"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dora_Maar_Au_Chat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Woman with a Fan (Picasso)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Self-Portrait (Picasso, 1907)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Massacre in Korea",
+  "q": "Q495447",
+  "wiki": {
+   "en": "Massacre in Korea",
+   "pt": "Massacre na Coreia"
+  },
+  "arq_en": "Picasso_Massacre_in_Korea.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/6/63/Picasso_Massacre_in_Korea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Picasso_Massacre_in_Korea.jpg/330px-Picasso_Massacre_in_Korea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Pablo Picasso",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://standaard.be/Assets/Images_Upload/sc9.jpg\">http://standaard.be/Assets/Images_Upload/sc9.jpg</a> on 2006-06-21",
+   "w": 427,
+   "h": 233,
+   "pagina": "https://en.wikipedia.org/wiki/File:Picasso_Massacre_in_Korea.jpg"
+  },
+  "t": "Massacre na Coreia",
+  "en": "Massacre in Korea",
+  "a": "1951",
+  "d": "pintura de Pablo Picasso",
+  "m": "Musée Picasso",
+  "criador_wd": "Pablo Picasso",
+  "tec": "madeira compensada, tinta a óleo",
+  "g": "alegoria",
+  "r": "mulher, bebé, rio, montanha, espada, criança, espingarda, cavaleiro",
+  "dim": "109.5 × 209.5 cm",
+  "f": "",
+  "resumo_pt": "Massacre na Coreia é uma pintura expressionista concluída em 18 de janeiro de 1951 por Pablo Picasso. É a terceira pintura antiguerra de Picasso e retrata a cena de um massacre de um grupo de mulheres e crianças nuas por um pelotão de fuzilamento. Foi considerado como uma condenação da intervenção americana na Guerra da Coreia. A pintura está exposta no Museu Picasso em Paris.",
+  "resumo_en": "Massacre in Korea is an oil painting completed on 18 January 1951 by Pablo Picasso. Picasso's third anti-war painting after Guernica and The Charnel House, Massacre depicts a scene of a massacre of a group of naked women and children by a firing squad. It has been considered to be a condemnation of American intervention in the Korean War. The painting is housed at the Musée Picasso in Paris.",
+  "bg": "#837965",
+  "pal": [
+   "#434247",
+   "#757c7d",
+   "#5d6267",
+   "#f2efed",
+   "#b0b6bb"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Picasso_Massacre_in_Korea.jpg/330px-Picasso_Massacre_in_Korea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "Science and Charity",
+  "q": "Q11913985",
+  "wiki": {
+   "en": "Science and Charity"
+  },
+  "arq_en": "Science_and_Charity_by_Picasso.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/d/d6/Science_and_Charity_by_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d6/Science_and_Charity_by_Picasso.jpg/330px-Science_and_Charity_by_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD",
+   "nao_livre": "",
+   "autor": "<p>Pablo Picasso<br>\n(Life time: 1973)\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.blogmuseupicassobcn.org/2017/12/restoration-of-science-and-charity/?lang=en#gallery-1\">https://www.blogmuseupicassobcn.org/2017/12/restoration-of-science-and-charity/?lang=en#gallery-1</a>\n</p>",
+   "w": 950,
+   "h": 755,
+   "pagina": "https://en.wikipedia.org/wiki/File:Science_and_Charity_by_Picasso.jpg"
+  },
+  "t": "Science and Charity",
+  "en": "Science and Charity",
+  "a": "1897",
+  "d": "pintura de Pablo Picasso",
+  "m": "Museu Picasso",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura de género",
+  "r": "",
+  "dim": "197.5 × 250.0 cm",
+  "f": "",
+  "resumo_en": "Science and Charity is an oil on canvas painting by Pablo Picasso, which he painted in Barcelona in 1897. It is an example of one of Picasso's earliest works, as he painted it when he was only 15 years old. The painting depicts a formal composition of a sick patient in bed, attended by a doctor and a nun holding a child. It was the culmination of Picasso's academic training and displays his talent as an artist before he moved away from this style to pursue his own artistic career. The painting is housed in the collection of the Museu Picasso, Barcelona.",
+  "bg": "#413a2e",
+  "pal": [
+   "#433c33",
+   "#1a1a18",
+   "#736e60"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d6/Science_and_Charity_by_Picasso.jpg/330px-Science_and_Charity_by_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Pablo Picasso",
+  "artigo": "The Charnel House",
+  "q": "Q7722212",
+  "wiki": {
+   "en": "The Charnel House"
+  },
+  "arq_en": "The_Charnel_House_by_Picasso.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/6/6a/The_Charnel_House_by_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6a/The_Charnel_House_by_Picasso.jpg/330px-The_Charnel_House_by_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Pablo Picasso",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.tate.org.uk/whats-on/tate-liverpool/exhibition/picasso-peace-and-freedom/picasso-peace-and-freedom-explore-0\">https://www.tate.org.uk/whats-on/tate-liverpool/exhibition/picasso-peace-and-freedom/picasso-peace-and-freedom-explore-0</a>",
+   "w": 345,
+   "h": 274,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Charnel_House_by_Picasso.jpg"
+  },
+  "t": "The Charnel House",
+  "en": "The Charnel House",
+  "a": "1945",
+  "d": "pintura de Pablo Picasso",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Pablo Picasso",
+  "tec": "tinta a óleo, tela, carvão",
+  "g": "pintura histórica",
+  "r": "",
+  "dim": "199.8 × 250.1 cm",
+  "f": "",
+  "resumo_en": "The Charnel House is an unfinished 1944–1945 oil and charcoal on canvas painting by Spanish artist Pablo Picasso, which is purported to deal with the Nazi genocide of the Holocaust. The black and white 'grisaille' composition centres on a massed pile of corpses and was based primarily upon film and photographs of a slaughtered family during the Spanish Civil War. It is considered to be the second of three major anti-war Picassos, preceded by Guernica in 1937 and succeeded by Massacre in Korea in 1951. The painting is housed in the Museum of Modern Art in New York City.",
+  "bg": "#e6d1a4",
+  "pal": [
+   "#1b1d21",
+   "#ead8ab",
+   "#484a4d",
+   "#cfbe97",
+   "#65635f"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6a/The_Charnel_House_by_Picasso.jpg/330px-The_Charnel_House_by_Picasso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Persistence of Memory",
+  "q": "Q25729",
+  "wiki": {
+   "en": "The Persistence of Memory",
+   "pt": "A Persistência da Memória"
+  },
+  "arq_en": "The_Persistence_of_Memory.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dd/The_Persistence_of_Memory.jpg/330px-The_Persistence_of_Memory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Salvador_Dal%C3%AD\" title=\"Salvador Dalí\">Salvador Dalí</a> (1904-1989)\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.moma.org/collection/terms/surrealism/surrealist-landscapes\">MoMA</a><br>\n</p>",
+   "w": 371,
+   "h": 268,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Persistence_of_Memory.jpg"
+  },
+  "t": "A Persistência da Memória",
+  "en": "The Persistence of Memory",
+  "a": "1931",
+  "d": "pintura de Salvador Dalí",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura de paisagem, natureza-morta",
+  "r": "falésia, relógio",
+  "dim": "9.5 × 13.0 cm",
+  "f": "",
+  "resumo_pt": "A Persistência da Memória é uma pintura a óleo sobre tela de Salvador Dalí, realizada em 1931 durante a sua fase surrealista. Mede 24,1 por 33 centímetros e integra, desde 1934, a colecção do Museu de Arte Moderna (MoMA), em Nova Iorque. No catálogo raisonné da obra pictórica de Dalí corresponde ao número P 265.",
+  "resumo_en": "The Persistence of Memory is a 1931 painting by artist Salvador Dalí regarded as his most famous, and one of the most recognizable works of Surrealism as a whole. First exhibited at the Julien Levy Gallery in 1932 and sold for $250 The Persistence of Memory was donated to the Museum of Modern Art (MoMA) in New York City two years later in 1934 by an anonymous donor, where it has remained ever since. It is widely recognized and frequently referred to in popular culture, and sometimes referred to by more descriptive titles, such as \"The Melting Clocks\", \"The Soft Watches\" or \"The Melting Watches\".",
+  "bg": "#1a4221",
+  "pal": [
+   "#543c1c",
+   "#1c1a1b",
+   "#705633",
+   "#b0b78d",
+   "#118196"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dd/The_Persistence_of_Memory.jpg/330px-The_Persistence_of_Memory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Disintegration of the Persistence of Memory",
+  "q": "Q2461937",
+  "wiki": {
+   "en": "The Disintegration of the Persistence of Memory"
+  },
+  "arq_en": "DisintegrationofPersistence.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/7/7c/DisintegrationofPersistence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7c/DisintegrationofPersistence.jpg/330px-DisintegrationofPersistence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Salvador Dali",
+   "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.dali-gallery.com/html/galleries/painting19.htm\">www.dali-gallery.com</a>",
+   "w": 361,
+   "h": 275,
+   "pagina": "https://en.wikipedia.org/wiki/File:DisintegrationofPersistence.jpg"
+  },
+  "t": "The Disintegration of the Persistence of Memory",
+  "en": "The Disintegration of the Persistence of Memory",
+  "a": "1953",
+  "d": "pintura de Salvador Dalí",
+  "m": "Museu Salvador Dalí",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "24.0 × 33.0 cm",
+  "f": "",
+  "resumo_en": "La Desintegración de la Persistencia de la Memoria or The Disintegration of the Persistence of Memory is an oil on canvas painting by the Spanish surrealist Salvador Dalí. It is a 1954 re-creation of the artist's famous 1931 work The Persistence of Memory, and measures a diminutive 25.4 × 33 cm. It was originally known as The Chromosome of a Highly coloured Fish's Eye Starting the Harmonious Disintegration of the Persistence of Memory, and first exhibited at the Carstairs Gallery in New York in 1954.",
+  "bg": "#505246",
+  "pal": [
+   "#666c5a",
+   "#4b4e43",
+   "#2f261e",
+   "#9e905f",
+   "#d4c379"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7c/DisintegrationofPersistence.jpg/330px-DisintegrationofPersistence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Elephants (Dalí)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Swans Reflecting Elephants",
+  "q": "Q172558",
+  "wiki": {
+   "en": "Swans Reflecting Elephants"
+  },
+  "arq_en": "Swans_reflecting_elephants.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/f/f6/Swans_reflecting_elephants.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f6/Swans_reflecting_elephants.jpg/330px-Swans_reflecting_elephants.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.dali-gallery.com/html/galleries/painting13.htm\">www.dali-gallery.com</a>\n</p>",
+   "w": 395,
+   "h": 252,
+   "pagina": "https://en.wikipedia.org/wiki/File:Swans_reflecting_elephants.jpg"
+  },
+  "t": "Swans Reflecting Elephants",
+  "en": "Swans Reflecting Elephants",
+  "a": "1937",
+  "d": "pintura de Salvador Dalí",
+  "m": "",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "céu, elefante, vila, nuvem, montanha, árvore, Cisne, corpo de água",
+  "dim": "51.0 × 77.0 cm",
+  "f": "",
+  "resumo_en": "Swans Reflecting Elephants is an oil on canvas painting by the Spanish surrealist Salvador Dalí, from 1937. It is held in a private collection.",
+  "bg": "#6d664b",
+  "pal": [
+   "#755c3c",
+   "#14100a",
+   "#6f778c",
+   "#9c856e",
+   "#a3a6d1"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f6/Swans_reflecting_elephants.jpg/330px-Swans_reflecting_elephants.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Metamorphosis of Narcissus",
+  "q": "Q2464824",
+  "wiki": {
+   "en": "Metamorphosis of Narcissus",
+   "pt": "Metamorfose de Narciso"
+  },
+  "arq_en": "Metamorphosis_of_Narcissus.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/2/21/Metamorphosis_of_Narcissus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/21/Metamorphosis_of_Narcissus.jpg/330px-Metamorphosis_of_Narcissus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.kyushu-ns.ac.jp/~allan/Documents/societyincinema-03.htm\">http://www.kyushu-ns.ac.jp/~allan/Documents/societyincinema-03.htm</a>\n</p>",
+   "w": 391,
+   "h": 255,
+   "pagina": "https://en.wikipedia.org/wiki/File:Metamorphosis_of_Narcissus.jpg"
+  },
+  "t": "Metamorfose de Narciso",
+  "en": "Metamorphosis of Narcissus",
+  "a": "1938",
+  "d": "pintura de Salvador Dalí",
+  "m": "Tate",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura mitológica",
+  "r": "",
+  "dim": "78.1 × 51.1 cm",
+  "f": "",
+  "resumo_pt": "A Metamorfose de Narciso é uma pintura a óleo feita em 1937 pelo artista catalão Salvador Dalí. A obra, que hoje em dia se encontra no museu Tate Gallery, em Londres, representa o mito de Narciso, da mitologia greco latina. Existem ao menos quatro registros literários do mito de Narciso. As versões mais citadas são as de Ovídio e Cânon, as quais remontam ao século I, bem como a de Pausânias, do século II.",
+  "resumo_en": "Metamorphosis of Narcissus is an oil-on-canvas painting by the Spanish surrealist Salvador Dalí, from 1937. Originally titled Métamorphose de Narcisse, This painting is from Dalí's paranoiac-critical period and depicts his interpretation of the Greek myth of Narcissus. Dalí began his painting in the spring of 1937 while in Zürs, in the Austrian Alps.",
+  "bg": "#514022",
+  "pal": [
+   "#332b18",
+   "#563f21",
+   "#88612d",
+   "#b48732",
+   "#808460"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/21/Metamorphosis_of_Narcissus.jpg/330px-Metamorphosis_of_Narcissus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Soft Construction with Boiled Beans (Premonition of Civil War)",
+  "q": "Q63844",
+  "wiki": {
+   "en": "Soft Construction with Boiled Beans (Premonition of Civil War)",
+   "pt": "Construção mole com feijões fervidos"
+  },
+  "arq_en": "SalvadorDali-SoftConstructionWithBeans.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/8/89/SalvadorDali-SoftConstructionWithBeans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/8/89/SalvadorDali-SoftConstructionWithBeans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "",
+   "w": 317,
+   "h": 315,
+   "pagina": "https://en.wikipedia.org/wiki/File:SalvadorDali-SoftConstructionWithBeans.jpg"
+  },
+  "t": "Construção mole com feijões fervidos",
+  "en": "Soft Construction with Boiled Beans",
+  "a": "1936",
+  "d": "pintura de Salvador Dalí",
+  "m": "Philadelphia Museum of Art",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "Guerra Civil Espanhola",
+  "dim": "100.0 × 99.9 cm",
+  "f": "",
+  "resumo_pt": "Construção mole com feijões fervidos, também chamada Premonição da Guerra Civil, é uma pintura do surrealista espanhol Salvador Dalí, realizada em 1936. Dalí criou esta obra para representar os horrores da Guerra Civil Espanhola. Pintando esse trabalho apenas seis meses antes do início da Guerra Civil Espanhola, ele afirmou estar ciente da guerra e ter habilidades semelhantes proféticas. Dalí pode ter mudado o nome da pintura depois da guerra de modo a provar essa qualidade profética, embora não seja inteiramente certo.",
+  "resumo_en": "Soft Construction with Boiled Beans (Premonition of Civil War) (1936) is a painting by the Spanish surrealist artist Salvador Dalí. Dalí created the piece to represent the horrors of the Spanish Civil War, having painted it only six months before the conflict began. He subsequently claimed that he was aware the war was going to occur long before it began, and cited his work as evidence of \"the prophetic power of his subconscious mind.\" However, some have speculated that Dalí may have changed the name of the painting after the war to emphasize his prophetic assertions, although it is not entirely certain.",
+  "bg": "#787e76",
+  "pal": [
+   "#504435",
+   "#839b95",
+   "#786a50",
+   "#516568",
+   "#c5d7bc"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/8/89/SalvadorDali-SoftConstructionWithBeans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Burning Giraffe",
+  "q": "Q133839",
+  "wiki": {
+   "en": "The Burning Giraffe",
+   "pt": "Girafa em Chamas"
+  },
+  "arq_en": "The_Burning_Giraffe.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/e/e6/The_Burning_Giraffe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/e/e6/The_Burning_Giraffe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://dali.uffs.net/galerie/gal.isolat2.php?page=2\">dali.uffs.net</a>\n</p>",
+   "w": 270,
+   "h": 368,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Burning_Giraffe.jpg"
+  },
+  "t": "Girafa em Chamas",
+  "en": "The Burning Giraffe",
+  "a": "1937",
+  "d": "pintura de Salvador Dalí",
+  "m": "Emanuel Hoffmann-Stiftung",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, painel",
+  "g": "",
+  "r": "mulher, Girafa do norte, paisagem",
+  "dim": "35.0 × 27.0 cm",
+  "f": "",
+  "resumo_pt": "Girafa em Chamas (1937) pertence ao pintor espanhol Salvador Dalí, ícone do movimento artístico Surrealismo. O óleo sobre tela madeira tem 35 cm x 27 cm, e faz parte do acervo de mais de 1.500 quadros produzidos ao longo da carreira do pintor, que misturava sempre o real e o imaginário. Atualmente a obra se encontra do Museu das Belas Artes em Basileia - Suíça.",
+  "resumo_en": "The Burning Giraffe is an oil painting by the Spanish surrealist Salvador Dalí, from 1937. It is held in the Kunstmuseum Basel.",
+  "bg": "#394b2f",
+  "pal": [
+   "#4fadbf",
+   "#4c979d",
+   "#12170d",
+   "#507769",
+   "#30544a"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/e/e6/The_Burning_Giraffe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Christ of Saint John of the Cross",
+  "q": "Q25749",
+  "wiki": {
+   "en": "Christ of Saint John of the Cross",
+   "pt": "Cristo de São João da Cruz"
+  },
+  "arq_en": "Christ_of_Saint_John_of_the_Cross.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/8/8c/Christ_of_Saint_John_of_the_Cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/8/8c/Christ_of_Saint_John_of_the_Cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.salvador-dali.org/en/dali-and-gala/stories/an-iconic-piece-returns-home-after-seventy-years/\">https://www.salvador-dali.org/en/dali-and-gala/stories/an-iconic-piece-returns-home-after-seventy-years/</a>\n</p>",
+   "w": 237,
+   "h": 421,
+   "pagina": "https://en.wikipedia.org/wiki/File:Christ_of_Saint_John_of_the_Cross.jpg"
+  },
+  "t": "Cristo de São João da Cruz",
+  "en": "Christ of Saint John of the Cross",
+  "a": "1951",
+  "d": "pintura de Salvador Dalí",
+  "m": "Museu e Galeria de Arte de Kelvingrove",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "arte sacra",
+  "r": "Jesus, homem, Crucificação de Jesus",
+  "dim": "205.0 × 116.0 cm",
+  "f": "",
+  "resumo_pt": "Cristo de São João da Cruz é uma pintura do espanhol Salvador Dalí executada em 1951. É um óleo sobre tela com as dimensões de 205 x 116 cm. Encontra-se exposta no Museu e Galeria de Arte de Kelvingrove em Glasgow.",
+  "resumo_en": "Christ of Saint John of the Cross is a painting by Salvador Dalí made in 1951 which is in the collection of the Kelvingrove Art Gallery and Museum, Glasgow. It depicts Jesus Christ on the cross in a darkened sky floating over a body of water complete with a boat and fishermen. Although it is a depiction of the crucifixion, it is devoid of nails, blood, and a crown of thorns, because, according to Dalí, he was convinced by a dream that these features would mar his depiction of Christ. Also in a dream, the importance of depicting Christ in the extreme angle evident in the painting was revealed to him.",
+  "bg": "#121213",
+  "pal": [
+   "#4c4437",
+   "#060608",
+   "#292a2b",
+   "#776a4f"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/8/8c/Christ_of_Saint_John_of_the_Cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Temptation of St. Anthony (Dalí)",
+  "q": "Q94845",
+  "wiki": {
+   "en": "The Temptation of St. Anthony (Dalí)",
+   "pt": "A Tentação de Santo Antão (Salvador Dalí)"
+  },
+  "arq_en": "The_Temptation_of_St._Anthony.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/c/c0/The_Temptation_of_St._Anthony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/c/c0/The_Temptation_of_St._Anthony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Salvador Dalí",
+   "credito": "<style data-mw-deduplicate=\"TemplateStyles:r1333433106\">.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a",
+   "w": 300,
+   "h": 225,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Temptation_of_St._Anthony.jpg"
+  },
+  "t": "A Tentação de Santo Antão",
+  "en": "The Temptation of St. Anthony",
+  "a": "1946",
+  "d": "pintura de Salvador Dalí",
+  "m": "Royal Museums of Fine Arts of Belgium",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "arte sacra",
+  "r": "Antão do Deserto",
+  "dim": "90.0 × 120.0 cm",
+  "f": "",
+  "resumo_pt": "A Tentação de Santo Antão é um quadro realizado pelo pintor espanhol Salvador Dalí em 1946. O quadro foi pintado usando a técnica pintura a óleo e mede 90 x 119,5 cm. A obra está sendo conservada no Musée Royaux des Beaux-Arts em Bruxelas, a capital da Bélgica.",
+  "resumo_en": "The Temptation of St. Anthony is an oil on canvas painting by Spanish surrealist artist Salvador Dalí, from 1946. It is considered a precursor to the body of Dalí's work commonly known as the \"classical period\" or the \"Dalí Renaissance\".",
+  "bg": "#444b38",
+  "pal": [
+   "#7ca48a",
+   "#a3c59c",
+   "#262a23",
+   "#56563b",
+   "#63765e"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/c/c0/The_Temptation_of_St._Anthony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Sleep (Dalí)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Galatea of the Spheres",
+  "q": "Q137457",
+  "wiki": {
+   "en": "Galatea of the Spheres"
+  },
+  "arq_en": "Galaofspheres.JPG",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/0/08/Galaofspheres.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/0/08/Galaofspheres.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.pengekcs.com/2007/06/26/dali-1/\">[1]</a>\n</p>",
+   "w": 276,
+   "h": 361,
+   "pagina": "https://en.wikipedia.org/wiki/File:Galaofspheres.JPG"
+  },
+  "t": "Galatea of the Spheres",
+  "en": "Galatea of the Spheres",
+  "a": "1952",
+  "d": "pintura de Salvador Dalí",
+  "m": "Teatro-Museu Dalí",
+  "criador_wd": "Salvador Dalí",
+  "tec": "",
+  "g": "",
+  "r": "paisagem, Gala Éluard Dalí",
+  "dim": "65.0 × 54.0 cm",
+  "f": "",
+  "resumo_en": "Galatea of the Spheres is a painting by Salvador Dalí made in 1952. It depicts Gala Dalí, Salvador Dalí's wife and muse, as pieced together through a series of spheres arranged in a continuous array. The name Galatea refers to a sea nymph of Classical mythology renowned for her virtue, and may also refer to the statue beloved by its creator, Pygmalion.",
+  "bg": "#618590",
+  "pal": [
+   "#7192a8",
+   "#244f62",
+   "#9e9466",
+   "#2e2c1f",
+   "#4f4e40"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/0/08/Galaofspheres.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+  "q": "Q172354",
+  "wiki": {
+   "en": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+   "pt": "Sonho Causado pelo Voo de uma Abelha ao Redor de uma Romã um Segundo Antes de Acordar"
+  },
+  "arq_en": "Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/d/df/Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/d/df/Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "",
+   "w": 281,
+   "h": 354,
+   "pagina": "https://en.wikipedia.org/wiki/File:Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg"
+  },
+  "t": "Sonho Causado Pelo Voo de uma Abelha ao Redor de Uma Romã um Segundo Antes de Acordar",
+  "en": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+  "a": "1944",
+  "d": "pintura de Salvador Dalí",
+  "m": "Museu Thyssen-Bornemisza",
+  "criador_wd": "Salvador Dalí",
+  "tec": "",
+  "g": "surrealismo",
+  "r": "mar, mulher, elefante, rocha, tigre, paisagem, romã",
+  "dim": "51.0 × 40.5 cm",
+  "f": "",
+  "resumo_pt": "Sonho Causado Pelo Voo de uma Abelha ao Redor de Uma Romã um Segundo Antes de Acordar é uma pintura surrealista do pintor espanhol Salvador Dali.",
+  "resumo_en": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening is a surrealist painting by Salvador Dalí, from 1944. A shorter alternate title for the painting is Dream Caused by the Flight of a Bee. The woman in the painting, dreaming, is believed to represent his wife, Gala, a regular presence in his work. The painting is held in the Thyssen-Bornemisza Museum, in Madrid.",
+  "bg": "#9fb1bb",
+  "pal": [
+   "#9ab1c2",
+   "#7d7257",
+   "#9a9a8a",
+   "#f2e1c5",
+   "#afcadb"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/d/df/Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Sacrament of the Last Supper",
+  "q": "Q30521",
+  "wiki": {
+   "en": "The Sacrament of the Last Supper",
+   "pt": "A Última Ceia (Salvador Dalí)"
+  },
+  "arq_en": "Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/f/f1/Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg/330px-Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.nga.gov/content/ngaweb/Collection/art-object-page.46590.html\">National Gallery of Art</a>, Washington D.C.\n</p>",
+   "w": 403,
+   "h": 247,
+   "pagina": "https://en.wikipedia.org/wiki/File:Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg"
+  },
+  "t": "A Última Ceia",
+  "en": "The Sacrament of the Last Supper",
+  "a": "1955",
+  "d": "pintura realizada por Salvador Dalí em 1955",
+  "m": "Espanha",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "arte sacra",
+  "r": "Jesus, homem, Última Ceia",
+  "dim": "166.7 × 267.0 cm",
+  "f": "",
+  "resumo_pt": "A Última Ceia é uma obra realizada por Salvador Dalí de 1955. A pintura é óleo sobre tela e mede 167 cm de altura e 268 de largura. Atualmente, o quadro está disponível na Galeria Nacional de Arte de Washington DC. Essa obra causou polêmica quando apresentada ao público, pois a imagem de Dalí como artista irreverente e provocador não combinava com o tema religioso.",
+  "resumo_en": "The Sacrament of the Last Supper is a painting by Salvador Dalí. Completed in 1955 after nine months of work, it remains one of his most popular compositions and is among the most-viewed works at the National Gallery of Art in Washington, DC.",
+  "bg": "#372c20",
+  "pal": [
+   "#241a18",
+   "#b2ada2",
+   "#453d2a",
+   "#735f3d",
+   "#887e6c"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg/330px-Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Crucifixion (Corpus Hypercubus)",
+  "q": "Q2583260",
+  "wiki": {
+   "en": "Crucifixion (Corpus Hypercubus)",
+   "pt": "Crucificação (Corpus Hypercubus)"
+  },
+  "arq_en": "Dali_Crucifixion_hypercube.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/0/09/Dali_Crucifixion_hypercube.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/0/09/Dali_Crucifixion_hypercube.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "",
+   "w": 252,
+   "h": 394,
+   "pagina": "https://en.wikipedia.org/wiki/File:Dali_Crucifixion_hypercube.jpg"
+  },
+  "t": "Crucificação",
+  "en": "Crucifixion",
+  "a": "1954",
+  "d": "quadro de Salvador Dalí",
+  "m": "Metropolitan Museum of Art",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "arte sacra",
+  "r": "Jesus, mulher, homem, cruz, tesserato, Crucificação de Jesus, crucificação, planificação de um poliedro",
+  "dim": "58.4 × 73.7 cm",
+  "f": "",
+  "resumo_pt": "Crucificação  é uma pintura a óleo sobre tela de 1954 de Salvador Dalí. Um retrato surrealista não tradicional da crucificação, retrata Jesus Cristo em uma rede de poliedro de um tesseract (hipercubo). É uma de suas pinturas mais conhecidas do período posterior de sua carreira.",
+  "resumo_en": "Crucifixion (Corpus Hypercubus) is a 1954 oil-on-canvas painting by Salvador Dalí. A nontraditional, surrealist portrayal of the Crucifixion, it depicts Christ on a polyhedron net of a tesseract (hypercube). It is one of his best-known paintings from the later period of his career. It is displayed at the Metropolitan Museum of Art in New York City.",
+  "bg": "#292306",
+  "pal": [
+   "#090903",
+   "#4f4810",
+   "#ae9135",
+   "#8a7121",
+   "#d0b456"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/0/09/Dali_Crucifixion_hypercube.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Leda Atomica",
+  "q": "Q133508",
+  "wiki": {
+   "en": "Leda Atomica",
+   "pt": "Leda atômica"
+  },
+  "arq_en": "Leda_atomica.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/3/38/Leda_atomica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/3/38/Leda_atomica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "",
+   "w": 274,
+   "h": 363,
+   "pagina": "https://en.wikipedia.org/wiki/File:Leda_atomica.jpg"
+  },
+  "t": "Leda atômica",
+  "en": "Leda Atomica",
+  "a": "1949",
+  "d": "pintura de Salvador Dalí",
+  "m": "Fundação Gala-Salvador Dalí",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura mitológica",
+  "r": "mulher, Júpiter, nudez, Cisne, cabelo longo, Zeus, sentado, Leda",
+  "dim": "61.0 × 46.0 cm",
+  "f": "",
+  "resumo_pt": "Leda Atômica é uma pintura de Salvador Dalí, feita em 1949. A figura descreve Leda, a rainha mitológica de Esparta, com o cisne. Leda é um retrato frontal da esposa de Dalí, Gala, que está sentada em um pedestal com um cisne suspenso atrás e a sua esquerda. Diferentes objetos tais como um livro, um esquadro, dois bancos de pisos e um ovo flutuando em torno da figura principal. No fundo em ambos os lados, as rochas do Cabo Norfeu define a localização da imagem.",
+  "resumo_en": "Leda Atomica is an oil painting by Salvador Dalí, from 1949. It is exhibited in the Dalí Theatre and Museum in Figueres.",
+  "bg": "#8ea05e",
+  "pal": [
+   "#b3a861",
+   "#888e4a",
+   "#7fa571",
+   "#a1d2dc",
+   "#d4a73a"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/3/38/Leda_atomica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Hallucinogenic Toreador",
+  "q": "Q2136474",
+  "wiki": {
+   "en": "The Hallucinogenic Toreador",
+   "pt": "Toureiro Alucinógeno"
+  },
+  "arq_en": "The_Hallucinogenic_Toreador.png",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/c/cc/The_Hallucinogenic_Toreador.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/c/cc/The_Hallucinogenic_Toreador.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p>Scan of original currently held in The Dali Museum.\n</p>",
+   "w": 271,
+   "h": 366,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Hallucinogenic_Toreador.png"
+  },
+  "t": "Toureiro Alucinógeno",
+  "en": "The Hallucinogenic Toreador",
+  "a": "1970",
+  "d": "pintura de Salvador Dalí",
+  "m": "Museu Salvador Dalí",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "toureiro",
+  "dim": "398.0 × 299.0 cm",
+  "f": "",
+  "resumo_pt": "Toureiro Alucinógeno é um quadro do pintor espanhol Salvador Dalí. A obra, criada entre 1968-1970, é um dos ícones do surrealismo tardio, onde o artista combina múltiplos símbolos da mitologia pessoal, da tourada espanhola e do mundo clássico.",
+  "resumo_en": "The Hallucinogenic Toreador is a 1969–1970 multi-leveled oil painting by Salvador Dalí which employs the canons of his particular interpretation of surrealist thought. It is held at the Salvador Dalí Museum in St. Petersburg, Florida.\nIn The Hallucinogenic Toreador Dalí transmits his wife's dislike for bullfighting by combining symbolism, optical illusions, and estranging yet familiar motifs. Dalí used his paranoiac-critical method to create his own visual language within the painting, and combined versatile images as an instructive example of his artistic ability and vision.",
+  "bg": "#614c32",
+  "pal": [
+   "#736657",
+   "#090403",
+   "#908073",
+   "#4f3c30",
+   "#a66b44"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/c/cc/The_Hallucinogenic_Toreador.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Apparition of Face and Fruit Dish on a Beach",
+  "q": "Q1446552",
+  "wiki": {
+   "en": "Apparition of Face and Fruit Dish on a Beach"
+  },
+  "arq_en": "Face_and_Fruit_Dish.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/3/3c/Face_and_Fruit_Dish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3c/Face_and_Fruit_Dish.jpg/330px-Face_and_Fruit_Dish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.masters-gallery.com/03_Artists/artists/Dali/image2.htm\">Masters-gallery.com</a>\n</p>",
+   "w": 357,
+   "h": 278,
+   "pagina": "https://en.wikipedia.org/wiki/File:Face_and_Fruit_Dish.jpg"
+  },
+  "t": "Apparition of Face and Fruit Dish on a Beach",
+  "en": "Apparition of Face and Fruit Dish on a Beach",
+  "a": "1938",
+  "d": "pintura de Salvador Dalí",
+  "m": "Wadsworth Atheneum",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "cão, taça, praia, pêra",
+  "dim": "114.8 × 148.8 cm",
+  "f": "",
+  "resumo_en": "Apparition of Face and Fruit Dish on a Beach is an oil painting by the Spanish surrealist artist Salvador Dalí, from 1938. It is part of the Ella Gallup Sumner and Mary Catlin Sumner Collection of the Wadsworth Atheneum Museum of Art, in Hartford, Connecticut.",
+  "bg": "#8a8c5c",
+  "pal": [
+   "#3a281d",
+   "#a7a878",
+   "#766b43",
+   "#e9edd3",
+   "#968e5c"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3c/Face_and_Fruit_Dish.jpg/330px-Face_and_Fruit_Dish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Madonna of Port Lligat",
+  "q": "Q2758680",
+  "wiki": {
+   "en": "The Madonna of Port Lligat"
+  },
+  "arq_en": "The_Madonna_of_Port_Lligat.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/d/d3/The_Madonna_of_Port_Lligat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/d/d3/The_Madonna_of_Port_Lligat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "",
+   "w": 276,
+   "h": 362,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Madonna_of_Port_Lligat.jpg"
+  },
+  "t": "The Madonna of Port Lligat",
+  "en": "The Madonna of Port Lligat",
+  "a": "1949",
+  "d": "pintura de Salvador Dalí",
+  "m": "Patrick and Beatrice Haggerty Museum of Art",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo, tela",
+  "g": "arte sacra",
+  "r": "mulher, Virgem Maria, menino, Menino Jesus",
+  "dim": "48.9 × 37.0 cm",
+  "f": "",
+  "resumo_en": "The Madonna of Port Lligat is a pair of paintings by Salvador Dalí. The first was created in 1949, measures 49.5 × 38.3 centimetres, and is housed at the Haggerty Museum of Art at Marquette University in Milwaukee, Wisconsin, USA. Dalí presented it to Pope Pius XII in an audience for approval, which was granted. Dalí created a second painting in ca. 1950 with the same title and same themes, with various poses and details changed, measuring 275.3 × 209.8 centimetres (108.4 × 82.6 in). The 1950 Madonna is exhibited at the Fukuoka Art Museum in Japan.",
+  "bg": "#7c787d",
+  "pal": [
+   "#6a6f76",
+   "#838e82",
+   "#75452a",
+   "#c4b9a4",
+   "#917553"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/d/d3/The_Madonna_of_Port_Lligat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Geopoliticus Child Watching the Birth of the New Man",
+  "q": "Q3054146",
+  "wiki": {
+   "en": "Geopoliticus Child Watching the Birth of the New Man",
+   "pt": "Criança geopolítica observando o nascimento do homem novo"
+  },
+  "arq_en": "Geopoliticus_Child_Watching_the_Birth_of_the_New_Man.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/c/cd/Geopoliticus_Child_Watching_the_Birth_of_the_New_Man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/c/cd/Geopoliticus_Child_Watching_the_Birth_of_the_New_Man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Salvador Dalí",
+   "credito": "<style data-mw-deduplicate=\"TemplateStyles:r1333433106\">.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a",
+   "w": 300,
+   "h": 263,
+   "pagina": "https://en.wikipedia.org/wiki/File:Geopoliticus_Child_Watching_the_Birth_of_the_New_Man.jpg"
+  },
+  "t": "Criança geopolítica observando o nascimento do homem novo",
+  "en": "Geopoliticus Child Watching the Birth of the New Man",
+  "a": "1943",
+  "d": "pintura de Salvador Dalí",
+  "m": "Museu Salvador Dalí",
+  "criador_wd": "Salvador Dalí",
+  "tec": "tinta a óleo",
+  "g": "",
+  "r": "",
+  "dim": "44.5 × 52.0 cm",
+  "f": "",
+  "resumo_pt": "Criança geopolítica observando o nascimento do homem novo é um quadro do pintor espanhol Salvador Dalí, datado de 1943.",
+  "resumo_en": "Geopoliticus Child Watching the Birth of the New Man is a 1943 painting by Salvador Dalí. The painting was done during Dalí's stay in the United States from 1940 to 1948. It is said to be one of his most recognizable paintings. It is of a man scrambling out of an egg while an adult woman and child look on. The work is held at the Salvador Dalí Museum, in St. Petersburg, Florida.",
+  "bg": "#2f2110",
+  "pal": [
+   "#0c0c0b",
+   "#4e4026",
+   "#827c65",
+   "#a49569",
+   "#635f4b"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/c/cd/Geopoliticus_Child_Watching_the_Birth_of_the_New_Man.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "The Enigma of Desire",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Salvador Dalí",
+  "artigo": "Lobster Telephone",
+  "q": "Q2990594",
+  "wiki": {
+   "en": "Lobster Telephone",
+   "pt": "Telefone-lagosta"
+  },
+  "arq_en": "",
+  "img_en": "",
+  "mini_en": "",
+  "t": "Telefone-lagosta",
+  "en": "Lobster Telephone",
+  "a": "1936",
+  "d": "escultura de Salvador Dalí",
+  "m": "Instituto de Artes de Minneapolis",
+  "criador_wd": "Salvador Dalí",
+  "tec": "gesso",
+  "g": "",
+  "r": "telefone",
+  "dim": "178.0 × 330.0 cm",
+  "f": "Lobster_Telephone_Photo.jpg",
+  "h": "fd",
+  "resumo_pt": "Telefone-lagosta é um objeto surrealista, criado por Salvador Dalí em 1936 para o poeta inglês Edward James (1907-1984), um dos principais colecionadores de arte surrealista. Em seu livro de 1942 A Vida Secreta de Salvador Dalí, Dalí escreveu provocativamente sobre sua demanda para saber por que, quando ele pediu uma lagosta grelhada em um restaurante, ele nunca foi presenteado com um telefone fervido.",
+  "resumo_en": "\nLobster Telephone is a Surrealist object, created by Salvador Dalí in 1936 for the English poet Edward James (1907–1984), a leading collector of surrealist art. In his 1942 book The Secret Life of Salvador Dalí, Dalí wrote teasingly of his demand to know why, when he asked for a grilled lobster in a restaurant, he was never presented with a boiled telephone.",
+  "bg": "#beb3a7",
+  "pal": [
+   "#bfb3a6",
+   "#a7542a",
+   "#1a1815",
+   "#a8947f",
+   "#422920"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Lobster_Telephone_Photo.jpg/330px-Lobster_Telephone_Photo.jpg"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Treachery of Images",
+  "q": "Q1061035",
+  "wiki": {
+   "en": "The Treachery of Images",
+   "pt": "A Traição das Imagens"
+  },
+  "arq_en": "MagrittePipe.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/MagrittePipe.jpg/330px-MagrittePipe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use (Old-50)",
+   "nao_livre": "true",
+   "autor": "<p>René Magritte(1898-1967)\n</p>",
+   "credito": "<p>Image taken from a University of Alabama site, \"<b>Approaches to Modernism</b>\": <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.tcf.ua.edu/Classes/Jbutler/T311/Modernism.htm\">[1]</a>\n</p>",
+   "w": 378,
+   "h": 264,
+   "pagina": "https://en.wikipedia.org/wiki/File:MagrittePipe.jpg"
+  },
+  "t": "La trahison des images",
+  "en": "The Treachery of Images",
+  "a": "1929",
+  "d": "pintura de René Magritte",
+  "m": "Los Angeles County Museum of Art",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "período, cachimbo",
+  "dim": "60.3 × 81.1 cm",
+  "f": "Magritte_treachery.jpg",
+  "h": "06",
+  "resumo_pt": "A Traição das Imagens é uma pintura do pintor surrealista belga René Magritte. Este quadro, uma das obras-primas surrealistas do artista, está atualmente no Museu de Arte do Condado de Los Angeles (LACMA), Califórnia e é considerado um ícone da arte moderna. O quadro, pintado em 1929, faz parte de uma série, na qual a imagem realista é acompanhada pela inscrição Ceci n'est pas une pipe que em português significa Isto não é um cachimbo. Fortemente influenciado pela psicologia freudiana, o surrealismo representou uma reação contra o \"racionalismo\". A Traição das Imagens desafia a convenção linguística de identificar uma imagem de algo como a coisa em si. A princípio, o ponto de Magritte parece simplista, quase uma provocação: \"Uma pintura de um cachimbo não é um cachimbo\". Na verdade, este trabalho é extremamente paradoxal. O seu estilo realista e o subtítulo remete para um anúncio publicitário, uma área em que Magritte teria trabalhado.",
+  "resumo_en": "The Treachery of Images is a 1929 painting by Belgian surrealist painter René Magritte. It is also known as This Is Not a Pipe, Ceci n'est pas une pipe and The Wind and the Song. It is on display at the Los Angeles County Museum of Art.",
+  "bg": "#cfc0ab",
+  "pal": [
+   "#d0bfaa",
+   "#78503b",
+   "#3e2d28",
+   "#8d6d56",
+   "#bda286"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Magritte_treachery.jpg/330px-Magritte_treachery.jpg"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Son of Man",
+  "q": "Q1151384",
+  "wiki": {
+   "en": "The Son of Man",
+   "pt": "O Filho do Homem"
+  },
+  "arq_en": "Magritte_TheSonOfMan.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/e/e5/Magritte_TheSonOfMan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/e/e5/Magritte_TheSonOfMan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use (Old-50)",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.mercurynews.com/2018/06/21/magrittes-endless-mysteries-mesmerize-at-sfmoma\">https://www.mercurynews.com/2018/06/21/magrittes-endless-mysteries-mesmerize-at-sfmoma</a>\n</p>",
+   "w": 276,
+   "h": 362,
+   "pagina": "https://en.wikipedia.org/wiki/File:Magritte_TheSonOfMan.jpg"
+  },
+  "t": "O Filho do Homem",
+  "en": "The Son of Man",
+  "a": "1964",
+  "d": "pintura de René Magrtte",
+  "m": "",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "mar, céu, nuvem, homem, muro, gravata, sobretudo, chapéu-coco",
+  "dim": "116.0 × 90.0 cm",
+  "f": "",
+  "resumo_pt": "O Filho do Homem é uma pintura de 1964 do pintor surrealista belga René Magritte.",
+  "resumo_en": "The Son of Man is a 1964 painting by the Belgian surrealist painter René Magritte. It is perhaps his best-known artwork.",
+  "bg": "#9d9fa4",
+  "pal": [
+   "#4a515e",
+   "#939aa1",
+   "#b6b5b8"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/e/e5/Magritte_TheSonOfMan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Lovers (Magritte)",
+  "q": "Q3230453",
+  "wiki": {
+   "en": "The Lovers (Magritte)"
+  },
+  "arq_en": "René_Magritte_-_The_Lovers_(Les_Amants)_1928.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/5/59/Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/59/Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg/330px-Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Ren%C3%A9_Magritte\" title=\"René Magritte\">René Magritte</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/magazine/articles/1018\">https://www.moma.org/magazine/articles/1018</a>\n</p>",
+   "w": 6369,
+   "h": 4684,
+   "pagina": "https://en.wikipedia.org/wiki/File:Ren%C3%A9_Magritte_-_The_Lovers_(Les_Amants)_1928.jpg"
+  },
+  "t": "The lovers",
+  "en": "The lovers",
+  "a": "1928",
+  "d": "pintura de René Magritte",
+  "m": "Museum of Modern Art",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "figurativismo",
+  "r": "",
+  "dim": "21.4 × 28.9 cm",
+  "f": "",
+  "resumo_en": "The Lovers is a surrealist painting by René Magritte, made in Paris in 1928. It is the first in a series of four variations, depicting two people kissing passionately with each of their faces covered in a white cloth. The barrier of fabric transforms an act of passion, such as a kiss, into an act of frustration, representing the lovers who cannot be together. Currently, it is located in the MoMA of New York City, as a part of Richard S. Zeisler's collection.",
+  "bg": "#604d48",
+  "pal": [
+   "#3f3e3d",
+   "#222121",
+   "#5e6162",
+   "#908c84"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/59/Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg/330px-Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "Golconda (Magritte)",
+  "q": "Q663481",
+  "wiki": {
+   "en": "Golconda (Magritte)",
+   "pt": "Golconda (Magritte)"
+  },
+  "arq_en": "Golconde.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/7/71/Golconde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Golconde.jpg/330px-Golconde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use (Old-50)",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p>2. <a rel=\"nofollow\" class=\"external free\" href=\"https://www.sydney.edu.au/news-opinion/news/2024/11/01/how-rene-magritte-led-the-belgian-surrealist-movement.html\">https://www.sydney.edu.au/news-opinion/news/2024/11/01/how-rene-magritte-led-the-belgian-surrealist-movement.html</a><br> 1. <a rel=\"",
+   "w": 358,
+   "h": 287,
+   "pagina": "https://en.wikipedia.org/wiki/File:Golconde.jpg"
+  },
+  "t": "Golconda",
+  "en": "Golconda",
+  "a": "1953",
+  "d": "pintura de René Magritte",
+  "m": "Menil Collection",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "céu, edifício, homem, janela, cortina, sobretudo, chapéu-coco",
+  "dim": "80.0 × 100.3 cm",
+  "f": "",
+  "resumo_pt": "Golconda é uma pintura a óleo sobre tela do surrealista belga René Magritte, pintado em 1953. Está na Menil Collection em Houston, Texas.",
+  "resumo_en": "Golconda is an oil painting on canvas by Belgian surrealist René Magritte, painted in 1953. It is housed at the Menil Collection in Houston, Texas.",
+  "bg": "#9ba89d",
+  "pal": [
+   "#767977",
+   "#4f3e3e",
+   "#99b0c5",
+   "#8d9798",
+   "#bcccd9"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Golconde.jpg/330px-Golconde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Empire of Light",
+  "q": "Q2600695",
+  "wiki": {
+   "en": "The Empire of Light"
+  },
+  "arq_en": "The_Empire_of_Light_Belgium.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"http://www.fine-arts-museum.be/fabritiusweb/FullBB.csp?WebAction=ShowFullBB&amp;RequestId=120811_3&amp;Profile=Default&amp;OpacLanguage=dut&amp;NumberToRetrieve=10&amp;StartValue=5&amp;WebPageNr=1&amp;SearchTerm1=MAGRITTERENE%20.2.273&amp;SearchT1=&am",
+   "w": 279,
+   "h": 357,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Empire_of_Light_Belgium.jpg"
+  },
+  "t": "The Empire of Lights",
+  "en": "The Empire of Lights",
+  "a": "1939",
+  "d": "painting series by René Magritte",
+  "m": "Coleção Peggy Guggenheim",
+  "criador_wd": "René Magritte",
+  "tec": "",
+  "g": "",
+  "r": "céu, nuvem, rua",
+  "dim": "195.4 × 131.2 cm",
+  "f": "",
+  "resumo_en": "The Empire of Light is the title of a succession of paintings by René Magritte. They depict the paradoxical image of a nocturnal landscape beneath a sunlit sky. He explored the theme in 27 paintings from the 1940s to the 1960s. The paintings were not planned as a formal series. They have never all been exhibited together and are rarely exhibited in smaller groups. The original French title, L'Empire des lumières is sometimes translated as singular, The Empire of Light,and sometimes as plural The Empire of Lights. Other translations include The Dominion of Light: making the distinction: \"an empire exists in relation to a ruler, a dominion does not necessarily require this.”",
+  "bg": "#3a3c3b",
+  "pal": [
+   "#212627",
+   "#8fbfdb",
+   "#bacdd1",
+   "#e9ebde",
+   "#67777a"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "Time Transfixed",
+  "q": "Q7805163",
+  "wiki": {
+   "en": "Time Transfixed"
+  },
+  "arq_en": "Time_transfixed.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/b0/Time_transfixed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/b/b0/Time_transfixed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.artic.edu/artworks/34181/la-duree-poignardee-time-transfixed\">Art Institute of Chicago</a>\n</p>",
+   "w": 256,
+   "h": 390,
+   "pagina": "https://en.wikipedia.org/wiki/File:Time_transfixed.jpg"
+  },
+  "t": "Time Transfixed",
+  "en": "Time Transfixed",
+  "a": "1938",
+  "d": "pintura de René Magritte",
+  "m": "Art Institute of Chicago",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "relógio, espelho, locomotiva, chaminé, parquet",
+  "dim": "",
+  "f": "",
+  "resumo_en": "Time Transfixed is a 1938 oil on canvas painting by the Belgian surrealist René Magritte. It is part of the permanent collection of the Art Institute of Chicago and is usually on display in the museum's Modern Wing.",
+  "bg": "#705a46",
+  "pal": [
+   "#58524b",
+   "#81715f",
+   "#3b3835",
+   "#aca394"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/b/b0/Time_transfixed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The False Mirror",
+  "q": "Q19883989",
+  "wiki": {
+   "en": "The False Mirror"
+  },
+  "arq_en": "The_False_Mirror.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/1/11/The_False_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/The_False_Mirror.jpg/330px-The_False_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Ren%C3%A9_Magritte\" title=\"René Magritte\">René Magritte</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/collection/works/78938\">https://www.moma.org/collection/works/78938</a>\n</p>",
+   "w": 2000,
+   "h": 1345,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_False_Mirror.jpg"
+  },
+  "t": "The False Mirrore",
+  "en": "The False Mirrore",
+  "a": "1929",
+  "d": "pintura de René Magritte",
+  "m": "Museum of Modern Art",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "figurativismo",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "The False Mirror is a surrealist oil on canvas painting by René Magritte, from 1929. It depicts a human eye framing a cloudy, blue sky. In the depiction of the eye in the painting, the clouds take the place normally occupied by the iris. The painting's original French title is Le faux miroir.",
+  "bg": "#484034",
+  "pal": [
+   "#5c7077",
+   "#584e3d",
+   "#2e2a26",
+   "#959b95"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/11/The_False_Mirror.jpg/330px-The_False_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "Not to Be Reproduced",
+  "q": "Q2022606",
+  "wiki": {
+   "en": "Not to Be Reproduced"
+  },
+  "arq_en": "Portrait_of_Edward_James.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/6/62/Portrait_of_Edward_James.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/6/62/Portrait_of_Edward_James.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use (Old-50)",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.robinurton.com/history/surrealism.htm\">www.robinurton.com</a>\n</p>",
+   "w": 223,
+   "h": 288,
+   "pagina": "https://en.wikipedia.org/wiki/File:Portrait_of_Edward_James.jpg"
+  },
+  "t": "Not to be Reproduced",
+  "en": "Not to be Reproduced",
+  "a": "1937",
+  "d": "pintura de René Magritte",
+  "m": "Museum Boymans-van Beuningen",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "retrato",
+  "r": "espelho, Edward James",
+  "dim": "81.3 × 65.0 cm",
+  "f": "",
+  "resumo_en": "Not to Be Reproduced is an oil on canvas painting by the Belgian surrealist artist René Magritte, from 1937. It is held by the Museum Boijmans Van Beuningen, in Rotterdam.",
+  "bg": "#72441d",
+  "pal": [
+   "#684122",
+   "#0c0501",
+   "#af7335",
+   "#c1a06f"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/6/62/Portrait_of_Edward_James.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Human Condition (Magritte)",
+  "q": "Q52707506",
+  "wiki": {
+   "en": "The Human Condition (Magritte)"
+  },
+  "arq_en": "René_Magritte_The_Human_Condition.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/1/1f/Ren%C3%A9_Magritte_The_Human_Condition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/1/1f/Ren%C3%A9_Magritte_The_Human_Condition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use (Old-50)",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.nga.gov/artworks/70170-la-condition-humaine\">https://www.nga.gov/artworks/70170-la-condition-humaine</a>\n</p>",
+   "w": 289,
+   "h": 356,
+   "pagina": "https://en.wikipedia.org/wiki/File:Ren%C3%A9_Magritte_The_Human_Condition.jpg"
+  },
+  "t": "The Human Condition",
+  "en": "The Human Condition",
+  "a": "1933",
+  "d": "painting series by Rene Magritte",
+  "m": "",
+  "criador_wd": "René Magritte",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "The Human Condition is the title of four paintings by the Belgian surrealist René Magritte. One was completed in 1933 and is in the collection of the National Gallery of Art in Washington, D.C. Another one was completed in 1935 and is part of the Simon Spierer Collection in Geneva, Switzerland. A drawing with the same name is kept at the Cleveland Museum of Art and another picture is part of the Norfolk Museum Collections.",
+  "bg": "#6d534a",
+  "pal": [
+   "#907f70",
+   "#573421",
+   "#39463c",
+   "#67706c",
+   "#b5c3c9"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/1/1f/Ren%C3%A9_Magritte_The_Human_Condition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "Personal Values",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Menaced Assassin",
+  "q": "Q3818801",
+  "wiki": {
+   "en": "The Menaced Assassin"
+  },
+  "arq_en": "The_Menaced_Assassin.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/5/54/The_Menaced_Assassin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/The_Menaced_Assassin.jpg/330px-The_Menaced_Assassin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Ren%C3%A9_Magritte\" title=\"René Magritte\">René Magritte</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/collection/works/79267\">https://www.moma.org/collection/works/79267</a>\n</p>",
+   "w": 7482,
+   "h": 5698,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Menaced_Assassin.jpg"
+  },
+  "t": "The Menaced Assassin",
+  "en": "The Menaced Assassin",
+  "a": "1927",
+  "d": "pintura de René Magritte",
+  "m": "Museum of Modern Art",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "vista interior",
+  "r": "montanha, cadáver, cadeira, gravata, fonógrafo, mesa, sobretudo, mala",
+  "dim": "59.2 × 76.9 cm",
+  "f": "",
+  "resumo_en": "The Menaced Assassin is a 1927 oil-on-canvas painting by Belgian surrealist artist René Magritte. It is held at the Museum of Modern Art, in New York.",
+  "bg": "#a39d90",
+  "pal": [
+   "#383435",
+   "#544e4b",
+   "#818281",
+   "#aca294",
+   "#bbb8c1"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/The_Menaced_Assassin.jpg/330px-The_Menaced_Assassin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Castle of the Pyrenees",
+  "q": "Q1923232",
+  "wiki": {
+   "en": "The Castle of the Pyrenees"
+  },
+  "arq_en": "Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/b0/Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/b/b0/Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "<a href=\"//en.wikipedia.org/wiki/Ren%C3%A9_Magritte\" title=\"René Magritte\">René Magritte</a>",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.imj.org.il/en/collections/194552\">https://www.imj.org.il/en/collections/194552</a>",
+   "w": 258,
+   "h": 400,
+   "pagina": "https://en.wikipedia.org/wiki/File:Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg"
+  },
+  "t": "The Castle of the Pyrenees",
+  "en": "The Castle of the Pyrenees",
+  "a": "1959",
+  "d": "pintura de René Magritte",
+  "m": "Museu de Israel",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "mar, céu, rocha, castelo, paisagem",
+  "dim": "200.0 × 145.0 cm",
+  "f": "",
+  "resumo_en": "The Castle of the Pyrenees is an oil-on-canvas painting by the Belgian surrealist René Magritte, completed in 1959. It is held at the Israel Museum, in Jerusalem.",
+  "bg": "#9eb2d2",
+  "pal": [
+   "#6a757e",
+   "#454f55",
+   "#989fa2",
+   "#a0b5d4",
+   "#859ac6"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/b/b0/Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Red Model",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Key of Dreams",
+  "q": "Q24965524",
+  "wiki": {
+   "en": "The Key of Dreams"
+  },
+  "arq_en": "The_Key_of_Dreams_cover.jpeg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/0/0f/The_Key_of_Dreams_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/0/0f/The_Key_of_Dreams_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p>May be found at the following website: <a rel=\"nofollow\" class=\"external free\" href=\"https://play.wimpmusic.com/album/5529939\">https://play.wimpmusic.com/album/5529939</a>\n</p>",
+   "w": 300,
+   "h": 300,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Key_of_Dreams_cover.jpeg"
+  },
+  "t": "The Key of Dreams",
+  "en": "The Key of Dreams",
+  "a": "",
+  "d": "album by Section 25",
+  "m": "",
+  "criador_wd": "",
+  "tec": "",
+  "g": "pós-punk",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "The Key of Dreams is the second studio album by the English post-punk band Section 25, released in May 1982 by Factory Benelux. It was reissued in 1991 with extra tracks by LTM Recordings.",
+  "bg": "#ffffff",
+  "pal": [
+   "#ffffff",
+   "#e4e1dd",
+   "#897c71",
+   "#e1d891",
+   "#331d16"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/0/0f/The_Key_of_Dreams_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Listening Room",
+  "q": "Q7747550",
+  "wiki": {
+   "en": "The Listening Room"
+  },
+  "arq_en": "The_Listening_Room.gif",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Listening_Room.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Listening_Room.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use (Old-50)",
+   "nao_livre": "true",
+   "autor": "<p>René Magritte(1898-1967)\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"http://www.sfmoma.org/exhibitions/exhib_detail/00_exhib_rene_magritte.html\">http://www.sfmoma.org/exhibitions/exhib_detail/00_exhib_rene_magritte.html</a>\n</p>",
+   "w": 258,
+   "h": 200,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Listening_Room.gif"
+  },
+  "t": "The Listening Room",
+  "en": "The Listening Room",
+  "a": "1952",
+  "d": "pintura de René Magritte",
+  "m": "Menil Collection",
+  "criador_wd": "René Magritte",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "maçã",
+  "dim": "45.2 × 55.2 cm",
+  "f": "",
+  "resumo_en": "The Listening Room is an oil on canvas painting by the Belgian surrealist René Magritte which is currently part of the Menil Collection in Houston, Texas. A later version of the painting was made in 1958 and is held in a private collection.",
+  "bg": "#75491b",
+  "pal": [
+   "#77681e",
+   "#a8a963",
+   "#928b38",
+   "#171714",
+   "#644219"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Listening_Room.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Rape (Magritte)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "Decalcomania (Magritte)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "The Great War (Magritte)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "René Magritte",
+  "artigo": "Golden Legend (Magritte)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Song of Love (painting)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Disquieting Muses",
+  "q": "Q7730357",
+  "wiki": {
+   "en": "The Disquieting Muses"
+  },
+  "arq_en": "The_Disquieting_Muses.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/d/df/The_Disquieting_Muses.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/The_Disquieting_Muses.jpg/330px-The_Disquieting_Muses.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Giorgio_de_Chirico\" title=\"Giorgio de Chirico\">Giorgio de Chirico</a>\n</p>",
+   "credito": "<p>Source: <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://uima.uiowa.edu/giorgio-de-chirico/\">[1]</a>\n</p>",
+   "w": 500,
+   "h": 736,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Disquieting_Muses.jpg"
+  },
+  "t": "As musas inquietantes",
+  "en": "The Disquieting Muses",
+  "a": "1916",
+  "d": "pintura de 1916 Giorgio de Chirico",
+  "m": "",
+  "criador_wd": "Giorgio de Chirico",
+  "tec": "",
+  "g": "pintura mitológica",
+  "r": "",
+  "dim": "97.0 × 67.0 cm",
+  "f": "Giorgio_de_Chirico_-_Les_muses_inquiétantes.jpg",
+  "h": "1c",
+  "resumo_en": "The Disquieting Muses is a painting by the Italian metaphysical painter Giorgio de Chirico. There are two versions of this painting, the original is in the Gianni Mattioli private collection, in Milan, and the other is at the Pinakothek der Moderne, in Munich.",
+  "bg": "#575550",
+  "pal": [
+   "#514e4a",
+   "#696763",
+   "#aaa69f",
+   "#c6c2ba"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Giorgio_de_Chirico_-_Les_muses_inqui%C3%A9tantes.jpg/330px-Giorgio_de_Chirico_-_Les_muses_inqui%C3%A9tantes.jpg"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "Mystery and Melancholy of a Street",
+  "q": "Q4289293",
+  "wiki": {
+   "en": "Mystery and Melancholy of a Street"
+  },
+  "arq_en": "Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_(1914).jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/5/5b/Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_%281914%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5b/Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_%281914%29.jpg/330px-Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_%281914%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Giorgio_de_Chirico\" title=\"Giorgio de Chirico\">Giorgio de Chirico</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.theparisreview.org/blog/2017/03/06/vanishing-point/\">https://www.theparisreview.org/blog/2017/03/06/vanishing-point/</a>\n</p>",
+   "w": 755,
+   "h": 927,
+   "pagina": "https://en.wikipedia.org/wiki/File:Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_(1914).jpg"
+  },
+  "t": "Mistério e melancolia de uma rua",
+  "en": "Mystery and Melancholy of a Street",
+  "a": "1914",
+  "d": "pintura de 1914 Giorgio de Chirico",
+  "m": "",
+  "criador_wd": "Giorgio de Chirico",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "87.5 × 71.5 cm",
+  "f": "",
+  "resumo_en": "Mystery and Melancholy of a Street is a 1914 oil-on-canvas painting by the Italian artist Giorgio de Chirico. It is held in a private collection.",
+  "bg": "#171c14",
+  "pal": [
+   "#ab8134",
+   "#202217",
+   "#f6e9c4",
+   "#575332",
+   "#d4ab62"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5b/Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_%281914%29.jpg/330px-Giorgio_de_Chirico_-_Mystery_and_Melancholy_of_a_Street_%281914%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "Red Tower",
+  "q": "Q7305179",
+  "wiki": {
+   "en": "Red Tower"
+  },
+  "arq_en": "",
+  "img_en": "",
+  "mini_en": "",
+  "t": "Red Tower",
+  "en": "Red Tower",
+  "a": "",
+  "d": "página de desambiguação de um projeto da Wikimedia",
+  "m": "",
+  "criador_wd": "",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "Red Tower may refer to:"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "Gare Montparnasse (The Melancholy of Departure)",
+  "q": "Q5522671",
+  "wiki": {
+   "en": "Gare Montparnasse (The Melancholy of Departure)"
+  },
+  "arq_en": "Gare_Montparnasse_(The_Melancholy_of_Departure)_by_Giorgio_de_Chirico.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/2/2d/Gare_Montparnasse_%28The_Melancholy_of_Departure%29_by_Giorgio_de_Chirico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Gare_Montparnasse_%28The_Melancholy_of_Departure%29_by_Giorgio_de_Chirico.jpg/330px-Gare_Montparnasse_%28The_Melancholy_of_Departure%29_by_Giorgio_de_Chirico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.mcs.csuhayward.edu/~malek/Chirico.html\">Malek Gallery</a>\n</p>",
+   "w": 366,
+   "h": 272,
+   "pagina": "https://en.wikipedia.org/wiki/File:Gare_Montparnasse_(The_Melancholy_of_Departure)_by_Giorgio_de_Chirico.jpg"
+  },
+  "t": "A estação de Montparnasse",
+  "en": "Gare Montparnasse",
+  "a": "1914",
+  "d": "pintura de 1914 Giorgio de Chirico conservado em Museum of Modern Art",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Giorgio de Chirico",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "Gare Montparnasse (The Melancholy of Departure) (Italian: La stazione di Montparnasse) is an oil on canvas painting by the Italian metaphysical painter Giorgio de Chirico, from 1914. It is held at the Museum of Modern Art, in New York.",
+  "bg": "#6e5a19",
+  "pal": [
+   "#53400f",
+   "#8d6422",
+   "#342009",
+   "#908345",
+   "#d2a939"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/Gare_Montparnasse_%28The_Melancholy_of_Departure%29_by_Giorgio_de_Chirico.jpg/330px-Gare_Montparnasse_%28The_Melancholy_of_Departure%29_by_Giorgio_de_Chirico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Child's Brain",
+  "q": "Q16987108",
+  "wiki": {
+   "en": "The Child's Brain"
+  },
+  "arq_en": "Giorgio_de_Chirico_-_The_Child's_Brain.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/0/07/Giorgio_de_Chirico_-_The_Child%27s_Brain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/07/Giorgio_de_Chirico_-_The_Child%27s_Brain.jpg/330px-Giorgio_de_Chirico_-_The_Child%27s_Brain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Giorgio_de_Chirico\" title=\"Giorgio de Chirico\">Giorgio de Chirico</a>\n</p>",
+   "credito": "",
+   "w": 1100,
+   "h": 1353,
+   "pagina": "https://en.wikipedia.org/wiki/File:Giorgio_de_Chirico_-_The_Child%27s_Brain.jpg"
+  },
+  "t": "O cérebro da criança",
+  "en": "The Child's Brain",
+  "a": "1914",
+  "d": "pintura de 1914 Giorgio de Chirico conservado em Moderna Museet",
+  "m": "Museu de Arte Moderna de Estocolmo",
+  "criador_wd": "Giorgio de Chirico",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "Giorgio_de_Chirico_-_Le_cerveau_de_l'enfant.jpg",
+  "h": "68",
+  "resumo_en": "The Child's Brain is an oil-on-canvas painting by the Italian artist Giorgio de Chirico. It was completed in 1914 in Italy and is an example of the metaphysical art style. The painting measures 80 by 65 centimeters and is now housed at Moderna Museet, Stockholm. The subject of The Child's Brain is a nude young man, seen from the waist up, who is standing behind a table with his eyes closed.",
+  "bg": "#3b3e37",
+  "pal": [
+   "#59544a",
+   "#141816",
+   "#857d65",
+   "#c0b5a7",
+   "#a49c8b"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Giorgio_de_Chirico_-_Le_cerveau_de_l%27enfant.jpg/330px-Giorgio_de_Chirico_-_Le_cerveau_de_l%27enfant.jpg"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Uncertainty of the Poet",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "Hector and Andromache (de Chirico)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Great Metaphysician",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Nostalgia of the Infinite",
+  "q": "Q3798257",
+  "wiki": {
+   "en": "The Nostalgia of the Infinite",
+   "pt": "A Nostalgia do Infinito"
+  },
+  "arq_en": "TheNostalgiaoftheInfinite.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/6/69/TheNostalgiaoftheInfinite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/69/TheNostalgiaoftheInfinite.jpg/330px-TheNostalgiaoftheInfinite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<a href=\"//en.wikipedia.org/wiki/Giorgio_de_Chirico\" title=\"Giorgio de Chirico\">Giorgio de Chirico</a>",
+   "credito": "2. <a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/magazine/articles/1085\">https://www.moma.org/magazine/articles/1085</a><br>1. <a rel=\"nofollow\" class=\"external text\" href=\"https://www.moma.org/magazine/articles/1085\"><i>The Nostalgia of the Infinite</i> on the Museum of Modern ",
+   "w": 2200,
+   "h": 4598,
+   "pagina": "https://en.wikipedia.org/wiki/File:TheNostalgiaoftheInfinite.jpg"
+  },
+  "t": "A nostalgia do infinito",
+  "en": "The Nostalgia of the Infinite",
+  "a": "1912",
+  "d": "pintura de 1912 Giorgio de Chirico conservado em Museum of Modern Art",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Giorgio de Chirico",
+  "tec": "tinta a óleo, tela",
+  "g": "alegoria, paisagem de cidade, pintura de paisagem",
+  "r": "torre, sombra",
+  "dim": "53.2 × 25.5 cm",
+  "f": "",
+  "resumo_pt": "A Nostalgia do Infinito é uma pintura feita pelo pintor metafísico italiano Giorgio de Chirico.",
+  "resumo_en": "The Nostalgia of the Infinite is a painting by Italian metaphysical painter Giorgio de Chirico, dated of 1911, but most likely painted in 1912–13.",
+  "bg": "#293329",
+  "pal": [
+   "#322e22",
+   "#15473f",
+   "#75622b",
+   "#a6a68c"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/69/TheNostalgiaoftheInfinite.jpg/330px-TheNostalgiaoftheInfinite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Enigma of a Day",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Anxious Journey",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "artigo": "The Seer (de Chirico)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "The Elephant Celebes",
+  "q": "Q1052784",
+  "wiki": {
+   "en": "The Elephant Celebes"
+  },
+  "arq_en": "The_Elephant_Celebes.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/2/2b/The_Elephant_Celebes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2b/The_Elephant_Celebes.jpg/330px-The_Elephant_Celebes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Max_Ernst\" title=\"Max Ernst\">Max Ernst</a> (1891–1976)\n</p>",
+   "credito": "<p>2. <a rel=\"nofollow\" class=\"external text\" href=\"https://www.tate.org.uk/art/artworks/ernst-celebes-t01988\">Tate</a><br>1.  <a rel=\"nofollow\" class=\"external text\" href=\"http://www.abcgallery.com/E/ernst/ernst9.html\">Olga's Gallery</a>\n</p>",
+   "w": 1587,
+   "h": 1846,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Elephant_Celebes.jpg"
+  },
+  "t": "The Elephant Celebes",
+  "en": "The Elephant Celebes",
+  "a": "1921",
+  "d": "pintura de Max Ernst",
+  "m": "Tate",
+  "criador_wd": "Max Ernst",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "107.9 × 125.4 cm",
+  "f": "",
+  "resumo_en": "The Elephant Celebes is a 1921 painting by the German Dadaist and surrealist Max Ernst. It is among the most famous of Ernst's early surrealist works and \"undoubtedly the first masterpiece of Surrealist painting in the de Chirico tradition.\" It combines the vivid dreamlike atmosphere of Surrealism with the collage aspects of Dada.",
+  "bg": "#4a4f47",
+  "pal": [
+   "#1a2523",
+   "#3f4b47",
+   "#5e625c",
+   "#a4a49e",
+   "#777b76"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2b/The_Elephant_Celebes.jpg/330px-The_Elephant_Celebes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Europe After the Rain II",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "The Robing of the Bride",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "L'Ange du foyer",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "The Eye of Silence",
+  "q": "Q54894183",
+  "wiki": {
+   "en": "The Eye of Silence"
+  },
+  "arq_en": "Eyeofsilencemaxernst.png",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/a/a7/Eyeofsilencemaxernst.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Eyeofsilencemaxernst.png/330px-Eyeofsilencemaxernst.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Max Ernst",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.max-ernst.com/the-eye-of-silence.jsp#prettyPhoto\">https://www.max-ernst.com/the-eye-of-silence.jsp#prettyPhoto</a>",
+   "w": 362,
+   "h": 275,
+   "pagina": "https://en.wikipedia.org/wiki/File:Eyeofsilencemaxernst.png"
+  },
+  "t": "The Eye of Silence",
+  "en": "The Eye of Silence",
+  "a": "1943",
+  "d": "pintura de Max Ernst",
+  "m": "Mildred Lane Kemper Art Museum",
+  "criador_wd": "Max Ernst",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "110.0 × 143.0 cm",
+  "f": "",
+  "resumo_en": "The Eye of Silence, 1943–44, is a painting by German dadaist and surrealist Max Ernst.",
+  "bg": "#6d5c23",
+  "pal": [
+   "#3a2f12",
+   "#708637",
+   "#161808",
+   "#96ab47",
+   "#6d5622"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Eyeofsilencemaxernst.png/330px-Eyeofsilencemaxernst.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Men Shall Know Nothing of This",
+  "q": "Q17017585",
+  "wiki": {
+   "en": "Men Shall Know Nothing of This"
+  },
+  "arq_en": "Max_Ernst_-_Men_Shall_Know_Nothing_of_This_(1923).jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/1/12/Max_Ernst_-_Men_Shall_Know_Nothing_of_This_%281923%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Max_Ernst_-_Men_Shall_Know_Nothing_of_This_%281923%29.jpg/330px-Max_Ernst_-_Men_Shall_Know_Nothing_of_This_%281923%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Max_Ernst\" title=\"Max Ernst\">Max Ernst</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external autonumber\" href=\"https://artsupp.com/es/artistas/max-ernst/gli-uomini-non-ne-sapranno-nulla\">[1]</a>\n</p>",
+   "w": 2359,
+   "h": 2970,
+   "pagina": "https://en.wikipedia.org/wiki/File:Max_Ernst_-_Men_Shall_Know_Nothing_of_This_(1923).jpg"
+  },
+  "t": "Men Shall Know Nothing of This",
+  "en": "Men Shall Know Nothing of This",
+  "a": "1923",
+  "d": "pintura de Max Ernst",
+  "m": "Tate",
+  "criador_wd": "Max Ernst",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "Lua, Sol",
+  "dim": "64.0 × 80.5 cm",
+  "f": "",
+  "resumo_en": "Men Shall Know Nothing of This is oil on canvas painting by a German painter, sculptor, graphic artist, and poet Max Ernst. The painting was completed in 1923 in Paris, France. It is created in a Surrealism style by use of symbolic painting genre during the First French period. The painting measures 81 by 64 centimeters and is now housed at Tate Liverpool.",
+  "bg": "#3f472f",
+  "pal": [
+   "#6e6658",
+   "#0e0f0f",
+   "#9f8767",
+   "#b9a990",
+   "#3a3934"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Max_Ernst_-_Men_Shall_Know_Nothing_of_This_%281923%29.jpg/330px-Max_Ernst_-_Men_Shall_Know_Nothing_of_This_%281923%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Two Children Are Threatened by a Nightingale",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Histoire Naturelle",
+  "q": "Q3138032",
+  "wiki": {
+   "en": "Histoire Naturelle",
+   "pt": "Histoire Naturelle"
+  },
+  "arq_en": "Buffon,_Georges_Louis_-_Leclerc,_comte_de_–_Histoire_naturelle,_générale_et_particuliére,_1763_–_BEIC_8822844.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Buffon%2C_Georges_Louis_-_Leclerc%2C_comte_de_%E2%80%93_Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A9re%2C_1763_%E2%80%93_BEIC_8822844.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Buffon%2C_Georges_Louis_-_Leclerc%2C_comte_de_%E2%80%93_Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A9re%2C_1763_%E2%80%93_BEIC_8822844.jpg/330px-Buffon%2C_Georges_Louis_-_Leclerc%2C_comte_de_%E2%80%93_Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A9re%2C_1763_%E2%80%93_BEIC_8822844.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Public domain",
+   "nao_livre": "",
+   "autor": "<div class=\"fn value\">\nGeorges-Louis Leclerc de Buffon</div>",
+   "credito": "<table style=\"border:2px solid #EF8F20; width: 100%;\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Paolo_Monti_-_Serie_fotografica_-_BEIC_6340849.jpg/120px-Paolo_Monti_-_Serie_fotografica_-_BEIC_6340849.jpg?utm_source=commons.wikime",
+   "w": 1120,
+   "h": 1743,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Buffon,_Georges_Louis_-_Leclerc,_comte_de_%E2%80%93_Histoire_naturelle,_g%C3%A9n%C3%A9rale_et_particuli%C3%A9re,_1763_%E2%80%93_BEIC_8822844.jpg"
+  },
+  "t": "Histoire Naturelle",
+  "en": "Histoire naturelle",
+  "a": "",
+  "d": "encyclopedic collection of Buffon",
+  "m": "",
+  "criador_wd": "",
+  "tec": "",
+  "g": "enciclopédia",
+  "r": "",
+  "dim": "",
+  "f": "Buffon,_Georges_Louis_-_Leclerc,_comte_de_–_Histoire_naturelle,_générale_et_particuliére,_1763_–_BEIC_8822844.jpg",
+  "h": "fb",
+  "resumo_pt": "Histoire Naturelle, générale et particulière, avec la description du Cabinet du Roi (1749-1804) é uma coleção enciclopédica de 36 grandes volumes escritos pelo conde de Buffon ao longo de grande parte da vida. Foi continuada em mais oito volumes depois de sua morte por seus colegas, liderados por Bernard Germain de Lacépède. Os livros cobrem a área do conhecimento que na época era conhecida como \"ciências da natureza\", incluindo o que hoje seria chamado de ciência dos materiais, física, química e tecnologia, bem como a história natural dos animais.",
+  "resumo_en": "The Histoire Naturelle, générale et particulière, avec la description du Cabinet du Roi is an encyclopaedic collection of 36 large (quarto) volumes written between 1749 and 1804, initially by the Comte de Buffon, and continued in eight more volumes after his death by his colleagues, led by Bernard Germain de Lacépède. The books cover what was known of the \"natural sciences\" at the time, including what would now be called material science, physics, chemistry and technology as well as the natural history of animals.",
+  "bg": "#dfdbd0",
+  "pal": [
+   "#b4b2a7",
+   "#86847a",
+   "#ceccc3",
+   "#e6e5df"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Buffon%2C_Georges_Louis_-_Leclerc%2C_comte_de_%E2%80%93_Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A9re%2C_1763_%E2%80%93_BEIC_8822844.jpg/330px-Buffon%2C_Georges_Louis_-_Leclerc%2C_comte_de_%E2%80%93_Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A9re%2C_1763_%E2%80%93_BEIC_8822844.jpg"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "The Temptation of St. Anthony (Max Ernst)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Pietà or Revolution by Night",
+  "q": "Q7193118",
+  "wiki": {
+   "en": "Pietà or Revolution by Night"
+  },
+  "arq_en": "PietaorRevolutionbyNight.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/5/5a/PietaorRevolutionbyNight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5a/PietaorRevolutionbyNight.jpg/330px-PietaorRevolutionbyNight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Max_Ernst\" title=\"Max Ernst\">Max Ernst</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.tate.org.uk/art/artworks/ernst-pieta-or-revolution-by-night-t03252\">Tate Gallery, London</a>\n</p>",
+   "w": 1175,
+   "h": 1536,
+   "pagina": "https://en.wikipedia.org/wiki/File:PietaorRevolutionbyNight.jpg"
+  },
+  "t": "Pietà or Revolution by Night",
+  "en": "Pietà or Revolution by Night",
+  "a": "1923",
+  "d": "pintura de Max Ernst",
+  "m": "Tate",
+  "criador_wd": "Max Ernst",
+  "tec": "tinta a óleo, tela",
+  "g": "alegoria",
+  "r": "",
+  "dim": "116.3 × 88.9 cm",
+  "f": "",
+  "resumo_en": "Pietà or Revolution by Night  (1923) is a painting by German surrealist and Dadaist Max Ernst. Since 1981 it has been part of the collection of the Tate Gallery in London.",
+  "bg": "#705231",
+  "pal": [
+   "#775530",
+   "#4f3829",
+   "#d6cebe",
+   "#968c79"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5a/PietaorRevolutionbyNight.jpg/330px-PietaorRevolutionbyNight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Oedipus Rex (Max Ernst)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Max Ernst",
+  "artigo": "Ubu Imperator",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "The Tilled Field",
+  "q": "Q19882802",
+  "wiki": {
+   "en": "The Tilled Field"
+  },
+  "arq_en": "The_Tilled_Field.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/9/9d/The_Tilled_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9d/The_Tilled_Field.jpg/330px-The_Tilled_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Joan_Mir%C3%B3\" title=\"Joan Miró\">Joan Miró</a> (b. 1893 ‒ d. 1983)\n</p>",
+   "credito": "<p><a href=\"//en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum\" title=\"Solomon R. Guggenheim Museum\">Solomon R. Guggenheim Museum</a>: <a rel=\"nofollow\" class=\"external free\" href=\"https://www.guggenheim.org/artwork/2934\">https://www.guggenheim.org/artwork/2934</a>\n</p>",
+   "w": 1280,
+   "h": 902,
+   "pagina": "https://en.wikipedia.org/wiki/File:The_Tilled_Field.jpg"
+  },
+  "t": "The Tilled Field",
+  "en": "The Tilled Field",
+  "a": "1923",
+  "d": "pintura de Joan Miró",
+  "m": "Bonner Durchmusterung",
+  "criador_wd": "75th birthday of Joan Miró",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura de paisagem",
+  "r": "",
+  "dim": "66.0 × 92.9 cm",
+  "f": "",
+  "resumo_en": " The Tilled Field is a 1923–1924 oil-on-canvas painting by Catalan painter Joan Miró, depicting a stylized view of his family's farm at Mont-roig del Camp in Catalonia. The painting shows the development from Miró's earlier works, such as The Farm, and is considered to be one of his first Surrealist works, created around the same time as the more abstracted Catalan Landscape . It is held by the Solomon R. Guggenheim Museum, in New York.",
+  "bg": "#cb9f57",
+  "pal": [
+   "#d5b661",
+   "#262b28",
+   "#f4d698",
+   "#ab8a56",
+   "#5d634f"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9d/The_Tilled_Field.jpg/330px-The_Tilled_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "Harlequin's Carnival",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "The Farm (Miró)",
+  "q": "Q1192436",
+  "wiki": {
+   "en": "The Farm (Miró)",
+   "pt": "La Granja (Miró)"
+  },
+  "arq_en": "TheFarmMiro21to22.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/3/33/TheFarmMiro21to22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/TheFarmMiro21to22.jpg/330px-TheFarmMiro21to22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Joan_Mir%C3%B3\" title=\"Joan Miró\">Joan Miró</a> (d. 1983)\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.nga.gov/collection/art-object-page.69660.html\">https://www.nga.gov/collection/art-object-page.69660.html</a>\n</p>",
+   "w": 4096,
+   "h": 3583,
+   "pagina": "https://en.wikipedia.org/wiki/File:TheFarmMiro21to22.jpg"
+  },
+  "t": "La Granja",
+  "en": "The Farm",
+  "a": "1920",
+  "d": "pintura de Joan Miró",
+  "m": "Galeria Nacional de Arte",
+  "criador_wd": "Joan Miró",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "céu, árvore, regador, jardim, galinheiro",
+  "dim": "123.8 × 141.3 cm",
+  "f": "",
+  "resumo_pt": "La Granja é uma pintura a óleo feita por Joan Miró entre o Verão de 1921, em Mont-Roig del Camp e inverno 1922, em Paris. É uma espécie de inventário da casa da fazenda de propriedade de sua família desde 1911, na cidade de Mont-Roig del Camp. O próprio Miró considerou esta obra como uma chave em sua carreira, descrevendo-o como \"um resumo de toda a minha vida no campo\" e \"o resumo de um período de meu trabalho, mas também o ponto de partida para o que viria a seguir.\" Ele é preservada na National Gallery of Art, em Washington DC, onde foi dado em 1987 por Mary Hemingway, que vem da coleção particular do escritor norte-americano Ernest Hemingway.[carece de fontes]?",
+  "resumo_en": "The Farm is an oil painting made by Joan Miró between the summer of 1921 in Mont-roig del Camp and winter 1922 in Paris. It is a kind of inventory of the masia owned by his family since 1911 in the town of Mont-roig del Camp. Miró himself regarded this work as a key in his career, describing it as \"a summary of my entire life in the countryside\" and \"the summary of one period of my work, but also the point of departure for what was to follow.\" It now resides in the National Gallery of Art in Washington DC, where it was given in 1987 by Mary Hemingway, coming from the private collection of American writer Ernest Hemingway, who had described it by saying, “It has in it all that you feel about Spain when you are there and all that you feel when you are away and cannot go there. No one else has been able to paint these two very opposing things.”",
+  "bg": "#41727c",
+  "pal": [
+   "#7b4e2c",
+   "#30749a",
+   "#454031",
+   "#c5aa82",
+   "#a59373"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/TheFarmMiro21to22.jpg/330px-TheFarmMiro21to22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "Dog Barking at the Moon",
+  "q": "Q11924520",
+  "wiki": {
+   "en": "Dog Barking at the Moon"
+  },
+  "arq_en": "Dog_Barking_at_the_Moon_(Miró).jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/2/20/Dog_Barking_at_the_Moon_%28Mir%C3%B3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/Dog_Barking_at_the_Moon_%28Mir%C3%B3%29.jpg/330px-Dog_Barking_at_the_Moon_%28Mir%C3%B3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Joan_Mir%C3%B3\" title=\"Joan Miró\">Joan Miró</a> (d. 1983)\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.joan-miro.net/dog-barking-at-the-moon.jsp\">https://www.joan-miro.net/dog-barking-at-the-moon.jsp</a>\n</p>",
+   "w": 900,
+   "h": 721,
+   "pagina": "https://en.wikipedia.org/wiki/File:Dog_Barking_at_the_Moon_(Mir%C3%B3).jpg"
+  },
+  "t": "Dog Barking at the Moon",
+  "en": "Dog Barking at the Moon",
+  "a": "1926",
+  "d": "pintura de Joan Miró",
+  "m": "Museu de Arte de Filadélfia",
+  "criador_wd": "Joan Miró",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "cão, escada de mão",
+  "dim": "73.0 × 92.1 cm",
+  "f": "",
+  "resumo_en": "Dog Barking at the Moon is an oil painting by Spanish artist Joan Miró. It is held at the Philadelphia Museum of Art, in Philadelphia.",
+  "bg": "#312021",
+  "pal": [
+   "#1b1817",
+   "#4e2729",
+   "#896659"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/Dog_Barking_at_the_Moon_%28Mir%C3%B3%29.jpg/330px-Dog_Barking_at_the_Moon_%28Mir%C3%B3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "Dutch Interior I",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "The Hunter (Catalan Landscape)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "Still Life with Old Shoe",
+  "q": "Q1781689",
+  "wiki": {
+   "en": "Still Life with Old Shoe",
+   "pt": "Nature morte au vieux soulier"
+  },
+  "arq_en": "Miro_Still_Life_with_Old_Shoe.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/8/81/Miro_Still_Life_with_Old_Shoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/81/Miro_Still_Life_with_Old_Shoe.jpg/330px-Miro_Still_Life_with_Old_Shoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"http://www.joan-miro.net/still-life-with-old-shoe.jsp\">http://www.joan-miro.net/still-life-with-old-shoe.jsp</a>\n</p>",
+   "w": 378,
+   "h": 264,
+   "pagina": "https://en.wikipedia.org/wiki/File:Miro_Still_Life_with_Old_Shoe.jpg"
+  },
+  "t": "Nature morte au vieux soulier",
+  "en": "Still Life with Old Shoe",
+  "a": "1937",
+  "d": "pintura de Joan Miró",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Joan Miró",
+  "tec": "tinta a óleo",
+  "g": "natureza-morta",
+  "r": "maçã, pão, garfo, garrafa",
+  "dim": "32.0 × 46.0 cm",
+  "f": "",
+  "resumo_pt": "Nature morte au vieux soulier é uma pintura a óleo 1937 por Joan Miró que agora faz parte da coleção permanente do Museu de Arte Moderna de Nova Iorque. O trabalho foi dado ao museu por James Thrall Soby em 1970.",
+  "resumo_en": "Still Life with Old Shoe is a 1937 oil painting by Joan Miró, now part of the permanent collection of the Museum of Modern Art in New York City. The work was given to the museum by James Thrall Soby in 1969.",
+  "bg": "#313028",
+  "pal": [
+   "#2c2a21",
+   "#666044",
+   "#7f4531",
+   "#9d8f3c"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/81/Miro_Still_Life_with_Old_Shoe.jpg/330px-Miro_Still_Life_with_Old_Shoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "Triptych Bleu I, II, III",
+  "q": "Q3539568",
+  "wiki": {
+   "en": "Triptych Bleu I, II, III"
+  },
+  "arq_en": "",
+  "img_en": "",
+  "mini_en": "",
+  "t": "Triptych Bleu I, Bleu II, Bleu III",
+  "en": "Triptych Bleu I, Bleu II, Bleu III",
+  "a": "1961",
+  "d": "painting series by Joan Miró",
+  "m": "Museu Nacional de Arte Moderna",
+  "criador_wd": "Joan Miró",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_en": "Triptych Bleu I, II, III is a triptych created in 1961. It is a set of three-part display abstract oil paintings by the Spanish modern artist Joan Miró. The paintings are named Bleu I, Bleu II, Bleu III and are similar. All are large paintings of 355 cm x 270 cm each, and are currently owned by the Musée National d'Art Moderne in the Centre Pompidou in Paris."
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "The Birth of the World",
+  "q": "Q3211044",
+  "wiki": {
+   "en": "The Birth of the World"
+  },
+  "arq_en": "",
+  "img_en": "",
+  "mini_en": "",
+  "t": "The Birth of the World",
+  "en": "The Birth of the World",
+  "a": "1925",
+  "d": "pintura de Joan Miró",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Joan Miró",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "250.8 × 200.0 cm",
+  "f": "",
+  "resumo_en": "The Birth of the World is an oil painting by the Catalan artist Joan Miró, from 1925. It is held in the collection of the Museum of Modern Art, in New York. In 2019 the MOMA organized an eponymous exhibition of Miro's works curated around and including the canvas to offer a comparison between other major pieces by the artist and this seminal canvas."
+ },
+ {
+  "artista": "Joan Miró",
+  "artigo": "Woman and Bird",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "I and the Village",
+  "q": "Q2272215",
+  "wiki": {
+   "en": "I and the Village",
+   "pt": "Eu e a Aldeia"
+  },
+  "arq_en": "Chagall_IandTheVillage.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/e/e7/Chagall_IandTheVillage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Chagall_IandTheVillage.jpg/330px-Chagall_IandTheVillage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Marc_Chagall\" title=\"Marc Chagall\">Marc Chagall</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/collection/works/78984\">https://www.moma.org/collection/works/78984</a>\n</p>",
+   "w": 1571,
+   "h": 2000,
+   "pagina": "https://en.wikipedia.org/wiki/File:Chagall_IandTheVillage.jpg"
+  },
+  "t": "Eu e a Aldeia",
+  "en": "I and the Village",
+  "a": "1911",
+  "d": "pintura de Marc Chagall",
+  "m": "Museum of Modern Art",
+  "criador_wd": "Marc Chagall",
+  "tec": "tinta a óleo, tela",
+  "g": "",
+  "r": "",
+  "dim": "191.0 × 150.0 cm",
+  "f": "Marc_Chagall,_I_and_the_Village_(50394064557).jpg",
+  "h": "4f",
+  "resumo_pt": "Eu e a Aldeia é uma pintura do pintor russo Marc Chagall. O quadro surrealista foi pintado em 1911, embora neste ano ainda não existisse oficialmente o Surrealismo. O nome foi atribuído à obra por Guillaume Apollinaire, um dos melhores amigos do seu autor.",
+  "resumo_en": "I and the Village is a 1911 oil-on-canvas painting by the Russian-French artist Marc Chagall created in 1911. It is exhibited at the Museum of Modern Art, New York.",
+  "bg": "#503528",
+  "pal": [
+   "#201712",
+   "#502f1f",
+   "#574f3f",
+   "#94301b",
+   "#80705a"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Marc_Chagall%2C_I_and_the_Village_%2850394064557%29.jpg/330px-Marc_Chagall%2C_I_and_the_Village_%2850394064557%29.jpg"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "The Birthday (Chagall)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "White Crucifixion",
+  "q": "Q3698207",
+  "wiki": {
+   "en": "White Crucifixion",
+   "pt": "Crucificação Branca"
+  },
+  "arq_en": "Crocifissione_Bianca.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Crocifissione_Bianca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Crocifissione_Bianca.jpg/330px-Crocifissione_Bianca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "CC BY-SA 4.0",
+   "nao_livre": "",
+   "autor": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kunstwollen.arte&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kunstwollen.arte (page does not exist)\">Kunstwollen.arte</a>",
+   "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "w": 2048,
+   "h": 2048,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crocifissione_Bianca.jpg"
+  },
+  "t": "Crucificação Branca",
+  "en": "White Crucifixion",
+  "a": "1938",
+  "d": "pintura de Marc Chagall",
+  "m": "Art Institute of Chicago",
+  "criador_wd": "Marc Chagall",
+  "tec": "tinta a óleo, tela",
+  "g": "arte sacra",
+  "r": "Jesus, homem",
+  "dim": "154.6 × 140.0 cm",
+  "f": "Crocifissione_Bianca.jpg",
+  "h": "0f",
+  "resumo_pt": "A Crucificação Branca é uma pintura de Marc Chagall que retrata a crucificação de Jesus. Foi pintada em 1938 e agora faz parte da coleção permanente do Instituto de Arte de Chicago.",
+  "resumo_en": "The White Crucifixion is a painting by Marc Chagall depicting the Crucifixion of Jesus. It was painted in 1938 and is now in the permanent collection of the Art Institute of Chicago.",
+  "bg": "#4e4a3f",
+  "pal": [
+   "#38382f",
+   "#555146",
+   "#1b1b16",
+   "#a59787",
+   "#d6cbb9"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Crocifissione_Bianca.jpg/330px-Crocifissione_Bianca.jpg"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "Over the Town",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "Paris Through the Window",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "The Fiddler (Chagall)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "Self-Portrait with Seven Fingers",
+  "q": "Q3630757",
+  "wiki": {
+   "en": "Self-Portrait with Seven Fingers",
+   "pt": "Autorretrato com sete dedos"
+  },
+  "arq_en": "Self_Portrait_with_Seven_Fingers.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/commons/6/68/Self_Portrait_with_Seven_Fingers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Self_Portrait_with_Seven_Fingers.jpg/330px-Self_Portrait_with_Seven_Fingers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Public domain",
+   "nao_livre": "",
+   "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marc_Chagall\" class=\"extiw\" title=\"w:en:Marc Chagall\"><span title=\"Belarusian-French artist (1887–1985)\">Marc Chagall</span></a></bdi>",
+   "credito": "WikiArt",
+   "w": 513,
+   "h": 600,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Self_Portrait_with_Seven_Fingers.jpg"
+  },
+  "t": "Autorretrato com sete dedos",
+  "en": "Self-Portrait with Seven Fingers",
+  "a": "1912",
+  "d": "pintura de Pablo Picasso",
+  "m": "Rijksdienst voor het Cultureel Erfgoed kunstcollectie",
+  "criador_wd": "Marc Chagall",
+  "tec": "tinta a óleo, tela",
+  "g": "autorretrato",
+  "r": "homem, Marc Chagall",
+  "dim": "126.0 × 107.5 cm",
+  "f": "Self_Portrait_with_Seven_Fingers.jpg",
+  "h": "68",
+  "resumo_pt": "Auto-Retrato com Sete Dedos, é uma pintura criada pelo pintor russo Marc Chagall em 1912-1913. Este óleo sobre tela é um autorretrato em que o artista se representa pintando uma versão reduzida de À Rússia, aos burros e aos outros, com sete dedos de uma mão. Está guardado no Stedelijk Museum Amsterdam, em Amsterdã. Este é o primeiro autorretrato feito por Chagall na França. Foi realizado em seu primeiro ateliê em Paris, época em que o cubismo teve grande influência sobre ele.",
+  "resumo_en": "Self-Portrait with Seven Fingers is a 1913 oil painting by Belarusian-French painter Marc Chagall, painted in 1913 in France. This oil on canvas is a self-portrait in which the artist represents himself painting a reduced version of Of Russia, of Donkeys and Others, with seven fingers on one hand. It is kept as part of the Chagall collection at the Stedelijk Museum Amsterdam, in Amsterdam, Netherlands.",
+  "bg": "#947421",
+  "pal": [
+   "#070605",
+   "#b89042",
+   "#808a6c",
+   "#aeb192",
+   "#5a654b"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Self_Portrait_with_Seven_Fingers.jpg/330px-Self_Portrait_with_Seven_Fingers.jpg"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "The Promenade (Chagall)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "Calvary (Chagall)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marc Chagall",
+  "artigo": "Jerusalem Windows",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Leonora Carrington",
+  "artigo": "Self-Portrait (Inn of the Dawn Horse)",
+  "q": "Q19917972",
+  "wiki": {
+   "en": "Self-Portrait (Inn of the Dawn Horse)"
+  },
+  "arq_en": "Self-Portrait_(Inn_of_the_Dawn_Horse).jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/e/ee/Self-Portrait_%28Inn_of_the_Dawn_Horse%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/e/ee/Self-Portrait_%28Inn_of_the_Dawn_Horse%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Leonora Carrington",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.metmuseum.org/de/art/collection/search/492697\">https://www.metmuseum.org/de/art/collection/search/492697</a>",
+   "w": 251,
+   "h": 201,
+   "pagina": "https://en.wikipedia.org/wiki/File:Self-Portrait_(Inn_of_the_Dawn_Horse).jpg"
+  },
+  "t": "Autorretrato",
+  "en": "Self-Portrait",
+  "a": "1937",
+  "d": "pintura de Leonora Carrington",
+  "m": "Metropolitan Museum of Art",
+  "criador_wd": "Leonora Carrington",
+  "tec": "tinta a óleo, tela",
+  "g": "autorretrato",
+  "r": "mulher, cavalo, autorretrato, Leonora Carrington",
+  "dim": "65.0 × 81.3 cm",
+  "f": "",
+  "resumo_en": "Self-Portrait  is a painting executed by English artist Leonora Carrington and is currently in the collection of the Metropolitan Museum of Art. She began the painting in London in 1937 and completed it in Paris in 1938. It is one of her most recognized works and has been called her \"first truly Surrealist work\". The presence of horses and hyenas soon became a common feature in her work.",
+  "bg": "#8c7772",
+  "pal": [
+   "#86563e",
+   "#72817a",
+   "#a5a28c",
+   "#a18b6a",
+   "#c3bf9c"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/e/ee/Self-Portrait_%28Inn_of_the_Dawn_Horse%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Leonora Carrington",
+  "artigo": "The Giantess (Carrington)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Remedios Varo",
+  "artigo": "Embroidering the Earth's Mantle",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Remedios Varo",
+  "artigo": "Creation of the Birds",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Remedios Varo",
+  "artigo": "Harmony (Varo)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Dorothea Tanning",
+  "artigo": "Birthday (Tanning)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Dorothea Tanning",
+  "artigo": "Eine Kleine Nachtmusik (painting)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Kay Sage",
+  "artigo": "Tomorrow Is Never",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Kay Sage",
+  "artigo": "I Saw Three Cities",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Meret Oppenheim",
+  "artigo": "Object (Oppenheim)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Paul Delvaux",
+  "artigo": "Sleeping Venus (Delvaux)",
+  "q": "Q28549263",
+  "wiki": {
+   "en": "Sleeping Venus (Delvaux)"
+  },
+  "arq_en": "Sleeping_Venus_(Tate)_by_Paul_Delvaux.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/5/50/Sleeping_Venus_%28Tate%29_by_Paul_Delvaux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/50/Sleeping_Venus_%28Tate%29_by_Paul_Delvaux.jpg/330px-Sleeping_Venus_%28Tate%29_by_Paul_Delvaux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "Paul Delvaux",
+   "credito": "<style data-mw-deduplicate=\"TemplateStyles:r1333433106\">.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a",
+   "w": 340,
+   "h": 295,
+   "pagina": "https://en.wikipedia.org/wiki/File:Sleeping_Venus_(Tate)_by_Paul_Delvaux.jpg"
+  },
+  "t": "Sleeping Venus",
+  "en": "Sleeping Venus",
+  "a": "1944",
+  "d": "pintura de Paul Delvaux",
+  "m": "Tate",
+  "criador_wd": "Paul Delvaux",
+  "tec": "tinta a óleo, tela",
+  "g": "pintura mitológica",
+  "r": "",
+  "dim": "199.1 × 172.7 cm",
+  "f": "",
+  "resumo_en": "Sleeping Venus is a 1944 painting by the Belgian artist Paul Delvaux. It depicts a reclining Venus surrounded by anguished people at a town square with classical buildings. It was painted in Brussels while the city was bombed during World War II and Delvaux wanted to contrast the psychological drama of the moment with the calm Venus. The painting has been in the collection of Tate in London since 1957.",
+  "bg": "#424143",
+  "pal": [
+   "#4a484a",
+   "#313134",
+   "#706c6f",
+   "#8e8687"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/50/Sleeping_Venus_%28Tate%29_by_Paul_Delvaux.jpg/330px-Sleeping_Venus_%28Tate%29_by_Paul_Delvaux.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Paul Delvaux",
+  "artigo": "The Call of the Night",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "André Masson",
+  "artigo": "Battle of Fishes",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "André Masson",
+  "artigo": "Gradiva (Masson)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Victor Brauner",
+  "artigo": "Self-Portrait with Plucked Eye",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Óscar Domínguez",
+  "artigo": "Decalcomania (Domínguez)",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Man Ray",
+  "artigo": "Observatory Time – The Lovers",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Man Ray",
+  "artigo": "Le Violon d'Ingres",
+  "q": "Q3228161",
+  "wiki": {
+   "en": "Le Violon d'Ingres",
+   "pt": "Le Violon d'Ingres"
+  },
+  "arq_en": "Le_Violon_d'Ingres.png",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/9/93/Le_Violon_d%27Ingres.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/Le_Violon_d%27Ingres.png/330px-Le_Violon_d%27Ingres.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<p><a href=\"//en.wikipedia.org/wiki/Man_Ray\" title=\"Man Ray\">Man Ray</a>\n</p>",
+   "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.getty.edu/art/collection/object/104E4A\">https://www.getty.edu/art/collection/object/104E4A</a>\n</p>",
+   "w": 7231,
+   "h": 9345,
+   "pagina": "https://en.wikipedia.org/wiki/File:Le_Violon_d%27Ingres.png"
+  },
+  "t": "Le Violon d'Ingres",
+  "en": "Ingres's Violin",
+  "a": "1924",
+  "d": "photograph by Man Ray",
+  "m": "Museu Nacional de Arte Moderna",
+  "criador_wd": "",
+  "tec": "papel, fotografia analógica, tinta da China",
+  "g": "nu artístico",
+  "r": "mulher, violino, nudez, brinco, cama, costas, turbante, Alice Prin",
+  "dim": "",
+  "f": "",
+  "resumo_pt": "Le Violon d'Ingres é uma fotografia em preto e branco criada pelo artista visual norte-americano Man Ray, em 1924. A imagem foi publicada pela primeira vez na revista surrealista Littérature, em junho de 1924. A imagem mostra a modelo Kiki de Montparnasse de costas, nua até abaixo da cintura, com dois f-holes para fazer seu corpo parecer um violino.",
+  "resumo_en": "Le Violon d'Ingres is a black-and-white photograph created by American visual artist Man Ray in 1924. It is one of his best-known photographs and of surrealist photography. The picture was first published in the Surrealist magazine Littérature in June 1924. It shows model Kiki de Montparnasse from the back, nude to below her waist, with two f-holes painted on to draw similarities between the shape of her body and a violin.",
+  "bg": "#5b5344",
+  "pal": [
+   "#4b4338",
+   "#6c6353",
+   "#d1c3a6",
+   "#a49882"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/Le_Violon_d%27Ingres.png/330px-Le_Violon_d%27Ingres.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Man Ray",
+  "artigo": "Indestructible Object",
+  "q": "Q10301961",
+  "wiki": {
+   "en": "Indestructible Object",
+   "pt": "Indestructible Object"
+  },
+  "arq_en": "Indestructibleobject.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/bb/Indestructibleobject.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://upload.wikimedia.org/wikipedia/en/b/bb/Indestructibleobject.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "lic_en": {
+   "lic": "Fair use",
+   "nao_livre": "true",
+   "autor": "",
+   "credito": "<p>The cover art can be obtained from <a href=\"//en.wikipedia.org/wiki/Barsuk_Records\" title=\"Barsuk Records\">Barsuk Records</a> / <a href=\"//en.wikipedia.org/wiki/Shock_Records\" class=\"mw-redirect\" title=\"Shock Records\">Shock Records</a>.\n</p>",
+   "w": 300,
+   "h": 300,
+   "pagina": "https://en.wikipedia.org/wiki/File:Indestructibleobject.jpg"
+  },
+  "t": "Indestructible Object",
+  "en": "Indestructible Object",
+  "a": "",
+  "d": "album by They Might Be Giants",
+  "m": "",
+  "criador_wd": "",
+  "tec": "",
+  "g": "rock alternativo",
+  "r": "",
+  "dim": "",
+  "f": "",
+  "resumo_pt": "Indestructible Object é o vigésimo EP da banda They Might Be Giants, lançado a 6 de Abril de 2004.",
+  "resumo_en": "Indestructible Object is the sixth EP by American alternative rock band They Might Be Giants, released through Barsuk Records on April 4, 2004.",
+  "bg": "#f6f0f2",
+  "pal": [
+   "#f5edef",
+   "#23090a",
+   "#ccc2c2",
+   "#714140",
+   "#ad9694"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/en/b/bb/Indestructibleobject.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "artista": "Jean Arp",
+  "artigo": "Head with Three Annoying Objects",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Marcel Duchamp",
+  "artigo": "Nude Descending a Staircase, No. 2",
+  "q": "Q421716",
+  "wiki": {
+   "en": "Nude Descending a Staircase, No. 2",
+   "pt": "Nu Descendo uma Escada, nº 2"
+  },
+  "arq_en": "Duchamp_-_Nude_Descending_a_Staircase.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/c/c0/Duchamp_-_Nude_Descending_a_Staircase.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Duchamp_-_Nude_Descending_a_Staircase.jpg/330px-Duchamp_-_Nude_Descending_a_Staircase.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<a href=\"//en.wikipedia.org/wiki/Marcel_Duchamp\" title=\"Marcel Duchamp\">Marcel Duchamp</a> (1887-1968)",
+   "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.philamuseum.org/collections/permanent/51449.html?mulR=864354163\">Philadelphia Museum of Art</a>",
+   "w": 3768,
+   "h": 6214,
+   "pagina": "https://en.wikipedia.org/wiki/File:Duchamp_-_Nude_Descending_a_Staircase.jpg"
+  },
+  "t": "Nu Descendo uma Escada, nº 2",
+  "en": "Nude Descending a Staircase, No. 2",
+  "a": "1912",
+  "d": "pintura de Marcel Duchamp",
+  "m": "Philadelphia Museum of Art",
+  "criador_wd": "Marcel Duchamp",
+  "tec": "tinta a óleo, tela",
+  "g": "nu artístico",
+  "r": "mulher, nudez",
+  "dim": "147.0 × 89.2 cm",
+  "f": "",
+  "resumo_pt": "Nu Descendo uma Escada, nº 2 é uma pintura feita em 1912 por Marcel Duchamp. O trabalho é amplamente considerado como um clássico modernista e se tornou um dos mais famosos de seu tempo. Antes de sua primeira apresentação no Salon des Indépendants em Paris em 1912, ela foi rejeitada pelos cubistas como sendo demasiadamente futurista. No entanto, foi exibida juntamente com o mesmo grupo na Galeries J. Dalmau, Exposicion d'art cubista, em Barcelona, de ​​20 de abril à 10 de maio de 1912, posteriormente causando um grande rebuliço durante sua exposição no Armory Show em Nova Iorque em 1913. Nu Descendo uma Escada, nº 2 encontra-se agora em permanente exposição no The Louise and Walter Arensberg Collection no Museu de Arte da Filadélfia, na Filadélfia.",
+  "resumo_en": "Nude Descending a Staircase, No. 2 is a 1912 painting by Marcel Duchamp. The work is widely regarded as a Modernist classic and has become one of the most famous of its time. Before its first presentation at the 1912 Salon des Indépendants in Paris it was rejected by the Cubists as being too Futurist. It was then exhibited with the Cubists at Galeries Dalmau's Exposició d'Art Cubista, in Barcelona, 20 April – 10 May 1912. The painting was subsequently shown, and ridiculed, at the 1913 Armory Show in New York City.",
+  "bg": "#38362f",
+  "pal": [
+   "#80785e",
+   "#272725",
+   "#565141",
+   "#aba180"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Duchamp_-_Nude_Descending_a_Staircase.jpg/330px-Duchamp_-_Nude_Descending_a_Staircase.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Marcel Duchamp",
+  "artigo": "The Bride Stripped Bare by Her Bachelors, Even",
+  "q": "Q2915336",
+  "wiki": {
+   "en": "The Bride Stripped Bare by Her Bachelors, Even"
+  },
+  "arq_en": "Duchamp_LargeGlass.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/en/b/be/Duchamp_LargeGlass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/Duchamp_LargeGlass.jpg/330px-Duchamp_LargeGlass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "PD-US",
+   "nao_livre": "",
+   "autor": "<a href=\"//en.wikipedia.org/wiki/Marcel_Duchamp\" title=\"Marcel Duchamp\">Marcel Duchamp</a> (1887-1968)",
+   "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.woestenburg.nl/dada/afbeeld/duchampverre.jpg\">http://www.woestenburg.nl/dada/afbeeld/duchampverre.jpg</a>",
+   "w": 716,
+   "h": 1105,
+   "pagina": "https://en.wikipedia.org/wiki/File:Duchamp_LargeGlass.jpg"
+  },
+  "t": "The Bride Stripped Bare By Her Bachelors, Even",
+  "en": "The Bride Stripped Bare By Her Bachelors, Even",
+  "a": "1915",
+  "d": "sculpture by Marcel Duchamp",
+  "m": "Museu de Arte de Filadélfia",
+  "criador_wd": "Marcel Duchamp",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "277.5 × 175.9 cm",
+  "f": "",
+  "resumo_en": "The Bride Stripped Bare by Her Bachelors, Even, also called The Large Glass, is an artwork by Marcel Duchamp over 9 feet (2.7 m) tall and almost 6 feet (1.76m) wide. Duchamp worked on the piece from 1915 to 1923 in New York City, creating two panes of glass with materials such as lead foil, fuse wire, and dust. It combines chance procedures, plotted perspective studies, and laborious craftsmanship. Duchamp's ideas for The Large Glass began in 1912, and he made numerous notes and studies, as well as preliminary works for the piece. The notes reflect the creation of unique rules of physics and myth which describe the work.",
+  "bg": "#b0ad80",
+  "pal": [
+   "#e6ece7",
+   "#3a311b",
+   "#73653b",
+   "#b0a87f",
+   "#cccdc1"
+  ],
+  "mini_de": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/Duchamp_LargeGlass.jpg/330px-Duchamp_LargeGlass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "artista": "Marcel Duchamp",
+  "artigo": "Fountain (Duchamp)",
+  "q": "Q1206847",
+  "wiki": {
+   "en": "Fountain (Duchamp)",
+   "pt": "Fonte (Duchamp)"
+  },
+  "arq_en": "Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg/330px-Marcel_Duchamp%2C_1917%2C_Fountain%2C_photograph_by_Alfred_Stieglitz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "Public domain",
+   "nao_livre": "",
+   "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marcel_Duchamp\" class=\"extiw\" title=\"w:en:Marcel Duchamp\"><span title=\"French painter, sculptor, and chess player (1887–1968)\">Marcel Duchamp</span></a></bdi> / <bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Stieglitz\" class=\"extiw\" title=\"w:en:A",
+   "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.npr.org/sections/thetwo-way/2016/09/15/494082349/guggen-head-you-can-now-use-a-golden-toilet-at-the-guggenheim\">NPR</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20070903221519/http://arthistory.about.com/od/da",
+   "w": 1416,
+   "h": 1849,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg"
+  },
+  "t": "Fonte",
+  "en": "Fountain",
+  "a": "1917",
+  "d": "readymade sculpture attributed to Marcel Duchamp consisting of a porcelain urinal signed \"R. Mutt 1917\"",
+  "m": "",
+  "criador_wd": "Marcel Duchamp",
+  "tec": "porcelana, tinta a óleo",
+  "g": "escultura",
+  "r": "",
+  "dim": "36.0 × 48.0 cm",
+  "f": "Duchamp_Fountaine.jpg",
+  "h": "f6",
+  "resumo_pt": "Fonte ou A Fonte é uma obra ready-made datada de 1917 e realizada pelo artista dadaísta Marcel Duchamp. Trata-se de um urinol branco de porcelana exibido em ângulo invertido e marcado lateralmente com uma assinatura em tinta preta, \"R. Mutt\". Surgiu em abril de 1917, como uma peça de encanamento comum escolhida por Duchamp e enviada para a exposição inaugural da Sociedade dos Artistas Independentes [en], realizada no Grand Central Palace em Nova Iorque.",
+  "resumo_en": "Fountain was a readymade sculpture attributed to Marcel Duchamp in 1917, consisting of a porcelain urinal signed \"R. Mutt\". The work is regarded by art historians and theorists of the avant-garde as a major landmark in 20th-century art.",
+  "bg": "#57524b",
+  "pal": [
+   "#d3d0cb",
+   "#77736c",
+   "#aba7a1",
+   "#2b2825",
+   "#59544e"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Duchamp_Fountaine.jpg/330px-Duchamp_Fountaine.jpg"
+ },
+ {
+  "artista": "Leonor Fini",
+  "artigo": "Chthonian Divinity Watching over the Sleep of a Young Man",
+  "erro": "sem artigo"
+ },
+ {
+  "artista": "Wolfgang Paalen",
+  "artigo": "Pays interdit",
+  "q": "Q28064679",
+  "wiki": {
+   "en": "Pays interdit"
+  },
+  "arq_en": "1936-003_Paalen.jpg",
+  "img_en": "https://upload.wikimedia.org/wikipedia/commons/d/d2/1936-003_Paalen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "mini_en": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1936-003_Paalen.jpg/330px-1936-003_Paalen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "lic_en": {
+   "lic": "CC BY-SA 3.0 de",
+   "nao_livre": "",
+   "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Wolfgang_Paalen\" class=\"extiw\" title=\"w:en:Wolfgang Paalen\"><span title=\"Austrian artist (1905-1959)\">Wolfgang Paalen</span></a></bdi>",
+   "credito": "Paalen Archiv Berlin (Foto: Andreas Neufert)",
+   "w": 5331,
+   "h": 8351,
+   "pagina": "https://commons.wikimedia.org/wiki/File:1936-003_Paalen.jpg"
+  },
+  "t": "Pays interdit",
+  "en": "Pays interdit",
+  "a": "1936",
+  "d": "pintura de Wolfgang Paalen",
+  "m": "",
+  "criador_wd": "Wolfgang Paalen",
+  "tec": "",
+  "g": "",
+  "r": "",
+  "dim": "",
+  "f": "1936-003_Paalen.jpg",
+  "h": "d2",
+  "resumo_en": "Pays interdit is a surrealist painting by Wolfgang Paalen, originally called L´upyre, which in the final version of 1937 shows a drop-shaped stylized idol of femininity with tentacle-like arms, that stands in precarious proximity to an abyss opening unexpectedly in dark-crystalline forms to the observer. Three spherical space-bodies hover in front of them, two of which are shaped like falling, burning meteorites. The painting is the first oil painting by Paalen, that is artfully based on his surrealist technique of fumage. It explores the theme of mortal fears and primordial femininity with a hermetical iconography. The painting is presently in a private collection.",
+  "bg": "#5d6156",
+  "pal": [
+   "#20211f",
+   "#95b68c",
+   "#5a6665",
+   "#454743",
+   "#bad48e"
+  ],
+  "mini_de": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/1936-003_Paalen.jpg/330px-1936-003_Paalen.jpg"
+ },
+ {
+  "artista": "Toyen",
+  "artigo": "The Shooting Range (Toyen)",
+  "erro": "sem artigo"
+ }
+]
