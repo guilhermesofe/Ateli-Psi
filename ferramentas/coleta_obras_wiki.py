@@ -38,13 +38,50 @@ def resumo(lg, nome):
     return get('https://%s.wikipedia.org/api/rest_v1/page/summary/%s' % (lg, urllib.parse.quote(nome.replace(' ', '_')))).get('extract', '')
 
 
+def pagina(tit):
+    j = get(EN + 'action=query&redirects=1&prop=pageimages|pageprops|langlinks&piprop=original|name|thumbnail&pithumbsize=330'
+            '&pilicense=any&lllang=pt&titles=' + urllib.parse.quote(tit))
+    return (j.get('query', {}).get('pages') or [{}])[0]
+
+
+QART = {}
+def q_artista(art):
+    if art not in QART: QART[art] = (pagina(art).get('pageprops') or {}).get('wikibase_item', '')
+    return QART[art]
+
+
+def criadores(q):
+    j = get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=' + q)
+    cl = ((j.get('entities') or {}).get(q) or {}).get('claims', {}).get('P170', [])
+    return {((c.get('mainsnak') or {}).get('datavalue') or {}).get('value', {}).get('id') for c in cl}
+
+
+def boa(p):
+    return p.get('pageid') and not p.get('missing') and 'disambiguation' not in (p.get('pageprops') or {}) and p.get('pageimage')
+
+
+def procura(art, tit):
+    """Quando o título dado não leva a um artigo com imagem: busca na Wikipédia (en) pelo título e pelo sobrenome
+    do artista, e só aceita a página cuja obra, no Wikidata, tem esse artista como autor (P170)."""
+    qa = q_artista(art)
+    base = tit.split(' (')[0]
+    for termo in ('%s %s' % (base, art.split()[-1]), base):
+        j = get(EN + 'action=query&list=search&srlimit=8&srnamespace=0&srsearch=' + urllib.parse.quote(termo))
+        for r in (j.get('query') or {}).get('search', []):
+            p = pagina(r['title'])
+            q = (p.get('pageprops') or {}).get('wikibase_item', '')
+            if boa(p) and q and qa and qa in criadores(q):
+                print('  achado pela busca:', tit, '->', p['title'], flush=True); return p
+            time.sleep(.2)
+    return {}
+
+
 linhas = [l.strip() for l in open(lista, encoding='utf-8') if l.strip() and not l.startswith('#')]
 res = []
 for l in linhas:
     art, tit = [x.strip() for x in l.split('|', 1)]
-    j = get(EN + 'action=query&redirects=1&prop=pageimages|pageprops|langlinks&piprop=original|name|thumbnail&pithumbsize=330'
-            '&pilicense=any&lllang=pt&titles=' + urllib.parse.quote(tit))
-    p = (j.get('query', {}).get('pages') or [{}])[0]
+    p = pagina(tit)
+    if not boa(p): p = procura(art, tit) or p
     if p.get('missing') or not p.get('pageid'):
         print('SEM ARTIGO', art, tit, flush=True); res.append({'artista': art, 'artigo': tit, 'erro': 'sem artigo'}); continue
     o = {'artista': art, 'artigo': p['title'], 'q': (p.get('pageprops') or {}).get('wikibase_item', ''),
