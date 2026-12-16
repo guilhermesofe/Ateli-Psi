@@ -25,6 +25,10 @@ LIG={
  'oc111':{
   'mitos':{'self-mandala':[16,20,21,24,32,34,35,45,47,48,49,55],'androgino':[23,47],'hermes':[46],'nekyia':[44],'grande-mae':[24]},
   'simbolos':{'mandala':[16,20,24,32,34,45,47,49,55],'sombra':[28,29,31,37],'agua':[46,52,53],'pedra':[46,48],'ilha':[38],'mar':[38],'rosa':[24]}},
+ 'vfa':{
+  'mitos':{'saturno':[42],'androgino':[30],'heroi':[11],'self-mandala':[11,12,15,53,60]},
+  'simbolos':{'saturno':[42],'jardim':[42],'velho':[42],'mandala':[12],'crianca':[15],'fogo':[15],'sombra':[21,23,36,44,60],
+              'pedra':[43],'passaro':[38],'serpente':[38],'espada':[20,32],'caminho':[31,32],'estrela':[50],'heroi':[11]}},
 }
 T={t['id'] for t in json.load(open(os.path.join(R,'src','trechos-livros.json')))['trechos']}
 for tipo in ('mitos','simbolos'):
