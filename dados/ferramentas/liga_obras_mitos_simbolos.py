@@ -17,8 +17,8 @@ SIMB = {
  'mascara': dict(r=['mascara'], d=r' mascaras? '),
  'lua': dict(r=['lua', 'lua crescente', 'luar'], d=r' (luas?|meia lua|lua crescente|luar) '),
  'sol': dict(r=['sol', 'por do sol', 'nascer do sol', 'relogio de sol'], d=r'(?<! guarda) sol (?!nascente )|por do sol|nascer do sol'),
- 'agua': dict(r=['agua', 'corpo de agua', 'curso de agua', 'lago', 'rio', 'cascata', 'queda de agua', 'riacho', 'lagoa'], d=r' (agua|aguas|lagos?|lagoas?|rios?|cascatas?|riachos?|queda d agua) (?!de janeiro)'),
- 'mar': dict(r=['mar', 'oceano', 'praia', 'litoral', 'costa', 'mar mediterraneo', 'mar do norte', 'onda'], d=r' (mar|mares|oceano|praia|praias|litoral|beira mar|ondas do mar) '),
+ 'agua': dict(r=['agua', 'corpo de agua', 'curso de agua', 'lago', 'rio', 'cascata', 'queda de agua', 'riacho', 'lagoa'], d=r' (agua|aguas|lagos?|lagoas?|rios?|cascatas?|riachos?|queda d agua|canal|canais|chafariz|chafarizes) (?!de janeiro)'),
+ 'mar': dict(r=['mar', 'oceano', 'praia', 'litoral', 'costa', 'mar mediterraneo', 'mar do norte', 'onda'], d=r' (mar|mares|oceano|praia|praias|litoral|beira mar|ondas do mar|baia|baias|enseadas?|golfo) '),
  'poco': dict(r=['poco'], d=r' pocos? '),
  'caverna': dict(r=['caverna', 'gruta'], d=r' (cavernas?|grutas?) '),
  'labirinto': dict(r=['labirinto'], d=r' labirintos? '),
@@ -26,7 +26,7 @@ SIMB = {
  'ponte': dict(r=['ponte'], d=r' pontes? '),
  'chave': dict(r=['chave', 'chaves do ceu'], d=r' chaves? '),
  'porta': dict(r=['porta', 'portao', 'porta da cidade'], d=r' (portas?|portao|portoes) (?!joia|estandarte|voz)'),
- 'arvore': dict(r=['arvore'], d=r' arvores? '),
+ 'arvore': dict(r=['arvore', 'latifoliada', 'palmeira', 'cipreste', 'oliveira'], d=r' (arvores?|palmeiras?|pinheiros?|ciprestes?|oliveiras?|salgueiros?|macieiras?|laranjeiras?|figueiras?|betulas?|choupos?) ', x=r' (coroad[ao]s? de (louros? e )?oliveira|coroa de oliveira|ramos? de oliveira|madeira de choupo|flor(es)? de laranjeira|folhas? de palmeira) '),
  'raiz': dict(r=['raiz'], d=r' (raiz|raizes) '),
  'ovo': dict(r=['ovo', 'ovo como alimento', 'ovo de galinha'], d=r' ovos? '),
  'mandala': dict(r=['mandala'], d=r' mandalas? ', g='mandala'),
@@ -37,18 +37,18 @@ SIMB = {
  'rosa': dict(r=['rosa'], d=r' (uma rosa|rosas|roseiras?|botoes de rosa|ramo de rosas) '),
  'roma': dict(r=[], rraw='romã', d=r' $^ ', draw=r'\bromãs?\b'),   # sem acento, "roma" seria a cidade
  'concha': dict(r=['concha'], d=r' conchas? '),
- 'barco': dict(r=['barco', 'barco a vela', 'navio', 'veleiro', 'barca', 'gondola', 'canoa', 'embarcacao', 'bote', 'navio a vela'], d=r' (barcos?|barcas?|navios?|veleiros?|gondolas?|canoas?|embarcac(ao|oes)|botes?|caravelas?|naus?) '),
+ 'barco': dict(r=['barco', 'barco a vela', 'navio', 'veleiro', 'barca', 'gondola', 'canoa', 'embarcacao', 'bote', 'navio a vela'], d=r' (barcos?|barcas?|navios?|veleiros?|gondolas?|canoas?|embarcac(ao|oes)|botes?|caravelas?|naus?|jangadas?|galeras?|galeoes|galeao|fragatas?|lanchas?) '),
  'ilha': dict(r=['ilha'], d=r' ilhas? '),
- 'torre': dict(r=['torre', 'torre sineira', 'torre de babel'], d=r' torres? '),
+ 'torre': dict(r=['torre', 'torre sineira', 'torre de babel'], d=r' (torres?|campanarios?|minaretes?) '),
  'jardim': dict(r=['jardim'], d=r' (jardim|jardins) '),
  'floresta': dict(r=['floresta', 'bosque'], d=r' (florestas?|bosques?) '),
  'lobo': dict(r=['lobo', 'loba'], d=r' (lobos?|lobas?) '),
  'cavalo': dict(r=['cavalo', 'egua'], d=r' (cavalos?|eguas?) '),
  'bode': dict(r=['bode', 'cabra'], d=r' (bodes?|cabras?) '),
- 'passaro': dict(r=['passaro', 'ave', 'pomba', 'corvo', 'coruja', 'cisne', 'galo', 'papagaio', 'pavao', 'aguia', 'gaivota', 'andorinha', 'garca', 'falcao'], d=r' (passaros?|aves|uma ave|pombas?|corvos?|corujas?|cisnes?|galos?|papagaios?|pavoes|pavao|aguias?|gaivotas?|andorinhas?|garcas?|falcoes|falcao) '),
+ 'passaro': dict(r=['passaro', 'ave', 'pomba', 'corvo', 'coruja', 'cisne', 'galo', 'papagaio', 'pavao', 'aguia', 'gaivota', 'andorinha', 'garca', 'falcao', 'pato', 'ganso', 'galinha', 'peru', 'abutre', 'cegonha', 'pombo'], d=r' (passaros?|aves|uma ave|pombas?|corvos?|corujas?|cisnes?|galos?|papagaios?|pavoes|pavao|aguias?|gaivotas?|andorinhas?|garcas?|falcoes|falcao|pombos?|galinhas?|patos?|gansos?|perus?|pardais|pardal|cegonhas?|flamingos?|pelicanos?|periquitos?|faisoes|faisao|abutres?|gralhas?|melros?) ', x=r' perus? de brinquedo '),
  'asas': dict(r=['asa'], d=r' (asas?|alados?|aladas?) ', x=r' nas asas '),   # "nas asas" = painéis laterais de retábulo
  'borboleta': dict(r=['borboleta'], d=r'(?<! gravata) borboletas? '),
- 'cranio': dict(r=['cranio', 'cranio humano', 'caveira'], d=r' (cranios?|caveiras?) '),
+ 'cranio': dict(r=['cranio', 'cranio humano', 'caveira', 'esqueleto'], d=r' (cranios?|caveiras?|esqueletos?) '),
  'ampulheta': dict(r=['ampulheta'], d=r' ampulhetas? '),
  'relogio': dict(r=['relogio', 'relogio de pendulo', 'relogio de sol'], d=r' relogios? '),
  'ruina': dict(r=['ruina', 'ruinas'], d=r' ruinas? '),
@@ -68,7 +68,7 @@ SIMB = {
  'pedra': dict(r=['pedra', 'pedras', 'rocha'], d=r' (rochas?|rochedos?|penhascos?) '),
  'prisma': dict(r=['prisma', 'arco iris'], d=r' (prismas?|arco iris) '),
  'gaiola': dict(r=['gaiola'], d=r' gaiolas? '),
- 'espada': dict(r=['espada'], d=r' espadas? '),
+ 'espada': dict(r=['espada'], d=r' (espadas?|sabres?) '),
  'tempestade': dict(r=['tempestade', 'trovoada'], d=r' (tempestades?|temporal|tormentas?) '),
  'saturno': dict(r=['saturno', 'cronos'], d=r' $^ '),
  'narciso': dict(r=['narcissus'], d=r' narcisos '),
@@ -98,7 +98,9 @@ MIT = {
 }
 # Rótulos que no Wikidata têm outro sentido nesta obra (conferido na imagem e na ficha):
 EXCLUI = {('afrodite', 'Q1171740'): 'Vénus é o planeta', ('fenix', 'Q16020875'): 'Fénix é o preceptor de Aquiles',
-          ('xadrez', 'Q22115191'): 'é o padrão quadriculado, não o jogo'}
+          ('xadrez', 'Q22115191'): 'é o padrão quadriculado, não o jogo',
+          ('arvore', 'Q59925135'): 'Oliveira é o sobrenome do retratado', ('mar', 'Q28537062'): 'a descrição diz "lago ou baía"',
+          ('cranio', 'Q19883040'): '"como esqueletos" é comparação'}
 # Mitos: o rótulo do Wikidata tem de vir com maiúscula (nome próprio); "hera" minúsculo é a planta.
 MIT_MINUSC = {'heroi'}
 MIT_SIMB_MANDALA = 'self-mandala'   # liga às mesmas obras do símbolo mandala
