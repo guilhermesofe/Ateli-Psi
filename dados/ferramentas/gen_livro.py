@@ -8,14 +8,16 @@ import re,sys,os,unicodedata,bisect,importlib.util
 D=os.path.dirname(os.path.abspath(__file__))
 LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.txt','OC 8/2'),'oc71':('oc7-1.txt','OC 7/1'),'oc72':('oc7-2.txt','OC 7/2'),
        'oc10':('oc10.txt','OC 10/4'),'oc15':('oc15.txt','OC 15'),
-       'oc92':('oc9-2.txt','OC 9/2')}
+       'oc92':('oc9-2.txt','OC 9/2'),
+       'bach':('agua-e-sonhos.txt','A Água e os Sonhos','Gaston Bachelard')}
+# Terceiro campo (opcional) = autor da Fonte; sem ele, "C. G. Jung".
 # oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.
 def norm(t):
     t=unicodedata.normalize('NFD',t.lower().replace('ﬁ','fi').replace('ﬂ','fl')); t=''.join(c for c in t if not unicodedata.combining(c))
     t=re.sub(r'⟦[^⟧]*⟧','',t); return re.sub(r'[^a-zα-ω]','',t)
 def prepara(sigla):
-    arq,rot=LIVROS[sigla]; RAW=open(os.path.join(D,'..','fontes',arq),encoding='utf-8').read()
+    arq,rot=LIVROS[sigla][:2]; RAW=open(os.path.join(D,'..','fontes',arq),encoding='utf-8').read()
     SRC='';CAP=[];PAR=[];PAG=[]
     for seg in re.split(r'(⟦[^⟧]*⟧)',RAW):
         m=re.fullmatch(r'⟦(c|§|p) ([^⟧]+)⟧',seg)
@@ -65,7 +67,8 @@ def gera(sigla,n,ini):
                 fim=pos+len(norm(cit.split('[...]')[0])) if '[...]' not in cit else acha_fim(SRC,cit)
                 PP2=[p for p,_ in PAG]; a=PAG[max(bisect.bisect_right(PP2,pos)-1,0)][1]; b=PAG[max(bisect.bisect_left(PP2,fim)-1,0)][1]
                 pg=f"p. {a}" if a==b else f"pp. {a}–{b}"
-            fonte=f"C. G. Jung, {rot} — {cap}"+(f" ({par})" if par else (f" ({pg})" if pg else ''))
+            aut=LIVROS[sigla][2] if len(LIVROS[sigla])>2 else 'C. G. Jung'
+            fonte=f"{aut}, {rot} — {cap}"+(f" ({par})" if par else (f" ({pg})" if pg else ''))
         if not classe_ok(cl): bad.append((k,tit,'classe fora da árvore: '+cl))
         if uso not in ('legenda','base'): bad.append((k,tit,'uso inválido'))
         out.append(f"\nTrecho {k:02d} — {tit}\nFonte: {fonte}\nClassificação Taxonômica: {cl}\nÂncora editorial (Ateliê Psi): {anc}\nUso: {uso}\nCitação: \"{cit}\"\n"+(f"Obs. editorial: {t[5]}\n" if len(t)==6 else ''))
