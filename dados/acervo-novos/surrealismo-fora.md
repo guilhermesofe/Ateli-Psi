@@ -39,3 +39,8 @@ Para entrar: achar a ficha num museu ou catálogo oficial (ano, técnica, acervo
 - A Grande Guerra de 65 × 54 cm é o homem com a maçã (página do MASI e Wikidata), não a mulher com flores.
 - Varo, Papilla estelar: está na Coleção FEMSA, Monterrey (material de imprensa do Museu Barberini: óleo sobre Masonite, 91,5 × 60,7 cm), não no Museo Soumaya. Imagem ainda sem fonte.
 - Brauner: a página do Pompidou que veio na lista é um autorretrato de 1931, outra obra.
+
+## Lista de 12 obras colada de outra IA (16/12), conferida
+- Entraram, com ficha oficial: Masson, Gradiva (Centre Pompidou, AM 2011-6, 1938–1939, óleo sobre tela, 97 × 130 cm) e a serigrafia de Man Ray À l'heure de l'observatoire – les amoureux (Buffalo AKG, P1983:42.2, 1968, edição 44/150). A pintura a óleo de Man Ray (1932–34, coleção particular) continua fora.
+- Continuam fora, sem ficha oficial nem imagem conferida: Ernst, Europe After the Rain II (o Wadsworth não tem página da obra; a busca só achou sites de reprodução) e Chagall, Over the Town (site da Tretyakov sem acesso).
+- Continuam fora, coleção particular sem ficha nem imagem de fonte oficial (a "referência de catálogo raisonné" da lista não foi conferida): Magritte, The Golden Legend e The Pleasure Principle; Ernst, Oedipus Rex; Varo, Embroidering the Earth's Mantle e Harmony; Toyen, The Shooting Range; Picasso, Harlequin's Family; Fini, Chthonian Divinity.
