@@ -23,7 +23,7 @@ setInterval(() => {
 }, 600);
 const travado = () => { const p = typeof P === 'function' ? P() : null; return !!p?.trancado; };
 /* o que se pode fazer num post trancado: navegar, ver, exportar, destrancar, marcar publicado */
-const TRAVA_OK = '[data-act=passo],[data-act=postPassa],[data-act=postLista],[data-act=novo],[data-act=novoIr],[data-act=fxDestrancar],[data-act=fxInsta],[data-act=fxExcluir],[data-act=postExclui],[data-act=slot],[data-act=expUm],[data-act=expTodos],[data-pub],[data-sugfil],[data-edrola],[data-act=ficha],[data-act=ampVer],[data-ref-ficha],[data-act=fechaFicha],[data-act=artista],[data-act=faixaAcTog],[data-act=abrePost],[data-act=irPara],[data-ficha-novo],.cpost,.cpost *,[data-act=postEscolhe]';
+const TRAVA_OK = '[data-act=passo],[data-act=postPassa],[data-act=postLista],[data-act=novo],[data-act=novoIr],[data-act=fxDestrancar],[data-act=fxInsta],[data-act=fxExcluir],[data-act=postExclui],[data-act=slot],[data-act=expUm],[data-act=expTodos],[data-pub],[data-sugfil],[data-edrola],[data-act=ficha],[data-act=ampVer],[data-ref-ficha],[data-act=fechaFicha],[data-act=artista],[data-act=faixaAcTog],[data-act=abrePost],[data-act=irPara],[data-ficha-novo],.cpost,.cpost *,[data-act=postEscolhe],[data-mtira],[data-mtira] *';
 const naAreaTravavel = el => !el.closest?.('[data-pubdata]') && (el.closest?.('#view') && ['atelie', 'montagem'].includes(view)) || el.closest?.('#editor,.lmodal') || el.closest?.('[data-ficha-arte]');
 const avisaTrava = () => toast('Post trancado. Destranque em Publicar › Finalizar para editar.');
 window.addEventListener('click', e => {

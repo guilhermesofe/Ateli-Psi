@@ -442,7 +442,7 @@ main{padding:16px clamp(14px,2vw,28px) 40px}
 .mito h3{margin-bottom:6px}.mitlam{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:6px;padding:6px 8px;border-left:2px solid var(--ouro);background:var(--pan2)}
 .mitlam i{font-size:13px}
 .mitlam button{white-space:nowrap;flex:none}
-/* ===== tema claro (pergaminho). O editor de colagem continua escuro, como mesa de trabalho. ===== */
+/* ===== tema claro (pergaminho). O editor de lâminas também segue o tema (regras no fim do arquivo). ===== */
 html.claro{--bg:#f3ece0;--pan:#fbf7ef;--pan2:#efe6d6;--lin:#d9cdb8;--ink:#2a241d;--mut:#776c5d;--lap:#3d57c4;--verm:#b8432c;--ouro:#9a7329;color-scheme:light}
 html.claro button:hover{border-color:#bfae92;background:#e8dcc7}
 html.claro aside{background:#ebe2d2;border-color:var(--lin)}
@@ -759,3 +759,54 @@ input[type=color]::-moz-color-swatch{border:2px solid #1b1917;border-radius:50%}
 .mitobras{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:6px}
 .mitobras figure{margin:0;cursor:pointer}.mitobras img{width:100%;height:90px;object-fit:cover;border-radius:6px;background:#222}
 .mitobras figcaption{line-height:1.2;margin-top:3px}
+
+/* prévia flutuante do Feed (Montar e editor): aba discreta na borda direita, grade ao passar o mouse */
+.pvfeed{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:90;display:flex;align-items:center}
+.pvfeed[hidden]{display:none}
+.pvf-aba{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 5px;background:var(--pan);border:1px solid var(--lin);border-right:0;border-radius:10px 0 0 10px;color:var(--mut);font-size:11px;letter-spacing:.06em;opacity:.7;cursor:default;box-shadow:-2px 2px 10px rgba(0,0,0,.12);transition:opacity .15s}
+.pvf-aba span:last-child{writing-mode:vertical-rl;transform:rotate(180deg)}
+.pvfeed:hover .pvf-aba,.pvfeed.on .pvf-aba{opacity:1;color:var(--ink)}
+.pvf-painel{display:none;width:min(330px,80vw);max-height:82vh;overflow:auto;background:var(--pan);color:var(--ink);border:1px solid var(--lin);border-radius:12px 0 0 12px;box-shadow:-8px 10px 30px rgba(0,0,0,.28);padding:10px}
+.pvfeed.on .pvf-painel{display:block}
+.pvf-topo{display:flex;align-items:baseline;gap:8px;margin:0 2px 8px}
+.pvf-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.pvf-cel{position:relative;aspect-ratio:3/4;background:var(--pan2);overflow:hidden}
+.pvf-cel canvas{display:block;width:100%;height:100%;object-fit:cover}
+.pvf-cel.atual{outline:2px solid var(--ouro);outline-offset:-2px}
+.pvf-tag{position:absolute;left:4px;top:4px;font-size:10px;line-height:1.4;background:rgba(0,0,0,.6);color:#fff;padding:1px 6px;border-radius:6px}
+
+/* ===== tema claro também no editor de lâminas ("Continuar editando" / "Editar a lâmina"):
+   o editor segue o tema ativo em vez de voltar ao escuro ===== */
+html.claro .ed{background:var(--bg);color:var(--ink)}
+html.claro .edtopo,html.claro #editor .edtopo{border-bottom-color:var(--lin)}
+html.claro .edlink{color:var(--mut)}
+html.claro .edic{background:var(--pan);border-color:var(--lin);color:var(--ink)}
+html.claro .edic:hover,html.claro .edlink:hover{color:var(--ink);background:#e8dcc7}
+html.claro .edpalco{background:radial-gradient(circle at 50% 40%,#efe6d6,#ddd0b9)}
+html.claro #edCv{box-shadow:0 18px 50px rgba(90,70,40,.28)}
+html.claro .edaviso,html.claro .eddica,html.claro .edflut,html.claro .edzoom{background:rgba(251,247,239,.95);border-color:var(--lin);color:var(--ink)}
+html.claro .edaviso span{color:var(--mut)}html.claro .eddica b{color:var(--ink)}
+html.claro .edflut button,html.claro .edzoom button{color:var(--ink)}html.claro .edflut button:hover{background:#e8dcc7}
+html.claro .edpainel{background:var(--pan);border-left-color:var(--lin)}
+html.claro .edpainel h3{color:var(--ink)}html.claro .edpainel h4{color:var(--mut)}
+html.claro .edsub,html.claro .edvazio{color:var(--mut)}html.claro .edvazio{background:var(--pan2)}
+html.claro .edsl{color:var(--ink)}html.claro .edsl b{color:var(--ink)}
+html.claro .edsl select,html.claro .edpainel input:not([type]),html.claro .edpainel textarea,html.claro .edpainel input[type=text]{background:#fffdf8;color:var(--ink);border-color:var(--lin)}
+html.claro .edlinha button,html.claro .edseg button,html.claro .edfontes button,html.claro .edzerar,html.claro .edacoes button{background:#fffdf8;color:var(--ink);border-color:var(--lin)}
+html.claro .edlinha button:hover,html.claro .edseg button:hover,html.claro .edfontes button:hover,html.claro .edacoes button:hover{border-color:var(--ouro);background:#f3ead9}
+html.claro .edlinha button.on,html.claro .edseg button.on,html.claro .edfontes button.on{background:var(--ink);color:var(--pan);border-color:var(--ink)}
+html.claro .edseg{background:var(--pan2)}html.claro .edseg button{background:none}
+html.claro .edcores button{border-color:rgba(0,0,0,.18)}html.claro .edcores button.on{outline-color:var(--ink);border-color:var(--ink)}
+html.claro .edfiltros button{color:var(--ink)}
+html.claro .edferr button,html.claro .edobras button,html.claro .edcam,html.claro .edpassos{background:#fffdf8;border-color:var(--lin);color:var(--ink)}
+html.claro .edferr button i{color:var(--ouro)}html.claro .edferr button span,html.claro .edobras span,html.claro .eduso button span{color:var(--mut)}
+html.claro .edferr button.on,html.claro .edcam.on{background:#f3ead9;border-color:var(--ouro)}
+html.claro .edobras img,html.claro .edobras .semimg{background:var(--pan2);color:var(--mut)}
+html.claro .edcam button{color:var(--ink)}html.claro .edcam button:hover{background:#e8dcc7}
+html.claro .edbarra{background:var(--pan);border-top-color:var(--lin)}
+html.claro .edbarra button{color:var(--mut)}html.claro .edbarra button.on,html.claro .edbarra button:hover{color:var(--ink)}
+html.claro .edbarra button.on i{color:var(--ouro)}html.claro .edbarra button:hover{background:var(--pan2)}
+html.claro .edpassos ol{color:var(--ink)}html.claro .edpassos button{background:#f3ead9;color:var(--ink);border-color:var(--ouro)}
+html.claro .edcamtopo,html.claro .edpassos2{background:var(--pan2);border-color:var(--lin)}
+html.claro .edpassos2 li.feito{color:var(--mut)}
+html.claro .eduso button.edpri span{color:rgba(255,255,255,.9)}

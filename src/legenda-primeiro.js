@@ -29,13 +29,20 @@ V.atelie = () => {
 /* a legenda manda: vira o texto do post enquanto ele não escreve um texto à parte */
 const _txPostLeg = textoDoPost;
 textoDoPost = p => { const t = _txPostLeg(p); return p.legendaManual && p.legenda ? [p.legenda, t].filter(Boolean).join('. ') : t; };
-let _legT;
+let _legT, _legCompondo = false, _legMouse = false;
+/* não redesenha no meio de um acento composto nem enquanto ele arrasta o mouse para selecionar */
+document.addEventListener('compositionstart', e => { if (e.target.id === 'edLeg') _legCompondo = true; }, true);
+document.addEventListener('compositionend', e => { if (e.target.id === 'edLeg') _legCompondo = false; }, true);
+document.addEventListener('pointerdown', e => { if (e.target.id === 'edLeg') _legMouse = true; }, true);
+window.addEventListener('pointerup', () => { _legMouse = false; }, true);
+const legAgenda = (ms = 1200) => { clearTimeout(_legT); _legT = setTimeout(() => { const el = document.getElementById('edLeg'); if (!el || document.activeElement !== el || view !== 'atelie') return;
+  if (_legCompondo || _legMouse) return legAgenda(400);
+  /* o mesmo campo volta para o lugar com cursor, seleção e rolagem (estavel.js) */
+  save(); render(); }, ms); };
 document.addEventListener('input', e => {
   if (e.target.id !== 'edLeg' || view !== 'atelie') return; const p = P(); if (!p) return;
   if (!p.texto || p.textoDaLeg) { p.texto = e.target.value; p.textoDaLeg = true; }
-  clearTimeout(_legT); _legT = setTimeout(() => { const el = document.getElementById('edLeg'); if (!el || document.activeElement !== el) return;
-    const a = el.selectionStart, b = el.selectionEnd, sc = document.getElementById('view')?.scrollTop; save(); render();
-    const n = document.getElementById('edLeg'); if (n) { n.focus(); n.setSelectionRange(a, b); } const v = document.getElementById('view'); if (v && sc != null) v.scrollTop = sc; }, 1200);
+  legAgenda();
 });
 
 /* séries: saem do Escrever; a série é escolhida (ou criada) só ao criar um post novo */

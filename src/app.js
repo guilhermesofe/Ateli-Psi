@@ -468,10 +468,10 @@ function cartaoPost() {
   const p = P(); if (!p) return '';
   const i = S.posts.findIndex(x => x.id === p.id), n = S.posts.length;
   return `<div class="cpost">
-    <button class="cp-seta" data-act="postPassa" data-d="-1" ${i <= 0 ? 'disabled' : ''} title="Post anterior">‹</button>
+    <button class="cp-seta" data-act="postPassa" data-d="-1" title="Post anterior">‹</button>
     <button class="cp-corpo" data-act="postLista" title="Escolher outro post">${p.slides.length ? `<canvas data-capa="${p.id}"></canvas>` : '<span class="cp-vazio"></span>'}
       <span class="cp-txt"><b>${esc(frase1(p))}</b><span class="peq mut">${p.data ? esc(fmtD(p.data)) + ' · ' : 'sem data · '}${etqStatus(p)} <span class="cp-n">${i + 1}/${n}</span></span></span><span class="cp-abre">▾</span></button>
-    <button class="cp-seta" data-act="postPassa" data-d="1" ${i >= n - 1 ? 'disabled' : ''} title="Próximo post">›</button>
+    <button class="cp-seta" data-act="postPassa" data-d="1" title="Próximo post">›</button>
     <button class="cp-seta cp-lixo" data-act="postExclui" title="Excluir este post"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></svg></button>
     ${cpAberto ? `<div class="cp-lista">${S.posts.map(x => `<button class="cp-item ${x.id === p.id ? 'on' : ''}" data-act="postEscolhe" data-id="${x.id}">${x.slides.length ? `<canvas data-capa="${x.id}"></canvas>` : '<span class="cp-vazio"></span>'}<span class="cp-txt"><b>${esc(frase1(x))}</b><span class="peq mut">${x.data ? esc(fmtD(x.data)) + ' · ' : 'sem data · '}${etqStatus(x)}</span></span></button>`).join('')}</div>` : ''}
   </div>`;
@@ -866,7 +866,7 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const p = P(); const a = b.dataset.act;
   if (a === 'postLista') { cpAberto = !cpAberto; return render(); }
-  if (a === 'postPassa') { const i = S.posts.findIndex(x => x.id === p.id) + +b.dataset.d; if (S.posts[i]) { S.atual = S.posts[i].id; mSlot = 0; cpAberto = false; save(); } return render(); }
+  if (a === 'postPassa') { /* setas sempre ativas: do último volta ao primeiro e vice-versa */ const n = S.posts.length; if (n < 2) { toast('Este é o único post.'); return; } const i = (S.posts.findIndex(x => x.id === p.id) + +b.dataset.d + n) % n; S.atual = S.posts[i].id; mSlot = 0; cpAberto = false; save(); return render(); }
   if (a === 'postEscolhe') { S.atual = b.dataset.id; mSlot = 0; cpAberto = false; save(); return render(); }
   if (a === 'novo') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
   if (a === 'mandala') { p.mandala = b.dataset.v; save(); return render(); }

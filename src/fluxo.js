@@ -66,7 +66,9 @@ document.addEventListener('click', e => {
     S.posts = S.posts.filter(x => x.id !== p.id); S.atual = S.posts[0]?.id; save(); return ir('inicio');
   }
   if (a === 'desagendar' && !confirm('Tirar este post da agenda?')) return para();
-  if (p?.trancado && (view === 'atelie' || view === 'montagem') && !/^(passo|fxDes|fxIns|fxExc|cop|abrir|ficha|fechar)/.test(a)) { para(); toast('Post trancado. Destranque em Publicar para editar.'); }
+  /* post trancado: a trava vale só para os campos e botões dos passos; navegar entre posts e lâminas (setas, lista, Novo post) continua livre */
+  const navLivre = typeof TRAVA_OK !== 'undefined' && (b.matches(TRAVA_OK) || !!b.closest(TRAVA_OK));
+  if (p?.trancado && (view === 'atelie' || view === 'montagem') && !navLivre && !/^(passo|fxDes|fxIns|fxExc|cop|abrir|ficha|fechar|postPassa|postLista|postEscolhe|postExclui|novo|slot)/.test(a)) { para(); toast('Post trancado. Destranque em Publicar para editar.'); }
 }, true);
 
 /* render: sem subabas em Criar/Início, feed enxuto, trava de leitura */

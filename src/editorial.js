@@ -66,7 +66,7 @@ const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div c
 async function edPinta() {
   const box = document.getElementById('edTrilhos'), p = P(); if (!box || !p) return;
   const temLivros = typeof LIVROS !== 'undefined' && LIVROS?.length;
-  if (!ED_SUG.dados || ED_SUG.chave.split('|')[0] !== [intDe(p).desc, intDe(p).pens, p.texto].filter(Boolean).join('. ').trim()) box.innerHTML = `<p class="peq mut">${(intDe(p).desc || p.texto) ? 'Lendo seus livros…' : 'Escreva a ideia acima ou clique num tema: as sugestões aparecem aqui sozinhas.'}</p>`;
+  if ((!ED_SUG.dados || ED_SUG.chave.split('|')[0] !== [intDe(p).desc, intDe(p).pens, p.texto].filter(Boolean).join('. ').trim()) && !(box.querySelector('.edtrilho, .edcard') && (intDe(p).desc || p.texto))) box.innerHTML = `<p class="peq mut">${(intDe(p).desc || p.texto) ? 'Lendo seus livros…' : 'Escreva a ideia acima ou clique num tema: as sugestões aparecem aqui sozinhas.'}</p>`;
   const D = await edMotor(p); if (document.getElementById('edTrilhos') !== box) return;
   if (!D) return;
   box.innerHTML = trilhoEd('Frases para as lâminas', D.frases, 'frases') + trilhoEd('Trechos', D.trechos, 'trechos') + trilhoEd('Para a legenda', D.leg, 'leg')
