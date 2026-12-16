@@ -493,7 +493,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 329, deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 190, oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc82 100, oc81 60, ste 53, hop 36, vfi 32.
+- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 329, deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 112 (refeito 16/12), oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc82 100, oc81 60, ste 53, hop 36, vfi 32.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
@@ -547,6 +547,12 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - Ligações só pelo título: contadas em 15/12 (`dados/ferramentas/conta_ligacoes_titulo.py` → `dados/mitos-simbolos/ligacoes-so-pelo-titulo.json`, retrato de antes) e, com o ok do Arthur, tiradas no mesmo dia:
   - Símbolos da obra: `simbolosDaObra` não usa mais o título (nem o português nem o inglês); fica o conferido mais o que o Wikidata diz que a obra retrata. Das 280 ligações que dependiam só do título, ficaram 51 (7 que a descrição já mostrava e 44 conferidas na imagem, em `conferidos-wikipedia.json` → `_simbolos`); saíram 229. "Símbolos nesta obra" na ficha também deixou de usar o título.
   - Índice Cruzado: `dados/ferramentas/tira_ligacoes_titulo.py` tirou 1.143 verbetes de obra que só o título dava e 11.236 ligações obra→trecho que dependiam deles; 4.629 ficaram porque o trecho também passa por um mito ou símbolo que a obra retrata. Em `trechos-livros.json` são 120.846 ligações; no programa, com os trechos dos mitos e símbolos conferidos de todos os livros, 245.716 ligações em 4.715 obras. A planilha de ligações e o xlsx perderam as 1.207 linhas "Título da obra", e `indice_cruzado.py` não liga mais pelo título.
+
+### OC 7/2 refeito com a regra de legenda (16/12)
+- 94 legendas novas (§202–406, raciocínio completo) em `dados/ferramentas/oc72/parte01–07.py`, conferidas no texto do livro (`dados/fontes/oc7-2.txt`); ids oc72:242–335.
+- `parte08.py`: 18 trechos antigos mantidos com o mesmo número (Prefácio, nota da culpa prometeica, Apêndice). Partes antigas em `oc72/antigo/`.
+- Os 172 trechos antigos de §202–406 saíram; suas ligações (Índice, Mitos, Símbolos) passaram para a legenda nova que contém o mesmo texto (`dados/revisao/oc72/mapa-ids-1612.json`). Mitos/Símbolos: +10 ligações.
+- Integração: `dados/ferramentas/integra_oc72.py`. Não usar integra_livro.py no oc72 (renumeraria).
 
 ### Próximo passo imediato
 Ordem que o Arthur definiu em 15/12:
