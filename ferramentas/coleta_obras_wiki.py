@@ -20,18 +20,25 @@ OUT = 'dados/acervo-novos'; MIN = os.path.join(OUT, 'miniaturas'); os.makedirs(M
 EN = 'https://en.wikipedia.org/w/api.php?format=json&formatversion=2&'
 
 
+import urllib.error
+def _tenta(u, n, espera):
+    """Repete só em erro de rede, 429 ou 5xx; 404 e outros 4xx não mudam com nova tentativa."""
+    for i in range(n):
+        try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500: print('não existe (%s)' % e.code, u[:90], flush=True); return None
+            print('falhou', e.code, u[:90], flush=True); time.sleep(espera(i))
+        except Exception as e: print('falhou', u[:90], str(e)[:60], flush=True); time.sleep(espera(i))
+    return None
+
+
 def get(u):
-    for i in range(5):
-        try: return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read())
-        except Exception as e: print('falhou', u[:90], str(e)[:60], flush=True); time.sleep(3 + 5 * i)
-    return {}
+    r = _tenta(u, 5, lambda i: 3 + 5 * i)
+    return json.loads(r) if r else {}
 
 
 def baixa(u):
-    for i in range(4):
-        try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
-        except Exception as e: print('imagem falhou', u[:90], str(e)[:60], flush=True); time.sleep(5 + 10 * i)
-    return None
+    return _tenta(u, 4, lambda i: 5 + 10 * i)
 
 
 def resumo(lg, nome):
@@ -97,7 +104,7 @@ def procura_wd(art, titulos):
             e = (get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels|aliases|sitelinks&ids=' + q)
                  .get('entities') or {}).get(q, {})
             nomes = {nt(x['value']) for x in (e.get('labels') or {}).values()} | {nt(a['value']) for v in (e.get('aliases') or {}).values() for a in v}
-            if nt(t) not in nomes: continue
+            if nt(t) not in nomes and not any(len(x) > 5 and (nt(t) in x or x in nt(t)) for x in nomes): continue
             sl = {k[:-4]: v['title'] for k, v in (e.get('sitelinks') or {}).items() if k.endswith('wiki') and k not in ('commonswiki', 'specieswiki')}
             for lg in [x for x in ORDEM if x in sl] + [x for x in sl if x not in ORDEM]:
                 api = 'https://%s.wikipedia.org/w/api.php?format=json&formatversion=2&' % lg
@@ -109,7 +116,7 @@ def procura_wd(art, titulos):
                     print('  achado no Wikidata:', t, '->', q, lg, sl[lg], flush=True); return pg
                 time.sleep(.2)
             print('  item sem imagem em nenhuma Wikipédia:', t, q, flush=True)
-            return {'pageid': -1, 'title': sl.get('en') or t, 'pageprops': {'wikibase_item': q}, '_lg': 'en', '_wikis': sl}
+            return {'pageid': -1, 'title': sl.get('en') or t, 'pageprops': {'wikibase_item': q}, '_lg': None, '_wikis': sl}
     return {}
 
 
@@ -124,10 +131,11 @@ for l in linhas:
         p = pagina(tit)
         if not boa(p): p = procura(art, tit) or procura_wd(art, titulos) or p
     if p.get('missing') or not p.get('pageid'):
-        print('SEM ARTIGO', art, tit, flush=True); res.append({'artista': art, 'artigo': tit, 'erro': 'sem artigo'}); continue
+        nome = ' / '.join(titulos[1:] if tit.startswith('wd:') else titulos)
+        print('NÃO ACHADO', art, nome, flush=True); res.append({'artista': art, 'artigo': nome, 'erro': 'não achado'}); continue
     lg = p.get('_lg', 'en')
     o = {'artista': art, 'artigo': p['title'], 'q': (p.get('pageprops') or {}).get('wikibase_item', ''), 'wiki_img': lg,
-         'wiki': {lg: p['title']}, 'arq_en': p.get('pageimage', ''), 'img_en': (p.get('original') or {}).get('source', ''),
+         'wiki': {lg: p['title']} if lg else {}, 'arq_en': p.get('pageimage', ''), 'img_en': (p.get('original') or {}).get('source', ''),
          'mini_en': (p.get('thumbnail') or {}).get('source', '')}
     for x in ('pt', 'en'):
         if x in (p.get('_wikis') or {}): o['wiki'][x] = p['_wikis'][x]
