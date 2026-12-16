@@ -1,0 +1,2353 @@
+[
+ {
+  "artista": "Salvador Dalí",
+  "q": "Q196001",
+  "titulos": [
+   "The Enigma of Desire",
+   "L'Énigme du désir",
+   "El enigma del deseo",
+   "The Enigma of Desire",
+   "The Enigma of Desire"
+  ],
+  "ano": "1929",
+  "chave": "Q196001",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/salvador-dali/enigma-unfinished-version-of-the-three-glorious-enigmas-of-gala.jpg",
+    "titulo": "Enigma (unfinished version of 'The Three Glorious Enigmas of Gala')",
+    "ano": 1982,
+    "nota": 2,
+    "w0": 640,
+    "h0": 622,
+    "bg": "#54766d",
+    "pal": [
+     "#4d716e",
+     "#2e301e",
+     "#5f7348",
+     "#729682"
+    ],
+    "arq": "Q196001-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Salvador Dalí",
+  "q": "Q10339089",
+  "titulos": [
+   "The Spectre of Sex Appeal",
+   "Le Spectre du sex-appeal",
+   "The Spectre of Sex Appeal",
+   "O Espectro do Sex Appeal"
+  ],
+  "ano": "1934",
+  "chave": "Q10339089",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Salvador Dalí",
+  "q": null,
+  "titulos": [
+   "The Weaning of Furniture-Nutrition",
+   "Le Sevrage du meuble-aliment"
+  ],
+  "ano": "",
+  "chave": "weaning-furniture-nutrition",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Salvador Dalí",
+  "q": "Q10720090",
+  "titulos": [
+   "The Enigma of William Tell",
+   "L'Énigme de Guillaume Tell",
+   "The enigma of William Tell",
+   "The enigma of William Tell"
+  ],
+  "ano": "1933",
+  "chave": "Q10720090",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads2.wikiart.org/images/salvador-dali/the-enigma-of-william-tell.jpg",
+    "titulo": "The Enigma of William Tell",
+    "ano": 1933,
+    "nota": 4,
+    "w0": 2697,
+    "h0": 1600,
+    "bg": "#262128",
+    "pal": [
+     "#211d24",
+     "#5d4337",
+     "#9e7f57",
+     "#d4b87e"
+    ],
+    "arq": "Q10720090-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/salvador-dali/william-tell.jpg",
+    "titulo": "William Tell",
+    "ano": 1930,
+    "nota": 2,
+    "w0": 810,
+    "h0": 1098,
+    "bg": "#423338",
+    "pal": [
+     "#352930",
+     "#4b4466",
+     "#68798d",
+     "#545689",
+     "#e6e090"
+    ],
+    "arq": "Q10720090-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/salvador-dali/enigma-unfinished-version-of-the-three-glorious-enigmas-of-gala.jpg",
+    "titulo": "Enigma (unfinished version of 'The Three Glorious Enigmas of Gala')",
+    "ano": 1982,
+    "nota": 2,
+    "w0": 640,
+    "h0": 622,
+    "bg": "#54766d",
+    "pal": [
+     "#4d716e",
+     "#2e301e",
+     "#5f7348",
+     "#729682"
+    ],
+    "arq": "Q10720090-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Salvador Dalí",
+  "q": "Q61946291",
+  "titulos": [
+   "Atavism at Twilight",
+   "Atavisme du crépuscule",
+   "Atavism at twilight (Obsessional Phenomenon)",
+   "Atavism at twilight (Obsessional Phenomenon)"
+  ],
+  "ano": "1933",
+  "chave": "Q61946291",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/salvador-dali/atavism-at-twilight.jpg",
+    "titulo": "Atavism at Twilight",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 2016,
+    "h0": 1600,
+    "bg": "#45393a",
+    "pal": [
+     "#3d2c2e",
+     "#f1c584",
+     "#564443",
+     "#826e61",
+     "#c47250"
+    ],
+    "arq": "Q61946291-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q60428580",
+  "titulos": [
+   "The Rape",
+   "Le Viol",
+   "The Rape",
+   "The Rape"
+  ],
+  "ano": "1945",
+  "chave": "Q60428580",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/rene-magritte/rape-1934(1).jpg",
+    "titulo": "Rape",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 575,
+    "h0": 768,
+    "bg": "#292537",
+    "pal": [
+     "#1e1e36",
+     "#170e0d",
+     "#9f7d43",
+     "#3a2016",
+     "#674925"
+    ],
+    "arq": "Q60428580-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/rene-magritte/rape-1935(1).jpg",
+    "titulo": "Rape",
+    "ano": 1935,
+    "nota": 3,
+    "w0": 1422,
+    "h0": 2113,
+    "bg": "#585389",
+    "pal": [
+     "#45498c",
+     "#231f1e",
+     "#4a352b",
+     "#ddc28d",
+     "#714d32"
+    ],
+    "arq": "Q60428580-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/rene-magritte/rape-1948(1).jpg",
+    "titulo": "Rape",
+    "ano": 1948,
+    "nota": 3,
+    "w0": 639,
+    "h0": 800,
+    "bg": "#5d727d",
+    "pal": [
+     "#637b94",
+     "#281809",
+     "#51471e",
+     "#776832",
+     "#bfa764"
+    ],
+    "arq": "Q60428580-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q60643167",
+  "titulos": [
+   "Decalcomania",
+   "Décalcomanie"
+  ],
+  "ano": "1966",
+  "chave": "Q60643167",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/rene-magritte/decalcomania-1966(1).jpg",
+    "titulo": "Decalcomania",
+    "ano": 1966,
+    "nota": 4,
+    "w0": 369,
+    "h0": 300,
+    "bg": "#5d2c21",
+    "pal": [
+     "#7ab3cb",
+     "#4f1a0e",
+     "#a1c9d8",
+     "#0d0402",
+     "#c8cbc2"
+    ],
+    "arq": "Q60643167-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": null,
+  "titulos": [
+   "The Golden Legend",
+   "La Légende dorée"
+  ],
+  "ano": "",
+  "chave": "golden-legend",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/rene-magritte/the-golden-legend-1958(1).jpg",
+    "titulo": "The golden legend",
+    "ano": 1958,
+    "nota": 3,
+    "w0": 800,
+    "h0": 604,
+    "bg": "#526a6e",
+    "pal": [
+     "#4a554f",
+     "#4d697c",
+     "#6999c5",
+     "#587ea0",
+     "#808774"
+    ],
+    "arq": "golden-legend-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q50320014",
+  "titulos": [
+   "Personal Values",
+   "Les Valeurs personnelles",
+   "Personal Values",
+   "Personal Values"
+  ],
+  "ano": "1952",
+  "chave": "Q50320014",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/rene-magritte/personal-values-1952(1).jpg",
+    "titulo": "Personal values",
+    "ano": 1952,
+    "nota": 4,
+    "w0": 1000,
+    "h0": 791,
+    "bg": "#7b7e66",
+    "pal": [
+     "#1f2512",
+     "#5c2f1b",
+     "#6c929d",
+     "#9bbcd3",
+     "#7b4d2c"
+    ],
+    "arq": "Q50320014-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q56305199",
+  "titulos": [
+   "The Red Model",
+   "Le Modèle rouge",
+   "The Red Model",
+   "The Red Model"
+  ],
+  "ano": "",
+  "chave": "Q56305199",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/rene-magritte/the-red-model-1934(1).jpg",
+    "titulo": "The red model",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 1593,
+    "h0": 2155,
+    "bg": "#aa914f",
+    "pal": [
+     "#584938",
+     "#2b2c28",
+     "#cab660",
+     "#e8d670",
+     "#a78e50"
+    ],
+    "arq": "Q56305199-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/rene-magritte/the-red-model-1935(1).jpg",
+    "titulo": "The red model",
+    "ano": 1935,
+    "nota": 3,
+    "w0": 1118,
+    "h0": 1428,
+    "bg": "#7d594f",
+    "pal": [
+     "#8d5f51",
+     "#202027",
+     "#5e4a48",
+     "#c5a790"
+    ],
+    "arq": "Q56305199-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q62057618",
+  "titulos": [
+   "The Great War",
+   "La Grande Guerre"
+  ],
+  "ano": "1964",
+  "chave": "Q62057618",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/rene-magritte/the-great-war-1964(1).jpg",
+    "titulo": "The Great War",
+    "ano": 1964,
+    "nota": 4,
+    "w0": 1568,
+    "h0": 1938,
+    "bg": "#667071",
+    "pal": [
+     "#17161e",
+     "#6b7975",
+     "#8e978c",
+     "#685055",
+     "#b6b4ad"
+    ],
+    "arq": "Q62057618-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/rene-magritte/the-great-war-1964-1(1).jpg",
+    "titulo": "The Great War",
+    "ano": 1964,
+    "nota": 4,
+    "w0": 1395,
+    "h0": 1941,
+    "bg": "#98abc2",
+    "pal": [
+     "#9aaec8",
+     "#777573",
+     "#cbd1d7",
+     "#6778a6",
+     "#5a5456"
+    ],
+    "arq": "Q62057618-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q62055980",
+  "titulos": [
+   "The Therapist",
+   "Le Thérapeute",
+   "The Healer",
+   "The Healer"
+  ],
+  "ano": "1941",
+  "chave": "Q62055980",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/rene-magritte/the-therapeutist(1).jpg",
+    "titulo": "The Therapist",
+    "ano": 1937,
+    "nota": 3,
+    "w0": 1067,
+    "h0": 1656,
+    "bg": "#99a787",
+    "pal": [
+     "#b0bbb6",
+     "#7d6d56",
+     "#25282e",
+     "#4a4e46",
+     "#829273"
+    ],
+    "arq": "Q62055980-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q63213915",
+  "titulos": [
+   "The Unexpected Answer",
+   "La Réponse imprévue"
+  ],
+  "ano": "1933",
+  "chave": "Q63213915",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/rene-magritte/unexpected-answer-1933(1).jpg",
+    "titulo": "Unexpected answer",
+    "ano": 1933,
+    "nota": 4,
+    "w0": 963,
+    "h0": 1545,
+    "bg": "#9d6924",
+    "pal": [
+     "#8a5f21",
+     "#ab7e33",
+     "#2a1f1c",
+     "#573d1f"
+    ],
+    "arq": "Q63213915-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q60152777",
+  "titulos": [
+   "The Double Secret",
+   "Le Double Secret"
+  ],
+  "ano": "1927",
+  "chave": "Q60152777",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/rene-magritte/the-double-secret-1927(1).jpg",
+    "titulo": "The double secret",
+    "ano": 1927,
+    "nota": 4,
+    "w0": 1834,
+    "h0": 1335,
+    "bg": "#6a716a",
+    "pal": [
+     "#6b9ea2",
+     "#374a55",
+     "#161b27",
+     "#7d6962",
+     "#d6c1ac"
+    ],
+    "arq": "Q60152777-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": null,
+  "titulos": [
+   "The Pleasure Principle",
+   "Le Principe du plaisir"
+  ],
+  "ano": "",
+  "chave": "pleasure-principle",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/rene-magritte/the-pleasure-principle-portrait-of-edward-james-1937(1).jpg",
+    "titulo": "The Pleasure Principle (Portrait of Edward James)",
+    "ano": 1937,
+    "nota": 3,
+    "w0": 592,
+    "h0": 800,
+    "bg": "#2a1c14",
+    "pal": [
+     "#22120c",
+     "#3f2f1f",
+     "#e8db8a",
+     "#876d3a",
+     "#5f502d"
+    ],
+    "arq": "pleasure-principle-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q60989638",
+  "titulos": [
+   "Collective Invention",
+   "L'Invention collective",
+   "Collective Invention",
+   "Collective Invention"
+  ],
+  "ano": "1935",
+  "chave": "Q60989638",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/rene-magritte/collective-invention-1934(1).jpg",
+    "titulo": "Collective Invention",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 1280,
+    "h0": 780,
+    "bg": "#b9868d",
+    "pal": [
+     "#47699b",
+     "#6e85ab",
+     "#3c5172",
+     "#2c1e27",
+     "#b67f27"
+    ],
+    "arq": "Q60989638-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "René Magritte",
+  "q": "Q2409478",
+  "titulos": [
+   "The Blank Signature",
+   "Le Blanc-seing",
+   "The Blank Signature",
+   "The Blank Signature"
+  ],
+  "ano": "1965",
+  "chave": "Q2409478",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/rene-magritte/the-blank-signature-1965(1).jpg",
+    "titulo": "The blank signature",
+    "ano": 1965,
+    "nota": 4,
+    "w0": 1772,
+    "h0": 2252,
+    "bg": "#797331",
+    "pal": [
+     "#695825",
+     "#4e3816",
+     "#89905d",
+     "#c1a663",
+     "#9d7d32"
+    ],
+    "arq": "Q2409478-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q19882481",
+  "titulos": [
+   "The Red Tower",
+   "La torre rossa",
+   "La Tour rouge",
+   "The Red Tower",
+   "A torre vermelha"
+  ],
+  "ano": "1913",
+  "chave": "Q19882481",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/giorgio-de-chirico/the-red-tower-1913.jpg",
+    "titulo": "The Red Tower",
+    "ano": 1913,
+    "nota": 4,
+    "w0": 800,
+    "h0": 575,
+    "bg": "#343516",
+    "pal": [
+     "#2a280d",
+     "#2f4857",
+     "#2b638a",
+     "#8d663b",
+     "#7bb5c2"
+    ],
+    "arq": "Q19882481-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/images/giorgio-de-chirico/italian-plaza-with-a-red-tower-1943.jpg",
+    "titulo": "Italian plaza with a red tower",
+    "ano": 1943,
+    "nota": 2,
+    "w0": 644,
+    "h0": 800,
+    "bg": "#352012",
+    "pal": [
+     "#210c09",
+     "#a35711",
+     "#322823",
+     "#dcc7af",
+     "#9c6f39"
+    ],
+    "arq": "Q19882481-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q3204088",
+  "titulos": [
+   "The Uncertainty of the Poet",
+   "L'incertezza del poeta",
+   "The Uncertainty of the Poet",
+   "A incerteza do poeta"
+  ],
+  "ano": "1913",
+  "chave": "Q3204088",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/giorgio-de-chirico/the-uncertainty-of-the-poet-1913.jpg",
+    "titulo": "The Uncertainty of the Poet",
+    "ano": 1913,
+    "nota": 4,
+    "w0": 703,
+    "h0": 800,
+    "bg": "#514e2f",
+    "pal": [
+     "#534923",
+     "#727a3d",
+     "#2f2012",
+     "#bcae5c",
+     "#e2e2b1"
+    ],
+    "arq": "Q3204088-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q135182991",
+  "titulos": [
+   "Hector and Andromache",
+   "Ettore e Andromaca",
+   "Parting of Hector and Andromache",
+   "L'addio di Ettore e Andromaca"
+  ],
+  "ano": "1918",
+  "chave": "Q135182991",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/images/giorgio-de-chirico/hector-and-andromache-1912.jpg",
+    "titulo": "Hector and Andromache",
+    "ano": 1912,
+    "nota": 3,
+    "w0": 1434,
+    "h0": 2142,
+    "bg": "#312f28",
+    "pal": [
+     "#422d29",
+     "#684435",
+     "#9d2d21",
+     "#af9e79",
+     "#9d764e"
+    ],
+    "arq": "Q135182991-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/images/giorgio-de-chirico/hector-and-andromache-1924.jpg",
+    "titulo": "Hector and Andromache",
+    "ano": 1924,
+    "nota": 3,
+    "w0": 591,
+    "h0": 800,
+    "bg": "#461f1b",
+    "pal": [
+     "#4b1d1a",
+     "#92401e",
+     "#1f0a0c",
+     "#bd5626",
+     "#775639"
+    ],
+    "arq": "Q135182991-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q107450158",
+  "titulos": [
+   "The Great Metaphysician",
+   "Il grande metafisico",
+   "Il grande metafisico",
+   "O grande metafísico"
+  ],
+  "ano": "1945",
+  "chave": "Q107450158",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/giorgio-de-chirico/the-great-metaphysician-1917.jpg",
+    "titulo": "The Great Metaphysician",
+    "ano": 1917,
+    "nota": 3,
+    "w0": 1414,
+    "h0": 2199,
+    "bg": "#505345",
+    "pal": [
+     "#59775f",
+     "#191a1f",
+     "#5d332c",
+     "#76976c",
+     "#b5bb7e"
+    ],
+    "arq": "Q107450158-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/giorgio-de-chirico/the-great-metaphysician-1971.jpg",
+    "titulo": "The Great Metaphysician",
+    "ano": 1971,
+    "nota": 3,
+    "w0": 544,
+    "h0": 800,
+    "bg": "#323915",
+    "pal": [
+     "#283d13",
+     "#dd9e1d",
+     "#917745",
+     "#855a2c",
+     "#e6d79c"
+    ],
+    "arq": "Q107450158-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q19883704",
+  "titulos": [
+   "The Enigma of a Day",
+   "L'enigma di una giornata",
+   "Enigma of a Day",
+   "L'enigma di una giornata"
+  ],
+  "ano": "",
+  "chave": "Q19883704",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q19883647",
+  "titulos": [
+   "The Anxious Journey",
+   "Il viaggio angoscioso",
+   "Anxious Journey",
+   "Il viaggio angoscioso"
+  ],
+  "ano": "",
+  "chave": "Q19883647",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/giorgio-de-chirico/the-anxious-journey-1913.jpg",
+    "titulo": "The anxious journey",
+    "ano": 1913,
+    "nota": 3,
+    "w0": 800,
+    "h0": 549,
+    "bg": "#30211b",
+    "pal": [
+     "#271312",
+     "#4d4126",
+     "#a3894e"
+    ],
+    "arq": "Q19883647-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q19883706",
+  "titulos": [
+   "The Seer",
+   "Il vaticinatore",
+   "The Seer",
+   "Il veggente"
+  ],
+  "ano": "1915",
+  "chave": "Q19883706",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Giorgio de Chirico",
+  "q": "Q118744255",
+  "titulos": [
+   "The Enigma of the Oracle",
+   "L'enigma dell'oracolo",
+   "The Enigma of the Oracle",
+   "L'enigma dell'oracolo"
+  ],
+  "ano": "1910",
+  "chave": "Q118744255",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/giorgio-de-chirico/the-enigma-of-the-oracle-1910.jpg",
+    "titulo": "The Enigma of the Oracle",
+    "ano": 1910,
+    "nota": 4,
+    "w0": 800,
+    "h0": 560,
+    "bg": "#524327",
+    "pal": [
+     "#4e4026",
+     "#14140e",
+     "#6b654d",
+     "#7d4123",
+     "#f0f4ea"
+    ],
+    "arq": "Q118744255-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": null,
+  "titulos": [
+   "Europe After the Rain II",
+   "L'Europe après la pluie II"
+  ],
+  "ano": "",
+  "chave": "europe-after-rain-ii",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/max-ernst/europe-after-the-rain-ii(1).jpg",
+    "titulo": "Europe after the Rain II",
+    "ano": 1941,
+    "nota": 3,
+    "w0": 1151,
+    "h0": 416,
+    "bg": "#622a31",
+    "pal": [
+     "#b5c4c1",
+     "#5a3433",
+     "#300b1f",
+     "#8c5839",
+     "#d4dbd1"
+    ],
+    "arq": "europe-after-rain-ii-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/max-ernst/europe-after-the-rain-i-1933.jpg",
+    "titulo": "Europe after the Rain I",
+    "ano": 1933,
+    "nota": 2,
+    "w0": 768,
+    "h0": 513,
+    "bg": "#56383c",
+    "pal": [
+     "#2a0e29",
+     "#53282c",
+     "#684e4e",
+     "#87715e"
+    ],
+    "arq": "europe-after-rain-ii-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": "Q3210559",
+  "titulos": [
+   "The Robing of the Bride",
+   "La Toilette de la mariée",
+   "Die Einkleidung der Braut",
+   "The Robing of the Bride",
+   "The Robing of the Bride"
+  ],
+  "ano": "1940",
+  "chave": "Q3210559",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/max-ernst/the-robing-of-the-bride-1940.jpg",
+    "titulo": "The Robing of the Bride",
+    "ano": 1940,
+    "nota": 4,
+    "w0": 1582,
+    "h0": 2222,
+    "bg": "#4d5259",
+    "pal": [
+     "#88473e",
+     "#2b333f",
+     "#50585f",
+     "#90a7ad",
+     "#e6d3c3"
+    ],
+    "arq": "Q3210559-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": "Q19883889",
+  "titulos": [
+   "Two Children Are Threatened by a Nightingale",
+   "Deux enfants sont menacés par un rossignol",
+   "Two Children Are Threatened by a Nightingale",
+   "Two Children Are Threatened by a Nightingale"
+  ],
+  "ano": "1924",
+  "chave": "Q19883889",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/max-ernst/two-children-are-threatened-by-a-nightingale-1924.jpg",
+    "titulo": "Two Children are Threatened by a Nightingale",
+    "ano": 1924,
+    "nota": 4,
+    "w0": 1241,
+    "h0": 1432,
+    "bg": "#4f4140",
+    "pal": [
+     "#2b1e25",
+     "#7c9ea8",
+     "#5a4846",
+     "#506d83",
+     "#86bbc6"
+    ],
+    "arq": "Q19883889-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": null,
+  "titulos": [
+   "Oedipus Rex",
+   "Œdipus Rex"
+  ],
+  "ano": "",
+  "chave": "oedipus-rex",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/max-ernst/oedipus-rex-1922.jpg",
+    "titulo": "Oedipus Rex",
+    "ano": 1922,
+    "nota": 3,
+    "w0": 1858,
+    "h0": 1702,
+    "bg": "#723639",
+    "pal": [
+     "#454845",
+     "#d1caa4",
+     "#29242e",
+     "#693030",
+     "#767867"
+    ],
+    "arq": "oedipus-rex-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": "Q60149039",
+  "titulos": [
+   "Ubu Imperator",
+   "Ubu Imperator",
+   "Ubu Imperator"
+  ],
+  "ano": "1923",
+  "chave": "Q60149039",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/max-ernst/ubu-imperator-1923.jpg",
+    "titulo": "Ubu Imperator",
+    "ano": 1923,
+    "nota": 4,
+    "w0": 1328,
+    "h0": 1767,
+    "bg": "#c88a76",
+    "pal": [
+     "#e68b6a",
+     "#88374a",
+     "#afc6f3",
+     "#642836",
+     "#5d536a"
+    ],
+    "arq": "Q60149039-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": "Q1213696",
+  "titulos": [
+   "The Virgin Spanking the Christ Child before Three Witnesses",
+   "La Vierge corrigeant l'enfant Jésus devant trois témoins",
+   "The Virgin chasitsizes the Child before three witnesses: André Breton, Paul Éluard and the artist",
+   "The Virgin chasitsizes the Child before three witnesses: André Breton, Paul Éluard and the artist"
+  ],
+  "ano": "1926",
+  "chave": "Q1213696",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/max-ernst/the-virgin-spanking-the-christ-child-before-three-witnesses-andre-breton-paul-eluard-and-the-1926.jpg",
+    "titulo": "The Virgin Spanking the Christ Child before Three Witnesses: Andre Breton, Paul Eluard, and the Painter",
+    "ano": 1926,
+    "nota": 3,
+    "w0": 1468,
+    "h0": 2254,
+    "bg": "#946b58",
+    "pal": [
+     "#9d675c",
+     "#797178",
+     "#2c2a41",
+     "#814b43",
+     "#edc189"
+    ],
+    "arq": "Q1213696-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Max Ernst",
+  "q": "Q28545295",
+  "titulos": [
+   "The Entire City",
+   "La Ville entière",
+   "The Entire City",
+   "The Entire City"
+  ],
+  "ano": "1934",
+  "chave": "Q28545295",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/max-ernst/the-entire-city.jpg",
+    "titulo": "The Entire City",
+    "ano": 1935,
+    "nota": 3,
+    "w0": 1152,
+    "h0": 734,
+    "bg": "#40510f",
+    "pal": [
+     "#131606",
+     "#5f6a1b",
+     "#a89b26",
+     "#33410f"
+    ],
+    "arq": "Q28545295-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads2.wikiart.org/images/max-ernst/la-ville-entiere-1936.jpg",
+    "titulo": "La Ville Entiere",
+    "ano": 1936,
+    "nota": 3,
+    "w0": 2154,
+    "h0": 1701,
+    "bg": "#45452a",
+    "pal": [
+     "#639f8c",
+     "#3a3325",
+     "#636838",
+     "#648662"
+    ],
+    "arq": "Q28545295-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/max-ernst/the-entire-city-1935.jpg",
+    "titulo": "The Entire City",
+    "ano": 1936,
+    "nota": 3,
+    "w0": 1380,
+    "h0": 1021,
+    "bg": "#38473f",
+    "pal": [
+     "#3c6053",
+     "#293836",
+     "#865f36",
+     "#688565",
+     "#5e4431"
+    ],
+    "arq": "Q28545295-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Joan Miró",
+  "q": "Q19883993",
+  "titulos": [
+   "Dutch Interior I",
+   "Intérieur hollandais I",
+   "Dutch Interior (I)",
+   "Dutch Interior (I)"
+  ],
+  "ano": "1928",
+  "chave": "Q19883993",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/joan-miro/dutch-interior.jpg",
+    "titulo": "Dutch Interior",
+    "ano": 1928,
+    "nota": 4,
+    "w0": 566,
+    "h0": 760,
+    "bg": "#e0c213",
+    "pal": [
+     "#200c1b",
+     "#edd20a",
+     "#f3f128",
+     "#dd1a02",
+     "#c6b51f"
+    ],
+    "arq": "Q19883993-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/joan-miro/dutch-interior-i.jpg",
+    "titulo": "Dutch Interior I",
+    "ano": 1928,
+    "nota": 4,
+    "w0": 1391,
+    "h0": 1802,
+    "bg": "#675237",
+    "pal": [
+     "#853d2c",
+     "#436f62",
+     "#d9e0d8",
+     "#352023",
+     "#c86d40"
+    ],
+    "arq": "Q19883993-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/joan-miro/dutch-interior-ii(1).jpg",
+    "titulo": "Dutch Interior II",
+    "ano": 1928,
+    "nota": 3,
+    "w0": 3298,
+    "h0": 4168,
+    "bg": "#8d3e30",
+    "pal": [
+     "#3f2b1d",
+     "#bfb081",
+     "#cdd6df",
+     "#6e4029",
+     "#9f855d"
+    ],
+    "arq": "Q19883993-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Joan Miró",
+  "q": "Q3373688",
+  "titulos": [
+   "The Hunter (Catalan Landscape)",
+   "Paysage catalan (Le Chasseur)",
+   "Paisatge català (El caçador)",
+   "The Hunter (Catalan Landscape)",
+   "The Hunter (Catalan Landscape)"
+  ],
+  "ano": "1923",
+  "chave": "Q3373688",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/joan-miro/the-hunter-1924.jpg",
+    "titulo": "The Hunter",
+    "ano": 1924,
+    "nota": 3,
+    "w0": 1024,
+    "h0": 655,
+    "bg": "#df9e8c",
+    "pal": [
+     "#dd9395",
+     "#7f5e5c"
+    ],
+    "arq": "Q3373688-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Joan Miró",
+  "q": "Q61561474",
+  "titulos": [
+   "Blue II",
+   "Bleu II",
+   "Blue II",
+   "Blue II"
+  ],
+  "ano": "1961",
+  "chave": "Q61561474",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/joan-miro/blue-ii.jpg",
+    "titulo": "Blue II",
+    "ano": 1961,
+    "nota": 4,
+    "w0": 1437,
+    "h0": 1104,
+    "bg": "#57a4f4",
+    "pal": [
+     "#50a0f3",
+     "#6074a8"
+    ],
+    "arq": "Q61561474-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/images/joan-miro/blue-iii.jpg",
+    "titulo": "Blue III",
+    "ano": 1961,
+    "nota": 3,
+    "w0": 1807,
+    "h0": 1368,
+    "bg": "#48b2e9",
+    "pal": [
+     "#55b0e8"
+    ],
+    "arq": "Q61561474-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/joan-miro/blue-i-1961.jpg",
+    "titulo": "Blue I",
+    "ano": 1961,
+    "nota": 3,
+    "w0": 517,
+    "h0": 393,
+    "bg": "#14609b",
+    "pal": [
+     "#13578d",
+     "#156eb5",
+     "#13375d"
+    ],
+    "arq": "Q61561474-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Joan Miró",
+  "q": "Q3204597",
+  "titulos": [
+   "The Gold of the Azure",
+   "L'Or de l'azur",
+   "L'or de l'atzur"
+  ],
+  "ano": "1967",
+  "chave": "Q3204597",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads2.wikiart.org/images/joan-miro/the-gold-of-the-azure.jpg",
+    "titulo": "The Gold of the Azure",
+    "ano": 1967,
+    "nota": 4,
+    "w0": 1055,
+    "h0": 1242,
+    "bg": "#d5aa36",
+    "pal": [
+     "#d6ad35",
+     "#3f6a99",
+     "#272c35",
+     "#f4edd5",
+     "#5e7582"
+    ],
+    "arq": "Q3204597-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Marc Chagall",
+  "q": "Q19883604",
+  "titulos": [
+   "Golgotha",
+   "Calvary",
+   "Calvary",
+   "Calvary"
+  ],
+  "ano": "1912",
+  "chave": "Q19883604",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/marc-chagall/golgotha-1912.jpg",
+    "titulo": "Golgotha",
+    "ano": 1912,
+    "nota": 4,
+    "w0": 800,
+    "h0": 736,
+    "bg": "#484217",
+    "pal": [
+     "#312919",
+     "#44571f",
+     "#608a35",
+     "#a4070c",
+     "#9bad2f"
+    ],
+    "arq": "Q19883604-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Marc Chagall",
+  "q": null,
+  "titulos": [
+   "Over the Town",
+   "Au-dessus de la ville"
+  ],
+  "ano": "",
+  "chave": "over-town",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads2.wikiart.org/images/marc-chagall/over-the-town-1918.jpg",
+    "titulo": "Over the town",
+    "ano": 1918,
+    "nota": 3,
+    "w0": 800,
+    "h0": 619,
+    "bg": "#96a19a",
+    "pal": [
+     "#151b23",
+     "#d4d2c7",
+     "#64736c",
+     "#aab4a8",
+     "#2e3946"
+    ],
+    "arq": "over-town-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Marc Chagall",
+  "q": "Q3796269",
+  "titulos": [
+   "The Fiddler",
+   "Le Violoniste",
+   "The Fiddler",
+   "The Fiddler"
+  ],
+  "ano": "1912",
+  "chave": "Q3796269",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/marc-chagall/the-fiddler-1913.jpg",
+    "titulo": "The Fiddler",
+    "ano": 1913,
+    "nota": 3,
+    "w0": 1517,
+    "h0": 1925,
+    "bg": "#878164",
+    "pal": [
+     "#d1d4d6",
+     "#423f45",
+     "#7b8683",
+     "#1b1f28",
+     "#b7b5ac"
+    ],
+    "arq": "Q3796269-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/marc-chagall/the-fiddler-1914.jpg",
+    "titulo": "The Fiddler",
+    "ano": 1914,
+    "nota": 3,
+    "w0": 1325,
+    "h0": 1902,
+    "bg": "#4b4632",
+    "pal": [
+     "#c6b68a",
+     "#332c26",
+     "#11161b",
+     "#6e4e32",
+     "#9e2c29"
+    ],
+    "arq": "Q3796269-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/marc-chagall/the-blue-fiddler-1947.jpg",
+    "titulo": "The blue fiddler",
+    "ano": 1947,
+    "nota": 2,
+    "w0": 605,
+    "h0": 800,
+    "bg": "#093a72",
+    "pal": [
+     "#062e63",
+     "#05152a",
+     "#074286",
+     "#721f3b",
+     "#436b95"
+    ],
+    "arq": "Q3796269-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Leonora Carrington",
+  "q": null,
+  "titulos": [
+   "And Then We Saw the Daughter of the Minotaur",
+   "Y entonces vimos a la hija del minotauro"
+  ],
+  "ano": "",
+  "chave": "and-then-we-saw-daughter-minotaur",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Remedios Varo",
+  "q": null,
+  "titulos": [
+   "Embroidering the Earth's Mantle",
+   "Bordando el manto terrestre"
+  ],
+  "ano": "",
+  "chave": "embroidering-earth-s-mantle",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/remedios-varo/embroidering-the-earth-s-mantle-1961.jpg",
+    "titulo": "Embroidering the Earth's mantle",
+    "ano": 1961,
+    "nota": 3,
+    "w0": 1035,
+    "h0": 897,
+    "bg": "#774c3f",
+    "pal": [
+     "#552d34",
+     "#84675a",
+     "#933921",
+     "#cd8e39",
+     "#af652d"
+    ],
+    "arq": "embroidering-earth-s-mantle-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Remedios Varo",
+  "q": "Q110103653",
+  "titulos": [
+   "Creation of the Birds",
+   "Creación de las aves"
+  ],
+  "ano": "1957",
+  "chave": "Q110103653",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/remedios-varo/creation-of-the-birds.jpg",
+    "titulo": "Creation of the Birds",
+    "ano": 1957,
+    "nota": 4,
+    "w0": 1070,
+    "h0": 920,
+    "bg": "#63433d",
+    "pal": [
+     "#745140",
+     "#52393c",
+     "#b68d64",
+     "#866c62"
+    ],
+    "arq": "Q110103653-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Remedios Varo",
+  "q": null,
+  "titulos": [
+   "Harmony",
+   "Armonía"
+  ],
+  "ano": "",
+  "chave": "harmony",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/00437/images/remedios-varo/1956armon-a-autorretrato-sugerente-painted-in-1956.jpg",
+    "titulo": "Harmony",
+    "ano": 1956,
+    "nota": 3,
+    "w0": 1814,
+    "h0": 1454,
+    "bg": "#65573a",
+    "pal": [
+     "#89907e",
+     "#5c391a",
+     "#676d60",
+     "#77542b",
+     "#afb19b"
+    ],
+    "arq": "harmony-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Remedios Varo",
+  "q": null,
+  "titulos": [
+   "Celestial Pablum",
+   "Papilla estelar"
+  ],
+  "ano": "",
+  "chave": "celestial-pablum",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Dorothea Tanning",
+  "q": "Q20816857",
+  "titulos": [
+   "Birthday",
+   "Anniversaire",
+   "Birthday",
+   "Birthday"
+  ],
+  "ano": "1942",
+  "chave": "Q20816857",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/dorothea-tanning/birthday-1942.jpg",
+    "titulo": "Birthday",
+    "ano": 1942,
+    "nota": 4,
+    "w0": 448,
+    "h0": 720,
+    "bg": "#605a61",
+    "pal": [
+     "#4b352c",
+     "#1f0e0d",
+     "#a7a5ab",
+     "#777c88",
+     "#5e5d66"
+    ],
+    "arq": "Q20816857-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Dorothea Tanning",
+  "q": "Q28553278",
+  "titulos": [
+   "Eine Kleine Nachtmusik",
+   "Eine Kleine Nachtmusik",
+   "Eine Kleine Nachtmusik"
+  ],
+  "ano": "1943",
+  "chave": "Q28553278",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Kay Sage",
+  "q": "Q19917650",
+  "titulos": [
+   "Tomorrow Is Never",
+   "Tomorrow is Never",
+   "Tomorrow is Never"
+  ],
+  "ano": "1955",
+  "chave": "Q19917650",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads2.wikiart.org/images/kay-sage/tomorrow-is-never-1955.jpg",
+    "titulo": "Tomorrow Is Never",
+    "ano": 1955,
+    "nota": 4,
+    "w0": 659,
+    "h0": 451,
+    "bg": "#7a6f54",
+    "pal": [
+     "#72644b",
+     "#564a38",
+     "#9e9371",
+     "#d4d0ba",
+     "#b4ac89"
+    ],
+    "arq": "Q19917650-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Kay Sage",
+  "q": "Q106772385",
+  "titulos": [
+   "I Saw Three Cities",
+   "I Saw Three Cities",
+   "I Saw Three Cities"
+  ],
+  "ano": "1944",
+  "chave": "Q106772385",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/kay-sage/i-saw-three-cities-1944.jpg",
+    "titulo": "I Saw Three Cities",
+    "ano": 1944,
+    "nota": 4,
+    "w0": 570,
+    "h0": 730,
+    "bg": "#445040",
+    "pal": [
+     "#95876d",
+     "#6e7e69",
+     "#b3a98b",
+     "#091415",
+     "#4f5e4b"
+    ],
+    "arq": "Q106772385-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Paul Delvaux",
+  "q": "Q27955513",
+  "titulos": [
+   "The Call of the Night",
+   "L'Appel de la nuit",
+   "L'Appel de la Nuit [The Call of the Night]",
+   "L'Appel de la Nuit [The Call of the Night]"
+  ],
+  "ano": "1938",
+  "chave": "Q27955513",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Paul Delvaux",
+  "q": "Q19884463",
+  "titulos": [
+   "The Phases of the Moon",
+   "Les Phases de la lune",
+   "Phases of the Moon",
+   "Phases of the Moon"
+  ],
+  "ano": "",
+  "chave": "Q19884463",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/images/paul-delvaux/phases-of-the-moon-1939.jpg",
+    "titulo": "Phases of the Moon",
+    "ano": 1939,
+    "nota": 3,
+    "w0": 2417,
+    "h0": 2133,
+    "bg": "#151423",
+    "pal": [
+     "#554338",
+     "#2e1d1a",
+     "#817060",
+     "#2f3146",
+     "#0c0a0d"
+    ],
+    "arq": "Q19884463-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/paul-delvaux/phases-of-the-moon-ii-1941.jpg",
+    "titulo": "Phases of the Moon II",
+    "ano": 1941,
+    "nota": 2,
+    "w0": 2400,
+    "h0": 2037,
+    "bg": "#0c0d0e",
+    "pal": [
+     "#090a0b",
+     "#333122",
+     "#7e653c"
+    ],
+    "arq": "Q19884463-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads2.wikiart.org/images/paul-delvaux/phases-of-the-moon-iii-1942.jpg",
+    "titulo": "Phases of the Moon III",
+    "ano": 1942,
+    "nota": 2,
+    "w0": 2439,
+    "h0": 2145,
+    "bg": "#2e2624",
+    "pal": [
+     "#120b17",
+     "#312825",
+     "#605145",
+     "#bdbbc1",
+     "#8e8886"
+    ],
+    "arq": "Q19884463-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "André Masson",
+  "q": "Q19883936",
+  "titulos": [
+   "Battle of Fishes",
+   "Bataille de poissons",
+   "Battle of Fishes",
+   "Battle of Fishes"
+  ],
+  "ano": "1926",
+  "chave": "Q19883936",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/andre-masson/battle-of-fishes.jpg",
+    "titulo": "Battle of Fishes",
+    "ano": 1926,
+    "nota": 4,
+    "w0": 500,
+    "h0": 249,
+    "bg": "#cabba5",
+    "pal": [
+     "#ccbca7",
+     "#b2a58f",
+     "#95795f"
+    ],
+    "arq": "Q19883936-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/andre-masson/battle-of-the-fishes.jpg",
+    "titulo": "Battle of the Fishes",
+    "ano": 1927,
+    "nota": 3,
+    "w0": 500,
+    "h0": 397,
+    "bg": "#e1d4b9",
+    "pal": [
+     "#dfd2b8",
+     "#ad9574"
+    ],
+    "arq": "Q19883936-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "André Masson",
+  "q": null,
+  "titulos": [
+   "Gradiva"
+  ],
+  "ano": "",
+  "chave": "gradiva",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/andre-masson/gradiva.jpg",
+    "titulo": "Gradiva",
+    "ano": 1939,
+    "nota": 3,
+    "w0": 855,
+    "h0": 637,
+    "bg": "#533223",
+    "pal": [
+     "#6c3226",
+     "#241b18",
+     "#bd3724",
+     "#797655",
+     "#ae7a4d"
+    ],
+    "arq": "gradiva-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Victor Brauner",
+  "q": "Q132188536",
+  "titulos": [
+   "Self-Portrait with Plucked Eye",
+   "Autoportrait à l'œil énucléé",
+   "Autoportrait",
+   "Imperial Self-Portrait",
+   "Imperial Self-Portrait"
+  ],
+  "ano": "1947",
+  "chave": "Q132188536",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/victor-brauner/self-portrait-with-a-plucked-eye-1931.jpg",
+    "titulo": "Self-portrait with a Plucked Eye",
+    "ano": 1931,
+    "nota": 3,
+    "w0": 300,
+    "h0": 411,
+    "bg": "#d7c171",
+    "pal": [
+     "#31211a",
+     "#644932",
+     "#e3d390",
+     "#c1aa69",
+     "#a98751"
+    ],
+    "arq": "Q132188536-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/victor-brauner/self-portrait-1923.jpg",
+    "titulo": "Self-Portrait",
+    "ano": 1923,
+    "nota": 2,
+    "w0": 376,
+    "h0": 478,
+    "bg": "#553d2e",
+    "pal": [
+     "#151720",
+     "#3a3a29",
+     "#8a8a5b",
+     "#acaf81",
+     "#715733"
+    ],
+    "arq": "Q132188536-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/victor-brauner/portrait-1960.jpg",
+    "titulo": "Portrait",
+    "ano": 1960,
+    "nota": 2,
+    "w0": 500,
+    "h0": 500,
+    "bg": "#e0c49a",
+    "pal": [
+     "#e44a07",
+     "#dfc499",
+     "#e47427"
+    ],
+    "arq": "Q132188536-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Óscar Domínguez",
+  "q": "Q135416981",
+  "titulos": [
+   "Decalcomania",
+   "Décalcomanie",
+   "Untitled (Decalcomania)",
+   "Untitled (Decalcomania)"
+  ],
+  "ano": "1953",
+  "chave": "Q135416981",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Man Ray",
+  "q": null,
+  "titulos": [
+   "Observatory Time – The Lovers",
+   "À l'heure de l'observatoire – les amoureux"
+  ],
+  "ano": "",
+  "chave": "observatory-time-lovers",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/man-ray/observatory-time-the-lovers.jpg",
+    "titulo": "Observatory Time: The Lovers",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 945,
+    "h0": 541,
+    "bg": "#ffffff",
+    "pal": [
+     "#ffffff",
+     "#b2b0ad",
+     "#3c2b2e",
+     "#cac7c6",
+     "#d46b40"
+    ],
+    "arq": "observatory-time-lovers-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/man-ray/bservatory-time-the-lovers-1936.jpg",
+    "titulo": "Observatory Time: The Lovers",
+    "ano": 1936,
+    "nota": 3,
+    "w0": 1470,
+    "h0": 1079,
+    "bg": "#515254",
+    "pal": [
+     "#bdbebe",
+     "#999a9b",
+     "#777879",
+     "#141415",
+     "#f6f6f6"
+    ],
+    "arq": "observatory-time-lovers-2.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Leonor Fini",
+  "q": null,
+  "titulos": [
+   "Chthonian Divinity Watching over the Sleep of a Young Man",
+   "Divinité chthonienne guettant le sommeil d'un jeune homme"
+  ],
+  "ano": "",
+  "chave": "chthonian-divinity-watching-over-sleep-y",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Toyen",
+  "q": null,
+  "titulos": [
+   "The Shooting Range",
+   "Střelnice"
+  ],
+  "ano": "",
+  "chave": "shooting-range",
+  "cands": [],
+  "sem_img": []
+ },
+ {
+  "artista": "Wifredo Lam",
+  "q": "Q20856073",
+  "titulos": [
+   "The Jungle",
+   "La Jungla",
+   "The Jungle",
+   "The Jungle"
+  ],
+  "ano": "1943",
+  "chave": "Q20856073",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads7.wikiart.org/images/wifredo-lam/the-jungle-1943.jpg",
+    "titulo": "The Jungle",
+    "ano": 1943,
+    "nota": 4,
+    "w0": 734,
+    "h0": 765,
+    "bg": "#585c3a",
+    "pal": [
+     "#19241b",
+     "#5d6c51",
+     "#958f5f",
+     "#42513d",
+     "#a27438"
+    ],
+    "arq": "Q20856073-1.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Pablo Picasso",
+  "q": "Q3622793",
+  "titulos": [
+   "Seated Harlequin",
+   "Arlequin assis",
+   "Seated Harlequin",
+   "Seated Harlequin"
+  ],
+  "ano": "1901",
+  "chave": "Q3622793",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/pablo-picasso/seated-harlequin.jpg",
+    "titulo": "Seated harlequin",
+    "ano": 1905,
+    "nota": 3,
+    "w0": 777,
+    "h0": 1088,
+    "bg": "#b01b12",
+    "pal": [
+     "#d41512",
+     "#5a2617",
+     "#9b2615",
+     "#b97a58",
+     "#9d4b2d"
+    ],
+    "arq": "Q3622793-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/pablo-picasso/seated-harlequin-jacinto-salvado-1923.jpg",
+    "titulo": "Seated harlequin (Jacinto Salvado)",
+    "ano": 1923,
+    "nota": 3,
+    "w0": 590,
+    "h0": 794,
+    "bg": "#7c8369",
+    "pal": [
+     "#757c62",
+     "#4f3c28",
+     "#88613c",
+     "#c1b78e",
+     "#a89f77"
+    ],
+    "arq": "Q3622793-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/pablo-picasso/harlequin-1915.jpg",
+    "titulo": "Harlequin",
+    "ano": 1915,
+    "nota": 2,
+    "w0": 609,
+    "h0": 1088,
+    "bg": "#010b0b",
+    "pal": [
+     "#d93111",
+     "#258091",
+     "#030c0c",
+     "#e2d5b8",
+     "#d7a273"
+    ],
+    "arq": "Q3622793-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Pablo Picasso",
+  "q": null,
+  "titulos": [
+   "Harlequin's Family",
+   "La Famille d'arlequin"
+  ],
+  "ano": "",
+  "chave": "harlequin-s-family",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/pablo-picasso/harlequin-s-family-1905.jpg",
+    "titulo": "Harlequin's family",
+    "ano": 1905,
+    "nota": 3,
+    "w0": 785,
+    "h0": 1088,
+    "bg": "#9c7759",
+    "pal": [
+     "#787a8b",
+     "#c07a48",
+     "#694331",
+     "#9f9ea6",
+     "#966544"
+    ],
+    "arq": "harlequin-s-family-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/pablo-picasso/harlequin-s-family-1905-1.jpg",
+    "titulo": "Harlequin's family",
+    "ano": 1905,
+    "nota": 3,
+    "w0": 400,
+    "h0": 565,
+    "bg": "#5d647d",
+    "pal": [
+     "#929288",
+     "#2d3969",
+     "#151e52",
+     "#4d546c",
+     "#726b60"
+    ],
+    "arq": "harlequin-s-family-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/pablo-picasso/harlequin-s-family-1908.jpg",
+    "titulo": "Harlequin's family",
+    "ano": 1908,
+    "nota": 3,
+    "w0": 582,
+    "h0": 735,
+    "bg": "#a68e5b",
+    "pal": [
+     "#70502b",
+     "#767045",
+     "#4f2e17",
+     "#979164",
+     "#a46b30"
+    ],
+    "arq": "harlequin-s-family-3.webp"
+   }
+  ],
+  "sem_img": []
+ },
+ {
+  "artista": "Pablo Picasso",
+  "q": "Q65363686",
+  "titulos": [
+   "Minotaur",
+   "Minotaure",
+   "Blinded Minotaur Led by a Girl III (Minotaur aveugle guide par une fillette III)",
+   "Blinded Minotaur Led by a Girl III (Minotaur aveugle guide par une fillette III)"
+  ],
+  "ano": "1934",
+  "chave": "Q65363686",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/pablo-picasso/blind-minotaur-is-guided-by-girl-1934.jpg",
+    "titulo": "Blind Minotaur is guided by girl",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 400,
+    "h0": 307,
+    "bg": "#fbfbfb",
+    "pal": [
+     "#ffffff",
+     "#e3e3e3",
+     "#808080",
+     "#9f9f9f",
+     "#bbbbbb"
+    ],
+    "arq": "Q65363686-1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/pablo-picasso/blind-minotaur-is-guided-by-girl-1934-1.jpg",
+    "titulo": "Blind Minotaur is guided by girl",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 400,
+    "h0": 317,
+    "bg": "#fafafa",
+    "pal": [
+     "#ffffff",
+     "#565656",
+     "#292929",
+     "#b0b0b0",
+     "#dddddd"
+    ],
+    "arq": "Q65363686-2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/pablo-picasso/blind-minotaur-is-guided-by-girl-1934-2.jpg",
+    "titulo": "Blind Minotaur is guided by girl",
+    "ano": 1934,
+    "nota": 3,
+    "w0": 400,
+    "h0": 336,
+    "bg": "#c6c6c6",
+    "pal": [
+     "#5c5c5c",
+     "#303030",
+     "#bfbfbf",
+     "#9a9a9a",
+     "#fefefe"
+    ],
+    "arq": "Q65363686-3.webp"
+   }
+  ],
+  "sem_img": []
+ }
+]
