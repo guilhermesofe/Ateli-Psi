@@ -1,0 +1,41 @@
+name: Release Windows
+
+# Gera o instalador do Windows a cada push na main (ou pelo botão "Run workflow")
+# e anexa o .exe/.msi numa Release do GitHub.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-windows
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: './src-tauri -> target'
+      - run: npm ci
+      - name: Conferir os JSONs (obras, símbolos, mitos)
+        run: node scripts/sync-acervo.mjs
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: build-${{ github.run_number }}
+          releaseName: 'Ateliê Psi — build ${{ github.run_number }}'
+          releaseBody: 'Instalador gerado automaticamente a partir do commit ${{ github.sha }}.'
+          releaseDraft: false
+          prerelease: false
