@@ -1,0 +1,24 @@
+"""Liga os trechos dos livros novos aos mitos e símbolos (regra do Arthur, 15/12): só o trecho que narra ou interpreta
+o mito ou o símbolo, nunca o que só cita a palavra de passagem. Só acrescenta; nunca tira ligação que já existe.
+Uso: python3 -I dados/ferramentas/liga_trechos_livros_novos.py"""
+import json,os
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')
+# sigla: {'mitos': {chave: [n do trecho, ...]}, 'simbolos': {...}}
+LIG={
+ 'oc92':{
+  'mitos':{'hermes':[10,41],'afrodite':[10,24],'persefone':[10],'heroi':[24],'androgino':[40,53],
+           'self-mandala':[13,14,38,42,43,53]},
+  'simbolos':{'sombra':[3,4,11,15,17,27,46,50],'mandala':[13,14,38,42,43,53],'peixe':[22,23,25,26,27,28,37],
+              'serpente':[22,46,47],'ouroboros':[38],'pedra':[31,33,36,53],'agua':[35,43],'mar':[37],'escada':[28],'coroa':[39]}},
+}
+T={t['id'] for t in json.load(open(os.path.join(R,'src','trechos-livros.json')))['trechos']}
+for tipo in ('mitos','simbolos'):
+    p=os.path.join(R,'src',f'{tipo}-trechos.json'); D=json.load(open(p)); novos=0
+    for sig,L in LIG.items():
+        for chave,ns in L[tipo].items():
+            assert chave in D,(tipo,chave)
+            for n in ns:
+                i=f'{sig}:{n}'; assert i in T,i
+                if i not in D[chave]: D[chave].append(i); novos+=1
+    json.dump(D,open(p,'w'),ensure_ascii=False,separators=(',',':'))
+    print(tipo,'+',novos)

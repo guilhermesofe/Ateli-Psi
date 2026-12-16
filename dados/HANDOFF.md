@@ -584,3 +584,9 @@ Fila de livros:
 - Corrigido: Frida Kahlo, *As Duas Fridas* (Q3232010, lote 8) mostrava a imagem de um Delaunay; agora tem a imagem e a miniatura certas.
 - Imagens de obras recebidas do Arthur: `src/obras-hd/Q3622793.jpg` (Arlequim Sentado, página do Met).
 - Achado sem dono: `src/taxonomia.json` tem uma chave solta `Q137183404` no nível de cima, fora de `obras`. Não mexi.
+
+## Livros novos (outra sessão)
+Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1, Nise, von Franz Alquimia, Kast), um commit por livro. Escreve só nesta seção.
+- Ferramentas: `gen_livro.py` ganhou a sigla do livro em `LIVROS`; `liga_trechos_livros_novos.py` liga os trechos aos mitos e símbolos (só acrescenta, nunca tira). As citações das partes foram copiadas do texto-fonte por § (nada digitado à mão) e conferidas pelo `gen_livro.py`.
+- **Aion (OC 9/2)**, sigla `oc92`, 53 trechos (39 legendas, 14 bases), partes `oc92/parte01–03`. Fonte: `dados/fontes/oc9-2.txt`, do txt que o Arthur enviou em 15/12 (mais limpo que o PDF do Drive; notas de rodapé tiradas, `[n]`→`⟦§ n⟧`; §88 não existe no livro porque vem junto como "87/88"). Ligações: mitos +14 (Hermes, Afrodite, Perséfone, herói, andrógino, si-mesmo/mandala), símbolos +34 (sombra, mandala, peixe, serpente, uróboro, pedra, água, mar, escada, coroa).
+  Ficou fora: cap. VII (Nostradamus) e o X quase todo; §29 e §32 (generalizações sobre a mulher); §126, §142 e §271 (alusões políticas e comparação entre confissões); casos e sonhos de pacientes; §125 e §211 (começam presos ao parágrafo anterior).
