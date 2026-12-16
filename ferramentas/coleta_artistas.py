@@ -8,7 +8,9 @@ Uso: python3 ferramentas/coleta_artistas.py <rótulo> "Nome:QID" (ou "Nome:" par
 import io, json, os, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, 'ferramentas')
 from gerar_acervo import sparql, obras_de, v, qid_artista
+_argv = sys.argv; sys.argv = sys.argv[:1]   # baixar_miniaturas lê sys.argv ao ser importado
 from baixar_miniaturas import candidatos, cores, cab
+sys.argv = _argv
 from PIL import Image
 
 UA = {'User-Agent': 'AtelierPsi/1.0 (open-source catalog builder; https://github.com/guilhermesofe/ateli-psi)'}
