@@ -21,7 +21,7 @@ S = [
  ('A morte, grande concluidora', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'Só na morte se alcança a totalidade; teme o fim tudo o que ainda não está onde deveria estar.', 'legenda', [(694,695)]),
  ('O medo coletivo da morte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'O fim do mundo temido seria a própria morte, e o medo não reconhecido é projetado nos OVNIs.', 'legenda', [(696,696,None,'não abro mão de nenhuma"')]),
  ('O barco de Caronte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'O disco que vem do além buscar as almas lembra a barca que as leva através do Estige.', 'legenda', [699]),
- ('A nave da morte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'Numa situação-limite chega a nave com os espíritos dos mortos, ou o exército dos mortos leva a alma.', 'base', [702]),
+ ('A nave da morte', '6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além', 'Numa situação-limite chega a nave com os espíritos dos mortos, ou o exército dos mortos leva a alma.', 'legenda', [702,(703,703,None,'já fez a sua parte.')]),
  ('A magia que continua viva', '8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano', 'Curandeiros, livros de magia e horóscopos: a Idade Média e a Pré-história continuam vivas.', 'legenda', [700]),
  ('O ser eterno esquecido', C74, 'Presos à consciência do momento, esquecemos os fundamentos psíquicos e caímos nos "ismos" sem raiz.', 'legenda', [(701,701,'Precisa-se de tão pouco','sem levar em conta o homem verdadeiro.')]),
 ]
