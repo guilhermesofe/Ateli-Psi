@@ -7,6 +7,7 @@
 - Livro só entra no programa quando o Arthur importa. Nada de importação automática, leitura de pasta ou OCR sozinho.
   Importar = função do próprio programa: o Arthur importa o livro manualmente, dentro do app, para leitura em OCR.
 - Alfabeto grego fica como no livro, sem transliteração.
+- Toda obra deverá ter miniatura.
 - Classes só da árvore mestre (`dados/ferramentas/classes-arvore-mestre.txt`); se nada servir, `SEM ENCAIXE (motivo)`.
 - Nos Cruzamentos, obras do acervo vêm primeiro; obra fora do acervo leva "[fora do acervo]".
 - Privacidade: nada de dados de família, doença mental ou saúde.

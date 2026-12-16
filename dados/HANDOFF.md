@@ -558,3 +558,13 @@ Fila de livros:
 1. OC 7/2 O Eu e o Inconsciente: o Arthur enviou o .txt em 15/12. Já há 190 trechos no app; revisar esses trechos com a regra de legenda e acrescentar o que faltar, sem duplicar.
 2. OC 9/2 Aion: o Arthur enviou o .txt (convertido de PDF) em 15/12. Conferir erros de conversão antes de escolher as citações.
 3. Os dois livros de Kast (o Arthur precisa enviar os arquivos de novo).
+
+## Instruções do Arthur em 15/12 (noite)
+- Preferência de agora, não regra interna: trabalhar só pelo Claude Duet. Nas palavras dele: "trabalhar só para duet é só para agora, pode ser que mude, então não é regra interna. mas por agora eu quero assim".
+- "vc deve salvar tudo no main" e "não deve criar outro repositorio".
+- Instalador e release só quando ele pedir.
+- Importar um livro = função do próprio programa: o Arthur importa o livro manualmente, dentro do app, para leitura em OCR (também no `CLAUDE.md`).
+- "Toda obra deverá ter miniatura" (também no `CLAUDE.md`). Obra sem miniatura certa não entra no acervo.
+- Trechos de Jung sobre Picasso (OC 15, "Picasso") e sobre o quadro de Tanguy (OC 10, "Um mito moderno sobre coisas vistas no céu", cap. 3 "O OVNI na pintura"): o Arthur enviou os livros e pediu "Cadastre os trechos". A sessão cadastra esses trechos. Os PDFs e .txt dos livros servem só de fonte e não vão para o repositório, que é público.
+- Pedido do surrealismo: "colocar o surrealismo, Yves Tanguy e picasso, com as descrições das imagens, colocando as miniaturas no projeto e os comentários do jung sobre as obras e fazendo os motores conforme as demais obras do projeto. E acrescente obras dos principais expoentes do movimento surrealista no acervo, com os comentarios, simbolos, etc, como nas outras." Em andamento nesta sessão.
+- Correções da interface já no `main`: commits f1d8c3b (legenda estável, prévia do Feed, setas com post trancado, Montar sem piscar, editor no tema claro) e 4044ffd (tema claro legível em 4 pontos, editor sem erro ao fechar durante o download de uma obra).
