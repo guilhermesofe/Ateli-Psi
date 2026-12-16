@@ -14,6 +14,17 @@ LIG={
   'mitos':{'narciso':[6,7,9,10,11],'eco':[9],'nekyia':[5,25,26,27],'dante':[26],'grande-mae':[22,30,32,34,35,36]},
   'simbolos':{'agua':[4,13,15,16,17,18,19,20,21,22,30,31,34,35,36,39,40,41,42,44,45,46,47,49,50],'espelho':[6,7,8],
               'narciso':[6,7,9,10,11],'olho':[12,13],'barco':[23,25,26,36],'mar':[32,43,44,47,48],'tempestade':[47],'arvore':[22]}},
+ 'oc161':{
+  'mitos':{'quiron':[47],'self-mandala':[21,23,42,43,44]},
+  'simbolos':{'chave':[15],'porta':[15],'peixe':[50],'serpente':[50],'sombra':[50]}},
+ 'nise':{
+  'mitos':{'self-mandala':[23,33,45,46,47,72,93],'heroi':[65,68,69],'androgino':[44],'grande-mae':[8,64,83],'puer':[89]},
+  'simbolos':{'mar':[20,68],'ilha':[20],'caverna':[24,28],'sombra':[38,39,40],'mascara':[36,38],'espelho':[37],'mandala':[47],
+              'roma':[30],'arvore':[55],'pedra':[72,93],'sol':[68,72],'lua':[72],'fio':[64],'cavalo':[84],'heroi':[65,68,69],
+              'crianca':[89],'torre':[4]}},
+ 'oc111':{
+  'mitos':{'self-mandala':[16,20,21,24,32,34,35,45,47,48,49,55],'androgino':[23,47],'hermes':[46],'nekyia':[44],'grande-mae':[24]},
+  'simbolos':{'mandala':[16,20,24,32,34,45,47,49,55],'sombra':[28,29,31,37],'agua':[46,52,53],'pedra':[46,48],'ilha':[38],'mar':[38],'rosa':[24]}},
 }
 T={t['id'] for t in json.load(open(os.path.join(R,'src','trechos-livros.json')))['trechos']}
 for tipo in ('mitos','simbolos'):
