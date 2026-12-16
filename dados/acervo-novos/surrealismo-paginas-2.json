@@ -1,0 +1,389 @@
+[
+ {
+  "chave": "Q19883704",
+  "cands": [
+   {
+    "fonte": "www.moma.org",
+    "pagina": "https://www.moma.org/collection/works/80587",
+    "img": "https://www.moma.org/media/W1siZiIsIjQ3NjkwMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=f71a13e7eeff7601",
+    "titulo": "",
+    "ano": "",
+    "w0": 385,
+    "h0": 512,
+    "bg": "#2e331f",
+    "pal": [
+     "#1a4139",
+     "#332e19",
+     "#9c690a",
+     "#bab6a1",
+     "#5d4e28"
+    ],
+    "arq": "Q19883704-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q19883706",
+  "cands": [
+   {
+    "fonte": "www.moma.org",
+    "pagina": "https://www.moma.org/collection/works/80589",
+    "img": "https://www.moma.org/media/W1siZiIsIjQ1NzQxMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=485063640b449078",
+    "titulo": "",
+    "ano": "",
+    "w0": 394,
+    "h0": 512,
+    "bg": "#3c422f",
+    "pal": [
+     "#1f1e1f",
+     "#2e4446",
+     "#6b552d",
+     "#4a3325",
+     "#806f47"
+    ],
+    "arq": "Q19883706-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "and-then-we-saw-daughter-minotaur",
+  "cands": [
+   {
+    "fonte": "www.moma.org",
+    "pagina": "https://www.moma.org/collection/works/393384",
+    "img": "https://www.moma.org/media/W1siZiIsIjY0NTkwMiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=049740439b675e94",
+    "titulo": "",
+    "ano": "",
+    "w0": 512,
+    "h0": 441,
+    "bg": "#403323",
+    "pal": [
+     "#3f3222",
+     "#715f39"
+    ],
+    "arq": "and-then-we-saw-daughter-minotaur-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q65363686",
+  "cands": [
+   {
+    "fonte": "www.nga.gov",
+    "pagina": "https://www.nga.gov/artworks/39112-blinded-minotaur-led-girl-iii-minotaur-aveugle-guide-par-une-fillette-iii",
+    "img": "https://api.nga.gov/iiif/8f02528c-782c-46a2-95e0-d0f3a85b9972/full/!800,800/0/default.jpg",
+    "titulo": "",
+    "ano": "",
+    "w0": 800,
+    "h0": 580,
+    "bg": "#beae9a",
+    "pal": [
+     "#978a79",
+     "#b3a491",
+     "#d4c6b1"
+    ],
+    "arq": "Q65363686-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q27955513",
+  "cands": [
+   {
+    "fonte": "www.nationalgalleries.org",
+    "pagina": "https://www.nationalgalleries.org/art-and-artists/20881",
+    "img": "https://s3-eu-west-2.amazonaws.com/ngs-mw-prod-v2/0/63/41360/41360.jpg",
+    "titulo": "",
+    "ano": "",
+    "w0": 600,
+    "h0": 509,
+    "bg": "#2b251d",
+    "pal": [
+     "#51473b",
+     "#100d0a",
+     "#706152",
+     "#87786a",
+     "#312b22"
+    ],
+    "arq": "Q27955513-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q19882479",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/marc-chagall/paris-through-the-window-1913.jpg",
+    "titulo": "Paris through the Window",
+    "ano": 1913,
+    "w0": 800,
+    "h0": 775,
+    "bg": "#67472c",
+    "pal": [
+     "#61412e",
+     "#bfaea9",
+     "#3c2b26",
+     "#865334",
+     "#80706a"
+    ],
+    "arq": "Q19882479-p1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/marc-chagall/the-window-1924.jpg",
+    "titulo": "The Window",
+    "ano": 1924,
+    "w0": 540,
+    "h0": 750,
+    "bg": "#657677",
+    "pal": [
+     "#45654b",
+     "#8a9694",
+     "#343135",
+     "#c0c0b6",
+     "#65807a"
+    ],
+    "arq": "Q19882479-p2.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q1943810",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/marc-chagall/homage-to-apollinaire-1912.jpg",
+    "titulo": "Homage to Apollinaire",
+    "ano": 1912,
+    "w0": 1531,
+    "h0": 1679,
+    "bg": "#a15338",
+    "pal": [
+     "#c9c0c4",
+     "#211d1e",
+     "#c28037",
+     "#a8352e",
+     "#9f8e84"
+    ],
+    "arq": "Q1943810-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q134884751",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/marc-chagall/the-big-wheel.jpg",
+    "titulo": "The Big Wheel",
+    "ano": 1912,
+    "w0": 901,
+    "h0": 599,
+    "bg": "#3c4b27",
+    "pal": [
+     "#dab12f",
+     "#3e4a2c",
+     "#141d26",
+     "#636c3a",
+     "#edd267"
+    ],
+    "arq": "Q134884751-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q3698207",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads6.wikiart.org/images/marc-chagall/white-crucifixion-1938.jpg",
+    "titulo": "White Crucifixion",
+    "ano": 1938,
+    "w0": 1522,
+    "h0": 1770,
+    "bg": "#998d88",
+    "pal": [
+     "#c0b9b2",
+     "#2d3034",
+     "#787170",
+     "#9e9189",
+     "#554849"
+    ],
+    "arq": "Q3698207-p1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/images/marc-chagall/crucifixion.jpg",
+    "titulo": "Crucifixion",
+    "ano": 1960,
+    "w0": 506,
+    "h0": 650,
+    "bg": "#e5e4d1",
+    "pal": [
+     "#e5e3d0",
+     "#393a3a",
+     "#cbcab8",
+     "#959589",
+     "#5d5d59"
+    ],
+    "arq": "Q3698207-p2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads0.wikiart.org/images/marc-chagall/crucifixion-1964.jpg",
+    "titulo": "Crucifixion",
+    "ano": 1964,
+    "w0": 758,
+    "h0": 573,
+    "bg": "#e5d1b9",
+    "pal": [
+     "#dec9b1",
+     "#a59582",
+     "#3b302c",
+     "#897c6c",
+     "#62574c"
+    ],
+    "arq": "Q3698207-p3.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q20272660",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads3.wikiart.org/images/marc-chagall/the-praying-jew-rabbi-of-vitebsk-1914.jpg",
+    "titulo": "The Praying Jew (Rabbi of Vitebsk)",
+    "ano": 1914,
+    "w0": 1479,
+    "h0": 1910,
+    "bg": "#4a484b",
+    "pal": [
+     "#838579",
+     "#e0e2cc",
+     "#c4c7b6",
+     "#454749",
+     "#23282f"
+    ],
+    "arq": "Q20272660-p1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/marc-chagall/praying-1983.jpg",
+    "titulo": "Praying",
+    "ano": 1983,
+    "w0": 469,
+    "h0": 640,
+    "bg": "#e4d4bc",
+    "pal": [
+     "#e3d2bb",
+     "#362f2d",
+     "#7d7167",
+     "#baab99",
+     "#514943"
+    ],
+    "arq": "Q20272660-p2.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q19882531",
+  "cands": []
+ },
+ {
+  "chave": "Q6753412",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads5.wikiart.org/images/marcel-duchamp/bride-1912.jpg",
+    "titulo": "Bride",
+    "ano": 1912,
+    "w0": 1274,
+    "h0": 2114,
+    "bg": "#513b35",
+    "pal": [
+     "#3d302e",
+     "#8f6a4a",
+     "#5f483a",
+     "#a6895f",
+     "#c7aa76"
+    ],
+    "arq": "Q6753412-p1.webp"
+   }
+  ]
+ },
+ {
+  "chave": "Q19883612",
+  "cands": []
+ },
+ {
+  "chave": "Q20816340",
+  "cands": [
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads4.wikiart.org/00519/images/marcel-duchamp/84262528-10157301007722054-5207618700751929344-n.jpg",
+    "titulo": "Chocolate Grinder (No. 1)",
+    "ano": 1913,
+    "w0": 1536,
+    "h0": 1503,
+    "bg": "#282723",
+    "pal": [
+     "#392921",
+     "#c2ab91",
+     "#7c614e",
+     "#d0c5ac",
+     "#a08972"
+    ],
+    "arq": "Q20816340-p1.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads8.wikiart.org/images/marcel-duchamp/chocolate-grinder-1914.jpg",
+    "titulo": "Chocolate Grinder",
+    "ano": 1914,
+    "w0": 1408,
+    "h0": 1773,
+    "bg": "#4c3c43",
+    "pal": [
+     "#d77141",
+     "#45373c",
+     "#fbc25f",
+     "#684e51",
+     "#262124"
+    ],
+    "arq": "Q20816340-p2.webp"
+   },
+   {
+    "fonte": "WikiArt",
+    "pagina": "https://www.wikiart.org/en//",
+    "img": "https://uploads1.wikiart.org/images/marcel-duchamp/chocolate-grinder-1914-1.jpg",
+    "titulo": "Chocolate Grinder",
+    "ano": 1914,
+    "w0": 1454,
+    "h0": 1756,
+    "bg": "#364639",
+    "pal": [
+     "#262d29",
+     "#5e6d63",
+     "#958d76",
+     "#e6ac66",
+     "#3d4a40"
+    ],
+    "arq": "Q20816340-p3.webp"
+   }
+  ]
+ }
+]
