@@ -1,7 +1,7 @@
 Trechos — A Água e os Sonhos (Gaston Bachelard)
 
 Parte 01 (Introdução — Imaginação e matéria; I. As águas claras e o narcisismo; II. As águas profundas, dormentes e mortas (Edgar Poe))
-Total da Parte 01: 21 trechos — 18 legenda e 3 base.
+Total da Parte 01: 21 trechos — 21 legenda e 0 base.
 
 Trecho 01 — Imaginação formal e imaginação material
 Fonte: Gaston Bachelard, A Água e os Sonhos — Introdução — Imaginação e matéria (pp. 1–2)
@@ -56,8 +56,8 @@ Trecho 08 — Sonhar com matérias, não com objetos
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo I — As águas claras, as águas primaveris e as águas correntes. As condições objetivas do narcisismo. As águas amorosas (p. 24)
 Classificação Taxonômica: 4.2. Ascese, Solidão Contemplativa e Estudo Interior
 Âncora editorial (Ateliê Psi): Não se sonha profundamente com objetos; para sonhar profundamente, é preciso sonhar com matérias.
-Uso: base
-Citação: "Percebemos aqui um dos elementos do sonho natural, a necessidade que o sonho tem de inserir-se profundamente na natureza. Não se sonha profundamente com objetos. Para sonhar profundamente, cumpre sonhar com matérias. Um poeta que começa pelo espelho deve chegar à água da fonte se quiser transmitir sua experiência poética completa."
+Uso: legenda
+Citação: "No preâmbulo povoado de imagens de seu livro tão moralmente emocionante, Louis Lavelle observou a natural profundidade do reflexo aquático, o infinito do sonho que esse reflexo sugere: "Se imaginarmos Narciso diante do espelho, a resistência do vidro e do metal opõe uma barreira aos seus desígnios. Contra ela, choca a fronte e os punhos; e nada encontra se lhe der a volta. O espelho aprisiona em si um segundo mundo que lhe escapa, no qual ele se vê sem poder se tocar e que está separado dele por uma falsa distância, que pode diminuir mas não transpor. A fonte, ao contrário, é para ele um caminho aberto..." O espelho da fonte é, pois, motivo para uma imaginação aberta. O reflexo um tanto vago, um tanto pálido, sugere uma idealização. Diante da água que lhe reflete a imagem, Narciso sente que sua beleza continua, que ela não está concluída, que é preciso concluí-la. Os espelhos de vidro, na viva luz do quarto, dão uma imagem por demais estável. Tornarão a ser vivos e naturais quando pudermos compará-los a uma água viva e natural, quando a imaginação renaturalizada puder receber a participação dos espetáculos da fonte e do rio. Percebemos aqui um dos elementos do sonho natural, a necessidade que o sonho tem de inserir-se profundamente na natureza. Não se sonha profundamente com objetos. Para sonhar profundamente, cumpre sonhar com matérias. Um poeta que começa pelo espelho deve chegar à água da fonte se quiser transmitir sua experiência poética completa. A nosso ver, a experiência poética deve ser posta sob a dependência da experiência onírica."
 
 Trecho 09 — Narciso e Eco na fonte
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo I — As águas claras, as águas primaveris e as águas correntes. As condições objetivas do narcisismo. As águas amorosas (p. 25)
@@ -98,8 +98,8 @@ Trecho 14 — O cisne, sol moribundo (Jung)
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo I — As águas claras, as águas primaveris e as águas correntes. As condições objetivas do narcisismo. As águas amorosas (pp. 45–46)
 Classificação Taxonômica: 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
 Âncora editorial (Ateliê Psi): Jung explica por que o cisne é ao mesmo tempo luz sobre as águas e hino de morte.
-Uso: base
-Citação: "C. G. Jung apresenta, aliás, vários argumentos que nos permitem compreender, no plano cósmico, por que o cisne é ao mesmo tempo o símbolo de uma luz sobre as águas e de um hino de morte. É realmente o mito do sol moribundo. A palavra alemã Schwan provém do radical Swen, como Sonne: sol e tom; e, noutra página (p. 156), Jung cita um poema em que a morte do cisne cantor é descrita como um desaparecimento sob as águas: No viveiro canta o cisne, A deslizar de lá para cá E, cantando cada vez mais baixo, Mergulha e dá seu último suspiro."
+Uso: legenda
+Citação: "C. G. Jung apresenta, aliás, vários argumentos que nos permitem compreender, no plano cósmico, por que o cisne é ao mesmo tempo o símbolo de uma luz sobre as águas e de um hino de morte. É realmente o mito do sol moribundo. A palavra alemã Schwan provém do radical Swen, como Sonne: sol e tom; e, noutra página (p. 156), Jung cita um poema em que a morte do cisne cantor é descrita como um desaparecimento sob as águas: No viveiro canta o cisne, A deslizar de lá para cá E, cantando cada vez mais baixo, Mergulha e dá seu último suspiro. [...] Encontraríamos facilmente outros exemplos da metáfora do cisne elevada ao nível cósmico. A lua, como o sol, pode evocar essa imagem. [...] Todas essas imagens tão díspares, tão pouco explicáveis por uma doutrina realista da metáfora, só têm realmente uma unidade graças à poesia dos reflexos, graças a um dos temas mais fundamentais da poesia das águas."
 
 Trecho 15 — Contemplar é dissolver-se (Poe)
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo II — As águas profundas, as águas dormentes, as águas mortas. "A água pesada" no devaneio de Edgar Poe (p. 49)
@@ -126,8 +126,8 @@ Trecho 18 — Heráclito e o devir das almas
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo II — As águas profundas, as águas dormentes, as águas mortas. "A água pesada" no devaneio de Edgar Poe (p. 59)
 Classificação Taxonômica: 6.2. O Triunfo da Morte, Ars Moriendi e Visões do Além
 Âncora editorial (Ateliê Psi): Poe reencontra sem saber a intuição de Heráclito: a morte é a própria água.
-Uso: base
-Citação: "Sem o saber, pela força de seu sonho genial, Edgar Poe reencontra a intuição heraclitiana que via a morte no devir hídrico. Heráclito de Éfeso imaginava que, no sono já, a alma, desprendendo-se das fontes do fogo vivo e universal, "tendia momentaneamente a transformar-se em unidade". Então, para Heráclito, a morte é a própria água. "É morte, para as almas, o tornar-se água." (Heráclito, frag. 68)"
+Uso: legenda
+Citação: "Sem o saber, pela força de seu sonho genial, Edgar Poe reencontra a intuição heraclitiana que via a morte no devir hídrico. Heráclito de Éfeso imaginava que, no sono já, a alma, desprendendo-se das fontes do fogo vivo e universal, "tendia momentaneamente a transformar-se em unidade". Então, para Heráclito, a morte é a própria água. "É morte, para as almas, o tornar-se água." (Heráclito, frag. 68) [...] Assim, apenas no reino das imagens, percebemos progressivamente a influência da imagem da Morte sobre a alma de Poe."
 
 Trecho 19 — Os mortos, para o inconsciente, dormem
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo II — As águas profundas, as águas dormentes, as águas mortas. "A água pesada" no devaneio de Edgar Poe (pp. 67–68)
@@ -151,7 +151,7 @@ Uso: legenda
 Citação: "Água silenciosa, água sombria, água dormente, água insondável, quantas lições materiais para uma meditação da morte. Mas não é a lição de uma morte heraclitiana, de uma morte que nos leva para longe com a corrente, como uma corrente. É a lição de uma morte imóvel, de uma morte em profundidade, de uma morte que permanece conosco, perto de nós, em nós. Bastará um vento noturno para que a água que se calara fale-nos mais uma vez... Bastará um raio de lua, muito suave, muito pálido, para que o fantasma caminhe de novo sobre as ondas."
 
 Parte 02 (III. O complexo de Caronte e o complexo de Ofélia; V. A água maternal e a água feminina)
-Total da Parte 02: 15 trechos — 13 legenda e 2 base.
+Total da Parte 02: 15 trechos — 15 legenda e 0 base.
 
 Trecho 22 — O Todtenbaum e o regaço materno (Jung)
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo III — O complexo de Caronte. O complexo de Ofélia (p. 75)
@@ -241,15 +241,15 @@ Trecho 34 — Toda água é um leite
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo V — A água maternal e a água feminina (p. 121)
 Classificação Taxonômica: 9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)
 Âncora editorial (Ateliê Psi): Todo líquido é uma água, e toda água é um leite: dois graus de profundidade da imaginação material.
-Uso: base
-Citação: "Como já observamos, para a imaginação material todo líquido é uma água. É um princípio fundamental da imaginação material que obriga a pôr na raiz de todas as imagens substanciais um dos elementos primitivos. [...] Se agora levarmos mais longe nossa busca no inconsciente, examinando o problema no sentido psicanalítico, deveremos dizer que toda água é um leite. Mais exatamente, toda bebida feliz é um leite materno. Temos aí o exemplo de uma explicação em dois estágios da imaginação material, em dois graus sucessivos de profundidade inconsciente: primeiro, todo líquido é uma água; em seguida toda água é um leite."
+Uso: legenda
+Citação: "Como já observamos, para a imaginação material todo líquido é uma água. É um princípio fundamental da imaginação material que obriga a pôr na raiz de todas as imagens substanciais um dos elementos primitivos. Esta observação é já justificada visualmente, dinamicamente: para a imaginação, tudo o que escoa é água; tudo o que escoa participa da natureza da água, diria um filósofo. O epíteto da água corrente é tão forte que cria sempre e por toda parte o seu substantivo. A cor pouco importa: ela dá apenas um adjetivo; não designa mais que uma variedade. A imaginação material vai imediatamente à qualidade substancial. Se agora levarmos mais longe nossa busca no inconsciente, examinando o problema no sentido psicanalítico, deveremos dizer que toda água é um leite. Mais exatamente, toda bebida feliz é um leite materno. Temos aí o exemplo de uma explicação em dois estágios da imaginação material, em dois graus sucessivos de profundidade inconsciente: primeiro, todo líquido é uma água; em seguida toda água é um leite."
 
 Trecho 35 — As mães que distribuem seu leite (hino védico)
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo V — A água maternal e a água feminina (p. 122)
 Classificação Taxonômica: 9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial
 Âncora editorial (Ateliê Psi): No hino védico as águas, nossas mães, distribuem o seu leite.
-Uso: base
-Citação: "Evidentemente, é a imagem diretamente humana do leite que constitui o suporte psicológico do hino védico mencionado por Saintyves: "As águas que são as nossas mães e que desejam tomar parte nos sacrifícios vêm até nós seguindo os seus caminhos e nos distribuem o seu leite.""
+Uso: legenda
+Citação: "Evidentemente, é a imagem diretamente humana do leite que constitui o suporte psicológico do hino védico mencionado por Saintyves: "As águas que são as nossas mães e que desejam tomar parte nos sacrifícios vêm até nós seguindo os seus caminhos e nos distribuem o seu leite." Enganar-se-ia, com efeito, quem visse aqui apenas uma imagem filosófica vaga rendendo graças à divindade pelos benefícios da natureza. A adesão é muito mais íntima e devemos, a nosso ver, dar à imagem a integridade absoluta de seu realismo. Poderíamos dizer que, para a imaginação material, a água, como o leite, é um alimento completo."
 
 Trecho 36 — A água devolve-nos a nossa mãe
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo V — A água maternal e a água feminina (p. 136)
@@ -259,7 +259,7 @@ Uso: legenda
 Citação: "Dos quatro elementos, somente a água pode embalar. É ela o elemento embalador. Este é mais um traço de seu caráter feminino: ela embala como uma mãe. [...] A barca ociosa oferece as mesmas delícias, suscita os mesmos devaneios. Ela proporciona, diz Lamartine sem a menor hesitação, "uma das mais misteriosas volúpias da natureza". Inumeráveis referências literárias provariam facilmente que a barca encantatória, que a barca romântica é, sob certos aspectos, um berço reconquistado. Longas horas despreocupadas e tranqüilas, longas horas em que, deitados no fundo da barca solitária, contemplamos o céu, a que lembrança nos entregais? Todas as imagens estão ausentes, o céu está vazio, mas o movimento está ali, vivo, sem embate, ritmado — é o movimento quase imóvel, silencioso. A água leva-nos. A água embala-nos. A água adormece-nos. A água devolve-nos a nossa mãe."
 
 Parte 03 (VI. Pureza e purificação; VII. A supremacia da água doce; VIII. A água violenta; Conclusão — A palavra da água)
-Total da Parte 03: 15 trechos — 12 legenda e 3 base.
+Total da Parte 03: 15 trechos — 15 legenda e 0 base.
 
 Trecho 37 — As matérias elementares põem em ordem nossos sonhos
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo VI — Pureza e purificação. A moral da água (p. 140)
@@ -293,7 +293,7 @@ Trecho 41 — Os mitos do nascimento no sonho (Jung)
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo VI — Pureza e purificação. A moral da água (p. 153)
 Classificação Taxonômica: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção
 Âncora editorial (Ateliê Psi): Perdidos no sonho, reencontramos a água em seu poder maternal, que faz viver para além da morte.
-Uso: base
+Uso: legenda
 Citação: "Não devemos subestimar as lições das matérias originais. Elas marcaram a mocidade do nosso espírito. São necessariamente uma reserva de juventude. Vamos reencontrá-las associadas às nossas lembranças íntimas. E, quando sonhamos, quando de fato nos perdemos em nossos sonhos, submetemo-nos à vida vegetativa e renovadora de um elemento. Só então é que realizamos as características substanciais da água de Juventa, que reencontramos, em nossos próprios sonhos, os mitos do nascimento, a água em seu poder maternal, a água que faz viver na morte, para além da morte, como mostrou Jung (op. cit., p. 283)."
 
 Trecho 42 — Heroína da doçura e da pureza
@@ -314,15 +314,15 @@ Trecho 44 — Foi uma perversão que salgou os mares
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo VII — A supremacia da água doce (p. 162)
 Classificação Taxonômica: 6.3. Natureza Implacável, Ciclos das Estações e Pequenez Humana
 Âncora editorial (Ateliê Psi): O devaneio natural reserva sempre um privilégio à água doce, que refresca e dessedenta.
-Uso: base
+Uso: legenda
 Citação: "A água do céu, a fina chuva, a fonte amiga e salutar dão lições mais diretas que todas as águas dos mares. Foi uma perversão que salgou os mares. O sal entrava um devaneio, o devaneio da doçura, um dos devaneios mais materiais e mais naturais que existem. O devaneio natural reservará sempre um privilégio à água doce, à água que refresca, à água que dessedenta."
 
 Trecho 45 — A água quer um habitante
-Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo VIII — A água violenta (p. 171)
+Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo VIII — A água violenta (pp. 170–171)
 Classificação Taxonômica: 4.3. Encruzilhada da Escolha, Chamado Iniciático e Conversão Súbita
 Âncora editorial (Ateliê Psi): Quando repercute o apelo do elemento, as formas se apagam: a água chama como uma pátria.
-Uso: base
-Citação: "Como dizer melhor que as coisas, os objetos, as formas, todo o pitoresco variegado da natureza se dispersam e se apagam quando repercute o apelo do elemento? O apelo da água exige de certa forma uma doação total, uma doação íntima. A água quer um habitante. Ela chama como uma pátria."
+Uso: legenda
+Citação: "Swinburne compreendeu que pertencia à água, ao mar. [...] Paul de Reul reconheceu a importância vital de semelhantes poemas. Escreve ele: "Não é somente por metáfora que o poeta se diz filho do mar e do ar e abençoa essas impressões da natureza que formam a unidade de uma existência, ligando a criança ao adolescente, o adolescente ao homem." E Paul de Reul cita em nota estes versos do Garden of Cymodoce: [...] "Nada do que nasceu sobre a terra me é mais caro que o mar, o vento alegre, o céu e o ar vivo. O mar, tu me és mais caro que os próprios anseios do amor, és para mim uma mãe." Como dizer melhor que as coisas, os objetos, as formas, todo o pitoresco variegado da natureza se dispersam e se apagam quando repercute o apelo do elemento? O apelo da água exige de certa forma uma doação total, uma doação íntima. A água quer um habitante. Ela chama como uma pátria."
 
 Trecho 46 — O salto no desconhecido
 Fonte: Gaston Bachelard, A Água e os Sonhos — Capítulo VIII — A água violenta (p. 172)
