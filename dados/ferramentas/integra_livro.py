@@ -12,8 +12,9 @@ for f in partes:
     sp=importlib.util.spec_from_file_location('p',f); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
     fontes=re.findall(r'^Fonte: (.*)$',txt,re.M)
     for i,(t,fo) in enumerate(zip(m.T,fontes)):
-        tit,cl,anc,uso,cit=t; nn=k+i
+        tit,cl,anc,uso,cit=t[:5]; nn=k+i
         novos.append({'id':f'{sig}:{nn}','l':sig,'n':nn,'tit':tit,'cit':'"'+cit+'"','f':fo,'cls':cl,'anc':anc,'uso':uso})
+        if len(t)==6: novos[-1]['obs']=t[5]
     k=k2
 open(os.path.join(R,'dados','fontes',f'doc-trechos-{base}.txt'),'w').write(f'Trechos — {nome}\n\n'+'\n'.join(doc))
 json.dump(novos,open(os.path.join(R,'dados','trechos',f'{base}.json'),'w'),ensure_ascii=False,indent=1)
