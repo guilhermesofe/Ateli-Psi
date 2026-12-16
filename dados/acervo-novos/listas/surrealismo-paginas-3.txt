@@ -1,0 +1,4 @@
+# Três das sete obras retidas: imagem tirada da ficha oficial (catálogo raisonné da Fundació Dalí, Staatliche Museen zu Berlin) e imagem de imprensa da Schirn (via Dazed) para a Fini.
+Q196001|img:https://d1i5r06pd82mff.cloudfront.net/public/DigitalAsset/afb40dfe-4bea-b3c4-1364-4375a6587efb/2c4e143665933b249dd3a594a7f6a30a/full/large/0/default.jpg|https://catalogues.salvador-dali.org/catalogues/fr/heritageobject/100-c0f2/
+Q107450158|img:https://search.smb.museum/media/thumbnail/images/thumbs/extra_large/197/007/7197859.jpg|https://search.smb.museum/object/obj-965973
+chthonian-divinity-watching-over-sleep-y|img:https://images-prod.dazeddigital.com/900/azure/dazed-prod/1290/4/1294704.jpg|https://www.dazeddigital.com/art-photography/gallery/28945/4/fantastic-women
