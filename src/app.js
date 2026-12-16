@@ -586,7 +586,7 @@ V.atelie = () => {
           <details><summary>Ver prompt</summary><div class="prompt" id="pr${i}">${esc(promptSlide(p, i))}</div></details></div>`).join('')}
         <div class="linha" style="margin-top:12px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button><button data-act="addSl">Adicionar slide</button>${p.slides.length > 1 ? '<button class="sec" data-act="rmSl">Remover último</button>' : ''}</div>
         <div class="linha" style="margin-top:16px"><button class="pri" data-act="irMont">Ir para a montagem</button></div>
-      </section>` : `<section class="pan vazio-st"><h2>Comece pelo texto</h2><p style="margin-top:8px">Cole uma reflexão, uma poesia ou uma frase e clique em <b>Analisar e criar</b>.</p></section>`}
+      </section>` : ''}
     </div>
   </div>`;
 };
