@@ -13,7 +13,8 @@ LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.tx
        'oc161':('oc16-1.txt','OC 16/1'),
        'nise':('nise-jung.txt','Jung: Vida e Obra','Nise da Silveira'),
        'oc111':('oc11-1.txt','OC 11/1'),
-       'vfa':('vonfranz-alquimia-imaginacao-ativa.txt','Alquimia e a Imaginação Ativa','Marie-Louise von Franz')}
+       'vfa':('vonfranz-alquimia-imaginacao-ativa.txt','Alquimia e a Imaginação Ativa','Marie-Louise von Franz'),
+       'kast':('kast-sombra.txt','A Sombra em Nós','Verena Kast')}
 # Terceiro campo (opcional) = autor da Fonte; sem ele, "C. G. Jung".
 # oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.

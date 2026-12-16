@@ -29,6 +29,10 @@ LIG={
   'mitos':{'saturno':[42],'androgino':[30],'heroi':[11],'self-mandala':[11,12,15,53,60]},
   'simbolos':{'saturno':[42],'jardim':[42],'velho':[42],'mandala':[12],'crianca':[15],'fogo':[15],'sombra':[21,23,36,44,60],
               'pedra':[43],'passaro':[38],'serpente':[38],'espada':[20,32],'caminho':[31,32],'estrela':[50],'heroi':[11]}},
+ 'kast':{
+  'mitos':{'nekyia':[30,31,32,33,34,35,36],'cain-abel':[13],'hera':[47],'self-mandala':[27]},
+  'simbolos':{'sombra':[1,2,3,7,8,9,10,11,12,22,24,43,45],'mascara':[4,6],'fio':[20],'cavalo':[38],'olho':[35],
+              'estrela':[32],'coroa':[31],'ovo':[31],'mandala':[27]}},
 }
 T={t['id'] for t in json.load(open(os.path.join(R,'src','trechos-livros.json')))['trechos']}
 for tipo in ('mitos','simbolos'):
