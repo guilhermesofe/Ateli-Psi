@@ -76,20 +76,64 @@ def procura(art, tit):
     return {}
 
 
+import unicodedata, re
+def nt(s):
+    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+
+ORDEM = ['en', 'pt', 'it', 'es', 'fr', 'ca', 'de', 'nl', 'sv', 'ru', 'he', 'ja', 'cs', 'pl', 'hu', 'uk', 'fa', 'ar', 'zh', 'ko']
+def procura_wd(art, titulos):
+    """Outras línguas: busca o item no Wikidata pelo título (em qualquer língua) com o artista como autor (P170)
+    e só aceita se um dos rótulos do item for igual ao título procurado. A imagem vem da primeira Wikipédia,
+    em qualquer língua, que tenha imagem no artigo da obra."""
+    qa = q_artista(art)
+    if not qa: return {}
+    for t in titulos:
+        j = get('https://www.wikidata.org/w/api.php?action=query&format=json&list=search&srlimit=10&srsearch='
+                + urllib.parse.quote('%s haswbstatement:P170=%s' % (t, qa)))
+        for r in (j.get('query') or {}).get('search', []):
+            q = r['title']
+            e = (get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels|aliases|sitelinks&ids=' + q)
+                 .get('entities') or {}).get(q, {})
+            nomes = {nt(x['value']) for x in (e.get('labels') or {}).values()} | {nt(a['value']) for v in (e.get('aliases') or {}).values() for a in v}
+            if nt(t) not in nomes: continue
+            sl = {k[:-4]: v['title'] for k, v in (e.get('sitelinks') or {}).items() if k.endswith('wiki') and k not in ('commonswiki', 'specieswiki')}
+            for lg in [x for x in ORDEM if x in sl] + [x for x in sl if x not in ORDEM]:
+                api = 'https://%s.wikipedia.org/w/api.php?format=json&formatversion=2&' % lg
+                k = get(api + 'action=query&redirects=1&prop=pageimages|langlinks&piprop=original|name|thumbnail&pithumbsize=330&pilicense=any&lllang=pt&titles='
+                        + urllib.parse.quote(sl[lg]))
+                pg = (k.get('query', {}).get('pages') or [{}])[0]
+                if pg.get('pageimage'):
+                    pg['pageprops'] = {'wikibase_item': q}; pg['_lg'] = lg; pg['_wikis'] = sl
+                    print('  achado no Wikidata:', t, '->', q, lg, sl[lg], flush=True); return pg
+                time.sleep(.2)
+            print('  item sem imagem em nenhuma Wikipédia:', t, q, flush=True)
+            return {'pageid': -1, 'title': sl.get('en') or t, 'pageprops': {'wikibase_item': q}, '_lg': 'en', '_wikis': sl}
+    return {}
+
+
 linhas = [l.strip() for l in open(lista, encoding='utf-8') if l.strip() and not l.startswith('#')]
 res = []
 for l in linhas:
     art, tit = [x.strip() for x in l.split('|', 1)]
-    p = pagina(tit)
-    if not boa(p): p = procura(art, tit) or p
+    titulos = [x.strip() for x in tit.split(';') if x.strip()]; tit = titulos[0]
+    if tit.startswith('wd:'):
+        p = procura_wd(art, titulos[1:])
+    else:
+        p = pagina(tit)
+        if not boa(p): p = procura(art, tit) or procura_wd(art, titulos) or p
     if p.get('missing') or not p.get('pageid'):
         print('SEM ARTIGO', art, tit, flush=True); res.append({'artista': art, 'artigo': tit, 'erro': 'sem artigo'}); continue
-    o = {'artista': art, 'artigo': p['title'], 'q': (p.get('pageprops') or {}).get('wikibase_item', ''),
-         'wiki': {'en': p['title']}, 'arq_en': p.get('pageimage', ''), 'img_en': (p.get('original') or {}).get('source', ''),
+    lg = p.get('_lg', 'en')
+    o = {'artista': art, 'artigo': p['title'], 'q': (p.get('pageprops') or {}).get('wikibase_item', ''), 'wiki_img': lg,
+         'wiki': {lg: p['title']}, 'arq_en': p.get('pageimage', ''), 'img_en': (p.get('original') or {}).get('source', ''),
          'mini_en': (p.get('thumbnail') or {}).get('source', '')}
+    for x in ('pt', 'en'):
+        if x in (p.get('_wikis') or {}): o['wiki'][x] = p['_wikis'][x]
     for ll in p.get('langlinks') or []: o['wiki']['pt'] = ll.get('title')
     if o['arq_en']:
-        k = get(EN + 'action=query&prop=imageinfo&iiprop=extmetadata|size|url&titles=' + urllib.parse.quote('File:' + o['arq_en']))
+        k = get('https://%s.wikipedia.org/w/api.php?format=json&formatversion=2&' % lg + 'action=query&prop=imageinfo&iiprop=extmetadata|size|url&titles=' + urllib.parse.quote('File:' + o['arq_en']))
         ii = ((k.get('query', {}).get('pages') or [{}])[0].get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
         g = lambda c: (m.get(c) or {}).get('value', '')
         o['lic_en'] = {'lic': g('LicenseShortName'), 'nao_livre': g('NonFree'), 'autor': g('Artist')[:300], 'credito': g('Credit')[:300],

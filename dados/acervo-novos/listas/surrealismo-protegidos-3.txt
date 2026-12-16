@@ -1,0 +1,78 @@
+# Terceira rodada: busca no Wikidata pelo título em qualquer língua, com o artista como autor (P170);
+# a imagem vem da primeira Wikipédia (qualquer língua) que tenha imagem no artigo da obra.
+Salvador Dalí|wd:;Sleep;Le Sommeil;El sueño;Sommeil
+Salvador Dalí|wd:;The Enigma of Desire;L'Énigme du désir;El enigma del deseo
+Salvador Dalí|wd:;The Great Masturbator;Le Grand Masturbateur;El gran masturbador
+Salvador Dalí|wd:;The Spectre of Sex Appeal;Le Spectre du sex-appeal
+Salvador Dalí|wd:;The Face of War;Visage de la guerre;El rostro de la guerra
+Salvador Dalí|wd:;Autumnal Cannibalism;Cannibalisme de l'automne;Canibalismo otoñal
+Salvador Dalí|wd:;The Weaning of Furniture-Nutrition;Le Sevrage du meuble-aliment
+Salvador Dalí|wd:;The Enigma of William Tell;L'Énigme de Guillaume Tell
+Salvador Dalí|wd:;Morphological Echo;Écho morphologique
+Salvador Dalí|wd:;Atavism at Twilight;Atavisme du crépuscule
+Salvador Dalí|wd:;Woman at the Window;Figura en una finestra;Muchacha en la ventana
+René Magritte|wd:;The Rape;Le Viol
+René Magritte|wd:;Decalcomania;Décalcomanie
+René Magritte|wd:;The Golden Legend;La Légende dorée
+René Magritte|wd:;Personal Values;Les Valeurs personnelles
+René Magritte|wd:;The Red Model;Le Modèle rouge
+René Magritte|wd:;The Great War;La Grande Guerre
+René Magritte|wd:;The Therapist;Le Thérapeute
+René Magritte|wd:;The Unexpected Answer;La Réponse imprévue
+René Magritte|wd:;Elective Affinities;Les Affinités électives
+René Magritte|wd:;The Double Secret;Le Double Secret
+René Magritte|wd:;The Pleasure Principle;Le Principe du plaisir
+René Magritte|wd:;Collective Invention;L'Invention collective
+René Magritte|wd:;The Blank Signature;Le Blanc-seing
+Giorgio de Chirico|wd:;The Red Tower;La torre rossa;La Tour rouge
+Giorgio de Chirico|wd:;The Uncertainty of the Poet;L'incertezza del poeta
+Giorgio de Chirico|wd:;Hector and Andromache;Ettore e Andromaca
+Giorgio de Chirico|wd:;The Great Metaphysician;Il grande metafisico
+Giorgio de Chirico|wd:;The Enigma of a Day;L'enigma di una giornata
+Giorgio de Chirico|wd:;The Anxious Journey;Il viaggio angoscioso
+Giorgio de Chirico|wd:;The Seer;Il vaticinatore
+Giorgio de Chirico|wd:;The Enigma of the Hour;L'enigma dell'ora
+Giorgio de Chirico|wd:;The Enigma of the Oracle;L'enigma dell'oracolo
+Giorgio de Chirico|wd:;Ariadne;Arianna
+Max Ernst|wd:;Europe After the Rain II;L'Europe après la pluie II
+Max Ernst|wd:;The Robing of the Bride;La Toilette de la mariée;Die Einkleidung der Braut
+Max Ernst|wd:;The Angel of Hearth and Home;L'Ange du foyer;L'Ange du foyer ou le Triomphe du surréalisme
+Max Ernst|wd:;Two Children Are Threatened by a Nightingale;Deux enfants sont menacés par un rossignol
+Max Ernst|wd:;Oedipus Rex;Œdipus Rex
+Max Ernst|wd:;Ubu Imperator
+Max Ernst|wd:;The Virgin Spanking the Christ Child before Three Witnesses;La Vierge corrigeant l'enfant Jésus devant trois témoins
+Max Ernst|wd:;The Entire City;La Ville entière
+Max Ernst|wd:;Forest and Dove;Forêt et colombe
+Joan Miró|wd:;Dutch Interior I;Intérieur hollandais I
+Joan Miró|wd:;The Hunter (Catalan Landscape);Paysage catalan (Le Chasseur);Paisatge català (El caçador)
+Joan Miró|wd:;Woman and Bird;Dona i Ocell
+Joan Miró|wd:;Blue II;Bleu II
+Joan Miró|wd:;The Gold of the Azure;L'Or de l'azur;L'or de l'atzur
+Marc Chagall|wd:;The Promenade;La Promenade
+Marc Chagall|wd:;Golgotha;Calvary
+Marc Chagall|wd:;Over the Town;Au-dessus de la ville
+Marc Chagall|wd:;The Fiddler;Le Violoniste
+Leonora Carrington|wd:;And Then We Saw the Daughter of the Minotaur;Y entonces vimos a la hija del minotauro
+Remedios Varo|wd:;Embroidering the Earth's Mantle;Bordando el manto terrestre
+Remedios Varo|wd:;Creation of the Birds;Creación de las aves
+Remedios Varo|wd:;Harmony;Armonía
+Remedios Varo|wd:;Celestial Pablum;Papilla estelar
+Dorothea Tanning|wd:;Birthday;Anniversaire
+Dorothea Tanning|wd:;Eine Kleine Nachtmusik
+Kay Sage|wd:;Tomorrow Is Never
+Kay Sage|wd:;I Saw Three Cities
+Paul Delvaux|wd:;The Call of the Night;L'Appel de la nuit
+Paul Delvaux|wd:;The Phases of the Moon;Les Phases de la lune
+André Masson|wd:;Battle of Fishes;Bataille de poissons
+André Masson|wd:;Gradiva
+Victor Brauner|wd:;Self-Portrait with Plucked Eye;Autoportrait à l'œil énucléé;Autoportrait
+Óscar Domínguez|wd:;Decalcomania;Décalcomanie
+Man Ray|wd:;Observatory Time – The Lovers;À l'heure de l'observatoire – les amoureux
+Leonor Fini|wd:;Chthonian Divinity Watching over the Sleep of a Young Man;Divinité chthonienne guettant le sommeil d'un jeune homme
+Toyen|wd:;The Shooting Range;Střelnice
+Wifredo Lam|wd:;The Jungle;La Jungla
+Frida Kahlo|wd:;The Two Fridas;Las dos Fridas
+Frida Kahlo|wd:;What the Water Gave Me;Lo que el agua me dio
+Pablo Picasso|wd:;Seated Harlequin;Arlequin assis
+Pablo Picasso|wd:;Harlequin's Family;La Famille d'arlequin
+Pablo Picasso|wd:;Minotaur;Minotaure
