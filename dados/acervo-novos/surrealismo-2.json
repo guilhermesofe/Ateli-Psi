@@ -1,0 +1,3373 @@
+{
+ "rotulo": "surrealismo-2",
+ "artistas": {
+  "Max Ernst": {
+   "q": "Q154842",
+   "nasc": "1891-04-02",
+   "morte": "1976-04-01",
+   "pais": "Cuba, Alemanha, França, Estados Unidos",
+   "mov": "Dadaísmo, surrealismo",
+   "obras": [
+    {
+     "q": "Q3223171",
+     "t": "Le Grand Assistant",
+     "en": "Le Grand Assistant",
+     "a": "1967",
+     "d": "sculpture by Max Ernst",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "bronze",
+     "g": "arte pública",
+     "r": "",
+     "dim": "",
+     "f": "Plaque_Le_Grand_Assistant_Paris.jpg",
+     "h": "2a",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://www.wikidata.org/wiki/Q42790984\" class=\"extiw\" title=\"d:Q42790984\"><span title=\"French computing engineer\">Benoît Prieur</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1422,
+      "h": 1475
+     },
+     "wiki": {
+      "fr": "Le Grand Assistant"
+     },
+     "bg": "#c1c1c1",
+     "pal": [
+      "#9c9c9c",
+      "#c4c4c4",
+      "#595959",
+      "#f9f9f9"
+     ]
+    },
+    {
+     "q": "Q22941086",
+     "t": "Fontaine de Max Ernst",
+     "en": "Fontaine de Max Ernst",
+     "a": "1967",
+     "d": "",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Fontaine_de_Max_Ernst.jpg",
+     "h": "d5",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:LySioS-wkp&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:LySioS-wkp (page does not exist)\">LySioS-wkp</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 4000,
+      "h": 3000
+     },
+     "wiki": {
+      "fr": "Fontaine de Max Ernst"
+     },
+     "bg": "#697b7e",
+     "pal": [
+      "#969077",
+      "#22281d",
+      "#6f6c56",
+      "#434535",
+      "#c1b3a9"
+     ]
+    },
+    {
+     "q": "Q127587144",
+     "t": "",
+     "en": "",
+     "a": "1971",
+     "d": "artwork in public space by Max Ernst in Düsseldorf, Germany",
+     "m": "",
+     "tec": "bronze",
+     "g": "arte pública",
+     "r": "",
+     "dim": "",
+     "f": "Ernst_max_habakuk_düsseldorf.jpg",
+     "h": "3a",
+     "commons": {
+      "lic": "CC BY-SA 3.0",
+      "cop": "True",
+      "autor": "Hans Peter Schaefer",
+      "credito": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a></span> to Commons.</bdi>",
+      "uso": "Creative Commons Attribution-Share Alike 3.0",
+      "w": 751,
+      "h": 1024
+     },
+     "wiki": {},
+     "bg": "#f0eff2",
+     "pal": [
+      "#ffffff",
+      "#8b8881",
+      "#5f5d61",
+      "#b6b1b5",
+      "#3c3b3b"
+     ]
+    }
+   ]
+  },
+  "Paul Nash": {
+   "q": "Q727643",
+   "nasc": "1889-05-11",
+   "morte": "1946-07-11",
+   "pais": "Reino Unido da Grã-Bretanha e Irlanda, Reino Unido",
+   "mov": "surrealismo",
+   "obras": [
+    {
+     "q": "Q28532596",
+     "t": "Totes Meer (Dead Sea)",
+     "en": "Totes Meer (Dead Sea)",
+     "a": "1940",
+     "d": "pintura de Paul Nash",
+     "m": "Tate",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "102.0 × 152.4 cm",
+     "f": "Totes_Meer_(Dead_Sea)_1940-1_Paul_Nash.jpg",
+     "h": "9a",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.tate.org.uk/art/artists/paul-nash-1690\">http://www.tate.org.uk/art/artists/paul-nash-1690</a>",
+      "uso": "Public domain",
+      "w": 1536,
+      "h": 1036
+     },
+     "wiki": {
+      "en": "Totes Meer"
+     },
+     "resumo_en": "Totes Meer is a 1941 painting by Paul Nash. It depicts a moonlit landscape populated by a graveyard of crashed aircraft of the German Luftwaffe. The broken shards of metal from the wings and fuselages resemble a seascape of jagged ice, possibly inspired by Caspar David Friedrich's The Sea of Ice. It measures 40.0 × 60.0 inches (102 × 152 cm) and has been in the collection of the Tate Gallery, since 1946.",
+     "bg": "#7f958c",
+     "pal": [
+      "#5c716a",
+      "#88a2a2",
+      "#23261d",
+      "#a4c3cf",
+      "#344a45"
+     ]
+    },
+    {
+     "q": "Q82568801",
+     "t": "Nascer do sol, Bosque de Inverness",
+     "en": "Sunrise, Inverness Copse",
+     "a": "1918",
+     "d": "pintura de Paul Nash",
+     "m": "Imperial War Museum London",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "254.0 × 355.0 cm",
+     "f": "Nash,_Paul_-_Sunrise,_Inverness_Copse_-_Google_Art_Project.jpg",
+     "h": "b4",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Google Arts &amp; Culture:  <a rel=\"nofollow\" class=\"external text\" href=\"http://www.googleartproject.com/\">Home page</a> – <a rel=\"nofollow\" class=\"external text\" href=\"https://artsandculture.google.com/asset//collection/imperial-war-museum/artwork/sunrise-inverness-copse-nash-paul/504059/\">Image</",
+      "uso": "Public domain",
+      "w": 4908,
+      "h": 3493
+     },
+     "wiki": {
+      "pt": "Nascer do sol, Bosque de Inverness",
+      "en": "Sunrise, Inverness Copse",
+      "fr": "Sunrise, Inverness Copse"
+     },
+     "resumo_pt": "Nascer do sol, Bosque de Inverness é uma aquarela do artista inglês Paul Nash, de 1918. Foi produzida durante o último ano da Primeira Guerra Mundial e retrata uma cena da Frente Ocidental perto de Ypres, na Bélgica. Foi desenvolvida a partir de um esboço feito por uma testemunha ocular, enquanto Nash estava no local em 1917. O desenho está no Museu Imperial da Guerra, em Londres.",
+     "resumo_en": "Sunrise, Inverness Copse is a watercolour by English artist Paul Nash, from 1918. It was produced during the final year of World War I and depicts a scene from the Western Front near Ypres in Belgium. It was developed from an eye-witness sketch which Nash drew whilst at the scene in 1917. The drawing is in the Imperial War Museum, in London.",
+     "bg": "#423a32",
+     "pal": [
+      "#28241f",
+      "#484038",
+      "#8b979f",
+      "#5b5c5b"
+     ]
+    },
+    {
+     "q": "Q20054071",
+     "t": "A Estrada de Menin",
+     "en": "The Menin Road",
+     "a": "1919",
+     "d": "pintura de Paul Nash",
+     "m": "Imperial War Museum London",
+     "tec": "tinta a óleo, tela",
+     "g": "pintura histórica",
+     "r": "Primeira Guerra Mundial",
+     "dim": "182.8 × 317.5 cm",
+     "f": "The_Menin_Road.jpg",
+     "h": "4f",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<span class=\"url\"><a rel=\"nofollow\" class=\"external text\" href=\"http://www.iwm.org.uk/collections/item/object/20087\">Imperial War Museum</a></span>",
+      "uso": "Public domain",
+      "w": 5338,
+      "h": 3078
+     },
+     "wiki": {
+      "en": "The Menin Road (painting)",
+      "pt": "A Estrada de Menin"
+     },
+     "resumo_pt": "A Estrada de Menin é uma grande pintura a óleo de Paul Nash, concluída em 1919, que retrata um campo de batalha da Primeira Guerra Mundial. Nash foi contratado pelo Comitê Britânico de Memoriais de Guerra para pintar uma cena de batalha para o proposto Salão Nacional da Memória. A pintura é considerada uma das imagens mais icônicas da Primeira Guerra Mundial e pertence ao Museu Imperial da Guerra.",
+     "resumo_en": "The Menin Road is a large oil painting by Paul Nash completed in 1919 that depicts a First World War battlefield. Nash was commissioned by the British War Memorials Committee to paint a battlefield scene for the proposed national Hall of Remembrance. The painting is considered one of the most iconic images of the First World War and is held by the Imperial War Museum.",
+     "bg": "#635f58",
+     "pal": [
+      "#837156",
+      "#483f35",
+      "#54565a",
+      "#a8a18c",
+      "#c6bfa8"
+     ]
+    },
+    {
+     "q": "Q20087529",
+     "t": "Estamos criando um novo mundo",
+     "en": "We are Making a New World",
+     "a": "1918",
+     "d": "pintura de Paul Nash",
+     "m": "Imperial War Museum London",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "711.0 × 914.0 cm",
+     "f": "Nash,_Paul_-_We_are_Making_a_New_World_-_Google_Art_Project.jpg",
+     "h": "d6",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Google Arts &amp; Culture:  <a rel=\"nofollow\" class=\"external text\" href=\"http://www.googleartproject.com/\">Home page</a> – <a rel=\"nofollow\" class=\"external text\" href=\"https://artsandculture.google.com/asset//collection/imperial-war-museum/artwork/we-are-making-a-new-world-nash-paul/527030/\">Image",
+      "uso": "Public domain",
+      "w": 4950,
+      "h": 3876
+     },
+     "wiki": {
+      "en": "We Are Making a New World",
+      "pt": "Estamos criando um novo mundo"
+     },
+     "resumo_pt": "Estamos criando um novo mundo é uma pintura a óleo sobre tela de Paul Nash, de 1918. Ela está em exposição no Museu Imperial da Guerra, em Londres.",
+     "resumo_en": "We Are Making a New World is an oil-on-canvas painting by Paul Nash, from 1918. It is held at the Imperial War Museum, in London.",
+     "bg": "#634d31",
+     "pal": [
+      "#4c472e",
+      "#221d1a",
+      "#aaadab",
+      "#7f7043",
+      "#969174"
+     ]
+    },
+    {
+     "q": "Q97357937",
+     "t": "Battle of Britain",
+     "en": "Battle of Britain",
+     "a": "1941",
+     "d": "pintura de Paul Nash",
+     "m": "Imperial War Museums",
+     "tec": "tinta a óleo, tela",
+     "g": "pintura de paisagem",
+     "r": "",
+     "dim": "122.6 × 183.5 cm",
+     "f": "Battle_of_Britain_(Paul_Nash).png",
+     "h": "eb",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.iwm.org.uk/collections/item/object/20102\">http://www.iwm.org.uk/collections/item/object/20102</a>",
+      "uso": "Public domain",
+      "w": 5229,
+      "h": 3508
+     },
+     "wiki": {
+      "en": "Battle of Britain (painting)"
+     },
+     "resumo_en": "Battle of Britain is an oil on canvas painting by the British war artist Paul Nash, from 1941. It is a depiction of an aerial battle in the Battle of Britain during the Second World War. It measures 122.6 cm × 183.5 cm. The large work was painted for the War Artists' Advisory Committee, and is held by the Imperial War Museums, in London.",
+     "bg": "#7c8593",
+     "pal": [
+      "#697d9d",
+      "#5c4a2a",
+      "#8ea1ac",
+      "#bebfa9",
+      "#aa8b2f"
+     ]
+    },
+    {
+     "q": "Q108470906",
+     "t": "O Saliente de Ypres à noite",
+     "en": "The Ypres Salient at Night",
+     "a": "",
+     "d": "painting by Paul Nash",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "The_Ypres_Salient_at_Night_Art.IWMART1145.jpg",
+     "h": "5b",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://media.iwm.org.uk/iwm/mediaLib//148/media-148351/large.jpg\">http://media.iwm.org.uk/iwm/mediaLib//148/media-148351/large.jpg</a><div style=\"margin:0.5em\"></div>\n<div class=\"center centered\" style=\"width:auto\">\n<table style=\"width:100%; border:1px s",
+      "uso": "Public domain",
+      "w": 6486,
+      "h": 4971
+     },
+     "wiki": {
+      "en": "The Ypres Salient at Night",
+      "pt": "O Saliente de Ypres à noite"
+     },
+     "resumo_pt": "O Saliente de Ypres à noite é uma aquarela de 1918 do artista inglês Paul Nash, produzida durante a Primeira Guerra Mundial. Retrata uma cena da Frente Ocidental perto de Ypres, na Bélgica, e foi desenvolvida a partir de um esboço feito por uma testemunha ocular enquanto Nash estava no local em 1917. O desenho pertence à coleção do Museu Imperial da Guerra, em Londres.",
+     "resumo_en": "The Ypres Salient at Night is a 1918 watercolour by English artist Paul Nash, which was produced during World War I. It depicts a scene from the Western Front near Ypres in Belgium, and was developed from an eye-witness sketch which Nash drew whilst at the scene in 1917. The drawing is in the collection of the Imperial War Museum, in London.",
+     "bg": "#0a0f11",
+     "pal": [
+      "#090e0e",
+      "#555a52",
+      "#3b3f38",
+      "#7d7e70",
+      "#a8a892"
+     ]
+    },
+    {
+     "q": "Q65683944",
+     "t": "Battle of Germany",
+     "en": "Battle of Germany",
+     "a": "1944",
+     "d": "pintura de Paul Nash",
+     "m": "Imperial War Museum London",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Battle_of_Germany_Art.IWMARTLD4526.jpg",
+     "h": "dc",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://media.iwm.org.uk/iwm/mediaLib//176/media-176452/large.jpg\">http://media.iwm.org.uk/iwm/mediaLib//176/media-176452/large.jpg</a><div style=\"margin:0.5em\"></div>\n<div class=\"center centered\" style=\"width:auto\">\n<table style=\"width:100%; border:1px s",
+      "uso": "Public domain",
+      "w": 7252,
+      "h": 4821
+     },
+     "wiki": {},
+     "bg": "#857775",
+     "pal": [
+      "#404045",
+      "#b9b9ab",
+      "#6c6d6f",
+      "#918c83",
+      "#7f4e2f"
+     ]
+    },
+    {
+     "q": "Q96065487",
+     "t": "Graveyard in a Ruined Orchard near Vimy",
+     "en": "Graveyard in a Ruined Orchard near Vimy",
+     "a": "1917",
+     "d": "drawing by Paul Nash",
+     "m": "Galeria Nacional do Canadá",
+     "tec": "caiação, tinta da China, papel pergaminho",
+     "g": "",
+     "r": "cemitério",
+     "dim": "22.9 × 29.3 cm",
+     "f": "Paul_Nash-Graveyard_in_a_Ruined_Orchard_near_Vimy.jpg",
+     "h": "f3",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.gallery.ca/collection/artwork/graveyard-in-a-ruined-orchard-near-vimy-french-graves?__cf_chl_jschl_tk__=pmd_SFCn3GjKmGcTMHDh9bZnyWbq1.DtjyEpbzlfVxEkHLc-1632386775-0-gqNtZGzNAmWjcnBszQk9\">https://www.gallery.ca/collection/artwork/graveyard-in-",
+      "uso": "Public domain",
+      "w": 1200,
+      "h": 928
+     },
+     "wiki": {},
+     "bg": "#b8b7af",
+     "pal": [
+      "#acaaa8",
+      "#7f7d7c",
+      "#4b4646",
+      "#e1e1de",
+      "#666261"
+     ]
+    },
+    {
+     "q": "Q109659943",
+     "t": "Dymchurch - The Strange Coast",
+     "en": "Dymchurch - The Strange Coast",
+     "a": "1920",
+     "d": "print by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "papel",
+     "g": "",
+     "r": "Dymchurch",
+     "dim": "31.3 × 40.7 cm",
+     "f": "Dymchurch_-_The_Strange_Coast_by_Paul_Nash_-_Paul_Nash_-_ABDAG000153.jpg",
+     "h": "95",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 363
+     },
+     "wiki": {},
+     "bg": "#84755e",
+     "pal": [
+      "#110f0e",
+      "#5d5245",
+      "#9c8b72",
+      "#2c2721",
+      "#b8a488"
+     ]
+    },
+    {
+     "q": "Q108886613",
+     "t": "Men Marching at Night",
+     "en": "Men Marching at Night",
+     "a": "1918",
+     "d": "print by Paul Nash",
+     "m": "Canadian War Museum",
+     "tec": "tinta, papel",
+     "g": "",
+     "r": "",
+     "dim": "72.7 × 49.9 cm",
+     "f": "Marching_at_Night,_1918_Paul_Nash_-_RA_Collection-_Art.jpg",
+     "h": "f2",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://media.iwm.org.uk/iwm/mediaLib//148/media-148367/large.jpg\">http://media.iwm.org.uk/iwm/mediaLib//148/media-148367/large.jpg</a>",
+      "uso": "Public domain",
+      "w": 5304,
+      "h": 5304
+     },
+     "wiki": {},
+     "bg": "#b6a790",
+     "pal": [
+      "#4f4940",
+      "#c6b69c",
+      "#7e7566",
+      "#9f937f",
+      "#e7dbbf"
+     ]
+    },
+    {
+     "q": "Q109747801",
+     "t": "Wood on the Downs",
+     "en": "Wood on the Downs",
+     "a": "1929",
+     "d": "painting by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "71.5 × 92.0 cm",
+     "f": "Wood_on_the_Downs_-_Paul_Nash_-_ABDAG002949.jpg",
+     "h": "51",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 385
+     },
+     "wiki": {},
+     "bg": "#afa697",
+     "pal": [
+      "#cbd2d4",
+      "#948674",
+      "#645243",
+      "#311911",
+      "#bba283"
+     ]
+    },
+    {
+     "q": "Q109970844",
+     "t": "Study of Mrs. Nash",
+     "en": "Study of Mrs. Nash",
+     "a": "1916",
+     "d": "drawing by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "grafite, papel vergé",
+     "g": "",
+     "r": "",
+     "dim": "20.6 × 26.4 cm",
+     "f": "Paul_Nash_-_Study_of_Mrs_Nash_-_B1994.9.16_-_Yale_Center_for_British_Art.jpg",
+     "h": "c5",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:4444\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1920,
+      "h": 1495
+     },
+     "wiki": {},
+     "bg": "#eed6b5",
+     "pal": [
+      "#f2debe",
+      "#d5c0a2",
+      "#ab9a81"
+     ]
+    },
+    {
+     "q": "Q110029076",
+     "t": "Worth Matravers, Dorset",
+     "en": "Worth Matravers, Dorset",
+     "a": "1936",
+     "d": "watercolor by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "grafite, giz, aquarela, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "39.4 × 58.4 cm",
+     "f": "Paul_Nash_-_Worth_Matravers,_Dorset_-_B1988.19_-_Yale_Center_for_British_Art.jpg",
+     "h": "d2",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:2790\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1920,
+      "h": 1295
+     },
+     "wiki": {},
+     "bg": "#dbd6d1",
+     "pal": [
+      "#d4d1d0",
+      "#c2b5a9",
+      "#988b86",
+      "#f2eae5"
+     ]
+    },
+    {
+     "q": "Q110029078",
+     "t": "Cliffs",
+     "en": "Cliffs",
+     "a": "",
+     "d": "watercolor by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "grafite, aquarela, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "25.1 × 17.1 cm",
+     "f": "Paul_Nash_-_Cliffs_-_B1988.26.4_-_Yale_Center_for_British_Art.jpg",
+     "h": "4b",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:2802\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1334,
+      "h": 1920
+     },
+     "wiki": {},
+     "bg": "#e4d2ad",
+     "pal": [
+      "#ead6b2",
+      "#c4b08d",
+      "#756c5a",
+      "#9b8d75"
+     ]
+    },
+    {
+     "q": "Q110029121",
+     "t": "Landscape",
+     "en": "Landscape",
+     "a": "",
+     "d": "watercolor by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "grafite, tinta, aquarela, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "28.3 × 38.1 cm",
+     "f": "Paul_Nash_-_Landscape_-_B1992.13.9_-_Yale_Center_for_British_Art.jpg",
+     "h": "9f",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:3352\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1920,
+      "h": 1402
+     },
+     "wiki": {},
+     "bg": "#838e85",
+     "pal": [
+      "#50625f",
+      "#787f76",
+      "#93978c",
+      "#cbccbf",
+      "#b0b5a4"
+     ]
+    },
+    {
+     "q": "Q110168277",
+     "t": "The Raider on the Moors",
+     "en": "The Raider on the Moors",
+     "a": "1940",
+     "d": "lithograph - print made by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "litogravura",
+     "g": "",
+     "r": "",
+     "dim": "63.0 × 80.0 cm",
+     "f": "Paul_Nash_-_The_Raider_on_the_Moors_-_B2013.20_-_Yale_Center_for_British_Art.jpg",
+     "h": "9e",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:67024\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-fil",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1920,
+      "h": 1374
+     },
+     "wiki": {},
+     "bg": "#d3b698",
+     "pal": [
+      "#af9a82",
+      "#d2bca4",
+      "#695d51"
+     ]
+    },
+    {
+     "q": "Q110168310",
+     "t": "Fruits and Vegetables",
+     "en": "Fruits and Vegetables",
+     "a": "1930",
+     "d": "lithograph by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "litogravura, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "50.8 × 76.2 cm",
+     "f": "Paul_Nash_-_Fruits_and_Vegetables_-_B2014.31.2_-_Yale_Center_for_British_Art.jpg",
+     "h": "97",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:62075\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-fil",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1920,
+      "h": 1271
+     },
+     "wiki": {},
+     "bg": "#e1d1b8",
+     "pal": [
+      "#cbbfa7",
+      "#f1e0c6",
+      "#b29a80"
+     ]
+    },
+    {
+     "q": "Q110210886",
+     "t": "Design for a bookplate for Kenneth Fitzpatrick Mackenzie",
+     "en": "Design for a bookplate for Kenneth Fitzpatrick Mackenzie",
+     "a": "1909",
+     "d": "gouache by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "grafite, tinta, guache, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "30.5 × 22.0 cm",
+     "f": "Paul_Nash_-_Design_for_a_bookplate_for_Kenneth_Fitzpatrick_Mackenzie_-_B1994.16.5_-_Yale_Center_for_British_Art.jpg",
+     "h": "55",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:4265\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1350,
+      "h": 1920
+     },
+     "wiki": {},
+     "bg": "#9e8d77",
+     "pal": [
+      "#8c7c6a",
+      "#6b5e51",
+      "#ccb092",
+      "#463d33"
+     ]
+    },
+    {
+     "q": "Q110245872",
+     "t": "Winter, Hampden",
+     "en": "Winter, Hampden",
+     "a": "",
+     "d": "woodcut by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "madeira",
+     "g": "",
+     "r": "",
+     "dim": "16.5 × 14.0 cm",
+     "f": "Paul_Nash_-_Winter,_Hampden_-_B1985.6.2_-_Yale_Center_for_British_Art.jpg",
+     "h": "bb",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:45461\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-fil",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1306,
+      "h": 1920
+     },
+     "wiki": {},
+     "bg": "#e4d3ba",
+     "pal": [
+      "#3c3c38",
+      "#ead8bf",
+      "#888276",
+      "#57544d",
+      "#beb39f"
+     ]
+    },
+    {
+     "q": "Q110683462",
+     "t": "Beeches in the Wind by Paul Nash - Paul Nash",
+     "en": "Beeches in the Wind by Paul Nash - Paul Nash",
+     "a": "1918",
+     "d": "work of art by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "papel",
+     "g": "",
+     "r": "",
+     "dim": "52.5 × 40.0 cm",
+     "f": "Beeches_in_the_Wind_by_Paul_Nash_-_Paul_Nash_-_ABDAG002872.jpg",
+     "h": "d7",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 659
+     },
+     "wiki": {},
+     "bg": "#abb5b3",
+     "pal": [
+      "#566a6a",
+      "#334a4a",
+      "#8c9894",
+      "#d6dacf",
+      "#b7beb6"
+     ]
+    },
+    {
+     "q": "Q110683463",
+     "t": "Northern Adventure",
+     "en": "Northern Adventure",
+     "a": "1929",
+     "d": "painting by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "92.7 × 71.6 cm",
+     "f": "Northern_Adventure_-_Paul_Nash_-_ABDAG002873.jpg",
+     "h": "d4",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 654
+     },
+     "wiki": {},
+     "bg": "#71573b",
+     "pal": [
+      "#5f3f29",
+      "#3b1a0f",
+      "#d5ac67",
+      "#aa835f",
+      "#846a4c"
+     ]
+    },
+    {
+     "q": "Q110684680",
+     "t": "Still Life I - Paul Nash",
+     "en": "Still Life I - Paul Nash",
+     "a": "1924",
+     "d": "work of art by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "madeira, papel",
+     "g": "",
+     "r": "",
+     "dim": "11.0 × 11.5 cm",
+     "f": "Still_Life_I_-_Paul_Nash_-_ABDAG006630.jpg",
+     "h": "b7",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 495
+     },
+     "wiki": {},
+     "bg": "#2f3329",
+     "pal": [
+      "#11140b",
+      "#b6b7ae",
+      "#31342b",
+      "#d4d5cc",
+      "#8f9189"
+     ]
+    },
+    {
+     "q": "Q110684681",
+     "t": "Landscape with Megaliths - Paul Nash",
+     "en": "Landscape with Megaliths - Paul Nash",
+     "a": "1936",
+     "d": "lithograph by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "papel, litogravura",
+     "g": "",
+     "r": "",
+     "dim": "50.8 × 76.2 cm",
+     "f": "Landscape_with_Megaliths_-_Paul_Nash_-_ABDAG006632.jpg",
+     "h": "8c",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 333
+     },
+     "wiki": {},
+     "bg": "#cac7b2",
+     "pal": [
+      "#a4aea4",
+      "#e3d6c0",
+      "#8d9186",
+      "#5a5a51",
+      "#b69a7c"
+     ]
+    },
+    {
+     "q": "Q110684682",
+     "t": "Bouquet - Paul Nash",
+     "en": "Bouquet - Paul Nash",
+     "a": "1927",
+     "d": "work of art by Paul Nash",
+     "m": "Aberdeen Archives, Gallery and Museums collections",
+     "tec": "madeira, papel",
+     "g": "",
+     "r": "",
+     "dim": "12.2 × 9.6 cm",
+     "f": "Bouquet_-_Paul_Nash_-_ABDAG006636.jpg",
+     "h": "3d",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "Aberdeen City Council (Archives, Gallery and Museums Collection)",
+      "uso": "Public domain",
+      "w": 500,
+      "h": 638
+     },
+     "wiki": {},
+     "bg": "#2f312b",
+     "pal": [
+      "#2b2d27",
+      "#50514c",
+      "#8f908b",
+      "#10120c",
+      "#6f706b"
+     ]
+    },
+    {
+     "q": "Q111821812",
+     "t": "Division of the Light from the Darkness",
+     "en": "Division of the Light from the Darkness",
+     "a": "1924",
+     "d": "print by Paul Nash",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "The_separation_of_Light_from_Darkness._Wellcome_M0005781.jpg",
+     "h": "6d",
+     "commons": {
+      "lic": "CC BY 4.0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomeimages.org/indexplus/obf_images/c8/94/d8197be84942f2f43e12f6220fe3.jpg\">https://wellcomeimages.org/indexplus/obf_images/c8/94/d8197be84942f2f43e12f6220fe3.jpg</a>\n</p>\n<ul><li>Gallery: <a rel=\"nofollow\" class=\"external free\" href=\"http",
+      "uso": "Creative Commons Attribution 4.0",
+      "w": 2894,
+      "h": 3674
+     },
+     "wiki": {},
+     "bg": "#2f2f2f",
+     "pal": [
+      "#060606",
+      "#8a8a8a",
+      "#222222",
+      "#515151",
+      "#fefefe"
+     ]
+    },
+    {
+     "q": "Q111992881",
+     "t": "A Howitzer Firing",
+     "en": "A Howitzer Firing",
+     "a": "1914",
+     "d": "painting by Paul Nash",
+     "m": "",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Nash,_A_Howitzer_Firing.jpg",
+     "h": "4e",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.art-ww1.com/trame/037text.html\">Art of the First World War</a>",
+      "uso": "Public domain",
+      "w": 482,
+      "h": 366
+     },
+     "wiki": {},
+     "bg": "#31383c",
+     "pal": [
+      "#12151f",
+      "#333b3c",
+      "#565d53",
+      "#8c7e70",
+      "#b1aea0"
+     ]
+    },
+    {
+     "q": "Q119210339",
+     "t": "Riviera Window, Cros-de-Cagnes",
+     "en": "Riviera Window, Cros-de-Cagnes",
+     "a": "1926",
+     "d": "painting by Paul Nash",
+     "m": "Government Art Collection",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "72.0 × 48.0 cm",
+     "f": "Riviera_Window,_Cros_de_Cagnes_(by_Paul_Nash)_–_Government_Art_Collection,_British_Embassy_in_Washington,_D.C.jpg",
+     "h": "b5",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external autonumber\" href=\"https://artcollection.culture.gov.uk/artwork/9272/\">[1]</a>",
+      "uso": "Public domain",
+      "w": 808,
+      "h": 1200
+     },
+     "wiki": {},
+     "bg": "#afa695",
+     "pal": [
+      "#938d87",
+      "#cbcbc6",
+      "#6a6667",
+      "#b7b1a5"
+     ]
+    },
+    {
+     "q": "Q27974147",
+     "t": "Berkshire Downs",
+     "en": "Berkshire Downs",
+     "a": "1922",
+     "d": "pintura de Paul Nash",
+     "m": "Galerias Nacionais da Escócia",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "76.0 × 55.5 cm",
+     "f": "Paul_Nash_-_Berkshire_Downs_-_GMA_3502_-_National_Galleries_of_Scotland.jpg",
+     "h": "1b",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nationalgalleries.org/art-and-artists/726\">National Galleries Scotland</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file-de",
+      "uso": "Public domain",
+      "w": 600,
+      "h": 819
+     },
+     "wiki": {},
+     "bg": "#65553a",
+     "pal": [
+      "#4e4331",
+      "#2e271e",
+      "#847855",
+      "#c4a85e",
+      "#e4cb7d"
+     ]
+    },
+    {
+     "q": "Q28540181",
+     "t": "Landscape at Iden",
+     "en": "Landscape at Iden",
+     "a": "1929",
+     "d": "pintura de Paul Nash",
+     "m": "Tate",
+     "tec": "tinta a óleo, tela",
+     "g": "pintura de paisagem",
+     "r": "",
+     "dim": "90.8 × 69.8 cm",
+     "f": "Landscape_at_Iden,_1929,_Paul_Nash,_Tate_Britain,_London_02.jpg",
+     "h": "72",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:GualdimG\" title=\"User:GualdimG\">GualdimG</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 1780,
+      "h": 1384
+     },
+     "wiki": {},
+     "bg": "#877f63",
+     "pal": [
+      "#b09d7b",
+      "#433932",
+      "#60554a",
+      "#8f7a5b",
+      "#c3c0ba"
+     ]
+    },
+    {
+     "q": "Q59507032",
+     "t": "Void",
+     "en": "Void",
+     "a": "1918",
+     "d": "pintura de Paul Nash",
+     "m": "Galeria Nacional do Canadá",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "71.4 × 91.7 cm",
+     "f": "Paul_Nash-Void.jpg",
+     "h": "67",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.gallery.ca/collection/artwork/void-0\">https://www.gallery.ca/collection/artwork/void-0</a>",
+      "uso": "Public domain",
+      "w": 1200,
+      "h": 931
+     },
+     "wiki": {},
+     "bg": "#312c2b",
+     "pal": [
+      "#262324",
+      "#767667",
+      "#5b5b4f",
+      "#3f3f3a"
+     ]
+    },
+    {
+     "q": "Q59523639",
+     "t": "A Night Bombardment",
+     "en": "A Night Bombardment",
+     "a": "1919",
+     "d": "pintura de Paul Nash",
+     "m": "Galeria Nacional do Canadá",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "182.9 × 214.4 cm",
+     "f": "Paul_Nash-A_Night_Bombardment.jpg",
+     "h": "b7",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.gallery.ca/magazine/your-collection/at-the-ngc/the-great-war-a-hundred-years-on\">https://www.gallery.ca/magazine/your-collection/at-the-ngc/the-great-war-a-hundred-years-on</a>",
+      "uso": "Public domain",
+      "w": 1000,
+      "h": 858
+     },
+     "wiki": {},
+     "bg": "#3f4a42",
+     "pal": [
+      "#3a3835",
+      "#5d625a",
+      "#928f7f"
+     ]
+    },
+    {
+     "q": "Q96065009",
+     "t": "Monument to Fallen Canadians on Vimy Ridge",
+     "en": "Monument to Fallen Canadians on Vimy Ridge",
+     "a": "1917",
+     "d": "drawing by Paul Nash",
+     "m": "Galeria Nacional do Canadá",
+     "tec": "giz, aquarela, papel pergaminho",
+     "g": "pintura de paisagem",
+     "r": "",
+     "dim": "28.9 × 38.1 cm",
+     "f": "Paul_Nash-Monument_to_Fallen_Canadians_on_Vimy_Ridge.jpg",
+     "h": "4e",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "",
+      "uso": "Public domain",
+      "w": 1200,
+      "h": 938
+     },
+     "wiki": {},
+     "bg": "#bfc8b7",
+     "pal": [
+      "#c8d3cb",
+      "#828873",
+      "#645d50",
+      "#b8b19d"
+     ]
+    },
+    {
+     "q": "Q96065147",
+     "t": "Landscape - Year of Our Lord, 1917",
+     "en": "Landscape - Year of Our Lord, 1917",
+     "a": "1910",
+     "d": "drawing by Paul Nash",
+     "m": "Galeria Nacional do Canadá",
+     "tec": "papel, giz, caiação, tinta da China",
+     "g": "",
+     "r": "",
+     "dim": "25.9 × 35.9 cm",
+     "f": "Paul_Nash-Landscape_-_Year_of_Our_Lord,_1917.jpg",
+     "h": "c0",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://docplayer.fr/48499075-Universite-de-montreal-paysages-de-guerre-l-experience-artistique-de-a-y-jackson-au-front-par-camille-jourdain.html\">https://docplayer.fr/48499075-Universite-de-montreal-paysages-de-guerre-l-experience-artistique-de-a-y-jack",
+      "uso": "Public domain",
+      "w": 980,
+      "h": 717
+     },
+     "wiki": {},
+     "bg": "#665f55",
+     "pal": [
+      "#57514b",
+      "#786f62",
+      "#9b978f",
+      "#cdcac0"
+     ]
+    },
+    {
+     "q": "Q96065293",
+     "t": "Dunbarton Lakes",
+     "en": "Dunbarton Lakes",
+     "a": "1910",
+     "d": "drawing by Paul Nash",
+     "m": "Galeria Nacional do Canadá",
+     "tec": "caiação, tinta da China, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "25.7 × 35.5 cm",
+     "f": "Paul_Nash-Dunbarton_Lakes.jpg",
+     "h": "59",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://docplayer.fr/48499075-Universite-de-montreal-paysages-de-guerre-l-experience-artistique-de-a-y-jackson-au-front-par-camille-jourdain.html\">https://docplayer.fr/48499075-Universite-de-montreal-paysages-de-guerre-l-experience-artistique-de-a-y-jack",
+      "uso": "Public domain",
+      "w": 1023,
+      "h": 746
+     },
+     "wiki": {},
+     "bg": "#766f62",
+     "pal": [
+      "#5b564f",
+      "#7b7569",
+      "#cfcbc0"
+     ]
+    },
+    {
+     "q": "Q106815718",
+     "t": "A Shell Crater",
+     "en": "A Shell Crater",
+     "a": "1918",
+     "d": "drawing by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "giz, papel pergaminho",
+     "g": "",
+     "r": "",
+     "dim": "26.0 × 36.2 cm",
+     "f": "Paul_Nash_-_A_Shell_Crater_-_B1978.36.3_-_Yale_Center_for_British_Art.jpg",
+     "h": "97",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:6469\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1920,
+      "h": 1364
+     },
+     "wiki": {},
+     "bg": "#695e4c",
+     "pal": [
+      "#625746"
+     ]
+    },
+    {
+     "q": "Q106826487",
+     "t": "A Christmas Card to Arthur and Madeline Clifton, 1926",
+     "en": "A Christmas Card to Arthur and Madeline Clifton, 1926",
+     "a": "1926",
+     "d": "print by Paul Nash",
+     "m": "Centro de Arte Britânico de Yale",
+     "tec": "tinta, fototipia",
+     "g": "",
+     "r": "",
+     "dim": "26.7 × 21.6 cm",
+     "f": "Paul_Nash_-_A_Christmas_Card_to_Arthur_and_Madeline_Clifton,_1926_-_B1990.7_-_Yale_Center_for_British_Art.jpg",
+     "h": "ce",
+     "commons": {
+      "lic": "CC0",
+      "cop": "True",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collections.britishart.yale.edu/catalog/tms:3108\">Yale Center for British Art</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file",
+      "uso": "Creative Commons Zero, Public Domain Dedication",
+      "w": 1554,
+      "h": 1920
+     },
+     "wiki": {},
+     "bg": "#e2b88d",
+     "pal": [
+      "#e5bd94",
+      "#f3d5b7",
+      "#fbecdc"
+     ]
+    },
+    {
+     "q": "Q107029242",
+     "t": "A German Double Pill Box",
+     "en": "A German Double Pill Box",
+     "a": "1918",
+     "d": "lithograph by Paul Nash",
+     "m": "Museu de Guerra Canadense",
+     "tec": "papel, tinta",
+     "g": "",
+     "r": "",
+     "dim": "57.2 × 44.3 cm",
+     "f": "A_German_Double_Pill-box-_Gheluvelt_Art.IWMART1602.jpg",
+     "h": "1d",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Paul_Nash_(artist)\" class=\"extiw\" title=\"w:en:Paul Nash (artist)\"><span title=\"British painter and war artist (1889–1946)\">Paul Nash</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://media.iwm.org.uk/iwm/mediaLib//148/media-148364/large.jpg\">http://media.iwm.org.uk/iwm/mediaLib//148/media-148364/large.jpg</a>",
+      "uso": "Public domain",
+      "w": 4002,
+      "h": 5316
+     },
+     "wiki": {},
+     "bg": "#e9e0c5",
+     "pal": [
+      "#67635b",
+      "#34312c",
+      "#e1dac4",
+      "#979287",
+      "#beb8a8"
+     ]
+    }
+   ]
+  },
+  "Francis Picabia": {
+   "q": "Q157321",
+   "nasc": "1879-01-22",
+   "morte": "1953-11-30",
+   "pais": "França",
+   "mov": "surrealismo, Dadaísmo, cubismo",
+   "obras": [
+    {
+     "q": "Q20191695",
+     "t": "The Procession, Seville",
+     "en": "The Procession, Seville",
+     "a": "1912",
+     "d": "pintura de Francis Picabia",
+     "m": "Galeria Nacional de Arte",
+     "tec": "tinta a óleo, tela",
+     "g": "pintura de género",
+     "r": "Sevilha, cortejo",
+     "dim": "121.9 × 121.9 cm",
+     "f": "Francis_Picabia,_1912,_The_Procession,_Seville,_oil_on_canvas,_121.9_x_121.9_cm,_National_Gallery_of_Art,_Washington_DC.jpg",
+     "h": "c4",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"https://en.wikipedia.org/wiki/Francis_Picabia\" class=\"extiw\" title=\"w:Francis Picabia\">w:Francis Picabia</a>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.nga.gov/artworks/93248-procession-seville\">https://www.nga.gov/artworks/93248-procession-seville</a>",
+      "uso": "Public domain",
+      "w": 1024,
+      "h": 1022
+     },
+     "wiki": {
+      "en": "The Procession, Seville",
+      "fr": "La Procession, Séville"
+     },
+     "resumo_en": "The Procession, Seville is an oil on canvas painting by French artist Francis Picabia, created in 1912. It is held at the National Gallery of Art, in Washington, D.C.",
+     "bg": "#2d3736",
+     "pal": [
+      "#36424a",
+      "#241e19",
+      "#7e482d",
+      "#695e56",
+      "#ad8e6f"
+     ]
+    },
+    {
+     "q": "Q65066805",
+     "t": "Caoutchouc",
+     "en": "Caoutchouc",
+     "a": "1909",
+     "d": "1909 painting by Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "guache, aquarela, tinta da China, madeira",
+     "g": "",
+     "r": "",
+     "dim": "47.5 × 61.5 cm",
+     "f": "Francis_Picabia,_1909_-_Caoutchouc.jpg",
+     "h": "3b",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.centrepompidou.fr/fr/ressources/oeuvre/cyj5Rgb\">https://www.centrepompidou.fr/fr/ressources/oeuvre/cyj5Rgb</a>",
+      "uso": "Public domain",
+      "w": 758,
+      "h": 577
+     },
+     "wiki": {
+      "fr": "Caoutchouc (Picabia)",
+      "en": "Caoutchouc (painting)"
+     },
+     "resumo_en": "Caoutchouc is a painting created circa 1909 by the French artist Francis Picabia. At the crossroads of Cubism and Fauvism, Caoutchouc is considered one of the first abstract works in Western painting. The painting is in the collection of Centre Pompidou, Musée National d'Art Moderne, in Paris.",
+     "bg": "#ab8f71",
+     "pal": [
+      "#98856e",
+      "#3b2c2a",
+      "#7d6958",
+      "#b7a48a",
+      "#584840"
+     ]
+    },
+    {
+     "q": "Q119360659",
+     "t": "Animal Trainer",
+     "en": "Animal Trainer",
+     "a": "1923",
+     "d": "painting by Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta de esmalte, tela",
+     "g": "",
+     "r": "",
+     "dim": "250.0 × 200.0 cm",
+     "f": "Francis_picabia,_domatore_di_animali,_1923,_01.jpg",
+     "h": "e5",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 2128,
+      "h": 2632
+     },
+     "wiki": {
+      "fr": "Dresseur d'animaux",
+      "en": "Animal Trainer"
+     },
+     "resumo_en": "Animal Trainer is an enamel on canvas painting by the French painter Francis Picabia, created in 1923. It is held at the Musée National d'Art Moderne, in Paris.",
+     "bg": "#868e8a",
+     "pal": [
+      "#0b090a",
+      "#371c1c",
+      "#747a73",
+      "#8d9896",
+      "#6a5f52"
+     ]
+    },
+    {
+     "q": "Q60144024",
+     "t": "Udnie",
+     "en": "Udnie",
+     "a": "1913",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "bailarino",
+     "dim": "290.0 × 300.0 cm",
+     "f": "Francis_Picabia,_1913,_Udnie_(Young_American_Girl,_The_Dance),_oil_on_canvas,_290_x_300_cm,_Musée_National_d’Art_Moderne,_Centre_Georges_Pompidou,_Paris..jpg",
+     "h": "82",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<div class=\"fn value\">\n<a href=\"https://en.wikipedia.org/wiki/Francis_Picabia\" class=\"extiw\" title=\"w:Francis Picabia\">w:Francis Picabia</a></div>",
+      "credito": "Photograph <a href=\"https://en.wikipedia.org/wiki/User:Coldcreation\" class=\"extiw\" title=\"w:User:Coldcreation\">Coldcreation</a> at MNAM, Centre Pompidou, Paris (Feb. 2014)",
+      "uso": "Public domain",
+      "w": 1798,
+      "h": 1800
+     },
+     "wiki": {
+      "en": "Udnie",
+      "fr": "Udnie"
+     },
+     "resumo_en": "Udnie, also known as Udnie , is an oil on canvas painting by French artist Francis Picabia, executed in 1913. It is held at the Musée National d'Art Moderne, Centre Georges Pompidou, in Paris.",
+     "bg": "#565757",
+     "pal": [
+      "#0f1011",
+      "#a6acac",
+      "#505558",
+      "#8f8279",
+      "#cec0b6"
+     ]
+    },
+    {
+     "q": "Q20087552",
+     "t": "The Spanish Night",
+     "en": "The Spanish Night",
+     "a": "1922",
+     "d": "pintura de Francis Picabia",
+     "m": "Museum Ludwig",
+     "tec": "tinta a óleo, tinta de esmalte, tela",
+     "g": "",
+     "r": "",
+     "dim": "162.5 × 131.0 cm",
+     "f": "Francis_Picabia,_1922_-_La_Nuit_espagnole_(The_Spanish_Night).jpg",
+     "h": "d6",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://maximememoirevive.blogspot.com/2016/11/picabia-avec-un-s.html\">http://maximememoirevive.blogspot.com/2016/11/picabia-avec-un-s.html</a>",
+      "uso": "Public domain",
+      "w": 1560,
+      "h": 2000
+     },
+     "wiki": {
+      "en": "La Nuit Espagnole (The Spanish Night)",
+      "fr": "La Nuit espagnole"
+     },
+     "resumo_en": "La Nuit Espagnole (The Spanish Night) is an enamel on canvas painting by French artist Francis Picabia, created in 1922. It is held at the Museum Ludwig, in Cologne.",
+     "bg": "#3c392e",
+     "pal": [
+      "#eae9e8",
+      "#131308",
+      "#b1a9a2"
+     ]
+    },
+    {
+     "q": "Q44848921",
+     "t": "L'Œil cacodylate",
+     "en": "L'Œil cacodylate",
+     "a": "1921",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "148.6 × 117.4 cm",
+     "f": "Francis_Picabia,_1921,_L'oeil_cacodylate,_oil_and_collage_on_canvas,_148.6_x_117.4_cm,_Musée_National_d'Art_Moderne.jpg",
+     "h": "91",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.centrepompidou.fr/cpv/resource/co4yLBM/r8K7zM\">Centre Georges Pompidou</a>",
+      "uso": "Public domain",
+      "w": 629,
+      "h": 800
+     },
+     "wiki": {
+      "fr": "L'Œil cacodylate"
+     },
+     "bg": "#887c6d",
+     "pal": [
+      "#b9aa97",
+      "#2c2626",
+      "#716659",
+      "#928676",
+      "#d0c3ad"
+     ]
+    },
+    {
+     "q": "Q119362783",
+     "t": "The Double World",
+     "en": "The Double World",
+     "a": "1919",
+     "d": "painting by Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta a óleo, tinta de esmalte, madeira",
+     "g": "",
+     "r": "",
+     "dim": "132.0 × 85.0 cm",
+     "f": "Francis_picabia,_il_doppio_mondo_(L.H.O.O.Q.).jpg",
+     "h": "43",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "Francesco Bini",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 2020,
+      "h": 2936
+     },
+     "wiki": {
+      "en": "The Double World (Picabia)",
+      "fr": "Le Double Monde"
+     },
+     "resumo_en": "The Double World is an enamel and oil on cardboard painting by the French painter Francis Picabia, created in December 1919. It has been held in the Musée National d'Art Moderne, in Paris.",
+     "bg": "#5e4d36",
+     "pal": [
+      "#161619",
+      "#d6be9d",
+      "#3f3730",
+      "#635647",
+      "#9c866e"
+     ]
+    },
+    {
+     "q": "Q121071395",
+     "t": "Les Bords du Loing ; effet d’automne le matin à Moret",
+     "en": "Les Bords du Loing ; effet d’automne le matin à Moret",
+     "a": "1904",
+     "d": "painting by Francis Picabia",
+     "m": "Musée des Beaux-Arts d'Agen",
+     "tec": "tinta a óleo, tela",
+     "g": "pintura de paisagem",
+     "r": "",
+     "dim": "74.0 × 92.0 cm",
+     "f": "(Agen)_Bords_du_Loing_;_effet_d'automne_le_matin_à_Moret,_1904_-_Francis_Picabia.jpg",
+     "h": "02",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 4786,
+      "h": 3804
+     },
+     "wiki": {
+      "fr": "Les Bords du Loing ; effet d'automne le matin à Moret"
+     },
+     "bg": "#988366",
+     "pal": [
+      "#876848",
+      "#724b31",
+      "#b6babb",
+      "#a29074",
+      "#b67d44"
+     ]
+    },
+    {
+     "q": "Q124683949",
+     "t": "L'Adoration du veau",
+     "en": "L'Adoration du veau",
+     "a": "1941",
+     "d": "painting by Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta a óleo, madeira",
+     "g": "",
+     "r": "",
+     "dim": "106.0 × 76.2 cm",
+     "f": "Francis_Picabia_1942_L'Adoration_du_veau.jpg",
+     "h": "19",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://arthive.com/de/artists/6531~Francis_Picabia/works/464566~Anbetung_des_Kalbes\">https://arthive.com/de/artists/6531~Francis_Picabia/works/464566~Anbetung_des_Kalbes</a>",
+      "uso": "Public domain",
+      "w": 546,
+      "h": 767
+     },
+     "wiki": {
+      "fr": "L'Adoration du veau"
+     },
+     "bg": "#4d4846",
+     "pal": [
+      "#706e6e",
+      "#222027",
+      "#4b4a51",
+      "#b8b3ae"
+     ]
+    },
+    {
+     "q": "Q62021123",
+     "t": "New York",
+     "en": "New York",
+     "a": "1913",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "papel, guache, aquarela",
+     "g": "paisagem de cidade",
+     "r": "Nova Iorque",
+     "dim": "55.8 × 75.8 cm",
+     "f": "New_York,_par_Francis_Picabia.jpg",
+     "h": "a1",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "Francis Picabia",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://images.navigart.fr/1000/4Y/05/4Y05304.JPG\">https://images.navigart.fr/1000/4Y/05/4Y05304.JPG</a>",
+      "uso": "Public domain",
+      "w": 1000,
+      "h": 738
+     },
+     "wiki": {
+      "fr": "New York (Picabia)"
+     },
+     "bg": "#b18151",
+     "pal": [
+      "#343230",
+      "#b47146",
+      "#8e5638",
+      "#d2bc87",
+      "#b99d61"
+     ]
+    },
+    {
+     "q": "Q60455170",
+     "t": "L'Arbre rouge",
+     "en": "L'Arbre rouge",
+     "a": "1912",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "árvore",
+     "dim": "92.5 × 73.4 cm",
+     "f": "Francis_Picabia,_1912c_-_L'Arbre_rouge_(Grimaldi_après_la_pluie).jpg",
+     "h": "64",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a class=\"external free\" href=\"https://upload.wikimedia.org/wikipedia/en/c/c2/Francis_Picabia%2C_c._1912%2C_L%27Arbre_rouge_%28Grimaldi_apr%C3%A8s_la_pluie%29%2C_oil_on_canvas%2C_92.5_x_73.4_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg\">https://upload.wikimedia.org/wikipedia/en/c/c2/Francis_Picabia",
+      "uso": "Public domain",
+      "w": 636,
+      "h": 800
+     },
+     "wiki": {
+      "fr": "L'Arbre rouge"
+     },
+     "bg": "#503327",
+     "pal": [
+      "#60301f",
+      "#92452c",
+      "#26221f",
+      "#8b7c70",
+      "#5c5853"
+     ]
+    },
+    {
+     "q": "Q2413412",
+     "t": "",
+     "en": "",
+     "a": "1926",
+     "d": "pintura de Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "La_corrida_2008_CKS_07543_0152_000(032543).jpg",
+     "h": "63",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.christies.com/en/lot/lot-5036595\">https://www.christies.com/en/lot/lot-5036595</a>",
+      "uso": "Public domain",
+      "w": 512,
+      "h": 365
+     },
+     "wiki": {
+      "fr": "La Corrida (Picabia)"
+     },
+     "bg": "#515762",
+     "pal": [
+      "#2b343f",
+      "#8c8e93",
+      "#636970",
+      "#47525e",
+      "#cecfd1"
+     ]
+    },
+    {
+     "q": "Q3224380",
+     "t": "",
+     "en": "",
+     "a": "1941",
+     "d": "pintura de Francis Picabia",
+     "m": "Musée du Petit Palais",
+     "tec": "tinta a óleo, madeira",
+     "g": "",
+     "r": "",
+     "dim": "105.2 × 76.6 cm",
+     "f": "La_corrida_(Le_Matador_dans_l'arène).jpeg",
+     "h": "fd",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/buy/auction/2021/art-impressionniste-et-moderne-evening-sale/la-corrida-le-matador-dans-larene\">https://www.sothebys.com/en/buy/auction/2021/art-impressionniste-et-moderne-evening-sale/la-corrida-le-matador-dans-larene</a>",
+      "uso": "Public domain",
+      "w": 2048,
+      "h": 2817
+     },
+     "wiki": {
+      "fr": "Le Matador dans l'arène"
+     },
+     "bg": "#814222",
+     "pal": [
+      "#733919",
+      "#473a20",
+      "#2b190f",
+      "#6b6640",
+      "#b96c1e"
+     ]
+    },
+    {
+     "q": "Q3363223",
+     "t": "",
+     "en": "",
+     "a": "1917",
+     "d": "pintura de Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1917_-_Parade_amoureuse_-_Love_parade.jpg",
+     "h": "b1",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.dadart.com/dadaisme/dada/011-dada-francis-picabia.html\">https://www.dadart.com/dadaisme/dada/011-dada-francis-picabia.html</a>",
+      "uso": "Public domain",
+      "w": 423,
+      "h": 600
+     },
+     "wiki": {
+      "fr": "Parade amoureuse (Picabia)"
+     },
+     "bg": "#d5d0ce",
+     "pal": [
+      "#776040",
+      "#5f3018",
+      "#d3d1ce",
+      "#a7988e",
+      "#eff2e3"
+     ]
+    },
+    {
+     "q": "Q65060966",
+     "t": "The Spring",
+     "en": "The Spring",
+     "a": "1912",
+     "d": "1912 painting by Francis Picabia",
+     "m": "Museum of Modern Art",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1912,_La_Source,_The_Spring,_oil_on_canvas,_249.6_x_249.3_cm,_Museum_of_Modern_Art,_New_York._Exhibited,_1912_Salon_d'Automne,_Paris.jpg",
+     "h": "98",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"https://en.wikipedia.org/wiki/Francis_Picabia\" class=\"extiw\" title=\"w:Francis Picabia\">w:Francis Picabia</a>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.moma.org/interactives/exhibitions/2012/inventingabstraction/?work=178\">MoMA</a>",
+      "uso": "Public domain",
+      "w": 1985,
+      "h": 2000
+     },
+     "wiki": {
+      "en": "The Spring"
+     },
+     "resumo_en": "The Spring is a large oil painting created in 1912 by the French artist Francis Picabia. The work, both Cubist and abstract, was exhibited in Paris at the Salon d'Automne of 1912. The Cubist contribution to the 1912 Salon d'Automne created a controversy in the Municipal Council of Paris, leading to a debate in the Chambre des Députés about the use of public funds to provide the venue for such 'barbaric' art. The Cubists were defended by the Socialist deputy, Marcel Sembat. This painting was realized as Albert Gleizes and Jean Metzinger, in preparation for the Salon de la Section d'Or, published a major defence of Cubism, resulting in the first theoretical essay on the new movement, Du «Cubisme». The painting forms part of the permanent collection of the Museum of Modern Art, New York City.",
+     "bg": "#605250",
+     "pal": [
+      "#423b3c",
+      "#615757",
+      "#9a7a72",
+      "#8d5d53"
+     ]
+    },
+    {
+     "q": "Q106713760",
+     "t": "Hache-Paille",
+     "en": "Hache-Paille",
+     "a": "1922",
+     "d": "work of art in the IVAM collection",
+     "m": "Institut Valencià d'Art Modern",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "55.9 × 76.2 cm",
+     "f": "Francis-picabia-i-hache-paille-i-picadora-de-paja-1922-acuarela-gouache-y-lapiz-sobre-papel-c-francis-picabia-vegap.jpg",
+     "h": "92",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "Pintor Francis Picabia",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.plataformadeartecontemporaneo.com/pac/wp-content/uploads/2018/09/francis-picabia-i-hache-paille-i-picadora-de-paja-1922-acuarela-gouache-y-lapiz-sobre-papel-c-francis-picabia-vegap.jpg\">https://www.plataformadeartecontemporaneo.com/pac/wp-con",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 808,
+      "h": 600
+     },
+     "wiki": {},
+     "bg": "#c79356",
+     "pal": [
+      "#ba8a50",
+      "#d4a568",
+      "#f0e8dd",
+      "#684f37",
+      "#dac3a2"
+     ]
+    },
+    {
+     "q": "Q116143414",
+     "t": "",
+     "en": "",
+     "a": "1898",
+     "d": "painting by Francis Picabia",
+     "m": "Fondation Corboud",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "62.5 × 91.5 cm",
+     "f": "Effet_d'automne,_soleil_du_matin,_Francis_Picabia_(Dep._0677_FC).jpg",
+     "h": "ce",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\">Self-photographed</span>",
+      "uso": "Public domain",
+      "w": 3935,
+      "h": 3118
+     },
+     "wiki": {},
+     "bg": "#7d6749",
+     "pal": [
+      "#5e4844",
+      "#a4804a",
+      "#866548",
+      "#bfd0e0",
+      "#9caab2"
+     ]
+    },
+    {
+     "q": "Q124684370",
+     "t": "Bords de la Sédelle",
+     "en": "Bords de la Sédelle",
+     "a": "1909",
+     "d": "painting by Francis Picabia",
+     "m": "Museu Nacional de Arte Moderna",
+     "tec": "tinta a óleo, tela",
+     "g": "pintura de paisagem",
+     "r": "rio",
+     "dim": "69.0 × 88.3 cm",
+     "f": "Francis_Picabia,_1909_-_Bords_de_la_Sédelle.jpg",
+     "h": "d1",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sartle.com/artwork/barcelona-francis-picabia\">https://www.sartle.com/artwork/barcelona-francis-picabia</a>",
+      "uso": "Public domain",
+      "w": 800,
+      "h": 635
+     },
+     "wiki": {},
+     "bg": "#73915e",
+     "pal": [
+      "#a6d8e8",
+      "#16140f",
+      "#2e5270",
+      "#eec017",
+      "#502c2e"
+     ]
+    },
+    {
+     "q": "Q100528757",
+     "t": "Main mystérieuse",
+     "en": "Main mystérieuse",
+     "a": "1942",
+     "d": "pintura de Francis Picabia",
+     "m": "Musée d’Art moderne et contemporain de Strasbourg",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "mão",
+     "dim": "65.0 × 54.0 cm",
+     "f": "Picabia,_Main_mystérieuse.jpg",
+     "h": "28",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.navigart.fr/mamcs/artwork/francis-picabia-francis-martinez-de-picabia-dit-main-mysterieuse-portrait-de-femme-250000000005306\">navigart.fr/mamcs</a>",
+      "uso": "Public domain",
+      "w": 801,
+      "h": 969
+     },
+     "wiki": {},
+     "bg": "#060705",
+     "pal": [
+      "#2c4d75",
+      "#060706",
+      "#b13213",
+      "#dca415",
+      "#2e211f"
+     ]
+    },
+    {
+     "q": "Q100528794",
+     "t": "Portrait de femme",
+     "en": "Portrait de femme",
+     "a": "1942",
+     "d": "pintura de Francis Picabia",
+     "m": "Musée d’Art moderne et contemporain de Strasbourg",
+     "tec": "tinta a óleo, tela",
+     "g": "retrato, nu artístico",
+     "r": "mulher nua",
+     "dim": "65.0 × 54.0 cm",
+     "f": "Picabia,_Portrait_de_femme.jpg",
+     "h": "a7",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.navigart.fr/mamcs/artwork/francis-picabia-francis-martinez-de-picabia-dit-main-mysterieuse-portrait-de-femme-250000000005306\">navigart.fr/mamcs</a>",
+      "uso": "Public domain",
+      "w": 799,
+      "h": 973
+     },
+     "wiki": {},
+     "bg": "#0c0c0d",
+     "pal": [
+      "#030304",
+      "#d0a44b",
+      "#342c1d",
+      "#b2761c",
+      "#6a4e26"
+     ]
+    },
+    {
+     "q": "Q131882318",
+     "t": "Salicis",
+     "en": "Salicis",
+     "a": "1929",
+     "d": "painting by Francis Picabia",
+     "m": "Musée National d'Art Moderne",
+     "tec": "madeira compensada, tinta a óleo",
+     "g": "",
+     "r": "",
+     "dim": "157.0 × 90.0 cm",
+     "f": "Francis_Picabia,_1929_-_Salicis.jpg",
+     "h": "c8",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "Francis Picabia",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.centrepompidou.fr/fr/ressources/oeuvre/c695MB\">https://www.centrepompidou.fr/fr/ressources/oeuvre/c695MB</a>",
+      "uso": "Public domain",
+      "w": 374,
+      "h": 638
+     },
+     "wiki": {},
+     "bg": "#9e611c",
+     "pal": [
+      "#774a1c",
+      "#ad6218",
+      "#cd8731"
+     ]
+    },
+    {
+     "q": "Q137844407",
+     "t": "",
+     "en": "",
+     "a": "1920",
+     "d": "1921–1922 painting by Francis Picabia",
+     "m": "",
+     "tec": "papel, aquarela",
+     "g": "",
+     "r": "",
+     "dim": "71.0 × 58.0 cm",
+     "f": "Francis_picabia_magneto_anglaise_2017_CKS_13486_0117_000(011202).jpg",
+     "h": "9d",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.christies.com/lot/lot-6059220\">Christie's</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file-description\" title=\"Edit this a",
+      "uso": "Public domain",
+      "w": 2647,
+      "h": 3200
+     },
+     "wiki": {},
+     "bg": "#eae0c7",
+     "pal": [
+      "#2a2a2b",
+      "#eae190",
+      "#ded7bb",
+      "#99927e"
+     ]
+    },
+    {
+     "q": "Q141432021",
+     "t": "",
+     "en": "",
+     "a": "1904",
+     "d": "",
+     "m": "",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "61.0 × 81.0 cm",
+     "f": "Moret-sur-Loing,_1904.jpg",
+     "h": "c8",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.mutualart.com/Artwork/Moret-sur-Loing/D4E5AC6FE49FD77A\">https://www.mutualart.com/Artwork/Moret-sur-Loing/D4E5AC6FE49FD77A</a>",
+      "uso": "Public domain",
+      "w": 570,
+      "h": 458
+     },
+     "wiki": {},
+     "bg": "#a8b9d0",
+     "pal": [
+      "#b5c7d9",
+      "#949b9b",
+      "#93acc8"
+     ]
+    },
+    {
+     "q": "Q19925398",
+     "t": "Egoïsme",
+     "en": "Egoïsme",
+     "a": "1948",
+     "d": "pintura de Francis Picabia",
+     "m": "Museum Boymans-van Beuningen",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1947-50_-_Égoisme.jpg",
+     "h": "ad",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sartle.com/artwork/barcelona-francis-picabia\">https://www.sartle.com/artwork/barcelona-francis-picabia</a>",
+      "uso": "Public domain",
+      "w": 900,
+      "h": 1208
+     },
+     "wiki": {},
+     "bg": "#151713",
+     "pal": [
+      "#171814",
+      "#e1e0d7",
+      "#496063",
+      "#723734",
+      "#aa9a7b"
+     ]
+    },
+    {
+     "q": "Q20267700",
+     "t": "Edtaonisl (Ecclesiastic)",
+     "en": "Edtaonisl (Ecclesiastic)",
+     "a": "1913",
+     "d": "pintura de Francis Picabia",
+     "m": "Art Institute of Chicago",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Aerrapc_Guggenheim_art_photo_(189).png",
+     "h": "c6",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Aerrapc\" title=\"User:Aerrapc\">Aerra Carnicom</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 1152,
+      "h": 1137
+     },
+     "wiki": {},
+     "bg": "#503122",
+     "pal": [
+      "#3e2b24",
+      "#60493c",
+      "#1c140f",
+      "#bc8d65",
+      "#90452e"
+     ]
+    },
+    {
+     "q": "Q20816718",
+     "t": "Catch as Catch Can",
+     "en": "Catch as Catch Can",
+     "a": "1913",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu de Arte de Filadélfia",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "105.4 × 86.4 cm",
+     "f": "Francis_Picabia,_1913,_Catch_as_Catch_Can,_oil_on_canvas,_100.6_x_81.6_cm,_Philadelphia_Museum_of_Art.jpg",
+     "h": "48",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<div class=\"fn value\">\n<a href=\"https://en.wikipedia.org/wiki/Francis_Picabia\" class=\"extiw\" title=\"w:Francis Picabia\">w:Francis Picabia</a></div>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.philamuseum.org/collections/permanent/51074.html\">Philadelphia Museum of Art</a>",
+      "uso": "Public domain",
+      "w": 855,
+      "h": 1061
+     },
+     "wiki": {},
+     "bg": "#484521",
+     "pal": [
+      "#383b28",
+      "#ab8c6a",
+      "#1a2216",
+      "#6a491d",
+      "#5f5b44"
+     ]
+    },
+    {
+     "q": "Q20816721",
+     "t": "Physical Culture",
+     "en": "Physical Culture",
+     "a": "1913",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu de Arte de Filadélfia",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Aerrapc_Guggenheim_art_photo_(113).png",
+     "h": "f0",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Aerrapc\" title=\"User:Aerrapc\">Aerra Carnicom</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 1936,
+      "h": 1288
+     },
+     "wiki": {},
+     "bg": "#b09886",
+     "pal": [
+      "#b49b87",
+      "#a37656",
+      "#191410",
+      "#422e25",
+      "#7f4832"
+     ]
+    },
+    {
+     "q": "Q27667303",
+     "t": "Amsel ou Sagesse",
+     "en": "Amsel ou Sagesse",
+     "a": "1930",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu Nacional Centro de Arte Reina Sofia",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "162.0 × 130.0 cm",
+     "f": "Francis_Picabia-Amsel_ou_Sogesse_1930.jpg",
+     "h": "0b",
+     "commons": {
+      "lic": "CC BY 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Joseolgon\" title=\"User:Joseolgon\">Joseolgon</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution 4.0",
+      "w": 3548,
+      "h": 4644
+     },
+     "wiki": {},
+     "bg": "#4b3225",
+     "pal": [
+      "#523625",
+      "#7c502f",
+      "#ad7745",
+      "#c89254"
+     ]
+    },
+    {
+     "q": "Q28552928",
+     "t": "The Fig-Leaf",
+     "en": "The Fig-Leaf",
+     "a": "1922",
+     "d": "pintura de Francis Picabia",
+     "m": "Tate",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "160.0 × 200.0 cm",
+     "f": "Francis_Picabia,_1922_-_La_Feuille_de_vigne.jpg",
+     "h": "52",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.tate.org.uk/art/artworks/picabia-the-fig-leaf-t03845\">https://www.tate.org.uk/art/artworks/picabia-the-fig-leaf-t03845</a>",
+      "uso": "Public domain",
+      "w": 1237,
+      "h": 1536
+     },
+     "wiki": {},
+     "bg": "#e5dccf",
+     "pal": [
+      "#e3dbcd",
+      "#222326",
+      "#bcb5ac"
+     ]
+    },
+    {
+     "q": "Q28553931",
+     "t": "Otaïti",
+     "en": "Otaïti",
+     "a": "1930",
+     "d": "pintura de Francis Picabia",
+     "m": "Tate",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "130.3 × 194.0 cm",
+     "f": "Francis_Picabia_Otaïti.jpg",
+     "h": "a8",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.tate.org.uk/art/artworks/picabia-otaiti-t11982\">https://www.tate.org.uk/art/artworks/picabia-otaiti-t11982</a>",
+      "uso": "Public domain",
+      "w": 1027,
+      "h": 1536
+     },
+     "wiki": {},
+     "bg": "#2f2f2b",
+     "pal": [
+      "#413d32",
+      "#232320"
+     ]
+    },
+    {
+     "q": "Q77471143",
+     "t": "Sad Visage",
+     "en": "Sad Visage",
+     "a": "1912",
+     "d": "pintura de Francis Picabia",
+     "m": "Albright–Knox Art Gallery",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Aerrapc_Guggenheim_art_photo_(137).png",
+     "h": "37",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Aerrapc\" title=\"User:Aerrapc\">Aerra Carnicom</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 1936,
+      "h": 1288
+     },
+     "wiki": {},
+     "bg": "#95796b",
+     "pal": [
+      "#92796f",
+      "#151313",
+      "#423732",
+      "#b29585",
+      "#5c5456"
+     ]
+    },
+    {
+     "q": "Q94652093",
+     "t": "",
+     "en": "",
+     "a": "1926",
+     "d": "pintura de Francis Picabia",
+     "m": "Museu de Grenoble",
+     "tec": "tinta a óleo, tela de fibras",
+     "g": "",
+     "r": "",
+     "dim": "105.7 × 75.7 cm",
+     "f": "Francis_Picabia_-_Idylle.jpg",
+     "h": "ab",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Jvillafruela\" title=\"User:Jvillafruela\">Jérôme Villafruela</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 3255,
+      "h": 4602
+     },
+     "wiki": {},
+     "bg": "#648aa7",
+     "pal": [
+      "#5f85a1",
+      "#485162",
+      "#2a2e39",
+      "#556d82",
+      "#87a4b4"
+     ]
+    },
+    {
+     "q": "Q115132415",
+     "t": "",
+     "en": "",
+     "a": "1906",
+     "d": "painting by Francis Picabia",
+     "m": "Richard Green Fine Paintings",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "46.4 × 54.9 cm",
+     "f": "Francis_Picabia_-_Bords_de_l'Yonne,_effet_de_soleil.jpg",
+     "h": "c9",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.richardgreen.com/featured-artists\">Richard Green Fine Paintings</a> <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.richardgreen.com/images_products/HD_BY109.jpg\">[1]</a>",
+      "uso": "Public domain",
+      "w": 1920,
+      "h": 1609
+     },
+     "wiki": {},
+     "bg": "#a2b4b6",
+     "pal": [
+      "#315053",
+      "#608381",
+      "#7e9fa3",
+      "#9eb5ba",
+      "#c8c8ba"
+     ]
+    },
+    {
+     "q": "Q116143445",
+     "t": "",
+     "en": "",
+     "a": "1909",
+     "d": "painting by Francis Picabia",
+     "m": "Fondation Corboud",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "89.8 × 117.2 cm",
+     "f": "Le_port_de_Saint-Tropez,_effet_de_soleil,_Francis_Picabia_(Dep._0728_FC).jpg",
+     "h": "16",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.artnet.de/k%C3%BCnstler/francis-picabia/le-port-de-saint-tropez-effet-de-soleil-On0MDu9NnnHC2Xyu3xO54Q2\">artnet.de</a>",
+      "uso": "Public domain",
+      "w": 601,
+      "h": 470
+     },
+     "wiki": {},
+     "bg": "#84869a",
+     "pal": [
+      "#766776",
+      "#8e99ac",
+      "#b89868",
+      "#463b4a",
+      "#adb7af"
+     ]
+    },
+    {
+     "q": "Q124684321",
+     "t": "La Révolution espagnole",
+     "en": "La Révolution espagnole",
+     "a": "1937",
+     "d": "painting by Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1937_-_La_Révolution_espagnole.jpg",
+     "h": "01",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.dadart.com/dadaisme/dada/011-dada-francis-picabia.html\">https://www.dadart.com/dadaisme/dada/011-dada-francis-picabia.html</a>",
+      "uso": "Public domain",
+      "w": 675,
+      "h": 840
+     },
+     "wiki": {},
+     "bg": "#93968e",
+     "pal": [
+      "#37302b",
+      "#5e5c53",
+      "#7b847d",
+      "#783b2a",
+      "#9ca299"
+     ]
+    },
+    {
+     "q": "Q124684406",
+     "t": "La Femme et l'idole",
+     "en": "La Femme et l'idole",
+     "a": "1943",
+     "d": "painting by Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1943_-_Femme_comme_une_idole.jpg",
+     "h": "a5",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://arthive.com/fr/artists/6531~Francis_Picabia/works/464570~Femme_comme_une_idole\">https://arthive.com/fr/artists/6531~Francis_Picabia/works/464570~Femme_comme_une_idole</a>",
+      "uso": "Public domain",
+      "w": 447,
+      "h": 650
+     },
+     "wiki": {},
+     "bg": "#53351d",
+     "pal": [
+      "#362217",
+      "#150606",
+      "#ab451f",
+      "#bf8030",
+      "#826426"
+     ]
+    },
+    {
+     "q": "Q124684425",
+     "t": "La Femme au monocle",
+     "en": "La Femme au monocle",
+     "a": "1924",
+     "d": "painting by Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1924_-_La_Femme_au_monocle.jpg",
+     "h": "ab",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://connectionleadership.com/wp-content/uploads/2023/12/Lafemmeaumonocle-Picabia-Aixenprovence-Granet2018.jpg\">https://connectionleadership.com/wp-content/uploads/2023/12/Lafemmeaumonocle-Picabia-Aixenprovence-Granet2018.jpg</a>",
+      "uso": "Public domain",
+      "w": 419,
+      "h": 600
+     },
+     "wiki": {},
+     "bg": "#292725",
+     "pal": [
+      "#232221",
+      "#787478",
+      "#4a2d21",
+      "#869299",
+      "#70594d"
+     ]
+    },
+    {
+     "q": "Q124685435",
+     "t": "Veglione, Cannes",
+     "en": "Veglione, Cannes",
+     "a": "1924",
+     "d": "painting by Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1924_-_Veglione,_Cannes.jpg",
+     "h": "f7",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"http://maximememoirevive.blogspot.com/2016/11/picabia-avec-un-s.html\">http://maximememoirevive.blogspot.com/2016/11/picabia-avec-un-s.html</a>",
+      "uso": "Public domain",
+      "w": 1690,
+      "h": 2138
+     },
+     "wiki": {},
+     "bg": "#634c59",
+     "pal": [
+      "#555054",
+      "#a8908f",
+      "#10151c",
+      "#7a7777",
+      "#d7ceca"
+     ]
+    },
+    {
+     "q": "Q124685442",
+     "t": "Lever de soleil",
+     "en": "Lever de soleil",
+     "a": "1924",
+     "d": "painting by Francis Picabia",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia,_1924_-_Lever_de_soleil.jpg",
+     "h": "62",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://maximememoirevive.blogspot.com/2016/11/picabia-avec-un-s.html\">https://maximememoirevive.blogspot.com/2016/11/picabia-avec-un-s.html</a>",
+      "uso": "Public domain",
+      "w": 527,
+      "h": 785
+     },
+     "wiki": {},
+     "bg": "#bdc6e7",
+     "pal": [
+      "#19162f",
+      "#626a99",
+      "#cad0d1",
+      "#94b0aa",
+      "#3c3660"
+     ]
+    },
+    {
+     "q": "Q131586242",
+     "t": "",
+     "en": "",
+     "a": "1920",
+     "d": "painting by Francis Picabia",
+     "m": "Kunsthaus Zürich",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Francis_Picabia_-_Le_Lierre_unique_eunuque_-_1985-0007_-_Kunsthaus_Zürich.jpg",
+     "h": "e4",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francis_Picabia\" class=\"extiw\" title=\"w:en:Francis Picabia\"><span title=\"French painter and writer (1879–1953)\">Francis Picabia</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collection.kunsthaus.ch/en/collection/item/2279/\">Kunsthaus Zürich</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file-descriptio",
+      "uso": "Public domain",
+      "w": 1200,
+      "h": 863
+     },
+     "wiki": {},
+     "bg": "#3f484d",
+     "pal": [
+      "#363d45",
+      "#c4c4c8",
+      "#919292",
+      "#636668"
+     ]
+    }
+   ]
+  },
+  "Jindřich Štyrský": {
+   "q": "Q1261996",
+   "nasc": "1899-08-11",
+   "morte": "1942-03-21",
+   "pais": "Checoslováquia",
+   "mov": "",
+   "obras": [
+    {
+     "q": "Q22976979",
+     "t": "Sleepwalker",
+     "en": "Sleepwalker",
+     "a": "1925",
+     "d": "pintura de Jindřich Štyrský",
+     "m": "Galeria Morava de Brno",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "60.3 × 30.8 cm",
+     "f": "Jindřich_Štyrský_-_Náměsíčná_(1925)_(2).jpg",
+     "h": "2d",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.europeana.eu/cs/item/2063619/CZR_280_009\">https://www.europeana.eu/cs/item/2063619/CZR_280_009</a>",
+      "uso": "Public domain",
+      "w": 2816,
+      "h": 5647
+     },
+     "wiki": {
+      "en": "Sleepwalker (Štyrský)"
+     },
+     "resumo_en": "Sleepwalker, \"Somnambulist\" is a painting from 1925 by Czech surrealist Jindřich Štyrský.",
+     "bg": "#b8b4a6",
+     "pal": [
+      "#a4afa4",
+      "#d1d2c6",
+      "#8f897a"
+     ]
+    },
+    {
+     "q": "Q55411983",
+     "t": "",
+     "en": "",
+     "a": "",
+     "d": "pintura de Jindřich Štyrský",
+     "m": "Galeria Morava de Brno",
+     "tec": "tinta a óleo, madeira",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Jindřich_Štyrský_–_Vesnice_s_kostelem_a_rybníkem.jpg",
+     "h": "66",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.webumenia.sk/dielo/CZE:MG.A_1408\">https://www.webumenia.sk/dielo/CZE:MG.A_1408</a>",
+      "uso": "Public domain",
+      "w": 885,
+      "h": 984
+     },
+     "wiki": {},
+     "bg": "#939d7e",
+     "pal": [
+      "#334947",
+      "#c8c3a7",
+      "#6f9576",
+      "#ab781a",
+      "#49745d"
+     ]
+    },
+    {
+     "q": "Q117213448",
+     "t": "From My Diary",
+     "en": "From My Diary",
+     "a": "1933",
+     "d": "painting by Jindřich Štyrský",
+     "m": "Galeria Nacional de Praga",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "135.0 × 205.0 cm",
+     "f": "1933_Štyrský_Aus_meinem_Tagebuch_Nationalgalerie_Prag_anagoria.jpg",
+     "h": "72",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, <a href=\"//commons.wikimedia.org/wiki/User:Anagoria\" title=\"User:Anagoria\">anagoria</a>",
+      "uso": "Public domain",
+      "w": 12000,
+      "h": 9892
+     },
+     "wiki": {},
+     "bg": "#606d6e",
+     "pal": [
+      "#3f74a1",
+      "#5f8cad",
+      "#2d475c",
+      "#6a757a",
+      "#9ba5a9"
+     ]
+    },
+    {
+     "q": "Q117214337",
+     "t": "Roots",
+     "en": "Roots",
+     "a": "1934",
+     "d": "painting by Jindřich Štyrský",
+     "m": "Galeria Nacional de Praga",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "65.0 × 92.0 cm",
+     "f": "1934_Štyrský_Wurzeln_02_Nationalgalerie_Prag_anagoria.jpg",
+     "h": "71",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, <a href=\"//commons.wikimedia.org/wiki/User:Anagoria\" title=\"User:Anagoria\">anagoria</a>",
+      "uso": "Public domain",
+      "w": 12000,
+      "h": 8482
+     },
+     "wiki": {},
+     "bg": "#756a5c",
+     "pal": [
+      "#674538",
+      "#899b9f",
+      "#8f7e72",
+      "#adaea8",
+      "#d6c3b3"
+     ]
+    },
+    {
+     "q": "Q117215148",
+     "t": "Landscape with a Bridge",
+     "en": "Landscape with a Bridge",
+     "a": "1921",
+     "d": "painting by Jindřich Štyrský",
+     "m": "Galeria Nacional de Praga",
+     "tec": "tinta a óleo, madeira",
+     "g": "pintura de paisagem",
+     "r": "",
+     "dim": "46.0 × 55.0 cm",
+     "f": "1921_Štyrský_Landschaft_mit_Brücke_Nationalgalerie_Prag_anagoria.jpg",
+     "h": "05",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, <a href=\"//commons.wikimedia.org/wiki/User:Anagoria\" title=\"User:Anagoria\">anagoria</a>",
+      "uso": "Public domain",
+      "w": 12000,
+      "h": 9252
+     },
+     "wiki": {},
+     "bg": "#735f34",
+     "pal": [
+      "#6d5226",
+      "#7d7344",
+      "#d9c6a2",
+      "#b38a4d",
+      "#bea26d"
+     ]
+    },
+    {
+     "q": "Q117215186",
+     "t": "A Letter",
+     "en": "A Letter",
+     "a": "1934",
+     "d": "painting by Jindřich Štyrský",
+     "m": "Galeria Nacional de Praga",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "66.0 × 55.0 cm",
+     "f": "1934_Štyrský_Ein_Buchstabe_Nationalgalerie_Prag_anagoria.jpg",
+     "h": "11",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, <a href=\"//commons.wikimedia.org/wiki/User:Anagoria\" title=\"User:Anagoria\">anagoria</a>",
+      "uso": "Public domain",
+      "w": 9725,
+      "h": 12000
+     },
+     "wiki": {},
+     "bg": "#47473e",
+     "pal": [
+      "#67696a",
+      "#b59a7c",
+      "#303134",
+      "#9a7b61",
+      "#dbc6a6"
+     ]
+    },
+    {
+     "q": "Q142246420",
+     "t": "Roots",
+     "en": "Roots",
+     "a": "1934",
+     "d": "painting by Jindřich Štyrský (1899–1942)",
+     "m": "Galeria Nacional de Praga",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "1934_Štyrský_Wurzeln_01_Nationalgalerie_Prag_anagoria.jpg",
+     "h": "fe",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jind%C5%99ich_%C5%A0tyrsk%C3%BD\" class=\"extiw\" title=\"w:en:Jindřich Štyrský\"><span title=\"Czech photographer, painter, writer and artist (1899-1942)\">Jindřich Štyrský</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, <a href=\"//commons.wikimedia.org/wiki/User:Anagoria\" title=\"User:Anagoria\">anagoria</a>",
+      "uso": "Public domain",
+      "w": 12000,
+      "h": 10857
+     },
+     "wiki": {},
+     "bg": "#9caa9f",
+     "pal": [
+      "#837975",
+      "#8da0a1",
+      "#423735",
+      "#aabcb3",
+      "#cbd5cb"
+     ]
+    }
+   ]
+  },
+  "Alberto Savinio": {
+   "q": "Q691973",
+   "nasc": "1891-08-25",
+   "morte": "1952-05-05",
+   "pais": "Reino da Itália, Itália",
+   "mov": "arte metafísica",
+   "obras": [
+    {
+     "q": "Q122913233",
+     "t": "Orpheus and Eurydice",
+     "en": "Orpheus and Eurydice",
+     "a": "1951",
+     "d": "painting by Alberto Savinio",
+     "m": "Galleria d'arte moderna",
+     "tec": "têmpera, madeira",
+     "g": "pintura mitológica",
+     "r": "mulher, homem, Eurídice, Orfeu e Eurídice (lenda), Orfeu",
+     "dim": "80.0 × 100.0 cm",
+     "f": "Alberto_savinio,_orfeo_ed_euridice,_1951_(firenze,_gam)_01.jpg",
+     "h": "b4",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Sailko\" title=\"User:Sailko\">Sailko</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 2412,
+      "h": 2056
+     },
+     "wiki": {},
+     "bg": "#413423",
+     "pal": [
+      "#18110f",
+      "#c8c1b0",
+      "#695d4f",
+      "#484138",
+      "#9f9384"
+     ]
+    },
+    {
+     "q": "Q124740083",
+     "t": "",
+     "en": "",
+     "a": "1929",
+     "d": "painting by Alberto Savinio",
+     "m": "Museo d'arte moderna e contemporanea di Trento e Rovereto",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Alberto_savinio,_ulisse_e_polifemo,_1929_(mart).jpg",
+     "h": "21",
+     "commons": {
+      "lic": "CC BY 3.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Sailko\" title=\"User:Sailko\">Sailko</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution 3.0",
+      "w": 4200,
+      "h": 3538
+     },
+     "wiki": {},
+     "bg": "#a07d4d",
+     "pal": [
+      "#4f301c",
+      "#c5aa85",
+      "#1d160f",
+      "#a6764a",
+      "#988d71"
+     ]
+    }
+   ]
+  },
+  "Pierre Roy": {
+   "q": "Q1347013",
+   "nasc": "1880-08-10",
+   "morte": "1950-09-26",
+   "pais": "França",
+   "mov": "",
+   "obras": []
+  },
+  "Marcel Duchamp": {
+   "q": "Q5912",
+   "nasc": "1887-07-28",
+   "morte": "1968-10-02",
+   "pais": "França, Estados Unidos",
+   "mov": "Dadaísmo, arte conceptual, surrealismo",
+   "obras": [
+    {
+     "q": "Q1206847",
+     "t": "Fonte",
+     "en": "Fountain",
+     "a": "1917",
+     "d": "readymade sculpture attributed to Marcel Duchamp consisting of a porcelain urinal signed \"R. Mutt 1917\"",
+     "m": "",
+     "tec": "tinta a óleo, porcelana",
+     "g": "escultura",
+     "r": "",
+     "dim": "36.0 × 48.0 cm",
+     "f": "Duchamp_Fountaine.jpg",
+     "h": "f6",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marcel_Duchamp\" class=\"extiw\" title=\"w:en:Marcel Duchamp\"><span title=\"French painter, sculptor, and chess player (1887–1968)\">Marcel Duchamp</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external text\" href=\"https://sdrc.lib.uiowa.edu/dada/blindman/2/04.htm\">src</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20070903221519/http://arthistory.about.com/od/dada/ig/DadaatMoMANewYork/dada_newyork_07.htm\">Original picture by Stieglit",
+      "uso": "Public domain",
+      "w": 2370,
+      "h": 2499
+     },
+     "wiki": {
+      "en": "Fountain (Duchamp)",
+      "es": "Fuente (Duchamp)",
+      "fr": "Fontaine (Duchamp)",
+      "pt": "Fonte (Duchamp)"
+     },
+     "resumo_pt": "Fonte ou A Fonte é uma obra ready-made datada de 1917 e realizada pelo artista dadaísta Marcel Duchamp. Trata-se de um urinol branco de porcelana exibido em ângulo invertido e marcado lateralmente com uma assinatura em tinta preta, \"R. Mutt\". Surgiu em abril de 1917, como uma peça de encanamento comum escolhida por Duchamp e enviada para a exposição inaugural da Sociedade dos Artistas Independentes [en], realizada no Grand Central Palace em Nova Iorque.",
+     "resumo_en": "Fountain was a readymade sculpture attributed to Marcel Duchamp in 1917, consisting of a porcelain urinal signed \"R. Mutt\". The work is regarded by art historians and theorists of the avant-garde as a major landmark in 20th-century art.",
+     "bg": "#57524b",
+     "pal": [
+      "#d3d0cb",
+      "#3f3a35",
+      "#77736c",
+      "#59544e",
+      "#9b9791"
+     ]
+    },
+    {
+     "q": "Q164918",
+     "t": "Bicycle Wheel",
+     "en": "Bicycle Wheel",
+     "a": "1913",
+     "d": "sculpture series by Marcel Duchamp",
+     "m": "Museum Ludwig",
+     "tec": "roda",
+     "g": "ready-made, arte conceptual",
+     "r": "",
+     "dim": "51.0 × 25.0 cm",
+     "f": "Bicycle_Wheel.jpg",
+     "h": "14",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Toohool\" title=\"User:Toohool\">Toohool</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 3024,
+      "h": 4032
+     },
+     "wiki": {
+      "en": "Bicycle Wheel",
+      "es": "Rueda de bicicleta (Marcel Duchamp)",
+      "fr": "Roue de bicyclette (Duchamp)"
+     },
+     "resumo_en": "Bicycle Wheel is an early readymade created by French artist Marcel Duchamp in 1913. Consisting of a bicycle wheel mounted upside down on a wooden stool, it is often considered one of the earliest examples of kinetic sculpture. Although later categorized as a readymade, Bicycle Wheel was not originally intended as an artwork.",
+     "bg": "#a7a097",
+     "pal": [
+      "#a19a90",
+      "#beb8af",
+      "#868078"
+     ]
+    },
+    {
+     "q": "Q3339457",
+     "t": "Troom troom",
+     "en": "Troom troom",
+     "a": "1914",
+     "d": "readymade by Marcel Duchamp",
+     "m": "Israel Museum",
+     "tec": "ferro",
+     "g": "ready-made",
+     "r": "",
+     "dim": "",
+     "f": "Bottle_Rack_-_Marcel_Duchamp.jpg",
+     "h": "ce",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Toohool\" title=\"User:Toohool\">Toohool</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 3024,
+      "h": 3360
+     },
+     "wiki": {
+      "fr": "Porte-bouteilles (œuvre)"
+     },
+     "bg": "#aeb6b1",
+     "pal": [
+      "#b1c4cb",
+      "#ede4d9",
+      "#41413d",
+      "#a88265",
+      "#938f85"
+     ]
+    },
+    {
+     "q": "Q17000713",
+     "t": "readymades of Marcel Duchamp",
+     "en": "readymades of Marcel Duchamp",
+     "a": "",
+     "d": "series of artworks by Marcel Duchamp",
+     "m": "",
+     "tec": "",
+     "g": "ready-made",
+     "r": "",
+     "dim": "",
+     "f": "Bicycle_wheel_by_Marcel_Duchamp,_1913,_this_version_1964_-_Galleria_nazionale_d'arte_moderna_-_Rome,_Italy_-_DSC05467.jpg",
+     "h": "51",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 3648,
+      "h": 5472
+     },
+     "wiki": {
+      "en": "Readymades of Marcel Duchamp"
+     },
+     "resumo_en": "The readymades of Marcel Duchamp are ordinary manufactured objects that the artist selected and modified, as an antidote to what he called \"retinal art\". By simply choosing the object and repositioning or joining, titling and signing it, the found object became art.",
+     "bg": "#7b6f4e",
+     "pal": [
+      "#7c87a2",
+      "#887951",
+      "#635e50",
+      "#483e2c",
+      "#a5abb7"
+     ]
+    },
+    {
+     "q": "Q20816340",
+     "t": "Chocolate Grinder (No. 1)",
+     "en": "Chocolate Grinder (No. 1)",
+     "a": "1913",
+     "d": "pintura de Marcel Duchamp",
+     "m": "Philadelphia Museum of Art",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "61.9 × 64.5 cm",
+     "f": "Chocolate_Grinder_(No._1).jpg",
+     "h": "ae",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marcel_Duchamp\" class=\"extiw\" title=\"w:en:Marcel Duchamp\"><span title=\"French painter, sculptor, and chess player (1887–1968)\">Marcel Duchamp</span></a></bdi>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Public domain",
+      "w": 3024,
+      "h": 4032
+     },
+     "wiki": {
+      "fr": "Broyeuse de chocolat, n°1"
+     },
+     "bg": "#ecdec6",
+     "pal": [
+      "#211a12",
+      "#a18867",
+      "#f3e4ce",
+      "#bea983",
+      "#866b4d"
+     ]
+    },
+    {
+     "q": "Q20816341",
+     "t": "Chocolate Grinder (No. 2)",
+     "en": "Chocolate Grinder (No. 2)",
+     "a": "1914",
+     "d": "pintura de Marcel Duchamp",
+     "m": "Philadelphia Museum of Art",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "65.4 × 54.3 cm",
+     "f": "Chocolate_Grinder_No._2.jpg",
+     "h": "67",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marcel_Duchamp\" class=\"extiw\" title=\"w:en:Marcel Duchamp\"><span title=\"French painter, sculptor, and chess player (1887–1968)\">Marcel Duchamp</span></a></bdi>",
+      "credito": "<i><a rel=\"nofollow\" class=\"external text\" href=\"https://philamuseum.org/collection/object/51530\">Chocolate Grinder (No. 2)</a></i>, Philadelphia Museum of Art",
+      "uso": "Public domain",
+      "w": 5451,
+      "h": 6586
+     },
+     "wiki": {
+      "fr": "Broyeuse de chocolat, n°2"
+     },
+     "bg": "#3b3939",
+     "pal": [
+      "#413d3c",
+      "#956337",
+      "#cfa562",
+      "#ac8353"
+     ]
+    },
+    {
+     "q": "Q60462546",
+     "t": "Belle Haleine, Eau de Voilette",
+     "en": "Belle Haleine, Eau de Voilette",
+     "a": "",
+     "d": "work of art by Marcel Duchamp, with the assistance of Man Ray",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Marcel_Duchamp_(Rrose_Selavy),_Man_Ray,_1920-21,_Belle_Haleine,_Eau_de_Voilette.jpg",
+     "h": "3c",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Man_Ray\" class=\"extiw\" title=\"w:en:Man Ray\"><span title=\"American and French visual artist (1890–1976)\">Man Ray</span></a></bdi> / <bdi><a href=\"https://en.wikipedia.org/wiki/en:Marcel_Duchamp\" class=\"extiw\" title=\"w:en:Marcel Duchamp\"><span title=\"Fren",
+      "credito": "<a href=\"https://en.wikipedia.org/wiki/Christie%27s\" class=\"extiw\" title=\"en:Christie's\">Christie's</a>, LotFinder:  entry  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.christies.com/LotFinder/lot_details.aspx?intObjectID=5733964\">5733964</a> (sale 3561, lot 239, Paris, 16 November 2013",
+      "uso": "Public domain",
+      "w": 2475,
+      "h": 3200
+     },
+     "wiki": {
+      "en": "Belle Haleine, Eau de Voilette"
+     },
+     "resumo_en": "Belle Haleine, Eau de Voilette is a work of art by Marcel Duchamp, with the assistance of Man Ray. First conceived in 1920, created spring of 1921, Belle Haleine is one of the readymades of Marcel Duchamp, or more specifically a rectified ready-made. This \"readymade\" consisted of a Rigaud brand perfume bottle with a modified label.",
+     "bg": "#837b6a",
+     "pal": [
+      "#736b5a",
+      "#4d4336",
+      "#b5ab9a",
+      "#988d7c"
+     ]
+    },
+    {
+     "q": "Q6753412",
+     "t": "The Bride",
+     "en": "The Bride",
+     "a": "1912",
+     "d": "pintura de Marcel Duchamp",
+     "m": "Philadelphia Museum of Art",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Aerrapc_Guggenheim_art_photo_(142).png",
+     "h": "35",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Aerrapc\" title=\"User:Aerrapc\">Aerra Carnicom</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 1288,
+      "h": 1936
+     },
+     "wiki": {},
+     "bg": "#87695c",
+     "pal": [
+      "#86685b",
+      "#553425",
+      "#0f0805",
+      "#2e1d15"
+     ]
+    },
+    {
+     "q": "Q19882531",
+     "t": "Nude (Study), Sad Young Man on a Train",
+     "en": "Nude (Study), Sad Young Man on a Train",
+     "a": "1911",
+     "d": "pintura de Marcel Duchamp",
+     "m": "Solomon R. Guggenheim Museum",
+     "tec": "tinta a óleo, madeira",
+     "g": "auto-retrato nu",
+     "r": "",
+     "dim": "100.0 × 73.0 cm",
+     "f": "Aerrapc_Guggenheim_art_photo_(145).png",
+     "h": "6f",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Aerrapc\" title=\"User:Aerrapc\">Aerra Carnicom</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 869,
+      "h": 1155
+     },
+     "wiki": {
+      "fr": "Jeune homme triste dans un train"
+     },
+     "bg": "#2f160e",
+     "pal": [
+      "#16100c",
+      "#3e2016",
+      "#6f4b3d"
+     ]
+    },
+    {
+     "q": "Q19883612",
+     "t": "Passage from Virgin to Bride",
+     "en": "Passage from Virgin to Bride",
+     "a": "1912",
+     "d": "pintura de Marcel Duchamp",
+     "m": "Museum of Modern Art",
+     "tec": "tinta a óleo, tela",
+     "g": "",
+     "r": "",
+     "dim": "59.4 × 54.0 cm",
+     "f": "Aerrapc_Guggenheim_art_photo_(140).png",
+     "h": "b1",
+     "commons": {
+      "lic": "CC BY-SA 4.0",
+      "cop": "True",
+      "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Aerrapc\" title=\"User:Aerrapc\">Aerra Carnicom</a>",
+      "credito": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "uso": "Creative Commons Attribution-Share Alike 4.0",
+      "w": 1133,
+      "h": 1178
+     },
+     "wiki": {
+      "fr": "Le Passage de la Vierge à la Mariée"
+     },
+     "bg": "#0d0a07",
+     "pal": [
+      "#070603",
+      "#321f16",
+      "#68412d",
+      "#85604c"
+     ]
+    },
+    {
+     "q": "Q137739164",
+     "t": "Rotary Demisphere",
+     "en": "Rotary Demisphere",
+     "a": "1925",
+     "d": "sculpture by Marcel Duchamp",
+     "m": "",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "RotaryDemisphereMarcelDuchampManRay.jpg",
+     "h": "0c",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "Man Ray (1890-1976)",
+      "credito": "Christie's",
+      "uso": "Public domain",
+      "w": 2223,
+      "h": 3200
+     },
+     "wiki": {
+      "en": "Rotary Demisphere (Precision Optics)"
+     },
+     "resumo_en": "Rotary Demisphere (Precision Optics) is a 1925 kinetic sculpture by Marcel Duchamp.",
+     "bg": "#59554c",
+     "pal": [
+      "#635f53",
+      "#3e3e3d",
+      "#8f8c7a",
+      "#aca794",
+      "#c7c1ae"
+     ]
+    },
+    {
+     "q": "Q19883709",
+     "t": "Network of Stoppages",
+     "en": "Network of Stoppages",
+     "a": "1914",
+     "d": "pintura de Marcel Duchamp",
+     "m": "Museum of Modern Art",
+     "tec": "",
+     "g": "",
+     "r": "",
+     "dim": "",
+     "f": "Network_of_Stoppages.jpg",
+     "h": "f6",
+     "commons": {
+      "lic": "Public domain",
+      "cop": "False",
+      "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Marcel_Duchamp\" class=\"extiw\" title=\"w:en:Marcel Duchamp\"><span title=\"French painter, sculptor, and chess player (1887–1968)\">Marcel Duchamp</span></a></bdi>",
+      "credito": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.moma.org/collection/works/79600\">https://www.moma.org/collection/works/79600</a>",
+      "uso": "Public domain",
+      "w": 2000,
+      "h": 1507
+     },
+     "wiki": {},
+     "bg": "#2c2826",
+     "pal": [
+      "#2b2725",
+      "#72654b",
+      "#a39a8d",
+      "#b8b2a9",
+      "#9e8869"
+     ]
+    }
+   ]
+  },
+  "Hans Bellmer": {
+   "q": "Q213703",
+   "nasc": "1902-03-13",
+   "morte": "1975-02-24",
+   "pais": "Alemanha, França",
+   "mov": "surrealismo",
+   "obras": []
+  },
+  "Kurt Seligmann": {
+   "q": "Q450110",
+   "nasc": "1900-07-20",
+   "morte": "1962-01-02",
+   "pais": "Suíça, Estados Unidos",
+   "mov": "",
+   "obras": []
+  }
+ },
+ "obras_avulsas": []
+}
