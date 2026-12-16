@@ -15,11 +15,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ABELHA (p. 3)
 - **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
 - **Âncora editorial (Ateliê Psi):** Não fossem as asas e o canto, seriam só formigas; mas transformam o perfume das flores em mel imortal.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** mel, colmeia, imortalidade; Deméter e as Melissas; O Homem e seus Símbolos (Jaffé, símbolos na arte)
 - **Citação completa:**
 
-> "Incontáveis, organizadas, laboriosas, disciplinadas, infatigáveis, as abelhas não se diferenciariam das formigas, como elas símbolos das massas submetidas à inexorabilidade do destino (homem ou deus) que as acorrenta, se, além disso, não tivessem asas e canto, e não sublimassem em mel imortal o frágil perfume das flores. [...] Mas, quando consideradas individualmente, na qualidade de animadoras do universo entre a terra e o céu, podem também simbolizar seu princípio vital, materializar a alma. Nesse duplo aspecto - coletivo e individual, temporal e espiritual - é que consiste a riqueza de seu complexo simbólico por toda parte em que é testemunhado."
+> "Incontáveis, organizadas, laboriosas, disciplinadas, infatigáveis, as abelhas não se diferenciariam das formigas, como elas símbolos das massas submetidas à inexorabilidade do destino (homem ou deus) que as acorrenta, se, além disso, não tivessem asas e canto, e não sublimassem em mel* imortal o frágil perfume das flores. É quanto basta para conferir elevado alcance espiritual ao seu simbolismo, paralelamente ao temporal. Operárias da colmeia*, que se pode comparar com maior propriedade a um alegre ateliê do que a uma sombria usina, as abelhas asseguram a perenidade da espécie. Mas, quando consideradas individualmente, na qualidade de animadoras do universo entre a terra e o céu, podem também simbolizar seu princípio vital, materializar a alma. Nesse duplo aspecto — coletivo e individual, temporal e espiritual — é que consiste a riqueza de seu complexo simbólico por toda parte em que é testemunhado."
 
 ### Trecho 02 — A abelha que desaparece no inverno e ressurge
 
@@ -202,11 +202,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ACANTO (p. 10)
 - **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** Os espinhos nos capitéis e túmulos dizem que as provações da vida e da morte foram vencidas.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** ornamento coríntio, espinho, provação; arte funerária
 - **Citação completa:**
 
-> "Retém-se dessa lenda o fato de que, pelo menos originalmente e sobretudo na arquitetura funerária, o acanto era usado para indicar que as provações da vida e da morte, simbolizadas pelos espinhos da planta, haviam sido vencidas. O acanto ornamentava os capitéis coríntios, os carros fúnebres e as vestimentas dos grandes homens, porque os arquitetos, os defuntos e os heróis haviam sido homens que souberam vencer as dificuldades de suas tarefas. [...] Aquele que estiver ornado por essa folha venceu a maldição bíblica: O solo produzirá para ti espinhos e cardos (Gênesis, 3, 18), no sentido de que a provação vencida se transformou em glória."
+> "O simbolismo da folha de acanto, muito usada nas decorações antigas e medievais, deriva, essencialmente, dos espinhos dessa planta. Conta certa lenda, narrada por Vitrúvio, que o escultor Calímaco, no final do séc. V a.C., ao ornamentar um dos capitéis do túmulo de uma menina, se teria inspirado num ramalhete de folhas de acanto. Retém-se dessa lenda o fato de que, pelo menos originalmente e sobretudo na arquitetura funerária, o acanto era usado para indicar que as provações da vida e da morte, simbolizadas pelos espinhos da planta, haviam sido vencidas. O acanto ornamentava os capitéis coríntios, os carros fúnebres e as vestimentas dos grandes homens, porque os arquitetos, os defuntos e os heróis haviam sido homens que souberam vencer as dificuldades de suas tarefas. Como de tudo o que possui espinhos, fez-se igualmente do acanto o símbolo da terra virgem e da própria virgindade, que também significam uma outra espécie de triunfo. Aquele que estiver ornado por essa folha venceu a maldição bíblica: O solo produzirá para ti espinhos e cardos (Gênesis, 3, 18), no sentido de que a provação vencida se transformou em glória."
 
 ### Trecho 19 — O acrobata: equilíbrio crítico e não-conformismo
 
@@ -664,11 +664,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ALAVANCA (p. 27)
 - **Classificação Taxonômica:** SEM ENCAIXE (ferramenta maçônica; relação entre vontade e conhecimento)
 - **Âncora editorial (Ateliê Psi):** O valor da força se mede pelo valor daquilo que ela ajuda a levantar.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** maçonaria, força, ferramenta; vontade
 - **Citação completa:**
 
-> "A alavanca é princípio ativo, enquanto coloca em movimento o princípio passivo, a matéria inerte. Mas sua atividade resulta da vontade que a move e diante da qual parece passiva. [...] A alavanca simboliza apenas uma força instrumental, movida e controlada por uma força superior, e o valor de seu emprego só é medido pelo valor daquilo que ela ajuda a levantar."
+> "O simbolismo da alavanca é da mesma natureza do simbolismo da tesoura*; faz parte, como esta, das ferramentas maçônicas. A alavanca é princípio ativo, enquanto coloca em movimento o princípio passivo, a matéria inerte. Mas sua atividade resulta da vontade que a move e diante da qual parece passiva. Assim como notamos a respeito da tesoura, a vontade precede aqui o conhecimento. A alavanca é, como a tesoura, um intermediário passivo. Torna-se ativa só pelo poder de quem a utiliza: em si mesma, é inerte. Refere-se portanto ao conhecimento que só se torna iniciático se aquele que o possui é, ele próprio, passível de iniciação, isto é, capaz de compreender. A alavanca torna-se então a força fecunda... e perigosa, e é por isso que ela só deve se exprimir, quando controlada pela Regra, pelo Nível e pela Perpendicular (BOUM, 21). A alavanca simboliza apenas uma força instrumental, movida e controlada por uma força superior, e o valor de seu emprego só é medido pelo valor daquilo que ela ajuda a levantar."
 
 ### Trecho 61 — Alcíone: uma paz breve
 
@@ -727,14 +727,14 @@
 
 ### Trecho 66 — O alho contra o mau-olhado
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ALHO (p. 30)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ALHO (pp. 30–31)
 - **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** Vampiros, serpentes e loucura: o alho como agente protetor contra as influências nefastas.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** amuleto, mau-olhado, Hécate
 - **Citação completa:**
 
-> "Um ramalhete de cabeças de alho amarrado à cabeceira do leito ou um colar de flores de alho afastam os vampiros, segundo uma tradição da Europa Central. Plínio observa que o alho afasta as serpentes e protege da loucura. [...] Mas a crença mais persistente, na bacia mediterrânea e até na Índia é que o alho protege contra o mau-olhado. [...] Em todas essas práticas, o alho revela-se agente protetor contra influências nefastas ou agressões perigosas."
+> "Um ramalhete de cabeças de alho amarrado à cabeceira do leito ou um colar de flores de alho afastam os vampiros, segundo uma tradição da Europa Central. Plínio observa que o alho afasta as serpentes e protege da loucura. [...] Mas a crença mais persistente, na bacia mediterrânea e até na Índia é que o alho protege contra o mau-olhado. Por esta razão, encontram-se na Sicília, na Itália, na Grécia e na Índia ramalhetes de cabeças de alho amarradas com lã vermelha. Na Grécia, o simples fato de se pronunciar a palavra alho, esconjura a má sorte (HASE, verbete Evil eye). [...] Ainda em nossos dias, os pastores dos Cárpatos, antes de ordenhar pela primeira vez suas ovelhas, esfregam as mãos com alho bento, a fim de proteger o rebanho contra as mordidas de serpentes (KOPK, 434). Em todas essas práticas, o alho revela-se agente protetor contra influências nefastas ou agressões perigosas."
 
 ### Trecho 67 — A aliança: a vítima dividida
 
@@ -957,11 +957,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete AMARELO (p. 40)
 - **Classificação Taxonômica:** SEM ENCAIXE (teoria simbólica da cor)
 - **Âncora editorial (Ateliê Psi):** Uma cor que extravasa sempre dos limites em que o artista quis encerrá-la.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** ouro, sol, Huitzilopochtli; Kandinsky, Do espiritual na arte (amarelo = cor terrestre que tende ao claro); acervo: Gauguin, O Cristo Amarelo; Kandinsky, Amarelo-Vermelho-Azul
 - **Citação completa:**
 
-> "Intenso, violento, agudo até a estridência, ou amplo e cegante como um fluxo de metal em fusão, o amarelo é a mais quente, a mais expansiva, a mais ardente das cores, difícil de atenuar e que extravasa sempre dos limites em que o artista desejou encerrá-la. [...] Kandinsky o percebeu muito bem quando disse: o amarelo tem uma tal tendência ao claro que não pode haver amarelo muito escuro."
+> "Intenso, violento, agudo até a estridência, ou amplo e cegante como um fluxo de metal em fusão, o amarelo é a mais quente, a mais expansiva, a mais ardente das cores, difícil de atenuar e que extravasa sempre dos limites em que o artista desejou encerrá-la. [...] No par Amarelo-Azul, o amarelo, cor masculina, de luz e de vida, não pode tender para o esmaecimento. Kandinsky o percebeu muito bem quando disse: o amarelo tem uma tal tendência ao claro que não pode haver amarelo muito escuro. Pode-se dizer que existe uma afinidade profunda, física, entre o amarelo e o branco (KANS)."
 
 ### Trecho 87 — Xipe Totec, Nosso Senhor o Esfolado
 
@@ -1089,11 +1089,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete AMÉM (p. 44)
 - **Classificação Taxonômica:** SEM ENCAIXE (fórmula litúrgica de confirmação)
 - **Âncora editorial (Ateliê Psi):** Amém e aum: a palavra que confirma é a própria energia criadora.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** aum, verbo, Apocalipse 3,14
 - **Citação completa:**
 
-> "Símbolo da confirmação e da afirmação. [...] No Apocalipse, o Cristo é chamado de o Amém (3, 14). Devemos relacionar a palavra amém com o termo aum. Uma e outra possuem sentido idêntico. Essa afirmação e essa confirmação contêm o próprio Senhor (VALT), em sua qualidade de energia criadora."
+> "Símbolo da confirmação e da afirmação. Empregado na Bíblia, pode-se assinalá-lo também na liturgia sinagogal e cristã. Pode-se encontrar no final ou no início de uma frase. No Apocalipse, o Cristo é chamado de o Amém (3, 14). Devemos relacionar a palavra amém com o termo aum*. Uma e outra possuem sentido idêntico. Essa afirmação e essa confirmação contêm o próprio Senhor (VALT), em sua qualidade de energia criadora."
 
 ### Trecho 99 — A amêndoa: abandona a casca e toma o miolo
 
@@ -1287,11 +1287,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete AMOR-PERFEITO (p. 48)
 - **Classificação Taxonômica:** 11.3. Flor e Fruto: Desabrochar, Fertilidade e Efemeridade
 - **Âncora editorial (Ateliê Psi):** Cinco pétalas, o número do homem: a flor que designa o pensar.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** número cinco, pensée, meditação
 - **Citação completa:**
 
-> "O simbolismo desta flor vem essencialmente do número de suas pétalas: são cinco, e justamente tal número é um dos símbolos do homem. O amor-perfeito (fr. pensée) designa o homem pelo que lhe é próprio: pensar (pensée = pensamento). Assim, ela é escolhida para designar a meditação e a reflexão."
+> "O simbolismo desta flor vem essencialmente do número de suas pétalas: são cinco, e justamente tal número é um dos símbolos do homem*. O amor-perfeito (fr. pensée) designa o homem pelo que lhe é próprio: pensar (pensée = pensamento). Assim, ela é escolhida para designar a meditação e a reflexão."
 
 ### Trecho 117 — A ampulheta: a queda eterna do tempo
 
@@ -1317,14 +1317,14 @@
 
 ### Trecho 119 — O amuleto: realiza o que simboliza
 
-- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete AMULETO (p. 48)
+- **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete AMULETO (p. 49)
 - **Classificação Taxonômica:** SEM ENCAIXE (objeto mágico de proteção)
 - **Âncora editorial (Ateliê Psi):** Fixar e concentrar as forças: o escaravelho, o olho, o nó de Ísis.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** escaravelho, udjat, ankh; Eliade
 - **Citação completa:**
 
-> "Considera-se que o amuleto possua ou encerre uma força mágica: realiza o que simboliza, uma relação muito especial entre aquele que o traz consigo e as forças que o amuleto representa. Este fixa e concentra todas as forças [...] agindo em todos os planos cósmicos [...] firma o homem no cerne dessas forças, fazendo crescer sua vitalidade, tornando-o mais real, garantindo-lhe uma condição melhor após a morte (ELIT, 141)."
+> "Considera-se que o amuleto possua ou encerre uma força mágica: realiza o que simboliza, uma relação muito especial entre aquele que o traz consigo e as forças que o amuleto representa. Este fixa e concentra todas as forças... agindo em todos os planos cósmicos... firma o homem no cerne dessas forças, fazendo crescer sua vitalidade, tornando-o mais real, garantindo-lhe uma condição melhor após a morte (ELIT, 141). No Egito, as múmias eram recobertas por amuletos de ouro, bronze, pedra ou faiança para salvaguardar a imortalidade do defunto; eles serviam igualmente para preservar a saúde, a felicidade e a vida terrestre. Segundo o formato desses amuletos e a imagem que representam, crê-se que sejam capazes de conferir força, o frescor da vida, a consciência, o perfeito uso dos membros etc. O esquadro com a ponta para cima e o fio de prumo pendente no meio do ângulo constituem uma imagem com virtudes de amuleto, que pertence tanto à arte religiosa do antigo Egito quanto à simbólica maçônica atual; tal imagem garantiria estabilidade perpétua. Os mais difundidos e os mais poderosos desses talismãs tinham a forma de um escaravelho, de um olho maquiado, de um nó* de Ísis ou da cruz* de ansa (POSD, 13)."
 
 ### Trecho 120 — O anão: as manifestações incontroladas do inconsciente
 
@@ -1606,7 +1606,7 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ANIMAL (p. 59)
 - **Classificação Taxonômica:** 11.4. Animais-Guia e Bestiário Instintivo
 - **Âncora editorial (Ateliê Psi):** Cada animal corresponde a uma parte de nós mesmos, integrada ou por integrar.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** bestiário, sonhos, totemismo (Lévi-Strauss); O Homem e seus Símbolos (Jaffé)
 - **Citação completa:**
 
@@ -2295,11 +2295,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ARTEMÍSIA (p. 83)
 - **Classificação Taxonômica:** 11.2. Plantas de Poder: Visão, Veneno e Remédio
 - **Âncora editorial (Ateliê Psi):** Flechas de artemísia contra o céu, a terra e os quatro orientes.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** purificação, festa do 5.º dia do 5.º mês, incenso; flechas rituais (v. ARCO)
 - **Citação completa:**
 
-> "A artemísia era - e ainda é - considerada no Extremo Oriente como uma planta dotada de virtudes purificadoras. [...] Flechas de artemísia eram atiradas contra o céu, a terra e os quatro orientes a fim de eliminar as influências nefastas. Planta odorífera, a artemísia era também misturada à gordura das vítimas sacrificiais, pois a elevação de vapores perfumados é um meio de comunicação com o céu (GRAD, GOVM)."
+> "A artemísia era — e ainda é — considerada no Extremo Oriente como uma planta dotada de virtudes purificadoras. Tanto é assim que, na China como na Europa, se utilizaram suas propriedades emenagogas e anti-helmínticas, ambas relacionadas com formas de impureza. O caldo de artemísia era tomado ritualmente por ocasião da festa do 5.º dia do 5.º mês. Pequeninas figuras feitas com madeira de artemísia (figuras de homens ou de tigres) eram suspensas nas portas (prática que parece não ter sido totalmente abandonada), no intuito de purificar as casas das influências perniciosas e de protegê-las contra a penetração dessas influências. Flechas de artemísia eram atiradas contra o céu, a terra e os quatro orientes a fim de eliminar as influências nefastas. Planta odorífera, a artemísia era também misturada à gordura das vítimas sacrificiais, pois a elevação de vapores perfumados é um meio de comunicação com o céu (GRAD, GOVM)."
 
 ### Trecho 208 — As articulações: o caminho por onde passa a vida
 
@@ -2548,11 +2548,11 @@
 - **Fonte:** Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete ASNA (p. 92)
 - **Classificação Taxonômica:** SEM ENCAIXE (signo gráfico e heráldico)
 - **Âncora editorial (Ateliê Psi):** A onda, a letra A, o galão militar: todo começo é prenhe de desenvolvimento.
-- **Uso:** base
+- **Uso:** legenda
 - **Cruzamentos:** onda, letra A, galão, compasso maçônico; Griaule
 - **Citação completa:**
 
-> "Esses dois valores unem-se numa mesma direção simbólica: a água, como o elemento primordial de todas as coisas; a letra A, como o início de toda escrita. [...] O sentido da asna, tantas vezes perdido na simples ornamentação, situa-se nos diversos planos - cosmogônico, cultural, social - para designar a origem de um movimento jamais completado. É justamente o movimento que faz a vida, diz Griaule, em todos os planos (GRIE). Todo começo é prenhe de uma capacidade de desenvolvimento: a água fecunda a terra, a primeira letra (uma vogal) fecunda a palavra, a autoridade fecunda a sociedade."
+> "Seu formato de onda, simples ou multiplicado, com uma ponta em bico que se alterna com um vazio, faz lembrar os movimentos da água. A onda elevada representa também a primeira letra do alfabeto, em maiúscula: A. Esses dois valores unem-se numa mesma direção simbólica: a água*, como o elemento primordial de todas as coisas; a letra A, como o início de toda escrita*. O desenho da asna indica igualmente, quando usado em uniformes militares (fr. chevron = galão), começo de autoridade. O sentido da asna, tantas vezes perdido na simples ornamentação, situa-se nos diversos planos — cosmogônico, cultural, social — para designar a origem de um movimento jamais completado. É justamente o movimento que faz a vida, diz Griaule, em todos os planos (GRIE). Todo começo é prenhe de uma capacidade de desenvolvimento: a água fecunda a terra, a primeira letra (uma vogal) fecunda a palavra, a autoridade fecunda a sociedade. Mas esse sentido, como todo símbolo, pode voltar-se contra si mesmo através de um processo de perversão: a água pode inundar e devastar, a palavra pode enganar, e a autoridade, oprimir e arruinar."
 
 ### Trecho 231 — O asno: a libido e o plano terrestre
 
