@@ -3,6 +3,3 @@ src-tauri/target/
 src-tauri/gen/
 __pycache__/
 
-# Textos de livros que não vão para o repositório público (só fonte local de gen_livro.py)
-dados/fontes/oc10.txt
-dados/fontes/oc15.txt

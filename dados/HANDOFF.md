@@ -493,7 +493,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 329, deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 112 (refeito 16/12), oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc82 100, oc81 60, ste 53, hop 36, vfi 32.
+- Contagem por livro no app: dic 2076, liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 321 (revisto 16/12), deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 112 (refeito 16/12), oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc82 100, oc81 60, ste 53, hop 36, vfi 32.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade

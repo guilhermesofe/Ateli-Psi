@@ -8,7 +8,7 @@ import re,sys,os,unicodedata,bisect,importlib.util
 D=os.path.dirname(os.path.abspath(__file__))
 LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.txt','OC 8/2'),'oc71':('oc7-1.txt','OC 7/1'),'oc72':('oc7-2.txt','OC 7/2'),
        'oc10':('oc10.txt','OC 10/4'),'oc15':('oc15.txt','OC 15')}
-# oc10 e oc15: o texto do livro (fontes/oc10.txt, fontes/oc15.txt) fica só na máquina (.gitignore), porque o repositório é público.
+# oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.
 def norm(t):
     t=unicodedata.normalize('NFD',t.lower().replace('ﬁ','fi').replace('ﬂ','fl')); t=''.join(c for c in t if not unicodedata.combining(c))
