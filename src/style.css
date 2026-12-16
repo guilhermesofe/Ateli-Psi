@@ -202,6 +202,8 @@ mark{background:rgba(200,164,93,.35);color:inherit;border-radius:3px;padding:0 2
 .alop:last-child{border:0}
 .semideia .duas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
 .cartao{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px;border-radius:12px;border:1px solid rgba(200,164,93,.3);background:rgba(200,164,93,.05);cursor:pointer;color:inherit;font:inherit}
+.cartao.on{border-color:var(--ouro);background:rgba(200,164,93,.12);box-shadow:0 0 0 1px var(--ouro)}
+.cartao:not(.on):focus{outline:none}
 .cartao:hover{border-color:var(--ouro);background:rgba(200,164,93,.1)}
 .cartao b{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600}
 .ideias{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
