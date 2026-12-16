@@ -41,6 +41,9 @@ jobs:
           pip install pillow
           python3 - <<'PY'
           import os, subprocess, sys
+          if os.environ['ARTISTAS'].startswith('fontes:'):  # imagens de museus e WikiArt para obras sem imagem na Wikimedia
+              c, l = os.environ['ARTISTAS'][7:].split('|')
+              sys.exit(subprocess.call([sys.executable, 'ferramentas/coleta_imagens_fontes.py', c, l, os.environ['ROTULO']]))
           if os.environ['ARTISTAS'].startswith('lista:'):   # obras que o Commons não tem, a partir da Wikipédia (en)
               sys.exit(subprocess.call([sys.executable, 'ferramentas/coleta_obras_wiki.py', os.environ['ROTULO'], os.environ['ARTISTAS'][6:]]))
           a = [x.strip() for x in os.environ['ARTISTAS'].split(';') if x.strip()]
