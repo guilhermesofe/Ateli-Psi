@@ -4,10 +4,10 @@ de artistas novos (Wikidata: título, ano, museu, técnica, gênero, o que retra
 a licença e o crédito de cada arquivo no Commons, os artigos da Wikipédia (pt/en) e a miniatura
 (220 px, .webp, como em src/miniaturas). Nada entra em src/: o resultado fica em dados/acervo-novos/
 para ser conferido obra a obra (imagem, descrição, leitura junguiana) e só depois integrado.
-Uso: python3 ferramentas/coleta_artistas.py <rótulo> "Nome:QID" ["Nome:QID" ...] [--obras Q1,Q2]"""
+Uso: python3 ferramentas/coleta_artistas.py <rótulo> "Nome:QID" (ou "Nome:" para buscar o QID) ["Nome:QID" ...] [--obras Q1,Q2]"""
 import io, json, os, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, 'ferramentas')
-from gerar_acervo import sparql, obras_de, v
+from gerar_acervo import sparql, obras_de, v, qid_artista
 from baixar_miniaturas import candidatos, cores, cab
 from PIL import Image
 
@@ -58,6 +58,8 @@ def resumo(lg, nome):
 res = {'rotulo': rot, 'artistas': {}, 'obras_avulsas': []}
 for a in arts:
     nome, qid = a.rsplit(':', 1)
+    qid = qid.strip() or qid_artista(nome)
+    if not qid: print('sem QID', nome, flush=True); continue
     meta = sparql('''SELECT ?n ?m (GROUP_CONCAT(DISTINCT ?pl; separator=", ") AS ?pais) (GROUP_CONCAT(DISTINCT ?ml; separator=", ") AS ?mov) WHERE {
       OPTIONAL { wd:%s wdt:P569 ?n } OPTIONAL { wd:%s wdt:P570 ?m }
       OPTIONAL { wd:%s wdt:P27 ?p. ?p rdfs:label ?pl FILTER(LANG(?pl)="pt") }
