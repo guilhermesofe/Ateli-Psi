@@ -92,11 +92,11 @@
   "l": "oc111",
   "n": 9,
   "tit": "O rizoma subterrâneo",
-  "cit": "\"O sintoma é como que o broto que surge na superfície da terra, mas a planta mesma se assemelha a um extenso rizoma subterrâneo (raizame). Este rizoma é o conteúdo da neurose, a terra nutriz dos complexos, dos sintomas e dos sonhos. Temos boas razões, inclusive, para supor que os sonhos refletem com fidelidade os processos subterrâneos da psique. E se conseguirmos penetrar no rizoma, teremos alcançado, literalmente, a “raiz” da enfermidade.\"",
+  "cit": "\"Entretanto, encontramos nos sonhos, antes de uma análise mais profunda, os mesmos conflitos e complexos cuja existência pode ser detectada pela experiência das associações. Além disso, estes complexos constituem uma parte integrante da neurose existente. Por isso, temos razões suficientes para supor que os sonhos podem oferecer-nos pelo menos tantos esclarecimentos sobre o conteúdo de uma neurose quanto a experiência das associações. Na realidade, oferecem muito mais. O sintoma é como que o broto que surge na superfície da terra, mas a planta mesma se assemelha a um extenso rizoma subterrâneo (raizame). Este rizoma é o conteúdo da neurose, a terra nutriz dos complexos, dos sintomas e dos sonhos. Temos boas razões, inclusive, para supor que os sonhos refletem com fidelidade os processos subterrâneos da psique. E se conseguirmos penetrar no rizoma, teremos alcançado, literalmente, a “raiz” da enfermidade.\"",
   "f": "C. G. Jung, OC 11/1 — I. A autonomia do inconsciente (§ 37)",
   "cls": "7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo",
   "anc": "O sintoma é o broto; a planta é um rizoma subterrâneo que nutre complexos, sintomas e sonhos, e os sonhos o refletem.",
-  "uso": "base"
+  "uso": "legenda"
  },
  {
   "id": "oc111:10",
@@ -184,7 +184,7 @@
   "f": "C. G. Jung, OC 11/1 — II. Dogma e símbolos naturais (§ 94)",
   "cls": "5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção",
   "anc": "O Demiurgo adormecido na matéria é o segundo Adão, homem espiritual e imortal feito de essência pura.",
-  "uso": "base"
+  "uso": "legenda"
  },
  {
   "id": "oc111:18",
@@ -206,7 +206,7 @@
   "f": "C. G. Jung, OC 11/1 — II. Dogma e símbolos naturais (§§ 97–98)",
   "cls": "7.6. Mandalas e Simetria Circular Sagrada",
   "anc": "Num texto gnóstico a mônada é cidade-mãe com doze portas e o Anthropos se apoia em quatro pilares; o quatro simboliza os aspectos do Uno.",
-  "uso": "base"
+  "uso": "legenda"
  },
  {
   "id": "oc111:20",
@@ -327,7 +327,7 @@
   "f": "C. G. Jung, OC 11/1 — III. História e psicologia de um símbolo natural (§ 133)",
   "cls": "4.1. As Tentações no Deserto: Confronto Solitário com o Demônio Interior",
   "anc": "Os carpocratianos liam o adversário do Evangelho como o outro em mim, com quem é preciso reconciliar-se no caminho.",
-  "uso": "base"
+  "uso": "legenda"
  },
  {
   "id": "oc111:31",
@@ -499,11 +499,11 @@
   "l": "oc111",
   "n": 46,
   "tit": "Mercúrio, o espírito na pedra",
-  "cit": "\"Este nous ou spiritus foi designado pelo nome de “Mercúrio”, e é a este arcano que se refere a sentença dos alquimistas “Est in Mercurio quidquid quaerunt sapientes” (Encontra-se em Mercúrio tudo aquilo que os sábios procuram). Uma notícia muito antiga, que Zózimo atribuía ao lendário Ostanes, diz o seguinte: “Vai à torrente do Nilo e nela acharás uma pedra que tem um espírito (pneuma)”. De uma observação desse texto, feita a modo de comentário, depreende-se que se alude nessa passagem ao mercúrio (hydrargyron). Este espírito, que provém de Deus, é também a causa do verdor muito elogiado pelos alquimistas, a benedicta viriditas (o verdor ou vigor abençoado). Dele diz Mylius “Inspiravit Deus rebus creatis [...] quandam germinationem, hoc est viriditatem” (Deus inspirou às coisas criadas... uma força germinativa, isto é, o verde). No hino de Hildegard de Bingen ao Espírito Santo, que começa com a invocação: “O ignis Spiritus paraclite” (Ó Espírito paráclito de fogo), lemos o seguinte: “De te /Sancte Spiritus/ nubes fluunt, aether volat, lapides humorem habent, aquae rivulos educunt et terra viriditatem sudat” (Por meio de ti, /ó Espírito Santo/, fluem as nuvens, os ventos se movem, as pedras produzem umidade, as águas tornam-se rios e da terra brota o verdor). Esta água do Espírito desempenha, desde os tempos mais antigos, um papel muito importante na alquimia, como símbolo do espírito aproximado da matéria, o qual, segundo a concepção de Herácrito, transformara-se em água. O paralelo cristão é representado, naturalmente, pelo sangue de Cristo e por isso a água dos filósofos foi também chamada spiritualis sanguis (sangue espiritual).\"",
-  "f": "C. G. Jung, OC 11/1 — III. História e psicologia de um símbolo natural (§ 151)",
+  "cit": "\"Estes “filósofos” imaginaram que havia um “spiritus” encerrado dentro da matéria, uma “pomba branca” comparável ao nous divino da copa de Hermes, a respeito da qual se diz: “Mergulha, se puderes, nesta copa, sabendo para que foste criado e crendo que subirás até Ele, àquele que enviou a copa à terra”. Este nous ou spiritus foi designado pelo nome de “Mercúrio”, e é a este arcano que se refere a sentença dos alquimistas “Est in Mercurio quidquid quaerunt sapientes” (Encontra-se em Mercúrio tudo aquilo que os sábios procuram). Uma notícia muito antiga, que Zózimo atribuía ao lendário Ostanes, diz o seguinte: “Vai à torrente do Nilo e nela acharás uma pedra que tem um espírito (pneuma)”. De uma observação desse texto, feita a modo de comentário, depreende-se que se alude nessa passagem ao mercúrio (hydrargyron). Este espírito, que provém de Deus, é também a causa do verdor muito elogiado pelos alquimistas, a benedicta viriditas (o verdor ou vigor abençoado). Dele diz Mylius “Inspiravit Deus rebus creatis [...] quandam germinationem, hoc est viriditatem” (Deus inspirou às coisas criadas... uma força germinativa, isto é, o verde). No hino de Hildegard de Bingen ao Espírito Santo, que começa com a invocação: “O ignis Spiritus paraclite” (Ó Espírito paráclito de fogo), lemos o seguinte: “De te /Sancte Spiritus/ nubes fluunt, aether volat, lapides humorem habent, aquae rivulos educunt et terra viriditatem sudat” (Por meio de ti, /ó Espírito Santo/, fluem as nuvens, os ventos se movem, as pedras produzem umidade, as águas tornam-se rios e da terra brota o verdor). Esta água do Espírito desempenha, desde os tempos mais antigos, um papel muito importante na alquimia, como símbolo do espírito aproximado da matéria, o qual, segundo a concepção de Herácrito, transformara-se em água. O paralelo cristão é representado, naturalmente, pelo sangue de Cristo e por isso a água dos filósofos foi também chamada spiritualis sanguis (sangue espiritual).\"",
+  "f": "C. G. Jung, OC 11/1 — III. História e psicologia de um símbolo natural (§§ 150–151)",
   "cls": "4.5. Os Escravos Inacabados: A Forma Lutando para Emergir da Matéria (Non-Finito)",
   "anc": "O espírito encerrado na matéria chamou-se Mercúrio; dele vem a viriditas, e a água do Espírito é o espírito aproximado da matéria.",
-  "uso": "base"
+  "uso": "legenda"
  },
  {
   "id": "oc111:47",
@@ -565,11 +565,11 @@
   "l": "oc111",
   "n": 52,
   "tit": "O espírito que fecunda as águas",
-  "cit": "\"Os pontos de vista dos tempos posteriores giravam em torno da seguinte ideia central: a anima mundi (a alma do mundo), o Demiurgo ou o espírito divino que fecundava as águas do caos inicial permaneceu em estado potencial dentro da matéria e, com isto, se conservou também o estado caótico inicial. Encontramos muito cedo, nos alquimistas gregos, a ideia da “pedra” que encerra um espírito. A “pedra” é denominada prima materia, hyle, caos ou massa confusa. Esta terminologia alquimista se baseava no Timeu de Platão. Assim diz J. Ch. Steebus: “A prima materia que deve constituir o receptáculo ou a mãe de tudo o que foi criado e de todas as coisas visíveis, não pode ser caracterizada como terra, ar, fogo, ou água, nem em função destes ou daquilo que foi criado a partir destes elementos, mas é uma realidade invisível e informe, que encerra em si tudo o mais”. Este mesmo autor também chama a prima materia de “terra caótica primitiva, matéria, caos, abismo, mãe de todas as coisas... Essa matéria caótica primitiva... foi fecundada pela chuva do céu e dotada por Deus das inúmeras ideias de todas as espécies...” Ele esclarece como o espírito de Deus desceu na matéria e em que se transformou, nesta última: “O espírito de Deus fecundou as águas superiores num processo singular de incubação, e fez com que se tornassem, por assim dizer, leitosas... Este processo de incubação do Espírito Santo produziu nas águas supracelestes (segundo Gn 1,6s.) uma força sutilíssima que a tudo penetra e aquece e, unindo-se à luz, gerou no reino mineral inferior a serpente de Mercúrio o que se refere também ao caduceu de Esculápio, dado que a serpente constitui a origem da medicina catholica (a Panaceia), impregnou o reino vegetal com o abençoado verdor (a clorofila) e o reino animal com o poder plasmático, de tal modo que se pode dizer, com razão, que o Espírito supraceleste das águas, unido à luz, é a anima mundi. As águas inferiores (pelo contrário) são tenebrosas e absorvem as emanações da luz em seu seio cavernoso”.\"",
+  "cit": "\"Embora tenha sido extinta, a heresia gnóstica perdurou por toda a Idade Média, sob uma forma de que ela própria não tinha consciência, isto é, sob o disfarce da alquimia. É bastante sabido que esta constava de duas partes, reciprocamente complementares: de um lado, a investigação química propriamente dita e, do outro, a “theoria” ou “philosophia”. Segundo indica o título dos escritos do Pseudo-Demócrito, que pertence ao século I: ΦΥΣΙΚΑ ΚΑΙ ΜΥΣΤΙΚΑ, ambos os aspectos já pertencem ao começo de nossa era. O mesmo se pode dizer dos papiros de Leiden e dos escritos de Zósimo. Os pontos de vista dos tempos posteriores giravam em torno da seguinte ideia central: a anima mundi (a alma do mundo), o Demiurgo ou o espírito divino que fecundava as águas do caos inicial permaneceu em estado potencial dentro da matéria e, com isto, se conservou também o estado caótico inicial. Encontramos muito cedo, nos alquimistas gregos, a ideia da “pedra” que encerra um espírito. A “pedra” é denominada prima materia, hyle, caos ou massa confusa. Esta terminologia alquimista se baseava no Timeu de Platão. Assim diz J. Ch. Steebus: “A prima materia que deve constituir o receptáculo ou a mãe de tudo o que foi criado e de todas as coisas visíveis, não pode ser caracterizada como terra, ar, fogo, ou água, nem em função destes ou daquilo que foi criado a partir destes elementos, mas é uma realidade invisível e informe, que encerra em si tudo o mais”. Este mesmo autor também chama a prima materia de “terra caótica primitiva, matéria, caos, abismo, mãe de todas as coisas... Essa matéria caótica primitiva... foi fecundada pela chuva do céu e dotada por Deus das inúmeras ideias de todas as espécies...” Ele esclarece como o espírito de Deus desceu na matéria e em que se transformou, nesta última: “O espírito de Deus fecundou as águas superiores num processo singular de incubação, e fez com que se tornassem, por assim dizer, leitosas... Este processo de incubação do Espírito Santo produziu nas águas supracelestes (segundo Gn 1,6s.) uma força sutilíssima que a tudo penetra e aquece e, unindo-se à luz, gerou no reino mineral inferior a serpente de Mercúrio o que se refere também ao caduceu de Esculápio, dado que a serpente constitui a origem da medicina catholica (a Panaceia), impregnou o reino vegetal com o abençoado verdor (a clorofila) e o reino animal com o poder plasmático, de tal modo que se pode dizer, com razão, que o Espírito supraceleste das águas, unido à luz, é a anima mundi. As águas inferiores (pelo contrário) são tenebrosas e absorvem as emanações da luz em seu seio cavernoso”.\"",
   "f": "C. G. Jung, OC 11/1 — III. História e psicologia de um símbolo natural (§ 160)",
   "cls": "7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência",
   "anc": "Para os alquimistas, o espírito divino que fecundou as águas do caos ficou em potência na matéria, que é a mãe de todas as coisas.",
-  "uso": "base"
+  "uso": "legenda"
  },
  {
   "id": "oc111:53",
@@ -620,10 +620,10 @@
   "l": "oc111",
   "n": 57,
   "tit": "A aventura espiritual do nosso tempo",
-  "cit": "\"A aventura espiritual do nosso tempo consiste na entrega da consciência humana ao indeterminado e indeterminável, embora nos pareça – e não sem motivos – que o ilimitado também é regido por aquelas leis anímicas que o homem não imaginou, e cujo conhecimento adquiriu pela “gnose” no simbolismo do dogma cristão, e contra o qual só os tolos e imprudentes se rebelam; nunca, porém, os amantes da alma.\"",
-  "f": "C. G. Jung, OC 11/1 — III. História e psicologia de um símbolo natural (§ 168)",
+  "cit": "\"Ninguém pode saber o que são as coisas derradeiras e essenciais. Por isso, devemos tomá-las tais como as sentimos. E se uma experiência desse gênero contribuir para tornar a vida mais bela, mais plena ou mais significativa para nós, como para aqueles que amamos – então poderemos dizer com toda a tranquilidade: “Foi uma graça de Deus”. Com isto, não demonstramos qualquer verdade sobre-humana, e devemos reconhecer com toda a humildade que a experiência religiosa extra ecclesiam (fora da Igreja) é subjetiva e se acha sujeita ao perigo de erros incontáveis. A aventura espiritual do nosso tempo consiste na entrega da consciência humana ao indeterminado e indeterminável, embora nos pareça – e não sem motivos – que o ilimitado também é regido por aquelas leis anímicas que o homem não imaginou, e cujo conhecimento adquiriu pela “gnose” no simbolismo do dogma cristão, e contra o qual só os tolos e imprudentes se rebelam; nunca, porém, os amantes da alma.\"",
+  "f": "C. G. Jung, OC 11/1 — III. História e psicologia de um símbolo natural (§§ 167–168)",
   "cls": "4.2. Ascese, Solidão Contemplativa e Estudo Interior",
   "anc": "A aventura de hoje é entregar a consciência ao indeterminado, que também parece regido por leis anímicas conhecidas pela gnose do dogma.",
-  "uso": "base"
+  "uso": "legenda"
  }
 ]
