@@ -1,8 +1,7 @@
 TITULO = '2. O OVNI no sonho (§§ 626–662)'
 S = [
  ('O intelecto vê só uma parte', '7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica', 'Para conhecer um objeto que toca a alma é preciso pensar, sentir, perceber, intuir e ouvir o inconsciente.', 'legenda', [626]),
- ('Dois sonhos com discos voadores', 'SEM ENCAIXE (relato de sonhos usado como base da interpretação)', 'Os dois sonhos de uma senhora que nunca viu um OVNI.', 'base', [(627,627,'Como ilustração','embora não possa vê-la.')]),
- ('A gota que cai do céu', '7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica', 'O disco em forma de gota lembra a água eterna da alquimia, o Mercurius que dissolve e une.', 'legenda', [628]),
+ ('A gota que cai do céu', '7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica', 'O disco em forma de gota lembra a água eterna da alquimia, o Mercurius que dissolve e une.', 'legenda', [(627,627,'Como ilustração','embora não possa vê-la.'), 628]),
  ('A água filosofal que não é água', '7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica', 'O mercúrio dos alquimistas é metal, líquido e espírito: um redentor que cai do céu.', 'legenda', [629]),
  ('Aparecer e desaparecer como o vapor', '7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica', 'Visível e invisível como a água que evapora e volta a cair: o milagre da panela fervente.', 'legenda', [630]),
  ('Muitos discos, muitos si-mesmos', '9.3. Epifania do Si-Mesmo Nascente e Adoração Coletiva', 'A unidade que se divide em muitos: deuses menores, e a totalidade de cada pessoa.', 'legenda', [(633,634)]),
