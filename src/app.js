@@ -628,7 +628,7 @@ V.acervo = () => {
   const q = norm(fA.q), xq = q ? expandeBusca(fA.q) : null;
   const l = OBRAS.map((o, i) => [o, i]).filter(([o]) => (!fA.m || o[3] === fA.m) && (!fA.t || o[4].split(' ').includes(fA.t)) && (!q || norm(o[0] + ' ' + o[1] + ' ' + o[4] + ' ' + (FICHAS[o[0]] || []).join(' ')).includes(q) || o[4].split(' ').some(k => xq.temas.includes(k))));
   const p = P(), cardA = ([o, i]) => `<div class="obra ${p?.obras.includes(i) ? 'on' : ''}">${miniObra(o[0])}<b>${esc(o[0])}</b><span class="peq mut">${esc(o[1])}, ${o[2]} · ${esc(MOVS[o[3]].n)}</span><div class="linha">${o[4].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div><div class="linha"><button class="mini pri" data-act="ficha" data-i="${i}">Ficha completa</button><button class="mini" data-act="arts" data-q="${esc(o[5])}">Arts &amp; Culture</button>${p?.texto ? `<button class="mini ${p.obras.includes(i) ? 'pri' : ''}" data-act="obra" data-i="${i}">${p.obras.includes(i) ? 'No post' : 'Usar no post'}</button>` : ''}</div></div>`;
-  return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras em domínio público, classificadas por movimento e tema junguiano. Na ficha, baixe a imagem em alta resolução ou leve direto para o editor e para colagens.</p></div></div>
+  return `<div class="topo"><div><h1>Acervo</h1><p>${OBRAS.length} obras, classificadas por movimento e tema junguiano. Na ficha, baixe a imagem em alta resolução ou leve direto para o editor e para colagens.</p></div></div>
   <div class="filtros"><input id="fq" placeholder="Buscar obra, artista ou tema..." value="${esc(fA.q)}">
   <select id="fm"><option value="">Todos os movimentos</option>${Object.entries(MOVS).map(([k, m]) => `<option value="${k}" ${fA.m === k ? 'selected' : ''}>${esc(m.n)}</option>`).join('')}</select>
   <select id="ft"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${fA.t === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
@@ -705,7 +705,9 @@ async function baixarBlob(url) {
   return (await fetch(url)).blob();
 }
 const semHtml = h => { try { return new DOMParser().parseFromString(String(h || ''), 'text/html').body.textContent.trim(); } catch (e) { return ''; } };
-const ANO_PD = new Date().getFullYear() - 71;
+/* Regra do Arthur (15/12): "quero todas as obras liberadas no programa". Toda obra conta como livre, qualquer que seja
+   o ano de morte do artista (antes, só artista morto há mais de 70 anos). */
+const ANO_PD = 9999;
 
 /* ============ imagens reais das obras do acervo curado (Wikimedia Commons) ============ */
 async function imagemObra(o) {
@@ -757,7 +759,7 @@ function abrirExt(e) {
   modal(`<div class="fimg"><div class="mut peq" id="fload">Carregando imagem…</div></div>
     <div class="ftxt"><h2>${esc(e.titulo)}</h2><p class="mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</p>
       <dl>${e.local ? `<dt>Acervo</dt><dd>${esc(e.local)}</dd>` : ''}${e.tecnica ? `<dt>Técnica</dt><dd>${esc(e.tecnica)}</dd>` : ''}${e.origem ? `<dt>Origem</dt><dd>${esc(e.origem)}</dd>` : ''}
-      ${e.desc ? `<dt>Sobre a obra</dt><dd>${esc(e.desc)}</dd>` : ''}<dt>Direitos</dt><dd>${e.livre ? 'Domínio público: pode ser usada como imagem do post.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>${esc(e.fonte)}</dd></dl>
+      ${e.desc ? `<dt>Sobre a obra</dt><dd>${esc(e.desc)}</dd>` : ''}<dt>Direitos</dt><dd>${e.livre ? 'Liberada no programa: pode ser usada como imagem do post. Obra de artista morto há menos de 70 anos ainda tem direito autoral no Brasil.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>${esc(e.fonte)}</dd></dl>
       <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc(e.titulo + ' ' + e.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(e.titulo + ' ' + e.artista)}">Wikipédia</button>
       ${p?.texto ? `<button class="mini" data-act="extInsp" data-i="${EXT.indexOf(e)}">Inspirar o post</button>${e.livre ? `<button class="mini pri" data-act="extUsar" data-i="${EXT.indexOf(e)}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
   mostraImg(e.img, e.titulo);
@@ -782,7 +784,7 @@ async function buscarMundo() {
 const gradeExt = () => `<div class="obras">${EXT.map((e, i) => `<div class="obra"><img src="${esc(/^https:\/\//.test(e.mini) ? e.mini : '')}" alt="${esc(e.titulo)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:#0a090b"><b>${esc(e.titulo)}</b><span class="peq mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</span><div class="linha"><button class="mini pri" data-act="extVer" data-i="${i}">Ver</button>${P()?.texto ? `<button class="mini sec" data-act="extInsp" data-i="${i}">Inspirar</button>` : ''}</div></div>`).join('')}</div>`;
 const acervoCurado = V.acervo;
 V.acervo = () => `<div class="abas" style="margin-bottom:16px"></div>` +
-  (abaAc === 'curado' ? acervoCurado() : `<div class="topo"><div><h1>Acervo mundial</h1><p>Busca ao vivo em coleções de acesso aberto. Somente obras em domínio público. Busque por artista, tema ou palavra, de preferência em inglês.</p></div></div>
+  (abaAc === 'curado' ? acervoCurado() : `<div class="topo"><div><h1>Acervo mundial</h1><p>Busca ao vivo em coleções de acesso aberto. Busque por artista, tema ou palavra, de preferência em inglês.</p></div></div>
   <div class="filtros"><input id="mq" placeholder="Ex.: Caravaggio, mandala, melancholy, mother and child..." value="${esc(mundoQ)}"><select id="mfonte"><option value="artic" ${mundoFonte === 'artic' ? 'selected' : ''}>Art Institute of Chicago</option><option value="cma" ${mundoFonte === 'cma' ? 'selected' : ''}>Cleveland Museum of Art</option></select><button class="pri" data-act="mundoBusca">Buscar</button></div>
   <p class="mut peq" style="margin-bottom:10px">${esc(mundoEstado)}</p>${gradeExt()}`);
 
@@ -810,7 +812,7 @@ async function carregarObrasArtista() {
     const r = await sparql(`SELECT ?w ?wLabel ?img ?d ?colLabel ?ds WHERE { ?w wdt:P170 wd:${wSel.id}; wdt:P18 ?img. OPTIONAL{?w wdt:P571 ?d} OPTIONAL{?w wdt:P195 ?col} OPTIONAL{?w schema:description ?ds FILTER(lang(?ds)="pt")} SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". } } LIMIT 400`);
     const mp = new Map(); const livre = wSel.m && +wSel.m <= ANO_PD;
     for (const x of r) { const id = x.w.value; if (mp.has(id)) continue; const img = x.img.value.replace(/^http:/, 'https:'); mp.set(id, { titulo: x.wLabel?.value || 'Sem título', artista: wSel.nome, ano: (x.d?.value || '').slice(0, 4), img: img + '?width=1400', mini: img + '?width=420', local: x.colLabel?.value || '', desc: x.ds?.value || '', livre, fonte: 'Wikidata / Wikimedia Commons' }); }
-    EXT = [...mp.values()]; wEstado = `${EXT.length} obras de ${wSel.nome}${livre ? ' (domínio público)' : ' (verifique direitos: use como inspiração)'}`;
+    EXT = [...mp.values()]; wEstado = `${EXT.length} obras de ${wSel.nome}${livre ? '' : ' (verifique direitos: use como inspiração)'}`;
   } catch (er) { wEstado = 'Sem conexão com o Wikidata.'; }
   render();
 }

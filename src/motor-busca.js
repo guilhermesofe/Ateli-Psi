@@ -106,7 +106,7 @@ function emocoesContrarias(emos) { const s = new Set(); emos.forEach(e => (EMO_O
 
 /* sugestões de obras para o texto do post: DEFINIÇÃO ÚNICA (antes havia camadas em relacoes.js, cruzamento.js,
    curadoria-edit.js, imagens-obras.js e busca-ajustes.js; as regras delas estão todas aqui):
-   - só obra em domínio público, com imagem, que não seja repetida e que ele não tenha tirado na curadoria;
+   - obra liberada no programa (desde 15/12 todas são), com imagem, que não seja repetida e que ele não tenha tirado na curadoria;
    - pelo menos um critério; no texto longo, palavra sozinha não basta; emoção contrária perde um critério;
    - as 120 que mais cruzam passam pela leitura de símbolos e cores; fica quem cruza em 2 ou tem leitura forte. */
 obrasAmpDoTexto = _memo(function (p, n = 6) {

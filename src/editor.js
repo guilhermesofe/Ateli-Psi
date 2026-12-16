@@ -578,8 +578,8 @@ document.addEventListener('click', async e => {
 /* ============================================================
    OBRAS EM ALTA RESOLUÇÃO (para o post e para colagens)
    Busca a maior versão disponível no Wikimedia Commons
-   (3840 → 1920 → 1280 px). Só obras em domínio público entram
-   no post; as demais servem de inspiração.
+   (3840 → 1920 → 1280 px). Desde 15/12 todas as obras
+   entram no post (regra do Arthur: "quero todas as obras liberadas no programa").
    ============================================================ */
 const obraCuradaLivre = o => { const m = anoMorte(o[1]); return !!m && m <= ANO_PD; };
 async function blobAlta(urls) {
@@ -618,7 +618,7 @@ async function obraBaixar(ref) {
 /* botões na ficha da obra (ao clicar na miniatura) */
 function botoesAlta(ref) {
   const inf = infoObra(ref), alvo = $('#ficha .ftxt'); if (!alvo || $('#ficha .altares')) return;
-  alvo.insertAdjacentHTML('beforeend', `<div class="altares"><b>Usar esta obra</b>${inf.livre ? `<span class="peq mut">Domínio público: pode usar no post, inteira ou recortada.</span><div class="linha"><button class="mini pri" data-act="obraEditor" data-ref="${esc(ref)}">✎ Usar no post (alta resolução)</button><button class="mini" data-act="obraBaixar" data-ref="${esc(ref)}">⤓ Baixar em alta resolução</button></div>` : `<span class="peq mut">Ainda protegida por direito autoral (${esc(inf.artista)}). Serve de inspiração; não use a imagem no post.</span>`}</div>`);
+  alvo.insertAdjacentHTML('beforeend', `<div class="altares"><b>Usar esta obra</b>${inf.livre ? `<span class="peq mut">Liberada no programa: pode usar no post, inteira ou recortada. Obra de artista morto há menos de 70 anos ainda tem direito autoral no Brasil.</span><div class="linha"><button class="mini pri" data-act="obraEditor" data-ref="${esc(ref)}">✎ Usar no post (alta resolução)</button><button class="mini" data-act="obraBaixar" data-ref="${esc(ref)}">⤓ Baixar em alta resolução</button></div>` : `<span class="peq mut">Ainda protegida por direito autoral (${esc(inf.artista)}). Serve de inspiração; não use a imagem no post.</span>`}</div>`);
 }
 const _fichaAlta = abrirFicha; abrirFicha = function (i) { _fichaAlta(i); botoesAlta('c' + i); };
 const _ampAlta = abrirAmp; abrirAmp = function (i) { _ampAlta(i); botoesAlta('a' + AMP[i].q); };

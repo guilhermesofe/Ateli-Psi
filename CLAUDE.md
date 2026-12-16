@@ -8,6 +8,7 @@
   Importar = função do próprio programa: o Arthur importa o livro manualmente, dentro do app, para leitura em OCR.
 - Alfabeto grego fica como no livro, sem transliteração.
 - Toda obra deverá ter miniatura.
+- Todas as obras liberadas no programa, qualquer que seja o ano de morte do artista (Arthur, 15/12: "quero todas as obras liberadas no programa"). Acabou a regra de só artista morto há mais de 70 anos.
 - Classes só da árvore mestre (`dados/ferramentas/classes-arvore-mestre.txt`); se nada servir, `SEM ENCAIXE (motivo)`.
 - Nos Cruzamentos, obras do acervo vêm primeiro; obra fora do acervo leva "[fora do acervo]".
 - Privacidade: nada de dados de família, doença mental ou saúde.

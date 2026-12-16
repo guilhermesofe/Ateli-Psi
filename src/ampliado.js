@@ -102,7 +102,7 @@ function juntaDescricao(o) {
 Promise.all([fetch('acervo-ampliado.json').then(r => r.json()), fetch('descricoes-obras.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([d, ds]) => {
   Object.assign(DESCR, ds);
   for (const [nome, a] of Object.entries(d.artistas || {})) {
-    const livre = anoMorte(nome) && anoMorte(nome) <= ANO_PD;
+    const livre = true; /* Arthur, 15/12: todas as obras liberadas no programa (inclusive as Mandalas, que não têm ano de morte) */
     for (const o of a.obras || []) {
       juntaDescricao(o);
       const temas = temasCalcObra(o);
@@ -186,7 +186,7 @@ function abrirAmp(i) {
       ${blocoFundo({ ...fundoDe(o) }, `data-amp="${i}"`)}
       ${o.temas.length ? `<dt>Temas junguianos</dt><dd>${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</dd>` : ''}
       <dt>O artista</dt><dd>${esc(o.artista)}${ar[0] ? ` (${esc(ar[0])})` : ''}. ${esc(ar[3] || '')}</dd>
-      <dt>Direitos</dt><dd>${o.livre ? 'Domínio público: pode ser usada como imagem do post.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>Wikidata (${esc(o.q)}) / Wikimedia Commons</dd></dl>
+      <dt>Direitos</dt><dd>${o.livre ? 'Liberada no programa: pode ser usada como imagem do post. Obra de artista morto há menos de 70 anos ainda tem direito autoral no Brasil.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>Wikidata (${esc(o.q)}) / Wikimedia Commons</dd></dl>
       <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc((o.en || o.t) + ' ' + o.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(o.t + ' ' + o.artista)}">Wikipédia</button>
       ${p?.texto ? `<button class="mini" data-act="ampInsp" data-i="${i}">Inspirar o post</button>${o.livre ? `<button class="mini pri" data-act="ampUsar" data-i="${i}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
   mostraImg(urlCommons(o, 1280), o.t);

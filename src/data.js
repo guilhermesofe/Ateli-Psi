@@ -1,6 +1,6 @@
 /* Ateliê Psique — banco de dados embutido (funciona offline).
-   Obras: somente artistas em domínio público no Brasil (morte há mais de 70 anos).
-   Estilos de artistas ainda protegidos (ex.: Dalí) aparecem só como "movimento", nunca como obra. */
+   Obras: desde 15/12/2026 todas as obras são liberadas no programa, qualquer que seja o ano de morte do artista
+   (regra do Arthur: "quero todas as obras liberadas no programa"). Antes, só artistas mortos há mais de 70 anos. */
 
 window.MOVS = {
   ren: { n: 'Renascentista', d: 'Harmonia, ideal clássico, luz serena', artistas: 'Botticelli, Michelangelo, Rafael, Leonardo',

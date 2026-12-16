@@ -484,7 +484,7 @@ ${tx}
 LÂMINAS DITADAS:
 ${lams}
 
-OBRA: ${obra ? `use "${obra[0]}" (${obra[1] || ''}) — domínio público.${sobre ? '\nSOBRE A OBRA (use para a leitura simbólica; não invente fatos):\n' + sobre : ''}` : `escolha 1 obra real, em domínio público (artista morto há mais de 70 anos), de ${movDoTema(tx)}.`}
+OBRA: ${obra ? `use "${obra[0]}" (${obra[1] || ''}).${sobre ? '\nSOBRE A OBRA (use para a leitura simbólica; não invente fatos):\n' + sobre : ''}` : `escolha 1 obra real de ${movDoTema(tx)}.`}
 
 Responda SOMENTE em JSON válido, sem markdown:
 {"obra":{"titulo":"","artista":"","ano":"","movimento":""},
