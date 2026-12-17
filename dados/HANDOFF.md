@@ -628,3 +628,4 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
 
 - 17/12, conferência de imagens (Actions): Commons 5.329 ok + 872 abaixo de 1000 px; museus 8 ok + 1.022 abaixo de 1000 px. As 49 "quebradas" locais (`src/obras-hd/`) abrem normalmente: o script não lia caminho local (ValueError); só 8 delas têm ≥ 1000 px. As 63 do Art Institute of Chicago deram 403 para o robô do GitHub; falta conferir no app do Arthur se abrem.
 - 17/12: as 63 obras do Art Institute pediam a imagem com 1686 px de largura; o IIIF do AIC só libera até 843 px. Corrigido para /full/843,/ (a miniatura de 400 px já abria).
+- 17/12: o Art Institute pede verificação de robô na imagem grande. 8 obras AIC trocadas pela mesma obra no Commons (Wikidata P4610 → P18, `dados/aic-commons.json`, workflow "AIC no Commons"); as outras 55 com link quebrado usam a imagem de 400 px que abre (a miniatura). Pendente: achar versão grande dessas 55.
