@@ -17,7 +17,8 @@ LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.tx
        'kast':('kast-sombra.txt','A Sombra em Nós','Verena Kast'),
        'kast2':('kast-conflitos.txt','O Significado dos Conflitos','Verena Kast'),
        'edi':('edinger-ego-e-arquetipo-conferido.txt','Ego e Arquétipo','Edward F. Edinger'),
-       'vfp':('von-franz-puer-aeternus.txt','Puer Aeternus','Marie-Louise von Franz')}
+       'vfp':('von-franz-puer-aeternus.txt','Puer Aeternus','Marie-Louise von Franz'),
+       'oc182':('oc18-2.txt','OC 18/2 A Vida Simbólica')}
 # Terceiro campo (opcional) = autor da Fonte; sem ele, "C. G. Jung".
 # oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.
@@ -67,7 +68,7 @@ def gera(sigla,n,ini):
             if 'editores' in cap: bad.append((k,tit,'prefácio dos editores não é texto de Jung'))
             i=bisect.bisect_right(PP,pos)-1
             par=f"§ {PAR[i][1]}" if i>=0 and CAP[bisect.bisect_right(CP,PP[i])-1][1]==cap else None
-            if par and sigla in ('oc10','oc15','oc92','oc161','oc111'):
+            if par and sigla in ('oc10','oc15','oc92','oc161','oc111','oc182'):
                 j=bisect.bisect_left(PP,acha_fim(SRC,cit))-1
                 if j>i: par=f"§§ {PAR[i][1]}–{PAR[j][1]}"
             PAG=gera.PAG; pg=None
