@@ -236,7 +236,7 @@ window.SIMBOLOS = [
   ['ninho', 'Ninho', 'mae', 'Proteção, origem, saída do lar.', 'an empty nest'],
   ['cadeira', 'Cadeira vazia', 'solidao morte', 'Ausência, luto.', 'an empty chair'],
   ['pena', 'Pena', 'criatividade', 'Escrita, leveza.', 'a quill feather'],
-  ['musa', 'Musa', 'criatividade anima', 'Inspiração.', 'a veiled muse']
+  ['musa', 'Musa', 'criatividade anima', 'Inspiração.', 'a veiled muse'],
   ['ceu', 'Céu', 'self alma liberdade', 'O alto, a ordem cósmica e o espírito: a abóbada que cobre e mede o mundo humano.', 'a vast luminous sky opening above a small human figure'],
   ['nuvem', 'Nuvem', 'transformacao inconsciente sonho', 'O que muda de forma e vela o alto: passagem, mistério e transformação.', 'heavy clouds parting to reveal a beam of light'],
   ['noite', 'Noite', 'inconsciente sonho sombra', 'O tempo da gestação e do sonho: a escuridão fértil que antecede o renascer da luz.', 'a deep night landscape under a starry sky'],
