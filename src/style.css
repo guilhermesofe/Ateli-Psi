@@ -740,7 +740,9 @@ html.claro .acfil{background:#fffdf8}
 
 /* Biblioteca: lista de trechos em uma coluna, fonte numa linha */
 .trlista{display:flex;flex-direction:column;gap:12px;max-width:920px}
-.trcard{background:var(--card,#1d1c20);border:1px solid var(--linha,#2c2a30);border-radius:10px;padding:14px 18px}
+.trcard{background:var(--card,rgba(255,255,255,.03));border:1px solid var(--lin,rgba(237,231,218,.12));color:var(--ink);border-radius:10px;padding:14px 18px}
+html.claro .trcard{background:#fffdf8}
+html.claro .trcard .trfonte b{color:var(--ink)}
 .trcard blockquote{margin:0;font-family:var(--serif,Georgia,serif);font-size:17px;line-height:1.5}
 .trcard blockquote.trlongo{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .trcard .trmais{margin-top:4px}
