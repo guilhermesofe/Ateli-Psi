@@ -29,6 +29,9 @@ LIG={
   'mitos':{'saturno':[42],'androgino':[30],'heroi':[11],'self-mandala':[11,12,15,53,60]},
   'simbolos':{'saturno':[42],'jardim':[42],'velho':[42],'mandala':[12],'crianca':[15],'fogo':[15],'sombra':[21,23,36,44,60],
               'pedra':[43],'passaro':[38],'serpente':[38],'espada':[20,32],'caminho':[31,32],'estrela':[50],'heroi':[11]}},
+ 'kast2':{
+  'mitos':{'grande-mae':[29,31]},
+  'simbolos':{'arvore':[30,31]}},
  'kast':{
   'mitos':{'nekyia':[30,31,32,33,34,35,36],'cain-abel':[13],'hera':[47],'self-mandala':[27]},
   'simbolos':{'sombra':[1,2,3,7,8,9,10,11,12,22,24,43,45],'mascara':[4,6],'fio':[20],'cavalo':[38],'olho':[35],
