@@ -164,3 +164,26 @@ obrasAmpDoTexto = _memo(function (p, n = 6) {
   };
   setTimeout(() => idle(passo), 3000);
 })();
+
+/* "Trechos sobre isso" na ficha da obra: primeiro os trechos dos mitos e símbolos que a obra retrata,
+   depois os que o Índice Cruzado liga à obra; em seguida, a busca normal pelo texto (nomes dos mitos, símbolos e temas). */
+let jObraTr = null;
+function jTrechosDaObra(q, temas) {
+  jObraTr = null; if (!q || typeof OBRA_SIM === 'undefined') return '';
+  const sim = OBRA_SIM.get(q) || [], mit = OBRA_MIT.get(q) || [];
+  const ids = [...new Set([...mit.flatMap(k => (typeof MIT_TR !== 'undefined' && MIT_TR[k]) || []), ...sim.flatMap(k => (typeof SIM_TR !== 'undefined' && SIM_TR[k]) || []),
+    ...((typeof TL !== 'undefined' && TL?.indice?.[q]?.t) || [])])];
+  const nomes = [...mit, ...sim].map(k => typeof pcNomeMS === 'function' ? pcNomeMS([mit.includes(k) ? 'm' : 's', k]) : k);
+  const jq = [...nomes, temas || ''].join(' ').trim() || temas;
+  if (ids.length) jObraTr = { jq, ids: new Map(ids.map((id, k) => [id, k])) };
+  return jq;
+}
+const _jListaCitObra = jListaCit;
+jListaCit = function () {
+  const O = jObraTr; if (!O || typeof jQ === 'undefined' || jQ !== O.jq) return _jListaCitObra();
+  const pri = todasCitacoes().map((c, i) => [c, i]).filter(([c]) => c.tl && O.ids.has(c.tl.id)).sort((a, b) => O.ids.get(a[0].tl.id) - O.ids.get(b[0].tl.id));
+  const ja = new Set(pri.map(x => x[1])), max = jMaxCit; jMaxCit = max + pri.length;
+  const resto = _jListaCitObra().filter(x => !ja.has(x[1])); jMaxCit = max;
+  jListaCit.n = pri.length + (jListaCit.n || 0); jListaCit.mais = jListaCit.mais || pri.length > max;
+  return [...pri, ...resto].slice(0, max);
+};

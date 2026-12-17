@@ -72,7 +72,7 @@ function blocoLigacoes(R, opt = {}) {
     ${R.amp.length && !opt.semObras ? `<div><span class="rot">Mais obras</span>${chips(R.amp.slice(0, 6).map(([o, i]) => `<button class="mini sec" data-act="ampVer" data-i="${i}">${esc(o.t.slice(0, 34))}</button>`))}</div>` : ''}
     ${R.obrasJung.length || R.autores.length ? `<div><span class="rot">Para ler</span><p class="peq">${[...R.obrasJung.map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`), ...R.autores.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`)].join(' · ')}</p></div>` : ''}
     ${R.series.length ? `<div><span class="rot">Combina com a série</span>${chips(R.series.map(s => `<span class="chip">${esc(s)}</span>`))}</div>` : ''}
-    <div class="linha"><button class="mini" data-act="relTrechos" data-q="${esc(R.temas.map(k => TEMAS[k].n).join(' '))}">Trechos sobre isso</button></div></div>`;
+    <div class="linha"><button class="mini" data-act="relTrechos" data-obra="${esc(opt.q || '')}" data-q="${esc(R.temas.map(k => TEMAS[k].n).join(' '))}">Trechos sobre isso</button></div></div>`;
 }
 
 /* ---------- fichas de obra: crítica + o que o artista quis exprimir + ligações ---------- */
@@ -83,7 +83,7 @@ async function enriquecerFicha(q, temas, pal, titulo) {
   const fonte = C ? `<p class="peq mut">Fonte: <a href="#" data-act="abreLink" data-u="${esc(C.u)}">Wikipédia (${C.l === 'pt' ? 'português' : 'inglês'})</a>, texto sob licença CC BY-SA 4.0.</p>` : '';
   const html = `${C ? `<div class="critica">${C.c ? `<h3>O que o artista viveu e quis exprimir</h3><p>${esc(C.c).replace(/\n/g, '<br>')}</p>` : ''}${C.i ? `<h3>Sobre a obra: interpretação</h3><p>${esc(C.i).replace(/\n/g, '<br>')}</p>` : ''}${!C.c && !C.i && C.r ? `<h3>Sobre a obra</h3><p>${esc(C.r)}</p>` : ''}${fonte}</div>` : ''}
     ${(() => { const t = ' ' + critTxt(q); /* o título não entra (Arthur, 15/12) */ const ss = [...new Set(SIMB_N.filter(([sy, r]) => r.length > 2 && achaEmCrit(t, sy, ' ' + r + (r.length <= 4 ? ' ' : ''))).map(([sy]) => sy[1]), ...((typeof OBRA_SIM !== 'undefined' && OBRA_SIM.get(q)) || []).map(k => (SIMBOLOS.find(x => x[0] === k) || [, k])[1]))].sort((a, b) => a.localeCompare(b, 'pt')); return ss.length ? `<h3 style="margin-top:14px">Símbolos nesta obra</h3><div class="linha">${ss.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : ''; })()}
-    <h3 style="margin-top:14px">Ligações</h3>${blocoLigacoes(R)}`;
+    <h3 style="margin-top:14px">Ligações</h3>${blocoLigacoes(R, { q })}`;
   dl.insertAdjacentHTML('beforeend', html);
 }
 const _fichaRel = abrirFicha;
@@ -134,7 +134,7 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act, p = P();
   if (a === 'relPaleta') { const pal = b.dataset.pal.split(','); p.pal = [...new Set([...pal, ...p.pal])].slice(0, 5); save(); toast('Paleta aplicada ao post e aos prompts'); return; }
   if (a === 'relSimb') { const s = SIMBOLOS.find(x => x[0] === b.dataset.k); fecharFicha(); ampQ = s ? s[1].split(' ')[0] : ''; ampArt = ''; ampTema = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
-  if (a === 'relTrechos') { fecharFicha(); jQ = b.dataset.q; jAba = 'buscar'; ir('jung'); jEstado = 'Procurando…'; render(); jRes = await buscarTema(jQ); jUltimos = jRes.trechos; jEstado = ''; return render(); }
+  if (a === 'relTrechos') { fecharFicha(); jQ = (typeof jTrechosDaObra === 'function' && jTrechosDaObra(b.dataset.obra, b.dataset.q)) || b.dataset.q; jAba = 'buscar'; ir('jung'); jEstado = 'Procurando…'; render(); jRes = await buscarTema(jQ); jUltimos = jRes.trechos; jEstado = ''; return render(); }
   if (a === 'abreLink') { e.preventDefault(); return abrir('wiki', b.dataset.u, 'Wikipédia'); }
 });
 if (V[location.hash.slice(1)]) ir(location.hash.slice(1));
