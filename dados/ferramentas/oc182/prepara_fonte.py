@@ -11,7 +11,7 @@ for p in pars:
     keep.append(q)
 s=' '.join(re.sub(r'\s+',' ',p) for p in keep)
 s=re.sub(r'\[\d+\]|\[\*\]','',s)
-s=re.sub(r'\[(\d)\.(\d{3})\]',lambda m:'⟦§ '+m.group(1)+m.group(2)+'⟧',s)
+s=re.sub(r'\[(\d)\.(\d{3}a?)\]',lambda m:'⟦§ '+m.group(1)+m.group(2)+'⟧',s)
 s=re.sub(r'\[(\d{1,3})\]',lambda m:'⟦§ '+m.group(1)+'⟧',s)
 def n(t): return ''.join((unicodedata.normalize('NFD',c.lower())[:1] or c) if len(unicodedata.normalize('NFD',c.lower())[:1])==1 else c for c in t)
 pos=0; out=[]; s2=n(s.replace('-','\u2060') if False else s)
