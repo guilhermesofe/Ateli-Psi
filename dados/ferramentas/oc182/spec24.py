@@ -1,0 +1,22 @@
+F='7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica'
+C='1.2. Coniunctio Oppositorum: Amor Sacro, Amor Profano e Pacificação de Ares'
+G='7.1. Cosmogonia, Separação dos Opostos e Criação da Consciência'
+E='1.5. Narcisismo, Espelho, Vaidade e Auto-Contemplação da Anima'
+M='9.1. Continente Materno, Natividade e Nutriz (Madonas, Gruta e Berço)'
+L='1.6. O Feminino Velado, Enigmático e a Persona da Dama'
+TITULO='Resenhas de Heyer; Sobre o Rosarium philosophorum; prefácio indiano; desenhos; prefácios a Evans e Harding'
+T=[
+('O ponto de vista é preconceito subjetivo',E,'Todo psicólogo deve saber que seu ponto de vista é preconceito subjetivo; tomá-lo por verdade universal gera crença, cuja sombra é o fanatismo.',[('Cada psicólogo deveria, em primeiro lugar e antes de mais nada','mas procurar o mais cedo possível sua síntese.')]),
+('A psique, mais que um fator',F,'A medicina descobriu a psique só como “fator psicológico”, como toxina ou bacilo, resistindo a dar-lhe realidade igual à do corpo.',[('Estamos convencidos hoje em dia de que as doenças somáticas','até mesmo uma realidade existencial aproximada da do corpo.')]),
+('Muitas neuroses, muitos remédios',F,'A neurose não é uma doença, mas várias; a diversidade de métodos revela a diversidade da patologia e da estrutura psíquicas.',[('Diz-se às vezes que, quando se prescrevem muitos remédios','da biologia e da estrutura psíquicas.')]),
+('Lapis exilis',F,'O verso do Rosarium: a pedra insignificante, de preço vil, desprezada pelos ignorantes e estimada pelos entendidos, talvez o lapsit exillis, nome do Graal.',[('Hic lapis exilis extat, precio quoque vilis','(nome do Graal) em Wolfram Von Eschenbach.')]),
+('A fonte do Rosarium',C,'A primeira imagem do Rosarium: a fonte de três canos da aqua permanens, a estrela com sol e lua, a serpente de duas cabeças de Mercúrio e a quaternidade dos elementos.',[('O texto propriamente dito começa com uma representação pictórica do processo','constituem a unidade, indicada pela quaternidade dos elementos (3 + 1 = 4).')]),
+('A água do espírito e a imaginação verdadeira',G,'A aqua permanens é água do espírito, como o espírito de Deus sobre as águas; o processo se faz pela operação química e pela imaginação ativa: a Idade Média partia do espírito, nós da matéria.',[('A dissolução do corpo imperfeito faz com que ele volte','ainda que logicamente toda atividade seja uma relação mútua.')]),
+('Gabricus e Beya',C,'A coniunctio une o corpo à sua anima: o vermelho masculino e o branco feminino, Gabricus e Beya, geram o hermafrodita, a pedra viva, panaceia e alegoria de Cristo.',[('Nos capítulos seguintes essas ideias básicas são desenvolvidas','sendo por isso também uma alegoria de Cristo.')]),
+('A psique vista por lados opostos',C,'A Índia, com sua introspecção, pode compensar a unilateralidade europeia: o mistério da psique só se entende visto por lados opostos.',[('A Índia com sua cultura espiritual altamente diferenciada','quando visto por lados opostos.')]),
+('Desenhos sem si-mesmo',E,'Nos desenhos de uma esquizofrenia latente, a realidade vira abstração para cortar a relação emocional; o eu domina e não há vestígio do si-mesmo.',[('Há uma clara tendência de transladar a realidade viva para abstrações','Não se encontra nos desenhos nenhum vestígio do si-mesmo”.')]),
+('A criança imita a disposição dos pais',M,'A criança imita menos a ação dos pais que a disposição mental de onde ela nasce; por isso Jung aconselhava às vezes tratar a mãe em vez da criança.',[('Facilmente a gente esquece o grande poder de imitação das crianças.','prevenir as neuroses futuras nas crianças.')]),
+('A espiritualidade feminina',L,'Só metade da psicologia feminina cabe em conceitos biológicos e sociais: a mulher tem uma espiritualidade peculiar, estranha ao homem.',[('Apenas metade da psicologia feminina pode ser abarcada','sem um conhecimento do inconsciente.')]),
+('Os diabos do outro lado da montanha',E,'Precisamos da psicologia porque o próximo se tornou um estranho; começamos a ver que nem todo bem está no eu e todo mal no tu.',[('Afinal, por que existe a psicologia?','todo o bem está no eu e todo o mal está no tu.')]),
+('A psicologia como relacionamento',L,'Na relação entre os sexos o acordo só nasce com o outro; a psicologia dá um conhecimento real do outro sexo em lugar do achar arbitrário.',[('Mas, infelizmente, no problema da relação entre os sexos','minando cada vez mais os casamentos em nossa época.')]),
+]

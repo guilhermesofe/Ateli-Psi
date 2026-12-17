@@ -1,0 +1,13 @@
+F='7.4. Geometria Sagrada, Arquitetura da Psique e Sabedoria Filosófica'
+X='4.4. Travessia das Águas, Peregrinação da Vida e Exílio'
+O='7.2. Sibilas, Profetas e a Voz Oracular do Inconsciente Coletivo'
+P='9.4. A Mãe Telúrica, Deméter-Perséfone e o Feminino Primordial'
+TITULO='Prefácios a Fierz-David (Polifilo), Crottet, Jacobi (Paracelso), Kankeleit e Serrano'
+T=[
+('Polifilo, sonho com face de Jano',F,'A Hypnerotomachia levou Jung à alquimia: nela corre a mesma linha subterrânea dos alquimistas, e, como todo sonho autêntico, ela é um Jano entre duas épocas.',[('Não estou bem certo até que ponto este livro me colocou no caminho da alquimia.','interessante para o nosso tempo atual que é transição em grau maior ainda.')]),
+('Viajar com os sentidos em alerta',X,'O viajante que viaja com todos os sentidos traz sua própria experiência e o pressentimento de uma totalidade primordial perdida e novamente esperada.',[('Robert Crottet, o autor deste livro','sentimos no narrador o efeito da colisão de dois mundos.'),('Pairam aqui no ar possibilidades invisíveis','e somente o arrebatamento do narrador pode recordar-nos disso.')]),
+('Paracelso, figura paradoxal',F,'Paracelso não cabe numa forma estereotipada: é figura paradoxal, retrato fiel do seu século, que ainda nos propõe enigmas.',[('Sua figura é contraditória e controversa.','que nos propõe ainda hoje alguns enigmas.')]),
+('Guiar de volta a uma vida equilibrada',O,'A medicina não visa só eliminar sintomas, mas devolver o paciente à vida normal; para isso médico e paciente precisam entender-se sobre o inconsciente.',[('Não se detém no patológico nem trata o doente','mas guiar o paciente de volta para uma vida normal e equilibrada.'),('Isto só pode acontecer quando é apresentada ao doente','na realidade misteriosa dele.')]),
+('Uma nova ideia é embriagadora',O,'O processo criativo vem do inconsciente; uma ideia nova basta como embriaguez, os sonhos antecipam por anos os atos criativos, e diante dos grandes mistérios Jung se cala.',[('Como toda a vida psíquica, também o processo criativo provém do inconsciente.','acaba-se pensando que a gente mesmo é o criador.'),('Uma nova ideia é embriagadora o bastante.','Uma nova ideia é embriagadora o bastante.'),('Meus sonhos costumam antecipar por anos meus atos criativos e outros.','Meus sonhos costumam antecipar por anos meus atos criativos e outros.'),('Tenho tanto respeito diante dos grandes mistérios','fornece exemplos perfeitos de processos criativos.')]),
+('O inconsciente, Pammeter',P,'O inconsciente é a mãe de tudo, matriz da religião, ciência, filosofia e arte; experimentá-lo aproxima da totalidade e é a via régia para o Unus Mundus.',[('O inconsciente, ou o que designamos por este nome','É a via regia para o Unus Mundus.')]),
+]
