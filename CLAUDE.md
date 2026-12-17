@@ -12,6 +12,7 @@
 - Classes só da árvore mestre (`dados/ferramentas/classes-arvore-mestre.txt`); se nada servir, `SEM ENCAIXE (motivo)`.
 - Nos Cruzamentos, obras do acervo vêm primeiro; obra fora do acervo leva "[fora do acervo]".
 - Privacidade: nada de dados de família, doença mental ou saúde.
+- Casos de pacientes, sonhos de pacientes e relatos sobre suicídio que estão **nos livros** podem entrar como trechos (Arthur, 17/12). A regra de privacidade acima vale para os dados do próprio Arthur.
 - Conteúdo vindo do Gemini (ou colado pelo Arthur de outra IA) é conferido em fonte real antes de entrar.
 - Docs de trechos no Drive (IDs e links): ver `dados/HANDOFF.md`, seção "Docs de trechos no Google Drive".
 
