@@ -32,6 +32,9 @@ LIG={
  'oc182':{
   'mitos':{'self-mandala':[12,16,76,78,95,98,101,104,154,213],'heroi':[62,78],'graal':[142,192],'parsifal':[142],'hermes':[148],'puer':[150],'androgino':[147,154,195]},
   'simbolos':{'estrela':[193],'mandala':[12,16,76,78,95,98,101,104,154,213],'sol':[152,153,193],'lua':[152,153,193],'arvore':[155],'flor':[156],'sombra':[12,14,67,150,163,181,202,203,217],'peixe':[163],'ouroboros':[32],'mae':[62,188],'anjo':[69,87],'agua':[85,86,149,194],'montanha':[149],'serpente':[97,110,193],'pedra':[110,175,192,195],'fogo':[126],'cruz':[130],'crianca':[140]}},
+ 'kat':{
+  'mitos':{'puer':[23],'eros-psique':[27],'sisifo':[28],'self-mandala':[31]},
+  'simbolos':{'crianca':[23],'lua':[29],'agua':[21]}},
  'vfp':{
   'mitos':{'puer':[1,2,4,5,7,8,10,11,12,14,17,20,22,25,26,27,28],'heroi':[14,15,21],'grande-mae':[15,16]},
   'simbolos':{'asas':[3],'serpente':[13,15,21],'crianca':[25,26],'mae':[15,16]}},
