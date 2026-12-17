@@ -15,7 +15,8 @@ LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.tx
        'oc111':('oc11-1.txt','OC 11/1'),
        'vfa':('vonfranz-alquimia-imaginacao-ativa.txt','Alquimia e a Imaginação Ativa','Marie-Louise von Franz'),
        'kast':('kast-sombra.txt','A Sombra em Nós','Verena Kast'),
-       'kast2':('kast-conflitos.txt','O Significado dos Conflitos','Verena Kast')}
+       'kast2':('kast-conflitos.txt','O Significado dos Conflitos','Verena Kast'),
+       'edi':('edinger-ego-e-arquetipo-conferido.txt','Ego e Arquétipo','Edward F. Edinger')}
 # Terceiro campo (opcional) = autor da Fonte; sem ele, "C. G. Jung".
 # oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).
 # Marca ⟦p n⟧ = início da página n do livro (quando a edição não tem §); vira "p. n" ou "pp. n–m" na Fonte.
