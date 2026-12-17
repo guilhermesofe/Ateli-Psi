@@ -830,3 +830,12 @@ html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var
 .impcel img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#0002}
 .impn{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:1px 7px;border-radius:10px}
 .fcaixa:has(.imppub){display:block;padding:22px 24px;max-width:900px;overflow:auto}
+
+/* legenda com partes coloridas (legenda-cores.js) */
+.legwrap{position:relative;max-width:680px;border-radius:10px}
+.legwrap .legbg{position:absolute;top:0;left:0;box-sizing:border-box;border-style:solid;border-color:transparent;white-space:pre-wrap;overflow-wrap:break-word;word-wrap:break-word;overflow:hidden;color:transparent;pointer-events:none}
+.legwrap .legbg mark{color:transparent;border-radius:3px;padding:1px 0}
+.legwrap textarea{position:relative;display:block;width:100%}
+.legpartes{gap:6px;flex-wrap:wrap;margin-top:6px}
+.legpartes .legpt{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.legpartes .legfora{opacity:.7}
