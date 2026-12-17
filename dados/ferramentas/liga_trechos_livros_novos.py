@@ -31,7 +31,7 @@ LIG={
               'pedra':[43],'passaro':[38],'serpente':[38],'espada':[20,32],'caminho':[31,32],'estrela':[50],'heroi':[11]}},
  'oc182':{
   'mitos':{'self-mandala':[12,16,76,78,95,98,101,104],'heroi':[62,78]},
-  'simbolos':{'mandala':[12,16,76,78,95,98,101,104],'sombra':[12,14,67],'ouroboros':[32],'mae':[62],'anjo':[69,87],'agua':[85,86],'serpente':[97,110],'pedra':[110]}},
+  'simbolos':{'mandala':[12,16,76,78,95,98,101,104],'sombra':[12,14,67],'ouroboros':[32],'mae':[62],'anjo':[69,87],'agua':[85,86],'serpente':[97,110],'pedra':[110],'fogo':[126]}},
  'vfp':{
   'mitos':{'puer':[1,2,4,5,7,8,10,11,12,14,17,20],'heroi':[14,15],'grande-mae':[15,16]},
   'simbolos':{'asas':[3],'serpente':[13,15],'mae':[15,16]}},
