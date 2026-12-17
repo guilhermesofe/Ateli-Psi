@@ -30,9 +30,9 @@ LIG={
   'simbolos':{'saturno':[42],'jardim':[42],'velho':[42],'mandala':[12],'crianca':[15],'fogo':[15],'sombra':[21,23,36,44,60],
               'pedra':[43],'passaro':[38],'serpente':[38],'espada':[20,32],'caminho':[31,32],'estrela':[50],'heroi':[11]}},
  'edi':{
-  'mitos':{'self-mandala':[2,3,5,8,15,27],'puer':[11,16,22],'babel':[10,14,23,24],'icaro':[10,26],'heroi':[20]},
-  'simbolos':{'mandala':[2,5,8,15,27],'circulo':[2,8,14,15],'quadrado':[2],'cruz':[2,14],'ouroboros':[5],'serpente':[5,11],'espiral':[7],
-              'jardim':[13,27],'arvore':[27],'crianca':[11,14,15,16,18,19],'relogio':[25],'ampulheta':[25]}},
+  'mitos':{'self-mandala':[2,3,5,8,15,27],'puer':[11,16,22],'babel':[10,14,23,24,29,41,49,51],'icaro':[10,26,43,44,45],'heroi':[20],'hera':[48]},
+  'simbolos':{'mandala':[2,5,8,15,27],'circulo':[2,8,14,15],'quadrado':[2],'cruz':[2,14],'ouroboros':[5],'serpente':[5,11,30],'nudez':[32],'fogo':[38,48],'asas':[44],'sol':[46],'espiral':[7],
+              'jardim':[13,27,37,39],'arvore':[27,31,33,34],'crianca':[11,14,15,16,18,19],'relogio':[25],'ampulheta':[25]}},
  'kast2':{
   'mitos':{'grande-mae':[29,31]},
   'simbolos':{'arvore':[30,31]}},
