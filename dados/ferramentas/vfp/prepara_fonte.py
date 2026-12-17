@@ -12,6 +12,10 @@ FIX=[('deus- criança laco','deus-criança Iaco'),('cultuando- o','cultuando-o')
  ('Em uma carta4 Jung','Em uma carta Jung'),('treinar- se','treinar-se'),('S ymbols','Symbols'),
  (' 4 Gerhard Adler e Aniela Jaffé, orgs., C. G. Jung: Cartas, 2 vols. Princeton: Princeton University Press, 1973, vol. 1, pág. 82. Carta de 23 de fevereiro, 1931.\n',' \n'),
  ('malestar','mal-estar'),('associai','associal'),('Foi solicitado à mim','Foi solicitado a mim')]
+FIX+=[('Lembrome','Lembro-me'),('E a introjeção do aspecto','É a introjeção do aspecto'),('halb zog s/e ihn','halb zog sie ihn'),
+ ('na 18^ Sura','na 18ª Sura'),('interpretou detalhadamente,7 e','interpretou detalhadamente, e'),
+ (' 7 Cari Gustav Jung, Os arquétipos e o inconsciente coletivo, vol. 9, parte I, Collected Works. Princeton: Princeton University Press, 1959, § 200.\n',' \n'),
+ ('impa- cientemente','impacientemente'),('gesto dê impaciência','gesto de impaciência'),('perguntando- lhe','perguntando-lhe')]
 for a,b in FIX:
     assert a in s, a
     s=s.replace(a,b)
