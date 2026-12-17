@@ -227,7 +227,7 @@ document.addEventListener('click', async e => {
   S.ultRefFoto = { ...FT.ref }; S.refsFoto = [FT.ref, ...(S.refsFoto || []).filter(x => x.livro !== FT.ref.livro)].slice(0, 30); save();
   if (a === 'cop') { navigator.clipboard.writeText(`“${txt}”${ref ? `\n(${ref})` : ''}`); return toast('Trecho copiado'); }
   const p = P(); if (!p) return;
-  if (a === 'leg') { const I = intDe(p); p.citacao = { texto: txt, ref }; I.rasc = (I.rasc ? I.rasc + '\n\n' : '') + `“${txt}”${ref ? `\n(${ref})` : ''}`; I.aberto = true; if (p.legenda) p.legenda = p.legenda.replace(/\n\n— /, `\n\n“${txt}”${ref ? ` (${ref})` : ''}\n\n— `); save(); el.style.display = 'none'; toast('Trecho na legenda, com a referência'); return ir('atelie'); }
+  if (a === 'leg') { const I = intDe(p); poeCitacao(p, txt, ref); I.rasc = (I.rasc ? I.rasc + '\n\n' : '') + `“${txt}”${ref ? `\n(${ref})` : ''}`; I.aberto = true; save(); el.style.display = 'none'; toast('Trecho na legenda, com a referência'); return ir('atelie'); }
   if (a === 'post') { p.texto = txt; p.citacao = { texto: txt, ref }; montar(p); save(); el.style.display = 'none'; toast('Trecho virou o texto do post'); return ir('atelie'); }
 });
 document.addEventListener('change', e => { if (e.target.id === 'ftArq' && e.target.files[0]) trCarrega(e.target.files[0]); });

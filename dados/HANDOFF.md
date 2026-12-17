@@ -621,3 +621,5 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
 - Havia dois geradores: "Instalador Windows" (só quando pedido) e "Release Windows" (criado em 16/12, um build a cada push, todos com versão 1.0.0). Isso deixou 6 releases (build-4, 11, 23, 46, 47, 48) com telas diferentes.
 - O "Release Windows" foi apagado. Fica só o **Instalador Windows** (Actions → Run workflow), que agora numera a versão (1.0.<nº do build>) e publica a Release "Ateliê Psi 1.0.N" (tag `instalador-1.0.N`). Os builds antigos foram apagados.
 - No PC: desinstalar a versão 1.0.0 antes de instalar a primeira numerada; depois disso, cada versão nova substitui a anterior.
+
+- 17/12: "Usar na legenda" (Biblioteca, citações, frases do tema) não punha o trecho na legenda e apagava a edição; corrigido com poeCitacao (app.js): entra antes da assinatura, troca o trecho anterior. Emoções: 37 obras sem emoção ganharam emoção à mão (emocoes_regra.py), só termos do vocabulário.

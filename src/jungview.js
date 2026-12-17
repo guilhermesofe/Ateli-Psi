@@ -546,7 +546,7 @@ document.addEventListener('click', async e => {
     const r = jUltimos[+b.dataset.k], d = r.d, ref = refLivro(d.l, { l: d.l, i: d.i, ini: d.a + 1 }).txt;
     const txt = a === 'jTemaTrecho' ? TXT.get(d.l.id)[d.i].slice(d.a, d.b).trim().replace(/\s+/g, ' ') : frasesDoTrecho(d, jRes.pesos)[+b.dataset.j];
     if (a === 'jTemaCopia' || !p?.texto) { navigator.clipboard?.writeText(`“${txt}”\n(${ref})`); return toast('Copiado com a referência'); }
-    p.citacao = { texto: txt, ref }; p.legenda = gerarLegenda(p); save(); return toast('Adicionado à legenda com a referência');
+    poeCitacao(p, txt, ref); save(); return toast('Adicionado à legenda com a referência');
   }
   if (a === 'jCriaPost') {
     let f, d;
@@ -564,12 +564,12 @@ document.addEventListener('click', async e => {
   if (a === 'jImpEsc') return $('#jArq').click();
   if (a === 'jImpOk') { const f = window._impArq || []; if (!f.length) return toast('Selecione ou arraste o livro.'); const d = {}; document.querySelectorAll('#ficha [data-imp]').forEach(x => d[x.dataset.imp] = x.value.trim()); fecharFicha(); window._impArq = null; const m = {}; for (const k in d) if (d[k]) m[k] = k === 'offset' ? +d[k] || 0 : d[k]; return importarLivros(f, { manter: m }); }
   if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); return render(); }
-  if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; p.citacao = { texto: c[0], ref: refCit(c) }; p.legenda = gerarLegenda(p); save(); toast('Trecho e referência adicionados à legenda'); return render(); }
+  if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; poeCitacao(p, c[0], refCit(c)); save(); toast('Trecho e referência adicionados à legenda'); return render(); }
   if (a === 'jTiraCit') { delete p.citacao; p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'jUsarTrecho' || a === 'jCopiar') {
     const r = jUltimos[+b.dataset.k], t = trecho(r), ref = refLivro(r.l, r).txt;
     if (a === 'jCopiar') { navigator.clipboard?.writeText(`“${t.texto}”\n(${ref})`); return toast('Trecho copiado com a referência'); }
-    p.citacao = { texto: r.aprox ? t.texto : t.meio, ref }; p.legenda = gerarLegenda(p); save(); return toast('Trecho e referência adicionados à legenda');
+    poeCitacao(p, r.aprox ? t.texto : t.meio, ref); save(); return toast('Trecho e referência adicionados à legenda');
   }
   if (a === 'jPagina') { const r = jUltimos[+b.dataset.k], ref = refLivro(r.l, r), t = TXT.get(r.l.id)[r.i];
     modal(`<div class="ftxt" style="grid-column:1/-1"><h2>${esc(r.l.titulo)}</h2><p class="mut">${esc(ref.txt)}</p><div class="paginaj">${esc(t.slice(0, r.ini))}<mark>${esc(t.slice(r.ini, r.fim))}</mark>${esc(t.slice(r.fim))}</div></div>`);

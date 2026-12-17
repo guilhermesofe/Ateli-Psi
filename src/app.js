@@ -234,6 +234,16 @@ function gerarTags(post) {
   return [...new Set(t)].slice(0, 9).join(' ');
 }
 function assinatura() { const p = S.perfil; return (p.nome || 'Seu nome') + ' · Psicólogo' + (p.crp ? ' · CRP ' + p.crp : ''); }
+/* põe o trecho na legenda já existente (antes da assinatura), sem apagar o que o usuário editou */
+function poeCitacao(post, texto, ref) {
+  const velho = post.citacao?.texto ? `“${post.citacao.texto}”${post.citacao.ref ? ` (${post.citacao.ref})` : ''}` : '';
+  post.citacao = { texto, ref };
+  const novo = `“${texto}”${ref ? ` (${ref})` : ''}`;
+  if (!post.legenda) { post.legenda = gerarLegenda(post); return; }
+  if (velho && post.legenda.includes(velho)) { post.legenda = post.legenda.replace(velho, novo); return; }
+  const i = post.legenda.lastIndexOf('\n\n— ');
+  post.legenda = i >= 0 ? post.legenda.slice(0, i) + '\n\n' + novo + post.legenda.slice(i) : post.legenda + '\n\n' + novo;
+}
 function gerarLegenda(post) {
   const ob = post.obras.map(i => OBRAS[i]).filter(Boolean);
   const imp = post.slides[0]?.texto || '';
@@ -242,6 +252,7 @@ function gerarLegenda(post) {
   if (imp && !post.texto.replace(/\s+/g, ' ').trim().startsWith(imp.replace(/\s+/g, ' ').trim())) partes.push(imp);
   partes.push(post.texto.trim().replace(/\n\s*-{3,}\s*(\n|$)/g, '\n\n'));
   if (dia) partes.push(dia.texto);
+  if (post.citacao?.texto && !post.texto.includes(post.citacao.texto)) partes.push(`“${post.citacao.texto}”${post.citacao.ref ? ` (${post.citacao.ref})` : ''}`);
   partes.push(TEMAS[post.temas[0]].perg[0]);
   partes.push(S.perfil.cta || CTAS[0]);
   const cred = [...ob.map(o => `"${o[0]}", de ${o[1]} (${o[2]})`), ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${e.ano ? ' (' + e.ano + ')' : ''}`)];
