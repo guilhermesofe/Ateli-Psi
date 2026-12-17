@@ -33,8 +33,8 @@ LIG={
   'mitos':{'self-mandala':[12,16,76,78,95,98,101,104,154,213],'heroi':[62,78],'graal':[142,192],'parsifal':[142],'hermes':[148],'puer':[150],'androgino':[147,154,195]},
   'simbolos':{'estrela':[193],'mandala':[12,16,76,78,95,98,101,104,154,213],'sol':[152,153,193],'lua':[152,153,193],'arvore':[155],'flor':[156],'sombra':[12,14,67,150,163,181,202,203,217],'peixe':[163],'ouroboros':[32],'mae':[62,188],'anjo':[69,87],'agua':[85,86,149,194],'montanha':[149],'serpente':[97,110,193],'pedra':[110,175,192,195],'fogo':[126],'cruz':[130],'crianca':[140]}},
  'vfp':{
-  'mitos':{'puer':[1,2,4,5,7,8,10,11,12,14,17,20],'heroi':[14,15],'grande-mae':[15,16]},
-  'simbolos':{'asas':[3],'serpente':[13,15],'mae':[15,16]}},
+  'mitos':{'puer':[1,2,4,5,7,8,10,11,12,14,17,20,22,25,26,27,28],'heroi':[14,15,21],'grande-mae':[15,16]},
+  'simbolos':{'asas':[3],'serpente':[13,15,21],'crianca':[25,26],'mae':[15,16]}},
  'edi':{
   'mitos':{'self-mandala':[2,3,5,8,15,27,100],'puer':[11,16,22],'babel':[10,14,23,24,29,41,49,51],'icaro':[10,26,43,44,45,90,91],'heroi':[20],'hera':[48],'cain-abel':[68,94],'dante':[71]},
   'simbolos':{'mandala':[2,5,8,15,27,55],'circulo':[2,8,14,15,55],'mae':[61],'floresta':[71],'livro':[72],'montanha':[74],'passaro':[80],'pao':[80],'quadrado':[2,100],'barco':[98],'cruz':[2,14],'ouroboros':[5],'serpente':[5,11,30],'nudez':[32],'fogo':[38,48,91],'asas':[44,90,91],'sol':[46,93],'espiral':[7],
