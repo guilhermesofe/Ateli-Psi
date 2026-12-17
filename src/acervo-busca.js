@@ -15,10 +15,10 @@ vistaAmp = function () {
     return `<span class="acfil${val ? ' on' : ''}"><span class="acrot">${val ? `${nome}: <b>${esc(mostra)}</b>` : nome}<span class="acseta" aria-hidden="true">▾</span></span>${s}${val ? `<button class="acx" data-aclimpa="${id}" title="Tirar o filtro ${nome.toLowerCase()}: ${esc(mostra)}" aria-label="Tirar o filtro ${nome.toLowerCase()}">×</button>` : ''}</span>`;
   };
   const artNome = ampArt === '__mand' ? 'Mandalas' : ampArt, temaNome = ampTema ? TEMAS[ampTema]?.n || '' : '';
-  const algum = ampArt || ampTema || ampEmo;
+  const algum = ampArt || ampTema || ampEmo || ampMov;
   const novo = `<div class="acbusca">
     <label class="acq"><span class="aclupa" aria-hidden="true">⌕</span><input id="ampq" type="search" autocomplete="off" aria-label="Buscar no acervo" placeholder="Buscar no acervo: uma palavra basta (mãe, mar, espelho, Prado…)" value="${esc(ampQ)}">${ampQ ? '<button class="acx" data-aclimpa="ampq" title="Apagar a busca" aria-label="Apagar a busca">×</button>' : ''}</label>
-    <div class="acfiltros"><span class="peq mut">Filtrar, se quiser:</span>${etiqueta('ampart', 'Artista', ampArt, artNome)}${etiqueta('ampemo', 'Emoção', ampEmo, ampEmo)}${etiqueta('amptema', 'Tema', ampTema, temaNome)}${algum ? '<button class="aclimpa" data-aclimpa="tudo">Limpar filtros</button>' : ''}</div></div>`;
+    <div class="acfiltros"><span class="peq mut">Filtrar, se quiser:</span>${etiqueta('ampart', 'Artista', ampArt, artNome)}${etiqueta('ampemo', 'Emoção', ampEmo, ampEmo)}${etiqueta('amptema', 'Tema', ampTema, temaNome)}${etiqueta('ampmov', 'Movimento', ampMov, ampMov)}${algum ? '<button class="aclimpa" data-aclimpa="tudo">Limpar filtros</button>' : ''}</div></div>`;
   h = h.replace(m[0], novo);
   /* contagem curta; a explicação da ordem fica no título (passar o mouse) */
   h = h.replace(/<p class="mut peq" style="margin-bottom:10px">([^<]*)<\/p>/, (x, t) => {
@@ -27,7 +27,7 @@ vistaAmp = function () {
     const ordem = /mais cruza/.test(t) ? ' title="Em ordem: do que mais cruza com a busca para o que menos cruza; no fim, o que só casou com a palavra."' : '';
     const I = window._ampInfo, nn = (n.match(/[\d.]+/) || ['0'])[0];
     if (nn === '0') {
-      const tira = [ampArt && ['ampart', 'artista'], ampEmo && ['ampemo', 'emoção'], ampTema && ['amptema', 'tema']].filter(Boolean);
+      const tira = [ampArt && ['ampart', 'artista'], ampEmo && ['ampemo', 'emoção'], ampTema && ['amptema', 'tema'], ampMov && ['ampmov', 'movimento']].filter(Boolean);
       return `<div class="acvazio"><b>Nenhuma obra${ampQ ? ` para “${esc(ampQ)}”` : ''}${tira.length ? ' com esses filtros' : ''}.</b> ${tira.length ? `Tente sem o filtro: ${tira.map(([id, nm]) => `<button class="mini sec" data-aclimpa="${id}">tirar ${nm}</button>`).join(' ')}` : 'Tente outra palavra, ou uma parecida (no singular costuma achar mais).'}</div>`;
     }
     if (I && I.q === ampQ) {
@@ -46,6 +46,7 @@ document.addEventListener('click', e => {
   if (k === 'ampart' || k === 'tudo') ampArt = '';
   if (k === 'ampemo' || k === 'tudo') ampEmo = '';
   if (k === 'amptema' || k === 'tudo') ampTema = '';
+  if (k === 'ampmov' || k === 'tudo') ampMov = '';
   ampPag = 1;
   render().then(() => { if (k === 'ampq') $('#ampq')?.focus(); });
 });

@@ -87,7 +87,12 @@ function painelSeries() {
    Revisto em 16/12: da curada 164 em diante os números estavam um a mais (a Última Ceia de Tintoretto
    apontava para a Grande Onda); agora cada curada aponta para a mesma obra no acervo e usa a miniatura dela. */
 const OBRAS_AMP = {"0":0,"1":1,"2":2,"3":5,"4":4,"5":78,"6":80,"7":128,"8":124,"9":155,"10":156,"11":160,"12":159,"13":165,"14":221,"15":233,"16":236,"17":301,"18":305,"19":306,"20":374,"21":377,"22":375,"23":376,"24":402,"25":384,"26":486,"27":517,"28":447,"29":444,"30":453,"31":520,"32":524,"33":519,"34":624,"35":598,"36":597,"37":594,"38":618,"39":604,"40":600,"41":596,"42":616,"43":655,"44":623,"45":613,"46":605,"47":614,"48":670,"49":776,"50":742,"51":767,"52":739,"53":817,"54":824,"55":853,"56":855,"57":933,"58":1004,"59":1064,"60":1141,"61":1070,"62":1071,"63":1079,"64":1074,"65":1062,"66":1072,"67":1142,"68":1144,"69":1155,"70":1197,"71":1196,"72":1194,"73":1270,"74":1274,"75":1272,"76":1271,"77":1349,"78":1354,"79":1428,"80":1504,"81":1566,"82":1646,"83":1644,"84":1645,"85":1656,"86":1687,"87":1722,"88":1723,"89":1787,"90":1788,"91":1792,"92":1851,"93":1911,"94":1877,"95":1912,"96":1919,"97":1928,"98":1915,"99":1917,"100":1992,"101":2012,"102":2013,"103":2016,"104":2015,"105":2030,"106":2091,"107":2027,"108":2049,"109":2092,"110":2093,"111":2115,"112":2104,"113":2172,"114":2193,"115":2250,"116":2314,"117":2390,"118":2394,"119":2396,"120":2434,"121":2412,"122":2404,"123":2398,"124":2471,"125":2469,"126":2549,"127":2553,"128":2629,"129":2709,"130":2716,"131":2712,"132":2713,"133":2710,"134":2711,"135":2734,"136":2714,"137":2717,"138":2819,"139":2785,"140":2787,"141":2789,"142":2863,"143":2860,"144":2934,"145":2937,"146":3013,"147":3014,"148":3172,"149":3093,"150":3175,"151":3180,"152":3182,"153":3244,"154":3249,"155":3303,"156":3328,"157":3350,"158":3342,"159":3409,"160":3476,"161":3477,"162":3478,"163":3480,"164":3556,"165":3631,"166":3681,"167":3740,"168":3813,"169":3885,"170":3886,"171":3888,"172":4241,"173":991,"174":3961,"175":4039,"176":4109,"177":4177,"178":4242,"179":4325,"180":4410,"181":4494,"182":4548,"183":4547,"184":4626,"185":4631,"186":4694,"187":4768,"188":4854,"189":4920,"190":5005,"191":5000,"192":5061,"193":5137,"194":5198,"195":5238,"196":5249,"197":5365,"198":5390,"199":5388,"200":5396,"201":5468,"202":5463,"203":5547,"204":5537,"205":5619,"206":5613,"207":5637,"208":5686,"209":5693,"210":5728,"211":5729,"212":5801,"213":5858,"214":5928,"215":5932,"216":2564,"217":2783,"218":2774,"219":2548,"220":6005};
-let AMP = [], CUR = {}, ampEstado = 'carregando', ampQ = '', ampArt = '', ampTema = '', ampPag = 1;
+let AMP = [], CUR = {}, ampEstado = 'carregando', ampQ = '', ampArt = '', ampTema = '', ampMov = '', ampPag = 1;
+/* movimento artístico de cada obra (Wikidata P135 da obra; se não houver, o do autor): src/movimentos-obras.json */
+let MOVO = {};
+const ORDEM_MOV = ['Gótico','Renascimento','Maneirismo','Barroco','Rococó','Neoclassicismo','Romantismo','Realismo','Pré-Rafaelismo','Impressionismo','Neoimpressionismo','Pós-impressionismo','Simbolismo','Art Nouveau','Ukiyo-e','Fauvismo','Expressionismo','Cubismo','Futurismo','Dadaísmo','Abstracionismo','Art Déco','Surrealismo','Pop art'];
+fetch('movimentos-obras.json').then(r => r.ok ? r.json() : {}).then(m => { MOVO = m; if (view === 'acervo') render(); }).catch(() => {});
+const movDe = o => (o.q && MOVO[o.q]?.g) || [];
 const anoMorte = n => { const m = String((ARTISTAS[n] || [])[0] || '').match(/(\d{4})\D*$/); return m ? +m[1] : 0; };
 /* descricoes-obras.json (ferramentas/descricoes_obras.py, Wikidata e Wikipédia em português):
    o que a obra retrata, assunto, gênero, descrição curta e a introdução da Wikipédia, para a busca e os temas */
@@ -184,7 +189,7 @@ function abrirAmp(i) {
     <div class="ftxt"><h2>${esc(o.t)}</h2><p class="mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''} · ${esc(MOVS[o.mov]?.n || '')}</p>
       <dl>${o.en && o.en !== o.t ? `<dt>Título original/inglês</dt><dd>${esc(o.en)}</dd>` : ''}${o.d ? `<dt>Descrição</dt><dd>${esc(o.d)}</dd>` : ''}
       ${o.m ? `<dt>Onde está</dt><dd>${esc(o.m)}</dd>` : ''}${o.tec ? `<dt>Técnica e suporte</dt><dd>${esc(o.tec)}</dd>` : ''}${o.dim ? `<dt>Dimensões</dt><dd>${esc(o.dim)}</dd>` : ''}
-      ${o.g ? `<dt>Gênero</dt><dd>${esc(o.g)}</dd>` : ''}${o.r ? `<dt>O que retrata</dt><dd>${esc(o.r)}</dd>` : ''}${o.assunto ? `<dt>Assunto</dt><dd>${esc(o.assunto)}</dd>` : ''}
+      ${MOVO[o.q] ? `<dt>Movimento</dt><dd>${esc(MOVO[o.q].l.join(', '))}<span class="peq mut"> · Wikidata, ${MOVO[o.q].o ? 'da própria obra' : 'pelo movimento do artista'}</span></dd>` : ''}${o.g ? `<dt>Gênero</dt><dd>${esc(o.g)}</dd>` : ''}${o.r ? `<dt>O que retrata</dt><dd>${esc(o.r)}</dd>` : ''}${o.assunto ? `<dt>Assunto</dt><dd>${esc(o.assunto)}</dd>` : ''}
       ${blocoFundo({ ...fundoDe(o) }, `data-amp="${i}"`)}
       ${o.temas.length ? `<dt>Temas junguianos</dt><dd>${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</dd>` : ''}
       <dt>O artista</dt><dd>${esc(o.artista)}${ar[0] ? ` (${esc(ar[0])})` : ''}. ${esc(ar[3] || '')}</dd>
@@ -201,7 +206,7 @@ const ampTotal = () => AMP.filter(ampVisivel).length;
 function filtraAmp() {
   const q = norm(ampQ), xq = q ? expandeBusca(ampQ) : null;
   const casa = o => o.busca.includes(q) || o.temas.some(k => xq.temas.includes(k)) || xq.termos.some(w => w.length > 3 && (' ' + o.busca).includes(' ' + w));
-  return AMP.map((o, i) => [o, i]).filter(([o]) => ampVisivel(o) && (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!q || casa(o)));
+  return AMP.map((o, i) => [o, i]).filter(([o]) => ampVisivel(o) && (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!ampMov || movDe(o).includes(ampMov)) && (!q || casa(o)));
 }
 function vistaAmp() {
   const p = P(), cardAmp = ([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:6px">
@@ -212,9 +217,9 @@ function vistaAmp() {
   const l = filtraAmp(), n = 60 * ampPag;
   const arts = [...new Set(AMP.map(o => o.artista))].sort();
   return `<div class="topo"><div><h1>Acervo</h1><p style="max-width:none">${ampTotal().toLocaleString('pt-BR')} obras de ${arts.length} artistas, com museu, técnica, gênero, tema e dimensões; cor de fundo e paleta medidas na imagem real.</p></div></div>
-  <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select></div>
+  <div class="filtros"><input id="ampq" placeholder="Buscar obra, tema, museu, o que retrata (ex.: mãe, mar, caveira, Prado)..." value="${esc(ampQ)}"><select id="ampart"><option value="">Todos os artistas</option><option value="__mand" ${ampArt === '__mand' ? 'selected' : ''}>◎ Todas as mandalas</option>${arts.map(a => `<option ${ampArt === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select><select id="amptema"><option value="">Todos os temas</option>${Object.entries(TEMAS).map(([k, t]) => `<option value="${k}" ${ampTema === k ? 'selected' : ''}>${esc(t.n)}</option>`).join('')}</select><select id="ampmov"><option value="">Todos os movimentos</option>${ORDEM_MOV.map(m => [m, AMP.filter(o => ampVisivel(o) && movDe(o).includes(m)).length]).filter(x => x[1]).map(([m, k]) => `<option value="${esc(m)}" ${ampMov === m ? 'selected' : ''}>${esc(m)} (${k.toLocaleString('pt-BR')})</option>`).join('')}</select></div>
   <p class="mut peq" style="margin-bottom:10px">${l.length.toLocaleString('pt-BR')} obras${ampQ && expandeBusca(ampQ).temas.length ? ` · a busca também entende: ${expandeBusca(ampQ).temas.map(k => esc(TEMAS[k].n)).join(', ')}` : ''}</p>
-  ${!ampQ && !ampArt && !ampTema && !(typeof ampEmo !== 'undefined' && ampEmo) ? (() => { const G = new Map(); l.forEach(x => { const k = x[0].artista; if (!G.has(k)) G.set(k, []); G.get(k).push(x); }); const gs = [...G], ng = 12 * ampPag;
+  ${!ampQ && !ampArt && !ampTema && !ampMov && !(typeof ampEmo !== 'undefined' && ampEmo) ? (() => { const G = new Map(); l.forEach(x => { const k = x[0].artista; if (!G.has(k)) G.set(k, []); G.get(k).push(x); }); const gs = [...G], ng = 12 * ampPag;
     return gs.slice(0, ng).map(([k, xs]) => `<div class="nfrow"><div class="nftit"><b>${esc(k)}</b><span class="peq mut">${xs.length}</span><button class="mini sec" data-act="ampArtista" data-n="${esc(k)}">Ver todas</button></div><div class="obras nf">${xs.slice(0, 24).map(cardAmp).join('')}</div></div>`).join('') + (gs.length > ng ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais artistas</button></div>` : ''); })() : `<div class="obras">${l.slice(0, n).map(cardAmp).join('')}</div>
   ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`}`;
 }
@@ -285,6 +290,7 @@ document.addEventListener('change', e => {
   const t = e.target;
   if (t.id === 'ampart') { ampArt = t.value; ampPag = 1; return render(); }
   if (t.id === 'amptema') { ampTema = t.value; ampPag = 1; return render(); }
+  if (t.id === 'ampmov') { ampMov = t.value; ampPag = 1; return render(); }
   if (t.dataset.serieTipo != null) { const n = S.perfil.series[+t.dataset.serieTipo]; S.perfil.seriesCfg ||= {}; S.perfil.seriesCfg[n] = { tipo: t.value, valor: (valoresTipo(t.value) || [['']])[0][0] }; save(); return render(); }
   if (t.dataset.serieValor != null) { const n = S.perfil.series[+t.dataset.serieValor]; S.perfil.seriesCfg ||= {}; S.perfil.seriesCfg[n] = { ...cfgSerie(n), valor: t.value }; save(); return render(); }
 });
