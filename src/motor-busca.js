@@ -41,15 +41,26 @@ filtraAmp = function () {
   if (!ampQ && ampTema) return l.map((x, k) => ({ x, k, v: x[0].temas.indexOf(ampTema) })).sort((a, b) => a.v - b.v || a.k - b.k).map(y => y.x);
   if (!ampQ || !ehBuscaCurta(ampQ)) return l;
   const ws = variantesBusca(ampQ); if (!ws.lit.length) return l;
+  /* o que a obra retrata (mitos e símbolos ligados por fonte) entra na busca: "Ícaro" acha as quedas de Ícaro */
+  const msN = o => { if (o._msn != null) return o._msn; const sim = (typeof OBRA_SIM !== 'undefined' && OBRA_SIM.get(o.q)) || [], mit = (typeof OBRA_MIT !== 'undefined' && OBRA_MIT.get(o.q)) || [];
+    if (!sim.length && !mit.length && typeof OBRA_SIM !== 'undefined' && !OBRA_SIM.size) return ' ';
+    return (o._msn = ' ' + normT([...mit.map(k => pcNomeMS(['m', k])), ...sim.map(k => pcNomeMS(['s', k]))].join(' ')).trim() + ' '); };
+  /* frase de 2 ou 3 palavras ("mãe com filho"): vêm primeiro as obras com todas as palavras (ou sinônimos) */
+  const gr = ws.lit.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || [])].filter(x => x.length > 2));
   const nivel = o => {
-    const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = o._bn || (o._bn = ' ' + normT(o.busca || '').trim() + ' ');
-    if (ws.lit.some(w => _temW(t, w))) return 4; if (ws.sin.some(w => _temW(t, w))) return 3;
-    if (ws.lit.some(w => _temW(b, w))) return 2; if (ws.sin.some(w => _temW(b, w))) return 1; return 0;
+    const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = o._bn || (o._bn = ' ' + normT(o.busca || '').trim() + ' '), m = msN(o);
+    const tudo = t + b + m, todas = gr.length > 1 && gr.every(g => g.some(w => _temW(tudo, w)));
+    let v = 0;
+    if (ws.lit.some(w => _temW(t, w))) v = 4; else if (ws.lit.some(w => _temW(m, w))) v = 3.5; else if (ws.sin.some(w => _temW(t, w))) v = 3;
+    else if (ws.lit.some(w => _temW(b, w))) v = 2; else if (ws.sin.some(w => _temW(b + m, w))) v = 1;
+    if (gr.length > 1) return todas ? 10 + v : v ? .5 : 0;
+    return v;
   };
   /* fica de fora o que só casou por pedaço de outra palavra ("mar" dentro de Marte, Maria, mármore);
      o que veio pelo tema que a palavra puxa (mar → Inconsciente) fica, mas depois das que têm a palavra */
   const xq = expandeBusca(ampQ), r = l.map((x, k) => ({ x, k, v: nivel(x[0]) }))
     .filter(y => y.v || y.x[0].temas.some(t => xq.temas.includes(t)))
+    .filter((y, _, l) => !(gr.length > 1 && (l._n ??= l.filter(z => z.v >= 10).length) >= 5) || y.v >= 10)
     .sort((a, b) => b.v - a.v || a.k - b.k);
   window._ampInfo = { q: ampQ, lit: r.filter(y => y.v).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
   return r.map(y => y.x);
