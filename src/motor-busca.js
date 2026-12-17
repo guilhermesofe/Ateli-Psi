@@ -58,7 +58,8 @@ filtraAmp = function () {
 /* Biblioteca: busca curta, primeiro os trechos que têm a palavra (ou um sinônimo) */
 const _jListaCitCurta = jListaCit, _citN = new WeakMap();
 jListaCit = function () {
-  if (typeof jQ === 'undefined' || !jQ.trim() || !ehBuscaCurta(jQ)) return _jListaCitCurta();
+  if (typeof jQ === 'undefined' || !jQ.trim()) return _jListaCitCurta();
+  if (!ehBuscaCurta(jQ)) return jListaCitFrase();
   const ws = variantesBusca(jQ), c = ctxCruz({ texto: jQ });
   const conta = (n, w) => { let k = 0, i = n.indexOf(' ' + w); while (i >= 0 && k < 6) { k++; i = n.indexOf(' ' + w, i + 1); } return k; };
   const r = todasCitacoes().map((cit, i) => { const x = [cit, i]; let n = _citN.get(cit); if (!n) { n = ' ' + normT(cit[0]).trim() + ' '; _citN.set(cit, n); }
@@ -68,6 +69,31 @@ jListaCit = function () {
   jListaCit.n = r.filter(y => y.v || y.c.n).length;
   const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
 };
+
+/* Biblioteca: busca por frase ("culpa de quem cuida dos pais idosos").
+   Cada palavra pesa pela raridade nos trechos (palavra que aparece em poucos trechos pesa mais);
+   o sinônimo vale metade; cobrir mais palavras da frase sobe o trecho; casos e sonhos de pacientes descem. */
+const _DF = new Map(); let _dfN = 0;
+const _radB = w => w.length > 6 ? w.slice(0, w.length > 8 ? 6 : 5) : w.replace(/s$/, '');
+const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;
+function jListaCitFrase() {
+  const todas = todasCitacoes(), ws = variantesBusca(jQ);
+  const nt = cit => { let n = _citN.get(cit); if (!n) { n = ' ' + normT(cit[0]).trim() + ' '; _citN.set(cit, n); } return n; };
+  if (_dfN !== todas.length) { _DF.clear(); _dfN = todas.length; }
+  const df = r => { if (!_DF.has(r)) { let k = 0; for (const c of todas) if (nt(c).includes(' ' + r)) k++; _DF.set(r, k); } return _DF.get(r); };
+  const N = todas.length, idf = r => Math.log(1 + (N - df(r) + .5) / (df(r) + .5));
+  const lit = [...new Set(ws.lit.map(_radB))], sin = [...new Set(ws.sin.map(_radB))].filter(r => !lit.includes(r));
+  const pesos = [...lit.map(r => [r, 1, idf(r)]), ...sin.map(r => [r, .5, idf(r)])].filter(x => df(x[0]) > 0);
+  const c = ctxCruz({ texto: jQ });
+  const r = todas.map((cit, i) => {
+    const n = nt(cit); let sc = 0; const cob = new Set();
+    for (const [w, p, f] of pesos) if (n.includes(' ' + w)) { sc += p * f; if (p === 1) cob.add(w); }
+    if (sc) { sc *= 1 + .5 * cob.size / Math.max(1, lit.length); if (_PACIENTE.test(n)) sc *= .3; }
+    return { x: [cit, i], v: sc, c: cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c) };
+  }).sort((a, b) => b.v - a.v || ordemTrecho(a, b));
+  jListaCit.n = r.filter(y => y.v || y.c.n).length;
+  const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
+}
 
 /* texto do post: palavras da perda ("X acabou", "perdi X", "fim do X", "sem X") não puxam obras pelo nome */
 const PERDA_DEPOIS = /^(acab|termin|morr|morre|parti|foi|se foi|desmoron|ruiu|desfez|esfri)/;   /* X acabou */
