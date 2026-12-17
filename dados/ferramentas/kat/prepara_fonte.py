@@ -3,7 +3,7 @@ import re,os,subprocess,sys
 D=os.path.dirname(os.path.abspath(__file__))
 s=open(os.path.join(D,'raw.txt'),encoding='utf-8').read().split('\f')
 CAP=['Introdução','1 Ressonância','2 A alma se manifesta em imaginações','3 Símbolos','4 A imaginação obstruída','5 Nosso problema com o tempo e a identidade']
-FIX=[('desenvolverse','desenvolver-se'),('respeitálas','respeitá-las'),('reintroduzilos','reintroduzi-los'),('seguilos','segui-los'),('malestar','mal-estar')]
+FIX=[('desenvolverse','desenvolver-se'),('respeitálas','respeitá-las'),('reintroduzilos','reintroduzi-los'),('seguilos','segui-los'),('malestar','mal-estar'),('ser-simesmo','ser-si-mesmo'),('Tratase','Trata-se'),('exercitese','exercite-se'),('pósmodernidade','pós-modernidade'),('bemsucedido','bem-sucedido')]
 out=[]
 for i,pg in enumerate(s):
     pg=re.sub(r'-\n(?=[a-zà-ú])','',pg)
