@@ -6,7 +6,8 @@ fetch('emocoes-obras.json').then(r => r.json()).then(d => { EMO_OBRAS = d; if (v
 const emoDaObra = (o, i) => {
   if (!EMO_OBRAS) return [];
   if (o.cur != null && EMO_OBRAS.obras[o.cur]) return EMO_OBRAS.obras[o.cur];
-  return EMO_OBRAS.amp[i] || [];
+  /* por Q-id da Wikidata (antes era pela posição na lista, que mudava quando entravam obras novas) */
+  return (o.q && EMO_OBRAS.q?.[o.q]) || [];
 };
 /* trechos dos livros (com emoções e classes), Índice cruzado (obra → verbetes e trechos) e sinônimos de grafia */
 let TL = null, TL_ID = new Map(), SINON = new Map();
