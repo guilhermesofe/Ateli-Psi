@@ -237,5 +237,5 @@ function livrosParecidos(cab) { const n = normUm(cab); const l = ((typeof LIVROS
 
 /* botões de entrada: na ajuda da legenda e na tela Jung */
 const _atelieFT = V.atelie;
-V.atelie = () => _atelieFT().replace('<label for="inDesc">', '<div class="linha" style="margin:4px 0 8px"><button class="mini" data-act="ftAbrir">📷 Trecho de uma foto de livro</button></div><label for="inDesc">');
+V.atelie = () => _atelieFT(); /* botão do trecho de foto retirado (17/12) */
 document.addEventListener('click', e => { if (e.target.closest('[data-act="ftAbrir"]')) trAbre('legenda'); });

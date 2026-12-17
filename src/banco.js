@@ -75,7 +75,7 @@ const citDoBanco = (temas, max = 6) => !BANCO ? [] : BANCO.cit.map(c => ({ c, v:
 const _edMotorBanco = edMotor;
 edMotor = async function (p) {
   const D = await _edMotorBanco(p); if (!D || !BANCO || D.banco) return D;
-  const sits = situacoesDoTexto(p), mts = mitosDoTexto(p, 3, sits), fz = faseDoPost(p), temas = [...new Set([...(D.temas || []), ...sits.flatMap(x => x.s.temas)])].slice(0, 5), fecho = p.fecho || 'pergunta';
+  const sits = situacoesDoTexto(p), mts = mitosDoTexto(p, 3, sits), fz = faseDoPost(p), temas = [...new Set([...(D.temas || []), ...sits.flatMap(x => x.s.temas)])].slice(0, 5), fecho = '';
   const lam = [], tre = [], leg = [];
   /* 1. lâmina */
   sits.forEach(({ s }, j) => s.lam.slice(0, j ? 2 : 4).forEach(f => lam.push({ f, ref: 'Banco · ' + s.n, k: 'ban' })));

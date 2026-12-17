@@ -51,7 +51,7 @@ async function edMotor(p) {
   /* legenda: desenvolvimento + o fechamento escolhido */
   conc.slice(0, 2).forEach(c => leg.push({ f: `Na psicologia de Jung, isso se aproxima do que ele chamou de ${c[0].toLowerCase().replace(/\s*\(.*\)/, '')}: ${c[2].charAt(0).toLowerCase() + c[2].slice(1)}`, ref: 'Desenvolvimento', k: 'dev' }));
   temas.slice(0, 2).forEach(k => (COTIDIANO[k] || []).slice(2, 3).forEach(f => leg.push({ f, ref: 'Desenvolvimento', k: 'dev' })));
-  const fecho = p.fecho || 'pergunta';
+  const fecho = ''; /* sem fechamento automático: o Arthur escreve o dele (17/12) */
   if (fecho === 'pergunta') [...new Set([...temas.flatMap(k => TEMAS[k]?.perg || []), ...conc.map(c => c[4])])].slice(0, 4).forEach(f => leg.push({ f, ref: 'Fechamento · pergunta', k: 'fim' }));
   if (fecho === 'silencio') frases.filter(o => o.f.split(/\s+/).length <= 18).slice(0, 4).forEach(o => leg.push({ f: o.f, ref: 'Fechamento · aforismo · ' + o.ref, k: 'fim' }));
   if (fecho === 'nota') { const ob = (p.obras || []).map(i => OBRAS[i]).filter(Boolean)[0]; if (ob) leg.push({ f: `Nota de curadoria: “${ob[0]}”, de ${ob[1]} (${ob[2]}).`, ref: 'Fechamento · nota', k: 'fim' }); const rs = typeof ramosDoTexto === 'function' ? ramosDoTexto(p) : []; if (rs[0]) leg.push({ f: `Nota de curadoria: ${rs[0].r.nome.split(':')[0]}. ${rs[0].r.d}`, ref: 'Fechamento · nota', k: 'fim' }); }
@@ -82,8 +82,6 @@ function painelEditorial(p) {
   return `<div class="edtopo">
       <div class="linha" style="gap:6px">
         ${car ? `<span class="peq mut">Lâminas</span><button class="mini sec" data-edlam="menos" ${lams.length < 2 ? 'disabled' : ''}>−</button><b>${lams.length}</b><button class="mini sec" data-edlam="mais">+</button>` : ''}
-        <label class="edsel">Fechamento<select id="edFecho">${Object.entries(FECHOS).map(([k, v]) => `<option value="${k}" ${(p.fecho || 'pergunta') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-        <button class="mini sec" data-act="ftAbrir" title="Fotografe uma página grifada">📷 Trecho de foto</button>
       </div>
       <input id="edIdeia" value="${esc(I.desc || '')}" placeholder="A ideia ou a situação (ex.: o cansaço de quem cuida de todo mundo)" style="margin-top:8px">
       <div class="linha edpil">${pil.map(k => TEMAS[k] ? `<button class="chip x" data-edpil="${esc(TEMAS[k].n)}">${esc(TEMAS[k].n)}</button>` : '').join('')}${rs.map(x => `<button class="chip x" data-edpil="${esc(x.r.nome.split(/[:(]/)[0].trim())}" title="${esc(x.r.d)}">✦ ${esc(x.r.nome.split(/[:(]/)[0].trim())}</button>`).join('')}</div>
@@ -110,15 +108,24 @@ const _montarEd = montar;
 montar = function (p, ...r) { const leg = p.legendaManual ? p.legenda : null; const x = _montarEd.call(this, p, ...r); if (leg != null) p.legenda = leg; if (p.edLams && p.slides?.length && p.formato !== 'unico') p.edLams = p.slides.map(s => s.texto); return x; };
 const _legEd = gerarLegenda;
 gerarLegenda = function (post) {
-  let s = _legEd(post); const f = post.fecho || 'pergunta', perg = TEMAS[post.temas?.[0]]?.perg?.[0];
-  if (f !== 'pergunta' && perg) s = s.replace(perg + '\n\n', f === 'nota' ? (() => { const ob = (post.obras || []).map(i => OBRAS[i]).filter(Boolean)[0]; return ob ? `Nota de curadoria: “${ob[0]}”, de ${ob[1]} (${ob[2]}).\n\n` : ''; })() : '');
+  let s = _legEd(post); const perg = TEMAS[post.temas?.[0]]?.perg?.[0];
+  if (perg) s = s.replace(perg + '\n\n', ''); /* sem fechamento automático (17/12) */
   return comRefs(s, post);
 };
 /* referências no fim da legenda, simples (Autor, Obra), antes das hashtags */
 function comRefs(s, post) {
   const velhas = ((s.match(/Referências:[ \t]*\n((?:(?!#)[^\n]+\n?)*)/) || [])[1] || '').split('\n').map(r => r.replace(/^[•\-]\s*/, '').replace(/\.$/, '').trim()).filter(Boolean);
   s = s.replace(/\n*Referências:[ \t]*\n(?:(?!#)[^\n]+\n?)*/, '\n\n');
-  const rs = [...new Set([...velhas, ...(post.fontesEd || []).flatMap(r => String(r).split(/;\s*/)).map(r => r.trim())].filter(r => r && !/^(Do cotidiano|Desenvolvimento)/.test(r)))];
+  /* obras usadas no post também vão para as Referências (Arthur, 17/12): saem da linha "Arte:" */
+  const ano = a => a ? ` (${a})` : '', obras = [
+    ...(post.obras || []).map(i => OBRAS[i]).filter(Boolean).map(o => `"${o[0]}", de ${o[1]}${ano(o[2])}`),
+    ...(post.ampRefs || []).map(r => typeof AMP !== 'undefined' && AMP[r?.i ?? r]).filter(Boolean).map(o => `"${o.t}", de ${o.artista || o.a || ''}${ano(o.ano)}`),
+    ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${ano(e.ano)}`)].map(r => r.replace(/, de \(/, ' (').replace(/, de $/, ''));
+  if (post.caminho !== 'gemini') s = s.replace(/\n*Arte: [^\n]*\n?/, '\n\n');
+  const cit = post.citacao?.ref ? [post.citacao.ref] : [];
+  const norm = r => r.replace(/[“”"]/g, '').replace(/\.$/, '').trim().toLowerCase();
+  const rs = [...new Set([...velhas, ...cit, ...(post.fontesEd || []).flatMap(r => String(r).split(/;\s*/)).map(r => r.trim())].filter(r => r && !/^(Do cotidiano|Desenvolvimento)/.test(r)))];
+  for (const o of obras) if (!rs.some(r => norm(r) === norm(o))) rs.push(o);
   if (!rs.length) return s.replace(/\n{3,}/g, '\n\n').trim();
   const bloco = 'Referências:\n' + rs.map(r => /[.!?]$/.test(r) ? r : r + '.').join('\n'), m = s.search(/\n\s*#/);
   return (m >= 0 ? s.slice(0, m).trim() + '\n\n' + bloco + '\n\n' + s.slice(m).trim() : s.trim() + '\n\n' + bloco).replace(/\n{3,}/g, '\n\n');
