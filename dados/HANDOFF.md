@@ -613,3 +613,8 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
   Ficou fora: o caso do homem psicótico e da lâmpada, a quiromante, os casos de doença e as passagens de medicina (saúde de pessoas reais), o trecho do chumbo e do envenenamento, as comparações entre religiões (Cristo e Buda, Oriente, Transubstanciação, sunitas e xiitas, São João da Cruz), a magia "primitiva" e africana (termos datados), o marxismo e a sociologia (política), as lembranças pessoais de von Franz (imposto de renda, infância), o sacrifício no Congo e o CERN.
 
 - **Feed, importar post já publicado (16/12, pedido do Arthur):** por arquivo (não há como baixar do Instagram pelo link sem a conta). Uma imagem vira um post. Várias imagens abrem uma tela com as miniaturas numeradas: setas para pôr na ordem do Instagram (a 1ª é a capa), × para tirar uma, e a escolha "um post só (carrossel)" ou "posts separados". Código: `impTela`/`importaPub` em `src/app.js`, estilo `.imppub` em `src/style.css`.
+
+## Instaladores consolidados (17/12/2026)
+- Havia dois geradores: "Instalador Windows" (só quando pedido) e "Release Windows" (criado em 16/12, um build a cada push, todos com versão 1.0.0). Isso deixou 6 releases (build-4, 11, 23, 46, 47, 48) com telas diferentes.
+- O "Release Windows" foi apagado. Fica só o **Instalador Windows** (Actions → Run workflow), que agora numera a versão (1.0.<nº do build>) e publica a Release "Ateliê Psi 1.0.N" (tag `instalador-1.0.N`). Os builds antigos foram apagados.
+- No PC: desinstalar a versão 1.0.0 antes de instalar a primeira numerada; depois disso, cada versão nova substitui a anterior.

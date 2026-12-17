@@ -2,6 +2,8 @@ name: Instalador Windows
 
 # Só gera o instalador quando pedido (botão "Run workflow" em Actions, ou pela API)
 # ou quando se cria uma versão (tag v*). Enviar alterações (push) NÃO gera instalador.
+# Cada instalador sai com versão própria (1.0.<número do build>) e vira uma Release "Ateliê Psi 1.0.N".
+# O antigo "Release Windows" (um build a cada push, todos 1.0.0) foi apagado em 17/12.
 # Miniaturas, críticas e descrições das obras já estão dentro do projeto (src/): o instalador não baixa nada.
 on:
   push:
@@ -28,6 +30,14 @@ jobs:
         run: |
           echo "Miniaturas: $(ls src/miniaturas | grep -c webp)"
           python -c "import json;print('Criticas:',len(json.load(open('src/criticas.json',encoding='utf-8'))),'| Descricoes:',len(json.load(open('src/descricoes-obras.json',encoding='utf-8'))))"
+      - name: Numerar a versão (1.0.<número do build>)
+        shell: bash
+        run: |
+          V=1.0.${{ github.run_number }}
+          node -e "for (const f of ['src-tauri/tauri.conf.json','package.json']) { const fs=require('fs'); const j=JSON.parse(fs.readFileSync(f,'utf8')); j.version='$V'; fs.writeFileSync(f, JSON.stringify(j,null,2)+'\n'); }"
+          sed -i "0,/^version = .*/s//version = \"$V\"/" src-tauri/Cargo.toml
+          echo "VERSAO=$V" >> $GITHUB_ENV
+          echo "Versão: $V"
       - name: Instalar dependências
         run: npm install
       - name: Compilar o instalador
@@ -39,10 +49,13 @@ jobs:
           path: |
             src-tauri/target/release/bundle/nsis/*.exe
             src-tauri/target/release/bundle/msi/*.msi
-      - name: Publicar versão (tags v*)
-        if: startsWith(github.ref, 'refs/tags/')
+      - name: Publicar a versão (Releases)
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: instalador-${{ env.VERSAO }}
+          name: Ateliê Psi ${{ env.VERSAO }}
+          target_commitish: ${{ github.sha }}
+          body: 'Instalador gerado do main (commit ${{ github.sha }}). Para atualizar: desinstale a versão anterior se ela for 1.0.0; daqui em diante cada versão nova substitui a anterior.'
           files: |
             src-tauri/target/release/bundle/nsis/*.exe
             src-tauri/target/release/bundle/msi/*.msi
