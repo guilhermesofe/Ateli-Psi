@@ -1,0 +1,34 @@
+name: AIC no Commons
+
+# Quando pedida: confere se cada imagem do acervo abre e qual a resolução
+# (Commons pela API; museus lendo o começo do arquivo). Grava dados/aic-commons.json no main.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Conferir
+        env:
+          PYTHONUTF8: "1"
+        run: |
+          pip install pillow
+          python ferramentas/aic_commons.py
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dados/aic-commons.json
+          git commit -m "Obras do Art Institute encontradas no Commons [skip ci]" || exit 0
+          git pull --rebase origin main && git push origin main
