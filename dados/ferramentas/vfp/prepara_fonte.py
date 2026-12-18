@@ -16,6 +16,7 @@ FIX+=[('Lembrome','Lembro-me'),('E a introjeção do aspecto','É a introjeção
  ('na 18^ Sura','na 18ª Sura'),('interpretou detalhadamente,7 e','interpretou detalhadamente, e'),
  (' 7 Cari Gustav Jung, Os arquétipos e o inconsciente coletivo, vol. 9, parte I, Collected Works. Princeton: Princeton University Press, 1959, § 200.\n',' \n'),
  ('impa- cientemente','impacientemente'),('gesto dê impaciência','gesto de impaciência'),('perguntando- lhe','perguntando-lhe')]
+FIX+=[('pôrdo-sol','pôr-do-sol'),('estarem casa','estar em casa'),('pôr-dosol','pôr-do-sol'),('mãemortal','mãe-mortal'),('fragmentarse','fragmentar-se'),('comparálos','compará-los')]
 for a,b in FIX:
     assert a in s, a
     s=s.replace(a,b)
