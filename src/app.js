@@ -686,7 +686,7 @@ let fS = '';
 V.simbolos = () => {
   const q = norm(fS); const p = P();
   const xq = q ? expandeBusca(fS) : null;
-  const l = SIMBOLOS.filter(s => !q || norm(s.join(' ')).includes(q) || s[2].split(' ').some(k => xq.temas.includes(k)));
+  const l = SIMBOLOS.filter(s => !q || norm(s.join(' ')).replace(/-/g, ' ').includes(q.replace(/-/g, ' ')) || s[2].split(' ').some(k => xq.temas.includes(k)));
   return `<div class="topo"><div><h1>Símbolos</h1><p style="max-width:none">Cada símbolo com os trechos dos livros que o explicam.</p></div></div>
   <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fs" placeholder="Buscar símbolo ou tema..." value="${esc(fS)}"></div>
   <div class="simbs">${l.map(s => `<div class="obra"><b>${esc(s[1])}</b>${(tr => tr.length ? trechoCartao(tr[0], s[1]) + (tr.length > 1 ? `<details style="margin-top:6px"><summary class="peq"><b>Mais trechos (${tr.length - 1})</b></summary>${tr.slice(1).map(t => trechoCartao(t, s[1])).join('')}</details>` : '') : '<p class="peq mut">Ainda sem trecho nos livros do app.</p>')(typeof simTrechos === 'function' ? simTrechos(s[0]) : [])}<div class="linha">${s[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>

@@ -19,8 +19,8 @@ V.mitos = () => {
   if (!BANCO) return '<div class="vazio-st"><h2>Carregando…</h2></div>';
   const nomeS = id => (SIMBOLOS.find(s => s[0] === id) || [id, id])[1];
   /* o mito com a palavra no nome vem primeiro; depois os que só a têm nos temas ou nos trechos */
-  const q = norm(mitQ), lista = BANCO.mit.filter(m => !q || norm([m.t, ...(m.temas || []), ...mitTrechos(m).map(t => t.tit)].join(' ')).includes(q))
-    .map((m, k) => [m, k, q && norm(m.t).includes(q) ? 0 : 1]).sort((a, b) => a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
+  const nH = x => norm(x).replace(/-/g, ' '), q = nH(mitQ).trim(), lista = BANCO.mit.filter(m => !q || nH([m.t, ...(m.temas || []), ...mitTrechos(m).map(t => t.tit)].join(' ')).includes(q))
+    .map((m, k) => [m, k, q && nH(m.t).includes(q) ? 0 : 1]).sort((a, b) => a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
   return `<div class="topo"><div><h1>Mitos e Arquétipos</h1><p style="max-width:none">${BANCO.mit.length} mitos, cada um com os trechos dos livros que o narram ou interpretam.</p></div>
     <div class="linha"><input id="mitQ" placeholder="Buscar mito, tema ou símbolo…" value="${esc(mitQ)}" style="width:280px"></div></div>
   <div class="mitos">${lista.map(m => { const tr = mitTrechos(m); return `<section class="pan mito"><h3>${esc(m.t)}</h3>
