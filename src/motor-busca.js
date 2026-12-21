@@ -13,14 +13,53 @@ const ehBuscaCurta = q => { const t = String(q || '').trim(); return !!t && !/[.
 /* Palavra composta: com ou sem hífen é a mesma coisa ("água-viva" = "água viva" = "águas vivas"; "arco-íris" = "arco íris").
    Nas buscas o hífen vira espaço nos dois lados, e a expressão inteira vale mais do que cada palavra solta. */
 const nB = s => ' ' + normT(s).replace(/-+/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+/* O mesmo conceito com outro nome nos livros (tradução, latim, grafia): quem busca um acha o outro.
+   Primeiro vêm os trechos com o nome digitado, depois os do nome equivalente. Formas sem acento, com hífen virando espaço.
+   [o que se digita, formas nos livros, (opcional) forma principal quando a palavra digitada é ambígua] */
+const _EQUIV = [
+  [/^(self|si mesmo|o si mesmo|selbst)$/, 'self|si mesmo|selbst'],
+  [/^(ego|eu|o eu|complexo do eu|complexo do ego)$/, 'egos?|(?:o|do|ao|no|um|pelo|meu|seu|nosso) eu|eu consciente|complexo do eu', { eu: '(?:o|do|ao|no|um|pelo) eu|eu consciente|complexo do eu' }],
+  [/^(lapis|lapis philosophorum|pedra filosofal|pedra dos filosofos)$/, 'lapis(?: philosophorum)?|pedras? filosofa(?:l|is)|pedra dos (?:filosofos|sabios)'],
+  [/^(prima materia|materia prima)$/, 'prima materia|materias? primas?'],
+  [/^(participation mystique|participacao mistica)$/, 'participation mystique|participacao mistica'],
+  [/^(puer|puer aeternus|puer eterno|eterno adolescente|eterna crianca)$/, 'puer(?: aeternus| eternus)?|eterno adolescente|eterno jovem'],
+  [/^(hierosgamos|hieros gamos|hierogamia|casamento sagrado|nupcias sagradas)$/, 'hieros ?gamos|hierogamias?|casamentos? sagrados?|nupcias sagradas'],
+  [/^(imago dei|imagem de deus)$/, 'imago dei|imagem de deus|imagens de deus|deusimagem'],
+  [/^(catabase|katabasis|nekyia|descida ao inferno|descida aos infernos|descida ao hades|descida ao mundo inferior)$/, 'catabases?|katabasis|nekyia|nekya|descidas? (?:ao|aos|para o) (?:infernos?|hades|mundo inferior|mundo subterraneo|mundo dos mortos|submundo|reino dos mortos)|desc(?:e|er|eu|endo) (?:ao|aos) (?:infernos?|hades|mundo inferior|mundo subterraneo|submundo)'],
+  [/^(inflacao|inflacao do ego|inflacao do eu|inflacao psiquica)$/, 'inflacao|inflacoes|inflacionad[oa]s?|inflad[oa]s?|inflar(?:se)?'],
+  [/^(abaixamento do nivel mental|abaissement|abaissement du niveau mental|rebaixamento do nivel mental)$/, 'abaissement(?: du niveau mental)?|(?:re)?baixamento do nivel mental|abaixamento do nivel mental'],
+  [/^(coniunctio|conjunctio|coniunctio oppositorum|uniao dos opostos|uniao dos contrarios|conjuncao dos opostos)$/, 'coniunctio(?: oppositorum)?|conjunctio|(?:uniao|conjuncao|juncao|sintese|reconciliacao|conciliacao|integracao) (?:dos|de|entre os) (?:opostos|contrarios)|co?mplexio oppositorum|coincidentia oppositorum'],
+  [/^(tensao dos opostos|tensao entre os opostos|conflito dos opostos|tensao dos contrarios)$/, '(?:tensao|tensoes|conflitos?|luta) (?:dos|de|entre os|entre|dos pares de) (?:opostos|contrarios)|opostos em tensao'],
+  [/^(uroboros|ouroboros|uroboro|ouroboro)$/, 'o?uroboros?'],
+  [/^(hybris|hubris|hibris)$/, 'hybris|hubris|hibris'],
+  [/^(anima mundi|alma do mundo)$/, 'anima mundi|almas? do mundo'],
+  [/^(trickster|malandro|embusteiro)$/, 'tricksters?|malandros?|embusteiros?'],
+  [/^(extroversao|extraversao)$/, 'extroversao|extraversao|extrovertid[oa]s?|extravertid[oa]s?'],
+  [/^(introversao)$/, 'introversao|introvertid[oa]s?'],
+  [/^(sincronicidade|sincronicidades)$/, 'sincronicidades?|sincronistic[oa]s?|sincronic[oa]s?'],
+  [/^(numinoso|numinosidade|numen)$/, 'numinos[oa]s?|numinosidade|numen|numina'],
+  [/^(andrógino|androgino|androginia|hermafrodita)$/, 'androgin[oa]s?|androginia|hermafroditas?|hermafroditismo'],
+  [/^(quaternidade|quaternio)$/, 'quaternidades?|quaternios?|quaternari[oa]s?'],
+  [/^(projecao)$/, 'projec(?:ao|oes)|projet(?:a|ar|ou|am|ado|ada|ados|adas|amos|ando)'],
+  [/^(compensacao|sonho compensatorio|funcao compensatoria)$/, 'compensac(?:ao|oes)|compensatori[oa]s?|compensador[ae]?s?|compensam?'],
+  [/^(psicoide|psicoides)$/, 'psicoides?'],
+  [/^(tipos psicologicos|tipologia)$/, 'tipos? psicologicos?|tipologias?|tipologic[oa]s?'],
+  [/^(wotan|odin)$/, 'wotan|odin'],
+  [/^(curador ferido|medico ferido|curandeiro ferido|terapeuta ferido)$/, '(?:curador|medico|curandeiro|terapeuta|analista)(?:es|s)? feridos?|quiron|chiron'],
+  [/^(deus interior|deus interno|deus dentro de nos)$/, 'deus (?:interior|interno|em nos|dentro)'],
+  [/^(intuicao)$/, 'intuic(?:ao|oes)|intuitiv[oa]s?|intuir|intuitivamente'], [/^(sensacao)$/, 'sensac(?:ao|oes)|sensitiv[oa]s?|sensoria(?:l|is)'],
+  [/^(neurose|neuroses)$/, 'neuroses?|neurotic[oa]s?|neurotizad[oa]s?'],
+  [/^(esquizofrenia)$/, 'esquizofrenias?|esquizofrenic[oa]s?|dementia praecox|demencia precoce'],
+  [/^(medusa|medusas)$/, 'medusas?|aguas? vivas?']];
 function expressaoB(q) {
-  const ws = nB(q).trim().split(' ').filter(Boolean); if (ws.length < 2 || ws.length > 5) return null;
-  const re = new RegExp(' ' + ws.map(w => w.length > 2 ? w + '(?:s|es)?' : w).join(' ') + ' ');
-  /* escrita com hífen (sem espaço): só a expressão interessa, as palavras soltas não */
-  const so = /^[^\s-]+(-[^\s-]+)+$/.test(String(q).trim());
-  /* água-viva é também o animal, que os livros chamam de medusa (não a Górgona do mito) */
-  const bicho = /^aguas? vivas?$/.test(ws.join(' ')) ? n => / (hidro)?medusas? | acalef/.test(n) && !/ (gorgonas?|perseu|atenas?|minerva|cabeca|pedra|hidra) /.test(n) : null;
-  return { re, so, bicho, casa: n => bicho && bicho(n) ? (so ? 2 : 1) : re.test(n) ? (so ? 1 : 2) : 0 };
+  const n = nB(q).trim(), ws = n.split(' ').filter(Boolean), g = _EQUIV.find(x => x[0].test(n)); if (ws.length > 5 || (!g && ws.length < 2)) return null;
+  const re = new RegExp(' (?:' + ((g && g[2] && g[2][n]) || ws.map(w => w.length > 2 ? w + '(?:s|es)?' : w).join(' ')) + ') '), eq = g ? new RegExp(' (?:' + g[1] + ') ') : null;
+  /* água-viva e água viva: a mesma busca; é também o animal, que os livros chamam de medusa (não a Górgona do mito) */
+  const bicho = /^aguas? vivas?$/.test(n) ? n => / (hidro)?medusas? | acalef/.test(n) && !/ (gorgonas?|perseu|atenas?|minerva|cabeca|pedra|hidra) /.test(n) : null;
+  const reB = bicho ? / aguas? vivas? / : re;
+  /* só a expressão interessa, as palavras soltas não: escrita com hífen, conceito com equivalente, mais de 3 palavras */
+  const hif = /^[^\s-]+(-[^\s-]+)+$/.test(String(q).trim());
+  return { re: reB, eq, hif: hif || !!bicho, so: hif || !!bicho || !!g || ws.length > 3, casa: t => bicho && bicho(t) ? 2 : reB.test(t) ? (bicho ? 1 : 2) : eq && eq.test(t) ? 1 : 0 };
 }
 
 /* sinônimos: grupos da planilha (variante → forma principal) */
@@ -55,7 +94,7 @@ filtraAmp = function () {
   window._ampInfo = null; let l = _filtraAmpCurta();
   const ex = ampQ ? expressaoB(ampQ) : null;
   /* a mesma expressão escrita do outro jeito (com espaço no lugar do hífen e ao contrário) */
-  if (ex) { const q0 = ampQ, ja = new Set(l.map(x => x[1])), tem = o => ex.re.test(o._bn || (o._bn = nB(o.busca || '')));
+  if (ex) { const q0 = ampQ, ja = new Set(l.map(x => x[1])), tem = o => { const n = o._bn || (o._bn = nB(o.busca || '')); return ex.re.test(n) || (ex.eq && ex.eq.test(n)); };
     ampQ = ''; l = [...l, ..._filtraAmpCurta().filter(x => !ja.has(x[1]) && tem(x[0]))]; ampQ = q0; }
   /* só filtro, sem palavra: o tema escolhido como tema principal da obra vem primeiro */
   if (!ampQ && ampTema) return l.map((x, k) => ({ x, k, v: x[0].temas.indexOf(ampTema) })).sort((a, b) => a.v - b.v || a.k - b.k).map(y => y.x);
@@ -77,7 +116,8 @@ filtraAmp = function () {
     else if (ws.lit.some(w => _temW(b, w))) v = 2; else if (ws.sin.some(w => _temW(b + m, w))) v = 1;
     if (museu && ws.lit.some(w => _temW(' ' + normT(o.m || '').trim() + ' ', w))) v = Math.max(v, 5);
     if (ex && ex.re.test(t)) return 24; if (ex && ex.re.test(m)) return 23; if (ex && ex.re.test(b)) return 22;
-    if (ex && ex.so) return 0;
+    if (ex && ex.eq && ex.eq.test(t + b + m)) return ex.eq.test(t) ? 3.8 : 1.8;
+    if (ex && ex.hif) return 0;
     if (gr.length > 1) return todas ? 10 + v : v ? .5 : 0;
     return v;
   };
@@ -93,29 +133,41 @@ filtraAmp = function () {
 
 /* Biblioteca: busca curta, primeiro os trechos que têm a palavra (ou um sinônimo) */
 const _jListaCitCurta = jListaCit, _citN = new WeakMap();
+const _familia = w => {
+  if (w.length < 7 || w === 'persona') return '';
+  for (const f of ['imento', 'amento', 'acao', 'icao', 'encia', 'ancia', 'idade', 'ismo', 'cao', 'sao', 'ico', 'ica', 'ao', 'ia', 'io']) if (w.endsWith(f) && w.length - f.length >= 6) return w.slice(0, -f.length);
+  return w.replace(/(os|as|es|s|o|a|e)$/, '');
+};
+const _citT = new WeakMap();   /* título e âncora do trecho */
+const _nTit = cit => { let n = _citT.get(cit); if (n == null) { n = cit.tl ? nB((cit.tl.tit || '') + ' ' + (cit.tl.anc || '')) : ' '; _citT.set(cit, n); } return n; };
+const _nTxt = cit => { let n = _citN.get(cit); if (!n) { n = nB(cit[0]); _citN.set(cit, n); } return n; };
 jListaCit = function () {
   if (typeof jQ === 'undefined' || !jQ.trim()) return _jListaCitCurta();
-  /* "meu casamento acabou" tem 3 palavras, mas é frase */
-  if (!ehBuscaCurta(jQ) || nB(jQ).trim().split(' ').some(w => /^(meu|minha|meus|minhas|nao|perdi|acabou|terminou|quem|estou|tenho|sou)$/.test(w)) && /\s/.test(jQ.trim())) return jListaCitFrase();
-  const ws = variantesBusca(jQ), c = ctxCruz({ texto: jQ }), ex = expressaoB(jQ);
-  const nTit = cit => cit.tl ? nB((cit.tl.tit || '') + ' ' + (cit.tl.anc || '')) : ' ';
-  /* a expressão inteira existe em algum trecho? Com hífen, então, só ela vale */
-  const temEx = !!ex && todasCitacoes().some(cit => { let n = _citN.get(cit); if (!n) { n = nB(cit[0]); _citN.set(cit, n); } return ex.casa(n + nTit(cit).trimStart()); });
+  const todas = todasCitacoes(), ex = expressaoB(jQ), casa = cit => ex.casa(_nTxt(cit) + _nTit(cit));
+  /* "meu casamento acabou" tem 3 palavras, mas é frase; "segunda metade da vida" tem 4, mas é expressão dos livros */
+  const pessoal = /\s/.test(jQ.trim()) && nB(jQ).trim().split(' ').some(w => /^(meu|minha|meus|minhas|nao|perdi|acabou|terminou|quem|estou|tenho|sou)$/.test(w));
+  const temEx = !!ex && !pessoal && !/[.!?;\n]/.test(jQ.trim()) && todas.some(casa);
+  if (pessoal || (!ehBuscaCurta(jQ) && !temEx)) return jListaCitFrase();
+  const ws = variantesBusca(jQ), c = ctxCruz({ texto: jQ }), cz = cit => cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c);
   const conta = (n, w) => { let k = 0, i = n.indexOf(' ' + w); while (i >= 0 && k < 6) { k++; i = n.indexOf(' ' + w, i + 1); } return k; };
-  const r = todasCitacoes().map((cit, i) => { const x = [cit, i]; let n = _citN.get(cit); if (!n) { n = nB(cit[0]); _citN.set(cit, n); }
-    const e = temEx ? ex.casa(n + nTit(cit).trimStart()) : 0;
-    if (e) return { x, v: 20 + 5 * e + (ex.re.test(nTit(cit)) ? 2 : 0), c: cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c) };
+  /* uma palavra só: a família dela vem depois (arquétipo → arquetípico; amplificação → amplificar) */
+  const fam = !temEx && ws.lit.length === 1 ? _familia(ws.lit[0]) : '';
+  let r = todas.map((cit, i) => {
+    const n = _nTxt(cit), x = [cit, i], e = temEx ? casa(cit) : 0, t = _nTit(cit);
+    if (e) return { x, v: 20 + 5 * e + (ex.re.test(t) ? 2 : ex.eq && ex.eq.test(t) ? 1 : 0) + Math.min(5, ws.lit.reduce((s, w) => s + conta(n, w), 0)) / 10 };
     if (temEx && ex.so) return null;
     /* duas ou três palavras: o trecho com todas vem antes do que só tem uma */
-    const lit = ws.lit.some(w => _temW(n, w)), v = (ws.lit.length > 1 && ws.lit.every(w => _temW(n, w)) ? 8 : 0) + (lit ? 2 + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : 0);
-    return { x, v, c: cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c) }; })
-    .filter(Boolean)
-    /* "Grande Mãe": havendo 5 trechos com a expressão ou com todas as palavras, sai o que só tem "grande" ou só "mãe";
-       com hífen e sem a expressão nos livros ("beija-flor"), só vale o trecho com todas as palavras */
-    .filter((y, _, l) => ws.lit.length < 2 || y.v >= 8 || !(ex && ex.so || (l._n ??= l.filter(z => z.v >= 8).length) >= 5))
-    .sort((a, b) => b.v - a.v || ordemTrecho(a, b));
-  jListaCit.n = r.filter(y => y.v || y.c.n).length;
-  const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
+    const lit = ws.lit.some(w => _temW(n, w) || _temW(t, w)), v = lit ? (ws.lit.length > 1 && ws.lit.every(w => _temW(n + t, w)) ? 8 : 0) + 2 + (ws.lit.some(w => _temW(t, w)) ? .5 : 0) + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : fam && (n.includes(' ' + fam) || t.includes(' ' + fam)) ? .8 : 0;
+    return { x, v };
+  }).filter(Boolean);
+  /* só entra quem fala do termo; o que cruza só pelo tema (albedo → tudo de alquimia) vale apenas quando nenhum trecho tem a palavra */
+  if (r.some(y => y.v)) r = r.filter(y => y.v);
+  r.forEach(y => { y.c = cz(y.x[0]); }); r = r.filter(y => y.v || y.c.n);
+  /* "Grande Mãe": havendo 5 trechos com a expressão ou com todas as palavras, sai o que só tem "grande" ou só "mãe";
+     com hífen e sem a expressão nos livros ("beija-flor"), só vale o trecho com todas as palavras */
+  if (ws.lit.length > 1 && (ex && ex.hif || r.filter(y => y.v >= 8).length >= 5)) r = r.filter(y => y.v >= 8);
+  r.sort((a, b) => b.v - a.v || ordemTrecho(a, b));
+  jListaCit.n = r.length; jListaCit.mais = r.length > jMaxCit; return r.slice(0, jMaxCit).map(y => y.x);
 };
 
 /* Biblioteca: busca por frase ("culpa de quem cuida dos pais idosos", "meu casamento acabou").
@@ -154,12 +206,12 @@ const _IDEIAS = [
   [/^(trai|traid|traic)/, ['traic', 'traid', 'traiu', 'infidel', 'adulter']],
   [/^(ansios|ansied|angusti)/, ['ansied', 'ansios', 'angusti']], [/^(triste|depress|deprim)/, ['triste', 'depress', 'deprim', 'melancoli']]];
 /* "quem sou eu" só tem palavras de ligação, mas é uma ideia inteira */
-const _FRASES = [[/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'si mesmo=']]]];
+const _FRASES = [[/\bsi mesmo\b(?=.*)|\bself\b/, [['self=', 'si mesmo=', 'selbst=']]], [/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'si mesmo=']]]];
 const _DF = new Map(); let _dfN = 0;
 const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length >= 4 ? r.slice(0, 7) : w + '='; };
 const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;
 function _ideiasDaFrase(q) {
-  const n = nB(q).trim(), ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w)), l = [], ja = new Set();
+  const n = nB(q).trim(), ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && w !== 'self'), l = [], ja = new Set();
   for (const [re, gs] of _FRASES) if (re.test(n)) l.push(...gs);
   for (const w of ws) {
     const k = _IDEIAS.findIndex(x => x[0].test(w)); if (k >= 0) { if (!ja.has(k)) { ja.add(k); l.push(_IDEIAS[k][1]); } continue; }
