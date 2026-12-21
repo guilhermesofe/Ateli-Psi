@@ -26,9 +26,12 @@ function variantesBusca(q) {
 /* palavra curta (até 4 letras) só vale inteira, no plural ou numa derivação comum: mar → mares, marinha, marítimo; mãe → mães, mãezinha.
    Assim "mar" não casa com Marte, Maria, mármore, Mars. */
 const _DERIV = ['', 'es', 'inh', 'itim', 'zinh', 'zit'];
+const _NAO_DIM = /^(sombrinh|camisinh|calcinh|folhinh)/;
 const _temW = (n, w) => {
   /* palavra longa: inteira, no plural ou em -inho/-zinho ("sombra" → sombras; "anima" não casa com animal, "persona" não casa com personagem) */
-  if (w.length > 4) { const r = w.replace(/[aeo]$/, ''); return new RegExp(' ' + w + '(s|es)? ').test(n) || (r !== w && new RegExp(' ' + r + '(inh|zinh)[aeo]s? ').test(n)); }
+  if (w.length > 4) { const r = w.replace(/[aeo]$/, ''); if (new RegExp(' ' + w + '(s|es)? ').test(n)) return true; if (r === w) return false;
+    /* diminutivo que é outra palavra não vale: sombrinha (guarda-sol) não é sombra pequena */
+    const m = n.match(new RegExp(' (' + r + '(?:inh|zinh)[aeo]s?) ', 'g')) || []; return m.some(x => !_NAO_DIM.test(x.trim())); }
   const fim = /[aeiou]$/.test(w) ? ['s', 'zinh', 'zit'] : _DERIV;
   return n.includes(' ' + w + ' ') || fim.some(d => d && new RegExp(' ' + w + d + (d === 's' || d === 'es' ? ' ' : '')).test(n));
 };
@@ -47,12 +50,15 @@ filtraAmp = function () {
     return (o._msn = ' ' + normT([...mit.map(k => pcNomeMS(['m', k])), ...sim.map(k => pcNomeMS(['s', k]))].join(' ')).trim() + ' '); };
   /* frase de 2 ou 3 palavras ("mãe com filho"): vêm primeiro as obras com todas as palavras (ou sinônimos) */
   const gr = ws.lit.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || [])].filter(x => x.length > 2));
+  /* palavra com maiúscula que é nome de museu (Prado, Louvre, Uffizi): as obras desse museu vêm primeiro */
+  const museu = /^\p{Lu}/u.test(ampQ.trim()) && ws.lit.length === 1 && l.filter(x => _temW(' ' + normT(x[0].m || '').trim() + ' ', ws.lit[0])).length >= 3;
   const nivel = o => {
     const t = o._tn || (o._tn = ' ' + normT(o.t + ' ' + (o.en || '')).trim() + ' '), b = o._bn || (o._bn = ' ' + normT(o.busca || '').trim() + ' '), m = msN(o);
     const tudo = t + b + m, todas = gr.length > 1 && gr.every(g => g.some(w => _temW(tudo, w)));
     let v = 0;
     if (ws.lit.some(w => _temW(t, w))) v = 4; else if (ws.lit.some(w => _temW(m, w))) v = 3.5; else if (ws.sin.some(w => _temW(t, w))) v = 3;
     else if (ws.lit.some(w => _temW(b, w))) v = 2; else if (ws.sin.some(w => _temW(b + m, w))) v = 1;
+    if (museu && ws.lit.some(w => _temW(' ' + normT(o.m || '').trim() + ' ', w))) v = Math.max(v, 5);
     if (gr.length > 1) return todas ? 10 + v : v ? .5 : 0;
     return v;
   };
@@ -197,4 +203,14 @@ jListaCit = function () {
   const resto = _jListaCitObra().filter(x => !ja.has(x[1])); jMaxCit = max;
   jListaCit.n = pri.length + (jListaCit.n || 0); jListaCit.mais = jListaCit.mais || pri.length > max;
   return [...pri, ...resto].slice(0, max);
+};
+
+/* Biblioteca: com busca, só os trechos que cruzam com ela (antes vinha "o restante" e, sem nenhum resultado,
+   60 trechos sem relação). Os que cruzam já vêm primeiro na ordem; aqui a lista só é cortada nesse ponto. */
+const _jListaCitTudo = jListaCit;
+jListaCit = function () {
+  const l = _jListaCitTudo();
+  if (typeof jQ === 'undefined' || !jQ.trim()) return l;
+  const n = jListaCit.n || 0; jListaCit.mais = n > jMaxCit;
+  return l.slice(0, Math.min(n, jMaxCit));
 };
