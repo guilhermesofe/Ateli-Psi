@@ -76,7 +76,8 @@ filtraAmp = function () {
 const _jListaCitCurta = jListaCit, _citN = new WeakMap();
 jListaCit = function () {
   if (typeof jQ === 'undefined' || !jQ.trim()) return _jListaCitCurta();
-  if (!ehBuscaCurta(jQ)) return jListaCitFrase();
+  /* "meu casamento acabou" tem 3 palavras, mas é frase */
+  if (!ehBuscaCurta(jQ) || normT(jQ).trim().split(' ').some(w => /^(meu|minha|meus|minhas|nao|perdi|acabou|terminou|quem|estou|tenho|sou)$/.test(w)) && /\s/.test(jQ.trim())) return jListaCitFrase();
   const ws = variantesBusca(jQ), c = ctxCruz({ texto: jQ });
   const conta = (n, w) => { let k = 0, i = n.indexOf(' ' + w); while (i >= 0 && k < 6) { k++; i = n.indexOf(' ' + w, i + 1); } return k; };
   const r = todasCitacoes().map((cit, i) => { const x = [cit, i]; let n = _citN.get(cit); if (!n) { n = ' ' + normT(cit[0]).trim() + ' '; _citN.set(cit, n); }
@@ -87,29 +88,85 @@ jListaCit = function () {
   const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
 };
 
-/* Biblioteca: busca por frase ("culpa de quem cuida dos pais idosos").
-   Cada palavra pesa pela raridade nos trechos (palavra que aparece em poucos trechos pesa mais);
-   o sinônimo vale metade; cobrir mais palavras da frase sobe o trecho; casos e sonhos de pacientes descem. */
+/* Biblioteca: busca por frase ("culpa de quem cuida dos pais idosos", "meu casamento acabou").
+   A frase vira ideias: cada palavra de conteúdo, com as suas formas (acabou → fim, separação, divórcio…), é uma ideia.
+   Palavras de ligação (meu, quem, que, não…) não contam. Pesa mais a ideia rara nos trechos, as ideias que aparecem
+   perto uma da outra e o trecho que cobre a frase inteira. Só entra o trecho com metade das ideias, pelo peso;
+   casos e sonhos de pacientes descem, menos quando a frase é de sonho. */
+const _VAZIAS = new Set(('meu minha meus minhas teu tua seu sua nosso nossa dos das nos nas num numa uns umas que quem nao sim com sem por pra pro aos mais menos ' +
+  'sou era foi fui ser sao estou esta estao estava estavam estar tenho tem tinha ter temos vou vai vao ir ficar fico fica ficou consigo consegue conseguir ' +
+  'sei sabe saber acho acha faco faz fiz ele ela eles elas eu voce gente pessoa pessoas vez vezes tao sempre nunca mesmo mesma mesmos mesmas repente ate hoje agora ' +
+  'preciso precisa ja so tudo nada muito muita demais mim comigo lhe lhes').split(' '));
+/* ideias da vida que o livro diz com outras palavras (começo de palavra, sem acento; "=" no fim: palavra inteira) */
+const _IDEIAS = [
+  [/^(acab(ou|ar|ando|ei)|termin|fim$)/, ['acabou=', 'terminou=', 'termino=', 'fim do', 'ao fim', 'acabar com', 'separa', 'divorci', 'ruptura', 'dissolv', 'dissolu', 'desfaz', 'desfez']],
+  [/^(separ|divorc)/, ['separa', 'divorci', 'ruptura', 'dissolu']],
+  [/^(casament|casad|casar|casei|matrimon|marid|espos)/, ['casament', 'casad', 'casal=', 'casais=', 'matrimon', 'conjug', 'marido', 'esposa', 'esposo']],
+  [/^(relacionament|relacoes$|relacao$|namor)/, ['relacionament', 'vinculo', 'namor', 'parceir', 'amoros']],
+  [/^(perdi|perdeu|perder|perda|perdemos)/, ['perdi=', 'perdeu', 'perda', 'perder', 'luto=', 'enlutad', 'morreu=', 'morte=']],
+  [/^(morr|morte|faleceu|luto)/, ['morte', 'morreu', 'morrer', 'falec', 'luto=', 'enlutad']],
+  [/^chor/, ['chor', 'lagrima', 'pranto']],
+  [/^(mae|maes)$/, ['mae=', 'maes=', 'matern']], [/^(pai)$/, ['pai=', 'patern']], [/^pais$/, ['pais=', 'pai=', 'mae=', 'patern', 'matern']],
+  [/^filh/, ['filho', 'filha', 'filial']],
+  [/^(cuid)/, ['cuida', 'cuidar', 'cuidad']],
+  [/^(culpa)/, ['culpa', 'remorso']],
+  [/^(idos|velh|envelhec)/, ['idos', 'velhice', 'velho=', 'velha=', 'velhos=', 'envelhec', 'segunda metade da vida']],
+  [/^(sozinh|solid|solitari|soh$)/, ['sozinh', 'solid', 'solitari', 'isolament']],
+  [/^(medo|temor)/, ['medo', 'temor', 'temer', 'angusti']],
+  [/^(raiva|odio)/, ['raiva', 'odio', 'colera', 'ira=', 'furia', 'agressiv']],
+  [/^(vergonh)/, ['vergonh', 'envergonh', 'humilha', 'pudor']],
+  [/^(corpo|corporal)/, ['corpo=', 'corpos=', 'corporal', 'corporais']],
+  [/^(repit|repet)/, ['repet', 'repit', 'compuls']],
+  [/^(mostr|expres)/, ['mostrar', 'expressar', 'expressao', 'exprimir', 'reprim', 'repress']],
+  [/^(sonh)/, ['sonho', 'sonhei', 'sonhou', 'oniric']],
+  [/^(cai|caindo|queda)/, ['caindo', 'cair=', 'queda', 'cai=', 'caiu=', 'afund']],
+  [/^mar$/, ['mar=', 'mares=', 'oceano', 'marinh', 'maritim']],
+  [/^(trai|traid|traic)/, ['traic', 'traid', 'traiu', 'infidel', 'adulter']],
+  [/^(ansios|ansied|angusti)/, ['ansied', 'ansios', 'angusti']], [/^(triste|depress|deprim)/, ['triste', 'depress', 'deprim', 'melancoli']]];
+/* "quem sou eu" só tem palavras de ligação, mas é uma ideia inteira */
+const _FRASES = [[/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'si mesmo=']]]];
 const _DF = new Map(); let _dfN = 0;
-const _radB = w => w.length > 6 ? w.slice(0, w.length > 8 ? 6 : 5) : w.replace(/s$/, '');
+const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length >= 4 ? r.slice(0, 7) : w + '='; };
 const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;
+function _ideiasDaFrase(q) {
+  const n = normT(q).trim(), ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w)), l = [], ja = new Set();
+  for (const [re, gs] of _FRASES) if (re.test(n)) l.push(...gs);
+  for (const w of ws) {
+    const k = _IDEIAS.findIndex(x => x[0].test(w)); if (k >= 0) { if (!ja.has(k)) { ja.add(k); l.push(_IDEIAS[k][1]); } continue; }
+    if (ja.has(w)) continue; ja.add(w);
+    const c = SINON.get(w) || w, g = [...(_gruposSin().get(c) || [])].filter(x => x !== w && x.length > 3).map(x => x + '=');
+    l.push([_radB(w), ...g]);
+  }
+  return l;
+}
+/* posições de uma ideia no texto */
+const _acha = (n, t) => { const alvo = ' ' + (t.endsWith('=') ? t.slice(0, -1) + ' ' : t), r = []; let i = n.indexOf(alvo); while (i >= 0 && r.length < 12) { r.push(i); i = n.indexOf(alvo, i + 1); } return r; };
 function jListaCitFrase() {
-  const todas = todasCitacoes(), ws = variantesBusca(jQ);
+  const todas = todasCitacoes(), ideias = _ideiasDaFrase(jQ), N = todas.length;
   const nt = cit => { let n = _citN.get(cit); if (!n) { n = ' ' + normT(cit[0]).trim() + ' '; _citN.set(cit, n); } return n; };
-  if (_dfN !== todas.length) { _DF.clear(); _dfN = todas.length; }
-  const df = r => { if (!_DF.has(r)) { let k = 0; for (const c of todas) if (nt(c).includes(' ' + r)) k++; _DF.set(r, k); } return _DF.get(r); };
-  const N = todas.length, idf = r => Math.log(1 + (N - df(r) + .5) / (df(r) + .5));
-  const lit = [...new Set(ws.lit.map(_radB))], sin = [...new Set(ws.sin.map(_radB))].filter(r => !lit.includes(r));
-  const pesos = [...lit.map(r => [r, 1, idf(r)]), ...sin.map(r => [r, .5, idf(r)])].filter(x => df(x[0]) > 0);
-  const c = ctxCruz({ texto: jQ });
-  const r = todas.map((cit, i) => {
-    const n = nt(cit); let sc = 0; const cob = new Set();
-    for (const [w, p, f] of pesos) if (n.includes(' ' + w)) { sc += p * f; if (p === 1) cob.add(w); }
-    if (sc) { sc *= 1 + .5 * cob.size / Math.max(1, lit.length); if (_PACIENTE.test(n)) sc *= .3; }
-    return { x: [cit, i], v: sc, c: cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c) };
-  }).sort((a, b) => b.v - a.v || ordemTrecho(a, b));
-  jListaCit.n = r.filter(y => y.v || y.c.n).length;
-  const l = r.map(y => y.x); jListaCit.mais = l.length > jMaxCit; return l.slice(0, jMaxCit);
+  if (_dfN !== N) { _DF.clear(); _dfN = N; }
+  const pos = todas.map(cit => { const n = nt(cit); return ideias.map(g => g.flatMap(t => _acha(n, t))); });
+  const peso = ideias.map((g, k) => { const ch = g.join('|'); if (!_DF.has(ch)) _DF.set(ch, pos.reduce((s, p) => s + (p[k].length ? 1 : 0), 0)); const df = _DF.get(ch); return df ? Math.log(1 + (N - df + .5) / (df + .5)) : 0; });
+  const total = peso.reduce((s, x) => s + x, 0), vivas = peso.filter(x => x).length, c = ctxCruz({ texto: jQ }), deSonho = /\bsonh/.test(normT(jQ));
+  const r = [];
+  if (total) todas.forEach((cit, i) => {
+    const p = pos[i], tem = p.map((x, k) => x.length ? k : -1).filter(k => k >= 0); if (!tem.length) return;
+    const cob = tem.reduce((s, k) => s + peso[k], 0) / total;
+    if (cob < .5 || (vivas > 2 && tem.length < 2)) return;
+    /* a janela de 250 letras que junta mais ideias da frase */
+    let perto = 0, dens = 0;
+    for (const k of tem) for (const a of p[k]) { let v = 0; for (const j of tem) if (p[j].some(b => b >= a - 125 && b <= a + 125)) v += peso[j]; perto = Math.max(perto, v / total); }
+    for (const k of tem) dens += Math.min(p[k].length, 4) * peso[k];
+    const n = nt(cit), tl = cit.tl, tt = tl ? ' ' + normT((tl.tit || '') + ' ' + (tl.anc || '')).trim() + ' ' : ' ';
+    /* o título e a âncora dizem do que o trecho trata */
+    const tit = ideias.reduce((s, g, k) => s + (g.some(t => _acha(tt, t).length) ? peso[k] : 0), 0) / total;
+    let v = 2.5 * tit + 2 * cob + 3 * perto + dens / total / Math.sqrt(1 + n.length / 900);
+    if (!deSonho && _PACIENTE.test(n)) v *= .8;
+    r.push({ x: [cit, i], v, n });
+  });
+  r.forEach(y => { const cit = y.x[0]; y.c = cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c); y.v += Math.min(y.c.n || 0, 4) * .12; });
+  r.sort((a, b) => b.v - a.v || ordemTrecho(a, b));
+  jListaCit.n = r.length; jListaCit.mais = r.length > jMaxCit; return r.slice(0, jMaxCit).map(y => y.x);
 }
 
 /* texto do post: palavras da perda ("X acabou", "perdi X", "fim do X", "sem X") não puxam obras pelo nome */
