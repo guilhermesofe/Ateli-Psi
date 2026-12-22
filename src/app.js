@@ -1109,6 +1109,8 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
 /* ============ início ============ */
 (async () => {
   await dbPronto;
+  /* só começa com todos os arquivos do programa carregados (senão: "CUR is not defined") */
+  if (document.readyState === 'loading') await new Promise(ok => document.addEventListener('DOMContentLoaded', ok, { once: true }));
   try { const raw = await kvGet('state'); if (raw) { S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...S.perfil }; } } catch (e) {}
   /* 'pronto' não existe mais: só rascunho ou publicado */
   for (const x of S.posts || []) if (x.status === 'pronto') { x.status = 'publicado'; x.publicadoEm = x.publicadoEm || x.data || ''; }

@@ -44,6 +44,7 @@ const _EQUIV = [
   [/^(compensacao|sonho compensatorio|funcao compensatoria)$/, 'compensac(?:ao|oes)|compensatori[oa]s?|compensador[ae]?s?|compensam?'],
   [/^(psicoide|psicoides)$/, 'psicoides?'],
   [/^(tipos psicologicos|tipologia)$/, 'tipos? psicologicos?|tipologias?|tipologic[oa]s?'],
+  [/^(associacao de palavras|experimento de associacao|teste de associacao)$/, 'associac(?:ao|oes) (?:de|das) palavras|(?:experimentos?|testes?|experiencias?|metodo) (?:de|das) associac(?:ao|oes)'],
   [/^(wotan|odin)$/, 'wotan|odin'],
   [/^(curador ferido|medico ferido|curandeiro ferido|terapeuta ferido)$/, '(?:curador|medico|curandeiro|terapeuta|analista)(?:es|s)? feridos?|quiron|chiron'],
   [/^(deus interior|deus interno|deus dentro de nos)$/, 'deus (?:interior|interno|em nos|dentro)'],
@@ -136,7 +137,28 @@ const _jListaCitCurta = jListaCit, _citN = new WeakMap();
 const _familia = w => {
   if (w.length < 7 || w === 'persona') return '';
   for (const f of ['imento', 'amento', 'acao', 'icao', 'encia', 'ancia', 'idade', 'ismo', 'cao', 'sao', 'ico', 'ica', 'ao', 'ia', 'io']) if (w.endsWith(f) && w.length - f.length >= 6) return w.slice(0, -f.length);
-  return w.replace(/(os|as|es|s|o|a|e)$/, '');
+  const z = w.replace(/(os|as|es|s|o|a|e)$/, ''); return z.length >= 6 ? z : '';
+};
+/* termo raro nos livros (menos de 12 trechos): depois dos que falam dele, os de tema próximo, com aviso na tela.
+   [termo, o que procurar, nome que aparece na tela] */
+const _PERTO = [
+  [/^metanoia$/, 'segunda metade da vida|(?:meio|metade|meio dia) da vida|meia idade', 'segunda metade da vida'],
+  [/^senex$/, 'velhos? sabios?|saturno|cronos|velho rei|rei velho', 'velho sábio, Saturno, velho rei'],
+  [/^nemesis$/, 'hybris|hubris|desmedida', 'hybris'],
+  [/^privatio boni$/, '(?:ausencia|privacao) do bem|(?:problema|realidade|existencia|origem|natureza|principio) do mal|o bem e o mal|bem e mal', 'o problema do mal'],
+  [/^(curador|medico|curandeiro|terapeuta) ferido$/, 'asclepio|esculapio|xamas?', 'Asclépio, o xamã'],
+  [/^contratransferencia$/, 'transferencias?|analista e (?:o )?(?:paciente|analisando)', 'transferência'],
+  [/^psicoides?$/, 'unus mundus|sincronicidades?', 'unus mundus, sincronicidade'],
+  [/^unus mundus$/, 'psicoides?|sincronicidades?', 'psicoide, sincronicidade'],
+  [/^pleroma$/, 'abraxas', 'Abraxas'],
+  [/^temenos$/, 'circulos? (?:magicos?|protetor(?:es)?|sagrados?)|recintos? sagrados?', 'círculo mágico, recinto sagrado'],
+  [/^sizigias?$/, '(?:anima e (?:o )?animus|animus e (?:a )?anima)|(?:par|casal) divino', 'anima e animus, par divino']];
+/* menor distância, em letras, entre as palavras no texto */
+const _janela = (n, ws) => {
+  const p = []; let i = 1; for (const w of n.trim().split(' ')) { ws.forEach((q, k) => { if (_temW(' ' + w + ' ', q)) p.push([i, k]); }); i += w.length + 1; }
+  let m = Infinity; const ult = ws.map(() => -1);
+  for (const [a, k] of p) { ult[k] = a; if (ult.every(x => x >= 0)) m = Math.min(m, a - Math.min(...ult)); }
+  return m;
 };
 const _citT = new WeakMap();   /* título e âncora do trecho */
 const _nTit = cit => { let n = _citT.get(cit); if (n == null) { n = cit.tl ? nB((cit.tl.tit || '') + ' ' + (cit.tl.anc || '')) : ' '; _citT.set(cit, n); } return n; };
@@ -157,7 +179,9 @@ jListaCit = function () {
     if (e) return { x, v: 20 + 5 * e + (ex.re.test(t) ? 2 : ex.eq && ex.eq.test(t) ? 1 : 0) + Math.min(5, ws.lit.reduce((s, w) => s + conta(n, w), 0)) / 10 };
     if (temEx && ex.so) return null;
     /* duas ou três palavras: o trecho com todas vem antes do que só tem uma */
-    const lit = ws.lit.some(w => _temW(n, w) || _temW(t, w)), v = lit ? (ws.lit.length > 1 && ws.lit.every(w => _temW(n + t, w)) ? 8 : 0) + 2 + (ws.lit.some(w => _temW(t, w)) ? .5 : 0) + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : fam && (n.includes(' ' + fam) || t.includes(' ' + fam)) ? .8 : 0;
+    const lit = ws.lit.some(w => _temW(n, w) || _temW(t, w)), todas3 = ws.lit.length > 1 && ws.lit.every(w => _temW(n + t, w)), jan = todas3 ? Math.min(_janela(n, ws.lit), _janela(t, ws.lit)) : 0;
+    /* "criança divina": as palavras juntas valem mais; longe uma da outra, já são outro assunto */
+    const v = lit ? (todas3 ? (jan <= 45 * (ws.lit.length - 1) ? 9 - jan / 90 : 4) : 0) + 2 + (ws.lit.some(w => _temW(t, w)) ? .5 : 0) + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : fam && (n.includes(' ' + fam) || t.includes(' ' + fam)) ? .8 : 0;
     return { x, v };
   }).filter(Boolean);
   /* só entra quem fala do termo; o que cruza só pelo tema (albedo → tudo de alquimia) vale apenas quando nenhum trecho tem a palavra */
@@ -165,8 +189,15 @@ jListaCit = function () {
   r.forEach(y => { y.c = cz(y.x[0]); }); r = r.filter(y => y.v || y.c.n);
   /* "Grande Mãe": havendo 5 trechos com a expressão ou com todas as palavras, sai o que só tem "grande" ou só "mãe";
      com hífen e sem a expressão nos livros ("beija-flor"), só vale o trecho com todas as palavras */
-  if (ws.lit.length > 1 && (ex && ex.hif || r.filter(y => y.v >= 8).length >= 5)) r = r.filter(y => y.v >= 8);
+  if (ws.lit.length > 1 && (ex && ex.hif || r.filter(y => y.v >= 6).length >= 5)) { const min = r.filter(y => y.v >= 10).length >= 12 ? 10 : 6; r = r.filter(y => y.v >= min); }
   r.sort((a, b) => b.v - a.v || ordemTrecho(a, b));
+  const pt = r.length < 12 && _PERTO.find(x => x[0].test(nB(jQ).trim()));
+  if (pt) {
+    const re = new RegExp(' (?:' + pt[1] + ') ', 'g'), ja = new Set(r.map(y => y.x[1])), q = n => (n.match(re) || []).length;
+    const m = todas.map((cit, i) => ({ x: [cit, i], v: q(_nTit(cit)) * 3 + Math.min(4, q(_nTxt(cit))) })).filter(y => y.v && !ja.has(y.x[1]));
+    m.forEach(y => { y.c = cz(y.x[0]); }); m.sort((a, b) => b.v - a.v || ordemTrecho(a, b));
+    if (m.length) { jListaCit.perto = { n: m.length, dir: r.length, nome: pt[2] }; r = [...r, ...m]; }
+  }
   jListaCit.n = r.length; jListaCit.mais = r.length > jMaxCit; return r.slice(0, jMaxCit).map(y => y.x);
 };
 
@@ -190,8 +221,8 @@ const _IDEIAS = [
   [/^chor/, ['chor', 'lagrima', 'pranto']],
   [/^(mae|maes)$/, ['mae=', 'maes=', 'matern']], [/^(pai)$/, ['pai=', 'patern']], [/^pais$/, ['pais=', 'pai=', 'mae=', 'patern', 'matern']],
   [/^filh/, ['filho', 'filha', 'filial']],
-  [/^(cuid)/, ['cuida', 'cuidar', 'cuidad']],
-  [/^(culpa)/, ['culpa', 'remorso']],
+  [/^(cuid)/, ['cuida', 'cuidar', 'cuidad', 'dever filial', 'obrigac']],
+  [/^(culpa)/, ['culpa', 'remorso', 'autorrecrimin', 'auto acusa', 'consciencia pesada', 'ma consciencia']],
   [/^(idos|velh|envelhec)/, ['idos', 'velhice', 'velho=', 'velha=', 'velhos=', 'envelhec', 'segunda metade da vida']],
   [/^(sozinh|solid|solitari|soh$)/, ['sozinh', 'solid', 'solitari', 'isolament']],
   [/^(medo|temor)/, ['medo', 'temor', 'temer', 'angusti']],
@@ -206,7 +237,7 @@ const _IDEIAS = [
   [/^(trai|traid|traic)/, ['traic', 'traid', 'traiu', 'infidel', 'adulter']],
   [/^(ansios|ansied|angusti)/, ['ansied', 'ansios', 'angusti']], [/^(triste|depress|deprim)/, ['triste', 'depress', 'deprim', 'melancoli']]];
 /* "quem sou eu" só tem palavras de ligação, mas é uma ideia inteira */
-const _FRASES = [[/\bsi mesmo\b(?=.*)|\bself\b/, [['self=', 'si mesmo=', 'selbst=']]], [/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'si mesmo=']]]];
+const _FRASES = [[/\bsi mesmo\b(?=.*)|\bself\b/, [['self=', 'si mesmo=', 'selbst=']]], [/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'conhecer se a si', 'mascara=']]]];
 const _DF = new Map(); let _dfN = 0;
 const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length >= 4 ? r.slice(0, 7) : w + '='; };
 const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;
@@ -221,6 +252,8 @@ function _ideiasDaFrase(q) {
   }
   return l;
 }
+/* o sentimento é o centro da frase: "culpa de quem cuida dos pais" é sobre culpa */
+const _CENTRO = /^(culpa|medo|raiva|vergonh|ansied|triste|traic|perdi)/;
 /* posições de uma ideia no texto */
 const _acha = (n, t) => { const alvo = ' ' + (t.endsWith('=') ? t.slice(0, -1) + ' ' : t), r = []; let i = n.indexOf(alvo); while (i >= 0 && r.length < 12) { r.push(i); i = n.indexOf(alvo, i + 1); } return r; };
 function jListaCitFrase() {
@@ -228,7 +261,7 @@ function jListaCitFrase() {
   const nt = cit => { let n = _citN.get(cit); if (!n) { n = nB(cit[0]); _citN.set(cit, n); } return n; };
   if (_dfN !== N) { _DF.clear(); _dfN = N; }
   const pos = todas.map(cit => { const n = nt(cit); return ideias.map(g => g.flatMap(t => _acha(n, t))); });
-  const peso = ideias.map((g, k) => { const ch = g.join('|'); if (!_DF.has(ch)) _DF.set(ch, pos.reduce((s, p) => s + (p[k].length ? 1 : 0), 0)); const df = _DF.get(ch); return df ? Math.log(1 + (N - df + .5) / (df + .5)) : 0; });
+  const peso = ideias.map((g, k) => { const ch = g.join('|'); if (!_DF.has(ch)) _DF.set(ch, pos.reduce((s, p) => s + (p[k].length ? 1 : 0), 0)); const df = _DF.get(ch); return df ? Math.log(1 + (N - df + .5) / (df + .5)) * (_CENTRO.test(ch) ? 1.6 : 1) : 0; });
   const total = peso.reduce((s, x) => s + x, 0), vivas = peso.filter(x => x).length, c = ctxCruz({ texto: jQ }), deSonho = /\bsonh/.test(normT(jQ));
   const r = [];
   if (total) todas.forEach((cit, i) => {
@@ -340,6 +373,7 @@ jListaCit = function () {
   const pri = todasCitacoes().map((c, i) => [c, i]).filter(([c]) => c.tl && O.ids.has(c.tl.id)).sort((a, b) => O.ids.get(a[0].tl.id) - O.ids.get(b[0].tl.id));
   const ja = new Set(pri.map(x => x[1])), max = jMaxCit; jMaxCit = max + pri.length;
   const resto = _jListaCitObra().filter(x => !ja.has(x[1])); jMaxCit = max;
+  jListaCit.perto = null;
   jListaCit.n = pri.length + (jListaCit.n || 0); jListaCit.mais = jListaCit.mais || pri.length > max;
   return [...pri, ...resto].slice(0, max);
 };
@@ -348,7 +382,7 @@ jListaCit = function () {
    60 trechos sem relação). Os que cruzam já vêm primeiro na ordem; aqui a lista só é cortada nesse ponto. */
 const _jListaCitTudo = jListaCit;
 jListaCit = function () {
-  const l = _jListaCitTudo();
+  jListaCit.perto = null; const l = _jListaCitTudo();
   if (typeof jQ === 'undefined' || !jQ.trim()) return l;
   const n = jListaCit.n || 0; jListaCit.mais = n > jMaxCit;
   return l.slice(0, Math.min(n, jMaxCit));
