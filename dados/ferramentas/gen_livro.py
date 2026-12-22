@@ -19,6 +19,7 @@ LIVROS={'oc3':('oc3.txt','OC 3'),'oc81':('oc8-1.txt','OC 8/1'),'oc82':('oc8-2.tx
        'edi':('edinger-ego-e-arquetipo-conferido.txt','Ego e Arquétipo','Edward F. Edinger'),
        'vfp':('von-franz-puer-aeternus.txt','Puer Aeternus','Marie-Louise von Franz'),
        'kat':('kast-alma-precisa-de-tempo.txt','A alma precisa de tempo','Verena Kast'),
+       'kal':('kast-luto-conferido.txt','Luto','Verena Kast'),
        'oc182':('oc18-2.txt','OC 18/2 A Vida Simbólica')}
 # Terceiro campo (opcional) = autor da Fonte; sem ele, "C. G. Jung".
 # oc10 e oc15: o repositório é privado desde 16/12, então fontes/oc10.txt e fontes/oc15.txt podem ir para o repositório (saíram do .gitignore).

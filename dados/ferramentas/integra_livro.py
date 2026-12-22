@@ -27,7 +27,7 @@ for q,v in TL['indice'].items():
     v['t']=[x for x in v['t'] if x not in ids]
     for w in v.get('v',[]):
         c=norm(w)
-        if len(c)<4 or c=='homem': continue
+        if len(c)<4 or c in ('homem','pelo'): continue  # 'pelo' (por + o) não é o verbete PÊLO
         rx=re.compile(r'\b'+re.escape(c)+r's?\b')
         for t in novos:
             if rx.search(norm(t['tit'])) and t['id'] not in v['t']: v['t'].append(t['id']); lig+=1
