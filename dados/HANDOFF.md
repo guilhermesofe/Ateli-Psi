@@ -312,7 +312,7 @@ Fonte: Jean Chevalier e Alain Gheerbrant — Dicionário de Símbolos: verbete N
 Classificação Taxonômica: ramo exato da Árvore Taxonômica Mestre (ex.: 5.5. Catábase (Descida ao Limbo), Noli Me Tangere, Ressurreição e Assunção) ou SEM ENCAIXE (motivo)
 Âncora editorial (Ateliê Psi): uma frase que diz por que o trecho importa para o acervo
 Cruzamentos: símbolos; mitos; obras (de preferência do acervo); trechos ou capítulos de O Homem e seus Símbolos
-Uso: legenda | base
+Uso: legenda
 Citação completa: "texto literal do livro, com [...] onde houver corte"
 ```
 
@@ -330,7 +330,7 @@ Uso: legenda
 Citação completa: "Símbolo da alma, a abelha é por vezes identificada com Deméter [...]"
 ```
 
-`legenda` = texto com começo, meio e fim sobre um assunto: o raciocínio completo do autor. Pode ser grande e pode usar [...] para tirar só partes acessórias; nunca começa ou termina no meio de uma frase, e todo referente fica dentro da legenda (regra do `CLAUDE.md`, 14/12). `base` = trecho explicativo de apoio (fundamentação), que não vai direto para o post.
+`legenda` = texto com começo, meio e fim sobre um assunto: o raciocínio completo do autor. Pode ser grande e pode usar [...] para tirar só partes acessórias; nunca começa ou termina no meio de uma frase, e todo referente fica dentro da legenda (regra do `CLAUDE.md`, 14/12). Não existe mais `base` (Arthur, 22/12): todo trecho é legenda.
 
 ## 4. Regras (obrigatórias)
 
@@ -641,6 +641,7 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
 - 22/12: termos de 2 palavras pesam a distância entre elas (`_janela`); termo raro nos livros (menos de 12 trechos) mostra depois os de tema próximo, com aviso no título (`_PERTO`: metanoia → segunda metade da vida); na frase, o sentimento pesa mais (`_CENTRO`). Na primeira abertura, app.js criava os posts de exemplo antes de ampliado.js carregar ("CUR is not defined"): agora espera o DOMContentLoaded.
 - 22/12, palavra única: `_EQUIV` ganhou palavras comuns (cobra = serpente, raiva = ira, solidão = sozinho…); "poder" só substantivo e "rosa" só a flor (forma `amb`); sentimento no Acervo traz as obras marcadas com ele (`_EMO_BUSCA` + emocoes-obras.json); palavra que não está nos livros avisa na tela (`semPalavra`).
 - **Atenção (22/12): o repositório está PÚBLICO** (API do GitHub: visibility public), ao contrário do que se supunha desde 16/12. Não enviar texto de livro novo até o Arthur decidir.
-- **Luto: fases e chances do processo psíquico (Verena Kast)**, sigla `kal`, **concluído (22/12)**: 93 trechos em 6 partes (90 legenda, 3 base), do EPUB do Drive (Vozes, 2026, trad. Markus A. Hediger; sem paginação, a Fonte traz capítulo e seção). `kal/spec.py` diz onde cada citação começa e termina; `kal/mk.py` recorta do texto do EPUB. `fontes/kast-luto-conferido.txt` tem só os parágrafos citados. Mitos: nekyia, self-mandala, heroi, grande-mae; 16 símbolos. `integra_livro.py` não confunde mais "pelo" com PÊLO.
+- **Luto: fases e chances do processo psíquico (Verena Kast)**, sigla `kal`, **concluído (22/12)**: 84 trechos em 6 partes, todos legenda, do EPUB do Drive (Vozes, 2026, trad. Markus A. Hediger; sem paginação, a Fonte traz capítulo e seção). Revisto no mesmo dia pela regra de legenda (eram 93): juntados os que dependiam de outro, completados os começos sem referente, e cada sonho de Elena abre com o parágrafo que apresenta Elena e Georg (`LONGE` em `gen_livro.py`). `kal/spec.py` diz onde cada citação começa e termina; `kal/mk.py` recorta do texto do EPUB. `fontes/kast-luto-conferido.txt` tem só os parágrafos citados. Mitos: nekyia, self-mandala, heroi, grande-mae; 16 símbolos. `integra_livro.py` não confunde mais "pelo" com PÊLO.
+- **Legendas a rever (22/12):** `dados/revisao/legendas-a-rever-2212.csv` lista, por sinais automáticos, trechos dos outros livros que abrem apontando para fora, começam no meio da frase ou terminam sem ponto. Conferir um a um no livro; mexer só com o ok do Arthur.
 - Edinger (`edi`): o Arthur vai mandar o resto do livro pelo chat, dividido, a partir da p. 97 (não pegar do Drive).
 - Gemini: dois caminhos. (1) Sem chave: botões "Enviar ao Gemini" abrem gemini.google.com numa janela interna e colam o prompt (lib.rs `enviar_ao_gemini`, depende dos seletores do site); "Trazer imagem" pega a última imagem da pasta Downloads (até 2 h). (2) Com chave de API em Perfil: `gemini()` em app.js chama a API (modelos gemini-2.5-flash-image e gemini-2.5-flash) para gerar imagem e "ideias". A chave não entra no backup. Não testado com chave real.

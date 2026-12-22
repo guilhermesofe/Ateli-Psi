@@ -23,7 +23,7 @@ L = [
 ]
 BLOCO = (NN, 'Seção do livro: PRIMEIRO a ÚLTIMO verbete', 'páginas impressas', L)
 ```
-   - `tipo`: `explicação`, `poesia`, `mito` ou `legenda de imagem`. `uso`: `legenda` (frase curta e imagética) ou `base` (teórico); padrão `legenda`.
+   - `tipo`: `explicação`, `poesia`, `mito` ou `legenda de imagem`. `uso`: só `legenda`, na regra do `CLAUDE.md` (não existe mais `base`, 22/12).
    - 3 a 5 trechos por verbete (os mais fortes e imagéticos). `img=` só no primeiro trecho de cada verbete, com as legendas das imagens daquele verbete.
    - Cruzamentos: símbolos e mitos relacionados e obras do acervo com o mesmo símbolo (`acervo: Artista, Título (ano)`). Obra citada que não está no acervo leva `[fora do acervo]`.
 2. **Citação literal, conferida na imagem** (ortografia do livro, português europeu). Nada de paráfrase. Nada "não verificado".

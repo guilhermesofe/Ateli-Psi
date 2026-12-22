@@ -16,9 +16,9 @@
 - Conteúdo vindo do Gemini (ou colado pelo Arthur de outra IA) é conferido em fonte real antes de entrar.
 - Docs de trechos no Drive (IDs e links): ver `dados/HANDOFF.md`, seção "Docs de trechos no Google Drive".
 
-## Legenda x base (regra do usuário, 14/12)
+## Legenda (regra do usuário, 14/12; atualizada em 22/12)
+- **Não existe mais "base": todo trecho é legenda** (Arthur, 22/12). O que só serviria de apoio é completado até virar legenda, juntado a outra, ou fica fora.
 - **Legenda** = texto com começo, meio e fim sobre um assunto: raciocínio completo do autor. Pode ser grande. Pode usar [...] no meio para encurtar, mas só para tirar partes acessórias (exemplos repetidos, digressões, referências); nunca uma ideia importante para o contexto ou a conclusão. Na dúvida, manter inteiro. Nunca começar ou terminar no meio de uma frase ou de um raciocínio. Toda referência ("esta oposição", "ele", "isso") precisa ter o seu referente dentro da legenda: quem lê sem o livro tem de entender do que se fala.
-- **Base** = trecho explicativo de apoio (fundamentação), não vai direto para o post.
 
 ## Mitos e Símbolos: o ponto de contato (regra do usuário, 15/12)
 - O que for de mito deve ser ligado ao respectivo mito, e o que for de símbolo ao respectivo símbolo (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Liga-se o trecho que trata do mito ou do símbolo (narra ou interpreta), não o que só cita a palavra de passagem.

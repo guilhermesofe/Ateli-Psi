@@ -1,6 +1,6 @@
 """Gerador genérico de Doc de trechos (OC 3, OC 7/1 e próximos livros sem página impressa).
 Fonte do livro: fontes/<arq>.txt com marcas ⟦c Capítulo⟧ e ⟦§ n⟧ (feitas do PDF que o Arthur importou).
-Partes: ferramentas/<sigla>/parteNN.py com TITULO e T = [(titulo, classe, ancora, 'legenda'|'base', citacao), ...]
+Partes: ferramentas/<sigla>/parteNN.py com TITULO e T = [(titulo, classe, ancora, 'legenda', citacao), ...]
 O capítulo e o § não são digitados: saem da posição da citação no livro.
 Uso: python3 gen_livro.py <sigla> NN [trecho_inicial] [saida.txt]
 """
@@ -38,7 +38,9 @@ def prepara(sigla):
     return SRC,CAP,PAR,rot
 CLASSES=set(l.strip() for l in open(os.path.join(D,'classes-arvore-mestre.txt'),encoding='utf-8') if l.strip())
 def classe_ok(cl): return cl in CLASSES or bool(re.fullmatch(r'SEM ENCAIXE \(.+\)',cl))
-def acha(SRC,c):
+# distância máxima entre os pedaços de uma citação; em 'kal' é maior porque a apresentação de Elena e Georg abre cada sonho da série
+LONGE={'kal':60000}
+def acha(SRC,c,longe=8000):
     ps=[norm(p) for p in re.split(r'\[\.\.\.\]',c) if norm(p)]
     if not ps: return None,'vazia'
     ini=SRC.find(ps[0])
@@ -46,14 +48,14 @@ def acha(SRC,c):
         q=ini+len(ps[0]); ok=True
         for p in ps[1:]:
             j=SRC.find(p,q)
-            if j<0 or j-q>8000: ok=False;break
+            if j<0 or j-q>longe: ok=False;break
             q=j+len(p)
         if ok: return ini,None
         ini=SRC.find(ps[0],ini+1)
     falta=[i+1 for i,p in enumerate(ps) if p not in SRC]
     return None,('pedaço(s) não achado(s): '+','.join(map(str,falta))) if falta else 'pedaços fora de ordem ou longe'
 def acha_fim(SRC,c):
-    ps=[norm(p) for p in re.split(r'\[\.\.\.\]',c) if norm(p)]; ini,_=acha(SRC,c); q=ini
+    ps=[norm(p) for p in re.split(r'\[\.\.\.\]',c) if norm(p)]; ini,_=acha(SRC,c,60000); q=ini
     for p in ps: q=SRC.find(p,q)+len(p)
     return q
 def gera(sigla,n,ini):
@@ -63,7 +65,7 @@ def gera(sigla,n,ini):
     out=[f"Parte {n:02d} ({m.TITULO})\nTotal da Parte {n:02d}: {len(T)} trechos — {nl} legenda e {len(T)-nl} base.\n"]
     for t in T:
         if len(t) not in (5,6): bad.append((k,'tupla com %d campos'%len(t))); k+=1; continue
-        tit,cl,anc,uso,cit=t[:5]; pos,mot=acha(SRC,cit); fonte='?'
+        tit,cl,anc,uso,cit=t[:5]; pos,mot=acha(SRC,cit,LONGE.get(sigla,8000)); fonte='?'
         if pos is None: bad.append((k,tit,mot))
         else:
             cap=CAP[bisect.bisect_right(CP,pos)-1][1]
@@ -81,7 +83,7 @@ def gera(sigla,n,ini):
             aut=LIVROS[sigla][2] if len(LIVROS[sigla])>2 else 'C. G. Jung'
             fonte=f"{aut}, {rot} — {cap}"+(f" ({par})" if par else (f" ({pg})" if pg else ''))
         if not classe_ok(cl): bad.append((k,tit,'classe fora da árvore: '+cl))
-        if uso not in ('legenda','base'): bad.append((k,tit,'uso inválido'))
+        if uso!='legenda': bad.append((k,tit,'só existe legenda (22/12): não há mais base'))
         out.append(f"\nTrecho {k:02d} — {tit}\nFonte: {fonte}\nClassificação Taxonômica: {cl}\nÂncora editorial (Ateliê Psi): {anc}\nUso: {uso}\nCitação: \"{cit}\"\n"+(f"Obs. editorial: {t[5]}\n" if len(t)==6 else ''))
         k+=1
     return ''.join(out),bad,k

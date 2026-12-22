@@ -27,7 +27,7 @@ Os parágrafos aparecem no texto como `[123]`.
 
 ## Regras (definidas pelo usuário, obrigatórias)
 1. **Citação literal do livro**, com `[...]` nos cortes. Nada de paráfrase.
-2. **Uso:** `legenda` (frase curta e forte, que serve de legenda de obra) ou `base` (texto de apoio).
+2. **Uso:** só `legenda`, na regra do `CLAUDE.md` (raciocínio com começo, meio e fim; todo referente dentro). Não existe mais `base` (22/12).
 3. **Obs. editorial** em quatro casos:
    - trechos políticos;
    - grego omitido ou transliterado;
@@ -44,7 +44,7 @@ Trecho NN — título curto
 Fonte: C. G. Jung, OC 12 — <capítulo> (§ N)
 Classificação Taxonômica: <classe da Árvore Mestre>
 Âncora editorial (Ateliê Psi): <uma frase>
-Uso: legenda|base
+Uso: legenda
 Citação: "…"
 Obs. editorial: … (opcional)
 ```
