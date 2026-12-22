@@ -32,7 +32,7 @@ vistaAmp = function () {
     }
     if (I && I.q === ampQ) {
       const fmt = k => k.toLocaleString('pt-BR');
-      return `<p class="mut peq accont"${ordem}><b>${fmt(I.lit)} ${I.lit === 1 ? 'obra' : 'obras'} com “${esc(ampQ)}”</b>${I.tema ? ` · depois, mais ${fmt(I.tema)} pelo tema ${I.temas.map(k => esc(TEMAS[k]?.n || k)).join(', ')}` : ''}</p>`;
+      return `<p class="mut peq accont"${ordem}><b>${fmt(I.lit)} ${I.lit === 1 ? 'obra' : 'obras'} com “${esc(ampQ)}”</b>${I.emo ? ` · mais ${fmt(I.emo)} com o sentimento ${esc(I.emoN.slice(0, 2).join(' ou '))}` : ''}${I.tema ? ` · depois, mais ${fmt(I.tema)} pelo tema ${I.temas.map(k => esc(TEMAS[k]?.n || k)).join(', ')}` : ''}</p>`;
     }
     return `<p class="mut peq accont"${ordem}><b>${n}</b>${ampQ ? ` para “${esc(ampQ)}”` : ''}${ent ? ` · também: ${ent.trim()}` : ''}${ordem ? ' · as que mais cruzam primeiro' : ''}</p>`;
   });

@@ -51,7 +51,27 @@ const _EQUIV = [
   [/^(intuicao)$/, 'intuic(?:ao|oes)|intuitiv[oa]s?|intuir|intuitivamente'], [/^(sensacao)$/, 'sensac(?:ao|oes)|sensitiv[oa]s?|sensoria(?:l|is)'],
   [/^(neurose|neuroses)$/, 'neuroses?|neurotic[oa]s?|neurotizad[oa]s?'],
   [/^(esquizofrenia)$/, 'esquizofrenias?|esquizofrenic[oa]s?|dementia praecox|demencia precoce'],
-  [/^(medusa|medusas)$/, 'medusas?|aguas? vivas?']];
+  [/^(medusa|medusas)$/, 'medusas?|aguas? vivas?'],
+  /* palavras do dia a dia: a mesma coisa dita de outro jeito (inveja e ciúme, luto e tristeza continuam separados) */
+  [/^(cobra|cobras|serpente|serpentes|vibora|viboras)$/, 'cobras?|serpentes?|viboras?|serpentin[oa]s?'],
+  [/^(solidao|solitario|solitaria|sozinho|sozinha|isolamento)$/, 'solidao|solidoes|solitari[oa]s?|sozinh[oa]s?|isolamento'],
+  [/^(raiva|ira|furia|colera)$/, 'raivas?|raivos[oa]s?|(?:a|da|de|na|pela|com|sua|minha) ira|irad[oa]s?|furias?|furios[oa]s?|coleras?|coleric[oa]s?|enfurecid[oa]s?', { ira: '(?:a|da|de|na|pela|com|sua|minha) ira|irad[oa]s?' }],
+  [/^(vergonha|envergonhado|envergonhada)$/, 'vergonhas?|vergonhos[oa]s?|envergonha(?:d[oa]s?|r|se)?|humilhac(?:ao|oes)|humilhad[oa]s?'],
+  [/^(depressao|deprimido|deprimida)$/, 'depress(?:ao|oes)|depressiv[oa]s?|deprimid[oa]s?|melancoli(?:a|as|c[oa]s?)'],
+  [/^(tristeza|triste)$/, 'tristezas?|tristes?|entristecid[oa]s?|tristonh[oa]s?'],
+  [/^(ansiedade|ansioso|ansiosa)$/, 'ansiedades?|ansios[oa]s?|angustias?|angustiad[oa]s?'],
+  [/^(ciume|ciumes|ciumento|ciumenta)$/, 'ciumes?|ciument[oa]s?|enciumad[oa]s?'],
+  [/^(inveja|invejoso|invejosa)$/, 'invejas?|invejos[oa]s?|invejad[oa]s?'],
+  [/^(luto|enlutado|enlutada)$/, 'lutos?|enlutad[oa]s?'],
+  [/^(casamento|matrimonio)$/, 'casamentos?|matrimonios?|matrimonia(?:l|is)|nupcias|bodas'],
+  [/^(divorcio|divorciado|divorciada)$/, 'divorcios?|divorci(?:ad[oa]s?|ar|aram|ou)'],
+  [/^(trauma|traumas|traumatico)$/, 'traumas?|traumatic[oa]s?|traumatizad[oa]s?|traumatismos?'],
+  [/^(traicao|trair|infidelidade)$/, 'traic(?:ao|oes)|trair|traid[oa]s?|traidor(?:a|es)?|traiu|infidelidades?|infie(?:l|is)|adulterios?'],
+  [/^(perdao|perdoar)$/, 'perd(?:ao|oes)|perdo(?:ar|a|ad[oa]s?|ou|e)'],
+  [/^(envelhecer|envelhecimento|velhice)$/, 'envelhec(?:er|e|em|eu|endo|imento|id[oa]s?)|velhices?'],
+  /* a palavra tem outro sentido: "poder" só o substantivo (não "poder fazer"); "rosa" só a flor (não a cor) */
+  [/^(poder|poderes)$/, 'poderes|poderio', { poder: '(?:o|do|ao|no|pelo|um|seu|meu|nosso|este|esse|sem|com|grande|todo o|sobre|busca de|desejo de|vontade de|relac(?:ao|oes) de|luta pelo) poder(?! (?!militar |popular |familiar |solar |lunar |singular |curar )\\S+(?:ar|er|ir|se|lo|la|los|las) )' }],
+  [/^(rosa|rosas)$/, 'rosas|roseira(?:l|is|s)?', { rosa: 'rosas|(?:a|uma|as|da|na|pela|essa|esta) rosa|rosa (?:branca|vermelha|azul|negra|mistica|dos|de ouro|de prata)|rosacea' }]];
 function expressaoB(q) {
   const n = nB(q).trim(), ws = n.split(' ').filter(Boolean), g = _EQUIV.find(x => x[0].test(n)); if (ws.length > 5 || (!g && ws.length < 2)) return null;
   const re = new RegExp(' (?:' + ((g && g[2] && g[2][n]) || ws.map(w => w.length > 2 ? w + '(?:s|es)?' : w).join(' ')) + ') '), eq = g ? new RegExp(' (?:' + g[1] + ') ') : null;
@@ -60,7 +80,7 @@ function expressaoB(q) {
   const reB = bicho ? / aguas? vivas? / : re;
   /* só a expressão interessa, as palavras soltas não: escrita com hífen, conceito com equivalente, mais de 3 palavras */
   const hif = /^[^\s-]+(-[^\s-]+)+$/.test(String(q).trim());
-  return { re: reB, eq, hif: hif || !!bicho, so: hif || !!bicho || !!g || ws.length > 3, casa: t => bicho && bicho(t) ? 2 : reB.test(t) ? (bicho ? 1 : 2) : eq && eq.test(t) ? 1 : 0 };
+  return { re: reB, eq, hif: hif || !!bicho, amb: !!(g && g[2] && g[2][n]), so: hif || !!bicho || !!g || ws.length > 3, casa: t => bicho && bicho(t) ? 2 : reB.test(t) ? (bicho ? 1 : 2) : eq && eq.test(t) ? 1 : 0 };
 }
 
 /* sinônimos: grupos da planilha (variante → forma principal) */
@@ -89,6 +109,16 @@ const _temW = (n, w) => {
   return n.includes(' ' + w + ' ') || fim.some(d => d && new RegExp(' ' + w + d + (d === 's' || d === 'es' ? ' ' : '')).test(n));
 };
 
+/* sentimento digitado no Acervo → emoção marcada na obra (a primeira é a principal) */
+const _EMO_BUSCA = [
+  [/^(solidao|solitari[oa]|sozinh[oa]|isolamento)$/, ['Solidão']], [/^(raiva|ira|furia|colera|odio)$/, ['Raiva', 'Indignação']],
+  [/^(vergonha|envergonhad[oa])$/, ['Vergonha']], [/^(depressao|deprimid[oa])$/, ['Melancolia', 'Tristeza', 'Vazio', 'Desamparo']],
+  [/^(tristeza|triste)$/, ['Tristeza', 'Melancolia']], [/^(melancolia|melancolic[oa])$/, ['Melancolia']], [/^(ansiedade|ansios[oa])$/, ['Ansiedade', 'Angústia']],
+  [/^angustia$/, ['Angústia', 'Ansiedade']], [/^(medo|temor|pavor)$/, ['Medo', 'Pânico']], [/^panico$/, ['Pânico', 'Medo']], [/^(culpa|remorso)$/, ['Culpa', 'Arrependimento']],
+  [/^arrependimento$/, ['Arrependimento', 'Culpa']], [/^(luto|enlutad[oa])$/, ['Luto']], [/^(ciumes?|ciument[oa])$/, ['Ciúme']], [/^(inveja|invejos[oa])$/, ['Inveja']],
+  [/^saudades?$/, ['Saudade', 'Nostalgia']], [/^nostalgia$/, ['Nostalgia', 'Saudade']], [/^(alegria|alegre|felicidade|feliz)$/, ['Alegria', 'Plenitude']], [/^ternura$/, ['Ternura']],
+  [/^(paz|serenidade|calma)$/, ['Paz']], [/^esperanca$/, ['Esperança']], [/^coragem$/, ['Coragem']], [/^desejo$/, ['Desejo']], [/^tedio$/, ['Tédio']], [/^vazio$/, ['Vazio']],
+  [/^desamparo$/, ['Desamparo']], [/^cansaco$/, ['Cansaço']], [/^(gratidao|grat[oa])$/, ['Gratidão']], [/^nojo$/, ['Nojo']], [/^rejeicao$/, ['Rejeição']], [/^compaixao$/, ['Compaixão']]];
 /* Acervo: busca curta ordenada pela palavra */
 const _filtraAmpCurta = filtraAmp;
 filtraAmp = function () {
@@ -97,6 +127,9 @@ filtraAmp = function () {
   /* a mesma expressão escrita do outro jeito (com espaço no lugar do hífen e ao contrário) */
   if (ex) { const q0 = ampQ, ja = new Set(l.map(x => x[1])), tem = o => { const n = o._bn || (o._bn = nB(o.busca || '')); return ex.re.test(n) || (ex.eq && ex.eq.test(n)); };
     ampQ = ''; l = [...l, ..._filtraAmpCurta().filter(x => !ja.has(x[1]) && tem(x[0]))]; ampQ = q0; }
+  /* sentimento: entram também as obras em que ele foi marcado, mesmo sem a palavra na descrição */
+  const qE = nB(ampQ || '').trim(), emoQ = (_EMO_BUSCA.find(x => x[0].test(qE)) || [])[1] || null;
+  if (emoQ) { const q0 = ampQ, ja = new Set(l.map(x => x[1])); ampQ = ''; l = [...l, ..._filtraAmpCurta().filter(x => !ja.has(x[1]) && emoDaObra(x[0], x[1]).some(e => emoQ.includes(e)))]; ampQ = q0; }
   /* só filtro, sem palavra: o tema escolhido como tema principal da obra vem primeiro */
   if (!ampQ && ampTema) return l.map((x, k) => ({ x, k, v: x[0].temas.indexOf(ampTema) })).sort((a, b) => a.v - b.v || a.k - b.k).map(y => y.x);
   if (!ampQ || !ehBuscaCurta(ampQ)) return l;
@@ -109,6 +142,9 @@ filtraAmp = function () {
   const gr = ws.lit.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || [])].filter(x => x.length > 2));
   /* palavra com maiúscula que é nome de museu (Prado, Louvre, Uffizi): as obras desse museu vêm primeiro */
   const museu = /^\p{Lu}/u.test(ampQ.trim()) && ws.lit.length === 1 && l.filter(x => _temW(' ' + normT(x[0].m || '').trim() + ' ', ws.lit[0])).length >= 3;
+  /* sentimento ("solidão", "raiva"): as obras em que ele foi marcado vêm logo depois das que têm a palavra; primeiro onde é a emoção principal */
+  const iDe = new Map(l.map(x => [x[0], x[1]]));
+  const emoV = o => { if (!emoQ) return 0; const e = emoDaObra(o, iDe.get(o)), k = Math.min(...emoQ.map((n, j) => { const p = e.indexOf(n); return p < 0 ? 99 : j * 5 + p; })); return k < 99 ? .9 - k * .02 : 0; };
   const nivel = o => {
     const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')), m = msN(o);
     const tudo = t + b + m, todas = gr.length > 1 && gr.every(g => g.some(w => _temW(tudo, w)));
@@ -116,11 +152,14 @@ filtraAmp = function () {
     if (ws.lit.some(w => _temW(t, w))) v = 4; else if (ws.lit.some(w => _temW(m, w))) v = 3.5; else if (ws.sin.some(w => _temW(t, w))) v = 3;
     else if (ws.lit.some(w => _temW(b, w))) v = 2; else if (ws.sin.some(w => _temW(b + m, w))) v = 1;
     if (museu && ws.lit.some(w => _temW(' ' + normT(o.m || '').trim() + ' ', w))) v = Math.max(v, 5);
-    if (ex && ex.re.test(t)) return 24; if (ex && ex.re.test(m)) return 23; if (ex && ex.re.test(b)) return 22;
+    /* título com a palavra e obra que retrata mesmo o símbolo ou mito (ligação por fonte) vêm antes */
+    const lig = ws.lit.length === 1 && ws.lit.some(w => _temW(m, w)) ? .5 : 0;
+    if (ex && ex.re.test(t)) return 24 + lig; if (ex && ex.re.test(m)) return 23; if (ex && ex.re.test(b)) return 22;
     if (ex && ex.eq && ex.eq.test(t + b + m)) return ex.eq.test(t) ? 3.8 : 1.8;
     if (ex && ex.hif) return 0;
+    if (ex && ex.amb) return Math.max(ws.lit.some(w => _temW(m, w)) ? 3.5 : 0, emoV(o));
     if (gr.length > 1) return todas ? 10 + v : v ? .5 : 0;
-    return v;
+    return (v ? v + lig : 0) || emoV(o);
   };
   /* fica de fora o que só casou por pedaço de outra palavra ("mar" dentro de Marte, Maria, mármore);
      o que veio pelo tema que a palavra puxa (mar → Inconsciente) fica, mas depois das que têm a palavra */
@@ -128,7 +167,7 @@ filtraAmp = function () {
     .filter(y => y.v || y.x[0].temas.some(t => xq.temas.includes(t)))
     .filter((y, _, l) => !(gr.length > 1 && (l._n ??= l.filter(z => z.v >= 10).length) >= 5) || y.v >= 10)
     .sort((a, b) => b.v - a.v || a.k - b.k);
-  window._ampInfo = { q: ampQ, lit: r.filter(y => y.v).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
+  window._ampInfo = { q: ampQ, emo: emoQ ? r.filter(y => y.v && y.v < 1 && emoV(y.x[0])).length : 0, emoN: emoQ, lit: r.filter(y => y.v && !(emoQ && y.v < 1)).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
   return r.map(y => y.x);
 };
 
@@ -136,7 +175,7 @@ filtraAmp = function () {
 const _jListaCitCurta = jListaCit, _citN = new WeakMap();
 const _familia = w => {
   if (w.length < 7 || w === 'persona') return '';
-  for (const f of ['imento', 'amento', 'acao', 'icao', 'encia', 'ancia', 'idade', 'ismo', 'cao', 'sao', 'ico', 'ica', 'ao', 'ia', 'io']) if (w.endsWith(f) && w.length - f.length >= 6) return w.slice(0, -f.length);
+  for (const f of ['imento', 'amento', 'acao', 'icao', 'encia', 'ancia', 'idade', 'ismo', 'cao', 'sao', 'ico', 'ica', 'ao', 'ia', 'io']) if (w.endsWith(f) && w.length - f.length >= (/^i[ao]$/.test(f) ? 7 : 6)) return w.slice(0, -f.length);
   const z = w.replace(/(os|as|es|s|o|a|e)$/, ''); return z.length >= 6 ? z : '';
 };
 /* termo raro nos livros (menos de 12 trechos): depois dos que falam dele, os de tema próximo, com aviso na tela.
@@ -185,7 +224,7 @@ jListaCit = function () {
     return { x, v };
   }).filter(Boolean);
   /* só entra quem fala do termo; o que cruza só pelo tema (albedo → tudo de alquimia) vale apenas quando nenhum trecho tem a palavra */
-  if (r.some(y => y.v)) r = r.filter(y => y.v);
+  if (r.some(y => y.v)) r = r.filter(y => y.v); else if (r.length) jListaCit.semPalavra = true;
   r.forEach(y => { y.c = cz(y.x[0]); }); r = r.filter(y => y.v || y.c.n);
   /* "Grande Mãe": havendo 5 trechos com a expressão ou com todas as palavras, sai o que só tem "grande" ou só "mãe";
      com hífen e sem a expressão nos livros ("beija-flor"), só vale o trecho com todas as palavras */
@@ -382,7 +421,7 @@ jListaCit = function () {
    60 trechos sem relação). Os que cruzam já vêm primeiro na ordem; aqui a lista só é cortada nesse ponto. */
 const _jListaCitTudo = jListaCit;
 jListaCit = function () {
-  jListaCit.perto = null; const l = _jListaCitTudo();
+  jListaCit.perto = null; jListaCit.semPalavra = false; const l = _jListaCitTudo();
   if (typeof jQ === 'undefined' || !jQ.trim()) return l;
   const n = jListaCit.n || 0; jListaCit.mais = n > jMaxCit;
   return l.slice(0, Math.min(n, jMaxCit));
