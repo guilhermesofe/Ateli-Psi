@@ -2,6 +2,7 @@
 
 Trechos — Dicionário de Símbolos (Chevalier & Gheerbrant) — Parte 2
 Continuação do Doc da Parte 1 (Blocos 01–08, Trechos 1–673). Mesmo formato; a numeração continua.
+Revisão 23/12 (regra da legenda): os Trechos 1079–2076, que eram frases soltas, passaram a ser os parágrafos inteiros do livro; trechos do mesmo parágrafo foram juntados no de número menor, por isso há saltos na numeração (lista em `dados/revisao/dic-juntados-2312.json`).
 
 
 ## Bloco 09 (Arquivo 161–200, págs. 13–33 | Livro pp. 294–334)
