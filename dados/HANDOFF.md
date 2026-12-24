@@ -442,8 +442,10 @@ Os outros foram feitos por sessões antigas e só o Arthur mexe neles.
 | O Homem e seus Símbolos ✎ | 355 | `1yI7v8XZ6OXfackzZtKzinLY25S1MVX7sKf3UhsoHess` |
 | OC 9/1 Arquétipos e Inconsciente Coletivo ✎ | 370 | `1Xq9OirY68U38zps0gtWj3wU-99nvyi1djBZAVLlStLE` |
 | OC 12 Psicologia e Alquimia ✎ | 544 | `1Za4YNe9AoyPlb93H7S2ztkoxHfU1f6bKmbeMg1ywZVc` |
-| Dicionário de Símbolos, parte 1 ✎ | 1038 | `1WW1-TQ3IEEZRu2tTMb2rAgiLa1srpDsOxU0PpBtAtkg` |
-| Dicionário de Símbolos, parte 2 ✎ | 1038 | `1lRHV61lz36mgZNvYYYGeIt_pRu6iUu2vvViOd442Zy4` |
+| Dicionário de Símbolos, parte 1 de 4 ✎ (24/12, trechos 1–604) | 603 | `1eleDTwUpiuVblBDgPKltNGOA6w8zGiTr7OgxieA1tnw` |
+| Dicionário de Símbolos, parte 2 de 4 ✎ (24/12, trechos 605–1102) | 494 | `1_tUQVwKJxUDK4HaPg8edc3J1116_zub56Ud2w7PhP14` |
+| Dicionário de Símbolos, parte 3 de 4 ✎ (24/12, trechos 1103–1589) | 462 | `105kEgMy11y3JZBTerfWDZaQqVYArOIh8ipZoV2i1kug` |
+| Dicionário de Símbolos, parte 4 de 4 ✎ (24/12, trechos 1590–2076) | 430 | `1Dr2HZO2hgoYunMr--csrEhJY_zOeefrRHFqhcjJKhj8` |
 | OC 5 Símbolos da Transformação ✎ | 297 | `1GUznUBycxgcycNATIQ_ZQrtD4cVIP3DbDZZw3EFjSBc` |
 | OC 8/3 Sincronicidade ✎ | 151 | `1-AEFnb9ZPP01zYIpTO9BCSxJAslpOxHGae1QaurgCbA` |
 | Tipos de Personalidade (Sharp) ✎ | 131 | `1l-Uf1LSTQKiw1YFk1zr0hAZrmspUqBCOT0ehqFZPa9o` |
@@ -453,6 +455,8 @@ Os outros foram feitos por sessões antigas e só o Arthur mexe neles.
 | Psicologia das Cores (Heller), só cores ✎ — trechos tirados do app em 15/12 | 154 | `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps` |
 
 Link de cada Doc: `https://docs.google.com/document/d/<ID>/edit`.
+
+Dicionário (24/12): refeito do programa depois da revisão de 23/12 (1.989 trechos, passagens inteiras; a numeração tem saltos porque 87 foram juntados). Agora são 4 Docs, porque as passagens inteiras somam 2,37 milhões de caracteres. Os 2 Docs antigos (parte 1 e 2 de 2) foram para a pasta "PARA APAGAR" com o título "[ANTIGO, antes de 23/12]". O conector do Drive não troca o conteúdo de um Doc: para atualizar, gerar o texto com `python3 -I dados/ferramentas/doc_drive_md.py <sigla> "<nome>" <pasta>` e criar um Doc novo importando o .md.
 
 As versões antigas, feitas por outras sessões, devem ser apagadas pelo Arthur:
 - Homem: `1rgp-LakUBVj2E7eiwGc_YsoDQP41kNVgn6_EzjH4VQs`, `1ScVmP4iNFPW_yTvU8-nsz4dMD04krJtUlmzInEgzLz4`, `1EyjVQ__fxY427_FkTow4TazpFVEZ37IYDjZ6OGKHqDE`
