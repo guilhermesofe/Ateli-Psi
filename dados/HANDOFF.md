@@ -452,6 +452,7 @@ Os outros foram feitos por sessões antigas e só o Arthur mexe neles.
 | OC 6 Tipos Psicológicos ✎ | 918 | `1lNBw5-LzKxd9clPK8jhcldu-ml2y3MHoBUr-s1mbjPU` |
 | Livro de Ouro da Mitologia (Bulfinch) ✎ | 557 | `1gciyUJiqsfx3s7SeehFCOgie24cKT377XqfssxEHMVA` |
 | O Livro dos Símbolos (Taschen) ✎ | 1134 | `1FQxjmfzyNEPMwYgIchxcAT9ESxpFNtBAlrn01qON1QM` |
+| O Eu e o Inconsciente (OC 7/2) ✎ (24/12, completo) | 126 | `110TGn4sK90EEVXPFY6Kq_Igycla85ItZH_b6538Oapo` |
 | Psicologia das Cores (Heller), só cores ✎ — trechos tirados do app em 15/12 | 154 | `13o7bjkUnRmU1rg30U6AdTQDGAO6BAyR0ZtDOQodH9ps` |
 
 Link de cada Doc: `https://docs.google.com/document/d/<ID>/edit`.
