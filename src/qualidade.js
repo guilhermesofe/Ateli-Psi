@@ -67,7 +67,9 @@ let _temT = 0;
 document.addEventListener('input', e => {
   if (e.target.id !== 'edLeg') return; clearTimeout(_temT);
   _temT = setTimeout(() => { const p = P(); if (!p || p.temasFix || typeof analisar !== 'function') return;
-    const t = analisar(typeof textoDoPost === 'function' ? textoDoPost(p) : p.legenda || '').temas.map(x => x.k); if (t.length && t.join() !== (p.temas || []).join()) { p.temas = t; save(); } }, 1000);
+    const t = analisar(typeof textoDoPost === 'function' ? textoDoPost(p) : p.legenda || '').temas.map(x => x.k), c = p.serie && typeof cfgSerie === 'function' ? cfgSerie(p.serie) : null;
+    if (c?.tipo === 'tema' && TEMAS[c.valor] && t.length && !t.includes(c.valor)) t.unshift(c.valor); /* o tema da série não sai quando ele escreve */
+    if (t.length && t.join() !== (p.temas || []).join()) { p.temas = t; save(); } }, 1000);
 });
 
 /* ---------- 5. desfazer/refazer no post ---------- */

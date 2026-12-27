@@ -39,7 +39,7 @@ function nomeValor(c) {
 }
 /* aplica a identidade da série ao post */
 function aplicarSerie(p) {
-  if (!p.serie || !p.texto) return;
+  if (!p.serie || !(typeof textoDoPost === 'function' ? textoDoPost(p) : p.texto)) return;
   const c = cfgSerie(p.serie);
   if (c.trava) { Object.assign(p, JSON.parse(JSON.stringify(c.trava))); return; }
   if (c.tipo === 'mandala') { p.base = 'man'; p.mandala = c.valor || p.mandala || 'flor'; }
@@ -50,6 +50,12 @@ function aplicarSerie(p) {
   else if (c.tipo === 'tema' && TEMAS[c.valor] && !p.temas.includes(c.valor)) { p.temas.unshift(c.valor); }
   p.dirSel = -1; p.pal = palDe(p.base, p.toque);
   if (p.fundoObra?.pal) p.pal = paletaFundo(p.fundoObra);
+}
+/* série de artista: a obra sugerida é dele, a que mais combina com os temas do post */
+function obrasDaSerie(p) {
+  const c = p.serie ? cfgSerie(p.serie) : null; if (!c || c.tipo !== 'artista' || !c.valor) return null;
+  const l = OBRAS.map((o, i) => [i, o]).filter(([, o]) => o[1] === c.valor).map(([i, o]) => [i, o[4].split(' ').filter(k => p.temas.includes(k)).length]).sort((a, b) => b[1] - a[1]);
+  return l.length ? [l[0][0]] : null;
 }
 /* linha da série no prompt de cada imagem */
 function serieLinha(post) {

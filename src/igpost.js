@@ -32,7 +32,7 @@ function igVai(car, d) {
 }
 document.addEventListener('click', e => {
   const cel = e.target.closest('#view .grade .cel[data-act="abrePost"]');
-  if (cel && typeof view !== 'undefined' && view === 'feed') { e.preventDefault(); e.stopImmediatePropagation(); return igAbre(cel.dataset.id); }
+  if (cel && !e.target.closest('[data-act="poeSerie"]') && typeof view !== 'undefined' && view === 'feed') { e.preventDefault(); e.stopImmediatePropagation(); return igAbre(cel.dataset.id); }
   const ov = e.target.closest('.igov'); if (!ov) return;
   if (e.target.closest('[data-igfecha]') || e.target === ov) { ov.remove(); IGV.aberto = false; return; }
   const s = e.target.closest('[data-igseta]'); if (s) return igVai(s.closest('.igcar'), +s.dataset.igseta);

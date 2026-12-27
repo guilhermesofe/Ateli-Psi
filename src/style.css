@@ -848,3 +848,10 @@ html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var
 
 /* "Cor sólida" por inteiro, sem cortar */
 .casa-pan .usa-sel .seg button{flex:0 0 auto;padding:3px 10px;overflow:visible;text-overflow:clip}
+
+/* séries no feed (series.js) */
+.tag.fserie{top:auto;bottom:6px;cursor:pointer;min-height:0;z-index:3}
+.tag.fserie.sem{opacity:.75}
+.sermenu{position:fixed;z-index:99;width:250px;overflow:auto;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--pan);border:1px solid var(--lin);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.sermenu button{text-align:left}
+.sermenu button.on{border-color:var(--ouro)}

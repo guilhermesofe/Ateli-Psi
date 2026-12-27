@@ -296,7 +296,9 @@ function montar(post) {
   const a = analisar(textoDoPost(post));
   post.temas = a.temas.map(t => t.k); post.dirs = a.dirs; post.dirSel = 0;
   post.base = a.dirs[0].base; post.toque = a.dirs[0].toque; post.pal = palDe(post.base, post.toque);
-  post.obras = sugerirObras(post.temas, post.base, post.toque, 1, textoDoPost(post));
+  /* a identidade da série (mandala, artista, movimento, tema, cor…) entra aqui: antes só valia a etiqueta */
+  if (post.serie && typeof aplicarSerie === 'function') aplicarSerie(post);
+  post.obras = (typeof obrasDaSerie === 'function' && obrasDaSerie(post)) || sugerirObras(post.temas, post.base, post.toque, 1, textoDoPost(post));
   post.slides = gerarSlides(post);
   post.story = { texto: '', layout: { ...LAY('topo', 66), ital: true } };
   post.reels = { texto: post.slides[0].texto, layout: LAY('centro', 72) };
@@ -654,7 +656,7 @@ V.feed = () => {
     <div class="bio" data-act="igBio" title="Clique para editar a bio como está no Instagram">${esc(pf.bioIG ?? ('Psicólogo - CRP ' + (pf.crp || '')))}${pf.linkIG ? `\n<span class="iglink">🔗 ${esc(pf.linkIG)}</span>` : ''}</div>
     <div class="igbts"><span>Editar perfil</span><span>Compartilhar perfil</span><span class="igq">👤＋</span></div>
     <div class="igabas"><span class="on">▦</span><span>◫</span></div>
-    <div class="grade">${lista.map(p => `<div class="cel" data-act="abrePost" data-id="${p.id}"><canvas data-capa="${p.id}"></canvas>${p.status !== 'publicado' ? `<span class="tag">${p.data ? esc(fmtD(p.data)) : 'sem data'}${p.exemplo ? ' · exemplo' : ''}</span>` : ''}${p.slides.length > 1 ? '<span class="car"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="7" y="3" width="14" height="14" rx="2.5" fill="#fff"/><path d="M4 7v11.5A2.5 2.5 0 0 0 6.5 21H17" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>' : ''}${p.serie ? `<span class="tag" style="top:auto;bottom:6px">${esc(p.serie)}</span>` : ''}</div>`).join('')}</div>
+    <div class="grade">${lista.map(p => `<div class="cel" data-act="abrePost" data-id="${p.id}"><canvas data-capa="${p.id}"></canvas>${p.status !== 'publicado' ? `<span class="tag">${p.data ? esc(fmtD(p.data)) : 'sem data'}${p.exemplo ? ' · exemplo' : ''}</span>` : ''}${p.slides.length > 1 ? '<span class="car"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="7" y="3" width="14" height="14" rx="2.5" fill="#fff"/><path d="M4 7v11.5A2.5 2.5 0 0 0 6.5 21H17" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>' : ''}<button class="tag fserie ${p.serie ? '' : 'sem'}" data-act="poeSerie" data-id="${p.id}" title="Escolher a série deste post">${p.serie ? esc(p.serie) : '＋ série'}</button></div>`).join('')}</div>
   </div>`;
 };
 
