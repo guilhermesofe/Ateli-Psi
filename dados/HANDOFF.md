@@ -468,7 +468,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 ## Estado do `main` em 15/12/2026 (commit 778b8e8)
 
 ### Concluído e já no `main`
-- **Em 27/12 o app tem 8.973 trechos em 39 livros**, todos legenda: dic 1989, liv 1036, hom 284, oc9 362, oc12 321, oc5 282, bul 533, sha 113, oc6 742, oc83 131, oc3 124, oc71 136, cam 345, deu 317, mem 78, lib 215, hop 36, ste 53, hil 259, vfi 32, vff 90, oc81 60, oc82 100, oc15 5, kast 52, oc92 53, bach 51, oc161 50, oc111 57, nise 97, vfa 62, oc10 107, kast2 51, edi 102, oc182 217, kat 75, vfp 146, kal 84, oc72 126. (Os números da tabela abaixo são de 15/12.)
+- **Em 27/12 o app tem 8.975 trechos em 39 livros**, todos legenda: dic 1989, liv 1036, hom 284, oc9 362, oc12 321, oc5 282, bul 533, sha 113, oc6 742, oc83 131, oc3 124, oc71 136, cam 345, deu 317, mem 78, lib 215, hop 36, ste 53, hil 259, vfi 32, vff 90, oc81 60, oc82 100, oc15 5, kast 52, oc92 53, bach 51, oc161 50, oc111 57, nise 97, vfa 62, oc10 107, kast2 51, edi 104, oc182 217, kat 75, vfp 146, kal 84, oc72 126. (Os números da tabela abaixo são de 15/12.)
 - Livros novos desde 14/12, todos conferidos no PDF:
 
 | Livro | Legendas |
@@ -656,5 +656,5 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
   - Índice: 84 ligações apontavam para ids que não existem mais (oc81:61 e 63, oc82:102 e 103); saíram. Em 66 a obra já tinha o trecho certo (oc81:58 e 60, oc82:98 e 99); nas outras 18 a ligação vinha só do título da obra e já tinha sido retirada de propósito em 15/12. Causa corrigida em `integra_livro.py`.
   - Os Docs do Drive, os `doc-trechos-*.txt` e as `parteNN.py` guardam o texto anterior desses trechos. Vale o que está em `src/trechos-livros.json` e `dados/trechos/`. Não rodar `integra_livro.py` de novo num livro já revisto sem antes levar a revisão para as partes.
 - Resolvidos em 27/12 com os livros enviados pelo Arthur no chat, conferidos na imagem da página: hil 24, hop 6, liv 520 e 760 (e liv 518, completado até Saturno, e 761, com as palavras que estavam ilegíveis). O arquivo `dados/trechos/livro-dos-simbolos.json` ainda tem, em cerca de 690 trechos, o texto antigo (antes das junções); para esse livro vale só `src/trechos-livros.json`.
-- Edinger (`edi`): conferido em 27/12, o arquivo do Arthur (41 folhas) termina na p. 96. O trecho 103 ganhou a citação inteira de Carlyle (pp. 95–96).
+- Edinger (`edi`): conferido em 27/12, o arquivo do Arthur (41 folhas) termina na p. 96. O trecho 103 ganhou a citação inteira de Carlyle (pp. 95–96); entraram os dois do Bunyan (104 e 105, pp. 85 e 87), das fotos enviadas no chat.
 - Gemini: dois caminhos. (1) Sem chave: botões "Enviar ao Gemini" abrem gemini.google.com numa janela interna e colam o prompt (lib.rs `enviar_ao_gemini`, depende dos seletores do site); "Trazer imagem" pega a última imagem da pasta Downloads (até 2 h). (2) Com chave de API em Perfil: `gemini()` em app.js chama a API (modelos gemini-2.5-flash-image e gemini-2.5-flash) para gerar imagem e "ideias". A chave não entra no backup. Não testado com chave real.
