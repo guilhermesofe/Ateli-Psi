@@ -585,7 +585,7 @@ document.addEventListener('change', async e => {
   if (t.dataset.liv != null && t.value === '__outro') { const nv = (prompt('Nome do autor:') || '').trim(); if (!nv) return render(); t.value = nv; const o = document.createElement('option'); o.textContent = nv; t.appendChild(o); t.value = nv; }
   if (t.dataset.liv != null) { const l = LIVROS[+t.dataset.liv]; l[t.dataset.campo] = t.dataset.campo === 'offset' ? +t.value || 0 : t.value; await kvSet('jung:livros', LIVROS); }
 });
-document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'jq') { e.preventDefault(); $('[data-act="jBusca"]')?.click(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.target.id === 'jq') { e.preventDefault(); $('#view [data-act="jBuscaTema"], #view [data-act="jBusca"]')?.click(); } });
 document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'jf') { jFiltro = t.value; const pos = t.selectionStart; render().then(() => { const n = $('#jf'); n.focus(); n.setSelectionRange(pos, pos); }); }
