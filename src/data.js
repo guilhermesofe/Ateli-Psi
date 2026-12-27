@@ -44,7 +44,7 @@ window.TEMAS = {
     mov: { bar: 3, rom: 3, exp: 2, sim: 2 },
     cenas: ['a figure confronting its own dark double in a candlelit room', 'a man holding a lantern while descending stone stairs into darkness', 'a person whose long shadow on the wall has a different, wilder shape'],
     perg: ['O que em você ainda vive na sombra?', 'Que parte sua você evita olhar?'], simb: ['sombra', 'lanterna', 'caverna', 'lobo', 'espelho'], tags: ['#sombra', '#arquetipos'] },
-  persona: { n: 'Persona e máscara', kw: ['mascar', 'persona', 'aparenc', 'papel social', 'fachada', 'fingi', 'imagem que', 'disfarc', 'representa'],
+  persona: { n: 'Persona e máscara', kw: ['mascar', 'persona', 'aparenc', 'papel social', 'fachada', 'fingi', 'disfarc'],
     mov: { cub: 3, bar: 2, sim: 1 },
     cenas: ['a figure slowly removing a porcelain mask in front of a mirror', 'a theatre stage with a lonely actor between two masks', 'a fragmented face where several profiles overlap'],
     perg: ['Quem você é quando ninguém está olhando?', 'Que máscara anda pesando demais?'], simb: ['mascara', 'espelho', 'veu'], tags: ['#persona', '#mascaras'] },

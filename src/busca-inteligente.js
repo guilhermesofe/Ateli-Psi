@@ -1,0 +1,175 @@
+/* Ateliê Psi · busca inteligente do Acervo (Arthur, 27/12: "quero uma busca inteligente")
+   A pessoa escreve uma frase da vida ("trabalhar demais e não viver") ou um conceito ("persona"), e a busca entende:
+   1. a vivência: a mais próxima das ~680 de vivencias.json, com as emoções, símbolos, mitos e temas dela;
+   2. o que a frase diz: emoções, símbolos e coisas citadas;
+   3. a ponte dos livros: os mitos e símbolos dos trechos que a Biblioteca acha para a mesma frase;
+   e procura as obras que têm essas emoções marcadas e retratam esses símbolos e mitos (ligações por fonte).
+   Busca de uma palavra concreta (mar, máscara, Prado) continua no motor de busca, como estava.
+   A tela diz como a frase foi entendida. */
+
+/* conceito → o que o mostra numa imagem: [conceito, símbolos (o primeiro é o principal), mitos, emoções] */
+const _CONC_OBRA = [
+  [/^(persona|papel social|mascara social)$/, ['mascara'], [], [], 'persona'],
+  [/^(self|si mesmo|o si mesmo|totalidade)$/, ['mandala', 'circulo'], ['self-mandala'], [], 'self'],
+  [/^(ego|eu|o eu|inflacao|inflacao do ego|inflacao psiquica|hybris|hubris)$/, ['coroa', 'torre', 'espelho'], ['icaro', 'babel', 'narciso'], ['Orgulho saudável'], ''],
+  [/^(anima)$/, ['musa', 'concha'], ['afrodite', 'musas', 'psique'], [], 'anima'],
+  [/^(animus)$/, ['heroi', 'espada'], ['heroi', 'eros-psique', 'psique'], [], 'anima'],
+  [/^(anima e animus|sizigia|coniunctio|conjunctio|uniao dos opostos|casamento sagrado|hierogamia)$/, ['beijo'], ['eros-psique', 'androgino'], ['Amor'], ''],
+  [/^(individuacao|processo de individuacao|jornada|jornada interior)$/, ['labirinto', 'escada', 'ponte', 'caminho'], ['ulisses', 'parsifal', 'dante'], [], 'individuacao'],
+  [/^(inconsciente|o inconsciente|inconsciente coletivo|inconsciente pessoal)$/, ['caverna', 'mar', 'noite'], ['nekyia'], [], 'inconsciente'],
+  [/^(puer|puer aeternus|eterno adolescente|eterna crianca)$/, ['asas'], ['icaro', 'narciso', 'puer'], [], 'crianca'],
+  [/^(senex|velho sabio)$/, ['velho', 'saturno', 'ampulheta'], ['senex', 'saturno', 'hermitao'], [], 'tempo'],
+  [/^(grande mae|mae arquetipica|mae terrivel|complexo materno)$/, ['mae'], ['grande-mae', 'demeter', 'medusa'], [], 'mae'],
+  [/^(trickster|malandro|embusteiro)$/, ['mascara'], ['hermes'], [], ''],
+  [/^(narcisismo|narcisista)$/, ['espelho', 'narciso'], ['narciso', 'eco'], [], 'narcisismo'],
+  [/^(projecao|projecoes)$/, ['espelho', 'sombra'], ['narciso', 'eco'], [], 'narcisismo'],
+  [/^(nekyia|catabase|katabasis|descida ao inferno|descida aos infernos|noite escura da alma|noite escura)$/, ['caverna', 'noite'], ['nekyia', 'dante', 'orfeu', 'persefone'], ['Angústia'], ''],
+  [/^(nigredo|putrefacao|mortificatio)$/, ['cranio', 'ruina', 'noite'], ['nekyia', 'saturno'], ['Melancolia', 'Luto'], 'morte'],
+  [/^(albedo)$/, ['lua', 'lirio', 'neve'], [], ['Paz'], ''], [/^(rubedo)$/, ['fogo', 'sol', 'rosa'], ['fenix'], ['Plenitude'], ''],
+  [/^(metanoia|segunda metade da vida|meia idade|crise da meia idade)$/, ['ampulheta', 'relogio', 'caminho', 'velho'], ['senex', 'dante'], ['Melancolia', 'Nostalgia'], 'tempo'],
+  [/^(renascimento interior|renascer|recomeco|recomecar|transformacao)$/, ['fenix', 'borboleta', 'ovo'], ['fenix', 'persefone'], ['Esperança'], 'transformacao'],
+  [/^(curador ferido|medico ferido|ferido curador)$/, ['serpente'], ['quiron'], ['Compaixão'], 'cura'],
+  [/^(heroi|jornada do heroi|mito do heroi)$/, ['heroi', 'espada'], ['heroi', 'perseu', 'teseu', 'ulisses'], ['Coragem'], ''],
+  [/^(finitude|mortalidade|memento mori|vanitas)$/, ['cranio', 'ampulheta', 'vela'], [], ['Luto', 'Melancolia'], 'morte'],
+  [/^(sagrado|numinoso|espiritualidade)$/, ['templo', 'anjo', 'cruz', 'mandala'], [], ['Admiração', 'Encantamento'], 'alma']];
+
+/* palavra do dia a dia que as vivências não têm (ou têm de outro jeito) → [começo da palavra, símbolos, mitos, emoções, tema] */
+const _PAL_VIDA = [
+  [/^(envelhec|velhice|idade$|rugas?$)/, ['ampulheta', 'velho', 'relogio', 'cranio'], ['senex'], [], 'tempo'],
+  [/^(dormir|durmo|insonia|madrugada|noites?$)/, ['noite', 'lua'], [], [], 'sonho'],
+  [/^(autossabot|sabot)/, ['espelho', 'sombra', 'labirinto'], ['sisifo'], ['Impotência', 'Frustração', 'Ambivalência'], 'complexo'],
+  [/^(procrastin|adiar|adio$|preguic)/, ['relogio', 'ampulheta'], ['sisifo'], ['Tédio', 'Cansaço', 'Ambivalência'], 'inercia'],
+  [/^(perfeccion|perfeit)/, ['balanca', 'espelho', 'torre'], [], ['Frustração', 'Cansaço', 'Insegurança'], 'persona'],
+  [/^(limites?$)/, ['porta', 'gaiola', 'torre'], [], [], 'liberdade'],
+  [/^(trai|traic|infidel)/, ['serpente', 'mascara', 'espada'], [], ['Desconfiança', 'Ciúme', 'Indignação'], 'amor'],
+  [/^(vicio|viciad|dependencia|compuls)/, ['vinho', 'gaiola', 'serpente'], ['apolo-dioniso'], ['Vazio', 'Impotência'], 'complexo'],
+  [/^(trabalh|emprego|servico$)/, ['relogio', 'pedra', 'trigo'], ['sisifo', 'atlas'], ['Cansaço'], 'inercia'],
+  [/^(liberdade|livre$|libert)/, ['passaro', 'asas', 'cavalo'], ['icaro'], ['Coragem', 'Alívio'], 'liberdade'],
+  [/^(segredo|esconder|escondo)/, ['veu', 'mascara', 'chave', 'porta'], [], ['Vergonha', 'Desconfiança'], 'sombra'],
+  [/^(despedida|adeus|partir|partiu)/, ['barco', 'caminho', 'mar'], ['ulisses'], ['Saudade', 'Tristeza', 'Luto'], 'morte'],
+  [/^(terapia|terapeuta|analise$|psicolog)/, ['lanterna', 'espelho', 'ponte'], ['quiron'], ['Compaixão', 'Esperança'], 'cura'],
+  [/^(filhos?$|filhas?$|maternidade|gravidez|gravid)/, ['mae', 'crianca', 'ninho'], ['demeter'], [], 'mae'], [/^(pai$|pais$|paternidade)/, ['velho'], ['saturno'], [], 'mae']];
+
+/* raiz curta e igual para as formas da palavra: trabalhar, trabalho, trabalhando → traba */
+const _biRaiz = w => w.length > 5 ? w.slice(0, 5) : w.replace(/[aeo]s?$|s$/, '');
+const _BI_VAZIAS = new Set('demais nunca sempre ainda tudo nada nem nao ser sou sao estar estou esta foi era tem tenho ter vou vai fico ficar fica faz fazer faco coisa coisas gente pessoa pessoas todo toda todos todas dia vida viver vivo outro outra quem quando onde como porque alguem ninguem depois antes hoje agora consigo quero preciso posso sinto sentir parece'.split(' '));
+const _biPals = s => nB(s).trim().split(' ').filter(w => w.length > 1 && !VIV_VAZIAS.has(w));
+let _biViv = null;
+function _biPrep() {
+  if (_biViv?.n === VIV.length) return _biViv;
+  const l = VIV.map(v => ({ v, ex: [v.n, ...v.ex].map(x => [...new Set(_biPals(x).map(_biRaiz))]) })), df = new Map();
+  for (const y of l) for (const r of new Set(y.ex.flat())) df.set(r, (df.get(r) || 0) + 1);
+  return (_biViv = { n: VIV.length, l, df });
+}
+/* as vivências mais próximas da frase, mesmo sem a frase exata: conta as palavras em comum, as raras valem mais */
+function vivenciasProximas(q, max = 3) {
+  const { l, df, n } = _biPrep(); if (!n) return [];
+  const peso = r => Math.log(1 + n / (1 + (df.get(r) || 0))), pals = [...new Set(_biPals(q))], fraca = new Set(pals.filter(w => _BI_VAZIAS.has(w)).map(_biRaiz));
+  const qs = [...new Set(pals.map(_biRaiz))], pq = r => peso(r) * (fraca.has(r) ? .35 : 1), fortes = qs.filter(r => !fraca.has(r));
+  if (!fortes.length && qs.length < 2) return [];
+  const total = qs.reduce((s, r) => s + pq(r), 0) || 1, exatas = new Map(vivenciasDoTexto(q, 5).map(r => [r.v.id, r.h]));
+  return l.map(y => {
+    let v = 0;
+    for (const ex of y.ex) {
+      const em = qs.filter(r => ex.includes(r)); if (!em.length || (fortes.length && !em.some(r => !fraca.has(r)))) continue;
+      const a = em.reduce((s, r) => s + pq(r), 0), tot = ex.reduce((s, r) => s + peso(r), 0);
+      v = Math.max(v, .65 * a / total + .35 * em.reduce((s, r) => s + peso(r), 0) / tot);
+    }
+    if (v && qs.length === 1) v += nB(y.v.n + ' ' + y.v.ex.join(' ')).includes(pals[0]) ? .3 : 0; /* a palavra inteira, não só o começo dela */
+    return { v: y.v, s: v + (exatas.has(y.v.id) ? .25 + exatas.get(y.v.id) * .05 : 0) };
+  }).filter(r => r.s >= .6).sort((a, b) => b.s - a.s).slice(0, max).filter((r, j, t) => !j || (r.s >= t[0].s * .75 && !r.v.emo.some(e => emocoesContrarias(t[0].v.emo).has(e))));
+}
+
+/* mitos e símbolos dos trechos que a Biblioteca acha para a frase */
+let _biRev = null;
+function _biPonte(q) {
+  if (typeof TL === 'undefined' || !TL || typeof SIM_TR === 'undefined' || !Object.keys(SIM_TR).length) return [];
+  if (!_biRev) { _biRev = new Map(); for (const [t, m] of [['s', SIM_TR], ['m', MIT_TR]]) for (const [k, ids] of Object.entries(m)) for (const id of ids) { const a = _biRev.get(id); a ? a.push(t + k) : _biRev.set(id, [t + k]); } }
+  const g = [jQ, jMaxCit, jListaCit.n, jListaCit.mais]; let l = [];
+  try { jQ = q; jMaxCit = 30; l = jListaCitFrase(); } finally { [jQ, jMaxCit, jListaCit.n, jListaCit.mais] = g; }
+  const c = new Map(); l.forEach(([cit], i) => { for (const k of (cit.tl && _biRev.get(cit.tl.id)) || []) c.set(k, (c.get(k) || 0) + 1 / (1 + i / 10)); });
+  /* o que é comum em todos os livros (mãe, água) pesa menos do que o que é próprio desta frase */
+  const N = TL.trechos.length, tam = k => ((k[0] === 's' ? SIM_TR : MIT_TR)[k.slice(1)] || []).length;
+  return [...c].map(([k, v]) => [k, v * Math.log(N / (1 + tam(k)))]).filter(x => x[1] >= 5).sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]);
+}
+
+/* o que a frase quer dizer: emoções, símbolos, mitos e temas, cada um com o seu peso */
+function entendeBusca(q) {
+  const n = nB(q).trim(), E = new Map(), S = new Map(), M = new Map(), T = new Map(), poe = (mp, k, v) => mp.set(k, Math.max(mp.get(k) || 0, v));
+  const cc = _CONC_OBRA.find(x => x[0].test(n));
+  if (cc) { cc[1].forEach((k, i) => poe(S, k, i ? 2.5 : 5)); cc[2].forEach((k, i) => poe(M, k, i ? 3.5 : 5)); cc[3].forEach(k => poe(E, k, 1.5)); if (cc[4]) poe(T, cc[4], 2); return { E, S, M, T, viv: [], pal: [], conc: true }; }
+  /* o que está escrito na frase */
+  const perda = palavrasDaPerda(q), ditas = _emoDoTexto(q); ditas.forEach((e, i) => poe(E, e, i ? 3 : 4));
+  for (const [re, l] of _EMO_BUSCA) if (n.split(' ').some(w => re.test(w))) l.forEach((e, i) => poe(E, e, i ? 2 : 4));
+  const ws = n.split(' ').filter(w => w.length > 2 && !_BI_VAZIAS.has(w) && !_VAZIAS.has(w) && !PARE_TX.has(w));
+  for (const [s] of SIMB_N) { const nome = nB(s[1]).trim(); if (ws.some(w => w === nome || w === nome + 's' || w === s[0])) poe(S, s[0], 3.5); }
+  let vida = 0; for (const [re, ss, ms, es, t] of _PAL_VIDA) if (ws.some(w => re.test(w)) && ++vida) {
+    ss.forEach((k, i) => poe(S, k, i ? 2.4 : 3.5)); ms.forEach(k => poe(M, k, 2.6)); es.forEach((k, i) => poe(E, k, i ? 1.8 : 2.6)); if (t) poe(T, t, 2); }
+  /* a vivência: a primeira inteira, as outras com metade do peso */
+  const viv = vivenciasProximas(q);
+  viv.forEach((r, j) => { const f = (j ? .5 : 1) * Math.min(1, r.s + .2);
+    r.v.emo.forEach((e, i) => poe(E, e, (i ? 2.2 : 3) * f)); r.v.simb.forEach((k, i) => poe(S, k, (i ? 1.8 : 2.6) * f));
+    (r.v.mitos || []).forEach((k, i) => poe(M, k, (i ? 2.2 : 3) * f)); r.v.temas.forEach((k, i) => poe(T, k, (i ? .7 : 1.2) * f)); });
+  if (!viv.length) expandeBusca(q).temas.slice(0, 4).forEach(k => poe(T, k, 1));
+  _biPonte(q).forEach((k, i) => poe(k[0] === 's' ? S : M, k.slice(1), i ? .9 : 1.3));
+  return { E, S, M, T, viv, pal: ws.filter(w => w.length > 3 && !perda.has(w)), conc: false };
+}
+
+/* quando a busca por sentido entra: conceito, frase, ou palavras que nenhuma obra tem */
+const _biFrase = q => { const n = nB(q).trim(), ws = n.split(' '); return ws.length > 3 || (ws.length > 1 && ws.some(w => /^(meu|minha|meus|minhas|nao|perdi|acabou|terminou|quem|estou|tenho|sou|nunca|me|sem|demais)$/.test(w))); };
+const _filtraAmpMotor = filtraAmp; let _biMemo = null;
+filtraAmp = function () {
+  window._ampSmart = null; const q = String(ampQ || '').trim();
+  if (q.length < 3 || typeof SIMB_N === 'undefined') return _filtraAmpMotor();
+  const conc = _CONC_OBRA.some(x => x[0].test(nB(q).trim())); let ant = null;
+  if (!conc) {
+    /* título, artista ou expressão que está nas obras: a busca de sempre */
+    const nq = nB(q), dita = nq.trim().split(' ').length > 1 && AMP.some(o => (o._bn || (o._bn = nB(o.busca || ''))).includes(nq));
+    if (dita || !_biFrase(q)) {
+      ant = _filtraAmpMotor(); if (dita) return ant;
+      /* poucas obras com a palavra ("burnout", "abandono"): elas vêm primeiro e, depois, as que têm o sentido dela */
+      const I = window._ampInfo, lit = I ? I.lit + I.emo : ant.length;
+      if (lit >= 12 || (I && !I.emo && !vivenciasProximas(q, 1).length && !_PAL_VIDA.some(x => x[0].test(nB(q).trim())) && ant.length)) return ant;
+      ant = ant.slice(0, lit); ant.lit = lit;
+    }
+  }
+  const ch = [q, ampArt, ampTema, ampMov, ampEmo, VIV.length, OBRA_SIM.size, EMO_OBRAS ? 1 : 0, _pcIdx, AMP.length].join('|');
+  if (_biMemo?.ch !== ch) {
+    const g = ampQ; let base; try { ampQ = ''; base = _filtraAmpMotor(); } finally { ampQ = g; }
+    const x = entendeBusca(q), contra = emocoesContrarias([...x.E].filter(y => y[1] >= 2).map(y => y[0])), N = AMP.length;
+    /* símbolo raro no acervo diz mais do que símbolo comum (relógio vale mais do que céu) */
+    const raro = (mp, k) => { const n = ((mp === 's' ? SIM_OB : MIT_OB)[k] || []).length; return n ? Math.min(1.25, Math.max(.45, Math.log(N / n) / 4.2)) : 0; };
+    let r = base.map(([o, i], ordem) => {
+      const e = emoDaObra(o, i), s = OBRA_SIM.get(o.q) || [], m = OBRA_MIT.get(o.q) || [], crit = [];
+      let vE = 0, vS = 0, vM = 0, vT = 0, vP = 0;
+      e.forEach((k, j) => { vE += (x.E.get(k) || 0) * (j ? .6 : 1); }); if (vE) crit.push('emoções');
+      const ss = s.filter(k => x.S.has(k)).map(k => x.S.get(k) * raro('s', k)).sort((a, b) => b - a); vS = ss.reduce((t, v, j) => t + v / (j + 1), 0); if (vS) crit.push('símbolos');
+      const mm = m.filter(k => x.M.has(k)).map(k => x.M.get(k)).sort((a, b) => b - a); vM = mm.reduce((t, v, j) => t + v / (j + 1), 0); if (vM) crit.push('mito');
+      (o.temas || []).forEach(k => { vT += x.T.get(k) || 0; }); if (vT) crit.push('temas');
+      if (x.pal.length) { const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')); for (const w of x.pal) vP += _temW(t, w) ? 2 : _temW(b, w) ? 1.4 : 0; if (vP) crit.push('palavras'); }
+      let v = vE + vS + vM + Math.min(vT, 2.4) + Math.min(vP, 4);
+      if (e.some(k => contra.has(k)) && !x.conc) v -= 2.5;
+      return { x: [o, i], v, ordem, crit, ok: x.conc ? vS || vM : crit.length > 1 && (vE || vS || vM) };
+    }).filter(y => y.ok && y.v > 1.5).sort((a, b) => b.v - a.v || a.ordem - b.ordem);
+    const topo = r[0]?.v || 0; if (!x.conc) r = r.filter(y => y.v >= topo * .42).slice(0, 180);
+    _biMemo = { ch, r, x };
+  }
+  const { r, x } = _biMemo; if (!r.length) return _filtraAmpMotor();
+  const antes = (ant || []).filter(y => !r.some(z => z.x[1] === y[1]));
+  CRUZ_AMP = new Map(r.map(y => [y.x[1], { n: y.crit.length, s: y.v, crit: y.crit }]));
+  window._ampInfo = null; window._ampSmart = { q: ampQ, x, n: r.length + antes.length };
+  if (ant && ant.length) { const ja = new Set(ant.map(y => y[1])); return [...ant, ...r.map(y => y.x).filter(y => !ja.has(y[1]))]; }
+  return r.map(y => y.x);
+};
+
+/* a tela diz como a frase foi entendida */
+const _vistaAmpInt = vistaAmp;
+vistaAmp = function () {
+  let h = _vistaAmpInt(); const I = window._ampSmart; if (!I || I.q !== ampQ) return h;
+  const tops = (mp, n, f) => [...mp].filter(y => y[1] >= 1).sort((a, b) => b[1] - a[1]).slice(0, n).map(y => f(y[0])).filter(Boolean);
+  const em = tops(I.x.E, 3, k => k.toLowerCase()), sm = [...tops(I.x.M, 2, k => MIT_OB[k]?.length ? pcNomeMS(['m', k]) : ''), ...tops(I.x.S, 3, k => SIM_OB[k]?.length ? pcNomeMS(['s', k]).toLowerCase() : '')];
+  const txt = [I.x.viv[0] && `“${I.x.viv[0].v.n}”`, em.length && `emoções: ${em.join(', ')}`, sm.length && `mitos e símbolos: ${sm.join(', ')}`].filter(Boolean).map(esc).join(' · ');
+  return h.replace(/<p class="mut peq accont"[^>]*>[\s\S]*?<\/p>/, () => `<p class="mut peq accont" title="Em ordem: da obra que mais combina com o sentido da busca para a que menos combina."><b>${I.n.toLocaleString('pt-BR')} ${I.n === 1 ? 'obra' : 'obras'} pelo sentido de “${esc(ampQ.trim())}”</b>${txt ? ` · entendi: ${txt}` : ''}</p>`);
+};
+const _vistaAmpDica = vistaAmp;
+vistaAmp = () => _vistaAmpDica().replace('uma palavra basta (mãe, mar, espelho, Prado…)', 'uma palavra (mar, espelho, Prado) ou uma frase (perdi alguém que amo)');
