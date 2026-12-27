@@ -4,7 +4,7 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 ## 0. COMECE AQUI (passagem de 27/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **52 livros e 10.115 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **53 livros e 10.313 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
@@ -18,13 +18,15 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 | Biblioteca | Enter pesquisa; "Ler de novo" não perde o livro se falhar; remover com pesquisa aberta não trava | `src/jungview.js`, `src/bibl.js` |
 | Feed | importar vários carrosséis de uma vez, com ordem dos posts e das imagens | `impGr` em `src/app.js` |
 | Séries | o estilo da série entra no post (antes só a etiqueta); "＋ série" em cada capa; "Criar post desta série" | `aplicarSerie`, `obrasDaSerie` em `src/ampliado.js`; `src/series.js` |
-| Livros | Kast *A ansiedade…* (`kan`, 113) e *A dinâmica dos símbolos* (`kds`, 174); 57 legendas do Livro Vermelho corrigidas | "## Livros novos" |
+| Livros | Jacobi *Complexo, arquétipo e símbolo* (`jac`, 198); Kast *A ansiedade…* (`kan`, 113) e *A dinâmica dos símbolos* (`kds`, 174); 57 legendas do Livro Vermelho corrigidas | "## Livros novos" |
 | Obras | 14 ligações erradas retiradas a pedido; a de Nairatma (`cma157147`) com a dança ficou, porque a ficha do museu diz que ela dança | `src/simbolos-obras.json` |
+
+**Atenção:** em 27/12 o commit `dab3a6a` (outra sessão) dizia corrigir 28 trechos do Dicionário, mas só punha um segundo ponto final em 8 deles; foi desfeito. Antes de mexer num livro, ver se outra sessão está nele.
 
 ### O que falta, em ordem
 1. **Perguntar se é para gerar o instalador** (era a pergunta em aberto).
 2. **Testar no Windows de verdade** com o instalador: "Preparar e abrir o Instagram" (salva, copia a legenda, abre a pasta e a janela). Aqui só foi simulado. Também não foram testados: importar livro escaneado (OCR) e parte dos botões da tela Símbolos.
-3. **Próximos livros:** lista abaixo. Sugestão: Jacobi e as outras Kast.
+3. **Próximos livros:** lista abaixo. Sugestão: as outras Kast e Stein.
 4. **Obras:** *As Estações* (Q60593243) está com imagem errada; há datas aproximadas gravadas como ano exato; 2.379 títulos em inglês; 1.743 obras sem emoção; 11 pares com a mesma imagem.
 5. **Busca:** fraca para perfeccionismo, autossabotagem e procrastinação. Em "dinheiro", as obras depois das primeiras já não têm ligação clara.
 6. **Séries:** as de tipo Símbolo não mudam a arte (só o pedido de imagem para a IA) e "Sonhos e símbolos" está sem símbolo escolhido. Ideia, não pedido.
@@ -35,7 +37,7 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 - Edinger depois da p. 96, Neumann (*O Medo do Feminino*) depois da p. 65, Evslin completo.
 - O repositório ainda está público; foi dito que depois ficaria privado.
 
-### Livros do Drive ainda sem fazer (33)
+### Livros do Drive ainda sem fazer (32)
 | Livro | Id no Drive |
 |---|---|
 | Kast, *A natureza do amor* | `11sxehbj-RS89l76c80UBfVeeXWG7gX5i` |
@@ -43,7 +45,6 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 | Kast, *A imaginação como espaço de liberdade* | `1YBN4TENGpgZ3UmK3CpVIXzIN7MnpCTpy` |
 | Kast, *O sentido do medo* | `1x6MJ33XgWFOx2xS11s8T_NfSTjH0aQc7` |
 | Kast, *Abandonar o papel de vítima* | `1XRgKjzE5KvygxPobUtTudN6DClrVZhfw` |
-| Jacobi, *Complexo, arquétipo e símbolo* | `1RdBkLr69v3IcVWiw4HiSz_f2HX_ZpE-L` |
 | Stein, *Jung e o caminho da individuação* | `1D4WfO0xvS1W7SVmA3w6P59kmOkOQ3SlH` |
 | Neumann, *A Criança* | `15sZ796f1lpusgKEzmdV0vMrcJUcyPaWd` |
 | Jung, *O homem à descoberta da sua alma* | `1TXI0XSjqFe6JmL2APEPGVRY8ISHJgzFa` |
@@ -586,7 +587,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app: kds 174 (27/12), kan 113 (27/12), oc115 82 (27/12), s25 108 (27/12), neu 35 (27/12), jhe 68 (27/12), she 59 (27/12), eli 106 (27/12), emj 107 (27/12), oc112 97 (27/12), oc114 85 (27/12), vfs 85, dic 1989 (23/12), liv 1025, oc6 740, bul 533, oc9 356, cam 326, oc12 287 (revisto 16/12), deu 309, hom 284, oc5 275, hil 259, lib 215, oc182 217, vfp 146, oc72 126 (refeito 16/12; Apêndice 24/12), vfr 125, oc71 132, oc83 131, oc3 118, sha 109, oc10 107, edi 102, oc82 100, nise 97, vff 90, kal 84, mem 78, kat 75, vfa 62, oc81 60, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 49, hop 36, vfi 32, oc15 5.
+- Contagem por livro no app: jac 198 (27/12), kds 174 (27/12), kan 113 (27/12), oc115 82 (27/12), s25 108 (27/12), neu 35 (27/12), jhe 68 (27/12), she 59 (27/12), eli 106 (27/12), emj 107 (27/12), oc112 97 (27/12), oc114 85 (27/12), vfs 85, dic 1989 (23/12), liv 1025, oc6 740, bul 533, oc9 356, cam 326, oc12 287 (revisto 16/12), deu 309, hom 284, oc5 275, hil 259, lib 215, oc182 217, vfp 146, oc72 126 (refeito 16/12; Apêndice 24/12), vfr 125, oc71 132, oc83 131, oc3 118, sha 109, oc10 107, edi 102, oc82 100, nise 97, vff 90, kal 84, mem 78, kat 75, vfa 62, oc81 60, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 49, hop 36, vfi 32, oc15 5.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
@@ -704,6 +705,7 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
 - **Importar posts já publicados (27/12):** `impGr` em `src/app.js`, cada grupo é um post; ordena posts e imagens (número, setas ou clicando), junta, separa e passa imagem de um post a outro. **Reler livro** (`reindexar`, `src/bibl.js`): lê primeiro e só então tira o antigo.
 - **Séries (27/12):** a identidade da série entra em `montar` (`aplicarSerie`, `obrasDaSerie`); antes só ia a etiqueta. `src/series.js`: botão “＋ série” em cada capa do Feed (muda só a etiqueta) e “Criar post desta série”. Sugestão da Bússola: série já usada que está há 3+ posts sem aparecer; depois, com 6+ posts, uma nunca usada.
 - **Pesquisa testada no app (27/12):** 29 buscas na Biblioteca e no Acervo, sem erro de página. Fracas no Acervo: "persona" (obras sem relação), "trabalhar demais e não viver" e "pensamentos que não são meus" (nenhuma obra). "Psiquê" é lida como "psique" nos trechos.
+- **Complexo, arquétipo e símbolo (Jolande Jacobi, Vozes)**, sigla `jac`, 198 trechos, todos legenda (27/12; total do app: 10.313 trechos em 53 livros). Fonte: `dados/fontes/jacobi-complexo-arquetipo-simbolo.txt`, do PDF do Drive, por `dados/ferramentas/jacobi/fonte.py`; `spec.py` + `mk.py` recortam (não rodar `-w` de novo). O arquivo não traz a página do papel: a Fonte dá a seção. Citação em bloco de outro autor sai como "C.G. Jung, citado em Jolande Jacobi…" (também Bachofen, Goethe, Kerényi, Frobenius); o Prefácio é de Jung. 30 ligações de mitos e 97 de símbolos. Erros da edição corrigidos entre colchetes. Fora: homossexualidade, incesto infantil, política, juízos sobre "primitivos", blocos sem autor certo e um trecho igual ao `oc9:177`.
 - **A dinâmica dos símbolos (Verena Kast, Vozes)**, sigla `kds`, 174 trechos, todos legenda (27/12; total do app: 10.115 trechos em 52 livros). Fonte: `dados/fontes/kast-dinamica-simbolos.txt`, do EPUB do Drive (com página), por `dados/ferramentas/kast-simbolos/fonte.py`; `spec.py` + `mk.py` recortam (não rodar `-w` de novo). 26 ligações de mitos e 64 de símbolos. Corrigidos à vista, entre colchetes, erros da edição: si[-]mesmo, O [pinheiro] cresce, [in]consciente, [é].
 - **A ansiedade e formas de lidar com ela nos contos de fadas (Verena Kast, Paulus)**, sigla `kan`, 113 trechos, todos legenda (27/12; total do app: 9.941 trechos em 51 livros). Fonte: `dados/fontes/kast-ansiedade.txt`, do PDF do Drive, limpo por `dados/ferramentas/kast-ansiedade/fonte.py`; `spec.py` + `mk.py` recortam (não rodar `-w` de novo). O PDF não traz a página da edição em papel: a Fonte dá só o capítulo. Corrigidos à vista, entre colchetes: es[f]era, in[t]eriorizada, [Atena]. Ficou fora: o caso da mulher com a namorada, a citação sobre "primitivos", juízos gerais sobre a mulher e o homem, a leitura sexual de "Paletó Cinza", as passagens que ligam a criada de pele escura ao mal, contos recontados e resumos.
 - **Seminários sobre Psicologia Analítica – 1925 (C. G. Jung, Vozes, 2014)**, sigla `s25`, 108 trechos, todos legenda (27/12; total do app: 9.850 trechos em 49 livros). Fonte: `dados/fontes/jung-seminarios-1925.txt` (Preleções 1 a 16, sem notas), do PDF do Drive, limpo por `dados/ferramentas/sem25/fonte.py`. O PDF não traz a paginação da edição em papel: a Fonte dá a preleção, sem página. Só falas de Jung. Ligações novas: mitos +14, símbolos +77. Ficou fora: introduções, o apêndice à Preleção 16 (relatos do grupo sobre She e outros romances), o sonho dos dois magos (já em OC 9/1 e OC 7/2), juízos gerais sobre mulheres, homens e povos, comparação entre confissões. Não rodar `mk.py -w` de novo após revisões à mão.
