@@ -33,4 +33,5 @@ fim()
 z='\n'.join(o)+'\n'
 R=re.compile(r'(?<=[a-zà-ú”)?!])([.,;:]?)\d{1,2}(?=[\s.,;:?!)”—–]|$)')
 print(k,'seções;',len(R.findall(z)),'chamadas;',tot,'linhas de nota'); z=re.sub(R,r'\1',z)
+z=re.sub(r'(?<=\.\.\.)\d{1,2}$','',z,flags=re.M) # chamada depois de reticências
 open(sys.argv[2],'w',encoding='utf-8').write(z)
