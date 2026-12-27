@@ -22,7 +22,7 @@ const idbOpen = () => new Promise(res => { try { const r = indexedDB.open('ateli
 /* tudo espera o banco abrir: antes, quem lia cedo (a lista de livros, ao carregar o script) recebia vazio e depois gravava esse vazio por cima do disco */
 const dbPronto = idbOpen().then(d => (db = d));
 const kvGetIdb = async k => { await dbPronto; return new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } }); };
-const kvSetIdb = async (k, v) => { await dbPronto; return new Promise(res => { mem.set(k, v); if (!db) return res(false); const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
+const kvSetIdb = async (k, v) => { await dbPronto; return new Promise(res => { if (!db) { mem.set(k, v); return res(false); } /* a memória é só a reserva de quando não há disco: antes, toda imagem gravada ficava também na RAM */ const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
 /* biblioteca (livros e páginas) no SQLite do programa, com gravação atômica e busca FTS5;
    no navegador (sem Tauri) continua no IndexedDB. Na primeira vez, copia uma única vez o que já estava gravado. */
 const bibSql = () => !!window.__TAURI__?.core;
@@ -63,7 +63,7 @@ const kvLote = (pares, comEstado = true) => new Promise(res => {
   try {
     const tx = db.transaction('kv', 'readwrite'), st = tx.objectStore('kv');
     for (const [k, v] of pares) v === undefined ? st.delete(k) : st.put(v, k);
-    tx.oncomplete = () => { for (const [k, v] of pares) v === undefined ? mem.delete(k) : mem.set(k, v); res(true); };
+    tx.oncomplete = () => res(true);
     tx.onerror = tx.onabort = () => { try { toast('Não foi possível gravar agora. Nada foi perdido: tente de novo.'); } catch (e) { } res(false); };
   } catch (e) { res(false); }
 });
@@ -110,8 +110,9 @@ const PERFIL0 = {
   ancora: 'Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop with a bold off-center composition, one clear focal subject, cinematic depth.'
 };
 let S = { perfil: { ...PERFIL0 }, posts: [], atual: null };
-let tSave;
-const save = () => { clearTimeout(tSave); tSave = setTimeout(() => kvSet('state', JSON.stringify(S)), 350); };
+let tSave, saveDesde = 0;
+/* grava 350 ms depois da última mudança; quem digita sem parar tem o texto gravado a cada 2 s, no máximo */
+const save = () => { clearTimeout(tSave); const ag = Date.now(); saveDesde ||= ag; tSave = setTimeout(() => { saveDesde = 0; kvSet('state', JSON.stringify(S)); }, Math.max(0, Math.min(350, 2000 - (ag - saveDesde)))); };
 const P = () => S.posts.find(p => p.id === S.atual) || S.posts[0] || (() => { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return n; })();
 
 /* ============ pintura-gesto (prévia quando ainda não há imagem do Gemini) ============ */
@@ -166,7 +167,7 @@ const CLASS = ['ren', 'bar', 'rom'];
 
 function analisar(txt) {
   const n = normT(comAfixos(txt));
-  let temas = Object.keys(TEMAS).map(k => ({ k, sc: pontuaTema(n, k) })).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc);
+  let temas = pontuaTemas(n).map(([k, sc]) => ({ k, sc })).filter(x => x.sc > 0).sort((a, b) => b.sc - a.sc);
   if (!temas.length) temas = [{ k: 'autoconhecimento', sc: 1 }, { k: 'alma', sc: 1 }];
   const top = temas.slice(0, 4);
   const ms = {}; for (const m in MOVS) ms[m] = 0;
@@ -1041,7 +1042,7 @@ document.addEventListener('click', async e => {
   if (a === 'dia') { const i = +b.dataset.i; const d = S.perfil.dias; S.perfil.dias = d.includes(i) ? d.filter(x => x !== i) : [...d, i].sort(); save(); return render(); }
   if (a === 'limparEx') { S.posts = S.posts.filter(x => !x.exemplo); if (!S.posts.length) S.posts.push(novoPost()); S.atual = S.posts[0].id; save(); render(); return toast('Exemplos apagados'); }
   if (a === 'backup') {
-    const imgs = {}; for (const k of await kvKeys()) if (String(k).startsWith('img:')) imgs[k] = await kvGet(k);
+    const imgs = {}; for (const k of await kvKeys()) if (/^(img|arte):/.test(k)) imgs[k] = await kvGet(k); /* arte: = as camadas do editor, para continuar editando depois de restaurar */
     try { await salvar('Backups', `backup-${ymd(new Date())}.json`, b64txt(JSON.stringify({ S: { ...S, perfil: { ...S.perfil, geminiKey: '' } }, imgs }))); toast('Cópia salva em Documentos › Ateliê Psi › Backups'); } catch (er) { toast('Erro: ' + er); }
     return;
   }
@@ -1089,7 +1090,14 @@ document.addEventListener('change', async e => {
     impPub.forEach(x => URL.revokeObjectURL(x.u)); impPub = fs.map(f => ({ f, u: URL.createObjectURL(f) })); impCar = true; impLeg = ''; return impTela();
   }
   if (t.id === 'arqBk' && t.files[0]) {
-    try { const d = JSON.parse(await t.files[0].text()); for (const [k, v] of Object.entries(d.imgs || {})) await kvSet(k, v); IMG.clear(); S = d.S; S.perfil = { ...PERFIL0, ...S.perfil }; save(); render(); toast('Cópia restaurada'); } catch (er) { toast('Arquivo inválido'); }
+    const arq = t.files[0]; t.value = '';
+    try {
+      const d = JSON.parse(await arq.text()); if (!Array.isArray(d?.S?.posts) || !d.S.posts.length) throw new Error('sem posts');
+      if (!confirm(`Restaurar esta cópia (${d.S.posts.length} ${d.S.posts.length === 1 ? 'post' : 'posts'})? Os posts atuais serão trocados pelos dela. Antes, uma cópia de agora fica guardada em Perfil › Cópias de segurança.`)) return;
+      await kvSet('bak:state:antes-de-restaurar-' + Date.now(), JSON.stringify(S)); const chave = S.perfil?.geminiKey;
+      for (const [k, v] of Object.entries(d.imgs || {})) await kvSet(k, v); IMG.clear(); S = d.S; S.perfil = { ...PERFIL0, ...S.perfil }; S.perfil.geminiKey ||= chave || '';
+      if (!S.posts.some(x => x.id === S.atual)) S.atual = S.posts[0].id; save(); render(); toast('Cópia restaurada');
+    } catch (er) { toast('Este arquivo não é uma cópia do Ateliê Psi. Nada foi mudado.'); }
   }
 });
 document.addEventListener('click', e => { if (e.target.closest('#solta')) $('#arq')?.click(); });

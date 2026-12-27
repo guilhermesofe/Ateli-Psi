@@ -149,7 +149,7 @@ function saidaAssistente(p) {
 /* confere se o rascunho transmite o que ele quis */
 function avaliaRascunho(I) {
   const r = I.rasc, n = normT(r), msgs = [];
-  const emoR = emocoesDoTexto(r).map(e => e[0]), temR = Object.keys(TEMAS).filter(k => pontuaTema(n, k) > 0);
+  const emoR = emocoesDoTexto(r).map(e => e[0]), temR = pontuaTemas(n).filter(x => x[1] > 0).map(x => x[0]);
   const querEmo = I.emo || AL?.emo?.[0];
   if (querEmo) msgs.push(emoR.includes(querEmo) ? `Transmite a emoção que você quis (${querEmo.toLowerCase()}).` : `Você quis despertar ${querEmo.toLowerCase()}; o texto transmite mais ${emoR.slice(0, 2).join(' e ').toLowerCase() || 'uma reflexão neutra'}. Se quiser, use uma imagem ou palavra que leve a essa emoção.`);
   if (AL?.temas?.length) { const comuns = AL.temas.filter(k => temR.includes(k)); msgs.push(comuns.length ? `Mantém o tema: ${comuns.map(k => TEMAS[k].n).join(', ')}.` : 'O rascunho se afastou do tema que você descreveu.'); }

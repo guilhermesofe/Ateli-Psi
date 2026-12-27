@@ -130,12 +130,15 @@ let PALAVRAS = null;
    o resto, raras ou técnicas, só confirma que a junção existe */
 let FORTES = null;
 let RANK = null, VOCAB = new Set(), TROCAS = {};
-fetch('vendor/ocr/palavras-pt.txt').then(r => r.ok ? r.text() : '').then(async t => {
+/* a lista (482 mil palavras, dezenas de MB na memória) só serve para importar, reler e corrigir livro: carrega na primeira vez que precisa */
+let _palP = null;
+const garantePalavras = () => _palP ||= fetch('vendor/ocr/palavras-pt.txt').then(r => r.ok ? r.text() : '').then(async t => {
   const ws = t.split('\n'); PALAVRAS = new Set(ws); FORTES = new Set(ws.slice(0, 96453)); RANK = new Map(ws.map((w, i) => [w, i]));
   /* vocabulário aprendido com os livros limpos e com as correções feitas no leitor */
   try { (await kvGet('ocr:vocab') || []).forEach(w => { VOCAB.add(w); PALAVRAS.add(w); }); TROCAS = (await kvGet('ocr:trocas')) || {}; } catch (e) {}
-}).catch(() => {});
+}).catch(() => { _palP = null; });
 async function aprendeVocab(pags) {
+  await garantePalavras();
   if (!PALAVRAS) return 0; const n = new Map();
   for (const t of pags) for (const w of (t.toLowerCase().match(/[a-zà-ü]{4,}/g) || [])) if (!PALAVRAS.has(w)) n.set(w, (n.get(w) || 0) + 1);
   const novas = [...n].filter(([, c]) => c >= 2).map(([w]) => w); if (!novas.length) return 0;
@@ -175,6 +178,7 @@ function corrigeTexto(t) {
 const casa = (orig, nova) => /^[A-ZÀ-Ú]/.test(orig) ? nova[0].toUpperCase() + nova.slice(1) : nova;
 /* aprende com a correção feita à mão no leitor: palavra errada → palavra certa, e palavras novas para o dicionário */
 async function aprendeCorrecao(antes, depois) {
+  await garantePalavras();
   const a = antes.match(/\S+/g) || [], b = depois.match(/\S+/g) || [], n = a.length, m = b.length; if (!n || !m || n * m > 4e6) return;
   const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
   for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
@@ -418,6 +422,7 @@ function agrupaImagens(files) {
 }
 /* reler uma página, no modo cuidadoso, a partir do leitor */
 async function relerPagina(l, i) {
+  await garantePalavras();
   let cv;
   if (l.tipo === 'img') { const arq = await kvGet('jung:arq:' + l.id); if (!arq?.[i]) throw new Error('imagem não guardada'); cv = await canvasImagem(arq[i]); }
   else { const buf = await bytesLivro(l); if (!buf) throw new Error('arquivo não encontrado'); const pdfjs = await import('./vendor/pdf.min.mjs'); pdfjs.GlobalWorkerOptions.workerSrc = urlAbs('vendor/pdf.worker.min.mjs'); const doc = await pdfjs.getDocument({ data: buf.slice(0) }).promise; cv = await canvasPaginaPDF(doc, i); doc.destroy(); }

@@ -68,7 +68,8 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
   const ed = (post.editadas || []).includes(String(slot)), velha = ed && post.sigArte?.[slot] && post.sigArte[slot] !== sigLam(post, slot);
   if (ed && !velha) { const im = await getImg(`img:${post.id}:${slot}:arte`); if (im) { const [W0, H0] = FMT[typeof slot === 'number' ? 'slide' : slot]; cv.width = Math.round(W0 * escala); cv.height = Math.round(H0 * escala); cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height); return; } }
   if (!velha) return _desenharSig(cv, post, slot, escala, guia);
-  refazArte(post, slot);
+  /* só o post de verdade refaz a arte guardada; as cópias de teste (miniaturas dos modelos) gravavam o modelo delas por cima da arte dele */
+  if (S.posts.includes(post)) refazArte(post, slot);
   const p2 = { ...post, editadas: post.editadas.filter(x => x !== String(slot)) }; return _desenharSig(cv, p2, slot, escala, guia);
 };
 /* base do editor = a lâmina como está; objetos acrescentados por ele são preservados */
@@ -134,6 +135,14 @@ async function baseDaLamina(post, slot) {
     return { W, H, camadas: cam, fiel: cheio.toDataURL('image/jpeg', .9) };
   } finally { IMG_FALSA = null; COR_FIXA = undefined; }
 }
+/* camada do modelo que ele apagou (ou não quis acrescentar no passo a passo) não volta quando a lâmina é refeita.
+   Só a base (fundo e obra) sempre vem. "nb" = nomes que a lâmina oferecia quando ele concluiu a edição. */
+const _sempreVem = c => /^(Fundo|Obra|Arte da lâmina)/.test(c.nome);
+const nomesOferecidos = d => [...new Set([...(d.nb || []), ...d.camadas.filter(ehBase).map(c => c.nome), ...(d.passos || []).map(x => x.c.nome)])];
+function tiraRetiradas(d, velho) {
+  if (!velho.nb) return; const tem = new Set(velho.camadas.map(c => c.nome));
+  d.camadas = d.camadas.filter(c => _sempreVem(c) || !velho.nb.includes(c.nome) || tem.has(c.nome)); d.nb = velho.nb;
+}
 abrirEditor = (prev => async function (post, slot) {
   const k = `arte:${post.id}:${slot}`, velho = await kvGet(k), ed = (post.editadas || []).includes(String(slot));
   if (!velho || !ed || post.sigArte?.[slot] !== sigLam(post, slot)) {
@@ -144,6 +153,7 @@ abrirEditor = (prev => async function (post, slot) {
       for (const c of d.camadas) { const o = ant[c.nome]; if (!o || c.nome === 'Fundo') continue; const nx = c.x, ny = c.y;
         if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } else if (o.movido) { c.x = o.x; c.y = o.y; }
         Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny; }
+      tiraRetiradas(d, velho);
       d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true })));
     }
     d.camadas.forEach(c => { if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
@@ -156,7 +166,7 @@ const _addSrcArte = typeof addImagemSrc === 'function' ? addImagemSrc : null;
 if (_addSrcArte) addImagemSrc = async function (...a) { const r = await _addSrcArte.apply(this, a); const c = ED?.doc.camadas[ED.sel]; if (c && !c.base) c.extra = true; return r; };
 /* concluir: salva, lembra o estado da lâmina e volta à Montagem na mesma lâmina */
 salvarArte = (prev => async function () {
-  const p = ED.post, s = ED.slot; ED.doc.camadas.forEach(c => { if (!c.base) c.extra = true; });
+  const p = ED.post, s = ED.slot; ED.doc.nb = nomesOferecidos(ED.doc); ED.doc.camadas.forEach(c => { if (!c.base) c.extra = true; });
   p.sigArte = { ...(p.sigArte || {}), [s]: sigLam(p, s) };
   await prev(); mSlot = s; if (view !== 'montagem') ir('montagem'); else render();
 })(salvarArte);
@@ -177,6 +187,7 @@ async function refazArte(post, slot) {
     const velho = await kvGet(`arte:${post.id}:${slot}`), d = await baseDaLamina(post, slot);
     if (velho) { const ant = Object.fromEntries(velho.camadas.filter(ehBase).map(c => [c.nome, c]));
       for (const c of d.camadas) { const o = ant[c.nome]; if (!o || c.nome === 'Fundo') continue; const nx = c.x, ny = c.y; if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny; }
+      tiraRetiradas(d, velho);
       d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true }))); }
     d.camadas.forEach(c => { c.aj ||= {}; if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
     ED = { post, slot, doc: d, cache: new Map(), imgs: new Map(), hist: [], fut: [], guias: [], sel: -1, zoom: 1 };

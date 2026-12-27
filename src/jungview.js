@@ -158,6 +158,7 @@ async function importarLivros(files, dados) {
   for (const f of files) {
     const prog = m => { jEstado = `${window.LOTE || ''}${(typeof nomeLegivel === 'function' && nomeLegivel(f.name)) || f.name}: ${m}`; const el = $('#jEst'); if (el) el.textContent = jEstado; };
     try {
+      if (typeof garantePalavras === 'function') await garantePalavras();
       prog('lendo…'); const buf = await f.arrayBuffer(); let pags, tipo;
       let meta = {};
       if (f.imagens) { pags = await lerImagens(f.imagens, f); tipo = 'img'; }

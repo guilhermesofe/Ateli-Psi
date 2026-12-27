@@ -60,6 +60,37 @@ function _contaTermo(txtN, w) {
   for (const alvo of alvos) { let i = txtN.indexOf(alvo); while (i >= 0) { c++; i = txtN.indexOf(alvo, i + 1); } }
   return c;
 }
+/* todos os termos de todos os temas numa árvore de letras: o texto é lido uma vez só e sai termo → quantas vezes,
+   com as mesmas regras de _contaTermo. Procurar termo por termo nos 9 mil trechos travava a abertura do programa por dezenas de segundos. */
+let _arvT = null;
+function _arvoreTermos() {
+  if (_arvT) return _arvT;
+  const raiz = { f: new Map(), t: null, i: false }, temas = Object.keys(TEMAS).map(k => ({ k, nome: normT((TEMAS[k] || {}).n || '').trim(), termos: termosDoTema(k) }));
+  for (const w of new Set(temas.flatMap(x => x.termos))) {
+    let n = raiz; for (let j = 0; j < w.length; j++) { const c = w.charCodeAt(j); let m = n.f.get(c); if (!m) n.f.set(c, m = { f: new Map(), t: null, i: false }); n = m; }
+    n.t = w; n.i = w.length <= 3 || TERMO_INTEIRO.has(w);
+  }
+  return (_arvT = { raiz, temas });
+}
+function contaTermos(txtN) {
+  const { raiz } = _arvoreTermos(), c = new Map(), L = txtN.length;
+  for (let e = txtN.indexOf(' '); e >= 0; e = txtN.indexOf(' ', e + 1)) {
+    let n = raiz;
+    for (let j = e + 1; j < L; j++) {
+      n = n.f.get(txtN.charCodeAt(j)); if (!n) break;
+      if (n.t !== null && (!n.i || txtN[j + 1] === ' ' || (txtN[j + 1] === 's' && txtN[j + 2] === ' ') || (txtN[j + 1] === 'e' && txtN[j + 2] === 's' && txtN[j + 3] === ' '))) c.set(n.t, (c.get(n.t) || 0) + 1);
+    }
+  }
+  return c;
+}
+/* a pontuação de pontuaTema para todos os temas de uma vez: [[tema, pontos], …] */
+function pontuaTemas(txtN) {
+  const c = contaTermos(txtN);
+  return _arvoreTermos().temas.map(({ k, nome, termos }) => {
+    let sc = 0; if (c.size) for (const w of termos) { const x = c.get(w); if (x) sc += x * (w === nome || w === k ? 2 : w.includes(' ') ? 1.5 : 1); }
+    return [k, sc];
+  });
+}
 /* texto de uma obra para achar os temas: tira o que toda obra tem ("pintura de Fulano", "arte", "obra",
    o gênero "interior") e que punha quase todas em Criatividade; soma o que a obra retrata e o resumo/crítica em português */
 const _GENERICO = new Set(['casa', 'casas', 'renascimento', 'renascentista', 'renascentistas', 'ceu', 'pintura', 'pinturas', 'painting', 'paintings', 'arte', 'artes', 'obra', 'obras', 'obra-prima', 'artistico', 'artistica', 'interior', 'interiors', 'genero', 'tela', 'oleo']);
@@ -86,9 +117,9 @@ const ICONO_TEMA = [
 function temasCalcObra(o) {
   const forte = _limpaObra(o.t, o.en, o.dcurta, String(o.d || '').replace(/^(pintura|obra|painting|desenho|gravura|escultura)\s+(de|by)\s+.*$/i, ''), o.g, o.r, o.assunto);
   const fraco = _limpaObra(o.resumo_wiki, o.critica);
-  return Object.keys(TEMAS).map(k => {
-    let sc = 0; const nome = normT((TEMAS[k] || {}).n || '').trim();
-    for (const w of termosDoTema(k)) { const p = w === nome || w === k ? 1.5 : 1; if (_contaTermo(forte, w)) sc += 2 * p; if (fraco.length > 2 && _contaTermo(fraco, w)) sc += .5 * p; }
+  const cF = contaTermos(forte), cf = fraco.length > 2 ? contaTermos(fraco) : new Map();
+  return _arvoreTermos().temas.map(({ k, nome, termos }) => {
+    let sc = 0; if (cF.size || cf.size) for (const w of termos) { const f = cF.has(w), x = cf.has(w); if (f || x) { const p = w === nome || w === k ? 1.5 : 1; if (f) sc += 2 * p; if (x) sc += .5 * p; } }
     return [k, sc];
   }).map(([k, sc]) => { for (const [re, t] of ICONO_TEMA) if (t === k && re.test(forte)) sc += 2; return [k, sc]; })
     .filter(x => x[1] >= 1.5).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => x[0]);
@@ -103,6 +134,6 @@ function pontuaTema(txtN, k) {
 }
 /* expande uma busca com os sinônimos dos temas que ela toca (para o acervo) */
 function expandeBusca(q) {
-  const n = normT(typeof comAfixos === 'function' ? comAfixos(q) : q); const ks = Object.keys(TEMAS).filter(k => pontuaTema(n, k) > 0);
+  const n = normT(typeof comAfixos === 'function' ? comAfixos(q) : q); const ks = pontuaTemas(n).filter(x => x[1] > 0).map(x => x[0]);
   return { n, temas: ks, termos: [...new Set(ks.flatMap(termosDoTema))] };
 }

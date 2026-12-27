@@ -103,6 +103,7 @@ async function lerTrecho(cv0, opc = {}) {
   }
   linhas = linhas.filter(l => l.words.some(w => w.c > 40));
   const conf = Math.round(linhas.flatMap(l => l.words).reduce((s, w, _, a) => s + w.c / a.length, 0));
+  await garantePalavras();
   const texto = corrigeTexto(trTexto(linhas));
   return { texto, conf, modo, ang, achado: opc.semBusca ? null : await achaVarios(texto, opc.paragrafo) };
 }

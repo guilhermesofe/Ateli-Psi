@@ -465,7 +465,7 @@ async function addImagemSrc(src, nome) {
 const lerArquivo = f => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(f); });
 document.addEventListener('click', async e => {
   if (!ED) return; const b = e.target.closest('[data-ed]'); if (!b) return; const a = b.dataset.ed, c = ED.doc.camadas[ED.sel];
-  if (a === 'cancelar') { if (ED.hist.length > 1 && !confirm('Sair sem salvar as mudanças desta arte?')) return; return fecharEditor(); }
+  if (a === 'cancelar') { if ((ED._base ? ED.hist.at(-1) !== ED._base : ED.hist.length > 1) && !confirm('Sair sem salvar as mudanças desta arte?')) return; return fecharEditor(); }
   if (a === 'concluir') return salvarArte();
   if (a === 'baixar') { const cv = await renderDoc(document.createElement('canvas'), 1); const l = document.createElement('a'); l.download = `arte-${ED.post.id}-${ED.slot}.png`; l.href = cv.toDataURL('image/png'); l.click(); return; }
   if (a === 'desfazer') return edDesfazer(); if (a === 'refazer') return edRefazer();

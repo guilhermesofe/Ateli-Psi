@@ -20,7 +20,7 @@ fetch('trechos-livros.json').then(r => r.json()).then(d => {
   unificaCitacoes();
   if (typeof ED_SUG !== 'undefined') ED_SUG.chave = ''; if (['atelie', 'acervo'].includes(view)) render(); }).catch(() => {});
 /* troca cada grafia variante pela canônica (Ganesha → ganeça); o texto mostrado não muda */
-const canon = s => { const n = normT(s); if (!SINON.size) return n; return n.replace(/[a-z0-9-]+/g, w => SINON.get(w) || w); };
+const canon = s => { const n = normT(s); if (!SINON.size) return n; return n.split(' ').map(w => SINON.get(w) || w).join(' '); };
 /* o trecho dos livros que contém esta citação (pelo começo ou pelo fim, sem acento e sem pontuação) */
 const _nCit = x => normT(x).replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 function trechoQueContem(f) {
@@ -37,7 +37,7 @@ function unificaCitacoes() {
   const tira = new Set(); CITACOES0.forEach((c, i) => { if (trechoQueContem(c[0])) tira.add(i); });
   for (const i of [...tira].sort((a, b) => b - a)) CITACOES0.splice(i, 1);
   for (const t of [...TL.trechos].sort((a, b) => (a.l === 'dic') - (b.l === 'dic'))) {
-    if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(canon(t.tit + ' ' + t.anc + ' ' + t.cit), k) > 1);
+    if (!t._tm) t._tm = pontuaTemas(canon(t.tit + ' ' + t.anc + ' ' + t.cit)).filter(x => x[1] > 1).map(x => x[0]);
     const c = [t.cit.replace(/^\s*["“]|["”]\s*$/g, ''), t.tit, TL.livros[t.l] || '', t.f.split(' — ').slice(1).join(' — ') || t.f, '', 'alta', t._tm.join(' ')];
     c.ref = t.f; c.tl = t; CITACOES0.push(c);
   }
@@ -165,7 +165,7 @@ function cruzaTrechoLivro(t, c, obrasQ) {
   let n = 0, s = 0;
   if (!t._n) t._n = canon(t.tit + ' ' + t.anc + ' ' + t.cit);
   const a = c.pals.length ? afinidade(t, 't' + t.id, canon(t.tit), canon(t.anc + ' ' + t.cit), c.pals) : 0; if (a) { n++; s += a; }
-  if (!t._tm) t._tm = Object.keys(TEMAS).filter(k => pontuaTema(t._n, k) > 1);
+  if (!t._tm) t._tm = pontuaTemas(t._n).filter(x => x[1] > 1).map(x => x[0]);
   const tm = t._tm.filter(k => c.temas.includes(k)).length; if (tm) { n++; s += tm * 2; }
   const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && canon(t.tit).includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
   const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
@@ -189,10 +189,10 @@ edMotor = async function (p) {
   /* unifica: citação do app que já está num trecho dos livros vira esse trecho (citação inteira, fonte e emoções); nada aparece duas vezes */
   const outros = (D.trechos || []).filter(o => o.k !== 'tl').map(o => { const t = trechoQueContem(o.f);
     return t ? { f: t.cit, ref: t.f, k: 'tl', id: t.id, c: cruzaTrechoLivro(t, c, null) }
-      : { ...o, c: cruzaTrecho([o.f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(o.f), k) > 0).join(' ')], c) }; });
+      : { ...o, c: cruzaTrecho([o.f, , , , , , pontuaTemas(canon(o.f)).filter(x => x[1] > 0).map(x => x[0]).join(' ')], c) }; });
   const vistos = new Set();
   D.trechos = [...tl, ...outros].filter(o => { const k = _nCit(o.f).slice(0, 80); if (vistos.has(k)) return false; vistos.add(k); return true; }).sort(ordemTrecho).slice(0, 14); D._cruz = TL ? 2 : 1;
-  const tf = f => { const t = trechoQueContem(f); return t ? cruzaTrechoLivro(t, c, null) : cruzaTrecho([f, , , , , , Object.keys(TEMAS).filter(k => pontuaTema(canon(f), k) > 0).join(' ')], c); };
+  const tf = f => { const t = trechoQueContem(f); return t ? cruzaTrechoLivro(t, c, null) : cruzaTrecho([f, , , , , , pontuaTemas(canon(f)).filter(x => x[1] > 0).map(x => x[0]).join(' ')], c); };
   if (D.frases) { const vf = new Set(); D.frases = D.frases.map(o => { const t = trechoQueContem(o.f); return { ...o, ref: t ? t.f : o.ref, c: tf(o.f) }; }).filter(o => { const k = _nCit(o.f).slice(0, 80); if (vf.has(k)) return false; vf.add(k); return true; }).sort(ordemTrecho); }
   return D;
 };

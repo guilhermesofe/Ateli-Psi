@@ -14,7 +14,7 @@
 })();
 
 /* ---------- 2. salvamento ---------- */
-const salvaJa = () => { try { clearTimeout(tSave); if (typeof S !== 'undefined' && S) return kvSet('state', JSON.stringify(S)); } catch (e) { } };
+const salvaJa = () => { try { clearTimeout(tSave); saveDesde = 0; if (typeof S !== 'undefined' && S) return kvSet('state', JSON.stringify(S)); } catch (e) { } };
 addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') salvaJa(); });
 addEventListener('pagehide', salvaJa);
 addEventListener('beforeunload', salvaJa);
