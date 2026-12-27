@@ -32,16 +32,17 @@ const _CONC_OBRA = [
   [/^(curador ferido|medico ferido|ferido curador)$/, ['serpente'], ['quiron'], ['Compaixão'], 'cura'],
   [/^(heroi|jornada do heroi|mito do heroi)$/, ['heroi', 'espada'], ['heroi', 'perseu', 'teseu', 'ulisses'], ['Coragem'], ''],
   [/^(finitude|mortalidade|memento mori|vanitas)$/, ['cranio', 'ampulheta', 'vela'], [], ['Luto', 'Melancolia'], 'morte'],
-  [/^(sagrado|numinoso|espiritualidade)$/, ['templo', 'anjo', 'cruz', 'mandala'], [], ['Admiração', 'Encantamento'], 'alma']];
+  [/^(sagrado|numinoso|espiritualidade)$/, ['templo', 'anjo', 'cruz', 'mandala'], [], ['Admiração', 'Encantamento'], 'alma'],
+  [/^(sombra|a sombra|lado escuro|lado sombrio)$/, ['sombra', 'mascara', 'espelho', 'noite'], ['nekyia'], ['Medo', 'Vergonha', 'Culpa'], 'sombra']];
 
 /* palavra do dia a dia que as vivências não têm (ou têm de outro jeito) → [começo da palavra, símbolos, mitos, emoções, tema,
    (opcional) o que se procura no título da obra, (opcional) o que se procura na descrição] */
 const _PAL_VIDA = [
   [/^(envelhec|velhice|idade$|rugas?$)/, ['ampulheta', 'velho', 'relogio', 'cranio'], ['senex'], [], 'tempo', / (velh[oa]s?|velhice|old (man|men|woman|women|lady|age)|anci(ao|a|aos)|idades|ages of)/, / (velhice|envelhec\S*|anciaos?|anciao|idos[oa]s?) /],
   [/^(dormir|durmo|insonia|madrugada|noites?$|escur(o|idao)$)/, ['noite', 'lua'], [], [], 'sonho', / (noites?|night|nightmare|pesadelo|escur[oa]|escuridao|dark|darkness|nocturne|noturno) /, / (escuridao|pesadelo|insonia) /],
-  [/^(autossabot|sabot)/, ['espelho', 'sombra', 'labirinto'], ['sisifo'], ['Impotência', 'Frustração', 'Ambivalência'], 'complexo'],
-  [/^(procrastin|adiar|adio$|preguic)/, ['relogio', 'ampulheta'], ['sisifo'], ['Tédio', 'Cansaço', 'Ambivalência'], 'inercia', / (cockaigne|cocanha|preguic|ocios)/, / (preguic|ocios|indolen)/],
-  [/^(perfeccion|perfeit)/, ['espelho'], [], ['Frustração', 'Cansaço', 'Insegurança'], 'persona', / (pigmal|pygmal)/, / perfeicao /],
+  [/^(autossabot|sabot)/, ['espelho', 'sombra', 'labirinto', 'serpente'], ['sisifo', 'narciso'], ['Impotência', 'Frustração', 'Ambivalência', 'Vergonha'], 'complexo', / (sisifo|sisyphus|icar[ou]|icarus|narcis|tantalus|tantal|self.destruct|autodesstrui|ruina|ruin) /, / (auto.?destru\S*|sabot\S*|armadilha|autoengano|se pune|se destro|proprio inimigo) /],
+  [/^(procrastin|adiar|adio$|preguic)/, ['relogio', 'ampulheta', 'gaiola'], ['sisifo'], ['Tédio', 'Cansaço', 'Ambivalência', 'Impotência'], 'inercia', / (cockaigne|cocanha|preguic|ocios|idle|idleness|sloth|acedia|oci?o ) /, / (preguic|ocios|indolen|procrastin|adiar|acomod|inerc|paralisa) /],
+  [/^(perfeccion|perfeit)/, ['espelho', 'ouro', 'balanca'], ['narciso', 'sisifo'], ['Frustração', 'Cansaço', 'Insegurança', 'Vergonha'], 'persona', / (pigmal|pygmal|narcis|perfei[tc]\S*|ideali[sz]\S*|flawless|impeccab) /, / (perfei[tc]\S*|ideali[sz]\S*|sem erro|sem falha|obsess\S* (?:com|pela|pelo)) /],
   [/^(limites?$)/, ['porta', 'gaiola', 'torre'], [], [], 'liberdade'],
   [/^(trai|traic|infidel)/, ['serpente', 'mascara', 'espada'], [], ['Desconfiança', 'Ciúme', 'Indignação'], 'amor'],
   [/^(vicio|viciad|dependencia|compuls)/, ['vinho', 'gaiola', 'serpente'], ['apolo-dioniso'], ['Vazio', 'Impotência'], 'complexo'],

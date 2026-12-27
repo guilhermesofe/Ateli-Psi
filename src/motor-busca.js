@@ -55,7 +55,7 @@ const _EQUIV = [
   /* palavras do dia a dia: a mesma coisa dita de outro jeito (inveja e ciúme, luto e tristeza continuam separados) */
   [/^(cobra|cobras|serpente|serpentes|vibora|viboras)$/, 'cobras?|serpentes?|viboras?|serpentin[oa]s?'],
   [/^(solidao|solitario|solitaria|sozinho|sozinha|isolamento)$/, 'solidao|solidoes|solitari[oa]s?|sozinh[oa]s?|isolamento'],
-  [/^(raiva|ira|furia|colera)$/, 'raivas?|raivos[oa]s?|(?:a|da|de|na|pela|com|sua|minha) ira|irad[oa]s?|furias?|furios[oa]s?|coleras?|coleric[oa]s?|enfurecid[oa]s?', { ira: '(?:a|da|de|na|pela|com|sua|minha) ira|irad[oa]s?' }],
+  [/^(raiva|ira|furia|colera|wrath|rage|anger)$/, 'raivas?|raivos[oa]s?|(?:a|da|de|na|pela|com|sua|minha) ira|irad[oa]s?|furias?|furios[oa]s?|coleras?|coleric[oa]s?|enfurecid[oa]s?|wraths?|wrathful|(?:the |a )fury|rages?|angers?|angry', { ira: '(?:a|da|de|na|pela|com|sua|minha) ira|irad[oa]s?' }],
   [/^(vergonha|envergonhado|envergonhada)$/, 'vergonhas?|vergonhos[oa]s?|envergonha(?:d[oa]s?|r|se)?|humilhac(?:ao|oes)|humilhad[oa]s?'],
   [/^(depressao|deprimido|deprimida)$/, 'depress(?:ao|oes)|depressiv[oa]s?|deprimid[oa]s?|melancoli(?:a|as|c[oa]s?)'],
   [/^(tristeza|triste)$/, 'tristezas?|tristes?|entristecid[oa]s?|tristonh[oa]s?'],
@@ -157,16 +157,16 @@ filtraAmp = function () {
     /* título com a palavra e obra que retrata mesmo o símbolo ou mito (ligação por fonte) vêm antes */
     const lig = ws.lit.length === 1 && ws.lit.some(w => _temW(m, w)) ? .5 : 0;
     if (ex && ex.re.test(t)) return 24 + lig; if (ex && ex.re.test(m)) return 23; if (ex && ex.re.test(b)) return 22;
-    if (ex && ex.eq && ex.eq.test(t + b + m)) return ex.eq.test(t) ? 3.8 : 1.8;
+    if (ex && ex.eq && ex.eq.test(t + b + m)) return (ex.eq.test(t) ? 3.8 : 1.8) + emoV(o);
     if (ex && ex.hif) return 0;
     if (ex && ex.amb) return Math.max(ws.lit.some(w => _temW(m, w)) ? 3.5 : 0, emoV(o));
     if (gr.length > 1) return todas ? 10 + v : v ? .5 : 0;
-    return (v ? v + lig : 0) || emoV(o);
+    return (v ? v + lig + emoV(o) : 0) || emoV(o);
   };
   /* fica de fora o que só casou por pedaço de outra palavra ("mar" dentro de Marte, Maria, mármore);
      o que veio pelo tema que a palavra puxa (mar → Inconsciente) fica, mas depois das que têm a palavra */
   const xq = expandeBusca(ampQ), r = l.map((x, k) => ({ x, k, v: nivel(x[0]) }))
-    .filter(y => y.v || y.x[0].temas.some(t => xq.temas.includes(t)))
+    .filter(y => y.v || (!emoQ && y.x[0].temas.some(t => xq.temas.includes(t))))
     .filter((y, _, l) => !(gr.length > 1 && (l._n ??= l.filter(z => z.v >= 10).length) >= 5) || y.v >= 10)
     .sort((a, b) => b.v - a.v || a.k - b.k);
   window._ampInfo = { q: ampQ, emo: emoQ ? r.filter(y => y.v && y.v < 1 && emoV(y.x[0])).length : 0, emoN: emoQ, lit: r.filter(y => y.v && !(emoQ && y.v < 1)).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
