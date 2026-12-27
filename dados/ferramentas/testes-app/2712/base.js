@@ -1,0 +1,10 @@
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');const R=path.join(__dirname,'../../../../src');
+const T={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.wasm':'application/wasm'};
+exports.abre=async()=>{const s=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(q.url.split('?')[0]).replace(/^\/$/,'/index.html'));fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});r.end(d)})});await new Promise(o=>s.listen(0,o));
+const b=await chromium.launch();return{b,s,url:'http://localhost:'+s.address().port}};
+exports.pag=async(c,url,er)=>{const p=await c.newPage();p.setDefaultTimeout(8000);
+p.on('pageerror',e=>er.push('PAGEERR '+(e.stack||e.message).slice(0,420)));p.on('dialog',d=>{er.push('DIALOG '+d.message().slice(0,80));d.dismiss().catch(()=>{})});
+await p.route(u=>!u.href.startsWith(url)&&!u.href.startsWith('blob:')&&!u.href.startsWith('data:'),r=>r.abort());
+await p.addInitScript(()=>{window.__ab=[];window.open=(...a)=>{__ab.push(String(a[0]));return null};addEventListener('unhandledrejection',e=>{(window.__rej=window.__rej||[]).push(String(e.reason&&e.reason.stack||e.reason).slice(0,260))});HTMLInputElement.prototype.click=(o=>function(){if(this.type==='file'){__ab.push('arquivo:'+(this.id||this.className));return}return o.call(this)})(HTMLInputElement.prototype.click)});
+await p.goto(url,{waitUntil:'domcontentloaded'});
+await p.waitForFunction(()=>TL&&TL_ID.size&&typeof OBRA_SIM!=='undefined'&&OBRA_SIM.size&&_pcIdx&&S?.posts?.length&&document.querySelector('#view')?.children.length,null,{timeout:60000});return p};

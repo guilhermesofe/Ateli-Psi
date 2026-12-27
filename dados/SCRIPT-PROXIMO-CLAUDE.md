@@ -1,3 +1,5 @@
+> **Histórico (13–16/12).** A passagem atual está no topo do `dados/HANDOFF.md`, seção 0. As pendências listadas aqui embaixo não valem mais.
+
 # Roteiro para o próximo Claude — Ateliê Psi
 
 Cole este arquivo inteiro no começo da nova conversa.

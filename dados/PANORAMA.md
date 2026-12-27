@@ -1,3 +1,5 @@
+> **Histórico (13/12).** O estado atual está no topo do `dados/HANDOFF.md`, seção 0.
+
 # PANORAMA — Ateliê Psi (estado em 13/12/2026)
 
 Visão de todo o programa, juntando os branches que andaram em paralelo. Leia antes do `HANDOFF.md`. Desde 14/12 há um ramo só, o `main`; trabalhe só nele.

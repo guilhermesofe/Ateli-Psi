@@ -1,0 +1,8 @@
+const B=require('./base');(async()=>{const {b,s,url}=await B.abre(),er=[],c=await b.newContext({viewport:{width:1366,height:900}});const p=await B.pag(c,url,er);await p.waitForTimeout(800);
+const nomes=await p.evaluate(()=>S.perfil.series);console.log('séries:',nomes.join(' · '));
+await p.evaluate(()=>ir('atelie'));await p.waitForTimeout(500);
+const [x,y]=process.argv.slice(2).map(Number);for(const n of nomes.slice(x,y)){await p.locator('[data-act="novo"]:visible').first().click();await p.waitForTimeout(150);await p.locator('.novomenu [data-novo="'+n+'"]').click();await p.waitForTimeout(500);
+const t=p.locator('#view textarea:visible').first();await t.fill('A vida pede escuta. Às vezes o cansaço diz o que a boca não consegue.');await p.waitForTimeout(1250);
+const r=await p.evaluate(async()=>{const q=P();q.texto=q.texto||'x';const bt=[...document.querySelectorAll('#view [data-act]')].map(x=>x.dataset.act);q.passo='arte';montar(q);await render();await new Promise(r=>setTimeout(r,200));const c=cfgSerie(q.serie);return{serie:q.serie,tipo:c.tipo,valor:c.valor,base:q.base,mandala:q.mandala,cor:q.corFundo,temas:q.temas.join(','),obras:q.obras.map(i=>OBRAS[i][1]+': '+OBRAS[i][0]),passoArte:document.querySelector('#view').innerText.includes(q.serie)}});
+const v=r.tipo==='mandala'?r.base==='man':r.tipo==='colagem'?r.base==='col'&&r.cor===r.valor:r.tipo==='movimento'?r.base===r.valor:r.tipo==='artista'?r.base===await p.evaluate(v=>ARTISTAS[v][2],r.valor):r.tipo==='tema'?r.temas.split(',').includes(r.valor):null;console.log(v===null?'—   ':v?'ok  ':'NÃO ',JSON.stringify(r))}
+console.log(er);await b.close();s.close()})()

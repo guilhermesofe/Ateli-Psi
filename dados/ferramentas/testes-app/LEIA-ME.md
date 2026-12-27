@@ -27,3 +27,21 @@ node mont4.js            # usa ../../../src (o app do próprio repositório)
 | `feed.js` | Arrastar rascunhos no Feed |
 
 **Resultado esperado:** o último item impresso de cada teste é `[]`, ou seja, nenhum erro de página.
+
+## Pasta `2712/` (27/12/2026)
+Cada teste sobe o próprio servidor (`base.js`); basta `node dados/ferramentas/testes-app/2712/<teste>.js`.
+
+| Teste | O que confere |
+|---|---|
+| `sA.js` | Editor: texto, camadas, desfazer, rascunho ao fechar, Concluir, Cancelar |
+| `sB.js` | Legenda → Publicar → Agenda → Início → Feed; cópia de segurança com arquivo errado |
+| `tranca.js escrever\|arte\|montagem\|publicar` | Post trancado não muda |
+| `ref.js` | Trecho na legenda com aspas e Referências; o que é copiado é igual à tela |
+| `insta.js` | Preparar e abrir o Instagram (ponte do Windows simulada) |
+| `bak.js` | Cópias diárias e "antes de restaurar" |
+| `b4.js` | Busca da Biblioteca por Enter e por clique |
+| `imp.js <livro>`, `rei.js <epub>` | Importar, buscar, reabrir, remover; "Ler de novo" com falha |
+| `pub.js` | Importar posts publicados: juntar, ordenar, gravar |
+| `series.js 0 5`, `series.js 5 10`, `series-feed.js` | Estilo de cada série; marcar e sugerir série no Feed |
+| `mem.js` | Memória na abertura |
+| `cr.js <tela>` | Robô que clica nos controles de uma tela |

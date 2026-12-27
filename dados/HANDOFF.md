@@ -1,6 +1,91 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 27/12/2026. Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico detalhado, por assunto.
+
+## 0. COMECE AQUI (passagem de 27/12/2026)
+
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **52 livros e 10.115 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+
+**Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
+
+### Feito em 27/12
+| Assunto | O que mudou | Onde |
+|---|---|---|
+| Abertura | de ~40 s para ~3,5 s; pico de memória de ~1,5 GB para ~0,9 GB | `src/sentidos.js` (`pontuaTemas`), `src/ocr.js` (`garantePalavras`) |
+| Salvamento | rascunho do editor volta ao reabrir; abrir Montar não apaga a arte editada; cópia de segurança errada não mexe nos posts | `src/salvamento.js`, `src/arte.js`, `src/app.js`, `src/qualidade.js` |
+| Legenda | trecho entra sempre com aspas e a fonte em "Referências", venha da Sugestão, da Biblioteca ou de foto | `poeCitacao`, `citaNaLegenda`, `comRefs` em `src/editorial.js` |
+| Publicar | 1. Preparar e abrir o Instagram; 2. Marcar como publicado; trava recusa também trechos da Biblioteca | `src/fluxo.js`, `src/publicar.js` |
+| Biblioteca | Enter pesquisa; "Ler de novo" não perde o livro se falhar; remover com pesquisa aberta não trava | `src/jungview.js`, `src/bibl.js` |
+| Feed | importar vários carrosséis de uma vez, com ordem dos posts e das imagens | `impGr` em `src/app.js` |
+| Séries | o estilo da série entra no post (antes só a etiqueta); "＋ série" em cada capa; "Criar post desta série" | `aplicarSerie`, `obrasDaSerie` em `src/ampliado.js`; `src/series.js` |
+| Livros | Kast *A ansiedade…* (`kan`, 113) e *A dinâmica dos símbolos* (`kds`, 174); 57 legendas do Livro Vermelho corrigidas | "## Livros novos" |
+| Obras | 14 ligações erradas retiradas a pedido; a de Nairatma (`cma157147`) com a dança ficou, porque a ficha do museu diz que ela dança | `src/simbolos-obras.json` |
+
+### O que falta, em ordem
+1. **Perguntar se é para gerar o instalador** (era a pergunta em aberto).
+2. **Testar no Windows de verdade** com o instalador: "Preparar e abrir o Instagram" (salva, copia a legenda, abre a pasta e a janela). Aqui só foi simulado. Também não foram testados: importar livro escaneado (OCR) e parte dos botões da tela Símbolos.
+3. **Próximos livros:** lista abaixo. Sugestão: Jacobi e as outras Kast.
+4. **Obras:** *As Estações* (Q60593243) está com imagem errada; há datas aproximadas gravadas como ano exato; 2.379 títulos em inglês; 1.743 obras sem emoção; 11 pares com a mesma imagem.
+5. **Busca:** fraca para perfeccionismo, autossabotagem e procrastinação. Em "dinheiro", as obras depois das primeiras já não têm ligação clara.
+6. **Séries:** as de tipo Símbolo não mudam a arte (só o pedido de imagem para a IA) e "Sonhos e símbolos" está sem símbolo escolhido. Ideia, não pedido.
+
+### Depende do Arthur
+- Livro Vermelho legível, em partes de até ~10 MB: 54 legendas sem conferência palavra a palavra (`dados/revisao/legendas-a-rever-2212.csv`).
+- OC 16/2 verdadeiro: o PDF e o EPUB com esse nome são, por dentro, o seminário *Análise de Sonhos*.
+- Edinger depois da p. 96, Neumann (*O Medo do Feminino*) depois da p. 65, Evslin completo.
+- O repositório ainda está público; foi dito que depois ficaria privado.
+
+### Livros do Drive ainda sem fazer (33)
+| Livro | Id no Drive |
+|---|---|
+| Kast, *A natureza do amor* | `11sxehbj-RS89l76c80UBfVeeXWG7gX5i` |
+| Kast, *Imaginação* | `1xH8hr7iry-JyN_kw774V0pM6tNALEHzx` |
+| Kast, *A imaginação como espaço de liberdade* | `1YBN4TENGpgZ3UmK3CpVIXzIN7MnpCTpy` |
+| Kast, *O sentido do medo* | `1x6MJ33XgWFOx2xS11s8T_NfSTjH0aQc7` |
+| Kast, *Abandonar o papel de vítima* | `1XRgKjzE5KvygxPobUtTudN6DClrVZhfw` |
+| Jacobi, *Complexo, arquétipo e símbolo* | `1RdBkLr69v3IcVWiw4HiSz_f2HX_ZpE-L` |
+| Stein, *Jung e o caminho da individuação* | `1D4WfO0xvS1W7SVmA3w6P59kmOkOQ3SlH` |
+| Neumann, *A Criança* | `15sZ796f1lpusgKEzmdV0vMrcJUcyPaWd` |
+| Jung, *O homem à descoberta da sua alma* | `1TXI0XSjqFe6JmL2APEPGVRY8ISHJgzFa` |
+| Jung, *Civilização em transição* (OC 10/3) | `102g85ULjhVjRf492hM-CwaFIieUbwQwF` |
+| Jung, *Aspectos do drama contemporâneo* (OC 10/2) | `1ZZsa137aYJmIKLBxsz5nTaIs6ZakYWl_` |
+| Jung, *Presente e Futuro* (OC 10/1) | `12dRzbxBInX2fqNaiR7UOgK8NM-dae5Gx` |
+| Jung, *A Vida Simbólica*, vol. 1 (OC 18/1) | `1LMq0ntDGVuyf8EsiWvA1Zj7dUwjjEU6-` |
+| "Ab-reação…" (por dentro, seminário *Análise de Sonhos*) | `1fSXxLYNchdNBp7C_uxGM7YLDpoxl0U0Y` |
+| Johnson, *WE* | `1MQKOoSMsTjWFPpHUuAOVIaIVWgiKyi27` |
+| Bolen, *Os deuses e o homem* | `1PtGfcUE-UKmrSCAELlSRqqizCEAC0R1_` |
+| *Ao encontro da sombra* | `18KUwJcf_1csYs0iBbi1KD2abtQyDODBB` |
+| *Mal, o lado sombrio da realidade* | `1MIuBhI7O3bsSkqCR3j1v8xPSmrBI9HW_` |
+| Kerényi, *Asklepios* (em inglês) | `1s0_whWgv3fJNz_TIRvi-ZCNGBGjGPkQq` |
+| Bachelard, *A psicanálise do fogo* | `1_FrTFThLO6geX4fW5YEz7sKWWKsFbRE1` |
+| Bachelard, *A poética do espaço* | `1h2MIdksBdXP2k-k4M0_XNTtF6Eda9srU` |
+| Barthes, *A câmara clara* | `1L8Wl4AWIvQpoObzGN0ssfo-xUhAPKA2N` |
+| Barthes, *Fragmentos de um discurso amoroso* | `1oLtImmAF918A7uXp8EqLLGRkBSAS1DmP` |
+| Sontag, *Sobre la fotografía* (em espanhol) | `1krOh1n_HXLpG5hBTXxyh0XLaOSrKERNr` |
+| Rilke, *Cartas a um jovem poeta* | `1Qx6KfX_uCkqEt1NipcpVYkP3W-GpxE6E` |
+| Fromm, *A arte de amar* | `1hW6HetUbUB4NALYPvJYwg7FxtbWBir7X` |
+| Frankl, *O sentido da vida* | `1fmes1kfL1ii2PR5pfqypn9-M8G05L6aC` |
+| Peck, *A trilha menos percorrida* | `1rQmOuABuOY-1_d0lKjqtV2Z97VyPbghW` |
+| Kübler-Ross, *Sobre a morte e o morrer* | `19SQqhr4SOQDyXiHJ-s_MHC83c8LfNczq` |
+| Evslin, *Heróis, deuses e monstros* (incompleto) | `18INFOv4J5Y1mDC9ZG34Sqv1eAbBuVkL4` |
+| Aldhouse-Green, *Os mitos celtas* | `1qi_pWzJ0vIDxvkLFkPp4sTvpUwVc-IvR` |
+| Blanc, *O Grande Livro da Mitologia Egípcia* | `1_VYqX6h0ianOco3Iqb2M5XvpzdJO2t1E` |
+| Hall, *Dictionary of Subjects and Symbols in Art* (em inglês) | `15E9jktLMBjsSIiJmcUgzZiTeuWVVChZ6` |
+
+Fora da conta: *O simbolismo da mandala* já é parte da OC 9/1, e *Encuentro con la sombra* repete *Ao encontro da sombra*. *A Psicologia das Cores* nunca entra nos trechos.
+
+### Livro novo, passo a passo
+Copiar `dados/ferramentas/kast-simbolos/` como modelo.
+1. `fonte.py`: limpa o PDF ou EPUB e grava `dados/fontes/<livro>.txt`, com `⟦s seção⟧` e `⟦p N⟧` (página), sem nome nem e-mail de ninguém.
+2. Ler o livro **todo** e escrever `spec.py`: título, classe da árvore mestre, âncora, começo e fim do recorte, ligações, correções entre colchetes.
+3. `python3 -I mk.py -p`: ler todas as legendas inteiras e corrigir. Depois `python3 -I mk.py -w`, **uma vez só**.
+4. `python3 -I dados/ferramentas/confere_livro.py <sigla>` **antes** do commit: garante que os outros livros não mudaram.
+5. Neste arquivo: "Contagem por livro no app" e uma entrada em "## Livros novos". Um livro por commit.
+
+Além do `CLAUDE.md`, ficam fora das legendas: homossexualidade, política, comparação entre igrejas, resumos em 3ª pessoa e juízos gerais sobre "a mulher", "o homem" ou "o primitivo".
+
+### Testes do app
+`node dados/ferramentas/testes-app/2712/<teste>.js` (Playwright; abre `src/` sozinho). O que cada um testa está no `LEIA-ME.md` da pasta acima. Rodar os que tocam no que foi mudado antes do push.
 
 ## 1. O que está nesta pasta
 
