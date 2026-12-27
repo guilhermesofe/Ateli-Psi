@@ -468,7 +468,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 ## Estado do `main` em 15/12/2026 (commit 778b8e8)
 
 ### Concluído e já no `main`
-- **Em 27/12 o app tem 8.975 trechos em 39 livros**, todos legenda: dic 1989, liv 1036, hom 284, oc9 362, oc12 321, oc5 282, bul 533, sha 113, oc6 742, oc83 131, oc3 124, oc71 136, cam 345, deu 317, mem 78, lib 215, hop 36, ste 53, hil 259, vfi 32, vff 90, oc81 60, oc82 100, oc15 5, kast 52, oc92 53, bach 51, oc161 50, oc111 57, nise 97, vfa 62, oc10 107, kast2 51, edi 104, oc182 217, kat 75, vfp 146, kal 84, oc72 126. (Os números da tabela abaixo são de 15/12.)
+- **Em 27/12 o app tem 9.100 trechos em 40 livros**, todos legenda: dic 1989, liv 1036, hom 284, oc9 362, oc12 321, oc5 282, bul 533, sha 113, oc6 742, oc83 131, oc3 124, oc71 136, cam 345, deu 317, mem 78, lib 215, hop 36, ste 53, hil 259, vfi 32, vff 90, oc81 60, oc82 100, oc15 5, kast 52, oc92 53, bach 51, oc161 50, oc111 57, nise 97, vfa 62, oc10 107, kast2 51, edi 104, oc182 217, kat 75, vfp 146, kal 84, oc72 126, vfr 125. (Os números da tabela abaixo são de 15/12.)
 - Livros novos desde 14/12, todos conferidos no PDF:
 
 | Livro | Legendas |
@@ -486,6 +486,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 | von Franz, O Feminino nos Contos de Fada | 90 |
 | OC 8/1 A Energia Psíquica (15/12, do .txt do epub que o Arthur enviou; revisado na regra de legenda) | 60 |
 | OC 8/2 A Natureza da Psique (15/12, do .txt do epub que o Arthur enviou) | 100 |
+| von Franz, O Significado Psicológico dos Motivos de Redenção nos Contos de Fadas (27/12, do ebook enviado pelo Arthur; sigla vfr) | 125 |
 
   As diferenças com o OCR bruto são correções conferidas na página, cada uma com Obs. editorial.
 - **Acervo, fichas e descrições:**
@@ -500,7 +501,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app: dic 1989 (23/12), liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 321 (revisto 16/12), deu 317, hom 284, oc5 282, hil 259, lib 215, oc72 126 (refeito 16/12; Apêndice 24/12), oc71 136, oc83 133, oc3 128, sha 113, vff 90, mem 78, oc82 100, oc81 60, ste 53, hop 36, vfi 32.
+- Contagem por livro no app: dic 1989 (23/12), liv 1036, oc6 742, bul 533, oc9 362, cam 346, oc12 321 (revisto 16/12), deu 317, hom 284, oc5 282, hil 259, lib 215, oc182 217, vfp 146, oc72 126 (refeito 16/12; Apêndice 24/12), vfr 125, oc71 136, oc83 133, oc3 128, sha 113, oc10 107, edi 104, oc82 100, nise 97, vff 90, kal 84, mem 78, kat 75, vfa 62, oc81 60, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 50, hop 36, vfi 32, oc15 5.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
@@ -652,7 +653,7 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
 - **Legendas a rever (22/12; revisão de 27/12, com o ok do Arthur):** `dados/revisao/legendas-a-rever-2212.csv` tinha 534 trechos e ficou com 139.
   - Refeitos com o texto do livro: 344. Os que abriam no meio do raciocínio ganharam as frases anteriores (com § e página corrigidos na Fonte); os que paravam sem ponto foram até o fim da frase; onde só faltava o nome de quem se fala, ele entra entre colchetes ("Esse animal [o basilisco]", "[Henry]"); letra maiúscula nova depois de corte também vai entre colchetes ("[O] ouro é…").
   - Repetidos juntados, com as ligações: oc3:93→92, oc3:104→103, oc3:67→68, oc3:118→117, cam:176→177, oc83:114 e 115→116, edi:47→93. Já se entendiam sozinhos e só saíram da lista: 11.
-  - **Faltam 139, por falta de fonte legível:** dic 57 (páginas 1–189), lib 54 (Livro Vermelho), hom 19, vff 6 e vfi 3 (von Franz). Para resolver: páginas em partes de até 10 MB.
+  - **Faltam 136, por falta de fonte legível:** dic 57 (páginas 1–189), lib 54 (Livro Vermelho), hom 19, vff 6 (von Franz). vfi 3 corrigidos em 27/12. Para resolver: páginas em partes de até 10 MB.
   - Índice: 84 ligações apontavam para ids que não existem mais (oc81:61 e 63, oc82:102 e 103); saíram. Em 66 a obra já tinha o trecho certo (oc81:58 e 60, oc82:98 e 99); nas outras 18 a ligação vinha só do título da obra e já tinha sido retirada de propósito em 15/12. Causa corrigida em `integra_livro.py`.
   - Os Docs do Drive, os `doc-trechos-*.txt` e as `parteNN.py` guardam o texto anterior desses trechos. Vale o que está em `src/trechos-livros.json` e `dados/trechos/`. Não rodar `integra_livro.py` de novo num livro já revisto sem antes levar a revisão para as partes.
 - Resolvidos em 27/12 com os livros enviados pelo Arthur no chat, conferidos na imagem da página: hil 24, hop 6, liv 520 e 760 (e liv 518, completado até Saturno, e 761, com as palavras que estavam ilegíveis). O arquivo `dados/trechos/livro-dos-simbolos.json` ainda tem, em cerca de 690 trechos, o texto antigo (antes das junções); para esse livro vale só `src/trechos-livros.json`.
