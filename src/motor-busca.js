@@ -145,8 +145,10 @@ filtraAmp = function () {
   /* sentimento ("solidão", "raiva"): as obras em que ele foi marcado vêm logo depois das que têm a palavra; primeiro onde é a emoção principal */
   const iDe = new Map(l.map(x => [x[0], x[1]]));
   const emoV = o => { if (!emoQ) return 0; const e = emoDaObra(o, iDe.get(o)), k = Math.min(...emoQ.map((n, j) => { const p = e.indexOf(n); return p < 0 ? 99 : j * 5 + p; })); return k < 99 ? .9 - k * .02 : 0; };
+  /* "sem culpa" na descrição não faz a obra ser sobre culpa */
+  const semNeg = b => ws.lit.length === 1 ? b.replaceAll(' sem ' + ws.lit[0] + ' ', ' ') : b;
   const nivel = o => {
-    const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')), m = msN(o);
+    const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = semNeg(o._bn || (o._bn = nB(o.busca || ''))), m = msN(o);
     const tudo = t + b + m, todas = gr.length > 1 && gr.every(g => g.some(w => _temW(tudo, w)));
     let v = 0;
     if (ws.lit.some(w => _temW(t, w))) v = 4; else if (ws.lit.some(w => _temW(m, w))) v = 3.5; else if (ws.sin.some(w => _temW(t, w))) v = 3;
@@ -191,6 +193,9 @@ const _PERTO = [
   [/^unus mundus$/, 'psicoides?|sincronicidades?', 'psicoide, sincronicidade'],
   [/^pleroma$/, 'abraxas', 'Abraxas'],
   [/^temenos$/, 'circulos? (?:magicos?|protetor(?:es)?|sagrados?)|recintos? sagrados?', 'círculo mágico, recinto sagrado'],
+  [/^(perfeccionis(mo|ta)|perfeicao excessiva)$/, 'ser perfeit[oa]s?|perfeito demais|(?:ideal|desejo|busca|ansia) d[ea] perfeicao|perfeicao e (?:a )?(?:inteireza|integralidade)|perfeicao esteril|exigimos demais|imitador do perfeito', 'ser perfeito, a perfeição'],
+  [/^(autossabotagem|autosabotagem|auto sabotagem|sabotagem|se sabotar|me saboto)$/, 'autodestru(?:icao|tiv[oa]s?)|(?:voltar|voltam|volta|trabalhar|constantemente) (?:se )?contra si mesm[oa]s?', 'autodestruição, voltar-se contra si mesmo'],
+  [/^(procrastinacao|procrastinar|procrastino)$/, 'preguica|preguicos[oa]s?|indolencia|inercia(?! d[oa] )|vida provisoria|adiar|comodismo', 'inércia, preguiça, vida provisória'],
   [/^sizigias?$/, '(?:anima e (?:o )?animus|animus e (?:a )?anima)|(?:par|casal) divino', 'anima e animus, par divino']];
 /* menor distância, em letras, entre as palavras no texto */
 const _janela = (n, ws) => {
@@ -230,7 +235,8 @@ jListaCit = function () {
      com hífen e sem a expressão nos livros ("beija-flor"), só vale o trecho com todas as palavras */
   if (ws.lit.length > 1 && (ex && ex.hif || r.filter(y => y.v >= 6).length >= 5)) { const min = r.filter(y => y.v >= 10).length >= 12 ? 10 : 6; r = r.filter(y => y.v >= min); }
   r.sort((a, b) => b.v - a.v || ordemTrecho(a, b));
-  const pt = r.length < 12 && _PERTO.find(x => x[0].test(nB(jQ).trim()));
+  const sem = jListaCit.semPalavra, pt = (sem || r.length < 12) && _PERTO.find(x => x[0].test(nB(jQ).trim()));
+  if (pt && sem) r = []; /* nenhum trecho com a palavra: os de assunto próximo no lugar dos que só têm o tema */
   if (pt) {
     const re = new RegExp(' (?:' + pt[1] + ') ', 'g'), ja = new Set(r.map(y => y.x[1])), q = n => (n.match(re) || []).length;
     const m = todas.map((cit, i) => ({ x: [cit, i], v: q(_nTit(cit)) * 3 + Math.min(4, q(_nTxt(cit))) })).filter(y => y.v && !ja.has(y.x[1]));
@@ -268,6 +274,8 @@ const _IDEIAS = [
   [/^(raiva|odio)/, ['raiva', 'odio', 'colera', 'ira=', 'furia', 'agressiv']],
   [/^(vergonh)/, ['vergonh', 'envergonh', 'humilha', 'pudor']],
   [/^(corpo|corporal)/, ['corpo=', 'corpos=', 'corporal', 'corporais']],
+  [/^(autossabot|autosabot|sabot)/, ['autodestru', 'sabot']], [/^(procrastin|adiar$|adio$|adiando$|preguic)/, ['procrastin', 'preguic', 'indolen', 'inercia=', 'vida provisoria', 'adiar=']],
+  [/^(perfeccion|perfeit|perfeicao)/, ['perfeccion', 'perfeito=', 'perfeita=', 'perfeitos=', 'perfeitas=', 'perfeicao=']],
   [/^(repit|repet)/, ['repet', 'repit', 'compuls']],
   [/^(mostr|expres)/, ['mostrar', 'expressar', 'expressao', 'exprimir', 'reprim', 'repress']],
   [/^(sonh)/, ['sonho', 'sonhei', 'sonhou', 'oniric']],
@@ -276,7 +284,8 @@ const _IDEIAS = [
   [/^(trai|traid|traic)/, ['traic', 'traid', 'traiu', 'infidel', 'adulter']],
   [/^(ansios|ansied|angusti)/, ['ansied', 'ansios', 'angusti']], [/^(triste|depress|deprim)/, ['triste', 'depress', 'deprim', 'melancoli']]];
 /* "quem sou eu" só tem palavras de ligação, mas é uma ideia inteira */
-const _FRASES = [[/\bsi mesmo\b(?=.*)|\bself\b/, [['self=', 'si mesmo=', 'selbst=']]], [/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'conhecer se a si', 'mascara=']]]];
+const _FRASES = [[/\b(dizer|digo) nao\b|\b(impor|por|colocar|dar|estabelecer) limites?\b/, [['aprender a dizer nao', 'saber dizer nao', 'ter que dizer nao', 'de dizer nao=', 'ou dizer nao=', 'apenas dizer nao=', 'dizer nao ao=', 'dizer nao a=', 'impor limites', 'por limites', 'dar limites', 'colocar limites', 'estabelecer limites', 'agradar a todos', 'agradar aos outros']]],
+  [/\bsi mesmo\b(?=.*)|\bself\b/, [['self=', 'si mesmo=', 'selbst=']]], [/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'conhecer se a si', 'mascara=']]]];
 const _DF = new Map(); let _dfN = 0;
 const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length >= 4 ? r.slice(0, 7) : w + '='; };
 const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;

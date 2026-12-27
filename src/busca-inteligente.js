@@ -24,31 +24,35 @@ const _CONC_OBRA = [
   [/^(narcisismo|narcisista)$/, ['espelho', 'narciso'], ['narciso', 'eco'], [], 'narcisismo'],
   [/^(projecao|projecoes)$/, ['espelho', 'sombra'], ['narciso', 'eco'], [], 'narcisismo'],
   [/^(nekyia|catabase|katabasis|descida ao inferno|descida aos infernos|noite escura da alma|noite escura)$/, ['caverna', 'noite'], ['nekyia', 'dante', 'orfeu', 'persefone'], ['Angústia'], ''],
+  [/^(viagem noturna|viagem noturna (pelo|por) mar|travessia noturna|ventre da baleia)$/, ['barco', 'noite', 'mar'], ['nekyia', 'ulisses', 'dante'], [], 'inconsciente', / (jonas|jonah|caronte|charon|barca de dante|barque of dante|ilha dos mortos|isle of the dead) /],
   [/^(nigredo|putrefacao|mortificatio)$/, ['cranio', 'ruina', 'noite'], ['nekyia', 'saturno'], ['Melancolia', 'Luto'], 'morte'],
   [/^(albedo)$/, ['lua', 'lirio', 'neve'], [], ['Paz'], ''], [/^(rubedo)$/, ['fogo', 'sol', 'rosa'], ['fenix'], ['Plenitude'], ''],
   [/^(metanoia|segunda metade da vida|meia idade|crise da meia idade)$/, ['ampulheta', 'relogio', 'caminho', 'velho'], ['senex', 'dante'], ['Melancolia', 'Nostalgia'], 'tempo'],
-  [/^(renascimento interior|renascer|recomeco|recomecar|transformacao)$/, ['fenix', 'borboleta', 'ovo'], ['fenix', 'persefone'], ['Esperança'], 'transformacao'],
+  [/^(renascimento|renascimento interior|renascer|recomeco|recomecar|transformacao)$/, ['fenix', 'borboleta', 'ovo'], ['fenix', 'persefone'], ['Esperança'], 'transformacao', / (ressurrei|resurrection|fenix|phoenix|renasc(er|e|ido) )/],
   [/^(curador ferido|medico ferido|ferido curador)$/, ['serpente'], ['quiron'], ['Compaixão'], 'cura'],
   [/^(heroi|jornada do heroi|mito do heroi)$/, ['heroi', 'espada'], ['heroi', 'perseu', 'teseu', 'ulisses'], ['Coragem'], ''],
   [/^(finitude|mortalidade|memento mori|vanitas)$/, ['cranio', 'ampulheta', 'vela'], [], ['Luto', 'Melancolia'], 'morte'],
   [/^(sagrado|numinoso|espiritualidade)$/, ['templo', 'anjo', 'cruz', 'mandala'], [], ['Admiração', 'Encantamento'], 'alma']];
 
-/* palavra do dia a dia que as vivências não têm (ou têm de outro jeito) → [começo da palavra, símbolos, mitos, emoções, tema] */
+/* palavra do dia a dia que as vivências não têm (ou têm de outro jeito) → [começo da palavra, símbolos, mitos, emoções, tema,
+   (opcional) o que se procura no título da obra, (opcional) o que se procura na descrição] */
 const _PAL_VIDA = [
-  [/^(envelhec|velhice|idade$|rugas?$)/, ['ampulheta', 'velho', 'relogio', 'cranio'], ['senex'], [], 'tempo'],
-  [/^(dormir|durmo|insonia|madrugada|noites?$)/, ['noite', 'lua'], [], [], 'sonho'],
+  [/^(envelhec|velhice|idade$|rugas?$)/, ['ampulheta', 'velho', 'relogio', 'cranio'], ['senex'], [], 'tempo', / (velh[oa]s?|velhice|old (man|men|woman|women|lady|age)|anci(ao|a|aos)|idades|ages of)/, / (velhice|envelhec\S*|anciaos?|anciao|idos[oa]s?) /],
+  [/^(dormir|durmo|insonia|madrugada|noites?$|escur(o|idao)$)/, ['noite', 'lua'], [], [], 'sonho', / (noites?|night|nightmare|pesadelo|escur[oa]|escuridao|dark|darkness|nocturne|noturno) /, / (escuridao|pesadelo|insonia) /],
   [/^(autossabot|sabot)/, ['espelho', 'sombra', 'labirinto'], ['sisifo'], ['Impotência', 'Frustração', 'Ambivalência'], 'complexo'],
-  [/^(procrastin|adiar|adio$|preguic)/, ['relogio', 'ampulheta'], ['sisifo'], ['Tédio', 'Cansaço', 'Ambivalência'], 'inercia'],
-  [/^(perfeccion|perfeit)/, ['balanca', 'espelho', 'torre'], [], ['Frustração', 'Cansaço', 'Insegurança'], 'persona'],
+  [/^(procrastin|adiar|adio$|preguic)/, ['relogio', 'ampulheta'], ['sisifo'], ['Tédio', 'Cansaço', 'Ambivalência'], 'inercia', / (cockaigne|cocanha|preguic|ocios)/, / (preguic|ocios|indolen)/],
+  [/^(perfeccion|perfeit)/, ['espelho'], [], ['Frustração', 'Cansaço', 'Insegurança'], 'persona', / (pigmal|pygmal)/, / perfeicao /],
   [/^(limites?$)/, ['porta', 'gaiola', 'torre'], [], [], 'liberdade'],
   [/^(trai|traic|infidel)/, ['serpente', 'mascara', 'espada'], [], ['Desconfiança', 'Ciúme', 'Indignação'], 'amor'],
   [/^(vicio|viciad|dependencia|compuls)/, ['vinho', 'gaiola', 'serpente'], ['apolo-dioniso'], ['Vazio', 'Impotência'], 'complexo'],
+  [/^(dinheir|riquez|gananc|avarent|avarez|avaro|divida|endividad|falencia|pobrez)/, ['balanca'], ['midas'], [], '', / (avarent\S*|avareza|avarice|miser|money|midas|moedas?|dinheiro|cambista|mendig\S*|beggars?|wealth) /, / (avarent\S*|avareza|moedas?(?! italiana)|(?<!ter )dinheiro|usurari\S*|ganancia|pobreza) /],
+  [/^(recomec|renasc|ressurg)/, ['fenix', 'borboleta', 'ovo', 'ponte'], ['fenix', 'persefone'], ['Esperança', 'Alívio'], 'transformacao', / (ressurrei\S*|resurrection|primavera|spring|amanhecer|aurora|dawn|sunrise|nascer do sol) /, / (recomeco|renasce|renascer|nova vida|ressurreicao) /],
   [/^(trabalh|emprego|servico$)/, ['relogio', 'pedra', 'trigo'], ['sisifo', 'atlas'], ['Cansaço'], 'inercia'],
   [/^(liberdade|livre$|libert)/, ['passaro', 'asas', 'cavalo'], ['icaro'], ['Coragem', 'Alívio'], 'liberdade'],
   [/^(segredo|esconder|escondo)/, ['veu', 'mascara', 'chave', 'porta'], [], ['Vergonha', 'Desconfiança'], 'sombra'],
   [/^(despedida|adeus|partir|partiu)/, ['barco', 'caminho', 'mar'], ['ulisses'], ['Saudade', 'Tristeza', 'Luto'], 'morte'],
   [/^(terapia|terapeuta|analise$|psicolog)/, ['lanterna', 'espelho', 'ponte'], ['quiron'], ['Compaixão', 'Esperança'], 'cura'],
-  [/^(filhos?$|filhas?$|maternidade|gravidez|gravid)/, ['mae', 'crianca', 'ninho'], ['demeter'], [], 'mae'], [/^(pai$|pais$|paternidade)/, ['velho'], ['saturno'], [], 'mae']];
+  [/^(filhos?$|filhas?$|maternidade|gravidez|gravid)/, ['mae', 'crianca', 'ninho'], ['demeter'], [], 'mae'], [/^(pai$|pais$|paternidade)/, ['velho'], ['saturno', 'prodigo'], [], 'mae', / (pai|(?<!god the )father|prodigo|prodigal|isaac) /, / (seu pai|pai e filh[oa]) /]];
 
 /* raiz curta e igual para as formas da palavra: trabalhar, trabalho, trabalhando → traba */
 const _biRaiz = w => w.length > 5 ? w.slice(0, 5) : w.replace(/[aeo]s?$|s$/, '');
@@ -93,26 +97,32 @@ function _biPonte(q) {
   return [...c].map(([k, v]) => [k, v * Math.log(N / (1 + tam(k)))]).filter(x => x[1] >= 5).sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]);
 }
 
+/* outro nome da mesma coisa: cobra = serpente (a lista de nomes iguais do motor de busca) */
+const _outroNome = (w, nome) => { const g = _EQUIV.find(x => !x[2] && x[0].test(w)); return !!g && g[0].test(nome); };
+
 /* o que a frase quer dizer: emoções, símbolos, mitos e temas, cada um com o seu peso */
 function entendeBusca(q) {
   const n = nB(q).trim(), E = new Map(), S = new Map(), M = new Map(), T = new Map(), poe = (mp, k, v) => mp.set(k, Math.max(mp.get(k) || 0, v));
-  const cc = _CONC_OBRA.find(x => x[0].test(n));
-  if (cc) { cc[1].forEach((k, i) => poe(S, k, i ? 2.5 : 5)); cc[2].forEach((k, i) => poe(M, k, i ? 3.5 : 5)); cc[3].forEach(k => poe(E, k, 1.5)); if (cc[4]) poe(T, cc[4], 2); return { E, S, M, T, viv: [], pal: [], conc: true }; }
+  const cc = _CONC_OBRA.find(x => x[0].test(n)), aS = new Set(), aM = new Set(), aR = [];
+  if (cc) { if (cc[5]) aR.push([cc[5], cc[5]]); cc[1].forEach((k, i) => poe(S, k, i ? 2.5 : 5)); cc[2].forEach((k, i) => poe(M, k, i ? 3.5 : 5)); cc[3].forEach(k => poe(E, k, 1.5)); if (cc[4]) poe(T, cc[4], 2); return { E, S, M, T, viv: [], pal: [], conc: true, nome: cc[1][0], aS, aM, aR }; }
   /* o que está escrito na frase */
   const perda = palavrasDaPerda(q), ditas = _emoDoTexto(q); ditas.forEach((e, i) => poe(E, e, i ? 3 : 4));
   for (const [re, l] of _EMO_BUSCA) if (n.split(' ').some(w => re.test(w))) l.forEach((e, i) => poe(E, e, i ? 2 : 4));
-  const ws = n.split(' ').filter(w => w.length > 2 && !_BI_VAZIAS.has(w) && !_VAZIAS.has(w) && !PARE_TX.has(w));
-  for (const [s] of SIMB_N) { const nome = nB(s[1]).trim(); if (ws.some(w => w === nome || w === nome + 's' || w === s[0])) poe(S, s[0], 3.5); }
-  let vida = 0; for (const [re, ss, ms, es, t] of _PAL_VIDA) if (ws.some(w => re.test(w)) && ++vida) {
-    ss.forEach((k, i) => poe(S, k, i ? 2.4 : 3.5)); ms.forEach(k => poe(M, k, 2.6)); es.forEach((k, i) => poe(E, k, i ? 1.8 : 2.6)); if (t) poe(T, t, 2); }
+  /* "saiu de casa", "em casa": a casa não é o assunto */
+  const ws = n.replace(/\b(de|em) casa\b/g, '').split(' ').filter(w => w.length > 2 && !_BI_VAZIAS.has(w) && !_VAZIAS.has(w) && !PARE_TX.has(w));
+  const haPerda = perda.size || n.split(' ').some(w => PERDA_ANTES.test(w)); /* "perdi minha mãe": o assunto é a perda */
+  for (const [s] of SIMB_N) { const nome = nB(s[1]).trim(); const w = ws.find(w => w === nome || w === nome + 's' || w === s[0] || _outroNome(w, nome)); if (w) { poe(S, s[0], 3.5); if (!haPerda) aS.add(s[0]); } }
+  let vida = 0; for (const [re, ss, ms, es, t, rT, rD] of _PAL_VIDA) if (ws.some(w => re.test(w)) && ++vida) {
+    ss.forEach((k, i) => poe(S, k, i ? 2.4 : 3.5)); ms.forEach(k => poe(M, k, 2.6)); es.forEach((k, i) => poe(E, k, i ? 1.8 : 2.6)); if (t) poe(T, t, 2);
+    ss.forEach(k => aS.add(k)); ms.forEach(k => aM.add(k)); if (rT) aR.push([rT, rD]); }
   /* a vivência: a primeira inteira, as outras com metade do peso */
-  const viv = vivenciasProximas(q);
-  viv.forEach((r, j) => { const f = (j ? .5 : 1) * Math.min(1, r.s + .2);
+  const viv = vivenciasProximas(/ (dizer|digo) nao /.test(' ' + n + ' ') ? 'o peso de ser sempre o bonzinho' : q);
+  viv.forEach((r, j) => { const f = (j ? .5 : 1) * (vida ? r.s >= 1.3 ? .9 : .6 : 1) * Math.min(1, r.s + .2);
     r.v.emo.forEach((e, i) => poe(E, e, (i ? 2.2 : 3) * f)); r.v.simb.forEach((k, i) => poe(S, k, (i ? 1.8 : 2.6) * f));
     (r.v.mitos || []).forEach((k, i) => poe(M, k, (i ? 2.2 : 3) * f)); r.v.temas.forEach((k, i) => poe(T, k, (i ? .7 : 1.2) * f)); });
   if (!viv.length) expandeBusca(q).temas.slice(0, 4).forEach(k => poe(T, k, 1));
   _biPonte(q).forEach((k, i) => poe(k[0] === 's' ? S : M, k.slice(1), i ? .9 : 1.3));
-  return { E, S, M, T, viv, pal: ws.filter(w => w.length > 3 && !perda.has(w)), conc: false };
+  return { E, S, M, T, viv, pal: ws.filter(w => w.length > 3 && !perda.has(w)), conc: false, aS, aM, aR };
 }
 
 /* quando a busca por sentido entra: conceito, frase, ou palavras que nenhuma obra tem */
@@ -125,12 +135,16 @@ filtraAmp = function () {
   if (!conc) {
     /* título, artista ou expressão que está nas obras: a busca de sempre */
     const nq = nB(q), dita = nq.trim().split(' ').length > 1 && AMP.some(o => (o._bn || (o._bn = nB(o.busca || ''))).includes(nq));
-    if (dita || !_biFrase(q)) {
+    /* sentimento + assunto ("medo de envelhecer", "medo do escuro"): vale o sentido, não cada palavra solta */
+    const pq = nq.trim().split(' '), sentAss = pq.length > 1 && pq.some(w => _EMO_BUSCA.some(x => x[0].test(w))) && pq.some(w => _PAL_VIDA.some(x => x[5] && x[0].test(w)));
+    if (dita || (!sentAss && !_biFrase(q))) {
       ant = _filtraAmpMotor(); if (dita) return ant;
       /* poucas obras com a palavra ("burnout", "abandono"): elas vêm primeiro e, depois, as que têm o sentido dela */
       const I = window._ampInfo, lit = I ? I.lit + I.emo : ant.length;
       if (lit >= 12 || (I && !I.emo && !vivenciasProximas(q, 1).length && !_PAL_VIDA.some(x => x[0].test(nB(q).trim())) && ant.length)) return ant;
       ant = ant.slice(0, lit); ant.lit = lit;
+      /* dinheiro, preguiça…: a palavra solta na descrição não basta para vir na frente; quem ordena é o assunto */
+      if (_PAL_VIDA.some(x => x[5] && x[0].test(nq.trim()))) ant = [];
     }
   }
   const ch = [q, ampArt, ampTema, ampMov, ampEmo, VIV.length, OBRA_SIM.size, EMO_OBRAS ? 1 : 0, _pcIdx, AMP.length].join('|');
@@ -148,18 +162,26 @@ filtraAmp = function () {
       (o.temas || []).forEach(k => { vT += x.T.get(k) || 0; }); if (vT) crit.push('temas');
       if (x.pal.length) { const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')); for (const w of x.pal) vP += _temW(t, w) ? 2 : _temW(b, w) ? 1.4 : 0; if (vP) crit.push('palavras'); }
       let v = vE + vS + vM + Math.min(vT, 2.4) + Math.min(vP, 4);
+      /* o assunto da frase (envelhecer, em "medo de envelhecer"; a cobra, em "sonhei com uma cobra"):
+         a obra que só tem o sentimento, sem o assunto, vale metade */
+      let vA = 0; if (x.aR.length) { const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')); for (const [rT, rD] of x.aR) vA = Math.max(vA, rT.test(t) ? 4 : rD.test(b) ? 1.6 : 0); }
+      if (vA) { v += vA; crit.push('assunto'); }
+      if (x.conc && x.nome && _temW(o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), x.nome)) v += 1.5; /* o símbolo principal está no título */
+      if (!x.conc && (x.aS.size || x.aM.size || x.aR.length) && !vA && !s.some(k => x.aS.has(k)) && !m.some(k => x.aM.has(k))) v *= .5;
       if (e.some(k => contra.has(k)) && !x.conc) v -= 2.5;
-      return { x: [o, i], v, ordem, crit, ok: x.conc ? vS || vM : crit.length > 1 && (vE || vS || vM) };
+      return { x: [o, i], v, ordem, a: vA, crit, ok: x.conc ? vS || vM || vA : vA || crit.length > 1 && (vE || vS || vM || vA) };
     }).filter(y => y.ok && y.v > 1.5).sort((a, b) => b.v - a.v || a.ordem - b.ordem);
-    const topo = r[0]?.v || 0; if (!x.conc) r = r.filter(y => y.v >= topo * .42).slice(0, 180);
-    _biMemo = { ch, r, x };
+    const topo = r[0]?.v || 0; if (!x.conc) r = r.filter(y => y.v >= topo * .42 || (y.a && !/\s/.test(q.trim()))); r = r.slice(0, 180);
+    _biMemo = { ch, r, x, base: conc ? base : null };
   }
+  /* "renascimento": primeiro o renascer; depois as obras do período, que têm a palavra na descrição */
+  if (conc && nB(q).trim() === 'renascimento') { const g = _biMemo.r; _biMemo.per ??= _biMemo.base.filter(([o, i]) => _temW(o._bn || (o._bn = nB(o.busca || '')), 'renascimento') && !g.some(z => z.x[1] === i)); }
   const { r, x } = _biMemo; if (!r.length) return _filtraAmpMotor();
   const antes = (ant || []).filter(y => !r.some(z => z.x[1] === y[1]));
   CRUZ_AMP = new Map(r.map(y => [y.x[1], { n: y.crit.length, s: y.v, crit: y.crit }]));
-  window._ampInfo = null; window._ampSmart = { q: ampQ, x, n: r.length + antes.length };
+  window._ampInfo = null; window._ampSmart = { q: ampQ, x, n: r.length + antes.length + (_biMemo.per?.length || 0) };
   if (ant && ant.length) { const ja = new Set(ant.map(y => y[1])); return [...ant, ...r.map(y => y.x).filter(y => !ja.has(y[1]))]; }
-  return r.map(y => y.x);
+  return [...r.map(y => y.x), ...(_biMemo.per || [])];
 };
 
 /* a tela diz como a frase foi entendida */
