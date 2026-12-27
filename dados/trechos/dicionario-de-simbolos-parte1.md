@@ -6657,7 +6657,7 @@
 - **Cruzamentos:** colina primeva egípcia, águas primordiais, montanha, sid irlandês, Outro-Mundo, diferenciação
 - **Citação completa:**
 
-> "Esse montículo de terra é, para os egípcios, o símbolo de outro, que emergiu do caos antes de qualquer coisa, quando o vento soprou, tempestuoso, por sobre as águas primevas. Os deuses pisam terra firme no alto da colina original e criam a luz (SETHE in MORR, 230-231). Assim, a colina é a primeira manifestação da criação do mundo: saliente o bastante para diferenciar-se do caos inicial, ela não tem a majestosa imensidade da montanha. Marca o começo de uma emergência e da diferenciação. Seus contornos suaves se harmonizam com um aspecto do sagrado que está na medida do homem."
+> "Esse montículo de terra [a colina] é, para os egípcios, o símbolo de outro, que emergiu do caos antes de qualquer coisa, quando o vento soprou, tempestuoso, por sobre as águas primevas. Os deuses pisam terra firme no alto da colina original e criam a luz (SETHE in MORR, 230-231). Assim, a colina é a primeira manifestação da criação do mundo: saliente o bastante para diferenciar-se do caos inicial, ela não tem a majestosa imensidade da montanha. Marca o começo de uma emergência e da diferenciação. Seus contornos suaves se harmonizam com um aspecto do sagrado que está na medida do homem."
 
 ### Trecho 602 — A colméia: a união que acalma as inquietudes do ser
 
@@ -6668,7 +6668,7 @@
 - **Cruzamentos:** abelhas, casa, comunidade religiosa, seitas iniciáticas, ordem, trabalho coletivo
 - **Citação completa:**
 
-> "Ela é a casa das abelhas e, por metonímia, as próprias abelhas, enquanto coletividade, povo. Seu valor simbólico está, portanto, claro: enquanto casa, a colméia é segura, protetora, maternal. Enquanto coletividade, laboriosa, e quanto! — o barulho da colméia não é o do ateliê, da usina — ela simboliza a união aplicada, organizada, submetida a regras estritas, que tem o atributo de acalmar as inquietudes fundamentais do ser e dar a paz."
+> "Ela [a colméia] é a casa das abelhas e, por metonímia, as próprias abelhas, enquanto coletividade, povo. Seu valor simbólico está, portanto, claro: enquanto casa, a colméia é segura, protetora, maternal. Enquanto coletividade, laboriosa, e quanto! — o barulho da colméia não é o do ateliê, da usina — ela simboliza a união aplicada, organizada, submetida a regras estritas, que tem o atributo de acalmar as inquietudes fundamentais do ser e dar a paz."
 
 ### Trecho 603 — O colosso: a hipóstase visível do Rei-deus
 
@@ -7009,7 +7009,7 @@
 - **Cruzamentos:** Rumi, sufismo, dhikr, naqchabênditas, centros sutis, Jili, Homem Perfeito, sete céus, gnose
 - **Citação completa:**
 
-> "Mas as cores nos transportam também a um outro nível do símbolo. Para os místicos, uma escala de cores representa as manifestações da Luz absoluta no êxtase. Assim, para Jelal-ed'Din Rumi, uma vai do azul, vermelho, amarelo, passando pelo branco, pelo verde, azul-pálido, até a luz sem cor. Uma outra escala vai do branco (cor do Islã), amarelo (cor do crente), azul escuro (cor do benefício), verde (cor da paz), azul (cor da certeza intuitiva), vermelho (cor da gnose) ao preto (cor da existência divina, i.e., cor no sentido próprio, na qual estão compreendidas todas as cores e onde não se podem reconhecer outras cores) (NICM, 265)."
+> "[A]s cores nos transportam também a um outro nível do símbolo. Para os místicos, uma escala de cores representa as manifestações da Luz absoluta no êxtase. Assim, para Jelal-ed'Din Rumi, uma vai do azul, vermelho, amarelo, passando pelo branco, pelo verde, azul-pálido, até a luz sem cor. Uma outra escala vai do branco (cor do Islã), amarelo (cor do crente), azul escuro (cor do benefício), verde (cor da paz), azul (cor da certeza intuitiva), vermelho (cor da gnose) ao preto (cor da existência divina, i.e., cor no sentido próprio, na qual estão compreendidas todas as cores e onde não se podem reconhecer outras cores) (NICM, 265)."
 
 ### Trecho 635 — As sete luzes do homem interior: do Adão ao Maomé do teu ser
 

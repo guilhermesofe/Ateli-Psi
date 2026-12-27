@@ -1,17 +1,17 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 12/12/2026 (Bloco 70). Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
+Atualizado em 27/12/2026. Este arquivo diz onde o trabalho parou, o formato exato dos trechos, as regras e como seguir.
 
 ## 1. O que está nesta pasta
 
 | Caminho | Conteúdo |
 |---|---|
-| `trechos/o-homem-e-seus-simbolos.md` / `.json` | 355 trechos de *O Homem e seus Símbolos* (concluído) |
-| `trechos/os-arquetipos-oc9-1.md` / `.json` | 370 trechos de *Os Arquétipos e o Inconsciente Coletivo* (OC 9/1, concluído: Partes 01–18, 225 legenda / 145 base) |
+| `trechos/o-homem-e-seus-simbolos.md` / `.json` | 284 trechos de *O Homem e seus Símbolos* (concluído; eram 355 antes da regra de legenda) |
+| `trechos/os-arquetipos-oc9-1.md` / `.json` | 362 trechos de *Os Arquétipos e o Inconsciente Coletivo* (OC 9/1, concluído; eram 370 antes da regra de legenda; todos legenda) |
 | `fontes/oc9-1.txt` | Texto do PDF do OC 9/1 (pdftotext), usado para conferir citações |
 | `fontes/doc-trechos-oc9-1.txt` | Exportação em texto do Doc de trechos do OC 9/1 |
 | `ferramentas/gen_oc91.py` | Gerador das Partes 17–18 do OC 9/1, com conferência automática das citações no texto do PDF |
-| `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (Doc Parte 1, encerrado) |
+| `trechos/dicionario-de-simbolos-parte1.md` / `.json` | Dicionário de Símbolos, trechos 1–673 (concluído; 57 trechos das páginas 1–189 ainda a rever) |
 | `trechos/dicionario-de-simbolos-parte2.md` / `.json` | Dicionário de Símbolos, trechos 674–2076 (concluído; 1079–2076 refeitos em 23/12) |
 | `planilhas/piloto-*.csv` | Planilha "Índice Cruzado — Piloto Elementos das Obras" (aba principal e aba "Grupos 9-11"); `piloto-inicial-11-12.csv` é a primeira versão do piloto |
 | `planilhas/indice-cruzado-*.csv` | Planilha "Índice Cruzado — Acervo completo" (abas Resumo, Ligações, Sem verbete, Obras mais citadas) |
@@ -38,15 +38,15 @@ Campos do JSON de cada trecho: `numero`, `titulo`, `livro`, `bloco`, `verbete` (
 ## 2. Onde o trabalho parou
 
 ### OC 9/1 — CONCLUÍDO
-Trechos 1–370 (Partes 01–18, §§ 1–718, incluindo o Anexo: Mandalas). 225 legenda / 145 base.
+Partes 01–18, §§ 1–718, incluindo o Anexo: Mandalas. Primeira versão com 370 trechos; no app são 362, todos legenda.
 Conferência concluída (13/12): as 370 citações batem com `fontes/oc9-1.txt`; as 16 diferenças são correções de erros do PDF ou transliterações do grego, todas com Obs. editorial (`python3 -I ferramentas/conferir_oc91.py`).
 Para converter o Doc: trocar `PARTE n`/`Parte n` por `Bloco n —` e `Citação:` por `Citação completa:` antes de rodar `parse_trechos.py`.
 
 ### O Homem e seus Símbolos — CONCLUÍDO
-Trechos 1–355 (Blocos 01–08, até a p. 310; Notas e fontes, pp. 311–316, sem trechos). 260 legenda / 95 base.
+Trechos 1–355 (Blocos 01–08, até a p. 310; Notas e fontes, pp. 311–316, sem trechos). Primeira versão com 355 trechos; no app são 284, todos legenda.
 Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centrados na figura "o negro" (linguagem racial datada); ficou só o trecho dos fósforos.
 
-### Dicionário de Símbolos (Chevalier & Gheerbrant) — EM ANDAMENTO
+### Dicionário de Símbolos (Chevalier & Gheerbrant) — CONCLUÍDO (falta rever 57 trechos das páginas 1–189)
 
 | Bloco | Páginas do livro | Verbetes | Trechos | legenda/base | Doc |
 |---|---|---|---|---|---|
@@ -273,9 +273,9 @@ Decisão editorial (Bloco 08): omitidos os trechos do sonho final de Henry centr
 
 **Acumulado do Dicionário:** 1989 trechos (eram 2076; ver a revisão de 23/12 abaixo). As 11 bases que restavam foram refeitas como legenda em 16/12, conferidas nas páginas do livro que o Arthur enviou (PDFs das páginas 1–524 do arquivo).
 
-**Revisão de 23/12 (regra da legenda):** os Trechos 1079–2076 eram 998 frases soltas; viraram 916 passagens, cada uma o parágrafo (ou os parágrafos) inteiro do livro (pp. 499–973), lido por OCR nas páginas que o Arthur mandou, com as palavras duvidosas conferidas na imagem. Na primeira parte, 77 trechos de páginas a partir da 190 ganharam o começo ou o fim que faltava, ou tiveram ruído de leitura corrigido. Ao todo, 87 trechos foram juntados no de número menor (`dados/revisao/dic-juntados-2312.json`), com as ligações. Script: `dados/ferramentas/dic_legendas_inteiras.py` (o arquivo de decisões tem o texto do livro e não fica no repositório). Onde o livro está danificado: no 1434 (fita sobre a página) as letras cobertas foram completadas e "[Para]" vai entre colchetes; no 1402 há uma linha repetida na impressão, trocada por [...]. **Falta:** os trechos das páginas 1–189, que não foram mandadas, e os que ainda abrem com "Esse", "Mas" etc. (todos em `legendas-a-rever-2212.csv`). Os Docs do Drive (partes 1 e 2) continuam com o texto antigo.
+**Revisão de 23/12 (regra da legenda):** os Trechos 1079–2076 eram 998 frases soltas; viraram 916 passagens, cada uma o parágrafo (ou os parágrafos) inteiro do livro (pp. 499–973), lido por OCR nas páginas que o Arthur mandou, com as palavras duvidosas conferidas na imagem. Na primeira parte, 77 trechos de páginas a partir da 190 ganharam o começo ou o fim que faltava, ou tiveram ruído de leitura corrigido. Ao todo, 87 trechos foram juntados no de número menor (`dados/revisao/dic-juntados-2312.json`), com as ligações. Script: `dados/ferramentas/dic_legendas_inteiras.py` (o arquivo de decisões tem o texto do livro e não fica no repositório). Onde o livro está danificado: no 1434 (fita sobre a página) as letras cobertas foram completadas e "[Para]" vai entre colchetes; no 1402 há uma linha repetida na impressão, trocada por [...]. **Falta:** 57 trechos das páginas 1–189, que não foram mandadas (em `legendas-a-rever-2212.csv`). Os que ainda abriam com "Esse", "Mas" etc. a partir da p. 190 foram resolvidos em 27/12.
 
-**Último trecho gravado:** Trecho 2076 TRÊS (p. 899). Dicionário de Símbolos concluído (XÁCTI, XEOL, ZARABATANA, ZÊNITE, ZERO, ZUNIDOR sem obra no acervo).
+Dicionário de Símbolos concluído (XÁCTI, XEOL, ZARABATANA, ZÊNITE, ZERO, ZUNIDOR sem obra no acervo).
 **Próximo:** Dicionário concluído (Trechos 674–2076). Pendências: RAIO/Poussin rejeitado (o verbete é o raio-fulgor, a obra é o raio de sol); RUPTURA/Moisés a conferir. Verbetes sem obra no acervo (revistos): ORQUÍDEA (tag "Orquídea" em van Gogh, Vista de Arles, Pomar em Flor é erro de rotulagem), OURIÇO-DO-MAR, ÓXALIS, PAINÇO, PAPELOTE, PAPIRO, PASTA, PATO, PAULÓVNIA, PELICANO, PENTÁCULO, PENTAGRAMA, PERCA, PERDA (Gemini sugeriu lamentações, Saudade, Separation — rejeitado, segunda vez: o verbete trata de objetos perdidos em sonho), PICA-PAU VERDE, PILÃO, PIRANHAS, PIRILAMPO, PLACENTA, PLÊIADES, POEIRA, POLEGAR, POLICROMIA, PÓLO, PORCO-ESPINHO, PORTA (fim: Porta do Templo), POUPA, PREPÚCIO, PROCUSTO, PROIBIÇÕES, PROSTITUIÇÃO SAGRADA, PROTEU, PSICOSTASIA, PUNHO, QUADRO (de loja), QUARENTA E NOVE, QUARTZO, QUATERNÁRIO, QUATRO (cont.), QUATROCENTOS, QUERUBIM, RABO/CAUDA, RAIO (luminoso), RECIFES, REDEMOINHO, RÉGUA/REGRA, RENA, REPOUSO, RESINA, RESPIRAÇÃO, RETÂNGULO (Gemini: Malevich rejeitado, o verbete é o quadrado longo maçônico), RINS, ROCA, RODA (fim, c-19), ROLA, ROSÁCEA, ROUXINOL, RUBI, RUIVO, RUPTURA, SABÁ (descanso), SAKAKI, SAL, SALAMANDRA, SALIVA, SALMÃO, SALTO, SAMSARA, SAPO, SARCÓFAGO, SÁTIRA, SCHEKINÁ, SECO, SEFIROT, SEGREDO, SEIO, SEIS, SELO DE SALOMÃO, SEMANA, SÊMEN, SERPENTE (Uróboro, Quetzalcoatl, Dioniso, caduceu, Temperança: sem obra), SÉSAMO, SESSENTA E QUATRO, SET, SETENTA, SETENTA E DOIS, SHALA, SICÔMORO, SID, SIEGFRIED, SIMETRIA, SIMORGH, SOBRANCELHAS, SOMA, SOPRO, STUPA, SUÁSTICA, SUBSTITUIÇÃO, SUDAÇÃO, TABACO, TABERNÁCULO, TABU, TÁBUA, TÁBULA, TABULEIRO, TACHO, TAMANDUÁ, TAMAREIRA, TAMBOR, TAMBORIL, TANCHAGEM, TÂNTALO, TAO, TAPETE, TAPIR, TARTARUGA, TEIXO, TELHA, TENDA, TEOGONIA, TESOURO, TETRAKTYS, TETRAZ, TEXUGO, TIARA, TIFÃO, TIJOLO, TÍLIA, TIRSO, TITÃS, TOMATE, TONSURA, TORI, TORNOZELO, TOTEM, TOUPEIRA, TRANÇA, TRAPÉZIO, TRÊS, TREVO, TRIÂNGULO, TRICÉFALO, TRIFORME, TRIGRAMA, TRIQUETRAQUE, TROLHA, VALQUÍRIAS, VAU, VERME, VERTICALIDADE, VESTES, VÍBORA, VIÚVA. Gemini 3ª tabela (títulos conferidos no acervo): aceitas e gravadas nos Blocos 215–220 QUATRO (Dürer, Quatro Apóstolos), RAIO (Poussin, Órion cego procurando pelo raio de sol), RODA (Burne-Jones, The Wheel of Fortune; Blake, Ezekiel's Wheels), RUIVO (Modigliani, Red-Haired Girl), SERPENTE/Uróboro (Füssli, Thor Battering the Midgard Serpent), TABACO (Almeida Júnior, Caipira picando fumo), TÁBULA (Mandalas · Europa, Representação teosófica da alquimia), TABULEIRO (Mondrian, Composition Checkerboard, Dark Colors), TIFÃO (Klimt, Os Poderes Hostis), TRÊS (Rafael e Rubens, As três Graças); rejeitadas SABÁ (o verbete é o sabá-descanso, não o das bruxas), QUATRO/As quatro feiticeiras, SERPENTE/Eve Tempted (não é Uróboro), RUPTURA/Moisés (a conferir no texto do verbete). Gemini 2ª tabela: aceitas PRESENTES (Botticelli, Graças), REBIS (Leonardo, Allegory of Joy and Sorrow), RECINTO (Böcklin, Sanctuary of Hercules), RETORNO (Rembrandt, Filho Pródigo); rejeitadas ORQUÍDEA, PERDA, QUERUBIM (putti/Cupido, não o querubim guardião), REPOUSO (o verbete é o repouso criador de Deus), RETÂNGULO, demais RETORNO; QUATRO já tinha obra. Gemini: Millais, The Return of the Dove to the Ark rejeitado para POMBO (é a pomba de Noé, verbete POMBA).
 
 ### Mapeamento de páginas dos recortes em PDF do Dicionário
@@ -468,7 +468,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 ## Estado do `main` em 15/12/2026 (commit 778b8e8)
 
 ### Concluído e já no `main`
-- O app tem 7.930 trechos em 24 livros: dic, liv, hom, oc9, oc12, oc5, bul, sha, oc6, oc83, oc3, oc71, oc72, cam, deu, mem, lib, hop, ste, hil, vfi, vff, oc81 e oc82.
+- **Em 27/12 o app tem 8.973 trechos em 39 livros**, todos legenda: dic 1989, liv 1036, hom 284, oc9 362, oc12 321, oc5 282, bul 533, sha 113, oc6 742, oc83 131, oc3 124, oc71 136, cam 345, deu 317, mem 78, lib 215, hop 36, ste 53, hil 259, vfi 32, vff 90, oc81 60, oc82 100, oc15 5, kast 52, oc92 53, bach 51, oc161 50, oc111 57, nise 97, vfa 62, oc10 107, kast2 51, edi 102, oc182 217, kat 75, vfp 146, kal 84, oc72 126. (Os números da tabela abaixo são de 15/12.)
 - Livros novos desde 14/12, todos conferidos no PDF:
 
 | Livro | Legendas |
@@ -510,17 +510,17 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
    - Trecho longo: as lâminas vão até 10 e levam só o começo. O passo Arte avisa isso, e o trecho inteiro fica na legenda. Passando de 2.200 caracteres, o contador da legenda fica vermelho; o corte com [...] é decisão do Arthur, o app não corta sozinho.
    - "Usar na legenda" (Biblioteca) já punha o trecho e a fonte antes da assinatura, nos dois modos (legenda automática e escrita à mão).
    - Corrigido também um erro que travava os "Trechos dos livros" do Ateliê desde a retirada das emoções dos trechos (`e` sem definição em `cruzamento.js`).
-2. **Kast:** extrair "A sombra em nós" (epub) e "O significado dos conflitos" (pdf, 116 págs.). Os arquivos foram enviados na sessão anterior. Numa sessão nova, é preciso enviá-los de novo.
+2. ~~**Kast**~~ **Feito:** `kast`, `kast2`, `kat` e `kal` estão no app.
 3. **Biblioteca, persistência:** o livro importado fica gravado só no armazenamento do app (`kvSet`: `jung:livros`, `jung:txt:*`, `jung:arq:*`). Ainda não foi confirmado que isso sobrevive ao fechar o app instalado no Windows, nem que existe salvamento em disco. A versão instalada no PC do usuário é antiga (ainda mostra Conceitos e a etiqueta Legenda). Instalador só quando o usuário pedir.
-4. **Obras sem descrição própria:** 5.666 de 7.080 obras (campo `desc` vazio em `src/acervo-ampliado.json`). Descrever só o que se vê na imagem e os dados confirmados, sem inferir pelo título.
+4. ~~**Obras sem descrição própria**~~ **Feito:** as 7.345 obras de `src/acervo-ampliado.json` têm descrição (campo `desc`) e miniatura.
 5. **Emoções das obras** (`src/emocoes-obras.json`, inferidas pelo título e pela descrição; desde 17/12 ligadas pelo Q-id da obra, não mais pela posição: 6 obras de Giotto estavam com as emoções da obra vizinha; 5.562 obras têm emoção, as entradas depois de 13/12 não têm). **Decisão do Arthur (17/12): as emoções ficam**, com o filtro de emoção.: perguntar ao usuário se saem, junto com o filtro de emoção do Acervo.
 6. **Mitos e Símbolos:**
-   - Sem trecho: o mito "prodigo" (nenhum livro do app trata do filho pródigo). "prisma" ganhou 11 (OC 9/1, OC 12 e os dois dicionários, pelo arco-íris e a cauda de pavão).
+   - Todos os 40 mitos e 100 símbolos têm trecho (27/12). "prisma" ganhou 11 (OC 9/1, OC 12 e os dois dicionários, pelo arco-íris e a cauda de pavão).
    - Com poucos trechos (menos de 5): gaiola 1, ampulheta 2, ruína 2, xadrez 3, cadeira 4, ouroboros 4, relógio 4; mitos atlas 2, sísifo 2, quíron 3, eco 4.
-   - Ligação mito/símbolo → obras do acervo: feita em 15/12 só por imagem e fonte verificável (ver "Mitos e Símbolos → obras" abaixo). Sem nenhuma obra que os retrate: mitos sisifo, puer, senex, grande-mae, hestia, graal, androgino; símbolos ouroboros, fio, narciso.
+   - Ligação mito/símbolo → obras do acervo: feita em 15/12 só por imagem e fonte verificável (ver "Mitos e Símbolos → obras" abaixo). Sem nenhuma obra que os retrate (27/12): mitos sisifo, puer, senex, grande-mae, hestia, graal, androgino; símbolos ouroboros, fio.
 7. **von Franz:** Interpretação conferida na imagem do PDF (16/12): trechos 15 a 21 corrigidos ("curopéias", "diabo, Em", aspas, trema; o 15 ganhou a frase do "Grande Juiz" e a do fogo como emoção, de que a conclusão depende), e o 21 ligado a Grande Mãe e mar. *O Feminino nos Contos de Fada* (vff): os 90 trechos conferidos na imagem do PDF (16/12), 217 erros de leitura corrigidos (acentos, vírgula no lugar de ponto, trema, letras trocadas); erros do próprio livro corrigidos também, a pedido do Arthur (16/12), sem Obs. editorial ("egípcios", "maldição de Apolo", "agressividade", "deixamos de ser bons"); "viscejam" fica como está.
 8. **Dicionário de Símbolos:** feito (16/12). As 11 bases viraram legenda, conferidas na imagem do livro. Nenhuma delas trata de mito ou símbolo da lista de Mitos e Símbolos, então não houve ligação nova.
-9. **Divisão do trabalho:** desde 15/12 o Arthur pediu que tudo seja feito nesta sessão (antes, OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 eram da outra sessão).
+9. ~~**Divisão do trabalho**~~ (OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 concluídos): desde 15/12 o Arthur pediu que tudo seja feito nesta sessão (antes, OC 7/1, OC 7/2, Bulfinch, Livro dos Símbolos e OC 3 eram da outra sessão).
 
 - **Texto da OC 10/4 (16/12):** `dados/fontes/oc10.txt` feito das duas versões .txt que o Arthur enviou. Texto da versão "cgjung" (menos erros de conversão: "eletr6nica", "H6rus", "totalidadade" etc. estão na outra), notas de rodapé e legendas dos quadros tiradas, §§ 589–824 postos pela versão "zlib" (a única que tem os números), capítulos em `⟦c …⟧`. As 47 palavras em que as versões discordam estão em `dados/revisao/oc10-diferencas-1612.txt`; erros claros de conversão comuns às duas (rn→m, "a santo"→"O santo", números de nota grudados etc.) foram corrigidos na fonte e listados em `/mnt/project-files/oc10-palavras-divergentes.md`. 96 trechos novos (16/12, pedido do Arthur): `dados/ferramentas/oc10/specNN.py` dizem os §§ e `monta.py` copia a citação da fonte (nunca digitada) para `parteNN.py`; `parte00` são os 4 antigos (ids oc10:1–4 mantidos). Epílogo (§§ 797–824, `spec08`) feito no mesmo dia, a pedido do Arthur: +13. Total oc10: 107, todos legenda (16/12: oito bases viraram legenda; as 6 que eram só relato de sonho ou enredo — sonhos 1–2 §627, aranha §666, dois sóis §683, sonho 7 §712, Angelucci §§797–798, Midwich §§821–822 — foram juntadas à legenda do comentário logo depois delas; por isso os ids oc10 a partir dessas posições foram renumerados e as ligações de mitos, símbolos e Índice remapeadas, nenhuma perdida), com 63 ligações novas a mitos e símbolos. Ficaram fora de propósito: sonho 6 (paciente em tratamento), trechos sobre doença de terceiros e a esposa de Angelucci. Títulos evitam palavras genéricas ("crianças", "nuvem") que o Índice ligaria a centenas de obras.
 
@@ -542,7 +542,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - Todos os 24 livros do app foram revistos: 1.470 ligações novas de trechos a mitos e símbolos (nenhuma tirada). Por livro: dic 243, deu 168, oc9 127, oc5 115, cam 115, oc12 100, bul 89, hom 84, lib 59, liv 151, hil 42, oc6 33, vff 29, oc82 22, oc71 21, oc83 20, hop 17, vfi 14, ste 9, oc81 3, oc3 3, sha 3, mem 3. O OC 7/2 será ligado depois de refeito (os ids mudam).
 - Critério: o trecho narra ou interpreta o mito ou o símbolo; menção de passagem e metáfora solta não ligam. Nos dicionários (dic, liv), liga pelo verbete. "sombra" = arquétipo junguiano; "nekyia" inclui viagem noturna e descida ao mundo dos mortos; "roma" = romã.
 
-### Descrições das obras pela imagem (15/12, em andamento)
+### Descrições das obras pela imagem (15/12, concluído)
 - As obras sem `desc` em `src/acervo-ampliado.json` recebem uma descrição feita olhando a miniatura (`src/miniaturas/<q>.webp`): só o que se vê (figuras, poses, roupas, cores, cenário, técnica quando é visível, inscrições legíveis). Nada de cena tirada do título e nada de interpretação simbólica.
 - Quando o campo `r` (Wikidata "retrata") traz nomes ou temas (itens com inicial maiúscula), a descrição termina com "Segundo o Wikidata, retrata: ...".
 - Obras cuja miniatura não mostra a obra (verso de painel, fragmento ilegível, foto da sala do museu) ficam sem descrição, listadas em `dados/obras-sem-descricao.json`.
@@ -569,16 +569,12 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - Os 16 antigos (222–241) saíram; as ligações deles passaram para a legenda nova que contém o texto (`dados/revisao/oc72/mapa-ids-2412.json`). Mitos +2 (herói, andrógino) e símbolos +3 (herói, máscara, espelho); nenhuma ligação tirada. `parte08.py` agora guarda só o Prefácio (oc72:1) e a nota da culpa prometeica (oc72:53).
 - O OC 7/2 está completo no app: 126 trechos, todos legenda (Prefácio, §§ 202–406 e Apêndice).
 
-### Próximo passo imediato
-Ordem que o Arthur definiu em 15/12:
-1. Descrições das obras sem `desc` em `src/acervo-ampliado.json` (pendência 4): só o que se vê na imagem (miniaturas em `src/miniaturas` ou imagem da fonte) e dados de fonte verificável; o que não der para confirmar fica numa lista à parte. Envio ao `main` em lotes.
-2. ~~Ligar cada mito e cada símbolo às obras que o retratam~~ (feito em 15/12).
-3. Agora: os livros da fila, começando pelo OC 7/2.
-
-Fila de livros:
-1. OC 7/2 O Eu e o Inconsciente: o Arthur enviou o .txt em 15/12. Já há 190 trechos no app; revisar esses trechos com a regra de legenda e acrescentar o que faltar, sem duplicar.
-2. OC 9/2 Aion: o Arthur enviou o .txt (convertido de PDF) em 15/12. Conferir erros de conversão antes de escolher as citações.
-3. Os dois livros de Kast (o Arthur precisa enviar os arquivos de novo).
+### Próximo passo imediato (27/12)
+A ordem de 15/12 (descrições das obras, ligação de mitos e símbolos às obras, OC 7/2, Aion e os livros de Kast) está toda feita. Em aberto, dependendo do Arthur:
+1. **Trechos a rever:** 171 em `dados/revisao/legendas-a-rever-2212.csv` (ver "Legendas a rever" no fim). Faltam as páginas ou o texto legível dos livros.
+2. **Edinger:** continuar a partir da p. 97, com as páginas que o Arthur mandar pelo chat.
+3. **Repositório privado:** o Arthur vai mudar; até lá, os textos-fonte dos livros não entram aqui.
+4. **Instalador:** só quando ele pedir. O último é o 1.0.153, de 18/12.
 
 ## Instruções do Arthur em 15/12 (noite)
 - Preferência de agora, não regra interna: trabalhar só pelo Claude Duet. Nas palavras dele: "trabalhar só para duet é só para agora, pode ser que mude, então não é regra interna. mas por agora eu quero assim".
@@ -653,6 +649,11 @@ Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1
 - 24/12: o Arthur vai deixar o repositório privado e liberou o envio de livros.
 - **Atenção (22/12): o repositório está PÚBLICO** (API do GitHub: visibility public), ao contrário do que se supunha desde 16/12. Não enviar texto de livro novo até o Arthur decidir.
 - **Luto: fases e chances do processo psíquico (Verena Kast)**, sigla `kal`, **concluído (22/12)**: 84 trechos em 6 partes, todos legenda, do EPUB do Drive (Vozes, 2026, trad. Markus A. Hediger; sem paginação, a Fonte traz capítulo e seção). Revisto no mesmo dia pela regra de legenda (eram 93): juntados os que dependiam de outro, completados os começos sem referente, e cada sonho de Elena abre com o parágrafo que apresenta Elena e Georg (`LONGE` em `gen_livro.py`). `kal/spec.py` diz onde cada citação começa e termina; `kal/mk.py` recorta do texto do EPUB. `fontes/kast-luto-conferido.txt` tem só os parágrafos citados. Mitos: nekyia, self-mandala, heroi, grande-mae; 16 símbolos. `integra_livro.py` não confunde mais "pelo" com PÊLO.
-- **Legendas a rever (22/12):** `dados/revisao/legendas-a-rever-2212.csv` lista, por sinais automáticos, trechos dos outros livros que abrem apontando para fora, começam no meio da frase ou terminam sem ponto. Conferir um a um no livro; mexer só com o ok do Arthur.
+- **Legendas a rever (22/12; revisão de 27/12, com o ok do Arthur):** `dados/revisao/legendas-a-rever-2212.csv` tinha 534 trechos e ficou com 171.
+  - Refeitos com o texto do livro: 344. Os que abriam no meio do raciocínio ganharam as frases anteriores (com § e página corrigidos na Fonte); os que paravam sem ponto foram até o fim da frase; onde só faltava o nome de quem se fala, ele entra entre colchetes ("Esse animal [o basilisco]", "[Henry]"); letra maiúscula nova depois de corte também vai entre colchetes ("[O] ouro é…").
+  - Repetidos juntados, com as ligações: oc3:93→92, oc3:104→103, oc3:67→68, oc3:118→117, cam:176→177, oc83:114 e 115→116, edi:47→93. Já se entendiam sozinhos e só saíram da lista: 11.
+  - **Faltam 171, por falta de fonte legível:** dic 57 (páginas 1–189), lib 54 (Livro Vermelho), hil 24 (Hillman), hom 19, hop 6 (Hopcke), vff 6 e vfi 3 (von Franz), liv 520 e 760 (trecho anterior ilegível no texto do PDF). Para resolver: páginas em partes de até 10 MB.
+  - Índice: 84 ligações apontavam para ids que não existem mais (oc81:61 e 63, oc82:102 e 103); saíram. Em 66 a obra já tinha o trecho certo (oc81:58 e 60, oc82:98 e 99); nas outras 18 a ligação vinha só do título da obra e já tinha sido retirada de propósito em 15/12. Causa corrigida em `integra_livro.py`.
+  - Os Docs do Drive, os `doc-trechos-*.txt` e as `parteNN.py` guardam o texto anterior desses trechos. Vale o que está em `src/trechos-livros.json` e `dados/trechos/`. Não rodar `integra_livro.py` de novo num livro já revisto sem antes levar a revisão para as partes.
 - Edinger (`edi`): o Arthur vai mandar o resto do livro pelo chat, dividido, a partir da p. 97 (não pegar do Drive).
 - Gemini: dois caminhos. (1) Sem chave: botões "Enviar ao Gemini" abrem gemini.google.com numa janela interna e colam o prompt (lib.rs `enviar_ao_gemini`, depende dos seletores do site); "Trazer imagem" pega a última imagem da pasta Downloads (até 2 h). (2) Com chave de API em Perfil: `gemini()` em app.js chama a API (modelos gemini-2.5-flash-image e gemini-2.5-flash) para gerar imagem e "ideias". A chave não entra no backup. Não testado com chave real.

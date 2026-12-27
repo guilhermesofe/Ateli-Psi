@@ -22,9 +22,9 @@ p=os.path.join(R,'src','trechos-livros.json'); TL=json.load(open(p))
 TL['trechos']=[t for t in TL['trechos'] if t['l']!=sig]+novos; TL['livros'][sig]=nome
 def norm(s):
     s=unicodedata.normalize('NFD',s.lower()); return ''.join(c for c in s if not unicodedata.combining(c))
-ids={t['id'] for t in novos}; lig=0
+lig=0
 for q,v in TL['indice'].items():
-    v['t']=[x for x in v['t'] if x not in ids]
+    v['t']=[x for x in v['t'] if not x.startswith(sig+':')]  # pelo prefixo: se o livro encolheu, os ids antigos também saem
     for w in v.get('v',[]):
         c=norm(w)
         if len(c)<4 or c in ('homem','pelo'): continue  # 'pelo' (por + o) não é o verbete PÊLO

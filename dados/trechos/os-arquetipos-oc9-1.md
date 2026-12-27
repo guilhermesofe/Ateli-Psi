@@ -123,13 +123,13 @@ Trechos — OC 9/1 Os Arquétipos e o Inconsciente Coletivo (C. G. Jung)
 
 ### Trecho 12 — O sopro do pneuma sobre o lago escuro e o Pã africano
 
-- **Fonte:** C. G. Jung, OC 9/1 — I. Sobre os arquétipos do inconsciente coletivo (§§ 33 e 35)
+- **Fonte:** C. G. Jung, OC 9/1 — I. Sobre os arquétipos do inconsciente coletivo (§§ 32–35)
 - **Classificação Taxonômica:** 10.4. Pã, Natureza Pânica, Música Pastoral e Instinto Lúdico
 - **Âncora editorial (Ateliê Psi):** Quando a alma desce às águas escuras do vale, o vento espontâneo do espírito sopra como um Pã noturno que toca sua flauta e desperta o temor sagrado.
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Portanto, o caminho da alma que procura o pai perdido - tal como Sofia procurando Bythos - leva à água, ao espelho escuro que repousa em seu fundo. [...] O sopro do espírito que passa sobre a superfície escura é sinistro, como tudo aquilo cuja causa não somos ou então desconhecemos. [...] Os anciãos da tribo dos elgonyi, no Quênia, descreveram-me o deus noturno como aquele que 'provoca o medo'. 'Ele chega a nós', diziam, 'como uma rajada fria de vento que nos faz tiritar, ou então passa assobiando em redemoinho pelo capim alto'; um Pan africano que na hora fantasmagórica do meio-dia toca sua flauta, assustando os pastores."
+> "O espírito pode reivindicar legitimamente o patrias potestas (pátrio poder) sobre a alma; não, porém, o intelecto nascido da terra, por ser espada ou martelo do homem e não um criador de mundos espirituais, um pai da alma. No tocante a isso, Klages acertou no alvo e Scheler, com seu restabelecimento do espírito, foi suficientemente modesto, pois ambos são filhos de uma época na qual o espírito não paira mais no alto, mas está embaixo, não é mais fogo, mas se tornou água. Portanto, o caminho da alma que procura o pai perdido - tal como Sofia procurando Bythos - leva à água, ao espelho escuro que repousa em seu fundo. [...] O sopro do espírito que passa sobre a superfície escura é sinistro, como tudo aquilo cuja causa não somos ou então desconhecemos. [...] Os anciãos da tribo dos elgonyi, no Quênia, descreveram-me o deus noturno como aquele que 'provoca o medo'. 'Ele chega a nós', diziam, 'como uma rajada fria de vento que nos faz tiritar, ou então passa assobiando em redemoinho pelo capim alto'; um Pan africano que na hora fantasmagórica do meio-dia toca sua flauta, assustando os pastores."
 
 ### Trecho 13 — O Hino da Pérola: mergulhar no poço guardado pelo dragão
 
@@ -884,7 +884,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** base
 - **Citação completa:**
 
-> "Trata-se de um relaxamento da tensão da consciência, que pode ser comparada com uma baixa leitura barométrica, pressagiando mau tempo. O tônus cedeu, o que é sentido subjetivamente como peso, morosidade e depressão. Não se tem mais nenhum desejo ou coragem de enfrentar as tarefas do dia. A pessoa se sente como chumbo porque nenhuma parte do corpo parece disposta a mover-se, e isso é devido ao fato de não haver mais qualquer energia disponível. Este fenômeno bem conhecido corresponde à lost of soul do primitivo. [...] O abaissement sempre tem uma influência limitadora sobre a personalidade global. Diminui a autoconfiança e a iniciativa e limita o horizonte espiritual através de um egocentrismo crescente."
+> "Um exemplo da alteração da personalidade no sentido da diminuição é-nos dado por aquilo que a psicologia primitiva conhece como lost of soul (perda de alma). A condição peculiar implícita neste termo corresponde na mente do primitivo à suposição de que a alma se foi, tal como um cachorro que foge à noite de seu dono. A tarefa do xamã é então capturar a fugitiva e trazê-la de volta. Muitas vezes a perda ocorre subitamente e se manifesta através de um mal-estar geral. O fenômeno se conecta estreitamente com a natureza da consciência primitiva, desprovida da firme coerência da nossa própria consciência. Possuímos controle sobre o nosso poder voluntário, mas o primitivo não o tem. São necessários exercícios complicados para que ele possa concentrar-se em qualquer atividade consciente e intencional que não seja apenas emocional e instintiva. Nossa consciência é mais segura e confiável neste aspecto. No entanto algo semelhante pode ocorrer ocasionalmente com o homem civilizado, só que não o descrevemos como uma lost of soul, mas como um abaissement du niveau mental, termo que Janet designou para este fenômeno. Trata-se de um relaxamento da tensão da consciência, que pode ser comparada com uma baixa leitura barométrica, pressagiando mau tempo. O tônus cedeu, o que é sentido subjetivamente como peso, morosidade e depressão. Não se tem mais nenhum desejo ou coragem de enfrentar as tarefas do dia. A pessoa se sente como chumbo porque nenhuma parte do corpo parece disposta a mover-se, e isso é devido ao fato de não haver mais qualquer energia disponível. Este fenômeno bem conhecido corresponde à lost of soul do primitivo. [...] O abaissement sempre tem uma influência limitadora sobre a personalidade global. Diminui a autoconfiança e a iniciativa e limita o horizonte espiritual através de um egocentrismo crescente."
 
 ### Trecho 86 — Crescer com a grandeza da tarefa: a ampliação que vem de dentro
 
@@ -894,7 +894,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Quanto mais seguirmos esta receita, pensando que todo acréscimo só vem de fora, tanto mais empobrecemos interiormente. Assim, pois, se formos tocados por uma grande ideia de fora, devemos compreender que ela só nos toca porque há algo em nós que lhe corresponde e vai ao seu encontro. Possuir disponibilidade anímica significa riqueza: não o acúmulo de coisas conquistadas. [...] A verdadeira ampliação da personalidade é a conscientização de um alargamento que emana de fontes internas. [...] Por isso diz-se com razão que o homem cresce com a grandeza de sua tarefa. Mas ele deve ter dentro de si a capacidade de crescer, senão nem a mais árdua tarefa servir-lhe-á de alguma coisa. No máximo, ela o destruirá."
+> "A personalidade, no início, é raramente aquilo que será mais tarde. Por isso existe pelo menos na primeira metade da vida a possibilidade de ampliação ou modificação da mesma. Ela pode ocorrer por influência exterior e isso através de novos conteúdos vitais que afluem e são assimilados. Neste caminho pode-se fazer a experiência de um acréscimo essencial da personalidade. Por isso é frequente supor que tal ampliação venha exclusivamente de fora e nisto se baseia o preconceito de que nos tornamos uma personalidade na medida em que recolhermos maximamente as experiências. Quanto mais seguirmos esta receita, pensando que todo acréscimo só vem de fora, tanto mais empobrecemos interiormente. Assim, pois, se formos tocados por uma grande ideia de fora, devemos compreender que ela só nos toca porque há algo em nós que lhe corresponde e vai ao seu encontro. Possuir disponibilidade anímica significa riqueza: não o acúmulo de coisas conquistadas. [...] A verdadeira ampliação da personalidade é a conscientização de um alargamento que emana de fontes internas. [...] Por isso diz-se com razão que o homem cresce com a grandeza de sua tarefa. Mas ele deve ter dentro de si a capacidade de crescer, senão nem a mais árdua tarefa servir-lhe-á de alguma coisa. No máximo, ela o destruirá."
 
 ### Trecho 87 — A estrada de Damasco: quando o botão se abre em flor
 
@@ -1044,7 +1044,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Não precisamos ser doentes mentais para ouvir a sua voz. Muito pelo contrário, ouvi-la é a coisa mais simples e natural. Podemos por exemplo fazer uma pergunta à qual ele responde. O fluxo das ideias continua como em uma conversa comum. Podemos chamá-la uma mera 'associação' ou um 'solilóquio' ou uma 'meditação' dos antigos alquimistas, que designavam o parceiro do diálogo como 'aliquem alium internum', como um outro interior. [...] Ou então pensamos: 'trata-se apenas de meus pensamentos', mesmo que um exame mais acurado revele que se trata de pensamentos rejeitados ou jamais admitidos conscientemente; como se tudo o que fosse psíquico pertencesse à alçada do eu!"
+> "O homem é o par de um Dioscuro, em que um é mortal e o outro, imortal; sempre estão juntos e apesar disso nunca se transformam inteiramente num só. Os processos de transformação pretendem aproximar ambos, a consciência porém resiste a isso, porque o outro lhe parece de início como algo estranho e inquietante, e não podemos nos acostumar à ideia de não sermos senhores absolutos na própria casa. Sempre preferiríamos ser “eu” e mais nada. Mas confrontamo-nos com o amigo ou inimigo interior, e de nós depende ele ser um ou outro. Não precisamos ser doentes mentais para ouvir a sua voz. Muito pelo contrário, ouvi-la é a coisa mais simples e natural. Podemos por exemplo fazer uma pergunta à qual ele responde. O fluxo das ideias continua como em uma conversa comum. Podemos chamá-la uma mera 'associação' ou um 'solilóquio' ou uma 'meditação' dos antigos alquimistas, que designavam o parceiro do diálogo como 'aliquem alium internum', como um outro interior. [...] Ou então pensamos: 'trata-se apenas de meus pensamentos', mesmo que um exame mais acurado revele que se trata de pensamentos rejeitados ou jamais admitidos conscientemente; como se tudo o que fosse psíquico pertencesse à alçada do eu!"
 
 ### Trecho 102 — Nem desvario nem voz de Deus: o diálogo verdadeiro com o outro
 
@@ -1180,7 +1180,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Mas devemos lembrar que Chadir e Dhulkarnain são o grande par de amigos que é comparado com razão por Vollers aos Dioscuros. [...] Dhulkarnain caminha em direção ao poente e, em seguida, ao nascente. Ele descreve portanto o caminho da renovação do Sol através de morte e escuridão para uma nova ascensão. Isso alude novamente ao fato de que é Chadir que ajuda o homem, não só nas necessidades do corpo, mas também no sentido de seu renascimento."
+> "Encontramos de novo aqui uma daquelas incoerências que não são raras no Corão. Como podemos interpretar esta passagem aparentemente abrupta para o Dhulkarnain, o Bicornudo, isto é, Alexandre, o Grande? Independentemente do anacronismo inacreditável (a cronologia de Maomé deixa em geral muito a desejar) não se vê bem como Alexandre é trazido para esse contexto. Mas devemos lembrar que Chadir e Dhulkarnain são o grande par de amigos que é comparado com razão por Vollers aos Dioscuros. [...] Dhulkarnain caminha em direção ao poente e, em seguida, ao nascente. Ele descreve portanto o caminho da renovação do Sol através de morte e escuridão para uma nova ascensão. Isso alude novamente ao fato de que é Chadir que ajuda o homem, não só nas necessidades do corpo, mas também no sentido de seu renascimento."
 
 ### Trecho 115 — O perigo da inflação: confundir o eu com o si-mesmo
 
@@ -1878,7 +1878,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** base
 - **Citação completa:**
 
-> "Por outro lado, o conto mostra que o homem só pode conseguir a totalidade, num sentido de inteireza, através da inclusão do espírito sombrio, e que este último até mesmo representa uma causa instrumentalis da individuação salvífica. [...] O conto no entanto mostra como proceder se quisermos superar o poder do espírito sombrio: devemos utilizar os seus métodos contra ele mesmo [...]."
+> "Não é difícil ver que na imagem do segundo par régio há uma correspondência à ideia eclesiástica de noivo e noiva, e na imagem do caçador e da bruxa há uma distorção do pensamento cristão rumo a um wotanismo inconsciente atávico. O fato de tratar-se de um conto alemão torna o caso particularmente interessante, na medida em que o mesmo wotanismo foi o padrinho psicológico do nacional-socialismo. Este trouxe claramente aos olhos do mundo a distorção para o ponto mais baixo. Por outro lado, o conto mostra que o homem só pode conseguir a totalidade, num sentido de inteireza, através da inclusão do espírito sombrio, e que este último até mesmo representa uma causa instrumentalis da individuação salvífica. [...] O conto no entanto mostra como proceder se quisermos superar o poder do espírito sombrio: devemos utilizar os seus métodos contra ele mesmo [...]."
 
 ### Trecho 183 — O demonismo do espírito humano "sensato"
 
@@ -1928,13 +1928,13 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 
 ### Trecho 187 — A festa dos loucos: o bispo das crianças e o papa dos tolos
 
-- **Fonte:** C. G. Jung, OC 9/1 — IX. A psicologia da figura do trickster (§ 458)
+- **Fonte:** C. G. Jung, OC 9/1 — IX. A psicologia da figura do trickster (§§ 457–458)
 - **Classificação Taxonômica:** 8.2. Rito Comunitário, Festa Popular, Jogo e Trabalho Cotidiano
 - **Âncora editorial (Ateliê Psi):** Entre o santo e o tolo há uma relação de compensação: por alguns dias, a própria Igreja medieval inverteu sua hierarquia.
 - **Uso:** legenda
 - **Citação completa:**
 
-> "É esta inversão do sem-sentido para o pleno-sentido que mostra a relação compensatória do 'trickster' para com o 'santo', a qual no início da Idade Média já levava a estranhos costumes eclesiásticos, baseados na memória das Saturnalia da Antiguidade. [...] Nessa ocasião era escolhido um episcopus puerorum (bispo das crianças) no dies innocentium, paramentado com vestes pontificais. [...] No fim do século XII, o primeiro já havia degenerado numa verdadeira festa de loucos (festa stultorum)."
+> "No caráter do xamã e do curandeiro há algo de “trickster”, pois eles também pregam peças maldosas aos que a eles recorrem, para depois sucumbirem à vingança dos prejudicados. Sua profissão, portanto, acarreta às vezes perigo de vida. Além disso, as técnicas xamânicas causam frequentemente desgraças e até mesmo tormentos ao curandeiro. Em todo caso, the making of a medicine-man significa em muitos lugares do mundo uma tal tortura corporal e anímica que, segundo parece, produz danos psíquicos permanentes. O “aproximar-se do salvador” é, pelo contrário – confirmando a verdade mítica – o fato de que o feridor e ferido cura, e o que padece repara ou remedia o sofrimento. Esses traços mitológicos atingem até as mais elevadas esferas do desenvolvimento espiritual e religioso. Examinando-se mais acuradamente os traços demoníacos de Javé no Antigo Testamento, encontraremos alguns sinais da imprevisibilidade, da inútil mania de destruição e do sofrimento autoinflingido do “trickster”, juntamente com o desenvolvimento gradual rumo ao salvador e sua humanização. É esta inversão do sem-sentido para o pleno-sentido que mostra a relação compensatória do 'trickster' para com o 'santo', a qual no início da Idade Média já levava a estranhos costumes eclesiásticos, baseados na memória das Saturnalia da Antiguidade. [...] Nessa ocasião era escolhido um episcopus puerorum (bispo das crianças) no dies innocentium, paramentado com vestes pontificais. [...] No fim do século XII, o primeiro já havia degenerado numa verdadeira festa de loucos (festa stultorum)."
 
 ### Trecho 188 — A festa do asno e o padre que relincha
 
@@ -2090,7 +2090,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** base
 - **Citação completa:**
 
-> "Pelo contrário, tornou-se evidente que o todo deve necessariamente incluir tanto o campo imprevisível dos acontecimentos inconscientes, como a consciência, o eu só podendo ser o centro da consciência."
+> "Há muitas provas de que a consciência está longe de abranger a totalidade da psique. Muitas coisas acontecem num estado de semiconsciência, e outras tantas sucedem inconscientemente. A investigação cuidadosa dos fenômenos das personalidades duplas e múltiplas, por exemplo, produziu uma quantidade de material comprovante. (Remeto o leitor às obras de Pierre Janet, Théodore Flournoy, Morton Prince e outros.) Em todo caso a psicologia médica foi profundamente marcada pela importância de tais fenômenos, que provocam todo tipo de sintomas psíquicos e fisiológicos. Nessas circunstâncias tornou-se insustentável supor um eu que expressasse a totalidade psíquica. Pelo contrário, tornou-se evidente que o todo deve necessariamente incluir tanto o campo imprevisível dos acontecimentos inconscientes, como a consciência, o eu só podendo ser o centro da consciência."
 
 ### Trecho 203 — Amor e ódio bastam para a troca entre o eu e o inconsciente
 
@@ -2210,7 +2210,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** base
 - **Citação completa:**
 
-> "Essa localização explica suficientemente a sua estranheza: animus e anima trazem à consciência efêmera uma vida psíquica desconhecida, pertencente a um passado longínquo. É o espírito de nossos ancestrais desconhecidos, seu modo de pensar e sentir, seu modo de vivenciar vida e mundo, deuses e homens."
+> "Examinando seus conteúdos [de animus e anima], isto é, o material de fantasia que constitui sua fenomenologia, encontramos inúmeras conexões arcaicas e históricas, isto é, imagens de natureza arquetípica. Este fato curioso permite que tiremos conclusões referentes à “localização” de animus e anima dentro da estrutura psíquica: ambos vivem e funcionam evidentemente nas camadas mais profundas do inconsciente, em especial naquele substrato filogenético que designei por inconsciente coletivo. Essa localização explica suficientemente a sua estranheza: animus e anima trazem à consciência efêmera uma vida psíquica desconhecida, pertencente a um passado longínquo. É o espírito de nossos ancestrais desconhecidos, seu modo de pensar e sentir, seu modo de vivenciar vida e mundo, deuses e homens."
 
 ### Trecho 215 — O corpo e a psique como museus da história
 
@@ -2336,7 +2336,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Sei apenas que tais soluções só são possíveis por um caminho individual, imprevisível. Não podemos conjecturar acerca dos caminhos nem dos meios de chegar a eles e muito menos sabê-los de antemão."
+> "Como a senhora X havia descoberto sozinha o método há muito por mim empregado da imaginação ativa, pude ligar a problemática em curso justamente no ponto indicado pelo quadro: ela está detida no inconsciente e espera de mim a ajuda mágica de um feiticeiro. Uma vez que seu conhecimento psicológico referente a interpretações possíveis a punha a par das interpretações viáveis, não foi preciso nem mesmo um piscar de olhos compreensivo, para trazer à luz o subentendido da vara mágica salvadora. O simbolismo sexual que tem importância máxima para muitos temperamentos ingênuos não significava para ela nenhuma descoberta. Ela tinha chegado ao ponto de saber que em seu caso uma tal explicação – por mais verdadeira que fosse em outros casos – não tinha significado algum. Ela não queria saber como uma libertação em geral seria possível, mas sim como e de que modo uma libertação poderia realizar-se em seu caso. Eu o sabia tão pouco quanto ela. Sei apenas que tais soluções só são possíveis por um caminho individual, imprevisível. Não podemos conjecturar acerca dos caminhos nem dos meios de chegar a eles e muito menos sabê-los de antemão. Tal saber é coletivo, baseado na experiência da média e pode ser totalmente inadequado e mesmo incorreto no caso individual. E se além do mais levarmos em conta a sua idade, é melhor desistir de início de soluções pré-fabricadas e de oferecer verdades genéricas que a paciente conhece tão bem quanto o médico. Uma longa experiência ensinou-me a renunciar em tais casos a todo saber por antecipação, a fim de dar passagem ao inconsciente. A vida instintiva já atravessou tantas vezes sem perigo algum a problemática dessa idade, de modo que podemos presumir com segurança que os processos de transformação, os quais possibilitam esta passagem, já estão há muito tempo preparados no inconsciente, apenas esperando o momento para entrar em ação."
 
 ### Trecho 227 — Renunciar ao saber antecipado
 
@@ -2366,7 +2366,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Sugeri também que não tivesse receio de utilizar cores fortes, uma vez que eu sabia, por experiência, serem as cores intensas as prediletas do inconsciente."
+> "Recomendei por isso à senhora X que não parasse na mera imagem fantasiosa do ato de libertação, mas que tentasse representá-lo pictoricamente. Não podia imaginar como seria essa representação e era melhor assim, porque de outro modo eu teria posto a senhora X em caminhos falsos por mera solicitude. Ela achou esta tarefa muito difícil por causa de suas inibições no tocante ao desenhar. Aconselhei-a por isso a contentarse com o possível e a fazer uso de sua fantasia, a fim de contornar as dificuldades técnicas. O objetivo deste conselho era trazer o máximo de sua fantasia para o quadro, pois o inconsciente obtém desse modo a melhor ocasião de revelar seus conteúdos. Sugeri também que não tivesse receio de utilizar cores fortes, uma vez que eu sabia, por experiência, serem as cores intensas as prediletas do inconsciente. A partir disto ela criou um novo quadro. Quadro 2 Novamente os blocos de pedra, as formas redondas e pontiagudas; os primeiros não são mais ovos, mas rotundidades perfeitas, e as últimas têm na ponta uma luz intensa. Uma das formas redondas distingue-se pelo fato de um raio dourado removêla ao explodir. Não há mais feiticeiro, nem vara mágica. A relação pessoal comigo parece haver desaparecido. O quadro representa agora um processo de natureza impessoal."
 
 ### Trecho 230 — A alma esférica e de muitos olhos
 
@@ -2672,7 +2672,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** base
 - **Citação completa:**
 
-> "Voltar as costas para o mal sem mais, a fim de poder assim evitá-lo, pertence ao vasto arsenal de ingenuidades antiquadas. Trata-se de uma política de avestruz, que não afeta de maneira nenhuma a realidade do mal."
+> "O problemático neste quadro é o fato de a serpente negra encontrar-se fora da totalidade do símbolo do círculo. Na realidade, a serpente deveria estar incluída, para que a totalidade fosse realmente estabelecida. Se nos lembrarmos, porém, do significado desfavorável já mencionado da serpente, torna-se compreensível que sua inclusão na totalidade psíquica acarrete certas dificuldades. Se a nossa conjetura sobre o movimento sinistrogiro for correta, revelar-se-ia uma certa tendência à profundidade e ao aspecto sombrio do espírito, com os quais a serpente negra poderia ser assimilada. Ela representa, tal como o diabo na teologia cristã, a sombra que neste caso ultrapassaria muito a sombra pessoal, podendo ser comparada por isso com um princípio como o do mal. Trata-se da sombra colossal projetada pelo homem, a qual o nosso tempo teve que experimentar de um modo chocante. Incluir esta sombra em nosso cosmos não é simples. Voltar as costas para o mal sem mais, a fim de poder assim evitá-lo, pertence ao vasto arsenal de ingenuidades antiquadas. Trata-se de uma política de avestruz, que não afeta de maneira nenhuma a realidade do mal. O mal é o oposto necessário do bem; sem ele não existiria o bem. Nem mesmo podemos prescindir do primeiro."
 
 ### Trecho 260 — Uma árvore cresce no meio do estúdio
 
@@ -2868,7 +2868,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "O pensamento é claro: o branco não existe sem o preto, nem o diabo sem a santidade. Os opostos são irmãos [...]"
+> "Um paralelo com o Oriente budista não pode ser feito aqui, pois o mandala está dividido em uma metade superior e uma inferior. Em cima, brilham como córtices esféricas as cores do arco-íris, embaixo, os córtices são constituídos de terra marrom. Em cima, flutuam os três pássaros brancos = pneumata significando a Trindade, embaixo aparece o bode acompanhado dos dois corvos (de Wotan) e um rolo de serpentes. Isto não é a imagem do santo budista, mas sim do homem ocidental de cunho cristão, cuja luz projeta uma sombra escura. Além disso, os três pássaros flutuam em um céu totalmente negro, e o bode de tonalidade cinzenta escura encontra-se em um campo de cor laranja clara. Esta curiosamente é a cor da veste do monge budista, o que certamente não corresponde a alguma intenção consciente da pintora. O pensamento é claro: o branco não existe sem o preto, nem o diabo sem a santidade. Os opostos são irmãos dos quais o Oriente procura livrar-se através do seu nirdvandva (“livre dos dois”) e seu neti-neti (“nem isto, nem isto”, isto é, nem isto nem aquilo) os quais o taoismo leva em conta de modo numinoso."
 
 ### Trecho 279 — O entusiasmo é a fonte do belo
 
@@ -3064,7 +3064,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Vês que essa pessoa acredita ser um só (mas) não é apenas um, pois nele aparecem tantas pessoas quantos são os modos de seu comportamento [...]"
+> "A mesma ideia ressurge em outra passagem, mas agora sob a forma de uma constatação psicológica: “Vê a expressão do rosto daquele que ora está irado, ora triste, e em seguida de novo alegre e outra vez perturbado e de novo tranquilo... Vês que essa pessoa acredita ser um só (mas) não é apenas um, pois nele aparecem tantas pessoas quantos são os modos de seu comportamento, porque segundo a Escritura também ‘insipiens sicut luna mutatur’, o louco muda como a Lua... Imutável é Deus, e por isso é chamado o Uno, porque não se modifica."
 
 ### Trecho 298 — A individuação subordina o múltiplo ao Uno
 
@@ -3697,7 +3697,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** base
 - **Citação completa:**
 
-> "Causas semelhantes têm efeitos semelhantes, e as situações psicológicas semelhantes servem-se do mesmo simbolismo"
+> "Causas semelhantes têm efeitos semelhantes, e as situações psicológicas semelhantes servem-se do mesmo simbolismo, o qual por sua vez está a seu lado nos fundamentos arquetípicos, como já indiquei no caso da alquimia."
 
 ### Trecho 360 — Pintadas com o maior amor
 
@@ -3707,7 +3707,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Além disso é possível intuir com um pouco de sensibilidade o sentido mais profundo que o autor tenta expressar através dessas imagens, muitas vezes pintadas com o maior amor, embora com mãos desajeitadas. Trata-se de yantras no sentido indiano, isto é, de instrumentos de meditação para mergulhar em si mesmo [...]. Expressam por conseguinte a ideia do refúgio seguro, da reconciliação interior e da totalidade."
+> "O significado funcional dos mandalas dispensa muitas palavras. Já tratei várias vezes desse tema. Além disso é possível intuir com um pouco de sensibilidade o sentido mais profundo que o autor tenta expressar através dessas imagens, muitas vezes pintadas com o maior amor, embora com mãos desajeitadas. Trata-se de yantras no sentido indiano, isto é, de instrumentos de meditação para mergulhar em si mesmo [...]. Expressam por conseguinte a ideia do refúgio seguro, da reconciliação interior e da totalidade."
 
 ### Trecho 361 — Eu a designei inconsciente coletivo
 
@@ -3727,7 +3727,7 @@ Obra sugerida: Ticiano, Assunção da Virgem (Assunta), 1516–1518, óleo sobre
 - **Uso:** legenda
 - **Citação completa:**
 
-> "Penetrando mais profundamente nas camadas interiores da alma, deparamos com estratos históricos que não constituem letra morta, mas continuam vivos e atuantes em todo ser humano"
+> "Penetrando mais profundamente nas camadas interiores da alma, deparamos com estratos históricos que não constituem letra morta, mas continuam vivos e atuantes em todo ser humano; ultrapassam nossa possibilidade de apreensão, no estado atual de nossos conhecimentos."
 
 
 ## Bloco 18 — — §§ 713–718 (Anexo: Mandalas)
