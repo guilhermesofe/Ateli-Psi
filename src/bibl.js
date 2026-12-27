@@ -63,8 +63,13 @@ async function reindexar(i) {
   if (!buf) return toast('Não encontrei o arquivo deste livro para ler de novo');
   if (!confirm(`Ler “${l.titulo}” de novo (novo OCR)? Título, autor, volume, edição, ano e deslocamento serão mantidos.`)) return;
   const manter = { titulo: l.titulo, autor: l.autor, vol: l.vol, edicao: l.edicao, ano: l.ano, offset: l.offset, txtNome: l.txtNome };
-  LIVROS.splice(i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); TXT.delete(l.id); TXTN?.delete?.(l.id); if (typeof IDX !== 'undefined') IDX = null;
+  /* lê primeiro; o livro antigo só sai se o novo entrou (antes ele saía antes, e uma leitura que falhasse fazia o livro sumir) */
+  const antes = new Set(LIVROS.map(x => x.id));
   await importarLivros([{ name: l.arquivo || l.titulo + '.pdf', size: buf.byteLength, daPasta: !!l.daPasta, raiz: l.raiz, arrayBuffer: async () => buf }], { forcar: true, manter });
+  const novo = LIVROS.find(x => !antes.has(x.id)); if (!novo) return;
+  const k = LIVROS.findIndex(x => x.id === l.id); if (k >= 0) { LIVROS.splice(k, 1); LIVROS.splice(LIVROS.indexOf(novo), 1); LIVROS.splice(k, 0, novo); }
+  await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN?.delete?.(l.id); if (typeof IDX !== 'undefined') IDX = null;
+  jRes = null; jUltimos = []; if (view === 'jung') { if (jQ) await fazBusca(); else render(); }
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-act="jReindex"]'); if (b) reindexar(+b.dataset.i); });
 

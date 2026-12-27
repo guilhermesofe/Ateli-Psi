@@ -564,7 +564,7 @@ document.addEventListener('click', async e => {
   if (a === 'jImport') return modalImport();
   if (a === 'jImpEsc') return $('#jArq').click();
   if (a === 'jImpOk') { const f = window._impArq || []; if (!f.length) return toast('Selecione ou arraste o livro.'); const d = {}; document.querySelectorAll('#ficha [data-imp]').forEach(x => d[x.dataset.imp] = x.value.trim()); fecharFicha(); window._impArq = null; const m = {}; for (const k in d) if (d[k]) m[k] = k === 'offset' ? +d[k] || 0 : d[k]; return importarLivros(f, { manter: m }); }
-  if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); return render(); }
+  if (a === 'jRmLivro') { const l = LIVROS[+b.dataset.i]; if (!confirm(`Remover "${l.titulo}" da biblioteca?`)) return; LIVROS.splice(+b.dataset.i, 1); await kvSet('jung:livros', LIVROS); await kvSet('jung:txt:' + l.id, undefined); await kvSet('jung:arq:' + l.id, undefined); TXT.delete(l.id); TXTN.delete(l.id); /* a pesquisa aberta ainda apontava para o livro removido e travava a tela */ jRes = null; jUltimos = []; return jQ && LIVROS.length ? fazBusca() : render(); }
   if (a === 'jCitar') { const c = todasCitacoes()[+b.dataset.c]; poeCitacao(p, c[0], refCit(c)); save(); toast('Trecho e referência adicionados à legenda'); return render(); }
   if (a === 'jTiraCit') { delete p.citacao; p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'jUsarTrecho' || a === 'jCopiar') {
