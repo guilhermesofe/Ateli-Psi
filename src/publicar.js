@@ -24,7 +24,7 @@ setInterval(() => {
 const travado = () => { const p = typeof P === 'function' ? P() : null; return !!p?.trancado; };
 /* o que se pode fazer num post trancado: navegar, ver, exportar, destrancar, marcar publicado */
 const TRAVA_OK = '[data-act=passo],[data-act=postPassa],[data-act=postLista],[data-act=novo],[data-act=novoIr],[data-act=fxDestrancar],[data-act=fxInsta],[data-act=fxExcluir],[data-act=postExclui],[data-act=slot],[data-act=expUm],[data-act=expTodos],[data-pub],[data-sugfil],[data-edrola],[data-act=ficha],[data-act=ampVer],[data-ref-ficha],[data-act=fechaFicha],[data-act=artista],[data-act=faixaAcTog],[data-act=abrePost],[data-act=irPara],[data-ficha-novo],.cpost,.cpost *,[data-act=postEscolhe],[data-mtira],[data-mtira] *';
-const naAreaTravavel = el => !el.closest?.('[data-pubdata]') && (el.closest?.('#view') && ['atelie', 'montagem'].includes(view)) || el.closest?.('#editor,.lmodal') || el.closest?.('[data-ficha-arte]');
+const naAreaTravavel = el => !el.closest?.('[data-pubdata]') && (el.closest?.('#view') && ['atelie', 'montagem'].includes(view)) || el.closest?.('#editor,.lmodal') || el.closest?.('[data-ficha-arte],[data-act="jCitar"],[data-act="jUsarTrecho"],[data-act="jTemaFrase"],[data-ft="leg"],[data-ft="post"]');
 const avisaTrava = () => toast('Post trancado. Destranque em Publicar › Finalizar para editar.');
 window.addEventListener('click', e => {
   if (!travado()) return; const t = e.target; if (!naAreaTravavel(t)) return;
@@ -66,7 +66,7 @@ const botaoPub = p => p.status === 'publicado'
   ? `<span class="linha" style="gap:6px;display:inline-flex;align-items:center"><label class="peq" style="margin:0" title="Data em que o post saiu no Instagram">✓ Publicado em <input type="date" data-pubdata="${p.id}" value="${esc(p.publicadoEm || '')}" max="${new Date().toISOString().slice(0, 10)}" style="width:auto;padding:2px 6px"></label><button class="mini sec" data-pub="nao" data-id="${p.id}" title="Desmarcar">desmarcar</button></span>`
   : `<button class="mini pri" data-pub="sim" data-id="${p.id}">Marcar como publicado</button>`;
 function poePublicado() {
-  if (view === 'atelie') { const p = P(), fim = document.querySelector('.fxfim .linha'); if (p && fim && !fim.querySelector('[data-pub]')) fim.insertAdjacentHTML('afterbegin', botaoPub(p)); }
+  if (view === 'atelie') { const p = P(), fim = document.querySelector('.fxfim .linha'); if (p && fim && !fim.querySelector('[data-pub]')) (fim.querySelector('[data-act="fxInsta"]') || fim.firstElementChild).insertAdjacentHTML('afterend', botaoPub(p).replace('mini pri', '').replace('>Marcar', '>2. Marcar')); }
   if (view === 'montagem') { const p = P(), st = document.getElementById('status'); if (p && st && p.status === 'publicado' && !st.parentElement.querySelector('[data-pubdata]')) st.insertAdjacentHTML('afterend', botaoPub(p)); }
   if (view === 'inicio') {
     document.querySelectorAll('.destaque [data-act=abrePost]').forEach(b => { const p = S.posts.find(x => String(x.id) === b.dataset.id); if (p && !b.parentElement.querySelector('[data-pub]')) b.parentElement.insertAdjacentHTML('beforeend', botaoPub(p)); });

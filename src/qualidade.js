@@ -25,7 +25,9 @@ async function copiaDiaria() {
     if (typeof S === 'undefined' || !S?.posts) return;
     const ks = (await kvKeys()).filter(k => String(k).startsWith(BAK)).sort(), k = BAK + hojeBak();
     if (!ks.includes(k)) { await kvSet(k, JSON.stringify(S)); ks.push(k); }
-    for (const v of ks.sort().slice(0, Math.max(0, ks.length - 7))) await kvSet(v, undefined);
+    /* 7 cópias diárias e as 3 últimas "antes de restaurar", contadas à parte: juntas, estas expulsavam as diárias */
+    const antes = ks.filter(x => x.includes('antes-de-restaurar')).sort(), dias = ks.filter(x => !x.includes('antes-de-restaurar')).sort();
+    for (const v of [...dias.slice(0, Math.max(0, dias.length - 7)), ...antes.slice(0, Math.max(0, antes.length - 3))]) await kvSet(v, undefined);
   } catch (e) { }
 }
 setTimeout(copiaDiaria, 15000); setInterval(copiaDiaria, 60 * 60 * 1000);
@@ -38,13 +40,13 @@ V.perfil = (...a) => {
 async function pintaBak() {
   const el = document.getElementById('baklista'); if (!el || el.dataset.ok) return; el.dataset.ok = 1;
   const ks = (await kvKeys()).filter(k => String(k).startsWith(BAK)).sort().reverse();
-  el.innerHTML = ks.length ? ks.map(k => { const d = k.slice(BAK.length).split('-').reverse().join('/'); return `<button class="mini sec" data-bakrest="${esc(k)}">Restaurar ${d}</button>`; }).join('') : '<span class="peq mut">A primeira cópia é feita alguns segundos depois de abrir o programa.</span>';
+  el.innerHTML = ks.length ? ks.map(k => { const r = k.slice(BAK.length), ts = +(r.match(/^antes-de-restaurar-(\d+)$/) || [])[1], d = ts ? 'antes da restauração de ' + new Date(ts).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : r.split('-').reverse().join('/'); return `<button class="mini sec" data-bakrest="${esc(k)}" data-dia="${esc(d)}">Voltar para ${d}</button>`; }).join('') : '<span class="peq mut">A primeira cópia é feita alguns segundos depois de abrir o programa.</span>';
 }
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-bakrest]'); if (!b) return;
   const raw = await kvGet(b.dataset.bakrest); if (!raw) return toast('Cópia não encontrada');
   let n = 0; try { n = JSON.parse(raw).posts.length; } catch (x) { return toast('Cópia ilegível'); }
-  if (!confirm(`Restaurar a cópia de ${b.textContent.replace('Restaurar ', '')} (${n} posts)? Os posts atuais serão trocados por ela.`)) return;
+  if (!confirm(`Restaurar a cópia de ${b.dataset.dia || ''} (${n} posts)? Os posts atuais serão trocados por ela.`)) return;
   await kvSet(BAK + 'antes-de-restaurar-' + Date.now(), JSON.stringify(S));
   const perfil = S.perfil; S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...perfil, ...S.perfil }; await salvaJa(); toast('Cópia restaurada'); render();
 });
@@ -124,8 +126,7 @@ gerarLegenda = function (post, ...r) {
   if (!post?.legendaManual || !(post.legenda || '').trim()) return _gerarLegManual.call(this, post, ...r);
   let s = post.legenda; const c = post.citacao;
   if (c?.texto && !normT(s).includes(normT(c.texto).slice(0, 40))) {
-    const bloco = `“${c.texto}”${c.ref ? '\n— ' + c.ref : ''}`, m = s.search(/\n\s*(Referências:|#)/);
-    s = m >= 0 ? s.slice(0, m).trim() + '\n\n' + bloco + '\n\n' + s.slice(m).trim() : s.trim() + '\n\n' + bloco;
+    s = comRefs(citaNaLegenda(s, c.texto), post);
   }
   return s;
 };

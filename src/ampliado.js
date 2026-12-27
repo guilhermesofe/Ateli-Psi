@@ -234,7 +234,7 @@ V.acervo = () => {
 const _artistasAntigo = V.artistas;
 V.artistas = () => _artistasAntigo().replace(/<button class="mini" data-act="arts" data-q="([^"]*)">Arts &amp; Culture<\/button><button class="mini sec" data-act="wiki"/g, (m, n) => {
   const k = AMP.filter(o => esc(o.artista) === n).length;
-  return (k ? `<button class="mini pri" data-act="ampArtista" data-n="${n}">${k} obras no acervo</button>` : '') + m;
+  return (k ? `<button class="mini pri" data-act="ampArtista" data-n="${n}">${k === 1 ? '1 obra' : k + ' obras'} no acervo</button>` : '') + m;
 });
 /* ficha curada: fundo medido na obra real */
 const _abrirFichaAntigo = abrirFicha;

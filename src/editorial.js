@@ -60,7 +60,10 @@ async function edMotor(p) {
   return (ED_SUG = { chave, dados: { frases: un(frases).slice(0, 14), trechos: un(trechos).slice(0, 12), leg: un(leg).slice(0, 10), temas } }).dados;
 }
 
-const cartaoEd = (o, i, tipo) => `<div class="edcard"><p title="${esc(o.f)}">${esc(o.f)}</p><span class="peq mut" title="${esc(o.ref)}">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
+/* sugestão que é citação de livro: na legenda vai entre aspas e a fonte vai para as Referências ('tl' = trecho da Biblioteca; ficava sem fonte) */
+const ehCitacao = o => ['livro', 'cit', 'tl'].includes(o.k);
+const entreAspas = f => '“' + String(f).trim().replace(/^["“](.*)["”]$/s, '$1') + '”';
+const cartaoEd = (o, i, tipo) => `<div class="edcard"><p title="${esc(o.f)}">${esc(o.f)}</p><span class="peq mut" title="${esc(o.ref)}">${esc(o.ref)}</span><div class="eddest"><button class="mini" data-edins="${tipo}:${i}" data-dest="lam" title="Inserir numa lâmina (escolha qual)">Lâmina ▾</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="leg" title="Inserir no fim da legenda">Usar na legenda</button><button class="mini sec" data-edins="${tipo}:${i}" data-dest="gem" title="Inserir no roteiro da imagem para o Gemini">Gemini</button></div>${edUsos(o)}</div>`;
 const edUsos = o => { const p = P(), u = []; if (!p || !o?.f) return ''; const f = o.f.slice(0, 40); lamsDe(p).forEach((t, i) => t.includes(f) && u.push('Lâmina ' + (i + 1))); if ((p.legenda || '').includes(f)) u.push('Legenda'); if ((p.conceitoGem || '').includes(f)) u.push('Gemini'); return u.length ? `<span class="edusos">✓ ${u.join(' · ')}</span>` : ''; };
 const trilhoEd = (tit, arr, tipo) => arr?.length ? `<div class="edtrilho"><div class="edtt"><b>${tit}</b>${arr.length > 6 ? `<button class="mini sec" data-edrola="1">Ver todos (${arr.length})</button>` : ''}</div><div class="edfaixa">${arr.map((o, i) => cartaoEd(o, i, tipo)).join('')}</div></div>` : '';
 async function edPinta() {
@@ -110,6 +113,13 @@ const _legEd = gerarLegenda;
 gerarLegenda = function (post) {
   let s = _legEd(post); const perg = TEMAS[post.temas?.[0]]?.perg?.[0];
   if (perg) s = s.replace(perg + '\n\n', ''); /* sem fechamento automático (17/12) */
+  /* o trecho escolhido entra uma vez só, entre aspas; a fonte fica nas Referências (saía repetido: uma vez com a fonte ao lado e outra com ela embaixo) */
+  const c = post.citacao; if (c?.texto) {
+    const cru = '“' + c.texto + '”', bl = [c.ref ? cru + ' (' + c.ref + ')' : '', c.ref ? cru + '\n(' + c.ref + ')' : '', c.ref ? cru + '\n— ' + c.ref : '', cru].filter(Boolean);
+    let ps = s.split('\n\n'), ja = false;
+    ps = ps.filter(x => { if (!bl.includes(x.trim())) return true; if (ja) return false; return (ja = true); }).map(x => bl.includes(x.trim()) ? entreAspas(c.texto) : x);
+    s = ps.join('\n\n');
+  }
   return comRefs(s, post);
 };
 /* referências no fim da legenda, simples (Autor, Obra), antes das hashtags */
@@ -126,10 +136,24 @@ function comRefs(s, post) {
   const norm = r => r.replace(/[“”"]/g, '').replace(/\.$/, '').trim().toLowerCase();
   const rs = [...new Set([...velhas, ...cit, ...(post.fontesEd || []).flatMap(r => String(r).split(/;\s*/)).map(r => r.trim())].filter(r => r && !/^(Do cotidiano|Desenvolvimento)/.test(r)))];
   for (const o of obras) if (!rs.some(r => norm(r) === norm(o))) rs.push(o);
+  { const vistos = new Set(); for (let i = 0; i < rs.length; i++) { const k = norm(rs[i]); if (vistos.has(k)) rs.splice(i--, 1); else vistos.add(k); } }
   if (!rs.length) return s.replace(/\n{3,}/g, '\n\n').trim();
   const bloco = 'Referências:\n' + rs.map(r => /[.!?]$/.test(r) ? r : r + '.').join('\n'), m = s.search(/\n\s*#/);
   return (m >= 0 ? s.slice(0, m).trim() + '\n\n' + bloco + '\n\n' + s.slice(m).trim() : s.trim() + '\n\n' + bloco).replace(/\n{3,}/g, '\n\n');
 }
+
+/* trecho da Biblioteca, de foto ou do tema: entra igual ao da Sugestão (aspas no texto, fonte nas Referências, antes da assinatura).
+   Um segundo trecho se soma ao primeiro; antes ele tomava o lugar do outro, ou caía depois das Referências. */
+function citaNaLegenda(s, texto) {
+  const q = normT(texto); if (q.trim() && normT(s).includes(q.slice(0, -1).slice(0, 60))) return s;
+  const ms = [/\n\s*—\s/, /\n\s*Arte:/, /\n\s*Referências:/, /\n\s*#/].map(r => s.search(r)).filter(x => x >= 0), i = ms.length ? Math.min(...ms) : s.length;
+  return (s.slice(0, i).trimEnd() + '\n\n' + entreAspas(texto) + (i < s.length ? '\n\n' + s.slice(i).trimStart() : '')).trim();
+}
+poeCitacao = function (post, texto, ref) {
+  post.citacao = { texto, ref }; if (ref) post.fontesEd = [...new Set([...(post.fontesEd || []), ref])];
+  if (!(post.legenda || '').trim()) { post.legenda = gerarLegenda(post); return; }
+  post.legenda = comRefs(citaNaLegenda(post.legenda, texto), post); post.legendaManual = true;
+};
 
 /* ===== eventos ===== */
 let edFocoT = 0;
@@ -156,7 +180,7 @@ document.addEventListener('click', async e => {
     const [tipo, i] = b.dataset.edins.split(':'), o = ED_SUG.dados?.[tipo]?.[+i]; if (!o) return;
     const dest = b.dataset.dest || (tipo === 'leg' ? 'leg' : 'lam');
     if (dest === 'gem') { if (p.caminho !== 'gemini') return toast('O roteiro do Gemini é usado só no caminho "Produzir no Gemini" (passo Arte)');
-      const ref = o.ref && (o.k === 'livro' || o.k === 'cit') ? ` (${o.ref})` : ''; p.conceitoGem = ((p.conceitoGem || '').trim() + '\n' + o.f + ref).trim(); save(); render(); return toast('Inserido nos conceitos da imagem (passo Arte → ② Roteiro)'); }
+      const ref = o.ref && ehCitacao(o) ? ` (${o.ref})` : ''; p.conceitoGem = ((p.conceitoGem || '').trim() + '\n' + o.f + ref).trim(); save(); render(); return toast('Inserido nos conceitos da imagem (passo Arte → ② Roteiro)'); }
     if (dest === 'lam' && !b.dataset.lam) { /* menu: qual lâmina? (atalho: lâmina com o cursor) */
       if (edFoco && document.body.contains(edFoco) && edFoco.dataset.edtx !== undefined && Date.now() - (edFocoT || 0) < 15000) b.dataset.lam = edFoco.dataset.edtx;
       else { document.querySelector('.edmenu')?.remove(); const m = document.createElement('div'); m.className = 'edmenu';
@@ -170,8 +194,8 @@ document.addEventListener('click', async e => {
     if (!alvo) return;
     if (alvo.id === 'edLeg') { const v = alvo.value, ms = [v.search(/\n\s*—\s/), v.search(/\n\s*Arte:/), v.search(/\n\s*#/)].filter(x => x >= 0), pos = ms.length ? Math.min(...ms) : v.length; alvo.focus(); alvo.setSelectionRange(pos, pos); }
     const ini = alvo.selectionStart ?? alvo.value.length, fim = alvo.selectionEnd ?? ini, antes = alvo.value.slice(0, ini), sep = antes && !/\s$/.test(antes) ? (alvo.id === 'edLeg' ? '\n\n' : ' ') : '';
-    alvo.setRangeText(sep + o.f + (alvo.id === 'edLeg' && ini < alvo.value.length ? '\n' : ''), ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
-    if (o.k === 'livro' || o.k === 'cit') { p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; const lg = $('#edLeg'); if (lg) { lg.value = comRefs(lg.value, p); lg.dispatchEvent(new Event('input', { bubbles: true })); } else p.legenda = comRefs(p.legenda || '', p); save(); }
+    alvo.setRangeText(sep + (alvo.id === 'edLeg' && ehCitacao(o) ? entreAspas(o.f) : o.f) + (alvo.id === 'edLeg' && ini < alvo.value.length ? '\n' : ''), ini, fim, 'end'); alvo.dispatchEvent(new Event('input', { bubbles: true })); alvo.focus();
+    if (ehCitacao(o)) { p.fontesEd = [...new Set([...(p.fontesEd || []), o.ref])]; const lg = $('#edLeg'); if (lg) { lg.value = comRefs(lg.value, p); lg.dispatchEvent(new Event('input', { bubbles: true })); } else p.legenda = comRefs(p.legenda || '', p); save(); }
     alvo.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' }); const cx = alvo.closest('.edlam') || alvo; cx.classList.remove('edflash'); void cx.offsetWidth; cx.classList.add('edflash');
     return toast(alvo.id === 'edLeg' ? 'Inserido na legenda' : `Inserido na Lâmina ${+alvo.dataset.edtx + 1}. Edite à vontade.`);
   }

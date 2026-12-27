@@ -9,8 +9,8 @@ async function limpImgs() {
   for (const k of ks) (grupos[_imgPost(k)] ||= []).push(k);
   const nome = id => { const p = S.posts.find(x => String(x.id) === id); return p ? (p.slides?.[0]?.texto || p.texto || 'Post sem texto').slice(0, 60) : 'Post excluído'; };
   box.innerHTML = `<p class="peq mut">${ks.length} imagens guardadas${orf.length ? ` · ${orf.length} de posts que já foram excluídos` : ''}.</p>
-    <div class="linha" style="margin:8px 0">${orf.length ? `<button class="pri" data-limp="orfas">Apagar as ${orf.length} imagens de posts excluídos</button>` : ''}${ks.length ? '<button class="sec" data-limp="tudo">Apagar todas as imagens</button>' : ''}</div>
-    ${Object.entries(grupos).map(([id, l]) => `<div style="margin-top:10px"><div class="linha" style="justify-content:space-between"><b class="peq">${esc(nome(id))}</b><button class="mini sec" data-limp="post" data-id="${esc(id)}">Apagar as ${l.length} deste post</button></div>
+    <div class="linha" style="margin:8px 0">${orf.length ? `<button class="pri" data-limp="orfas">Apagar as ${orf.length} imagens de posts excluídos</button>` : ''}${ks.length ? '<button class="sec" data-limp="tudo">Apagar as imagens de todos os posts</button>' : ''}</div>
+    ${Object.entries(grupos).map(([id, l]) => `<div style="margin-top:10px"><div class="linha" style="justify-content:space-between"><b class="peq">${esc(nome(id))}</b><button class="mini sec" data-limp="post" data-id="${esc(id)}">${l.length === 1 ? 'Apagar a imagem' : `Apagar as ${l.length} imagens`} deste post</button></div>
       <div class="linha" style="gap:6px;flex-wrap:wrap;margin-top:4px">${l.map(k => `<span style="position:relative;display:inline-block"><img data-limpk="${esc(k)}" style="width:72px;height:90px;object-fit:cover;border-radius:6px;background:#222"><button class="mini sec" data-limp="uma" data-k="${esc(k)}" title="Apagar esta imagem" style="position:absolute;top:2px;right:2px;padding:0 5px">✕</button></span>`).join('')}</div></div>`).join('')}`;
   for (const im of box.querySelectorAll('img[data-limpk]')) kvGet(im.dataset.limpk).then(u => { if (u) im.src = u; });
 }

@@ -541,7 +541,7 @@ V.inicio = () => {
       : `<div><h2>Nenhum post agendado</h2><p class="mut" style="margin-top:6px">Crie um post no Ateliê e encaixe-o na Agenda.</p></div>`}</section>
     <section class="pan"><h3>Próximos horários</h3>${sl.map(d => { const x = S.posts.find(y => y.data === d); return `<div class="slot ${x ? '' : 'vazio'}" style="margin-top:8px">${x ? `<canvas data-capa="${x.id}"></canvas>` : ''}<span class="dt">${esc(nomes[parseD(d).getDay()])}, ${esc(parseD(d).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }))}</span><span class="peq mut corta">${x ? esc(x.slides[0]?.texto || x.texto) : 'livre'}</span></div>`; }).join('')}
       <div class="linha" style="margin-top:12px"><button class="mini" data-act="irPara" data-v="agenda">Abrir agenda</button></div></section>
-    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${(typeof AMP !== 'undefined' && AMP.length ? AMP.length : OBRAS.length).toLocaleString('pt-BR')}</b><span>obras no acervo</span></div></div>
+    <section class="pan"><h3>Números do ateliê</h3><div class="nums2"><div><b>${S.posts.filter(x => x.status === 'publicado').length}</b><span>publicados</span></div><div><b>${pend}</b><span>rascunhos</span></div><div><b>${(typeof AMP !== 'undefined' && AMP.length ? ampTotal() : OBRAS.length).toLocaleString('pt-BR')}</b><span>obras no acervo</span></div></div>
       <p class="peq mut" style="margin-top:12px">Ritmo: ${S.perfil.dias.map(d => nomes[d]).join(' e ')}, às ${esc(S.perfil.hora)}.</p></section>
   </div>`;
 };
@@ -568,7 +568,7 @@ V.atelie = () => {
       </section>
       ${p.texto ? `<section class="pan"><div class="passo"><i>5.</i><h2>Legenda</h2></div>
         <textarea id="legenda" rows="12">${esc(p.legenda)}</textarea>
-        <div class="linha" style="margin-top:8px"><button data-act="copLeg">Copiar legenda</button><button class="sec" data-act="refLeg">Refazer com os dados atuais</button><span class="mut peq">${p.legenda.length}/2200</span></div>
+        <div class="linha" style="margin-top:8px"><button data-act="copLeg">Copiar legenda</button><button class="sec" data-act="refLeg">Refazer com os dados atuais</button></div>
         <label for="tags">Hashtags</label><input id="tags" value="${esc(p.hashtags)}">
       </section>
       <section class="pan"><div class="passo"><i>6.</i><h2>Dicas e ética</h2></div>
@@ -611,7 +611,7 @@ V.montagem = () => {
   const abas = [...p.slides.map((s, i) => [i, `${i + 1}`]), ['story', 'Story'], ['reels', 'Capa Reels']];
   return `<div class="topo"><div><h1>Montagem</h1><p>A arte final de cada lâmina.</p></div>
     <div class="linha">${cartaoPost()}
-    <select id="status" style="width:auto">${['rascunho', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
+    <select id="status" style="width:auto">${['rascunho', 'publicado'].map(s => `<option ${p.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select><button data-act="novo">Novo post</button></div></div>
   <div class="mont">
     <div class="palco"><canvas id="cv"></canvas></div>
     <div class="pan">
@@ -722,7 +722,7 @@ V.perfil = () => {
     <div class="linha" style="margin-top:10px"><button data-act="abreAiStudio">Obter chave no AI Studio</button></div>
     <p class="peq mut" style="margin-top:8px">A chave fica só neste computador e não entra nas cópias de segurança.</p></section>
   <section class="pan"><h2>Cópia de segurança</h2><p class="peq mut">Os dados ficam neste computador. Salve uma cópia de vez em quando (inclui as imagens).</p>
-    <div class="linha" style="margin-top:10px"><button data-act="backup">Salvar cópia</button><button data-act="restaurar">Restaurar cópia</button><input type="file" id="arqBk" accept=".json" hidden></div>
+    <div class="linha" style="margin-top:10px"><button data-act="backup">Salvar cópia em arquivo</button><button data-act="restaurar">Restaurar de um arquivo</button><input type="file" id="arqBk" accept=".json" hidden></div>
     <div class="linha" style="margin-top:10px"><button class="sec" data-act="limparEx">Apagar posts de exemplo</button></div></section></div></div>`;
 };
 

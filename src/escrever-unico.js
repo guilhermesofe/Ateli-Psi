@@ -36,7 +36,7 @@ function pintaSugUnica() {
   const n = t => t ? todas.filter(x => x.t === t).length : todas.length;
   const cards = todas.map(({ o, i, t }) => cartaoEd(o, i, t).replace(/<button[^>]*data-dest="lam"[^>]*>[^<]*<\/button>/, '').replace('<div class="edcard">', `<div class="edcard" data-sugtipo="${t}"${sugFiltro && sugFiltro !== t ? ' hidden' : ''}><span class="edtipo">${SUG_TIPOS[t]}</span>`)).join('');
   box.innerHTML = `<div class="edtrilho edunico"><div class="edtt"><b>Sugestões para o texto</b>
-      <span class="seg sugfil">${['', ...Object.keys(SUG_TIPOS)].map(t => n(t) ? `<button class="mini${sugFiltro === t ? ' on' : ''}" data-sugfil="${t}">${t ? SUG_TIPOS[t] + (t === 'trechos' ? 's' : '') : 'Todas'} (${n(t)})</button>` : '').join('')}</span>
+      ${Object.keys(SUG_TIPOS).filter(n).length < 2 ? '' : `<span class="seg sugfil">${['', ...Object.keys(SUG_TIPOS)].map(t => n(t) ? `<button class="mini${sugFiltro === t ? ' on' : ''}" data-sugfil="${t}">${t ? SUG_TIPOS[t] + (t === 'trechos' ? 's' : '') : 'Todas'} (${n(t)})</button>` : '').join('')}</span>`}
       <button class="mini sec" data-edrola="1">Ver todos</button></div>
     <div class="edfaixa">${cards}</div></div>${dica}`;
   sugFiltra(box.querySelector('.edunico'));

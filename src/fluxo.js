@@ -12,7 +12,7 @@ V.atelie = () => {
   const at = p.passo === 'publicar' ? 'publicar' : p.passo === 'arte' ? 'arte' : 'escrever';
   h = h.replace(/<div class="passos">[\s\S]*?<\/div>/, barra4(at))
     .replace(/<button class="pri" data-act="passo" data-v="publicar">Próximo: Publicar →<\/button>/, '<button class="pri" data-act="passo" data-v="montar">Próximo: Montar →</button>')
-    .replace(/<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">↻ Refazer<\/button>/, '<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">Refazer</button>');
+    .replace(/<button class="mini sec" data-act="refLeg" title="Refazer com os dados atuais">↻ Refazer<\/button>/, '<button class="mini sec" data-act="refLeg" title="Escreve a legenda de novo com o texto, a obra e o trecho atuais">Gerar legenda de novo</button>');
   if (at === 'arte') {
     const cam = p.caminho || 'acervo', ehObra = x => /<h2>Obras de referência|Do acervo:|Eixo arquetípico do texto/.test(x), ehGem = x => /<h2>Direção artística/.test(x);
     const soDirs = (x, prog) => x.replace(/<button class="dir[^"]*"[^>]*>[\s\S]*?<\/button>/g, bt => { const k = (bt.match(/data-pint="([^|"]*)/) || [])[1]; return (k === 'col' || k === 'man') === prog ? bt : ''; });
@@ -28,8 +28,8 @@ V.atelie = () => {
     h = h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + sel);
   }
   if (at === 'publicar') h += `<section class="pan fxfim"><h2>Finalizar</h2><div class="linha">
-    ${p.trancado ? '<button data-act="fxDestrancar">Destrancar edição</button>' : '<button class="pri" data-act="fxTrancar">Finalizar e trancar edição</button>'}
-    <button data-act="fxInsta" title="Salva as imagens na pasta, copia a legenda e abre o Instagram">Preparar e abrir o Instagram</button><button class="sec" data-act="fxExcluir" style="margin-left:auto">Excluir post</button></div>
+    <button class="pri" data-act="fxInsta" title="Salva as imagens na pasta, copia a legenda e abre o Instagram numa janela do próprio programa, ao lado">1. Preparar e abrir o Instagram</button>
+    ${p.trancado ? '<button class="sec" data-act="fxDestrancar">Destrancar edição</button>' : '<button class="sec" data-act="fxTrancar" title="Deixa texto, arte e montagem só para leitura, sem marcar como publicado">Só trancar a edição</button>'}</div>
     ${p.trancado ? '<p class="peq mut" style="margin-top:8px">Post trancado: texto, arte e montagem ficam só para leitura.</p>' : ''}</section>`;
   return h;
 };
@@ -57,9 +57,13 @@ document.addEventListener('click', e => {
   if (a === 'fxFechaVer') { para(); return fxFecha(); }
   if (a === 'fxInsta' && (P()?.legenda || '').length > 2200 && !confirm(`A legenda tem ${P().legenda.length} caracteres; o Instagram aceita 2.200 e corta o resto. Continuar mesmo assim?`)) return;
   if (a === 'fxInsta') { para(); /* prepara tudo: salva as imagens, copia a legenda, abre a pasta e o Instagram */
-    (async () => { await exportar(p, p.formato === 'unico' ? [0] : p.slides.map((_, i) => i)); try { await navigator.clipboard.writeText(p.legenda || ''); } catch (er) {}
+    (async () => {
+      /* a legenda vai primeiro: o clique ainda está "quente", e o navegador só deixa copiar logo depois dele */
+      let cop = true; try { await navigator.clipboard.writeText(p.legenda || ''); } catch (er) { cop = false; }
+      try { if (!await exportar(p, p.formato === 'unico' ? [0] : p.slides.map((_, i) => i))) return; /* o próprio exportar já avisou o erro */ } catch (er) { return toast('Não consegui salvar as imagens: ' + (er?.message || er) + '. O Instagram não foi aberto.'); }
       if (typeof T !== 'undefined' && T) { try { await inv('abrir_pasta'); } catch (er) {} }
-      toast('Imagens salvas e legenda copiada. No Instagram: + Criar › arraste as imagens da pasta › cole a legenda (Ctrl+V)');
+      toast(cop ? 'Imagens salvas e legenda copiada. No Instagram: + Criar › arraste as imagens da pasta › cole a legenda (Ctrl+V)'
+        : 'Imagens salvas, mas a legenda não foi copiada. Selecione o texto dela aqui e use Ctrl+C antes de colar no Instagram.');
       abrir('instagram', 'https://www.instagram.com/', 'Instagram'); })(); return; }
   if (a === 'fxExcluir') {
     para(); if (!confirm('Excluir este post? Isso não pode ser desfeito.')) return;

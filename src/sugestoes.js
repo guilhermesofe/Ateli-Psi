@@ -224,6 +224,6 @@ new MutationObserver(() => { if (document.querySelector('textarea[data-sl][data-
 /* guarda o que ele escolheu nas sugestões do Escrever (para a janela da lâmina) */
 window.addEventListener('click', e => {
   const b = e.target.closest('[data-edins][data-lam], [data-edins][data-dest="leg"], [data-edins][data-dest="gem"]'); if (!b || b.closest('.edmenu') && !b.dataset.lam) return;
-  const [tipo, i] = b.dataset.edins.split(':'), o = ED_SUG.dados?.[tipo]?.[+i], p = P(); if (!o || !p) return;
+  const [tipo, i] = b.dataset.edins.split(':'), o = ED_SUG.dados?.[tipo]?.[+i], p = P(); if (!o || !p || p.trancado) return;
   p.sugUsadas = [...(p.sugUsadas || []).filter(x => x.f !== o.f), { f: o.f, ref: o.ref, k: o.k }].slice(-30);
 }, true);
