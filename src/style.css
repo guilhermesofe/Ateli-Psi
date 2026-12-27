@@ -825,10 +825,16 @@ html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var
 .mini-falta span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 /* importar post já publicado (carrossel) */
 .imppub{min-width:min(720px,86vw)}
-.impgrade{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;max-height:58vh;overflow:auto}
+.impposts{display:grid;gap:12px;max-height:56vh;overflow:auto}
+.imppost{border:1px solid var(--lin);border-radius:10px;padding:10px 12px;display:grid;gap:10px}
+.imppub select{width:auto;padding:2px 6px;min-height:0}
+.impgrade{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,150px));gap:12px}
+.impcel>select{max-width:100%}
+.impaviso{border:1px solid var(--ouro);border-radius:8px;padding:8px 10px;margin-bottom:10px}
+.impmarca{position:absolute;inset:0 0 auto 0;aspect-ratio:4/5;background:rgba(0,0,0,.25);border:2px dashed var(--ouro);border-radius:6px;color:#fff;font-size:34px;font-weight:700}
+.impmarca.on{background:rgba(0,0,0,.55);border-style:solid}
 .impcel{position:relative;display:grid;gap:6px;justify-items:center}
 .impcel img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#0002}
-.impn{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:1px 7px;border-radius:10px}
 .fcaixa:has(.imppub){display:block;padding:22px 24px;max-width:900px;overflow:auto}
 
 /* legenda com partes coloridas (legenda-cores.js) */

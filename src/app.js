@@ -645,8 +645,8 @@ V.feed = () => {
   const chave = p => p.data || (p.status === 'publicado' ? '0000' : '9999');
   const lista = [...S.posts].filter(p => (!fSerie || p.serie === fSerie) && (p.status === 'publicado' || (p.texto || '').trim() || p.slides.some(s => (s.texto || '').trim()))).sort((a, b) => chave(b).localeCompare(chave(a)) || b.criado - a.criado);
   return `<div class="topo"><div><h1>Feed</h1><p>Simulação do perfil: veja como cada novo post conversa com os outros antes de publicar. Clique numa imagem para editar.</p></div>
-    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar post já publicado</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
-  <p class="mut peq" style="margin:-8px 0 16px">Importe os posts que já estão no Instagram, um de cada vez, do mais antigo ao mais recente. Num carrossel, escolha todas as imagens do post: na tela seguinte você as põe na ordem do Instagram. O simulador mostra os novos por cima, como ficará de verdade.</p>
+    <div class="linha"><select id="fSerie" style="width:auto"><option value="">Todas as séries</option>${S.perfil.series.map(x => `<option ${fSerie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select><button data-act="importar">Importar posts já publicados</button><input type="file" id="arqPub" accept="image/*" multiple hidden><button class="pri" data-act="perfilReal">Ver meu perfil real</button></div></div>
+  <p class="mut peq" style="margin:-8px 0 16px">Importe os posts que já estão no Instagram: escolha todas as imagens de uma vez. Na tela seguinte você junta as de cada carrossel e define a ordem das imagens e dos posts. O simulador mostra os novos por cima, como ficará de verdade.</p>
   <div class="perfilIG igm">
     <div class="igbar"><span class="igmais">＋</span><b>${esc(pf.usuario || 'seu.usuario')} <small>⌄</small></b><span class="igic">☰</span></div>
     <div class="igtopo"><div class="av" data-act="fotoPerfil" title="Clique para escolher a foto do perfil" style="cursor:pointer">${pf.foto ? `<img src="${pf.foto}" alt="">` : `<div>${esc((pf.nome || 'Ψ').trim()[0])}</div>`}</div>
@@ -805,19 +805,47 @@ function abrirFicha(i) {
   imagemObra(o).then(u => mostraImg(u, o[0])).catch(() => { const l = $('#fload'); if (l) l.textContent = 'Sem conexão para a imagem. Use o Arts & Culture.'; });
 }
 function fecharFicha() { $('#ficha')?.remove(); }
-/* importar post já publicado: um carrossel (na ordem do Instagram) ou posts separados */
-let impPub = [], impCar = true, impLeg = '';
+/* importar posts já publicados: cada grupo é um post (com 2 ou mais imagens, carrossel). Escolhe-se a ordem dos posts e a das imagens dentro de cada um */
+let impGr = [], impOrd = null; /* impOrd: ordem marcada com cliques. {g: post ou -1 para os posts, seq: [posições já marcadas]} */
+const impMuda = (l, de, para) => { const [x] = l.splice(de, 1); l.splice(para, 0, x); };
+const impSolta = () => { impGr.forEach(g => g.ims.forEach(x => URL.revokeObjectURL(x.u))); impGr = []; impOrd = null; };
 /* guarda o que já foi escrito nas legendas antes de redesenhar a tela */
-function impGuarda() { const g = $('#impLeg'); if (g) impLeg = g.value; impPub.forEach((x, i) => { const t = $('#impLeg' + i); if (t) x.leg = t.value; }); }
-document.addEventListener('change', e => { const s = e.target.closest?.('[data-impos]'); if (!s) return; impGuarda(); const de = +s.dataset.impos, para = +s.value, [x] = impPub.splice(de, 1); impPub.splice(para, 0, x); impTela(); });
+function impGuarda() { impGr.forEach((g, i) => { const t = $('#impLeg' + i); if (t) g.leg = t.value; }); }
+function impJunta(gs) { return { leg: gs.map(g => (g.leg || '').trim()).filter(Boolean).join('\n\n'), ims: gs.flatMap(g => g.ims) }; }
+document.addEventListener('change', e => {
+  const s = e.target.closest?.('[data-impos],[data-impost],[data-impvai]'); if (!s) return; impGuarda();
+  if (s.dataset.impost != null) impMuda(impGr, +s.dataset.impost, +s.value);
+  else if (s.dataset.impos != null) impMuda(impGr[+s.dataset.g].ims, +s.dataset.impos, +s.value);
+  else { const g = +s.dataset.g, [x] = impGr[g].ims.splice(+s.dataset.impvai, 1);
+    if (s.value === 'novo') impGr.splice(g + 1, 0, { leg: '', ims: [x] }); else impGr[+s.value].ims.push(x);
+    if (!impGr[g].ims.length) { const alvo = s.value === 'novo' ? impGr[g + 1] : impGr[+s.value]; if (!(alvo.leg || '').trim()) alvo.leg = impGr[g].leg; else if ((impGr[g].leg || '').trim()) alvo.leg = alvo.leg.trim() + '\n\n' + impGr[g].leg.trim(); impGr.splice(g, 1); } }
+  impTela();
+});
+function impClica(g, i) {
+  const k = impOrd.g < 0 ? g : i, l = impOrd.g < 0 ? impGr : impGr[impOrd.g].ims, n = impOrd.seq.indexOf(k);
+  if (n >= 0) impOrd.seq.splice(n, 1); else impOrd.seq.push(k);
+  if (impOrd.seq.length === l.length) impOrdena(); else impTela();
+}
+/* os marcados vêm primeiro, na ordem dos cliques; os outros ficam depois, como estavam */
+function impOrdena() { const l = impOrd.g < 0 ? impGr : impGr[impOrd.g].ims, nova = [...impOrd.seq.map(k => l[k]), ...l.filter((_, k) => !impOrd.seq.includes(k))]; l.splice(0, l.length, ...nova); impOrd = null; impTela(); }
 function impTela() {
-  const n = impPub.length;
-  modal(`<div class="imppub"><h2>Importar post já publicado</h2>
-    <p class="peq mut">${impCar && n > 1 ? 'Deixe as imagens na mesma ordem em que aparecem no post do Instagram (a 1ª é a capa). Mude a ordem pelo número ou pelas setas.' : 'Cada imagem vira um post. Ponha em ordem do mais antigo (1) para o mais recente: no feed o mais recente fica em cima.'}</p>
-    <div class="linha" style="margin:10px 0"><button class="mini ${impCar ? 'pri' : ''}" data-act="impModo" data-v="1">Um post só (carrossel com ${n} imagens)</button><button class="mini ${impCar ? '' : 'pri'}" data-act="impModo" data-v="0">${n} posts separados</button></div>
-    <div class="impgrade">${impPub.map((x, i) => `<div class="impcel"><img src="${x.u}" alt=""><select class="impn" data-impos="${i}" aria-label="Posição no carrossel" style="width:auto;padding:0 4px">${impPub.map((_, j) => `<option value="${j}" ${j === i ? 'selected' : ''}>${j + 1}</option>`).join('')}</select><div class="linha"><button class="mini sec" data-act="impMove" data-i="${i}" data-d="-1" ${i ? '' : 'disabled'} aria-label="Mover para antes">◀</button><button class="mini sec" data-act="impMove" data-i="${i}" data-d="1" ${i < n - 1 ? '' : 'disabled'} aria-label="Mover para depois">▶</button><button class="mini sec" data-act="impTira" data-i="${i}" aria-label="Tirar esta imagem">×</button></div>${impCar && n > 1 ? '' : `<textarea id="impLeg${i}" rows="4" placeholder="Legenda deste post (cole a do Instagram)">${esc(x.leg || '')}</textarea>`}</div>`).join('')}</div>
-    ${impCar && n > 1 ? `<label style="display:block;margin-top:10px">Legenda do post</label><textarea id="impLeg" rows="6" placeholder="Cole aqui a legenda publicada no Instagram">${esc(impLeg)}</textarea>` : ''}
-    <div class="linha" style="margin-top:12px"><button class="pri" data-act="impOk" ${n ? '' : 'disabled'}>Importar</button><button class="sec" data-act="fechaFicha">Cancelar</button></div></div>`);
+  const n = impGr.length, tot = impGr.reduce((s, g) => s + g.ims.length, 0), rol = $('#ficha .impposts')?.scrollTop || 0, op = (t, i) => Array.from({ length: t }, (_, j) => `<option value="${j}" ${j === i ? 'selected' : ''}>${j + 1}</option>`).join('');
+  const marca = (g, i) => { if (!impOrd || (impOrd.g >= 0 && impOrd.g !== g)) return ''; const k = impOrd.seq.indexOf(impOrd.g < 0 ? g : i); return `<button class="impmarca ${k >= 0 ? 'on' : ''}" data-act="impClica" data-g="${g}" data-i="${i}" aria-label="Marcar a ordem">${k >= 0 ? k + 1 : ''}</button>`; };
+  const cel = (x, g, i) => { const m = impGr[g].ims.length; return `<div class="impcel"><img src="${x.u}" alt="">${marca(g, i)}
+    ${m > 1 ? `<div class="linha"><button class="mini sec" data-act="impMove" data-g="${g}" data-i="${i}" data-d="-1" ${i ? '' : 'disabled'} aria-label="Mover imagem para antes">◀</button><select data-impos="${i}" data-g="${g}" aria-label="Posição da imagem no carrossel">${op(m, i)}</select><button class="mini sec" data-act="impMove" data-g="${g}" data-i="${i}" data-d="1" ${i < m - 1 ? '' : 'disabled'} aria-label="Mover imagem para depois">▶</button></div>` : ''}
+    ${n > 1 || m > 1 ? `<select data-impvai="${i}" data-g="${g}" aria-label="Passar esta imagem para outro post"><option value="">Passar para…</option>${impGr.map((_, k) => k === g ? '' : `<option value="${k}">Post ${k + 1}</option>`).join('')}${m > 1 ? '<option value="novo">Um post novo</option>' : ''}</select>` : ''}
+    <button class="mini sec" data-act="impTira" data-g="${g}" data-i="${i}">Não importar</button></div>`; };
+  modal(`<div class="imppub"><h2>Importar posts já publicados</h2>
+    <p class="peq mut">${n > 1 ? 'Post 1 é o mais antigo; o último é o mais recente e fica no alto do feed. ' : ''}Cada quadro é um post; com duas ou mais imagens, é um carrossel, e a imagem 1 é a capa.</p>
+    <div class="linha" style="margin:10px 0">${tot > 1 ? `<button class="mini ${n === 1 ? 'pri' : 'sec'}" data-act="impTudo">Tudo num carrossel só</button><button class="mini ${n === tot ? 'pri' : 'sec'}" data-act="impSepara">Cada imagem, um post</button>` : ''}${n > 1 ? '<button class="mini sec" data-act="impInverte" title="O último post passa a ser o primeiro">Inverter a ordem dos posts</button><button class="mini sec" data-act="impMarca" data-g="-1">Ordenar os posts clicando</button>' : ''}</div>
+    ${impOrd ? `<div class="linha impaviso"><span style="flex:1">${impOrd.g < 0 ? 'Clique nos posts, do mais antigo para o mais recente.' : `Clique nas imagens do post ${impOrd.g + 1} na ordem do Instagram, começando pela capa.`}</span><button class="mini pri" data-act="impPronto">Pronto</button><button class="mini sec" data-act="impDesiste">Cancelar</button></div>` : ''}
+    <div class="impposts">${impGr.map((g, k) => `<section class="imppost"><div class="linha"><b style="flex:1">Post ${k + 1}${g.ims.length > 1 ? ` · carrossel com ${g.ims.length} imagens` : ''}</b>
+      ${n > 1 ? `<button class="mini sec" data-act="impSobe" data-g="${k}" data-d="-1" ${k ? '' : 'disabled'} aria-label="Post para antes">▲</button><select data-impost="${k}" aria-label="Posição do post">${op(n, k)}</select><button class="mini sec" data-act="impSobe" data-g="${k}" data-d="1" ${k < n - 1 ? '' : 'disabled'} aria-label="Post para depois">▼</button>` : ''}
+      ${k ? `<button class="mini sec" data-act="impUne" data-g="${k}">Juntar ao post ${k}</button>` : ''}${g.ims.length > 1 ? `<button class="mini sec" data-act="impMarca" data-g="${k}">Ordenar clicando</button>` : ''}</div>
+      <div class="impgrade">${g.ims.map((x, i) => cel(x, k, i)).join('')}</div>
+      <textarea id="impLeg${k}" rows="3" placeholder="Legenda deste post (cole a do Instagram)">${esc(g.leg || '')}</textarea></section>`).join('')}</div>
+    <div class="linha" style="margin-top:12px"><button class="pri" data-act="impOk">Importar ${n > 1 ? n + ' posts' : 'o post'}</button><button class="sec" data-act="fechaFicha">Cancelar</button></div></div>`);
+  const r = $('#ficha .impposts'); if (r) r.scrollTop = rol;
 }
 async function importaPub(grupos, msg, legs = []) {
   let base = Date.now() - 1e9;
@@ -991,10 +1019,21 @@ document.addEventListener('click', async e => {
   }
   if (a === 'wCarregar') return carregarArtistasMundo();
   if (a === 'importar') return $('#arqPub').click();
-  if (a === 'impModo') { impGuarda(); impCar = b.dataset.v === '1'; return impTela(); }
-  if (a === 'impMove') { impGuarda(); const i = +b.dataset.i, j = i + +b.dataset.d; [impPub[i], impPub[j]] = [impPub[j], impPub[i]]; return impTela(); }
-  if (a === 'impTira') { impGuarda(); URL.revokeObjectURL(impPub[+b.dataset.i].u); impPub.splice(+b.dataset.i, 1); return impPub.length ? impTela() : fecharFicha(); }
-  if (a === 'impOk') { impGuarda(); const fs = impPub.map(x => x.f), car = impCar && fs.length > 1, legs = car ? [impLeg] : impPub.map(x => x.leg || ''); fecharFicha(); impPub.forEach(x => URL.revokeObjectURL(x.u)); impPub = []; impLeg = ''; return importaPub(car ? [fs] : fs.map(f => [f]), car ? `Carrossel com ${fs.length} imagens importado` : `${fs.length} posts importados`, legs); }
+  if (/^imp(Tudo|Separa|Inverte|Marca|Clica|Pronto|Desiste|Sobe|Une|Move|Tira)$/.test(a)) {
+    impGuarda(); const g = +b.dataset.g, i = +b.dataset.i, d = +b.dataset.d;
+    if (a === 'impClica') return impClica(g, i);
+    if (a === 'impPronto') return impOrdena();
+    impOrd = a === 'impMarca' ? { g, seq: [] } : null;
+    if (a === 'impTudo') impGr = [impJunta(impGr)];
+    if (a === 'impSepara') impGr = impGr.flatMap(x => x.ims.map((y, k) => ({ leg: k ? '' : x.leg, ims: [y] })));
+    if (a === 'impInverte') impGr.reverse();
+    if (a === 'impSobe') impMuda(impGr, g, g + d);
+    if (a === 'impMove') impMuda(impGr[g].ims, i, i + d);
+    if (a === 'impUne') impGr.splice(g - 1, 2, impJunta(impGr.slice(g - 1, g + 1)));
+    if (a === 'impTira') { URL.revokeObjectURL(impGr[g].ims[i].u); impGr[g].ims.splice(i, 1); if (!impGr[g].ims.length) impGr.splice(g, 1); if (!impGr.length) return fecharFicha(); }
+    return impTela();
+  }
+  if (a === 'impOk') { impGuarda(); const gs = impGr.map(g => g.ims.map(x => x.f)), legs = impGr.map(g => g.leg || ''); fecharFicha(); impSolta(); return importaPub(gs, gs.length > 1 ? `${gs.length} posts importados` : gs[0].length > 1 ? `Carrossel com ${gs[0].length} imagens importado` : 'Post importado', legs); }
   if (a === 'perfilReal') return abrir('instagram', 'https://www.instagram.com/' + encodeURIComponent((S.perfil.usuario || '').replace(/^@/, '')) + '/', 'Instagram');
   if (a === 'irPara') return ir(b.dataset.v);
   if (a === 'novoIr') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
@@ -1087,7 +1126,7 @@ document.addEventListener('change', async e => {
   if (t.id === 'arqPub' && t.files.length) {
     const fs = [...t.files].sort((a, b) => a.name.localeCompare(b.name, 'pt', { numeric: true })); t.value = '';
     if (fs.length === 1) return importaPub([fs], 'Post importado');
-    impPub.forEach(x => URL.revokeObjectURL(x.u)); impPub = fs.map(f => ({ f, u: URL.createObjectURL(f) })); impCar = true; impLeg = ''; return impTela();
+    impSolta(); impGr = [{ leg: '', ims: fs.map(f => ({ f, u: URL.createObjectURL(f) })) }]; return impTela();
   }
   if (t.id === 'arqBk' && t.files[0]) {
     const arq = t.files[0]; t.value = '';
