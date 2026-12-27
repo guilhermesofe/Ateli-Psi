@@ -132,7 +132,22 @@ MIT = {
 EXCLUI = {('afrodite', 'Q1171740'): 'Vénus é o planeta', ('fenix', 'Q16020875'): 'Fénix é o preceptor de Aquiles',
           ('xadrez', 'Q22115191'): 'é o padrão quadriculado, não o jogo',
           ('arvore', 'Q59925135'): 'Oliveira é o sobrenome do retratado', ('mar', 'Q28537062'): 'a descrição diz "lago ou baía"',
-          ('cranio', 'Q19883040'): '"como esqueletos" é comparação'}
+          ('cranio', 'Q19883040'): '"como esqueletos" é comparação',
+          # retiradas com o OK do Arthur em 27/12, depois de conferir a imagem
+          ('mar', 'Q311243'): 'é névoa, não mar',
+          ('mar', 'Q493792'): 'retrato de Doria como Netuno, sem mar',
+          ('mar', 'Q131631447'): '"como o fundo do mar" é comparação',
+          ('mar', 'Q142246420'): '"levada pelo mar" é comparação',
+          ('mae', 'Q6163639'): 'é um bordado no colo',
+          ('escada', 'Q21713169'): '"como escadas" é comparação',
+          ('escada', 'Q110683463'): '"como uma escada" é comparação',
+          ('espelho', 'Q117213448'): '"como um espelho" é comparação',
+          ('asas', 'Q3210559'): '"uma espécie de asa" é comparação',
+          ('asas', 'Q5095736'): '"como asas" é comparação',
+          ('peixe', 'Q20816856'): 'é comparação',
+          ('ceu', 'Q1747569'): '"rainha do céu" é título',
+          ('arvore', 'Q28563693'): '"como árvores" é comparação',
+          ('flor', 'xcarrington1953filhaminotauro'): '"como uma flor" é comparação'}
 # Mitos: o rótulo do Wikidata tem de vir com maiúscula (nome próprio); "hera" minúsculo é a planta.
 MIT_MINUSC = {'heroi'}
 MIT_SIMB_MANDALA = 'self-mandala'   # liga às mesmas obras do símbolo mandala
