@@ -4,14 +4,14 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 ## 0. COMECE AQUI (passagem de 28/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **54 livros e 10.353 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **55 livros e 10.380 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
 ### Feito em 28/12
 | Assunto | O que mudou | Onde |
 |---|---|---|
-| Livros | Jung *O homem à descoberta da sua alma* (`das`, 40 trechos); buscas corrigidas: "id" (Freud), sinónimos, emoções | `src/trechos-livros.json`, `src/motor-busca.js`, `src/busca-inteligente.js` |
+| Livros | Jung *O homem à descoberta da sua alma* (`das`, 40 trechos); Kast *A natureza do amor* (`kna`, 27 trechos); buscas corrigidas: "id" (Freud), sinónimos, emoções | `src/trechos-livros.json`, `src/motor-busca.js`, `src/busca-inteligente.js` |
 | Buscas | 110+ termos testados (psicanalíticos, junguianos, emoções, negação); todos passam | `src/motor-busca.js`, `src/busca-inteligente.js`, `src/sentidos.js` |
 
 ### Feito em 27/12
