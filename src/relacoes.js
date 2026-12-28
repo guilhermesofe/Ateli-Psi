@@ -133,7 +133,7 @@ saidaAssistente = function (p) {
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return; const a = b.dataset.act, p = P();
   if (a === 'relPaleta') { const pal = b.dataset.pal.split(','); p.pal = [...new Set([...pal, ...p.pal])].slice(0, 5); save(); toast('Paleta aplicada ao post e aos prompts'); return; }
-  if (a === 'relSimb') { const s = SIMBOLOS.find(x => x[0] === b.dataset.k); fecharFicha(); ampQ = s ? s[1].split(' ')[0] : ''; ampArt = ''; ampTema = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
+  if (a === 'relSimb') { const s = SIMBOLOS.find(x => x[0] === b.dataset.k); fecharFicha(); ampQ = s ? s[1].split(' ')[0] : ''; ampArt = ''; ampTema = ''; ampPag = 1; return ir('acervo'); }
   if (a === 'relTrechos') { fecharFicha(); jQ = (typeof jTrechosDaObra === 'function' && jTrechosDaObra(b.dataset.obra, b.dataset.q)) || b.dataset.q; jAba = 'buscar'; ir('jung'); jEstado = 'Procurando…'; render(); jRes = await buscarTema(jQ); jUltimos = jRes.trechos; jEstado = ''; return render(); }
   if (a === 'abreLink') { e.preventDefault(); return abrir('wiki', b.dataset.u, 'Wikipédia'); }
 });

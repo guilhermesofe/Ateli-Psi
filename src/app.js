@@ -862,48 +862,25 @@ async function importaPub(grupos, msg, legs = []) {
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharFicha(); });
 
-/* ============ acervo mundial ao vivo ============ */
-let EXT = [], abaAc = 'ampliado', mundoQ = '', mundoFonte = 'artic', mundoEstado = '';
 function inspirarExt(p, e) {
   p.obrasExt ||= [];
   if (!p.obrasExt.some(x => x.titulo === e.titulo && x.artista === e.artista)) p.obrasExt.push({ titulo: e.titulo, artista: e.artista, ano: e.ano });
   p.legenda = gerarLegenda(p); save();
 }
+
+/* ============ artistas: curados + milhares do Wikidata ============ */
+let EXT = [];
 function abrirExt(e) {
   const p = P();
   modal(`<div class="fimg"><div class="mut peq" id="fload">Carregando imagem…</div></div>
     <div class="ftxt"><h2>${esc(e.titulo)}</h2><p class="mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</p>
       <dl>${e.local ? `<dt>Acervo</dt><dd>${esc(e.local)}</dd>` : ''}${e.tecnica ? `<dt>Técnica</dt><dd>${esc(e.tecnica)}</dd>` : ''}${e.origem ? `<dt>Origem</dt><dd>${esc(e.origem)}</dd>` : ''}
-      ${e.desc ? `<dt>Sobre a obra</dt><dd>${esc(e.desc)}</dd>` : ''}<dt>Direitos</dt><dd>${e.livre ? 'Liberada no programa: pode ser usada como imagem do post. Obra de artista morto há menos de 70 anos ainda tem direito autoral no Brasil.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>${esc(e.fonte)}</dd></dl>
+      ${e.desc ? `<dt>Sobre a obra</dt><dd>${esc(e.desc)}</dd>` : ''}<dt>Direitos</dt><dd>${e.livre ? 'Liberada no programa: pode ser usada como imagem do post.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>${esc(e.fonte)}</dd></dl>
       <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc(e.titulo + ' ' + e.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(e.titulo + ' ' + e.artista)}">Wikipédia</button>
       ${p?.texto ? `<button class="mini" data-act="extInsp" data-i="${EXT.indexOf(e)}">Inspirar o post</button>${e.livre ? `<button class="mini pri" data-act="extUsar" data-i="${EXT.indexOf(e)}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
   mostraImg(e.img, e.titulo);
 }
-async function buscarMundo() {
-  if (!mundoQ) return;
-  mundoEstado = 'Buscando…'; EXT = []; render();
-  try {
-    if (mundoFonte === 'artic') {
-      const u = `https://api.artic.edu/api/v1/artworks/search?q=${encodeURIComponent(mundoQ)}&limit=60&fields=id,title,artist_title,date_display,image_id,medium_display,place_of_origin,style_title,description,is_public_domain&query[term][is_public_domain]=true`;
-      const j = await (await fetch(u)).json(); const iiif = j.config?.iiif_url || 'https://www.artic.edu/iiif/2';
-      EXT = (j.data || []).filter(x => x.image_id).map(x => ({ titulo: x.title || 'Sem título', artista: x.artist_title || 'Autor desconhecido', ano: x.date_display || '', img: `${iiif}/${x.image_id}/full/843,/0/default.jpg`, mini: `${iiif}/${x.image_id}/full/400,/0/default.jpg`, tecnica: x.medium_display, origem: [x.place_of_origin, x.style_title].filter(Boolean).join(' · '), desc: semHtml(x.description).slice(0, 900), local: 'Art Institute of Chicago', livre: !!x.is_public_domain, fonte: 'Art Institute of Chicago (acesso aberto)' }));
-    } else {
-      const u = `https://openaccess-api.clevelandart.org/api/artworks/?q=${encodeURIComponent(mundoQ)}&has_image=1&cc0=1&limit=60`;
-      const j = await (await fetch(u)).json();
-      EXT = (j.data || []).filter(x => x.images?.web?.url).map(x => ({ titulo: x.title || 'Sem título', artista: (x.creators || []).map(c => c.description).join('; ') || 'Autor desconhecido', ano: x.creation_date || '', img: x.images.web.url, mini: x.images.web.url, tecnica: x.technique, origem: [x.culture?.[0], x.type].filter(Boolean).join(' · '), desc: semHtml(x.wall_description || x.description || x.fun_fact).slice(0, 900), local: 'Cleveland Museum of Art', livre: true, fonte: 'Cleveland Museum of Art (Open Access, CC0)' }));
-    }
-    mundoEstado = EXT.length ? `${EXT.length} obras encontradas` : 'Nada encontrado. Tente em inglês (ex.: "melancholy", "mother and child", "storm").';
-  } catch (er) { mundoEstado = 'Sem conexão com o acervo mundial.'; }
-  render();
-}
 const gradeExt = () => `<div class="obras">${EXT.map((e, i) => `<div class="obra"><img src="${esc(/^https:\/\//.test(e.mini) ? e.mini : '')}" alt="${esc(e.titulo)}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:6px;background:#0a090b"><b>${esc(e.titulo)}</b><span class="peq mut">${esc(e.artista)}${e.ano ? ', ' + esc(e.ano) : ''}</span><div class="linha"><button class="mini pri" data-act="extVer" data-i="${i}">Ver</button>${P()?.texto ? `<button class="mini sec" data-act="extInsp" data-i="${i}">Inspirar</button>` : ''}</div></div>`).join('')}</div>`;
-const acervoCurado = V.acervo;
-V.acervo = () => `<div class="abas" style="margin-bottom:16px"></div>` +
-  (abaAc === 'curado' ? acervoCurado() : `<div class="topo"><div><h1>Acervo mundial</h1><p>Busca ao vivo em coleções de acesso aberto. Busque por artista, tema ou palavra, de preferência em inglês.</p></div></div>
-  <div class="filtros"><input id="mq" placeholder="Ex.: Caravaggio, mandala, melancholy, mother and child..." value="${esc(mundoQ)}"><select id="mfonte"><option value="artic" ${mundoFonte === 'artic' ? 'selected' : ''}>Art Institute of Chicago</option><option value="cma" ${mundoFonte === 'cma' ? 'selected' : ''}>Cleveland Museum of Art</option></select><button class="pri" data-act="mundoBusca">Buscar</button></div>
-  <p class="mut peq" style="margin-bottom:10px">${esc(mundoEstado)}</p>${gradeExt()}`);
-
-/* ============ artistas: curados + milhares do Wikidata ============ */
 const MOV_WD = [['Q4692', 'Renascimento'], ['Q131808', 'Maneirismo'], ['Q37853', 'Barroco'], ['Q37068', 'Romantismo'], ['Q164800', 'Simbolismo'], ['Q207103', 'Pré-rafaelitas'], ['Q34636', 'Art Nouveau'], ['Q40415', 'Impressionismo'], ['Q166713', 'Pós-impressionismo'], ['Q80113', 'Expressionismo'], ['Q186030', 'Fauvismo'], ['Q42934', 'Cubismo'], ['Q39427', 'Surrealismo']];
 let fArt = '', fArtQ = '', wMov = 'Q37853', wArtistas = null, wSel = null, wEstado = '';
 const sparql = async q => (await (await fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q), { headers: { Accept: 'application/sparql-results+json' } })).json()).results.bindings;
@@ -998,8 +975,6 @@ document.addEventListener('click', async e => {
   if (a === 'abreAiStudio') return abrir('aistudio', 'https://aistudio.google.com/apikey', 'Google AI Studio');
   if (a === 'addSerie') { const v = $('#novaSerie').value.trim(); if (v && !S.perfil.series.includes(v)) S.perfil.series.push(v); save(); return render(); }
   if (a === 'rmSerie') { S.perfil.series.splice(+b.dataset.i, 1); save(); return render(); }
-  if (a === 'abaAcervo') { abaAc = b.dataset.v; return render(); }
-  if (a === 'mundoBusca') { mundoQ = $('#mq').value.trim(); return buscarMundo(); }
   if (a === 'wMundoArt') { wSel = wArtistas.find(x => x.id === b.dataset.id); return carregarObrasArtista(); }
   if (a === 'extVer') return abrirExt(EXT[+b.dataset.i]);
   if (a === 'extUsar') { const e = EXT[+b.dataset.i]; try { await setImg(`img:${p.id}:0`, await baixarBlob(e.img)); inspirarExt(p, e); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }

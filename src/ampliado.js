@@ -230,12 +230,8 @@ function vistaAmp() {
   ${l.length > n ? `<div class="linha" style="justify-content:center;margin-top:16px"><button data-act="ampMais">Mostrar mais</button></div>` : ''}`}`;
 }
 
-/* abas do acervo: curado · ampliado · mundial */
-const _acervoAntigo = V.acervo;
-V.acervo = () => {
-  if (abaAc !== 'ampliado') return _acervoAntigo().replace('<div class="abas" style="margin-bottom:16px">', `<div class="abas" style="margin-bottom:16px"><button data-act="abaAcervo" data-v="ampliado">Todas as obras (${AMP.length ? ampTotal().toLocaleString("pt-BR") : "…"})</button>`);
-  return `<div class="abas" style="margin-bottom:16px"><button class="on" data-act="abaAcervo" data-v="ampliado">Todas as obras (${ampTotal().toLocaleString("pt-BR")})</button><button data-act="fxMand" class="${ampArt === '__mand' ? 'on' : ''}">◎ Mandalas (${AMP.filter(o => o.col === 'mandala' && ampVisivel(o)).length})</button></div>` + vistaAmp();
-};
+/* acervo unificado */
+V.acervo = () => vistaAmp();
 /* artistas: atalho para as obras de cada um no acervo ampliado */
 const _artistasAntigo = V.artistas;
 V.artistas = () => _artistasAntigo().replace(/<button class="mini" data-act="arts" data-q="([^"]*)">Arts &amp; Culture<\/button><button class="mini sec" data-act="wiki"/g, (m, n) => {
@@ -266,11 +262,10 @@ function fundoDoBotao(b) {
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const a = b.dataset.act, p = P();
-  if (a === 'abaAcervo' && b.dataset.v === 'ampliado') { abaAc = 'ampliado'; return render(); }
   if (a === 'ampVer') return abrirAmp(+b.dataset.i);
   if (a === 'ampMais') { ampPag++; return render(); }
   if (a === 'fxMand') { ampArt = ampArt === '__mand' ? '' : '__mand'; ampQ = ''; ampPag = 1; return render(); }
-  if (a === 'ampArtista') { ampArt = b.dataset.n.replace(/&amp;/g, '&'); ampQ = ''; ampPag = 1; abaAc = 'ampliado'; return ir('acervo'); }
+  if (a === 'ampArtista') { ampArt = b.dataset.n.replace(/&amp;/g, '&'); ampQ = ''; ampPag = 1; return ir('acervo'); }
   if (a === 'ampInsp') { inspirarExt(p, { titulo: AMP[+b.dataset.i].t, artista: AMP[+b.dataset.i].artista, ano: AMP[+b.dataset.i].a }); return toast('Obra adicionada como inspiração do post'); }
   if (a === 'ampUsar') { const o = AMP[+b.dataset.i]; try { await setImg(`img:${p.id}:0`, await baixarBlob(urlCommons(o, 1280))); inspirarExt(p, { titulo: o.t, artista: o.artista, ano: o.a }); fecharFicha(); mSlot = 0; ir('montagem'); toast('Obra aplicada ao slide 1'); } catch (er) { toast('Não consegui baixar a imagem'); } return; }
   if (a === 'usarFundo' && b.dataset.amp != null && !AMP[+b.dataset.amp].bg) { try { await coresDe(AMP[+b.dataset.amp], urlCommons(AMP[+b.dataset.amp], 330)); } catch (er) { return toast('Não consegui ler a imagem desta obra'); } }
