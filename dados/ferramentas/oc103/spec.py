@@ -1,7 +1,7 @@
 # Trechos de "Civilização em transição" (C.G. Jung, OC 10/3, Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth).
 # (título, classe, âncora, partes, ligações {m: mitos, s: símbolos}, trocas). Parte = ('começo','fim') do texto corrido da fonte; a seção sai da posição.
 # Trocas = [(como está, como fica)]: só entre colchetes (maiúscula nova, referente ou erro evidente da edição).
-# Fora: homossexualidade, política, juízos gerais sobre mulher/homem/"primitivos", comparações raciais.
+# Fora: Eros e Logos (§ 269, juízo geral sobre a mulher e o homem); na anima (§§ 75–80) cortados com [...] os juízos gerais. Fora também: homossexualidade, política, juízos gerais sobre mulher/homem/"primitivos", comparações raciais.
 # Nota: português brasileiro (tradução de Lúcia Mathilde Endlich Orth). Manter tal qual.
 import os
 C=lambda n:next(l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','classes-arvore-mestre.txt'),encoding='utf-8') if l.startswith(n+'. '))
@@ -28,9 +28,9 @@ T=[
 
 ('A mãe como vivência arquetípica',C('9.4'),'A criança vivencia a mãe não como personalidade individual, mas como arquétipo carregado de infinitos significados. No inconsciente, a mãe continua como poderosa imagem que colore as relações com a mulher, a sociedade, o sentimento.',[('Não foi por acaso que escolhi precisamente o exemplo de uma manifestação infantil do arquétipo.','a "matéria" em geral.')],{'s':['mae']},[]),
 
-('Anima e animus: definição e nomeação',C('1.1'),'Com o amadurecimento sexual, um novo arquétipo é constelado: no homem, o arquétipo da mulher; na mulher, o do homem. Jung deu ao arquétipo feminino no homem o nome de anima e ao masculino na mulher o nome de animus.',[('Tudo isso desaparece com a ampliação e desenvolvimento da consciência.','o nome de animus.')],{'s':['anima']},[]),
+('Anima e animus: definição e nomeação',C('1.1'),'Com o amadurecimento sexual, um novo arquétipo é constelado: no homem, o arquétipo da mulher; na mulher, o do homem. Jung deu ao arquétipo feminino no homem o nome de anima e ao masculino na mulher o nome de animus.',[('Tudo isso desaparece com a ampliação e desenvolvimento da consciência.','o nome de animus.')],{'s':['anima']},[('Tudo isso desaparece','Tudo isso [a "participation mystique" entre pais e filhos] desaparece')]),
 
-('Anima como companheira ou prostituta; animus como opinião',C('1.1'),'A imagem da anima é supraindividual: se o caso for propício, é companheira e amiga; se for adverso, é prostituta. E o animus irrompe não como sentimento, mas como opinião — um pensamento irracional que sempre tem razão e a última palavra.',[('Há realmente muitos homens que sabem descrever exatamente','o animus pensamento irracional.')],{'s':['anima']},[]),
+('Anima como companheira ou prostituta; animus como opinião',C('1.1'),'A imagem da anima é supraindividual: se o caso for propício, é companheira e amiga; se for adverso, é prostituta. E o animus irrompe não como sentimento, mas como opinião — um pensamento irracional que sempre tem razão e a última palavra.',[('Há realmente muitos homens que sabem descrever exatamente','e aí temos certeza que não houve continuidade consciente.'),('Na medida em que um arquétipo não é projetado','a anima também pode provocar sentimentos positivos.'),('Se examinarmos atentamente as emoções incontroláveis de um homem','precisamente aquela que chamei de anima.'),('Com a mulher acontece justamente o contrário.','o animus pensamento irracional.')],{'s':['anima']},[]),
 
 # ══════════════════════════════════════════════════
 # III – O homem arcaico (§104-147)
@@ -47,14 +47,12 @@ T=[
 # ══════════════════════════════════════════════════
 # VI – A mulher na Europa (§236-275)
 # ══════════════════════════════════════════════════
-('Eros e Logos: o amor precisa do espírito',C('7.4'),'A mulher está cada vez mais consciente de que só o amor pode dar satisfação plena, assim como o homem percebe que só o espírito dá à vida sentido. No fundo, ambos buscam a relação psíquica: o amor precisa do espírito e o espírito do amor.',[('Certamente a mulher de hoje está preocupada','e o espírito do amor.')],{},[]),
-
 # ══════════════════════════════════════════════════
 # VII – A importância da psicologia para a época atual (§276-332)
 # ══════════════════════════════════════════════════
 ('Pecado original como tomada de consciência',C('7.1'),'O relato bíblico colocou a harmonia no começo e declarou a primeira tomada de consciência — "sereis iguais a Deus" — como o pecado fatal. Mas a conquista da consciência foi o fruto mais precioso da árvore da vida.',[('O primitivo sente a divisão da alma sempre como inconveniente e doentia','lhe dê a vitória maior ainda sobre si mesmo.')],{'m':['queda','paraiso'],'s':['arvore','serpente']},[]),
 
-('O sonho como porta oculta',C('7.2'),'O sonho é a porta pequena e oculta no interior da psique — abre para a noite primordial que era psique quando não havia consciência do eu. No sonho entramos no mais profundo, mais verdadeiro e mais eterno da pessoa.',[('Aqui Mefistófeles murmura aprovando:','nele procurar aqueles critérios que nos possam aproximar novamente dos fatos básicos do ser humano?')],{},[]),
+('O sonho como porta oculta',C('7.2'),'O sonho é a porta pequena e oculta no interior da psique — abre para a noite primordial que era psique quando não havia consciência do eu. No sonho entramos no mais profundo, mais verdadeiro e mais eterno da pessoa.',[('O sonho é a porta pequena e oculta','nele procurar aqueles critérios que nos possam aproximar novamente dos fatos básicos do ser humano?')],{},[]),
 
 ('Os grandes acontecimentos da história são os de menor importância',C('7.4'),'O fator realmente histórico está oculto: guerras e revoluções são sintomas superficiais. Essencial é a vida subjetiva do indivíduo — só ela faz história, somente nela acontecem as grandes transformações. Nossa época somos nós!',[('Olhando para a história da humanidade só vemos a superfície','levou para este beco sem saída".')],{},[]),
 
@@ -81,7 +79,7 @@ T=[
 # ══════════════════════════════════════════════════
 ('Só os deuses conhecem o bem e o mal',C('7.4'),'Bem e mal são princípios que existem antes e depois de nós; quem tem certeza de antemão do que é bom ou mau se comporta como se fosse um deus. Só o sabemos abstratamente, e o juízo depende do critério de cada um.',[('Se quisermos entender uma questão tão complexa quanto o bem e o mal','outra pessoa pode nem se interessar.')],{'m':['queda']},[]),
 
-('O bem e o mal como aspectos de Deus',C('7.4'),'Diante do conflito do paciente, o terapeuta procede empiricamente. Levados à raiz, bem e mal são princípios, aspectos e nomes de Deus: algo numinoso, mais forte do que nós, que não se pode dominar, só deixar-se dominar por ele.',[('Minha posição diante desse problema é empírica','Aqui temos algo insuperável em ação.')],{},[]),
+('O bem e o mal como aspectos de Deus',C('7.4'),'Diante do conflito do paciente, o terapeuta procede empiricamente. Levados à raiz, bem e mal são princípios, aspectos e nomes de Deus: algo numinoso, mais forte do que nós, que não se pode dominar, só deixar-se dominar por ele.',[('Minha posição diante desse problema é empírica','Aqui temos algo insuperável em ação.')],{},[('Minha posição diante desse problema','Minha posição diante desse problema [o do bem e do mal]')]),
 
 ('Cair na lama para amadurecer: a feliz culpa',C('7.4'),'Às vezes a pessoa precisa experimentar e sofrer o mal para largar o farisaísmo e amadurecer; quem foge da própria sombra e se gaba da túnica imaculada não sabe do que deveria ser redimido. O mal não deixa de ser mal: é preciso acostumar-se com o paradoxo.',[('É presunção nossa poder dizer sempre o que é bom ou mau para o paciente.','Não há outra saída a não ser acostumar-se com esta ideia paradoxal.')],{'s':['sombra'],'m':['queda']},[]),
 

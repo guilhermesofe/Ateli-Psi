@@ -82,6 +82,9 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 Fora da conta: *O simbolismo da mandala* já é parte da OC 9/1, e *Encuentro con la sombra* repete *Ao encontro da sombra*. *A Psicologia das Cores* nunca entra nos trechos.
 
+### OC 10/3 (*Civilização em transição*), EM ANDAMENTO (28/12)
+Sigla `oc103`. Fonte `dados/fontes/oc103.txt` (EPUB da Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth; confere: "Zivilisation im Übergang (Band 10)", caps. I–VIII, XVI–XVIII, XXII–XXIV). A fonte não tem marcas ⟦⟧: `oc103/mk.py` acha o ensaio (linha com o número romano) e o § (`[n]`, `[1.002]`, `[187a]`) pela posição e para em "Referências". **Ainda não rodou `-w`: o livro não está no programa.** O `spec.py` tem 27 legendas revistas (recortes conferidos, referentes resolvidos, juízos gerais fora). Falta ler e selecionar: V, XVIII, XXII, XXIII e XXIV (nenhuma legenda), III, VI e XVI (uma cada). Só depois `mk.py -p` (ler tudo), `-w` uma vez, `confere_livro.py oc103`, contagem e entrada em "Livros novos".
+
 ### Livro novo, passo a passo
 Copiar `dados/ferramentas/kast-simbolos/` como modelo.
 1. `fonte.py`: limpa o PDF ou EPUB e grava `dados/fontes/<livro>.txt`, com `⟦s seção⟧` e `⟦p N⟧` (página), sem nome nem e-mail de ninguém.
