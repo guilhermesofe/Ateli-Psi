@@ -13,6 +13,7 @@
 - Nos Cruzamentos, obras do acervo vêm primeiro; obra fora do acervo leva "[fora do acervo]".
 - Privacidade: nada de dados de família, doença mental ou saúde.
 - Casos de pacientes, sonhos de pacientes e relatos sobre suicídio que estão **nos livros** podem entrar como trechos (Arthur, 17/12). A regra de privacidade acima vale para os dados do próprio Arthur.
+- Nenhum tema fica de fora dos trechos (Arthur, 28/12: "nao precisa mais deixar de fora"): homossexualidade e sexualidade, política, comparação de credos, juízos gerais e raciais, resumos em 3ª pessoa. Fica fora só texto que não é do autor do livro e listas sem raciocínio.
 - Conteúdo vindo do Gemini (ou colado pelo Arthur de outra IA) é conferido em fonte real antes de entrar.
 - Ao começar uma sessão: ler a seção 0 ("COMECE AQUI") de `dados/HANDOFF.md`, com o estado atual, o que falta e como fazer.
 - Docs de trechos no Drive (IDs e links): ver `dados/HANDOFF.md`, seção "Docs de trechos no Google Drive".

@@ -90,7 +90,7 @@ Copiar `dados/ferramentas/kast-simbolos/` como modelo.
 4. `python3 -I dados/ferramentas/confere_livro.py <sigla>` **antes** do commit: garante que os outros livros não mudaram.
 5. Neste arquivo: "Contagem por livro no app" e uma entrada em "## Livros novos". Um livro por commit.
 
-Além do `CLAUDE.md`, ficam fora das legendas: homossexualidade, política, comparação entre igrejas e resumos em 3ª pessoa. **Juízos gerais sobre "a mulher", "o homem" ou "o primitivo" e comparações raciais podem entrar** (Arthur, 28/12: "Pode fazer esses juízos"; "Coloque a comparação racial e os juízos"; antes ficavam fora).
+**Nenhum tema fica mais de fora** (Arthur, 28/12: "nao precisa mais deixar de fora"): homossexualidade e sexualidade, política, comparação entre igrejas e credos, juízos gerais sobre "a mulher", "o homem" ou "o primitivo", comparações raciais e os casos clínicos com abuso ou fantasias sexuais podem entrar. Os resumos em 3ª pessoa também (por exemplo, Jung resumindo Freud ou resenhando um livro), desde que formem uma legenda completa. Continua fora só o que não é do autor do livro (prefácios e comentários de outros autores, blocos sem autor certo) e as listas sem raciocínio (bibliografias, índices, referências soltas).
 
 ### Testes do app
 `node dados/ferramentas/testes-app/2712/<teste>.js` (Playwright; abre `src/` sozinho). O que cada um testa está no `LEIA-ME.md` da pasta acima. Rodar os que tocam no que foi mudado antes do push.
