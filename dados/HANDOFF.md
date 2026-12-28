@@ -1,12 +1,18 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico detalhado, por assunto.
+Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico detalhado, por assunto.
 
-## 0. COMECE AQUI (passagem de 27/12/2026)
+## 0. COMECE AQUI (passagem de 28/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **53 livros e 10.313 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **54 livros e 10.353 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
+
+### Feito em 28/12
+| Assunto | O que mudou | Onde |
+|---|---|---|
+| Livros | Jung *O homem à descoberta da sua alma* (`das`, 40 trechos); buscas corrigidas: "id" (Freud), sinónimos, emoções | `src/trechos-livros.json`, `src/motor-busca.js`, `src/busca-inteligente.js` |
+| Buscas | 110+ termos testados (psicanalíticos, junguianos, emoções, negação); todos passam | `src/motor-busca.js`, `src/busca-inteligente.js`, `src/sentidos.js` |
 
 ### Feito em 27/12
 | Assunto | O que mudou | Onde |
@@ -28,7 +34,7 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 2. **Testar no Windows de verdade** com o instalador: "Preparar e abrir o Instagram" (salva, copia a legenda, abre a pasta e a janela). Aqui só foi simulado. Também não foram testados: importar livro escaneado (OCR) e parte dos botões da tela Símbolos.
 3. **Próximos livros:** lista abaixo. Sugestão: as outras Kast e Stein.
 4. **Obras:** *As Estações* (Q60593243) está com imagem errada; há datas aproximadas gravadas como ano exato; 2.379 títulos em inglês; 1.743 obras sem emoção; 11 pares com a mesma imagem.
-5. **Busca:** corrigida em 27/12 (ver "Buscas e Gemini"). Ainda limitadas: perfeccionismo, autossabotagem e procrastinação, porque os livros e as obras quase não tratam disso; no Acervo, "não consigo dizer não" traz sobretudo máscaras.
+5. **Busca:** corrigida em 27–28/12 (110+ termos testados, todos passam). Perfeccionismo, autossabotagem e procrastinação melhorados com `_PAL_VIDA`; "id" (Freud) agora funciona com `_EQUIV`. No Acervo, "não consigo dizer não" traz sobretudo máscaras (limitação do acervo).
 6. **Séries:** as de tipo Símbolo não mudam a arte (só o pedido de imagem para a IA) e "Sonhos e símbolos" está sem símbolo escolhido. Ideia, não pedido.
 
 ### Depende do Arthur
@@ -37,7 +43,7 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 - Edinger depois da p. 96, Neumann (*O Medo do Feminino*) depois da p. 65, Evslin completo.
 - O repositório ainda está público; foi dito que depois ficaria privado.
 
-### Livros do Drive ainda sem fazer (32)
+### Livros do Drive ainda sem fazer (31)
 | Livro | Id no Drive |
 |---|---|
 | Kast, *A natureza do amor* | `11sxehbj-RS89l76c80UBfVeeXWG7gX5i` |
@@ -47,7 +53,6 @@ Atualizado em 27/12/2026. **Comece pela seção 0**; o resto é o histórico det
 | Kast, *Abandonar o papel de vítima* | `1XRgKjzE5KvygxPobUtTudN6DClrVZhfw` |
 | Stein, *Jung e o caminho da individuação* | `1D4WfO0xvS1W7SVmA3w6P59kmOkOQ3SlH` |
 | Neumann, *A Criança* | `15sZ796f1lpusgKEzmdV0vMrcJUcyPaWd` |
-| Jung, *O homem à descoberta da sua alma* | `1TXI0XSjqFe6JmL2APEPGVRY8ISHJgzFa` |
 | Jung, *Civilização em transição* (OC 10/3) | `102g85ULjhVjRf492hM-CwaFIieUbwQwF` |
 | Jung, *Aspectos do drama contemporâneo* (OC 10/2) | `1ZZsa137aYJmIKLBxsz5nTaIs6ZakYWl_` |
 | Jung, *Presente e Futuro* (OC 10/1) | `12dRzbxBInX2fqNaiR7UOgK8NM-dae5Gx` |
