@@ -1,8 +1,8 @@
-# Trechos de "Civilização em transição" (C.G. Jung, OC 10/3, Vozes, 2ª ed., trad. Edgar Orth).
+# Trechos de "Civilização em transição" (C.G. Jung, OC 10/3, Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth).
 # (título, classe, âncora, partes, ligações {m: mitos, s: símbolos}, trocas). Parte = ('começo','fim') do texto corrido da fonte; a seção sai da posição.
 # Trocas = [(como está, como fica)]: só entre colchetes (maiúscula nova, referente ou erro evidente da edição).
 # Fora: homossexualidade, política, juízos gerais sobre mulher/homem/"primitivos", comparações raciais.
-# Nota: português brasileiro (tradução de Edgar Orth). Manter tal qual.
+# Nota: português brasileiro (tradução de Lúcia Mathilde Endlich Orth). Manter tal qual.
 import os
 C=lambda n:next(l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','classes-arvore-mestre.txt'),encoding='utf-8') if l.startswith(n+'. '))
 T=[
@@ -24,7 +24,7 @@ T=[
 # ══════════════════════════════════════════════════
 ('Arquétipos como raízes ctônicas da psique',C('7.1'),'Os arquétipos são sistemas de prontidão que são ao mesmo tempo imagens e emoções — a parte ctônica da psique, aquela através da qual a psique está vinculada à natureza.',[('Em "Estrutura da alma" tentei dar uma visão geral','a influência da terra e de suas leis sobre a psique se manifesta com maior nitidez.')],{},[]),
 
-('As camadas da psique: a metáfora do edifício',C('7.4'),'Suponhamos um edifício cujo andar mais alto data do século XIX e cujo porão contém alicerces romanos e uma caverna com instrumentos de pedra. Essa construção se assemelha à estrutura psíquica: vivemos no andar mais alto e só vagamente sabemos que o térreo é antigo.',[('Trata-se de um problema não só muito complexo','aquelas forças criativas que sempre de novo conseguem levar a vida do homem a novos desdobramentos, novas formas e novos horizontes.')],{},[]),
+('As camadas da psique: a metáfora do edifício',C('7.4'),'Suponhamos um edifício cujo andar mais alto data do século XIX e cujo porão contém alicerces romanos e uma caverna com instrumentos de pedra. Essa construção se assemelha à estrutura psíquica: vivemos no andar mais alto e só vagamente sabemos que o térreo é antigo.',[('Permitam-me a seguinte comparação:','necessariamente não precisa sê-lo, ou pelo menos não precisa continuar sendo.')],{},[]),
 
 ('A mãe como vivência arquetípica',C('9.4'),'A criança vivencia a mãe não como personalidade individual, mas como arquétipo carregado de infinitos significados. No inconsciente, a mãe continua como poderosa imagem que colore as relações com a mulher, a sociedade, o sentimento.',[('Não foi por acaso que escolhi precisamente o exemplo de uma manifestação infantil do arquétipo.','a "matéria" em geral.')],{'s':['mae']},[]),
 
@@ -56,20 +56,20 @@ T=[
 
 ('O sonho como porta oculta',C('7.2'),'O sonho é a porta pequena e oculta no interior da psique — abre para a noite primordial que era psique quando não havia consciência do eu. No sonho entramos no mais profundo, mais verdadeiro e mais eterno da pessoa.',[('Aqui Mefistófeles murmura aprovando:','nele procurar aqueles critérios que nos possam aproximar novamente dos fatos básicos do ser humano?')],{},[]),
 
-('Os grandes acontecimentos da história são os de menor importância',C('7.4'),'O fator realmente histórico está oculto: guerras e revoluções são sintomas superficiais. Essencial é a vida subjetiva do indivíduo — só ela faz história, somente nela acontecem as grandes transformações. Nossa época somos nós!',[('Olhando para a história da humanidade só vemos a superfície mais externa','Sua dificuldade aparentemente insolúvel deve, evidentemente, ser insolúvel para que você não continue procurando remédios que sabemos de antemão serem ineficazes.')],{},[]),
+('Os grandes acontecimentos da história são os de menor importância',C('7.4'),'O fator realmente histórico está oculto: guerras e revoluções são sintomas superficiais. Essencial é a vida subjetiva do indivíduo — só ela faz história, somente nela acontecem as grandes transformações. Nossa época somos nós!',[('Olhando para a história da humanidade só vemos a superfície','levou para este beco sem saída".')],{},[]),
 
 # ══════════════════════════════════════════════════
 # VIII – A situação atual da psicoterapia (§333-370)
 # ══════════════════════════════════════════════════
 ('A personalidade do médico, não a técnica',C('7.4'),'Na psicoterapia, a personalidade do doente exige a presença da personalidade do médico. O importante não é a técnica, mas a pessoa que usa o método — pois o objeto da terapia não é a neurose, mas a pessoa que tem neurose.',[('Por muito tempo imaginamos ser possível tratar a psicoterapia "tecnicamente"','experiência psíquica vivida num grupo familiar ou social.')],{},[]),
 
-('A neurose contém ouro',C('7.4'),'A neurose não é apenas algo negativo; é também algo positivo. Nela está um pedaço ainda não desenvolvido da personalidade, parte preciosa da psique sem a qual o homem está condenado à resignação e amargura.',[('A neurose absolutamente não é apenas algo negativo','esta complexidade é tão grande que de antemão podemos afirmar de cada teoria da neurose ser ela um esboço quase sem valor, a não ser que apresente um quadro gigantesco da psique, de dimensão inconcebível.')],{},[]),
+('A neurose contém ouro',C('7.4'),'A neurose não é apenas algo negativo; é também algo positivo. Nela está um pedaço ainda não desenvolvido da personalidade, parte preciosa da psique sem a qual o homem está condenado à resignação e amargura.',[('A neurose absolutamente não é apenas algo negativo','resignação, amargura e outras coisas hostis à vida.')],{},[]),
 
-('Cada caso como novo e único',C('7.4'),'A regra fundamental do psicoterapeuta é considerar cada caso como novo e único. Assim se chega mais próximo da verdade.',[('A regra fundamental do psicoterapeuta é considerar cada caso como novo e único.','para que possa servir aos nossos objetivos.')],{},[]),
+('Cada caso como novo e único',C('7.4'),'A regra fundamental do psicoterapeuta é considerar cada caso como novo e único. Assim se chega mais próximo da verdade.',[('A técnica é sempre um esquema sem alma','Assim se chega mais próximo da verdade.')],{},[]),
 
-('Não é a neurose que é curada: é ela que nos cura',C('7.4'),'Não se deveria procurar como liquidar uma neurose, mas o que ela significa, o que ensina, qual sua finalidade. Uma neurose estará realmente liquidada quando tiver liquidado a falsa atitude do eu.',[('Não se deveria procurar saber como liquidar uma neurose','sua mais audaz tentativa e sua melhor aventura.')],{},[]),
+('Não é a neurose que é curada: é ela que nos cura',C('7.4'),'Não se deveria procurar como liquidar uma neurose, mas o que ela significa, o que ensina, qual sua finalidade. Uma neurose estará realmente liquidada quando tiver liquidado a falsa atitude do eu.',[('O simbolismo neurótico é ambíguo;','por medo ou por outra razão qualquer, sempre procurou excluir.'),('Não se deveria procurar saber como liquidar uma neurose','sua mais audaz tentativa e sua melhor aventura.')],{},[]),
 
-('Religiões como sistemas psicoterapêuticos',C('8.2'),'As religiões são sistemas psicoterapêuticos no sentido mais exato da palavra e em grande escala. São o credo e o reconhecimento da alma e, ao mesmo tempo, revelação da natureza da alma.',[('Há milênios que o espírito da humanidade se preocupou com a alma doente','separação dos fundamentos e dimensões do fenômeno psíquico universalmente percebidos e reconhecidos')],{},[]),
+('Religiões como sistemas psicoterapêuticos',C('8.2'),'As religiões são sistemas psicoterapêuticos no sentido mais exato da palavra e em grande escala. São o credo e o reconhecimento da alma e, ao mesmo tempo, revelação da natureza da alma.',[('Há milênios que o espírito da humanidade se preocupou com a alma doente','de que a pessoa necessita para sua existência psíquica.')],{},[]),
 
 # ══════════════════════════════════════════════════
 # XVI – A consciência na visão psicológica (§825-857)
@@ -79,7 +79,11 @@ T=[
 # ══════════════════════════════════════════════════
 # XVII – O bem e o mal na psicologia analítica (§858-886)
 # ══════════════════════════════════════════════════
-('O bem e o mal como princípios',C('7.4'),'Bem e mal são princípios que existem antes de nós e perdurarão depois de nós. "Sereis como Deus, conhecendo o bem e o mal" — só os deuses o sabem, nós não. Nosso julgamento deve ser muito prudente e hipotético, jamais apodítico.',[('Se quisermos entender uma questão tão complexa quanto o bem e o mal','As concepções morais são muitas vezes tão divergentes quanto diverge nosso paladar do dos esquimós no tocante a guloseimas.')],{'s':['sombra']},[]),
+('Só os deuses conhecem o bem e o mal',C('7.4'),'Bem e mal são princípios que existem antes e depois de nós; quem tem certeza de antemão do que é bom ou mau se comporta como se fosse um deus. Só o sabemos abstratamente, e o juízo depende do critério de cada um.',[('Se quisermos entender uma questão tão complexa quanto o bem e o mal','outra pessoa pode nem se interessar.')],{'m':['queda']},[]),
+
+('O bem e o mal como aspectos de Deus',C('7.4'),'Diante do conflito do paciente, o terapeuta procede empiricamente. Levados à raiz, bem e mal são princípios, aspectos e nomes de Deus: algo numinoso, mais forte do que nós, que não se pode dominar, só deixar-se dominar por ele.',[('Minha posição diante desse problema é empírica','Aqui temos algo insuperável em ação.')],{},[]),
+
+('Cair na lama para amadurecer: a feliz culpa',C('7.4'),'Às vezes a pessoa precisa experimentar e sofrer o mal para largar o farisaísmo e amadurecer; quem foge da própria sombra e se gaba da túnica imaculada não sabe do que deveria ser redimido. O mal não deixa de ser mal: é preciso acostumar-se com o paradoxo.',[('É presunção nossa poder dizer sempre o que é bom ou mau para o paciente.','Não há outra saída a não ser acostumar-se com esta ideia paradoxal.')],{'s':['sombra'],'m':['queda']},[]),
 
 ('Confrontar a sombra revela a luz: o si-mesmo',C('7.1'),'Quem percebe ao mesmo tempo sua sombra e sua luz enxerga-se dos dois lados e fica no meio. É o segredo da atitude oriental: a observação dos opostos ensina o caráter do maia. O "si-mesmo" não é apenas um eu mais intensificado, mas a totalidade psíquica que está em todos os seres.',[('Quando observamos o comportamento das pessoas que se veem confrontadas','É a totalidade psíquica.')],{'s':['sombra','mandala']},[]),
 
