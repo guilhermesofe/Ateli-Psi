@@ -282,7 +282,10 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .eddica b{color:#fff}.edflut{position:absolute;transform:translateX(-50%);display:flex;gap:4px;background:rgba(20,18,16,.94);border:1px solid #3a352e;border-radius:12px;padding:4px;z-index:3}
 .edflut button{background:none;border:0;color:#f2ede4;font-size:12.5px;padding:7px 9px;border-radius:8px;cursor:pointer}.edflut button:hover{background:#2e2a25}
 .edpassos{background:#1d1b18;border:1px solid #2e2a25;border-radius:14px;padding:12px 14px;font-size:13.5px}.edpassos ol{margin:8px 0 0;padding-left:20px;display:grid;gap:7px;color:#d9d2c5}
+.edpassos summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px}.edpassos summary::before{content:'▸';font-size:12px;transition:transform .2s}.edpassos[open] summary::before{transform:rotate(90deg)}.edpassos summary::-webkit-details-marker{display:none}
 .edpassos button{background:#2a241b;border:1px solid #d9a441;color:#fff;border-radius:9px;padding:6px 10px;cursor:pointer;font-size:13px}
+.edcamic{min-width:32px;min-height:32px;display:inline-flex;align-items:center;justify-content:center;font-size:15px;line-height:1}
+.edmodelos{display:flex;gap:6px;margin:8px 0}.edmodelos button{background:#1f1d1a;color:#d9d2c5;border:1px solid #302b25;border-radius:10px;padding:7px 12px;font-size:13px;cursor:pointer}.edmodelos button:hover{border-color:#d9a441}
 .edfiltros.linha1{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px}.edfiltros.linha1 button{flex:0 0 72px}.edfiltros.linha1 canvas{width:68px;height:68px}.edfiltros button.on canvas{border-color:#d9a441}
 .altares{margin-top:14px;padding:12px;border-radius:12px;background:var(--papel2,#f6efe2);border:1px solid rgba(184,69,47,.2);display:grid;gap:6px}
 .edobras button.protegida{opacity:.45}
@@ -811,6 +814,7 @@ html.claro .edbarra{background:var(--pan);border-top-color:var(--lin)}
 html.claro .edbarra button{color:var(--mut)}html.claro .edbarra button.on,html.claro .edbarra button:hover{color:var(--ink)}
 html.claro .edbarra button.on i{color:var(--ouro)}html.claro .edbarra button:hover{background:var(--pan2)}
 html.claro .edpassos ol{color:var(--ink)}html.claro .edpassos button{background:#f3ead9;color:var(--ink);border-color:var(--ouro)}
+html.claro .edmodelos button{background:#fffdf8;color:var(--ink);border-color:var(--lin)}html.claro .edmodelos button:hover{border-color:var(--ouro)}
 html.claro .edcamtopo,html.claro .edpassos2{background:var(--pan2);border-color:var(--lin)}
 html.claro .edpassos2 li.feito{color:var(--mut)}
 html.claro .eduso button.edpri span{color:rgba(255,255,255,.9)}
