@@ -27,6 +27,7 @@ def par(a,b):
     i=bisect.bisect_right(PI,a)-1; j=bisect.bisect_right(PI,b)-1
     if i<0: return ''
     return f' (\u00a7 {PN[i]})' if i==j else f' (\u00a7\u00a7 {PN[i]}\u2013{PN[j]})'
+m.T=sorted(m.T,key=lambda e:X.find(e[3][0][0]))  # ordem do livro, qualquer que seja a ordem no spec
 sec=lambda i:SEC[bisect.bisect_right(INI,i)-1]
 novos=[];LIG={'m':{},'s':{}}; tits=set()
 for n,(tit,cl,anc,ps,lig,tr) in enumerate(m.T,1):
