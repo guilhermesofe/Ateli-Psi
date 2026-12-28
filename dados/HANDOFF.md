@@ -4,7 +4,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 ## 0. COMECE AQUI (passagem de 28/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **57 livros e 10.570 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **57 livros e 10.685 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
@@ -48,7 +48,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 ### Livros do Drive ainda sem fazer (29)
 | Livro | Id no Drive |
 |---|---|
-| ~~Kast, *A natureza do amor*~~ | ~~feito em 28/12 (`kna`, 27 trechos)~~ |
+| ~~Kast, *A natureza do amor*~~ | ~~feito em 28/12 (`kna`, 27 trechos); relido inteiro em 28/12: 142 trechos~~ |
 | Kast, *Imaginação* | `1xH8hr7iry-JyN_kw774V0pM6tNALEHzx` |
 | Kast, *A imaginação como espaço de liberdade* | `1YBN4TENGpgZ3UmK3CpVIXzIN7MnpCTpy` |
 | Kast, *O sentido do medo* | `1x6MJ33XgWFOx2xS11s8T_NfSTjH0aQc7` |
@@ -594,7 +594,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app (28/12, 57 livros, 10.570 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, oc182 217, lib 215, jac 198, kds 174, oc103 166, vfp 146, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 49, das 40, hop 36, neu 35, vfi 32, kna 27, oc181 24, oc15 5.
+- Contagem por livro no app (28/12, 57 livros, 10.685 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, oc182 217, lib 215, jac 198, kds 174, oc103 166, vfp 146, kna 142, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 49, das 40, hop 36, neu 35, vfi 32, oc181 24, oc15 5.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
@@ -692,6 +692,7 @@ A ordem de 15/12 (descrições das obras, ligação de mitos e símbolos às obr
 
 ## Livros novos (outra sessão)
 Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1, Nise, von Franz Alquimia, Kast), um commit por livro. Escreve só nesta seção.
+- **A natureza do amor (Kast), refeito** (28/12, pedido do Arthur: os livros que tinham entrado incompletos): relido inteiro, de 27 para 142 legendas. As 27 antigas ficaram com os mesmos ids, textos e ligações; as novas foram acrescentadas no fim de `dados/ferramentas/kast-amor/spec.py` (ids `kna:28` em diante). Ficou fora só o casal Eva e Nella (cap. 4, homossexualidade). Aspas desemparelhadas em 4 legendas vêm da própria edição. Conferido com um script que compara com o HEAD: outros livros iguais, ligações só acrescentadas.
 - **Civilização em transição (OC 10/3)**, sigla `oc103`, 166 legendas (28/12), lido inteiro (os 14 ensaios: I–VIII, XVI–XVIII, XXII–XXIV). Fonte: `dados/fontes/oc103.txt`, do EPUB do Drive (Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth); a fonte não tem marcas ⟦⟧, e `dados/ferramentas/oc103/mk.py` acha o ensaio (linha com o número romano) e o § (`[n]`, `[1.002]`, `[187a]`) pela posição e para em "Referências". Ligações: mitos 11, símbolos 94. A outra sessão tinha deixado só o `spec.py` com 25 trechos, recortes quebrados e a tradutora errada; foi tudo refeito e conferido.
   Por ordem do Arthur (28/12: "Pode fazer esses juízos"; "Coloque a comparação racial e os juízos") entraram os juízos gerais sobre a mulher, o homem e o primitivo e as comparações raciais (inclusive o ensaio XXII sobre a América e os §§ 18–19 e 353–354 sobre judeus e germanos; os de 1918 e 1934 levam o ano no resumo). Ficou fora: homossexualidade e prostituição (V), política partidária (IV, §§ 180 e 195 em parte; VI), comparação entre credos (§ 193), a bibliografia e os índices.
 - **Psicologia e religião oriental (OC 11/5)**, sigla `oc115`, 82 legendas (27/12), 29 ligações a símbolos, nenhuma a mito. Fonte: `dados/fontes/oc11-5.txt`, do EPUB do Drive (Vozes, 2011); ferramentas em `dados/ferramentas/oc115/`. Erros do EPUB corrigidos entre colchetes: §§ 841, 935, 1.003; sem colchetes, o grego do § 828 e um acento no § 783 (falta conferir com o impresso). Fora: juízos gerais sobre orientais e ocidentais, comparações entre confissões, política, resumos históricos.
