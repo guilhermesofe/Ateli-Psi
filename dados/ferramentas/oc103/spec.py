@@ -1,7 +1,7 @@
 # Trechos de "Civilização em transição" (C.G. Jung, OC 10/3, Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth).
 # (título, classe, âncora, partes, ligações {m: mitos, s: símbolos}, trocas). Parte = ('começo','fim') do texto corrido da fonte; a seção sai da posição.
 # Trocas = [(como está, como fica)]: só entre colchetes (maiúscula nova, referente ou erro evidente da edição).
-# 28/12: o Arthur liberou os juízos gerais sobre a mulher, o homem e o primitivo. Continuam fora: comparação racial (ensaio XXII, "going black"), juízos sobre "o indiano", homossexualidade, política, juízos gerais sobre mulher/homem/"primitivos", comparações raciais.
+# 28/12: o Arthur liberou os juízos gerais (mulher, homem, primitivo) e a comparação racial ("Coloque a comparação racial e os juízos"). Continuam fora: homossexualidade e política.
 # Nota: português brasileiro (tradução de Lúcia Mathilde Endlich Orth). Manter tal qual.
 import os
 C=lambda n:next(l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','classes-arvore-mestre.txt'),encoding='utf-8') if l.startswith(n+'. '))
@@ -33,7 +33,7 @@ T=[
 ('Anima como companheira ou prostituta; animus como opinião',C('1.1'),'A imagem da anima é supraindividual: se o caso for propício, é companheira e amiga; se for adverso, é prostituta. E o animus irrompe não como sentimento, mas como opinião — um pensamento irracional que sempre tem razão e a última palavra.',[('Há realmente muitos homens que sabem descrever exatamente','o animus pensamento irracional.')],{},[]),
 
 # ══════════════════════════════════════════════════
-# III – O homem arcaico (§104-147)
+# III – O homem arcaico
 # ══════════════════════════════════════════════════
 ('A magia é a ciência da selva',C('7.4'),'O homem primitivo tem sua psique fora, nos objetos. Seu território não é geográfico: contém sua mitologia e religião, todo seu pensamento e sentimentos, na medida em que tudo isso lhe é inconsciente.',[('\"A magia é a ciência da selva\".','Hoje em dia, Deus fala com os ingleses através de sonhos, mas não com o curandeiro dos Elgonyi, porque são os ingleses que detêm o poder.')],{},[]),
 
@@ -45,7 +45,7 @@ T=[
 ('A descoberta da psicologia como sintoma',C('7.4'),'Enquanto uma religião viva continha toda a plenitude da vida, não havia problema psíquico. A descoberta da psicologia se deu quando a religião já não continha a vida — e o próprio fato de termos uma psicologia é sintoma de profundo estremecimento da psique.',[('Se existe alguma forma ideal e ritual externa','simplesmente considerado rebelde, louco ou delinquente.')],{},[]),
 
 # ══════════════════════════════════════════════════
-# VI – A mulher na Europa (§236-275)
+# VI – A mulher na Europa (fora: política)
 # ══════════════════════════════════════════════════
 # ══════════════════════════════════════════════════
 # VII – A importância da psicologia para a época atual (§276-332)
@@ -90,7 +90,7 @@ T=[
 # ══════════════════════════════════════════════════
 # Acrescentadas em 28/12 (o mk.py ordena pela posição no livro)
 # ══════════════════════════════════════════════════
-# V – O problema amoroso do estudante (fora: homossexualidade, prostituição, juízos gerais sobre a mulher e o homem, casamento de estudantes)
+# V – O problema amoroso do estudante (fora: homossexualidade e prostituição)
 ('O amor, força do destino',C('1.2'),'O amor é problema em qualquer idade, uma das grandes forças do destino, do céu ao inferno. Toca todos os aspectos da vida, mas é sobretudo um problema individual: como a crença religiosa, não se curva a nenhuma regra.',[('O amor é sempre um problema em qualquer idade.','não se curvando a nenhuma regra tradicional.')],{},[]),
 
 ('Todo amor verdadeiro é um sacrifício',C('1.2'),'Não há meio simples de tornar fácil o que é difícil. O amor verdadeiro pede vínculo duradouro e responsável e sacrifica as ilusões das próprias possibilidades; como a fé, exige entrega total e só se revela aos seus mais bravos cavaleiros.',[('Não é possível discutir hoje o problema do amor sem falar também da utopia do amor livre','tentativas de tornar fácil o que real e irrestritamente é difícil.'),('Como não existe erva contra a morte','ambos só se revelam aos seus mais bravos cavaleiros.')],{},[]),
@@ -106,18 +106,18 @@ T=[
 
 ('Ampliação e comparação: as pontes da psique',C('7.4'),'Os fenômenos da psicologia dos complexos quase não se deixam experimentar: é preciso descrevê-los e explicá-los pela ampliação e pela comparação, sem desprezar as analogias superficiais e casuais, que são justamente as pontes das associações psíquicas.',[('Mas o conhecimento empírico é constituído de muitas experiências individuais','pois estas são precisamente as pontes para as associações psíquicas.')],{},[]),
 
-# XXII – As complicações da psicologia americana: fora inteiro (comparações raciais, "contágio racial", estereótipos nacionais).
-# XXIII – A Índia, um mundo de sonhos (fora: juízos sobre "o hindu", a mulher indiana e a europeia, roupas, vozes inglesas; comparação entre religiões no § 990)
+# XXII – As complicações da psicologia americana
+# XXIII – A Índia, um mundo de sonhos
 ('Um hospício de abstrações',C('7.4'),'Talvez a Índia seja o mundo verdadeiro e o branco viva num hospício de abstrações. Lá a vida não se retraiu para a cápsula da cabeça: é o corpo todo que vive. O europeu vive numa redoma de ar europeu e se afogaria no que só conquistou em fantasia.',[('É possível que a Índia seja o mundo verdadeiro','que o branco viva num hospício de abstrações.'),('A vida na Índia não se retraiu para dentro da cápsula da cabeça.','uma vez que se transpõe a barreira de vidro.')],{},[]),
 
 ('O Taj Mahal: eros em sua forma mais pura',C('1.3'),'Num mundo de tirania e crueldade, o Taj Mahal é um sonho celeste cristalizado em pedra, arrancado do coração de um grande amante por uma perda incurável. Nada de misterioso nem de simbólico: é a sublime expressão do amor humano por um ser humano.',[('Num mundo de tirania e crueldade, um sonho celeste cristalizado em pedra: o Taj Mahal.','É a sublime expressão do amor humano por um ser humano.')],{},[]),
 
 ('A stupa de Sanchi: a forma redonda da perfeição',C('7.6'),'Buda indicou que seus restos fossem enterrados entre duas tigelas de arroz, uma sobre a outra: a stupa é a de cima. A forma arredondada, símbolo da perfeição desde os tempos antigos, tem a simplicidade, a austeridade e a lucidez da doutrina de Buda; é o segredo da Índia.',[('Nas mesmas planícies do norte da Índia, em torno de dois mil anos antes do tempo dos mongóis','Ao menos é tolerado como sendo um avatar de Vishnu.')],{'s':['circulo','templo']},[]),
 
-# XXIV – O que a Índia nos pode ensinar (fora: "o indiano não pensa" e as comparações com o primitivo, §§ 1.007, 1.011–1.012; "negros ou polinésios" e "o branco … sua própria raça", cortados com [...])
+# XXIV – O que a Índia nos pode ensinar
 ('O gênio diz as coisas erradas no tempo certo',C('7.4'),'Buda ensinou que o homem iluminado é o redentor até de seus deuses, cedo demais para a Índia. O gênio fala a um mundo temporal a partir de um mundo eterno: perturba o processo histórico, que precisa parar para digerir o que ele trouxe, mas é o curador do seu tempo.',[('Por que a Índia perdeu sua maior luz','tudo o que revela de verdade eterna é salutar.')],{},[]),
 
-('A mente sobe aos céus, o bárbaro desce ao inferno',C('7.1'),'A evolução do Ocidente foi interrompida por uma espiritualidade superior à sua, e a consciência se separou do inconsciente: disciplinados de um lado, primitivos oprimidos do outro. Por isso, quanto mais alto o êxito técnico, mais diabólico o seu mau uso. Melhor seria diferenciar o homem todo.',[('Nossa evolução ocidental a partir de um grau primitivo foi repentinamente interrompida','pertencentes a um nível superior de civilização.'),('Fomos parados no meio de um politeísmo ainda bárbaro','mas nós devemos envergonhar-nos de nós mesmos.'),('Com certeza não é este o único modo pelo qual o homem se torna civilizado','evitar a dissociação fatal entre a metade superior e inferior.')],{},[]),
+('A mente sobe aos céus, o bárbaro desce ao inferno',C('7.1'),'A evolução do Ocidente foi interrompida por uma espiritualidade superior à sua, e a consciência se separou do inconsciente: disciplinados de um lado, primitivos oprimidos do outro. Por isso, quanto mais alto o êxito técnico, mais diabólico o seu mau uso. Melhor seria diferenciar o homem todo.',[('Nossa evolução ocidental a partir de um grau primitivo foi repentinamente interrompida','talvez tenha que submeter-se a um curso desesperadoramente sério de autoeducação.')],{},[]),
 
 ('A lição de Konarak',C('2.2'),'A melhor lição da Índia: sentar à sombra do Pagode Preto de Konarak, coberto de obscenidades, e analisar com honestidade as próprias reações, sentimentos e pensamentos. Quem fizer bem esse trabalho aprenderá algo sobre si mesmo que nunca ouviu de ninguém.',[('Se alguém quiser aprender a melhor lição que a Índia pode ensinar','ainda que lhe possa trazer muita dor de cabeça.')],{'s':['templo']},[]),
 
@@ -171,7 +171,7 @@ T=[
 
 ('A relação pressupõe distância',C('1.2'),'Depois da guerra, enquanto o homem repara os danos materiais, a mulher trata das feridas psicológicas com seu instrumento mais importante, a relação psíquica. Mas a relação só é possível com distância psíquica, assim como a moralidade pressupõe liberdade.',[('A psique europeia foi dilacerada pela infernal barbaridade da guerra.','mas também doentio.')],{},[]),
 
-('Nem mais lógico nem mais ilógico: os pressupostos',C('7.4'),'A explicação "pré-lógica" só parece absurda porque partimos de pressupostos diferentes. O primitivo não é nem mais nem menos lógico do que nós: para ele não existe sobrenatural, tudo faz parte da experiência, e, como nós, não reflete sobre suas hipóteses.',[('Este interessante episódio é um perfeito exemplo','a diferença está simplesmente nos pressupostos.')],{},[('Este interessante episódio','Este interessante episódio [o do crocodilo com os anéis de duas mulheres devoradas]')]),
+('Nem mais lógico nem mais ilógico: os pressupostos',C('7.4'),'Um crocodilo morto tinha no estômago os anéis de duas mulheres devoradas: os nativos viram ali um feiticeiro. A explicação "pré-lógica" só parece absurda porque partimos de pressupostos diferentes. O primitivo não é nem mais nem menos lógico do que nós: para ele não existe sobrenatural, tudo faz parte da experiência, e, como nós, não reflete sobre suas hipóteses.',[('Quando entramos pela primeira vez em contato com os povos primitivos','a diferença está simplesmente nos pressupostos.')],{},[]),
 
 ('Encaixado na natureza, não seu senhor',C('6.3'),'Pela projeção, o primitivo se confunde com o mundo: não é seu senhor, mas um fragmento dele, e na sua escala dos seres o elefante vem antes do homem. O civilizado quer dominar a natureza e por isso repugna a ideia de poderes arbitrários, em que pressente a inutilidade desse domínio.',[('Esta identificação que resulta da projeção cria um mundo','a tentativa de dominar a natureza é de todo inútil.')],{},[]),
 
@@ -179,7 +179,7 @@ T=[
 
 ('O jovem que procura uma mãe',C('9.1'),'O rapaz tímido e infantil que se liga a uma mulher mais velha procura uma mãe. Essa relação pode educar seu sentimento e abrir-lhe o mundo, mas só para quem a supera: quem fica nela é arruinado pelo cuidado materno, o pior veneno para quem precisa preparar-se para a luta da vida.',[('Entre os relacionamentos sexuais do período estudantil','ficando ao nível dos papagaios, cachorrinhos e gatos de mulheres mais velhas.')],{'s':['mae'],'m':['grande-mae']},[]),
 
-# I – Sobre o inconsciente, releitura inteira (fora: §§ 17–19, "besta loira" e comparação entre judeus e germânicos; a frase sobre "negros histéricos" do § 26)
+# I – Sobre o inconsciente, releitura inteira
 ('Não sexualidade, mas eros e energia',C('1.2'),'O que Freud chama de sexualidade vai muito além dela: melhor seria chamá-lo de eros, o antigo pan-eros que fecunda toda a natureza viva. A psique não se reduz a um instinto; por isso Jung propõe uma energia, a libido, sem afirmar sua substância. Dizer que a religião é "nada mais" que sexualidade sublimada é como dizer que a eletricidade é só água que cai.',[('Por pouco simpático que seja este conceito, temos que fazer-lhe justiça.','Freud frequentemente quer dizer "amor" quando fala exclusivamente de "sexualidade".'),('Estou convencido de que um verdadeiro espírito científico','a eletricidade "nada mais" é que uma queda d’água conduzida por fios.')],{},[]),
 
 ('Esquecido não é extinto',C('7.4'),'Estar esquecido não é estar extinto: a lembrança só perdeu energia para chegar à consciência. Tiradas as lembranças, quem leu mil livros e quem nunca leu sabem o mesmo; mesmo assim se reconhece quem leu, porque o vivido deixa vestígios na psique.',[('Estar esquecido não significa estar "extinto"','que são conservadas mesmo quando não mais conseguem chegar ao consciente.')],{'s':['livro']},[]),
@@ -188,7 +188,7 @@ T=[
 
 ('Entre duas imagens do mundo',C('7.1'),'A linguagem do inconsciente é forte e cheia de imagens, como nos sonhos. A consciência está entre dois mundos: a imagem exterior explica tudo por forças físicas; a interior, mitológica, por deuses, demônios e espíritos. Nenhuma lógica as une, mas filósofos, fundadores de religiões e artistas sempre tentaram.',[('A linguagem do inconsciente é uma linguagem forte, rica em imagens','Nesta tarefa se empenharam filósofos, fundadores de religiões e artistas.')],{},[]),
 
-('As religiões, artifício a favor do inconsciente',C('8.2'),'No homem civilizado, a função compensatória é fraca demais. As religiões a reforçaram, lendo sonhos e visões como sinais divinos ou demoníacos e dando aos conteúdos inconscientes um valor carregado de emoção. Ignorados, esses conteúdos acabam se impondo de forma patológica.',[('Esta função age automaticamente, mas, devido à atrofia dos instintos','tanto no homem primitivo como no europeu civilizado.')],{},[('Esta função age automaticamente','Esta função [compensatória do inconsciente] age automaticamente')]),
+('As religiões, artifício a favor do inconsciente',C('8.2'),'No homem civilizado, a função compensatória é fraca demais. As religiões a reforçaram, lendo sonhos e visões como sinais divinos ou demoníacos e dando aos conteúdos inconscientes um valor carregado de emoção. Ignorados, esses conteúdos acabam se impondo de forma patológica.',[('Esta função age automaticamente, mas, devido à atrofia dos instintos','tornando necessárias medidas de afastamento.')],{},[('Esta função age automaticamente','Esta função [compensatória do inconsciente] age automaticamente')]),
 
 ('O shofar e o chifre de bode: como se mata um símbolo',C('7.4'),'Um velho rabino mostra o shofar ao jovem discípulo de Kant, e este responde: "É o chifre de um bode". O símbolo só é chifre de bode quando está morto; mata-se um símbolo reduzindo-o a isso, e um chifre de bode, pela simbolização, pode tornar-se o shofar.',[('É natural que a função compensatória do inconsciente não contenha em si a avaliação consciente','pode tornar-se o shofar.')],{'s':['bode']},[]),
 
@@ -201,4 +201,51 @@ T=[
 ('A terra como topografia do inconsciente',C('6.3'),'Para o primitivo, a terra é ao mesmo tempo o mapa do seu inconsciente: na árvore mora o deus do trovão, na fonte "a velha", na rocha um demônio. Esse mundo de sentimentos se perdeu para nós numa pálida satisfação estética, mas vive no inconsciente, e a parte perdida da natureza se vinga voltando deformada.',[('Podemos encontrar este fenômeno em sua mais bela forma entre os primitivos.','como insensatez e mau gosto.')],{'s':['arvore']},[]),
 
 ('Quebrar o princípio do poder em nós mesmos',C('8.3'),'A fúria da guerra também está em cada indivíduo, e cada um precisa encontrar o modo de enfrentar o mal. Leis e organizações não bastam: só a mudança de mentalidade de cada um renova o espírito das nações. É preciso quebrar o princípio do poder primeiro em nós mesmos e ouvir a voz da natureza que fala do inconsciente.',[('E, não obstante, este fenômeno coletivo também se encontra em cada indivíduo','desistirá de querer organizar o mundo.')],{},[('este fenômeno coletivo','este fenômeno coletivo [a fúria assassina da guerra]')]),
+
+# Comparação racial e juízos, liberados pelo Arthur em 28/12
+('O barbarismo germânico dividido pelo cristianismo',C('2.3'),'O cristianismo dividiu o bárbaro germânico em metade superior e inferior e domesticou a clara reprimindo a escura. A metade inferior espera libertação, ligada ao inconsciente coletivo; quanto mais a visão cristã perde autoridade, mais a "besta loira" se agita na prisão subterrânea.',[('O cristianismo dividiu o barbarismo germânico','mas pode também manifestar-se sob a forma de fenômeno social.')],{},[]),
+
+('O mistério da terra: o judeu e o germano',C('6.3'),'Jung, em 1918: o judeu teria duas culturas e pouca raiz na terra, e por isso as reduções de Freud e Adler lhe trariam alívio; o germano ainda carrega um bárbaro autêntico, para quem a coisa se torna séria. Todo chão tem seu mistério, como o espírito tem relação com o corpo e o corpo com sua terra.',[('A meu ver, este problema não existe para o judeu.','E a quem, senão a Nietzsche, ela levou mais a sério?')],{},[('A meu ver, este problema','A meu ver, este problema [o do bárbaro reprimido pelo cristianismo]')]),
+
+('O escravo interior: Roma e o going black',C('2.1'),'Três quintos da Itália eram escravos, e cada romano se tornava, sem saber, interiormente escravo; como o europeu que vive na África, entre os negros, e acaba going black. A melancolia de Roma e a difusão do cristianismo foram a compensação: quando se cria uma monstruosidade psíquica ou social, prepara-se ao mesmo tempo uma compensação.',[('No começo de nossa era, três quintos da população italiana consistiam de escravos','prepara-se ao mesmo tempo, desafiando qualquer legislação ou qualquer expectativa, uma compensação.')],{},[]),
+
+('A mesma função ética',C('7.4'),'A moral do primitivo difere da nossa nas formas: entre nós também é pecado comer peixe com faca. Há caçadores de cabeças gentis e leais, e o que admiramos como ética o primitivo também admira. Seu bem não é menos bem que o nosso, nem seu mal menos mal: só variam as formas.',[('Também se supôs que o primitivo tivesse sentimentos diferentes dos nossos','A função ética é a mesma.')],{},[]),
+
+('De dia e de noite: a inconsequência de todos',C('7.4'),'De dia, os Elgonyi diziam não saber o que acontece depois da morte; de noite, os espíritos dos mortos fervilhavam. A mesma contradição existe entre nós: o cientista materialista tem num outro compartimento uma religião cristã completa. Por que, então, irritar-nos com a inconsequência do primitivo?',[('O primitivo não se deu conta desta contradição em suas concepções.','Por que então irritar-nos tanto com a inconsequência do primitivo?')],{},[]),
+
+# XXII – As complicações da psicologia americana
+('A risada americana',C('10.1'),'Aprende-se muito sobre o caráter de alguém pelo modo de rir; há quem sofra de paralisia do riso. A América é um país que pode rir, e isso significa muito: ainda tem espírito de criança, emoções saudáveis e um relacionamento aberto com o semelhante.',[('A risada americana é impressionante.','e um relacionamento aberto com o semelhante.')],{},[]),
+
+('A onda coletiva',C('2.1'),'A abertura americana, sem cercas nem portas fechadas, aterra o europeu: a pessoa é engolida por uma onda de emoção coletiva e sente-se livre, embora a onda estrangule mais que qualquer raiz europeia. A ação coletiva faz esquecer de si e dos riscos, mas vai longe demais e nivela a psicologia das pessoas.',[('A característica mais divertida da vida americana é a abertura.','Isto tem uma grande influência de nivelamento sobre a psicologia das pessoas.')],{},[]),
+
+('O contágio do primitivo',C('2.1'),'Jung, em 1930: nada é mais contagiante do que viver ao lado de um povo primitivo; na África chamam a isso going black. O homem inferior fascina as camadas mais baixas da nossa psique, a infância e a pré-história; abaixo da consciência o contágio encontra pouca resistência, e "todo americano tem um complexo de negro".',[('O que existe de mais contagiante do que viver lado a lado com um povo primitivo?','e o branco odeia admitir que foi atingido pelo negro.')],{},[]),
+
+('O jazz e o n’goma',C('8.2'),'O riso americano, a sociabilidade barulhenta, o andar solto, a dança: o ritmo do jazz é o da dança africana n’goma. Nada é mais contagiante que tiques, riso, ritmo e maneiras de falar; começa-se citando e acaba-se sem conseguir livrar-se deles.',[('Vamos aos fatos. O que dizer dessa risada americana?','mas depois as emprega porque simplesmente não consegue mais livrar-se delas.')],{'s':['danca','musica']},[]),
+
+('O país entra por baixo da pele',C('6.3'),'O homem pode ser assimilado pelo país: há um x e um y no ar e no solo que o integram, aos poucos, ao tipo do habitante nativo, até nas feições. Crianças de europeus nascidas no Oriente trazem a marca do lugar; tribos primitivas dizem que não se pode usurpar terra alheia, porque os filhos herdariam os espíritos dos ancestrais que ali moram.',[('Não se trata de simples brincadeira.','Parece haver certa verdade sutil nesta intuição primitiva.')],{},[]),
+
+('O espírito do lugar',C('8.1'),'Todo grande país tem uma atitude coletiva, um spiritus loci, que impregna o olhar, a fala, a política e até a religião. Na França é la gloire, a psicologia do prestígio; na Alemanha, a "ideia", até na morte; na Inglaterra, o gentleman, armadura brilhante do cavaleiro e sepulcro dos sentimentos naturais.',[('Quase todo grande país tem sua atitude coletiva','e o miserável sepulcro de pobres sentimentos naturais.')],{},[]),
+
+('O ideal heroico americano',C('3.4'),'O princípio da América não é o dinheiro, mas um ideal heroico: extrair o melhor de cada um, até o colapso; a mãe ambiciosa quer o filho herói, a escola o quer espetacular. Esse heroísmo vem com certo primitivismo: esportes de gladiadores, ritos de iniciação, sociedades secretas, curas xamânicas.',[('A América tem um princípio, ideia ou atitude, mas certamente não é o dinheiro.','Além disso, mostra-se tão eficiente quanto foram as curas dos xamãs.')],{'s':['heroi'],'m':['heroi']},[]),
+
+('O conquistador sucumbe ao espírito do vencido',C('2.1'),'Os arranha-céus de Nova York repetem, sem saber, o perfil de um pueblo como Taos. Sempre foi assim: o conquistador vence o antigo habitante no corpo, mas sucumbe a seu espírito, como Roma sucumbiu aos cultos do Oriente. Os primitivos diriam que o conquistador captura os espíritos dos ancestrais.',[('A antiga herança europeia parece bem pálida','É original e traduz qualquer implicação imaginável.')],{'s':['torre','cidade']},[]),
+
+('Os fatos são apenas interessantes',C('7.4'),'As pessoas raramente querem saber o que uma coisa é, mas se é favorável ou nefasta. Tudo o que se move é um risco, e um país que se faz é risco para si e para os outros. Os fatos nunca são favoráveis ou desfavoráveis: são apenas interessantes, e a América "ingênua" talvez tenha a psicologia mais complicada de todas.',[('As pessoas raramente querem saber o que uma coisa é','talvez tenha a psicologia mais complicada de todas as nações.')],{},[]),
+
+# XXIII e XXIV – Índia
+('O mundo sonial e a Grande Ilusão',C('7.2'),'O hindu mediano não sente seu mundo como sonho: está preso à realidade, e por isso precisa da doutrina da Grande Ilusão, como nós precisamos da mensagem do amor por sermos o que somos. Entre os bazares, o mundo da consciência europeia é que se torna feérico, uma rede de fios telegráficos sobre a terra.',[('Um passeio pelo alvoroço dos bazares de Bombaim me fez pensar.','que ilusoriamente se parece com um globo geográfico.')],{'s':['veu']},[]),
+
+('O sári e a moda do Ocidente',C('1.6'),'Jung, em 1939: a roupa da mulher indiana diz muito mais que o traje de gala ocidental; deixa algo a desvelar. Os trajes europeus seriam sintoma de morbidez sexual, tentativa de tornar barata e fácil a relação entre os sexos, quando a atração sexual é um demônio que nenhuma educação científica dominou.',[('Viajando com os delegados britânicos ao congresso de Ciências da Índia','entre nós, conseguem no máximo morrer de fome de tanto regime.')],{'s':['veu']},[]),
+
+('A voz de he-man',C('8.1'),'As vozes revelam muito: o esforço de parecer jovial, enérgico, convincente esconde o oposto. Os ingleses na Índia imitavam vozes de he-man, de coronel ou de papai-noel; os que arrotavam ameaças eram homens modestos com grande sentimento de inferioridade. É uma carga sobre-humana ser senhor de um continente.',[('Tive muitas oportunidades de estudar a voz inglesa na Índia.','É uma carga sobre-humana ser os senhores todo-poderosos de um continente como a Índia.')],{'s':['mascara']},[]),
+
+('Ubi bene, ibi patria',C('4.4'),'Os indianos estão feitos para viver na Índia e alcançaram uma domesticação que não conseguimos. Nossas migrações ainda não terminaram: "onde se está bem, aí é a pátria". Achamos que podemos viver em qualquer lugar e que sempre haverá terra boa longe, no Oeste; mas já não é bem assim.',[('Os indivíduos têm a intenção de viver na Índia e para isso são constituídos.','provindas de pessoas que pensavam na primavera em Sussex e com ela sonhavam.')],{},[]),
+
+('Perceber o pensamento',C('7.2'),'Jung arrisca: o indiano, enquanto indiano, não pensa como nós; antes percebe o pensamento, como o primitivo, cujo raciocínio é função inconsciente de que ele percebe os resultados. Seria de esperar numa civilização de continuidade quase ininterrupta desde os tempos primitivos.',[('Vou agora dizer algo que pode ofender os meus amigos indianos','desde os tempos primitivos.')],{},[]),
+
+('O conceito como assalto; o pensar como visão',C('7.4'),'A Índia é o outro caminho do civilizado, sem opressão do primitivo: no templo, santo e monstro lado a lado. O indiano percebe seus pensamentos como visões e resgatou seus deuses. "Conceito" vem de concipere, agarrar: é com essa atitude de conquistador que vamos ao mundo; o pensar do indiano é um aumento de visão, não um ataque predatório à natureza.',[('Qualquer que seja o destino último do homem','e não um ataque predatório aos campos ainda não conquistados da natureza.')],{'s':['templo']},[]),
+
+('Sentidos de profissão, concentração por interesse',C('7.4'),'Os sentidos aguçados do primitivo são profissionais: caçadores com olhos de gavião não reconheciam homens numa foto de jornal. Cansavam-se de conversar em duas horas, mas corriam 120 quilômetros ou dançavam a noite inteira. A função psíquica é a mesma: somos tão dependentes de nossos impulsos emocionais quanto eles, e o primitivo deixa de ser enigma quando conhecemos nossos próprios pressupostos.',[('Também se admitiu que o primitivo tivesse sentidos mais aguçados que os nossos','desde que conheçamos nossos próprios pressupostos.')],{},[]),
+
+('A alma silvestre: a mulher-leopardo e o urso',C('6.3'),'O primitivo projeta mais e fala de modo drástico: há a mulher-leopardo, e os pueblos disseram a Jung que ele era urso porque descia a escada de costas. Entre nós isso virou figura de linguagem, como chamar alguém de camelo: separamos uma parte da psique e a personificamos num animal; para o primitivo, essa alma vive de fato no leopardo da selva.',[('Devido à indiferenciação de sua consciência','vive sob a forma de verdadeiro leopardo na selva.')],{},[]),
 ]
