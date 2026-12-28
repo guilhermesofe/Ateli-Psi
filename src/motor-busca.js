@@ -19,6 +19,7 @@ const nB = s => ' ' + normT(s).replace(/-+/g, ' ').replace(/\s+/g, ' ').trim() +
 const _EQUIV = [
   [/^(self|si mesmo|o si mesmo|selbst)$/, 'self|si mesmo|selbst'],
   [/^(ego|eu|o eu|complexo do eu|complexo do ego)$/, 'egos?|(?:o|do|ao|no|um|pelo|meu|seu|nosso) eu|eu consciente|complexo do eu', { eu: '(?:o|do|ao|no|um|pelo) eu|eu consciente|complexo do eu' }],
+  [/^(id|das es)$/, '(?:o|do|ao|no|um|pelo) id(?![aeo])|instint(?:o|os|iv[oa]s?)|puls(?:ao|oes)|impulsos? (?:inconscientes?|primitiv[oa]s?|instintiv[oa]s?)'],
   [/^(lapis|lapis philosophorum|pedra filosofal|pedra dos filosofos)$/, 'lapis(?: philosophorum)?|pedras? filosofa(?:l|is)|pedra dos (?:filosofos|sabios)'],
   [/^(prima materia|materia prima)$/, 'prima materia|materias? primas?'],
   [/^(participation mystique|participacao mistica)$/, 'participation mystique|participacao mistica'],
@@ -133,7 +134,8 @@ filtraAmp = function () {
   /* só filtro, sem palavra: o tema escolhido como tema principal da obra vem primeiro */
   if (!ampQ && ampTema) return l.map((x, k) => ({ x, k, v: x[0].temas.indexOf(ampTema) })).sort((a, b) => a.v - b.v || a.k - b.k).map(y => y.x);
   if (!ampQ || !ehBuscaCurta(ampQ)) return l;
-  const ws = variantesBusca(ampQ); if (!ws.lit.length) return l;
+  const ws = variantesBusca(ampQ); if (!ws.lit.length && !ex) return l;
+  if (!ws.lit.length && ex) { return l.map((x, k) => { const t = x[0]._tn || (x[0]._tn = nB(x[0].t + ' ' + (x[0].en || ''))), b = x[0]._bn || (x[0]._bn = nB(x[0].busca || '')); const v = ex.re.test(t) ? 24 : ex.re.test(b) ? 22 : (ex.eq && ex.eq.test(t + b)) ? 1.8 : 0; return { x, k, v }; }).filter(y => y.v).sort((a, b) => b.v - a.v || a.k - b.k).map(y => y.x); }
   /* o que a obra retrata (mitos e símbolos ligados por fonte) entra na busca: "Ícaro" acha as quedas de Ícaro */
   const msN = o => { if (o._msn != null) return o._msn; const sim = (typeof OBRA_SIM !== 'undefined' && OBRA_SIM.get(o.q)) || [], mit = (typeof OBRA_MIT !== 'undefined' && OBRA_MIT.get(o.q)) || [];
     if (!sim.length && !mit.length && typeof OBRA_SIM !== 'undefined' && !OBRA_SIM.size) return ' ';
