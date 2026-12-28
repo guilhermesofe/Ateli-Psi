@@ -47,6 +47,7 @@ for n,(tit,cl,anc,ps,lig,tr) in enumerate(m.T,1):
             cit=re.sub(a[3:],b,cit,count=1); continue
         if a not in cit: print('TROCA',tit,a); continue
         cit=cit.replace(a,b,1)
+    cit=cit.replace('\u00ad','')  # hífen invisível da fonte (quan\u00addo)
     cit=re.sub(r' ?\[(\d[\d.]*[a-z]?(\[\*\])?|\*+)\]','',cit).strip()  # tira os números de § e as chamadas de nota
     cit=re.sub(r'" (?=[,.;])','"',cit.replace(' - ',' – ').replace(' -,',' –,').replace(' -;',' –;').replace(' -.',' –.'))
     if cit.count('\u201c')!=cit.count('\u201d'): print('curvas ímpares:',tit)
