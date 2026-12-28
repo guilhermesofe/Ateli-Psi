@@ -10,9 +10,11 @@ for l in open(os.path.join(R,'dados','fontes',FONTE),encoding='utf-8'):
     l=l.rstrip('\n')
     if l.startswith('⟦s '):
         z=l[3:-1]
-        INI.append(len(X)); PG.append(z); continue
+        X+='\x01'; PG.append(z); continue
     if l: X+=l+' '
 X=re.sub(r'(\w)- (\w)',r'\1\2',X)
+# posições dos capítulos medidas depois de juntar as palavras partidas
+while '\x01' in X: INI.append(X.index('\x01')); X=X.replace('\x01','',1)
 pg=lambda i:PG[bisect.bisect_right(INI,i)-1]
 novos=[];LIG={'m':{},'s':{}}; tits=set()
 for n,(tit,cl,anc,ps,lig,tr) in enumerate(m.T,1):
