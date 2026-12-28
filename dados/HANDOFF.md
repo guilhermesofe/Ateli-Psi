@@ -4,7 +4,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 ## 0. COMECE AQUI (passagem de 28/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **56 livros e 10.404 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **57 livros e 10.570 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
@@ -55,7 +55,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 | Kast, *Abandonar o papel de vítima* | `1XRgKjzE5KvygxPobUtTudN6DClrVZhfw` |
 | Stein, *Jung e o caminho da individuação* | `1D4WfO0xvS1W7SVmA3w6P59kmOkOQ3SlH` |
 | Neumann, *A Criança* | `15sZ796f1lpusgKEzmdV0vMrcJUcyPaWd` |
-| Jung, *Civilização em transição* (OC 10/3) | `102g85ULjhVjRf492hM-CwaFIieUbwQwF` |
+| ~~Jung, *Civilização em transição* (OC 10/3)~~ | ~~feito em 28/12 (`oc103`, 166 trechos)~~ |
 | Jung, *Aspectos do drama contemporâneo* (OC 10/2) | `1ZZsa137aYJmIKLBxsz5nTaIs6ZakYWl_` |
 | Jung, *Presente e Futuro* (OC 10/1) | `12dRzbxBInX2fqNaiR7UOgK8NM-dae5Gx` |
 | ~~Jung, *A Vida Simbólica*, vol. 1 (OC 18/1)~~ | ~~feito em 28/12 (`oc181`, 24 trechos)~~ |
@@ -81,9 +81,6 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 | Hall, *Dictionary of Subjects and Symbols in Art* (em inglês) | `15E9jktLMBjsSIiJmcUgzZiTeuWVVChZ6` |
 
 Fora da conta: *O simbolismo da mandala* já é parte da OC 9/1, e *Encuentro con la sombra* repete *Ao encontro da sombra*. *A Psicologia das Cores* nunca entra nos trechos.
-
-### OC 10/3 (*Civilização em transição*), EM ANDAMENTO (28/12)
-Sigla `oc103`. Fonte `dados/fontes/oc103.txt` (EPUB da Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth; confere: "Zivilisation im Übergang (Band 10)", caps. I–VIII, XVI–XVIII, XXII–XXIV). A fonte não tem marcas ⟦⟧: `oc103/mk.py` acha o ensaio (linha com o número romano) e o § (`[n]`, `[1.002]`, `[187a]`) pela posição e para em "Referências". **Ainda não rodou `-w`: o livro não está no programa.** O `spec.py` tem 100 legendas (recortes conferidos, referentes resolvidos). Lidos inteiros: III, V, VI, XVI, XVIII, XXII, XXIII e XXIV. Falta reler inteiros II, IV, VII, VIII e XVII (têm legendas da outra sessão, mas não foram lidos por inteiro). Só depois `mk.py -p` (ler tudo), `-w` uma vez, `confere_livro.py oc103`, contagem e entrada em "Livros novos".
 
 ### Livro novo, passo a passo
 Copiar `dados/ferramentas/kast-simbolos/` como modelo.
@@ -597,7 +594,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app (28/12, 56 livros, 10.404 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, oc182 217, lib 215, jac 198, kds 174, vfp 146, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 49, das 40, hop 36, neu 35, vfi 32, kna 27, oc181 24, oc15 5.
+- Contagem por livro no app (28/12, 57 livros, 10.570 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, oc182 217, lib 215, jac 198, kds 174, oc103 166, vfp 146, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc92 53, ste 53, kast 52, kast2 51, bach 51, oc161 49, das 40, hop 36, neu 35, vfi 32, kna 27, oc181 24, oc15 5.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
@@ -695,6 +692,8 @@ A ordem de 15/12 (descrições das obras, ligação de mitos e símbolos às obr
 
 ## Livros novos (outra sessão)
 Sessão que só põe os livros novos (Aion, Edinger, Bachelard, OC 16/1, OC 11/1, Nise, von Franz Alquimia, Kast), um commit por livro. Escreve só nesta seção.
+- **Civilização em transição (OC 10/3)**, sigla `oc103`, 166 legendas (28/12), lido inteiro (os 14 ensaios: I–VIII, XVI–XVIII, XXII–XXIV). Fonte: `dados/fontes/oc103.txt`, do EPUB do Drive (Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth); a fonte não tem marcas ⟦⟧, e `dados/ferramentas/oc103/mk.py` acha o ensaio (linha com o número romano) e o § (`[n]`, `[1.002]`, `[187a]`) pela posição e para em "Referências". Ligações: mitos 11, símbolos 94. A outra sessão tinha deixado só o `spec.py` com 25 trechos, recortes quebrados e a tradutora errada; foi tudo refeito e conferido.
+  Por ordem do Arthur (28/12: "Pode fazer esses juízos"; "Coloque a comparação racial e os juízos") entraram os juízos gerais sobre a mulher, o homem e o primitivo e as comparações raciais (inclusive o ensaio XXII sobre a América e os §§ 18–19 e 353–354 sobre judeus e germanos; os de 1918 e 1934 levam o ano no resumo). Ficou fora: homossexualidade e prostituição (V), política partidária (IV, §§ 180 e 195 em parte; VI), comparação entre credos (§ 193), a bibliografia e os índices.
 - **Psicologia e religião oriental (OC 11/5)**, sigla `oc115`, 82 legendas (27/12), 29 ligações a símbolos, nenhuma a mito. Fonte: `dados/fontes/oc11-5.txt`, do EPUB do Drive (Vozes, 2011); ferramentas em `dados/ferramentas/oc115/`. Erros do EPUB corrigidos entre colchetes: §§ 841, 935, 1.003; sem colchetes, o grego do § 828 e um acento no § 783 (falta conferir com o impresso). Fora: juízos gerais sobre orientais e ocidentais, comparações entre confissões, política, resumos históricos.
 - Ferramentas: `gen_livro.py` ganhou a sigla do livro em `LIVROS`; `liga_trechos_livros_novos.py` liga os trechos aos mitos e símbolos (só acrescenta, nunca tira). As citações das partes foram copiadas do texto-fonte por § (nada digitado à mão) e conferidas pelo `gen_livro.py`.
 - **Aion (OC 9/2)**, sigla `oc92`, 53 trechos, todos legenda (as 14 bases viraram legenda em 16/12, mesmos ids e ligações), partes `oc92/parte01–03`. Fonte: `dados/fontes/oc9-2.txt`, do txt que o Arthur enviou em 15/12 (mais limpo que o PDF do Drive; notas de rodapé tiradas, `[n]`→`⟦§ n⟧`; §88 não existe no livro porque vem junto como "87/88"). Ligações: mitos +14 (Hermes, Afrodite, Perséfone, herói, andrógino, si-mesmo/mandala), símbolos +34 (sombra, mandala, peixe, serpente, uróboro, pedra, água, mar, escada, coroa).
