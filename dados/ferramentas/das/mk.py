@@ -31,6 +31,9 @@ for n,(tit,cl,anc,ps,lig,tr) in enumerate(m.T,1):
     cit=' [...] '.join(cs)
     for a,b in tr:
         if a==b: print('troca nula',tit)
+        if a.startswith('re:'):  # padrão: tira nota de rodapé ou lixo de OCR que corta a frase
+            if not re.search(a[3:],cit): print('TROCA',tit,a); continue
+            cit=re.sub(a[3:],b,cit,count=1); continue
         if a not in cit: print('TROCA',tit,a); continue
         cit=cit.replace(a,b,1)
     if cit[0].islower(): cit='['+cit[0].upper()+']'+cit[1:]
