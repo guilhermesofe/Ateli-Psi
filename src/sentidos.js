@@ -37,8 +37,8 @@ window.SINONIMOS = {
 
 /* normaliza: minúsculas, sem acento, pontuação vira espaço */
 /* "país" (nação) não pode virar "pais" (pai e mãe) quando o acento sai: vira "nação" antes */
-const semPais = s => String(s || '').replace(/(?<![\p{L}])pa[íÍ]s(es)?(?![\p{L}])/gu, (m, pl) => pl ? 'nações' : 'nação')
-  .replace(/(?<![\p{L}])ir[áÁ](?![\p{L}])/gu, 'vai'); /* "irá" (verbo) não é "ira" (raiva) */
+const semPais = s => String(s || '').replace(/(?<![\p{L}])pa[íÍ]s(es)?(?![\p{L}])/giu, (m, pl) => pl ? 'nações' : 'nação')
+  .replace(/(?<![\p{L}])ir[áÁ](?![\p{L}])/giu, 'vai'); /* "irá" (verbo) não é "ira" (raiva) */
 const normT = s => ' ' + semPais(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9\- ]+/g, ' ').replace(/\s+/g, ' ') + ' ';
 /* termos de um tema: palavras-chave originais + sinônimos */
 const _termosCache = {}, _FORA = new Set(['cria', 'fe', 'outro', 'uno', 'consider', 'representa', 'imagem que', 'muda']);
