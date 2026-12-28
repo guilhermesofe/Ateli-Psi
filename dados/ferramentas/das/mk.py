@@ -36,6 +36,8 @@ for n,(tit,cl,anc,ps,lig,tr) in enumerate(m.T,1):
             cit=re.sub(a[3:],b,cit,count=1); continue
         if a not in cit: print('TROCA',tit,a); continue
         cit=cit.replace(a,b,1)
+    # limpeza do OCR: marcas de nota (*), hífen partido em duas linhas ("comunica- -nos") e espaços repetidos
+    cit=re.sub(r' ?\*+(?=[\s,.;:!?»”)]|$)','',cit); cit=re.sub(r'(\w)- -(\w)',r'\1-\2',cit); cit=re.sub(r'  +',' ',cit).strip()
     if cit[0].islower(): cit='['+cit[0].upper()+']'+cit[1:]
     cit=re.sub(r'" (?=[,.;])','"',cit.replace(' - ',' – ').replace(' -,',' –,').replace(' -;',' –;').replace(' -.',' –.'))
     if cit.count('"')!=cit.count('"'): print('curvas ímpares:',tit)
