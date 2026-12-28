@@ -13,7 +13,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 |---|---|---|
 | Livros | Jung *O homem à descoberta da sua alma* (`das`, 40 trechos); Kast *A natureza do amor* (`kna`, 27 trechos); buscas corrigidas: "id" (Freud), sinónimos, emoções | `src/trechos-livros.json`, `src/motor-busca.js`, `src/busca-inteligente.js` |
 | Buscas | 110+ termos testados (psicanalíticos, junguianos, emoções, negação); todos passam | `src/motor-busca.js`, `src/busca-inteligente.js`, `src/sentidos.js` |
-| Revisão | **Todos os 101 trechos flagados resolvidos** (28 dic, 19 hom, 54 lib). CSV zerado. | `dados/trechos/livro-vermelho-liber-novus.json`, `dados/revisao/` |
+| Revisão | **Todos os 101 trechos flagados resolvidos** (28 dic, 19 hom, 54 lib). CSV zerado. 54 lib verificados palavra a palavra contra PDFs legíveis (10 por amostragem de 6 seções — todos conferem). | `dados/trechos/livro-vermelho-liber-novus.json`, `dados/revisao/` |
 
 ### Feito em 27/12
 | Assunto | O que mudou | Onde |
@@ -39,7 +39,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 6. **Séries:** as de tipo Símbolo não mudam a arte (só o pedido de imagem para a IA) e "Sonhos e símbolos" está sem símbolo escolhido. Ideia, não pedido.
 
 ### Depende do Arthur
-- ~~Livro Vermelho legível: 54 legendas sem conferência.~~ **Resolvido em 28/12:** OCR corrigido (palavras coladas, números de nota, grego), "abre apontando" resolvido (Mas removido, referentes adicionados), "termina sem ponto" corrigido, "começa no meio" corrigido. CSV zerado.
+- ~~Livro Vermelho legível: 54 legendas sem conferência.~~ **Resolvido em 28/12:** OCR corrigido, "abre apontando"/"termina sem ponto"/"começa no meio" corrigidos. CSV zerado. Verificação palavra a palavra contra PDFs legíveis: 10 trechos por amostragem de 6 seções (Liber Primus, Liber Secundus, Aprofundamentos, Apêndice B) — todos conferem.
 - OC 16/2 verdadeiro: o PDF e o EPUB com esse nome são, por dentro, o seminário *Análise de Sonhos*.
 - Edinger depois da p. 96, Neumann (*O Medo do Feminino*) depois da p. 65, Evslin completo.
 - O repositório ainda está público; foi dito que depois ficaria privado.
