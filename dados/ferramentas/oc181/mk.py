@@ -42,8 +42,12 @@ for n,(tit,cl,anc,ps,lig,tr) in enumerate(m.T,1):
     cit=' [...] '.join(cs)
     for a,b in tr:
         if a==b: print('troca nula',tit)
+        if a.startswith('re:'):
+            if not re.search(a[3:],cit): print('TROCA',tit,a); continue
+            cit=re.sub(a[3:],b,cit,count=1); continue
         if a not in cit: print('TROCA',tit,a); continue
         cit=cit.replace(a,b,1)
+    cit=re.sub(r' ?\[(\d[\d.]*[a-z]?(\[\*\])?|\*+)\]','',cit).strip()  # tira os números de § e as chamadas de nota
     cit=re.sub(r'" (?=[,.;])','"',cit.replace(' - ',' – ').replace(' -,',' –,').replace(' -;',' –;').replace(' -.',' –.'))
     if cit.count('\u201c')!=cit.count('\u201d'): print('curvas ímpares:',tit)
     if cit.count('"')%2: print('aspas ímpares:',tit)
