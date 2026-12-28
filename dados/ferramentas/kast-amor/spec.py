@@ -22,7 +22,7 @@ T=[
 
 ('O abraço eterno e a necessidade da separação',C('1.4'),'O abraço eterno de Shiva e Shakti é imagem da necessidade humana de suprimir a existência como indivíduos; porém até os casais divinos enfrentam a separação.',[('O abraço eterno de ambos é uma imagem da necessidade','torna-se necessário.')],{},[]),
 
-('Shiva atravessa o luto',C('6.2'),'Quando Shakti morre, Shiva percorre todas as fases do luto: negação, irrupção de emoções caóticas, confusão de sentimentos — como todo ser humano enlutado.',[('Não obstante, quando fica sabendo da morte de sua esposa,','também se encontra nessa fase.')],{},[]),
+('Shiva atravessa o luto',C('6.2'),'Quando Shakti morre, Shiva percorre todas as fases do luto: negação, irrupção de emoções caóticas, confusão de sentimentos — como todo ser humano enlutado.',[('Não obstante, quando fica sabendo da morte de sua esposa,','fase da irrupção de emoções caóticas que o mito assim descreve:'),('ora agachando-se junto ao cadáver de Shakti e olhando-o fixamente,','também se encontra nessa fase.')],{},[('ora agachando-se','[O]ra agachando-se')]),
 
 ('A ideia fundamental do amor humano',C('1.3'),'No casal Shiva-Shakti expressa-se a sensação de totalidade inerente ao amor, mas também a dor de separar-se e, pelo luto, ser lançado de volta a si mesmo.',[('No casal Shiva-Shakti expressa-se uma ideia fundamental do amor humano:','deixar-se envolver novamente pelo amor de forma mais fecunda.')],{},[]),
 
@@ -52,7 +52,7 @@ T=[
 # ══════════════════════════════════════════════════
 # Merlin e Viviane
 # ══════════════════════════════════════════════════
-('Merlin e Viviane na floresta de Broceliande',C('1.4'),'Na floresta encantada, Merlin revela a Viviane a fórmula do encantamento; a ele cabe a juventude dela, a ela a sabedoria da idade. Ele fica enfeitiçado; ela vai e vem conforme lhe agrada.',[('Na floresta de Broceliande, o antiquíssimo e extratemporal Merlin','conforme lhe agrada49.')],{},[]),
+('Merlin e Viviane na floresta de Broceliande',C('1.4'),'Na floresta encantada, Merlin revela a Viviane a fórmula do encantamento; a ele cabe a juventude dela, a ela a sabedoria da idade. Ele fica enfeitiçado; ela vai e vem conforme lhe agrada.',[('Na floresta de Broceliande, o antiquíssimo e extratemporal Merlin','conforme lhe agrada.')],{},[]),
 
 ('A floresta como símbolo da alma',C('7.4'),'A floresta faz limite com o Além; é símbolo dos aspectos da alma que delimitamos na vida cotidiana, onde predomina o crescimento selvagem, nosso lado animal, nossos instintos.',[('Essa floresta faz limite com o Além;','os impulsos que nos arrastam.')],{'s':['arvore']},[]),
 
