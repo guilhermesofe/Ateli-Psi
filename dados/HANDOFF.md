@@ -83,7 +83,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 Fora da conta: *O simbolismo da mandala* já é parte da OC 9/1, e *Encuentro con la sombra* repete *Ao encontro da sombra*. *A Psicologia das Cores* nunca entra nos trechos.
 
 ### OC 10/3 (*Civilização em transição*), EM ANDAMENTO (28/12)
-Sigla `oc103`. Fonte `dados/fontes/oc103.txt` (EPUB da Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth; confere: "Zivilisation im Übergang (Band 10)", caps. I–VIII, XVI–XVIII, XXII–XXIV). A fonte não tem marcas ⟦⟧: `oc103/mk.py` acha o ensaio (linha com o número romano) e o § (`[n]`, `[1.002]`, `[187a]`) pela posição e para em "Referências". **Ainda não rodou `-w`: o livro não está no programa.** O `spec.py` tem 27 legendas revistas (recortes conferidos, referentes resolvidos, juízos gerais fora). Falta ler e selecionar: V, XVIII, XXII, XXIII e XXIV (nenhuma legenda), III, VI e XVI (uma cada). Só depois `mk.py -p` (ler tudo), `-w` uma vez, `confere_livro.py oc103`, contagem e entrada em "Livros novos".
+Sigla `oc103`. Fonte `dados/fontes/oc103.txt` (EPUB da Vozes, ed. digital 2013, trad. Lúcia Mathilde Endlich Orth; confere: "Zivilisation im Übergang (Band 10)", caps. I–VIII, XVI–XVIII, XXII–XXIV). A fonte não tem marcas ⟦⟧: `oc103/mk.py` acha o ensaio (linha com o número romano) e o § (`[n]`, `[1.002]`, `[187a]`) pela posição e para em "Referências". **Ainda não rodou `-w`: o livro não está no programa.** O `spec.py` tem 67 legendas (recortes conferidos, referentes resolvidos). Lidos inteiros: III, V, VI, XVI, XVIII, XXII (fora inteiro: comparação racial), XXIII e XXIV. Falta reler inteiros I, II, IV, VII, VIII e XVII (têm legendas da outra sessão, mas não foram lidos por inteiro). Só depois `mk.py -p` (ler tudo), `-w` uma vez, `confere_livro.py oc103`, contagem e entrada em "Livros novos".
 
 ### Livro novo, passo a passo
 Copiar `dados/ferramentas/kast-simbolos/` como modelo.
@@ -93,7 +93,7 @@ Copiar `dados/ferramentas/kast-simbolos/` como modelo.
 4. `python3 -I dados/ferramentas/confere_livro.py <sigla>` **antes** do commit: garante que os outros livros não mudaram.
 5. Neste arquivo: "Contagem por livro no app" e uma entrada em "## Livros novos". Um livro por commit.
 
-Além do `CLAUDE.md`, ficam fora das legendas: homossexualidade, política, comparação entre igrejas, resumos em 3ª pessoa e juízos gerais sobre "a mulher", "o homem" ou "o primitivo".
+Além do `CLAUDE.md`, ficam fora das legendas: homossexualidade, política, comparação entre igrejas, comparação racial e resumos em 3ª pessoa. **Juízos gerais sobre "a mulher", "o homem" ou "o primitivo" podem entrar** (Arthur, 28/12: "Pode fazer esses juízos"; antes ficavam fora).
 
 ### Testes do app
 `node dados/ferramentas/testes-app/2712/<teste>.js` (Playwright; abre `src/` sozinho). O que cada um testa está no `LEIA-ME.md` da pasta acima. Rodar os que tocam no que foi mudado antes do push.
