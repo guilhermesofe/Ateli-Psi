@@ -82,13 +82,12 @@ T=[
 # El mundo de la imagen
 ("A realidade interpretada através das imagens",
  C("7.4"),"Platão e a dependência das imagens",
- [("Siempre se ha interpretado la realidad a través de las relaciones que ofrecen las imágenes","la retirada de los antiguos esp")],
- {},
- [("la retirada de los antiguos esp","la retirada de los antiguos espejismos no ocasionó la desaparición de las imágenes.")]),
+ [("Siempre se ha interpretado la realidad a través de las relaciones que ofrecen las imágenes","la nueva era de la incredulidad fortaleció e!sometimiento a las imágenes.")],
+ {},[]),
 
 ("As imagens como substitutas da experiência",
  C("2.1"),"Imagens indispensáveis para economia e política",
- [("cuando las imágenes ejercen poderes extraordinarios en la determinación de lo que exigimos a la realidad","la búsqueda de la felicidad priva")],
+ [("cuando las imágenes ejercen poderes extraordinarios en la determinación de lo que exigimos a la realidad","la búsqueda de la felicidad privada.")],
  {},
- [("la búsqueda de la felicidad priva","la búsqueda de la felicidad privada.")]),
+ [("cuando las imágenes","Cuando las imágenes")]),
 ]
