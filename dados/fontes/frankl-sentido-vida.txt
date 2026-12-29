@@ -1,25 +1,3 @@
-DADOS DE COPYRIGHT
-
-Sobre a obra:
-A presente obra é disponibilizada pela equipe Le Livros e seus diversos parceiros, com o objetivo
-de oferecer conteúdo para uso parcial em pesquisas e estudos acadêmicos, bem como o simples
-teste da qualidade da obra, com o fim exclusivo de compra futura.
-É expressamente proibida e totalmente repudíavel a venda, aluguel, ou quaisquer uso comercial
-do presente conteúdo
-Sobre nós:
-O Le Livros e seus parceiros disponibilizam conteúdo de dominio publico e propriedade
-intelectual de forma totalmente gratuita, por acreditar que o conhecimento e a educação devem
-ser acessíveis e livres a toda e qualquer pessoa. Você pode encontrar mais obras em nosso site:
-LeLivros.us ou em qualquer um dos sites parceiros apresentados neste link.
-"Quando o mundo estiver unido na busca do conhecimento, e não mais lutando por dinheiro e
-poder, então nossa sociedade poderá enfim evoluir a um novo nível."
-
-Em Busca de Sentido
-
-Um Psicólogo no Campo de Concentração
-
-Viktor E. Frankl
-
 PREFÁCIO · EDIÇÃO NORTE AMERICANA - de 1984
 O escritor e psiquiatra Viktor Frankl costuma perguntar a seus pacientes quando estão
 sofrendo muitos tormentos grandes e pequenos "Por que não opta pelo suicídio?" É a partir
@@ -178,6 +156,7 @@ todos os aspectos trágicos da existência humana. Espera-se que um certo "otimi
 relação ao nosso futuro possa fluir das lições retiradas do nosso "trágico" passado.
 V.E.F. - Viena,1983
 
+⟦s Um Psicólogo no Campo de Concentração⟧
 I
 EM BUSCA DE SENTIDO
 Um Psicólogo no Campo de Concentração
@@ -208,6 +187,7 @@ antemão somente eram escolhidos para Capos aqueles prisioneiros que se prestava
 este tipo de procedimento; e caso não fizessem jus ao que deles se esperava, eram
 imediatamente depostos.
 
+⟦s Seleção ativa e passiva⟧
 Seleção ativa e passiva
 O não-iniciado que olha de fora, sem nunca ter estado num campo de concentração,
 geralmente tem uma idéia errada da situação num campo destes. Imagina a vida lá dentro
@@ -644,6 +624,7 @@ um prisioneiro, ao ser internado num campo de concentração, demonstra um estad
 espírito anormal, embora não deixe de ser uma reação psicológica natural e, conforme
 ainda se mostrará, típica naquelas circunstâncias.
 
+⟦s Apatia⟧
 Apatia
 O tipo de reação que acabamos de caracterizar começa a se alterar depois de poucos
 dias. Após o primeiro estágio de choque, o prisioneiro passa para o segundo estágio, a fase
@@ -885,6 +866,7 @@ momento me conscientizei com muita nitidez de que nem mesmo o sonho mais terrív
 poderia ser tão ruim como a realidade que nos cercava ali no campo; e eu estava prestes
 a chamar alguém de volta para a experiência desperta e consciente dessa realidade. . .
 
+⟦s Fome⟧
 Fome
 Face ao estado de extrema subnutrição em que se encontravam os prisioneiros, é
 compreensível que, entre os instintos primitivos que representam a "regressão" da vida
@@ -1070,6 +1052,7 @@ em sua vida, assim como também a respectiva tradução; e a nossa situação de
 poucos meses antes da nossa libertação, ou seja, do final da guerra, ensejava ao "espírito"
 (espírito do seu subconsciente) pensar justamente nessas palavras...
 
+⟦s A fuga para dentro de si⟧
 A fuga para dentro de si
 Apesar de todo o primitivismo que toma conta da pessoa no campo de concentração, não
 só exteriormente, mas em sua vida interior, percebem-se, embora esporadicamente, os
@@ -1868,6 +1851,7 @@ maior esforço para não "sentar a mão". Pois a própria irritabilidade aumenta
 desmedidamente face à apatia dos outros, e mais ainda diante do perigo em que ela
 coloca a gente, quando de uma inspeção iminente.
 
+⟦s A liberdade interior⟧
 A liberdade interior
 Esta tentativa de descrição psicológica e explicação psicopatológica dos traços típicos
 com que a estada mais demorada no campo de concentração marca a pessoa parece dar a
@@ -2002,6 +1986,7 @@ palavras: Estaria ela sofrendo de alucinações e delírios? Por isso lhe pergun
 também lhe responde - sim? - e que lhe estaria dizendo. Respondeu-me: "Ela me disse,
 estou aqui, eu - estou - aqui - eu sou a vida, a vida eterna..."
 
+⟦s Análise da existência provisória⟧
 Análise da existência provisória
 Dissemos acima que a razão última para a deformação da realidade vital interior da
 pessoa no campo de concentração não está nas causas psicofísicas enumeradas, mas que
@@ -2204,6 +2189,7 @@ deixavam-se cair muito cedo. A expressão típica com que replicavam a toda e qu
 palavra animadora era sempre a mesma: "Não tenho mais nada a esperar da vida". Como
 se reagir a esta atitude?
 
+⟦s Perguntar pelo sentido da vida⟧
 Perguntar pelo sentido da vida
 O que se faz necessário aqui é uma viravolta em toda a colocação da pergunta pelo
 sentido da vida. Precisamos aprender e também ensinar às pessoas em desespero que a
@@ -2294,6 +2280,7 @@ perante o ente que a ama e espera, essa pessoa jamais conseguirá jogar fora a s
 Ela sabe do "porquê" de sua existência - e por isso também conseguirá suportar quase
 todo "como".
 
+⟦s Uma palavra na hora certa⟧
 Uma palavra na hora certa
 As possibilidades de psicoterapia coletiva naturalmente eram extremamente restritas no
 campo de concentração. Nesta área, o que tinha efeito incomparavelmente maior do que a
@@ -2332,6 +2319,7 @@ com frio e com fome e também me sentia muito mole e irritado. Mas tive que junt
 forças e aproveitar esta oportunidade única, pois o que mais precisavam agora era de
 ânimo.
 
+⟦s Terapia médica da alma⟧
 Terapia médica da alma
 
 Iniciei por dizer que, olhando objetivamente, o futuro só podia parecer desesperador.
@@ -2386,6 +2374,7 @@ acender-se novamente a lâmpada elétrica do barracão, vi achegarem-se as figur
 miseráveis de meus companheiros, mancando, com lágrimas nos olhos, para agradecerme. Mas quero confessar aqui que apenas raramente tive a força interior para abrir-me
 num contato tão intenso e último com meus companheiros de cruz como naquela noite.
 
+⟦s Psicologia da guarda⟧
 Psicologia da guarda
 Discutimos até aqui o choque na recepção e a psicologia da vida propriamente dita no
 campo de concentração. Antes de nos voltarmos à terceira fase de reações anímicas do
@@ -2475,6 +2464,7 @@ O que é, então, um ser humano? É o ser que sempre decide o que ele é. É o s
 inventou as câmaras de gás; mas é também aquele ser que entrou nas câmaras de gás,
 ereto, com uma oração nos lábios.
 
+⟦s A terceira fase: após a libertação⟧
 A terceira fase: após a libertação
 Voltamo-nos agora para a terceira parte da psicologia do campo de concentração - a
 psicologia do prisioneiro recém-liberto.
@@ -2547,6 +2537,7 @@ ali ajoelhado? Quantas vezes repetiste aquelas palavras? A lembrança já não s
 Mas naquele dia, naquela hora, começou tua nova vida - isto sabes. E é passo a passo, não
 de outro modo, que entras nesta nova vida, tornas a ser homem.
 
+⟦s A despedida⟧
 A despedida
 O caminho que vai da alta tensão psicológica dos últimos dias no campo de
 concentração, o caminho de volta dessa guerra de nervos para a paz da alma, não é, de
@@ -2637,6 +2628,7 @@ libertado, porém, é coroada pelo maravilhoso sentimento de que nada mais preci
 neste mundo depois de tudo que sofreu - a não ser seu Deus.
 
 II
+⟦s Conceitos Fundamentais da Logoterapia⟧
 CONCEITOS FUNDAMENTAIS DA LOGOTERAPIA
 Leitores da minha breve narração autobiográfica costumam pedir uma explicação mais
 completa e específica da minha doutrina terapêutica. Para vir ao seu encontro, acrescentei
@@ -2682,6 +2674,7 @@ princípio do prazer (ou, como também poderíamos chamá-lo, a vontade de praze
 repousa a psicanálise freudiana, e contrastando ainda com a vontade de poder, enfatizada
 pela psicologia adleriana através do uso do termo "busca de superioridade".
 
+⟦s A vontade de sentido⟧
 A vontade de sentido
 A busca do indivíduo por um sentido é a motivação primária em sua vida, e não uma
 "racionalização secundária" de impulsos instintivos. Esse sentido é exclusivo e específico,
@@ -2715,6 +2708,7 @@ desmascarador" realmente desmascara é seu próprio "motivo oculto" - a saber, s
 necessidade inconsciente de degradar e depreciar o que é genuíno, o que é genuinamente
 humano no ser humano.
 
+⟦s Frustração existencial⟧
 Frustração existencial
 
 A vontade de sentido também pode ser frustrada; neste caso a logoterapia fala de
@@ -2728,6 +2722,7 @@ têm sua origem não na dimensão psicológica, mas antes na dimensão "noológi
 termo grego noos que significa "mente") da existência humana. Este é outro conceito
 logoterapêutico que designa qualquer coisa pertinente à dimensão especificamente humana.
 
+⟦s Neuroses noogênicas⟧
 Neuroses noogênicas
 Neuroses noogênicas não surgem de conflitos entre impulsos e instintos, mas de
 problemas existenciais. Entre esses problemas, a frustração da vontade de sentido
@@ -2782,6 +2777,7 @@ gratificação e satisfação de impulsos e instintos, ou na mera reconciliaçã
 conflitantes de id, ego e superego, ou na mera adaptação e no ajustamento à sociedade e
 ao meio ambiente.
 
+⟦s Noodinâmica⟧
 Noodinâmica
 A busca por sentido certamente pode causar tensão interior em vez de equilíbrio interior.
 Entretanto, justamente esta tensão é um pré-requisito indispensável para a saúde mental.
@@ -2831,6 +2827,7 @@ de um sentido pelo qual valesse a pena viver. Sentem-se perseguidos pela experi�
 seu vazio interior, de um vazio dentro de si mesmos; estão presos na situação que tenho
 chamado de "vácuo existencial".
 
+⟦s O vazio existencial⟧
 O vazio existencial
 O vazio existencial é um fenômeno muito difundido no século XX. Isto é compreensível;
 pode ser atribuído a uma dupla perda sofrida pelo ser humano desde que se tornou um ser
@@ -2884,6 +2881,7 @@ Vejamos o que se pode fazer quando um paciente pergunta qual é, afinal, o senti
 
 sua vida.
 
+⟦s Sentido da vida⟧
 Sentido da vida
 Duvido que um médico possa responder esta questão em termos genéricos. Isto porque
 o sentido da vida difere de pessoa para pessoa, de um dia para outro, de uma hora para
@@ -2906,6 +2904,7 @@ vida; e ela somente pode responder à vida respondendo por sua própria vida; à
 somente pode responder sendo responsável. Assim sendo, a logoterapia vê na
 responsabilidade (responsibleness) a essência propriamente dita da existência humana.
 
+⟦s A essência da existência⟧
 A essência da existência
 Esta ênfase sobre a responsabilidade se reflete no imperativo categórico da logoterapia,
 que reza: "Viva como se já estivesse vivendo pela segunda vez, e como se na primeira
@@ -2954,6 +2953,7 @@ A segunda maneira de encontrar um significado na vida é experimentando algo - c
 bondade, a verdade e a beleza, experimentando a natureza e a cultura ou, ainda,
 experimentando outro ser humano em sua originalidade própria - amando-o.
 
+⟦s O sentido do amor⟧
 O sentido do amor
 Amor é a única maneira de captar outro ser humano no íntimo da sua personalidade.
 Ninguém consegue ter consciência plena da essência última de outro ser humano sem
@@ -2972,6 +2972,7 @@ forma o amor não é entendido como mero efeito colateral do sexo, e sim é ente
 como um meio de expressar a experiência daquela união chamada de amor.
 A terceira forma de encontrar um sentido na vida é sofrendo.
 
+⟦s O sentido do sofrimento⟧
 O sentido do sofrimento
 Não devemos esquecer nunca que também podemos encontrar sentido na vida quando
 nos confrontamos com uma situação sem esperança, quando enfrentamos uma fatalidade
@@ -3108,6 +3109,7 @@ do cosmo? Não é concebível que ainda haja outra dimensão possível, um mundo
 mundo humano? Um mundo em que a pergunta pelo sentido último do sofrimento humano
 encontraria uma resposta?"
 
+⟦s O super sentido⟧
 O super sentido
 Esse sentido último necessariamente excede e ultrapassa a capacidade intelectual finita do
 ser humano; na logoterapia falamos neste contexto de um super-sentido. O que se requer
@@ -3147,6 +3149,7 @@ Salmos que Deus guarda todas as suas lágrimas? Assim talvez nenhum de seus
 sofrimentos tenha sido em vão." Pela primeira vez em muitos anos ele se sentiu aliviado
 do seu sofrimento, pela nova perspectiva que lhe pude abrir.
 
+⟦s A transitoriedade da vida⟧
 A transitoriedade da vida
 Entre as coisas que parecem tirar o sentido da vida humana estão não apenas o
 sofrimento, mas também a morte. Nunca me canso de dizer que os únicos aspectos
@@ -3184,6 +3187,7 @@ trabalho realizado e do amor vivido, mas também a realidade dos sofrimentos sup
 com bravura. Esses sofrimentos são as coisas das quais me orgulho mais, embora não
 sejam coisas que possam causar inveja."
 
+⟦s Logoterapia como técnica⟧
 Logoterapia como técnica
 Um medo realista como o medo da morte não pode ser amenizado nem eliminado por
 sua interpretação psicodinâmica; de outro lado, um medo neurótico como a agorafobia não
@@ -3344,6 +3348,7 @@ que a neurose possivelmente jamais desapareça por completo." (Op. cit., p. 95))
 Não é a preocupação do neurótico consigo mesmo, seja ela de comiseração ou de
 desprezo, que vai romper o círculo vicioso; a chave para a cura é a auto-transcendência!
 
+⟦s A neurose coletiva⟧
 A neurose coletiva
 Cada época tem sua própria neurose coletiva, e cada época necessita de sua própria
 psicoterapia para enfrentá-la. O vácuo existencial, que é a neurose em massa da
@@ -3374,6 +3379,7 @@ filme colorido para televisão produzido por Hollywood Animators, Inc., para Cal
 
 Junior College Association.)
 
+⟦s Crítica do Pandeterminismo⟧
 Crítica do Pandeterminismo
 A psicanálise muitas vezes tem sido criticada por seu chamado pansexualismo. Eu, para
 começar, duvido que esta censura jamais tenha sido legítima. Parece-me, entretanto, que
@@ -3423,6 +3429,7 @@ responsabilidade. É por este motivo que propus a construção de uma Estátua d
 Responsabilidade na Costa Oeste dos Estados Unidos, para complementar a Estátua da
 Liberdade na Costa Leste.
 
+⟦s O credo psiquiátrico⟧
 O credo psiquiátrico
 Não se pode conceber algo que condicione o ser humano a ponto de deixá-lo sem a
 menor liberdade. Por isso um resíduo de liberdade, por mais limitado que seja, ainda resta
@@ -3434,6 +3441,7 @@ valeria a pena ser psiquiatra. Por amor a quem? Simplesmente por amor a uma máq
 cerebral danificada, que não pode ser consertada? Se o paciente não fosse
 categoricamente algo mais do que isso, a eutanásia estaria justificada.
 
+⟦s Reumanizando a psiquiatria⟧
 Reumanizando a psiquiatria
 Por longo tempo, durante meio século a psiquiatria tentou interpretar a mente
 simplesmente como um mecanismo, e consequentemente a terapia da doença mental
@@ -3456,6 +3464,7 @@ Nossa geração é realista porque chegamos a conhecer o ser humano como ele de 
 aquele ser que entrou naquelas câmaras de gás de cabeça erguida, tendo nos lábios o Painosso ou o Shem Yisraet.
 
 III
+⟦s A Tese do Otimismo Trágico⟧
 A TESE DO OTIMISMO TRÁGICO
 (Este capítulo é baseado numa palestra que apresentei no III Congresso Mundial de
 logoterapia, na Universidade de Regensburg, República Federal da Alemanha; em junho de
@@ -3839,258 +3848,3 @@ ruim. Porém tudo vai piorar ainda mais se cada um de nós não fizer o melhor q
 Portanto, fiquemos alerta - alerta em duplo sentido: Desde Auschwitz nós sabemos do que
 o ser humano é capaz. E desde Hiroshima nós sabemos o que está em jogo.
 
-SOBRE O AUTOR
-Viktor E. Frankl é professor da Universidade de Viena, Áustria, de Naimlogia e Psiquiatria e,
-ao mesmo tempo, da Universidade Internacional de San Diego, Califórnia, EUA, de
-Logoterapia. Ele é o pai da logoterapia, "a Viena", como alguns autores depois da
-Psicanálise e da Psicologia Individual. Frankl também atuou como professor nas
-Universidades de Harvard, Stanford, Dallas (Texas) e Pittsburgh.
-Frankl recebeu três títulos de Honoris Causa nos Estados Unidos. No Brasil Frankl recebeu
-o título de Doctor Honoris Causa pela Pontifícia Universidade Católica do Rio Grande do Sul,
-na ocasião em que presidiu o I Encontro Latino-Americano Humanístico Existencial LOGOTERAPIA, realizado de 29 de abril a 1º de maio de 1984, em Porto Alegre. Nesse
-mesmo ano, também, foi agraciado com este título na capital da Venezuela. Na Argentina,
-Frankl também recebeu os títulos de Professor Honoris Causa pelas Universidades de
-Salvador, Católica da Argentina e de Medicina de Buenos Aires.
-Durante 25 anos foi diretor da Policlínica de Neurologia de Viena, e desde 1950 presidente
-da Sociedade Médica de Psiquiatria Austríaca. Em Berkeley há um Instituto de Logoterapia
-que edita a revista The International Forum for Logotherapy, e na Universidade da
-Califórnia existe a biblioteca Frankl Library and Memorabilia. Na Universidade de Messina
-há o Centro Psicológico Vitorio Frankl.
-Institutos para logoterapia ou sociedades para logoterapia existem na América Latina, na
-República Federal da Alemanha, na Itália, em Tóquio e Viena. Sobre a logoterapia, além de
-numerosos comentários, foram publicadas nada menos de 78 dissertações de
-doutoramento. Veja na Bibliografia as obras disponíveis em português e espanhol
-
-BIBLIOGRAFIA DE LOGOTERAPIA
-(em língua portuguesa e espanhola)
-Compilada por Izar Aparecida de Moraes Xausa
-1. Livros e teses
-FABRY, Joseph B. A busca do significado; Viktor Frankl - logoterapia e vida. São Paulo, E.
-C. E.,1984.
-FIZZOTTI, Eugenio. Lþ Fi'eud a þankl; intenogantes sobre el vacío existencial, Trad. Juan
-Antonio Chozzo. Pamplona, Univ. de Navarra,1977.
-FRANKL, Viktor E. A presença ignorada de Deus; psicoterapia e religião. Rio de Janeiro,
-Imago; São Leopoldo, Sinodal; Porto Alegre, Sulina,1985.
-. A psicoterapia na pratica, uma casuística para médicos. Trad. Humberto Schoenfeld &
-Konrad Kóner. São Paulo, Pedagógica e Universitária,1975.
-. Ante el uacio existencial; hacia una rehumanización de la psicoterapia. Trad. Marciano
-Villahuese. 5. ed. Barcelona, Herder,1987.
-. EL hombre en busca de sentido. Trad. Diorki, 3. ed. Barcelona, Herder, 1982 a.
-. Fundamentos antropológicos da psicoterapia. Rio de Janeiro, Zahar, 1978.
-. Homo putiens; intento de una patodicea. Buenos Aires, Plantin,1955.
-. La idea psicológica del hombre. Madrid, Rialp,1979 b.
-. La psicoterapia al alcance de todos; conferencias radiofônicas sobre terapéutica
-psíquica. Trad. Diorki, Barcelona, Herder,1983.
-. La psicoterapia en la practica médica. Buenos Aires, Escuela,1955-1966.
-. La presencia ignorada de Dtos; psicoterapia e religión. Trad. J. M. López de Castro, 2.
-ed., Barcelona, Herder,1979.
-. O homem incondicionado. Lisboa, Armênio Amado, 1968.
-. Psicoanálisis y existencialismo. México, Fondo de Cultu ra Econômica,1950-1978.
-. Psicoterapia e sentido da vida; fundamentos da logoterapia e análise existencial. Trad.
-Alípio Maya de Castro. São Paulo, Quadrante,1973.
-. Psicoterapia; uma casuística para médicos. Trad. Hum
-Kórner. São Paulo, Pedagógica e Universitária,1975.
-
-berto Schoenfeld & Konrad
-
-. Piscoterapia y humanismo; tiene un sentido la vida? Trad. Alfredo Guerra Miralles,
-México, Fondo de Cult. Econômica, 1982 c.
-. Teoria e terapi de las neurosis. Trad. Frank Ganter Schneider & Medardo Sanchez
-Tejero. Madrid, Gredos 1964.
-. Um psicólogo no campo de concentração. Trad. Nuno Santos. Lisboa, Aster, s/d. PAREJA
-HERRERA, Guillermo. V. E. Frankl. México, Universidade Ibero-Americana (tese de
-
-doutorado), 1984 a.
-. V. E. Frankl. México, Premi ,1987. XAUSA, Izar Aparecida de Moraes. Logoterapia: uma
-psicologia humanista e espiritual. Porto Alegre, PUC (Diss. de mestára do), 1985 a.
-. A psicologia do sentido da vida. Petrópolis, Vozes,1986.
-2. Capítulos de livros
-BAZZI, Tullio. Consideraciones acerca de las limitaciones y de las contraindicaciones de la
-logoterapia. In: CONGRESSO INTERNACIONAL DE PSICOTERAPIA, 4. Barcelona,
-Scientiþa,1958.
-BtSKMANN, Johannes. La Psicologia moral. In: Análisis existencial y logoterapia (parte
-tercera, III, 5). Barcelona, Herder, 1968.
-CRUCHON, Georges. Iniciación a la Psicolog¡a din mica. 2 v. Marfil, Alcoy (Alicante) 19671970.
-DIENELT, Karl. El análisis existencial de V. E. Frankl como explicación de la existencialidad
-personal. In: ANTROPOLOGIA PEDAGÓGICA. Madrid, Aguilar,1979.
-FRANKL, Viktor E. Análisis Existencial y Logoterap¡a. In: IV CONGRESSO INTERNACIONAL
-DE PSICOTERAPIA, Barcelona, Scientia,1958.
-. Logoterapia y religión. In: Psicoterapia e experiencia religiosa. Salamanca,
-Sfgueme,1967.
-. O homem à procura do significado último. In: NEEDLE MAN, Jacob & LEWIS, Denis. No
-caminho do auto-conhecimento; as antigas tradições religiosas do Oriente, os objetivos e
-os métodos da psicoterapia. S o Paulo, Pioneira,1982 b.
-KEPPE, Norberto R. Logoterapia. In: A medicina da alma. São Paulo, Hemus,1967.
-MIRA Y LOPES, Emilio. La psicoterapia existencial de Frankl. In: Psiquiatria. Buenos Aires,
-El Ateneo,1955.
-. La logoterapia de Viktor E. Frankl. In: Lbctrinas psicoanal táticas. Buenos Aires,
-Kapelusz,1963.
-STOKVIS, Berthold. Psicoterapia para el médico practico. Madrid, Morata, 1964.
-WEITBRECHT, Hans J"rg. Manual de Psiquiatria. Madrid, Gredos,1970.
-ZEKHRY, Shlomo. Logoterapia e psicoanalisis integral. In:
-KEPPE, Norberto R. From Sigmund Freud to Viktor E. Frankl; Integral Psychoanalysis. São
-Paulo, Proton, 1980.
-3. Artigos publicados
-BAZZI, Tullio. Consideraciones acerca de las limitaciones y de las contraindicaciones de la
-logoterapia. In: ANAIS DO IV CONGRESSO INTERNACIONAL DE PSICOTERAPIA. Barcelona,
-
-Scientia, 1958.
-CRUMBACH, James C. Analisis existencial y logoterapia. Revista de Psiquiatria y Psicologia
-Médica de Europa y América Latina. Barcelona, (4):42,1959.
-FIZZOTTI, Eugenio. Após o divã de Freud à poltrona de Frankl. São Paulo: Publicações da
-Sociedade do Movimento Focolari, Cidade Nova, 20(1):24-6, jan.1978.
-. Após o divã de Freud à poltrona de Frankl. Porto Alegre: Zero Hora. Z. H. Cultura.
-FRANKL, Viktor E. A logoterapia e seu emprego clínico. - Serviço Bibliográfico Roche,1970.
-. Análisis existencial y logoterapia. Revtsta de Psiquiatria Médica de Europa y América
-Latina, 4:42,1959.
-. Dar un sentido a la vida. La Acutualidad Espanola, 21:11,1968.
-. Dimensiones del existir humano. Iþ logo,1:53,1954.
-. El sentimiento de la falta de sentido: un desaf¡o a la psi coterapia. Buenos Aires, Soc.
-Arq. Acesora en Salud Mental, 1974.
-. Labirintos do pensamento psicoterapêutico: monodologismo, potencialismo e
-caleidoscopismo. Humboldt: Revista para o Mundo Luso-9asileiro, 6:81,1966.
-. El vacio existencial. Serviço bibliográfico Roche, 41:9 13,1973.
-. Logos y existencia en gsicoterapia. Revista de Psiquiatria y Psicologia Médica de Europa
-y América Latina, 2:153, 1985.
-. O vazio existencial. Serviço Bibliográfico Roche, 41.9 13,1973.
-. Problemas de actualidad en psicoterapia. Revista de Psicologia Industrial, Buenos Aires,
-5(12-13):12-25, nov.1963.
-. Viktor Frankl explica o que Freud não explicou. Revista Manchete, (1674): 24-6, Rio de
-Janeiro, maio 1984.
-GUARESCHI, Pedrinho. Apreciação da obra de Viktor Frankl,
-PSICO, Porto Alegre, PUC, 8( 1 ):l 9-29, Jan.-jun.1984.
-IODATE, Florentino. El análisis existencial de Viktor E. Frankl. Revista de Filosofia de La
-Universidad de Costa Rica, 2:263, 1960.
-MCSEGUER, Pedro. E1 an lisis existencial y la logoterapia de Viktor Frankl. Razón y Fé,
-582,1952.
-MUSSO, Vanné. Terceira Escola Vienense. Folha da Tarde, Porto Alegre, I o mar.1974. p. 4.
-PELEGRINA, Hector E. Viktor Frankl en la universidad de Na varra. Actas luso-cspanolas de
-neurologia y psiquiatria, 76, 1968.
-STANDAL, W. S. & CORSINI, J. R. Incidentes criticos en la psi coterapia. Herrero H. S. s/d.
-STEFANI, Ernestáo Daniel. Logoterapia frankleana e logoterapia cristã. Tcocomunicação,
-Porto Alegre, PUC,14(64).179-82, jun.1984.
-XAUSA, Izar Aparecida de Moraes. Um psicólogo no campo de concentração. Zero Hora. Z.
-
-H. Cultura, Porto Alegre, 12 ago.1984.
-. Viktor Frankl: uma nova reilexþo existencial. Revista Rainha, Porto Alegre, (734)3-6,
-jun.1984.
-. Viktor Frankl: um psicólogo no campo de concentração. Porto Alegre, 1983. 21 p.
-Separata da Revista PSICO, 6(2): 95-115, jul./ dez.1983.
-. Psicologia, Logoterapia e Religião. Porto Alegre, 1986. o ,p , J Revista CULTURA e FÉ, n
-33 . 37-49, abril/junho,1986.
-4. Conferencias datilografadas e distribuídas pela Sociedade Latino-Americana de
-Logoterapia (SOLAL)
-ACEVEDO, Gerónimo et al​. Logoterapia e direitos humanos. In: ENCONTRO LATINOAMERICANO HUMANÖSTICO EXISTENCIAL: LOGOTERAPIA,1., Porto Alegre, SOLAL,
-1984/gravação.
-BESSA, Halley Alves. Os valores pura a logoterapia. In: ENCONTRO LATINO-AMERICANO
-HUMANISTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto Alegre, SOLAL, 1984/mimeogr.
-BRIZOLARA, Ana et al​. Viktor Frankl e representantes de várias correntes de pensamento
-psicológico. In: ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL:
-LOGOTERAPIA,1.,úPorto Alegre, SOLAL,1984/gravação.
-CAPONETTO, M rio. A vontade de sentido; motor básico da existência humana. In:
-ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA,1., Porto
-Alegre, SOLAL,1984/mimeogr.
-CAPONETTO, M rio et al​. Apreciação da obra de Viktor Frankl. In: ENCONTRO LATINOAMERICANO
-HUMANÍSTICO-EXISTENCIAL:
-LOGOTERAPIA,
-l.,
-Porto
-Alegre,
-SOLAL,1984/gravação.
-CHIRINOS, Raul et al​. A logoterapia: novo enfoque humanístico na educação e na relação
-terapeuta paciente. In: ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL:
-LOGOTERAPIA, 1., Porto Alegre, SOLAL, 984/mimeogr.
-CIRNE LIMA, Carlos R. et al​. Personalidade e dimensão existencial transcendente. In:
-ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto
-Alegre, SOLAL,1984/gravação.
-ESTRADA, Javier & PAREJA HERRERA, Guillermo. Aspectos fenomenológicos de la
-logoterapia. In: ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL: LOGO
-TERAPIA,1., Porto Alegre, SOLAL,1984/mimeogr.
-ESTRADA, Javier. O sentido da vida. In: ENCONTRO LATINO-AMERICANO HUMANÍSTICOEXISTENCIAL: LOGOTERAPIA,1., Porto Alegre, SOLAL, 1984b/mimeogr.
-. El mcio existencial y la frustración existencial. In: EN CONTRO LATINO-AMERICANO
-HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto Alegre, SOLAL, 1984c/mimeogr.
-
-ETCHEVÉRRY, Juan Alberto. Ato logoterapêutico. In: CURSO
-LOGOTERAPIA, l., Porto Alegre, SOLAL,1984a/mimeogr.
-
-DE FORMAÇÃO
-
-EM
-
-. Aproximación a la obra de Viktor Fiþankl. In: ENCON TRO LATINO-AMERICANO
-HUMANÌSTICO-EXISTENCIAL: LOGOTERAPIA, l., Porto Alegre, SOLAL, 1984b/ mimeogr.
-. Noodmamismos y psicodinamismos. In: ENCONTRO LATINO-AMERICANO
-HUMANÍSTICO-EX.ISTENCIAL: LOGOTERAPIA,1., Porto Alegre, SOLAL, 1984 a/mimeogr.
-FORGHIER.I, Yolanda Cintrão et al ​. O humanismo e o existen cialismo no þasi1 hoje. In:
-ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto
-Alegre, SOLAL,1984/gravação.
-FRANKL, Viktor E. O sentido da vida e a dignidade humana. In: ENCONTRO LATINOAMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto Alegre, SOLAL,
-1984/mimeogr.
-. Logoterapia: O que é e para que serve. In: ENCONTRO LATINO-AMERICANO
-HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto Alegre, SOLAL, 1984 c/mimeogr.
-HERNANDEZ, Carlos. La creencia como un recurso de salud. In: ENCONTRO LATINOAMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA 1., Porto Alegre, SOLAL,
-1984/mimeogr.
-HOCK, Lothar. Personalidade e dimensão existencial transcen dente. In: ENCONTRO
-LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, l., Porto Alegre,
-SOLAL, 1984/mimeogr.
-IGLESIAS, Martha G. de. Logoterapia e Esperança. In: ENCON TRO LATINO-AMERICANO
-HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA,1., Porto Alegre, SOLAL,1984/mi meogr.
-LERNER, Jorge. Logoterapia e esperança. In: CURSO DE FORMAÇÃO EM LOGOTERAPIA,
-Buenos Aires, SOLAL,1983/mimeogr.
-PAREJA HERRERA; Guilhermo. Niveles de conciencia y logo terapia; educación en la era de
-los computadores. In: ENCONTRO LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL:
-LOGOTERAPIA, l., Porto Alegre, SOLAL, 1984/mimeogr.
-SARDI, Ricardo. Discurso de apresentação do L. yiktor E. Frankl. In: ENCONTRO LATINOAMERICANO
-HUMANÍSTICO-EXISTENCIAL:
-LOGOTERAPIA;
-1.,
-Porto
-Alegre,
-SOLAL,1984a/gravação.
-. Desenvolvimento histórico da logoterapia e sua relação com outras escolas. In: lo
-CURSO DE FORMAÇÃO EM LOGOTERAPIA, 1., Porto Alegre, SOLAL, 1984/mimeogr.
-. A desumanização do sexo. In:1 o CURSO DE FORMAÇÃO EM LOGOTERAPIA, l., Porto
-Alegre, SOLAL,1984/mimeogr.
-. Intenção paradoxal. In: la CURSO DE FORMAÇÃO EM LOGOTERAPIA, 1., Porto Alegre,
-SOLAL, 1984/mimeogr.
-. A logoterapia: uma proposta de solução para a neurose noogênica. In: ENCONTRO
-LATINO-AMERICANO HUMANÍSTICO-EXISTENCIAL: LOGOTERAPIA, 1., Porto Ale-
-
-gre, SOLAL,1984/mimeogr.
-. Metodologias explicativas y compreensivas. In: lo CURSO DE FORMAÇÃO EM
-LOGOTERAPIA,1., Porto Alegre, SOLAL,1984/gravação.
-. Neurose de massa. In: lo CURSO DE FORMAÇÃO EM LOGOTERAPIA,1., Porto Alegre,
-SOLAL,1984/gravação.
-Acervo do I Encontro Latino Americano Humanístico-Existencial: LOGO TERAPIA. Centro
-"Viktor Frankl" de Logoterapia Rua Tobias da Silva, 85 - conj. 305 90460 - Porto Alegre - RS
-- Brasil.
-
-EM BUSCA DE SENTIDO
-Um Psicólogo no Campo de Concentração
-Frankl, Viktor E.
-Em busca de sentido: um psicólogo no campo de concentração, Tradução de Walter O.
-Schlupp e Carlos C. Aveline.
-Porto Alegre, Sulina, 1987; São Leopoldo, Sinodal, 1987.
-174p, 2lcm.
-1. Psicologia. 2. Psiquiatria. 3. Autobiografia. I Título.
-Bibliotecária responsável: Janira I. L. da Rosa CRB-10/420
-ÍNDICES PARA O CATALOGO SISTEMÁTICO:
-Psicologia
-Psiquiatria
-Autobiografia
-159.91
-616.89
-920.91
-. . . trotzdem Ja zum Leben sagen é o título do original alemão, Parte I. (c) 1977, SA
-edição 1981 by Kõsel-Verlag GmbH & Co., München. Tradução de Walter O. Schlupp.
-Basic Concepts of Logotherapy é o título original da Parte II, publicado em "Man`s Search
-for Meaning", na edição revista e atualizada de 1984, por Simon &Schuster, Inc., New York,
-(c) 1984 by Viktor Frankl. Tradução de Walter O. Schlupp.
-The Case for a Tfagic Optimism, Parte III, é o título original do pós-escrito de 1984 ao
-
-livro supra citado, (c) 1984 by Viktor Frankl. Tradução de Carlos C. Aveline.
-Direitos da versão portuguesa reservados: 1985 Editora Sinodal Rua Epifânio Fograça, 467
-93030 - São Leopoldo - RS - Brasil
-Coeditora: Editora Sulina Rua Demétrio Ribeiro, 1168 90010 - Porto Alegre - RS - Brasil
-
-
