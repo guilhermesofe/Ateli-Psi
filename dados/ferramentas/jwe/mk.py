@@ -1,10 +1,10 @@
-"""Integra WE, de Robert A. Johnson (Mercuryo 1987, sigla jwe): recorta as citações de fontes/johnson-we.txt conforme spec.py; nada é digitado.
-A seção sai da posição na fonte (não há marcação de página neste MOBI). Grava src/trechos-livros.json, dados/trechos/<base>.json, o Índice e as ligações.
+"""Integra Imaginação, de Verena Kast (Vozes 2019, sigla faa): recorta as citações de fontes/fromm-arte-amar.txt conforme spec.py; nada é digitado.
+A seção sai da posição na fonte (não há marcação de página neste EPUB). Grava src/trechos-livros.json, dados/trechos/<base>.json, o Índice e as ligações.
 Uso: python3 -I mk.py [-p] [-w]   (sem -w só confere). Não rodar com -w de novo depois que o Índice ou os textos forem revistos à mão."""
 import sys,os,re,json,importlib.util,unicodedata,bisect
 D=os.path.dirname(os.path.abspath(__file__)); R=os.path.join(D,'..','..','..')
 SP=os.path.join(D,'spec.py'); sp=importlib.util.spec_from_file_location('s',SP); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
-SIG='jwe'; NOME='WE: a chave da psicologia do amor romântico'; BASE='johnson-we'; REF='Johnson, 1987'; FONTE='johnson-we.txt'
+SIG='jwe'; NOME='WE — A chave da psicologia do amor romântico'; BASE='johnson-we'; REF='Johnson, 1987'; FONTE='johnson-we.txt'
 X='';SEC=[];SEC_POS=[]
 for l in open(os.path.join(R,'dados','fontes',FONTE),encoding='utf-8'):
     l=l.rstrip('\n')

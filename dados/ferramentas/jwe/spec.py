@@ -1,77 +1,140 @@
-# Trechos de "WE: a chave da psicologia do amor romântico" (Robert A. Johnson, Mercuryo, 1987).
-# (título, classe, âncora, partes, ligações {m: mitos, s: símbolos}, trocas). Parte = ('começo','fim') do texto corrido da fonte; a seção sai da posição.
-# Trocas = [(como está, como fica)]: só entre colchetes (maiúscula nova, referente ou erro evidente da edição).
 import os
-C=lambda n:next(l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','classes-arvore-mestre.txt'),encoding='utf-8') if l.startswith(n+'. '))
+C=lambda n:n
+
 T=[
-# Introdução
-('O amor romântico como sistema energético do Ocidente','1.4','O amor romântico é o maior sistema energético dentro da psique ocidental.',[('O amor romântico é o maior sistema energético dentro da psique ocidental.','sentido para a vida.')],{},[]),
+# 1. O amor romântico como sistema energético
+("O amor romântico como sistema energético do Ocidente", C("1.2"),
+ "amor romântico, Ocidente, transcendência, plenitude",
+ [("O amor romântico é o maior sistema energético dentro da psique ocidental.",
+   "sem que percebamos, dominam nossos comportamentos e reações.")],
+ {'m':[],'s':[]},
+ []),
 
-('Estar apaixonado: a ilusão de completude','1.4','Quando estamos apaixonados, acreditamos ter encontrado o verdadeiro sentido da vida revelado num outro ser humano.',[('O amor romântico não significa apenas amar alguém; significa "estar apaixonado".','com esta sensação de êxtase e de emoção intensa.')],{},[]),
+# 2. Estar apaixonado: ilusão e exigência
+("Estar apaixonado: ilusão de completude", C("1.5"),
+ "paixão, completude, ilusão, expectativa",
+ [("O amor romântico não significa apenas amar alguém; significa \"estar apaixonado\".",
+   "as exigências que impomos aos nossos relacionamentos e às demais pessoas.")],
+ {'m':[],'s':[]},
+ []),
 
-('A ferida psíquica do Ocidente','4.4','Se descobrimos a ferida psíquica num indivíduo ou num povo, aí descobrimos também o caminho para a conscientização.',[('Esta é a grande ferida na psicologia ocidental','uma nova consciência de si próprios.')],{},[]),
+# 3. Ilhas de consciência e evolução psíquica
+("Ilhas de consciência: a evolução da psique", C("7.1"),
+ "inconsciente coletivo, ego, evolução, consciência",
+ [("Como o vasto oceano, o inconsciente coletivo dá origem a uma minúscula ilha;",
+   "à espera de serem integradas ao consciente.")],
+ {'m':[],'s':[]},
+ []),
 
-# A Respeito de Mitos
-('O que é um mito','7.4','Um mito é uma coisa que é verdade por dentro, mas não é verdade por fora.',[('Há alguns anos, uma professora. primária perguntou','o que está se passando lá dentro, em um nível inconsciente.')],{},[]),
+# 4. A poção do amor: Tristão e Isolda
+("A poção do amor: Tristão e Isolda", C("10.1"),
+ "poção do amor, Tristão, Isolda, feitiço, romance",
+ [("Brangien encontrou Tristão e Isolda, ainda sentados no mesmo lugar,",
+   "os dois entregaram-se totalmente ao amor.")],
+ {'m':[],'s':[]},
+ []),
 
-('O mito como sonho coletivo','7.4','Um mito é o sonho coletivo de um povo inteiro em um determinado ponto de sua história.',[("""Um mito é o "sonho" coletivo de um povo inteiro""",'na vida diária, prática, das pessoas.')],{},[]),
+# 5. A poção e a reviravolta dos valores
+("O efeito da poção: reviravolta dos valores", C("4.3"),
+ "poção, cavaleiro, valores, conversão",
+ [("Antes de tomar a poção, Tristão é apenas um cavaleiro",
+   "vê-se disposto a trocar tudo, até mesmo a própria vida, por uma noite nos braços de Isolda.")],
+ {'m':[],'s':[]},
+ []),
 
-('A evolução psíquica e o amor romântico','4.4','O amor romântico é a máscara atrás da qual se oculta uma gama incrível de novas possibilidades.',[('Esta visão da evolução psíquica é decisiva','integrá-Ia e transformá-Ia em consciência.')],{},[]),
+# 6. Separar amor e romance
+("Separar amor e romance para unir de verdade", C("1.2"),
+ "análise, síntese, amor humano, diferenciação",
+ [("O amor não sofre ao ser libertado do esquema de crenças do amor romântico.",
+   "manifestadas em nossa capacidade para o amor, seja ele o amor humano ou o amor divino.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 1 — Blanchefleur
-('A morte de Blanchefleur e a perda do feminino','1.1','A morte de Blanchefleur não significa que tenhamos perdido o feminino para sempre.',[('A morte de Blanchefleur, todavia, não significa que tenhamos perdido','encontrar Blanchefleur.')],{'s':['flor']},[]),
+# 7. A projeção da anima
+("A projeção da anima e a ilusão do romance", C("1.1"),
+ "anima, animus, projeção, alma, ilusão",
+ [("Quando uma mulher se apaixona, é o animus que ela vê projetado",
+   "secretamente, duvidamos que eles o saibam.")],
+ {'m':[],'s':[]},
+ []),
 
-('Quando Blanchefleur morreu','6.2','Quando Blanchefleur morreu, a alma feminina do Ocidente foi-se embora.',[('Quando Blanchefleur morreu, naquele dia frio em Lyonesse','retornar ao convívio da humanidade.')],{},[]),
+# 8. Isolda a Bela é a anima
+("Isolda a Bela: a anima que deve ser vivida por dentro", C("1.1"),
+ "Isolda, anima, mundo interior, símbolo",
+ [("Isolda a Bela é a anima. É o amor divino que Tristão procura nela;",
+   "ele procura uma passagem para o mundo interior.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 3 — Ilhas de Consciência
-('As ilhas de consciência','7.4','O ego é uma pequena ilha de consciência cercada pela imensidão do inconsciente.',[('Para ter uma idéia clara disso, podemos imaginar uma ilha de corais','consciência de si mesma.')],{'s':['ilha','mar']},[]),
+# 9. A rainha do mundo interior
+("Isolda: a Rainha do Mundo Interior", C("9.4"),
+ "rainha, anima, Rei Mark, mundo interior, casamento sagrado",
+ [("O casamento de Isolda com o Rei Mark da Cornualha tem um significado profundo",
+   "ser a rainha, ocupar o trono ao lado do Rei Mark, o rei interior.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 4 — A Espada e a Harpa
-('A espada e a harpa','1.2','Duas coisas são necessárias a um herói: uma espada e uma harpa.',[('Duas coisas são necessárias a um herói: uma espada e uma harpa.','a harpa une e cicatriza.')],{'s':['espada','musica']},[]),
+# 10. O amor romântico como experiência religiosa
+("O amor romântico como experiência religiosa", C("1.4"),
+ "religião, transcendência, controle, alma",
+ [("O único poder que resta na vida, capaz de destruir a ilusão de \"controle\"",
+   "Ele vai se apaixonar.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 5 — A Sedução do Vinho do Amor
-('A plenitude ilusória do amor romântico','1.4','Quando estamos apaixonados, sentimo-nos completos, como se uma parte que nos faltava nos tivesse sido devolvida.',[("""Quando estamos "apaixonados", sentimo-nos completos""",'sensação de plenitude.')],{},[]),
+# 11. Jung e a função religiosa da psique
+("A função religiosa da psique", C("7.4"),
+ "Jung, religião, psique, significado, alma",
+ [("Jung nos leva de volta às raízes da religião. Ele descobriu que a estrutura psicológica de cada indivíduo inclui uma função \"religiosa\" independente.",
+   "de virmos a nos conhecer totalmente.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 6 — O Vinho de Ervas
-('A poção do amor: o natural e o sobrenatural','1.4','O mito diz que o amor romântico tem as mesmas características da poção do amor.',[('O mito diz que o amor romântico tem as mesmas características da poção','é evocado por estes símbolos?')],{'s':['vinho']},[]),
+# 12. Amor como arquétipo e deus
+("O amor como arquétipo: Eros", C("1.2"),
+ "Eros, arquétipo, amor, ego, ser",
+ [("Quando eu digo que \"amo\", não sou eu quem ama;",
+   "Acontece que o amor é, ele é aquilo que \"eu sou\", e não o que o ego gostaria que ele fosse.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 8 — A Poção do Amor na História
-('O amor cortês e o eterno feminino','10.1','O cavaleiro vê uma bela dama e se sente tocado por sua beleza: passa então a adorá-la como a personificação do seu ideal interior.',[('O ideal do amor cortês apossou-se','o feminino arquetípico na sua essência divina.')],{},[]),
+# 13. Amor humano vs romântico: ver o outro
+("Amor humano versus amor romântico", C("1.2"),
+ "amor humano, amor romântico, pessoa, projeção",
+ [("O amor humano vê a pessoa como indivíduo e constrói com ela um relacionamento individualizado,",
+   "O romance nunca está satisfeito e feliz com o outro, tal qual é.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 11 — Traição sob o Pinheiro
-('As duas moralidades: romance contra compromisso','1.3','As duas moralidades iniciam um duelo: a moralidade humana e a moralidade do romance.',[('As duas moralidades iniciam um duelo.','mas como a imagem da deusa.')],{},[]),
+# 14. Amizade como base do amor
+("Amizade: a base do amor humano", C("8.2"),
+ "amizade, casamento, relacionamento, compromisso",
+ [("No amor romântico há ausência de amizade.",
+   "e substitui o drama por algo humano e real.")],
+ {'m':[],'s':[]},
+ []),
 
-# Cap. 12 — O Quarto Ano de Morois
-('O quarto ano de Morois: o fim do feitiço','4.4','Ao fim de três anos, o sortilégio abruptamente é quebrado.',[('Ao fim de três anos, o sortilégio abruptamente é quebrado.','é tempo de uma nova vida ser desvelada.')],{},[]),
+# 15. Lição do Oriente: hindus e o amor
+("A lição do Oriente: amor sem romance", C("1.2"),
+ "Oriente, Índia, hindus, casamento, projeção, estabilidade",
+ [("No casamento tradicional hindu, o compromisso que o marido assume",
+   "sem construir qualquer relacionamento verdadeiro ou qualquer compromisso com uma delas.")],
+ {'m':[],'s':[]},
+ []),
 
-('A lição da Floresta de Morois','4.4','Se um homem tira sua lição da Floresta de Morois, ela lhe abre um mundo novo.',[('Se um homem tira sua lição da Floresta de Morois','da vida que leva com a mulher.')],{},[]),
+# 16. O que mais necessitamos é amar
+("O que mais necessitamos não é ser amados, mas amar", C("4.3"),
+ "amor, servir, amizade, compromisso",
+ [("Podemos aprender que a essência do amor não é usar o outro para a nossa felicidade,",
+   "poderemos descobrir para nossa surpresa - que o que mais necessitamos não é tanto sermos amados, mas sim amar.")],
+ {'m':[],'s':[]},
+ []),
 
-('A lei do sacrifício','4.4','Se o homem sinceramente abrir mão daquilo que possui na dimensão errada, será devolvido na dimensão certa.',[('Essa é a lei do sacrifício','Isolda, a mulher.')],{},[]),
-
-# Cap. 14 — Isolda da Terra
-('Isolda das Mãos Brancas: o feminino terrestre','1.2','O feminino terrestre é o elemento interior que dá ao homem a possibilidade de amar em um nível humano.',[("""Chamaremos de "feminino terrestre" este aspecto""",'construindo relacionamentos humanos.')],{},[]),
-
-# Cap. 16 — Isolda-Maya: a Dança da Ilusão
-('Maya: a deusa da ilusão','5.3','Na mitologia hindu, Maya é a deusa que executa a dança da ilusão, tecendo um véu de fina teia entre a realidade e o mundo dos homens.',[('Na mitologia hindu, Maya é a deusa que executa','"ver através do véu de Maya".')],{'s':['danca','veu']},[]),
-
-# Cap. 17 — A Mulher-Espírito Bisão Branco
-('A anima como mulher sagrada','1.1','A anima é uma mulher sagrada, e nossa disposição em tratá-la como um ser sagrado é que faz toda a diferença.',[('A anima é uma mulher sagrada','formas de conhecer o outro mundo.')],{},[]),
-
-('O sagrado que buscamos sem saber','10.1','O que procuramos sem saber é o sagrado, e ele não é redutível a nada.',[('Passamos parte da vida sentindo a falta de algo','e ele não é redutível a nada.')],{},[]),
-
-# Cap. 18 — O Sonho Com o Sino da Santa Virgem
-('O sino da Virgem: devolver a anima à catedral','4.4','Devolver a anima à basílica é um ato de sacrifício.',[('Devolver a anima à basílica é um ato de sacrifício.','tudo parece sombrio.')],{'s':['templo']},[]),
-
-('A catedral interior e a vida simbólica','10.1','A suprema basílica é interior: a vida religiosa é encontrada na meditação solitária, no ritual simbólico, na imaginação ativa.',[('Para estas pessoas - e elas existem em quantidades cada vez maiores','encontros pessoais com os seres do mundo interior.')],{},[]),
-
-# Cap. 19 — Do Amor Humano
-('O amor humano como aceitação do outro','1.2','O amor é o poder que dentro de nós aceita e valoriza o outro ser humano tal como ele é.',[('O amor é o poder que dentro de nós aceita','Ele aceita a totalidade do outro.')],{},[]),
-
-('Mexer mingau de aveia: o amor concreto','1.2','Mexer mingau de aveia é encontrar a afeição, o valor, até mesmo a beleza, nas pequenas coisas corriqueiras.',[(""""Mexer mingau de aveia" é um ato humilde""",'os gestos espontâneos de amor.')],{},[]),
-
-('A amizade como base do amor','1.2','Dentro do amor humano está a amizade: a amizade no relacionamento, no casamento, entre marido e mulher.',[('Necessariamente, dentro do amor humano está a amizade','ajudar-se mutuamente, a se desgastarem com exigências e imposições.')],{},[]),
-
-('O hindu e o amor sem romance','1.2','Os hindus sabem como manter a experiência do lado divino da vida distinta de seus relacionamentos pessoais.',[('Os hindus são instintivamente mestres na arte','Nesses assuntos, sabem agir melhor do que nós.')],{},[]),
-
-('Amar é mais necessário que ser amado','1.2','O que mais necessitamos não é tanto sermos amados, mas sim amar.',[('Podemos aprender que o relacionamento humano é inseparável','mas sim amar.')],{},[]),
+# 17. Amor como aceitação
+("O amor aceita e valoriza o outro tal como é", C("1.2"),
+ "amor, aceitação, valorização, sombra, totalidade",
+ [("O amor é o poder que dentro de nós aceita e valoriza o outro ser humano tal como ele é,",
+   "Quando alguém realmente ama um ser humano - e não uma projeção - ele ama a sombra assim como ama todo o resto.")],
+ {'m':[],'s':[]},
+ []),
 ]
