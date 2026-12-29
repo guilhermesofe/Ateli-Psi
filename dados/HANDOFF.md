@@ -56,7 +56,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 | Stein, *Jung e o caminho da individuação* | `1D4WfO0xvS1W7SVmA3w6P59kmOkOQ3SlH` |
 | Neumann, *A Criança* | `15sZ796f1lpusgKEzmdV0vMrcJUcyPaWd` |
 | ~~Jung, *Civilização em transição* (OC 10/3)~~ | ~~feito em 28/12 (`oc103`, 166 trechos)~~ |
-| Jung, *Aspectos do drama contemporâneo* (OC 10/2) | `1ZZsa137aYJmIKLBxsz5nTaIs6ZakYWl_` |
+| Jung, *Aspectos do drama contemporâneo* (OC 10/2) | `1ZZsa137aYJmIKLBxsz5nTaIs6ZakYWl_` — PDF escaneado (108 pp., só imagem, sem texto) e com 38,9 MB, acima do limite de 10 MB do conector: não dá para baixar nem ler daqui (tentado em 29/12). Precisa de outra edição com texto (EPUB ou PDF digital) ou de o Arthur importar no app |
 | ~~Jung, *Presente e Futuro* (OC 10/1)~~ | ~~feito em 29/12 (`oc101`, 54 trechos)~~ |
 | ~~Jung, *A Vida Simbólica*, vol. 1 (OC 18/1)~~ | ~~feito em 28/12 (`oc181`, 24 trechos); relido inteiro em 28/12: 403 trechos~~ |
 | "Ab-reação…" (por dentro, seminário *Análise de Sonhos*) | `1fSXxLYNchdNBp7C_uxGM7YLDpoxl0U0Y` |
