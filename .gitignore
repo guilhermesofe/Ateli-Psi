@@ -3,3 +3,5 @@ src-tauri/target/
 src-tauri/gen/
 __pycache__/
 
+dados/ferramentas/testes-app/2712/bk.json
+dados/ferramentas/testes-app/2712/ruim.json
