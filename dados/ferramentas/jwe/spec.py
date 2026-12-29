@@ -39,7 +39,7 @@ T=[
 ('O amor cortês e o eterno feminino','10.1','O cavaleiro vê uma bela dama e se sente tocado por sua beleza: passa então a adorá-la como a personificação do seu ideal interior.',[('O ideal do amor cortês apossou-se','o feminino arquetípico na sua essência divina.')],{},[]),
 
 # Cap. 11 — Traição sob o Pinheiro
-('As duas moralidades: romance contra compromisso','1.3','As duas moralidades iniciam um duelo: a moralidade humana e a moralidade do romance.',[('As duas moralidades iniciam um duelo.','uma mulher que não é a sua esposa')],{},[]),
+('As duas moralidades: romance contra compromisso','1.3','As duas moralidades iniciam um duelo: a moralidade humana e a moralidade do romance.',[('As duas moralidades iniciam um duelo.','mas como a imagem da deusa.')],{},[]),
 
 # Cap. 12 — O Quarto Ano de Morois
 ('O quarto ano de Morois: o fim do feitiço','4.4','Ao fim de três anos, o sortilégio abruptamente é quebrado.',[('Ao fim de três anos, o sortilégio abruptamente é quebrado.','é tempo de uma nova vida ser desvelada.')],{},[]),
@@ -60,7 +60,7 @@ T=[
 ('O sagrado que buscamos sem saber','10.1','O que procuramos sem saber é o sagrado, e ele não é redutível a nada.',[('Passamos parte da vida sentindo a falta de algo','e ele não é redutível a nada.')],{},[]),
 
 # Cap. 18 — O Sonho Com o Sino da Santa Virgem
-('O sino da Virgem: devolver a anima à catedral','4.4','Devolver a anima à basílica é um ato de sacrifício.',[('Devolver a anima à basílica é um ato de sacrifício.','e recolocá Ia num outro lugar, num outro nível')],{'s':['templo']},[]),
+('O sino da Virgem: devolver a anima à catedral','4.4','Devolver a anima à basílica é um ato de sacrifício.',[('Devolver a anima à basílica é um ato de sacrifício.','tudo parece sombrio.')],{'s':['templo']},[]),
 
 ('A catedral interior e a vida simbólica','10.1','A suprema basílica é interior: a vida religiosa é encontrada na meditação solitária, no ritual simbólico, na imaginação ativa.',[('Para estas pessoas - e elas existem em quantidades cada vez maiores','encontros pessoais com os seres do mundo interior.')],{},[]),
 
