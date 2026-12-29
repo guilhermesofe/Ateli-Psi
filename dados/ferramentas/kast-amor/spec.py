@@ -1,7 +1,7 @@
 # Trechos de "A natureza do amor" (Verena Kast, Vozes, 2023, trad. Paulo Ferreira Valério).
 # (título, classe, âncora, partes, ligações {m: mitos, s: símbolos}, trocas). Parte = ('começo','fim') do texto corrido da fonte; o capítulo sai da posição.
 # Trocas = [(como está, como fica)]: só entre colchetes (maiúscula nova, referente ou erro evidente da edição).
-# Fora: homossexualidade (o casal Eva e Nella, cap. 4), política, resumos em 3ª pessoa. Juízos gerais sobre a mulher e o homem podem entrar (Arthur, 28/12).
+# Fora: nada por tema (Arthur, 28/12: "nao precisa mais deixar de fora"); o casal Eva e Nella entrou no fim (kna:143).
 # Nota: português brasileiro (tradução de Paulo Ferreira Valério, 2023). Manter tal qual.
 import os
 C=lambda n:next(l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','classes-arvore-mestre.txt'),encoding='utf-8') if l.startswith(n+'. '))
@@ -319,4 +319,6 @@ T=[
 ('Coniunctio: amor e si-mesmo',C('1.2'),'No enamoramento, e nos sonhos com o casal anima e animus, vive-se a totalidade, o sentimento de fazer parte de um grande todo. No desejo de amor experimenta-se o si-mesmo, que aparece muitas vezes como casal de amantes: a Coniunctio de Jung une amor sexual, corporal e espiritual. Não se trata de um fazer a anima e o outro o animus, mas de viver todo o casal na própria psique e crescer para além de si.',[('Na fase do enamoramento, mas também em sonhos','e também frequentemente a sensação do amor.')],{'m':['self-mandala']},[]),
 
 ('Lévinas: o desejo do absolutamente Outro',C('1.4'),'Para Lévinas, "o amor transcende do outro, do amado": no desejo de uma pessoa abre-se uma ânsia que a ultrapassa. "O Desejo é desejo do absolutamente Outro", para além da fome que se satisfaz. Essa ânsia não pode ser preenchida e não existe para isso; dá cor e energia aos desejos concretos. Sobrecarregamos os relacionamentos quando queremos que o parceiro a satisfaça.',[('A propósito, uma citação de Lévinas:','sempre reaparece a ânsia pelo totalmente Outro como um anseio que transcende nossa cotidianidade e nossa relacionalidade com o eu.')],{},[]),
+
+('Eva e Nella: Ishtar e Tamuz entre duas mulheres',C('5.5'),'A fantasia do filho-amante e da deusa-mãe costuma ligar-se ao homem e à mulher, mas pode surgir também numa mulher jovem ou num homem: as fantasias relacionais ocorrem no amplo espectro sexual. Eva, ceramista de 40 anos, e Nella, jornalista de 30, vivem a fantasia Ishtar-Tamuz: Eva dá a Nella barro e abrigo, Nella dá a Eva impulso. Os papéis se fixaram e tiraram a autonomia; quando Eva mudou e passou a buscar o "chão" em Nella, o relacionamento entrou em crise, e ambas viram que só tinham vivido um aspecto da fantasia.',[('A figura do filho-amante geralmente está associada à pessoa do sexo masculino','também deveria assumir um papel amoroso-maternal.')],{'m':['grande-mae']},[]),
 ]

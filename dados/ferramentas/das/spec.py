@@ -1,7 +1,7 @@
 # Trechos de "O homem à descoberta da sua alma" (C.G. Jung, Livraria Tavares Martins, Porto, 1975, 2ª ed., trad. Camilo Alves Pais).
 # (título, classe, âncora, partes, ligações {m: mitos, s: símbolos}, trocas). Parte = ('começo','fim') do texto corrido da fonte; o capítulo sai da posição.
 # Trocas = [(como está, como fica)]: só entre colchetes (maiúscula nova, referente ou erro evidente da edição).
-# Fora: homossexualidade, política, comparação entre igrejas e credos, resumos em 3ª pessoa, e o Prefácio de Roland Cahen.
+# Fora: só o Prefácio de Roland Cahen (não é de Jung). Nenhum tema fica de fora (Arthur, 28/12: "nao precisa mais deixar de fora").
 # Juízos gerais sobre a mulher, o homem e o primitivo, e comparações raciais, podem entrar (Arthur, 28/12).
 # Trocas = também correção de OCR (erro evidente da digitalização) e retirada de notas de rodapé que cortam a frase.
 # Nota: português europeu (tradução de Camilo Alves Pais, 1975). Manter tal qual.
