@@ -10,10 +10,10 @@ T=[
 
 # --- Cap. 1: O Duplo Movimento da Individuação ---
 ('Os dois movimentos da individuação','4.3','Separar para ver e juntar para ser: o duplo passo da alma.',[('o processo de individuação em adultos [5] se desdobra em dois movimentos principais.','a separação de uma mescla de elementos.')],{},[]),
-('Sara e a linha da vida','6.1','Aos oitenta e cinco, ela desenhou a própria vida inteira numa linha.',[('Aceitei ser o analista de Sara,','sentido possível ao conjunto da vida.')],{},[]),
+('Sara e a linha da vida','6.1','Aos oitenta e cinco, ela desenhou a própria vida inteira numa linha.',[('Aceitei ser o analista de Sara,','A individuação é movimento psíquico.')],{},[]),
 
 # --- Cap. 2: O Papel da Experiência Numinosa ---
-('O herói da individuação não é o herói da guerra','4.3','O verdadeiro herói não conquista terras: conquista a si mesmo.',[('O herói ou a heroína da individuação, ao contrário,','um sacrifício em favor da totalidade.')],{'m':['heroi'],'s':['heroi']},[]),
+('O herói da individuação não é o herói da guerra','4.3','O verdadeiro herói não conquista terras: conquista a si mesmo.',[('herói/heroína psicológico trabalha para se livrar','seria absurdo acreditar que alguém possa se livrar deles por completo.')],{'m':['heroi'],'s':['heroi']},[]),
 
 # --- Cap. 3: Um Conto de Iniciação ---
 ('As três provas da individuação','4.4','Peixes na água, formigas na terra, corvos no céu: a alma inteira precisa responder.',[('chega a um pequeno lago onde vê três peixes presos em uma touceira de juncos,','Ele pode se apresentar ao rei como um pretendente bem-sucedido.')],{'s':['peixe']},[]),
@@ -22,7 +22,7 @@ T=[
 ('Os corvos e o sacrifício do cavalo','4.3','Dar o que mais se tem para ganhar o que não se pode comprar.',[('Não é desprovido de sentido o fato de serem precisamente corvos que trazem a maçã dourada para o nosso herói.','um mestre espiritual.')],{},[]),
 
 # --- Cap. 4: Quebra do Encantamento ---
-('A pomba branca e o espírito interior','7.2','Do nada, o pássaro traz a chave de ouro que abre a árvore.',[('A pomba branca é um símbolo clássico do espírito','Espírito em si.')],{'s':['pomba']},[]),
+('A pomba branca e o espírito interior','7.2','Do nada, o pássaro traz a chave de ouro que abre a árvore.',[('A pomba branca é um símbolo clássico do espírito','Espírito em si.')],{'s':['passaro']},[]),
 ('A bruxa e a mãe que prende','9.4','O pior dragão da mulher pode ser a mãe que a ensinou a obedecer.',[('Por que o vilão não é um homem?','a mesma coisa com a filha.')],{},[]),
 ('O anel simples e o animus livre','1.2','Tirar o pássaro da gaiola é libertar a própria voz.',[('O próprio animus da heroína quer voltar à vida.','Ela será companheira e colaboradora.')],{},[]),
 ('Passos da individuação feminina','4.3','Perder a máscara de serva, rezar sem saber a quem, e arrancar a gaiola da bruxa.',[('O que fazer para que isso aconteça?','produzindo arte de um modo cativante.')],{},[]),
