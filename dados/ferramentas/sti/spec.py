@@ -10,10 +10,20 @@ T=[
 
 # --- Cap. 1: O Duplo Movimento da Individuação ---
 ('Os dois movimentos da individuação','4.3','Separar para ver e juntar para ser: o duplo passo da alma.',[('o processo de individuação em adultos [5] se desdobra em dois movimentos principais.','a separação de uma mescla de elementos.')],{},[]),
+
+('A análise como purificação','4.2','Antes de transformar é preciso limpar: reduzir as impurezas é o primeiro passo.',[('O que a análise faz','antes que o processo psicológico de transformação possa começar. [6]')],{},[]),
 ('Sara e a linha da vida','6.1','Aos oitenta e cinco, ela desenhou a própria vida inteira numa linha.',[('Aceitei ser o analista de Sara,','A individuação é movimento psíquico.')],{},[]),
 
 # --- Cap. 2: O Papel da Experiência Numinosa ---
 ('O herói da individuação não é o herói da guerra','4.3','O verdadeiro herói não conquista terras: conquista a si mesmo.',[('herói/heroína psicológico trabalha para se livrar','seria absurdo acreditar que alguém possa se livrar deles por completo.')],{'m':['heroi'],'s':['heroi']},[]),
+
+('O numinoso como verdadeira terapia','7.4','O acesso ao numinoso é a única cura real: a doença se transforma quando a alma se expande.',[('Sempre me pareceu que os verdadeiros marcos','A própria doença assume um caráter numinoso. [40]')],{},[]),
+
+('Bill W. e a escolha do próprio Deus','4.3','Por que você não escolhe a sua própria concepção de Deus? — essa pergunta libertou um homem e fundou uma organização mundial.',[('O anseio de Roland','Uma vez encarado e integrado à vida diária o verdadeiro anseio subjacente no álcool, o desejo do êxtase alcoólico pôde ser mantido sob controle.')],{},[]),
+
+('As imagens interiores como prima materia','4.2','Os anos em que buscou suas imagens internas foram os mais importantes: matéria-prima de toda uma vida.',[('Os anos em que estive em busca de minhas imagens interiores','e compor sua identidade definitiva:')],{},[]),
+
+('O perigo do numinoso','7.4','Quando o sagrado agarra a mente, a verdade simples vira A Verdade e o erro menor vira fatalidade.',[('Sempre que uma experiência numinosa tumultua a mente','Desnecessário dizer, esse é o exato oposto do projeto de individuação, que consiste em tornar o conteúdo numinoso o mais consciente possível, em sublimá-lo e integrá-lo, e relacioná-lo com outros aspectos bem diferentes do Self, fazendo-o assim se relativizar.')],{},[]),
 
 # --- Cap. 3: Um Conto de Iniciação ---
 ('As três provas da individuação','4.4','Peixes na água, formigas na terra, corvos no céu: a alma inteira precisa responder.',[('chega a um pequeno lago onde vê três peixes presos em uma touceira de juncos,','Ele pode se apresentar ao rei como um pretendente bem-sucedido.')],{'s':['peixe']},[]),
@@ -29,6 +39,8 @@ T=[
 
 # --- Cap. 5: O Confronto com os Complexos ---
 ('Hefesto, o deus ferido','3.2','O deus coxo é o mais humano de todos: a imperfeição faz o indivíduo.',[('H efesto (Hefaístos; Vulcano para os latinos) é um deus grego associado','A individualidade, enfim, depende da imperfeição, não da equiparação a um ideal.')],{},[('H efesto','[H]efesto')]),
+
+('Hera lança Hefesto ao mar','2.4','A mãe arremessa o filho imperfeito — e ele aprende a criar no fundo do oceano.',[('Segundo a narrativa que chega até nós, com elementos de várias fontes, a deusa grega Hera, infeliz em seu casamento com','Ele se esconde durante a infância e se entretém com fantasias.')],{},[]),
 ('Hera, Zeus e a família desestruturada','8.1','Pais que se digladiam fazem dos filhos peças de um jogo de poder.',[('Estamos diante do retrato de uma família profundamente desestruturada,','explosivamente agressivo quando afrontado.')],{},[]),
 ('O complexo materno negativo','2.5','A mãe que rejeita vira hóspede permanente da psique.',[('Tendo sido abandonado e rejeitado, ele devolve o favor.','para continuar avançando no processo de individuação.')],{},[]),
 ('Dioniso liberta Hefesto','10.1','O vinho dissolve o nó que a força não conseguiu desatar.',[('Toda a família sofre com a posição incômoda de Hera,','a identidade de vítima obstinada que se produziu com seu entrincheiramento no complexo materno negativo.')],{},[]),

@@ -7,31 +7,19 @@ T=[
 ('O tema da vítima e do agressor','4.1','Poder e impotência são vividos no dia a dia; é preciso investigar onde cada um de nós assume qual papel — mesmo na sombra.',[('O tema \u201cvítima e agressor\u201d trata, de muitas maneiras, das relações entre poder e impotência,','delegá-las a')],{},[]),
 
 # --- Cap. Barba Azul ---
-('O agressor e a vítima no conto de Barba Azul','2.5','Barba Azul encena o polo agressor: seduz, proíbe, mata; a jovem encena a vítima passiva — até que sua curiosidade a salva.',[('Barba Azul é claramente o agressor; a jovem mulher, a vítima.','vida que o acompanha.')],{},[]),
+# --- Cap. Barba Azul ---
+('A barba azul e a sedução do poder','2.5','A barba era estranha, mas a riqueza seduz: quem aceita o poder do agressor perde o contato consigo.',[('A cor da barba é incomum, tem algo de fantasmagórico','nós nos identificamos com o agressor.')],{},[]),
 
-('Como sair da posição de vítima','4.1','Sair da posição de vítima exige quebrar tabus e mobilizar a agressão como recurso; o conto de Barba Azul mostra a curiosidade como porta de saída.',[('Como sair da posição de vítima','a curiosidade é a mediadora.')],{},[]),
+('Quebrar o tabu é o passo decisivo','4.3','O quarto proibido é o que a vítima tem de encarar; quebrar o tabu exige toda a personalidade — e muda completamente a vida.',[('A esposa de Barba Azul está muito impaciente','para provocar a mudança extraordinária')],{},[]),
 
-('A identificação com a morte como destruidor indestrutível','4.1','Mary Williams mostra que o sadismo é identificação com a morte como destruidor indestrutível: o sádico nega a transitoriedade e tenta controlar a vida.',[('Mary Williams abordou a questão','tentar ganhar controle sobre ela.')],{},[]),
-
-('A consequência: autotraição e posição de vítima','4.1','Quando nos deixamos seduzir e nos traímos, tornamo-nos vítimas de nós mesmos; a posição de vítima nasce da autotraição.',[('A filha do moleiro se deixou subornar.','quando nos tornamos vítima de nós mesmos.')],{},[]),
+('Matar o Barba Azul interior','4.1','A destrutividade não se redime: combate-se com agressão delimitada, no momento certo, também dentro de si.',[('A destrutividade costuma ser eliminada com uma frequência muito maior','combatida de forma muito delimitada e agressiva no momento certo.')],{},[]),
 
 # --- Cap. Agressão e raiva ---
-('O que é agressão','2.5','Agressão vem do latim aggredior: ir em direção, abordar, enfrentar. Só se torna violência quando há intenção hostil.',[('Agressão vem do latim aggredior.','chamo de destrutividade ou de violência.')],{},[]),
+('O que é agressão','2.5','Ir em direção, abordar, enfrentar: a agressão começa pacífica e só se torna violência quando há intenção hostil.',[('A princípio, a palavra apresenta um aspecto intencional','evidentemente, destrutivo.')],{},[]),
 
-('Fantasias de raiva','7.1','Fantasias de raiva são processos cognitivo-imaginativos normais que processam a emoção e mostram possibilidades de reação; reprimi-las é mais perigoso que tê-las.',[('Fantasias de raiva são sequências mais ou menos visíveis de pensamentos e imagens','poderiam deixar de nos ocupar.')],{},[]),
+('Fantasias de raiva são criativas','7.1','Na raiva, o olho interior projeta filmes vingança; deixá-los correr alivia, e reprimi-los é pior que tê-los.',[('Fantasias de raiva são sequências mais ou menos visíveis de imagens','o quão criativo você é em suas fantasias de raiva.')],{},[]),
 
-('Agressão como redefinição de limites','4.3','A agressão saudável serve para definir e defender limites; quem não consegue demarcar seus limites cai na posição de vítima.',[('Pensemos nas situações em que ficamos agressivos.','nós mesmos quem o decidimos.')],{},[]),
-
-# --- Cap. Reações típicas à raiva ---
-('O tipo vítima','2.5','O tipo vítima usa a raiva contra si mesmo, culpa-se, e ganha o lucro secundário da posição de vítima — ser poupado de exigências.',[('Se descrevermos o tipo \u201cvítima\u201d','ser deixada em paz.')],{},[]),
-
-('Esquecedor e coesquecedor','8.1','Esquecer é uma agressão passiva: o esquecedor delega responsabilidade, e o coesquecedor entra em conluio lembrando por ele.',[('O esquecimento nos leva a outro tipo,','é a agressão que pode lhe dar o impulso para a mudança.')],{},[]),
-
-# --- Cap. Raiva e angústia ---
-('Raiva e impotência','4.1','Na impotência, a pessoa não pode se agarrar à intencionalidade; suas fantasias de raiva são substituídas por fantasias de medo — e a agressão é projetada.',[('Na impotência, não nos é possível','ou projetamos nossa agressão sobre essa outra pessoa.')],{},[]),
-
-# --- Cap. A agressão projetada ---
-('A agressão projetada e a identificação com o agressor','2.5','Ajudantes se tornam facilmente agressores; ideologias exploram o medo e a raiva impotente, oferecendo identificação com o agressor como saída ilusória.',[('Pessoas que são agressivas projetam sua agressão sobre seus ajudantes.','Com essa atitude, ela se afasta do seu próprio centro e dos seus próprios sentimentos.')],{},[]),
+('Agressão como redefinição de limites','4.3','A primeira função da agressão é demarcar limites; quem não consegue expandir seu espaço definha.',[('A primeira função importante da agressão é o estabelecimento','ampliar um pouco os nossos limites.')],{},[]),
 
 # --- Cap. A fuga para a grandiosidade ---
 ('A fuga para a grandiosidade','4.1','Na impotência extrema, a pessoa se identifica com uma ideia de grandeza para sobreviver; a vítima grandiosa desiste da vontade de mudar.',[('Pode acontecer que a impotência surja também em uma área da vida','então nada pode mudar.')],{},[]),
@@ -39,10 +27,6 @@ T=[
 ('Autocomiseração versus empatia consigo mesmo','4.3','Autocomiseração estabiliza a posição de vítima; empatia verdadeira consigo mesmo permite perceber necessidades e iniciar mudança.',[('Essa autocomiseração é uma forma equivocada de empatia.','a situação se estabiliza.')],{},[]),
 
 # --- Cap. Vítima e sombra de vítima ---
-('Vítima e sombra de vítima','3.4','Desprezamos as vítimas porque projetamos sobre elas nossa própria sombra de vítima; culpar a vítima é a forma mais comum e menos útil de lidar com o medo de ser vítima.',[('Como você reage a pessoas que se apresentam como vítimas grandiosas','nós mesmos quem é o culpado pelo fato de vocês estarem desempregados.')],{},[]),
-
-('Sacrifício ativo versus posição sacrificial','4.1','O sacrifício ativo é agressivo e pleno de entrega; a vítima passiva se entrega sem direção — seu tema de sacrifício se tornou a coisa mais importante da vida.',[('Sacrificar algo também pode significar sacrificar algo a um deus,','temos que sacrificar a posição da vítima.')],{},[]),
-
 # --- Cap. O agressor, a vítima e os complexos ---
 ('Vítima e agressor delegam mutuamente','4.1','A vítima delega agressão ao agressor; o agressor delega medo à vítima. Ambos precisam aprender a admitir seu medo e sua agressão.',[('A vítima delega ao agressor a agressão,','admitir e assumir seu medo e sua agressão.')],{},[]),
 
@@ -62,13 +46,11 @@ T=[
 # --- Cap. A transformação dos complexos ---
 ('Complexos como focos de desenvolvimento','7.1','Complexos são pontos focais da vida psíquica; quando inconscientes, produzem compulsão à repetição. Conscientizar-se do complexo requer identificar-se com ambos os polos.',[('Complexos são pontos focais da vida psíquica.','a transformação se tornou possível.')],{},[]),
 
-('Intervenção de crise: a estudante e o exame','7.1','Uma estudante não consegue ir ao exame; ao imaginar a figura agressora do complexo e identificar-se com ela, descobre a grandiosidade que a bloqueia.',[('Os exames finais na universidade deixam uma estudante aterrorizada.','imaginar a situação-chave')],{},[]),
+('Intervenção de crise: a estudante e o exame','7.1','Uma estudante não consegue ir ao exame; ao imaginar a figura agressora do complexo e identificar-se com ela, descobre a grandiosidade que a bloqueia.',[('Os exames finais na universidade deixam uma estudante aterrorizada.','se parecem um pouco com essa figura enrolada em uma corda.')],{},[]),
 
 ('Desistir da identificação com agressores','4.1','Para transformar complexos, é preciso abandonar a identificação inconsciente com o agressor — tanto interpessoal quanto intrapsiquicamente.',[('Para que os complexos possam ser transformados, a identificação com o agressor deve ser abandonada.','desistimos de muito poder.')],{},[]),
 
 ('Aceitar sentimentos de culpa','4.3','Sentimentos de culpa reúnem agressão e medo; aceitá-los como parte inevitável da vida permite assumir responsabilidade e sair da posição de vítima.',[('Para que os complexos possam ser transformados e para que possamos nos livrar da dinâmica entre vítima e agressor,','sentimentos de culpa exigem reparação, exigem que a pessoa assuma a responsabilidade por algo.')],{},[]),
-
-('Representar com criatividade','4.3','O trabalho criativo desloca energia do complexo para o eu: pintar, modelar, dar forma ao sofrimento produz consciência da atividade do eu e melhora a autoestima.',[('Outra possibilidade de processar os complexos','podemos então resolver melhor os conflitos.')],{},[]),
 
 ('Desenvolver-se onde o complexo não está','4.3','Nem sempre é preciso enfrentar diretamente o complexo: cultivar recursos em áreas livres fortalece o eu, que depois pode encarar o problema.',[('Existem pessoas que têm o que chamamos de identidade de complexo:','permite então enfrentar o complexo em questão.')],{},[]),
 

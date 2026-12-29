@@ -94,4 +94,13 @@ T=[
 ('O gato selvagem e os pintinhos','4.1','Proteger os pintinhos e domar o gato ao mesmo tempo: duas partes da psique em conflito.',[('Estou em minha cozinha. Um gato selvagem está chiando','Vou trancar os pintinhos no armário da cozinha por um tempo.')],{'s':['gato']},[]),
 
 ('A irmã que era como um gatinho','1.5','A irmã ocupava o lugar quente: o ciúme de quem era fofa demais para ser desalojada.',[('Acredito que ela achava bastante perturbadoras','Ela poderia ter dito: \u201cEste lugar é meu, não vou deixar ninguém tirá-lo de mim\u201d.')],{},[]),
+
+# Freud sobre o devaneio
+('A pessoa feliz nunca fantasia','7.4','O devaneio é consolo dos insatisfeitos: só quem não tem o que deseja precisa fantasiar.',[('Suas produções mais conhecidas são os chamados','A pessoa feliz nunca fantasia, só a insatisfeita (2016).')],{},[]),
+
+# 11.8 — Os dois homens: diálogo entre as autoimagens
+('Os dois homens: gelo e tênis','1.5','Dentro do mesmo homem vivem o sobrecarregado que congela e o sedutor que encanta — e nenhum dos dois é inteiro.',[('Agora tenho dois sentimentos muito diferentes','esse humano só mostra a armadura como um modo de se proteger. Falando de si, o rapaz diz que pode ser um homem muito sensível e impressionável, com sentimentos que não consegue admitir, e por isso age com frieza.')],{},[]),
+
+# 11.8.2 — O degelo pela viagem no tempo
+('O degelo do rio e a ex-namorada','4.5','O gelo se esforça para não derreter, mas já não aguenta: admitir o sentimento é o único caminho.',[('\u201cComo será o bloco de gelo daqui a três semanas?\u201d','sentia que ela estava certa.')],{},[]),
 ]
