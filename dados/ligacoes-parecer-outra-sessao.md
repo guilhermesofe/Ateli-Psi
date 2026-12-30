@@ -1,6 +1,6 @@
 # Parecer das 216 ligações dos livros da outra sessão (30/12)
 
-Cada trecho foi lido inteiro. Critério: o trecho narra ou interpreta o mito ou símbolo? **Nada foi tirado.** As outras 228 ligações desses livros (em que a palavra aparece no trecho) não foram lidas.
+Cada trecho foi lido inteiro. Critério: o trecho narra ou interpreta o mito ou símbolo? **As 176 que não tratam do mito ou símbolo foram tiradas em 30/12, a pedido do Arthur;** as 26 em dúvida ficaram. As outras 228 ligações desses livros (em que a palavra aparece no trecho) não foram lidas.
 
 - Certas: 14
 - Em dúvida: 26
