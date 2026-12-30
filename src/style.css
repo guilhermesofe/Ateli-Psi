@@ -861,3 +861,22 @@ html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var
 .sermenu{position:fixed;z-index:99;width:250px;overflow:auto;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--pan);border:1px solid var(--lin);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .sermenu button{text-align:left}
 .sermenu button.on{border-color:var(--ouro)}
+
+/* ---------- acabamento do layout (30/12) ---------- */
+.grid2>.pan+.pan,.mitos>.pan+.pan{margin-top:0}
+.fxfim,.pan.fxfim{margin-top:22px}
+#edLeg{min-height:230px}
+#view #edLeg,#view .legwrap{max-width:none}
+.legwrap .legcont{padding:2px 12px 8px;margin:0}
+.inicio .destaque p{max-width:none}
+.zoomctl .tema{margin-left:0}
+.mtira.tira.pan{max-width:calc(110px*var(--nl,6));margin-left:auto;margin-right:auto}
+.mtira.tira.pan figure{max-width:130px}
+.simbs .obra summary b,.simbs .obra .mittr p b{font-family:Inter,system-ui,sans-serif;font-size:13px;line-height:1.35}
+.edfontes .edfg{grid-column:1/-1;font-size:11px;font-weight:500;color:#b9b0a2;margin-top:6px}html.claro .edfontes .edfg{color:var(--mut)}
+.edfontes button{overflow:hidden;text-overflow:ellipsis;line-height:1.15}
+.letrasel{margin-top:8px;align-items:center}.letrasel select{flex:1;min-width:150px;width:auto}
+.edtipo,.acseta{font-size:11px!important}
+.sem:first-child{border-top:0;padding-top:2px}
+.serieitem{flex-wrap:nowrap}.serieitem b{min-width:0;flex:1 1 120px;overflow-wrap:anywhere}.serieitem select{min-width:0;flex:0 1 170px}.serieitem>span{white-space:nowrap}
+@media(max-width:1250px){.serieitem{flex-wrap:wrap}}

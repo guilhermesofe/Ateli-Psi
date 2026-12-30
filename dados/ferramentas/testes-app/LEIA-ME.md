@@ -48,3 +48,4 @@ Cada teste sobe o próprio servidor (`base.js`); basta `node dados/ferramentas/t
 | `2712/ordem.js`, `2712/pesq.js`, `2712/entende.js`, `2712/abas.js` | Pesquisa: o que vem na frente; Biblioteca e Acervo na tela; erros de escrita, pedidos ("o que é…"), autor + assunto, aspas e assuntos de hoje |
 | `2712/edreal.js` | Editor de imagens com o mouse: cantos, giro, desfazer rápido, recorte inteligente, texto novo |
 | `2712/salved.js` | Salvamento do editor por aba, lâminas, Story e Reels, disco falhando, duas janelas |
+| `2712/layout.js` | Modelos de lâmina, letras, editor igual à prévia, telas em três tamanhos de janela |

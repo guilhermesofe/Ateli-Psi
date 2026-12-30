@@ -11,24 +11,33 @@ function _corMedia(im) { const c = document.createElement('canvas'); c.width = M
 const _txtCam = (nome, texto, x, y, larg, tam, cor, extra = {}) => ({ id: edId(), t: 'txt', nome, texto, fonte: CASA_FONTE, peso: 300, ital: false, tam, cor, alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: false, esp: 0, lh: 1.32, larg, x, y, s: 1, rot: 0, vis: true, aj: {}, base: true, ...extra });
 /* modelos simples: tudo vetorial */
 async function docSimples(post, slot, m) {
-  if (m !== '') { const d = await docCasa(post, slot); if (d) { d.camadas.forEach(c => { c.base = true; }); return d; } }
+  if (m !== '') { const d = await docCasa(post, slot); if (d) {
+    /* textos no tamanho e no lugar exatos em que a lâmina os desenha (texto longo encolhe; antes o editor abria com ele maior) */
+    try { const t = blocosDeTexto(await capturaTextos(post, slot), slotInfo(post, slot) || {}); if (t.length) d.camadas = [...d.camadas.filter(c => c.t !== 'txt'), ...t]; } catch (e) { console.warn(e); }
+    d.camadas.forEach(c => { c.base = true; }); return d; } }
   const [W, H] = FMT[typeof slot === 'number' ? 'slide' : slot], si = slotInfo(post, slot) || {}, L = si.layout || {};
   const img = await imagemDaLamina(post, slot); const cam = [];
   cam.push({ id: edId(), t: 'forma', nome: 'Fundo', forma: 'retangulo', cor: post.corFundo || '#15120f', w: W, h: H, x: W / 2, y: H / 2, s: 1, rot: 0, aj: {}, vis: true, base: true });
   if (img) cam.push({ id: edId(), t: 'img', nome: 'Obra', src: cobre(img, W, H), x: W / 2, y: H / 2, s: 1, rot: 0, aj: {}, vis: true, base: true });
   const txt = si.texto || (slot === 'story' ? post.slides[0]?.texto : '') || ''; if (txt) {
-    const tam = L.tam || 64, larg = W * .78, cor = L.cor === 'escuro' ? '#1c1a18' : L.cor === 'ouro' ? '#d9b44a' : '#f4eee2', pos = L.pos || 'base';
-    const mc = document.createElement('canvas').getContext('2d'); mc.font = `500 ${tam}px "${S.perfil.fonte}"`; const hh = quebrar(mc, txt, larg).length * tam * 1.16;
-    const y = pos === 'topo' ? H * .1 + hh / 2 : pos === 'centro' ? H / 2 : H * .9 - hh / 2;
-    if (L.veu !== false) cam.push({ id: edId(), t: 'forma', nome: 'Véu', forma: 'retangulo', cor: '#000000', w: W, h: hh + tam * 2.4, x: W / 2, y, s: 1, rot: 0, aj: { op: 45 }, vis: true, base: true });
-    cam.push(_txtCam('Texto', txt, W / 2, y, larg, tam, cor, { fonte: S.perfil.fonte, peso: 500, ital: !!L.ital, lh: 1.16, alin: L.alin || 'center' }));
+    /* texto e véu medidos no próprio desenho da lâmina: o editor abre igual à prévia */
+    const calls = await capturaTextos(post, slot), blocos = blocosDeTexto(calls, si); if (!calls.length) return { W, H, camadas: cam };
+    const y0 = Math.min(...calls.map(c => c.yt)), pos = L.pos, bh = Math.max(...calls.map(c => c.yt)) - y0 + (L.tam || 64) * 1.16;
+    const pan = typeof slot === 'number' && post.formato !== 'unico' && unica(post) && !seq(post) && (post.carModo || 'panorama') === 'panorama' && post.base !== 'col' && img;
+    const veu = (a, b, grad, op) => cam.push({ id: edId(), t: 'forma', nome: 'Véu', forma: 'retangulo', grad, cor: '#000000', w: W, h: b - a, x: W / 2, y: (a + b) / 2, s: 1, rot: 0, aj: { op }, vis: true, base: true });
+    if (pan) { if (post.slides.some(x => x.layout?.veu)) veu(0, H, '', 32); }
+    else if (L.veu) pos === 'base' ? veu(y0 - H * .22, H, 'base', 72) : pos === 'topo' ? veu(0, y0 + bh + H * .18, 'topo', 72) : veu(y0 - H * .15, y0 + bh + H * .15, 'centro', 60);
+    cam.push(...blocos);
   }
   return { W, H, camadas: cam };
 }
 /* registra cada texto que a lâmina escreve (letra, tamanho, cor, alinhamento, posição) */
 async function capturaTextos(post, slot, mudar = () => {}) {
   const calls = [], P0 = CanvasRenderingContext2D.prototype, orig = P0.fillText;
-  P0.fillText = function (t, x, y, ...r) { const m = this.getTransform(); if (String(t).trim()) calls.push({ t: String(t), x: m.a * x + m.c * y + m.e, y: m.b * x + m.d * y + m.f, sc: Math.hypot(m.a, m.b), font: this.font, cor: this.fillStyle, al: this.textAlign, ls: parseFloat(this.letterSpacing) || 0, ga: this.globalAlpha, w: this.measureText(String(t)).width, cv: this.canvas }); return orig.call(this, t, x, y, ...r); };
+  P0.fillText = function (t, x, yo, ...r) { let y = yo; const m = this.getTransform(), yt = m.b * x + m.d * y + m.f;
+    /* tudo passa para a linha de base das letras, seja qual for o alinhamento vertical usado no desenho */
+    if (this.textBaseline !== 'alphabetic') { const b = this.textBaseline, a = this.measureText('x').fontBoundingBoxAscent; this.textBaseline = 'alphabetic'; y += this.measureText('x').fontBoundingBoxAscent - a; this.textBaseline = b; }
+    if (String(t).trim()) calls.push({ t: String(t), yt, rot: Math.round(Math.atan2(m.b, m.a) * 180 / Math.PI), lx: x, ly: y, m, sombra: this.shadowBlur > 0, x: m.a * x + m.c * y + m.e, y: m.b * x + m.d * y + m.f, sc: Math.hypot(m.a, m.b), font: this.font, cor: this.fillStyle, al: this.textAlign, ls: parseFloat(this.letterSpacing) || 0, ga: this.globalAlpha, w: this.measureText(String(t)).width, cv: this.canvas }); return orig.call(this, t, x, yo, ...r); };
   let cv; try { cv = await variante(post, slot, mudar); } finally { P0.fillText = orig; }
   return calls.filter(c => c.cv === cv || c.cv.width === cv.width);
 }
@@ -41,7 +50,7 @@ function _hex(c) { if (/^#[0-9a-f]{6}$/i.test(c)) return c; if (/^#[0-9a-f]{3}$/
 /* junta as linhas em blocos (mesma letra e cor, linhas seguidas) e faz uma camada de texto para cada bloco */
 function blocosDeTexto(calls, si) {
   const bl = []; for (const c of calls) { const f = _fonteDe(c.font), k = c.font + '|' + c.cor; const ult = bl[bl.length - 1];
-    const linhaNova = ult && ult.k === k && (Math.abs(c.y - ult.ys[ult.ys.length - 1]) < 2 || (c.y > ult.ys[ult.ys.length - 1] && c.y - ult.ys[ult.ys.length - 1] < f.tam * c.sc * 2.2));
+    const linhaNova = ult && ult.k === k && !c.rot && !ult.c0.rot && (Math.abs(c.y - ult.ys[ult.ys.length - 1]) < 2 || (c.y > ult.ys[ult.ys.length - 1] && c.y - ult.ys[ult.ys.length - 1] < f.tam * c.sc * 2.2));
     if (linhaNova) { const mesma = Math.abs(c.y - ult.ys[ult.ys.length - 1]) < 2; if (mesma) { ult.lin[ult.lin.length - 1].push(c); } else { ult.lin.push([c]); ult.ys.push(c.y); } }
     else bl.push({ k, f, c0: c, lin: [[c]], ys: [c.y] }); }
   const nome = t => { const n = normT(t); if (si.rotulo && n === normT(si.rotulo)) return 'Rótulo'; if (si.autor && n.includes(normT(si.autor).trim())) return 'Autor'; return 'Texto'; };
@@ -51,9 +60,11 @@ function blocosDeTexto(calls, si) {
     const x0 = Math.min(...larguras.map(x => x[0])), x1 = Math.max(...larguras.map(x => x[1]));
     const lh = b.ys.length > 1 ? (b.ys[b.ys.length - 1] - b.ys[0]) / (b.ys.length - 1) : tam * 1.25;
     const al = b.lin.length === 1 && b.lin[0].length > 1 ? 'center' : (c0.al === 'start' ? 'left' : c0.al === 'end' ? 'right' : c0.al || 'left');
-    const yTopo = b.ys[0] - tam * .78, alt = (b.ys.length - 1) * lh + tam * 1.0;
+    const lhF = Math.max(.9, lh / tam), linhaH = lhF * tam, desce = b.ys.length * linhaH / 2 - linhaH * .78; /* da 1ª linha de base ao centro da camada, como o editor desenha */
+    let cx = (x0 + x1) / 2, cy = b.ys[0] + desce, larg = x1 - x0 + 3 + Math.abs(c0.ls * sc);
+    if (c0.rot) { const w = c0.w, xi = c0.al === 'center' ? c0.lx : c0.al === 'right' || c0.al === 'end' ? c0.lx - w / 2 : c0.lx + w / 2, yi = c0.ly + desce / sc, m = c0.m; cx = m.a * xi + m.c * yi + m.e; cy = m.b * xi + m.d * yi + m.f; larg = w * sc + 3; }
     const txt = linhas.join(' ').replace(/\s+/g, ' ').trim(), nm = nome(txt);
-    return _txtCam(nm, txt, (x0 + x1) / 2, yTopo + alt / 2 + tam * .06, (x1 - x0) + tam * .7, tam, _hex(c0.cor), { fonte: f.fonte, peso: f.peso, ital: f.ital, esp: Math.round(c0.ls * sc), lh: Math.max(.9, lh / tam), alin: al, aj: { op: Math.round((c0.ga ?? 1) * 100) } }); });
+    return _txtCam(nm, txt, cx, cy, larg, tam, _hex(c0.cor), { fonte: f.fonte, peso: f.peso, ital: f.ital, esp: +(c0.ls * sc).toFixed(1), lh: lhF, alin: al, rot: c0.rot || 0, sombra: c0.sombra, aj: { op: Math.round((c0.ga ?? 1) * 100) } }); });
 }
 const _baseLamCam = baseDaLamina;
 baseDaLamina = async function (post, slot) {

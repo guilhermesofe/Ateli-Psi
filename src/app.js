@@ -720,7 +720,7 @@ V.perfil = () => {
     <label for="pf_cta">Frase-convite padrão da legenda</label><select id="pf_cta" data-pf="cta">${CTAS.map(c => `<option ${pf.cta === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select>
   </section>
   <div><section class="pan"><h2>Identidade fixa</h2>
-    <label for="pf_fonte">Fonte das artes (igual em todos os posts)</label><select id="pf_fonte" data-pf="fonte">${['Cormorant Garamond', 'EB Garamond', 'Playfair Display', 'Cinzel'].map(x => `<option ${pf.fonte === x ? 'selected' : ''} style="font-family:'${x}'">${x}</option>`).join('')}</select>
+    <label for="pf_fonte">Fonte das artes (igual em todos os posts)</label><select id="pf_fonte" data-pf="fonte">${opcoesLetra(pf.fonte)}</select>
     <p style="font-family:'${esc(pf.fonte)}',serif;font-size:30px;margin-top:10px;font-style:italic">Assim como o raio, a verdade…</p>
     <label for="pf_ancora">Âncora visual (vai em todos os prompts, em inglês)</label><textarea id="pf_ancora" data-pf="ancora" rows="5">${esc(pf.ancora)}</textarea>
   </section>

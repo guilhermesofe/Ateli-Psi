@@ -35,7 +35,8 @@ V.atelie = () => {
 };
 /* Montagem: mesma barra, passo 3 */
 const _montFx = V.montagem;
-V.montagem = () => barra4('montar') + _montFx().replace(/(<button class="pri" data-act="abrirEditor">[^<]*<\/button>)/, '$1<button data-act="fxTrocar" title="Escolher outra obra no passo Arte">Trocar obra</button>');
+V.montagem = () => _montFx().replace(/(<div class="topo">[\s\S]*?)(?=<div class="mont\b|<div class="vazio)/, (m, t) => t + barra4('montar')) /* a barra fica abaixo do título, como nos outros passos: não pula de lugar */
+ .replace(/(<button class="pri" data-act="abrirEditor">[^<]*<\/button>)/, '$1<button data-act="fxTrocar" title="Escolher outra obra no passo Arte">Trocar obra</button>');
 
 /* cliques (fase de captura: decide antes dos tratadores antigos) */
 document.addEventListener('click', e => {

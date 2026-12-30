@@ -97,6 +97,7 @@ async function desenhaCamada(g, c, W, H) {
     else if (c.forma === 'triangulo') { g.moveTo(0, -c.h / 2); g.lineTo(c.w / 2, c.h / 2); g.lineTo(-c.w / 2, c.h / 2); g.closePath(); }
     else if (c.forma === 'separador') { const y = 0, lw = 2; g.rect(-c.w / 2, -lw / 2, c.w * .38, lw); g.rect(c.w / 2 - c.w * .38, -lw / 2, c.w * .38, lw); g.save(); g.translate(0, 0); g.rotate(Math.PI / 4); const d = 6; g.rect(-d, -d, d * 2, d * 2); g.restore(); }
     else g.roundRect(-c.w / 2, -c.h / 2, c.w, c.h, c.raio || 0);
+    if (c.grad && !c.vazado) { const gr = g.createLinearGradient(0, -c.h / 2, 0, c.h / 2), cheia = c.cor, vazia = hexA(c.cor, 0); (c.grad === 'base' ? [[0, vazia], [1, cheia]] : c.grad === 'topo' ? [[0, cheia], [1, vazia]] : [[0, vazia], [.5, cheia], [1, vazia]]).forEach(x => gr.addColorStop(...x)); g.fillStyle = gr; } /* véu em degradê */
     c.vazado ? g.stroke() : g.fill();
   } else {
     try { await document.fonts.load(`${c.ital ? 'italic ' : ''}${c.peso || 500} ${Math.round(c.tam)}px "${c.fonte}"`); } catch (e) {}
@@ -431,7 +432,7 @@ function painelEd() {
     const t = c?.t === 'txt' ? c : null;
     h = `<h3>Texto</h3><button class="edpri" data-ed="novoTxt">+ Novo texto</button><div class="edmodelos"><button data-ed="modeloTxt" data-m="titulo">T Título</button><button data-ed="modeloTxt" data-m="citacao">❝ Citação</button><button data-ed="modeloTxt" data-m="credito">— Crédito</button></div>` + (!t ? '<p class="edvazio">Toque num texto da arte para editá-lo.</p>' : `
       <textarea id="edTxt" data-edv="c:texto" rows="4" spellcheck="true" lang="pt-BR">${esc(t.texto)}</textarea>
-      <div class="edfontes">${ED_FONTES.map(([n, f, p, it]) => `<button data-ed="fonte" data-f="${f}" data-p="${p}" data-it="${it ? 1 : ''}" class="${t.fonte === f && (t.peso || 500) === p ? 'on' : ''}" style="font-family:'${f}';font-weight:${p};${it ? 'font-style:italic' : ''}">${n}</button>`).join('')}</div>
+      <div class="edfontes">${ED_FONTES.map(([n, f, p, it, g]) => (g ? `<b class="edfg">${g}</b>` : '') + `<button data-ed="fonte" data-f="${f}" data-p="${p}" data-it="${it ? 1 : ''}" class="${t.fonte === f && (t.peso || 500) === p ? 'on' : ''}" style="font-family:'${f}';font-weight:${p};${it ? 'font-style:italic' : ''}">${n}</button>`).join('')}</div>
       <div class="edcores">${ED_CORES.map(x => `<button data-ed="corTxt" data-v="${x}" style="background:${x}" class="${t.cor === x ? 'on' : ''}" aria-label="Cor ${x}"></button>`).join('')}<input type="color" data-edv="c:cor" value="${t.cor}"></div>
       <div class="edseg"><button data-ed="alin" data-v="left" class="${t.alin === 'left' ? 'on' : ''}">≡ Esq.</button><button data-ed="alin" data-v="center" class="${(t.alin || 'center') === 'center' ? 'on' : ''}">≡ Centro</button><button data-ed="alin" data-v="right" class="${t.alin === 'right' ? 'on' : ''}">≡ Dir.</button></div>
       <div class="edseg">${[['nenhum', 'Sem fundo'], ['suave', 'Fundo suave'], ['solido', 'Fundo sólido'], ['veu', 'Véu']].map(([v, n]) => `<button data-ed="fundoTxt" data-v="${v}" class="${(t.fundo || 'nenhum') === v ? 'on' : ''}">${n}</button>`).join('')}</div>

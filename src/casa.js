@@ -43,16 +43,24 @@ function capa(ctx, img, x, y, w, h) {
   ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
   ctx.drawImage(img, x + (w - img.width * k) / 2, y + (h - img.height * k) / 2, img.width * k, img.height * k); ctx.restore();
 }
+/* menor letra permitida numa arte: 24 px em 1080 (abaixo disso não se lê no celular) */
+const miudo = ctx => ctx.canvas.width * .0223;
 function blocoTexto(ctx, { txt, rotulo, autor, x, y, w, h, fs, cor }) {
   ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = cor;
   ctx.font = `300 ${fs}px "${CASA_FONTE}", "Segoe UI", sans-serif`;
   let tam = fs, lines = quebrar(ctx, txt, w);
   while (lines.length * tam * 1.32 > h * .8 && tam > fs * .55) { tam *= .92; ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`; lines = quebrar(ctx, txt, w); }
-  const lh = tam * 1.32, rs = tam * .36, gap = tam * .9;
-  ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${rs * .28}px`; } catch (e) {} const al = autor ? String(autor).split('\n').flatMap(l => quebrar(ctx, l.toUpperCase(), w)) : []; ctx.restore();
-  const tot = (rotulo ? rs + gap : 0) + lines.length * lh + (al.length ? gap * .8 + al.length * rs * 1.5 : 0);
+  /* rótulo e autor nunca menores que o legível no celular; o conjunto encolhe até caber com folga na área */
+  let lh, rs, gap, al, tot; const esp = () => Math.min(rs * .28, tam * .1);
+  for (;;) {
+    lh = tam * 1.32; rs = Math.max(tam * .36, miudo(ctx)); gap = tam * .9;
+    ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${esp()}px`; } catch (e) {} al = autor ? String(autor).split('\n').flatMap(l => quebrar(ctx, l.toUpperCase(), w)) : []; ctx.restore();
+    tot = (rotulo ? rs + gap : 0) + lines.length * lh + (al.length ? gap * .8 + al.length * rs * 1.5 : 0);
+    if (tot <= h * .88 || tam <= fs * .5) break;
+    tam *= .95; ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`; lines = quebrar(ctx, txt, w);
+  }
   let yy = y + (h - tot) / 2; const cx = x + w / 2;
-  const versalete = (s, yv) => { ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${rs * .28}px`; } catch (e) {} ctx.globalAlpha = .8; ctx.fillText(s.toUpperCase(), cx, yv); ctx.restore(); };
+  const versalete = (s, yv) => { ctx.save(); ctx.font = `500 ${rs}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${esp()}px`; } catch (e) {} ctx.globalAlpha = .85; ctx.fillText(s.toUpperCase(), cx, yv); ctx.restore(); };
   if (rotulo) { versalete(rotulo, yy); yy += rs + gap; }
   ctx.font = `300 ${tam}px "${CASA_FONTE}", "Segoe UI", sans-serif`;
   lines.forEach((l, i) => ctx.fillText(l, cx, yy + i * lh)); yy += lines.length * lh;
@@ -79,9 +87,9 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     ctx.font = `400 ${tam}px ${ff}`; let ls = quebrar(ctx, txt, W * .66);
     while (ls.length * tam * 1.3 > H * .55 && tam > fs * .5) { tam *= .92; ctx.font = `400 ${tam}px ${ff}`; ls = quebrar(ctx, txt, W * .66); }
     const lh = tam * 1.3, bw = Math.max(...ls.map(l => ctx.measureText(l).width)), x0 = (W - bw) / 2, y0 = (H - ls.length * lh) / 2 - H * .02;
-    if (si.rotulo) { ctx.save(); ctx.font = `500 ${tam * .38}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .1}px`; } catch (e) {} ctx.fillStyle = '#8a8178'; ctx.fillText(si.rotulo.toUpperCase(), x0, y0 - tam * 1.1); ctx.restore(); }
+    if (si.rotulo) { ctx.save(); ctx.font = `500 ${Math.max(tam * .38, miudo(ctx))}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .1}px`; } catch (e) {} ctx.fillStyle = '#8a8178'; ctx.fillText(si.rotulo.toUpperCase(), x0, y0 - tam * 1.1); ctx.restore(); }
     ctx.fillStyle = '#2b2724'; ls.forEach((l, i) => ctx.fillText(l, x0, y0 + i * lh));
-    if (si.autor) { ctx.save(); ctx.font = `700 ${tam * .5}px ${ff}`; try { ctx.letterSpacing = `${tam * .06}px`; } catch (e) {} ctx.fillStyle = '#b23a2e'; ctx.textAlign = 'right'; si.autor.split('\n').flatMap((l, k) => quebrar(ctx, (k ? '' : '—') + l.toUpperCase(), W * .84)).forEach((l, k) => ctx.fillText(l, Math.min(W * .92, Math.max(x0 + bw, W * .5)), y0 + ls.length * lh + tam * .5 + k * tam * .62)); ctx.restore(); }
+    if (si.autor) { ctx.save(); ctx.font = `700 ${Math.max(tam * .5, miudo(ctx))}px ${ff}`; try { ctx.letterSpacing = `${tam * .06}px`; } catch (e) {} ctx.fillStyle = '#b23a2e'; ctx.textAlign = 'right'; const xd = Math.min(W * .92, Math.max(x0 + bw, W * .5)); si.autor.split('\n').flatMap((l, k) => quebrar(ctx, (k ? '' : '—') + l.toUpperCase(), xd - W * .08)).forEach((l, k) => ctx.fillText(l, xd, y0 + ls.length * lh + tam * .5 + k * Math.max(tam * .62, miudo(ctx) * 1.3))); ctx.restore(); }
     return;
   }
 
@@ -123,11 +131,11 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     const ff = `"${CASA_FONTE}", "Segoe UI", sans-serif`, bord = si.corCasa || post.corCasa || '#8e2b25';
     let tam = fs * 1.1; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
     const fonte = () => { ctx.font = `300 ${tam}px ${ff}`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} };
-    fonte(); let ls = quebrar(ctx, txt.toUpperCase(), W * .7); while (ls.length > 2 && tam > fs * .5) { tam *= .9; fonte(); ls = quebrar(ctx, txt.toUpperCase(), W * .7); }
+    fonte(); let ls = quebrar(ctx, txt.toUpperCase(), W * .7); while (ls.length > 2 && tam > fs * .72) { tam *= .9; fonte(); ls = quebrar(ctx, txt.toUpperCase(), W * .7); }
     const pad = tam * .45, lh = tam * 1.15, bw = Math.max(0, ...ls.map(l => ctx.measureText(l).width)) + pad * 2, bh = ls.length * lh + pad * .9;
     const dir = (si.layout?.alinh || 'dir') !== 'esq', x0 = dir ? W - bw - W * .0 : 0, y0 = H * .8 - bh;
     if (txt) { ctx.fillStyle = 'rgba(255,255,255,.94)'; ctx.fillRect(x0, y0, bw, bh); ctx.fillStyle = bord; ls.forEach((l, i) => ctx.fillText(l, x0 + pad, y0 + pad * .45 + lh * (i + .5))); }
-    if (si.autor || si.rotulo) { const t2 = tam * .36; ctx.font = `500 ${t2}px ${ff}`; try { ctx.letterSpacing = `${t2 * .08}px`; } catch (e) {} const st = (si.autor || si.rotulo).toUpperCase(), w2 = ctx.measureText(st).width + t2 * 1.6, h2 = t2 * 1.7, x2 = dir ? x0 - (txt ? 0 : w2) + (txt ? Math.min(pad, bw - w2) * 0 : 0) : x0 + (txt ? bw - w2 : 0);
+    if (si.autor || si.rotulo) { const t2 = Math.max(tam * .36, miudo(ctx)); ctx.font = `500 ${t2}px ${ff}`; try { ctx.letterSpacing = `${t2 * .08}px`; } catch (e) {} const st = (si.autor || si.rotulo).toUpperCase(), w2 = ctx.measureText(st).width + t2 * 1.6, h2 = t2 * 1.7, x2 = dir ? x0 - (txt ? 0 : w2) + (txt ? Math.min(pad, bw - w2) * 0 : 0) : x0 + (txt ? bw - w2 : 0);
       const xx = txt ? Math.min(x0 + pad * .5, W - w2) : (dir ? W - w2 : 0); ctx.fillStyle = 'rgba(38,40,48,.9)'; ctx.fillRect(xx, txt ? y0 + bh : y0 + bh - h2, w2, h2); ctx.fillStyle = '#f1ede6'; ctx.fillText(st, xx + t2 * .8, (txt ? y0 + bh : y0 + bh - h2) + h2 / 2); }
     try { ctx.letterSpacing = '0px'; } catch (e) {}
     return;
@@ -141,7 +149,7 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     if (serie) { const t = fs * .5, x = W * .06, y = W * .06; ctx.font = `600 ${t}px ${ff}`; ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 6;
       const ls = quebrar(ctx, serie, W * .4); ls.forEach((l, i) => ctx.fillText(l, x + t * .55, y + i * t * 1.1)); ctx.fillRect(x, y, Math.max(2, t * .09), ls.length * t * 1.1); ctx.shadowBlur = 0; }
     if (txt) { let tam = fs * .82; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; const fz = () => { ctx.font = `700 ${tam}px ${ff}`; try { ctx.letterSpacing = `${tam * .02}px`; } catch (e) {} };
-      fz(); let ls = quebrar(ctx, txt.toUpperCase(), W * .78); while (ls.length > 3 && tam > fs * .5) { tam *= .9; fz(); ls = quebrar(ctx, txt.toUpperCase(), W * .78); }
+      fz(); let ls = quebrar(ctx, txt.toUpperCase(), W * .78); while (ls.length > 3 && tam > fs * .66) { tam *= .9; fz(); ls = quebrar(ctx, txt.toUpperCase(), W * .78); }
       ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .3; const lh = tam * 1.12, yb = H * .9; ls.forEach((l, i) => ctx.fillText(l, W / 2, yb - (ls.length - 1 - i) * lh)); ctx.shadowBlur = 0; try { ctx.letterSpacing = '0px'; } catch (e) {} }
     return;
   }
@@ -214,18 +222,19 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     if (txt) { const ser = `"Cormorant Garamond", "EB Garamond", Georgia, serif`; let tam = fs * 1.05; ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.font = `italic 500 ${tam}px ${ser}`;
       let ls = quebrar(ctx, txt, W * .8), y0 = cy + R * 1.2, alt = H - y0 - H * .05; while (ls.length * tam * 1.15 > alt && tam > fs * .45) { tam *= .9; ctx.font = `italic 500 ${tam}px ${ser}`; ls = quebrar(ctx, txt, W * .8); }
       const y1 = y0 + (alt - ls.length * tam * 1.15) / 2; ls.forEach((l, i) => ctx.fillText(l, W / 2, y1 + i * tam * 1.15));
-      if (si.autor) { ctx.font = `500 ${fs * .3}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.autor.toUpperCase(), W / 2, y1 + ls.length * tam * 1.15 + fs * .3); } }
+      if (si.autor) { ctx.font = `500 ${Math.max(fs * .3, miudo(ctx))}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.autor.toUpperCase(), W / 2, y1 + ls.length * tam * 1.15 + fs * .3); } }
     return;
   }
   if (['arco', 'circulo', 'diptico', 'polaroide', 'margem', 'horizontal', 'dourada', 'dupla'].includes(modelo) && img) {
     const bg = si.corCasa || post.corCasa || corDaObra(img, .5) || '#efe6dc', ink = bg[0] === '#' ? escuraOuClara(bg) : '#1b1b1b';
     const serif = `"Cormorant Garamond", "EB Garamond", Georgia, serif`;
     const textoPe = (y0, alt, cor = ink) => { if (!txt && !si.rotulo) return; let tam = fs * 1.05; ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = cor;
-      if (si.rotulo) { ctx.font = `500 ${fs * .34}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.rotulo.toUpperCase(), W / 2, y0); y0 += fs * .7; alt -= fs * .7; }
-      if (!txt) return; ctx.font = `italic 500 ${tam}px ${serif}`; let ls = quebrar(ctx, txt, W * .8);
+      const mi = Math.max(fs * .34, miudo(ctx)), fMi = `500 ${mi}px "${CASA_FONTE}", sans-serif`; ctx.font = fMi;
+      if (si.rotulo) { ctx.fillText(si.rotulo.toUpperCase(), W / 2, y0); y0 += mi * 1.9; alt -= mi * 1.9; }
+      if (!txt) return; const la = si.autor ? si.autor.split('\n').flatMap(l => quebrar(ctx, l.toUpperCase(), W * .84)) : []; if (la.length) alt -= mi * (.9 + la.length * 1.3); ctx.font = `italic 500 ${tam}px ${serif}`; let ls = quebrar(ctx, txt, W * .8);
       while (ls.length * tam * 1.15 > alt && tam > fs * .45) { tam *= .9; ctx.font = `italic 500 ${tam}px ${serif}`; ls = quebrar(ctx, txt, W * .8); }
       const y1 = y0 + (alt - ls.length * tam * 1.15) / 2; ls.forEach((l, i) => ctx.fillText(l, W / 2, y1 + i * tam * 1.15));
-      if (si.autor) { ctx.font = `500 ${fs * .3}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.autor.toUpperCase(), W / 2, y1 + ls.length * tam * 1.15 + fs * .3); } };
+      ctx.font = fMi; la.forEach((l, i) => ctx.fillText(l, W / 2, y1 + ls.length * tam * 1.15 + mi * (.9 + i * 1.3))); };
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
     if (modelo === 'arco') { const aw = W * .62, ah = H * .6, ax = (W - aw) / 2, ay = H * .07;
       ctx.save(); ctx.beginPath(); ctx.moveTo(ax, ay + ah); ctx.lineTo(ax, ay + aw / 2); ctx.arc(W / 2, ay + aw / 2, aw / 2, Math.PI, 0); ctx.lineTo(ax + aw, ay + ah); ctx.closePath(); ctx.clip(); capa(ctx, img, ax, ay, aw, ah); ctx.restore();
@@ -244,9 +253,9 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
       if (txt) { let tam = fs * .7; ctx.fillStyle = '#2e2a27'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `italic 500 ${tam}px ${serif}`; let ls = quebrar(ctx, txt, pw * .86);
         while (ls.length * tam * 1.1 > ph - pw - b && tam > fs * .3) { tam *= .9; ctx.font = `italic 500 ${tam}px ${serif}`; ls = quebrar(ctx, txt, pw * .86); }
         const yc = (pw - b) / 2; ls.forEach((l, i) => ctx.fillText(l, 0, yc + (i - (ls.length - 1) / 2) * tam * 1.1)); }
-      ctx.restore(); if (si.autor || si.rotulo) { ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.font = `500 ${fs * .32}px "${CASA_FONTE}", sans-serif`; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, H * .93); } }
+      ctx.restore(); if (si.autor || si.rotulo) { ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.font = `500 ${Math.max(fs * .32, miudo(ctx))}px "${CASA_FONTE}", sans-serif`; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, H * .93); } }
     if (modelo === 'horizontal') { const fh = H * .3, fy = H * .4; capa(ctx, img, 0, fy, W, fh);
-      if (si.rotulo) { ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.font = `500 ${fs * .34}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.rotulo.toUpperCase(), W / 2, fy - H * .04); }
+      if (si.rotulo) { ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.font = `500 ${Math.max(fs * .34, miudo(ctx))}px "${CASA_FONTE}", sans-serif`; ctx.fillText(si.rotulo.toUpperCase(), W / 2, fy - H * .04); }
       const r0 = si.rotulo; si.rotulo = ''; textoPe(fy + fh + H * .03, H - fy - fh - H * .07); si.rotulo = r0; }
     if (modelo === 'dourada') { const parede = si.corCasa || post.corCasa || '#3b2f2a'; ctx.fillStyle = parede; ctx.fillRect(0, 0, W, H);
       const k = Math.min(W * .66 / img.width, H * .56 / img.height), iw = img.width * k, ih = img.height * k, ix = (W - iw) / 2, iy = H * .08 + (H * .56 - ih) / 2, m = W * .045;
@@ -271,13 +280,15 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     const bg = si.corCasa || post.corCasa || corDaObra(img, .5) || '#f2c94c'; ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
     const pos = si.fpos || post.fpos || 'centro', fw = W * .36, fh = H * .9, fx = pos === 'esq' ? W * .06 : pos === 'dir' ? W * .94 - fw : (W - fw) / 2, fy = (H - fh) / 2;
     ctx.save(); if (si.pb) ctx.filter = 'grayscale(1) contrast(1.1)'; capa(ctx, img, fx, fy, fw, fh); ctx.restore();
-    const t = fs * .36, ink = bg[0] === '#' ? escuraOuClara(bg) : '#1b1b1b'; ctx.fillStyle = ink; ctx.font = `500 ${t}px "${CASA_FONTE}", sans-serif`; ctx.textBaseline = 'top';
-    /* texto sempre no lado livre: nunca sobre a tira */
-    const livreE = fx, livreD = W - fx - fw, txtDir = pos !== 'dir';
-    if (si.rotulo) { if (pos === 'esq') { ctx.textAlign = 'left'; ctx.fillText(si.rotulo.toUpperCase(), fx + fw + t * .8, H * .3); } else { ctx.textAlign = 'right'; ctx.fillText(si.rotulo.toUpperCase(), fx - t * .8, H * .3); } }
-    if (txt) { if (txtDir) { ctx.textAlign = 'left'; quebrar(ctx, txt.toUpperCase(), Math.min(livreD - t * 2, W * .3)).forEach((l, i) => ctx.fillText(l, fx + fw + t * .8, H * .5 + i * t * 1.25)); }
-      else { ctx.textAlign = 'right'; quebrar(ctx, txt.toUpperCase(), Math.min(livreE - t * 2, W * .3)).forEach((l, i) => ctx.fillText(l, fx - t * .8, H * .5 + i * t * 1.25)); } }
-    if (si.autor) { ctx.save(); ctx.translate(fx + fw + t * 1.6, fy + fh); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'left'; ctx.fillText(si.autor, 0, 0); ctx.restore(); }
+    const ink = bg[0] === '#' ? escuraOuClara(bg) : '#1b1b1b', mi = Math.max(fs * .36, miudo(ctx)), lado = pos === 'dir' ? -1 : 1, marg = W * .03; ctx.fillStyle = ink; ctx.textBaseline = 'top';
+    /* texto sempre no lado livre, num tamanho que se lê, encolhendo só até caber; o autor vai de pé no outro lado da tira */
+    const fMi = `500 ${mi}px "${CASA_FONTE}", sans-serif`, x0 = lado > 0 ? fx + fw + marg : fx - marg, livre = Math.min(W * .52, (lado > 0 ? W - fx - fw : fx) - marg * 2);
+    let yT = H * .5; ctx.textAlign = lado > 0 ? 'left' : 'right';
+    if (txt) { let tb = Math.max(fs * (livre > W * .4 ? .95 : .7), mi), ls; const poe = () => { ctx.font = `500 ${tb}px "${CASA_FONTE}", sans-serif`; ls = quebrar(ctx, txt, livre); };
+      poe(); while (tb > mi && (ls.length * tb * 1.28 > H * .72 || ls.some(l => ctx.measureText(l).width > livre + 1))) { tb = Math.max(mi, tb * .95); poe(); }
+      const alt = ls.length * tb * 1.28; yT = Math.max(H * .14, Math.min(H * .5, H * .93 - alt)); ls.forEach((l, i) => ctx.fillText(l, x0, yT + i * tb * 1.28)); }
+    if (si.rotulo) { ctx.font = fMi; const lr = quebrar(ctx, si.rotulo.toUpperCase(), livre); lr.forEach((l, i) => ctx.fillText(l, x0, yT - mi * 1.3 * (lr.length - i) - mi * .7)); }
+    if (si.autor) { ctx.save(); ctx.font = fMi; const la = si.autor.split('\n').flatMap(l => quebrar(ctx, l, fh * .9)); ctx.translate(lado > 0 ? fx - mi * (.6 + la.length * 1.25) : fx + fw + mi * .6, fy + fh); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'left'; la.forEach((l, i) => ctx.fillText(l, 0, i * mi * 1.25)); ctx.restore(); }
     return;
   }
   if (modelo === 'titulo' && img) {
@@ -287,7 +298,7 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     let ls = quebrar(ctx, txt, W * .8); while (ls.length * tam * 1.05 > H * .5 && tam > fs) { tam *= .9; ctx.font = `italic 600 ${tam}px ${ff}`; ls = quebrar(ctx, txt, W * .8); }
     const lh = tam * 1.05, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = tam * .35;
     ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0;
-    if (si.rotulo || si.autor) { ctx.save(); ctx.font = `500 ${tam * .2}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 8; ctx.fillText((si.autor || si.rotulo).toUpperCase(), W / 2, y0 + ls.length * lh + tam * .25); ctx.restore(); }
+    if (si.rotulo || si.autor) { ctx.save(); const mi = Math.max(tam * .2, miudo(ctx)); ctx.font = `500 ${mi}px "${CASA_FONTE}", sans-serif`; try { ctx.letterSpacing = `${tam * .04}px`; } catch (e) {} ctx.fillStyle = '#fbf6ea'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 8; quebrar(ctx, (si.autor || si.rotulo).toUpperCase(), W * .84).forEach((l, i) => ctx.fillText(l, W / 2, y0 + ls.length * lh + tam * .25 + i * mi * 1.35)); ctx.restore(); }
     return;
   }
   if (modelo === 'lista' && img) {
@@ -316,11 +327,11 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     fonteM(); let ls = quebrar(ctx, txt, W * .66); while (ls.length * tam * .98 > H * .45 && tam > fs * .8) { tam *= .92; fonteM(); ls = quebrar(ctx, txt, W * .66); }
     const lh = tam * .98, y0 = (H - ls.length * lh) / 2; ctx.fillStyle = si.corCasa || post.corCasa || '#f4e3a1'; ctx.shadowColor = 'rgba(0,0,0,.4)'; ctx.shadowBlur = tam * .25;
     ls.forEach((l, i) => ctx.fillText(l, W / 2, y0 + i * lh)); ctx.shadowBlur = 0; try { ctx.letterSpacing = '0px'; } catch (e) {}
-    const ass = si.autor || (S.perfil.usuario ? '@' + String(S.perfil.usuario).replace(/^@/, '') : ''); if (ass) { ctx.font = `400 ${tam * .26}px ${ff}`; ctx.fillText(ass, W / 2, y0 + ls.length * lh + tam * .6); }
+    const ass = si.autor || (S.perfil.usuario ? '@' + String(S.perfil.usuario).replace(/^@/, '') : ''); if (ass) { const mi = Math.max(tam * .26, miudo(ctx) * 1.1); ctx.font = `400 ${mi}px ${ff}`; quebrar(ctx, ass, W * .8).forEach((l, i) => ctx.fillText(l, W / 2, y0 + ls.length * lh + tam * .6 + i * mi * 1.3)); }
     return;
   }
   if (modelo === 'mosaico' && img) {
-    const hb = txt ? H * .2 : 0, n = 3, gap = Math.max(2, W * .004), cw = (W - gap * (n - 1)) / n, chh = (H - hb - gap * (n - 1)) / n;
+    const hb = txt ? H * (txt.length > 170 ? .32 : txt.length > 80 || (si.rotulo && si.autor) ? .26 : .2) : 0, n = 3, gap = Math.max(2, W * .004), cw = (W - gap * (n - 1)) / n, chh = (H - hb - gap * (n - 1)) / n;
     ctx.fillStyle = '#111'; ctx.fillRect(0, 0, W, H);
     const pos = [[.2, .2], [.5, .15], [.8, .25], [.15, .5], [.5, .5], [.85, .55], [.25, .8], [.55, .85], [.8, .8]];
     pos.forEach(([px, py], k) => { const r = Math.floor(k / n), cl = k % n, z = 3.2, sw = img.width / z, sh = sw * chh / cw;
@@ -421,7 +432,7 @@ render = function (...a) {
 const CASA_MINI = {};
 let casaMiniFila = Promise.resolve();
 function casaMiniaturas(p) {
-  const si = slotInfo(p, mSlot) || {}, base = JSON.stringify([p.id, mSlot, si.texto, si.rotulo, si.autor, si.corCasa || p.corCasa, si.pb, si.fpos || p.fpos, si.mtipo || p.mtipo, p.slides.length, si.usa || p.usa, si.corSolida || p.corSolida]);
+  const si = slotInfo(p, mSlot) || {}, base = JSON.stringify([p.id, mSlot, si.texto, si.rotulo, si.autor, si.corCasa || p.corCasa, si.pb, si.fpos || p.fpos, si.mtipo || p.mtipo, p.slides.length, si.usa || p.usa, si.corSolida || p.corSolida, si.letra ?? p.letra]);
   document.querySelectorAll('.casa-pan [data-casa="modelo"]').forEach(b => {
     const v = b.dataset.v; if (b.querySelector('img.cmini')) return;
     const n = b.textContent; b.innerHTML = `<img class="cmini" alt=""><span>${esc(n)}</span>`; const im = b.querySelector('img'), k = base + v;
@@ -682,9 +693,9 @@ async function docCasa(post, slot) {
   else { forma('Fundo', W / 2, H / 2, W, H, fundo); }
   const mc = document.createElement('canvas').getContext('2d'); mc.font = `300 ${fs}px "${CASA_FONTE}", sans-serif`; const meia = quebrar(mc, txt, larg).length * fs * 1.32 / 2;
   const serif = m === 'citacao' ? { fonte: 'EB Garamond', peso: 400, alin: 'left', lh: 1.3, tam: fs * 1.05 } : {};
-  texto('Rótulo', (si.rotulo || '').toUpperCase(), tx, ty - meia * 1.3 - fs * .9, larg, cor, { tam: fs * .36, peso: 500, esp: 8 });
+  texto('Rótulo', (si.rotulo || '').toUpperCase(), tx, ty - meia * 1.3 - fs * .9, larg, cor, { tam: Math.max(24, fs * .36), peso: 500, esp: 8 });
   texto('Texto', txt, tx, ty, larg, cor, serif);
-  texto('Autor', si.autor ? (m === 'citacao' ? '—' : '') + si.autor.toUpperCase() : '', tx, ty + meia * 1.3 + fs * .9, larg, m === 'citacao' ? '#b23a2e' : cor, { tam: fs * .4, peso: m === 'citacao' ? 700 : 500, esp: 6, ...(m === 'citacao' ? { fonte: 'EB Garamond', alin: 'right' } : {}) });
+  texto('Autor', si.autor ? (m === 'citacao' ? '—' : '') + si.autor.toUpperCase() : '', tx, ty + meia * 1.3 + fs * .9, larg, m === 'citacao' ? '#b23a2e' : cor, { tam: Math.max(24, fs * .4), peso: m === 'citacao' ? 700 : 500, esp: 6, ...(m === 'citacao' ? { fonte: 'EB Garamond', alin: 'right' } : {}) });
   return { W, H, camadas: cam };
 }
 const _abrirEditorCasa = abrirEditor;
