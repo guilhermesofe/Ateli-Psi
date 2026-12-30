@@ -56,9 +56,12 @@ const ED_SRC = new Map(), ED_SRC_INV = new Map();
 const _guardaSrc = v => { let id = ED_SRC_INV.get(v); if (!id) { id = '@src' + ED_SRC.size; ED_SRC.set(id, v); ED_SRC_INV.set(v, id); } return id; };
 const edSerial = doc => JSON.stringify(doc, (k, v) => typeof v === 'string' && v.length > 2000 && v.startsWith('data:') ? _guardaSrc(v) : v);
 const edLe = s => JSON.parse(s, (k, v) => typeof v === 'string' && v.startsWith('@src') && ED_SRC.has(v) ? ED_SRC.get(v) : v);
-edHist = function () { if (!ED) return; ED.hist.push(edSerial(ED.doc)); if (ED.hist.length > 120) ED.hist.shift(); ED.fut = []; };
-edDesfazer = function () { if (ED.hist.length < 2) return; ED.fut.push(ED.hist.pop()); ED.doc = edLe(ED.hist.at(-1)); ED.sel = Math.min(ED.sel, ED.doc.camadas.length - 1); ED.cache.clear(); painelEd(); desenhaEd(); };
-edRefazer = function () { if (!ED.fut.length) return; const s = ED.fut.pop(); ED.hist.push(s); ED.doc = edLe(s); ED.cache.clear(); painelEd(); desenhaEd(); };
+/* estado igual ao último não vira um passo (o Ctrl+Z parecia não fazer nada) */
+edHist = function () { if (!ED) return; const s = edSerial(ED.doc); if (ED.hist.at(-1) === s) return; ED.hist.push(s); if (ED.hist.length > 120) ED.hist.shift(); ED.fut = []; };
+/* mudança feita há menos de meio segundo ainda não tinha entrado no histórico: entra agora, senão o Ctrl+Z desfazia duas coisas e o refazer se perdia */
+const _edFecha = () => { clearTimeout(edT); edHist(); };
+edDesfazer = function () { _edFecha(); if (ED.hist.length < 2) return; ED.fut.push(ED.hist.pop()); ED.doc = edLe(ED.hist.at(-1)); ED.sel = Math.min(ED.sel, ED.doc.camadas.length - 1); ED.cache.clear(); painelEd(); desenhaEd(); };
+edRefazer = function () { _edFecha(); if (!ED.fut.length) return; const s = ED.fut.pop(); ED.hist.push(s); ED.doc = edLe(s); ED.sel = Math.min(ED.sel, ED.doc.camadas.length - 1); ED.cache.clear(); painelEd(); desenhaEd(); };
 /* ao fechar o editor, as imagens guardadas para o histórico saem da memória */
 if (typeof fecharEditor === 'function') { const _fe = fecharEditor; fecharEditor = function (...a) { const r = _fe.apply(this, a); if (!ED) { ED_SRC.clear(); ED_SRC_INV.clear(); } return r; }; }
 

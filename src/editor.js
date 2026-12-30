@@ -145,7 +145,11 @@ function desenhaSobre() {
   const fl = $('#edFlut'); if (fl) fl.hidden = !c || ED.aba === 'selecao' || ED.arr;
   if (!c || ED.aba === 'selecao' || c.trav) return;
   const { w, h } = caixa(c);
-  if (fl && !fl.hidden) { const r = $('#edCv').getBoundingClientRect(), pr = $('#edPalco').getBoundingClientRect(), topo = Math.min(...[[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sy]) => paraTela(c, sx * w / 2, sy * h / 2)[1])); fl.style.left = (r.left - pr.left + c.x * ED.z) + 'px'; fl.style.top = Math.max(60, r.top - pr.top + topo * ED.z - 66) + 'px'; }
+  if (fl && !fl.hidden) { const r = $('#edCv').getBoundingClientRect(), pr = $('#edPalco').getBoundingClientRect(), k = edEsc(r) / ED.z, ys = [...[[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sy]) => paraTela(c, sx * w / 2, sy * h / 2)[1]), paraTela(c, 0, -h / 2 - 34 / ED.z)[1]];
+    /* a barrinha fica acima da bolinha de girar; sem espaço em cima, vai para baixo da camada; sem espaço nenhum, para o pé da arte */
+    const oy = (r.top - pr.top) / k, alt = fl.offsetHeight || 40, cima = oy + Math.min(...ys) * ED.z - alt - 16, baixo = oy + Math.max(...ys) * ED.z + 18, lim = $('#edPalco').clientHeight - alt - 8, meia = (fl.offsetWidth || 240) / 2 + 6;
+    fl.style.left = Math.max(meia, Math.min($('#edPalco').clientWidth - meia, (r.left - pr.left) / k + c.x * ED.z)) + 'px';
+    fl.style.top = (cima >= 54 ? cima : Math.min(baixo, lim)) + 'px'; }
   g.save(); g.translate(c.x, c.y); g.rotate((c.rot || 0) * Math.PI / 180);
   g.strokeStyle = '#fff'; g.lineWidth = 2 / z; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 4 / z; g.strokeRect(-w / 2, -h / 2, w, h);
   const r = 9 / z; g.fillStyle = '#fff';
@@ -173,7 +177,9 @@ function edRefazer() { if (!ED.fut.length) return; const s = ED.fut.pop(); ED.hi
 let edT = null; const edMudou = (painel = false) => { clearTimeout(edT); edT = setTimeout(edHist, 350); if (painel) painelEd(); desenhaEd(); };
 
 /* ---------- mouse no palco: mover, redimensionar, girar, ferramentas de seleção ---------- */
-function ptDoc(e) { const r = $('#edCv').getBoundingClientRect(); return [(e.clientX - r.left) / ED.z, (e.clientY - r.top) / ED.z]; }
+/* a escala vem do tamanho que a arte tem de fato na tela: com o tamanho da interface em 85%, ED.z sozinho errava a posição do mouse */
+const edEsc = r => r.width / ED.doc.W || ED.z;
+function ptDoc(e) { const r = $('#edCv').getBoundingClientRect(), k = edEsc(r); return [(e.clientX - r.left) / k, (e.clientY - r.top) / k]; }
 function local(c, x, y) { const a = -(c.rot || 0) * Math.PI / 180, dx = x - c.x, dy = y - c.y; return [dx * Math.cos(a) - dy * Math.sin(a), dx * Math.sin(a) + dy * Math.cos(a)]; }
 function acerta(x, y) {
   for (let i = ED.doc.camadas.length - 1; i >= 0; i--) { const c = ED.doc.camadas[i]; if (!c.vis || c.trav) continue; const { w, h } = caixa(c), [lx, ly] = local(c, x, y); if (Math.abs(lx) <= w / 2 && Math.abs(ly) <= h / 2) return i; }
@@ -199,7 +205,7 @@ function ligaPalco() {
   });
   so.addEventListener('pointermove', e => {
     if (!ED) return; const [x, y] = ptDoc(e);
-    if (ED.pan) { ED.vx = ED.pan.vx + e.clientX - ED.pan.x; ED.vy = ED.pan.vy + e.clientY - ED.pan.y; return edVista(); }
+    if (ED.pan) { const k = edEsc($('#edCv').getBoundingClientRect()) / ED.z; ED.vx = ED.pan.vx + (e.clientX - ED.pan.x) / k; ED.vy = ED.pan.vy + (e.clientY - ED.pan.y) / k; return edVista(); }
     if (ED.aba === 'selecao' && FORMAS_SEL[ED.ferr]) { so.style.cursor = 'crosshair'; return formaMove(e, x, y); }
     if (ED.aba === 'selecao') return selPointerMove(e, x, y);
     const A = ED.arr; if (!A) { const c = ED.doc.camadas[ED.sel]; so.style.cursor = acerta(x, y) >= 0 ? 'move' : 'default'; if (c) { const { w, h } = caixa(c), [lx, ly] = local(c, x, y), tol = 16 / ED.z; if (Math.hypot(lx, ly + h / 2 + 34 / ED.z) < tol) so.style.cursor = 'grab'; else if ([[-1, -1], [1, -1], [1, 1], [-1, 1]].some(([sx, sy]) => Math.hypot(lx - sx * w / 2, ly - sy * h / 2) < tol)) so.style.cursor = 'nwse-resize'; } return; }
@@ -273,10 +279,26 @@ async function iaMascara() {
   /* as 3 respostas do modelo, da menor para a maior: Parte · Objeto · Tudo */
   const area = [0, 1, 2].map(j => { let a = 0; for (let i = 0; i < n; i += 7) a += d[j * n + i] ? 1 : 0; return a; });
   const ordem = [0, 1, 2].sort((x, y) => area[x] - area[y]);
-  S0.opcoes = ordem.map(j => { const m = new Uint8Array(n); for (let i = 0; i < n; i++) m[i] = d[j * n + i] ? 255 : 0; return m; });
+  S0.opcoes = ordem.map(j => { const m = new Uint8Array(n); for (let i = 0; i < n; i++) m[i] = d[j * n + i] ? 255 : 0; return limpaMascara(m, S0.w, S0.h); });
   S0.notas = ordem.map(j => sc[j]);
   if (S0.nivel == null || S0.pts.length === 1) S0.nivel = ordem.indexOf(sc.indexOf(Math.max(...sc)));
   S0.ia = S0.opcoes[S0.nivel];
+}
+/* a resposta da IA vem com pontinhos soltos e furos miúdos: alisa a borda, tampa os furos e tira as ilhas pequenas */
+function limpaMascara(m, w, h) {
+  const n = w * h, r = Math.max(2, Math.round(Math.max(w, h) / 320)), faz = (raio, lim) => {
+    const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }), id = g.createImageData(w, h);
+    for (let i = 0; i < n; i++) { id.data[i * 4] = m[i]; id.data[i * 4 + 3] = 255; } g.putImageData(id, 0, 0);
+    /* a margem repete a imagem para a borda não encolher */
+    const c2 = document.createElement('canvas'), q = raio * 3; c2.width = w; c2.height = h; const g2 = c2.getContext('2d', { willReadFrequently: true }); g2.filter = `blur(${raio}px)`; g2.drawImage(c, -q, -q, w + 2 * q, h + 2 * q); g2.drawImage(c, 0, 0);
+    const d = g2.getImageData(0, 0, w, h).data; for (let i = 0; i < n; i++) m[i] = d[i * 4] >= lim ? 255 : 0; };
+  let area = 0; for (let i = 0; i < n; i++) if (m[i]) area++; if (!area) return m;
+  faz(r, 118);
+  const vis = new Uint8Array(n), fila = new Int32Array(n), min = Math.max(80, area * .012);
+  for (let s = 0; s < n; s++) { if (vis[s]) continue; let a = 0, b = 0; const v = m[s]; fila[b++] = s; vis[s] = 1;
+    while (a < b) { const i = fila[a++], x = i % w; if (x && !vis[i - 1] && m[i - 1] === v) vis[fila[b++] = i - 1] = 1; if (x < w - 1 && !vis[i + 1] && m[i + 1] === v) vis[fila[b++] = i + 1] = 1; if (i >= w && !vis[i - w] && m[i - w] === v) vis[fila[b++] = i - w] = 1; if (i < n - w && !vis[i + w] && m[i + w] === v) vis[fila[b++] = i + w] = 1; }
+    if (b < min) for (let k = 0; k < b; k++) m[fila[k]] = 255 - v; }
+  return m;
 }
 /* varinha: cresce a partir do clique pela cor parecida (Lab), parando nas bordas fortes */
 function varinha(S0, x0, y0, tol) {
@@ -323,7 +345,7 @@ function recalcula() {
   /* versão com borda suave para recortar */
   const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'), id = g.createImageData(w, h);
   for (let i = 0; i < m.length; i++) { id.data[i * 4 + 3] = m[i]; } g.putImageData(id, 0, 0);
-  if (S0.suave) { const c2 = document.createElement('canvas'); c2.width = w; c2.height = h; const g2 = c2.getContext('2d'); g2.filter = `blur(${S0.suave}px)`; g2.drawImage(c, 0, 0); S0.alfa = c2; } else S0.alfa = c;
+  { /* mesmo sem suavizar, a borda sai sem serrilhado */ const c2 = document.createElement('canvas'); c2.width = w; c2.height = h; const g2 = c2.getContext('2d'); g2.filter = `blur(${S0.suave || .7}px)`; g2.drawImage(c, 0, 0); S0.alfa = c2; }
   /* desenho da máscara na tela: interior azulado e contorno */
   const v = document.createElement('canvas'); v.width = w; v.height = h; const gv = v.getContext('2d'), iv = gv.createImageData(w, h);
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x, on = m[i]; const borda = on && ((x && !m[i - 1]) || (x < w - 1 && !m[i + 1]) || (y && !m[i - w]) || (y < h - 1 && !m[i + w]));
@@ -354,7 +376,7 @@ function selPointerMove(e, x, y) {
   if (!ED.traco || !(e.buttons & 1)) return; const c = ED.doc.camadas[ED.sel], [px, py] = paraCamada(c, x, y);
   ED.traco.pts.push([px, py]);
   if (ED.traco.tipo === 'laco') { ED.laco.push([x, y]); desenhaSobre(); }
-  else { clearTimeout(ED.tPin); ED.tPin = setTimeout(() => { recalcula(); desenhaSobre(); }, 16); }
+  else if (!ED.tPin) ED.tPin = setTimeout(() => { if (!ED) return; ED.tPin = 0; if (ED.selc) { recalcula(); desenhaSobre(); } }, 40); /* a pintura aparece enquanto o mouse anda */
 }
 function selPointerUp() { if (!ED.traco) return; if (ED.traco.tipo === 'laco') { if (ED.traco.pts.length > 2) { ED.selc.ops.push(ED.traco); ED.selc.passos = [...(ED.selc.passos || []), 'o']; } ED.laco = null; } ED.traco = null; recalcula(); desenhaSobre(); painelEd(); }
 async function desfazPasso() { const S0 = ED.selc; if (!S0?.passos?.length) return; const p = S0.passos.pop(); if (p === 'p') { S0.pts.pop(); await iaMascara(); } else S0.ops.pop(); recalcula(); desenhaSobre(); painelEd(); }
@@ -438,8 +460,8 @@ function painelEd() {
       <h4>Usar a seleção</h4>
       <div class="edacoes eduso ${S0?.temAlgo ? '' : 'off'}"><button data-ed="usaSel" data-v="copiar" class="edpri"><b>⧉ Destacar o objeto</b><span>Copia para uma camada nova, por cima; a imagem continua inteira. Depois mova, aumente ou ajuste a cor em Ajustar.</span></button><button data-ed="usaSel" data-v="fundo"><b>✂ Só o objeto, sem o fundo</b><span>Fica apenas o objeto; o resto da imagem some (colagem).</span></button><button data-ed="usaSel" data-v="apagar"><b>⌫ Apagar o objeto</b><span>Tira o objeto da imagem e deixa o resto.</span></button><button data-ed="usaSel" data-v="circulo"><b>◯ Figura saindo do círculo</b><span>Efeito: a imagem num círculo, com o objeto ultrapassando a borda.</span></button></div>`);
   } else if (A === 'obra') {
-    const p = ED.post, lista = [...p.obras.map(i => ({ n: OBRAS[i][0], a: OBRAS[i][1], k: 'c' + i })), ...(typeof AMP !== 'undefined' ? (ED.qObra ? procuraObras(ED.qObra).map(x => x[0]) : AMP.filter(o => (p.temas || []).some(t => o.temas.includes(t))).slice(0, 40)).map(o => ({ n: o.t, a: o.artista, k: 'a' + o.q, mini: `miniaturas/${o.q}.webp` })) : [])];
-    h = `<h3>Obra do acervo</h3><input id="edQObra" placeholder="Buscar obra, artista ou tema…" value="${esc(ED.qObra || '')}"><p class="edsub">Toque para pôr na arte. Depois use Seleção para recortar um objeto da obra.</p>
+    const p = ED.post, lista = [...(ED.qObra ? [] : p.obras).map(i => ({ n: OBRAS[i][0], a: OBRAS[i][1], k: 'c' + i })), ...(typeof AMP !== 'undefined' ? (ED.qObra ? procuraObras(ED.qObra).map(x => x[0]) : AMP.filter(o => (p.temas || []).some(t => o.temas.includes(t))).slice(0, 40)).map(o => ({ n: o.t, a: o.artista, k: 'a' + o.q, mini: `miniaturas/${o.q}.webp` })) : [])];
+    h = `<h3>Obra do acervo</h3><input id="edQObra" placeholder="Buscar obra, artista ou tema…" value="${esc(ED.qObra || '')}"><p class="edsub">Toque para pôr na arte. Depois use <b>Recortar</b> para recortar um objeto da obra.</p>
       <div class="edobras">${lista.map(o => `<button data-ed="addObra" data-k="${esc(o.k)}" class="${infoObra(o.k).livre ? '' : 'protegida'}" title="${esc(o.n + ' — ' + o.a)}${infoObra(o.k).livre ? '' : ' (protegida: só inspiração)'}">${o.mini ? `<img src="${o.mini}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'semimg',textContent:'▣'}))">` : '<span class="semimg">▣</span>'}<b>${esc(o.n.slice(0, 40))}</b><span>${esc(o.a)}</span></button>`).join('') || '<p class="edvazio">Nada encontrado.</p>'}</div>`;
   } else if (A === 'imagem') {
     h = `<h3>Imagem</h3><button class="edpri" data-ed="addArq">Escolher imagem do computador</button><p class="edsub">Também dá para arrastar uma imagem para cima da arte. Fotos, ilustrações do Gemini e PNG sem fundo viram camadas.</p><h4>Formas</h4><div class="edlinha">${[['retangulo', '▭ Retângulo'], ['circulo', '◯ Círculo'], ['triangulo', '△ Triângulo'], ['linha', '— Linha'], ['separador', '─✦─ Separador']].map(([k, n]) => `<button data-ed="addForma" data-v="${k}">${n}</button>`).join('')}</div>` + (c?.t === 'forma' ? `<div class="edcores">${ED_CORES.map(x => `<button data-ed="corForma" data-v="${x}" style="background:${x}" class="${c.cor === x ? 'on' : ''}"></button>`).join('')}<input type="color" data-edv="c:cor" value="${c.cor}"></div>${sl('w', 'Largura', 10, 1080, Math.round(c.w), 'c')}${sl('h', 'Altura', 4, 1920, Math.round(c.h), 'c')}${c.forma === 'retangulo' ? sl('raio', 'Cantos arredondados', 0, 200, c.raio || 0, 'c') : ''}` : '');
@@ -467,6 +489,16 @@ async function addImagemSrc(src, nome) {
   const im2 = await imgDe({ src: s2 }), { W, H } = ED.doc, s = Math.min(W * .8 / im2.width, H * .8 / im2.height);
   ED.doc.camadas.push({ id: edId(), t: 'img', nome, src: s2, x: W / 2, y: H / 2, s, rot: 0, aj: {}, vis: true }); ED.sel = ED.doc.camadas.length - 1; edHist(); painelEd(); desenhaEd();
 }
+/* o texto novo não cai em cima de outro texto: procura a altura livre mais próxima */
+function edLugarLivre() {
+  const L = ED.doc.camadas, c = L.at(-1), H = ED.doc.H, g = document.createElement('canvas').getContext('2d'), alt = x => medidas(x, g)[1] * x.s / 2;
+  const h = alt(c), y0 = c.y, outros = L.slice(0, -1).filter(x => x.t === 'txt' && x.vis !== false).map(x => [x.y - alt(x), x.y + alt(x)]);
+  const livre = y => y - h > H * .04 && y + h < H * .96 && outros.every(([a, b]) => y + h <= a || y - h >= b);
+  acha: for (let d = 0; d < H; d += 12) for (const y of [y0 + d, y0 - d]) if (livre(y)) { c.y = y; break acha; }
+  /* o véu é largo e escurecia o texto vizinho: a camada com véu fica atrás dos outros textos */
+  const i = c.fundo === 'veu' ? L.findIndex(x => x !== c && x.t === 'txt') : -1; if (i >= 0) { L.pop(); L.splice(i, 0, c); }
+  return L.indexOf(c);
+}
 const lerArquivo = f => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(f); });
 document.addEventListener('click', async e => {
   if (!ED) return; const b = e.target.closest('[data-ed]'); if (!b) return; const a = b.dataset.ed, c = ED.doc.camadas[ED.sel];
@@ -492,8 +524,8 @@ document.addEventListener('click', async e => {
   if (a === 'centralizar') { c.x = ED.doc.W / 2; c.y = ED.doc.H / 2; return edMudou(); }
   if (a === 'preencher') { const g = $('#edCv').getContext('2d'), [w, h] = medidas(c, g); c.s = Math.max(ED.doc.W / w, ED.doc.H / h); c.x = ED.doc.W / 2; c.y = ED.doc.H / 2; c.rot = 0; return edMudou(); }
   if (a === 'sombraImg') { c.sombra = !c.sombra; return edMudou(true); }
-  if (a === 'novoTxt') { const { W, H } = ED.doc; ED.doc.camadas.push({ id: edId(), t: 'txt', nome: 'Texto', texto: 'Escreva aqui', fonte: S.perfil.fonte, peso: 500, tam: 72, cor: '#f4eee2', alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: true, esp: 0, lh: 1.16, larg: W * .8, x: W / 2, y: H / 2, s: 1, rot: 0, vis: true, aj: {} }); ED.sel = ED.doc.camadas.length - 1; edMudou(true); return setTimeout(() => { const t = $('#edTxt'); t?.focus(); t?.select(); }, 30); }
-  if (a === 'modeloTxt') { const { W, H } = ED.doc, m = b.dataset.m; const modelos = { titulo: { texto: 'TÍTULO', fonte: 'Cinzel', peso: 700, tam: 96, cor: '#f4eee2', alin: 'center', fundo: 'nenhum', sombra: true, esp: 4, lh: 1.1, y: H * .18 }, citacao: { texto: '"Citação aqui"', fonte: 'Cormorant Garamond', peso: 500, tam: 56, cor: '#f4eee2', alin: 'center', fundo: 'veu', sombra: false, esp: 0, lh: 1.25, y: H / 2 }, credito: { texto: 'Artista — Obra, ano', fonte: 'Inter', peso: 500, tam: 36, cor: '#e6c47c', alin: 'center', fundo: 'nenhum', sombra: true, esp: 1, lh: 1.16, y: H * .9 } }; const p = modelos[m]; ED.doc.camadas.push({ id: edId(), t: 'txt', nome: m[0].toUpperCase() + m.slice(1), ...p, ital: false, corFundo: '#15120f', larg: W * .8, x: W / 2, s: 1, rot: 0, vis: true, aj: {} }); ED.sel = ED.doc.camadas.length - 1; edMudou(true); return setTimeout(() => { const t = $('#edTxt'); t?.focus(); t?.select(); }, 30); }
+  if (a === 'novoTxt') { const { W, H } = ED.doc; ED.doc.camadas.push({ id: edId(), t: 'txt', nome: 'Texto', texto: 'Escreva aqui', fonte: S.perfil.fonte, peso: 500, tam: 72, cor: '#f4eee2', alin: 'center', fundo: 'nenhum', corFundo: '#15120f', sombra: true, esp: 0, lh: 1.16, larg: W * .8, x: W / 2, y: H / 2, s: 1, rot: 0, vis: true, aj: {} }); ED.sel = edLugarLivre(); edMudou(true); return setTimeout(() => { const t = $('#edTxt'); t?.focus(); t?.select(); }, 30); }
+  if (a === 'modeloTxt') { const { W, H } = ED.doc, m = b.dataset.m; const modelos = { titulo: { texto: 'TÍTULO', fonte: 'Cinzel', peso: 700, tam: 96, cor: '#f4eee2', alin: 'center', fundo: 'nenhum', sombra: true, esp: 4, lh: 1.1, y: H * .18 }, citacao: { texto: '"Citação aqui"', fonte: 'Cormorant Garamond', peso: 500, tam: 56, cor: '#f4eee2', alin: 'center', fundo: 'veu', sombra: false, esp: 0, lh: 1.25, y: H / 2 }, credito: { texto: 'Artista — Obra, ano', fonte: 'Inter', peso: 500, tam: 36, cor: '#e6c47c', alin: 'center', fundo: 'nenhum', sombra: true, esp: 1, lh: 1.16, y: H * .9 } }; const p = modelos[m]; ED.doc.camadas.push({ id: edId(), t: 'txt', nome: m[0].toUpperCase() + m.slice(1), ...p, ital: false, corFundo: '#15120f', larg: W * .8, x: W / 2, s: 1, rot: 0, vis: true, aj: {} }); ED.sel = edLugarLivre(); edMudou(true); return setTimeout(() => { const t = $('#edTxt'); t?.focus(); t?.select(); }, 30); }
   if (a === 'fonte') { c.fonte = b.dataset.f; c.peso = +b.dataset.p; c.ital = !!b.dataset.it; return edMudou(true); }
   if (a === 'corTxt' || a === 'corForma') { c.cor = b.dataset.v; return edMudou(true); }
   if (a === 'corFundoTxt') { c.corFundo = b.dataset.v; return edMudou(true); }
