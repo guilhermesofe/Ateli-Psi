@@ -17,6 +17,9 @@ edHist = function (...a) {
 addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') rascGrava(); });
 addEventListener('pagehide', rascGrava);
 addEventListener('beforeunload', rascGrava);
+/* o mouse sai da página a caminho do X da janela, ou a janela perde a vez: grava o que ainda esperava */
+const _aCaminho = () => { if (saveDesde) salvaJa(); rascGrava(); };
+addEventListener('blur', e => { if (e.target === window) _aCaminho(); }); document.documentElement.addEventListener('mouseleave', _aCaminho);
 const _fecharRasc = fecharEditor;
 fecharEditor = function (...a) {
   const k = _rascK(); clearTimeout(_rascT); clearTimeout(edT); _rascPend = false;

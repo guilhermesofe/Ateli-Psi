@@ -237,16 +237,24 @@ function ligaPalco() {
    retoques (varinha, pincel, laço) — tudo refeito em ordem,
    para poder desfazer qualquer passo e ajustar a qualquer hora.
    ============================================================ */
-const SAM = { T: null, model: null, proc: null, carregando: null, emb: new Map() };
-async function samPronto() {
-  if (SAM.model) return true;
-  if (!SAM.carregando) SAM.carregando = (async () => {
-    const T = await import('./vendor/sam/transformers.min.js');
-    T.env.allowRemoteModels = false; T.env.allowLocalModels = true; T.env.localModelPath = urlAbs('vendor/sam/modelos/'); T.env.backends.onnx.wasm.wasmPaths = urlAbs('vendor/sam/');
-    SAM.T = T; SAM.model = await T.SamModel.from_pretrained('slimsam', { dtype: 'fp32', device: 'wasm' }); SAM.proc = await T.AutoProcessor.from_pretrained('slimsam');
-  })();
-  try { await SAM.carregando; return true; } catch (er) { console.warn(er); SAM.carregando = null; return false; }
+/* a IA mora em src/recorte-ia.js e roda num processo à parte: enquanto ela olha a imagem, o programa continua respondendo */
+const SAM = { ia: null, n: 0, esp: new Map(), chaves: new Map(), emb: new Map() };
+function samLiga() {
+  return SAM.ia ||= new Promise(res => {
+    const direto = () => import('./recorte-ia.js').then(m => (f, a) => m[f](a));
+    try {
+      const W = new Worker(urlAbs('recorte-ia.js'), { type: 'module' }); let abriu = false;
+      const cai = () => { W.terminate(); clearTimeout(SAM.prazo); if (!abriu) { abriu = true; return res(direto()); } SAM.ia = null; SAM.emb.clear(); SAM.esp.forEach(p => p[1](new Error('a IA parou'))); SAM.esp.clear(); };
+      W.onerror = cai; setTimeout(() => { if (!abriu) cai(); }, 15000);
+      W.onmessage = ({ data }) => {
+        clearTimeout(SAM.prazo);
+        if (data.id === -1) { if (data.placa) SAM.prazo = setTimeout(() => { localStorage.recorteSemPlaca = '1'; cai(); }, 25000); return; } /* a placa não respondeu: recomeça no processador, e fica assim */
+        if (!data.id) { if (abriu) return; abriu = true; return res((f, a) => new Promise((ok, no) => { SAM.esp.set(++SAM.n, [ok, no]); W.postMessage({ id: SAM.n, f, a }); })); }
+        const p = SAM.esp.get(data.id); SAM.esp.delete(data.id); if (p) data.erro ? p[1](new Error(data.erro)) : p[0](data.r); };
+    } catch (e) { res(direto()); }
+  });
 }
+const samPede = async (f, a) => (await samLiga())(f, a);
 function aviso(t) { const a = $('#edAviso'); if (!a) return; a.hidden = !t; a.innerHTML = t || ''; }
 /* prepara a camada para seleção: cópia de trabalho com no máximo 1600 px */
 async function iniciaSelecao() {
@@ -259,46 +267,30 @@ async function iniciaSelecao() {
   /* o "olhar" da IA sobre a imagem é calculado uma vez e fica guardado */
   if (ED.ferr === 'ia') preparaIA();
 }
-async function preparaIA() {
+async function preparaIA(outra) {
   const S0 = ED.selc; if (!S0 || S0.embs) return S0?.embs;
-  if (SAM.emb.has(S0.src)) return (S0.embs = SAM.emb.get(S0.src));
-  aviso('<b>Preparando a seleção inteligente…</b><br><span>Na primeira vez leva alguns segundos. Depois é instantâneo.</span>');
-  if (!(await samPronto())) { aviso(''); toast('A seleção inteligente não carregou; use a varinha, o pincel ou o laço'); return null; }
-  const T = SAM.T, raw = new T.RawImage(new Uint8ClampedArray(S0.px), S0.w, S0.h, 4).rgb();
-  const inp = await SAM.proc(raw), emb = await SAM.model.get_image_embeddings(inp);
-  S0.embs = { inp, emb }; SAM.emb.set(S0.src, S0.embs); aviso(''); return S0.embs;
+  if (!SAM.chaves.has(S0.src)) SAM.chaves.set(S0.src, SAM.chaves.size + 1);
+  S0.chave = SAM.chaves.get(S0.src);
+  aviso('<b>Preparando a seleção inteligente…</b><br><span>Alguns segundos na primeira vez de cada imagem. Pode clicar no objeto ou usar outra ferramenta enquanto isso.</span>');
+  try {
+    if (!SAM.emb.has(S0.src)) SAM.emb.set(S0.src, samPede('olhar', { chave: S0.chave, px: S0.px, w: S0.w, h: S0.h, semPlaca: localStorage.recorteSemPlaca === '1' }));
+    const r = await SAM.emb.get(S0.src); S0.embs = true; if (r?.falhou) localStorage.recorteSemPlaca = '1'; /* não perde tempo com ela da próxima vez */
+  } catch (e) { console.warn(e); SAM.emb.delete(S0.src); if (!outra && ED?.selc === S0) return preparaIA(true); toast('A seleção inteligente não carregou; use a varinha, o pincel ou o laço'); }
+  if (ED?.selc === S0) aviso('');
+  return S0.embs;
 }
 async function iaMascara() {
   const S0 = ED.selc; if (!S0.pts.length) { S0.ia = null; S0.opcoes = null; S0.nivel = null; return; }
-  const E = await preparaIA(); if (!E || ED.selc !== S0) return;
-  const T = SAM.T, [rh, rw] = E.inp.reshaped_input_sizes[0], [oh, ow] = E.inp.original_sizes[0];
-  const pts = new Float32Array(S0.pts.flatMap(([x, y]) => [x * rw / ow, y * rh / oh]));
-  const out = await SAM.model({ ...E.emb, input_points: new T.Tensor('float32', pts, [1, 1, S0.pts.length, 2]), input_labels: new T.Tensor('int64', BigInt64Array.from(S0.pts.map(p => BigInt(p[2]))), [1, 1, S0.pts.length]) });
-  const ms = await SAM.proc.post_process_masks(out.pred_masks, E.inp.original_sizes, E.inp.reshaped_input_sizes);
-  const sc = [...out.iou_scores.data], n = S0.w * S0.h, d = ms[0].data;
-  /* as 3 respostas do modelo, da menor para a maior: Parte · Objeto · Tudo */
-  const area = [0, 1, 2].map(j => { let a = 0; for (let i = 0; i < n; i += 7) a += d[j * n + i] ? 1 : 0; return a; });
-  const ordem = [0, 1, 2].sort((x, y) => area[x] - area[y]);
-  S0.opcoes = ordem.map(j => { const m = new Uint8Array(n); for (let i = 0; i < n; i++) m[i] = d[j * n + i] ? 255 : 0; return limpaMascara(m, S0.w, S0.h); });
-  S0.notas = ordem.map(j => sc[j]);
-  if (S0.nivel == null || S0.pts.length === 1) S0.nivel = ordem.indexOf(sc.indexOf(Math.max(...sc)));
+  if (!(await preparaIA()) || ED?.selc !== S0 || !S0.pts.length) return;
+  const vez = S0.vez = (S0.vez || 0) + 1; let r;
+  try {
+    const pede = () => samPede('clicar', { chave: S0.chave, pts: S0.pts, w: S0.w, h: S0.h });
+    r = await pede(); if (!r) { S0.embs = null; SAM.emb.delete(S0.src); if (!(await preparaIA())) return; r = await pede(); } /* a imagem já tinha saído da memória da IA */
+  } catch (e) { console.warn(e); S0.embs = null; SAM.emb.delete(S0.src); toast('O recorte inteligente falhou; tente de novo ou use a varinha'); return; }
+  if (!r || ED?.selc !== S0 || vez !== S0.vez || !S0.pts.length) return; /* chegou outro clique depois deste */
+  S0.opcoes = r.opcoes; S0.notas = r.notas;
+  if (S0.nivel == null || S0.pts.length === 1) S0.nivel = r.notas.indexOf(Math.max(...r.notas));
   S0.ia = S0.opcoes[S0.nivel];
-}
-/* a resposta da IA vem com pontinhos soltos e furos miúdos: alisa a borda, tampa os furos e tira as ilhas pequenas */
-function limpaMascara(m, w, h) {
-  const n = w * h, r = Math.max(2, Math.round(Math.max(w, h) / 320)), faz = (raio, lim) => {
-    const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }), id = g.createImageData(w, h);
-    for (let i = 0; i < n; i++) { id.data[i * 4] = m[i]; id.data[i * 4 + 3] = 255; } g.putImageData(id, 0, 0);
-    /* a margem repete a imagem para a borda não encolher */
-    const c2 = document.createElement('canvas'), q = raio * 3; c2.width = w; c2.height = h; const g2 = c2.getContext('2d', { willReadFrequently: true }); g2.filter = `blur(${raio}px)`; g2.drawImage(c, -q, -q, w + 2 * q, h + 2 * q); g2.drawImage(c, 0, 0);
-    const d = g2.getImageData(0, 0, w, h).data; for (let i = 0; i < n; i++) m[i] = d[i * 4] >= lim ? 255 : 0; };
-  let area = 0; for (let i = 0; i < n; i++) if (m[i]) area++; if (!area) return m;
-  faz(r, 118);
-  const vis = new Uint8Array(n), fila = new Int32Array(n), min = Math.max(80, area * .012);
-  for (let s = 0; s < n; s++) { if (vis[s]) continue; let a = 0, b = 0; const v = m[s]; fila[b++] = s; vis[s] = 1;
-    while (a < b) { const i = fila[a++], x = i % w; if (x && !vis[i - 1] && m[i - 1] === v) vis[fila[b++] = i - 1] = 1; if (x < w - 1 && !vis[i + 1] && m[i + 1] === v) vis[fila[b++] = i + 1] = 1; if (i >= w && !vis[i - w] && m[i - w] === v) vis[fila[b++] = i - w] = 1; if (i < n - w && !vis[i + w] && m[i + w] === v) vis[fila[b++] = i + w] = 1; }
-    if (b < min) for (let k = 0; k < b; k++) m[fila[k]] = 255 - v; }
-  return m;
 }
 /* varinha: cresce a partir do clique pela cor parecida (Lab), parando nas bordas fortes */
 function varinha(S0, x0, y0, tol) {
@@ -365,7 +357,7 @@ async function selPointerDown(e, x, y) {
   await iniciaSelecao(); const S0 = ED.selc; const [px, py] = paraCamada(c, x, y).map(Math.round);
   if (px < 0 || py < 0 || px >= S0.w || py >= S0.h) return;
   const modo = (e.altKey || ED.modo === '-') ? '-' : '+';
-  if (ED.ferr === 'ia') { S0.pts.push([px, py, modo === '+' ? 1 : 0]); S0.passos = [...(S0.passos || []), 'p']; aviso('<b>Selecionando…</b>'); await iaMascara(); aviso(''); recalcula(); desenhaSobre(); painelEd(); }
+  if (ED.ferr === 'ia') { S0.pts.push([px, py, modo === '+' ? 1 : 0]); S0.passos = [...(S0.passos || []), 'p']; aviso('<b>Selecionando…</b>'); await iaMascara(); if (ED?.selc !== S0) return; aviso(''); recalcula(); desenhaSobre(); painelEd(); }
   else if (ED.ferr === 'varinha') { S0.ops.push({ tipo: 'varinha', x: px, y: py, tol: ED.tol, modo }); S0.passos = [...(S0.passos || []), 'o']; recalcula(); desenhaSobre(); painelEd(); }
   else if (ED.ferr === 'pincel') { ED.traco = { tipo: 'pincel', pts: [[px, py]], r: ED.raio * S0.k / c.s, modo }; S0.ops.push(ED.traco); S0.passos = [...(S0.passos || []), 'o']; recalcula(); desenhaSobre(); }
   else if (ED.ferr === 'laco') { ED.laco = [[x, y]]; ED.traco = { tipo: 'laco', pts: [[px, py]], modo }; }
@@ -379,7 +371,7 @@ function selPointerMove(e, x, y) {
   else if (!ED.tPin) ED.tPin = setTimeout(() => { if (!ED) return; ED.tPin = 0; if (ED.selc) { recalcula(); desenhaSobre(); } }, 40); /* a pintura aparece enquanto o mouse anda */
 }
 function selPointerUp() { if (!ED.traco) return; if (ED.traco.tipo === 'laco') { if (ED.traco.pts.length > 2) { ED.selc.ops.push(ED.traco); ED.selc.passos = [...(ED.selc.passos || []), 'o']; } ED.laco = null; } ED.traco = null; recalcula(); desenhaSobre(); painelEd(); }
-async function desfazPasso() { const S0 = ED.selc; if (!S0?.passos?.length) return; const p = S0.passos.pop(); if (p === 'p') { S0.pts.pop(); await iaMascara(); } else S0.ops.pop(); recalcula(); desenhaSobre(); painelEd(); }
+async function desfazPasso() { const S0 = ED.selc; if (!S0?.passos?.length) return; const p = S0.passos.pop(); if (p === 'p') { S0.pts.pop(); await iaMascara(); if (ED?.selc !== S0) return; } else S0.ops.pop(); recalcula(); desenhaSobre(); painelEd(); }
 /* resultado da seleção */
 async function usarSelecao(acao) {
   const S0 = ED.selc, c = ED.doc.camadas.find(x => x.id === S0?.id); if (!c || !S0.temAlgo) return toast('Selecione algo primeiro');
@@ -587,9 +579,11 @@ document.addEventListener('drop', async e => {
 /* ---------- salvar no post ---------- */
 async function salvarArte() {
   const cv = await renderDoc(document.createElement('canvas'), 1), url = cv.toDataURL('image/jpeg', .94);
-  ED.post.editadas = [...new Set([...(ED.post.editadas || []), String(ED.slot)])];
-  await kvLote([[`arte:${ED.post.id}:${ED.slot}`, ED.doc], [`img:${ED.post.id}:${ED.slot}:arte`, url]]); IMG.delete(`img:${ED.post.id}:${ED.slot}:arte`);
-  fecharEditor(); toast('Arte salva no post'); render();
+  const antes = ED.post.editadas; ED.post.editadas = [...new Set([...(antes || []), String(ED.slot)])];
+  /* não gravou: o editor continua aberto com a edição, em vez de dizer que salvou */
+  if (!(await kvLote([[`arte:${ED.post.id}:${ED.slot}`, ED.doc], [`img:${ED.post.id}:${ED.slot}:arte`, url]]))) { ED.post.editadas = antes; toast('Não consegui gravar. A edição continua aqui: tente concluir de novo.'); return false; }
+  IMG.delete(`img:${ED.post.id}:${ED.slot}:arte`);
+  fecharEditor(); toast('Arte salva no post'); render(); return true;
 }
 /* o post usa a arte editada quando ela existe */
 const _desenharBase = desenhar;

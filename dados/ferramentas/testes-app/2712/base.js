@@ -7,4 +7,4 @@ p.on('pageerror',e=>er.push('PAGEERR '+(e.stack||e.message).slice(0,420)));p.on(
 await p.route(u=>!u.href.startsWith(url)&&!u.href.startsWith('blob:')&&!u.href.startsWith('data:'),r=>r.abort());
 await p.addInitScript(()=>{window.__ab=[];window.open=(...a)=>{__ab.push(String(a[0]));return null};addEventListener('unhandledrejection',e=>{(window.__rej=window.__rej||[]).push(String(e.reason&&e.reason.stack||e.reason).slice(0,260))});HTMLInputElement.prototype.click=(o=>function(){if(this.type==='file'){__ab.push('arquivo:'+(this.id||this.className));return}return o.call(this)})(HTMLInputElement.prototype.click)});
 await p.goto(url,{waitUntil:'domcontentloaded'});
-await p.waitForFunction(()=>TL&&TL_ID.size&&typeof OBRA_SIM!=='undefined'&&OBRA_SIM.size&&_pcIdx&&S?.posts?.length&&document.querySelector('#view')?.children.length,null,{timeout:60000});return p};
+await p.waitForFunction(()=>TL&&TL_ID.size&&typeof OBRA_SIM!=='undefined'&&OBRA_SIM.size&&_pcIdx&&S?.posts?.length&&(typeof estadoLido==='undefined'||estadoLido)&&document.querySelector('#view')?.children.length,null,{timeout:60000});return p};

@@ -143,22 +143,35 @@ function tiraRetiradas(d, velho) {
   if (!velho.nb) return; const tem = new Set(velho.camadas.map(c => c.nome));
   d.camadas = d.camadas.filter(c => _sempreVem(c) || !velho.nb.includes(c.nome) || tem.has(c.nome)); d.nb = velho.nb;
 }
+/* o que ele mexeu nas camadas do modelo (lugar, tamanho, giro, ajustes e também texto, letra, cor...) continua valendo
+   quando a lâmina é refeita. t0 = como a camada nasceu: só o que ficou diferente disso é mexida dele. */
+const MEXE = ['texto', 'cor', 'fonte', 'peso', 'ital', 'tam', 'alin', 'fundo', 'corFundo', 'sombra', 'esp', 'lh', 'larg', 'w', 'h', 'raio', 'borda', 'vazado', 'trav', 'blend'];
+const _nasceu = c => Object.fromEntries(MEXE.filter(p => c[p] !== undefined).map(p => [p, c[p]]));
+const _porNome = d => { const n = {}; return d.camadas.filter(ehBase).map(c => [c.n0 || c.nome + '#' + (n[c.nome] = (n[c.nome] || 0) + 1), c]); };
+function lembraOrigem(d) { let fez = false; for (const [k, c] of _porNome(d)) if (c.t !== 'img' && !c.t0) { c.t0 = _nasceu(c); c.n0 = k; fez = true; } return fez; }
+function levaMexidas(d, velho) {
+  const ant = Object.fromEntries(_porNome(velho));
+  for (const [k, c] of _porNome(d)) {
+    if (c.t !== 'img') { c.t0 = _nasceu(c); c.n0 = k; }
+    const o = ant[k]; if (!o) continue;
+    if (o.t0 && o.t === c.t) for (const p of MEXE) if (o[p] !== o.t0[p] && (p !== 'texto' || c.texto === o.t0.texto)) c[p] = o[p]; /* se ele mudou o texto da lâmina depois, vale o novo */
+    if (c.nome === 'Fundo') continue; const nx = c.x, ny = c.y;
+    if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } else if (o.movido) { c.x = o.x; c.y = o.y; }
+    Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny;
+  }
+}
 abrirEditor = (prev => async function (post, slot) {
   const k = `arte:${post.id}:${slot}`, velho = await kvGet(k), ed = (post.editadas || []).includes(String(slot));
   if (!velho || !ed || post.sigArte?.[slot] !== sigLam(post, slot)) {
     const d = await baseDaLamina(post, slot);
     if (velho && ed) {
-      /* o que ele moveu, aumentou, girou, escondeu ou ajustou nas camadas da lâmina continua valendo */
-      const ant = Object.fromEntries(velho.camadas.filter(ehBase).map(c => [c.nome, c])), W0 = d.W;
-      for (const c of d.camadas) { const o = ant[c.nome]; if (!o || c.nome === 'Fundo') continue; const nx = c.x, ny = c.y;
-        if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } else if (o.movido) { c.x = o.x; c.y = o.y; }
-        Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny; }
+      levaMexidas(d, velho);
       tiraRetiradas(d, velho);
       d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true })));
     }
-    d.camadas.forEach(c => { if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
+    d.camadas.forEach(c => { if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } }); lembraOrigem(d);
     await kvSet(k, d);
-  }
+  } else if (lembraOrigem(velho)) await kvSet(k, velho);
   return prev(post, slot);
 })(abrirEditor);
 /* tudo o que ele acrescenta no editor fica marcado como "dele" */
@@ -167,8 +180,9 @@ if (_addSrcArte) addImagemSrc = async function (...a) { const r = await _addSrcA
 /* concluir: salva, lembra o estado da lâmina e volta à Montagem na mesma lâmina */
 salvarArte = (prev => async function () {
   const p = ED.post, s = ED.slot; ED.doc.nb = nomesOferecidos(ED.doc); ED.doc.camadas.forEach(c => { if (!c.base) c.extra = true; });
-  p.sigArte = { ...(p.sigArte || {}), [s]: sigLam(p, s) };
-  await prev(); mSlot = s; if (view !== 'montagem') ir('montagem'); else render();
+  const sig0 = p.sigArte; p.sigArte = { ...(sig0 || {}), [s]: sigLam(p, s) };
+  if (await prev() === false) { p.sigArte = sig0; return false; }
+  mSlot = s; if (view !== 'montagem') ir('montagem'); else render(); return true;
 })(salvarArte);
 
 /* ---------- 4. editor: botões claros ---------- */
@@ -185,11 +199,10 @@ async function refazArte(post, slot) {
   const k = post.id + ':' + slot; if (REFAZ.has(k) || ED) return; REFAZ.add(k);
   try {
     const velho = await kvGet(`arte:${post.id}:${slot}`), d = await baseDaLamina(post, slot);
-    if (velho) { const ant = Object.fromEntries(velho.camadas.filter(ehBase).map(c => [c.nome, c]));
-      for (const c of d.camadas) { const o = ant[c.nome]; if (!o || c.nome === 'Fundo') continue; const nx = c.x, ny = c.y; if (o.x0 != null) { c.x = nx + (o.x - o.x0); c.y = ny + (o.y - o.y0); } Object.assign(c, { s: o.s, rot: o.rot, vis: o.vis, aj: o.aj || {}, flip: o.flip }); c.x0 = nx; c.y0 = ny; }
+    if (velho) { levaMexidas(d, velho);
       tiraRetiradas(d, velho);
       d.camadas.push(...velho.camadas.filter(c => !ehBase(c)).map(c => ({ ...c, extra: true }))); }
-    d.camadas.forEach(c => { c.aj ||= {}; if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } });
+    d.camadas.forEach(c => { c.aj ||= {}; if (c.x0 == null) { c.x0 = c.x; c.y0 = c.y; } }); lembraOrigem(d);
     ED = { post, slot, doc: d, cache: new Map(), imgs: new Map(), hist: [], fut: [], guias: [], sel: -1, zoom: 1 };
     const cv = await renderDoc(document.createElement('canvas'), 1); ED = null;
     post.sigArte = { ...(post.sigArte || {}), [slot]: sigLam(post, slot) };

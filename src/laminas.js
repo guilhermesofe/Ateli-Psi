@@ -60,7 +60,7 @@ window.addEventListener('click', async e => {
   const b = e.target.closest?.('[data-edlam]'); if (!b || !ED) return; e.stopImmediatePropagation(); e.preventDefault();
   const k = +b.dataset.edlam; if (k === ED.slot) return;
   const mudou = ED._ini != null && ED._ini !== edSerialDoc();
-  if (mudou) await salvarArte(); else fecharEditor();
+  if (mudou) { if (await salvarArte() === false) return; } else fecharEditor();
   mSlot = k; await render(); await abrirEditor(P(), k);
 }, true);
 

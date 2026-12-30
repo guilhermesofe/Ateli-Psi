@@ -22,7 +22,21 @@ const idbOpen = () => new Promise(res => { try { const r = indexedDB.open('ateli
 /* tudo espera o banco abrir: antes, quem lia cedo (a lista de livros, ao carregar o script) recebia vazio e depois gravava esse vazio por cima do disco */
 const dbPronto = idbOpen().then(d => (db = d));
 const kvGetIdb = async k => { await dbPronto; return new Promise(res => { if (!db) return res(mem.get(k)); try { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); } catch (e) { res(undefined); } }); };
-const kvSetIdb = async (k, v) => { await dbPronto; return new Promise(res => { if (!db) { mem.set(k, v); return res(false); } /* a memória é só a reserva de quando não há disco: antes, toda imagem gravada ficava também na RAM */ const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
+/* uma janela do programa por vez: cada uma guarda o estado inteiro na memória, e a segunda apagaria o que a primeira gravou.
+   A segunda avisa, não grava nada e se abre sozinha, já atualizada, quando a primeira fecha. */
+let janelaExtra = false;
+const telaAviso = (t, x) => { const el = document.createElement('div'); el.id = 'telaAviso'; el.style.cssText = 'position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:rgba(10,9,8,.94);color:#f4eee2;text-align:center;padding:24px'; el.innerHTML = `<div style="max-width:460px"><h2>${t}</h2><p>${x}</p></div>`; document.body.appendChild(el); };
+if (navigator.locks) (async () => {
+  /* pergunta se outra janela segura a vez; insiste um pouco porque, ao recarregar, a página velha demora a soltar */
+  const tenta = () => new Promise(res => navigator.locks.request('atelie-aberto', { ifAvailable: true }, l => { res(!!l); return l ? new Promise(() => { }) : undefined; }).catch(() => res(true)));
+  for (let i = 0; i < 5; i++) { if (await tenta()) return; await new Promise(r => setTimeout(r, 300)); }
+  janelaExtra = true; telaAviso('O Ateliê Psi já está aberto', 'Continue na outra janela. Se fechar a outra, esta se abre sozinha com tudo o que foi salvo.');
+  navigator.locks.request('atelie-aberto', () => location.reload()).catch(() => { });
+})();
+dbPronto.then(d => { if (!d) toast('Atenção: o programa não abriu o disco. O que fizer agora não ficará salvo; feche e abra de novo.'); });
+/* antes de ler o que está no disco, S está vazio: gravar nessa hora (fechar ou minimizar enquanto abre) apagava todos os posts */
+let estadoLido = false;
+const kvSetIdb = async (k, v) => { await dbPronto; if (janelaExtra || (k === 'state' && !estadoLido)) return false; return new Promise(res => { if (!db) { mem.set(k, v); return res(false); } /* a memória é só a reserva de quando não há disco: antes, toda imagem gravada ficava também na RAM */ const falha = () => { try { toast('Não consegui gravar no disco. Feche outras janelas do programa e tente de novo.'); } catch (e) { } res(false); }; try { const tx = db.transaction('kv', 'readwrite'); v === undefined ? tx.objectStore('kv').delete(k) : tx.objectStore('kv').put(v, k); tx.oncomplete = () => res(true); tx.onerror = tx.onabort = falha; } catch (e) { falha(); } }); };
 /* biblioteca (livros e páginas) no SQLite do programa, com gravação atômica e busca FTS5;
    no navegador (sem Tauri) continua no IndexedDB. Na primeira vez, copia uma única vez o que já estava gravado. */
 const bibSql = () => !!window.__TAURI__?.core;
@@ -57,16 +71,17 @@ const kvSet = async (k, v) => {
   } catch (e) { try { toast('Não consegui gravar a biblioteca: ' + e); } catch (er) { } return false; }
 };
 /* gravação junta: o estado do post e as imagens dele entram numa transação só (ou tudo, ou nada) */
-const kvLote = (pares, comEstado = true) => new Promise(res => {
-  if (comEstado && typeof S !== 'undefined' && S) { clearTimeout(tSave); pares = [...pares, ['state', JSON.stringify(S)]]; }
+const kvLote = (pares, comEstado = true) => dbPronto.then(() => new Promise(res => {
+  if (janelaExtra) return res(false);
+  if (comEstado && estadoLido && typeof S !== 'undefined' && S) { clearTimeout(tSave); pares = [...pares, ['state', JSON.stringify(S)]]; }
   if (!db) { for (const [k, v] of pares) v === undefined ? mem.delete(k) : mem.set(k, v); return res(true); }
-  try {
-    const tx = db.transaction('kv', 'readwrite'), st = tx.objectStore('kv');
+  let tx; try {
+    tx = db.transaction('kv', 'readwrite'); const st = tx.objectStore('kv');
     for (const [k, v] of pares) v === undefined ? st.delete(k) : st.put(v, k);
     tx.oncomplete = () => res(true);
     tx.onerror = tx.onabort = () => { try { toast('Não foi possível gravar agora. Nada foi perdido: tente de novo.'); } catch (e) { } res(false); };
-  } catch (e) { res(false); }
-});
+  } catch (e) { try { tx?.abort(); } catch (er) { } res(false); } /* tudo ou nada: o que já tinha entrado também sai */
+}));
 const kvKeys = () => new Promise(res => { if (!db) return res([...mem.keys()]); const q = db.transaction('kv').objectStore('kv').getAllKeys(); q.onsuccess = () => res(q.result); q.onerror = () => res([]); });
 const IMG = new Map();
 async function getImg(key) {
@@ -1134,7 +1149,12 @@ window.addEventListener('hashchange', () => ir(location.hash.slice(1)));
   await dbPronto;
   /* só começa com todos os arquivos do programa carregados (senão: "CUR is not defined") */
   if (document.readyState === 'loading') await new Promise(ok => document.addEventListener('DOMContentLoaded', ok, { once: true }));
-  try { const raw = await kvGet('state'); if (raw) { S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...S.perfil }; } } catch (e) {}
+  try {
+    /* leitura que falha não é o mesmo que não ter nada: sem ler, não começa do zero por cima do que existe */
+    const raw = db ? await new Promise((ok, no) => { const q = db.transaction('kv').objectStore('kv').get('state'); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); }) : mem.get('state');
+    if (raw) { S = JSON.parse(raw); S.perfil = { ...PERFIL0, ...S.perfil }; }
+  } catch (e) { console.error(e); janelaExtra = true; /* nada se grava nem se limpa */ return telaAviso('Não consegui ler o que está salvo', 'Nada foi apagado nem alterado. Feche o programa e abra de novo.'); }
+  estadoLido = true;
   /* 'pronto' não existe mais: só rascunho ou publicado */
   for (const x of S.posts || []) if (x.status === 'pronto') { x.status = 'publicado'; x.publicadoEm = x.publicadoEm || x.data || ''; }
   if (!S.posts.length) {
