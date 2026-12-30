@@ -1,23 +1,24 @@
 /* Ateliê Psi · prévia flutuante do Feed (só em Montar e no editor de lâminas, o "Continuar editando").
    Uma aba discreta presa na borda direita. Com o mouse em cima, abre a grade do Feed do Instagram
    (3 colunas, recorte 3:4 do perfil): primeiro o post que está sendo editado, depois os já publicados,
-   do mais recente ao mais antigo. Fecha quando o mouse sai. */
+   do mais recente ao mais antigo. Fecha quando o mouse sai; um clique na aba deixa aberto (📌) e ele se atualiza enquanto a lâmina muda.
+   Em Montar abre ao lado dos modelos, sem cobri-los. */
 (function () {
   const caixa = document.createElement('div');
   caixa.id = 'pvfeed'; caixa.className = 'pvfeed'; caixa.hidden = true;
-  caixa.innerHTML = '<div class="pvf-painel" role="dialog" aria-label="Prévia do Feed"><div class="pvf-topo"><b>Feed</b><span class="peq mut">como fica no perfil</span></div><div class="pvf-grade"></div></div>'
-    + '<div class="pvf-aba" aria-label="Prévia do Feed" title="Prévia do Feed"><span>▦</span><span>Feed</span></div>';
+  caixa.innerHTML = '<div class="pvf-painel" role="dialog" aria-label="Prévia do Feed"><div class="pvf-topo"><b>Feed</b><span class="peq mut" style="flex:1">como fica no perfil</span><button class="mini sec pvf-pin"></button></div><div class="pvf-grade"></div></div>'
+    + '<div class="pvf-aba" role="button" tabindex="0" aria-label="Prévia do Feed" title="Clique para deixar aberto"><span>▦</span><span>Feed</span></div>';
   document.body.appendChild(caixa);
   const grade = caixa.querySelector('.pvf-grade');
   const MAX_PUB = 17; /* com o atual, 6 linhas de 3 */
-  let ger = 0, tAbre = null;
+  let ger = 0, tAbre = null, fixo = false, tAt = null;
 
   const noEditor = () => !!document.getElementById('editor');
   const vale = () => noEditor() || view === 'montagem';
   function atualiza() {
     const v = vale();
     if (caixa.hidden === v) caixa.hidden = !v;
-    if (!v) fecha();
+    if (!v) { fixo = false; fecha(); } else { lugar(); if (fixo && !document.hidden) { if (caixa.classList.contains('on')) refaz(); else abre(); } }
   }
 
   /* recorte central 3:4, como no grid do perfil */
@@ -36,6 +37,16 @@
     else return;
     recorta(off, cv);
   }
+  /* em Montar, encosta no painel da direita em vez de ficar por cima dele */
+  function lugar() {
+    const m = !noEditor() && document.querySelector('.mont .casa-pan, .mont .borda-pan'); let x = m; while (x && !x.parentElement?.classList.contains('mont')) x = x.parentElement;
+    const z = caixa.offsetWidth ? caixa.getBoundingClientRect().width / caixa.offsetWidth : 1; caixa.style.right = x ? Math.max(0, (innerWidth - x.getBoundingClientRect().left) / (z || 1)) + 'px' : '';
+    /* fixo em Montar: estreita para caber entre a lâmina e os modelos, sem tapar a arte */
+    const cv = document.getElementById('cv'), pn = caixa.querySelector('.pvf-painel'), vao = fixo && x && cv ? (x.getBoundingClientRect().left - cv.getBoundingClientRect().right) / (z || 1) - 38 : 0; pn.style.width = vao ? Math.min(330, Math.max(170, vao)) + 'px' : '';
+  }
+  /* fixo: só a capa deste post se refaz, depois que a mudança assenta */
+  function refaz() { if (!fixo) return; clearTimeout(tAt); tAt = setTimeout(async () => { lugar(); const cv = grade.querySelector('.atual canvas'), p = (typeof ED !== 'undefined' && ED?.post) || P(); if (!cv || !p) return; if (cv.dataset.p !== p.id) return abre(); const n = document.createElement('canvas'); try { await capa(p, n); if (n.width && cv.isConnected) { cv.width = n.width; cv.height = n.height; cv.getContext('2d').drawImage(n, 0, 0); } } catch (e) { } }, 350); }
+  function pinta() { const b = caixa.querySelector('.pvf-pin'); b.textContent = fixo ? 'Fechar' : 'Deixar aberto'; caixa.classList.toggle('fixo', fixo); caixa.querySelector('.pvf-aba').title = fixo ? 'Clique para fechar' : 'Clique para deixar aberto'; }
   const quando = p => p.data || p.publicadoEm || '';
   function abre() {
     if (!vale()) return;
@@ -46,7 +57,7 @@
       .sort((a, b) => quando(b).localeCompare(quando(a)) || (b.criado || 0) - (a.criado || 0)).slice(0, MAX_PUB);
     const lista = [...(atual ? [atual] : []), ...pubs];
     grade.innerHTML = lista.length
-      ? lista.map((p, i) => `<div class="pvf-cel${p === atual ? ' atual' : ''}"><canvas></canvas>${p === atual ? '<span class="pvf-tag">Este post</span>' : ''}</div>`).join('')
+      ? lista.map((p, i) => `<div class="pvf-cel${p === atual ? ' atual' : ''}"><canvas data-p="${p.id}"></canvas>${p === atual ? '<span class="pvf-tag">Este post</span>' : ''}</div>`).join('')
       : '<p class="peq mut" style="grid-column:1/-1;padding:8px">Nenhum post ainda.</p>';
     if (atual && !pubs.length) grade.insertAdjacentHTML('beforeend', '<p class="peq mut" style="grid-column:1/-1;padding:6px 2px 0">Os posts marcados como publicados aparecem aqui, depois deste.</p>');
     const cvs = grade.querySelectorAll('canvas');
@@ -54,7 +65,13 @@
   }
   function fecha() { clearTimeout(tAbre); ger++; caixa.classList.remove('on'); }
   caixa.addEventListener('mouseenter', () => { clearTimeout(tAbre); tAbre = setTimeout(abre, 120); });
-  caixa.addEventListener('mouseleave', fecha);
+  caixa.addEventListener('mouseleave', () => { if (!fixo) fecha(); else clearTimeout(tAbre); });
+  const alterna = () => { fixo = !fixo; pinta(); lugar(); clearTimeout(tAbre); if (!fixo) fecha(); else if (!caixa.classList.contains('on')) abre(); };
+  caixa.addEventListener('click', e => { if (e.target.closest('.pvf-aba,.pvf-pin')) alterna(); });
+  caixa.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.pvf-aba')) { e.preventDefault(); alterna(); } });
+  window.addEventListener('resize', lugar); pinta();
+  { const d0 = desenhaEd; desenhaEd = function (...a) { refaz(); return d0.apply(this, a); }; }
+  document.addEventListener('input', () => refaz());
 
   /* aparece e some com a tela: Montar, editor aberto ou fechado */
   const _renderPvf = render;

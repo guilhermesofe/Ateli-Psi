@@ -328,7 +328,7 @@ function blocoParaPost(frase, attrs) {
   const r = paraPost(frase);
   return `<div class="pp"><span class="peq"><span class="mut">Post:</span> ${esc(r.formato[1])}</span><span class="peq"><span class="mut">Arte:</span> ${esc(MOVS[r.dir.base].n)}${r.dir.toque !== r.dir.base ? ' com toques de ' + esc(MOVS[r.dir.toque].n.toLowerCase()) : ''}</span>
     ${r.obras.length ? `<span class="peq"><span class="mut">Obras:</span> ${r.obras.map(i => `<button class="mini sec" data-act="ficha" data-i="${i}">${esc(OBRAS[i][0])}</button>`).join(' ')}</span>` : ''}${r.simb ? `<span class="peq"><span class="mut">Símbolo:</span> ${esc(r.simb[1])}</span>` : ''}
-    <button class="mini pri" data-act="jCriaPost" ${attrs}>Criar post com esta frase</button></div>`;
+    <button class="mini pri" data-act="jCriaPost" ${attrs}>Usar este trecho</button></div>`;
 }
 function resultadosTema(R) {
   if (!R.trechos.length) return `<p class="peq" style="margin-top:12px">${(LIVROS || []).length ? 'Nada encontrado para essa descrição. Tente outras palavras.' : 'Importe seus livros (ou coloque-os na pasta Biblioteca) para buscar por tema.'}</p>`;
@@ -346,9 +346,9 @@ function resultadosTema(R) {
       let html = esc(t.slice(d.a, d.b).trim()); fr.forEach(f => { const e = esc(f); html = html.replace(e, '<mark>' + e + '</mark>'); });
       return `<div class="trecho"><div class="linha"><b style="flex:1">${esc(d.l.autor || 'C. G. Jung')} · ${esc(d.l.titulo)}${d.l.vol ? ' · ' + esc(d.l.vol) : ''}</b><span class="chip">${esc(ref.pag)}</span>${ref.par ? `<span class="chip">${esc(ref.par)}</span>` : ''}<span class="chip">relevância ${r.rel}%</span></div>
         <p class="peq mut">${esc(d.l.edicao || 'Edição não informada: preencha na biblioteca')}</p>
-        ${fr.map((f, j) => `<div class="dica"><b>“${esc(f)}”</b>${blocoParaPost(f, `data-k="${k}" data-j="${j}"`)}<div class="linha"><button class="mini" data-act="jTemaFrase" data-k="${k}" data-j="${j}">Usar na legenda do post atual</button><button class="mini sec" data-act="jTemaCopia" data-k="${k}" data-j="${j}">Copiar com referência</button></div></div>`).join('')}
+        ${fr.map((f, j) => `<div class="dica"><b>“${esc(f)}”</b>${blocoParaPost(f, `data-k="${k}" data-j="${j}"`)}</div>`).join('')}
         <div class="linha"><button class="mini pri" data-act="jAbreNoLivro" data-k="${k}">Abrir no livro, nesta página</button></div>
-        <details><summary class="peq">Trecho completo</summary><blockquote>${html}</blockquote><button class="mini sec" data-act="jTemaTrecho" data-k="${k}">${P()?.texto ? 'Usar o trecho inteiro na legenda' : 'Copiar o trecho com referência'}</button></details></div>`; }).join('');
+        <details><summary class="peq">Trecho completo</summary><blockquote>${html}</blockquote></details></div>`; }).join('');
 }
 /* macro: mapa de um livro inteiro (temas, frases-chave por tema, série sugerida) */
 async function mapaLivro(l) {
@@ -428,7 +428,7 @@ function cartaoTrecho(c, i, p) {
   const tit = t ? t.tit : '', longo = c[0].length > 420;
   return `<article class="trcard"><blockquote class="${longo ? 'trlongo' : ''}">“${esc(c[0])}”</blockquote>${longo ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}
     <p class="trfonte">${tit ? `<b>${esc(tit)}</b> · ` : ''}<span class="mut">${esc(fonte || livro)}</span></p>
-    <div class="linha trpe"><span style="flex:1"></span>${(LIVROS || []).length ? `<button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar nos meus livros</button>` : ''}${p?.texto ? `<button class="mini pri" data-act="jCitar" data-c="${i}">Usar na legenda</button>` : ''}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></article>`;
+    <div class="linha trpe"><span style="flex:1"></span>${(LIVROS || []).length ? `<button class="mini sec" data-act="jProcura" data-q="${esc(c[0])}">Achar nos meus livros</button>` : ''}${`<button class="mini pri" data-act="jCitar" data-c="${i}">Usar este trecho</button>`}${i >= CITACOES0.length ? `<button class="mini sec" data-act="jRmCit" data-i="${i - CITACOES0.length}">Remover</button>` : ''}</div></article>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-trmais]'); if (!b) return; const q = b.previousElementSibling; q.classList.toggle('trlongo'); b.textContent = q.classList.contains('trlongo') ? 'Ler o trecho inteiro' : 'Mostrar menos'; });
 const todasCitacoes = () => [...CITACOES0, ...(S.perfil.citacoes || [])];
@@ -482,12 +482,12 @@ V.jung = () => {
 };
 function resultadosJung(R) {
   const p = P(); let h = '';
-  if (R.cit.length) h += `<h3 style="margin:14px 0 8px">Trechos</h3>` + R.cit.map(({ c, sc }) => `<div class="dica ok"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))} · confiança ${esc(c[5])}${sc < 100 ? ' · parecida' : ''}</span>${p?.texto ? `<br><button class="mini pri" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">Usar na legenda</button>` : ''}</div>`).join('');
+  if (R.cit.length) h += `<h3 style="margin:14px 0 8px">Trechos</h3>` + R.cit.map(({ c, sc }) => `<div class="dica ok"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))} · confiança ${esc(c[5])}${sc < 100 ? ' · parecida' : ''}</span>${`<br><button class="mini pri" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">Usar este trecho</button>`}</div>`).join('');
   if (R.nd.length) h += `<h3 style="margin:14px 0 8px">Atenção</h3>` + R.nd.map(x => `<div class="dica al"><b>${esc(x[0])}</b><br><span class="peq">${esc(x[1])}</span></div>`).join('');
   if (R.livros.length) h += `<h3 style="margin:14px 0 8px">Nos seus livros (${R.livros.length})</h3>` + R.livros.map((r, k) => { const t = trecho(r), ref = refLivro(r.l, r);
     return `<div class="trecho"><div class="linha"><b style="flex:1">${esc(r.l.autor || 'C. G. Jung')} · ${esc(r.l.titulo)}${r.l.vol ? ' · ' + esc(r.l.vol) : ''}</b><span class="chip">${esc(ref.pag)}</span>${ref.par ? `<span class="chip" title="Parágrafo provável, confira no livro">${esc(ref.par)}</span>` : ''}<span class="chip">${r.aprox ? 'parecida ' + r.sc + '%' : 'frase exata'}</span></div>
       <p class="peq mut">${esc(r.l.edicao || 'Edição não informada: preencha na biblioteca')}</p><blockquote>${t.html}</blockquote>
-      <div class="linha"><button class="mini pri" data-act="jAbreNoLivro" data-k="${k}">Abrir no livro</button><button class="mini sec" data-act="jPagina" data-k="${k}">Ver a página inteira</button>${p?.texto ? `<button class="mini pri" data-act="jUsarTrecho" data-k="${k}">Usar na legenda</button>` : ''}<button class="mini sec" data-act="jCopiar" data-k="${k}">Copiar com referência</button></div></div>`; }).join('');
+      <div class="linha"><button class="mini pri" data-act="jAbreNoLivro" data-k="${k}">Abrir no livro</button><button class="mini sec" data-act="jPagina" data-k="${k}">Ver a página inteira</button><button class="mini pri" data-act="jUsarTrecho" data-k="${k}">Usar este trecho</button><button class="mini sec" data-act="jCopiar" data-k="${k}">Copiar com referência</button></div></div>`; }).join('');
   if (!h) h = `<p class="peq" style="margin-top:12px">${(LIVROS || []).length ? 'Não encontrei essa frase nos seus livros nem nos trechos. Tente menos palavras ou outra tradução.' : 'Nada nos trechos do programa. Importe seus livros de Jung para buscar no texto completo.'}</p>`;
   return h;
 }
@@ -503,7 +503,7 @@ V.atelie = () => {
     ${em.length ? `<label>Emoções percebidas</label><div class="linha">${em.map(e => `<span class="chip">${esc(e[0])}</span>${sw(e[5])}`).join('')}</div>` : ''}
     <label>Conceitos ligados</label>${J.conceitos.slice(0, 4).map(c => `<p class="peq"><b>${esc(c[0])}</b>: ${esc(c[2])} <span class="mut">(${esc(c[3])})</span></p>`).join('')}
     <label>Para aprofundar</label><p class="peq">${J.obras.slice(0, 3).map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`).join(' · ')}${(() => { const l = AUTORES_OBRAS.filter(o => o[3].split(' ').some(k => p.temas.slice(0, 3).includes(k))).slice(0, 3); return l.length ? ' · ' + l.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`).join(' · ') : ''; })()}</p>
-    ${cits.length ? `<label>Trechos</label>${cits.map(c => `<div class="dica"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))}</span><br><button class="mini ${p.citacao?.texto === c[0] ? 'pri' : ''}" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">${p.citacao?.texto === c[0] ? 'Na legenda' : 'Usar na legenda'}</button></div>`).join('')}` : ''}
+    ${cits.length ? `<label>Trechos</label>${cits.map(c => `<div class="dica"><b>“${esc(c[0])}”</b><br><span class="peq">${esc(refCit(c))}</span><br><button class="mini ${p.citacao?.texto === c[0] ? 'pri' : ''}" data-act="jCitar" data-c="${todasCitacoes().indexOf(c)}">${p.citacao?.texto === c[0] ? 'Na legenda' : 'Usar este trecho'}</button></div>`).join('')}` : ''}
     ${p.citacao ? `<p class="peq" style="margin-top:8px">Na legenda: “${esc(p.citacao.texto.slice(0, 90))}${p.citacao.texto.length > 90 ? '…' : ''}” <button class="mini sec" data-act="jTiraCit">Tirar</button></p>` : ''}
     <div class="linha" style="margin-top:8px"><button class="mini pri" data-act="jTextoTema">Trechos sobre este texto</button><button class="mini sec" data-act="jMeuTexto">Esta frase aparece nos livros?</button></div></details>`;
   return h.replace('<div class="corr" id="corr"></div>', '<div class="corr" id="corr"></div>' + painel);

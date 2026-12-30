@@ -880,3 +880,39 @@ html.claro .abas button.on{background:#f6e0d8;border-color:var(--verm);color:var
 .sem:first-child{border-top:0;padding-top:2px}
 .serieitem{flex-wrap:nowrap}.serieitem b{min-width:0;flex:1 1 120px;overflow-wrap:anywhere}.serieitem select{min-width:0;flex:0 1 170px}.serieitem>span{white-space:nowrap}
 @media(max-width:1250px){.serieitem{flex-wrap:wrap}}
+
+/* ---------- escolher o que levar de um trecho (30/12) ---------- */
+.etmodal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9000;display:flex;align-items:center;justify-content:center;padding:4vh 16px}
+.etcaixa{background:var(--pan,#1c1c20);border:1px solid var(--lin,#333);border-radius:14px;width:min(760px,100%);max-height:100%;display:flex;flex-direction:column;padding:18px 22px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+html.claro .etcaixa{background:#fffdf8}
+.etcaixa .lmtopo b{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600}
+.etdica{margin:2px 0 12px}
+.ettexto{font-family:'EB Garamond',Georgia,serif;font-size:19px;line-height:1.62;overflow:auto;padding:4px 12px 4px 2px;user-select:none;cursor:pointer;min-height:60px}
+.ettexto .etf{border-radius:4px;transition:color .12s}.ettexto .etf:hover{background:rgba(201,164,92,.13)}
+.ettexto.alg .etw:not(.m){opacity:.55}
+.ettexto .etw.m{background:rgba(201,164,92,.34);padding:2px 0}
+.etref{margin:10px 0 0}.etconta{margin-top:10px;align-items:center;justify-content:space-between;min-height:26px}.etpe{margin-top:10px;gap:8px;align-items:center}
+.edmenu.etmenu{z-index:9200;max-height:60vh;overflow:auto;flex-wrap:nowrap}.etmenu .etmodo{margin:2px 2px 6px;display:flex}.etmenu .etmodo button{flex:1;text-align:center;align-items:center;font-size:12px;padding:5px 8px}.etmenu .etmodo .on{background:rgba(201,164,92,.28)}
+.etbarra{position:fixed;z-index:9100;display:flex;gap:2px;background:#23211d;border:1px solid rgba(201,164,92,.5);border-radius:10px;padding:4px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.etbarra button{background:none;border:0;color:#f4eee2;font-size:13px;padding:6px 10px;border-radius:7px}.etbarra button:hover{background:rgba(201,164,92,.25)}
+.grade .cel .ordbt{bottom:34px}
+.edtopo .edic:disabled,[data-ed="vz"]:disabled{opacity:.35;cursor:default}
+#editor button:disabled{opacity:.35;cursor:default}
+
+/* ---------- prévia ao passar o mouse (30/12) ---------- */
+.prevcx{position:fixed;z-index:9300;pointer-events:none;width:250px;background:var(--pan,#1c1c20);border:1px solid rgba(201,164,92,.55);border-radius:12px;padding:10px;box-shadow:0 16px 44px rgba(0,0,0,.55);animation:previn .12s ease-out}
+html.claro .prevcx{background:#fffdf8}@keyframes previn{from{opacity:0;transform:translateY(4px)}}
+.prevcx>b{display:block;margin-bottom:8px;font-weight:500}.prevcx canvas{display:block;width:100%;height:auto;border-radius:8px}
+.prevleg{white-space:pre-wrap;font-size:12px;line-height:1.5;max-height:300px;overflow:hidden}.prevleg mark{background:rgba(201,164,92,.36);color:inherit;border-radius:3px}
+.edmenu.letmenu{max-height:min(520px,80vh);overflow:auto;flex-wrap:nowrap;width:230px;z-index:200}.letmenu button{font-size:17px!important;padding:5px 10px!important;flex:none}.letmenu .on{background:rgba(201,164,92,.24)}.letmenu .edfg{font-size:11px;font-weight:500;color:var(--mut);padding:8px 10px 2px}
+#letraSel{font-size:14px}
+#view:has([data-lamtexto]) #mtxt,#view:has([data-lamtexto]) label[for="mtxt"]{display:none}
+/* variações e cor da borda: uma linha só, bolinhas menores (Arthur, 30/12) */
+.cvar{flex-wrap:nowrap!important;gap:4px!important;align-items:center}.cvar>.peq{flex:none;margin-right:2px}
+.cvar .corb{width:17px!important;height:17px!important;border-width:1px!important}
+.cvar.corbor{margin-top:8px}.cvar input[type=color]{width:19px!important;height:19px!important;min-height:0;min-width:0;padding:0!important;flex:none;border-radius:50%}
+.cvar input[type=color].on{box-shadow:0 0 0 2px var(--ouro,#c9a45c)}
+.pvf-aba{cursor:pointer!important}.pvfeed.fixo .pvf-aba{color:var(--ink);border-color:var(--ouro);opacity:1}.pvf-topo{align-items:center}
+.mosq{position:fixed;z-index:40;pointer-events:none;box-shadow:inset 0 0 0 2px var(--ouro,#c9a45c);display:flex;align-items:flex-end;justify-content:center}
+.mosq>div{pointer-events:auto;display:flex;gap:4px;margin-bottom:6px}.mosq button{width:28px;height:28px;min-height:0;padding:0;border-radius:50%;background:rgba(0,0,0,.72);color:#fff;border:1px solid rgba(255,255,255,.35);font-size:15px;line-height:1}
+.mosq button:disabled{opacity:.4}

@@ -107,7 +107,7 @@ const _simbRel = V.simbolos;
 V.simbolos = () => _simbRel().replace(/<option value="">Usar no slide…<\/option>/g, m => m).replace(/<div class="obra"><b>([^<]+)<\/b>/g, (m, nome) => {
   const s = SIMBOLOS.find(x => esc(x[1]) === nome); if (!s || typeof AMP === 'undefined') return m;
   const n = AMP.filter(o => simbolosDaObra(o).includes(s[0])).length;
-  return m + (n ? ` <button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}">${n} obras com este símbolo</button>` : '');
+  return m + (n ? ` <button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="Abre o Acervo com as obras deste símbolo">Buscar no Acervo (${n})</button>` : '');
 });
 
 /* ---------- Jung › Cores e emoções ---------- */

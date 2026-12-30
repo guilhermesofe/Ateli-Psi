@@ -1,5 +1,5 @@
 /* Ateliê Psi · letras das artes (Arthur, 30/12: "coloque mais fontes"). Todas guardadas em src/fontes: funcionam sem internet.
-   Aparecem em três lugares: Perfil (padrão das artes), Montar (letra desta lâmina ou de todas) e no editor (cada texto). */
+   Aparecem em três lugares: Perfil (padrão das artes), Montar (letra de cada lâmina) e no editor (cada texto). */
 const LETRAS = [
   ['Clássicas de livro', ['Cormorant Garamond', 'EB Garamond', 'Lora', 'Libre Baskerville', 'Crimson Pro', 'Spectral', 'IM Fell English']],
   ['Títulos com serifa', ['Playfair Display', 'Bodoni Moda', 'DM Serif Display', 'Abril Fatface']],
@@ -20,17 +20,34 @@ const _letrasCasa = Promise.all(['300 40px Figtree', '500 40px Figtree', '600 40
 /* a letra escolhida troca a do texto da lâmina em qualquer modelo; rótulo e autor pequenos ficam na letra do modelo, que se lê melhor miúda */
 const _desenharLetra = desenhar;
 desenhar = async function (cv, post, slot, ...r) {
-  await _letrasCasa; const L = letraDe(post, slot); if (!L || (post.editadas || []).includes(String(slot))) return _desenharLetra.call(this, cv, post, slot, ...r);
-  try { await Promise.all(['300', '400', '500', '700', 'italic 500'].map(p => document.fonts.load(`${p} 40px "${L}"`, 'Aãé'))); } catch (e) {}
-  const ctx = cv.getContext('2d'), base = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, 'font');
-  Object.defineProperty(ctx, 'font', { configurable: true, get() { return base.get.call(this); }, set(v) {
-    const m = String(v).match(/^(.*?)([\d.]+)px\s+(.+)$/), peq = m && +m[2] < cv.width * .03 && /Figtree/.test(m[3]);
-    base.set.call(this, !m || peq ? v : `${m[1]}${m[2]}px "${L}", ${m[3]}`); } });
-  try { return await _desenharLetra.call(this, cv, post, slot, ...r); } finally { delete ctx.font; }
+  await _letrasCasa; const L = (post.editadas || []).includes(String(slot)) ? '' : letraDe(post, slot), ctx = cv.getContext('2d');
+  if (!L && !ctx._letraN) return _desenharLetra.call(this, cv, post, slot, ...r);
+  if (L) try { await Promise.all(['300', '400', '500', '700', 'italic 500'].map(p => document.fonts.load(`${p} 40px "${L}"`, 'Aãé'))); } catch (e) {}
+  /* dois desenhos ao mesmo tempo na mesma lâmina: vale a letra do último, e a troca só se desfaz quando os dois acabam (antes a lâmina podia ficar com a letra antiga) */
+  ctx._letraF = L; ctx._letraN = (ctx._letraN || 0) + 1;
+  if (ctx._letraN === 1) { const base = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, 'font');
+    Object.defineProperty(ctx, 'font', { configurable: true, get() { return base.get.call(this); }, set(v) {
+      const F = ctx._letraF, m = F && String(v).match(/^(.*?)([\d.]+)px\s+(.+)$/), peq = m && +m[2] < cv.width * .03 && /Figtree/.test(m[3]);
+      base.set.call(this, !m || peq ? v : `${m[1]}${m[2]}px "${F}", ${m[3]}`); } }); }
+  try { return await _desenharLetra.call(this, cv, post, slot, ...r); } finally { if (!--ctx._letraN) delete ctx.font; }
 };
 
-/* Montar: escolha da letra, para esta lâmina ou para todas */
+/* Montar: escolha da letra de cada lâmina; cada nome na própria letra (a prévia ao passar o mouse está em previa-mouse.js) */
 const _painelCasaLetra = painelCasa;
-painelCasa = p => _painelCasaLetra(p).replace(/<\/div>\s*$/, `<div class="linha letrasel"><label class="peq mut" for="letraSel">Letra do texto</label><select id="letraSel"><option value="">A do modelo</option>${opcoesLetra(letraDe(p, mSlot))}</select>${p.slides.length > 1 ? '<button class="mini sec" data-letratodas>Usar em todas as lâminas</button>' : ''}</div></div>`);
-document.addEventListener('change', e => { if (e.target.id !== 'letraSel') return; const p = P(), s = slotInfo(p, mSlot); if (!s || p.trancado) return; s.letra = e.target.value; save(); render(); });
-document.addEventListener('click', e => { if (!e.target.closest?.('[data-letratodas]')) return; const p = P(); if (p.trancado) return; p.letra = letraDe(p, mSlot); p.slides.forEach(s => delete s.letra); save(); render(); toast(p.letra ? p.letra + ' em todas as lâminas' : 'Letra do modelo em todas as lâminas'); });
+painelCasa = p => { const L = letraDe(p, mSlot); return _painelCasaLetra(p).replace(/<\/div>\s*$/, `<div class="linha letrasel"><span class="peq mut">Letra do texto</span><button class="mini" id="letraSel" aria-haspopup="true"${L ? ` style="font-family:'${L}'"` : ''}>${L || 'A do modelo'} ▾</button></div></div>`); };
+document.addEventListener('click', e => {
+  const alvo = e.target, m = document.querySelector('.letmenu'), b = alvo.closest?.('#letraSel'), l = alvo.closest?.('[data-letra]');
+  if (l) { const p = P(), s = slotInfo(p, mSlot); m?.remove(); if (!s || p.trancado) return; s.letra = l.dataset.letra; save(); return render(); }
+  if (m) { m.remove(); if (b) return; } if (!b) return; const at = letraDe(P(), mSlot), n = document.createElement('div'); n.className = 'edmenu letmenu';
+  n.innerHTML = `<button data-letra="" class="${at ? '' : 'on'}">A do modelo</button>` + LETRAS.map(([g, fs]) => `<b class="edfg">${g}</b>` + fs.map(f => `<button data-letra="${f}" class="${at === f ? 'on' : ''}" style="font-family:'${f}'">${f}</button>`).join('')).join('');
+  document.body.appendChild(n); const r = b.getBoundingClientRect(), c = n.getBoundingClientRect(), z = c.width / (n.offsetWidth || c.width) || 1; n.style.left = Math.max(8, Math.min(r.left, innerWidth - c.width - 8)) / z + 'px'; n.style.top = Math.max(8, Math.min(r.bottom + 4, innerHeight - c.height - 8)) / z + 'px';
+  n.querySelector('.on')?.scrollIntoView({ block: 'nearest' });
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelector('.letmenu')?.remove(); });
+
+/* editor: ↶ e ↷ só acendem quando há o que desfazer ou refazer; ⤢ quando a arte está ampliada */
+const _edBotHist = () => { if (typeof ED === 'undefined' || !ED) return; const b = (k, d) => { const x = document.querySelector(k); if (x) x.disabled = d; };
+  b('.edmeio [data-ed="desfazer"]', ED.hist.length < 2 && ED.hist.at(-1) === edSerial(ED.doc)); b('.edmeio [data-ed="refazer"]', !ED.fut.length); b('[data-ed="vz"][data-v="fit"]', (!ED.vz || ED.vz === 1) && !ED.vx && !ED.vy);
+  const n = ED.doc.camadas.length - 1, sem = ED.sel == null || ED.sel < 0; /* já está na frente ou atrás de tudo */
+  for (const x of document.querySelectorAll('#editor [data-ed^="frente"],#editor [data-ed^="tras"]')) if (/^(frente|tras)(Tudo)?$/.test(x.dataset.ed)) x.disabled = sem || (/^frente/.test(x.dataset.ed) ? ED.sel >= n : ED.sel <= 0); };
+{ const h0 = edHist; edHist = function (...a) { const r = h0.apply(this, a); _edBotHist(); return r; }; const d0 = desenhaEd; desenhaEd = async function (...a) { _edBotHist(); return d0.apply(this, a); }; const p0 = painelEd; painelEd = function (...a) { const r = p0.apply(this, a); _edBotHist(); return r; }; }

@@ -7,7 +7,7 @@ function aplicaZoom() {
   const r = document.getElementById('zoomVal'); if (r) r.textContent = Math.round(z * 100) + '%';
 }
 (function () {
-  const side = document.querySelector('aside'); if (side) side.insertAdjacentHTML('beforeend', `<div class="zoomctl" title="Tamanho da interface"><button data-zoom="-1">A−</button><span id="zoomVal"></span><button data-zoom="1">A+</button><button class="tema" data-tema title="Tema claro ou escuro"></button></div>`);
+  const side = document.querySelector('aside'); if (side) side.insertAdjacentHTML('beforeend', `<div class="zoomctl" title="Tamanho da interface"><button data-zoom="-1" title="Diminuir o tamanho de tudo">A−</button><span id="zoomVal"></span><button data-zoom="1" title="Aumentar o tamanho de tudo">A+</button><button class="tema" data-tema title="Tema claro ou escuro"></button></div>`);
   document.addEventListener('click', e => { const b = e.target.closest('[data-zoom]'); if (!b) return;
     const z = S.perfil.zoom || .85, i = ZOOMS.reduce((m, v, k) => Math.abs(v - z) < Math.abs(ZOOMS[m] - z) ? k : m, 0);
     S.perfil.zoom = ZOOMS[Math.max(0, Math.min(ZOOMS.length - 1, i + +b.dataset.zoom))]; save(); aplicaZoom(); });

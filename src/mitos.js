@@ -1,11 +1,11 @@
 /* Ateliê Psi · Acervo › Mitos e Arquétipos: cada mito mostra os trechos dos livros que o narram ou interpretam
-   (o primeiro em destaque), símbolos e obras ligadas. "Usar no Ateliê" leva a frase para um post novo. */
+   (o primeiro em destaque), símbolos e obras ligadas. "Usar este trecho" leva a frase para um post novo. */
 let mitQ = '', MIT_TR = {};
 fetch('mitos-trechos.json').then(r => r.json()).then(d => { MIT_TR = d; if (typeof view !== 'undefined' && view === 'mitos') render(); }).catch(() => {});
 const MIT_JUNG = ['oc3', 'oc5', 'oc6', 'oc71', 'oc72', 'oc83', 'oc9', 'oc12', 'hom'];
 const mitTrechos = m => (MIT_TR[m.id] || []).map(i => typeof TL_ID !== 'undefined' && TL_ID.get(i)).filter(Boolean);
 /* trecho de livro em cartão: citação (com 'ler inteiro' se longa), título e fonte, botão de uso */
-const trechoCartao = (t, nome) => { const lg = t.cit.length > 420; return `<div class="mittr"><blockquote class="peq ${lg ? 'trlongo' : ''}" style="margin:6px 0 0">${esc(t.cit)}</blockquote>${lg ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}<p class="peq mut" style="margin-top:4px"><b>${esc(t.tit)}</b> · ${esc((TL.livros[t.l] || '') + ' — ' + t.f)}</p><div class="linha"><button class="mini sec" data-act="mitUsar" data-id="${esc(t.id)}" data-t="${esc(nome)}">Usar no Ateliê</button></div></div>`; };
+const trechoCartao = (t, nome) => { const lg = t.cit.length > 420; return `<div class="mittr"><blockquote class="peq ${lg ? 'trlongo' : ''}" style="margin:6px 0 0">${esc(t.cit)}</blockquote>${lg ? '<button class="mini sec trmais" data-trmais>Ler o trecho inteiro</button>' : ''}<p class="peq mut" style="margin-top:4px"><b>${esc(t.tit)}</b> · ${esc((TL.livros[t.l] || '') + ' — ' + t.f)}</p><div class="linha"><button class="mini sec" data-act="mitUsar" data-id="${esc(t.id)}" data-t="${esc(nome)}">Usar este trecho</button></div></div>`; };
 /* Obras ligadas ao mito pelo Índice (aos mesmos trechos), fora as que já aparecem como obras que retratam o mito (ponto-contato.js). */
 const mitObras = m => {
   if (typeof TL === 'undefined' || !TL || typeof AMP === 'undefined') return [];

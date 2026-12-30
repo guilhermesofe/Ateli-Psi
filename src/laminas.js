@@ -5,10 +5,18 @@
 /* ---------- 1. bordas com prévia ---------- */
 const BORDA_MINI = {};
 let bordaFila = Promise.resolve();
+/* cor da borda (Arthur, 30/12): bolinhas prontas, com as cores da própria obra, e a roda para qualquer outra. Escolher a cor sem borda já põe a fina */
+function coresDaBorda(p, si) {
+  const at = String(si.corBorda || p.corBorda || '#f4ecdd').toLowerCase(), l = [['#f4ecdd', 'Creme'], ['#ffffff', 'Branco'], ['#15120f', 'Preto'], ['#c9a45c', 'Dourado'], ...((typeof CORES_OBRA !== 'undefined' && CORES_OBRA[p.id]) || []).slice(0, 4).map(c => [c, 'Cor da obra'])].filter(([c], i, a) => a.findIndex(x => x[0].toLowerCase() === c.toLowerCase()) === i);
+  const tem = !!(si.borda ?? p.borda), on = c => tem && at === c.toLowerCase();
+  return `<div class="linha cvar corbor"><span class="peq mut">Cor da borda:</span>${l.map(([c, n]) => `<button class="corb ${on(c) ? 'on' : ''}" data-corbor="${c}" title="${n}" aria-label="${n}" style="background:${c}"></button>`).join('')}<input type="color" data-corborda value="${/^#[0-9a-f]{6}$/i.test(at) ? at : '#f4ecdd'}" title="Escolher outra cor" class="${tem && !l.some(([c]) => on(c)) ? 'on' : ''}"></div>`;
+}
+document.addEventListener('click', e => { const b = e.target.closest?.('[data-corbor]'); if (!b) return; const p = P(), si = slotInfo(p, mSlot); if (!si || p.trancado) return; si.corBorda = b.dataset.corbor; if (!(si.borda ?? p.borda)) si.borda = 'fina'; save(); render(); });
+document.addEventListener('change', e => { if (!e.target.matches?.('[data-corborda]')) return; const p = P(), si = slotInfo(p, mSlot); if (!si || p.trancado) return; si.corBorda = e.target.value; if (!(si.borda ?? p.borda)) si.borda = 'fina'; save(); render(); });
 function painelBordas(p) {
   const si = slotInfo(p, mSlot) || {}, b = si.borda ?? p.borda ?? '';
   return `<div class="borda-pan"><label>Borda</label><div class="seg crow">${BORDAS.map(([v, n]) => `<button data-borda="${v}" class="${b === v ? 'on' : ''}" title="${esc(n)}"><img class="cmini" alt=""><span>${esc(n)}</span></button>`).join('')}</div>
-    ${b ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor da borda:</span><input type="color" data-corborda value="${esc(si.corBorda || p.corBorda || '#f4ecdd')}" title="Cor da borda" style="width:44px;padding:2px"></div>` : ''}</div>`;
+    ${coresDaBorda(p, si)}</div>`;
 }
 /* prévia: a lâmina é desenhada uma vez, sem borda; cada botão mostra a borda por cima, engrossada para se ver no tamanho pequeno */
 function bordaNaPrevia(ctx, W, H, b, cor) {

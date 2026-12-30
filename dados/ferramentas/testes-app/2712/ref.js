@@ -1,10 +1,11 @@
 const B=require('./base');(async()=>{const {b,s,url}=await B.abre(),er=[],c=await b.newContext({viewport:{width:1366,height:820}});const p=await B.pag(c,url,er);p.on('dialog',d=>d.accept().catch(()=>{}));
 await p.evaluate(async()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:t=>(window.__cop=t,Promise.resolve())}});const q=S.posts[0];q.exemplo=false;q.passo='escrever';ir('atelie');await render()});
+const poe=async()=>{const l=p.locator('.etmodal [data-et=leg]');await p.waitForTimeout(300);if(await l.count()&&await l.isEnabled())await l.click();else await p.keyboard.press('Escape');await p.waitForTimeout(600)};
 const L=()=>p.evaluate(()=>P().legenda);
 await p.locator('#edLeg').click();await p.keyboard.type('A máscara cansou antes de mim. Passei anos cuidando de todos.');await p.waitForTimeout(2500);
-await p.locator('#view .edcard:not([hidden]) button',{hasText:'Usar na legenda'}).first().click();await p.waitForTimeout(1200);
+await p.locator('#view .edcard:not([hidden]) button',{hasText:'Usar na legenda'}).first().click();await p.waitForTimeout(900);await poe();
 console.log('=== 1. Sugestão > Usar na legenda\n'+await L());
-const bib=async id=>{await p.evaluate(async id=>{const i=todasCitacoes().findIndex(c=>c.tl?.id===id);ir('jung');await render();const b=document.createElement('button');b.dataset.act='jCitar';b.dataset.c=i;document.querySelector('#view').append(b);b.click()},id);await p.waitForTimeout(900)};
+const bib=async id=>{await p.evaluate(async id=>{const i=todasCitacoes().findIndex(c=>c.tl?.id===id);ir('jung');await render();const b=document.createElement('button');b.dataset.act='jCitar';b.dataset.c=i;document.querySelector('#view').append(b);b.click()},id);await p.waitForTimeout(700);await poe()};
 const cur=t=>t.replace(/“([^“”]{60})[^#]*?(?=”\n|”$)/g,'“$1…');
 await bib('kan:47');await bib('she:5');await bib('kan:47');console.log('\n=== 2. Biblioteca: dois trechos, um repetido\n'+cur(await L()));
 await p.evaluate(async()=>{const q=P();q.texto=q.texto||'A máscara cansou';q.trancado=true;await render()});await p.waitForTimeout(800);const a0=await L();await bib('she:9');console.log('trancado, Biblioteca não mexe:',a0===await L(),await p.evaluate(()=>document.querySelector('#toast').textContent));await p.evaluate(()=>{P().trancado=false});await p.waitForTimeout(800);

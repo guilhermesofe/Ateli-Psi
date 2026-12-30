@@ -2,6 +2,14 @@
    Três modelos de lâmina: obra + faixa de cor, cartão claro sobre a obra, ou só cor.
    Pintura real, cor tirada da própria obra puxada para o pastel, fonte sem serifa fina,
    rótulo pequeno em versalete e citação com autor embaixo. */
+/* mosaico: 9 quadros da mesma obra. Cada um mostra uma parte dela: a automática ou a que ele escolheu arrastando (slide.mosq = { quadro: { x, y, z } }; ver mosaico.js) */
+const MOS_POS = [[.2, .2], [.5, .15], [.8, .25], [.15, .5], [.5, .5], [.85, .55], [.25, .8], [.55, .85], [.8, .8]];
+const mosGrade = (W, H, si, txt) => { const hb = txt ? H * (txt.length > 170 ? .32 : txt.length > 80 || (si.rotulo && si.autor) ? .26 : .2) : 0, gap = Math.max(2, W * .004); return { hb, gap, cw: (W - gap * 2) / 3, chh: (H - hb - gap * 2) / 3 }; };
+function mosCorte(img, si, k, cw, chh) {
+  const q = si.mosq?.[k], z = Math.max(q?.z || 3.2, 1, img.width * chh / (cw * img.height)), sw = img.width / z, sh = sw * chh / cw, prende = (v, m) => Math.max(0, Math.min(m, v));
+  const sx = prende((q?.x ?? MOS_POS[k][0]) * img.width - sw / 2, img.width - sw), sy = prende((q?.y ?? MOS_POS[k][1]) * img.height - sh / 2, img.height - sh);
+  return { sx, sy, sw, sh, z, x: (sx + sw / 2) / img.width, y: (sy + sh / 2) / img.height };
+}
 const CASA_CURTO = { auto: 'Auto ✦', solido: 'Recorte', faixa: 'Faixa', cartao: 'Cartão', cor: 'Só cor', citacao: 'Trecho', recortes: 'Poema', titulo: 'Título', moldura: 'Moldura', mosaico: 'Mosaico', manchete: 'Chamada', lista: 'Lista', galeria: 'Galeria', ornada: 'Ornada', plaqueta: 'Plaqueta', cena: 'Cena', datilo: 'Máquina', fita: 'Fita', mandala: 'Mandala', arco: 'Arco', circulo: 'Círculo', diptico: 'Díptico', polaroide: 'Polaroide', margem: 'Obra + rodapé', horizontal: 'Faixa horiz.', dourada: 'Moldura dourada', dupla: 'Duas obras', '': 'Obra + texto' };
 const CASA_MODELOS = [['auto', 'Automático (pelo tema)'], ['solido', 'Recorte sobre fundo sólido'], ['faixa', 'Obra + faixa'], ['cartao', 'Cartão sobre a obra'], ['cor', 'Só cor'], ['citacao', 'Trecho (cartão)'], ['recortes', 'Poema recortado'], ['titulo', 'Obra + título grande'], ['moldura', 'Obra na moldura (museu)'], ['mosaico', 'Mosaico de detalhes'], ['manchete', 'Manchete sobre a obra'], ['lista', 'Lista (subtítulo + texto sobre a obra)'], ['galeria', 'Galeria (fundo branco)'], ['ornada', 'Capa ornada (creme, serifa, ramos)'], ['plaqueta', 'Plaqueta de museu (obra + etiqueta)'], ['cena', 'Cena (obra + série no canto + título no pé)'], ['datilo', 'Datilografado (fundo escuro, máquina de escrever)'], ['fita', 'Fita (tira vertical da obra sobre cor)'], ['mandala', 'Mandala junguiana (desenhada pelo programa)'], ['arco', 'Arco (obra numa janela em arco sobre cor)'], ['circulo', 'Círculo (obra num medalhão sobre cor)'], ['diptico', 'Díptico (dois recortes da obra lado a lado)'], ['polaroide', 'Polaroide (foto com moldura branca inclinada)'], ['margem', 'Obra em cima + rodapé de cor com o texto'], ['horizontal', 'Faixa horizontal da obra sobre cor'], ['dourada', 'Moldura dourada (parede de museu)'], ['dupla', 'Duas obras lado a lado'], ['', 'Obra inteira + texto']];
 const CASA_GRUPOS = [['Obra em destaque', ['', 'faixa', 'titulo', 'manchete', 'cena', 'plaqueta', 'lista', 'margem', 'horizontal', 'fita']], ['Composições', ['arco', 'circulo', 'mosaico', 'diptico', 'dupla', 'recortes', 'solido']], ['Texto e cor', ['cor', 'citacao', 'cartao', 'datilo']]];
@@ -331,12 +339,8 @@ desenhar = async function (cv, post, slot, escala = 1, guia = false) {
     return;
   }
   if (modelo === 'mosaico' && img) {
-    const hb = txt ? H * (txt.length > 170 ? .32 : txt.length > 80 || (si.rotulo && si.autor) ? .26 : .2) : 0, n = 3, gap = Math.max(2, W * .004), cw = (W - gap * (n - 1)) / n, chh = (H - hb - gap * (n - 1)) / n;
-    ctx.fillStyle = '#111'; ctx.fillRect(0, 0, W, H);
-    const pos = [[.2, .2], [.5, .15], [.8, .25], [.15, .5], [.5, .5], [.85, .55], [.25, .8], [.55, .85], [.8, .8]];
-    pos.forEach(([px, py], k) => { const r = Math.floor(k / n), cl = k % n, z = 3.2, sw = img.width / z, sh = sw * chh / cw;
-      const sx = Math.max(0, Math.min(img.width - sw, px * img.width - sw / 2)), sy = Math.max(0, Math.min(img.height - sh, py * img.height - sh / 2));
-      ctx.drawImage(img, sx, sy, sw, sh, cl * (cw + gap), r * (chh + gap), cw, chh); });
+    const { hb, cw, chh, gap } = mosGrade(W, H, si, txt); ctx.fillStyle = '#111'; ctx.fillRect(0, 0, W, H);
+    for (let k = 0; k < 9; k++) { const c = mosCorte(img, si, k, cw, chh); ctx.drawImage(img, c.sx, c.sy, c.sw, c.sh, (k % 3) * (cw + gap), Math.floor(k / 3) * (chh + gap), cw, chh); }
     if (txt) { const f = si.corCasa || post.corCasa || '#efe6dc'; ctx.fillStyle = f; ctx.fillRect(0, H - hb, W, hb); blocoTexto(ctx, { ...t, x: W * .08, y: H - hb, w: W * .84, h: hb, cor: escuraOuClara(f), fs: fs * .8 }); }
     return;
   }
@@ -416,7 +420,7 @@ function painelCasa(p) {
     ${m === 'mandala' ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Mandala:</span>${MAND_TIPOS.map(([k, n]) => `<button class="mini ${(si.mtipo || p.mtipo || 'flor') === k ? 'pri' : 'sec'}" data-casa="mtipo" data-v="${k}">${n}</button>`).join('')}</div>` : ''}
     ${m ? `<div class="linha" style="margin-top:6px"><span class="peq mut">Cor:</span>${(CORES_OBRA[p.id] || []).map((c, i) => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" title="${i ? 'Cor da obra' : 'Fundo da obra'}" style="background:${c};outline:1px dashed #e6c47c"></button>`).join('')}<button class="corb ${!(si.corCasa || p.corCasa) ? 'on' : ''}" data-casa="cor" data-v="" title="Tirada da obra" style="background:conic-gradient(#dcbfc0,#f3e8c8,#b9c4b4,#c9c6d9,#dcbfc0)"></button>${CASA_PASTEIS.map(c => `<button class="corb ${(si.corCasa || p.corCasa) === c ? 'on' : ''}" data-casa="cor" data-v="${c}" style="background:${c}"></button>`).join('')}<input type="color" data-casacor value="${/^#[0-9a-f]{6}$/i.test(si.corCasa || p.corCasa || '') ? (si.corCasa || p.corCasa) : '#efe6dc'}" title="Escolher outra cor" style="width:34px;height:26px;padding:1px"></div>
     <div class="linha" style="margin-top:6px"><input data-casa-in="rotulo" list="casaRotulos" placeholder="Rótulo (ex.: UMA IDEIA)" value="${esc(si.rotulo || '')}" style="flex:1"><datalist id="casaRotulos">${['UMA IDEIA', 'SÍMBOLO', 'DO LIVRO', 'ARQUÉTIPO', 'SOBRE A OBRA', 'C. G. JUNG'].map(r => `<option value="${r}">`).join('')}</datalist><textarea data-casa-in="autor" rows="2" placeholder="Autor do trecho (ex.: C. G. JUNG) · Enter quebra a linha" style="flex:1 1 100%;min-height:56px;resize:vertical">${esc(si.autor || '')}</textarea></div>
-    <div class="linha" style="margin-top:4px">${m === 'faixa' ? `<span class="peq mut">Faixa do texto:</span>${[['baixo', '▄ Embaixo da obra'], ['cima', '▀ Em cima da obra']].map(([v, n]) => `<button class="mini ${((si.fpos || p.fpos) === 'cima' ? 'cima' : 'baixo') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}` : ''}${m === 'fita' ? `<span class="peq mut">Faixa:</span>${[['esq', '◧ Esquerda'], ['centro', '▣ Centro'], ['dir', '◨ Direita']].map(([v, n]) => `<button class="mini ${(si.fpos || p.fpos || 'centro') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}<button class="mini sec" data-casa="todas">Usar em todas as lâminas</button></div>` : ''}</div>`;
+    <div class="linha" style="margin-top:4px">${m === 'faixa' ? `<span class="peq mut">Faixa do texto:</span>${[['baixo', '▄ Embaixo da obra'], ['cima', '▀ Em cima da obra']].map(([v, n]) => `<button class="mini ${((si.fpos || p.fpos) === 'cima' ? 'cima' : 'baixo') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}` : ''}${m === 'fita' ? `<span class="peq mut">Faixa:</span>${[['esq', '◧ Esquerda'], ['centro', '▣ Centro'], ['dir', '◨ Direita']].map(([v, n]) => `<button class="mini ${(si.fpos || p.fpos || 'centro') === v ? 'pri' : 'sec'}" data-casa="fpos" data-v="${v}">${n}</button>`).join('')}<button class="mini ${si.pb ? 'pri' : 'sec'}" data-casa="pb">${si.pb ? '✓ ' : ''}Obra em preto e branco</button>` : ''}</div>` : ''}</div>`;
 }
 const _renderCasa = render;
 render = function (...a) {
@@ -458,7 +462,6 @@ document.addEventListener('click', e => {
   if (b.dataset.casa === 'rot') si.rotulo = si.rotulo === v ? '' : v;
   if (b.dataset.casa === 'pb') { si.pb = !si.pb; }
   if (b.dataset.casa === 'fpos') { si.fpos = v; if (mSlot === 0) p.fpos = v; }
-  if (b.dataset.casa === 'todas') { p.casa = si.casa ?? p.casa; p.corCasa = si.corCasa || ''; if (si.fpos) p.fpos = si.fpos; for (const s of p.slides) { delete s.casa; delete s.corCasa; delete s.fpos; } toast('Estilo aplicado a todo o carrossel'); }
   casaRefaz();
 });
 document.addEventListener('input', e => { const t = e.target.closest('[data-casa-in]'); if (!t) return; slotInfo(P(), mSlot)[t.dataset.casaIn] = t.value; save(); redesenhar(); });

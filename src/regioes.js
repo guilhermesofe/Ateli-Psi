@@ -118,13 +118,15 @@ const juntaLamina = si => [si.rotulo ? si.rotulo : '', si.texto || '', si.autor 
 const _painelCasaTx = painelCasa;
 painelCasa = function (p) {
   const h = _painelCasaTx(p), si = slotInfo(p, mSlot) || {};
-  const caixa = `<div class="linha" style="margin-top:6px"><label class="peq mut" style="margin:0 0 4px;width:100%">Texto da lâmina</label><textarea data-lamtexto rows="5" style="flex:1 1 100%;min-height:96px;resize:vertical" placeholder="Escreva o texto desta lâmina">${esc(juntaLamina(si))}</textarea></div>`;
+  const caixa = `<div class="linha" style="margin-top:6px"><label class="peq mut" style="margin:0 0 4px;width:100%">Texto da lâmina <button class="mini sec lmbot" data-lamsug="m" title="Abrir sugestões de texto para esta lâmina">✦ Sugestões</button></label><textarea data-lamtexto rows="5" style="flex:1 1 100%;min-height:96px;resize:vertical" placeholder="Escreva o texto desta lâmina">${esc(juntaLamina(si))}</textarea></div>`;
   return h.replace(/<div class="linha" style="margin-top:6px"><input data-casa-in="rotulo"[\s\S]*?<\/textarea><\/div>/, caixa);
 };
 let _lamTxT = null;
+/* uma caixa de texto só em Montar: quando o modelo já mostra "Texto da lâmina", a de baixo (o mesmo texto) fica escondida e só recebe as sugestões */
+document.addEventListener('input', e => { if (e.target.id !== 'mtxt') return; const c = document.querySelector('[data-lamtexto]'); if (c) setTimeout(() => { c.value = juntaLamina(slotInfo(P(), mSlot) || {}); }, 0); });
 document.addEventListener('input', e => {
   if (!e.target.matches?.('[data-lamtexto]')) return; const p = P(); if (!p) return; const si = slotInfo(p, mSlot);
-  si.texto = e.target.value; si.rotulo = ''; si.autor = ''; if (Array.isArray(p.edLams) && typeof mSlot === 'number') p.edLams[mSlot] = si.texto;
+  si.texto = e.target.value; si.rotulo = ''; si.autor = ''; { const m = document.getElementById('mtxt'); if (m) m.value = si.texto; } if (Array.isArray(p.edLams) && typeof mSlot === 'number') p.edLams[mSlot] = si.texto;
   clearTimeout(_lamTxT); _lamTxT = setTimeout(() => { save(); try { redesenhar(); } catch (er) { } }, 250);
 });
 
@@ -150,7 +152,7 @@ function variacoesCor(hex, n = 9) {
 }
 const linhaVariacoes = (base, atual, attrs) => {
   const v = variacoesCor(base); if (!v.length) return '';
-  return `<div class="linha cvar" style="margin:4px 0 8px;gap:4px;flex-wrap:wrap;align-items:center"><span class="peq mut">Variações:</span>${v.map(c => `<button class="corb ${String(atual || '').toLowerCase() === c ? 'on' : ''}" ${attrs(c)} style="background:${c};width:20px;height:20px" title="${c}"></button>`).join('')}</div>`;
+  return `<div class="linha cvar" style="margin:4px 0 8px;gap:4px;align-items:center"><span class="peq mut">Variações:</span>${v.map(c => `<button class="corb ${String(atual || '').toLowerCase() === c ? 'on' : ''}" ${attrs(c)} style="background:${c}" title="${c}"></button>`).join('')}</div>`;
 };
 /* a cor-base das variações fica guardada enquanto se escolhe uma variação dela (senão a escala mudaria a cada clique) */
 const _varBase = {};

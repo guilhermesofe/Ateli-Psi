@@ -30,3 +30,6 @@ V.montagem = function () {
   const r = _montSemRemover.apply(this, arguments);
   return r && typeof r.then === 'function' ? r.then(tira) : tira(r);
 };
+/* "Remover imagem" só aparece quando esta lâmina, o Story ou o Reels tem imagem própria (no Story sem imagem ele não fazia nada) */
+const _renderRemImg = render;
+render = function (...a) { const r = _renderRemImg.apply(this, a); Promise.resolve(r).then(async () => { const b = document.querySelector('#view [data-act="tiraImg"]'), p = P(); if (!b || !p) return; const v = await kvGet(`img:${p.id}:${slotImg(p, mSlot)}`).catch(() => 1); if (!v) b.remove(); }); return r; };

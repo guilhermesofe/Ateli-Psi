@@ -632,7 +632,7 @@ V.montagem = () => {
   <div class="mont">
     <div class="palco"><canvas id="cv"></canvas></div>
     <div class="pan">
-      <div class="abas">${abas.map(([k, n]) => `<button class="mini ${k === mSlot ? 'on' : ''}" data-act="slot" data-k="${k}">${n}</button>`).join('')}</div>
+      <div class="abas">${abas.map(([k, n]) => `<button class="mini ${k === mSlot ? 'on' : ''}" data-act="slot" data-k="${k}" title="${typeof k === 'number' || /^\d+$/.test(k) ? 'Ver a lâmina ' + n : k === 'story' ? 'Versão para o Story' : 'Capa para o Reels'}">${n}</button>`).join('')}</div>
       <div class="solta" id="solta" tabindex="0">Solte aqui a imagem do Gemini<br><span class="peq">ou clique para escolher</span><input type="file" id="arq" accept="image/*" hidden></div>
       <div class="linha" style="margin-top:8px">${S.perfil.geminiKey ? '<button class="mini pri" data-act="gerarImg">Gerar aqui com Gemini</button>' : ''}${T ? '<button class="mini pri" data-act="trazerImg">Trazer imagem do Gemini</button>' : ''}${T ? '<button class="mini" data-act="envAtual">Enviar prompt ao Gemini</button>' : ''}<button class="mini" data-act="copAtual">Copiar prompt</button><button class="mini" data-act="gemini">Abrir Gemini</button><button class="mini sec" data-act="tiraImg">Remover imagem</button></div>
       ${p.base === 'col' ? `<label>Cor do fundo</label><div class="linha">${[...new Set([...CORES_SOLIDAS, ...p.pal])].map(c => `<button class="corb ${p.corFundo === c ? 'on' : ''}" data-act="corFundo" data-v="${c}" style="background:${c}" aria-label="Cor ${c}"></button>`).join('')}<input type="color" id="corLivre" value="${esc(p.corFundo || '#b8452f')}" style="width:44px;height:36px;padding:2px"></div>
@@ -649,7 +649,7 @@ V.montagem = () => {
       <label for="tam">Tamanho da letra: <span id="tamv">${L.tam}</span></label><input type="range" id="tam" min="30" max="120" value="${L.tam}">
       <div class="linha" style="margin-top:12px"><label class="linha" style="margin:0;color:var(--ink)"><input type="checkbox" id="veu" style="width:auto" ${L.veu ? 'checked' : ''}> Véu escuro atrás do texto</label>
       <label class="linha" style="margin:0;color:var(--ink)"><input type="checkbox" id="ital" style="width:auto" ${L.ital ? 'checked' : ''}> Itálico</label></div>
-      <div class="linha" style="margin-top:18px"><button class="pri" data-act="expUm">Salvar esta arte</button><button data-act="expTodos">Salvar o post inteiro</button></div>
+      <div class="linha" style="margin-top:18px"><button class="pri" data-act="expUm" title="Salva a imagem desta lâmina em Documentos › Ateliê Psi">Salvar esta imagem</button><button data-act="expTodos" title="Salva todas as imagens e a legenda em Documentos › Ateliê Psi">Salvar todas as imagens</button></div>
       <div class="linha" style="margin-top:8px"><button data-act="copLeg">Copiar legenda</button><button data-act="insta">Abrir Instagram</button>${T ? '<button class="sec" data-act="pasta">Abrir pasta</button>' : ''}</div>
       <p class="peq mut" style="margin-top:10px">${mSlot === 'reels' ? 'A linha tracejada mostra o recorte 3:4 que aparece no grid do perfil.' : mSlot === 'story' ? 'Sem imagem própria, o Story usa a imagem do slide 1. Ao compartilhar o post no Story, o Instagram coloca o adesivo no centro.' : 'Formato 4:5 (1080 × 1350), o maior espaço no feed.'}</p>
     </div>
@@ -928,7 +928,7 @@ V.artistas = () => {
   const wl = (wArtistas || []).filter(a => !q || norm(a.nome + ' ' + a.pais).includes(q)).slice(0, 400);
   return `<div class="topo"><div><h1>Artistas</h1><p>${Object.keys(ARTISTAS).length} artistas com perfil detalhado e milhares de outros, por movimento, direto do Wikidata.</p></div></div>
   <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fart" placeholder="Buscar artista, país, estilo..." value="${esc(fArtQ)}"></div>${B.nota}
-  <section class="pan" style="margin-bottom:18px"><div class="linha"><h2 style="flex:1">Artistas do mundo</h2><select id="wmov" style="width:auto">${MOV_WD.map(([k, n]) => `<option value="${k}" ${wMov === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>${wArtistas ? '' : '<button class="pri" data-act="wCarregar">Carregar</button>'}</div>
+  <section class="pan" style="margin-bottom:18px"><div class="linha"><h2 style="flex:1">Artistas do mundo</h2><select id="wmov" style="width:auto">${MOV_WD.map(([k, n]) => `<option value="${k}" ${wMov === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>${wArtistas ? '' : '<button class="pri" data-act="wCarregar" title="Busca na internet (Wikidata) artistas do movimento escolhido">Buscar artistas</button>'}</div>
     <p class="mut peq" style="margin:8px 0">${esc(wEstado || 'Escolha um movimento e carregue a lista.')}</p>
     ${wArtistas ? `<div class="linha" style="max-height:220px;overflow:auto">${wl.map(a => `<button class="mini ${wSel?.id === a.id ? 'pri' : 'sec'}" data-act="wMundoArt" data-id="${esc(a.id)}">${esc(a.nome)}${a.n ? ` (${esc(a.n)}–${esc(a.m)})` : ''}</button>`).join('')}</div>` : ''}
     ${wSel ? `<div style="margin-top:14px">${gradeExt()}</div>` : ''}</section>

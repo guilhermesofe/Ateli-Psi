@@ -47,7 +47,7 @@ function juntaObras() {
   h2.insertAdjacentHTML('afterend', `<p class="peq mut" style="margin:-4px 0 10px">A principal vira a imagem do post. As referências ficam guardadas para usar em outras lâminas.</p>
     <span class="rot">No post</span>${uso.length ? `<div class="obras oa-uso oa-sug">${uso.map(k => oaCard(k, '', p)).join('')}</div>` : '<p class="peq mut" style="margin:4px 0 12px">Nenhuma obra ainda: escolha uma das sugestões abaixo.</p>'}
     <span class="rot">Sugestões para o seu texto</span>
-    ${sug.length ? `<div class="oa-fila"><button class="oa-seta e" data-oaseta="-1" aria-label="Anteriores">‹</button><div class="obras oa-sug">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div><button class="oa-seta d" data-oaseta="1" aria-label="Próximas">›</button></div>`
+    ${sug.length ? `<div class="oa-fila"><button class="oa-seta e" data-oaseta="-1" title="Obras anteriores" aria-label="Anteriores">‹</button><div class="obras oa-sug">${sug.map(k => oaCard(k, mot.get(k), p)).join('')}</div><button class="oa-seta d" data-oaseta="1" title="Mais obras" aria-label="Próximas">›</button></div>`
       : '<p class="peq mut">Escreva a legenda para receber sugestões.</p>'}`);
   if (refadd) { refadd.querySelectorAll(':scope > p, :scope > .obras').forEach(x => x.remove()); [...refadd.querySelectorAll(':scope > .rot')].filter(x => !/Adicionar outra/.test(x.textContent)).forEach(x => x.remove()); }
 }

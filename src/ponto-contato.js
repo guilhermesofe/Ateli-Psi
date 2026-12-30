@@ -44,10 +44,10 @@ function pcObras(qs) {
 const pcFiguras = (ob, max = 24) => `<div class="mitobras">${ob.slice(0, max).map(([o, i]) => `<figure data-act="ampVer" data-i="${i}" title="${esc(o.t)}"><img src="miniaturas/${esc(o.q)}.webp" alt="${esc(o.t)}" loading="lazy"><figcaption class="peq">${esc(o.t)}</figcaption></figure>`).join('')}</div>${ob.length > max ? `<p class="peq mut">e mais ${ob.length - max}</p>` : ''}`;
 /* Símbolos: obras que retratam o símbolo */
 const _simbPC = V.simbolos;
-V.simbolos = () => _simbPC().replace(/<div class="obra"><b>([^<]+)<\/b>/g, (m, nome) => {
-  const s = SIMBOLOS.find(x => esc(x[1]) === nome); if (!s) return m;
+V.simbolos = () => _simbPC().replace(/(<div class="obra"><b>([^<]+)<\/b>)( <button[^>]*data-act="relSimb"[^>]*>[^<]*<\/button>)?/g, (tudo, m, nome, bt = '') => {
+  const s = SIMBOLOS.find(x => esc(x[1]) === nome); if (!s) return tudo;
   const ob = pcObras(SIM_OB[s[0]]);
-  return m + (ob.length ? `<details style="margin-top:6px"><summary class="peq"><b>Obras que retratam (${ob.length})</b></summary>${pcFiguras(ob)}</details>` : '');
+  return m + (ob.length ? `<details style="margin-top:6px"><summary class="peq"><b>Obras que retratam (${ob.length})</b></summary>${pcFiguras(ob)}${bt}</details>` : bt); /* um botão só: a busca no Acervo fica dentro da lista das obras */
 });
 
 /* Cartão do trecho na Biblioteca (pedido do Arthur, 16/12): obras que retratam o mito ou o símbolo do trecho,
