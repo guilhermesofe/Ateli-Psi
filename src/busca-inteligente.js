@@ -20,6 +20,8 @@ const _CONC_OBRA = [
   [/^(puer|puer aeternus|eterno adolescente|eterna crianca)$/, ['asas'], ['icaro', 'narciso', 'puer'], [], 'crianca'],
   [/^(senex|velho sabio)$/, ['velho', 'saturno', 'ampulheta'], ['senex', 'saturno', 'hermitao'], [], 'tempo'],
   [/^(grande mae|mae arquetipica|mae terrivel|complexo materno)$/, ['mae'], ['grande-mae', 'demeter', 'medusa'], [], 'mae'],
+  [/^(mae devoradora|mae negativa|mae ma)$/, ['serpente', 'caverna'], ['medusa'], ['Medo'], '', / (medusa|medeia|medea|lilith|lamia|gorgon\S*|gorgona) /],
+  [/^(acrofobia|medo de alturas?|vertigem|vertigens)$/, ['torre', 'montanha'], ['icaro'], ['Medo'], ''],
   [/^(trickster|malandro|embusteiro)$/, ['mascara'], ['hermes'], [], ''],
   [/^(narcisismo|narcisista)$/, ['espelho', 'narciso'], ['narciso', 'eco'], [], 'narcisismo'],
   [/^(projecao|projecoes)$/, ['espelho', 'sombra'], ['narciso', 'eco'], [], 'narcisismo'],
@@ -49,6 +51,7 @@ const _PAL_VIDA = [
   [/^(dinheir|riquez|gananc|avarent|avarez|avaro|divida|endividad|falencia|pobrez)/, ['balanca'], ['midas'], [], '', / (avarent\S*|avareza|avarice|miser|money|midas|moedas?|dinheiro|cambista|mendig\S*|beggars?|wealth) /, / (avarent\S*|avareza|moedas?(?! italiana)|(?<!ter )dinheiro|usurari\S*|ganancia|pobreza) /],
   [/^(recomec|renasc|ressurg)/, ['fenix', 'borboleta', 'ovo', 'ponte'], ['fenix', 'persefone'], ['Esperança', 'Alívio'], 'transformacao', / (ressurrei\S*|resurrection|primavera|spring|amanhecer|aurora|dawn|sunrise|nascer do sol) /, / (recomeco|renasce|renascer|nova vida|ressurreicao) /],
   [/^(trabalh|emprego|servico$)/, ['relogio', 'pedra', 'trigo'], ['sisifo', 'atlas'], ['Cansaço'], 'inercia'],
+  [/^(voar|voava|voando|voei|voos?)$/, ['asas', 'passaro'], ['icaro'], [], 'liberdade', / (voo|voando|voar|flying|flight|icar[ou]|icarus) /, / (voo|voando|voar|voa|voam) /],
   [/^(liberdade|livre$|libert)/, ['passaro', 'asas', 'cavalo'], ['icaro'], ['Coragem', 'Alívio'], 'liberdade'],
   [/^(segredo|esconder|escondo)/, ['veu', 'mascara', 'chave', 'porta'], [], ['Vergonha', 'Desconfiança'], 'sombra'],
   [/^(despedida|adeus|partir|partiu)/, ['barco', 'caminho', 'mar'], ['ulisses'], ['Saudade', 'Tristeza', 'Luto'], 'morte'],
@@ -58,11 +61,13 @@ const _PAL_VIDA = [
 /* raiz curta e igual para as formas da palavra: trabalhar, trabalho, trabalhando → traba */
 const _biRaiz = w => w.length > 5 ? w.slice(0, 5) : w.replace(/[aeo]s?$|s$/, '');
 const _BI_VAZIAS = new Set('demais nunca sempre ainda tudo nada nem nao ser sou sao estar estou esta foi era tem tenho ter vou vai fico ficar fica faz fazer faco coisa coisas gente pessoa pessoas todo toda todos todas dia vida viver vivo outro outra quem quando onde como porque alguem ninguem depois antes hoje agora consigo quero preciso posso sinto sentir parece'.split(' '));
+/* cinco letras iguais não bastam em palavra longa: "designação" não é "desigual" */
+const _biMesma = (a, b) => { if (a.length < 6 && b.length < 6 && /[oe]$/.test(a) && /[oe]$/.test(b) && a.at(-1) !== b.at(-1)) return false; /* preço não é prece */ let i = 0; while (i < a.length && a[i] === b[i]) i++; return i >= Math.min(6, Math.min(a.length, b.length) - 2); };
 const _biPals = s => nB(s).trim().split(' ').filter(w => w.length > 1 && !VIV_VAZIAS.has(w));
 let _biViv = null;
 function _biPrep() {
   if (_biViv?.n === VIV.length) return _biViv;
-  const l = VIV.map(v => ({ v, ex: [v.n, ...v.ex].map(x => [...new Set(_biPals(x).map(_biRaiz))]) })), df = new Map();
+  const l = VIV.map(v => ({ v, ex: [v.n, ...v.ex].map(x => [...new Set(_biPals(x).map(_biRaiz))]), pl: [v.n, ...v.ex].map(_biPals) })), df = new Map();
   for (const y of l) for (const r of new Set(y.ex.flat())) df.set(r, (df.get(r) || 0) + 1);
   return (_biViv = { n: VIV.length, l, df });
 }
@@ -75,8 +80,8 @@ function vivenciasProximas(q, max = 3) {
   const total = qs.reduce((s, r) => s + pq(r), 0) || 1, exatas = new Map(vivenciasDoTexto(q, 5).map(r => [r.v.id, r.h]));
   return l.map(y => {
     let v = 0;
-    for (const ex of y.ex) {
-      const em = qs.filter(r => ex.includes(r)); if (!em.length || (fortes.length && !em.some(r => !fraca.has(r)))) continue;
+    for (const [j, ex] of y.ex.entries()) {
+      const em = qs.filter(r => ex.includes(r) && pals.some(p => _biRaiz(p) === r && y.pl[j].some(w => _biRaiz(w) === r && _biMesma(p, w)))); if (!em.length || (fortes.length && !em.some(r => !fraca.has(r)))) continue;
       const a = em.reduce((s, r) => s + pq(r), 0), tot = ex.reduce((s, r) => s + peso(r), 0);
       v = Math.max(v, .65 * a / total + .35 * em.reduce((s, r) => s + peso(r), 0) / tot);
     }
@@ -142,8 +147,10 @@ filtraAmp = function () {
       ant = _filtraAmpMotor(); if (dita) return ant;
       /* poucas obras com a palavra ("burnout", "abandono"): elas vêm primeiro e, depois, as que têm o sentido dela */
       const I = window._ampInfo, lit = I ? I.lit + I.emo : ant.length;
-      if (lit >= 12 || (I && !I.emo && !vivenciasProximas(q, 1).length && !_PAL_VIDA.some(x => x[0].test(nB(q).trim())) && ant.length)) return ant;
-      ant = ant.slice(0, lit); ant.lit = lit;
+      /* duas ou três palavras e quase nenhuma obra com todas ("voz interior"): vale o sentido, não uma palavra solta */
+      const solta = I && I.todas != null && I.todas < 5;
+      if (!solta && lit >= 12 || (!solta && I && !I.emo && !vivenciasProximas(q, 1).length && !_PAL_VIDA.some(x => x[0].test(nB(q).trim())) && ant.length)) return ant;
+      const nA = solta ? I.todas : lit; ant = ant.slice(0, nA); ant.lit = nA;
       /* dinheiro, preguiça…: a palavra solta na descrição não basta para vir na frente; quem ordena é o assunto */
       if (_PAL_VIDA.some(x => x[5] && x[0].test(nq.trim()))) ant = [];
     }

@@ -8,6 +8,11 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
+### Feito em 30/12
+- **OC 17** no app (153 legendas).
+- **Ligações a mitos e símbolos:** 36 gravadas como número e 3 a trechos que não existem foram tiradas; 653 a conferir em `dados/ligacoes-suspeitas.md` (filtro automático; não tirar sem o Arthur mandar). Restam em `simbolos-trechos.json`/`mitos-trechos.json` 12 chaves sem página no app (Projeção, Anima, Animus, Self, Mana, Alquimia, Ísis e Osíris…): não aparecem em lugar nenhum.
+- **Pesquisa, o que vem na frente:** palavras longas com só 5 letras iguais não contam mais como a mesma ("designação" ≠ "desigual"); duas ou três palavras que nenhuma obra tem juntas são buscadas pelo sentido; "sem" e afins não contam como assunto; autor, título de livro e grego funcionam na Biblioteca; símbolo com a palavra no nome vem primeiro. Teste: `node dados/ferramentas/testes-app/2712/ordem.js` (21 casos).
+
 ### Feito em 28/12
 | Assunto | O que mudou | Onde |
 |---|---|---|

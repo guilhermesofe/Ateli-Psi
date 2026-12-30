@@ -53,6 +53,7 @@ const _EQUIV = [
   [/^(neurose|neuroses)$/, 'neuroses?|neurotic[oa]s?|neurotizad[oa]s?'],
   [/^(esquizofrenia)$/, 'esquizofrenias?|esquizofrenic[oa]s?|dementia praecox|demencia precoce'],
   [/^(medusa|medusas)$/, 'medusas?|aguas? vivas?'],
+  [/^(acrofobia|medo de alturas?|vertigem|vertigens)$/, 'acrofobia|medo de alturas?|vertige(?:m|ns)|vertiginos[oa]s?'],
   /* palavras do dia a dia: a mesma coisa dita de outro jeito (inveja e ciúme, luto e tristeza continuam separados) */
   [/^(cobra|cobras|serpente|serpentes|vibora|viboras)$/, 'cobras?|serpentes?|viboras?|serpentin[oa]s?'],
   [/^(solidao|solitario|solitaria|sozinho|sozinha|isolamento)$/, 'solidao|solidoes|solitari[oa]s?|sozinh[oa]s?|isolamento'],
@@ -92,7 +93,9 @@ function _gruposSin() {
   _GRUPOS = { n: SINON.size, m }; return m;
 }
 function variantesBusca(q) {
-  const lit = nB(q).trim().split(' ').filter(w => w.length > 2 && !(typeof PARE_TX !== 'undefined' && PARE_TX.has(w)));
+  const lit0 = nB(q).replace(/ sem (motivo|razao|causa|explicacao|porque) /, ' ').trim().split(' ').filter(w => w.length > 2 && !(typeof PARE_TX !== 'undefined' && PARE_TX.has(w)));
+  /* "tristeza sem motivo": o "sem" não é assunto; só conta se a busca não tiver outra palavra */
+  const cheias = lit0.filter(w => !_VAZIAS.has(w)), lit = cheias.length ? cheias : lit0;
   const g = _gruposSin(), sin = new Set();
   for (const w of lit) { const c = SINON.get(w) || w; (g.get(c) || []).forEach(x => x !== w && sin.add(x)); }
   return { lit, sin: [...sin].filter(w => w.length > 2) };
@@ -171,7 +174,7 @@ filtraAmp = function () {
     .filter(y => y.v || (!emoQ && y.x[0].temas.some(t => xq.temas.includes(t))))
     .filter((y, _, l) => !(gr.length > 1 && (l._n ??= l.filter(z => z.v >= 10).length) >= 5) || y.v >= 10)
     .sort((a, b) => b.v - a.v || a.k - b.k);
-  window._ampInfo = { q: ampQ, emo: emoQ ? r.filter(y => y.v && y.v < 1 && emoV(y.x[0])).length : 0, emoN: emoQ, lit: r.filter(y => y.v && !(emoQ && y.v < 1)).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
+  window._ampInfo = { q: ampQ, todas: gr.length > 1 ? r.filter(y => y.v >= 10).length : null, emo: emoQ ? r.filter(y => y.v && y.v < 1 && emoV(y.x[0])).length : 0, emoN: emoQ, lit: r.filter(y => y.v && !(emoQ && y.v < 1)).length, tema: r.filter(y => !y.v).length, temas: xq.temas };
   return r.map(y => y.x);
 };
 
@@ -198,6 +201,7 @@ const _PERTO = [
   [/^(perfeccionis(mo|ta)|perfeicao excessiva)$/, 'ser perfeit[oa]s?|perfeito demais|(?:ideal|desejo|busca|ansia) d[ea] perfeicao|perfeicao e (?:a )?(?:inteireza|integralidade)|perfeicao esteril|exigimos demais|imitador do perfeito', 'ser perfeito, a perfeição'],
   [/^(autossabotagem|autosabotagem|auto sabotagem|sabotagem|se sabotar|me saboto)$/, 'autodestru(?:icao|tiv[oa]s?)|(?:voltar|voltam|volta|trabalhar|constantemente) (?:se )?contra si mesm[oa]s?', 'autodestruição, voltar-se contra si mesmo'],
   [/^(procrastinacao|procrastinar|procrastino)$/, 'preguica|preguicos[oa]s?|indolencia|inercia(?! d[oa] )|vida provisoria|adiar|comodismo', 'inércia, preguiça, vida provisória'],
+  [/^(acrofobia|medo de alturas?)$/, 'vertigens?|vertiginos[oa]s?|abismos?', 'vertigem, abismo'],
   [/^sizigias?$/, '(?:anima e (?:o )?animus|animus e (?:a )?anima)|(?:par|casal) divino', 'anima e animus, par divino']];
 /* menor distância, em letras, entre as palavras no texto */
 const _janela = (n, ws) => {
@@ -282,6 +286,8 @@ const _IDEIAS = [
   [/^(mostr|expres)/, ['mostrar', 'expressar', 'expressao', 'exprimir', 'reprim', 'repress']],
   [/^(sonh)/, ['sonho', 'sonhei', 'sonhou', 'oniric']],
   [/^(cai|caindo|queda)/, ['caindo', 'cair=', 'queda', 'cai=', 'caiu=', 'afund']],
+  [/^(voar|voava|voando|voei|voo|voos)$/, ['voar=', 'voava', 'voando', 'voo=', 'voos=', 'voou=', 'alad', 'levit']],
+  [/^correspondid/, ['nao correspondid', 'rejeitad', 'rejeic', 'desprezad', 'repudiad', 'amor infeliz']],
   [/^mar$/, ['mar=', 'mares=', 'oceano', 'marinh', 'maritim']],
   [/^(trai|traid|traic)/, ['traic', 'traid', 'traiu', 'infidel', 'adulter']],
   [/^(ansios|ansied|angusti)/, ['ansied', 'ansios', 'angusti']], [/^(triste|depress|deprim)/, ['triste', 'depress', 'deprim', 'melancoli']]];
@@ -436,4 +442,30 @@ jListaCit = function () {
   if (typeof jQ === 'undefined' || !jQ.trim()) return l;
   const n = jListaCit.n || 0; jListaCit.mais = n > jMaxCit;
   return l.slice(0, Math.min(n, jMaxCit));
+};
+
+/* Biblioteca: grego como está no livro; nome de autor ou título de livro traz os trechos daquele livro */
+const _nGr = s => String(s).normalize('NFD').replace(/[\u0300-\u036f\u0345]/g, '').toLowerCase().replace(/ς/g, 'σ');
+let _livN = null;
+function _livrosDaBusca(q) {
+  if (typeof TL === 'undefined' || !TL) return null; const n = nB(q).trim(); if (n.length < 4) return null;
+  if (_livN?.t !== TL) _livN = { t: TL, l: Object.entries(TL.livros).map(([k, v]) => { const m = v.match(/^(.*?)(?:\(([^()]*)\))?\s*$/); return [k, nB(m[1]), / OC \d|^OC/.test(m[2] || '') || /\(OC/.test(v) ? ' c g jung ' : nB(m[2] || '')]; }) };
+  const autor = _livN.l.filter(x => x[2].includes(' ' + n + ' ')).map(x => x[0]);
+  if (autor.length) return { ids: new Set(autor), autor: true };
+  /* título: a busca tem de cobrir quase todo o nome ("inconsciente coletivo" é conceito, não é o livro) */
+  const pal = s => nB(s).trim().split(' ').filter(w => w.length > 3), qt = pal(q);
+  const tit = qt.length > 1 ? Object.entries(TL.livros).filter(([, v]) => v.replace(/\([^()]*\)\s*$/, '').split(/[:–—]/).some(p => { const ps = pal(p); return ps.length > 1 && nB(p).includes(' ' + n + ' ') && qt.length / ps.length >= .7; })).map(x => x[0]) : [];
+  return tit.length ? { ids: new Set(tit), autor: false } : null;
+}
+const _jListaCitNomes = jListaCit;
+jListaCit = function () {
+  const q = typeof jQ === 'undefined' ? '' : jQ.trim(); if (!q) return _jListaCitNomes();
+  const fim = r => { jListaCit.perto = null; jListaCit.semPalavra = false; jListaCit.n = r.length; jListaCit.mais = r.length > jMaxCit; return r.slice(0, jMaxCit); };
+  if (/[\u0370-\u03ff\u1f00-\u1fff]/.test(q)) { const g = _nGr(q); return fim(todasCitacoes().map((c, i) => [c, i]).filter(([c]) => _nGr(c[0] + ' ' + (c.tl?.tit || '')).includes(g))); }
+  const L = _livrosDaBusca(q); if (!L) return _jListaCitNomes();
+  const max = jMaxCit; let l; try { jMaxCit = 1e6; l = _jListaCitNomes(); } finally { jMaxCit = max; }
+  const doLivro = todasCitacoes().map((c, i) => [c, i]).filter(([c]) => c.tl && L.ids.has(c.tl.l));
+  /* título que também é conceito ("tipos psicológicos"): primeiro quem fala dele; a busca por palavra solta não entra */
+  const nq = nB(q), diz = l.filter(([c]) => (_nTxt(c) + _nTit(c)).includes(nq)), [a, b] = L.autor ? [doLivro, diz] : [diz, doLivro], ja = new Set(a.map(x => x[1]));
+  return fim([...a, ...b.filter(x => !ja.has(x[1]))]);
 };
