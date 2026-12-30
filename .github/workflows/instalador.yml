@@ -46,16 +46,12 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Atelie-Psi-instalador-Windows
-          path: |
-            src-tauri/target/release/bundle/nsis/*.exe
-            src-tauri/target/release/bundle/msi/*.msi
+          path: src-tauri/target/release/bundle/nsis/*.exe
       - name: Publicar a versão (Releases)
         uses: softprops/action-gh-release@v2
         with:
           tag_name: instalador-${{ env.VERSAO }}
           name: Ateliê Psi ${{ env.VERSAO }}
           target_commitish: ${{ github.sha }}
-          body: 'Instalador gerado do main (commit ${{ github.sha }}). Para atualizar: desinstale a versão anterior se ela for 1.0.0; daqui em diante cada versão nova substitui a anterior.'
-          files: |
-            src-tauri/target/release/bundle/nsis/*.exe
-            src-tauri/target/release/bundle/msi/*.msi
+          body: 'Instalador gerado do main (commit ${{ github.sha }}). O instalador desinstala a versão anterior automaticamente antes de instalar. Depois de instalado, o programa aparece em Adicionar/Remover Programas com seu próprio desinstalador.'
+          files: src-tauri/target/release/bundle/nsis/*.exe

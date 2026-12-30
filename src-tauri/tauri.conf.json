@@ -27,8 +27,7 @@
   "bundle": {
     "active": true,
     "targets": [
-      "nsis",
-      "msi"
+      "nsis"
     ],
     "publisher": "Ateliê Psi",
     "shortDescription": "Arte, psicologia e Instagram",
@@ -45,10 +44,9 @@
         "languages": [
           "PortugueseBR"
         ],
-        "installMode": "currentUser"
-      },
-      "wix": {
-        "language": "pt-BR"
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "displayLanguageSelector": false
       }
     }
   }
