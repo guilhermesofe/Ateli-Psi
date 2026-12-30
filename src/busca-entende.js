@@ -11,13 +11,13 @@
 _FRASES.unshift(
   [/\b(sindrome d[aeo]s? impostora?|impostora?s?|(me sinto|sou|ser) (uma )?(fraude|farsa)|nao (me )?sinto (que )?mereco|nao sou bo[am] o (suficiente|bastante))\b/, [['impostor', 'fraude', 'desvaloriza', 'inferioridade', 'autoestima', 'nao valho', 'nao mere', 'capataz', '~insegur', '~incapaz', '~grandios']], 1],
   [/\b(burn ?out|esgotamento( (mental|profissional|emocional))?|exaust(ao|[oa])|esgotad[oa]|sobrecarga|sobrecarregad[oa])\b/, [['burnout', 'esgotad', 'esgotament', 'exaust', 'sobrecarg', 'sobrecarreg', 'fadiga', 'estresse', 'stress', 'cansac', '~capataz', '~workahol']], 1],
-  [/\bninho vazio\b/, [['deixar o ninho', 'abandonar o ninho', 'separar se dos filhos', 'filhos adultos', 'filhos crescid', 'deixar os filhos', 'filhos saem', 'filhos se vao', 'perder os filhos', 'filho parte', 'demeter', '~desligamento', '~desprend']], 1],
+  [/\bninho vazio\b|\bfilh[oa]s? (saiu|sairam|foi embora|foram embora|foi morar|cresceu|cresceram|casou)( de casa| fora)?\b/, [['deixar o ninho', 'abandonar o ninho', 'separar se dos filhos', 'filhos adultos', 'filhos crescid', 'deixar os filhos', 'filhos saem', 'filhos se vao', 'perder os filhos', 'filho parte', 'demeter', '~desligamento', '~desprend']], 1],
   [/\bcrise d(os|e) (30|40|50|trinta|quarenta|cinquenta)( anos)?\b|\bcrise d[ae] meia idade\b/, [['meia idade', 'meio da vida', 'metade da vida', 'segunda metade', 'quarenta anos', 'cinquenta anos', 'quarta decada', 'entardecer da vida', 'meio dia da vida']], 1],
   [/\b(redes? socia(l|is)|instagram|facebook|tik ?tok|whatsapp|likes|curtidas|seguidores|influencer|influenciador[ae]?s?)\b/, [['persona=', 'papel social', 'opiniao dos outros', 'opiniao publica', 'olhar dos outros', 'aprovacao', 'aparencias', 'prestigio', 'ser vist', 'aplauso', '~mascara', '~massa=', '~coletiv']], 1],
   [/\b((vicio|viciad[oa]|dependencia) (em|no|n[ao]s?|de|do) )?(celular|smartphone|internet|telas?|videogames?|jogos?|games?)\b(?= |$)/, [['vicio', 'viciad', 'toxicoman', 'compuls', 'dependen', 'distrac', '~internet', '~telefone', '~televis', '~fuga=']], 1],
   [/\bdependencia (emocional|afetiva)\b|\bdependente emocional(mente)?\b|\bco ?dependencia\b/, [['dependencia', 'dependente', 'simbio', 'fusao', 'apego', 'agarra', '~separacao', '~autonomia'], ['amor', 'afet', 'relacionament', 'vinculo', 'mae=', 'parceir', 'emocion']], 1],
   [/\b(relac(ao|oes)|relacionamentos?|amor(es)?|casamento|namoro|homem|mulher|pessoas?) (toxic[oa]s?|abusiv[oa]s?)\b/, [['relacionament', 'casament', 'parceir', 'casal=', 'marido', 'esposa', 'amor='], ['toxic', 'abus', 'destrutiv', 'agressor', 'vitima', 'humilha', 'submiss', 'dominad', 'sadomasoq', 'masoquis', 'controla', 'violen', 'barba azul', '~poder=']], 1],
-  [/\b(gas ?lighting|manipulac(ao|oes)|manipulador[ae]?s?|manipula)\b/, [['manipul', 'chantag', 'enlouquec', 'distorc', 'dominador', 'faz se de vitima', '~agressor', '~engana']], 1],
+  [/\b(gas ?lighting|manipulac(ao|oes)|manipulador[ae]?s?|manipula)\b/, [['manipul', 'chantag', 'faz se de vitima', 'projeta a culpa', 'por a culpa no outro', 'culpa sobre outrem', 'agressor', '~distorc']], 1],
   [/\b(crianca (interior|interna)|minha crianca|crianca ferida)\b/, [['crianca interior', 'crianca interna', 'crianca dentro', 'crianca divina', 'crianca eterna', 'crianca que fomos', 'crianca que fui', 'crianca em nos', 'crianca no adulto', 'arquetipo da crianca', 'motivo da crianca', 'crianca abandonada', 'infantil no adulto', 'crianca ferida']], 1],
   [/\b(nao (sai|saem|consigo sair|sair) d[ea] casa( dos pais)?|sair da casa dos pais|filho adulto|filh[oa] de 30 anos)\b/, [['casa dos pais', 'casa paterna', 'casa materna', 'separar se dos pais', 'separar se da mae', 'desligar se dos pais', 'dependencia dos pais', 'preso a mae', 'presa a mae', 'puer=', 'eterno adolescente', 'complexo materno', 'filhinho da mamae', 'laco com a mae', 'infantilism']], 1],
   [/\b((ama|amar|amo|amam|amava) demais|amor demais)\b/, [['ama demais', 'amar demais', 'amor cego', 'sacrifica se pel', 'por amor a ele', 'entregar se', 'paixao', 'apaixon', 'idealiza', 'dependen', '~renuncia']], 1],
@@ -33,8 +33,11 @@ _FRASES.unshift(
   [/\bnao (consigo )?(chor\w+)\b/, [['chor', 'lagrima'], ['homem=', 'homens=', 'meninos=', 'masculin', 'nao chor', 'incapaz de chorar', 'reprim', 'sem lagrimas', 'endurec', 'nao conseg']], 1],
   [/\b(minha|a) mae (me )?(control\w+|sufoc\w+|prende|domina\w*|manda)\b|\bmae (controladora|possessiva|superprotetora|toxica|narcisista|sufocante|dominadora)\b/, [['mae=', 'matern'], ['devorador', 'devora', 'possessiv', 'prende', 'domina', 'controla', 'superproteg', 'sufoca', 'mae terrivel', 'nao larga', 'agarra', 'complexo materno negativ']], 1],
   [/\b(meu|o) pai (nunca|nao|jamais) (me )?(elogi\w+|reconhec\w+|quis|amou|viu|abrac\w+|falou)( comigo)?\b|\bpai (ausente|frio|distante|autoritario)\b|\baprovacao do (meu )?pai\b/, [['pai=', 'patern'], ['ausen', 'reconhec', 'elogi', 'aprovac', 'sever', 'autoritari', 'complexo patern', 'frio=', 'distante', 'decepcion', 'abandon']], 1],
-  [/\b(vontade de |quero |queria )(sumir|desaparecer|fugir( de tudo)?|largar tudo)\b/, [['fuga=', 'fugir', 'fugia', 'desaparec', 'retirar se', 'isolar se', 'retraimento', 'retirada', 'desistir', 'desejo de morte', 'cansaco de viver']], 1],
-  [/\b(nao (aguento|suporto|gosto|quero)( mais)?|odeio|cansad[oa] d[oe]|infeliz n[oa]) (o |a |do |da |de |no |na )?(meu |minha |mais )*(trabalho|emprego|profissao|servico|carreira)\b/, [['trabalho=', 'emprego', 'profiss', 'carreira', 'vocacao'], ['cansac', 'exaust', 'esgotad', 'sobrecarg', 'sem sentido', 'tedio', 'vocacao', 'infeliz', 'insatisf', 'capataz', 'sucesso', 'obrigac']], 1],
+  [/\b(vontade de |quero |queria )(sumir|desaparecer|fugir( de tudo)?|largar tudo)\b/, [['fuga=', 'fugir', 'foge=', 'retirar se', 'isolar se', 'retraimento', 'retirar se do mundo', 'desistir', 'desejo de morte', 'cansaco de viver', '~solidao', '~isolament', '~refugi']], 1],
+  [/\b(nao (aguento|suporto|gosto|quero)( mais)?|odeio|cansad[oa] d[oe]|infeliz n[oa]) (o |a |do |da |de |no |na )?(meu |minha |mais )*(trabalho|emprego|profissao|servico|carreira)\b/, [['trabalho=', 'trabalhar', 'emprego', 'profiss', 'carreira'], ['cansac', 'cansad', 'exaust', 'esgotad', 'esgotam', 'sobrecarg', 'sobrecarreg', 'sem sentido', 'tedio', 'infeliz', 'insatisf', 'capataz', 'workahol', 'escravo do', 'obrigado a trabalhar', '~frustr', '~monoton', '~ocio=']], 1],
+  [/\b(minha vida|meu mundo|tudo) (virou( de cabeca para baixo)?|desab\w*|desmoron\w*|caiu|ruiu)( na minha cabeca| em cima de mim)?\b|\b(virou )?de cabeca para baixo\b|\bperdi o chao\b/, [['desmoron', 'desorienta', 'desabou', 'desaba=', 'crise=', 'colapso', 'reviravolta', 'chao sob os pes', 'perder o chao', 'torre fulminada', '~catastrof', '~caos='], ['vida=', 'transforma', 'mudanca', 'consciencia=', 'eu=']], 1],
+  [/\b(perdi|sem|nao tenho( mais)?|falta de) (a )?vontade de (viver|nada)\b|\bnada (mais )?(faz|tem) (mais )?(sentido|graca)\b|\bcansad[oa] (da vida|de viver)\b/, [['sem sentido', 'perda de sentido', 'falta de sentido', 'desejo de morrer', 'nao queria mais viver', 'cansaco de viver', 'desespero', 'desesper', 'suicid', 'apatia', 'depress', 'melancol', 'vazio existencial']], 1],
+  [/\bninguem (me )?(entende|compreende|escuta|ouve|ve)\b|\bnao me (entendem|compreendem|escutam|ouvem|veem)\b/, [['incompreen', 'mal compreend', 'mal entendid', 'nao me compreend', 'nao me entend', 'nao e compreendid', 'ser compreendid', 'sentir se compreendid', 'solidao', 'solitari', 'isolament']], 1],
   [/\bfalta de sentido\b|\b(perdi|perder|sem|encontrar|achar|buscar|qual)( o)? sentido( da vida| de viver)?\b|\bvida (nao tem|sem|nao faz) sentido\b|\bvazio existencial\b/, [['sentido da vida', 'sem sentido', 'falta de sentido', 'perda de sentido', 'sentido para a vida', 'vazio existencial', 'ausencia de sentido', 'vontade de sentido', 'vida tem sentido', 'sentido de sua vida', 'sentido da sua vida', 'significado da vida', 'vida sem significado']], 1]);
 _IDEIAS.push(
   [/^narcis/, ['narcis', 'grandios', '~vaidad', '~amor proprio']], [/^autoestima$/, ['autoestima', 'amor proprio', 'valor proprio', 'autovaloriz', '~inferioridade', '~autoconfianca']],
@@ -167,16 +170,40 @@ const _vJungEnt = V.jung;
 V.jung = function () { const h = _vJungEnt.apply(this, arguments), n = jQ ? _notaEnt(jListaCit.ent) : ''; return n ? h.replace(/(<h2 style="margin:20px 0 10px">[\s\S]*?<\/h2>)/, (m) => m + n) : h; };
 
 /* Acervo */
+/* "mulher com vestido vermelho", "uma criança brincando na praia": o que se vê, em 4 ou mais palavras.
+   Sem as palavras de ligação ficam 2 ou 3; havendo obras com todas, é a busca do que o quadro mostra. */
+const _filtraAmpVe = filtraAmp;
+filtraAmp = function () {
+  const q0 = String(ampQ || '').trim(), n = nB(q0).trim().split(' ');
+  if (n.length > 3 && n.length < 9 && !/[.!?;\n]/.test(q0) && !n.some(w => /^(eu|me|meu|minha|meus|minhas|nao|sem|perdi|estou|tenho|sou|quero|sinto|nunca|sonhei|medo|porque|vontade)$/.test(w))) {
+    const c = n.filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && !/^(perto|junto|cima|baixo|dentro|frente|lado|sobre|entre)$/.test(w));
+    if (c.length > 1 && c.length < 4) { try { ampQ = c.join(' '); const l = _filtraAmpVe(); if (window._ampInfo?.todas >= 3) { _ampInfo.q = q0; return l; }
+      /* quase nenhuma obra tem as três coisas: primeiro as que têm todas, depois as que têm duas delas */
+      if (c.length === 3 && c.filter(w => _acao(w).length).length > 1) { const r = window._ampInfo?.todas ? l.slice(0, _ampInfo.todas) : [], ja = new Set(r.map(x => x[1]));
+        for (const par of [[0, 1], [1, 2], [0, 2]]) { ampQ = par.map(k => c[k]).join(' '); const m = _filtraAmpVe(); for (const x of m.slice(0, Math.min(30, window._ampInfo?.todas || 0))) if (!ja.has(x[1])) { ja.add(x[1]); r.push(x); } }
+        if (r.length >= 3) { window._ampSmart = null; window._ampInfo = null; return r; } } } finally { ampQ = q0; } }
+  }
+  const l = _filtraAmpVe(); if (l.length || !q0 || n.length > 9) return l;
+  /* nenhuma obra tem a palavra ("xamanismo"): as que têm palavra de sentido próximo e, depois, os símbolos e mitos dos trechos que falam disso */
+  const c = n.filter(w => w.length > 3 && !_VAZIAS.has(w) && !PARE_TX.has(w)); if (!c.length) return l;
+  const eq = c.flatMap(w => { const g = _EQUIV.find(x => x[0].test(w)); return g ? [new RegExp(' (?:' + g[1] + ') ')] : []; }), pt = c.flatMap(pertoDe), k = new Map(_biPonte(q0).map((x, i) => [x, 3 - i * .5]));
+  ampQ = ''; let r; try { r = _filtraAmpVe(); } finally { ampQ = q0; }
+  r = r.map((x, i) => { const o = x[0], t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || ''));
+    let v = eq.some(e => e.test(b)) ? 8 : 0; for (const w of pt) v += _temW(t, w) ? 3 : _temW(b, w) ? 1.5 : 0;
+    for (const s of OBRA_SIM.get(o.q) || []) v += k.get('s' + s) || 0; for (const s of OBRA_MIT.get(o.q) || []) v += k.get('m' + s) || 0; return { x, v, i }; }).filter(y => y.v >= 4).sort((a, b) => b.v - a.v || a.i - b.i).slice(0, 60);
+  window._ampInfo = window._ampSmart = null; window._ampPerto = r.length ? q0 : ''; return r.map(y => y.x);
+};
+
 const _filtraAmpEnt = filtraAmp;
 filtraAmp = function () {
-  const q0 = ampQ, E = q0 && q0.trim() ? entendeEscrita(q0, true) : null; window._ampEnt = E; if (!E || (E.q === q0.trim() && !E.exato)) return _filtraAmpEnt();
+  const q0 = ampQ, E = q0 && q0.trim() ? entendeEscrita(q0, true) : null; window._ampEnt = E; window._ampPerto = ''; if (!E || (E.q === q0.trim() && !E.exato)) return _filtraAmpEnt();
   try {
     if (E.exato) { ampQ = ''; const l = _filtraAmpEnt().filter(([o]) => (o._bn || (o._bn = nB(o.busca || ''))).includes(' ' + E.exato + ' ')); window._ampInfo = window._ampSmart = null; return l; }
     ampQ = E.q; return _filtraAmpEnt();
   } finally { ampQ = q0; if (window._ampInfo) _ampInfo.q = q0; if (window._ampSmart) _ampSmart.q = q0; }
 };
 const _vistaAmpEnt = vistaAmp;
-vistaAmp = function () { const h = _vistaAmpEnt(), n = ampQ ? _notaEnt(window._ampEnt) : ''; return n ? h.replace(/<p class="mut peq accont"|<div class="acvazio">/, m => n + m) : h; };
+vistaAmp = function () { const h = _vistaAmpEnt(), n = ampQ ? _notaEnt(window._ampEnt) + (window._ampPerto ? `<p class="mut peq entnota">Nenhuma obra tem “${esc(window._ampPerto)}” na ficha. Estas são de assunto próximo, pelos trechos dos livros que falam disso.</p>` : '') : ''; return n ? h.replace(/<p class="mut peq accont"|<div class="acvazio">/, m => n + m) : h; };
 
 /* o vocabulário (meio segundo) fica pronto quando a caixa de busca é clicada, para não pesar na abertura */
 document.addEventListener('focusin', e => { if (/^(jq|ampq)$/.test(e.target.id || '')) setTimeout(() => { try { if (TL && CITACOES0._tl && AMP.length) _vocab(); } catch (er) { } }, 60); });

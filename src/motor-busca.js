@@ -95,13 +95,20 @@ function _gruposSin() {
   _GRUPOS = { n: SINON.size, m }; return m;
 }
 /* o que a figura está fazendo: "lendo" acha leitura, leitora, lê ("velho lendo", "mulher dormindo") */
-const _ACOES = [[/^(lendo|ler|leitura|leitora?|le)$/, ['lendo', 'leitura', 'leitora', 'leitor', 'reading', 'reader', 'livro', 'book']], [/^(dormindo|dormir|dorme|adormecid[oa]|sono)$/, ['dormindo', 'dorme', 'adormecida', 'adormecido', 'sleeping', 'sono', 'sleep']],
+const _ACOES = [[/^(correndo|correr|galopando|galope)$/, ['correndo', 'corre', 'correm', 'galope', 'galopando', 'galopa', 'running', 'race', 'races', 'corrida', 'disparada']], [/^(lendo|ler|leitura|leitora?|le)$/, ['lendo', 'leitura', 'leitora', 'leitor', 'reading', 'reader', 'livro', 'book']], [/^(dormindo|dormir|dorme|adormecid[oa]|sono)$/, ['dormindo', 'dorme', 'adormecida', 'adormecido', 'sleeping', 'sono', 'sleep']],
   [/^(chorando|chorar|chora|choro)$/, ['chorando', 'chora', 'choram', 'pranto', 'lagrima', 'lagrimas', 'weeping', 'crying', 'lamentacao']], [/^(dancando|dancar|danca|bailando|bailarinas?)$/, ['dancando', 'danca', 'dancam', 'dancarina', 'bailarina', 'dance', 'dancer', 'dancing']],
   [/^(rezando|rezar|orando|oracao|reza)$/, ['rezando', 'reza', 'oracao', 'orando', 'prece', 'prayer', 'praying']], [/^(beijando|beijar|beijo)$/, ['beijo', 'beijam', 'beija', 'beijando', 'kiss']], [/^(abracando|abracar|abraco|abracad[oa]s?)$/, ['abraco', 'abraca', 'abracam', 'abracados', 'embrace', 'abracando']],
   [/^(escrevendo|escrever|escreve)$/, ['escrevendo', 'escreve', 'carta', 'writing', 'letter']], [/^(caminhando|caminhar|andando|andarilho)$/, ['caminhando', 'caminha', 'caminhante', 'andarilho', 'walking', 'walk', 'wanderer']], [/^(cozinhando|cozinhar|cozinha)$/, ['cozinha', 'cozinheira', 'kitchen', 'cozinhando']],
   [/^(tocando|tocar)$/, ['tocando', 'toca', 'musico', 'musica', 'alaude', 'violao', 'piano', 'violino', 'guitarra']], [/^(brincando|brincar)$/, ['brincando', 'brincam', 'brincadeiras', 'playing', 'games']], [/^(amamentando|amamentar|amamentacao)$/, ['amamentando', 'amamenta', 'amamentacao', 'nursing', 'lactans', 'seio']],
   [/^(nu|nua|nus|nudez|pelad[oa])$/, ['nu', 'nua', 'nudez', 'nude', 'nus']], [/^(gravida|gravidez)$/, ['gravida', 'gravidez', 'pregnant', 'gestante', 'visitacao']], [/^(costas)$/, ['costas']], [/^(cachorr[oa]s?|cao|caes)$/, ['cachorro', 'cachorra', 'cao', 'caes', 'dog', 'dogs']]];
-const _acao = w => (_ACOES.find(x => x[0].test(w)) || [])[1] || [];
+/* o que se vê num quadro, em inglês: muita obra do acervo só tem o título original ("Woman at a Window") */
+const _EN_OBRA = new Map(('mulher:woman women lady|homem:man men gentleman|crianca:child children boy girl menino menina infant|menina:girl girls|menino:boy boys|casal:couple lovers amantes|bebe:baby infant|janela:window windows|porta:door doorway|casa:house houses cottage|ponte:bridge|igreja:church|torre:tower|cidade:city town|rua:street|jardim:garden|floresta:forest wood woods bosque|bosque:wood forest floresta|arvore:tree trees|montanha:mountain mountains mount|' +
+  'mar:sea ocean seashore seascape|praia:beach shore seashore|rio:river|barco:boat boats ship ships barca navio|navio:ship ships boat barco|ilha:island isle|neve:snow snowy|chuva:rain|tempestade:storm|fogo:fire|sol:sun|lua:moon moonlight|noite:night nocturne|noturno:nocturne night|estrela:star stars starry|nuvem:cloud clouds|cavalo:horse horses equestrian|gato:cat cats|passaro:bird birds|leao:lion lions|lobo:wolf|peixe:fish fishes|borboleta:butterfly butterflies|serpente:serpent snake cobra|cobra:snake serpent serpente|' +
+  'flor:flower flowers|rosa:rose roses|girassol:sunflower sunflowers|trigo:wheat|maca:apple apples|espelho:mirror|livro:book books|carta:letter|mascara:mask masks masked|caveira:skull cranio|cranio:skull caveira|esqueleto:skeleton|vela:candle flame|espada:sword|coroa:crown|escada:staircase stairs ladder|chapeu:hat|guarda:umbrella parasol|vestido:dress|anjo:angel angels|demonio:devil demon demons diabo|diabo:devil demon demonio|rei:king|rainha:queen|mae:mother maternity|pai:father|filho:son|filha:daughter daughters|irma:sister sisters|' +
+  'familia:family|casamento:wedding marriage|morte:death|guerra:war|batalha:battle|sonho:dream|pesadelo:nightmare|sombra:shadow shadows|circo:circus|palhaco:clown pierrot harlequin arlequim|banho:bath bathing bathers|velho:old|velha:old|jovem:young|duas:two|dois:two|tres:three|branc:white|pret:black negr|vermelh:red|azul:blue|amarel:yellow|verde:green|mort:dead|sozinh:solitary solitario solitaria lone alone|dourad:gold golden|escur:dark sombri').split('|').map(x => { const [a, b] = x.split(':'); return [a, b.split(' ')]; }));
+const _enObra = w => { for (const k of [w, w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/[ao]s?$/, ''), w.replace(/ns$/, 'm')]) if (_EN_OBRA.has(k)) return _EN_OBRA.get(k); return []; };
+const _COR_ADJ = /^(branc|pret|negr|vermelh|azul|azuis|amarel|verde|dourad|escur|roxo|rosad|cinz)/;
+const _acao = w => [...((_ACOES.find(x => x[0].test(w)) || [])[1] || []), ..._enObra(w)];
 function variantesBusca(q) {
   const lit0 = nB(q).replace(/ sem (motivo|razao|causa|explicacao|porque) /, ' ').trim().split(' ').filter(w => w.length > 2 && !(typeof PARE_TX !== 'undefined' && PARE_TX.has(w)));
   /* "tristeza sem motivo": o "sem" não é assunto; só conta se a busca não tiver outra palavra */
@@ -156,7 +163,9 @@ filtraAmp = function () {
   /* frase de 2 ou 3 palavras ("mãe com filho"): vêm primeiro as obras com todas as palavras (ou sinônimos) */
   const gr = ws.lit.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || []), ..._acao(w)].filter(x => x.length > 2 || x === w));
   /* a lista de partida só tem o que casou com a frase inteira ou com o tema: entram também as obras que têm todas as palavras */
-  if (gr.length > 1) { const q0 = ampQ, ja = new Set(l.map(x => x[1])); ampQ = ''; const mais = _filtraAmpCurta().filter(x => { if (ja.has(x[1])) return false; const o = x[0], b = (o._tn || (o._tn = nB(o.t + ' ' + (o.en || '')))) + (o._bn || (o._bn = nB(o.busca || ''))) + msN(o); return gr.every(g => g.some(w => _temW(b, w))); }); ampQ = q0; l = [...l, ...mais]; }
+  const dfG = gr.map(() => 0); let nG = 1;
+  if (gr.length > 1) { const q0 = ampQ, ja = new Set(l.map(x => x[1])); ampQ = ''; const mais = _filtraAmpCurta().filter(x => { const o = x[0], b = (o._tn || (o._tn = nB(o.t + ' ' + (o.en || '')))) + (o._bn || (o._bn = nB(o.busca || ''))) + msN(o); const h = gr.map(g => g.some(w => _temW(b, w))); nG++; h.forEach((y, k) => { if (y) dfG[k]++; }); return !ja.has(x[1]) && h.every(Boolean); }); ampQ = q0; l = [...l, ...mais]; }
+  const pG = dfG.map(d => Math.log(1 + nG / (1 + d))), pT = pG.reduce((a, b) => a + b, 0) || 1, cor = ws.lit.some(w => _COR_ADJ.test(w));
   /* palavra com maiúscula que é nome de museu (Prado, Louvre, Uffizi): as obras desse museu vêm primeiro */
   const museu = /^\p{Lu}/u.test(ampQ.trim()) && ws.lit.length === 1 && l.filter(x => _temW(' ' + normT(x[0].m || '').trim() + ' ', ws.lit[0])).length >= 3;
   /* sentimento ("solidão", "raiva"): as obras em que ele foi marcado vêm logo depois das que têm a palavra; primeiro onde é a emoção principal */
@@ -177,8 +186,14 @@ filtraAmp = function () {
     if (ex && ex.eq && ex.eq.test(t + b + m)) return (ex.eq.test(t) ? 3.8 : 1.8) + emoV(o);
     if (ex && ex.hif) return 0;
     if (ex && ex.amb) return Math.max(ws.lit.some(w => _temW(m, w)) ? 3.5 : 0, emoV(o));
-    /* todas as palavras: vale mais ter mais delas no título e tê-las perto uma da outra na descrição */
-    if (gr.length > 1) { if (!todas) return v ? .5 : 0; const nt = gr.filter(g => g.some(w => _temW(t + m, w))).length, j = _janela(b, gr); return 10 + 3 * nt + (j <= 25 * (gr.length - 1) ? 4 : j <= 60 * (gr.length - 1) ? 2 : 0) + v / 10; }
+    /* todas as palavras: conta onde cada uma está (título, descrição da cena, o que o quadro retrata, resto da ficha),
+       a palavra rara pesa mais (em "mulher na janela", a janela) e as palavras juntas valem mais do que espalhadas */
+    if (gr.length > 1) { if (!todas) return v ? .5 : 0;
+      const d = o._dn || (o._dn = nB(o.desc || '')), r = o._rn || (o._rn = nB(o.r || '')), em = (n, g) => g.some(w => _temW(n, w)), K = gr.length - 1;
+      const onde = gr.reduce((s, g, k) => s + pG[k] * (em(t, g) ? 3 : em(d, g) ? 2 : em(m, g) ? 1.5 : em(r, g) ? 1.3 : .5), 0) / pT;
+      const jt = Math.min(_janela(nB(o.t), gr), _janela(nB(o.en || ''), gr)), jd = _janela(d, gr), jb = _janela(b, gr);
+      const junto = jt <= 40 * K ? 5 : jd <= 16 * K ? 4 : jd <= 35 * K ? 2.5 : jb <= 16 * K ? 2 : jd <= 80 * K ? 1 : 0;
+      return 10 + 3 * onde + junto - (cor && Math.min(jt, jd, jb) > 22 * K ? 5 : 0) + v / 10; }
     return (v ? v + lig + emoV(o) : 0) || emoV(o);
   };
   /* fica de fora o que só casou por pedaço de outra palavra ("mar" dentro de Marte, Maria, mármore);
@@ -300,6 +315,13 @@ const _IDEIAS = [
   [/^(perfeccion|perfeit|perfeicao)/, ['perfeccion', 'perfeito=', 'perfeita=', 'perfeitos=', 'perfeitas=', 'perfeicao=']],
   [/^(repit|repet)/, ['repet', 'repit', 'compuls']],
   [/^(mostr|expres)/, ['mostrar', 'expressar', 'expressao', 'exprimir', 'reprim', 'repress']],
+  [/^(brig(o|a|as|ar|amos|ando|uei|ou)|discut|discuss)/, ['briga=', 'brigas=', 'brigar', 'brigam', 'discuss', 'discut', 'conflito', 'desaven', 'rivalid', 'hostil']],
+  [/^(irmas?|irmaos?|irmandade)$/, ['irma=', 'irmas=', 'irmao=', 'irmaos=', 'fratern', 'fratric']],
+  [/^(escut|ouvi|ouve)/, ['escut', 'ouvir', 'ouve=', 'ouvid', 'dialog', 'conversa', 'incompreen']], [/^(entend|compreend)/, ['entend', 'compreend', 'compreens', 'incompreen', 'mal entendid']],
+  [/^(cansad|cansac|canso|exaust|esgot)/, ['cansad', 'cansac', 'exaust', 'esgotad', 'esgotam', 'fadiga', 'sobrecar']], [/^(descans|repous|relax)/, ['descans', 'repous', 'lazer', 'ocio=', 'ociosidade', 'pausa', 'produtiv']],
+  [/^(fing|finj|disfarc|aparent)/, ['fing', 'disfarc', 'dissimul', 'aparencia', 'mascara', 'persona=', 'fachada', 'papel social']], [/^(abandon|largou|largad)/, ['abandon', 'desampar', 'deixado so', 'deixada so', 'orfa', 'exposta', 'enjeitad']],
+  [/^(vazi|oco$|oca$)/, ['vazio', 'vazia', 'sem sentido', 'falta de sentido', 'oco=', 'desolac']], [/^(marido|esposo)$/, ['marido', 'esposo', 'casament', 'conjug', 'parceir', 'casal=']], [/^(mudar|mudanca)/, ['mudar', 'mudanca', 'transforma', 'transic', 'passagem=', 'novo comeco']],
+  [/^(recomec)/, ['recomec', 'novo comeco', 'renasc', 'comecar de novo', 'nova vida', 'segunda metade da vida']],
   [/^(sonh)/, ['sonho', 'sonhei', 'sonhou', 'oniric']],
   [/^(cai|caindo|queda)/, ['caindo', 'cair=', 'queda', 'cai=', 'caiu=', 'afund']],
   [/^(voar|voava|voando|voei|voo|voos)$/, ['voar=', 'voava', 'voando', 'voo=', 'voos=', 'voou=', 'alad', 'levit']],
@@ -310,14 +332,22 @@ const _IDEIAS = [
 /* "quem sou eu" só tem palavras de ligação, mas é uma ideia inteira */
 const _FRASES = [[/\b(dizer|digo) nao\b|\b(impor|por|colocar|dar|estabelecer) limites?\b/, [['aprender a dizer nao', 'saber dizer nao', 'ter que dizer nao', 'de dizer nao=', 'ou dizer nao=', 'apenas dizer nao=', 'dizer nao ao=', 'dizer nao a=', 'impor limites', 'por limites', 'dar limites', 'colocar limites', 'estabelecer limites', 'agradar a todos', 'agradar aos outros']]],
   [/\bsi mesmo\b(?=.*)|\bself\b/, [['self=', 'si mesmo=', 'selbst=']]], [/\bquem (eu )?(sou|era)\b|\bme (perdi|encontrar|conhecer)\b/, [['quem sou', 'quem eu sou', 'quem somos', 'identidade', 'persona=', 'conhece te a ti', 'autoconhec', 'conhecimento de si', 'conhecer se a si', 'mascara=']]]];
+const _VAGAS = /^(sint[oa]|sentir|sentindo|mundo|dentro|ninguem|alguem|vida|virou|virar|coisas?|todos?|todas?|parece|quero|queria|quer|deixa|deixou|dia|dias|anos?|jeito|bem|mal|ainda|saiu|gosto)$/;
 const _DF = new Map(); let _dfN = 0;
-const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length >= 4 ? r.slice(0, 7) : w + '='; };
+const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length > 4 ? r.slice(0, 7) : r.length === 4 ? r + '+' : w + '='; };
+/* raiz de 4 letras: só as formas da palavra (brigo → briga, brigar; não Brigit) */
+const _FLEX = /^(s|[aeo]s?|u?ei|ou|iu|am|em|ia[ms]?|i|[aei]r(es|em|am)?|ava[ms]?|[aei]ram|[aei]ndo|[aei]d[ao]s?|[aei]?mos|u?e[ms]?|os[ao]s?|ent[ao]s?|inh[ao]s?|[aei]mento|mente|idade|idao|ez|eza|ca[om]?|[aei]sse)$/;
 const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;
 function _ideiasDaFrase(q) {
   let n = nB(q).trim(); const l = [], ja = new Set();
   /* [expressão, ideias, a expressão já diz tudo e as palavras dela não contam de novo] */
   for (const [re, gs, tudo] of _FRASES) if (re.test(n)) { l.push(...gs); if (tudo) n = n.replace(re, ' '); }
-  const ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && w !== 'self');
+  let ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && w !== 'self');
+  /* "me sinto…", "todo mundo", "por dentro", "ninguém": não são o assunto quando a frase tem outra palavra */
+  const cheias = ws.filter(w => !_VAGAS.test(w)); if (cheias.length || l.length) ws = cheias;
+  else if (ws.length) { /* só palavra vaga ("não sei o que quero da vida"): a vivência mais próxima diz o assunto */
+    const v = typeof vivenciasProximas === 'function' && VIV.length ? vivenciasProximas(q, 1)[0] : null;
+    if (v && v.s >= .7) { const p = nB(v.v.n).trim().split(' ').filter(w => w.length > 3 && !_VAZIAS.has(w) && !PARE_TX.has(w) && !_VAGAS.test(w) && !/^(saber|qual|propri[oa]|quem|decidir|dificil)$/.test(w)); if (p.length) ws = p; } }
   for (const w of ws) {
     const k = _IDEIAS.findIndex(x => x[0].test(w)); if (k >= 0) { if (!ja.has(k)) { ja.add(k); l.push(_IDEIAS[k][1]); } continue; }
     if (ja.has(w)) continue; ja.add(w);
@@ -329,7 +359,18 @@ function _ideiasDaFrase(q) {
 /* o sentimento é o centro da frase: "culpa de quem cuida dos pais" é sobre culpa */
 const _CENTRO = /^(culpa|medo|raiva|vergonh|ansied|triste|traic|perdi)/;
 /* posições de uma ideia no texto */
-const _acha = (n, t) => { if (t[0] === '~') t = t.slice(1); const alvo = ' ' + (t.endsWith('=') ? t.slice(0, -1) + ' ' : t), r = []; let i = n.indexOf(alvo); while (i >= 0 && r.length < 12) { r.push(i); i = n.indexOf(alvo, i + 1); } return r; };
+const _acha = (n, t) => {
+  if (t[0] === '~') t = t.slice(1); const fl = t.endsWith('+'); if (fl) t = t.slice(0, -1);
+  const alvo = ' ' + (t.endsWith('=') ? t.slice(0, -1) + ' ' : t), r = []; let i = n.indexOf(alvo);
+  while (i >= 0 && r.length < 12) { const f = i + alvo.length; if (!fl || n[f] === ' ' || _FLEX.test(n.slice(f, n.indexOf(' ', f)))) r.push(i); i = n.indexOf(alvo, i + 1); } return r; };
+/* a vivência mais próxima da frase (vivencias.json) diz do que se trata: o nome dela, os conceitos e as emoções
+   dão preferência aos trechos que falam disso, sobretudo no título e na âncora */
+function _pistasDaVivencia(q) {
+  if (typeof vivenciasProximas !== 'function' || typeof VIV === 'undefined' || !VIV.length) return [];
+  const r = vivenciasProximas(q, 1)[0]; if (!r || r.s < .7) return []; const m = new Map(), poe = (w, p) => { if (w.length > 3 && !_VAZIAS.has(w) && !PARE_TX.has(w) && !_BI_VAZIAS.has(w)) { const k = _radB(w); m.set(k, Math.max(m.get(k) || 0, p)); } };
+  nB(r.v.n).trim().split(' ').forEach(w => poe(w, 1)); (r.v.conc || []).forEach(c => nB(c).trim().split(' ').forEach(w => poe(w, .7))); (r.v.emo || []).slice(0, 2).forEach(c => nB(c).trim().split(' ').forEach(w => poe(w, .7)));
+  return [...m].map(([t, p]) => ({ t, p: p * Math.min(1, r.s) }));
+}
 function jListaCitFrase() {
   const todas = todasCitacoes(), ideias = _ideiasDaFrase(jQ), N = todas.length, fortes = ideias.map(g => g.filter(t => t[0] !== '~')), temFraca = ideias.map(g => g.some(t => t[0] === '~'));
   const nt = cit => { let n = _citN.get(cit); if (!n) { n = nB(cit[0]); _citN.set(cit, n); } return n; };
@@ -337,6 +378,7 @@ function jListaCitFrase() {
   const pos = todas.map(cit => { const n = nt(cit); return ideias.map(g => g.flatMap(t => _acha(n, t))); });
   const peso = ideias.map((g, k) => { const ch = g.join('|'); if (!_DF.has(ch)) _DF.set(ch, pos.reduce((s, p) => s + (p[k].length ? 1 : 0), 0)); const df = _DF.get(ch); return df ? Math.log(1 + (N - df + .5) / (df + .5)) * (_CENTRO.test(ch) ? 1.6 : 1) : 0; });
   const total = peso.reduce((s, x) => s + x, 0), vivas = peso.filter(x => x).length, c = ctxCruz({ texto: jQ }), deSonho = /\bsonh/.test(normT(jQ));
+  const pistas = _pistasDaVivencia(jQ), pTot = pistas.reduce((s, x) => s + x.p, 0) || 1;
   const r = [];
   if (total) todas.forEach((cit, i) => {
     const p = pos[i], tem = p.map((x, k) => x.length ? k : -1).filter(k => k >= 0); if (!tem.length) return;
@@ -351,7 +393,8 @@ function jListaCitFrase() {
     const n = nn, tl = cit.tl, tt = tl ? nB((tl.tit || '') + ' ' + (tl.anc || '')) : ' ';
     /* o título e a âncora dizem do que o trecho trata */
     const tit = ideias.reduce((s, g, k) => s + (fortes[k].some(t => _acha(tt, t).length) ? peso[k] : temFraca[k] && g.some(t => _acha(tt, t).length) ? peso[k] * .6 : 0), 0) / total;
-    let v = 2.5 * tit + 2 * cob + 3 * perto + dens / total / Math.sqrt(1 + n.length / 900);
+    const viv = pistas.reduce((s, x) => s + x.p * (_acha(tt, x.t).length ? 1 : _acha(n, x.t).length ? .45 : 0), 0) / pTot;
+    let v = 3.5 * tit + 1.6 * viv + 2 * cob + 3 * perto + dens / total / Math.sqrt(1 + n.length / 900);
     if (!deSonho && _PACIENTE.test(n)) v *= .8;
     r.push({ x: [cit, i], v, n });
   });

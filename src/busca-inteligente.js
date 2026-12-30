@@ -60,7 +60,22 @@ const _PAL_VIDA = [
   [/^(segredo|esconder|escondo)/, ['veu', 'mascara', 'chave', 'porta'], [], ['Vergonha', 'Desconfiança'], 'sombra'],
   [/^(despedida|adeus|partir|partiu)/, ['barco', 'caminho', 'mar'], ['ulisses'], ['Saudade', 'Tristeza', 'Luto'], 'morte'],
   [/^(terapia|terapeuta|analise$|psicolog)/, ['lanterna', 'espelho', 'ponte'], ['quiron'], ['Compaixão', 'Esperança'], 'cura'],
-  [/^(filhos?$|filhas?$|maternidade|gravidez|gravid)/, ['mae', 'crianca', 'ninho'], ['demeter'], [], 'mae'], [/^(pai$|pais$|paternidade)/, ['velho'], ['saturno', 'prodigo'], [], 'mae', / (pai|(?<!god the )father|prodigo|prodigal|isaac) /, / (seu pai|pai e filh[oa]) /]];
+  [/^(filhos?$|filhas?$|maternidade|gravidez|gravid)/, ['mae', 'crianca', 'ninho'], ['demeter'], [], 'mae'], [/^(pai$|pais$|paternidade)/, ['velho'], ['saturno', 'prodigo'], [], 'mae', / (pai|(?<!god the )father|prodigo|prodigal|isaac) /, / (seu pai|pai e filh[oa]) /],
+  /* situações: a expressão inteira da busca (último item true), com o que o acervo mostra dela */
+  [/\b(casamento|casad\S*|marido|esposa|esposo|namoro|namorad\S*|relacionamento|relacao|parceir\S*|casal)\b.*\b(crise|acab\S*|termin\S*|fim|ruim|infeliz|toxic\S*|abusiv\S*|nao|briga\S*|frio|fri[oa])\b|\b(fim|termin\S*|crise|briga\S*|sair) .*\b(casamento|namoro|relacionamento|relacao|marido|esposa|casal)\b|\b(divorc\S*|separac(ao|oes)|separei)\b/, ['mascara', 'espada'], ['hera', 'orfeu', 'ariadne', 'eco'], ['Ciúme', 'Solidão', 'Ressentimento'], 'amor', / (separation|separacao|ashes|jealousy|ciumes?|quarrel|discord|divorc\S*|ariadne|medea|medeia|absinthe|absinto|vampir\S*|samson and delilah|sansao e dalila) /, / (casal|marido|esposa|esposo|amantes|casamento|conjugal|conjuges)( \S+){0,7} (distan\S*|separa\S*|conflit\S*|ciume\S*|crise|tens(ao|oes|o|a)|trai\S*|abandon\S*|infeliz|isola\S*|briga\S*) | (distancia|separacao|conflito|ciume|crise|tensao|traicao|abandono|isolamento)( \S+){0,5} (casal|marido|esposa|amantes|casamento|conjugal|conjuges) /, true],
+  [/\b(mae|sogra)\b.*\b(control\S*|sufoc\S*|prende|domin\S*|toxic\S*|possessiv\S*|narcisista|manda|raiva|odio|briga\S*)\b|\b(raiva|odio|briga\S*|magoa|culpa) .*\bmae\b/, ['serpente', 'gaiola'], ['medusa', 'grande-mae'], ['Raiva', 'Impotência', 'Ambivalência'], 'conflito', / (medea|medeia|medusa|clytemnestra|clitemnestra|lilith|lamia|agrippina|agripina) /, / (mae|materna|materno|maternidade)( \S+){0,7} (domin\S*|devora\S*|control\S*|possessiv\S*|sufoc\S*|conflit\S*|opress\S*|terrivel|mata|matar|ambival\S*) /, true],
+  [/\b(pai|pais)\b.*\b(nunca|nao|ausente|frio|distante|autoritario|sever\S*|elogi\S*|aban\S*|raiva|odio)\b|\b(raiva|odio|medo|aprovacao) .*\bpai\b/, ['espada'], ['saturno', 'prodigo'], ['Rejeição', 'Desamparo'], 'conflito', / (prodig\S*|saturn\S*|isaac|isaque|icar\S*|father) /, / (pai|paterna|paterno|filho)( \S+){0,7} (sever\S*|autorit\S*|conflit\S*|distan\S*|devora\S*|temor|rejei\S*|perdao|reconcilia\S*) /, true],
+  [/\bcompar(o|ar|ando|acao)\b|\binferior\S*/, ['espelho'], ['narciso'], ['Inveja', 'Insegurança', 'Vergonha'], 'narcisismo', / (envy|inveja|narcis\S*|arachne|aracne|marsyas|marsias|mirror|espelho) /, / (inveja|invejos\S*|rivalidade|inferioridade|comparar.se) /, true],
+  [/\bninho vazio\b|\bfilh[oa]s? (saiu|saiam|sairam|foi|foram|cresc\S*|partiu)\b/, ['ninho'], ['demeter', 'persefone'], ['Saudade', 'Nostalgia', 'Tristeza'], 'mae', / (demeter|persephone|persefone|proserpin\S*|ceres|departure|despedida|farewell|partida|adeus) /, / (demeter|persefone|proserpina|despedida|saudades?)( |s ) */, true],
+  [/\b(pessoa|homem|cara|mulher|parceir\S*|tipo)s? errad\S*|\bama demais\b|\bamo demais\b|\bdependencia (emocional|afetiva)\b/, ['mascara', 'fio'], ['eco', 'narciso', 'eros-psique'], ['Desejo', 'Ambivalência', 'Rejeição'], 'anima', / (sirens?|sereias?|circe|vampir\S*|dalila|delilah|salome|calypso|calipso|echo|eco|merlin|pygmalion|pigmaliao) /, / (sereias?|seduc\S*|paixao fatal|femme fatale|idealiza\S*|amor nao correspondido|nao correspondid\S*) /, true],
+  [/\b(sumir|desaparecer|fugir|largar tudo|isolar)\b/, ['barco', 'caminho', 'ilha'], ['hermitao'], ['Solidão', 'Cansaço'], 'solidao', / (hermit|eremita|solitude|solidao|solitary|solitari[oa]|wanderer|caminhante|exile|exilio|isle of the dead|ilha dos mortos) /, / (isolamento|solidao|exilio|recolhimento|afasta.se do mundo|fuga do mundo) /, true],
+  [/\b(vida|mundo|tudo) (virou|desab\S*|desmoron\S*|caiu|ruiu)\b|\bcabeca para baixo\b|\bperdi o chao\b/, ['tempestade', 'torre', 'ruina', 'raio'], ['babel', 'icaro'], ['Pânico', 'Confusão', 'Desamparo'], 'transformacao', / (naufrag\S*|shipwreck|wreck|deluge|diluvio|deluvio|tempest\S*|storm|fall|queda|babel|ruins?|ruinas|earthquake) /, / (naufragio|catastrofe|colapso|desmorona\S*|destruicao|caos) /, true],
+  [/\b(impostor\S*|fraude|farsa|finjo|fingir|fingindo|disfarc\S*)\b/, ['mascara', 'espelho'], [], ['Insegurança', 'Vergonha', 'Desconfiança'], 'persona', / (masks?|masked|mascaras?|clowns?|palhacos?|pierrot|harlequin|arlequim|arlequins|saltimban\S*|actors?|atores|ator) /, / (mascaras?|disfarce\S*|fingi\S*|aparencias?|palhaco|arlequim) /, true],
+  [/\b(irmas?|irmao|irmaos)\b.*\b(brig\S*|raiva|odio|inveja|ciume)\b|\b(brig\S*|raiva|odio|inveja|ciume) .*\b(irmas?|irmao|irmaos)\b/, ['espada'], ['cain-abel'], ['Raiva', 'Inveja', 'Ciúme'], 'conflito', / (cain|caim|abel|jacob and esau|sisters?|irmas|irmaos|brothers) /, / (caim|fratric\S*|rivalidade|entre irma[os]s?) /, true],
+  [/\bnao sei (o )?que (eu )?(quero|fazer|escolher)\b|\b(indecis\S*|encruzilhada|qual caminho)\b/, ['labirinto', 'caminho', 'balanca'], ['ulisses', 'ariadne'], ['Confusão', 'Ambivalência'], 'individuacao', / (labirint\S*|labyrinth|crossroads|encruzilhada|wanderer|caminhante|choice|escolha|enigma) /, / (encruzilhada|indecis\S*|hesita\S*|labirinto|duvida) /, true],
+  [/\bvontade de viver\b|\bnada (faz|tem) (mais )?(sentido|graca)\b|\bvazi[oa] por dentro\b|\bme sinto (vazi|oc)[oa]\b/, ['noite', 'cadeira', 'cranio'], [], ['Vazio', 'Melancolia', 'Desamparo'], 'morte', / (melanchol\S*|melancol\S*|sorrow\S*|despair|desespero|at eternity s gate|solitude|solidao|absinthe|absinto) /, / (melancolia|desespero|vazio (existencial|interior)|sem esperanca|desola\S*|apatia) /, true],
+  [/\brepit\S*\b|\brepetir\b|\bmesmos? (erros?|padr(ao|oes))\b/, ['ouroboros', 'labirinto', 'circulo'], ['sisifo', 'minotauro'], ['Impotência', 'Frustração'], 'complexo', / (sisifo|sisyphus|ixion|tantal\S*|tityus|ticio|danaid\S*|prisoners exercising|labirint\S*|labyrinth) /, / (sisifo|castigo eterno|repetitiv\S*|sem saida|sem fim|circulo vicioso) /, true],
+  [/\b(perdoar|perdao|perdoo)\b/, ['cruz'], ['prodigo'], ['Ressentimento', 'Arrependimento', 'Compaixão'], 'culpa', / (prodig\S*|adulter\S*|reconcil\S*|perdao|forgiv\S*|penitent\S*|arrependi\S*) /, / (perdao|perdoa\S*|reconcilia\S*) /, true]];
 
 /* raiz curta e igual para as formas da palavra: trabalhar, trabalho, trabalhando → traba */
 const _biRaiz = w => w.length > 5 ? w.slice(0, 5) : w.replace(/[aeo]s?$|s$/, '');
@@ -122,9 +137,12 @@ function entendeBusca(q) {
   const ws = n.replace(/\b(de|em) casa\b/g, '').split(' ').filter(w => w.length > 2 && !_BI_VAZIAS.has(w) && !_VAZIAS.has(w) && !PARE_TX.has(w));
   const haPerda = perda.size || n.split(' ').some(w => PERDA_ANTES.test(w)); /* "perdi minha mãe": o assunto é a perda */
   for (const [s] of SIMB_N) { const nome = nB(s[1]).trim(); const w = ws.find(w => w === nome || w === nome + 's' || w === s[0] || _outroNome(w, nome)); if (w) { poe(S, s[0], 3.5); if (!haPerda) aS.add(s[0]); } }
-  let vida = 0; for (const [re, ss, ms, es, t, rT, rD] of _PAL_VIDA) if (ws.some(w => re.test(w)) && ++vida) {
+  let vida = 0; const sit = _PAL_VIDA.some(x => x[7] && x[0].test(n)); /* a situação inteira diz mais do que cada palavra dela */
+  for (const [re, ss, ms, es, t, rT, rD, fr] of _PAL_VIDA) if ((fr ? re.test(n) : !sit && ws.some(w => re.test(w))) && ++vida) {
     ss.forEach((k, i) => poe(S, k, i ? 2.4 : 3.5)); ms.forEach(k => poe(M, k, 2.6)); es.forEach((k, i) => poe(E, k, i ? 1.8 : 2.6)); if (t) poe(T, t, 2);
-    ss.forEach(k => aS.add(k)); ms.forEach(k => aM.add(k)); if (rT) aR.push([rT, rD]); }
+    ss.forEach(k => aS.add(k)); ms.forEach(k => aM.add(k)); if (rT) aR.push([rT, rD, fr]); }
+  /* "minha mãe me controla": não interessam as Madonas, que têm mãe e são de ternura */
+  if (sit) { for (const k of ['mae', 'crianca']) S.delete(k), aS.delete(k); }
   /* a vivência: a primeira inteira, as outras com metade do peso */
   const viv = vivenciasProximas(/ (dizer|digo) nao /.test(' ' + n + ' ') ? 'o peso de ser sempre o bonzinho' : q);
   viv.forEach((r, j) => { const f = (j ? .5 : 1) * (vida ? r.s >= 1.3 ? .9 : .6 : 1) * Math.min(1, r.s + .2);
@@ -132,7 +150,7 @@ function entendeBusca(q) {
     (r.v.mitos || []).forEach((k, i) => poe(M, k, (i ? 2.2 : 3) * f)); r.v.temas.forEach((k, i) => poe(T, k, (i ? .7 : 1.2) * f)); });
   if (!viv.length) expandeBusca(q).temas.slice(0, 4).forEach(k => poe(T, k, 1));
   _biPonte(q).forEach((k, i) => poe(k[0] === 's' ? S : M, k.slice(1), i ? .9 : 1.3));
-  return { E, S, M, T, viv, pal: ws.filter(w => w.length > 3 && !perda.has(w)), conc: false, aS, aM, aR };
+  return { E, S, M, T, viv, pal: sit ? [] : ws.filter(w => w.length > 3 && !perda.has(w)), conc: false, aS, aM, aR };
 }
 
 /* quando a busca por sentido entra: conceito, frase, ou palavras que nenhuma obra tem */
@@ -146,7 +164,7 @@ filtraAmp = function () {
     /* título, artista ou expressão que está nas obras: a busca de sempre */
     const nq = nB(q), dita = nq.trim().split(' ').length > 1 && AMP.some(o => (o._bn || (o._bn = nB(o.busca || ''))).includes(nq));
     /* sentimento + assunto ("medo de envelhecer", "medo do escuro"): vale o sentido, não cada palavra solta */
-    const pq = nq.trim().split(' '), sentAss = pq.length > 1 && pq.some(w => _EMO_BUSCA.some(x => x[0].test(w))) && pq.some(w => _PAL_VIDA.some(x => x[5] && x[0].test(w)));
+    const pq = nq.trim().split(' '), sit = _PAL_VIDA.some(x => x[7] && x[0].test(nq.trim())), sentAss = sit || pq.length > 1 && pq.some(w => _EMO_BUSCA.some(x => x[0].test(w))) && pq.some(w => _PAL_VIDA.some(x => x[5] && x[0].test(w)));
     if (dita || (!sentAss && !_biFrase(q))) {
       ant = _filtraAmpMotor(); if (dita) return ant;
       /* poucas obras com a palavra ("burnout", "abandono"): elas vêm primeiro e, depois, as que têm o sentido dela */
@@ -176,7 +194,7 @@ filtraAmp = function () {
       let v = vE + vS + vM + Math.min(vT, 2.4) + Math.min(vP, 4);
       /* o assunto da frase (envelhecer, em "medo de envelhecer"; a cobra, em "sonhei com uma cobra"):
          a obra que só tem o sentimento, sem o assunto, vale metade */
-      let vA = 0; if (x.aR.length) { const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')); for (const [rT, rD] of x.aR) vA = Math.max(vA, rT.test(t) ? 4 : rD.test(b) ? 1.6 : 0); }
+      let vA = 0; if (x.aR.length) { const t = o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), b = o._bn || (o._bn = nB(o.busca || '')); for (const [rT, rD, fr] of x.aR) vA = Math.max(vA, rT.test(t) ? (fr ? 5 : 4) + (rD.test(b) ? .5 : 0) : rD.test(b) ? (fr ? 3 : 1.6) : 0); }
       if (vA) { v += vA; crit.push('assunto'); }
       if (x.conc && x.nome && _temW(o._tn || (o._tn = nB(o.t + ' ' + (o.en || ''))), x.nome)) v += 1.5; /* o símbolo principal está no título */
       if (!x.conc && (x.aS.size || x.aM.size || x.aR.length) && !vA && !s.some(k => x.aS.has(k)) && !m.some(k => x.aM.has(k))) v *= .5;
