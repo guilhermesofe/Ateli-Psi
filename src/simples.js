@@ -12,7 +12,9 @@ V.montagem = () => {
   let h = _montMenos(); const p = P(); if (!p) return h; const gem = p.caminho === 'gemini';
   h = h.replace(/<select id="status"[\s\S]*?<\/select>/, '')
     .replace(/<button data-act="copLeg">Copiar legenda<\/button><button data-act="insta">Abrir Instagram<\/button>/, '');
-  if (!gem) h = h.replace(/<div class="solta" id="solta"[\s\S]*?<\/div>/, '').replace(/<button class="mini" data-act="copAtual">Copiar prompt<\/button><button class="mini" data-act="gemini">Abrir Gemini<\/button>/, '');
+  /* mandar e trazer imagem do Gemini é só em Arte › Gemini (Arthur, 30/12: "tudo o que é gemini seria bom na parte do gemini") */
+  h = h.replace(/<button class="mini pri" data-act="(gerarImg|trazerImg)">[^<]*<\/button>/g, '');
+  h = h.replace(/<div class="solta" id="solta"[\s\S]*?<\/div>/, '').replace(/<button class="mini" data-act="copAtual">Copiar prompt<\/button><button class="mini" data-act="gemini">Abrir Gemini<\/button>/, '');
   return h;
 };
 const _renderMenos = render;

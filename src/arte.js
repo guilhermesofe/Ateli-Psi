@@ -27,7 +27,7 @@ controleFonte = function (p, i) {
   const usaObra = !['cor', 'propria', 'versao'].includes(f) || f === 'versao';
   return `<div class="fonte-lam"><div class="linha" style="gap:8px;flex-wrap:nowrap">
     <label style="flex:1;margin:0">Obra desta lâmina<select data-lamobra="${i}" ${usaObra ? '' : 'disabled'}><option value="">${prin ? 'A principal: ' + esc(prin.t) : 'A principal do post'}</option>${refsU.map(([v, t, a]) => `<option value="${v}" ${String(oi) === String(v) ? 'selected' : ''}>${esc(t)} — ${esc(a)}</option>`).join('')}</select></label>
-    <label style="flex:1;margin:0">Como mostrar<select data-fonte="${i}">${FONTES.map(([v, n]) => `<option value="${v}" ${f === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
+    <label style="flex:1;margin:0">Como mostrar<select data-fonte="${i}">${FONTES.filter(([v]) => v !== 'versao' || f === 'versao').map(([v, n]) => `<option value="${v}" ${f === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
     ${f === 'detalhe' ? `<div class="sl4"><label>Aproximação<input type="range" min="1.1" max="5" step=".1" value="${q.z || 2}" data-fq="${i}" data-f="z"></label><label>Horizontal<input type="range" min="0" max="1" step=".01" value="${q.x ?? .5}" data-fq="${i}" data-f="x"></label><label>Vertical<input type="range" min="0" max="1" step=".01" value="${q.y ?? .5}" data-fq="${i}" data-f="y"></label></div>` : ''}
     ${f === 'versao' ? `<div class="linha" style="margin-top:6px">${S.perfil.geminiKey ? `<button class="mini pri" data-versao="${i}">Gerar a versão</button>` : ''}<button class="mini" data-versao-cp="${i}">Copiar prompt</button></div>` : ''}
     ${f === 'propria' ? `<p class="peq mut">Na Montagem, abra a lâmina ${i + 1} e solte a imagem.</p>` : ''}

@@ -579,7 +579,7 @@ V.atelie = () => {
         <div class="linha" style="margin-bottom:10px"><label for="serie" style="margin:0">Série</label><select id="serie" style="width:auto;flex:1"><option value="">Post avulso</option>${S.perfil.series.map(x => `<option ${p.serie === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>${p.serie && p.texto ? `<button class="mini sec" data-act="fixaSerie" title="Os próximos posts desta série nascem com o mesmo estilo, paleta e fundo">Fixar estilo na série</button>` : ''}</div>
         ${p.serie ? `<p class="peq mut" style="margin:-4px 0 10px">Série de ${esc(SERIE_TIPOS[cfgSerie(p.serie).tipo][0].toLowerCase())}${nomeValor(cfgSerie(p.serie)) ? ': ' + esc(nomeValor(cfgSerie(p.serie))) : ''}${p.fundoObra ? ` · fundo de “${esc(p.fundoObra.titulo)}”` : ''}</p>` : ''}
         <textarea id="texto" rows="9" spellcheck="true" lang="pt-BR" placeholder="Escreva aqui a reflexão, a poesia ou a frase...">${esc(p.texto)}</textarea>
-        <div class="linha" style="margin-top:10px"><button class="pri" data-act="analisar">Extrair temas e obras</button><button data-act="corrigir">Corrigir português</button>${S.perfil.geminiKey ? '<button data-act="ideias">Ideias do Gemini</button>' : ''}<span class="mut peq" id="cont">${p.texto.length} caracteres</span></div>
+        <div class="linha" style="margin-top:10px"><button class="pri" data-act="analisar">Extrair temas e obras</button><button data-act="corrigir">Corrigir português</button><span class="mut peq" id="cont">${p.texto.length} caracteres</span></div>
         <div class="corr" id="corr"></div>
         ${p.texto ? `<label>Temas do post <span class="peq mut">(${p.temasFix ? 'escolhidos por você' : 'encontrados no texto'}; edite à vontade)</span></label><div class="linha">${p.temas.map(k => TEMAS[k] ? `<button class="mini sec" data-act="temaTira" data-k="${k}">${esc(TEMAS[k].n)} ✕</button>` : '').join('')}<select id="temaAdd" style="width:auto"><option value="">+ tema</option>${Object.entries(TEMAS).filter(([k]) => !p.temas.includes(k)).sort((x, y) => x[1].n.localeCompare(y[1].n, 'pt')).map(([k, t]) => `<option value="${k}">${esc(t.n)}</option>`).join('')}</select>${p.temasFix ? `<button class="mini sec" data-act="temaAuto">↻ do texto</button>` : ''}</div>` : ''}
         <label for="notas">Anotações deste post</label>
@@ -636,7 +636,7 @@ V.montagem = () => {
     <div class="pan">
       <div class="abas">${abas.map(([k, n]) => `<button class="mini ${k === mSlot ? 'on' : ''}" data-act="slot" data-k="${k}" title="${typeof k === 'number' || /^\d+$/.test(k) ? 'Ver a lâmina ' + n : k === 'story' ? 'Versão para o Story' : 'Capa para o Reels'}">${n}</button>`).join('')}</div>
       <div class="solta" id="solta" tabindex="0">Solte aqui a imagem do Gemini<br><span class="peq">ou clique para escolher</span><input type="file" id="arq" accept="image/*" hidden></div>
-      <div class="linha" style="margin-top:8px">${S.perfil.geminiKey ? '<button class="mini pri" data-act="gerarImg">Gerar aqui com Gemini</button>' : ''}${T ? '<button class="mini pri" data-act="trazerImg">Trazer imagem do Gemini</button>' : ''}${T ? '<button class="mini" data-act="envAtual">Enviar prompt ao Gemini</button>' : ''}<button class="mini" data-act="copAtual">Copiar prompt</button><button class="mini" data-act="gemini">Abrir Gemini</button><button class="mini sec" data-act="tiraImg">Remover imagem</button></div>
+      <div class="linha" style="margin-top:8px">${S.perfil.geminiKey ? '<button class="mini pri" data-act="gerarImg">Gerar aqui com Gemini</button>' : ''}${T ? '<button class="mini pri" data-act="trazerImg">Trazer imagem do Gemini</button>' : ''}<button class="mini" data-act="copAtual">Copiar prompt</button><button class="mini" data-act="gemini">Abrir Gemini</button><button class="mini sec" data-act="tiraImg">Remover imagem</button></div>
       ${p.base === 'col' ? `<label>Cor do fundo</label><div class="linha">${[...new Set([...CORES_SOLIDAS, ...p.pal])].map(c => `<button class="corb ${p.corFundo === c ? 'on' : ''}" data-act="corFundo" data-v="${c}" style="background:${c}" aria-label="Cor ${c}"></button>`).join('')}<input type="color" id="corLivre" value="${esc(p.corFundo || '#b8452f')}" style="width:44px;height:36px;padding:2px"></div>
       ${(p.recorte || 'arco') === 'livre' ? `<div class="linha" style="margin-top:10px"><button class="mini" data-act="recorte" data-v="arco">Voltar à colagem</button></div>` : (() => { const rs = recortesDe(p, mSlot); if (rAt >= rs.length) rAt = 0; const r = rs[rAt]; return `
       <label>Recortes da colagem</label><div class="linha">${rs.map((x, i) => `<button class="mini ${i === rAt ? 'pri' : ''}" data-act="rSel" data-i="${i}">${i === 0 && !x.k ? 'Principal' : 'Recorte ' + (i + 1)}</button>`).join('')}<button class="mini sec" data-act="rAdd">+ Arquivo</button><input type="file" id="arqRec" accept="image/*" hidden></div>
@@ -724,38 +724,32 @@ V.perfil = () => {
   <div><section class="pan"><h2>Identidade fixa</h2>
     <label for="pf_fonte">Fonte das artes (igual em todos os posts)</label><select id="pf_fonte" data-pf="fonte">${opcoesLetra(pf.fonte)}</select>
     <p style="font-family:'${esc(pf.fonte)}',serif;font-size:30px;margin-top:10px;font-style:italic">Assim como o raio, a verdade…</p>
-    <label for="pf_ancora">Âncora visual (vai em todos os pedidos de imagem ao Gemini)</label><textarea id="pf_ancora" data-pf="ancora" rows="5">${esc(pf.ancora)}</textarea>
   </section>
   <section class="pan"><h2>Rotina de postagem</h2>
     <label>Dias</label><div class="linha">${nomes.map((n, i) => `<button class="mini ${pf.dias.includes(i) ? 'pri' : ''}" data-act="dia" data-i="${i}">${n}</button>`).join('')}</div>
     <label for="pf_hora">Horário</label><input type="time" id="pf_hora" data-pf="hora" value="${esc(pf.hora)}" style="width:auto">
   </section>
   ${painelSeries()}
-  <section class="pan"><h2>Sites integrados</h2><p class="peq mut">Gemini, Instagram e Arts &amp; Culture abrem em janelas internas, lado a lado com o app. Faça login uma vez em cada um pelo próprio programa: o login fica salvo para as próximas vezes.</p>
-    <div class="linha" style="margin-top:10px"><button data-abrir="gemini">Entrar no Gemini</button><button data-abrir="insta">Entrar no Instagram</button><button data-abrir="arts">Abrir Arts &amp; Culture</button></div></section>
-  <section class="pan"><h2>Integração com o Gemini</h2><p class="peq mut">Opcional. Com uma chave de API (criada de graça no Google AI Studio; gerar imagens pode ser cobrado pelo Google), o app gera as imagens e ideias aqui dentro. Sem chave, use o botão "Abrir Gemini" e cole os prompts.</p>
-    <label for="pf_geminiKey">Chave de API do Gemini</label><input id="pf_geminiKey" data-pf="geminiKey" type="password" value="${esc(pf.geminiKey)}" placeholder="AIza...">
-    <label for="pf_modeloImg">Modelo de imagem</label><input id="pf_modeloImg" data-pf="modeloImg" value="${esc(pf.modeloImg)}">
-    <label for="pf_modeloTxt">Modelo de texto</label><input id="pf_modeloTxt" data-pf="modeloTxt" value="${esc(pf.modeloTxt)}">
-    <div class="linha" style="margin-top:10px"><button data-act="abreAiStudio">Obter chave no AI Studio</button></div>
-    <p class="peq mut" style="margin-top:8px">A chave fica só neste computador e não entra nas cópias de segurança.</p></section>
+  <section class="pan"><h2>Sites integrados</h2><p class="peq mut">Instagram e Arts &amp; Culture abrem em janelas internas, lado a lado com o app. Faça login uma vez em cada um pelo próprio programa: o login fica salvo para as próximas vezes.</p>
+    <div class="linha" style="margin-top:10px"><button data-abrir="insta">Entrar no Instagram</button><button data-abrir="arts">Abrir Arts &amp; Culture</button></div></section>
   <section class="pan"><h2>Cópia de segurança</h2><p class="peq mut">Os dados ficam neste computador. Salve uma cópia de vez em quando (inclui as imagens).</p>
     <div class="linha" style="margin-top:10px"><button data-act="backup">Salvar cópia em arquivo</button><button data-act="restaurar">Restaurar de um arquivo</button><input type="file" id="arqBk" accept=".json" hidden></div>
     <div class="linha" style="margin-top:10px"><button class="sec" data-act="limparEx">Apagar posts de exemplo</button></div></section></div></div>`;
 };
 
-async function enviarGemini(texto) {
-  /* copia antes (a janela do Gemini toma o foco): se ele ainda não entrou na conta, é só colar */
-  const cop = await navigator.clipboard.writeText(texto).then(() => true, () => false);
-  try { toast('Abrindo o Gemini…'); await inv('enviar_ao_gemini', { texto, enviar: true }); toast(cop ? 'Enviado ao Gemini. Se o texto não aparecer lá, cole com Ctrl+V' : 'Enviado ao Gemini'); }
-  catch (e) { toast(cop ? 'Não consegui colar sozinho: o prompt está copiado, cole com Ctrl+V' : 'Não consegui enviar ao Gemini'); }
+/* copia o pedido e abre o Gemini; ele cola com Ctrl+V (Arthur, 30/12: nada de envio automático) */
+async function pedeGemini(texto) {
+  let ok = await navigator.clipboard.writeText(texto).then(() => true, () => false); /* antes de abrir: a janela do Gemini toma o foco */
+  if (!ok) { const t = Object.assign(document.createElement('textarea'), { value: texto }); t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select(); try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); }
+  if (!ok) return toast('Não consegui copiar. Abra "Ver o pedido", selecione o texto e copie com Ctrl+C');
+  toast('Pedido copiado: no Gemini, cole com Ctrl+V'); return abrir(...URLS.gemini);
 }
 /* ============ Gemini (API opcional) ============ */
 /* o Google aposenta modelos: se o do Perfil sair do ar, usa o sucessor e guarda a troca */
 const GEM_SUC = { 'gemini-2.5-flash-image': 'gemini-3.1-flash-lite-image', 'gemini-2.5-flash': 'gemini-3.5-flash-lite' };
-const erroGemini = (st, m = '') => /api key/i.test(m) || st === 401 ? 'a chave não foi aceita. Confira em Perfil e ajustes' : st === 403 ? 'esta chave não tem permissão para este modelo' : st === 404 ? 'este modelo não existe mais. Troque em Perfil e ajustes' : st === 429 ? 'limite de uso da chave atingido (ou este modelo exige cobrança ativa no Google). Tente mais tarde' : st >= 500 ? 'o serviço do Google está instável. Tente de novo em instantes' : m || 'erro ' + st;
+const erroGemini = (st, m = '') => /api key/i.test(m) || st === 401 ? 'a chave não foi aceita. Confira em Conta e chave' : st === 403 ? 'esta chave não tem permissão para este modelo' : st === 404 ? 'este modelo não existe mais. Troque em Conta e chave' : st === 429 ? 'limite de uso da chave atingido (ou este modelo exige cobrança ativa no Google). Tente mais tarde' : st >= 500 ? 'o serviço do Google está instável. Tente de novo em instantes' : m || 'erro ' + st;
 async function gemini(modelo, corpo) {
-  const k = S.perfil.geminiKey?.trim(); if (!k) throw new Error('chave não configurada em Perfil');
+  const k = S.perfil.geminiKey?.trim(); if (!k) throw new Error('chave não configurada (Arte › Gemini › Conta e chave)');
   const ab = new AbortController(), tm = setTimeout(() => ab.abort(), 180000);
   try {
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': k }, body: JSON.stringify(corpo), signal: ab.signal }).catch(e => { throw new Error(e.name === 'AbortError' ? 'demorou demais e foi cancelado. Tente de novo' : 'sem conexão com o Google. Verifique a internet'); });
@@ -770,7 +764,7 @@ async function gemini(modelo, corpo) {
 async function geminiTexto(prompt) { const ps = await gemini(S.perfil.modeloTxt, { contents: [{ parts: [{ text: prompt }] }] }); return ps.map(x => x.text || '').join('').trim() || (() => { throw new Error('veio uma resposta vazia. Tente de novo'); })(); }
 async function geminiImagem(prompt, ratio) {
   const ps = await gemini(S.perfil.modeloImg, { contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: ratio } } });
-  const im = ps.find(x => x.inlineData || x.inline_data); if (!im) throw new Error('o modelo não devolveu imagem (confira o modelo em Perfil)');
+  const im = ps.find(x => x.inlineData || x.inline_data); if (!im) throw new Error('o modelo não devolveu imagem (confira o modelo em Conta e chave)');
   const d = im.inlineData || im.inline_data;
   return b64blob(d.data, d.mimeType || d.mime_type || 'image/png');
 }
@@ -1045,9 +1039,8 @@ document.addEventListener('click', async e => {
   if (a === 'irPara') return ir(b.dataset.v);
   if (a === 'novoIr') { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return ir('atelie'); }
   if (a === 'abreAtelie') { S.atual = b.dataset.id; save(); return ir('atelie'); }
-  if (a === 'envSerie') return enviarGemini(promptSerie(p));
-  if (a === 'envSl') return enviarGemini(promptSlide(p, +b.dataset.i));
-  if (a === 'envAtual') return enviarGemini(typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot));
+  if (a === 'envSerie') return pedeGemini(promptSerie(p));
+  if (a === 'envSl') return pedeGemini(promptSlide(p, +b.dataset.i));
   if (a === 'trazerImg') { try { const b64 = await inv('ultima_imagem_baixada'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, b64blob(b64, 'image/png')); marcaGem(p, slotImg(p, mSlot)); render(); toast('Imagem do Gemini aplicada'); } catch (er) { toast(String(er)); } return; }
   if (a === 'corFundo') { p.corFundo = b.dataset.v; save(); return render(); }
   if (a === 'recorte') { p.recorte = b.dataset.v; save(); return render(); }

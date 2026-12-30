@@ -22,9 +22,9 @@ V.atelie = () => {
       if (ehGem(x)) return cam === 'gemini' ? estilos8(soDirs(x, false), p).replace('<h2>Direção artística</h2>', '<h2>① Estilo da imagem no Gemini</h2>')
         : '';
       return x; });
-    const sel = `<div class="fxcam"><button data-act="fxCam" data-v="acervo" class="${cam === 'acervo' ? 'on' : ''}"><b>Produzir no programa</b><span>pintura real do acervo (panorama, capa e detalhes), colagem ou mandala. Nada de prompt.</span></button>
-      <button data-act="fxCam" data-v="gemini" class="${cam === 'gemini' ? 'on' : ''}"><b>Produzir no Gemini</b><span>o programa escreve o roteiro (prompts) de cada imagem; você gera no Gemini e traz de volta</span></button>
-      </div>`;
+    /* ele quase não usa o Gemini (Arthur, 30/12): no caminho normal, só um link discreto; tudo do Gemini fica dentro dele */
+    const sel = cam === 'gemini' ? '<div class="fxcam"><div class="fxgem"><b>Imagem criada no Gemini</b><span class="peq mut">Escolha o estilo, copie o pedido, cole no Gemini e traga a imagem pronta.</span></div><button data-act="fxCam" data-v="acervo">← Voltar às obras do acervo</button></div>'
+      : '<div class="fxcam"><button class="fxlink" data-act="fxCam" data-v="gemini" title="Em vez de uma obra do acervo, uma imagem nova feita no Gemini">Criar a imagem no Gemini →</button></div>';
     h = h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + sel);
   }
   if (at === 'publicar') h += `<section class="pan fxfim"><h2>Finalizar</h2><div class="linha">
@@ -49,7 +49,7 @@ document.addEventListener('click', e => {
   }
   if (a === 'fxTrancar') { para(); p.trancado = true; save(); return render(); }
   if (a === 'fxDestrancar') { para(); p.trancado = false; save(); return render(); }
-  if (a === 'fxCam') { para(); p.caminho = b.dataset.v; if (!p.legendaManual && p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }
+  if (a === 'fxCam') { para(); return trocaCaminho(p, b.dataset.v).then(() => { if (!p.legendaManual && p.temas?.length) p.legenda = gerarLegenda(p); save(); return render(); }); }
   if (a === 'fxGemini') { para(); return abrir('gemini', 'https://gemini.google.com/app', 'Gemini'); }
   if (a === 'fxTrocar') { para(); p.passo = 'arte'; p.caminho = 'acervo'; save(); return ir('atelie'); }
   if (a === 'fxCar') { para(); const cel = b.closest('.cel'), q = S.posts.find(x => x.id === cel.dataset.id), n = q.slides.length, i = ((+cel.dataset.i || 0) + +b.dataset.d + n) % n;

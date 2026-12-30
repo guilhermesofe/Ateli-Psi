@@ -323,7 +323,7 @@ textarea.corrige{width:100%;min-height:420px;font:15px/1.6 Georgia,serif;padding
 .harm-dicas li.al{color:#e8a87c}.harm-dicas li.ok{color:#9fc79a}
 
 /* fora do programa só quando não há chave; com a chave, tudo acontece aqui dentro */
-body.tem-chave [data-act=gemini],body.tem-chave [data-act=copSerie],body.tem-chave [data-act=envSerie],body.tem-chave [data-act=copAtual],body.tem-chave [data-act=envAtual],body.tem-chave [data-act=trazerImg],body.tem-chave [data-versao-cp],body.tem-chave [data-abrir=gemini]{display:none!important}
+body.tem-chave [data-act=copSerie],body.tem-chave [data-act=copAtual],body.tem-chave [data-act=trazerImg],body.tem-chave [data-versao-cp],body.tem-chave [data-abrir=gemini]{display:none!important}
 /* lâminas sempre à vista enquanto edita */
 .tira{position:sticky;top:-28px;z-index:6;background:var(--pan);padding:10px 4px 10px;margin:0 -4px 12px;border-bottom:1px solid var(--lin)}
 .tira figure{width:168px}.tira canvas{width:168px;height:210px}
@@ -415,9 +415,9 @@ main{padding:16px clamp(14px,2vw,28px) 40px}
 .casa-pan .seg button[data-casa="modelo"] span{font-size:11px;line-height:1.15;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
 .casa-pan .seg button[data-casa="modelo"].on{outline:2px solid var(--acento,#d9a441);outline-offset:1px}
 .fxcam{display:flex;gap:10px;margin:0 0 16px;align-items:stretch;flex-wrap:wrap}
-.fxcam button[data-act=fxCam]{flex:1 1 260px;text-align:left;display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:10px;border:1px solid var(--lin);background:var(--pan)}
-.fxcam button[data-act=fxCam] span{font-size:12.5px;opacity:.7;white-space:normal}
-.fxcam button.on{border-color:var(--ouro,#d9a441);box-shadow:0 0 0 1px var(--ouro,#d9a441) inset}
+.fxcam:has(.fxlink){justify-content:flex-end;margin:-6px 0 8px}
+.fxcam .fxlink{border:0;background:none;padding:2px 4px;min-height:0;font-size:12.5px;color:var(--mut);text-decoration:underline;text-underline-offset:3px}.fxcam .fxlink:hover{color:var(--ouro,#d9a441)}
+.fxgem{flex:1;display:flex;flex-direction:column;gap:2px;justify-content:center}
 .fxcam .fxab{align-self:center}
 
 .cel .fxset{position:absolute;top:50%;transform:translateY(-50%);width:26px;height:26px;min-height:0;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#222;font-size:17px;line-height:1;opacity:0;transition:opacity .15s;z-index:2}
@@ -618,7 +618,7 @@ html,body,#view,main{overflow-x:hidden}
 .edfaixa:not(.todos)>.edcard:nth-child(n+7){display:none}
 .edcard p{cursor:help}
 .curit{display:inline-flex;align-items:center;gap:0}.curit>button:first-child{border-top-right-radius:0;border-bottom-right-radius:0}.curit .curx{border-top-left-radius:0;border-bottom-left-radius:0;padding:2px 6px;opacity:.6}.curit .curx:hover{opacity:1;color:#e05a4a}
-.edcard [data-dest="gem"]{display:none}body.cam-gemini .edcard [data-dest="gem"]{display:inline-flex}
+.edcard [data-dest="gem"]{display:none}
 /* cabeçalho do editor: não confundir com o painel do Escrever (mesma classe) */
 #editor .edtopo{display:flex!important;align-items:center;justify-content:space-between;padding:0 16px;margin:0;border:0;border-bottom:1px solid #26231f;border-radius:0;background:none}
 #editor .edtopo>*{width:auto!important}

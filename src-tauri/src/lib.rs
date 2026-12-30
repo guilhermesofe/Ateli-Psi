@@ -160,7 +160,10 @@ async fn abrir_janela(app: AppHandle, rotulo: String, url: String, titulo: Strin
     }
     let destino: tauri::Url = url.parse().map_err(|e| format!("{e}"))?;
     if let Some(janela) = app.get_webview_window(&rotulo) {
-        let _ = janela.navigate(destino);
+        // o Gemini fica na conversa em que estava: as lâminas de uma sequência são pedidas na mesma conversa
+        if rotulo != "gemini" {
+            let _ = janela.navigate(destino);
+        }
         let _ = janela.unminimize();
         let _ = janela.show();
         let _ = janela.set_focus();
@@ -240,32 +243,6 @@ async fn baixar_url(url: String) -> Result<String, String> {
     .map_err(|e| e.to_string())?
 }
 
-/// Cola um prompt na caixa de mensagem do Gemini (janela interna) e, se pedido, envia.
-#[tauri::command]
-async fn enviar_ao_gemini(app: AppHandle, texto: String, enviar: bool) -> Result<(), String> {
-    let nova = app.get_webview_window("gemini").is_none();
-    if nova {
-        abrir_janela(app.clone(), "gemini".into(), "https://gemini.google.com/app".into(), "Gemini".into(), Some(true)).await?;
-        tauri::async_runtime::spawn_blocking(|| std::thread::sleep(std::time::Duration::from_secs(5)))
-            .await
-            .map_err(|e| e.to_string())?;
-    }
-    let janela = app.get_webview_window("gemini").ok_or("janela do Gemini não encontrada")?;
-    let _ = janela.set_focus();
-    let texto_js = serde_json::to_string(&texto).map_err(|e| e.to_string())?;
-    let clique = if enviar {
-        "setTimeout(function(){var b=document.querySelector('button.send-button, button[aria-label*=\"Enviar\"], button[aria-label*=\"Send\"]');if(b&&!b.disabled)b.click();},900);"
-    } else {
-        ""
-    };
-    let js = String::from("(function(){var t=")
-        + &texto_js
-        + ";var n=0;function go(){var e=document.querySelector('rich-textarea .ql-editor, div.ql-editor[contenteditable=\"true\"], [contenteditable=\"true\"][role=\"textbox\"], textarea');if(!e){if(n++<60)return setTimeout(go,500);return;}e.focus();if(e.tagName==='TEXTAREA'){e.value=t;e.dispatchEvent(new Event('input',{bubbles:true}));}else{document.execCommand('selectAll',false);document.execCommand('insertText',false,t);}"
-        + clique
-        + "}go();})();";
-    janela.eval(&js).map_err(|e| e.to_string())
-}
-
 /// Lê a imagem mais recente da pasta Downloads (ex.: a que acabou de ser baixada do Gemini).
 #[tauri::command]
 fn ultima_imagem_baixada(app: AppHandle) -> Result<String, String> {
@@ -313,7 +290,7 @@ pub fn run() {
             app.manage(bib::Bib(std::sync::Mutex::new(bib::abrir(&arq)?)));
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, enviar_ao_gemini, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt, transcricoes_prontas, bib_livros, bib_salvar_livros, bib_salvar_paginas, bib_apagar_paginas, bib_paginas, bib_buscar])
+        .invoke_handler(tauri::generate_handler![salvar_arquivo, abrir_pasta, abrir_janela, baixar_url, ultima_imagem_baixada, listar_biblioteca, ler_biblioteca, abrir_biblioteca, pasta_biblioteca_ativa, copiar_para_biblioteca, salvar_ocr_txt, transcricoes_prontas, bib_livros, bib_salvar_livros, bib_salvar_paginas, bib_apagar_paginas, bib_paginas, bib_buscar])
         .run(tauri::generate_context!())
         .expect("erro ao iniciar o Ateliê Psi");
 }

@@ -31,9 +31,9 @@ async function poeGem(p, i, bl) {
 }
 document.addEventListener('click', async e => {
   const b = e.target.closest?.('[data-act="gemTraz"],[data-act="envFmt"]'); if (!b) return; const p = P(); if (!p) return;
-  if (b.dataset.act === 'envFmt') return enviarGemini(promptFormato(p, b.dataset.v));
-  const i = +b.dataset.i || 0; b.disabled = true;
-  try { if (await poeGem(p, i, b64blob(await inv('ultima_imagem_baixada'), 'image/png'))) { toast(seq(p) ? `Imagem da lâmina ${i + 1} trazida` : 'Imagem trazida'); return render(); } }
+  if (b.dataset.act === 'envFmt') return pedeGemini(promptFormato(p, b.dataset.v));
+  const i = /^(story|reels)$/.test(b.dataset.i) ? b.dataset.i : +b.dataset.i || 0; b.disabled = true;
+  try { if (await poeGem(p, i, b64blob(await inv('ultima_imagem_baixada'), 'image/png'))) { toast(typeof i === 'string' ? 'Imagem trazida: veja em Montar' : seq(p) ? `Imagem da lâmina ${i + 1} trazida` : 'Imagem trazida'); return render(); } }
   catch (er) { toast(String(er?.message || er)); }
   b.disabled = false;
 });
@@ -53,10 +53,30 @@ render = function (...a) {
 const _promptSlideGem = promptSlide;
 promptSlide = function (p, i, ...r) { return _promptSlideGem.call(this, p, i, ...r).replace(/^Em anexo: a CAPA \(primeira imagem\) e o quadro ANTERIOR\./, 'Use como referência as imagens que você já fez nesta conversa (a CAPA e o quadro ANTERIOR).'); };
 
-/* ---------- ③ mandar e ④ trazer: iguais no carrossel e no post único ----------
+/* ---------- ③ pedir e ④ trazer: iguais no carrossel e no post único ----------
    Mandar e trazer nunca ficam na mesma fileira. Trazer tem um botão principal (a última baixada); escolher arquivo é a alternativa. */
 const passoGem = (k, t) => `<div class="passo"><i>${k}</i><h2>${t}</h2></div>`;
-const extrasGem = () => T ? `<details style="margin-top:10px"><summary>Também quero Story ou capa de Reels</summary><p class="peq mut" style="margin:6px 0 0">São imagens à parte. Depois de prontas, traga cada uma em Montar, na aba Story ou Capa Reels.</p><div class="linha" style="margin-top:8px"><button class="mini" data-act="envFmt" data-v="story">Enviar o pedido do Story</button><button class="mini" data-act="envFmt" data-v="reels">Enviar o pedido da capa de Reels</button></div></details>` : '';
+const extrasGem = () => { const k = !!S.perfil.geminiKey, b = (v, n) => `<div class="linha" style="margin-top:8px"><b class="peq" style="min-width:82px">${n}</b>${k ? `<button class="mini pri" data-act="gemGera" data-i="${v}">Gerar aqui</button>` : ''}<button class="mini" data-act="envFmt" data-v="${v}" data-copia>Copiar e abrir o Gemini</button>${T ? `<button class="mini" data-act="gemTraz" data-i="${v}">Trazer a última baixada</button>` : ''}<label class="btn mini">Escolher arquivo…<input type="file" accept="image/*" data-arqgem="${v}" hidden></label></div>`;
+  return `<section class="pan"><details><summary>Também quero Story ou capa de Reels</summary><p class="peq mut" style="margin:6px 0 0">São imagens à parte, na vertical.</p>${b('story', 'Story')}${b('reels', 'Capa Reels')}</details></section>`; };
+/* conta, chave e estilo fixo: antes ficavam no Perfil */
+const contaGem = () => { const pf = S.perfil; return `<section class="pan"><details><summary>Conta, chave e estilo fixo do Gemini</summary>
+  ${T ? '<div class="linha" style="margin-top:8px"><button class="mini" data-act="gemini">Entrar no Gemini</button></div>' : ''}
+  <label for="pf_ancora">Estilo fixo <span class="peq mut">(vai em todos os pedidos de imagem)</span></label><textarea id="pf_ancora" data-pf="ancora" rows="4">${esc(pf.ancora)}</textarea>
+  <label for="pf_geminiKey">Chave do Gemini <span class="peq mut">(opcional: com ela, a imagem é feita aqui dentro; o Google pode cobrar por imagem)</span></label><input id="pf_geminiKey" data-pf="geminiKey" type="password" value="${esc(pf.geminiKey)}" placeholder="AIza...">
+  <div class="linha" style="margin-top:8px"><button class="mini" data-act="abreAiStudio">Obter a chave</button></div>
+  <label for="pf_modeloImg">Modelo de imagem</label><input id="pf_modeloImg" data-pf="modeloImg" value="${esc(pf.modeloImg)}">
+  <label for="pf_modeloTxt">Modelo de texto</label><input id="pf_modeloTxt" data-pf="modeloTxt" value="${esc(pf.modeloTxt)}">
+  <p class="peq mut" style="margin-top:8px">A chave fica só neste computador e não entra nas cópias de segurança.</p></details>
+  ${pf.geminiKey ? '<div class="linha" style="margin-top:10px"><button class="mini" data-act="ideias">Pedir ideias ao Gemini para este texto</button></div><div id="corr"></div>' : ''}</section>`; };
+document.addEventListener('change', e => { if (e.target.id === 'pf_geminiKey' && view === 'atelie') render(); });
+document.addEventListener('click', async e => {
+  const b = e.target.closest?.('[data-act="gemGera"]'); if (!b) return; const p = P(), v = b.dataset.i, i = /^\d+$/.test(v) ? +v : v, t = b.textContent; b.disabled = true; b.textContent = 'Gerando…';
+  try {
+    if (b.dataset.versao0) { await gerarVersao(p, 0); marcaGem(p, 0); } else { const bl = await geminiImagem(typeof i === 'number' ? promptSlide(p, i) : promptFormato(p, i), typeof i === 'number' ? '4:5' : '9:16'); if (!await poeGem(p, i, bl)) throw new Error('a imagem veio com defeito'); }
+    toast(i === 'story' ? 'Story gerado: veja em Montar' : i === 'reels' ? 'Capa de Reels gerada: veja em Montar' : 'Imagem gerada'); return render();
+  } catch (er) { toast('Gemini: ' + er.message); }
+  b.disabled = false; b.textContent = t;
+});
 function trazGem(p) {
   const s = seq(p), n = s ? p.slides.length : 1, tem = i => s ? p.imgGemS?.[i] : p.imgGem;
   const lin = i => `<div class="linha trazgem" style="margin-top:8px">${s ? `<b class="peq" style="min-width:82px">${tem(i) ? '✓ ' : ''}Lâmina ${i + 1}</b>` : tem(i) ? '<b class="peq">✓ Imagem no post</b>' : ''}${T ? `<button class="${s ? 'mini ' : ''}${tem(i) ? '' : 'pri'}" data-act="gemTraz" data-i="${i}" title="Pega a imagem mais recente da pasta Downloads">${tem(i) ? 'Trocar pela última baixada' : 'Trazer a última baixada'}</button>` : ''}<label class="btn ${s ? 'mini ' : ''}${T || tem(i) ? '' : 'pri'}">Escolher arquivo…<input type="file" accept="image/*" data-arqgem="${i}" hidden></label></div>`;
@@ -72,8 +92,8 @@ V.atelie = function (...a) {
     <div class="slide"><label style="margin-top:0">Texto na arte <span class="peq mut">(o programa põe por cima da imagem; o Gemini não escreve)</span></label><textarea rows="2" data-sl="0" data-f="texto">${esc(s.texto)}</textarea>
     <label>O que aparece na imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="0" data-f="cena" value="${esc(s.cena || '')}" placeholder="Ex.: um raio rasgando o céu sobre o mar">
     <label>Símbolo</label><select data-sl="0" data-f="simb"><option value="">nenhum</option>${[...SIMBOLOS].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select></div></section>
-  <section class="pan">${passoGem('③', 'Mandar o pedido ao Gemini')}<div class="linha">${T ? '<button class="pri" data-act="envSl" data-i="0">Enviar ao Gemini</button>' : ''}<button ${T ? 'class="sec" ' : ''}data-act="gemini">Só abrir o Gemini ↗</button></div>
-    <details style="margin-top:10px"><summary>Ver o pedido</summary><div class="prompt" id="pr0">${esc(promptSlide(p, 0))}</div></details>${extrasGem()}</section>` + trazGem(p));
+  <section class="pan">${passoGem('③', 'Pedir a imagem no Gemini')}<div class="linha">${S.perfil.geminiKey ? `<button class="pri" data-act="gemGera" data-i="0">Gerar a imagem aqui</button>${p.obras?.length || p.ampRefs?.length ? '<button data-act="gemGera" data-i="0" data-versao0="1" title="Manda a obra do post junto e pede uma versão nova dela">Nova versão da obra do post</button>' : ''}` : ''}<button class="${S.perfil.geminiKey ? '' : 'pri'}" data-act="envSl" data-i="0" data-copia>Copiar e abrir o Gemini</button></div>
+    <details style="margin-top:10px"><summary>Ver o pedido</summary><div class="prompt" id="pr0">${esc(promptSlide(p, 0))}</div></details></section>` + trazGem(p) + extrasGem() + contaGem());
 };
 
 /* os pedidos ao Gemini são todos em português (Arthur, 30/12). O que ficou guardado em inglês pelo programa, sem ele ter mexido, passa para o português */
@@ -83,3 +103,17 @@ function gemEmPt() {
 }
 const _renderPtGem = render;
 render = function (...a) { if (!gemEmPt.de || gemEmPt.de !== S) { gemEmPt(); gemEmPt.de = S; } return _renderPtGem.apply(this, a); };
+
+/* cada caminho guarda a sua imagem: ir ao Gemini e voltar não perde a do acervo nem a do Gemini */
+async function trocaCaminho(p, para) {
+  const de = p.caminho || 'acervo'; if (de === para) return;
+  const pre = `img:${p.id}:`, ks = (await kvKeys()).filter(k => typeof k === 'string' && k.startsWith(pre)), num = pref => ks.filter(k => new RegExp('^' + pref + '\\d+$').test(k.slice(pre.length)));
+  const atuais = num(''), guarda = num(para === 'gemini' ? 'gem' : 'acv'), sai = para === 'acervo' && temGem(p), pares = new Map();
+  if (para === 'gemini' || sai) {
+    for (const k of num(para === 'gemini' ? 'acv' : 'gem')) pares.set(k, undefined);
+    for (const k of atuais) { pares.set(pre + (para === 'gemini' ? 'acv' : 'gem') + k.slice(pre.length), await kvGet(k)); if (sai) pares.set(k, undefined); }
+    if (sai || temGem(p)) for (const k of guarda) pares.set(pre + k.slice(pre.length + 3), await kvGet(k));
+  }
+  p.caminho = para;
+  if (pares.size) { await kvLote([...pares], false); for (const k of pares.keys()) IMG.delete(k); for (const i of p.editadas || []) if (p.sigArte?.[i]) p.sigArte[i] = 'trocou a imagem'; }
+}

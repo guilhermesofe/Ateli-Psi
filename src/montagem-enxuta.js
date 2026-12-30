@@ -1,6 +1,6 @@
 /* ---------- nenhum botão de copiar texto, em lugar nenhum ----------
-   (no programa instalado o prompt vai ao Gemini por "Enviar ao Gemini"; a legenda sai em Publicar) */
-const _ehCopiar = b => /^\s*(\d+\.\s*)?Copiar\b/i.test(b.textContent || '') || /^Copiar o trecho/.test(b.textContent || '');
+   (exceção, com data-copia: "Copiar e abrir o Gemini", pedido do Arthur em 30/12; a legenda sai em Publicar) */
+const _ehCopiar = b => b.dataset.copia == null && (/^\s*(\d+\.\s*)?Copiar\b/i.test(b.textContent || '') || /^Copiar o trecho/.test(b.textContent || ''));
 const tiraCopiar = raiz => (raiz.querySelectorAll ? raiz : document).querySelectorAll('button').forEach(b => { if (_ehCopiar(b)) b.remove(); });
 new MutationObserver(ms => { for (const m of ms) for (const n of m.addedNodes) if (n.nodeType === 1) { if (n.tagName === 'BUTTON') { if (_ehCopiar(n)) n.remove(); } else if (n.querySelector?.('button')) tiraCopiar(n); } })
   .observe(document.documentElement, { childList: true, subtree: true });
