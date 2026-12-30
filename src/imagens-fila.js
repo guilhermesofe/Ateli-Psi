@@ -20,7 +20,7 @@ baixarBlob = async function (url) {
         if ((r.status === 429 || r.status === 503) && t < 5) { await _dorme(Math.min(20000, (+r.headers.get('Retry-After') || 2 ** t) * 1000)); continue; }
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return await r.blob();
-      } catch (e) { if (t >= 2) throw e; await _dorme(1500 * (t + 1)); }
+      } catch (e) { if (t >= 2 || navigator.onLine === false) throw e; await _dorme(1500 * (t + 1)); }
     }
   } finally { _filaSai(); }
 };

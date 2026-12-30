@@ -27,7 +27,7 @@ function tiraRef(p, k) {
 const blobRef = async k => { const i = +k.slice(1);
   if (k[0] === 'c') return baixarBlob(await imagemObra(OBRAS[i]));
   const o = AMP[i], us = [...new Set([3840, 2560, 1920, 1280].map(w => urlCommons(o, w)).filter(Boolean))];
-  let err; for (const u of us) { try { const b = await baixarBlob(u); if (b && b.size > 2000) return b; } catch (e) { err = e; } } throw err || new Error('sem imagem'); };
+  let err; for (const u of us) { try { const b = await baixarBlob(u); if (b && b.size > 2000) return b; } catch (e) { err = e; if (navigator.onLine === false || e instanceof TypeError) break; /* sem rede: não adianta pedir os outros tamanhos */ } } throw err || new Error('sem imagem'); };
 async function principal(p, k) {
   addRef(p, k); toast('Baixando a obra…');
   try { const bl = await blobRef(k); await setImg(`img:${p.id}:obra`, bl); await setImg(`img:${p.id}:0`, bl);

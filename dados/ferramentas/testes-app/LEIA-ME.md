@@ -52,4 +52,5 @@ Cada teste sobe o próprio servidor (`base.js`); basta `node dados/ferramentas/t
 | `2712/botoes.js` | Clica em todos os botões de uma tela (`node botoes.js <grupo 1-19> [segundos]`) e lista os que dão erro ou não fazem nada |
 | `2712/escolher.js` | Janela "Escolha o que levar": texto literal, destinos, post trancado |
 | `2712/previa-mouse.js` | Prévia ao passar o mouse: mostra, volta e não grava nada |
+| `2712/obras.js` | Botões de obras (`node obras.js <1-5>`): cada um abre a obra certa e faz o que diz, com internet simulada e sem ela |
 | `2712/mosaico.js` | Mosaico: parte da obra em cada quadro |

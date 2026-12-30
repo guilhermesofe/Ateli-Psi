@@ -60,6 +60,7 @@ function relacionar({ temas = [], emocoes = [], excluir, texto = '' } = {}) {
 }
 
 /* bloco visual padrão de "ligações", usado nas fichas, no Ateliê e nas telas de consulta */
+const corta = (t, n) => t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, '') + '…';
 function blocoLigacoes(R, opt = {}) {
   const chips = l => `<div class="linha">${l.join('')}</div>`;
   return `<div class="ligacoes">
@@ -68,8 +69,9 @@ function blocoLigacoes(R, opt = {}) {
     ${R.cores.length ? `<div><span class="rot">O que as cores exprimem</span>${R.cores.slice(0, 3).map(c => `<p class="peq"><span class="bolinha" style="background:${c[1]}"></span> <b>${esc(c[0])}:</b> ${esc(c[2])}</p>`).join('')}${P()?.texto && !opt.semPaleta ? `<button class="mini sec" data-act="relPaleta" data-pal="${esc(R.paleta.join(','))}">Usar esta paleta no post</button>` : ''}</div>` : ''}
     ${R.simbolos.length ? `<div><span class="rot">Símbolos</span>${chips(R.simbolos.map(s => `<button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="${esc(s[3])}">${esc(s[1])}</button>`))}</div>` : ''}
     ${R.conceitos.length ? `<div><span class="rot">Conceitos</span>${chips(R.conceitos.map(c => `<button class="mini sec" data-act="jProcuraTema" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}" title="${esc(c[2])}">${esc(c[0])}</button>`))}</div>` : ''}
-    ${R.obras.length && !opt.semObras ? `<div><span class="rot">Obras do acervo</span>${chips(R.obras.map(([o, i]) => `<button class="mini sec" data-act="ficha" data-i="${i}">${esc(o[0])}</button>`))}</div>` : ''}
-    ${R.amp.length && !opt.semObras ? `<div><span class="rot">Mais obras</span>${chips(R.amp.slice(0, 6).map(([o, i]) => `<button class="mini sec" data-act="ampVer" data-i="${i}">${esc(o.t.slice(0, 34))}</button>`))}</div>` : ''}
+    ${(() => { if (opt.semObras) return ''; /* uma lista só: as principais e as do acervo, sem repetir a mesma obra */
+      const v = new Set(), l = [...R.obras.map(([o, i]) => OBRAS_AMP[i] ?? -1 - i), ...R.amp.map(([, i]) => i)].filter(i => !v.has(i) && v.add(i) && !(i >= 0 && (AMP[i].dup || (opt.q && AMP[i].q === opt.q)))).slice(0, 10);
+      return l.length ? `<div><span class="rot">Obras parecidas</span>${chips(l.map(i => i < 0 ? `<button class="mini sec" data-act="ficha" data-i="${-1 - i}">${esc(OBRAS[-1 - i][0])}</button>` : `<button class="mini sec" data-act="ampVer" data-i="${i}" title="${esc(AMP[i].t + ' — ' + AMP[i].artista)}">${esc(corta(AMP[i].t, 34))}</button>`))}</div>` : ''; })()}
     ${R.obrasJung.length || R.autores.length ? `<div><span class="rot">Para ler</span><p class="peq">${[...R.obrasJung.map(o => `${esc(o[1])} <span class="mut">(Jung, ${esc(o[0])})</span>`), ...R.autores.map(o => `${esc(o[1])} <span class="mut">(${esc(o[0])})</span>`)].join(' · ')}</p></div>` : ''}
     ${R.series.length ? `<div><span class="rot">Combina com a série</span>${chips(R.series.map(s => `<span class="chip">${esc(s)}</span>`))}</div>` : ''}
     <div class="linha"><button class="mini" data-act="relTrechos" data-obra="${esc(opt.q || '')}" data-q="${esc(R.temas.map(k => TEMAS[k].n).join(' '))}">Trechos sobre isso</button></div></div>`;

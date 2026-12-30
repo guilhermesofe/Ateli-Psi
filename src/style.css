@@ -916,3 +916,5 @@ html.claro .prevcx{background:#fffdf8}@keyframes previn{from{opacity:0;transform
 .mosq{position:fixed;z-index:40;pointer-events:none;box-shadow:inset 0 0 0 2px var(--ouro,#c9a45c);display:flex;align-items:flex-end;justify-content:center}
 .mosq>div{pointer-events:auto;display:flex;gap:4px;margin-bottom:6px}.mosq button{width:28px;height:28px;min-height:0;padding:0;border-radius:50%;background:rgba(0,0,0,.72);color:#fff;border:1px solid rgba(255,255,255,.35);font-size:15px;line-height:1}
 .mosq button:disabled{opacity:.4}
+.fimg:has(.fmini){align-content:center;gap:8px}.fimg .fmini{max-height:calc(100vh - 140px);width:auto;min-width:min(330px,80%)}
+#view .obra:has([data-act="ficha"],[data-act="ampVer"],[data-ref-ficha]) img{cursor:pointer}

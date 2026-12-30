@@ -164,10 +164,12 @@ relacionar = function (opt = {}) {
 function cruzaTrechoLivro(t, c, obrasQ) {
   let n = 0, s = 0;
   if (!t._n) t._n = canon(t.tit + ' ' + t.anc + ' ' + t.cit);
-  const a = c.pals.length ? afinidade(t, 't' + t.id, canon(t.tit), canon(t.anc + ' ' + t.cit), c.pals) : 0; if (a) { n++; s += a; }
+  /* o texto do trecho não muda: normalizado uma vez só (refazer os 12 mil a cada obra trocada custava 1 segundo) */
+  if (!t._nt) { t._nt = canon(t.tit); t._nc = canon(t.anc + ' ' + t.cit); }
+  const a = c.pals.length ? afinidade(t, 't' + t.id, t._nt, t._nc, c.pals) : 0; if (a) { n++; s += a; }
   if (!t._tm) t._tm = pontuaTemas(t._n).filter(x => x[1] > 1).map(x => x[0]);
   const tm = t._tm.filter(k => c.temas.includes(k)).length; if (tm) { n++; s += tm * 2; }
-  const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && canon(t.tit).includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
+  const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && t._nt.includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
   const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
   return _junta({ n, s, crit: [a && 'palavras', tm && 'temas', y && 'símbolos', ix && 'obra do post'].filter(Boolean) }, ix ? { n: 0, s: 0, crit: [] } : cruzaExtra(t._n, c));
 }

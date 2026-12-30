@@ -46,7 +46,7 @@ function aplicarSerie(p) {
   else if (c.tipo === 'colagem') { p.base = 'col'; p.corFundo = c.valor || p.corFundo || MOVS.col.pal[0]; p.recorte ||= 'arco'; }
   else if (c.tipo === 'movimento' && MOVS[c.valor]) { p.base = c.valor; }
   else if (c.tipo === 'artista' && ARTISTAS[c.valor]) { p.base = ARTISTAS[c.valor][2]; }
-  else if (c.tipo === 'fundo' && c.fundo) { p.corFundo = c.fundo.bg; p.fundoObra = c.fundo; }
+  else if (c.tipo === 'fundo' && c.fundo) { p.corFundo = p.corCasa = c.fundo.bg; p.fundoObra = c.fundo; }
   else if (c.tipo === 'tema' && TEMAS[c.valor] && !p.temas.includes(c.valor)) { p.temas.unshift(c.valor); }
   p.dirSel = -1; p.pal = palDe(p.base, p.toque);
   if (p.fundoObra?.pal) p.pal = paletaFundo(p.fundoObra);
@@ -89,10 +89,9 @@ function painelSeries() {
 }
 
 /* ============ acervo ampliado (gerado por ferramentas/gerar_acervo.py) ============ */
-/* posição em OBRAS → posição no acervo ampliado (casadas pelo artista e pelo título, conferidas à mão).
-   Revisto em 16/12: da curada 164 em diante os números estavam um a mais (a Última Ceia de Tintoretto
-   apontava para a Grande Onda); agora cada curada aponta para a mesma obra no acervo e usa a miniatura dela. */
-const OBRAS_AMP = {"0":0,"1":1,"2":2,"3":5,"4":4,"5":78,"6":80,"7":128,"8":124,"9":155,"10":156,"11":160,"12":159,"13":165,"14":221,"15":233,"16":236,"17":301,"18":305,"19":306,"20":374,"21":377,"22":375,"23":376,"24":402,"25":384,"26":486,"27":517,"28":447,"29":444,"30":453,"31":520,"32":524,"33":519,"34":624,"35":598,"36":597,"37":594,"38":618,"39":604,"40":600,"41":596,"42":616,"43":655,"44":623,"45":613,"46":605,"47":614,"48":670,"49":776,"50":742,"51":767,"52":739,"53":817,"54":824,"55":853,"56":855,"57":933,"58":1004,"59":1064,"60":1141,"61":1070,"62":1071,"63":1079,"64":1074,"65":1062,"66":1072,"67":1142,"68":1144,"69":1155,"70":1197,"71":1196,"72":1194,"73":1270,"74":1274,"75":1272,"76":1271,"77":1349,"78":1354,"79":1428,"80":1504,"81":1566,"82":1646,"83":1644,"84":1645,"85":1656,"86":1687,"87":1722,"88":1723,"89":1787,"90":1788,"91":1792,"92":1851,"93":1911,"94":1877,"95":1912,"96":1919,"97":1928,"98":1915,"99":1917,"100":1992,"101":2012,"102":2013,"103":2016,"104":2015,"105":2030,"106":2091,"107":2027,"108":2049,"109":2092,"110":2093,"111":2115,"112":2104,"113":2172,"114":2193,"115":2250,"116":2314,"117":2390,"118":2394,"119":2396,"120":2434,"121":2412,"122":2404,"123":2398,"124":2471,"125":2469,"126":2549,"127":2553,"128":2629,"129":2709,"130":2716,"131":2712,"132":2713,"133":2710,"134":2711,"135":2734,"136":2714,"137":2717,"138":2819,"139":2785,"140":2787,"141":2789,"142":2863,"143":2860,"144":2934,"145":2937,"146":3013,"147":3014,"148":3172,"149":3093,"150":3175,"151":3180,"152":3182,"153":3244,"154":3249,"155":3303,"156":3328,"157":3350,"158":3342,"159":3409,"160":3476,"161":3477,"162":3478,"163":3480,"164":3556,"165":3631,"166":3681,"167":3740,"168":3813,"169":3885,"170":3886,"171":3888,"172":4241,"173":991,"174":3961,"175":4039,"176":4109,"177":4177,"178":4242,"179":4325,"180":4410,"181":4494,"182":4548,"183":4547,"184":4626,"185":4631,"186":4694,"187":4768,"188":4854,"189":4920,"190":5005,"191":5000,"192":5061,"193":5137,"194":5198,"195":5238,"196":5249,"197":5365,"198":5390,"199":5388,"200":5396,"201":5468,"202":5463,"203":5547,"204":5537,"205":5619,"206":5613,"207":5637,"208":5686,"209":5693,"210":5728,"211":5729,"212":5801,"213":5858,"214":5928,"215":5932,"216":2564,"217":2783,"218":2774,"219":2548,"220":6005};
+/* posição em OBRAS → posição no acervo ampliado. Montada ao carregar, pelo código da obra (Q… do Wikidata, em `curadas`), nunca por número
+   escrito à mão: quando o acervo mudava de tamanho, os números escorregavam e a ficha de 53 obras abria outra (corrigido em 30/12). */
+const OBRAS_AMP = {};
 let AMP = [], CUR = {}, ampEstado = 'carregando', ampQ = '', ampArt = '', ampTema = '', ampMov = '', ampPag = 1;
 /* movimento artístico de cada obra (Wikidata P135 da obra; se não houver, o do autor): src/movimentos-obras.json */
 let MOVO = {};
@@ -124,10 +123,12 @@ Promise.all([fetch('acervo-ampliado.json').then(r => r.json()), fetch('descricoe
   }
   CUR = d.curadas || {};
   /* uma lista só: cada obra curada aponta para a mesma obra no acervo ampliado; as que não estão lá entram no fim */
+  const posQ = new Map(AMP.map((o, i) => [o.q, i]));
   OBRAS.forEach((c, k) => {
-    const j = OBRAS_AMP[k];
-    if (j != null && AMP[j]) { AMP[j].cur = k; return; }
+    const j = posQ.get((CUR[c[0]] || {}).q);
+    if (j != null) { OBRAS_AMP[k] = j; AMP[j].cur = k; return; }
     const x = CUR[c[0]] || {};
+    OBRAS_AMP[k] = AMP.length;
     AMP.push({ ...x, t: c[0], en: c[5], a: c[2], artista: c[1], mov: c[3], livre: true, cur: k, temas: c[4].split(' ').filter(t => TEMAS[t]).slice(0, 3), busca: norm([c[0], c[5], c[1], c[4], x.d].join(' ')) });
   });
   /* a mesma imagem cadastrada duas vezes (mesmo artista, mesmo arquivo: "Virgem das Rochas" e "Virgem dos Rochedos")
@@ -135,7 +136,7 @@ Promise.all([fetch('acervo-ampliado.json').then(r => r.json()), fetch('descricoe
   { const peso = o => (o.cur != null ? 4 : 0) + (o.resumo_wiki ? 2 : 0) + (o.critica ? 2 : 0) + (o.r ? 1 : 0), vistos = new Map();
     AMP.forEach((o, i) => { if (!o.f) return; const k = o.artista + '|' + o.f, j = vistos.get(k);
       if (j == null) return vistos.set(k, i); if (peso(o) > peso(AMP[j])) { AMP[j].dup = true; vistos.set(k, i); } else o.dup = true; }); }
-  ampEstado = 'ok';
+  ampEstado = 'ok'; conferePosicoes();
   if (['acervo', 'artistas', 'inicio'].includes(view)) render();
 }).catch(() => { ampEstado = 'erro'; });
 
@@ -182,12 +183,13 @@ document.addEventListener('error', e => {
 document.addEventListener('load', e => { const im = e.target; if (im.tagName !== 'IMG' || im.dataset.amp == null) return; const o = AMP[+im.dataset.amp]; if (o && !o.bg) { try { Object.assign(o, medeCores(im)); CORES[o.q] = { bg: o.bg, pal: o.pal }; salvaCores(); const sl = im.closest('.obra')?.querySelector('.slotcor'); if (sl) sl.innerHTML = `<span class="bolinha" style="background:${o.bg}" title="Fundo ${o.bg}"></span>${sw(o.pal)}`; } catch (er) {} } }, true);
 function paletaFundo(fo) { return [...new Set([fo.bg, ...(fo.pal || [])])].slice(0, 5); }
 function usarFundo(p, fo) {
-  p.corFundo = fo.bg; p.fundoObra = { titulo: fo.titulo, artista: fo.artista, bg: fo.bg, pal: fo.pal || [] };
+  /* vale em todos os modelos que têm fundo de cor (antes, só no Recorte: nos outros o aviso aparecia e nada mudava) */
+  p.corFundo = p.corCasa = fo.bg; for (const x of [...(p.slides || []), p.story, p.reels]) if (x) { delete x.corCasa; if (x.corSolida) x.corSolida = fo.bg; } p.fundoObra = { titulo: fo.titulo, artista: fo.artista, bg: fo.bg, pal: fo.pal || [] };
   p.pal = paletaFundo(p.fundoObra); save();
 }
 const fundoDe = o => ({ titulo: o.t, artista: o.artista, bg: o.bg, pal: o.pal });
 const blocoFundo = (fo, attrs) => fo?.bg ? `<dt>Fundo da obra</dt><dd><div class="linha"><span class="bolinha g" style="background:${esc(fo.bg)}" title="${esc(fo.bg)}"></span>${sw(fo.pal || [])}<span class="peq mut">${esc(fo.bg)}</span></div>
-  ${P()?.texto ? `<div class="linha" style="margin-top:6px"><button class="mini pri" data-act="usarFundo" ${attrs}>Usar o fundo da obra</button><button class="mini sec" data-act="fundoSerie" ${attrs}>Fundo para a série</button></div>` : ''}</dd>` : '';
+  ${P()?.texto ? `<div class="linha" style="margin-top:6px"><button class="mini pri" data-act="usarFundo" ${attrs} title="Põe esta cor no fundo das lâminas deste post (nos modelos que têm fundo de cor)">Usar o fundo da obra</button>${P()?.serie ? `<button class="mini sec" data-act="fundoSerie" ${attrs} title="Todos os posts desta série passam a usar este fundo">Usar na série toda</button>` : ''}</div>` : ''}</dd>` : '';
 
 function abrirAmp(i) {
   const o = AMP[i], p = P(), ar = ARTISTAS[o.artista] || [];
@@ -202,7 +204,7 @@ function abrirAmp(i) {
       <dt>Direitos</dt><dd>${o.livre ? 'Liberada no programa: pode ser usada como imagem do post. Obra de artista morto há menos de 70 anos ainda tem direito autoral no Brasil.' : 'Pode estar protegida por direitos autorais: use só como inspiração.'}</dd><dt>Fonte</dt><dd>Wikidata (${esc(o.q)}) / Wikimedia Commons</dd></dl>
       <div class="linha" style="margin-top:14px"><button class="mini" data-act="arts" data-q="${esc((o.en || o.t) + ' ' + o.artista)}">Arts &amp; Culture</button><button class="mini" data-act="wiki" data-q="${esc(o.t + ' ' + o.artista)}">Wikipédia</button>
       ${p?.texto ? `<button class="mini" data-act="ampInsp" data-i="${i}">Inspirar o post</button>${o.livre ? `<button class="mini pri" data-act="ampUsar" data-i="${i}">Usar a obra real no slide 1</button>` : ''}` : ''}</div></div>`);
-  mostraImg(urlCommons(o, 1280), o.t);
+  mostraImg(urlCommons(o, 1280), o.t, o.q && `miniaturas/${o.q}.webp`);
   if (!o.bg) coresDe(o, urlCommons(o, 330)).then(() => { const dl = $('#ficha dl'); if (dl && !$('#ficha .bolinha.g')) dl.insertAdjacentHTML('beforeend', blocoFundo(fundoDe(o), `data-amp="${i}"`)); }).catch(() => {});
 }
 
@@ -219,7 +221,7 @@ function filtraAmp() {
 function vistaAmp() {
   const p = P(), cardAmp = ([o, i]) => `<div class="obra"><img src="miniaturas/${esc(o.q)}.webp" data-remoto="${esc(urlCommons(o, 330))}" crossorigin="anonymous" data-amp="${i}" alt="${esc(o.t)}" loading="lazy" style="width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:6px">
     <b>${esc(o.t)}</b><span class="peq mut">${esc(o.artista)}${o.a ? ', ' + esc(o.a) : ''}${o.m ? ' · ' + esc(o.m) : ''}</span>${o.temas.length ? `<span class="peq temasl">${o.temas.map(k => esc(TEMAS[k].n)).join(' · ')}</span>` : ''}
-    <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Fundo ${esc(o.bg)}"></span>${sw(o.pal || [])}` : ''}</div>
+    <div class="linha slotcor">${o.bg ? `<span class="bolinha" style="background:${esc(o.bg)}" title="Cor de fundo da obra (${esc(o.bg)}): clique para usar no fundo do seu post"></span>${sw(o.pal || [])}` : ''}</div>
     <div class="linha">${o.cur != null ? `<button class="mini pri" data-act="ficha" data-i="${o.cur}">Ver detalhes</button>` : `<button class="mini pri" data-act="ampVer" data-i="${i}">Ver detalhes</button>`}${p?.texto ? `<button class="mini sec" data-act="usarFundo" data-amp="${i}">Usar o fundo</button>` : ''}</div></div>`;
   if (ampEstado !== 'ok') return `<p class="mut">${ampEstado === 'erro' ? 'Não consegui ler o acervo.' : 'Carregando o acervo…'}</p>`;
   const l = filtraAmp(), n = 60 * ampPag;

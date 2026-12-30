@@ -73,7 +73,7 @@ const kvSet = async (k, v) => {
 /* gravação junta: o estado do post e as imagens dele entram numa transação só (ou tudo, ou nada) */
 const kvLote = (pares, comEstado = true) => dbPronto.then(() => new Promise(res => {
   if (janelaExtra) return res(false);
-  if (comEstado && estadoLido && typeof S !== 'undefined' && S) { clearTimeout(tSave); pares = [...pares, ['state', JSON.stringify(S)]]; }
+  if (comEstado && estadoLido && typeof S !== 'undefined' && S) { clearTimeout(tSave); if (typeof carimbaPosicoes === 'function') carimbaPosicoes(); pares = [...pares, ['state', JSON.stringify(S)]]; }
   if (!db) { for (const [k, v] of pares) v === undefined ? mem.delete(k) : mem.set(k, v); return res(true); }
   let tx; try {
     tx = db.transaction('kv', 'readwrite'); const st = tx.objectStore('kv');
@@ -127,7 +127,7 @@ const PERFIL0 = {
 let S = { perfil: { ...PERFIL0 }, posts: [], atual: null };
 let tSave, saveDesde = 0;
 /* grava 350 ms depois da última mudança; quem digita sem parar tem o texto gravado a cada 2 s, no máximo */
-const save = () => { clearTimeout(tSave); const ag = Date.now(); saveDesde ||= ag; tSave = setTimeout(() => { saveDesde = 0; kvSet('state', JSON.stringify(S)); }, Math.max(0, Math.min(350, 2000 - (ag - saveDesde)))); };
+const save = () => { clearTimeout(tSave); const ag = Date.now(); saveDesde ||= ag; tSave = setTimeout(() => { saveDesde = 0; if (typeof carimbaPosicoes === 'function') carimbaPosicoes(); kvSet('state', JSON.stringify(S)); }, Math.max(0, Math.min(350, 2000 - (ag - saveDesde)))); };
 const P = () => S.posts.find(p => p.id === S.atual) || S.posts[0] || (() => { const n = novoPost(); S.posts.unshift(n); S.atual = n.id; save(); return n; })();
 
 /* ============ pintura-gesto (prévia quando ainda não há imagem do Gemini) ============ */
@@ -707,7 +707,7 @@ V.simbolos = () => {
   return `<div class="topo"><div><h1>Símbolos</h1><p style="max-width:none">Cada símbolo com os trechos dos livros que o explicam.</p></div></div>
   <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fs" placeholder="Buscar símbolo ou tema..." value="${esc(fS)}"></div>${B.nota}
   <div class="simbs">${l.map(s => `<div class="obra"><b>${esc(s[1])}</b>${(tr => tr.length ? trechoCartao(tr[0], s[1]) + (tr.length > 1 ? `<details style="margin-top:6px"><summary class="peq"><b>Mais trechos (${tr.length - 1})</b></summary>${tr.slice(1).map(t => trechoCartao(t, s[1])).join('')}</details>` : '') : '<p class="peq mut">Ainda sem trecho nos livros do app.</p>')(typeof simTrechos === 'function' ? simTrechos(s[0]) : [])}<div class="linha">${s[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
-  <div class="linha">${p?.slides.length ? `<select class="mini" data-simbslide="${s[0]}" style="width:auto;min-height:32px;padding:4px 8px"><option value="">Usar no slide…</option>${p.slides.map((x, i) => `<option value="${i}">Slide ${i + 1}</option>`).join('')}</select>` : ''}</div></div>`).join('') || '<p class="mut">Nenhum símbolo com esse nome ou tema.</p>'}</div>`;
+  <div class="linha">${p?.caminho === 'gemini' && p.slides.length ? `<select class="mini" data-simbslide="${s[0]}" style="width:auto;min-height:32px;padding:4px 8px"><option value="">Usar no slide…</option>${p.slides.map((x, i) => `<option value="${i}">Slide ${i + 1}</option>`).join('')}</select>` : ''}</div></div>`).join('') || '<p class="mut">Nenhum símbolo com esse nome ou tema.</p>'}</div>`;
 };
 
 V.perfil = () => {
@@ -801,11 +801,14 @@ function modal(html) {
   document.body.appendChild(m); m.addEventListener('click', e => { if (e.target === m) fecharFicha(); });
   return m;
 }
-function mostraImg(url, alt) {
-  if (!url || !/^https:\/\//.test(url)) { const l = $('#fload'); if (l) l.textContent = 'Imagem indisponível'; return; }
+function mostraImg(url, alt, mini) {
+  /* a miniatura do programa aparece na hora (e fica, se não houver internet); a imagem grande entra quando chega */
+  if (mini) { const m = new Image(); m.alt = alt; m.className = 'fmini'; m.onload = () => { const b = $('#ficha .fimg'); if (b && !b.querySelector('img') && b.querySelector('#fload')) b.prepend(m); if (b) { const l = $('#fload'); if (l && l.textContent !== 'Carregando imagem…') l.textContent = 'Sem internet: esta é a miniatura'; } }; m.src = mini; }
+  const falhou = () => { const l = $('#fload'); if (l) l.textContent = $('#ficha .fmini') ? 'Sem internet: esta é a miniatura' : 'Imagem indisponível'; };
+  if (!url || !/^https:\/\//.test(url)) return falhou();
   const im = new Image(); im.alt = alt; im.src = url;
   im.onload = () => { const b = $('#ficha .fimg'); if (b) { b.innerHTML = ''; b.appendChild(im); } };
-  im.onerror = () => { const l = $('#fload'); if (l) l.textContent = 'Imagem indisponível'; };
+  im.onerror = falhou;
 }
 function abrirFicha(i) {
   const o = OBRAS[i], f = FICHAS[o[0]] || [], ar = ARTISTAS[o[1]] || [], p = P();

@@ -3,7 +3,7 @@
    numa ordem única (o eixo arquetípico só ajuda o motor: não aparece na tela). */
 const OA_MAX = 8;
 let oaTodos = false;
-const _ampParaCur = (() => { let m = null; return i => { if (!m) { m = {}; if (typeof OBRAS_AMP !== 'undefined') for (const [c, a] of Object.entries(OBRAS_AMP)) m[a] = +c; } return m[i]; }; })();
+const _ampParaCur = i => AMP[i]?.cur;
 function oaChave(card) {
   const b = card.querySelector('[data-act="obra"],[data-act="ficha"],[data-act="ampInsp"],[data-act="ampVer"],[data-act="refAddAmp"]'); if (!b) return null;
   const i = +b.dataset.i; if (b.dataset.act === 'obra' || b.dataset.act === 'ficha') return 'c' + i;
@@ -79,3 +79,7 @@ async function avisoPanorama() {
   box.insertAdjacentHTML('afterend', `<p class="peq aviso-pan" style="color:var(--ouro);margin:-4px 0 10px">Atenção: com ${n} lâminas no panorama, cada uma recebe só ${w} px da obra (o Instagram usa 1080). Pode ficar borrado: use menos lâminas, menos aproximação ou uma obra mais larga.</p>`);
 }
 { const _r = render; render = function (...a) { const r = _r.apply(this, a); Promise.resolve(r).then(() => setTimeout(avisoPanorama, 60)); return r; }; }
+
+/* clicar na imagem de uma obra abre a ficha dela, como o botão de detalhes */
+document.addEventListener('click', e => { const im = e.target.closest?.('#view .obra img'); if (!im || e.target.closest('button,a')) return;
+  im.closest('.obra').querySelector('[data-act="ficha"],[data-act="ampVer"],[data-ref-ficha]')?.click(); });

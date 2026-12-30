@@ -6,9 +6,11 @@ blocoNeste = function (k) {
   const p = P(), inf = refInfo(k); if (!inf) return '';
   const tem = p?.slides && temRef(p, k);
   return `<div class="fneste">
-    <div class="linha"><button class="mini pri" data-ficha-novo="${k}">Novo post a partir desta obra</button>${p?.slides ? `<button class="mini" data-ficha-arte="${k}">Levar para a Arte${tem ? ' (já está no post)' : ''}</button>` : ''}</div>
+    <div class="linha"><button class="mini pri" data-ficha-novo="${k}">Novo post a partir desta obra</button>${p?.slides ? `<button class="mini" data-ficha-arte="${k}">${tem ? '✓ Já está no post · abrir a Arte' : 'Levar para a Arte'}</button>` : ''}</div>
     ${inf.livre ? '' : '<p class="peq" style="color:var(--verm);margin-top:6px">Obra ainda protegida por direito autoral: entra só como inspiração, não como imagem.</p>'}</div>`;
 };
+/* redesenha quando a imagem chega, sem atrapalhar quem está digitando */
+const refazQuieto = p => { if (P() === p && ['atelie', 'montagem'].includes(view) && !document.activeElement?.matches?.('input,textarea,[contenteditable]') && !$('#ficha')) render(); };
 const _limpaEnx = limpaFicha;
 limpaFicha = function (k) { _limpaEnx(k); $('#ficha')?.querySelectorAll('.altares,[data-act="relPaleta"],[data-act="obraEditor"],[data-act="obraBaixar"]').forEach(x => x.remove()); };
 window.addEventListener('click', async e => {
@@ -17,15 +19,16 @@ window.addEventListener('click', async e => {
   const k = b.dataset.fichaNovo || b.dataset.fichaArte, livre = refInfo(k)?.livre;
   if (b.dataset.fichaNovo) {
     const n = novoPost(); n.texto = ''; n.obras = []; n.temas = temasDaObra(k).slice(0, 4); n.daObra = k; S.posts.unshift(n); S.atual = n.id; n.passo = 'escrever'; fecharFicha();
-    if (livre) await principal(n, k); else addRef(n, k);
-    n.passo = 'escrever'; save(); ir('atelie'); return toast('Post começado pela obra. Escreva a legenda: as sugestões partem dela.');
+    /* a tela muda na hora; a imagem grande chega depois (antes ele ficava parado no Acervo até o download acabar) */
+    addRef(n, k); n.passo = 'escrever'; save(); ir('atelie'); toast('Post começado pela obra. Escreva a legenda: as sugestões partem dela.');
+    if (livre) { await principal(n, k); refazQuieto(n); } return;
   }
   const p = P(); if (!p?.slides) return toast('Abra ou crie um post primeiro');
   fecharFicha();
   const semImagem = !p.obraFixa && !(await getImg?.(`img:${p.id}:obra`).catch(() => null));
-  if (livre && semImagem) await principal(p, k); else addRef(p, k);
-  p.passo = 'arte'; save(); ir('atelie');
-  toast(livre ? 'Obra na Arte: escolha em que lâminas usá-la' : 'Obra protegida: entrou como inspiração do post');
+  const ja = temRef(p, k); if (!ja) addRef(p, k); p.passo = 'arte'; save(); ir('atelie');
+  if (livre && semImagem) { await principal(p, k); refazQuieto(p); return; }
+  toast(ja ? 'Esta obra já está no post' : livre ? 'Obra na Arte: escolha em que lâminas usá-la' : 'Obra protegida: entrou como inspiração do post');
 }, true);
 
 /* ---------- uma ficha só: obra curada e acervo ampliado abrem a mesma ficha ----------
