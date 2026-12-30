@@ -4,7 +4,7 @@ Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 ## 0. COMECE AQUI (passagem de 28/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **77 livros e 11.740 trechos** (contando os 16 livros da outra sessão, ainda por corrigir), todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **78 livros e 11.893 trechos** (contando os 16 livros da outra sessão, ainda por corrigir), todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
@@ -594,7 +594,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app (30/12, 77 livros, 11740 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc181 403, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, das 248, oc182 217, lib 215, jac 198, kds 174, oc103 166, vfp 146, kna 143, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc101 54, ste 53, oc92 53, kast 52, bach 51, kast2 51, oc161 49, kim 42, sti 38, hop 36, neu 35, vfi 32, oc102 30, ens 28, vfra 25, kvp 24, nec 24, fsv 22, oc13 21, ksm 20, rjp 20, jab 20, krm 19, jwe 17, sfg 16, faa 14, bpe 13, deh 12, bpf 8, oc15 5.
+- Contagem por livro no app (30/12, 78 livros, 11893 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc181 403, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, das 248, oc182 217, lib 215, jac 198, kds 174, oc103 166, oc17 153, vfp 146, kna 143, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc101 54, ste 53, oc92 53, kast 52, bach 51, kast2 51, oc161 49, kim 42, sti 38, hop 36, neu 35, vfi 32, oc102 30, ens 28, vfra 25, kvp 24, nec 24, fsv 22, oc13 21, ksm 20, rjp 20, jab 20, krm 19, jwe 17, sfg 16, faa 14, bpe 13, deh 12, bpf 8, oc15 5.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade

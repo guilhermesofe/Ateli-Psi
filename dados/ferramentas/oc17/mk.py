@@ -56,6 +56,7 @@ p=os.path.join(R,'src','trechos-livros.json');TL=json.load(open(p)); TL['trechos
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
 lg=0
 for v in TL['indice'].values():
+    if not isinstance(v,dict): continue
     v['t']=[x for x in v['t'] if not x.startswith(SIG+':')]
     for w in v.get('v',[]):
         c=norm(w)
