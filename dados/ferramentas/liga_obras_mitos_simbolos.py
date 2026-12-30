@@ -147,7 +147,28 @@ EXCLUI = {('afrodite', 'Q1171740'): 'Vénus é o planeta', ('fenix', 'Q16020875'
           ('peixe', 'Q20816856'): 'é comparação',
           ('ceu', 'Q1747569'): '"rainha do céu" é título',
           ('arvore', 'Q28563693'): '"como árvores" é comparação',
-          ('flor', 'xcarrington1953filhaminotauro'): '"como uma flor" é comparação'}
+          ('flor', 'xcarrington1953filhaminotauro'): '"como uma flor" é comparação',
+          # tiradas em 30/12: revisão pedida pelo Arthur, conferidas na imagem
+          ('templo', 'Q567833'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q2182509'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q3937378'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q328079'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q549953'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q2344437'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q2653851'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q2667782'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q94802'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q2714617'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'Q2270938'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('templo', 'eu1608SMVK_VKM_objekt_7547'): 'a descrição diz onde a obra fica, fez-se ou foi usada, ou faz comparação',
+          ('escada', 'Q15694929'): 'é o lugar da obra',
+          ('casa', 'Q2426058'): 'casa do inventário de 1498',
+          ('ilha', 'Q3888853'): 'Ilha de França é região',
+          ('agua', 'Q1163663'): 'é a técnica: água-forte',
+          ('floresta', 'Q19882762'): 'é comparação',
+          ('cruz', 'Q3235867'): 'é comparação',
+          ('torre', 'Q28563693'): 'é comparação',
+          ('concha', 'Q116167893'): 'é comparação'}
 # Mitos: o rótulo do Wikidata tem de vir com maiúscula (nome próprio); "hera" minúsculo é a planta.
 MIT_MINUSC = {'heroi'}
 MIT_SIMB_MANDALA = 'self-mandala'   # liga às mesmas obras do símbolo mandala

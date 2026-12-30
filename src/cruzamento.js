@@ -45,7 +45,7 @@ function unificaCitacoes() {
 }
 const obrasDoPost = p => !p || typeof AMP === 'undefined' ? [] : [...(p.obras || []).map(i => AMP[OBRAS_AMP[i]]), ...(p.ampRefs || []).map(r => AMP[r?.i ?? r])].filter(Boolean);
 const idxDaObra = o => (TL && o.q && TL.indice[o.q]) || null;
-const _raizSimb = q => { const n = normT(q); return SIMB_N.filter(([s, r]) => r.length > 2 && n.includes(' ' + r)).map(([s]) => s[0]); };
+const _raizSimb = q => { const n = normT(q); return SIMB_N.filter(([s]) => temSimb(n, s[0])).map(([s]) => s[0]); };
 const _emoDoTexto = q => { const n = normT(q); return EMOCOES.filter(e => n.includes(' ' + normT(e[0]).trim()) || e[3].some(w => { const ww = normT(w).trim(); return ww.length > 2 && n.includes(' ' + ww); })).map(e => e[0]); };
 
 /* contexto de uma busca: o que o texto traz em cada critério */
@@ -118,7 +118,7 @@ function cruzaTrecho(cit, c) {
   const a = c.pals.filter(w => nt.includes(' ' + (w.length <= 5 ? w : w.slice(0, Math.min(6, w.length - 1))))).length; if (a) { n++; s += a; }
   const t = String(cit[6] || '').split(' ').filter(k => c.temas.includes(k)).length; if (t) { n++; s += t * 2; }
   const e = EMOCOES.filter(x => c.emocoes.includes(x[0]) && x[3].some(w => { const ww = normT(w).trim(); return ww.length > 2 && nt.includes(' ' + ww); })).length; if (e) { n++; s += e * 3; }
-  const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && nt.includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
+  const y = c.simbolos.filter(k => temSimb(nt, k)).length; if (y) { n++; s += y * 2; }
   return _junta({ n, s, crit: [] }, cruzaExtra(canon(cit[0]), c));
 }
 
@@ -169,7 +169,7 @@ function cruzaTrechoLivro(t, c, obrasQ) {
   const a = c.pals.length ? afinidade(t, 't' + t.id, t._nt, t._nc, c.pals) : 0; if (a) { n++; s += a; }
   if (!t._tm) t._tm = pontuaTemas(t._n).filter(x => x[1] > 1).map(x => x[0]);
   const tm = t._tm.filter(k => c.temas.includes(k)).length; if (tm) { n++; s += tm * 2; }
-  const y = c.simbolos.filter(k => { const r = (SIMB_N.find(([x]) => x[0] === k) || [])[1]; return r && t._nt.includes(' ' + r); }).length; if (y) { n++; s += y * 2; }
+  const y = c.simbolos.filter(k => temSimb(t._nt, k)).length; if (y) { n++; s += y * 2; }
   const ix = obrasQ && obrasQ.has(t.id) ? 1 : 0; if (ix) { n++; s += 3; }
   return _junta({ n, s, crit: [a && 'palavras', tm && 'temas', y && 'símbolos', ix && 'obra do post'].filter(Boolean) }, ix ? { n: 0, s: 0, crit: [] } : cruzaExtra(t._n, c));
 }

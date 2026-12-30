@@ -32,7 +32,7 @@ const SIMB_NOVOS = new Set(['ceu', 'nuvem', 'noite', 'casa', 'cidade', 'flor', '
 simbolosDaObra = function (o) {
   if (o._simbV) return o._simbV;
   const n = normT(o.r || '');
-  const r = [...new Set([...(OBRA_SIM.get(o.q) || []), ...SIMB_N.filter(([s, x]) => x.length > 2 && (SIMB_NOVOS.has(s[0]) ? new RegExp('(^| )' + x + '( |$)').test(n) : n.includes(' ' + x))).map(([s]) => s[0])])];
+  const r = [...new Set([...(OBRA_SIM.get(o.q) || []), ...SIMB_N.filter(([s, x]) => x.length > 2 && (SIMB_NOVOS.has(s[0]) ? new RegExp('(^| )' + x + '( |$)').test(n) : s[0] === 'roma' ? / romãs?([ ,]|$)/i.test(' ' + (o.r || '')) : temSimb(n, s[0]))).map(([s]) => s[0])])];
   if (OBRA_SIM.size) o._simbV = r; return r;
 };
 /* obras que retratam um mito ou símbolo, na ordem do acervo (curadas primeiro) */
