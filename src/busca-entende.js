@@ -32,7 +32,7 @@ _FRASES.unshift(
   [/\b(sonh\w+ (com )?(o |a |meu |minha |um |uma )?)?ex( (namorad[oa]|marido|mulher|espos[oa]))?\b(?= |$)/, [['ex marido', 'ex mulher', 'ex namorad', 'ex espos', 'antigo amor', 'amor passado', 'amor perdido', 'antiga namorada', 'antigo namorado', 'antigo amante', 'separou se', 'depois da separacao']], 1],
   [/\bnao (consigo )?(chor\w+)\b/, [['chor', 'lagrima'], ['homem=', 'homens=', 'meninos=', 'masculin', 'nao chor', 'incapaz de chorar', 'reprim', 'sem lagrimas', 'endurec', 'nao conseg']], 1],
   [/\b(minha|a) mae (me )?(control\w+|sufoc\w+|prende|domina\w*|manda)\b|\bmae (controladora|possessiva|superprotetora|toxica|narcisista|sufocante|dominadora)\b/, [['mae=', 'matern'], ['devorador', 'devora', 'possessiv', 'prende', 'domina', 'controla', 'superproteg', 'sufoca', 'mae terrivel', 'nao larga', 'agarra', 'complexo materno negativ']], 1],
-  [/\b(meu|o) pai (nunca|nao|jamais) (me )?(elogi\w+|reconhec\w+|quis|amou|viu|abrac\w+|falou)( comigo)?\b|\bpai (ausente|frio|distante|autoritario)\b|\baprovacao do (meu )?pai\b/, [['!complexo paterno negativ', '!pai ausente', '!ausencia do pai', '!aprovacao do pai', '!reconhecimento do pai', '!pai devorador', '!elogio do pai', 'pai=', 'patern'], ['ausen', 'reconhec', 'elogi', 'aprovac', 'sever', 'autoritari', 'complexo patern', 'frio=', 'distante', 'decepcion', 'abandon']], 1],
+  [/\b(meu|o) pai (nunca|nao|jamais) (me )?(elogi\w+|reconhec\w+|valoriz\w+|aprov\w+|apoi\w+|aceit\w+|quis|amou|ama|viu|abrac\w+|falou)( comigo)?\b|\bpai (ausente|frio|distante|autoritario|critico|severo|exigente)\b|\b(aprovacao|elogio|reconhecimento|amor) do (meu )?pai\b|\bmeu pai (so |sempre |vive )*(me )?(critic\w+|rejeit\w+|despre\w+|compar\w+|humilh\w+)\b|\bnunca fui (boa|bom|suficiente) (o bastante )?para (o )?meu pai\b/, [['!complexo paterno negativ', '!criticava os filhos', '!pai rejeitador', '!favorito do pai', '!vendidos pelo pai', '!juiz paternal', '!nunca para de me governar', '!o autoritario e hostil', '!voz dos pais', 'pai=', 'paterno=', 'paterna='], ['complexo paterno', 'elogi', 'aprovac', 'reconhecimento=', 'ser reconhecid', 'critica', 'rejeitad', 'rejeic', 'sever', 'autoritari', 'sarcastic', 'decepcion', 'insuficien', 'nao eram nada']], 1],
   [/\b(vontade de |quero |queria )(sumir|desaparecer|fugir( de tudo)?|largar tudo)\b/, [['fuga=', 'fugir', 'foge=', 'retirar se', 'isolar se', 'retraimento', 'retirar se do mundo', 'desistir', 'desejo de morte', 'cansaco de viver', '~solidao', '~isolament', '~refugi']], 1],
   [/\b(nao (aguento|suporto|gosto|quero)( mais)?|odeio|cansad[oa] d[oe]|infeliz n[oa]) (o |a |do |da |de |no |na )?(meu |minha |mais )*(trabalho|emprego|profissao|servico|carreira)\b/, [['!capataz', '!workahol', '!excesso de trabalho', '!trabalho excessivo', '!trabalhar demais', '!esgotamento profissional', '!desempenho maximo', 'trabalho=', 'trabalhar', 'emprego', 'profiss', 'carreira'], ['cansac', 'cansad', 'exaust', 'esgotad', 'esgotam', 'sobrecarg', 'sobrecarreg', 'sem sentido', 'tedio', 'infeliz', 'insatisf', 'capataz', 'workahol', 'escravo do', 'obrigado a trabalhar', '~frustr', '~monoton', '~ocio=']], 1],
   [/\b(minha vida|meu mundo|tudo) (virou( de cabeca para baixo)?|desab\w*|desmoron\w*|caiu|ruiu)( na minha cabeca| em cima de mim)?\b|\b(virou )?de cabeca para baixo\b|\bperdi o chao\b/, [['desmoron', 'desorienta', 'desabou', 'desaba=', 'crise=', 'colapso', 'reviravolta', 'chao sob os pes', 'perder o chao', 'torre fulminada', '~catastrof', '~caos='], ['vida=', 'transforma', 'mudanca', 'consciencia=', 'eu=']], 1],
@@ -184,22 +184,46 @@ V.jung = function () { const h = _vJungEnt.apply(this, arguments), n = jQ ? _not
 /* "mulher com vestido vermelho", "uma criança brincando na praia": o que se vê, em 4 ou mais palavras.
    Sem as palavras de ligação ficam 2 ou 3; havendo obras com todas, é a busca do que o quadro mostra. */
 const _filtraAmpVe = filtraAmp;
+const _GENTE = /^(homem|mulher|homens|mulheres|pessoas?|velh[oa]|jovem|menin[oa]|crianca|figura|moca|rapaz)$/;
+/* a parte da busca que descreve a cena em frases, sem as etiquetas do Wikidata */
+const _cena = o => o._cenaN ?? (o._cenaN = nB([o.desc, o.critica].filter(Boolean).join(' ')));
+/* só uma pessoa na cena, pela descrição da obra: 0 = não; quanto maior, mais ela é o assunto (dita sozinha; de costas ou pensativa numa paisagem; retrato por último) */
+const _PESSOAS = / (home(?:m|ns)|mulher(?:es)?|jove(?:m|ns)|mocas?|rapaz(?:es)?|senhora?s?|menin[oa]s?|criancas?|bebes?|velh[oa]s?|anci(?:ao|aos|a)|anj(?:o|os|inhos)|putt[oi]|figuras?|pessoas?|cavaleiros?|soldados?|exercito|multidao|povo|grupo|casal|santos?|santa|virgem|jesus|cristo|cadaver|corpos|cria[da][oa]s?|companheir[oa]s?|filh[oa]s?|mae|pai|pescador(?:es)?|campones(?:a|as|es)?|monges?|bailarinas?|putto|menino jesus|esqueletos?|demonios?|diabo|ladrao|aguia|monstro|dois|duas|tres|varios|varias|outr[oa]s?|cabecas)(?= )/g;
+const _QUEM = { homem: / (homem|um jovem|velho|rapaz|anciao|monge|pescador|cavaleiro|senhor) /, velho: / (velho|anciao|idoso) /, rapaz: / (rapaz|um jovem) /, menino: / (menino|rapazinho) /, mulher: / (mulher|uma jovem|moca|velha|senhora) /, velha: / (velha|idosa|ancia) /, moca: / (moca|uma jovem) /, menina: / (menina|garota) /, crianca: / (crianca|menin[oa]) / };
+const _soUm = (o, quem) => { const d = nB(String(o.desc || '').replace(/Segundo o Wikidata.*/, '')), g = d.match(_PESSOAS) || [], dito = / (?:sozinh[oa]|solitari[oa]|isolad[oa]) /.test(d), h = _QUEM[quem] || / (figura|pessoa|homem|mulher|jovem|crianca|menin[oa]) /;
+  const m = d.match(h); if (!m) return 0;
+  const nomes = new Set(g.map(x => x.trim())); if (dito && [...nomes].filter(x => !/^(corpos|cadaver)$/.test(x)).length === 1 && !/ (homens|mulheres|criancas|meninas|meninos) /.test(d) && /(?:homem|mulher|jovem|moca|velh[oa]|menin[oa]|figura)[a-z ]{0,60} (?:sozinh|solitari|isolad)/.test(d)) return 5;
+  if (nomes.size !== 1 || g.length > 1) return 0;
+  return / (retrato|autorretrato|busto|cabeca de|estatua|escultura) /.test(d) ? 1 : / (?:(?<!deitad[oa] )de costas|contempla|pensativ[oa]|melancolic[oa]|cabisbaix[oa]|olha para fora|perdido|caminha) /.test(d) ? 4 : m.index < 90 ? 3 : 2; };
 const _todasDe = q => { ampQ = q; _soTodas = true; try { return _filtraAmpMotor().slice(0, window._ampInfo?.todas || 0); } finally { _soTodas = false; } };
 filtraAmp = function () {
   const q0 = String(ampQ || '').trim(), n = nB(q0).trim().split(' ');
-  if (n.length > 3 && n.length < 9 && !/[.!?;\n]/.test(q0) && !n.some(w => /^(eu|me|meu|minha|meus|minhas|nao|sem|perdi|estou|tenho|sou|quero|sinto|nunca|sonhei|medo|porque|vontade)$/.test(w))) {
-    const c = n.filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && !/^(perto|junto|cima|baixo|dentro|frente|lado|sobre|entre)$/.test(w));
-    if (c.length > 1 && c.length < 4) { try { const r = _todasDe(c.join(' ')); if (r.length >= 3) { const l = _filtraAmpVe(); if (window._ampInfo?.todas >= 3) { _ampInfo.q = q0; return l; } }
-      /* quase nenhuma obra tem as três coisas: primeiro as que têm todas, depois as que têm duas delas */
-      if (c.length === 3 && c.filter(w => _acao(w).length).length > 1) {
-        /* as três coisas longe uma da outra na descrição não são a cena: essas obras vêm depois dos melhores pares */
-        const alt = c.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || []), ..._acao(w)].filter(x => x.length > 2)), jan = new Map(r.map(x => [x, Math.min(_janela(x[0]._tn || '', alt), _janela(x[0]._bn || '', alt))])), solta = r.filter(x => jan.get(x) > 130); r.sort((x, y) => jan.get(x) - jan.get(y)); if (solta.length) r.splice(0, r.length, ...r.filter(x => !solta.includes(x)));
-        const ja = new Set(r.map(x => x[1]));
-        /* "homem lutando com leão": o que importa é "lutando leão"; quando há uma ação, a pessoa sem nome pesa menos */
-        const acaoQ = c.some(w => /(ando|endo|indo)$/.test(w)), gente = k => acaoQ && /^(homem|mulher|homens|mulheres|pessoas?|velh[oa]|jovem|menin[oa]|crianca|figura)$/.test(c[k]) ? 1 : 0;
-        for (const par of [[0, 1], [1, 2], [0, 2]].sort((x, y) => gente(x[0]) + gente(x[1]) - gente(y[0]) - gente(y[1]))) { for (const x of _todasDe(par.map(k => c[k]).join(' ')).slice(0, 30)) if (!ja.has(x[1])) { ja.add(x[1]); r.push(x); } }
-        for (const x of solta) if (!ja.has(x[1])) { ja.add(x[1]); r.splice(Math.min(6, r.length), 0, x); }
-        if (r.length >= 3) { window._ampSmart = null; window._ampInfo = null; return r; } } } finally { ampQ = q0; } }
+  const soz = n.find(w => /^(sozinh|solitari)[oa]s?$/.test(w)), quem = n.find(w => _GENTE.test(w));
+  if ((n.length > 3 || (soz && quem && n.length > 1)) && n.length < 9 && !/[.!?;\n]/.test(q0) && !n.some(w => /^(eu|me|meu|minha|meus|minhas|nao|sem|perdi|estou|tenho|sou|quero|sinto|nunca|sonhei|medo|porque|vontade|ficar|fico|viver|vivo)$/.test(w))) {
+    let c = n.filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && !/^(perto|junto|cima|baixo|dentro|frente|lado|sobre|entre)$/.test(w));
+    /* "sozinho" quase nunca está escrito: vale a obra em que só se vê uma pessoa */
+    const so = !!(soz && quem && c.length > 1 && c.length < 5); if (so) c = c.filter(w => w !== soz);
+    if (so || (c.length > 1 && c.length < 4)) { try {
+      const alt = c.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || []), ..._acao(w)].filter(x => x.length > 2));
+      /* quanto a obra é mesmo a cena pedida: as palavras perto uma da outra na descrição e, mais ainda, no título. Lista de etiquetas ("barco mar personificação") não é cena */
+      const nota = (o, ks) => { const t = o._tn || '', b = o._bn || '', a = ks.map(k => alt[k]), d = _cena(o); return Math.min(_janela(t, a), _janela(d, a), 160 + Math.min(80, _janela(b, a) / 4)) - 70 * a.filter(g => g.some(w => _temW(t, w))).length
+        /* "lendo": ter um livro na mão não é estar lendo */
+        + (ks.some(k => /(ando|endo|indo)$/.test(c[k]) && !alt[k].some(w => (w.slice(0, 3) === c[k].slice(0, 3) || /ing$/.test(w)) && (_temW(t, w) || _temW(d, w) || _temW(b, w)))) ? 110 : 0); };
+      const ord = (l, ks) => { const m = new Map(l.map(x => [x, nota(x[0], ks)])); return [...l].sort((x, y) => m.get(x) - m.get(y)).map(x => [x, m.get(x)]); }, ks = c.map((_, k) => k);
+      let r = _todasDe(c.join(' '));
+      if (so) { if (c.length === 1) { ampQ = ''; r = _filtraAmpMotor(); } const g = r.map(x => [x, _soUm(x[0], quem)]), m = g.filter(x => x[1]).sort((x, y) => y[1] - x[1]).map(x => x[0]); if (m.length) { window._ampSmart = window._ampInfo = null; return c.length === 1 || m.length > 7 ? m : [...m, ...ord(r.filter(x => !m.includes(x)), ks).map(x => x[0])]; } if (r.length > 2) { window._ampSmart = window._ampInfo = null; return ord(r, ks).map(x => x[0]); } }
+      else if (r.length >= 3 && c.length < 3) { const l = _filtraAmpVe(); if (window._ampInfo?.todas >= 3) { _ampInfo.q = q0; return l; } }
+      /* três coisas: primeiro as obras com as três, depois as que têm duas delas */
+      if (!so && c.length === 3 && c.filter(w => _acao(w).length).length > 1) {
+        const tres = ord(r, ks), muitas = r.length >= 3, ja = new Set(), poe = l => { for (const [x] of l) if (!ja.has(x[1])) { ja.add(x[1]); r.push(x); } };
+        r = []; poe(tres.filter(x => x[1] < 130));
+        /* o que mais importa: a coisa depois de "com" ("lutando com leão"), a ação, a pessoa; o lugar ("na igreja") pesa menos */
+        const acao = w => /(ando|endo|indo)$/.test(w), ant = k => n[n.indexOf(c[k]) - 1], temAcao = c.some(acao), obj = c.some((_, k) => /^com$/.test(ant(k)));
+        const peso = k => !temAcao ? 0 : acao(c[k]) ? 2 : _GENTE.test(c[k]) ? (obj ? 1 : 2) : /^(n[ao]s?|em|a|ao)$/.test(ant(k)) ? 1 : 3, soltas = tres.filter(x => x[1] >= 130);
+        const pares = [[0, 1], [1, 2], [0, 2]].sort((x, y) => peso(y[0]) + peso(y[1]) - peso(x[0]) - peso(x[1])).map(par => ord(_todasDe(par.map(k => c[k]).join(' ')), par).slice(0, 30));
+        poe(pares[0].filter(x => x[1] < 60).slice(0, 4)); poe(soltas); poe(pares[0]); for (let k = 0; k < 30; k++) poe([pares[1][k], pares[2][k]].filter(Boolean));
+        if (r.length >= 3) { window._ampSmart = null; window._ampInfo = muitas ? { q: q0, todas: tres.length, lit: 0 } : null; if (!muitas || !window._ampInfo) window._ampInfo = null; return r; } }
+    } finally { ampQ = q0; } }
   }
   const l = _filtraAmpVe(); if (l.length || !q0 || n.length > 9) return l;
   /* "dente caindo": nenhuma obra tem as duas coisas; valem as que têm a coisa (o dente), não a ação */
