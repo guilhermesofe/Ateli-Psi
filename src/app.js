@@ -687,13 +687,10 @@ V.acervo = () => {
 
 let fS = '';
 V.simbolos = () => {
-  const q = norm(fS); const p = P();
-  const xq = q ? expandeBusca(fS) : null;
-  const l = SIMBOLOS.filter(s => !q || norm(s.join(' ')).replace(/-/g, ' ').includes(q.replace(/-/g, ' ')) || s[2].split(' ').some(k => xq.temas.includes(k)));
-  /* o símbolo com a palavra no nome vem primeiro; depois os que só cruzam pelo tema */
-  if (q) { const nq = q.replace(/-/g, ' ').trim(), pos = s => { const n = norm(s[1]).replace(/-/g, ' '); return n === nq ? 0 : (' ' + n).includes(' ' + nq) ? 1 : norm(s.join(' ')).replace(/-/g, ' ').includes(nq) ? 2 : 3; }; l.sort((a, b) => pos(a) - pos(b)); }
+  const p = P();
+  const B = buscaAba('simbolos', fS, SIMBOLOS.map(s => ({ x: s, id: s[0], nome: s[1], texto: s[3] + ' ' + s[2].split(' ').map(k => TEMAS[k]?.n || k).join(' ') }))), l = B.l; /* busca-abas.js */
   return `<div class="topo"><div><h1>Símbolos</h1><p style="max-width:none">Cada símbolo com os trechos dos livros que o explicam.</p></div></div>
-  <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fs" placeholder="Buscar símbolo ou tema..." value="${esc(fS)}"></div>
+  <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fs" placeholder="Buscar símbolo ou tema..." value="${esc(fS)}"></div>${B.nota}
   <div class="simbs">${l.map(s => `<div class="obra"><b>${esc(s[1])}</b>${(tr => tr.length ? trechoCartao(tr[0], s[1]) + (tr.length > 1 ? `<details style="margin-top:6px"><summary class="peq"><b>Mais trechos (${tr.length - 1})</b></summary>${tr.slice(1).map(t => trechoCartao(t, s[1])).join('')}</details>` : '') : '<p class="peq mut">Ainda sem trecho nos livros do app.</p>')(typeof simTrechos === 'function' ? simTrechos(s[0]) : [])}<div class="linha">${s[2].split(' ').map(k => TEMAS[k] ? `<span class="chip">${esc(TEMAS[k].n)}</span>` : '').join('')}</div>
   <div class="linha">${p?.slides.length ? `<select class="mini" data-simbslide="${s[0]}" style="width:auto;min-height:32px;padding:4px 8px"><option value="">Usar no slide…</option>${p.slides.map((x, i) => `<option value="${i}">Slide ${i + 1}</option>`).join('')}</select>` : ''}</div></div>`).join('') || '<p class="mut">Nenhum símbolo com esse nome ou tema.</p>'}</div>`;
 };
@@ -912,10 +909,10 @@ async function carregarObrasArtista() {
 }
 V.artistas = () => {
   const q = norm(fArtQ);
-  const nomes = Object.keys(ARTISTAS).filter(n => !q || norm(n + ' ' + ARTISTAS[n].join(' ')).includes(q)).sort((a, b) => (a === fArt ? -1 : b === fArt ? 1 : a.localeCompare(b)));
+  const B = buscaAba('artistas', fArtQ, Object.keys(ARTISTAS).sort((a, b) => (a === fArt ? -1 : b === fArt ? 1 : a.localeCompare(b))).map(n => ({ x: n, id: n, nome: n, texto: ARTISTAS[n].join(' ') + ' ' + (MOVS[ARTISTAS[n][2]]?.n || '') + ' ' + _gentilDe(ARTISTAS[n][1]) }))), nomes = B.l;
   const wl = (wArtistas || []).filter(a => !q || norm(a.nome + ' ' + a.pais).includes(q)).slice(0, 400);
   return `<div class="topo"><div><h1>Artistas</h1><p>${Object.keys(ARTISTAS).length} artistas com perfil detalhado e milhares de outros, por movimento, direto do Wikidata.</p></div></div>
-  <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fart" placeholder="Buscar artista, país, estilo..." value="${esc(fArtQ)}"></div>
+  <div class="filtros" style="grid-template-columns:minmax(0,1fr)"><input id="fart" placeholder="Buscar artista, país, estilo..." value="${esc(fArtQ)}"></div>${B.nota}
   <section class="pan" style="margin-bottom:18px"><div class="linha"><h2 style="flex:1">Artistas do mundo</h2><select id="wmov" style="width:auto">${MOV_WD.map(([k, n]) => `<option value="${k}" ${wMov === k ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>${wArtistas ? '' : '<button class="pri" data-act="wCarregar">Carregar</button>'}</div>
     <p class="mut peq" style="margin:8px 0">${esc(wEstado || 'Escolha um movimento e carregue a lista.')}</p>
     ${wArtistas ? `<div class="linha" style="max-height:220px;overflow:auto">${wl.map(a => `<button class="mini ${wSel?.id === a.id ? 'pri' : 'sec'}" data-act="wMundoArt" data-id="${esc(a.id)}">${esc(a.nome)}${a.n ? ` (${esc(a.n)}–${esc(a.m)})` : ''}</button>`).join('')}</div>` : ''}
@@ -923,7 +920,7 @@ V.artistas = () => {
   <div class="simbs">${nomes.map(n => { const a = ARTISTAS[n]; const obs = OBRAS.map((o, i) => [o, i]).filter(([o]) => o[1] === n);
     return `<div class="obra ${n === fArt ? 'on' : ''}">${sw(MOVS[a[2]].pal)}<b>${esc(n)}</b><span class="peq mut">${esc(a[0])} · ${esc(a[1])} · ${esc(MOVS[a[2]].n)}</span><p class="peq">${esc(a[3])}</p><p class="peq"><span class="mut">Estilo:</span> ${esc(a[4])}</p><p class="peq"><span class="mut">Tons:</span> ${esc(a[5])}</p>
     <div class="linha">${obs.map(([o, i]) => `<button class="mini sec" data-act="ficha" data-i="${i}">${esc(o[0])}</button>`).join('')}</div>
-    <div class="linha"><button class="mini" data-act="arts" data-q="${esc(n)}">Arts &amp; Culture</button><button class="mini sec" data-act="wiki" data-q="${esc(n)}">Wikipédia</button></div></div>`; }).join('')}</div>`;
+    <div class="linha"><button class="mini" data-act="arts" data-q="${esc(n)}">Arts &amp; Culture</button><button class="mini sec" data-act="wiki" data-q="${esc(n)}">Wikipédia</button></div></div>`; }).join('') || '<p class="mut">Nenhum artista com esse termo.</p>'}</div>`;
 };
 
 /* ============ render e eventos ============ */

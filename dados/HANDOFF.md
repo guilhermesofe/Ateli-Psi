@@ -17,6 +17,8 @@ Atualizado em 30/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 - **Busca, segunda rodada (30/12).** Biblioteca: o título e a âncora pesam mais; palavra vaga da frase ("sinto", "mundo", "ninguém", `_VAGAS`) não conta como assunto; a vivência mais próxima dá preferência aos trechos que falam dela (`_pistasDaVivencia`); raiz de 4 letras só casa com formas da palavra (`_FLEX`: brigo não é Brigit). Acervo: palavras em português acham títulos em inglês (`_EN_OBRA`); com 2 ou 3 palavras conta onde cada uma está (título, descrição da cena, o que o quadro retrata, resto da ficha) e se estão juntas; situações inteiras em `_PAL_VIDA` com `true` no fim (casamento em crise, mãe que controla, ninho vazio, impostor…); 4 ou mais palavras do que se vê viram busca visual. Sem obra com a palavra nem duas pistas de sentido, a tela fica sem resultado, de propósito (ex.: "xamanismo"). Teste: `2712/entende.js` (78 casos).
 
+- **A busca que entende nas outras abas (30/12)**, `src/busca-abas.js`: Artistas, Símbolos e Mitos usam `buscaAba` (nome; outro nome da mesma coisa, cobra = serpente; erro de escrita; e, meio segundo depois de parar de digitar, o sentido da frase). Artistas acha também pelo país como adjetivo ("barroco holandês") e por quem mais pintou o assunto ("solidão", "mar"). "Adicionar outra obra de referência" e a busca de obra do editor usam a busca do Acervo sem os filtros de lá (`procuraObras`). Nas sugestões da lâmina, uma palavra ou um tema traz antes os trechos que a Biblioteca acha, e frase cortada no meio só aparece se não houver outra. Teste: `2712/abas.js` (30 casos).
+
 ### Feito em 28/12
 | Assunto | O que mudou | Onde |
 |---|---|---|

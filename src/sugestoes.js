@@ -125,7 +125,7 @@ const _frasesDaLegenda = p => (p.legenda || '').replace(/\n*Referências:[\s\S]*
   .map(s => s.replace(/\s+/g, ' ').trim()).filter(s => s.split(' ').length >= 3 && s.split(' ').length <= 40);
 const _np = t => (t || '').trim().split(/\s+/).filter(Boolean).length;
 function lmCartoes() {
-  const p = P(), D = LM.D || {}, q = LM.q.trim();
+  const p = P(), D = LM.D || {}, q0 = LM.q.trim(), q = q0 && typeof entendeEscrita === 'function' && !/[.!?;\n]/.test(q0) ? entendeEscrita(q0).q : q0;
   const leg = q ? [] : _frasesDaLegenda(p).map(f => ({ f, ref: 'Da sua legenda', k: 'sua' }));
   const usadas = q ? [] : (p.sugUsadas || []).filter(temFonte).slice().reverse();
   const grupos = { usadas, sua: leg, frases: [], trechos: (typeof soTrechos === 'function' ? soTrechos(D).trechos : (D.trechos || [])).map(o => ({ ...o, f: o.f.replace(/^["“]|["”]$/g, '') })), perg: (D.leg || []).filter(o => o.k === 'fim' && !/^Nota/.test(o.f)) };
@@ -137,9 +137,10 @@ function lmCartoes() {
     /* "[...]", "(...)" e abreviações (p., cf., i. e.) não terminam frase: protege antes de cortar e devolve depois (citação literal) */
     const g = f.replace(/\[\.\.\.\]|\[…\]|\(\.\.\.\)|\b(p|pp|cf|ed|vol|cap|i\. e|e\. g|séc|Sr|Dr|S)\./g, m => m.replace(/\./g, '\u0001'));
     const fr = (g.match(/[^.!?;]+[.!?;]+["”»)]?/g) || [g]).map(x => x.trim().replace(/;$/, '.').replace(/\u0001/g, '.')).filter(x => _np(x) >= 5 && _np(x) <= 28 && !/^[\]\)]/.test(x));
-    return fr.sort((a, b) => pts(b) - pts(a) || _np(a) - _np(b))[0] || ''; };
+    const ini = fr.filter(x => /^[\p{Lu}“"«\[]/u.test(x) && !/^\[\.\.\.\]\s*\p{Ll}/u.test(x)); /* frase começada no meio (depois de ponto e vírgula) só quando não há outra */
+    return (ini.length ? ini : fr).sort((a, b) => pts(b) - pts(a) || _np(a) - _np(b))[0] || ''; };
   const vistos = new Set();
-  LM.itens = Object.entries(grupos).flatMap(([g, a]) => a.map(o => { const f = g === 'sua' ? o.f : curta(o.f); return { ...o, f, g, longo: o.f, _p: pts(f) + (/^(Banco|Mito|Fase|Texto do Ateliê)/.test(o.ref || '') ? 1.5 : 0) }; }))
+  LM.itens = Object.entries(grupos).flatMap(([g, a]) => a.map(o => { const f = g === 'sua' ? o.f : curta(o.f); return { ...o, f, g, longo: o.f, _p: pts(f) + (/^(Banco|Mito|Fase|Texto do Ateliê)/.test(o.ref || '') ? 1.5 : 0) + (q && o.bib || 0) }; }))
     .filter(o => { const k = normT(o.f).slice(0, 50); if (!o.f || vistos.has(k)) return false; vistos.add(k); return true; });
   /* busca assertiva: só o que toca na palavra buscada (ou no tema dela), do mais forte ao mais fraco, no máximo 14 */
   if (q) { const ok = LM.itens.filter(o => o._p >= 1); LM.itens = (ok.length >= 3 ? ok : LM.itens).sort((a, b) => b._p - a._p).slice(0, 14); }
@@ -172,7 +173,7 @@ function lmContexto(p) {
 function lmPinta() { const b = document.querySelector('.lmodal .lmcorpo'); if (b) b.innerHTML = lmCartoes(); }
 async function lmBusca() {
   const p = P(); if (!p || !LM) return; const q = LM.q.trim(); LM.carregando = true; lmPinta();
-  const D = q ? await edMotor(postConsulta(p, q)) : await edMotor(p);
+  const D = q ? await edMotor(postConsulta(p, typeof entendeEscrita === 'function' && !/[.!?;\n]/.test(q) ? entendeEscrita(q).q : q)) : await edMotor(p);
   if (!LM || LM.q.trim() !== q) return; LM.D = D; LM.carregando = false; lmPinta();
 }
 function abreLamSug(i, campo) {

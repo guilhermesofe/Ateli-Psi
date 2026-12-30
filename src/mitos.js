@@ -18,12 +18,10 @@ const mitObras = m => {
 V.mitos = () => {
   if (!BANCO) return '<div class="vazio-st"><h2>Carregando…</h2></div>';
   const nomeS = id => (SIMBOLOS.find(s => s[0] === id) || [id, id])[1];
-  /* o mito com a palavra no nome vem primeiro; depois os que só a têm nos temas ou nos trechos */
-  const nH = x => norm(x).replace(/-/g, ' '), q = nH(mitQ).trim(), lista = BANCO.mit.filter(m => !q || nH([m.t, ...(m.temas || []), ...mitTrechos(m).map(t => t.tit)].join(' ')).includes(q))
-    .map((m, k) => [m, k, q && nH(m.t).includes(q) ? 0 : 1]).sort((a, b) => a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
+  const B = buscaAba('mitos', mitQ, BANCO.mit.map(m => ({ x: m, id: m.id, nome: m.t, texto: [...(m.temas || []).map(k => TEMAS[k]?.n || k), ...(m.simb || []).map(nomeS), ...mitTrechos(m).map(t => t.tit)].join(' ') }))), lista = B.l; /* busca-abas.js */
   return `<div class="topo"><div><h1>Mitos e Arquétipos</h1><p style="max-width:none">${BANCO.mit.length} mitos, cada um com os trechos dos livros que o narram ou interpretam.</p></div>
     <div class="linha"><input id="mitQ" placeholder="Buscar mito, tema ou símbolo…" value="${esc(mitQ)}" style="width:280px"></div></div>
-  <div class="mitos">${lista.map(m => { const tr = mitTrechos(m); return `<section class="pan mito"><h3>${esc(m.t)}</h3>
+  ${B.nota}<div class="mitos">${lista.map(m => { const tr = mitTrechos(m); return `<section class="pan mito"><h3>${esc(m.t)}</h3>
     ${tr.length ? trechoCartao(tr[0], m.t) : '<p class="peq mut">Ainda sem trecho nos livros do app.</p>'}
     ${(m.simb || []).length ? `<div class="linha" style="margin-top:6px">${m.simb.map(s => `<span class="chip">${esc(nomeS(s))}</span>`).join('')}</div>` : ''}
     ${tr.length > 1 ? `<details style="margin-top:8px"><summary class="peq"><b>Mais trechos dos livros (${tr.length - 1})</b></summary>${tr.slice(1).map(t => trechoCartao(t, m.t)).join('')}</details>` : ''}
