@@ -105,7 +105,7 @@ Copiar `dados/ferramentas/kast-simbolos/` como modelo.
 - oc13:1–7 e vfra:1–5 eram paráfrases ou texto de outra tradução; foram trocados pelo texto dos PDFs que o Arthur mandou. Reflexos da Alma foi conferido nas imagens das páginas. Fontes: `dados/fontes/oc13.txt` e `dados/fontes/vonfranz-reflexos-alma.txt` (OCR, com erros).
 - oc13 e vfra passaram a ter classe da árvore mestre. Outros livros antigos (oc6, oc9, hom, liv…) ainda têm classes fora dela.
 - Programas: `dados/ferramentas/revisao-outra/` (`corrige.py` só roda uma vez, sobre o texto antigo).
-- **Decisão do Arthur pendente:** `oc102` (30 trechos) é na verdade OC 10/3 e repete o oc103, menos oc102:16 e oc102:19; não foi mexido. A verdadeira OC 10/2 não foi feita.
+- `oc102` (falso OC 10/2, cópia do OC 10/3) foi **tirado** a pedido do Arthur em 30/12. Os 2 trechos que só ele tinha são agora oc103:167 e oc103:168; as ligações passaram para os trechos iguais do oc103. A verdadeira OC 10/2 não foi feita.
 - **Trechos contidos em outro do mesmo livro (não tirados):** kim:26=kim:41, sti:27 em sti:26, kvp:2 em kvp:1, kvp:10 em kvp:9, ksm:18 em ksm:17, rjp:9 em rjp:8, faa:14 em faa:13, jab:7 e jab:19 em jab:6.
 - *O Símbolo da Transformação na Missa* foi enviado em PDF e ainda não é livro do app.
 
@@ -608,7 +608,7 @@ A pasta "🗑️ PARA APAGAR" (`1Q4rO6yBJ40zNsk1EKeNUdwJsnUmyzvdb`) guarda mater
 - **Emoções:** saíram as emoções dos trechos. A emoção do post e as emoções das obras continuam.
 - **Mitos e Símbolos:** os textos sem fonte foram trocados por trechos dos livros (`src/mitos-trechos.json`, `src/simbolos-trechos.json`). Cada um tem um trecho em destaque, "Mais trechos" e o botão "Usar no Ateliê".
 
-- Contagem por livro no app (30/12, 78 livros, 11893 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc181 403, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, das 248, oc182 217, lib 215, jac 198, kds 174, oc103 166, oc17 153, vfp 146, kna 143, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc101 54, ste 53, oc92 53, kast 52, bach 51, kast2 51, oc161 49, kim 42, sti 38, hop 36, neu 35, vfi 32, oc102 30, ens 28, vfra 25, kvp 24, nec 24, fsv 22, oc13 21, ksm 20, rjp 20, jab 20, krm 19, jwe 17, sfg 16, faa 14, bpe 13, deh 12, bpf 8, oc15 5.
+- Contagem por livro no app (30/12, 77 livros, 11865 trechos): dic 1989, liv 1025, oc6 740, bul 533, oc181 403, oc9 356, cam 326, deu 309, oc12 287, hom 284, oc5 275, hil 259, das 248, oc182 217, lib 215, jac 198, kds 174, oc103 168, oc17 153, vfp 146, kna 143, oc71 132, oc83 131, oc72 126, vfr 125, oc3 118, kan 113, sha 109, s25 108, oc10 107, emj 107, eli 106, edi 102, oc82 100, nise 97, oc112 97, vff 90, vfs 85, oc114 85, kal 84, oc115 82, mem 78, kat 75, jhe 68, vfa 62, oc81 60, she 59, oc111 57, oc101 54, ste 53, oc92 53, kast 52, bach 51, kast2 51, oc161 49, kim 42, sti 38, hop 36, neu 35, vfi 32, ens 28, vfra 25, kvp 24, nec 24, fsv 22, oc13 21, ksm 20, rjp 20, jab 20, krm 19, jwe 17, sfg 16, faa 14, bpe 13, deh 12, bpf 8, oc15 5.
 - Os números da tabela "Docs de trechos no Google Drive" são da versão dos Docs, não do app.
 
 ### Pendências em aberto, por prioridade
