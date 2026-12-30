@@ -6,7 +6,8 @@
 const AMPX = {};
 (function espera() {
   if (typeof ampEstado === 'undefined' || ampEstado === 'carregando') return setTimeout(espera, 300);
-  AMP.forEach(o => { if (o.desc || o.critica || o.jung) o.busca += ' ' + norm([o.desc, o.critica, o.jung].filter(Boolean).join(' ')); if (o.q && (o.critica || o.jung || o.desc || o.resumo_wiki || o.resumo_wiki_en)) AMPX[o.q] = o; });
+  if (typeof _obW !== 'undefined') _obW.clear();
+  AMP.forEach(o => { if (o.desc || o.critica || o.jung) o._bn = null, o.busca += ' ' + norm([o.desc, o.critica, o.jung].filter(Boolean).join(' ')); if (o.q && (o.critica || o.jung || o.desc || o.resumo_wiki || o.resumo_wiki_en)) AMPX[o.q] = o; });
   criticas().then(C => {
     for (const [q, o] of Object.entries(AMPX)) {
       const extra = normT([o.desc, o.critica, o.jung, o.resumo_wiki, o.resumo_wiki_en].filter(Boolean).join(' '));

@@ -211,7 +211,9 @@ const ampVisivel = o => !o.dup && !(typeof semImagem === 'function' && semImagem
 const ampTotal = () => AMP.filter(ampVisivel).length;
 function filtraAmp() {
   const q = norm(ampQ), xq = q ? expandeBusca(ampQ) : null;
-  const casa = o => o.busca.includes(q) || o.temas.some(k => xq.temas.includes(k)) || xq.termos.some(w => w.length > 3 && (' ' + o.busca).includes(' ' + w));
+  /* o texto com o espaço na frente fica guardado: montá-lo para cada palavra e cada obra era lento */
+  const tm = xq ? xq.termos.filter(w => w.length > 3).map(w => ' ' + w) : [], sb = o => o._sb && o._sb.length === o.busca.length + 1 ? o._sb : (o._sb = ' ' + o.busca);
+  const casa = o => o.busca.includes(q) || o.temas.some(k => xq.temas.includes(k)) || (sb(o), tm.some(w => o._sb.includes(w)));
   return AMP.map((o, i) => [o, i]).filter(([o]) => ampVisivel(o) && (!ampArt || o.artista === ampArt || (ampArt === '__mand' && o.col === 'mandala')) && (!ampTema || o.temas.includes(ampTema)) && (!ampMov || movDe(o).includes(ampMov)) && (!q || casa(o)));
 }
 function vistaAmp() {

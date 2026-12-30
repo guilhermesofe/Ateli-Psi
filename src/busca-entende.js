@@ -32,12 +32,16 @@ _FRASES.unshift(
   [/\b(sonh\w+ (com )?(o |a |meu |minha |um |uma )?)?ex( (namorad[oa]|marido|mulher|espos[oa]))?\b(?= |$)/, [['ex marido', 'ex mulher', 'ex namorad', 'ex espos', 'antigo amor', 'amor passado', 'amor perdido', 'antiga namorada', 'antigo namorado', 'antigo amante', 'separou se', 'depois da separacao']], 1],
   [/\bnao (consigo )?(chor\w+)\b/, [['chor', 'lagrima'], ['homem=', 'homens=', 'meninos=', 'masculin', 'nao chor', 'incapaz de chorar', 'reprim', 'sem lagrimas', 'endurec', 'nao conseg']], 1],
   [/\b(minha|a) mae (me )?(control\w+|sufoc\w+|prende|domina\w*|manda)\b|\bmae (controladora|possessiva|superprotetora|toxica|narcisista|sufocante|dominadora)\b/, [['mae=', 'matern'], ['devorador', 'devora', 'possessiv', 'prende', 'domina', 'controla', 'superproteg', 'sufoca', 'mae terrivel', 'nao larga', 'agarra', 'complexo materno negativ']], 1],
-  [/\b(meu|o) pai (nunca|nao|jamais) (me )?(elogi\w+|reconhec\w+|quis|amou|viu|abrac\w+|falou)( comigo)?\b|\bpai (ausente|frio|distante|autoritario)\b|\baprovacao do (meu )?pai\b/, [['pai=', 'patern'], ['ausen', 'reconhec', 'elogi', 'aprovac', 'sever', 'autoritari', 'complexo patern', 'frio=', 'distante', 'decepcion', 'abandon']], 1],
+  [/\b(meu|o) pai (nunca|nao|jamais) (me )?(elogi\w+|reconhec\w+|quis|amou|viu|abrac\w+|falou)( comigo)?\b|\bpai (ausente|frio|distante|autoritario)\b|\baprovacao do (meu )?pai\b/, [['!complexo paterno negativ', '!pai ausente', '!ausencia do pai', '!aprovacao do pai', '!reconhecimento do pai', '!pai devorador', '!elogio do pai', 'pai=', 'patern'], ['ausen', 'reconhec', 'elogi', 'aprovac', 'sever', 'autoritari', 'complexo patern', 'frio=', 'distante', 'decepcion', 'abandon']], 1],
   [/\b(vontade de |quero |queria )(sumir|desaparecer|fugir( de tudo)?|largar tudo)\b/, [['fuga=', 'fugir', 'foge=', 'retirar se', 'isolar se', 'retraimento', 'retirar se do mundo', 'desistir', 'desejo de morte', 'cansaco de viver', '~solidao', '~isolament', '~refugi']], 1],
-  [/\b(nao (aguento|suporto|gosto|quero)( mais)?|odeio|cansad[oa] d[oe]|infeliz n[oa]) (o |a |do |da |de |no |na )?(meu |minha |mais )*(trabalho|emprego|profissao|servico|carreira)\b/, [['trabalho=', 'trabalhar', 'emprego', 'profiss', 'carreira'], ['cansac', 'cansad', 'exaust', 'esgotad', 'esgotam', 'sobrecarg', 'sobrecarreg', 'sem sentido', 'tedio', 'infeliz', 'insatisf', 'capataz', 'workahol', 'escravo do', 'obrigado a trabalhar', '~frustr', '~monoton', '~ocio=']], 1],
+  [/\b(nao (aguento|suporto|gosto|quero)( mais)?|odeio|cansad[oa] d[oe]|infeliz n[oa]) (o |a |do |da |de |no |na )?(meu |minha |mais )*(trabalho|emprego|profissao|servico|carreira)\b/, [['!capataz', '!workahol', '!excesso de trabalho', '!trabalho excessivo', '!trabalhar demais', '!esgotamento profissional', '!desempenho maximo', 'trabalho=', 'trabalhar', 'emprego', 'profiss', 'carreira'], ['cansac', 'cansad', 'exaust', 'esgotad', 'esgotam', 'sobrecarg', 'sobrecarreg', 'sem sentido', 'tedio', 'infeliz', 'insatisf', 'capataz', 'workahol', 'escravo do', 'obrigado a trabalhar', '~frustr', '~monoton', '~ocio=']], 1],
   [/\b(minha vida|meu mundo|tudo) (virou( de cabeca para baixo)?|desab\w*|desmoron\w*|caiu|ruiu)( na minha cabeca| em cima de mim)?\b|\b(virou )?de cabeca para baixo\b|\bperdi o chao\b/, [['desmoron', 'desorienta', 'desabou', 'desaba=', 'crise=', 'colapso', 'reviravolta', 'chao sob os pes', 'perder o chao', 'torre fulminada', '~catastrof', '~caos='], ['vida=', 'transforma', 'mudanca', 'consciencia=', 'eu=']], 1],
   [/\b(perdi|sem|nao tenho( mais)?|falta de) (a )?vontade de (viver|nada)\b|\bnada (mais )?(faz|tem) (mais )?(sentido|graca)\b|\bcansad[oa] (da vida|de viver)\b/, [['sem sentido', 'perda de sentido', 'falta de sentido', 'desejo de morrer', 'nao queria mais viver', 'cansaco de viver', 'desespero', 'desesper', 'suicid', 'apatia', 'depress', 'melancol', 'vazio existencial']], 1],
   [/\bninguem (me )?(entende|compreende|escuta|ouve|ve)\b|\bnao me (entendem|compreendem|escutam|ouvem|veem)\b/, [['incompreen', 'mal compreend', 'mal entendid', 'nao me compreend', 'nao me entend', 'nao e compreendid', 'ser compreendid', 'sentir se compreendid', 'solidao', 'solitari', 'isolament']], 1],
+  [/\b(cansad[oa]|cansei|canso|exaust[oa]|farta?) de (cuidar|ajudar|sustentar|ser forte|carregar)( de| d[oa]s?| tudo)?( todo mundo| todos| outros)?\b|\bcuido de (todo mundo|todos)\b|\bcuidar de (todo mundo|todos)\b|\bninguem cuida de mim\b|\b(sempre )?(fui|sou) (o|a) forte( da familia)?\b/, [['!recurso natural ilimitado', '!aprender a dizer nao', '!mascara de serva', '!necessidades dos outros', '!so podia ser heroi', '!capataz interior', 'cuidar', 'cuida=', 'cuidam=', 'cuidador', 'tomar conta', 'sacrificar se', 'sacrifica se', 'auto sacrificio', 'demeter'], ['cansad', 'cansac', 'exaust', 'esgotad', 'esgotament', 'sobrecarreg', 'ressentid', 'ressentiment', 'proprias necessidades', 'dizer nao', '~deprimid']], 1],
+  [/\b(raiva|odio|magoa|rancor|ressentimento|ressentid[oa]) (da|de|com|pela|contra)( a)?( minha)? mae\b|\bodeio (a )?minha mae\b/, [['!complexo materno negativ', '!defesa contra a mae', '!mae competitiva', 'mae devoradora', 'mae rejeit', 'mae=', 'maes='], ['raiva', 'odio', 'odeia', 'odiava', 'hostilid', 'hostil=', 'rancor', 'ressentiment', 'rebel', 'zangad', 'enfurec', 'rejeit']], 1],
+  [/\bculp\w* (por|de|quando|em|se)( eu)? (descans\w*|par\w+|relax\w*|nao fazer nada|tir\w+ (ferias|folga))\b|\bnao (consigo|sei) (descansar|parar|relaxar|ficar parad[oa]|fazer nada)\b/, [['!capataz interior', '!ocio=', '!ociosidade', 'descans', 'repous', 'nao fazer nada', 'pausa', 'lazer', 'quietude', 'inquiet', 'agitac'], ['culpa', 'consciencia pesada', 'exig', 'desempenho', 'produtiv', 'trabalh', 'funcionario', 'parar=', 'parado=']], 1],
+  [/\b(casamento|relacionamento|namoro|relacao) (em|esta em) crise\b|\bcrise (no|do|de) (meu )?(casamento|relacionamento|casal|namoro)\b|\bcasamento (infeliz|ruim|frio|acabando)\b/, [['!casal contencioso', '!crise conjugal', '!crise no casamento', '!crise do casamento', '!casamento infeliz', 'casament', 'casal=', 'casais=', 'conjug', 'marido', 'esposa', 'relacionament'], ['crise', 'conflit', 'infeliz', 'separac', 'divorci', 'briga', 'discuss', 'tensao', 'desilus', 'contencios', 'tedio']], 1],
   [/\bfalta de sentido\b|\b(perdi|perder|sem|encontrar|achar|buscar|qual)( o)? sentido( da vida| de viver)?\b|\bvida (nao tem|sem|nao faz) sentido\b|\bvazio existencial\b/, [['sentido da vida', 'sem sentido', 'falta de sentido', 'perda de sentido', 'sentido para a vida', 'vazio existencial', 'ausencia de sentido', 'vontade de sentido', 'vida tem sentido', 'sentido de sua vida', 'sentido da sua vida', 'significado da vida', 'vida sem significado']], 1]);
 _IDEIAS.push(
   [/^narcis/, ['narcis', 'grandios', '~vaidad', '~amor proprio']], [/^autoestima$/, ['autoestima', 'amor proprio', 'valor proprio', 'autovaloriz', '~inferioridade', '~autoconfianca']],
@@ -55,19 +59,26 @@ fetch('palavras-perto.json').then(r => r.json()).then(d => { PERTO_PAL = d; _ent
 const pertoDe = w => { const x = PERTO_PAL && Object.hasOwn(PERTO_PAL, w) ? PERTO_PAL[w] : ''; return x && x[0] !== '=' ? x.split(' ') : []; };
 
 /* 1. erro de escrita. Só mexe em palavra que nem os livros nem as obras têm */
-let _VOC = null;
+let _VOC = null, _vocP = null;
+/* feito aos pedacinhos com o programa parado (prepara, no fim do arquivo); se a busca vier antes, termina na hora */
 function _vocab() {
   if (_VOC && _VOC.t === TL && _VOC.o === AMP.length) return _VOC;
+  if (!_vocP || _vocP.t !== TL || _vocP.o !== AMP.length) _vocP = { t: TL, o: AMP.length, g: _vocabPassos() };
+  let x; do x = _vocP.g.next(); while (!x.done); _vocP = null; return (_VOC = x.value);
+}
+function* _vocabPassos() {
   const m = new Map(), som = new Map(), poe = (ws, p) => { for (const w of ws) if (w.length > 2) m.set(w, (m.get(w) || 0) + p); };
-  for (const c of todasCitacoes()) poe(new Set((_nTxt(c) + _nTit(c)).split(/[^a-z]+/)), 1);
-  for (const o of AMP) poe(new Set((o._bn || (o._bn = nB(o.busca || ''))).split(/[^a-z]+/)), 1);
+  let conta = 0;
+  for (const c of todasCitacoes()) { poe(new Set((_nTxt(c) + _nTit(c)).split(/[^a-z]+/)), 1); if (++conta % 25 === 0) yield; }
+  for (const o of AMP) poe(new Set((o._bn || (o._bn = nB(o.busca || ''))).split(/[^a-z]+/)), 1), ++conta % 50 || (yield);
   for (const v of VIV) poe(new Set(nB([v.n, ...v.ex].join(' ')).split(/[^a-z]+/)), 1);
   /* nomes que valem mesmo aparecendo pouco: artistas, autores, sinônimos de grafia, emoções */
   for (const s of [...new Set(AMP.map(o => o.artista)), ...Object.values(TL.livros), ...SINON.keys(), ...SINON.values(), ...EMOCOES.map(e => e[0])]) poe(new Set(nB(s).split(/[^a-z]+/)), 6);
   /* nomes próprios: artistas, autores e mitos */
   const nomes = new Set([...new Set(AMP.map(o => o.artista)), ...Object.keys(MIT_TR || {}).filter(k => !/mandala/.test(k)), ...Object.values(TL.livros).map(v => (v.match(/\(([^()]*)\)\s*$/) || [])[1] || '')].flatMap(s => nB(s).trim().split(/[^a-z]+/)).filter(w => w.length > 5));
-  for (const [w, n] of m) { if (n < 6) continue; const k = _som(w); if (!som.has(k) || m.get(som.get(k)) < n) som.set(k, w); }
-  return (_VOC = { t: TL, o: AMP.length, m, som, nomes: [...nomes], ehNome: nomes, arts: [...new Set(AMP.map(o => nB(o.artista).trim()))].filter(a => a.includes(' ')), l: [...m].filter(x => x[1] >= 8 && x[0].length > 4) });
+  yield;
+  for (const [w, n] of m) { if (++conta % 2000 === 0) yield; if (n < 6) continue; const k = _som(w); if (!som.has(k) || m.get(som.get(k)) < n) som.set(k, w); }
+  return { t: TL, o: AMP.length, m, som, nomes: [...nomes], ehNome: nomes, arts: [...new Set(AMP.map(o => nB(o.artista).trim()))].filter(a => a.includes(' ')), l: [...m].filter(x => x[1] >= 8 && x[0].length > 4) };
 }
 /* como a palavra soa: erros de português não mudam o som (ss/ç/sc, x/ch, g/j, letras dobradas, u/o no fim) */
 const _som = w => w.replace(/ph/g, 'f').replace(/th/g, 't').replace(/y/g, 'i').replace(/w/g, 'v').replace(/^h/, '').replace(/([^cln])h/g, '$1').replace(/(.)\1+/g, '$1').replace(/x?s?c(?=[ei])|xs/g, 's').replace(/ch/g, 'x').replace(/z/g, 's')
@@ -89,7 +100,7 @@ function certaPal(w) {
   if (s && s !== w && !(/[ie]$/.test(w) && w.slice(0, -1) === s.slice(0, -1)) && V.m.get(s) >= (n ? 25 : 6)) return s;
   if (n || t) return w;
   /* flexão que os livros não têm ("comparo"): a raiz basta */
-  const r = _radB(w).replace('=', ''); if (r.length >= 5 && V.l.some(x => x[0].startsWith(r))) return w;
+  const r = _radB(w).replace(/[=+]/, ''); if (r.length >= 5 && V.l.some(x => x[0].startsWith(r))) return w;
   if (w.length < 6) return w; const max = w.length >= 9 ? 2 : 1; let m = null, v = -1;
   for (const [x, f] of V.l) { if (x[0] !== w[0] || Math.abs(x.length - w.length) > max) continue; const d = _erros(w, x, max); if (d > max) continue; const k = Math.log(f) - d * 4 + 20; if (k > v) { v = k; m = x; } }
   return m || w;
@@ -173,17 +184,28 @@ V.jung = function () { const h = _vJungEnt.apply(this, arguments), n = jQ ? _not
 /* "mulher com vestido vermelho", "uma criança brincando na praia": o que se vê, em 4 ou mais palavras.
    Sem as palavras de ligação ficam 2 ou 3; havendo obras com todas, é a busca do que o quadro mostra. */
 const _filtraAmpVe = filtraAmp;
+const _todasDe = q => { ampQ = q; _soTodas = true; try { return _filtraAmpMotor().slice(0, window._ampInfo?.todas || 0); } finally { _soTodas = false; } };
 filtraAmp = function () {
   const q0 = String(ampQ || '').trim(), n = nB(q0).trim().split(' ');
   if (n.length > 3 && n.length < 9 && !/[.!?;\n]/.test(q0) && !n.some(w => /^(eu|me|meu|minha|meus|minhas|nao|sem|perdi|estou|tenho|sou|quero|sinto|nunca|sonhei|medo|porque|vontade)$/.test(w))) {
     const c = n.filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && !/^(perto|junto|cima|baixo|dentro|frente|lado|sobre|entre)$/.test(w));
-    if (c.length > 1 && c.length < 4) { try { ampQ = c.join(' '); const l = _filtraAmpVe(); if (window._ampInfo?.todas >= 3) { _ampInfo.q = q0; return l; }
+    if (c.length > 1 && c.length < 4) { try { const r = _todasDe(c.join(' ')); if (r.length >= 3) { const l = _filtraAmpVe(); if (window._ampInfo?.todas >= 3) { _ampInfo.q = q0; return l; } }
       /* quase nenhuma obra tem as três coisas: primeiro as que têm todas, depois as que têm duas delas */
-      if (c.length === 3 && c.filter(w => _acao(w).length).length > 1) { const r = window._ampInfo?.todas ? l.slice(0, _ampInfo.todas) : [], ja = new Set(r.map(x => x[1]));
-        for (const par of [[0, 1], [1, 2], [0, 2]]) { ampQ = par.map(k => c[k]).join(' '); const m = _filtraAmpVe(); for (const x of m.slice(0, Math.min(30, window._ampInfo?.todas || 0))) if (!ja.has(x[1])) { ja.add(x[1]); r.push(x); } }
+      if (c.length === 3 && c.filter(w => _acao(w).length).length > 1) {
+        /* as três coisas longe uma da outra na descrição não são a cena: essas obras vêm depois dos melhores pares */
+        const alt = c.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || []), ..._acao(w)].filter(x => x.length > 2)), jan = new Map(r.map(x => [x, Math.min(_janela(x[0]._tn || '', alt), _janela(x[0]._bn || '', alt))])), solta = r.filter(x => jan.get(x) > 130); r.sort((x, y) => jan.get(x) - jan.get(y)); if (solta.length) r.splice(0, r.length, ...r.filter(x => !solta.includes(x)));
+        const ja = new Set(r.map(x => x[1]));
+        /* "homem lutando com leão": o que importa é "lutando leão"; quando há uma ação, a pessoa sem nome pesa menos */
+        const acaoQ = c.some(w => /(ando|endo|indo)$/.test(w)), gente = k => acaoQ && /^(homem|mulher|homens|mulheres|pessoas?|velh[oa]|jovem|menin[oa]|crianca|figura)$/.test(c[k]) ? 1 : 0;
+        for (const par of [[0, 1], [1, 2], [0, 2]].sort((x, y) => gente(x[0]) + gente(x[1]) - gente(y[0]) - gente(y[1]))) { for (const x of _todasDe(par.map(k => c[k]).join(' ')).slice(0, 30)) if (!ja.has(x[1])) { ja.add(x[1]); r.push(x); } }
+        for (const x of solta) if (!ja.has(x[1])) { ja.add(x[1]); r.splice(Math.min(6, r.length), 0, x); }
         if (r.length >= 3) { window._ampSmart = null; window._ampInfo = null; return r; } } } finally { ampQ = q0; } }
   }
   const l = _filtraAmpVe(); if (l.length || !q0 || n.length > 9) return l;
+  /* "dente caindo": nenhuma obra tem as duas coisas; valem as que têm a coisa (o dente), não a ação */
+  const co = n.filter(w => w.length > 3 && !_VAZIAS.has(w) && !PARE_TX.has(w));
+  if (co.length > 1 && co.length < 4) { let m = null; for (const w of co) { if (/(ando|endo|indo)$/.test(w)) continue; try { ampQ = w; const r = _filtraAmpVe(), k = window._ampInfo?.lit || 0; if (k && (!m || k < m.k)) m = { w, k, l: r.slice(0, k) }; } finally { ampQ = q0; } }
+    window._ampInfo = window._ampSmart = null; if (m) { window._ampSo = m.w; return m.l; } }
   /* nenhuma obra tem a palavra ("xamanismo"): as que têm palavra de sentido próximo e, depois, os símbolos e mitos dos trechos que falam disso */
   const c = n.filter(w => w.length > 3 && !_VAZIAS.has(w) && !PARE_TX.has(w)); if (!c.length) return l;
   const eq = c.flatMap(w => { const g = _EQUIV.find(x => x[0].test(w)); return g ? [new RegExp(' (?:' + g[1] + ') ')] : []; }), pt = c.flatMap(pertoDe), k = new Map(_biPonte(q0).map((x, i) => [x, 3 - i * .5]));
@@ -196,14 +218,23 @@ filtraAmp = function () {
 
 const _filtraAmpEnt = filtraAmp;
 filtraAmp = function () {
-  const q0 = ampQ, E = q0 && q0.trim() ? entendeEscrita(q0, true) : null; window._ampEnt = E; window._ampPerto = ''; if (!E || (E.q === q0.trim() && !E.exato)) return _filtraAmpEnt();
+  const q0 = ampQ, E = q0 && q0.trim() ? entendeEscrita(q0, true) : null; window._ampEnt = E; window._ampPerto = window._ampSo = ''; if (!E || (E.q === q0.trim() && !E.exato)) return _filtraAmpEnt();
   try {
     if (E.exato) { ampQ = ''; const l = _filtraAmpEnt().filter(([o]) => (o._bn || (o._bn = nB(o.busca || ''))).includes(' ' + E.exato + ' ')); window._ampInfo = window._ampSmart = null; return l; }
     ampQ = E.q; return _filtraAmpEnt();
   } finally { ampQ = q0; if (window._ampInfo) _ampInfo.q = q0; if (window._ampSmart) _ampSmart.q = q0; }
 };
 const _vistaAmpEnt = vistaAmp;
-vistaAmp = function () { const h = _vistaAmpEnt(), n = ampQ ? _notaEnt(window._ampEnt) + (window._ampPerto ? `<p class="mut peq entnota">Nenhuma obra tem “${esc(window._ampPerto)}” na ficha. Estas são de assunto próximo, pelos trechos dos livros que falam disso.</p>` : '') : ''; return n ? h.replace(/<p class="mut peq accont"|<div class="acvazio">/, m => n + m) : h; };
+vistaAmp = function () { const h = _vistaAmpEnt(), n = ampQ ? _notaEnt(window._ampEnt) + (window._ampSo ? `<p class="mut peq entnota">Nenhuma obra tem tudo isso junto. Estas têm <b>“${esc(window._ampSo)}”</b>.</p>` : '') + (window._ampPerto ? `<p class="mut peq entnota">Nenhuma obra tem “${esc(window._ampPerto)}” na ficha. Estas são de assunto próximo, pelos trechos dos livros que falam disso.</p>` : '') : ''; return n ? h.replace(/<p class="mut peq accont"|<div class="acvazio">/, m => n + m) : h; };
 
-/* o vocabulário (meio segundo) fica pronto quando a caixa de busca é clicada, para não pesar na abertura */
-document.addEventListener('focusin', e => { if (/^(jq|ampq)$/.test(e.target.id || '')) setTimeout(() => { try { if (TL && CITACOES0._tl && AMP.length) _vocab(); } catch (er) { } }, 60); });
+/* com o programa parado, o vocabulário da correção fica pronto em pedacinhos de 10 ms, sem travar a tela */
+(function prepara() {
+  try {
+    if (typeof TL !== 'undefined' && TL && AMP.length && PERTO_PAL && CITACOES0._tl && !(_VOC && _VOC.t === TL && _VOC.o === AMP.length)) {
+      if (!_vocP || _vocP.t !== TL || _vocP.o !== AMP.length) _vocP = { t: TL, o: AMP.length, g: _vocabPassos() };
+      const t = performance.now(); let x; do x = _vocP.g.next(); while (!x.done && performance.now() - t < 10);
+      if (x.done) { _VOC = x.value; _vocP = null; } return setTimeout(prepara, 40);
+    }
+  } catch (e) { _vocP = null; }
+  setTimeout(prepara, 3000);
+})();

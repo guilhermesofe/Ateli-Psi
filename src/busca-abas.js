@@ -6,9 +6,9 @@
 /* obras do acervo para uma busca feita fora da aba Obras: sem os filtros de lá e sem mexer na busca de lá */
 function procuraObras(q, max = 40) {
   if (typeof AMP === 'undefined' || !AMP.length || !String(q || '').trim()) return [];
-  const g = [ampQ, ampArt, ampTema, ampMov, ampEmo, window._ampInfo, window._ampSmart, window._ampEnt, window._ampPerto, CRUZ_AMP];
+  const g = [ampQ, ampArt, ampTema, ampMov, ampEmo, window._ampInfo, window._ampSmart, window._ampEnt, window._ampPerto, window._ampSo, CRUZ_AMP];
   try { ampQ = String(q); ampArt = ampTema = ampMov = ampEmo = ''; return filtraAmp().slice(0, max); }
-  finally { [ampQ, ampArt, ampTema, ampMov, ampEmo, window._ampInfo, window._ampSmart, window._ampEnt, window._ampPerto, CRUZ_AMP] = g; }
+  finally { [ampQ, ampArt, ampTema, ampMov, ampEmo, window._ampInfo, window._ampSmart, window._ampEnt, window._ampPerto, window._ampSo, CRUZ_AMP] = g; }
 }
 
 /* o sentido leva uma fração de segundo: sai quando se para de digitar, e fica guardado */
@@ -20,7 +20,9 @@ function _abaSentido(tipo, q) {
     let m = new Map();
     if (tipo === 'artistas') { /* quem mais pintou isso, em proporção às obras que tem no acervo */
       const tot = new Map(); AMP.forEach(o => tot.set(o.artista, (tot.get(o.artista) || 0) + 1));
-      const c = new Map(); procuraObras(q, 80).forEach(([o], k) => { const x = c.get(o.artista) || [0, 0]; c.set(o.artista, [x[0] + 1 / (1 + k / 25), x[1] + 1]); });
+      const ws = nB(q).trim().split(' ').filter(w => w.length > 3 && !_VAZIAS.has(w)), c = new Map();
+      /* a palavra no título da obra diz mais do que na descrição */
+      procuraObras(q, 80).forEach(([o], k) => { const x = c.get(o.artista) || [0, 0], tt = ws.some(w => _temW(nB(o.t + ' ' + (o.en || '')), w)), pp = tt ? 2 : !ws.length || ws.some(w => _temW(o._bn || (o._bn = nB(o.busca || '')), w)) ? 1 : .35; c.set(o.artista, [x[0] + pp / (1 + k / 25), x[1] + pp]); });
       for (const [a, [v, n]] of c) if (n > 1) m.set(a, v / Math.sqrt(4 + tot.get(a)));
     } else { const x = entendeBusca(q); m = new Map([...(tipo === 'mitos' ? x.M : x.S)].filter(y => y[1] >= .9));
       /* mito buscado por uma palavra ("cobra"): conta mais aquele cujos trechos falam dela */
