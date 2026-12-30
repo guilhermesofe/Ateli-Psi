@@ -122,7 +122,7 @@ const PERFIL0 = {
   nome: 'Arthur Rinco Fagundes', usuario: 'psi.arthurrincof', crp: '04/87503', cidade: 'On-line e presencial em Juiz de Fora (MG)', modalidade: 'On-line e presencial',
   bioIG: 'Psicólogo - CRP 04/87503\n🐚 Abordagem Junguiana', bio: 'Psicologia analítica (Jung)\nIndividual, casal e família\nArte, símbolos e o sentido da vida',
   fonte: 'Cormorant Garamond', dias: [2, 5], hora: '19:00', cta: CTAS[0], series: [...SERIES0], seriesCfg: {}, geminiKey: '', modeloImg: 'gemini-2.5-flash-image', modeloTxt: 'gemini-2.5-flash',
-  ancora: 'Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop with a bold off-center composition, one clear focal subject, cinematic depth.'
+  ancora: 'Identidade constante da série: óleo sobre tela com qualidade de museu, pinceladas visíveis, pigmentos profundos e ricos, claro-escuro, enquadramento de galeria contemporânea com composição ousada e descentrada, um único ponto focal claro, profundidade de cinema.'
 };
 let S = { perfil: { ...PERFIL0 }, posts: [], atual: null };
 let tSave, saveDesde = 0;
@@ -177,7 +177,7 @@ function afinidade(item, chave, nome, resto, pals) {
   let ix = _IDX_TX.get(chave); if (!ix) { ix = [' ' + normT(nome).trim() + ' ', ' ' + normT(resto).trim() + ' ']; _IDX_TX.set(chave, ix); }
   let s = 0; for (const w of pals) { const r = w.length <= 5 ? ' ' + w + ' ' : ' ' + w.slice(0, Math.min(6, w.length - 1)); if (ix[0].includes(r)) s += 3; else if (ix[1].includes(r)) s += 1; } return s;
 }
-const MOOD = { sombra: 'mysterious, confrontational, nocturnal', persona: 'theatrical, ambiguous, quietly revealing', anima: 'graceful, luminous, mythic', self: 'sacred, harmonious, centered', individuacao: 'solitary, resolute, expansive', inconsciente: 'deep, liquid, enigmatic', sonho: 'uncanny, dreamlike, nocturnal', arquetipo: 'mythic, monumental', complexo: 'claustrophobic, repetitive, tense', mae: 'ancestral, tender and terrible', crianca: 'tender, luminous, nostalgic', morte: 'elegiac, solemn, still', transformacao: 'alchemical, emergent, glowing', amor: 'warm, intimate, luminous', desejo: 'sensual, lush, secretive', angustia: 'anxious, vertiginous, raw', solidao: 'melancholic, vast, quiet', raiva: 'violent, fiery, charged', verdade: 'revelatory, piercing light, awe', autoconhecimento: 'introspective, contemplative, quiet', narcisismo: 'hypnotic, reflective, still', inercia: 'shimmering, iridescent, on the verge of movement', alma: 'transcendent, numinous, serene', instinto: 'wild, earthy, primal', culpa: 'penitent, heavy, candlelit', hipocrisia: 'tense, two-faced, theatrical', tempo: 'nostalgic, eroding, suspended', liberdade: 'open, windswept, hopeful', conflito: 'fractured, tense, dual', cura: 'gentle, safe, warmly lit', criatividade: 'inspired, vibrant' };
+const MOOD = { sombra: 'misterioso, de confronto, noturno', persona: 'teatral, ambíguo, de revelação silenciosa', anima: 'gracioso, luminoso, mítico', self: 'sagrado, harmonioso, centrado', individuacao: 'solitário, resoluto, expansivo', inconsciente: 'profundo, líquido, enigmático', sonho: 'inquietante, onírico, noturno', arquetipo: 'mítico, monumental', complexo: 'claustrofóbico, repetitivo, tenso', mae: 'ancestral, terno e terrível', crianca: 'terno, luminoso, nostálgico', morte: 'elegíaco, solene, imóvel', transformacao: 'alquímico, nascente, incandescente', amor: 'caloroso, íntimo, luminoso', desejo: 'sensual, exuberante, secreto', angustia: 'ansioso, vertiginoso, cru', solidao: 'melancólico, vasto, silencioso', raiva: 'violento, ardente, carregado', verdade: 'revelador, de luz penetrante e assombro', autoconhecimento: 'introspectivo, contemplativo, silencioso', narcisismo: 'hipnótico, de reflexos, parado', inercia: 'cintilante, iridescente, à beira do movimento', alma: 'transcendente, numinoso, sereno', instinto: 'selvagem, terroso, primitivo', culpa: 'penitente, pesado, à luz de velas', hipocrisia: 'tenso, de duas faces, teatral', tempo: 'nostálgico, de desgaste, suspenso', liberdade: 'aberto, ventoso, esperançoso', conflito: 'fraturado, tenso, dual', cura: 'gentil, seguro, de luz quente', criatividade: 'inspirado, vibrante' };
 const CLASS = ['ren', 'bar', 'rom'];
 
 function analisar(txt) {
@@ -277,35 +277,37 @@ function gerarLegenda(post) {
   partes.push(post.hashtags);
   return partes.join('\n\n');
 }
+/* cena em branco: a imagem interpreta o texto da lâmina */
+const cenaDe = s => s?.cena?.trim() || `um momento visual que expresse: "${(s?.texto || '').replace(/\s+/g, ' ').trim().slice(0, 160)}"`;
 function promptSlide(post, i) {
   const B = MOVS[post.base], Tq = MOVS[post.toque], sl = post.slides[i], n = post.slides.length, sy = SIMB[sl.simb];
   const ob = post.obras.map(j => OBRAS[j]).filter(Boolean)[0];
-  const area = { topo: 'Leave the upper third calm, dark and uncluttered for overlaid typography.', centro: 'Keep a calm, softly lit band across the middle, free of detail, for overlaid typography.', base: 'Leave the lower third calm and uncluttered for overlaid typography.' }[sl.layout.pos];
+  const area = { topo: 'Deixe o terço de cima calmo, escuro e sem detalhes, para o texto que vai por cima.', centro: 'Deixe uma faixa calma no meio, com luz suave e sem detalhes, para o texto que vai por cima.', base: 'Deixe o terço de baixo calmo e sem detalhes, para o texto que vai por cima.' }[sl.layout.pos];
   return [
-    `${B.en}${post.toque && post.toque !== post.base ? `, with subtle touches of ${Tq.t}` : ''}.`,
-    post.base === 'col' ? `Background: one flat solid colour ${post.corFundo || post.pal[0]}. Collage content: ${sl.cena}${sy ? '; include ' + sy[4] : ''}.${post.obras.length || post.obrasExt?.length ? ' Fragments taken from details of: ' + [...post.obras.map(j => OBRAS[j][5]), ...(post.obrasExt || []).map(e => e.titulo + ' by ' + e.artista)].slice(0, 3).join('; ') + '.' : ''}` : post.base === 'man' ? `Mandala design: ${(MANDALAS.find(m => m[0] === post.mandala) || MANDALAS[0])[2]}. Symbolic content woven into the mandala: ${sl.cena}${sy ? '; ' + sy[4] : ''}. The circle is centred and fills about 75% of the width.` : `Scene: ${sl.cena}.`,
-    sy && post.base !== 'man' ? `Symbolic element: ${sy[4]}.` : '',
-    post.serie ? `This image belongs to the ongoing series "${post.serie}": keep it recognisably consistent with the other images of this series (same framing, ground, technique and gold details).` : '',
-    `Mood: ${post.temas.slice(0, 2).map(k => MOOD[k]).join('; ')}.`,
-    !ob && i === 0 && post.obrasExt?.length ? `Compositional homage to "${post.obrasExt[0].titulo}" by ${post.obrasExt[0].artista}: reinterpret its spirit freely, do not copy it.` : '',
-    ob && i === 0 ? `Compositional homage to "${OBRAS[post.obras[0]][5]}" by ${ob[1]} (${ob[2]}): reinterpret its spirit freely, do not copy it.` : '',
-    `Palette: ${post.pal.join(', ')}.`,
+    `${B.en}${post.toque && post.toque !== post.base ? `, com toques sutis de ${Tq.t}` : ''}.`,
+    post.base === 'col' ? `Fundo: uma única cor sólida e lisa, ${post.corFundo || post.pal[0]}. Conteúdo da colagem: ${cenaDe(sl)}${sy ? '; inclua ' + sy[4] : ''}.${post.obras.length || post.obrasExt?.length ? ' Fragmentos tirados de detalhes de: ' + [...post.obras.map(j => OBRAS[j][0] + ', de ' + OBRAS[j][1]), ...(post.obrasExt || []).map(e => e.titulo + ', de ' + e.artista)].slice(0, 3).join('; ') + '.' : ''}` : post.base === 'man' ? `Desenho da mandala: ${(MANDALAS.find(m => m[0] === post.mandala) || MANDALAS[0])[2]}. Conteúdo simbólico dentro da mandala: ${cenaDe(sl)}${sy ? '; ' + sy[4] : ''}. O círculo fica centrado e ocupa cerca de 75% da largura.` : `Cena: ${cenaDe(sl)}.`,
+    sy && post.base !== 'man' ? `Elemento simbólico: ${sy[4]}.` : '',
+    post.serie ? `Esta imagem faz parte da série "${post.serie}": mantenha a mesma identidade das outras imagens da série (mesmo enquadramento, fundo, técnica e detalhes em ouro).` : '',
+    `Clima: ${post.temas.slice(0, 2).map(k => MOOD[k]).join('; ')}.`,
+    !ob && i === 0 && post.obrasExt?.length ? `Homenagem à composição de "${post.obrasExt[0].titulo}", de ${post.obrasExt[0].artista}: reinterprete livremente o espírito da obra, sem copiar.` : '',
+    ob && i === 0 ? `Homenagem à composição de "${ob[0]}", de ${ob[1]} (${ob[2]}): reinterprete livremente o espírito da obra, sem copiar.` : '',
+    `Paleta: ${post.pal.join(', ')}.`,
     S.perfil.ancora,
-    n > 1 ? `This is image ${i + 1} of a ${n}-image Instagram carousel series: keep exactly the same palette, lighting, brushwork and visual world as the other images.` : '',
+    n > 1 ? `Esta é a imagem ${i + 1} de ${n} de um carrossel do Instagram: mantenha exatamente a mesma paleta, luz, pincelada e mundo visual das outras.` : '',
     area,
-    'Vertical format, aspect ratio 4:5 (1080x1350 px).',
-    'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'
+    'Formato vertical, proporção 4:5 (1080x1350 px).',
+    'Absolutamente nenhum texto, letra, palavra, número, assinatura, marca-d\'água ou moldura na imagem.'
   ].filter(Boolean).join('\n');
 }
 function promptSerie(post) {
-  return `${post.serie ? `Series: "${post.serie}". ` : ''}I am creating a cohesive Instagram carousel of ${post.slides.length} paintings for a Jungian psychologist. Style: ${MOVS[post.base].en}${post.toque !== post.base ? `, with subtle touches of ${MOVS[post.toque].t}` : ''}. Palette: ${post.pal.join(', ')}. ${S.perfil.ancora}\nI will send one prompt per image. Keep the same visual world, palette, lighting and brushwork in all of them. Never add text, letters or signatures. Format 4:5 vertical. Reply only with the image each time.`;
+  return `${post.serie ? `Série: "${post.serie}". ` : ''}Estou criando um carrossel de Instagram coeso, com ${post.slides.length} pinturas, para um psicólogo junguiano. Estilo: ${MOVS[post.base].en}${post.toque !== post.base ? `, com toques sutis de ${MOVS[post.toque].t}` : ''}. Paleta: ${post.pal.join(', ')}. ${S.perfil.ancora}\nVou mandar um pedido por imagem. Mantenha em todas o mesmo mundo visual, paleta, luz e pincelada. Nunca ponha texto, letras ou assinaturas. Formato vertical 4:5. Responda sempre só com a imagem.`;
 }
 function promptFormato(post, f) {
   const s0 = post.slides[0];
-  const base = `${MOVS[post.base].en}${post.toque !== post.base ? `, with subtle touches of ${MOVS[post.toque].t}` : ''}.\nScene: ${s0.cena}.\nPalette: ${post.pal.join(', ')}.\n${S.perfil.ancora}`;
+  const base = `${MOVS[post.base].en}${post.toque !== post.base ? `, com toques sutis de ${MOVS[post.toque].t}` : ''}.\nCena: ${cenaDe(s0)}.\nPaleta: ${post.pal.join(', ')}.\n${S.perfil.ancora}`;
   return f === 'story'
-    ? `${base}\nSame visual world as the carousel, recomposed for an Instagram Story. Leave the central area dark and calm, where a post sticker will be placed, and the top fifth calm for a short title.\nVertical format, aspect ratio 9:16 (1080x1920 px).\nAbsolutely no text, letters, words, signatures or watermarks.`
-    : `${base}\nReels cover: keep the main subject and all important detail inside the central 3:4 area, because the profile grid crops the sides and top. Strong single focal point.\nVertical format, aspect ratio 9:16 (1080x1920 px).\nAbsolutely no text, letters, words, signatures or watermarks.`;
+    ? `${base}\nO mesmo mundo visual do carrossel, recomposto para um Story do Instagram. Deixe a área central escura e calma, onde vai o adesivo do post, e o quinto de cima calmo para um título curto.\nFormato vertical, proporção 9:16 (1080x1920 px).\nAbsolutamente nenhum texto, letra, palavra, assinatura ou marca-d'água.`
+    : `${base}\nCapa de Reels: mantenha a figura principal e todo detalhe importante dentro da área central 3:4, porque a grade do perfil corta em cima e embaixo. Um único ponto focal forte.\nFormato vertical, proporção 9:16 (1080x1920 px).\nAbsolutamente nenhum texto, letra, palavra, assinatura ou marca-d'água.`;
 }
 function montar(post) {
   const a = analisar(textoDoPost(post));
@@ -610,7 +612,7 @@ V.atelie = () => {
         <div class="linha" style="margin-bottom:12px">${T ? '<button class="pri" data-act="envSerie">1. Enviar abertura da série ao Gemini</button><button data-act="copSerie">Copiar abertura</button>' : '<button class="pri" data-act="copSerie">1. Copiar prompt de abertura da série</button>'}<button data-act="gemini">Abrir Gemini</button></div>
         ${p.slides.map((s, i) => `<div class="slide"><header><b>${i + 1}. ${esc(s.tipo)}</b><span class="linha">${T ? `<button class="mini pri" data-act="envSl" data-i="${i}">Enviar ao Gemini</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></span></header>
           <label style="margin-top:0">Texto na arte</label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
-          <label>Cena (em inglês, vai para o prompt)</label><input data-sl="${i}" data-f="cena" value="${esc(s.cena)}">
+          <label>O que aparece na imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="${i}" data-f="cena" value="${esc(s.cena)}">
           <label>Símbolo</label><select data-sl="${i}" data-f="simb"><option value="">nenhum</option>${[...SIMBOLOS].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select>
           <details><summary>Ver prompt</summary><div class="prompt" id="pr${i}">${esc(promptSlide(p, i))}</div></details></div>`).join('')}
         <div class="linha" style="margin-top:12px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button><button data-act="addSl">Adicionar slide</button>${p.slides.length > 1 ? '<button class="sec" data-act="rmSl">Remover último</button>' : ''}</div>
@@ -722,7 +724,7 @@ V.perfil = () => {
   <div><section class="pan"><h2>Identidade fixa</h2>
     <label for="pf_fonte">Fonte das artes (igual em todos os posts)</label><select id="pf_fonte" data-pf="fonte">${opcoesLetra(pf.fonte)}</select>
     <p style="font-family:'${esc(pf.fonte)}',serif;font-size:30px;margin-top:10px;font-style:italic">Assim como o raio, a verdade…</p>
-    <label for="pf_ancora">Âncora visual (vai em todos os prompts, em inglês)</label><textarea id="pf_ancora" data-pf="ancora" rows="5">${esc(pf.ancora)}</textarea>
+    <label for="pf_ancora">Âncora visual (vai em todos os pedidos de imagem ao Gemini)</label><textarea id="pf_ancora" data-pf="ancora" rows="5">${esc(pf.ancora)}</textarea>
   </section>
   <section class="pan"><h2>Rotina de postagem</h2>
     <label>Dias</label><div class="linha">${nomes.map((n, i) => `<button class="mini ${pf.dias.includes(i) ? 'pri' : ''}" data-act="dia" data-i="${i}">${n}</button>`).join('')}</div>
@@ -731,7 +733,7 @@ V.perfil = () => {
   ${painelSeries()}
   <section class="pan"><h2>Sites integrados</h2><p class="peq mut">Gemini, Instagram e Arts &amp; Culture abrem em janelas internas, lado a lado com o app. Faça login uma vez em cada um pelo próprio programa: o login fica salvo para as próximas vezes.</p>
     <div class="linha" style="margin-top:10px"><button data-abrir="gemini">Entrar no Gemini</button><button data-abrir="insta">Entrar no Instagram</button><button data-abrir="arts">Abrir Arts &amp; Culture</button></div></section>
-  <section class="pan"><h2>Integração com o Gemini</h2><p class="peq mut">Opcional. Com uma chave de API (grátis no Google AI Studio), o app gera as imagens e ideias aqui dentro. Sem chave, use o botão "Abrir Gemini" e cole os prompts.</p>
+  <section class="pan"><h2>Integração com o Gemini</h2><p class="peq mut">Opcional. Com uma chave de API (criada de graça no Google AI Studio; gerar imagens pode ser cobrado pelo Google), o app gera as imagens e ideias aqui dentro. Sem chave, use o botão "Abrir Gemini" e cole os prompts.</p>
     <label for="pf_geminiKey">Chave de API do Gemini</label><input id="pf_geminiKey" data-pf="geminiKey" type="password" value="${esc(pf.geminiKey)}" placeholder="AIza...">
     <label for="pf_modeloImg">Modelo de imagem</label><input id="pf_modeloImg" data-pf="modeloImg" value="${esc(pf.modeloImg)}">
     <label for="pf_modeloTxt">Modelo de texto</label><input id="pf_modeloTxt" data-pf="modeloTxt" value="${esc(pf.modeloTxt)}">
@@ -743,18 +745,29 @@ V.perfil = () => {
 };
 
 async function enviarGemini(texto) {
-  try { await inv('enviar_ao_gemini', { texto, enviar: true }); toast('Prompt enviado ao Gemini'); }
-  catch (e) { copiar(texto); toast('Não consegui colar automaticamente: o prompt foi copiado, cole com Ctrl+V'); }
+  /* copia antes (a janela do Gemini toma o foco): se ele ainda não entrou na conta, é só colar */
+  const cop = await navigator.clipboard.writeText(texto).then(() => true, () => false);
+  try { toast('Abrindo o Gemini…'); await inv('enviar_ao_gemini', { texto, enviar: true }); toast(cop ? 'Enviado ao Gemini. Se o texto não aparecer lá, cole com Ctrl+V' : 'Enviado ao Gemini'); }
+  catch (e) { toast(cop ? 'Não consegui colar sozinho: o prompt está copiado, cole com Ctrl+V' : 'Não consegui enviar ao Gemini'); }
 }
 /* ============ Gemini (API opcional) ============ */
+/* o Google aposenta modelos: se o do Perfil sair do ar, usa o sucessor e guarda a troca */
+const GEM_SUC = { 'gemini-2.5-flash-image': 'gemini-3.1-flash-lite-image', 'gemini-2.5-flash': 'gemini-3.5-flash-lite' };
+const erroGemini = (st, m = '') => /api key/i.test(m) || st === 401 ? 'a chave não foi aceita. Confira em Perfil e ajustes' : st === 403 ? 'esta chave não tem permissão para este modelo' : st === 404 ? 'este modelo não existe mais. Troque em Perfil e ajustes' : st === 429 ? 'limite de uso da chave atingido (ou este modelo exige cobrança ativa no Google). Tente mais tarde' : st >= 500 ? 'o serviço do Google está instável. Tente de novo em instantes' : m || 'erro ' + st;
 async function gemini(modelo, corpo) {
-  const k = S.perfil.geminiKey; if (!k) throw new Error('chave não configurada em Perfil');
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': k }, body: JSON.stringify(corpo) });
+  const k = S.perfil.geminiKey?.trim(); if (!k) throw new Error('chave não configurada em Perfil');
+  const ab = new AbortController(), tm = setTimeout(() => ab.abort(), 180000);
+  try {
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': k }, body: JSON.stringify(corpo), signal: ab.signal }).catch(e => { throw new Error(e.name === 'AbortError' ? 'demorou demais e foi cancelado. Tente de novo' : 'sem conexão com o Google. Verifique a internet'); });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(j.error?.message || 'erro ' + r.status);
-  return j.candidates?.[0]?.content?.parts || [];
+  if (r.status === 404 && GEM_SUC[modelo]) { const n = GEM_SUC[modelo]; for (const c of ['modeloImg', 'modeloTxt']) if (S.perfil[c] === modelo) S.perfil[c] = n; save(); return await gemini(n, corpo); }
+  if (!r.ok) throw new Error(erroGemini(r.status, j.error?.message));
+  const c = j.candidates?.[0], ps = (c?.content?.parts || []).filter(x => !x.thought);
+  if (!ps.length && (j.promptFeedback?.blockReason || /SAFETY|PROHIBITED|BLOCK|RECITATION/.test(c?.finishReason || ''))) throw new Error('o Google recusou este pedido pelo filtro de conteúdo. Mude o texto da cena e tente de novo');
+  return ps;
+  } finally { clearTimeout(tm); }
 }
-async function geminiTexto(prompt) { const ps = await gemini(S.perfil.modeloTxt, { contents: [{ parts: [{ text: prompt }] }] }); return ps.map(x => x.text || '').join('').trim() || '(sem resposta)'; }
+async function geminiTexto(prompt) { const ps = await gemini(S.perfil.modeloTxt, { contents: [{ parts: [{ text: prompt }] }] }); return ps.map(x => x.text || '').join('').trim() || (() => { throw new Error('veio uma resposta vazia. Tente de novo'); })(); }
 async function geminiImagem(prompt, ratio) {
   const ps = await gemini(S.perfil.modeloImg, { contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: ratio } } });
   const im = ps.find(x => x.inlineData || x.inline_data); if (!im) throw new Error('o modelo não devolveu imagem (confira o modelo em Perfil)');
@@ -999,14 +1012,14 @@ document.addEventListener('click', async e => {
   if (a === 'gerarImg') {
     const pr = typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot);
     b.disabled = true; b.textContent = 'Gerando…';
-    try { const bl = typeof mSlot === 'number' && seq(p) && mSlot > 0 ? await geminiComCapa(p, mSlot) : await geminiImagem(pr, typeof mSlot === 'number' ? (unica(p) && (p.carModo || 'panorama') === 'panorama' ? RATIO_CAR(p.slides.length) : '4:5') : '9:16'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, bl); render(); toast('Imagem gerada pelo Gemini'); }
+    try { const bl = typeof mSlot === 'number' && seq(p) && mSlot > 0 ? await geminiComCapa(p, mSlot) : await geminiImagem(pr, typeof mSlot === 'number' ? (unica(p) && (p.carModo || 'panorama') === 'panorama' ? RATIO_CAR(p.slides.length) : '4:5') : '9:16'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, bl); marcaGem(p, slotImg(p, mSlot)); render(); toast('Imagem gerada pelo Gemini'); }
     catch (er) { toast('Gemini: ' + er.message); b.disabled = false; b.textContent = 'Gerar aqui com Gemini'; }
     return;
   }
   if (a === 'ideias') {
     const box = $('#corr'); box.innerHTML = '<p class="mut peq">Pedindo ideias ao Gemini…</p>';
     try {
-      const t = await geminiTexto(`Você ajuda um psicólogo clínico de abordagem junguiana (psicologia analítica) a criar posts de Instagram que aproximam a arte e a psicologia do dia a dia das pessoas, levando o consultório para mais perto delas: linguagem simples, sem jargão, sem promessas de resultado e respeitando o Código de Ética do psicólogo.\nTexto do post: «${p.texto}»\nTemas: ${p.temas.map(k => TEMAS[k].n).join(', ')}. Estilo visual: ${MOVS[p.base].n}.\nResponda em português, em tópicos curtos:\n1) três frases de impacto alternativas (até 12 palavras);\n2) dois exemplos do cotidiano que ilustrem o tema;\n3) três cenas para pintura, em inglês, uma linha cada, sem texto na imagem;\n4) uma obra de arte em domínio público que dialogue com o texto, com artista e ano;\n5) uma pergunta de reflexão para a legenda;\n6) correções de português, se houver.`);
+      const t = await geminiTexto(`Você ajuda um psicólogo clínico de abordagem junguiana (psicologia analítica) a criar posts de Instagram que aproximam a arte e a psicologia do dia a dia das pessoas, levando o consultório para mais perto delas: linguagem simples, sem jargão, sem promessas de resultado e respeitando o Código de Ética do psicólogo.\nTexto do post: «${p.texto}»\nTemas: ${p.temas.map(k => TEMAS[k].n).join(', ')}. Estilo visual: ${MOVS[p.base].n}.\nResponda em português, em tópicos curtos:\n1) três frases de impacto alternativas (até 12 palavras);\n2) dois exemplos do cotidiano que ilustrem o tema;\n3) três cenas para pintura, em português, uma linha cada, sem texto na imagem;\n4) uma obra de arte em domínio público que dialogue com o texto, com artista e ano;\n5) uma pergunta de reflexão para a legenda;\n6) correções de português, se houver.`);
       box.innerHTML = `<div class="dica" style="white-space:pre-wrap">${esc(t)}</div>`;
     } catch (er) { box.innerHTML = `<div class="dica al">Gemini: ${esc(er.message)}</div>`; }
     return;
@@ -1035,7 +1048,7 @@ document.addEventListener('click', async e => {
   if (a === 'envSerie') return enviarGemini(promptSerie(p));
   if (a === 'envSl') return enviarGemini(promptSlide(p, +b.dataset.i));
   if (a === 'envAtual') return enviarGemini(typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot));
-  if (a === 'trazerImg') { try { const b64 = await inv('ultima_imagem_baixada'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, b64blob(b64, 'image/png')); render(); toast('Imagem do Gemini aplicada'); } catch (er) { toast(String(er)); } return; }
+  if (a === 'trazerImg') { try { const b64 = await inv('ultima_imagem_baixada'); await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, b64blob(b64, 'image/png')); marcaGem(p, slotImg(p, mSlot)); render(); toast('Imagem do Gemini aplicada'); } catch (er) { toast(String(er)); } return; }
   if (a === 'corFundo') { p.corFundo = b.dataset.v; save(); return render(); }
   if (a === 'recorte') { p.recorte = b.dataset.v; save(); return render(); }
   if (a === 'rSel') { rAt = +b.dataset.i; return render(); }
@@ -1058,7 +1071,7 @@ document.addEventListener('click', async e => {
   if (a === 'copStory') return copiar(promptFormato(p, 'story'));
   if (a === 'copReels') return copiar(promptFormato(p, 'reels'));
   if (a === 'copAtual') return copiar(typeof mSlot === 'number' ? promptSlide(p, mSlot) : promptFormato(p, mSlot));
-  if (a === 'addSl') { p.slides.splice(p.slides.length - 1, 0, { tipo: 'Destaque', texto: '', cena: 'same world, a closer detail', simb: '', layout: LAY('base', 56) }); save(); return render(); }
+  if (a === 'addSl') { p.slides.splice(p.slides.length - 1, 0, { tipo: 'Destaque', texto: '', cena: '', simb: '', layout: LAY('base', 56) }); save(); return render(); }
   if (a === 'rmSl') { p.slides.pop(); save(); return render(); }
   if (a === 'copLeg') return copiar(p.legenda);
   if (a === 'refLeg') { p.legenda = gerarLegenda(p); save(); return render(); }
@@ -1116,7 +1129,7 @@ document.addEventListener('change', async e => {
   if (t.dataset.simbslide && t.value !== '') { p.slides[+t.value].simb = t.dataset.simbslide; save(); return toast(`Símbolo aplicado ao slide ${+t.value + 1}`); }
   if (t.dataset.pf) { S.perfil[t.dataset.pf] = t.value; save(); if (t.dataset.pf === 'fonte') render(); return; }
   if (t.id === 'arqRec' && t.files[0]) { const rs = garanteRecortes(p, mSlot); const k = 'c' + uid(); await setImg(`img:${p.id}:${mSlot}:${k}`, t.files[0]); rs.push({ k, forma: 'retangulo', x: .5, y: .5, w: .4, rot: 0 }); rAt = rs.length - 1; arranjo(p, mSlot); save(); return render(); }
-  if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, t.files[0]); render(); return toast('Imagem aplicada'); }
+  if (t.id === 'arq' && t.files[0]) { await setImg(`img:${p.id}:${slotImg(p, mSlot)}`, t.files[0]); marcaGem(p, slotImg(p, mSlot)); render(); return toast('Imagem aplicada'); }
   if (t.id === 'arqPub' && t.files.length) {
     const fs = [...t.files].sort((a, b) => a.name.localeCompare(b.name, 'pt', { numeric: true })); t.value = '';
     if (fs.length === 1) return importaPub([fs], 'Post importado');

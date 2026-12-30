@@ -1,0 +1,85 @@
+/* Ateliê Psi · caminho "Produzir no Gemini": enviar, trazer, avisar; e as imagens acompanham a lâmina quando a ordem muda */
+
+/* ---------- a lâmina muda de lugar: imagem, arte editada e marcas vão junto ----------
+   mapa[novo] = posição antiga (null = lâmina nova). No panorama e em "capa e detalhes" a imagem 0 é de todas: fica. */
+async function moveImagens(p, mapa) {
+  const comum = unica(p) && !seq(p), pre = `img:${p.id}:`, preA = `arte:${p.id}:`, ks = await kvKeys(), nova = new Map(), tira = [];
+  const troca = (k, base, i, resto) => { const j = mapa.indexOf(i); tira.push(k); if (j >= 0) nova.set(base + j + resto, k); };
+  for (const k of ks) {
+    if (typeof k !== 'string') continue; const base = k.startsWith(pre) ? pre : k.startsWith(preA) ? preA : ''; if (!base) continue;
+    const m = k.slice(base.length).match(/^(\d+)(:.*)?$/); if (!m) continue; const i = +m[1], resto = m[2] || '';
+    if (base === pre && !resto && comum && (i === 0 || mapa.indexOf(i) === 0)) continue;
+    if (mapa[i] !== i || mapa.indexOf(i) !== i) troca(k, base, i, resto);
+  }
+  if (tira.length) {
+    const vs = new Map(await Promise.all(tira.map(async k => [k, await kvGet(k)])));
+    const pares = [...nova].map(([k, de]) => [k, vs.get(de)]); for (const k of tira) if (!nova.has(k)) pares.push([k, undefined]);
+    await kvLote(pares, false); for (const [k] of pares) IMG.delete(k);
+  }
+  const ed = p.editadas || [], sig = p.sigArte || {}, gs = p.imgGemS || {}, e2 = ed.filter(x => !/^\d+$/.test(x)), s2 = {}, g2 = {};
+  for (const k in sig) if (!/^\d+$/.test(k)) s2[k] = sig[k];
+  mapa.forEach((v, n) => { if (v == null) return; if (ed.includes(String(v))) e2.push(String(n)); if (sig[v]) s2[n] = comum && v !== n ? 'mudou de lugar' : sig[v]; if (gs[v]) g2[n] = true; });
+  if (p.editadas) p.editadas = e2; if (p.sigArte) p.sigArte = s2; if (p.imgGemS) p.imgGemS = g2;
+}
+
+/* ---------- a imagem do Gemini entrou neste post? ---------- */
+const temGem = p => seq(p) ? Object.values(p.imgGemS || {}).some(Boolean) : !!p.imgGem;
+const marcaGem = (p, i) => { if (p.caminho !== 'gemini' || typeof i !== 'number') return; if (seq(p)) p.imgGemS = { ...(p.imgGemS || {}), [i]: true }; else p.imgGem = true; save(); };
+async function poeGem(p, i, bl) {
+  try { const b = await createImageBitmap(bl); b.close?.(); } catch (e) { toast('Não consegui abrir este arquivo: use PNG, JPG ou WebP'); return false; }
+  await setImg(`img:${p.id}:${i}`, bl); marcaGem(p, i); return true;
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest?.('[data-act="gemTraz"],[data-act="envFmt"]'); if (!b) return; const p = P(); if (!p) return;
+  if (b.dataset.act === 'envFmt') return enviarGemini(promptFormato(p, b.dataset.v));
+  const i = +b.dataset.i || 0; b.disabled = true;
+  try { if (await poeGem(p, i, b64blob(await inv('ultima_imagem_baixada'), 'image/png'))) { toast(seq(p) ? `Imagem da lâmina ${i + 1} trazida` : 'Imagem trazida'); return render(); } }
+  catch (er) { toast(String(er?.message || er)); }
+  b.disabled = false;
+});
+
+/* sem imagem do Gemini, a lâmina mostra a obra do acervo: dizer isso, para ele não publicar uma achando que é a outra */
+const _alertasGem = alertas;
+alertas = p => { const o = _alertasGem(p); return p.caminho === 'gemini' && !temGem(p) ? [['al', 'O caminho é "Produzir no Gemini", mas nenhuma imagem do Gemini foi trazida: a arte está com a obra do acervo, e a legenda diz que a imagem foi feita com IA. Traga a imagem ou volte para "Produzir no programa", em Arte.'], ...o.filter(x => x[0] !== 'ok')] : o; };
+const _renderGem = render;
+render = function (...a) {
+  const r = _renderGem.apply(this, a);
+  Promise.resolve(r).then(() => { const p = P(), ab = view === 'montagem' && document.querySelector('.mont .abas'); if (!ab || !p || p.caminho !== 'gemini' || temGem(p) || document.querySelector('.semgem')) return;
+    ab.insertAdjacentHTML('afterend', '<p class="dica al peq semgem" style="margin:8px 0">Ainda sem imagem do Gemini: por enquanto aparece a obra do acervo. <button class="mini sec" data-act="passo" data-v="arte">Trazer a imagem</button></p>'); });
+  return r;
+};
+
+/* no site do Gemini não há imagem anexada: a referência são as que ele já fez na mesma conversa */
+const _promptSlideGem = promptSlide;
+promptSlide = function (p, i, ...r) { return _promptSlideGem.call(this, p, i, ...r).replace(/^Em anexo: a CAPA \(primeira imagem\) e o quadro ANTERIOR\./, 'Use como referência as imagens que você já fez nesta conversa (a CAPA e o quadro ANTERIOR).'); };
+
+/* ---------- ③ mandar e ④ trazer: iguais no carrossel e no post único ----------
+   Mandar e trazer nunca ficam na mesma fileira. Trazer tem um botão principal (a última baixada); escolher arquivo é a alternativa. */
+const passoGem = (k, t) => `<div class="passo"><i>${k}</i><h2>${t}</h2></div>`;
+const extrasGem = () => T ? `<details style="margin-top:10px"><summary>Também quero Story ou capa de Reels</summary><p class="peq mut" style="margin:6px 0 0">São imagens à parte. Depois de prontas, traga cada uma em Montar, na aba Story ou Capa Reels.</p><div class="linha" style="margin-top:8px"><button class="mini" data-act="envFmt" data-v="story">Enviar o pedido do Story</button><button class="mini" data-act="envFmt" data-v="reels">Enviar o pedido da capa de Reels</button></div></details>` : '';
+function trazGem(p) {
+  const s = seq(p), n = s ? p.slides.length : 1, tem = i => s ? p.imgGemS?.[i] : p.imgGem;
+  const lin = i => `<div class="linha trazgem" style="margin-top:8px">${s ? `<b class="peq" style="min-width:82px">${tem(i) ? '✓ ' : ''}Lâmina ${i + 1}</b>` : tem(i) ? '<b class="peq">✓ Imagem no post</b>' : ''}${T ? `<button class="${s ? 'mini ' : ''}${tem(i) ? '' : 'pri'}" data-act="gemTraz" data-i="${i}" title="Pega a imagem mais recente da pasta Downloads">${tem(i) ? 'Trocar pela última baixada' : 'Trazer a última baixada'}</button>` : ''}<label class="btn ${s ? 'mini ' : ''}${T || tem(i) ? '' : 'pri'}">Escolher arquivo…<input type="file" accept="image/*" data-arqgem="${i}" hidden></label></div>`;
+  return `<section class="pan">${passoGem('④', 'Trazer a imagem pronta')}<p class="peq mut" style="margin:0">No Gemini, baixe ${s ? 'cada imagem' : 'a imagem'}. Depois traga para cá.</p>${Array.from({ length: n }, (_, i) => lin(i)).join('')}</section>`;
+}
+
+/* post único: os mesmos passos do carrossel */
+const _atelieGem = V.atelie;
+V.atelie = function (...a) {
+  const h = _atelieGem.apply(this, a), p = P(); if (!p || p.caminho !== 'gemini' || p.formato !== 'unico' || typeof h !== 'string' || !p.slides?.[0]) return h;
+  const s = p.slides[0];
+  return h.replace(/<section class="pan">(?:(?!<\/section>)[\s\S])*?<h2>Roteiro para o Gemini(?:(?!<\/section>)[\s\S])*<\/section>/, () => `<section class="pan">${passoGem('②', 'O que a imagem deve mostrar')}
+    <div class="slide"><label style="margin-top:0">Texto na arte <span class="peq mut">(o programa põe por cima da imagem; o Gemini não escreve)</span></label><textarea rows="2" data-sl="0" data-f="texto">${esc(s.texto)}</textarea>
+    <label>O que aparece na imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="0" data-f="cena" value="${esc(s.cena || '')}" placeholder="Ex.: um raio rasgando o céu sobre o mar">
+    <label>Símbolo</label><select data-sl="0" data-f="simb"><option value="">nenhum</option>${[...SIMBOLOS].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select></div></section>
+  <section class="pan">${passoGem('③', 'Mandar o pedido ao Gemini')}<div class="linha">${T ? '<button class="pri" data-act="envSl" data-i="0">Enviar ao Gemini</button>' : ''}<button ${T ? 'class="sec" ' : ''}data-act="gemini">Só abrir o Gemini ↗</button></div>
+    <details style="margin-top:10px"><summary>Ver o pedido</summary><div class="prompt" id="pr0">${esc(promptSlide(p, 0))}</div></details>${extrasGem()}</section>` + trazGem(p));
+};
+
+/* os pedidos ao Gemini são todos em português (Arthur, 30/12). O que ficou guardado em inglês pelo programa, sem ele ter mexido, passa para o português */
+function gemEmPt() {
+  if (S.perfil?.ancora?.startsWith('Consistent series identity: museum-quality oil on canvas, visible brushwork, deep rich pigments, chiaroscuro lighting, contemporary gallery crop')) S.perfil.ancora = PERFIL0.ancora;
+  for (const p of S.posts || []) { if (/^Painting style: /.test(p.mundo || '')) delete p.mundo; for (const s of p.slides || []) if (s.cena === 'same world, a closer detail') s.cena = ''; }
+}
+const _renderPtGem = render;
+render = function (...a) { if (!gemEmPt.de || gemEmPt.de !== S) { gemEmPt(); gemEmPt.de = S; } return _renderPtGem.apply(this, a); };

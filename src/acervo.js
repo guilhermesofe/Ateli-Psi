@@ -456,18 +456,18 @@ window.COTIDIANO = {
 /* ---------- modo Mandala (tradição das mandalas pintadas à mão descritas por Jung) ---------- */
 MOVS.man = { n: 'Mandala junguiana', d: 'Círculo sagrado pintado à mão: centro, quaternidade, ouro', artistas: 'tradição das mandalas do Livro Vermelho e de pacientes de Jung (estilo, sem copiar)',
   pal: ['#12141c', '#2b4f8f', '#c9a440', '#a8322a', '#2f5a3f'],
-  en: 'Hand-painted Jungian mandala in gouache, watercolour and gold ink on paper, in the tradition of the mandalas described by C. G. Jung: strict radial symmetry, fourfold or eightfold structure (quaternity), a radiant star or flower at the centre, concentric rings, organic petal shapes outlined in gold, rich lapis blue, ochre gold, deep red and forest green on a dark or warm parchment ground, visible hand-made brushwork and slight imperfections. Calm, sacred, contemplative. NOT psychedelic: no neon colours, no fractals, no kaleidoscope effect, no digital patterns, no glow effects',
-  t: 'a subtle circular mandala structure with gold-ink outlines' };
+  en: 'Mandala junguiana pintada à mão em guache, aquarela e tinta dourada sobre papel, na tradição das mandalas descritas por C. G. Jung: simetria radial rigorosa, estrutura de quatro ou oito partes (quaternidade), uma estrela ou flor radiante no centro, anéis concêntricos, pétalas orgânicas contornadas de ouro, azul lápis-lazúli, ocre dourado, vermelho profundo e verde-floresta sobre fundo de pergaminho escuro ou quente, pinceladas visíveis e pequenas imperfeições. Calma, sagrada, contemplativa. NÃO psicodélica: sem cores neon, sem fractais, sem efeito de caleidoscópio, sem padrões digitais, sem brilhos artificiais',
+  t: 'uma discreta estrutura circular de mandala com contornos em tinta dourada' };
 TEMAS.self.mov.man = 4; TEMAS.alma.mov.man = 2; TEMAS.individuacao.mov.man = 2; TEMAS.transformacao.mov.man = 1; TEMAS.inconsciente.mov.man = 1; TEMAS.conflito.mov.man = 1;
 
 /* Tipos de mandala (variações para séries) */
 window.MANDALAS = [
-  ['flor', 'Flor no escuro', 'a single large white many-petalled flower (lotus or chrysanthemum) at the centre with a golden heart, inside a thin gold circle on a deep black ground, green leaves curving beneath, two small serpents intertwined at the base, one tiny gold star above'],
-  ['vitral', 'Vitral com cenas', 'an oval or round stained-glass-like mandala: eight petal-shaped windows around a central eight-pointed star, each window holding a small painted vignette (birds in the sky, a castle on a hill, a tree with a bird, sheep in a field, a dog, a frog in a pond, a scroll), red flames between the windows, blue and gold scalloped border radiating outward, set against a pale blue sky and dark hills'],
-  ['estrela', 'Estrela e olhos', 'a round mandala on warm ochre parchment: a black disc with yellow-gold scalloped bands, six overlapping lapis-blue lens shapes each holding a green ring with a small red dot like an eye, a six-pointed gold star web at the centre'],
-  ['quaternidade', 'Quaternidade', 'a mandala divided into four quadrants by a cross, each quadrant a different element (earth, water, air, fire) painted as a tiny landscape, a golden sun-disc at the centre, a serpent encircling the outer ring'],
-  ['rosa', 'Rosa dos ventos interior', 'a compass-rose mandala with sixteen rays in alternating red and blue, a closed rosebud at the centre opening into a golden core, concentric rings of tiny painted symbols'],
-  ['arvore', 'Árvore no círculo', 'a circular mandala with a stylised tree of life growing from the bottom to the top, roots forming a lower semicircle, branches forming an upper semicircle, birds and a sun in the canopy, gold outlines']
+  ['flor', 'Flor no escuro', 'uma única flor branca grande, de muitas pétalas (lótus ou crisântemo), no centro, com o coração dourado, dentro de um círculo fino de ouro sobre fundo preto profundo, folhas verdes que se curvam embaixo, duas pequenas serpentes entrelaçadas na base, uma estrelinha dourada no alto'],
+  ['vitral', 'Vitral com cenas', 'uma mandala oval ou redonda como um vitral: oito janelas em forma de pétala em torno de uma estrela central de oito pontas, cada janela com uma pequena cena pintada (pássaros no céu, um castelo na colina, uma árvore com um pássaro, ovelhas no campo, um cão, um sapo no lago, um pergaminho), chamas vermelhas entre as janelas, borda recortada azul e dourada que irradia para fora, contra um céu azul-claro e colinas escuras'],
+  ['estrela', 'Estrela e olhos', 'uma mandala redonda sobre pergaminho ocre quente: um disco preto com faixas onduladas amarelo-ouro, seis formas de lente azul lápis-lazúli sobrepostas, cada uma com um anel verde e um ponto vermelho como um olho, uma trama de estrela dourada de seis pontas no centro'],
+  ['quaternidade', 'Quaternidade', 'uma mandala dividida em quatro quadrantes por uma cruz, cada quadrante com um elemento (terra, água, ar, fogo) pintado como uma pequena paisagem, um disco solar dourado no centro, uma serpente em volta do anel externo'],
+  ['rosa', 'Rosa dos ventos interior', 'uma mandala em rosa dos ventos com dezesseis raios alternados em vermelho e azul, um botão de rosa fechado no centro que se abre num núcleo dourado, anéis concêntricos de pequenos símbolos pintados'],
+  ['arvore', 'Árvore no círculo', 'uma mandala circular com uma árvore da vida estilizada que cresce de baixo para cima, as raízes formando o semicírculo de baixo, os galhos o de cima, pássaros e um sol na copa, contornos dourados']
 ];
 
 /* Séries sugeridas */
@@ -476,6 +476,6 @@ window.SERIES0 = ['Mandalas da psique', 'Arquétipos', 'Emoções no dia a dia',
 /* ---------- direção "Colagem em cor sólida" ---------- */
 MOVS.col = { n: 'Colagem · cor sólida', d: 'Fundo de cor chapada com recortes de obras clássicas', artistas: 'colagem editorial contemporânea com fragmentos de obras em domínio público',
   pal: ['#b8452f', '#1f3a5f', '#e9dfcc', '#2e2a26', '#c9a440'],
-  en: 'Contemporary editorial art collage on a single flat solid-colour background: carefully cut-out fragments of classical oil paintings (Renaissance and Baroque details such as a hand, a face, drapery, a patch of sky, a flower) arranged in a bold asymmetric composition with generous empty space, clean paper-cut edges with a soft drop shadow, a few torn-paper accents, museum-quality detail inside each fragment, the background colour completely flat and uniform',
-  t: 'a few cut-out classical fragments placed on a flat colour field' };
+  en: 'Colagem editorial contemporânea sobre um único fundo liso de cor sólida: fragmentos de pinturas a óleo clássicas cuidadosamente recortados (detalhes renascentistas e barrocos, como uma mão, um rosto, um drapeado, um pedaço de céu, uma flor), numa composição assimétrica e ousada com bastante espaço vazio, bordas de papel bem cortadas com sombra suave, alguns pedaços de papel rasgado, detalhe de qualidade de museu dentro de cada fragmento, cor de fundo completamente lisa e uniforme',
+  t: 'alguns fragmentos clássicos recortados sobre um campo de cor lisa' };
 window.CORES_SOLIDAS = ['#b8452f', '#1f3a5f', '#2f5a3f', '#e9dfcc', '#d9b44a', '#6b2e3b', '#121114', '#7fa6c2'];

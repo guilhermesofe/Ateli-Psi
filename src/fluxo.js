@@ -258,7 +258,7 @@ document.addEventListener('input', e => { if (!e.target.matches?.('textarea[data
 /* roteiro do Gemini entra nos prompts de imagem */
 for (const nome of ['promptSlide', 'promptCarrossel', 'promptSequencia', 'promptSerie']) {
   const orig = window[nome]; if (typeof orig !== 'function') continue;
-  window[nome] = function (p, ...r) { const out = orig.call(this, p, ...r); const c = (p?.conceitoGem || '').trim(); return c ? `${out}\nConcepts the image should evoke (the psychologist's notes, in Portuguese; translate the idea into imagery, never write text in the image):\n${c}` : out; };
+  window[nome] = function (p, ...r) { const out = orig.call(this, p, ...r); const c = (p?.conceitoGem || '').trim(); return c && !out.includes('Conceitos que a imagem deve evocar') ? `${out}\nConceitos que a imagem deve evocar (anotações do psicólogo; traduza a ideia em imagem, nunca escreva texto na imagem):\n${c}` : out; };
 }
 
 /* contador ao vivo da legenda: limite do Instagram é 2.200 caracteres */

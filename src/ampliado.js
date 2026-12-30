@@ -62,16 +62,16 @@ function serieLinha(post) {
   if (!post.serie) return '';
   const c = cfgSerie(post.serie);
   const extra = {
-    tema: TEMAS[c.valor] ? ` The series explores one psychological theme: ${c.valor} (${TEMAS[c.valor].n}).` : '',
-    artista: c.valor ? ` Every image of this series pays homage to the visual language of ${c.valor}: its typical light, brushwork and colour.` : '',
-    movimento: MOVS[c.valor] ? ` The whole series stays in one style: ${MOVS[c.valor].en.split(',')[0]}.` : '',
-    simbolo: (() => { const s = SIMBOLOS.find(x => x[0] === c.valor); return s ? ` Recurring symbol across the whole series: ${s[4]}.` : ''; })(),
-    mandala: ' Every image of the series is one Jungian mandala in the same hand-painted manner.',
-    colagem: ` Every image of the series is a collage on the same flat colour ${c.valor || ''}.`,
-    fundo: c.fundo ? ` Every image of the series uses the same background as "${c.fundo.titulo}" by ${c.fundo.artista} (${c.fundo.bg}).` : '',
-    formato: c.valor ? ` Recurring format of the series: ${c.valor}.` : ''
+    tema: TEMAS[c.valor] ? ` A série explora um tema psicológico: ${TEMAS[c.valor].n}.` : '',
+    artista: c.valor ? ` Toda imagem da série homenageia a linguagem visual de ${c.valor}: a luz, a pincelada e a cor típicas.` : '',
+    movimento: MOVS[c.valor] ? ` A série inteira fica num só estilo: ${MOVS[c.valor].n}.` : '',
+    simbolo: (() => { const s = SIMBOLOS.find(x => x[0] === c.valor); return s ? ` Símbolo que se repete em toda a série: ${s[4]}.` : ''; })(),
+    mandala: ' Toda imagem da série é uma mandala junguiana, pintada à mão da mesma maneira.',
+    colagem: ` Toda imagem da série é uma colagem sobre a mesma cor lisa ${c.valor || ''}.`,
+    fundo: c.fundo ? ` Toda imagem da série usa o mesmo fundo de "${c.fundo.titulo}", de ${c.fundo.artista} (${c.fundo.bg}).` : '',
+    formato: c.valor ? ` Formato que se repete na série: ${c.valor}.` : ''
   }[c.tipo] || '';
-  return `This image belongs to the ongoing series "${post.serie}": keep it recognisably consistent with the other images of this series (same framing, ground, technique and details).${extra}`;
+  return `Esta imagem faz parte da série "${post.serie}": mantenha a mesma identidade das outras imagens da série (mesmo enquadramento, fundo, técnica e detalhes).${extra}`;
 }
 function painelSeries() {
   const pf = S.perfil;
@@ -254,8 +254,8 @@ abrirFicha = function (i) {
 const _promptSlideAntigo = promptSlide;
 promptSlide = function (post, i) {
   let s = _promptSlideAntigo(post, i);
-  s = s.replace(/This image belongs to the ongoing series "[^"]*": keep it recognisably consistent with the other images of this series \(same framing, ground, technique and gold details\)\./, serieLinha(post));
-  if (post.fundoObra?.bg && post.base !== 'col') s = s.replace(/Palette: /, `Background: the same background as in "${post.fundoObra.titulo}" by ${post.fundoObra.artista}, dominant background colour ${post.fundoObra.bg}.\nPalette: `);
+  s = s.replace(/Esta imagem faz parte da série "[^"]*": mantenha a mesma identidade das outras imagens da série \(mesmo enquadramento, fundo, técnica e detalhes em ouro\)\./, () => serieLinha(post));
+  if (post.fundoObra?.bg && post.base !== 'col') s = s.replace(/Paleta: /, () => `Fundo: o mesmo fundo de "${post.fundoObra.titulo}", de ${post.fundoObra.artista}, com a cor dominante ${post.fundoObra.bg}.\nPaleta: `);
   return s;
 };
 

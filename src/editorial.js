@@ -201,16 +201,16 @@ document.addEventListener('click', async e => {
   }
   const L = lamsDe(p), a = b.dataset.edlam, i = +b.dataset.i;
   if (a === 'mais') L.push(''); if (a === 'menos' && L.length > 1) L.pop();
-  if (a === 'dup') L.splice(i + 1, 0, L[i]);
+  if (a === 'dup') { L.splice(i + 1, 0, L[i]); if (p.slides?.[i]) { const n = p.slides.length; p.slides.splice(i + 1, 0, JSON.parse(JSON.stringify(p.slides[i]))); await moveImagens(p, Array.from({ length: n + 1 }, (_, k) => k <= i ? k : k === i + 1 ? null : k - 1)); } }
   if (a === 'sobe' || a === 'desce') { /* troca a ordem: leva junto o texto, o modelo e a imagem própria da lâmina */
     const j = a === 'sobe' ? i - 1 : i + 1; if (j < 0 || j >= L.length) return;
     [L[i], L[j]] = [L[j], L[i]];
     if (p.slides?.[i] && p.slides?.[j]) [p.slides[i], p.slides[j]] = [p.slides[j], p.slides[i]];
-    const ki = `img:${p.id}:${i}`, kj = `img:${p.id}:${j}`, [vi, vj] = await Promise.all([kvGet(ki), kvGet(kj)]);
-    if (vi || vj) { await kvSet(ki, vj); await kvSet(kj, vi); IMG.delete(ki); IMG.delete(kj); }
+    await moveImagens(p, (p.slides || []).map((_, k) => k === i ? j : k === j ? i : k));
     edSync(p, true); return render().then(() => $$('[data-edtx]')[j]?.focus());
   }
-  if (a === 'del' && L.length > 1) { if ((L[i] || '').trim() && !confirm(`Excluir a lâmina ${i + 1}?`)) return; L.splice(i, 1); }
+  if (a === 'del' && L.length > 1) { if ((L[i] || '').trim() && !confirm(`Excluir a lâmina ${i + 1}?`)) return; L.splice(i, 1);
+    if (p.slides?.length > i) { const n = p.slides.length; p.slides.splice(i, 1); await moveImagens(p, Array.from({ length: n - 1 }, (_, k) => k < i ? k : k + 1)); } }
   edSync(p, true); render().then(() => { if (a === 'mais') [...$$('[data-edtx]')].pop()?.focus(); });
 });
 /* ao trocar de formato, as lâminas se juntam (post único) ou se separam (carrossel) */

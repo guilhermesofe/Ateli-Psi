@@ -13,24 +13,25 @@ function promptCarrossel(p) {
   const simbs = Object.entries(L.simbT).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k]) => SIMB[k]).filter(Boolean);
   const partes = p.slides.map((s, i) => {
     const sy = SIMB[s.simb];
-    const o = s.cena?.trim() ? s.cena.trim() : `a visual moment that expresses: "${s.texto.replace(/\s+/g, ' ').slice(0, 160)}"`;
-    return modo === 'panorama' ? `- Section ${i + 1} of ${n} (from left to right): ${o}${sy ? '; with ' + sy[4] : ''}.` : `- ${i === 0 ? 'The whole image (cover)' : 'A detail that can be cropped from the image'}: ${o}${sy ? '; with ' + sy[4] : ''}.`;
+    const o = s.cena?.trim() ? s.cena.trim() : `um momento visual que expresse: "${s.texto.replace(/\s+/g, ' ').slice(0, 160)}"`;
+    return n < 2 ? `- ${o}${sy ? '; com ' + sy[4] : ''}.` : modo === 'panorama' ? `- Parte ${i + 1} de ${n} (da esquerda para a direita): ${o}${sy ? '; com ' + sy[4] : ''}.` : `- ${i === 0 ? 'A imagem inteira (capa)' : 'Um detalhe que possa ser recortado da imagem'}: ${o}${sy ? '; com ' + sy[4] : ''}.`;
   });
   return [
-    `${B.en}${p.toque && p.toque !== p.base ? `, with subtle touches of ${Tq.t}` : ''}.`,
-    modo === 'panorama'
-      ? `ONE single continuous panoramic painting that will be cut into ${n} equal vertical slices for an Instagram carousel. When the viewer swipes, the scene must continue seamlessly from one slice to the next and tell a story in sequence. No borders, gutters or repeated elements between sections; the horizon, light and brushwork flow continuously across the whole width.`
-      : `ONE single painting, rich in meaningful details, that will be used whole as the cover of an Instagram carousel and then cropped into ${n - 1} close-up details (one per slide). Place each detail in a distinct area of the canvas, clearly readable when cropped.`,
-    `The story, in order:\n${partes.join('\n')}`,
-    simbs.length ? `Key symbols to weave in: ${simbs.map(s => s[4]).join('; ')}.` : '',
-    `Mood: ${p.temas.slice(0, 2).map(k => MOOD[k]).filter(Boolean).join('; ')}.`,
-    ob ? `Compositional homage to "${ob[5]}" by ${ob[1]} (${ob[2]}): reinterpret its spirit freely, do not copy it.` : ext ? `Compositional homage to "${ext.titulo}" by ${ext.artista}: reinterpret its spirit freely, do not copy it.` : '',
-    `Palette: ${p.pal.join(', ')}.`,
+    `${B.en}${p.toque && p.toque !== p.base ? `, com toques sutis de ${Tq.t}` : ''}.`,
+    n < 2 ? 'UMA única pintura, para um post do Instagram.' : modo === 'panorama'
+      ? `UMA única pintura panorâmica contínua, que será cortada em ${n} fatias verticais iguais para um carrossel do Instagram. Ao deslizar, a cena deve continuar sem emendas de uma fatia para a outra e contar uma história em sequência. Sem bordas, divisórias ou elementos repetidos entre as partes; o horizonte, a luz e a pincelada correm contínuos por toda a largura.`
+      : `UMA única pintura, rica em detalhes significativos, que será usada inteira como capa de um carrossel do Instagram e depois recortada em ${n - 1} detalhes aproximados (um por lâmina). Ponha cada detalhe numa área diferente da tela, bem legível quando recortado.`,
+    `A história, em ordem:\n${partes.join('\n')}`,
+    simbs.length ? `Símbolos principais a incluir: ${simbs.map(s => s[4]).join('; ')}.` : '',
+    `Clima: ${p.temas.slice(0, 2).map(k => MOOD[k]).filter(Boolean).join('; ')}.`,
+    ob ? `Homenagem à composição de "${ob[0]}", de ${ob[1]} (${ob[2]}): reinterprete livremente o espírito da obra, sem copiar.` : ext ? `Homenagem à composição de "${ext.titulo}", de ${ext.artista}: reinterprete livremente o espírito da obra, sem copiar.` : '',
+    `Paleta: ${p.pal.join(', ')}.`,
     S.perfil.ancora,
-    p.serie ? `It belongs to the ongoing series "${p.serie}": keep it consistent with the series.` : '',
-    `Keep calm, uncluttered areas where short lines of text will be overlaid on each ${modo === 'panorama' ? 'section' : 'crop'}.`,
-    modo === 'panorama' ? `Very wide horizontal format, aspect ratio ${RATIO_CAR(n)}.` : 'Vertical format, aspect ratio 4:5.',
-    'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'
+    p.serie ? `Faz parte da série "${p.serie}": mantenha a identidade da série.` : '',
+    `Deixe áreas calmas e sem detalhes, onde vão linhas curtas de texto por cima de cada ${n < 2 ? 'imagem' : modo === 'panorama' ? 'parte' : 'recorte'}.`,
+    modo === 'panorama' && n > 3 ? `Só vai aparecer uma faixa horizontal central, cerca de ${Math.round(7 / 3 / (.8 * n) * 100)}% da altura: mantenha todas as figuras e os detalhes importantes dentro dela e deixe só céu, chão ou sombra acima e abaixo.` : '',
+    modo === 'panorama' && n > 1 ? `Formato horizontal bem largo, proporção ${RATIO_CAR(n)}.` : 'Formato vertical, proporção 4:5.',
+    'Absolutamente nenhum texto, letra, palavra, número, assinatura, marca-d\'água ou moldura na imagem.'
   ].filter(Boolean).join('\n');
 }
 /* sequência: cada lâmina é gerada a partir da capa (imagem anexada) */
@@ -38,23 +39,23 @@ function promptCarrossel(p) {
    Cada imagem nova recebe a capa E a imagem anterior, e só muda o que este momento exige. */
 function mundoPadrao(p) {
   const ob = p.obras.map(j => OBRAS[j]).filter(Boolean)[0];
-  return [`Painting style: ${MOVS[p.base].en}`, ob ? `visual world inspired by "${ob[5]}" by ${ob[1]}` : '', `palette: ${p.pal.join(', ')}`, 'same main figure(s), same setting, same light direction and time of day unless the story says otherwise'].filter(Boolean).join('; ');
+  return [`Estilo da pintura: ${MOVS[p.base].en}`, ob ? `mundo visual inspirado em "${ob[0]}", de ${ob[1]}` : '', `paleta: ${p.pal.join(', ')}`, 'as mesmas figuras principais, o mesmo cenário, a mesma direção de luz e hora do dia, salvo se a história disser o contrário'].filter(Boolean).join('; ');
 }
 function promptSequencia(p, i) {
   const n = p.slides.length, mundo = (p.mundo || '').trim() || mundoPadrao(p);
   const momento = (s, k) => `${k + 1}. ${s.cena?.trim() || s.texto.replace(/\s+/g, ' ').slice(0, 140)}`;
   const roteiro = p.slides.map((s, k) => (k === i ? '>> ' : '   ') + momento(s, k)).join('\n');
-  const regras = ['RULES FOR A LOGICAL SEQUENCE:', '- This is ONE story told in ' + n + ' consecutive frames; the viewer must never feel lost.',
-    '- Keep FIXED in every frame: ' + mundo + '.', '- Change ONLY what this moment requires (gesture, distance, a detail, the light advancing); everything else stays recognisably the same place and the same character(s).',
-    '- Each frame must follow from the previous one and lead to the next, as cause and consequence.', '- Do not introduce new characters, places or symbols that are not in the script.'];
-  if (i === 0) return [`The COVER (frame 1 of ${n}) of an Instagram carousel that tells a story in ${n} images. Establish clearly the world that the next frames will continue.`, ...regras, 'THE SCRIPT (in order; >> marks this frame):', roteiro, S.perfil.ancora, 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].filter(Boolean).join('\n');
+  const regras = ['REGRAS PARA UMA SEQUÊNCIA LÓGICA:', '- É UMA só história contada em ' + n + ' quadros seguidos; quem vê nunca pode se perder.',
+    '- Mantenha FIXO em todos os quadros: ' + mundo + '.', '- Mude SÓ o que este momento pede (o gesto, a distância, um detalhe, o avanço da luz); no resto, o lugar e os personagens continuam reconhecíveis, os mesmos.',
+    '- Cada quadro nasce do anterior e leva ao seguinte, como causa e consequência.', '- Não introduza personagens, lugares ou símbolos que não estejam no roteiro.'];
+  if (i === 0) return [`A CAPA (quadro 1 de ${n}) de um carrossel do Instagram que conta uma história em ${n} imagens. Estabeleça com clareza o mundo que os próximos quadros vão continuar.`, ...regras, 'O ROTEIRO (em ordem; >> marca este quadro):', roteiro, S.perfil.ancora, 'Formato vertical, proporção 4:5.', 'Absolutamente nenhum texto, letra, palavra, número, assinatura, marca-d\'água ou moldura na imagem.'].filter(Boolean).join('\n');
   const sy = SIMB[p.slides[i].simb];
-  return [`Attached: the COVER (first image) and the PREVIOUS frame. Create frame ${i + 1} of ${n} of the same carousel, as the next frame of the same story: exactly the same painting style, palette, lighting, brushwork, characters and setting.`,
-    ...regras, 'THE SCRIPT (in order; >> marks this frame):', roteiro,
-    `Previous frame showed: "${(p.slides[i - 1].cena?.trim() || p.slides[i - 1].texto).replace(/\s+/g, ' ').slice(0, 140)}".`,
-    `This frame shows: ${p.slides[i].cena?.trim() || `a visual moment that expresses: "${p.slides[i].texto.replace(/\s+/g, ' ').slice(0, 160)}"`}${sy ? '; with ' + sy[4] : ''}.`,
-    i === n - 1 ? 'This is the LAST frame: it must close the story, echoing the cover.' : '',
-    'Keep a calm, uncluttered area for a short line of overlaid text.', 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].filter(Boolean).join('\n');
+  return [`Em anexo: a CAPA (primeira imagem) e o quadro ANTERIOR. Crie o quadro ${i + 1} de ${n} do mesmo carrossel, como o próximo quadro da mesma história: exatamente o mesmo estilo de pintura, paleta, luz, pincelada, personagens e cenário.`,
+    ...regras, 'O ROTEIRO (em ordem; >> marca este quadro):', roteiro,
+    `O quadro anterior mostrava: "${(p.slides[i - 1].cena?.trim() || p.slides[i - 1].texto).replace(/\s+/g, ' ').slice(0, 140)}".`,
+    `Este quadro mostra: ${p.slides[i].cena?.trim() || `um momento visual que expresse: "${p.slides[i].texto.replace(/\s+/g, ' ').slice(0, 160)}"`}${sy ? '; com ' + sy[4] : ''}.`,
+    i === n - 1 ? 'Este é o ÚLTIMO quadro: ele fecha a história e retoma a capa.' : '',
+    'Deixe uma área calma e sem detalhes para uma linha curta de texto por cima.', 'Formato vertical, proporção 4:5.', 'Absolutamente nenhum texto, letra, palavra, número, assinatura, marca-d\'água ou moldura na imagem.'].filter(Boolean).join('\n');
 }
 async function geminiComCapa(p, i) {
   const capa = await getImg(`img:${p.id}:0`); if (!capa) throw new Error('gere ou escolha primeiro a capa (lâmina 1)');
@@ -75,7 +76,7 @@ function roteiroCarrossel(p) {
   const modo = p.carModo || 'panorama', n = p.slides.length, gem = p.caminho === 'gemini';
   const modos = Object.entries(CAR_MODOS).filter(([k]) => gem || k !== 'sequencia');
   const escolheu = !!p.carModo;
-  const segModo = `<div class="seg" style="margin-bottom:6px">${modos.map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${escolheu && modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div><p class="peq mut" style="margin-bottom:10px">${escolheu ? esc(CAR_MODOS[modo][1]) : modos.map(([, v]) => `<b>${esc(v[0])}:</b> ${esc(v[1])}`).join('<br>') + '<br><span style="color:var(--ouro)">Escolha um tipo acima: depois aparecem as lâminas e os ajustes.</span>'}</p>`;
+  const segModo = `<div class="seg" style="margin-bottom:6px">${modos.map(([k, v]) => `<button data-act="carModo" data-v="${k}" class="${escolheu && modo === k ? 'on' : ''}" title="${esc(v[1])}">${esc(v[0])}</button>`).join('')}</div><p class="peq mut" style="margin-bottom:10px">${escolheu ? esc(CAR_MODOS[modo][1]) : modos.map(([, v]) => `<b>${esc(v[0])}:</b> ${esc(v[1])}`).join('<br>') + (gem ? '<br><span style="color:var(--ouro)">Se você não escolher, vale o panorama contínuo.</span>' : '<br><span style="color:var(--ouro)">Escolha um tipo acima: depois aparecem as lâminas e os ajustes.</span>')}</p>`;
   const panq = () => { const pq = p.panQ || {}; return `<div class="linha panq" style="gap:10px;margin-bottom:10px;flex-wrap:wrap"><label style="margin:0">Aproximação</label><input type="range" min="0.3" max="4" step=".01" value="${pq.z || 1}" data-panq="z"><label style="margin:0">Horizontal</label><input type="range" min="0" max="1" step=".005" value="${pq.x ?? .5}" data-panq="x"><label style="margin:0">Vertical</label><input type="range" min="0" max="1" step=".005" value="${pq.y ?? .5}" data-panq="y"><button class="mini sec" data-panq-v="inteira">Imagem inteira</button><button class="mini sec" data-panq-v="encher">Preencher</button></div><p class="peq mut" style="margin:-4px 0 8px">Dica: arraste a imagem na prévia abaixo; a roda do mouse aproxima.</p>`; };
   const tira = `<div class="tira">${p.slides.map((s, i) => `<figure><canvas data-tira="${i}"></canvas><figcaption>${i + 1}</figcaption></figure>`).join('')}</div>`;
   const detQ = (s, i) => { const q = s.quadro || {}, det = q.modo !== 'inteira'; return modo === 'detalhes' && i > 0 ? `<div class="linha" style="margin-top:6px"><label style="margin:0">Enquadramento</label><select data-car-q="${i}" data-f="modo" style="width:auto"><option value="detalhe" ${det ? 'selected' : ''}>Detalhe</option><option value="inteira" ${!det ? 'selected' : ''}>Imagem inteira</option></select>
@@ -95,21 +96,20 @@ function roteiroCarrossel(p) {
   const temImg = !!p.imgGem, seqM = modo === 'sequencia';
   const s2 = `<section class="pan">${passo('②', 'Roteiro: o que cada imagem deve mostrar')}
     ${segModo}
+    ${modo === 'panorama' && n > 3 ? `<p class="dica peq">Com ${n} lâminas, o panorama do Gemini é cortado em pedaços pequenos e perde nitidez. <b>Capa e sequência</b> faz uma imagem inteira para cada lâmina.</p>` : ''}
     ${seqM ? `<label>Visual da série <span class="peq mut">(fica igual em todas as imagens, para a sequência não se perder)</span></label><textarea rows="2" data-mundo>${esc(p.mundo || mundoPadrao(p))}</textarea>` : ''}
     ${p.slides.map((s, i) => `<div class="slide">${cab(i)}<label style="margin-top:0">Texto da lâmina <span class="peq mut">(o programa põe por cima da imagem; o Gemini não escreve)</span></label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
       <label>O que aparece nesta parte da imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="${i}" data-f="cena" value="${esc(s.cena || '')}" placeholder="Ex.: um raio rasgando o céu sobre o mar">
       <div class="linha" style="margin-top:6px"><button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`).join('')}
     <label style="margin-top:12px">Conceitos que a imagem deve evocar <span class="peq mut">(as frases que você inseriu com o botão "Gemini" entram aqui; edite à vontade)</span></label>
     <textarea id="edGem" rows="3" placeholder="Ex.: um baú fechado com luz saindo pelas frestas">${esc(p.conceitoGem || '')}</textarea></section>`;
-  const s3 = `<section class="pan">${passo('③', 'Prompt pronto para o Gemini')}
-    ${seqM ? `<p class="peq mut" style="margin-bottom:8px">${S.perfil.geminiKey ? 'Gere a capa primeiro; depois cada lâmina é gerada com a capa como referência.' : 'No Gemini, na MESMA conversa: envie o prompt da capa; depois cada prompt seguinte, pedindo para manter a imagem anterior como referência.'}</p>
-      ${p.slides.map((s, i) => `<details ${i ? '' : 'open'}><summary>Prompt da lâmina ${i + 1}</summary><div class="prompt">${esc(promptSlide(p, i))}</div></details><div class="linha" style="margin:4px 0 10px">${S.perfil.geminiKey ? `<button class="mini pri" data-act="carSeq" data-i="${i}">${i === 0 ? 'Gerar a capa' : 'Gerar a partir da capa'}</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></div>`).join('')}`
+  const s3 = `<section class="pan">${passo('③', 'Mandar o pedido ao Gemini')}
+    ${seqM ? `<p class="peq mut" style="margin-bottom:8px">${S.perfil.geminiKey ? 'Gere a capa primeiro; depois cada lâmina é gerada com a capa como referência.' : 'Envie primeiro a capa e espere a imagem ficar pronta; depois envie as seguintes, uma a uma, na mesma conversa.'}</p>
+      ${p.slides.map((s, i) => `<details ${i ? '' : 'open'}><summary>Ver o pedido da lâmina ${i + 1}</summary><div class="prompt">${esc(promptSlide(p, i))}</div></details><div class="linha" style="margin:4px 0 10px">${S.perfil.geminiKey ? `<button class="mini pri" data-act="carSeq" data-i="${i}">${i === 0 ? 'Gerar a capa' : 'Gerar a partir da capa'}</button>` : ''}${T ? `<button class="mini ${S.perfil.geminiKey ? '' : 'pri'}" data-act="envSl" data-i="${i}">Enviar a lâmina ${i + 1} ao Gemini</button>` : ''}<button class="mini" data-act="copSl" data-i="${i}">Copiar prompt ${i + 1}</button></div>`).join('')}`
     : `<div class="prompt promptv">${esc(promptCarrossel(p))}</div>
-      <div class="linha" style="margin-top:10px">${S.perfil.geminiKey ? '<button class="pri" data-act="carGerar">Gerar a imagem com Gemini</button>' : ''}${T ? '<button data-act="envSerie">Enviar ao Gemini</button>' : ''}<button class="pri" data-act="copSerie">Copiar prompt</button><button data-act="gemini">Abrir Gemini ↗</button></div>`}
-    <details style="margin-top:10px"><summary>Prompts extras (Story e capa de Reels)</summary><div class="linha" style="margin-top:8px"><button data-act="copStory">Copiar prompt do Story</button><button data-act="copReels">Copiar prompt da capa de Reels</button></div></details></section>`;
-  const s4 = `<section class="pan">${passo('④', 'Trazer a imagem gerada')}
-    <p class="peq mut" style="margin-bottom:8px">${seqM ? 'Traga cada imagem para a sua lâmina.' : 'Baixe a imagem no Gemini e escolha o arquivo aqui.'}</p>
-    <div class="linha">${seqM ? p.slides.map((s, i) => `<label class="btn mini ${p.imgGemS?.[i] ? 'pri' : ''}">${p.imgGemS?.[i] ? '✓ ' : ''}Lâmina ${i + 1}<input type="file" accept="image/*" data-arqgem="${i}" hidden></label>`).join('') : `<label class="btn ${temImg ? '' : 'pri'}">${temImg ? '✓ Imagem trazida · trocar' : 'Escolher a imagem gerada'}<input type="file" accept="image/*" data-arqgem="0" hidden></label>`}</div></section>`;
+      <div class="linha" style="margin-top:10px">${S.perfil.geminiKey ? '<button class="pri" data-act="carGerar">Gerar a imagem com Gemini</button>' : ''}${T ? `<button class="${S.perfil.geminiKey ? '' : 'pri'}" data-act="envSerie">Enviar ao Gemini</button>` : ''}<button class="pri" data-act="copSerie">Copiar prompt</button><button data-act="gemini">Só abrir o Gemini ↗</button></div>`}
+    ${extrasGem()}</section>`;
+  const s4 = trazGem(p); /* gemini-caminho.js */
   const s5 = !seqM && temImg ? `<section class="pan">${passo('⑤', 'Enquadrar nas lâminas')}${modo === 'panorama' ? panq() : ''}${tira}
     ${modo === 'detalhes' ? p.slides.map((s, i) => detQ(s, i) ? `<div class="slide"><header><b>Lâmina ${i + 1}</b></header>${detQ(s, i)}</div>` : '').join('') : ''}
     <div class="linha" style="margin-top:12px"><button class="pri" data-act="irMont">Ir para a montagem</button></div></section>`
@@ -119,8 +119,7 @@ function roteiroCarrossel(p) {
 /* ④ trazer a imagem do Gemini */
 document.addEventListener('change', async e => {
   const t = e.target; if (t.dataset?.arqgem === undefined || !t.files?.[0]) return; const p = P(), i = +t.dataset.arqgem;
-  await setImg(`img:${p.id}:${i}`, t.files[0]);
-  if ((p.carModo || 'panorama') === 'sequencia') { p.imgGemS = { ...(p.imgGemS || {}), [i]: true }; } else p.imgGem = true;
+  if (!await poeGem(p, i, t.files[0])) { t.value = ''; return; }
   save(); toast(i || (p.carModo === 'sequencia') ? `Imagem da lâmina ${i + 1} trazida` : 'Imagem trazida: agora ajuste o enquadramento'); render();
 });
 const _atelieCar = V.atelie;
@@ -133,9 +132,12 @@ V.atelie = () => {
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act^="car"]'); if (!b) return; const p = P(); if (!p) return; const a = b.dataset.act, i = +b.dataset.i;
   if (a === 'carModo') p.carModo = b.dataset.v;
+  const ant = [...p.slides];
   if (a === 'carAdd') p.slides.splice(i + 1, 0, { tipo: 'Lâmina', texto: '', cena: '', simb: '', layout: LAY(i % 2 ? 'base' : 'topo', 54) });
   if (a === 'carTira') p.slides.splice(i, 1);
   if (a === 'carMove') { const j = i + +b.dataset.d; [p.slides[i], p.slides[j]] = [p.slides[j], p.slides[i]]; }
+  if (['carAdd', 'carTira', 'carMove'].includes(a)) { if (Array.isArray(p.edLams)) p.edLams = p.slides.map(s => s.texto || '');
+    await moveImagens(p, p.slides.map(s => { const k = ant.indexOf(s); return k < 0 ? null : k; })); }
   if (a === 'carSeq') {
     b.disabled = true; b.textContent = 'Gerando…';
     try { const bl = i === 0 ? await geminiImagem(promptSequencia(p, 0), '4:5') : await geminiComCapa(p, i); await setImg(`img:${p.id}:${i}`, bl); p.imgGemS = { ...(p.imgGemS || {}), [i]: true }; toast(`Lâmina ${i + 1} gerada`); }

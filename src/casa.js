@@ -469,7 +469,9 @@ document.addEventListener('input', e => { const t = e.target.closest('[data-casa
 /* o Gemini passa a buscar o mesmo espírito: pintura de verdade, sem cara de IA */
 if (typeof promptSlide === 'function') {
   const _ps = promptSlide;
-  promptSlide = function (...a) { const s = _ps.apply(this, a); const p = a[0]; const mv = p ? movDoTema(textoDoPost(p)) : ''; return s + '\nHouse style: it must look like a genuine museum painting' + (mv ? ' in the manner of ' + mv : '') + ', chosen to fit the theme and emotion of the text (Impressionist, Post-Impressionist, Symbolist or Renaissance), with real brushwork, soft natural light and a calm, muted palette. No text, no letters, no digital or AI look, no glossy fantasy.'; };
+  promptSlide = function (...a) { const s = _ps.apply(this, a); const p = a[0]; if (['col', 'man'].includes(p?.base)) return s;
+    /* o estilo é o que ele escolheu; aqui só o acabamento (antes ia outro movimento e uma luz que contradiziam o estilo) */
+    return s + '\nDeve parecer uma pintura verdadeira de museu, feita à mão, com pinceladas reais: sem cara de digital ou de IA, sem fantasia lustrosa.'; };
 }
 
 /* ============ Diretor de arte editorial (inspirado no roteiro do Gemini) ============
@@ -598,8 +600,8 @@ casaModelo = (p, slot) => typeof slot === 'number' && p.slides[slot]?.fonte === 
 
 function promptVersao(p, i) {
   const s = p.slides[i], ob = OBRAS[p.obras?.[0]];
-  return [`Attached: an artwork${ob ? ` ("${ob[5]}" by ${ob[1]})` : ''}. Paint a NEW, different version of it for image ${i + 1} of an Instagram carousel: keep its painting style, palette, light and the recognisable world of the artwork, but show ${s.cena?.trim() || `a moment that expresses: "${s.texto.replace(/\s+/g, ' ').slice(0, 160)}"`}.`,
-    (p.mundo || '').trim() ? 'Keep fixed: ' + p.mundo.trim() + '.' : '', 'Do not copy the original; reinterpret it.', 'Keep a calm area for a short line of overlaid text.', 'Vertical format, aspect ratio 4:5.', 'Absolutely no text, letters, words, numbers, signatures, watermarks or frames in the image.'].filter(Boolean).join('\n');
+  return [`Em anexo: uma obra de arte${ob ? ` ("${ob[0]}", de ${ob[1]})` : ''}. Pinte uma versão NOVA e diferente dela para a imagem ${i + 1} de um carrossel do Instagram: mantenha o estilo de pintura, a paleta, a luz e o mundo reconhecível da obra, mas mostre ${s.cena?.trim() || `um momento que expresse: "${s.texto.replace(/\s+/g, ' ').slice(0, 160)}"`}.`,
+    (p.mundo || '').trim() ? 'Mantenha fixo: ' + p.mundo.trim() + '.' : '', 'Não copie o original: reinterprete.', 'Deixe uma área calma para uma linha curta de texto por cima.', 'Formato vertical, proporção 4:5.', 'Absolutamente nenhum texto, letra, palavra, número, assinatura, marca-d\'água ou moldura na imagem.'].filter(Boolean).join('\n');
 }
 async function gerarVersao(p, i) {
   const m = await obraBase(p); if (!m) throw new Error('escolha antes uma obra para o post');
