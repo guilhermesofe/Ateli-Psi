@@ -24,7 +24,7 @@ V.atelie = () => {
       return x; });
     /* ele quase não usa o Gemini (Arthur, 30/12): no caminho normal, só um link discreto; tudo do Gemini fica dentro dele */
     const sel = cam === 'gemini' ? '<div class="fxcam"><div class="fxgem"><b>Imagem criada no Gemini</b><span class="peq mut">Escolha o estilo, copie o pedido, cole no Gemini e traga a imagem pronta.</span></div><button data-act="fxCam" data-v="acervo">← Voltar às obras do acervo</button></div>'
-      : '<div class="fxcam"><button class="fxlink" data-act="fxCam" data-v="gemini" title="Em vez de uma obra do acervo, uma imagem nova feita no Gemini">Criar a imagem no Gemini →</button></div>';
+      : '<div class="fxcam"><button class="fxlink" data-act="fxCam" data-v="gemini" title="Em vez de uma obra do acervo, uma imagem nova feita no Gemini">Não quer uma obra do acervo, ou nenhuma serve? Criar a imagem no Gemini →</button></div>';
     h = h.replace(/(<div class="passos">[\s\S]*?<\/div>)/, '$1' + sel);
   }
   if (at === 'publicar') h += `<section class="pan fxfim"><h2>Finalizar</h2><div class="linha">
@@ -283,6 +283,7 @@ function estilos8(x, p) {
 document.addEventListener('click', e => {
   const b = e.target.closest?.('[data-act=fxEst]'); if (!b) return; e.stopPropagation(); e.preventDefault();
   const p = P(), k = b.dataset.v; if (!p) return;
+  if (p.caminho === 'gemini') { p.dirSel = -1; return estiloGem(p, k, k); }
   p.dirSel = -1; p.base = k; p.toque = k; p.slides = gerarSlides(p); p.pal = palDe(k, k);
   p.obras = sugerirObras(p.temas, k, k, 1); p.legenda = gerarLegenda(p); save(); render();
 }, true);

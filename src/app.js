@@ -271,8 +271,8 @@ function gerarLegenda(post) {
   if (post.citacao?.texto && !post.texto.includes(post.citacao.texto)) partes.push(`“${post.citacao.texto}”${post.citacao.ref ? ` (${post.citacao.ref})` : ''}`);
   partes.push(TEMAS[post.temas[0]].perg[0]);
   partes.push(S.perfil.cta || CTAS[0]);
-  const cred = [...ob.map(o => `"${o[0]}", de ${o[1]} (${o[2]})`), ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${e.ano ? ' (' + e.ano + ')' : ''}`)];
-  if (cred.length) partes.push(post.caminho === 'gemini' ? 'Arte: imagem criada com IA, inspirada em ' + cred.join('; ') + '.' : 'Arte: ' + cred.join('; ') + '.');
+  const cred = post.caminho === 'gemini' && !post.gemInsp ? [] : [...ob.map(o => `"${o[0]}", de ${o[1]} (${o[2]})`), ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${e.ano ? ' (' + e.ano + ')' : ''}`)];
+  if (cred.length || post.caminho === 'gemini') partes.push(post.caminho === 'gemini' ? 'Arte: imagem criada com IA' + (cred.length ? ', inspirada em ' + cred.join('; ') : '') + '.' : 'Arte: ' + cred.join('; ') + '.');
   partes.push('— ' + assinatura());
   partes.push(post.hashtags);
   return partes.join('\n\n');
@@ -1054,7 +1054,7 @@ document.addEventListener('click', async e => {
   if (a === 'analisar') { p.texto = $('#texto').value; if (!p.texto.trim()) return toast('Escreva o texto primeiro'); montar(p); save(); render(); return toast('Direção, obras e roteiro criados'); }
   if (a === 'corrigir') { p.texto = $('#texto').value; return corrigir(); }
   if (a === 'aplica') { const o = +b.dataset.o, l = +b.dataset.l; p.texto = p.texto.slice(0, o) + b.dataset.r + p.texto.slice(o + l); $('#texto').value = p.texto; save(); return corrigir(); }
-  if (a === 'dir') { const d = p.dirs[+b.dataset.i]; p.dirSel = +b.dataset.i; p.base = d.base; p.toque = d.toque; if (d.base === 'man') p.mandala ||= 'flor'; p.slides = gerarSlides(p); if (d.base === 'col') { p.corFundo ||= MOVS.col.pal[0]; p.recorte ||= 'arco'; p.slides.forEach(x => x.layout.veu = false); } p.pal = palDe(p.base, p.toque); p.obras = sugerirObras(p.temas, p.base, p.toque, 1); p.legenda = gerarLegenda(p); save(); return render(); }
+  if (a === 'dir') { const d = p.dirs[+b.dataset.i]; if (p.caminho === 'gemini') { p.dirSel = +b.dataset.i; return estiloGem(p, d.base, d.toque); } p.dirSel = +b.dataset.i; p.base = d.base; p.toque = d.toque; if (d.base === 'man') p.mandala ||= 'flor'; p.slides = gerarSlides(p); if (d.base === 'col') { p.corFundo ||= MOVS.col.pal[0]; p.recorte ||= 'arco'; p.slides.forEach(x => x.layout.veu = false); } p.pal = palDe(p.base, p.toque); p.obras = sugerirObras(p.temas, p.base, p.toque, 1); p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'obra') { const i = +b.dataset.i; p.obras = p.obras.includes(i) ? p.obras.filter(x => x !== i) : [...p.obras, i]; p.legenda = gerarLegenda(p); save(); return render(); }
   if (a === 'arts') return abrir('arts', artsBusca(b.dataset.q), 'Google Arts & Culture');
   if (a === 'gemini') return abrir(...URLS.gemini);

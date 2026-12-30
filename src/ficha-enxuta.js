@@ -97,6 +97,7 @@ window.addEventListener('click', e => {
   const b = e.target.closest?.('[data-act=fxEst]'); if (!b) return; e.stopImmediatePropagation(); e.preventDefault();
   const p = P(), k = b.dataset.v; if (!p) return;
   const velhas = p.slides || [];
+  if (p.caminho === 'gemini') { p.dirSel = -1; return estiloGem(p, k, k); }
   p.dirSel = -1; p.base = k; p.toque = k; p.slides = gerarSlides(p); p.pal = palDe(k, k);
   p.slides.forEach((s, i) => { const v = velhas[i]; if (v) for (const f of ['texto', 'rotulo', 'autor', 'casa', 'fonte', 'obraI', 'quadro']) if (v[f] != null && v[f] !== '') s[f] = v[f]; });
   for (let i = p.slides.length; i < velhas.length; i++) p.slides.push(velhas[i]);

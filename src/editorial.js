@@ -131,6 +131,8 @@ function comRefs(s, post) {
     ...(post.obras || []).map(i => OBRAS[i]).filter(Boolean).map(o => `"${o[0]}", de ${o[1]}${ano(o[2])}`),
     ...(post.ampRefs || []).map(r => typeof AMP !== 'undefined' && AMP[r?.i ?? r]).filter(Boolean).map(o => `"${o.t}", de ${o.artista || o.a || ''}${ano(o.ano)}`),
     ...(post.obrasExt || []).map(e => `"${e.titulo}", de ${e.artista}${ano(e.ano)}`)].map(r => r.replace(/, de \(/, ' (').replace(/, de $/, ''));
+  /* imagem do Gemini que não se inspira na obra: a obra não é creditada */
+  if (typeof semObra === 'function' && semObra(post) !== post) { const tira = new Set(obras.map(o => o.replace(/[“”"]/g, '').trim().toLowerCase())); velhas.splice(0, velhas.length, ...velhas.filter(r => !tira.has(r.replace(/[“”"]/g, '').trim().toLowerCase()))); obras.length = 0; }
   if (post.caminho !== 'gemini') s = s.replace(/\n*Arte: [^\n]*\n?/, '\n\n');
   const cit = post.citacao?.ref ? [post.citacao.ref] : [];
   const norm = r => r.replace(/[“”"]/g, '').replace(/\.$/, '').trim().toLowerCase();

@@ -101,6 +101,7 @@ function roteiroCarrossel(p) {
     ${p.slides.map((s, i) => `<div class="slide">${cab(i)}<label style="margin-top:0">Texto da lâmina <span class="peq mut">(o programa põe por cima da imagem; o Gemini não escreve)</span></label><textarea rows="2" data-sl="${i}" data-f="texto">${esc(s.texto)}</textarea>
       <label>O que aparece nesta parte da imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="${i}" data-f="cena" value="${esc(s.cena || '')}" placeholder="Ex.: um raio rasgando o céu sobre o mar">
       <div class="linha" style="margin-top:6px"><button class="mini" data-act="carAdd" data-i="${i}">+ lâmina depois desta</button></div></div>`).join('')}
+    ${inspGem(p)}
     <label style="margin-top:12px">Conceitos que a imagem deve evocar <span class="peq mut">(opcional; vale para todas as lâminas)</span></label>
     <textarea id="edGem" rows="3" placeholder="Ex.: um baú fechado com luz saindo pelas frestas">${esc(p.conceitoGem || '')}</textarea></section>`;
   const s3 = `<section class="pan">${passo('③', 'Pedir a imagem no Gemini')}

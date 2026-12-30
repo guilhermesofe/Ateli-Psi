@@ -91,8 +91,8 @@ V.atelie = function (...a) {
   return h.replace(/<section class="pan">(?:(?!<\/section>)[\s\S])*?<h2>Roteiro para o Gemini(?:(?!<\/section>)[\s\S])*<\/section>/, () => `<section class="pan">${passoGem('②', 'O que a imagem deve mostrar')}
     <div class="slide"><label style="margin-top:0">Texto na arte <span class="peq mut">(o programa põe por cima da imagem; o Gemini não escreve)</span></label><textarea rows="2" data-sl="0" data-f="texto">${esc(s.texto)}</textarea>
     <label>O que aparece na imagem <span class="peq mut">(opcional; em branco, a imagem interpreta o texto)</span></label><input data-sl="0" data-f="cena" value="${esc(s.cena || '')}" placeholder="Ex.: um raio rasgando o céu sobre o mar">
-    <label>Símbolo</label><select data-sl="0" data-f="simb"><option value="">nenhum</option>${[...SIMBOLOS].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select></div></section>
-  <section class="pan">${passoGem('③', 'Pedir a imagem no Gemini')}<div class="linha">${S.perfil.geminiKey ? `<button class="pri" data-act="gemGera" data-i="0">Gerar a imagem aqui</button>${p.obras?.length || p.ampRefs?.length ? '<button data-act="gemGera" data-i="0" data-versao0="1" title="Manda a obra do post junto e pede uma versão nova dela">Nova versão da obra do post</button>' : ''}` : ''}<button class="${S.perfil.geminiKey ? '' : 'pri'}" data-act="envSl" data-i="0" data-copia>Copiar e abrir o Gemini</button></div>
+    <label>Símbolo</label><select data-sl="0" data-f="simb"><option value="">nenhum</option>${[...SIMBOLOS].sort((x, y) => x[1].localeCompare(y[1], 'pt')).map(y => `<option value="${y[0]}" ${s.simb === y[0] ? 'selected' : ''}>${esc(y[1])}</option>`).join('')}</select></div>${inspGem(p)}</section>
+  <section class="pan">${passoGem('③', 'Pedir a imagem no Gemini')}<div class="linha">${S.perfil.geminiKey ? `<button class="pri" data-act="gemGera" data-i="0">Gerar a imagem aqui</button>${p.gemInsp && obraInsp(p) ? '<button data-act="gemGera" data-i="0" data-versao0="1" title="Manda a obra do post junto e pede uma versão nova dela">Nova versão da obra do post</button>' : ''}` : ''}<button class="${S.perfil.geminiKey ? '' : 'pri'}" data-act="envSl" data-i="0" data-copia>Copiar e abrir o Gemini</button></div>
     <details style="margin-top:10px"><summary>Ver o pedido</summary><div class="prompt" id="pr0">${esc(promptSlide(p, 0))}</div></details></section>` + trazGem(p) + extrasGem() + contaGem());
 };
 
@@ -114,6 +114,22 @@ async function trocaCaminho(p, para) {
     for (const k of atuais) { pares.set(pre + (para === 'gemini' ? 'acv' : 'gem') + k.slice(pre.length), await kvGet(k)); if (sai) pares.set(k, undefined); }
     if (sai || temGem(p)) for (const k of guarda) pares.set(pre + k.slice(pre.length + 3), await kvGet(k));
   }
-  p.caminho = para;
+  p.caminho = para; credLeg(p);
   if (pares.size) { await kvLote([...pares], false); for (const k of pares.keys()) IMG.delete(k); for (const i of p.editadas || []) if (p.sigArte?.[i]) p.sigArte[i] = 'trocou a imagem'; }
+}
+
+/* ---------- para que serve (Arthur, 30/12): "quando não quer usar uma do acervo ou quando nenhuma serve" ----------
+   Por isso o pedido nasce só do texto dele; a obra do acervo só entra se ele marcar. Escolher o estilo muda só o estilo. */
+const obraInsp = p => OBRAS[p.obras?.[0]] || (p.obrasExt?.[0] ? [p.obrasExt[0].titulo, p.obrasExt[0].artista] : null);
+const inspGem = p => { const o = obraInsp(p); return o ? `<label class="linha" style="margin-top:12px;gap:8px;cursor:pointer"><input type="checkbox" data-geminsp ${p.gemInsp ? 'checked' : ''} style="width:auto;min-height:0"><span>Inspirar-se na obra “${esc(o[0])}”, de ${esc(o[1])} <span class="peq mut">(opcional)</span></span></label>` : ''; };
+const semObra = p => p?.caminho === 'gemini' && !p.gemInsp ? { ...p, obras: [], ampRefs: [], obrasExt: [], fundoObra: null } : p;
+for (const nome of ['promptSlide', 'promptCarrossel', 'promptSequencia', 'promptSerie', 'promptFormato', 'mundoPadrao']) { const orig = window[nome]; window[nome] = function (p, ...r) { return orig.call(this, semObra(p), ...r); }; }
+function estiloGem(p, base, toque) { p.base = base; p.toque = toque; p.pal = palDe(base, toque); save(); return render(); }
+document.addEventListener('change', e => { if (!e.target.matches?.('[data-geminsp]')) return; const p = P(); p.gemInsp = e.target.checked; if (!p.legendaManual && p.temas?.length) p.legenda = gerarLegenda(p); else credLeg(p); save(); render(); });
+/* legenda escrita por ele: só o crédito da obra sai (e volta, se foi o programa que tirou); o resto fica como está */
+function credLeg(p) {
+  if (!p.legendaManual || !p.legenda) return;
+  const sem = semObra(p) !== p;
+  if (sem) { const n = comRefs(p.legenda, p); if (n.length < p.legenda.trim().length - 5) { p.legenda = n; p.credTirado = true; } }
+  else if (p.credTirado) { p.legenda = comRefs(p.legenda, p); delete p.credTirado; }
 }
