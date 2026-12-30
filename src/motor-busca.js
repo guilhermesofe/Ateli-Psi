@@ -50,6 +50,8 @@ const _EQUIV = [
   [/^(curador ferido|medico ferido|curandeiro ferido|terapeuta ferido)$/, '(?:curador|medico|curandeiro|terapeuta|analista)(?:es|s)? feridos?|quiron|chiron'],
   [/^(deus interior|deus interno|deus dentro de nos)$/, 'deus (?:interior|interno|em nos|dentro)'],
   [/^(intuicao)$/, 'intuic(?:ao|oes)|intuitiv[oa]s?|intuir|intuitivamente'], [/^(sensacao)$/, 'sensac(?:ao|oes)|sensitiv[oa]s?|sensoria(?:l|is)'],
+  [/^(xamanismo|xama|xamas|xamanico|xamanica)$/, 'xamanismo|xamas?|xamanic[oa]s?|xamanistas?|curandeiros?'],
+  [/^(narcisismo|narcisista|narcisistas)$/, 'narcisismos?|narcisic[oa]s?|narcisistas?|grandiosidade'],
   [/^(neurose|neuroses)$/, 'neuroses?|neurotic[oa]s?|neurotizad[oa]s?'],
   [/^(esquizofrenia)$/, 'esquizofrenias?|esquizofrenic[oa]s?|dementia praecox|demencia precoce'],
   [/^(medusa|medusas)$/, 'medusas?|aguas? vivas?'],
@@ -92,12 +94,20 @@ function _gruposSin() {
   const m = new Map(); for (const [v, c] of SINON) { if (!m.has(c)) m.set(c, new Set([c])); m.get(c).add(v); }
   _GRUPOS = { n: SINON.size, m }; return m;
 }
+/* o que a figura está fazendo: "lendo" acha leitura, leitora, lê ("velho lendo", "mulher dormindo") */
+const _ACOES = [[/^(lendo|ler|leitura|leitora?|le)$/, ['lendo', 'leitura', 'leitora', 'leitor', 'reading', 'reader', 'livro', 'book']], [/^(dormindo|dormir|dorme|adormecid[oa]|sono)$/, ['dormindo', 'dorme', 'adormecida', 'adormecido', 'sleeping', 'sono', 'sleep']],
+  [/^(chorando|chorar|chora|choro)$/, ['chorando', 'chora', 'choram', 'pranto', 'lagrima', 'lagrimas', 'weeping', 'crying', 'lamentacao']], [/^(dancando|dancar|danca|bailando|bailarinas?)$/, ['dancando', 'danca', 'dancam', 'dancarina', 'bailarina', 'dance', 'dancer', 'dancing']],
+  [/^(rezando|rezar|orando|oracao|reza)$/, ['rezando', 'reza', 'oracao', 'orando', 'prece', 'prayer', 'praying']], [/^(beijando|beijar|beijo)$/, ['beijo', 'beijam', 'beija', 'beijando', 'kiss']], [/^(abracando|abracar|abraco|abracad[oa]s?)$/, ['abraco', 'abraca', 'abracam', 'abracados', 'embrace', 'abracando']],
+  [/^(escrevendo|escrever|escreve)$/, ['escrevendo', 'escreve', 'carta', 'writing', 'letter']], [/^(caminhando|caminhar|andando|andarilho)$/, ['caminhando', 'caminha', 'caminhante', 'andarilho', 'walking', 'walk', 'wanderer']], [/^(cozinhando|cozinhar|cozinha)$/, ['cozinha', 'cozinheira', 'kitchen', 'cozinhando']],
+  [/^(tocando|tocar)$/, ['tocando', 'toca', 'musico', 'musica', 'alaude', 'violao', 'piano', 'violino', 'guitarra']], [/^(brincando|brincar)$/, ['brincando', 'brincam', 'brincadeiras', 'playing', 'games']], [/^(amamentando|amamentar|amamentacao)$/, ['amamentando', 'amamenta', 'amamentacao', 'nursing', 'lactans', 'seio']],
+  [/^(nu|nua|nus|nudez|pelad[oa])$/, ['nu', 'nua', 'nudez', 'nude', 'nus']], [/^(gravida|gravidez)$/, ['gravida', 'gravidez', 'pregnant', 'gestante', 'visitacao']], [/^(costas)$/, ['costas']], [/^(cachorr[oa]s?|cao|caes)$/, ['cachorro', 'cachorra', 'cao', 'caes', 'dog', 'dogs']]];
+const _acao = w => (_ACOES.find(x => x[0].test(w)) || [])[1] || [];
 function variantesBusca(q) {
   const lit0 = nB(q).replace(/ sem (motivo|razao|causa|explicacao|porque) /, ' ').trim().split(' ').filter(w => w.length > 2 && !(typeof PARE_TX !== 'undefined' && PARE_TX.has(w)));
   /* "tristeza sem motivo": o "sem" não é assunto; só conta se a busca não tiver outra palavra */
   const cheias = lit0.filter(w => !_VAZIAS.has(w)), lit = cheias.length ? cheias : lit0;
   const g = _gruposSin(), sin = new Set();
-  for (const w of lit) { const c = SINON.get(w) || w; (g.get(c) || []).forEach(x => x !== w && sin.add(x)); }
+  for (const w of lit) { const c = SINON.get(w) || w; [...(g.get(c) || []), ..._acao(w)].forEach(x => x !== w && sin.add(x)); }
   return { lit, sin: [...sin].filter(w => w.length > 2) };
 }
 /* palavra curta (até 4 letras) só vale inteira, no plural ou numa derivação comum: mar → mares, marinha, marítimo; mãe → mães, mãezinha.
@@ -144,7 +154,9 @@ filtraAmp = function () {
     if (!sim.length && !mit.length && typeof OBRA_SIM !== 'undefined' && !OBRA_SIM.size) return ' ';
     return (o._msn = nB([...mit.map(k => pcNomeMS(['m', k])), ...sim.map(k => pcNomeMS(['s', k]))].join(' '))); };
   /* frase de 2 ou 3 palavras ("mãe com filho"): vêm primeiro as obras com todas as palavras (ou sinônimos) */
-  const gr = ws.lit.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || [])].filter(x => x.length > 2));
+  const gr = ws.lit.map(w => [w, ...((_gruposSin().get(SINON.get(w) || w)) || []), ..._acao(w)].filter(x => x.length > 2 || x === w));
+  /* a lista de partida só tem o que casou com a frase inteira ou com o tema: entram também as obras que têm todas as palavras */
+  if (gr.length > 1) { const q0 = ampQ, ja = new Set(l.map(x => x[1])); ampQ = ''; const mais = _filtraAmpCurta().filter(x => { if (ja.has(x[1])) return false; const o = x[0], b = (o._tn || (o._tn = nB(o.t + ' ' + (o.en || '')))) + (o._bn || (o._bn = nB(o.busca || ''))) + msN(o); return gr.every(g => g.some(w => _temW(b, w))); }); ampQ = q0; l = [...l, ...mais]; }
   /* palavra com maiúscula que é nome de museu (Prado, Louvre, Uffizi): as obras desse museu vêm primeiro */
   const museu = /^\p{Lu}/u.test(ampQ.trim()) && ws.lit.length === 1 && l.filter(x => _temW(' ' + normT(x[0].m || '').trim() + ' ', ws.lit[0])).length >= 3;
   /* sentimento ("solidão", "raiva"): as obras em que ele foi marcado vêm logo depois das que têm a palavra; primeiro onde é a emoção principal */
@@ -165,7 +177,8 @@ filtraAmp = function () {
     if (ex && ex.eq && ex.eq.test(t + b + m)) return (ex.eq.test(t) ? 3.8 : 1.8) + emoV(o);
     if (ex && ex.hif) return 0;
     if (ex && ex.amb) return Math.max(ws.lit.some(w => _temW(m, w)) ? 3.5 : 0, emoV(o));
-    if (gr.length > 1) return todas ? 10 + v : v ? .5 : 0;
+    /* todas as palavras: vale mais ter mais delas no título e tê-las perto uma da outra na descrição */
+    if (gr.length > 1) { if (!todas) return v ? .5 : 0; const nt = gr.filter(g => g.some(w => _temW(t + m, w))).length, j = _janela(b, gr); return 10 + 3 * nt + (j <= 25 * (gr.length - 1) ? 4 : j <= 60 * (gr.length - 1) ? 2 : 0) + v / 10; }
     return (v ? v + lig + emoV(o) : 0) || emoV(o);
   };
   /* fica de fora o que só casou por pedaço de outra palavra ("mar" dentro de Marte, Maria, mármore);
@@ -205,7 +218,7 @@ const _PERTO = [
   [/^sizigias?$/, '(?:anima e (?:o )?animus|animus e (?:a )?anima)|(?:par|casal) divino', 'anima e animus, par divino']];
 /* menor distância, em letras, entre as palavras no texto */
 const _janela = (n, ws) => {
-  const p = []; let i = 1; for (const w of n.trim().split(' ')) { ws.forEach((q, k) => { if (_temW(' ' + w + ' ', q)) p.push([i, k]); }); i += w.length + 1; }
+  const p = []; let i = 1; for (const w of n.trim().split(' ')) { ws.forEach((q, k) => { if (Array.isArray(q) ? q.some(x => _temW(' ' + w + ' ', x)) : _temW(' ' + w + ' ', q)) p.push([i, k]); }); i += w.length + 1; }
   let m = Infinity; const ult = ws.map(() => -1);
   for (const [a, k] of p) { ult[k] = a; if (ult.every(x => x >= 0)) m = Math.min(m, a - Math.min(...ult)); }
   return m;
@@ -220,6 +233,7 @@ jListaCit = function () {
   const pessoal = /\s/.test(jQ.trim()) && nB(jQ).trim().split(' ').some(w => /^(meu|minha|meus|minhas|nao|perdi|acabou|terminou|quem|estou|tenho|sou)$/.test(w));
   const temEx = !!ex && !pessoal && !/[.!?;\n]/.test(jQ.trim()) && todas.some(casa);
   if (pessoal || (!ehBuscaCurta(jQ) && !temEx)) return jListaCitFrase();
+  if (!temEx && _FRASES.some(x => x[2] && x[0].test(nB(jQ).trim()))) return jListaCitFrase();
   const ws = variantesBusca(jQ), c = ctxCruz({ texto: jQ }), cz = cit => cit.tl ? cruzaTrechoLivro(cit.tl, c, null) : cruzaTrecho(cit, c);
   const conta = (n, w) => { let k = 0, i = n.indexOf(' ' + w); while (i >= 0 && k < 6) { k++; i = n.indexOf(' ' + w, i + 1); } return k; };
   /* uma palavra só: a família dela vem depois (arquétipo → arquetípico; amplificação → amplificar) */
@@ -234,6 +248,8 @@ jListaCit = function () {
     const v = lit ? (todas3 ? (jan <= 45 * (ws.lit.length - 1) ? 9 - jan / 90 : 4) : 0) + 2 + (ws.lit.some(w => _temW(t, w)) ? .5 : 0) + ws.lit.reduce((s, w) => s + conta(n, w), 0) / 10 : ws.sin.some(w => _temW(n, w)) ? 1 : fam && (n.includes(' ' + fam) || t.includes(' ' + fam)) ? .8 : 0;
     return { x, v };
   }).filter(Boolean);
+  /* duas ou três palavras que quase nenhum trecho tem juntas ("relacionamento tóxico"): vale o sentido, não uma palavra solta */
+  if (!temEx && ws.lit.length > 1 && r.filter(y => y.v >= 6).length < 3) { const nf = jMaxCit; const l = jListaCitFrase(); if (jListaCit.n >= 3) return l; jMaxCit = nf; }
   /* só entra quem fala do termo; o que cruza só pelo tema (albedo → tudo de alquimia) vale apenas quando nenhum trecho tem a palavra */
   if (r.some(y => y.v)) r = r.filter(y => y.v); else if (r.length) jListaCit.semPalavra = true;
   r.forEach(y => { y.c = cz(y.x[0]); }); r = r.filter(y => y.v || y.c.n);
@@ -298,22 +314,24 @@ const _DF = new Map(); let _dfN = 0;
 const _radB = w => { const r = w.replace(/(mente|coes|cao|oes|ado|ada|ados|adas|ando|endo|indo|ar|er|ir|os|as|es|o|a|e|s)$/, ''); return r.length >= 4 ? r.slice(0, 7) : w + '='; };
 const _PACIENTE = / (paciente|pacientes|analisand[ao]s?|sonhou|sonhadora?|sonho de um|sonho de uma|minha cliente|meu cliente) /;
 function _ideiasDaFrase(q) {
-  const n = nB(q).trim(), ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && w !== 'self'), l = [], ja = new Set();
-  for (const [re, gs] of _FRASES) if (re.test(n)) l.push(...gs);
+  let n = nB(q).trim(); const l = [], ja = new Set();
+  /* [expressão, ideias, a expressão já diz tudo e as palavras dela não contam de novo] */
+  for (const [re, gs, tudo] of _FRASES) if (re.test(n)) { l.push(...gs); if (tudo) n = n.replace(re, ' '); }
+  const ws = n.split(' ').filter(w => w.length > 2 && !_VAZIAS.has(w) && !PARE_TX.has(w) && w !== 'self');
   for (const w of ws) {
     const k = _IDEIAS.findIndex(x => x[0].test(w)); if (k >= 0) { if (!ja.has(k)) { ja.add(k); l.push(_IDEIAS[k][1]); } continue; }
     if (ja.has(w)) continue; ja.add(w);
     const c = SINON.get(w) || w, g = [...(_gruposSin().get(c) || [])].filter(x => x !== w && x.length > 3).map(x => x + '=');
-    l.push([_radB(w), ...g]);
+    l.push([_radB(w), ...g, ...(typeof pertoDe === 'function' ? pertoDe(w).map(x => '~' + _radB(x)) : [])]);
   }
   return l;
 }
 /* o sentimento é o centro da frase: "culpa de quem cuida dos pais" é sobre culpa */
 const _CENTRO = /^(culpa|medo|raiva|vergonh|ansied|triste|traic|perdi)/;
 /* posições de uma ideia no texto */
-const _acha = (n, t) => { const alvo = ' ' + (t.endsWith('=') ? t.slice(0, -1) + ' ' : t), r = []; let i = n.indexOf(alvo); while (i >= 0 && r.length < 12) { r.push(i); i = n.indexOf(alvo, i + 1); } return r; };
+const _acha = (n, t) => { if (t[0] === '~') t = t.slice(1); const alvo = ' ' + (t.endsWith('=') ? t.slice(0, -1) + ' ' : t), r = []; let i = n.indexOf(alvo); while (i >= 0 && r.length < 12) { r.push(i); i = n.indexOf(alvo, i + 1); } return r; };
 function jListaCitFrase() {
-  const todas = todasCitacoes(), ideias = _ideiasDaFrase(jQ), N = todas.length;
+  const todas = todasCitacoes(), ideias = _ideiasDaFrase(jQ), N = todas.length, fortes = ideias.map(g => g.filter(t => t[0] !== '~')), temFraca = ideias.map(g => g.some(t => t[0] === '~'));
   const nt = cit => { let n = _citN.get(cit); if (!n) { n = nB(cit[0]); _citN.set(cit, n); } return n; };
   if (_dfN !== N) { _DF.clear(); _dfN = N; }
   const pos = todas.map(cit => { const n = nt(cit); return ideias.map(g => g.flatMap(t => _acha(n, t))); });
@@ -322,15 +340,17 @@ function jListaCitFrase() {
   const r = [];
   if (total) todas.forEach((cit, i) => {
     const p = pos[i], tem = p.map((x, k) => x.length ? k : -1).filter(k => k >= 0); if (!tem.length) return;
-    const cob = tem.reduce((s, k) => s + peso[k], 0) / total;
+    /* "~": palavra só de sentido próximo; vale menos do que a palavra da frase */
+    const nn = nt(cit), f = p.map((x, k) => !x.length ? 0 : !temFraca[k] || fortes[k].some(t => _acha(nn, t).length) ? 1 : .6);
+    const cob = tem.reduce((s, k) => s + peso[k] * f[k], 0) / total;
     if (cob < .5 || (vivas > 2 && tem.length < 2)) return;
     /* a janela de 250 letras que junta mais ideias da frase */
     let perto = 0, dens = 0;
-    for (const k of tem) for (const a of p[k]) { let v = 0; for (const j of tem) if (p[j].some(b => b >= a - 125 && b <= a + 125)) v += peso[j]; perto = Math.max(perto, v / total); }
-    for (const k of tem) dens += Math.min(p[k].length, 4) * peso[k];
-    const n = nt(cit), tl = cit.tl, tt = tl ? nB((tl.tit || '') + ' ' + (tl.anc || '')) : ' ';
+    for (const k of tem) for (const a of p[k]) { let v = 0; for (const j of tem) if (p[j].some(b => b >= a - 125 && b <= a + 125)) v += peso[j] * f[j]; perto = Math.max(perto, v / total); }
+    for (const k of tem) dens += Math.min(p[k].length, 4) * peso[k] * f[k];
+    const n = nn, tl = cit.tl, tt = tl ? nB((tl.tit || '') + ' ' + (tl.anc || '')) : ' ';
     /* o título e a âncora dizem do que o trecho trata */
-    const tit = ideias.reduce((s, g, k) => s + (g.some(t => _acha(tt, t).length) ? peso[k] : 0), 0) / total;
+    const tit = ideias.reduce((s, g, k) => s + (fortes[k].some(t => _acha(tt, t).length) ? peso[k] : temFraca[k] && g.some(t => _acha(tt, t).length) ? peso[k] * .6 : 0), 0) / total;
     let v = 2.5 * tit + 2 * cob + 3 * perto + dens / total / Math.sqrt(1 + n.length / 900);
     if (!deSonho && _PACIENTE.test(n)) v *= .8;
     r.push({ x: [cit, i], v, n });

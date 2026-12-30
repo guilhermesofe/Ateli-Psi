@@ -45,3 +45,4 @@ Cada teste sobe o próprio servidor (`base.js`); basta `node dados/ferramentas/t
 | `series.js 0 5`, `series.js 5 10`, `series-feed.js` | Estilo de cada série; marcar e sugerir série no Feed |
 | `mem.js` | Memória na abertura |
 | `cr.js <tela>` | Robô que clica nos controles de uma tela |
+| `2712/ordem.js`, `2712/pesq.js`, `2712/entende.js` | Pesquisa: o que vem na frente; Biblioteca e Acervo na tela; erros de escrita, pedidos ("o que é…"), autor + assunto, aspas e assuntos de hoje |
