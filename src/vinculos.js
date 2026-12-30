@@ -7,7 +7,7 @@ const _filtraAmpVinc = filtraAmp;
 filtraAmp = function () {
   const s = simbDaBusca(); if (!s) return _filtraAmpVinc.apply(this, arguments);
   const q = ampQ; let base; ampQ = ''; try { base = _filtraAmpVinc.apply(this, arguments); } finally { ampQ = q; }
-  const qs = new Set(SIM_OB[s[0]] || []), l = base.filter(([o]) => qs.has(o.q));
+  const qs = new Set(SIM_OB[s[0]] || []), l = base.filter(([o]) => qs.delete(o.q)); /* a mesma obra sob dois artistas aparece uma vez */
   CRUZ_AMP = new Map(l.map(([, i]) => [i, { n: 1, s: 1, crit: ['símbolo: ' + s[1]] }])); return l;
 };
 document.addEventListener('click', e => {
