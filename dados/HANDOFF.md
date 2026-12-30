@@ -4,7 +4,7 @@ Atualizado em 30/12/2026. **Comece pela seção 0**; o resto é o histórico det
 
 ## 0. COMECE AQUI (passagem de 28/12/2026)
 
-**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **78 livros e 11.986 trechos**, todos legenda. Instalador novo **ainda não foi gerado**: as correções de 27/12 só chegam ao PC do Arthur com ele.
+**Estado:** tudo o que foi feito está no `main`; nada ficou em outro branch nem pela metade. O app tem **78 livros e 11.986 trechos**, todos legenda. Último instalador: **1.0.157, de 30/12** (commit `0af5952`), com tudo até a revisão dos vínculos; ainda não testado no Windows do Arthur.
 
 **Como trabalhar:** ler o `CLAUDE.md` (regras do Arthur). Só `main`; antes do push, `git pull --rebase origin main`. Instalador só quando pedirem: `gh api -X POST repos/guilhermesofe/Ateli-Psi/actions/workflows/instalador.yml/dispatches -f ref=main`. Responder em português, curto, primeiro o essencial, em palavras simples.
 
@@ -53,7 +53,7 @@ Atualizado em 30/12/2026. **Comece pela seção 0**; o resto é o histórico det
 **Atenção:** em 27/12 o commit `dab3a6a` (outra sessão) dizia corrigir 28 trechos do Dicionário, mas só punha um segundo ponto final em 8 deles; foi desfeito. Antes de mexer num livro, ver se outra sessão está nele.
 
 ### O que falta, em ordem
-1. **Perguntar se é para gerar o instalador** (era a pergunta em aberto).
+1. Instalador 1.0.157 gerado em 30/12: perguntar se instalou e abriu bem.
 2. **Testar no Windows de verdade** com o instalador: "Preparar e abrir o Instagram" (salva, copia a legenda, abre a pasta e a janela). Aqui só foi simulado. Também não foram testados: importar livro escaneado (OCR) e parte dos botões da tela Símbolos.
 3. **Próximos livros:** lista abaixo. Sugestão: as outras Kast e Stein.
 4. **Obras:** *As Estações* (Q60593243) está com imagem errada; há datas aproximadas gravadas como ano exato; 2.379 títulos em inglês; 1.743 obras sem emoção; 11 pares com a mesma imagem.
@@ -698,7 +698,7 @@ A ordem de 15/12 (descrições das obras, ligação de mitos e símbolos às obr
 1. **Trechos a rever:** 54 (lib, Livro Vermelho) em `dados/revisao/legendas-a-rever-2212.csv` (ver "Legendas a rever" no fim). Faltam as páginas ou o texto legível dos livros.
 2. **Edinger:** o arquivo do Arthur termina na p. 96 (fim do cap. 2; a p. 97 está em branco). Só continua se ele conseguir o livro completo. Bunyan (pp. 85–87) já entrou como trechos 104 e 105 (conferido em 27/12).
 3. **Repositório privado:** o Arthur vai mudar; até lá, os textos-fonte dos livros não entram aqui.
-4. **Instalador:** só quando ele pedir. O último é o 1.0.153, de 18/12.
+4. **Instalador:** só quando ele pedir. O último é o 1.0.157, de 30/12.
 
 ## Instruções do Arthur em 15/12 (noite)
 - Preferência de agora, não regra interna: trabalhar só pelo Claude Duet. Nas palavras dele: "trabalhar só para duet é só para agora, pode ser que mude, então não é regra interna. mas por agora eu quero assim".
