@@ -55,3 +55,4 @@ Cada teste sobe o próprio servidor (`base.js`); basta `node dados/ferramentas/t
 | `2712/gemini.js` | Caminho do Gemini (`node gemini.js <1-4>`): pedidos em português, copiar, trazer, chave, erros, imagens que acompanham a lâmina; programa e Google imitados |
 | `2712/obras.js` | Botões de obras (`node obras.js <1-5>`): cada um abre a obra certa e faz o que diz, com internet simulada e sem ela |
 | `2712/mosaico.js` | Mosaico: parte da obra em cada quadro |
+- `2712/vinculos.js <1-2>`: vínculos trecho ↔ mito/símbolo ↔ obra, nos dados e na tela.

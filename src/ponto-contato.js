@@ -39,7 +39,7 @@ simbolosDaObra = function (o) {
 function pcObras(qs) {
   if (typeof AMP === 'undefined' || !AMP.length || !qs?.length) return [];
   if (!_pcAmpQ || _pcAmpQ.n !== AMP.length) { _pcAmpQ = new Map(); _pcAmpQ.n = AMP.length; AMP.forEach((o, i) => { if (o.q && (!_pcAmpQ.has(o.q) || o.cur != null)) _pcAmpQ.set(o.q, i); }); }
-  return qs.map(q => _pcAmpQ.get(q)).filter(i => i != null).map(i => [AMP[i], i]).sort((a, b) => (b[0].cur != null) - (a[0].cur != null));
+  return qs.map(q => _pcAmpQ.get(q)).filter(i => i != null).map(i => [AMP[i], i]).filter(([o]) => typeof ampVisivel !== 'function' || ampVisivel(o)).sort((a, b) => (b[0].cur != null) - (a[0].cur != null));
 }
 const pcFiguras = (ob, max = 24) => `<div class="mitobras">${ob.slice(0, max).map(([o, i]) => `<figure data-act="ampVer" data-i="${i}" title="${esc(o.t)}"><img src="miniaturas/${esc(o.q)}.webp" alt="${esc(o.t)}" loading="lazy"><figcaption class="peq">${esc(o.t)}</figcaption></figure>`).join('')}</div>${ob.length > max ? `<p class="peq mut">e mais ${ob.length - max}</p>` : ''}`;
 /* Símbolos: obras que retratam o símbolo */

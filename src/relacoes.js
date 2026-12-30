@@ -67,7 +67,7 @@ function blocoLigacoes(R, opt = {}) {
     ${R.temas.length ? `<div><span class="rot">Temas</span>${chips(R.temas.map(k => `<span class="chip">${esc(TEMAS[k].n)}</span>`))}</div>` : ''}
     ${R.emocoes.length ? `<div><span class="rot">Emoções e sentimentos</span>${chips(R.emocoes.map(e => `<span class="chip" title="No corpo: ${esc(e[4])}">${esc(e[0])}</span>`))}</div>` : ''}
     ${R.cores.length ? `<div><span class="rot">O que as cores exprimem</span>${R.cores.slice(0, 3).map(c => `<p class="peq"><span class="bolinha" style="background:${c[1]}"></span> <b>${esc(c[0])}:</b> ${esc(c[2])}</p>`).join('')}${P()?.texto && !opt.semPaleta ? `<button class="mini sec" data-act="relPaleta" data-pal="${esc(R.paleta.join(','))}">Usar esta paleta no post</button>` : ''}</div>` : ''}
-    ${R.simbolos.length ? `<div><span class="rot">Símbolos</span>${chips(R.simbolos.map(s => `<button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="${esc(s[3])}">${esc(s[1])}</button>`))}</div>` : ''}
+    ${R.simbolos.length ? `<div><span class="rot">Símbolos do mesmo tema</span>${chips(R.simbolos.map(s => `<button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="${esc(s[3])}">${esc(s[1])}</button>`))}</div>` : ''}
     ${R.conceitos.length ? `<div><span class="rot">Conceitos</span>${chips(R.conceitos.map(c => `<button class="mini sec" data-act="jProcuraTema" data-q="${esc(c[0].replace(/\s*\(.*\)/, ''))}" title="${esc(c[2])}">${esc(c[0])}</button>`))}</div>` : ''}
     ${(() => { if (opt.semObras) return ''; /* uma lista só: as principais e as do acervo, sem repetir a mesma obra */
       const v = new Set(), l = [...R.obras.map(([o, i]) => OBRAS_AMP[i] ?? -1 - i), ...R.amp.map(([, i]) => i)].filter(i => !v.has(i) && v.add(i) && !(i >= 0 && (AMP[i].dup || (opt.q && AMP[i].q === opt.q)))).slice(0, 10);
@@ -108,8 +108,8 @@ V.atelie = () => {
 const _simbRel = V.simbolos;
 V.simbolos = () => _simbRel().replace(/<option value="">Usar no slide…<\/option>/g, m => m).replace(/<div class="obra"><b>([^<]+)<\/b>/g, (m, nome) => {
   const s = SIMBOLOS.find(x => esc(x[1]) === nome); if (!s || typeof AMP === 'undefined') return m;
-  const n = AMP.filter(o => simbolosDaObra(o).includes(s[0])).length;
-  return m + (n ? ` <button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="Abre o Acervo com as obras deste símbolo">Buscar no Acervo (${n})</button>` : '');
+  const n = typeof pcObras === 'function' ? pcObras(SIM_OB[s[0]]).length : 0;
+  return m + (n ? ` <button class="mini sec" data-act="relSimb" data-k="${esc(s[0])}" title="Abre o Acervo com as obras deste símbolo">Ver no Acervo (${n})</button>` : '');
 });
 
 /* ---------- Jung › Cores e emoções ---------- */
