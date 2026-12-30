@@ -1,6 +1,6 @@
 # HANDOFF — Ateliê Psi (para continuar em outra conta ou no Gemini)
 
-Atualizado em 28/12/2026. **Comece pela seção 0**; o resto é o histórico detalhado, por assunto.
+Atualizado em 30/12/2026. **Comece pela seção 0**; o resto é o histórico detalhado, por assunto.
 
 ## 0. COMECE AQUI (passagem de 28/12/2026)
 
@@ -99,6 +99,15 @@ Copiar `dados/ferramentas/kast-simbolos/` como modelo.
 
 ### Testes do app
 `node dados/ferramentas/testes-app/2712/<teste>.js` (Playwright; abre `src/` sozinho). O que cada um testa está no `LEIA-ME.md` da pasta acima. Rodar os que tocam no que foi mudado antes do push.
+
+### Correção dos textos dos livros da outra sessão (30/12/2026)
+- Pedido do Arthur: "Corrigir os textos". Corrigidos 293 trechos de kim, sti, kvp, ksm, nec, rjp, faa, ens, fsv, krm, jwe, bpe, bpf, deh, jab, sfg, oc13 e vfra: começos e finais completados com o texto do livro, notas e cabeçalhos tirados, OCR acertado, `[...]` onde havia corte, autor certo nas referências (ensaios de *Ao Encontro da Sombra*, citações de Jung e Freud em Kast e Stein), capítulos em vez de "p. ?".
+- oc13:1–7 e vfra:1–5 eram paráfrases ou texto de outra tradução; foram trocados pelo texto dos PDFs que o Arthur mandou. Reflexos da Alma foi conferido nas imagens das páginas. Fontes: `dados/fontes/oc13.txt` e `dados/fontes/vonfranz-reflexos-alma.txt` (OCR, com erros).
+- oc13 e vfra passaram a ter classe da árvore mestre. Outros livros antigos (oc6, oc9, hom, liv…) ainda têm classes fora dela.
+- Programas: `dados/ferramentas/revisao-outra/` (`corrige.py` só roda uma vez, sobre o texto antigo).
+- **Decisão do Arthur pendente:** `oc102` (30 trechos) é na verdade OC 10/3 e repete o oc103, menos oc102:16 e oc102:19; não foi mexido. A verdadeira OC 10/2 não foi feita.
+- **Trechos contidos em outro do mesmo livro (não tirados):** kim:26=kim:41, sti:27 em sti:26, kvp:2 em kvp:1, kvp:10 em kvp:9, ksm:18 em ksm:17, rjp:9 em rjp:8, faa:14 em faa:13, jab:7 e jab:19 em jab:6.
+- *O Símbolo da Transformação na Missa* foi enviado em PDF e ainda não é livro do app.
 
 ## 1. O que está nesta pasta
 
